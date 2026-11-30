@@ -57,3 +57,21 @@ Heroic Shani and Hanuman, `heroic.js`. Art director checks:
 5. **PASS. All six items scored 8.**
 
 To watch in motion: the crow sits close to Shani's neck, and Hanuman's ears are large.
+
+## Owner, 1 Dec 03:45 IST: "Hanuman ji looks kiddish"
+Asked for:
+- a mature look
+- blended limbs
+- a muscular "super vaanar" build
+- a more detailed crown
+- natural anatomy
+- a natural grip
+
+New design in `hanuman_mature.js`. It is one blended silhouette with a single outline.
+
+Art director checks:
+1. FAIL. The grip, the horn-like crown flares, pillar legs, a gorilla muzzle and no neck.
+2. FAIL at 7. Kada and band glitches, the thumb, ram-horn drops, a mask-like muzzle, straight shins.
+3. **PASS, 8 on all seven items.**
+
+Shani was widened by 15% after the reviewer said he looked frail next to Hanuman.
