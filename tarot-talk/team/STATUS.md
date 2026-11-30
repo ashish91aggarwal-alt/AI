@@ -8,7 +8,7 @@ _Built by `team/team.py build`. Do not edit by hand._
 |---|---|---|---|---|
 | `abroad` | 22 Nov 20:20 IST | Abroad plan: lane choice, reach path from India, where the audience lives | Waiting for the owner's answers on the abroad plan | - |
 | `lead` | 22 Nov 20:13 IST | Moved all Tarot Talk work into one folder and set up the team system | Owner: git pull, reinstall the desktop app, and update the scheduled task's text | - |
-| `production` | 01 Dec 00:08 IST | Shani margi reel: script v4.1 reviewed 8.3/10 | owner ok + credit cap; then 3 looks each for Hanuman, Ravan (silhouette), Dasharath | - |
+| `production` | 01 Dec 00:13 IST | Shani margi reel: script v5.1 (60 s) reviewed 8.6/10 | owner ok + credit cap; Hanuman 3 looks | - |
 | `research` | 22 Nov 20:20 IST | Four research helpers and the outside-pages scout ran on 21 Nov; results reviewed and on the dashboard | Daily 9:04 pm run: study the 15 queued transcripts, India checks, more pages abroad | - |
 
 ## Tasks
