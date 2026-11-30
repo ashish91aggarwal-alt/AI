@@ -1,0 +1,33 @@
+# Hanuman looks, Gate 2 (independent art and iconography reviewer)
+
+## v1: recolours of the Shani body
+Not ready. The faces read as sly or smirking, the bodies were narrow, the dhoti was Shani's bell skirt, the janeu was missing, and the gada read as a lantern. The tail crossed into Shani's space.
+
+## v2: own heroic body
+Changes:
+- knee-length dhoti
+- janeu
+- curly locks
+- kundal
+- his own kireeta crown
+- open eyes
+- round banded gada
+
+Scores: A 7.5, B 7, C 7.3.
+
+Blockers:
+- an open stare into the lens
+- the dhoti reading as puffy shorts
+- the janeu on the wrong shoulder
+- a small fist on the gada
+- a tail that looked like a hose
+
+## v3
+- A (sindoori, gada on the shoulder): 8.1, PASS. Recommended as the hero design.
+- B (golden, red dhoti): 7.5, FAIL. The gold face merges with the crown, gada and garland.
+- C (folded hands): 7.6, FAIL. The anjali hands read as one blob and need a redraw if this pose is chosen.
+
+Polish still to do on A:
+- show the fingers wrapped round the gada
+- never narrow his eyes beyond this sheet
+- make the tail tip visible

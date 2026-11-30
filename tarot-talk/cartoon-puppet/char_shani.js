@@ -21,7 +21,7 @@ function head(p) {
   const g = [];
   const face = catmull(mirror([[0, -205], [150, -176], [214, -64], [220, 40], [196, 132], [118, 196], [0, 214]]), 10, true);
   const hb = catmull(mirror([[0, -290], [196, -236], [250, -80], [262, 120], [282, 300], [150, 280]]), 8, true);
-  g.push(fill(hb, C.hair) + inkLoop(hb, WT.sil));
+  if (!p.noHair) g.push(fill(hb, C.hair) + inkLoop(hb, WT.sil));
   for (const s of [-1, 1]) { const ear = catmull([[s * 206, -24], [s * 250, -16], [s * 254, 52], [s * 216, 86]], 6, true); g.push(part(ear, C.skinSh, { w: WT.mid })); g.push(gem(s * 236, 118, 11, C.sapphire, WT.mid)); }
   g.push(fill(face, C.skin) + clipped(face, `<rect x="-230" y="-70" width="460" height="50" fill="${C.skinSh}" opacity="0.35"/>` + fill(catmull([[110, -240], [178, -60], [176, 90], [60, 240], [320, 260], [320, -240]], 8, true), C.skinSh)));
   g.push(ink(face.slice(Math.floor(face.length * 0.06), Math.floor(face.length * 0.6)), WT.sil * 1.1, { prof: u => 0.35 + 0.65 * Math.sin(Math.PI * u), taper: [0.3, 0.2] }));
@@ -110,7 +110,8 @@ function head(p) {
   const lift = -talk * 6; g.push(`<g transform="translate(0 ${lift.toFixed(1)})">` + fill(ms, C.hair) + inkLoop(ms, WT.mid) + ink(catmull([[-60, 102], [-20, 106]], 3, false), 4, { color: C.hairHi }) + ink(catmull([[20, 106], [60, 102]], 3, false), 4, { color: C.hairHi }) + '</g>');
   // crown: tall dark-gold mukut with a blue neelam
   const CY = y => -170 + (y + 170) * 0.72;
-  const crown = catmull(mirror([[0, CY(-520)], [34, CY(-486)], [56, CY(-430)], [120, CY(-394)], [160, CY(-330)], [186, CY(-250)], [192, -168], [0, -196]]), 6, true);
+  if (!p.noCrown) {
+    const crown = catmull(mirror([[0, CY(-520)], [34, CY(-486)], [56, CY(-430)], [120, CY(-394)], [160, CY(-330)], [186, CY(-250)], [192, -168], [0, -196]]), 6, true);
   g.push(part(crown, C.gold, { sh: C.goldSh, shPts: [[50, -540], [210, -360], [210, -150], [70, -190], [60, -380]].map(([x, y]) => [x, CY(y)]), w: WT.sil }));
   g.push(clipped(crown, ink(catmull([[-170, -214], [0, -246], [170, -214]], 6, false), 3.2, { color: C.goldLine }) + ink(catmull([[-130, -282], [0, -310], [130, -282]], 6, false), 3.2, { color: C.goldLine })));
   const band = catmull([[-182, -150], [0, -206], [182, -150], [172, -116], [0, -170], [-172, -116]], 8, true);
@@ -118,6 +119,7 @@ function head(p) {
   g.push(gem(0, -262, 24, C.sapphire, WT.mid));
   for (const x of [-110, 110]) g.push(gem(x, -158, 8, C.sapphire, WT.mid));
   g.push(gem(0, CY(-525), 10, C.sapphire, WT.mid));
+  }
   return `<g transform="translate(${p.head[0].toFixed(1)} ${p.head[1].toFixed(1)}) rotate(${(p.tilt || 0).toFixed(2)})">${g.join('')}</g>`;
 }
 
@@ -245,4 +247,4 @@ function draw(p) {
   return (p.standing ? '' : throne()) + halo({ ...p, head: head_ }) + (p.standing ? dhotiStanding(p) : lap()) + armL + (rBehind ? armR : '') + torso(p) + head({ ...p, head: head_ }) + crow(p) + (rBehind ? '' : armR) +
     (p.trishul ? trishul(p.trishul) : '') + (p.register ? register(p.register) : '');
 }
-module.exports = { C, draw, spotlight, saturn };
+module.exports = { C, draw, head, spotlight, saturn };
