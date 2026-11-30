@@ -31,3 +31,19 @@ Polish still to do on A:
 - show the fingers wrapped round the gada
 - never narrow his eyes beyond this sheet
 - make the tail tip visible
+
+## Owner, 1 Dec 00:25 IST: "Cast looks funny and chubby"
+The chibi cast is dropped for this reel. Heroic-proportion style tests are in `heroic.js` and `cast_heroic.js`.
+
+Independent art director scores for the style tests:
+- A ink: 5.5
+- B silkscreen: 7.3. Recommended, with C's one-sided rim light used only in the dark beats.
+- C rim: 5.3
+
+Fixes to make before the refined version:
+- Hanuman's face: give him a firmer muzzle.
+- Gaze: forward and level, not sideways.
+- Anatomy: real joints and proper feet.
+- Props: hands that actually grip the gada and trishul.
+- Shading: shade from the light source.
+- Each character needs his own crown, and the crow should be larger.
