@@ -47,3 +47,13 @@ Fixes to make before the refined version:
 - Props: hands that actually grip the gada and trishul.
 - Shading: shade from the light source.
 - Each character needs his own crown, and the crow should be larger.
+
+## Owner picked style A (Indian comic ink), 1 Dec 01:06 IST
+Heroic Shani and Hanuman, `heroic.js`. Art director checks:
+1. FAIL. Teddy-bear nose, sulky moustache, flap arm, tube legs, same crowns.
+2. FAIL at about 6.5.
+3. FAIL. Shoulder flap and sleepy eyes.
+4. FAIL. The hanging hands were too small.
+5. **PASS. All six items scored 8.**
+
+To watch in motion: the crow sits close to Shani's neck, and Hanuman's ears are large.
