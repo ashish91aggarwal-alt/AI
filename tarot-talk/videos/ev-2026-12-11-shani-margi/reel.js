@@ -159,7 +159,7 @@ function shotS4(t, t0) { // 16.4-24.8: up into the night sky; Shani's planet run
   const kNow = 0.72 - 0.4 * ease((u - 0.4) / 7.5); // retrograde: drifting back along the arc
   o += `<g transform="translate(${hv.x * 0.4} ${hv.y * 0.4})">${orbit(kNow, 0.12, -1, u > 0.8 ? '◀ VAKRI · 27 JULY SE' : '', '#ffcf4a', t)}</g>`;
   // Shani dev, four-armed, calm, crow at his side; breathing; eyes lowered to the ledger
-  o += useArt ? artImg('shani_1_standing', 540 + hv.x, 520 + hv.y, 930) : `<g transform="translate(${540 + hv.x} ${1980 + hv.y}) scale(0.78) translate(-540 -1745)">${SS.draw({ vahana: 'crow', breath: BR(t), headRot: -2 + 1.5 * Math.sin(u * 0.6), lid: 0.55, look: 0 })}</g>`;
+  o += useArt ? `<g transform="translate(540 1300) scale(${1 + 0.05 * ease(u / 9)}) translate(-540 -1300)">` + artImg('shani_1_standing', 540 + hv.x, 520 + hv.y, 930) + [...Array(18).keys()].map(q => `<circle cx="${(q * 167 + u * 45) % 1080}" cy="${1750 - ((q * 89 + u * 110) % 1400)}" r="${2 + q % 3}" fill="#cfe0ff" opacity="${0.35 + 0.35 * Math.sin(u * 3 + q)}"/>`).join('') + '</g>' : `<g transform="translate(${540 + hv.x} ${1980 + hv.y}) scale(0.78) translate(-540 -1745)">${SS.draw({ vahana: 'crow', breath: BR(t), headRot: -2 + 1.5 * Math.sin(u * 0.6), lid: 0.55, look: 0 })}</g>`;
   // the bahi floats in front of him; pages flip back (right to left over the spine) from 20.4; gold lines from 21.2
   const fl = (u - 4.6) % 0.7 / 0.7, flipping = u > 4.6 && u < 6.7;
   if (!useArt) o += bahi(1, flipping ? 1 - fl : 0, ease((u - 4.8) / 3.0), 540 + hv.x * 1.3, 1480 + hv.y * 1.3 + 6 * Math.sin(u * 1.3), 0.95);
