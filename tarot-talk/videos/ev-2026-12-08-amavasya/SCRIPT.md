@@ -8,7 +8,7 @@ Owner-approved plan, 1 Dec 2026, 18:57 IST ("Yes do it. Use professional product
 - **Length:** about 37-39 s, 87 spoken words at about 2.3-2.4 words/s.
 - **CTA:** the owner said **no link CTA** for this reel. The CTA is share + save, plus the follow card. The spoken line asks for both share and save. There is no comment ask, no "bio" and no "DM".
 - **Feeling:** calm gratitude, the sense that "my elders' blessing is with me". No fear, no "pitru dosh" scare, no promised result.
-- **Voice:** Pavan M (Grand Hindu Mythology Narrator), soft and slow, warm rather than grave.
+- **Voice:** Sakshi records it herself (owner, 1 Dec 19:24 IST): calm and warm. Cues are in SAKSHI_VO_CUES.md.
 
 ## Facts and sources (every fact in the reel)
 | Fact | Wording in the reel | Source |
