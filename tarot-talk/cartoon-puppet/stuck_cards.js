@@ -120,8 +120,8 @@ function stamp(text, k, [x, y, r]) { // rubber stamp landing on a cream paper pa
 }
 function stampUp(k, [x, y, r]) { // after 11 Dec: a green CHAL PADA stamp in the same calm spot
   if (k <= 0) return '';
-  const s = 1 + 0.6 * Math.max(0, 1 - k * 1.4), a = Math.min(1, k * 2.2), w = 50 + 9 * 31;
-  return `<g transform="translate(${x} ${y}) rotate(${-r}) scale(${s})" opacity="${a}"><rect x="${-w / 2 - 8}" y="-54" width="${w + 16}" height="108" rx="12" fill="#f2fff2" opacity="0.95"/><rect x="${-w / 2}" y="-46" width="${w}" height="92" rx="10" fill="none" stroke="#1f8a3a" stroke-width="10"/>${txt(0, 18, 'CHAL PADA', 50, '#1f8a3a', 'text-anchor="middle" letter-spacing="2"')}</g>`;
+  const s = 1 + 0.6 * Math.max(0, 1 - k * 1.4), a = Math.min(1, k * 2.2), w = 50 + 10 * 31;
+  return `<g transform="translate(${x} ${y}) rotate(${-r}) scale(${s})" opacity="${a}"><rect x="${-w / 2 - 8}" y="-54" width="${w + 16}" height="108" rx="12" fill="#f2fff2" opacity="0.95"/><rect x="${-w / 2}" y="-46" width="${w}" height="92" rx="10" fill="none" stroke="#1f8a3a" stroke-width="10"/>${txt(0, 18, 'PHIR SHURU', 50, '#1f8a3a', 'text-anchor="middle" letter-spacing="2"')}</g>`;
 }
 function card(i, o = {}) {
   const c = CARDS[i], id = `cardclip${i}${o.up ? 'u' : ''}${o.short ? 's' : ''}${o.cid || ''}`;
