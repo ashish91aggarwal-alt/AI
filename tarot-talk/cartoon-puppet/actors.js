@@ -101,8 +101,11 @@ function head(sp, o) {
   if (sp.moustache) d += fill(cm([[-32, 64], [-14, 56], [0, 59], [14, 56], [32, 64], [16, 64], [0, 66], [-16, 64]], 5), sp.grey ? '#8a8a8a' : hairC);
   if (sp.beard) { const bd = cm([[-80, 10], [-70, 64], [-40, 102], [0, 118], [40, 102], [70, 64], [80, 10], [66, 50], [30, 74], [0, 70], [-30, 74], [-66, 50]], 7); d += `<path d="${'M' + bd.map(p => p.join(' ')).join(' L') + 'Z'}" fill="${hairC}" opacity="0.72"/>` + fill(cm([[-30, 60], [-12, 56], [0, 58], [12, 56], [30, 60], [14, 64], [0, 66], [-14, 64]], 5), hairC); }
   // mouth: corners turned down for worry
-  const dn = 7 * worry - 8 * (o.smile || 0);
-  d += L([[-22, 84 + dn], [-10, 80], [0, 79], [10, 80], [22, 84 + dn]], 3.6, sp.female ? '#8a2e2e' : '#4a1e12') + L([[-8, 92], [8, 92]], 1.8, skSh);
+  const sm = o.smile || 0, dn = 7 * worry - 16 * sm;
+  if (sm > 0.5) { // a real smile: open curve, teeth line, cheeks lifted, eye crinkles
+    d += `<path d="M-26 ${80 - 6 * sm} Q0 ${98 + 8 * sm} 26 ${80 - 6 * sm} Q0 ${88 + 2 * sm} -26 ${80 - 6 * sm}Z" fill="#7a2418" stroke="${INK}" stroke-width="3"/><path d="M-18 ${82 - 3 * sm} Q0 ${88} 18 ${82 - 3 * sm}" fill="#fff" />`;
+    for (const s2 of [-1, 1]) d += L(catmull([[s2 * 40, 58], [s2 * 46, 72], [s2 * 40, 84]], 4, false), 2.4, skSh) + L([[s2 * 52, -6], [s2 * 60, -2]], 2, skSh) + L([[s2 * 52, 2], [s2 * 58, 6]], 2, skSh);
+  } else d += L([[-22, 84 + dn], [-10, 80], [0, 79], [10, 80], [22, 84 + dn]], 3.6, sp.female ? '#8a2e2e' : '#4a1e12') + L([[-8, 92], [8, 92]], 1.8, skSh);
   return { mass, d };
 }
 

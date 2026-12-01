@@ -53,12 +53,23 @@ const LAND = [3.5, 5.6, 6.56, 7.76, 10.4, 10.78, 11.4, 12.04]; // each card land
 const C0 = LAND[0], CD = 1.12;
 const FROM = [[-900, 300, -40], [900, -200, 35], [0, 1500, -10], [-900, -300, 30], [900, 400, -30], [-700, 1300, 20], [800, 1200, -25], [0, -1400, 15]];
 const REST = [[-14, 10, -3], [16, -8, 2.5], [-8, 14, -1.5], [12, 6, 3], [-16, -6, -2.5], [10, 12, 1.5], [-6, -10, -3.5], [4, 4, 1]];
-function cardAt(i, t, extra = {}) {
-  const t0 = LAND[i], k = easeOut((t - t0 + 0.32) / 0.32); // flies in during the 0.32 s before landing
-  const [fx, fy, fr] = FROM[i], [rx, ry, rr] = REST[i];
-  const x = 540 + lerp(fx, rx, k), y = 880 + lerp(fy, ry, k), r = lerp(fr, rr, k), s = lerp(0.8, 1.04, k) * (extra.s || 1);
-  const st = clamp((t - (t0 + 0.14)) / 0.12); // stamp slams 0.14 s after the card settles
-  return `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s}) translate(-450 -350)">${CARDS.card(i, { stamp: st, dim: extra.dim || 0 })}</g>`;
+// grid: 3 x 3, the eight cards round a centre tile, so all the stuck lives can be seen together
+const GS = 0.345, GW = 900 * GS, GH = 700 * GS, GG = 12, GX0 = (W - 3 * GW - 2 * GG) / 2, GY0 = 560;
+const cellPos = (i) => { const idx = i < 4 ? i : i + 1, c = idx % 3, r = Math.floor(idx / 3); return [GX0 + GW / 2 + c * (GW + GG), GY0 + GH / 2 + r * (GH + GG)]; };
+const goGrid = (i) => i < 7 ? Math.max(LAND[i] + 0.35, Math.min(LAND[i] + 0.9, LAND[i + 1] - 0.1)) : LAND[i] + 0.9;
+function cardAt(i, t, extra = {}) { // flies in big on its word, takes its stamp, then settles into its grid cell
+  const L = LAND[i], k = easeOut((t - L + 0.32) / 0.32), G = goGrid(i), m = ease((t - G) / 0.3);
+  const [fx, fy, fr] = FROM[i], [rx, ry, rr] = REST[i], [gx, gy] = cellPos(i);
+  const bx = 540 + lerp(fx, rx * 0.4, k), by = 880 + lerp(fy, ry * 0.4, k), br = lerp(fr, rr, k), bs = lerp(0.8, 1.0, k);
+  const x = lerp(bx, gx, m), y = lerp(by, gy, m), r = lerp(br, 0, m), s = lerp(bs, GS, m);
+  const st = clamp((t - (L + 0.14)) / 0.12);
+  return `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s}) translate(-450 -350)">${CARDS.card(i, { stamp: st, dim: extra.dim || 0, short: m > 0.5, up: extra.up, cid: extra.cid || '' })}</g>`;
+}
+function centreTile(t, n, up, k = 1) {
+  const [x, y] = [W / 2, GY0 + GH * 1.5 + GG], a = clamp(k);
+  return `<g opacity="${a}" transform="translate(${x} ${y})"><rect x="${-GW / 2}" y="${-GH / 2}" width="${GW}" height="${GH}" rx="12" fill="${up ? '#1f7a3a' : '#1a1f30'}" stroke="${up ? '#ffcf4a' : '#c4121f'}" stroke-width="6"/>` +
+    (up ? T(0, -40, '11 DEC', 52, '#ffcf4a') + T(0, 14, 'SHANI', 44, '#fff') + T(0, 62, 'MARGI', 44, '#fff')
+        : T(0, -46, 'JULY SE', 40, '#f6d26a') + T(0, 22, `${n} KAAM`, 56, '#fff') + T(0, 74, 'ATKE', 40, '#ff6a6a')) + '</g>';
 }
 function stampHit(t) { // impact strength for flash and shake, peaking on each stamp frame
   let m = 0; for (let i = 0; i < 8; i++) { const ts = LAND[i] + 0.26; const d = t - ts; if (d >= 0 && d < 0.25) m = Math.max(m, Math.exp(-d * 18)); } return m;
@@ -68,19 +79,14 @@ function shotS2(t) {
   const last = LAND[7] + 0.5, drain = ease((t - last) / 1.2);
   let o = `<rect width="${W}" height="${H}" fill="${drain > 0 ? '#151a28' : '#1b2134'}"/>`;
   for (let k = 0; k < 24; k++) o += `<rect x="${k * 46}" y="0" width="2" height="${H}" fill="#232a40"/>`;
-  const push = 1 + 0.06 * ease((t - last) / 2.5);
+  const push = 1 + 0.04 * ease((t - last) / 2.5);
   o += `<g transform="translate(${540 + hv.x + shake * Math.sin(t * 90)} ${960 + hv.y + shake * Math.cos(t * 77)}) scale(${push}) translate(-540 -960)">`;
-  for (let i = 0; i < 8; i++) {
-    if (t < LAND[i] - 0.32) break;
-    const above = LAND.filter((x, j) => j > i && t >= x).length; // how many cards now lie on top of this one
-    const dim = Math.min(0.55, 0.16 * Math.min(above, 3)) + 0.35 * drain;
-    o += cardAt(i, t, { dim, s: 1 - 0.012 * Math.min(above, 4) });
-  }
+  const n = LAND.filter(x => t >= x + 0.26).length;
+  if (t > LAND[0]) o += centreTile(t, n, false, ease((t - LAND[0]) / 0.3));
+  const order = [...Array(8).keys()].filter(i => t >= LAND[i] - 0.32).sort((a, b) => (t >= goGrid(a) + 0.3 ? 0 : 1) - (t >= goGrid(b) + 0.3 ? 0 : 1) || a - b);
+  for (const i of order) o += cardAt(i, t, { dim: 0.3 * drain });
   o += '</g>';
   if (hit > 0.05) o += `<rect width="${W}" height="${H}" fill="#fff" opacity="${0.22 * hit}"/>`;
-  // counter of stuck works, bottom
-  const n = LAND.filter(x => t >= x + 0.26).length;
-  if (t > C0 + 0.5) o += `<rect x="0" y="1360" width="${W}" height="100" fill="#0d1020" opacity="0.85"/><g opacity="${1 - drain * 0.3}">${T(540, 1430, `${n} KAAM ATKE · JULY SE`, 52, '#ffcf4a', `stroke="${INK}" stroke-width="8" paint-order="stroke"`)}</g>`;
   return o + `<rect width="${W}" height="${H}" fill="#000" opacity="${0.35 * drain}"/><rect width="${W}" height="${H}" fill="url(#vig)"/>`;
 }
 
@@ -237,29 +243,34 @@ function shotS6a(t, t0) { // 31.8-36.6: the planet halts, then swings forward; 1
   if (u >= 2.5 && u < 2.58) o += `<rect width="${W}" height="${H}" fill="#fff" opacity="0.45"/>`; // drum-slam flash, 2 frames, on "seedhe"
   return o + `<rect width="${W}" height="${H}" fill="url(#vig)" opacity="${1 - 0.6 * sr}"/>`;
 }
-function roomDawn(t, u, look, phone, extra = '') { // the candidate's room at dawn: window light, clock running, calendar flipping to December
+function roomDawn(t, u, look, phone, extra = '', bright = 0) { // the candidate's room at dawn: window light, clock running, calendar flipping to December
   const hv = hover(t, 0.6);
-  let o = `<rect width="${W}" height="${H}" fill="#3a3a52"/>`;
-  for (let k = 0; k < 24; k++) o += `<rect x="${k * 46}" y="0" width="2" height="${H}" fill="#44445e"/>`;
+  let o = `<rect width="${W}" height="${H}" fill="${bright ? '#f1d9a6' : '#3a3a52'}"/>`;
+  for (let k = 0; k < 24; k++) o += `<rect x="${k * 46}" y="0" width="2" height="${H}" fill="${bright ? '#e8cc92' : '#44445e'}"/>`;
   o += `<g transform="translate(80 450)"><rect width="300" height="380" fill="#ffd994" stroke="${INK}" stroke-width="8"/><rect x="146" width="8" height="380" fill="${INK}"/><rect y="186" width="300" height="8" fill="${INK}"/><circle cx="220" cy="300" r="50" fill="#fff1c2"/></g>`;
   o += `<path d="M80 450 L380 450 L1080 1500 L520 1500Z" fill="#ffe2a0" opacity="0.22"/>`; // a beam of morning light
   const months = ['JULY', 'AUG', 'SEPT', 'OCT', 'NOV', 'DECEMBER'], mi = Math.min(5, Math.floor(clamp((u - 0.2) / 1.6) * 5.99));
   o += `<g transform="translate(880 820) scale(0.36)">${calendar(months[mi], mi === 5 ? '11 · MARGI' : '2026', mi < 5 ? 1 : 0)}</g>`;
   o += `<g transform="translate(900 520)">${clockFace(70, 7, 10 + u / 60, u)}</g>`;
   o += `<rect x="-20" y="1420" width="1120" height="540" fill="#6a4428" stroke="${INK}" stroke-width="6"/><rect x="-20" y="1420" width="1120" height="22" fill="#8a5a32"/>`;
-  o += `<g transform="translate(${540 + hv.x * 0.3} ${1090 + 2 * Math.sin(u * 2)}) scale(1.05)">${actor({ skin: '#c98a5e', hair: 'side', attire: 'shirt', c1: '#eef2f8', tie: '#2f4f8a', longSleeve: true }, { pose: phone ? 'phone' : 'desk', eye: lerp(0.35, 0.95, look), worry: lerp(1, 0.25, look), lookY: lerp(6, -3, look), headRot: lerp(4, 0, look), headDrop: lerp(14, -4, look), smile: 0.35 * look, prop: phone || '' })}</g>`;
+  o += `<g transform="translate(${540 + hv.x * 0.3} ${1090 + 2 * Math.sin(u * 2)}) scale(1.05)">${actor({ skin: '#c98a5e', hair: 'side', attire: 'shirt', c1: '#eef2f8', tie: '#2f4f8a', longSleeve: true }, { pose: phone ? 'phone' : 'desk', eye: lerp(0.35, 0.95, look), worry: lerp(1, bright ? 0 : 0.25, look), lookY: lerp(6, -3, look), headRot: lerp(4, 0, look), headDrop: lerp(14, -4, look), smile: (bright ? 0.95 : 0.35) * look, prop: phone || '' })}</g>`;
   return o + extra;
 }
-function shotS6b(t, t0) { // 36.6-40.4: back in the room at dawn; clock runs, calendar flips to December, light sweeps the pile, he looks up; the phone stays dark
-  const u = t - t0, look = ease((u - 1.6) / 1.2);
-  let o = roomDawn(t, u, look, '');
-  o += `<g transform="translate(300 1470) rotate(-6)"><rect x="-50" y="-24" width="100" height="48" rx="10" fill="#111" stroke="${INK}" stroke-width="4"/></g>`;
-  // the card pile on the wall shelf, light sweeping across (stamps stay on)
-  const sweep = (u * 700) % 1600 - 300;
-  o += `<g transform="translate(230 1000) scale(0.26)">`; for (let i = 0; i < 8; i++) o += `<g transform="translate(${REST[i][0] * 4} ${REST[i][1] * 4 + i * 8}) rotate(${REST[i][2] * 2}) translate(-450 -350)">${CARDS.card(i, { stamp: 1 })}</g>`; o += `</g>`;
-  o += `<rect x="${sweep}" y="880" width="120" height="260" fill="#fff6d0" opacity="0.35" transform="skewX(-20)"/>`;
-  o += title(['11 DECEMBER: SHANI MARGI'], 340, 52, ease((u - 0.1) / 0.3), '#fff6e4');
-  return o + `<rect width="${W}" height="${H}" fill="url(#vig)" opacity="0.6"/>`;
+function shotS6b(t, t0) { // 36.6-40.4: the same grid in morning light; card by card the faces lift, the red stamp turns into a green CHAL PADA
+  const u = t - t0, hv = hover(t, 0.8);
+  let o = `<defs>${sunrise(1)}</defs><rect width="${W}" height="${H}" fill="url(#sr)"/>`;
+  for (let k = 0; k < 14; k++) { const a = k / 14 * 360 + u * 12; o += `<path d="M540 960 L${540 + 1600 * Math.cos(a * Math.PI / 180 - 0.06)} ${960 + 1600 * Math.sin(a * Math.PI / 180 - 0.06)} L${540 + 1600 * Math.cos(a * Math.PI / 180 + 0.06)} ${960 + 1600 * Math.sin(a * Math.PI / 180 + 0.06)}Z" fill="#fff6d0" opacity="0.18"/>`; } // turning rays
+  o += `<g transform="translate(${hv.x} ${hv.y})">`;
+  o += centreTile(t, 8, u > 0.3, 1);
+  for (let i = 0; i < 8; i++) {
+    const tf = 0.3 + i * 0.3, f = clamp((u - tf) / 0.28), sx = Math.cos(Math.PI * f), up = f > 0.5;
+    const pop = 1 + 0.1 * Math.sin(Math.PI * clamp((u - tf - 0.28) / 0.3)) + 0.07 * ease((u - tf) / 1.2); const [gx, gy] = cellPos(i);
+    o += `<g transform="translate(${gx} ${gy}) scale(${Math.abs(sx) * GS * pop} ${GS * pop}) translate(-450 -350)">${CARDS.card(i, { stamp: up ? clamp((u - tf - 0.14) / 0.12) : 1, short: !up, up, cid: 'p' })}</g>`;
+    if (up) for (let q = 0; q < 6; q++) { const a = q / 6 * 6.28 + i, d = 60 + 160 * clamp((u - tf - 0.14) / 0.6); o += `<circle cx="${gx + Math.cos(a) * d}" cy="${gy + Math.sin(a) * d * 0.7}" r="${6 * (1 - clamp((u - tf - 0.14) / 0.6))}" fill="#ffcf4a"/>`; } // sparkle burst
+  }
+  o += '</g>';
+  o += `<g opacity="${ease((u - 0.1) / 0.3)}">${T(540, 440, 'RUKA KAAM, PHIR SE CHALE', 58, '#1f5a2a', `stroke="#fff6e4" stroke-width="9" paint-order="stroke"`)}</g>`;
+  return o + `<rect width="${W}" height="${H}" fill="url(#vig)" opacity="0.35"/>`;
 }
 function bigCard(lines, sub, k, col = '#b3122a', icon = '') { // a do-this card that pops in
   const s = backOut(k), a = clamp(k * 3);
@@ -275,7 +286,8 @@ function shotS7(t, t0) { // 40.4-48.8: he picks up the phone and sends one follo
   const sent = ease((u - 1.4) / 0.4);
   const phone = `<g transform="translate(70 130) rotate(-10)"><rect x="-74" y="-126" width="148" height="244" rx="18" fill="#111" stroke="${INK}" stroke-width="5"/><rect x="-64" y="-112" width="128" height="212" fill="#e9edf3"/><rect x="-64" y="-112" width="128" height="38" fill="#3d5a80"/>` +
     `<rect x="-58" y="-62" width="116" height="36" rx="8" fill="#cfe8c9"/><rect x="-58" y="${-16 + 30 * (1 - sent)}" width="116" height="46" rx="8" fill="#d6f0d0" opacity="${sent}"/></g>`;
-  let o = roomDawn(t, 3 + u, look, phone);
+  let o = roomDawn(t, 3 + u, look, phone, '', 1);
+  for (let q = 0; q < 18; q++) { const x = (q * 173 + u * 40) % W, y = 300 + (q * 97 + u * 60) % 1100; o += `<circle cx="${x}" cy="${y}" r="${3 + (q % 3)}" fill="#fff6c0" opacity="${0.4 + 0.4 * Math.sin(u * 3 + q)}"/>`; } // warm motes in the sunlight
   // the interview card, small, top: its progress bar starts moving once the message is sent (not completed)
   const prog = 0.18 + 0.22 * ease((u - 1.8) / 4);
   const mini = 1 - ease((u - 2.6) / 0.3);
