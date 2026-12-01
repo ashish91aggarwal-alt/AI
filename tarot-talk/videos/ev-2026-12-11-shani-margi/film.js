@@ -56,7 +56,7 @@ function shotF1(t) {
   const clouds = cf(1460, mixHex('#f2b65a', '#25364e', cold), 26, 1, 0.6) + cf(1600, mixHex('#e49440', '#1a2638', cold), 34, 3, 0.9) + cf(1760, mixHex('#c8702a', '#111a2a', cold), 22, 5, 1.2);
   // Shani from behind: the real model through a hard-alpha silhouette with a warm rim; breath through the shoulders, gaze up
   const br = 2.5 + 2.5 * Math.sin(t * 2 * Math.PI / 4.2);
-  const shani = `<g filter="url(#sil)" transform="translate(${540 + hv.x * 1.2} ${1935 + hv.y * 1.2}) scale(0.7) translate(-540 -1745)">${HR.shani({ breath: br, headRot: -1.5 * ease((t - 1) / 3) })}</g>`;
+  const shani = `<g filter="url(#sil)" transform="translate(${540 + hv.x * 1.2} ${1935 + hv.y * 1.2}) scale(0.7) translate(-540 -1745)">${SS.draw({ vahana: 'crow', breath: br, headRot: -1.5 * ease((t - 1) / 3) })}</g>`;
   // embers / dust drifting up in the light (deterministic)
   let motes = '';
   for (let k = 0; k < 26; k++) { const x = (k * 137.5) % W, sp = 18 + (k % 5) * 6, y = H - ((t * sp + k * 211) % (H + 200)); motes += `<circle cx="${x + 14 * Math.sin(t * 0.6 + k)}" cy="${y}" r="${1.6 + (k % 3)}" fill="${mixHex('#ffd27a', '#9fb8d8', cold)}" opacity="${0.5 * (1 - 0.6 * cold)}"/>`; }
@@ -76,6 +76,7 @@ function shotF1(t) {
 
 
 const HM = require(path.join(CP, 'hanuman_mature'));
+const SS = require(path.join(CP, 'shani_scripture')); // owner pick C (1 Dec 10:43 IST): four arms, crow
 const rnd = k => { const x = Math.sin(k * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 
 // ---------- shared plates ----------
@@ -141,7 +142,7 @@ function shotF2(t, T0) { // local t from 0; abs = T0 + t
   o += `<g transform="translate(${hv.x * 0.8} ${hv.y * 0.8})">${steps(a)}</g>`;
   // Shani in tapasya on the top step, trishul planted upright beside him
   const bahiFn = bk > 0 ? (x, y) => bahi(x, lerp(y - 420, y, bk), 0.4 + 0.6 * bglow) : null;
-  const fig = `<g transform="translate(${540 + hv.x} ${1352 + hv.y}) scale(0.66) translate(-540 -1386)">${HR.trishul(940, 1386, 200)}${HR.shaniSeated({ breath: BR(a), lid: 1, bahi: bahiFn })}</g>`;
+  const fig = `<g transform="translate(${540 + hv.x} ${1352 + hv.y}) scale(0.66) translate(-540 -1386)">${SS.drawSeated({ breath: BR(a), lid: 1, bahi: bahiFn })}</g>`;
   o += fig;
   if (pil > 0) o += `<g transform="translate(${540 + hv.x} ${1400 + hv.y}) scale(0.56) translate(-540 -1386)" opacity="${0.3 * pil}"><rect x="200" y="300" width="680" height="1090" fill="#ffd27a" style="mix-blend-mode:screen"/></g>`.replace('<rect', '<rect') && '';
   // rain and mist as the seasons pass
@@ -153,16 +154,31 @@ function shotF2(t, T0) { // local t from 0; abs = T0 + t
 }
 
 // ---------- F3 RAVAN: the grahas bow to a ten-headed shadow, Shani does not; whip pan into the cell ----------
-function ravanShadow(x, y, s, sweep = 0) { // silhouette only. Ten heads in one straight line: the main head, biggest,
-  // sits on the neck in the middle; five more to his right and four to his left, smaller as they go out. One arm sweeps.
-  let o = `<g transform="translate(${x} ${y}) scale(${s})" fill="#14060a">`;
-  o += `<path d="M-600 820 Q-600 400 -330 330 L330 330 Q600 400 600 820Z"/><path d="M-64 240 L64 240 L90 360 L-90 360Z"/>`; // shoulders, neck
-  const head = (hx, hy, k) => `<ellipse cx="${hx}" cy="${hy}" rx="${52 * k}" ry="${64 * k}"/><path d="M${hx - 46 * k} ${hy - 40 * k} L${hx - 34 * k} ${hy - 104 * k} L${hx - 14 * k} ${hy - 84 * k} L${hx} ${hy - 132 * k} L${hx + 14 * k} ${hy - 84 * k} L${hx + 34 * k} ${hy - 104 * k} L${hx + 46 * k} ${hy - 40 * k}Z"/>`;
-  const line = 300; // all heads share one line, resting on the shoulders
-  for (let i = 1; i <= 5; i++) o += head(-i * 100 - 30, line, 0.84 - 0.03 * i);
-  for (let i = 1; i <= 4; i++) o += head(i * 100 + 30, line, 0.84 - 0.03 * i);
-  o += head(0, 196, 1.35); // the main head, biggest, on the neck in the middle
-  const ang = -30 + 120 * sweep; o += `<g transform="rotate(${ang} 420 420)"><path d="M400 390 L760 360 L780 440 L420 470Z"/><circle cx="790" cy="400" r="56"/></g>`;
+function ravanShadow(x, y, s, sweep = 0, a = 0) { // one body: shoulders tapering to a waist that fades into darkness, arms angled out;
+  // ten crowned heads in one row with clear gaps, short necks leaning in to the shoulders; main head biggest on the middle neck.
+  // Every shape is one union: the rim light is a dilated copy of the whole silhouette behind it, so it shows only on the outer edge.
+  let o = `<g transform="translate(${x} ${y}) scale(${s})">`;
+  o += `<defs><linearGradient id="rvFade" gradientUnits="userSpaceOnUse" x1="0" y1="700" x2="0" y2="1350"><stop offset="0" stop-color="#14060a"/><stop offset="1" stop-color="#14060a" stop-opacity="0"/></linearGradient>`
+    + `<linearGradient id="rvRim" gradientUnits="userSpaceOnUse" x1="0" y1="650" x2="0" y2="1150"><stop offset="0" stop-color="#ff7a3a" stop-opacity="0.5"/><stop offset="1" stop-color="#ff7a3a" stop-opacity="0"/></linearGradient>`
+    + `<filter id="rvRimF" x="-10%" y="-10%" width="120%" height="120%"><feMorphology operator="dilate" radius="5"/></filter></defs>`;
+  let d = `M-580 520 Q-600 440 -470 425 L-100 400 L100 400 L470 425 Q600 440 580 520 L470 700 Q400 820 390 950 Q370 1150 300 1420 L-300 1420 Q-370 1150 -390 950 Q-400 820 -470 700Z `;
+  d += `M-590 450 Q-670 560 -705 800 L-745 1100 L-630 1112 L-604 800 Q-560 640 -440 540Z M590 450 Q670 560 705 800 L745 1100 L630 1112 L604 800 Q560 640 440 540Z `; // upper arms taper shoulder to elbow
+  d += `M-62 270 L62 270 L90 420 L-90 420Z `;
+  d += `M-680 500 a95 95 0 1 0 190 0 a95 95 0 1 0 -190 0Z M490 500 a95 95 0 1 0 190 0 a95 95 0 1 0 -190 0Z `; // round shoulder caps join arms, necks and torso
+  const head = (hx, hy, k, r) => `<g transform="rotate(${r} ${hx} ${hy + 60 * k})"><ellipse cx="${hx}" cy="${hy}" rx="${52 * k}" ry="${64 * k}"/><path d="M${hx - 46 * k} ${hy - 40 * k} L${hx - 34 * k} ${hy - 104 * k} L${hx - 14 * k} ${hy - 84 * k} L${hx} ${hy - 132 * k} L${hx + 14 * k} ${hy - 84 * k} L${hx + 34 * k} ${hy - 104 * k} L${hx + 46 * k} ${hy - 40 * k}Z"/></g>`;
+  let hs = '';
+  for (const [side, n] of [[-1, 5], [1, 4]]) for (let i = 1; i <= n; i++) {
+    const k = 0.72 - 0.01 * i, hx = side * (160 + (i - 1) * 124), bob = 6 * Math.sin(a * 1.7 + i * 1.3 + side), by = 440 + i * 14, hy = by - 125 - 6 * i + bob;
+    const r = side * (2 + i) + 3 * Math.sin(a * 1.1 + i * 2.1 + side);
+    const bx = side * Math.min(Math.abs(hx), 120 + i * 88);
+    d += `M${hx - 20} ${hy + 30} L${hx + 20} ${hy + 30} L${bx + 34} ${by + 20} L${bx - 34} ${by + 20}Z `;
+    hs += head(hx, hy, k, r);
+  }
+  hs += head(0, 220 + 4 * Math.sin(a * 1.3), 1.4, 1.5 * Math.sin(a * 0.9));
+  const ang = -30 + 120 * sweep; // the commanding arm: round shoulder, tapered upper arm, round elbow, tapered forearm, fist
+  const arm = `<g transform="rotate(${ang} 520 480)"><circle cx="530" cy="480" r="62"/><path d="M520 425 Q640 412 745 440 L905 398 L922 452 L752 515 Q640 540 520 540Z"/><circle cx="748" cy="477" r="40"/><circle cx="925" cy="424" r="50"/></g>`;
+  const all = (f) => `<g fill="${f}">${d.split('Z').filter(q => q.trim()).map(q => `<path d="${q}Z"/>`).join('')}${hs}${arm}</g>`; // separate shapes, so winding never cuts holes
+  o += `<g filter="url(#rvRimF)">${all('url(#rvRim)')}</g>` + all('url(#rvFade)');
   return o + '</g>';
 }
 function planet(name, x, y, r, a) { // each graha drawn as its planet: Surya fiery, Chandra cratered, Mangal red, Budh grey, Guru banded,
@@ -182,7 +198,7 @@ function planet(name, x, y, r, a) { // each graha drawn as its planet: Surya fie
   if (name === 'Shani') { const ring = (front) => `<path d="M${x - r * 1.75} ${y + r * 0.1} A${r * 1.75} ${r * 0.42} 0 0 ${front ? 0 : 1} ${x + r * 1.75} ${y - r * 0.1}" fill="none" stroke="#d6c69a" stroke-width="${r * 0.16}" transform="rotate(-14 ${x} ${y})"/>`;
     return cp + ring(false) + C2(x, y, r, '#d8c08a') + `<rect x="${x - r}" y="${y - r * 0.2}" width="${2 * r}" height="${r * 0.16}" fill="#b89a60" clip-path="url(#${id})"/><rect x="${x - r}" y="${y + r * 0.25}" width="${2 * r}" height="${r * 0.12}" fill="#c4a870" clip-path="url(#${id})"/>` + shade + rim + ring(true); }
   if (name === 'Rahu') return C2(x, y, r * 1.18, '#c8401a', 0.55) + C2(x, y, r, '#0c0608') + `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#ff7a3a" stroke-width="3" opacity="0.8"/>`;
-  if (name === 'Ketu') { let tl = ''; for (let k = 0; k < 6; k++) tl += `<path d="M${x} ${y - r * 0.5 + k * r * 0.2} Q${x + r * 1.4} ${y - r * 0.9 + k * r * 0.15} ${x + r * 2.2} ${y - r * 1.8 + r * (k - 2.5) * 0.3}" stroke="#a8a0b8" stroke-width="${r * 0.16}" fill="none" opacity="${0.45 - k * 0.05}"/>`;
+  if (name === 'Ketu') { let tl = ''; for (let k = 0; k < 6; k++) tl += `<path d="M${x - r * 0.4 + k * r * 0.16} ${y} Q${x - r * 0.2 + k * 0.1 * r} ${y - r * 1.4} ${x - r * 0.8 + r * (k - 2.5) * 0.3} ${y - r * 2.6}" stroke="#a8a0b8" stroke-width="${r * 0.16}" fill="none" opacity="${0.45 - k * 0.05}"/>`;
     return tl + C2(x, y, r * 0.8, '#d8d0e6') + C2(x, y, r * 0.5, '#fff') ; }
   return cp + body + shade + rim;
 }
@@ -194,10 +210,10 @@ function ravanRoom(a, t, hv) {
   let o = `<rect x="-500" y="-500" width="${W + 1000}" height="${H + 1000}" fill="#3a0a0c"/>`;
   [[0, '#4a0e10'], [420, '#5a1412'], [840, '#6a1a14'], [1260, '#2a0608']].forEach(([y, c]) => { o += `<rect x="-500" y="${y}" width="${W + 1000}" height="460" fill="${c}"/>`; });
   o += `<circle cx="540" cy="700" r="${520 + 20 * Math.sin(a * 1.7)}" fill="#a02a16" opacity="${pulse + 0.2 * hit}"/>`;
-  o += `<g transform="rotate(${sway * 0.15} 540 1100)">` + ravanShadow(540 + hv.x * 0.3 + sway, 300 + hv.y * 0.3 - 30 * push + rise, 0.95, sweep) + '</g>';
+  o += `<g transform="rotate(${sway * 0.15} 540 1100)">` + ravanShadow(600 + hv.x * 0.3 + sway, 270 + hv.y * 0.3 - 30 * push + rise, 0.72, sweep, a) + '</g>';
   o += `<rect x="-500" y="1370" width="${W + 1000}" height="700" fill="#1e0406"/>`;
   GRAHA.forEach(([c, n], i) => {
-    const x = 100 + i * 110, isS = n === 'Shani', b = isS ? 0 : bow, y = 1250 + 80 * b + 3 * Math.sin(a * 2 + i);
+    const x = 108 + i * 108, isS = n === 'Shani', b = isS ? 0 : bow, y = 1250 + 80 * b + 3 * Math.sin(a * 2 + i);
     o += `<rect x="${x - 40}" y="1330" width="80" height="40" fill="#2a0a0c" stroke="#120204" stroke-width="3"/>`;
     if (isS) o += `<circle cx="${x}" cy="${y}" r="${80 + 40 * stand}" fill="#5a8aff" opacity="${(0.22 * stand + 0.3 * hit).toFixed(3)}"/>`;
     o += planet(n, x, y, isS ? 44 + 6 * stand : 42, a);
@@ -211,7 +227,7 @@ function cellScene(a, hv) {
   for (let r = 0; r < 14; r++) for (let k = 0; k < 6; k++) { const x = -200 + k * 260 + (r % 2) * 130, y = -100 + r * 150; o += `<rect x="${x}" y="${y}" width="250" height="140" rx="10" fill="${mixHex('#12121c', '#1a1a26', rnd(r * 7 + k))}" stroke="#05050a" stroke-width="6"/>`; }
   o += `<path d="M560 -200 L640 -200 L900 1500 L380 1500Z" fill="#c8d6ff" opacity="0.13"/><rect x="560" y="120" width="80" height="16" fill="#e8f0ff" opacity="0.85"/>`;
   for (let k = 0; k < 24; k++) { const y = ((rnd(k) * 1400 + a * (30 + k)) % 1400) + 140, x = 560 + (y - 140) * 0.2 * (rnd(k + 2) - 0.2) + 30; o += `<circle cx="${x}" cy="${y}" r="${1.2 + rnd(k) * 2}" fill="#dfe8ff" opacity="0.5"/>`; }
-  o += `<g transform="translate(${540 + hv.x} ${1520 + hv.y}) scale(0.62) translate(-540 -1386)">${HR.shaniSeated({ breath: BR(a), lid: 1, chains: 1 })}</g>`;
+  o += `<g transform="translate(${540 + hv.x} ${1520 + hv.y}) scale(0.62) translate(-540 -1386)">${SS.drawSeated({ breath: BR(a), lid: 1, chains: 1 })}</g>`;
   o += `<rect x="-500" y="1530" width="${W + 1000}" height="600" fill="#0b0b12"/>`;
   return `<g transform="translate(540 1100) scale(${sc}) translate(-540 -1100)">${o}</g>`;
 }
@@ -278,7 +294,7 @@ function shotF4(t, T0) {
   for (let k = 0; k < 22; k++) { const x = 60 + rnd(k) * 540, y = ((rnd(k + 3) * 1600 - c * 40) % 1600 + 1600) % 1600 + 100; o += `<circle cx="${x}" cy="${y}" r="${1.5 + rnd(k) * 2.5}" fill="#ffd27a" opacity="0.5"/>`; }
   o += `<rect x="-500" y="1600" width="${W + 1000}" height="600" fill="#0d0b14"/>`;
   o += `<g transform="translate(${310 + hv.x * 0.9} ${1700 + hv.y * 0.9}) scale(0.62) translate(-540 -1745)">${HM.draw({ breath: BR(a + 1.3), look: 14, headRot: 4 })}</g>`;
-  o += `<g transform="translate(${770 + hv.x} ${1640 + hv.y}) scale(0.6) translate(-540 -1386)">${HR.shaniSeated({ breath: BR(a), lid: lerp(1, 0.32, open), k: fold, headRot: -4 * open })}</g>`;
+  o += `<g transform="translate(${770 + hv.x} ${1640 + hv.y}) scale(0.6) translate(-540 -1386)">${SS.drawSeated({ breath: BR(a), lid: lerp(1, 0.32, open), k: fold, headRot: -4 * open })}</g>`;
   if (gl > 0) { // a stream of blue-gold light from Shani's folded hands to Hanuman ji's heart
     const P0 = [770, 1300], P1 = [560, 820], P2 = [330, 1020];
     const B = q => [(1 - q) ** 2 * P0[0] + 2 * (1 - q) * q * P1[0] + q * q * P2[0], (1 - q) ** 2 * P0[1] + 2 * (1 - q) * q * P1[1] + q * q * P2[1]];
@@ -292,6 +308,6 @@ const SHOTS = [[0, 6.5, shotF1], [6.5, 13.6, (t) => shotF2(t, 6.5)], [13.6, 21.2
 const DUR = +(process.env.DUR || 28.0);
 function svg(t) {
   const sh = SHOTS.find(([a, b]) => t >= a && t < b) || SHOTS[SHOTS.length - 1];
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><defs>${DEFS}${HM.DEFS}</defs><rect width="${W}" height="${H}" fill="#000"/>${sh[2](t - sh[0])}${t >= 6.5 ? `<rect width="${W}" height="${H}" fill="url(#vig)"/>` : ''}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><defs>${DEFS}${HM.DEFS}${SS.DEFS}</defs><rect width="${W}" height="${H}" fill="#000"/>${sh[2](t - sh[0])}${t >= 6.5 ? `<rect width="${W}" height="${H}" fill="url(#vig)"/>` : ''}</svg>`;
 }
 module.exports = { DUR, svg };

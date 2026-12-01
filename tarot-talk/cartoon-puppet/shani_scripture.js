@@ -198,9 +198,66 @@ function draw(o = {}) {
   // front hands: arrow in the hand at his right (viewer left), varada at his left (viewer right)
   g += arrow([388, 800], [376, 1300]) + fist([386, 906], 0, 0.74);
   g += varadaHand([724, 936]);
-  g += `<g transform="translate(0 ${-br})">` + head(540, 300, o) + '</g>';
+  g += `<g transform="translate(0 ${-br}) rotate(${o.headRot || 0} 540 420)">` + head(540, 300, o) + '</g>';
   if (o.vahana === 'crow') g += crow(640, 520, 1.5);
   return g;
 }
+
+// Seated Shani (tapasya / dhyana / gratitude), option C look: four arms, crow on the shoulder.
+// Back hands keep the trishul and the bow upright. Front arms move through shoulder-elbow-wrist between the lap
+// (dhyana mudra, k=0) and anjali at the chest (k=1). o.lid 1 = eyes closed. o.chains = iron cuffs on the front wrists.
+function drawSeated(o = {}) {
+  const k = o.k || 0, br = o.breath || 0, Lr = (a, b) => a + (b - a) * k;
+  let g = '';
+  g += trishul(806, 1386, 40) + bow(222, 300, 900);
+  // crossed legs under the blue dhoti: a grounded mound with knees at the sides and the feet tucked in
+  g += SO(cm([[400, 980], [680, 980], [820, 1150], [930, 1300], [910, 1372], [540, 1390], [170, 1372], [150, 1300], [260, 1150]], 8), C.cloth, C.clothSh, -40, -14);
+  for (const f of [[[300, 1180], [220, 1330]], [[780, 1180], [860, 1330]], [[440, 1100], [400, 1370]], [[640, 1100], [680, 1370]], [[540, 1120], [540, 1380]]]) g += L(catmull(f, 4, false), 2.4, C.clothHi);
+  for (const s2 of [-1, 1]) g += SO(cm([[540 + s2 * 320, 1300], [540 + s2 * 396, 1290], [540 + s2 * 410, 1346], [540 + s2 * 330, 1360]], 6), C.cloth, C.clothSh, -10, -6); // knees
+  for (const s2 of [-1, 1]) g += SO(cm([[540 + s2 * 60, 1330], [540 + s2 * 150, 1322], [540 + s2 * 160, 1356], [540 + s2 * 70, 1364]], 6), C.skin, C.skinSh, -6, -4); // tucked feet
+  g += L(catmull([[300, 1370], [780, 1370]], 4, false), 8, C.border);
+  const Ls = [372, 600], Rs = [708, 600];
+  const Le = [Lr(332, 356), Lr(800, 830)], Re = [Lr(748, 724), Lr(800, 830)];
+  const Lw = [Lr(470, 512), Lr(1010, 780)], Rw = [Lr(610, 568), Lr(1010, 780)];
+  const back = { deltBL: cm([[360, 540], [420, 520], [450, 580], [420, 640], [370, 640], [346, 600]], 8), deltBR: cm([[720, 540], [660, 520], [630, 580], [660, 640], [710, 640], [734, 600]], 8),
+    uarmL: tubeMass([[404, 590], [330, 640], [276, 650], [196, 604]], 46, 30), uarmR: tubeMass([[676, 590], [760, 520], [806, 450]], 46, 34) };
+  const M = { neck: cm([[486, 400], [594, 400], [612, 520], [468, 520]], 4),
+    torso: cm([[408, 520], [672, 520], [722, 560], [728, 626], [690, 700], [672, 800], [640, 960], [440, 960], [408, 800], [390, 700], [352, 626], [358, 560]], 10),
+    farmL: tubeMass([Ls, [Lr(344, 352), 700], Le, Lw], 38, 26), farmR: tubeMass([Rs, [Lr(736, 728), 700], Re, Rw], 38, 26) };
+  const all = Object.values(back).concat(Object.values(M));
+  let up = `<g filter="url(#ssOutline)">${all.map(p => `<path d="${E.poly(p)}Z" fill="${INK}"/>`).join('')}</g>`;
+  for (const p of Object.values(back)) up += S(p, C.skin, C.skinSh, -14, -10);
+  up += S(M.neck, C.skin, C.skinSh) + S(M.torso, C.skin, C.skinSh, -26, -12);
+  up += L(catmull([[450, 548], [500, 566], [540, 560], [580, 566], [630, 548]], 6, false), 2.6, C.line);
+  for (const s2 of [-1, 1]) up += L(catmull([[540, 600], [540 + s2 * 70, 650], [540 + s2 * 140, 640]], 6, false), 2.8, C.line);
+  up += L([[540, 640], [540, 900]], 2.4, C.line);
+  up += SO(cm([[430, 930], [650, 930], [690, 1000], [390, 1000]], 6), C.cloth, C.clothSh, -16, -6) + SO(cm([[426, 914], [540, 900], [654, 914], [654, 946], [540, 934], [426, 946]], 6), C.gold, C.goldSh, -6, -4); // waist wrap
+  up += SO(cm([[646, 528], [700, 560], [462, 940], [420, 924]], 6), C.cloth, C.clothSh, -10, -4);
+  up += SO(cm([[470, 520], [540, 560], [610, 520], [600, 508], [540, 546], [480, 508]], 6), C.gold, C.goldSh, -6, -4) + `<path d="M540 556 l14 18 l-14 18 l-14 -18z" fill="${C.gem}" stroke="${INK}" stroke-width="2.5"/>`;
+  const jn = catmull([[452, 540], [500, 660], [580, 800], [630, 930]], 8, false); up += L(jn, 10) + ink(jn, 5.5, { color: '#f6e7b8', taper: [0.05, 0.05], amp: 0.1 });
+  up += S(M.farmL, C.skin, C.skinSh, -16, -12) + S(M.farmR, C.skin, C.skinSh, -16, -12);
+  up += `<g filter="url(#ssRim)">${all.map(p => `<path d="${E.poly(p)}Z" fill="#000"/>`).join('')}</g>`;
+  up += L(catmull([[392, 590], [420, 560], [448, 552]], 4, false), 2.4, C.line) + L(catmull([[688, 590], [660, 560], [632, 552]], 4, false), 2.4, C.line);
+  up += fist([806, 420], 0, 0.78) + fist([162, 600], 0, 0.78);
+  // hands: right over left in the lap (dhyana), or palms pressed with the fingers up (anjali)
+  if (k < 0.5) {
+    up += SO(cm([[462, 1000], [618, 1000], [640, 1036], [540, 1062], [440, 1036]], 6), C.skin, C.skinSh, -8, -6) + L(catmull([[470, 1018], [540, 1034], [610, 1018]], 4, false), 2.4, C.line);
+    for (const x of [500, 520, 560, 580]) up += L([[x, 1036], [x + 2, 1052]], 1.8, C.line);
+    if (o.bahi) up += o.bahi(540, 980);
+  } else {
+    up += SO(cm([[540, 662], [566, 690], [576, 776], [540, 796], [504, 776], [514, 690]], 6), C.skin, C.skinSh, -6, -4) + L([[540, 674], [540, 790]], 2.4, C.line);
+    for (const y of [700, 720, 740]) up += L([[510, y], [530, y + 4]], 1.6, C.line) + L([[570, y], [550, y + 4]], 1.6, C.line);
+  }
+  for (const w of [Lw, Rw]) up += `<ellipse cx="${w[0]}" cy="${w[1] - 22}" rx="30" ry="11" fill="${C.gold}" stroke="${INK}" stroke-width="3"/>`;
+  if (o.chains) for (const w of [Lw, Rw]) {
+    up += `<ellipse cx="${w[0]}" cy="${w[1] - 34}" rx="36" ry="15" fill="#3b3f4a" stroke="${INK}" stroke-width="3"/>`;
+    const dir = w[0] < 540 ? -1 : 1; let x = w[0], y = w[1] - 34;
+    for (let i = 0; i < 9; i++) { x += dir * 34; y -= 10 + i * 2; up += `<ellipse cx="${x}" cy="${y}" rx="18" ry="10" transform="rotate(${dir * -20} ${x} ${y})" fill="none" stroke="#596070" stroke-width="7"/><ellipse cx="${x}" cy="${y}" rx="18" ry="10" transform="rotate(${dir * -20} ${x} ${y})" fill="none" stroke="${INK}" stroke-width="2"/>`; }
+  }
+  up += `<g transform="rotate(${o.headRot || 0} 540 420)">` + head(540, 300, { look: o.look || 0, lid: o.lid ?? 1 }) + '</g>';
+  up += crow(640, 520, 1.5);
+  return g + `<g transform="translate(0 ${-br})">${up}</g>`;
+}
+
 const DEFS = `<filter id="ssRim" x="-10%" y="-10%" width="120%" height="120%"><feOffset in="SourceAlpha" dx="-7" dy="0" result="o"/><feComposite in="SourceAlpha" in2="o" operator="out" result="edge"/><feFlood flood-color="#ffb46a" flood-opacity="0.75"/><feComposite in2="edge" operator="in" result="r"/><feGaussianBlur in="r" stdDeviation="1.2"/></filter><filter id="ssOutline" x="-10%" y="-10%" width="120%" height="120%"><feMorphology in="SourceAlpha" operator="dilate" radius="4.5" result="d"/><feFlood flood-color="${INK}"/><feComposite in2="d" operator="in"/></filter>`;
-module.exports = { draw, DEFS, C, head, fist, trishul, bow, arrow, vulture, crow, varadaHand };
+module.exports = { draw, drawSeated, DEFS, C, head, fist, trishul, bow, arrow, vulture, crow, varadaHand };

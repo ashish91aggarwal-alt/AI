@@ -101,3 +101,10 @@ Also requested by the owner and done in film.js:
 - the grahas look like their planets
 - Ravan's ten heads sit in one line, with the main head biggest on the neck
 - the eclipse grade cools gradually
+
+## Batch 1+2 (0-28 s) with scripture Shani (C) and new Ravan — 2026-12-01
+- Pass 1: NOT APPROVED 7.6 (Ravan heads cut off, dome body).
+- Pass 2: NOT APPROVED 7.6 (heads merged into one band, slab arms, flat bottom; Surya cut at left edge).
+- Pass 3: NOT APPROVED 7.8 (rim seams inside the silhouette, plank arm).
+- Pass 4: APPROVED 8.2 (md5 4143d47a). Rim from one dilated union, shoulder caps, tapered arms, heads spaced and bobbing.
+- Polish noted: round the armpits / widen torso 10% at mid-height; pull commanding arm 60 px in to show the fist.
