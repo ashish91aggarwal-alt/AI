@@ -25,9 +25,9 @@ const CARDS = [
       for (let k = 0; k < 5; k++) g += `<circle cx="${630 + k * 40}" cy="${80 + (k * 37 % 50)}" r="2" fill="#fff"/>`;
       g += clock(290, 70, 34, 1, 40) + txt(248, 130, '1:40 AM', 16, '#c9d3ea');
       g += `<g transform="translate(50 50)">${box(0, 0, 150, 100, '#f3ead2', 3, 4)}${txt(16, 36, 'B.TECH', 24, '#2a3a5a')}${rect(16, 48, 118, 3, '#999')}${txt(16, 80, 'DEGREE', 18, '#7a5a2a')}</g>`;
-      g += `<g transform="translate(740 290)"><path d="M0 -10 L-44 24 L44 24Z" fill="none" stroke="${INK}" stroke-width="4"/>${box(-54, 24, 108, 150, '#2a3550', 10, 4)}<path d="M-20 24 L0 80 L20 24" fill="none" stroke="#8aa0c8" stroke-width="3"/>${txt(-40, 140, 'BLAZER', 15, '#8aa0c8')}</g>`;
+      g += `<g transform="translate(740 290)"><path d="M0 -10 L-44 24 L44 24Z" fill="none" stroke="${INK}" stroke-width="4"/>${box(-54, 24, 108, 150, '#2a3550', 10, 4)}<path d="M-20 24 L0 90 L20 24" fill="#e9eef6" stroke="${INK}" stroke-width="3"/><path d="M-20 24 L-6 70 L-30 40Z M20 24 L6 70 L30 40Z" fill="#3a4a6a" stroke="${INK}" stroke-width="2.5"/><circle cx="0" cy="120" r="5" fill="#8aa0c8"/><circle cx="0" cy="146" r="5" fill="#8aa0c8"/></g>`;
       g += rect(0, 476, W, 84, '#5a3a22') + rect(0, 476, W, 14, '#7a5232');
-      g += `<g transform="translate(160 500) rotate(-3)">${box(-76, -20, 156, 30, '#e3b13a', 4, 3)}${txt(-58, 2, 'RESUME', 18, '#5a3a0a')}</g>`;
+      g += `<g transform="translate(150 500) rotate(-4)">${box(-70, -26, 140, 40, '#fbf8ef', 2, 3)}${rect(-60, -18, 22, 24, '#9bb3d8')}${[0, 1, 2].map(k => rect(-30, -16 + k * 9, 86, 4, '#999')).join('')}</g>`;
       const phone = `<g transform="translate(70 130) rotate(-10)">${box(-74, -126, 148, 244, '#111', 18, 5)}${rect(-64, -112, 128, 212, '#e9edf3')}${rect(-64, -112, 128, 38, '#3d5a80')}${txt(-52, -86, 'HR · Infotech', 16, '#fff')}<rect x="-58" y="-62" width="116" height="36" rx="8" fill="#cfe8c9" stroke="#8aaa86"/>${txt(-50, -38, 'Sir, any update?', 14, '#222')}${txt(-10, -4, 'Seen ✓✓', 20, '#2f6bd8')}</g>`;
       return g + place(450, AY, AS, actor({ skin: SKIN.a, hair: 'side', attire: 'shirt', c1: '#eef2f8', tie: '#2f4f8a', longSleeve: true }, { pose: 'phone', eye: 0.6, worry: 1, lookY: 5, look: 3, headRot: 7, headDrop: 6, prop: phone }));
     } },
@@ -38,8 +38,8 @@ const CARDS = [
       g += `<g transform="translate(60 60)">${box(0, 0, 210, 170, '#fff', 3, 4)}${rect(0, 0, 210, 40, '#b3122a')}${txt(46, 30, 'JULY 2026', 22, '#fff')}`;
       for (let r = 0; r < 4; r++) for (let k = 0; k < 6; k++) { const red = (r * 6 + k) % 4 === 1; g += `<circle cx="${24 + k * 32}" cy="${64 + r * 28}" r="9" fill="none" stroke="${red ? '#c4121f' : '#ccc'}" stroke-width="${red ? 3 : 1.5}"/>`; }
       g += `</g>` + rect(0, 486, W, 74, '#4a2e1a') + rect(0, 486, W, 12, '#6a4428');
-      g += `<g transform="translate(770 470)">${box(-60, -32, 120, 44, '#222', 6, 3)}${txt(-48, -4, 'CALLING…', 15, '#9fd39a')}</g>`;
-      const inv = `<g transform="translate(0 200) rotate(-3)">${box(-110, -84, 220, 170, '#fffdf4', 4, 4)}${txt(-94, -50, 'INVOICE #318', 20, '#222')}${txt(-94, -14, '₹ 2,40,000', 28, '#222')}${rect(-94, 2, 188, 3, '#999')}${txt(-94, 40, 'DUE: 90 DIN SE', 20, '#b3122a')}</g>`;
+      g += `<g transform="translate(780 466) rotate(-8)">${box(-30, -50, 60, 100, '#222', 10, 3)}${rect(-24, -42, 48, 80, '#2f8a4a')}<circle cx="0" cy="-14" r="12" fill="#fff"/><path d="M-12 16 q12 -12 24 0" stroke="#fff" stroke-width="4" fill="none"/><circle cx="30" cy="-58" r="16" fill="#c4121f" stroke="${INK}" stroke-width="2"/>${txt(24, -51, '9', 18, '#fff')}</g>`;
+      const inv = `<g transform="translate(0 200) rotate(-3)">${box(-110, -84, 220, 170, '#fffdf4', 4, 4)}${txt(-94, -50, 'INVOICE #318', 20, '#222')}${txt(-74, -12, '₹ 2,40,000', 28, '#222')}${rect(-94, 2, 188, 3, '#999')}${txt(-94, 40, 'DUE: 90 DIN SE', 20, '#b3122a')}</g>`;
       return g + place(450, AY, AS, actor({ skin: SKIN.c, hair: 'short', attire: 'nehru', c1: '#efe7d2', c2: '#5a3a5e', moustache: true, age: 'mid', sleeve: '#efe7d2', longSleeve: true }, { pose: 'hold', pt: [0, 200], hw: 110, eye: 0.85, worry: 1, lookY: 4, prop: inv }));
     } },
   { label: 'DHANDHA DHEEMA · ORDERS SLOW', stamp: 'SLOW', sp: [170, 506, -6], scene: () => { // kirana full of stock, empty street outside, zero on the calculator
@@ -50,17 +50,17 @@ const CARDS = [
       g += `<path d="M580 40 Q730 96 880 40" fill="none" stroke="#3a7a2a" stroke-width="3"/>` + [0, 1, 2, 3, 4, 5].map(k => `<circle cx="${600 + k * 52}" cy="${56 + 12 * Math.sin(k / 5 * Math.PI)}" r="9" fill="#f6c21a" stroke="${INK}" stroke-width="2"/>`).join('');
       g += `<g transform="translate(730 120) rotate(-5)">${box(-62, -26, 124, 48, '#fff', 4, 3)}${txt(-46, 8, 'OPEN', 28, '#2f7a3a')}</g>`;
       const counter = rect(0, 440, W, 120, '#8a5a2a', `stroke="${INK}" stroke-width="5"`) + rect(0, 440, W, 18, '#a8743a') + hatch(0, 458, W, 102, '#5a3a1a', 16, 0.3) +
-        `<g transform="translate(760 476)">${box(-56, -34, 112, 74, '#ddd', 8, 3)}${box(-44, -24, 88, 22, '#9fc39a', 3, 2)}${txt(14, -7, '0', 18, '#222')}</g>` + `<g transform="translate(600 476) rotate(6)">${box(-62, -24, 124, 48, '#f6f1e4', 3, 3)}${txt(-50, 6, 'BILL BOOK', 15, '#7a5a2a')}</g>`;
+        `<g transform="translate(760 476)">${box(-56, -34, 112, 74, '#ddd', 8, 3)}${box(-44, -24, 88, 22, '#9fc39a', 3, 2)}${txt(14, -7, '0', 18, '#222')}</g>` + `<g transform="translate(600 476) rotate(6)">${box(-66, -28, 132, 56, '#b3122a', 3, 3)}${box(-58, -22, 116, 44, '#fbf3de', 2, 2)}${[0, 1, 2, 3].map(k => rect(-52, -14 + k * 10, 104, 2, '#c9b89a')).join('')}${rect(-20, -22, 2, 44, '#c4121f')}</g>`;
       return g + place(330, AY, AS, actor({ skin: SKIN.d, hair: 'short', grey: true, attire: 'kurta', c1: '#f3efe2', glasses: true, moustache: true, age: 'mid', longSleeve: true }, { pose: 'chin', eye: 0.7, worry: 0.9, look: 8, headRot: -5 })) + counter;
     } },
   { label: 'SHAADI KI BAAT RUKI', stamp: 'ON HOLD', sp: [450, 80, -5], scene: () => { // living room: marigold toran, unsent wedding cards, kundli
       let g = rect(0, 0, W, SH, '#f0d9c4') + hatch(0, 0, W, SH, '#d8b89a', 26, 0.3) + rect(0, 420, W, 140, '#b8865a');
       for (let k = 0; k < 18; k++) g += `<circle cx="${40 + k * 48}" cy="${160 + 26 * Math.sin(k / 17 * Math.PI)}" r="15" fill="${k % 2 ? '#f08a1a' : '#f6c21a'}" stroke="${INK}" stroke-width="2"/>`;
       g += `<path d="M40 160 Q450 224 860 160" fill="none" stroke="#3a7a2a" stroke-width="4"/>`;
-      g += `<g transform="translate(120 300)">${box(-80, -64, 160, 116, '#c9a06a', 4, 4)}${rect(-68, -52, 136, 92, '#e8d8b8')}${txt(-48, -6, 'FAMILY', 20, '#7a5a2a')}${txt(-34, 22, 'PHOTO', 18, '#7a5a2a')}</g>`;
+      g += `<g transform="translate(120 300)">${box(-80, -64, 160, 116, '#c9a06a', 4, 4)}${rect(-68, -52, 136, 92, '#cfe0ea')}${rect(-68, 10, 136, 30, '#b8a07a')}${[-40, -12, 16, 42].map((x, k) => `<circle cx="${x}" cy="${-16 + (k % 2) * 6}" r="10" fill="#a86d45"/><rect x="${x - 12}" y="${-6 + (k % 2) * 6}" width="24" height="30" rx="8" fill="${['#c94a2a', '#2f6b8a', '#e3b13a', '#5a8a3a'][k]}"/>`).join('')}</g>`;
       g += `<g transform="translate(780 300)">${box(-60, -54, 120, 104, '#fff', 3, 3)}${rect(-60, -54, 120, 28, '#b3122a')}${txt(-48, -33, 'MUHURAT', 16, '#fff')}${txt(-12, 30, '?', 44, '#222')}</g>`;
-      g += `<g transform="translate(450 500)">${box(-96, -22, 192, 58, '#b3122a', 6, 4)}${txt(-80, 16, 'SHAADI CARDS', 18, '#f6d26a')}</g>` + `<g transform="translate(680 504) rotate(-8)">${box(-54, -30, 108, 58, '#fff8e6', 3, 3)}${txt(-40, 6, 'KUNDLI', 18, '#b3122a')}</g>`;
-      const man = place(340, 330, 0.62, actor({ skin: SKIN.a, hair: 'short', attire: 'kurta', c1: '#f6e7b8', trim: '#c9902a', longSleeve: true }, { pose: 'side', eye: 0.75, worry: 0.9, look: 7, headRot: 4 }));
+      g += `<g transform="translate(450 500)">${box(-96, -22, 192, 58, '#b3122a', 6, 4)}${txt(-80, 16, 'SHAADI CARDS', 18, '#f6d26a')}</g>` + `<g transform="translate(800 500) rotate(-8)">${box(-54, -30, 108, 58, '#fff8e6', 3, 3)}${txt(-40, 6, 'KUNDLI', 18, '#b3122a')}</g>`;
+      const man = place(340, 330, 0.62, actor({ skin: SKIN.a, hair: 'short', attire: 'kurta', c1: '#f6e7b8', trim: '#c9902a', longSleeve: true }, { pose: 'clasp', eye: 0.75, worry: 0.9, look: 7, headRot: 4 }));
       const woman = place(570, 340, 0.6, actor({ skin: SKIN.e, female: true, hair: 'braid', bindi: true, attire: 'salwar', c1: '#2f7a7a', c2: '#e88aa8', trim: '#e3b13a', sleeve: '#2f7a7a' }, { pose: 'clasp', eye: 0.7, worry: 1, look: -7, headRot: -4 }));
       return g + man + woman;
     } },
@@ -72,7 +72,7 @@ const CARDS = [
       g += `<g transform="translate(50 250)">${box(0, 0, 76, 64, '#f6e36a', 2, 2)}${txt(10, 40, 'VFS', 20, '#333')}</g><g transform="translate(150 262) rotate(6)">${box(0, 0, 76, 64, '#9fe3c4', 2, 2)}${txt(8, 40, 'DOCS', 18, '#333')}</g>`;
       g += rect(0, 440, W, 120, '#3a3f4a') + `<g transform="translate(820 470)">${box(-26, -44, 52, 60, '#f6f1e4', 6, 3)}${rect(-20, -38, 40, 10, '#5a2a1a')}<path d="M-10 -60 q8 -10 0 -20 M8 -60 q8 -10 0 -20" stroke="#bbb" stroke-width="3" fill="none"/></g>`;
       const lap = `<g transform="translate(-20 256)">${box(-150, -150, 300, 170, '#2a2e36', 10, 5)}${rect(-136, -138, 272, 146, '#eaf0fa')}${txt(-120, -104, 'VISA STATUS', 20, '#2a4a80')}${box(-120, -90, 240, 44, '#fff4d6', 6, 3)}${txt(-108, -60, 'IN PROCESS ⏳', 24, '#c07a10')}${txt(-120, -18, 'Day 132 · 0 updates', 16, '#777')}${box(-180, 20, 360, 22, '#3a3e46', 6, 4)}</g>`;
-      const pass = `<g transform="translate(236 216) rotate(10)">${box(-44, -60, 88, 120, '#5a1a2a', 6, 4)}<circle cx="0" cy="-10" r="20" fill="none" stroke="#e3b13a" stroke-width="3"/>${txt(-34, 40, 'PASSPORT', 14, '#e3b13a')}</g>`;
+      const pass = `<g transform="translate(236 216) rotate(10)">${box(-44, -60, 88, 120, '#5a1a2a', 6, 4)}<circle cx="0" cy="-10" r="20" fill="none" stroke="#e3b13a" stroke-width="3"/>${rect(-26, 26, 52, 4, '#e3b13a')}</g>`;
       return g + place(520, AY, AS, actor({ skin: SKIN.b, hair: 'side', attire: 'hoodie', c1: '#4a5a7a', lanyard: '#2f6bff', beard: true, hairC: '#1a120c', longSleeve: true }, { pose: 'deskHold', pt: [180, 210], eye: 0.6, worry: 1, lookY: 5, look: 4, headDrop: 6, prop: lap + pass }));
     } },
   { label: 'PROMOTION · SALARY HIKE NAHI', stamp: 'ON HOLD', sp: [180, 110, -7], scene: () => { // open office: cubicle partitions, HR portal on the monitor, sticky notes
@@ -92,18 +92,21 @@ const CARDS = [
       g += `<path d="M800 410 L800 80 L630 80 M800 80 L866 80" fill="none" stroke="#e3b13a" stroke-width="12"/><line x1="670" y1="80" x2="670" y2="170" stroke="${INK}" stroke-width="3"/>${box(656, 170, 28, 20, '#7a7a7a', 2, 2)}<path d="M800 80 L760 40 L800 40Z" fill="#e3b13a" stroke="${INK}" stroke-width="2"/>`;
       g += `<g transform="translate(200 110)">${box(-160, -70, 320, 140, '#fff', 4, 4)}${rect(-160, -70, 320, 36, '#1a5a8a')}${txt(-144, -44, 'SKYLINE HEIGHTS', 20, '#fff')}${txt(-144, -6, 'Possession:', 18, '#222')}${txt(-144, 40, 'DEC 2025', 26, '#222')}<line x1="-148" y1="30" x2="-10" y2="20" stroke="#c4121f" stroke-width="6"/>${txt(4, 40, '2027?', 26, '#c4121f')}</g>`;
             const folder = `<g transform="translate(0 200)">${box(-84, -60, 168, 116, '#e3b13a', 6, 4)}${txt(-46, -4, 'FLAT', 24, '#5a3a0a')}${txt(-66, 28, 'AGREEMENT', 17, '#5a3a0a')}</g>`;
-      const man = place(320, 330, 0.62, actor({ skin: SKIN.c, hair: 'short', attire: 'shirt', c1: '#9bb8d6', moustache: true, longSleeve: true }, { pose: 'hold', pt: [0, 200], hw: 84, eye: 0.8, worry: 0.9, look: 8, headRot: 5, prop: folder }));
+      const man = place(320, 330, 0.62, actor({ skin: SKIN.c, hair: 'short', attire: 'shirt', c1: '#9bb8d6', moustache: true, longSleeve: true }, { pose: 'hold', pt: [0, 200], hw: 98, eye: 0.8, worry: 0.9, look: 8, headRot: 5, prop: folder }));
       const wife = place(600, 345, 0.6, actor({ skin: SKIN.b, female: true, hair: 'bun', bindi: true, attire: 'saree', c1: '#c9902a', c2: '#2a6a5a', trim: '#e3b13a', sleeve: '#c9902a' }, { pose: 'clasp', eye: 0.7, worry: 1, look: -8, headRot: -5 }));
       return g + wife + man;
     } },
-  { label: 'TAAREEKH PE TAAREEKH', stamp: 'ADJOURNED', sp: [210, 96, -6], scene: () => { // court steps: columns, cause-list board, lawyers in black coats
-      let g = rect(0, 0, W, SH, '#e8dcc4') + `<path d="M100 190 L450 110 L800 190Z" fill="#d6c6a6" stroke="${INK}" stroke-width="5"/>` + rect(100, 190, 700, 24, '#c9b896', `stroke="${INK}" stroke-width="4"`) + txt(180, 182, 'NYAYALAYA', 24, '#5a4a2a');
-      for (let k = 0; k < 6; k++) g += rect(130 + k * 124, 214, 44, 240, '#f3ead6', `stroke="${INK}" stroke-width="4"`) + rect(136 + k * 124, 214, 6, 240, '#d8ccb0');
-      for (const [x, y] of [[70, 380], [830, 380], [380, 410]]) g += `<g transform="translate(${x} ${y})"><circle cx="0" cy="-40" r="18" fill="#3a2a20"/><path d="M-26 -18 L26 -18 L32 70 L-32 70Z" fill="#111"/><path d="M-6 -18 L0 10 L6 -18Z" fill="#fff"/></g>`;
-      g += rect(0, 454, W, 106, '#b8a888') + [0, 1, 2].map(k => rect(0, 454 + k * 34, W, 4, '#9a8a6a')).join('');
-      g += `<g transform="translate(250 330)">${box(-84, -70, 168, 140, '#2a3a2a', 4, 4)}${txt(-70, -38, 'CAUSE LIST', 17, '#f3ead6')}${[0, 1, 2].map(k => rect(-70, -20 + k * 22, 140, 6, '#8aa08a')).join('')}${txt(-70, 60, 'NEXT: ???', 19, '#ffcf4a')}</g>`;
+  { label: 'TAAREEKH PE TAAREEKH', stamp: 'ADJOURNED', sp: [200, 190, -6], scene: () => { // Indian district court: red-brick colonial block with arches, lawyers' tables under umbrellas, black coats and white bands
+      let g = rect(0, 0, W, SH, '#f1dcb4') + rect(0, 40, W, 360, '#a8452a', `stroke="${INK}" stroke-width="5"`) + hatch(0, 40, W, 360, '#7a2a1a', 10, 0.35);
+      g += rect(0, 40, W, 34, '#e9dcc0', `stroke="${INK}" stroke-width="4"`) + txt(500, 66, 'ZILA NYAYALAYA', 22, '#7a2a1a');
+      for (let k = 0; k < 7; k++) { const x = 30 + k * 124; g += `<path d="M${x} 330 L${x} 160 Q${x + 40} 108 ${x + 80} 160 L${x + 80} 330Z" fill="#3a2418" stroke="#e9dcc0" stroke-width="8"/>`; }
+      g += rect(0, 330, W, 70, '#e9dcc0', `stroke="${INK}" stroke-width="4"`) + rect(0, 400, W, 160, '#c9b08a') + [0, 1, 2].map(k => rect(0, 400 + k * 40, W, 4, '#a8906a')).join('');
+      const lawyer = (x, y, sk) => `<g transform="translate(${x} ${y})"><path d="M-30 -10 L30 -10 L36 80 L-36 80Z" fill="#141414" stroke="${INK}" stroke-width="3"/><circle cx="0" cy="-34" r="20" fill="${sk}" stroke="${INK}" stroke-width="3"/><path d="M-20 -44 Q0 -64 20 -44 L20 -38 L-20 -38Z" fill="#1a120c"/><circle cx="-7" cy="-34" r="2.4" fill="${INK}"/><circle cx="7" cy="-34" r="2.4" fill="${INK}"/><path d="M-8 -22 L8 -22" stroke="${INK}" stroke-width="2"/><path d="M-12 -10 L0 22 L12 -10Z" fill="#fff"/><rect x="-9" y="-6" width="7" height="22" fill="#fff" stroke="${INK}" stroke-width="1.5"/><rect x="2" y="-6" width="7" height="22" fill="#fff" stroke="${INK}" stroke-width="1.5"/></g>`;
+      const table = (x, y, c) => `<g transform="translate(${x} ${y})"><path d="M-90 -110 Q0 -170 90 -110Z" fill="${c}" stroke="${INK}" stroke-width="4"/><line x1="0" y1="-140" x2="0" y2="0" stroke="${INK}" stroke-width="4"/>${box(-70, 0, 140, 16, '#7a4a22', 2, 3)}<line x1="-60" y1="16" x2="-60" y2="70" stroke="${INK}" stroke-width="4"/><line x1="60" y1="16" x2="60" y2="70" stroke="${INK}" stroke-width="4"/>${box(-40, -18, 60, 18, '#f3ead2', 2, 2)}</g>`;
+      g += table(110, 420, '#2f6b8a') + lawyer(40, 420, '#b97a50') + table(800, 430, '#c94a2a') + lawyer(860, 430, '#a86d45');
+      g += `<g transform="translate(250 336)">${box(-84, -64, 168, 128, '#1e2a1e', 4, 4)}${txt(-70, -34, 'CAUSE LIST', 17, '#f3ead6')}${[0, 1, 2].map(k => rect(-70, -18 + k * 20, 140, 6, '#8aa08a')).join('')}${txt(-70, 54, 'NEXT: ???', 19, '#ffcf4a')}</g>`;
       const file = `<g transform="translate(0 200) rotate(-3)">${box(-104, -72, 208, 150, '#c9a06a', 4, 4)}${rect(-104, -72, 208, 26, '#a8804a')}${txt(-86, 0, 'CASE NO. 1147', 20, '#3a2a10')}${txt(-86, 36, 'Hearing #14', 18, '#3a2a10')}</g>`;
-      return g + place(610, AY, AS, actor({ skin: SKIN.d, hair: 'short', grey: true, attire: 'shirt', c1: '#f2f2ea', moustache: true, age: 'mid', longSleeve: true }, { pose: 'hold', pt: [0, 200], hw: 104, eye: 0.65, worry: 1, lookY: 4, headRot: -4, prop: file }));
+      return g + place(560, AY, AS, actor({ skin: SKIN.d, hair: 'short', grey: true, attire: 'shirt', c1: '#f2f2ea', moustache: true, age: 'mid', longSleeve: true }, { pose: 'hold', pt: [0, 200], hw: 104, eye: 0.65, worry: 1, lookY: 4, headRot: -4, prop: file }));
     } },
 ];
 

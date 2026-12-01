@@ -30,8 +30,9 @@ function hand(kind, c, s, skin, ang = 0) {
     const palm = P([[-6, -34], [26, -38], [44, -10], [40, 30], [14, 40], [-8, 20]]);
     mass += fill(palm, '#000'); back += SO(palm, skin, sh, 3.4, -5, -3);
     for (let k = 0; k < 3; k++) back += L([R([30, -22 + k * 16]), R([42, -20 + k * 16])], 2, sh);
-    const th = P([[-4, -22], [-30, -26], [-52, -18], [-54, -8], [-30, -8], [-4, -4]]);
-    front += SO(th, skin, sh, 3.2, -3, -2) + `<ellipse cx="${R([-46, -14])[0]}" cy="${R([-46, -14])[1]}" rx="6" ry="4.4" fill="${shade(skin, 1.15)}" stroke="${INK}" stroke-width="1.4"/>`;
+    const th = P([[-2, -34], [-30, -40], [-56, -32], [-60, -20], [-32, -18], [-2, -20]]);
+    for (let k = 0; k < 3; k++) front += SO(P([[-2, -16 + k * 15], [-16, -18 + k * 15], [-20, -10 + k * 15], [-14, -3 + k * 15], [-2, -4 + k * 15]], 4), skin, sh, 2, -2, -1); // fingertips curl round the edge onto the front
+    front += SO(th, skin, sh, 3.2, -3, -2) + `<ellipse cx="${R([-50, -27])[0]}" cy="${R([-50, -27])[1]}" rx="7" ry="5" fill="${shade(skin, 1.15)}" stroke="${INK}" stroke-width="1.4"/>`;
   }
   if (kind === 'flat') { // resting palm-down on the desk, fingers pointing inward, thumb tucked toward the body
     const palm = P([[-34, -26], [18, -30], [30, 12], [-30, 18]]); mass += fill(palm, '#000'); back += SO(palm, skin, sh, 3.4, -5, -3);
@@ -49,9 +50,9 @@ function hand(kind, c, s, skin, ang = 0) {
     const th = P([[-24, 4], [-40, 22], [-42, 44], [-32, 48], [-24, 28]], 4); back += SO(th, skin, sh, 2.4, -2, -2);
   }
   if (kind === 'phone') { // holds a phone from below: fingers wrap the far edge, thumb on the near edge (phone drawn between)
-    const palm = P([[-40, 10], [40, 10], [44, 54], [-36, 58]]); mass += fill(palm, '#000'); back += SO(palm, skin, sh, 3.4, -5, -3);
-    for (let k = 0; k < 3; k++) { const y = -40 + k * 20; front += SO(P([[42, y], [58, y - 2], [62, y + 8], [56, y + 15], [42, y + 15]], 4), skin, sh, 2.4, -2, -2); }
-    front += SO(P([[-40, 14], [-56, -8], [-60, -30], [-50, -34], [-40, -12]], 4), skin, sh, 2.6, -2, -2);
+    for (let k = 0; k < 3; k++) { const y = -10 + k * 18; front += SO(P([[70, y], [84, y - 2], [88, y + 7], [82, y + 14], [70, y + 14]], 4), skin, sh, 2.4, -2, -2); }
+    front += SO(P([[-62, 16], [-80, -4], [-84, -24], [-74, -28], [-64, -8]], 4), skin, sh, 2.6, -2, -2);
+    const pb = P([[-66, 8], [76, 8], [80, 60], [-60, 64]]); mass += fill(pb, '#000'); back += SO(pb, skin, sh, 3.4, -5, -3);
   }
   return { back, front, mass };
 }
@@ -156,27 +157,30 @@ function arms(sp, pose, o) {
   const sleeve = sp.sleeve || sp.c1, slSh = shade(sleeve, 0.8), skin = sp.skin, skSh = shade(skin, 0.78), long = sp.longSleeve;
   let mass = '', d = '', front = '';
   const one = (s, el, wr, kind) => {
-    const sh = [s * 150, 16];
-    const up = tube([sh, [s * Math.max(Math.abs(sh[0]), Math.abs(el[0])) + s * 26, (sh[1] + el[1]) / 2], el], 46, 34); // deltoid swells past the torso edge, then the arm hangs and bends at the elbow
-    const cuff = [el[0] + (wr[0] - el[0]) * (long ? 0.86 : 0.42), el[1] + (wr[1] - el[1]) * (long ? 0.86 : 0.42)];
-    const sl = tube([el, cuff], 33, long ? 28 : 31), fo = tube([el, [(el[0] + wr[0]) / 2, (el[1] + wr[1]) / 2 + 4], wr], 28, 21);
-    mass += fill(up.poly, '#000') + fill(fo.poly, '#000');
-    d += S(up.poly, sleeve, slSh, -10, -6);
-    const n = up.a.length, cut = Math.floor(n * 0.38); // no ink near the shoulder: the arm melts into the torso there
-    d += L(up.a.slice(cut), 3.2, shade(sleeve, 0.45)) + L(up.b.slice(cut), 2.6, shade(sleeve, 0.45));
-    d += S(fo.poly, skin, skSh, -6, -4) + L(fo.a, 2.8) + L(fo.b, 2.4);
-    d += S(sl.poly, sleeve, slSh, -6, -4) + L(sl.a, 3, shade(sleeve, 0.45)) + L(sl.b, 2.6, shade(sleeve, 0.45)) + L([sl.a[sl.a.length - 1], sl.b[sl.b.length - 1]], 3.4, INK);
+    // one continuous limb inside the body silhouette: the shoulder starts inside the torso, the upper arm hangs along the
+    // torso side to the elbow at the waist, a round elbow joint, then the sleeved forearm bends toward the hand.
+    const sh = [s * 118, 22], mid = [s * (Math.max(Math.abs(el[0]), 150) + 8), (sh[1] + el[1]) / 2];
+    const up = tube([sh, mid, el], 40, 34);
+    const cuffK = long ? 0.84 : 0.45, cuff = [el[0] + (wr[0] - el[0]) * cuffK, el[1] + (wr[1] - el[1]) * cuffK];
+    const fo = tube([el, [(el[0] + wr[0]) / 2, (el[1] + wr[1]) / 2 + 4], wr], 27, 21), sl = tube([el, cuff], 33, long ? 29 : 31);
+    const inner = (t) => s > 0 ? t.a : t.b, outer = (t) => s > 0 ? t.b : t.a;
+    mass += fill(up.poly, '#000') + `<circle cx="${el[0]}" cy="${el[1]}" r="34" fill="#000"/>` + fill(fo.poly, '#000');
+    d += S(up.poly, sleeve, slSh, -10, -6) + `<circle cx="${el[0]}" cy="${el[1]}" r="33" fill="${slSh}"/>`;
+    const n = up.a.length; d += L(inner(up).slice(Math.floor(n * 0.42)), 3, shade(sleeve, 0.45)); // crease where the arm meets the body, fading toward the shoulder
+    d += S(fo.poly, skin, skSh, -6, -4) + L(fo.a, 2.6) + L(fo.b, 2.4);
+    d += S(sl.poly, sleeve, slSh, -6, -4) + L(inner(sl), 3, shade(sleeve, 0.45)) + L(outer(sl).slice(2), 2.4, shade(sleeve, 0.5)) + L([sl.a[sl.a.length - 1], sl.b[sl.b.length - 1]], 3.2, INK);
+    d += L(catmull([[el[0] - s * 20, el[1] - 14], [el[0], el[1] + 6], [el[0] + s * 18, el[1] - 4]], 5, false), 2.2, shade(sleeve, 0.5)); // elbow fold
     const dir = Math.atan2(wr[1] - el[1], wr[0] - el[0]);
     const H = hand(kind, wr, s, skin, kind === 'hang' ? dir - Math.PI / 2 : 0);
     mass += H.mass; d += H.back; front += H.front;
   };
-  if (pose === 'desk') { one(-1, [-216, 300], [-96, 306], 'flat'); one(1, [216, 300], [96, 306], 'flat'); }
-  if (pose === 'hold') { const p = o.pt || [0, 200], hw = o.hw || 110; one(-1, [p[0] - 214, 270], [p[0] - hw - 24, p[1] + 26], 'edge'); one(1, [p[0] + 214, 270], [p[0] + hw + 24, p[1] + 26], 'edge'); }
-  if (pose === 'phone') { one(-1, [-216, 300], [-96, 306], 'flat'); one(1, [214, 270], [70, 200], 'phone'); }
-  if (pose === 'chin') { one(-1, [-216, 300], [-96, 306], 'flat'); one(1, [150, 290], [44, -10], 'fist'); }
-  if (pose === 'side') { one(-1, [-180, 220], [-176, 360], 'hang'); one(1, [180, 220], [176, 360], 'hang'); }
-  if (pose === 'clasp') { one(-1, [-176, 240], [-26, 300], 'fist'); one(1, [176, 240], [26, 300], 'fist'); }
-  if (pose === 'deskHold') { const p = o.pt || [170, 200]; one(-1, [-216, 300], [-96, 306], 'flat'); one(1, [226, 270], [p[0] + 60, p[1] + 10], 'edge'); }
+  if (pose === 'desk') { one(-1, [-178, 286], [-92, 306], 'flat'); one(1, [178, 286], [92, 306], 'flat'); }
+  if (pose === 'hold') { const p = o.pt || [0, 200], hw = o.hw || 110; one(-1, [p[0] - 172, 270], [p[0] - hw - 18, p[1] + 20], 'edge'); one(1, [p[0] + 172, 270], [p[0] + hw + 18, p[1] + 20], 'edge'); }
+  if (pose === 'phone') { one(-1, [-178, 286], [-92, 306], 'flat'); one(1, [172, 262], [70, 206], 'phone'); }
+  if (pose === 'chin') { one(-1, [-178, 286], [-92, 306], 'flat'); one(1, [120, 176], [44, -6], 'fist'); }
+  if (pose === 'side') { one(-1, [-170, 240], [-150, 380], 'hang'); one(1, [170, 240], [150, 380], 'hang'); }
+  if (pose === 'clasp') { one(-1, [-170, 262], [-26, 300], 'fist'); one(1, [170, 262], [26, 300], 'fist'); }
+  if (pose === 'deskHold') { const p = o.pt || [170, 200]; one(-1, [-178, 286], [-92, 306], 'flat'); one(1, [184, 262], [p[0] + 56, p[1] + 10], 'edge'); }
   return { mass, d, front };
 }
 
