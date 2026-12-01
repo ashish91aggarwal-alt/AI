@@ -192,7 +192,7 @@ function draw(o = {}) {
   g += hangingHand([318, 1010]);
   // head
   g += L(catmull([[500, 440], [512, 500]], 4, false), 2.4, C.skinDk) + L(catmull([[580, 440], [568, 500]], 4, false), 2.4, C.skinDk); // neck cords
-  g += head(540, 330, o);
+  g += `<g transform="translate(0 ${-(o.breath || 0)}) rotate(${o.headRot || 0} 540 470)">` + head(540, 330, o) + '</g>';
   // gada over the shoulder: handle through the fist at the shoulder, head behind and above the shoulder
   const H = [704, 716], TOP = [800, 360], a = Math.atan2(TOP[1] - H[1], TOP[0] - H[0]);
   const base = [H[0] - Math.cos(a) * 56, H[1] - Math.sin(a) * 56];
@@ -202,4 +202,4 @@ function draw(o = {}) {
   return g;
 }
 const DEFS = `<filter id="hmOutline" x="-10%" y="-10%" width="120%" height="120%"><feMorphology in="SourceAlpha" operator="dilate" radius="4.5" result="d"/><feFlood flood-color="${INK}"/><feComposite in2="d" operator="in"/></filter>`;
-module.exports = { draw, DEFS, C };
+module.exports = { draw, DEFS, C, grip };

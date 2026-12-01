@@ -18,6 +18,9 @@ const DEFS = `
   <feFlood flood-color="#ffc15a"/><feComposite in2="edge" operator="in" result="rim0"/><feGaussianBlur in="rim0" stdDeviation="1.6" result="rim"/>
   <feGaussianBlur in="SourceAlpha" stdDeviation="22" result="gl0"/><feFlood flood-color="#ff9a3a" flood-opacity="0.55"/><feComposite in2="gl0" operator="in" result="glow"/>
   <feMerge><feMergeNode in="glow"/><feMergeNode in="body"/><feMergeNode in="rim"/></feMerge></filter>
+<filter id="whip" x="-50%" y="-10%" width="200%" height="120%"><feGaussianBlur stdDeviation="40 0"/></filter>
+<radialGradient id="bloomG" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff4d0" stop-opacity="1"/><stop offset="0.45" stop-color="#fff4d0" stop-opacity="0.45"/><stop offset="1" stop-color="#fff4d0" stop-opacity="0"/></radialGradient>
+<linearGradient id="pillarG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd27a" stop-opacity="0"/><stop offset="0.35" stop-color="#ffe7a8" stop-opacity="0.35"/><stop offset="0.5" stop-color="#fff6d8" stop-opacity="0.7"/><stop offset="0.65" stop-color="#ffe7a8" stop-opacity="0.35"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></linearGradient>
 <radialGradient id="vig" cx="0.5" cy="0.45" r="0.75"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.62"/></radialGradient>
 <radialGradient id="corona" cx="0.5" cy="0.5" r="0.5"><stop offset="0.62" stop-color="#fff6d8" stop-opacity="0"/><stop offset="0.7" stop-color="#fff6d8" stop-opacity="0.95"/><stop offset="0.78" stop-color="#ffcf7a" stop-opacity="0.45"/><stop offset="1" stop-color="#ff9a3a" stop-opacity="0"/></radialGradient>
 <radialGradient id="sunG" cx="0.45" cy="0.42" r="0.6"><stop offset="0" stop-color="#fff3c2"/><stop offset="0.7" stop-color="#ffd36a"/><stop offset="1" stop-color="#f6a63a"/></radialGradient>`;
@@ -71,10 +74,199 @@ function shotF1(t) {
   return world + `<rect width="${W}" height="${H}" fill="url(#vig)"/>` + flash + title;
 }
 
-const SHOTS = [[0, 6.5, shotF1]];
-const DUR = +(process.env.DUR || 6.5);
+
+const HM = require(path.join(CP, 'hanuman_mature'));
+const rnd = k => { const x = Math.sin(k * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+
+// ---------- shared plates ----------
+function kashiPlate(t, cam, grade = 0) { // night ghat: sky bands, stars, far bank shikharas, river, steps with diyas
+  const sky = ['#05081a', '#0a1230', '#122042', '#1a2c56'];
+  let o = '';
+  [0, 360, 700, 980].forEach((y, i) => { o += `<rect x="-500" y="${y - (i ? 400 : 1400)}" width="${W + 1000}" height="${(i < 3 ? [360, 700, 980][i] : 1300) - y + (i ? 400 : 1400)}" fill="${mixHex(sky[i], '#3a2a40', grade * 0.4)}"/>`; });
+  return o;
+}
+function stars(t, rot = 0, n = 70) { let o = ''; for (let k = 0; k < n; k++) { const a = rnd(k) * Math.PI * 2 + rot, r = 120 + rnd(k + 9) * 1500, x = 540 + Math.cos(a) * r, y = -200 + Math.sin(a) * r * 0.9;
+  if (y > 1000) continue; o += `<circle cx="${x}" cy="${y}" r="${1 + rnd(k + 3) * 2.2}" fill="#e8eeff" opacity="${0.4 + 0.5 * rnd(k + 5) * (0.7 + 0.3 * Math.sin(t * 2 + k))}"/>`; } return o; }
+function starTrails(t, sweep) { let o = ''; for (let k = 0; k < 60; k++) { const a = rnd(k) * Math.PI * 2, r = 120 + rnd(k + 9) * 1100, cx = 540, cy = -200;
+  const a2 = a + sweep; const p = (q) => [cx + Math.cos(q) * r, cy + Math.sin(q) * r * 0.9];
+  const [x1, y1] = p(a), [x2, y2] = p(a2); if (Math.min(y1, y2) > 1000) continue;
+  o += `<path d="M${x1} ${y1} A${r} ${r * 0.9} 0 0 ${sweep > 0 ? 1 : 0} ${x2} ${y2}" fill="none" stroke="#dfe8ff" stroke-width="${1.4 + rnd(k) * 1.6}" opacity="0.55"/>`; } return o; }
+function farBank(par) { // shikharas and ghats across the river, silkscreen silhouettes
+  let o = `<g transform="translate(${par.x} ${par.y})"><rect x="-500" y="960" width="${W + 1000}" height="140" fill="#0c1428"/>`;
+  for (const [x, h, w] of [[-120, 300, 120], [60, 220, 90], [210, 360, 130], [380, 260, 100], [560, 420, 150], [760, 280, 110], [930, 340, 120], [1120, 240, 100]]) {
+    o += `<path d="M${x - w} 1000 L${x - w * 0.8} ${1000 - h * 0.55} Q${x} ${1000 - h * 1.15} ${x + w * 0.8} ${1000 - h * 0.55} L${x + w} 1000Z" fill="#0f1a34"/><path d="M${x - 6} ${1000 - h * 0.98} L${x} ${1000 - h * 1.12} L${x + 6} ${1000 - h * 0.98}Z" fill="#0f1a34"/>`;
+  }
+  return o + '</g>';
+}
+function river(t, y0 = 1080, y1 = 1330, glow = 0) {
+  let o = `<rect x="-500" y="${y0}" width="${W + 1000}" height="${y1 - y0}" fill="#0a1736"/>`;
+  for (let k = 0; k < 14; k++) { const y = y0 + 16 + k * ((y1 - y0 - 20) / 14), x = ((k * 173 + t * (20 + k * 3)) % (W + 400)) - 200;
+    o += `<rect x="${x}" y="${y}" width="${80 + (k % 4) * 40}" height="3" rx="1.5" fill="${mixHex('#3a5a96', '#ffe9b0', glow)}" opacity="${0.35 + 0.4 * glow}"/>`; }
+  return o;
+}
+function steps(t, top = 1330) { // ghat steps toward the viewer with diyas on their edges
+  let o = ''; const cols = ['#3a3346', '#332d40', '#2c2738', '#252131', '#1e1b29', '#1a1724', '#16141f', '#13111b', '#100e17', '#0d0c13'];
+  for (let i = 0; i < 10; i++) { const y = top + i * 120; o += `<rect x="-500" y="${y}" width="${W + 1000}" height="122" fill="${cols[i]}"/><rect x="-500" y="${y}" width="${W + 1000}" height="10" fill="#4a4258"/>`; }
+  for (let i = 0; i < 3; i++) for (let k = 0; k < 7; k++) { const x = 60 + k * 160 + (i % 2) * 80, y = top + i * 120 + 6;
+    if (Math.abs(x - 540) < 200 && i === 0) continue;
+    const fl = 0.85 + 0.15 * Math.sin(t * 9 + k * 2.1 + i) * Math.sin(t * 5.3 + k);
+    o += `<ellipse cx="${x}" cy="${y}" rx="22" ry="8" fill="#7a3a12"/><circle cx="${x}" cy="${y - 20}" r="${46 * fl}" fill="#ffb347" opacity="0.16"/><path d="M${x - 7} ${y - 4} Q${x} ${y - 34 * fl} ${x + 7} ${y - 4}Z" fill="#ffd27a"/>`; }
+  return o;
+}
+function bahi(x, y, glow = 1, op = 1) { // the karma ledger: red cloth binding, gold corners, a soft glow
+  return `<g opacity="${op}"><circle cx="${x}" cy="${y}" r="${90 + 20 * glow}" fill="#ffd27a" opacity="${0.25 * glow}"/>` +
+    `<rect x="${x - 62}" y="${y - 40}" width="124" height="80" rx="6" fill="#a8201a" stroke="#1a1008" stroke-width="4"/>` +
+    `<rect x="${x - 54}" y="${y - 32}" width="108" height="64" rx="4" fill="none" stroke="#e9b934" stroke-width="3"/>` +
+    `<path d="M${x - 62} ${y - 40} l18 0 l-18 18z M${x + 62} ${y - 40} l-18 0 l18 18z M${x - 62} ${y + 40} l18 0 l-18 -18z M${x + 62} ${y + 40} l-18 0 l18 -18z" fill="#e9b934"/>` +
+    `<circle cx="${x}" cy="${y}" r="12" fill="#e9b934" stroke="#1a1008" stroke-width="2"/></g>`;
+}
+const BR = t => 2.5 + 2.5 * Math.sin(t * 2 * Math.PI / 4.2);
+
+// ---------- F2 TAPASYA: Kashi ghat at night, seasons pass, the pillar of light, the bahi descends ----------
+function shotF2(t, T0) { // local t from 0; abs = T0 + t
+  const a = T0 + t, hv = hover(a);
+  const crane = ease(t / 2.6), cy = lerp(380, 0, crane), sc = lerp(1.08, 1.0, crane); // crane down from the stars to Shani
+  const seasons = clamp((a - 8.0) / 1.4), rain = Math.max(0, Math.sin(Math.PI * clamp((a - 8.3) / 0.8))), mist = Math.max(0, Math.sin(Math.PI * clamp((a - 8.9) / 0.9)));
+  const pil = ease((a - 9.5) / 0.9), bloom = Math.max(0, 1 - Math.abs(a - 9.75) / 0.35);
+  const bk = ease((a - 11.0) / 1.0), bglow = ease((a - 11.6) / 0.5);
+  let o = kashiPlate(a, 0, pil * 0.6);
+  o += seasons > 0 && seasons < 1 ? starTrails(a, 0.9 * seasons) : stars(a, 0);
+  // the pillar of light rising from the river (Mahadev): no figure, light only
+  if (pil > 0) {
+    const top = lerp(1150, -600, pil);
+    o += `<rect x="220" y="${top}" width="640" height="${1200 - top}" fill="url(#pillarG)" opacity="${pil.toFixed(3)}"/><rect x="478" y="${top}" width="124" height="${1200 - top}" rx="62" fill="#fff8e2" opacity="${(0.9 * pil).toFixed(3)}"/>`;
+    for (let k = 0; k < 10; k++) { const ang = -Math.PI / 2 + (k - 4.5) * 0.17; o += `<path d="M540 1080 L${540 + Math.cos(ang - 0.03) * 1500} ${1080 + Math.sin(ang - 0.03) * 1500} L${540 + Math.cos(ang + 0.03) * 1500} ${1080 + Math.sin(ang + 0.03) * 1500}Z" fill="#fff1c4" opacity="${0.08 * pil}"/>`; }
+  }
+  o += farBank({ x: hv.x * 0.3, y: hv.y * 0.3 }) + river(a, 1080, 1330, pil);
+  o += `<g transform="translate(${hv.x * 0.8} ${hv.y * 0.8})">${steps(a)}</g>`;
+  // Shani in tapasya on the top step, trishul planted upright beside him
+  const bahiFn = bk > 0 ? (x, y) => bahi(x, lerp(y - 420, y, bk), 0.4 + 0.6 * bglow) : null;
+  const fig = `<g transform="translate(${540 + hv.x} ${1352 + hv.y}) scale(0.66) translate(-540 -1386)">${HR.trishul(940, 1386, 200)}${HR.shaniSeated({ breath: BR(a), lid: 1, bahi: bahiFn })}</g>`;
+  o += fig;
+  if (pil > 0) o += `<g transform="translate(${540 + hv.x} ${1400 + hv.y}) scale(0.56) translate(-540 -1386)" opacity="${0.3 * pil}"><rect x="200" y="300" width="680" height="1090" fill="#ffd27a" style="mix-blend-mode:screen"/></g>`.replace('<rect', '<rect') && '';
+  // rain and mist as the seasons pass
+  if (rain > 0) for (let k = 0; k < 90; k++) { const x = rnd(k) * (W + 200) - 100, y = ((rnd(k + 4) * 2400 + a * 2600) % 2400) - 300; o += `<path d="M${x} ${y} l-10 46" stroke="#b8c8ee" stroke-width="2" opacity="${0.45 * rain}"/>`; }
+  if (mist > 0) for (let k = 0; k < 5; k++) o += `<ellipse cx="${(k * 300 + a * 60) % (W + 600) - 300}" cy="${1230 + k * 50}" rx="420" ry="46" fill="#c8d4ee" opacity="${0.14 * mist}"/>`;
+  if (bloom > 0) o += `<circle cx="540" cy="700" r="900" fill="url(#bloomG)" opacity="${(0.3 * bloom).toFixed(3)}"/>`; // feathered bloom, no hard edges
+  const sc2 = sc * (1 + 0.05 * ease((t - 2.6) / 4.5));
+  return `<g transform="translate(540 1200) scale(${sc2}) translate(-540 ${-1200 + cy})">${o}</g>`;
+}
+
+// ---------- F3 RAVAN: the grahas bow to a ten-headed shadow, Shani does not; whip pan into the cell ----------
+function ravanShadow(x, y, s, sweep = 0) { // silhouette only: broad shoulders, ten crowned heads fanned above, one arm that sweeps
+  let o = `<g transform="translate(${x} ${y}) scale(${s})" fill="#14060a">`;
+  o += `<path d="M-560 760 Q-560 330 -300 250 L300 250 Q560 330 560 760Z"/><path d="M-420 300 Q0 120 420 300Z"/>`;
+  for (let k = 0; k < 10; k++) { const th = Math.PI * (0.12 + 0.76 * k / 9), hx = -Math.cos(th) * 420, hy = 230 - Math.sin(th) * 180 + (k === 4 || k === 5 ? -20 : 0);
+    o += `<path d="M${-0} ${300} L${hx * 0.5} ${hy + 60}" stroke="#14060a" stroke-width="70"/>`;
+    o += `<ellipse cx="${hx}" cy="${hy}" rx="58" ry="70"/><path d="M${hx - 50} ${hy - 44} L${hx - 40} ${hy - 104} L${hx} ${hy - 136} L${hx + 40} ${hy - 104} L${hx + 50} ${hy - 44}Z"/>`; }
+  const ang = -30 + 120 * sweep; o += `<g transform="rotate(${ang} 420 360)"><path d="M400 330 L760 300 L780 380 L420 410Z"/><circle cx="790" cy="340" r="56"/></g>`;
+  return o + '</g>';
+}
+const GRAHA = [['#ffcf4a', 'Surya'], ['#eef2ff', 'Chandra'], ['#e0442a', 'Mangal'], ['#4ac06a', 'Budh'], ['#f3b324', 'Guru'], ['#ffd8e8', 'Shukra'], ['#2f6bff', 'Shani'], ['#6a6a7a', 'Rahu'], ['#9a8a7a', 'Ketu']];
+function ravanRoom(a, t, hv) {
+  const bow = ease((a - 16.2) / 0.7), stand = ease((a - 17.7) / 0.4), hit = Math.max(0, 1 - Math.abs(a - 17.9) / 0.12);
+  const sweep = ease((a - 18.15) / 0.5), u = clamp(t / 4.8), push = 1 - (1 - u) * (1 - u), sc = 1 + 0.045 * push;
+  const pulse = 0.3 + 0.12 * Math.sin(a * 2 * Math.PI / 2.6), sway = 6 * Math.sin(a * 2 * Math.PI / 3.8), rise = 10 * Math.sin(a * 2 * Math.PI / 4.4);
+  let o = `<rect x="-500" y="-500" width="${W + 1000}" height="${H + 1000}" fill="#3a0a0c"/>`;
+  [[0, '#4a0e10'], [420, '#5a1412'], [840, '#6a1a14'], [1260, '#2a0608']].forEach(([y, c]) => { o += `<rect x="-500" y="${y}" width="${W + 1000}" height="460" fill="${c}"/>`; });
+  o += `<circle cx="540" cy="700" r="${520 + 20 * Math.sin(a * 1.7)}" fill="#a02a16" opacity="${pulse + 0.2 * hit}"/>`;
+  o += `<g transform="rotate(${sway * 0.15} 540 1100)">` + ravanShadow(540 + hv.x * 0.3 + sway, 300 + hv.y * 0.3 - 30 * push + rise, 0.95, sweep) + '</g>';
+  o += `<rect x="-500" y="1370" width="${W + 1000}" height="700" fill="#1e0406"/>`;
+  GRAHA.forEach(([c, n], i) => {
+    const x = 92 + i * 112, isS = n === 'Shani', b = isS ? 0 : bow, y = 1240 + 80 * b + 3 * Math.sin(a * 2 + i);
+    o += `<rect x="${x - 40}" y="1330" width="80" height="40" fill="#2a0a0c" stroke="#120204" stroke-width="3"/>`;
+    o += `<circle cx="${x}" cy="${y}" r="${isS ? 48 + 8 * stand : 46}" fill="${c}" opacity="${isS ? 1 : 1 - 0.65 * b}" stroke="#120204" stroke-width="4"/>`;
+    if (isS) o += `<circle cx="${x}" cy="${y}" r="${70 + 40 * stand}" fill="${c}" opacity="${0.25 * stand + 0.3 * hit}"/>`;
+  });
+  return `<g transform="translate(540 1000) scale(${sc}) translate(-540 -1000)">${o}</g>`;
+}
+function cellScene(a, hv) {
+  const c = Math.max(0, a - 18.75), push = 1 - (1 - clamp(c / 2.6)) ** 2, sc = 1.0 + 0.08 * push;
+  let o = `<rect x="-500" y="-500" width="${W + 1000}" height="${H + 1000}" fill="#07070c"/>`;
+  for (let r = 0; r < 14; r++) for (let k = 0; k < 6; k++) { const x = -200 + k * 260 + (r % 2) * 130, y = -100 + r * 150; o += `<rect x="${x}" y="${y}" width="250" height="140" rx="10" fill="${mixHex('#12121c', '#1a1a26', rnd(r * 7 + k))}" stroke="#05050a" stroke-width="6"/>`; }
+  o += `<path d="M560 -200 L640 -200 L900 1500 L380 1500Z" fill="#c8d6ff" opacity="0.13"/><rect x="560" y="120" width="80" height="16" fill="#e8f0ff" opacity="0.85"/>`;
+  for (let k = 0; k < 24; k++) { const y = ((rnd(k) * 1400 + a * (30 + k)) % 1400) + 140, x = 560 + (y - 140) * 0.2 * (rnd(k + 2) - 0.2) + 30; o += `<circle cx="${x}" cy="${y}" r="${1.2 + rnd(k) * 2}" fill="#dfe8ff" opacity="0.5"/>`; }
+  o += `<g transform="translate(${540 + hv.x} ${1520 + hv.y}) scale(0.62) translate(-540 -1386)">${HR.shaniSeated({ breath: BR(a), lid: 1, chains: 1 })}</g>`;
+  o += `<rect x="-500" y="1530" width="${W + 1000}" height="600" fill="#0b0b12"/>`;
+  return `<g transform="translate(540 1100) scale(${sc}) translate(-540 -1100)">${o}</g>`;
+}
+function shotF3(t, T0) { // the grahas bow to a ten-headed shadow, Shani does not; a continuous whip pan into the cell
+  const a = T0 + t, hv = hover(a);
+  const whip = ease((a - 18.35) / 0.45);
+  if (whip <= 0) return ravanRoom(a, t, hv);
+  if (whip >= 1) return cellScene(a, hv);
+  let o = `<g transform="translate(${-W * whip} 0)">${ravanRoom(a, t, hv)}</g><g transform="translate(${W * (1 - whip)} 0)">${cellScene(a, hv)}</g>`;
+  const sw = Math.sin(Math.PI * whip);
+  for (let k = 0; k < 46; k++) o += `<rect x="-200" y="${rnd(k) * H}" width="${W + 400}" height="${4 + rnd(k + 1) * 26}" fill="${k % 3 ? '#2a0608' : '#c8401a'}" opacity="${0.6 * sw}"/>`;
+  const jf = Math.max(0, 1 - Math.abs(whip - 0.5) / 0.08);
+  if (jf > 0) o += `<rect width="${W}" height="${H}" fill="#c8401a" opacity="${0.35 * jf}"/>`;
+  return o;
+}
+
+// ---------- F4 HANUMAN: the wall breaks, the chain snaps, Shani's gratitude ----------
+function shotF4(t, T0) {
+  const a = T0 + t, hv = hover(a);
+  if (a < 22.7) { // cracks of orange light spread, the wall bursts, Hanuman ji stands in the breach
+    const cr = ease((a - 21.2) / 0.6), burst = ease((a - 21.85) / 0.25), rev = ease((a - 21.95) / 0.7);
+    let o = `<rect x="-500" y="-500" width="${W + 1000}" height="${H + 1000}" fill="#07070c"/>`;
+    if (burst < 0.8) for (let r = 0; r < 14; r++) for (let k = 0; k < 6; k++) { const x = -200 + k * 260 + (r % 2) * 130, y = -100 + r * 150, d = Math.hypot(x + 125 - 540, y + 70 - 900), fly = burst * (1 + rnd(r + k));
+      o += `<rect x="${x + (x + 125 - 540) * fly * 0.8}" y="${y + (y + 70 - 900) * fly * 0.8}" width="250" height="140" rx="10" fill="${mixHex('#12121c', '#1a1a26', rnd(r * 7 + k))}" stroke="#05050a" stroke-width="6" opacity="${1 - burst}"/>`; }
+    for (let k = 0; k < 16; k++) { const ang = rnd(k) * Math.PI * 2, len = 700 * cr * (0.5 + rnd(k + 1)); let x = 540, y = 900, d = `M540 900`;
+      for (let s2 = 1; s2 <= 5; s2++) { x = 540 + Math.cos(ang + (rnd(k * 5 + s2) - 0.5) * 0.5) * len * s2 / 5; y = 900 + Math.sin(ang + (rnd(k * 5 + s2) - 0.5) * 0.5) * len * s2 / 5; d += ` L${x} ${y}`; }
+      if (burst < 0.8) o += `<path d="${d}" fill="none" stroke="#ffb347" stroke-width="${6 - 3 * cr}" opacity="${(0.9 * (1 - burst)).toFixed(3)}"/>`; }
+    if (burst > 0) {
+      o += `<circle cx="540" cy="900" r="${300 + 900 * burst}" fill="#ffb347" opacity="${(0.75 * burst).toFixed(3)}"/><circle cx="540" cy="820" r="${200 + 420 * burst}" fill="#ffe9b0" opacity="${(0.7 * burst).toFixed(3)}"/>`;
+      if (burst > 0.5) o += `<g transform="translate(${540 + hv.x * 0.6} ${1880 + hv.y * 0.6}) scale(${lerp(0.7, 0.74, rev)}) translate(-540 -1745)">${HM.draw({ breath: BR(a), look: 0 })}</g>`; // (resvg aborts on a near-zero-opacity group with the outline filter)
+      for (let k = 0; k < 40; k++) { const ang = rnd(k) * Math.PI * 2, r = 200 + 900 * burst * (0.4 + rnd(k + 2)), cx = 540 + Math.cos(ang) * r, cy = 900 + Math.sin(ang) * r, w2 = 5 + rnd(k) * 13, h2 = 4 + rnd(k + 1) * 9, th = (k * 37 + a * 200) * Math.PI / 180; // flying stone chips as plain polygons
+      if (cx < -100 || cx > W + 100 || cy < -100 || cy > H + 100) continue; // resvg aborts on some shapes far outside the canvas
+      const pts = [[-w2, -h2], [w2, -h2], [w2, h2], [-w2, h2]].map(([x, y]) => `${(cx + x * Math.cos(th) - y * Math.sin(th)).toFixed(1)},${(cy + x * Math.sin(th) + y * Math.cos(th)).toFixed(1)}`).join(' ');
+      o += `<polygon points="${pts}" fill="#1a1a26" opacity="${(1 - rev * 0.6).toFixed(3)}"/>`; }
+    }
+    const push = ease(t / 1.5), dive = ease((a - 22.5) / 0.21) ** 2; // accelerate toward his gada hand before the cut
+    const dip = clamp((a - 22.62) / 0.08);
+    return '<g>' + `<g transform="translate(700 1100) scale(${(1 + 0.05 * push) * (1 + 0.5 * dive)}) translate(-700 -1100)">${o}</g></g>` + (dip > 0 ? `<rect width="${W}" height="${H}" fill="#000" opacity="${(0.85 * dip).toFixed(3)}"/>` : ''); // dip to dark before the cut (an overlay: resvg aborts on group opacity over huge content)
+  }
+  if (a < 23.6) { // insert: Hanuman ji's fist closes on the chain and snaps it
+    const close = ease((a - 22.7) / 0.35), snap = ease((a - 23.22) / 0.3), sp = Math.max(0, 1 - Math.abs(a - 23.22) / 0.1);
+    let o = `<rect x="-500" y="-500" width="${W + 1000}" height="${H + 1000}" fill="#120a08"/><circle cx="540" cy="960" r="700" fill="#ff9a3a" opacity="0.25"/>`;
+    for (let i = -6; i <= 6; i++) { if (i === 0) continue; const side = i < 0 ? -1 : 1, off = snap * side * (120 + Math.abs(i) * 30), drop = snap * snap * 260 * (0.6 + rnd(i + 9));
+      const x = 540 + i * 118 + off, y = 960 + drop + i * 4, rot = (i % 2 ? 90 : 0) + snap * side * 40;
+      o += `<ellipse cx="${x}" cy="${y}" rx="62" ry="34" transform="rotate(${rot} ${x} ${y})" fill="none" stroke="#5a6070" stroke-width="22"/><ellipse cx="${x}" cy="${y}" rx="62" ry="34" transform="rotate(${rot} ${x} ${y})" fill="none" stroke="#0b0b10" stroke-width="4"/>`; }
+    { // both fists on the chain; on the snap they pull apart, each holding its broken end
+      const pull = snap < 0.5 ? 0 : ease((snap - 0.5) / 0.5);
+      for (const [hx0, rot, sd] of [[400, 8, -1], [680, -8, 1]]) {
+        const hx = hx0 + sd * 270 * pull, hy = 960 + 50 * pull;
+        const fa = `<path d="M${hx - 74} 2000 C${hx - 96} 1600 ${hx - 84} 1300 ${hx - 56} 1100 Q${hx} 1050 ${hx + 58} 1100 C${hx + 90} 1300 ${hx + 104} 1600 ${hx + 80} 2000Z" fill="${HM.C.skin}" stroke="#1a1008" stroke-width="7"/>` +
+          `<path d="M${hx + 22} 1990 C${hx + 60} 1600 ${hx + 66} 1300 ${hx + 44} 1112 Q${hx + 56} 1120 ${hx + 62} 1130 C${hx + 88} 1320 ${hx + 96} 1600 ${hx + 74} 1990Z" fill="${HM.C.skinSh}"/>` +
+          `<path d="M${hx - 50} 1400 C${hx - 30} 1300 ${hx - 20} 1220 ${hx - 26} 1150" fill="none" stroke="#5a1a08" stroke-width="4"/>`;
+        if (pull > 0) { const ex = hx + sd * 60; o += `<ellipse cx="${ex}" cy="${hy}" rx="56" ry="30" transform="rotate(${sd * 25} ${ex} ${hy})" fill="none" stroke="#5a6070" stroke-width="20"/><path d="M${ex + sd * 46} ${hy - 20} l${sd * 26} -14" stroke="#5a6070" stroke-width="18"/>`; }
+        o += fa + `<g transform="translate(${hx} ${hy}) scale(2.0) rotate(${lerp(rot - 10, rot, close) + sd * 22 * pull}) translate(${-hx} ${-hy})">${HM.grip([hx, hy], -Math.PI / 2)}</g>`;
+      }
+    }
+    if (sp > 0) { o += `<rect x="-200" y="-200" width="${W + 400}" height="${H + 400}" fill="#ffd27a" opacity="${0.45 * sp}"/>`; for (let k = 0; k < 30; k++) { const ang = rnd(k) * Math.PI * 2, r = 60 + 500 * (1 - sp); o += `<path d="M${540 + Math.cos(ang) * r} ${960 + Math.sin(ang) * r} l${Math.cos(ang) * 40} ${Math.sin(ang) * 40}" stroke="#fff1c4" stroke-width="5"/>`; } }
+    return `<g transform="translate(${hv.x * 2} ${hv.y * 2})">${o}</g>`;
+  }
+  // two-shot: Hanuman ji in the breach light, Shani opens his eyes and folds his hands; a soft glow passes to Hanuman ji
+  const c = a - 23.6, open = ease((a - 23.9) / 0.6), fold = ease((a - 24.5) / 1.1), gl = ease((a - 26.4) / 1.0), push = ease(c / 4.4);
+  let o = `<rect x="-500" y="-500" width="${W + 1000}" height="${H + 1000}" fill="#0a0810"/>`;
+  o += `<circle cx="300" cy="900" r="${760}" fill="#ff9a3a" opacity="0.28"/><circle cx="300" cy="900" r="420" fill="#ffd27a" opacity="0.25"/>`;
+  for (let k = 0; k < 22; k++) { const x = 60 + rnd(k) * 540, y = ((rnd(k + 3) * 1600 - c * 40) % 1600 + 1600) % 1600 + 100; o += `<circle cx="${x}" cy="${y}" r="${1.5 + rnd(k) * 2.5}" fill="#ffd27a" opacity="0.5"/>`; }
+  o += `<rect x="-500" y="1600" width="${W + 1000}" height="600" fill="#0d0b14"/>`;
+  o += `<g transform="translate(${310 + hv.x * 0.9} ${1700 + hv.y * 0.9}) scale(0.62) translate(-540 -1745)">${HM.draw({ breath: BR(a + 1.3), look: 14, headRot: 4 })}</g>`;
+  o += `<g transform="translate(${770 + hv.x} ${1640 + hv.y}) scale(0.6) translate(-540 -1386)">${HR.shaniSeated({ breath: BR(a), lid: lerp(1, 0.32, open), k: fold, headRot: -4 * open })}</g>`;
+  if (gl > 0) { // a stream of blue-gold light from Shani's folded hands to Hanuman ji's heart
+    const P0 = [770, 1300], P1 = [560, 820], P2 = [330, 1020];
+    const B = q => [(1 - q) ** 2 * P0[0] + 2 * (1 - q) * q * P1[0] + q * q * P2[0], (1 - q) ** 2 * P0[1] + 2 * (1 - q) * q * P1[1] + q * q * P2[1]];
+    for (let k = 0; k < 60; k++) { const q = k / 59; if (q > gl) break; const [x, y] = B(q), fl = 0.6 + 0.4 * Math.sin(a * 12 - k * 0.6);
+      o += `<circle cx="${x}" cy="${y}" r="${14 * fl}" fill="${k % 2 ? '#9fc4ff' : '#ffd27a'}" opacity="${0.85 * fl}"/><circle cx="${x}" cy="${y}" r="${30 * fl}" fill="#ffe9b0" opacity="${0.18 * fl}"/>`; }
+    if (gl > 0.95) o += `<circle cx="330" cy="1020" r="${60 + 30 * Math.sin(a * 6)}" fill="#ffe9b0" opacity="0.45"/>`; }
+  return `<g transform="translate(540 1400) scale(${1 + 0.06 * push}) translate(-540 -1400)">${o}</g>`;
+}
+
+const SHOTS = [[0, 6.5, shotF1], [6.5, 13.6, (t) => shotF2(t, 6.5)], [13.6, 21.2, (t) => shotF3(t, 13.6)], [21.2, 28.0, (t) => shotF4(t, 21.2)]];
+const DUR = +(process.env.DUR || 28.0);
 function svg(t) {
   const sh = SHOTS.find(([a, b]) => t >= a && t < b) || SHOTS[SHOTS.length - 1];
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><defs>${DEFS}</defs><rect width="${W}" height="${H}" fill="#000"/>${sh[2](t - sh[0])}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><defs>${DEFS}${HM.DEFS}</defs><rect width="${W}" height="${H}" fill="#000"/>${sh[2](t - sh[0])}${t >= 6.5 ? `<rect width="${W}" height="${H}" fill="url(#vig)"/>` : ''}</svg>`;
 }
 module.exports = { DUR, svg };

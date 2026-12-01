@@ -166,4 +166,44 @@ function hanuman(o = {}) {
   g += limb([[700, 640], [764, 716], [796, 804], [762, 862], [716, 886]], [56, 48, 40, 36, 32], P, true) + fist([702, 890], -1.37, P, 1.15);
   return g;
 }
-module.exports = { shani, hanuman, PAL };
+
+// Seated Shani (tapasya / dhyana), same construction as the standing figure. Hands move through shoulder-elbow-wrist
+// between the lap (dhyana mudra, k=0) and anjali at the chest (k=1). o.lid 1 = eyes closed. o.chains draws wrist chains to the wall.
+function shaniSeated(o = {}) {
+  const P = PAL.shani, k = o.k || 0, br = o.breath || 0, L = (a, b) => a + (b - a) * k;
+  let g = '';
+  // crossed legs under the robe: a wide grounded mound with knees at the sides, feet tucked
+  g += sh(catmull([[392, 1000], [688, 1000], [818, 1150], [930, 1300], [910, 1370], [540, 1390], [170, 1370], [150, 1300], [262, 1150]], 8, true), P.cloth, P.clothSh, -40, -14);
+  for (const f of [[[300, 1180], [220, 1330]], [[780, 1180], [860, 1330]], [[430, 1120], [380, 1360]], [[650, 1120], [700, 1360]], [[540, 1150], [540, 1380]]]) g += line(catmull(f, 4, false), 3, P.fold);
+  for (const sgn of [-1, 1]) g += sh(catmull([[540 + sgn * 330, 1310], [540 + sgn * 400, 1300], [540 + sgn * 410, 1352], [540 + sgn * 330, 1360]], 6, true), P.cloth, P.clothSh, -10, -6); // knees
+  g += sh(catmull([[380, 1370], [700, 1370], [700, 1386], [380, 1386]], 4, true), P.trim, P.trimSh, -4, -3); // hem band on the ground
+  g += sh(catmull([[397, 866], [540, 852], [683, 866], [683, 900], [540, 888], [397, 900]], 6, true), P.trim, P.trimSh, -6, -4);
+  g += sh(catmull([[392, 880], [688, 880], [700, 1010], [380, 1010]], 6, true), P.cloth, P.clothSh, -20, -8); // waist wrap
+  const up = `translate(0 ${-br})`;
+  let upper = sh(catmull([[540, 548], [655, 556], [742, 600], [742, 664], [692, 760], [669, 870], [411, 870], [388, 760], [338, 664], [338, 600], [425, 556]], 10, true), P.skin, P.skinSh, -28, -14);
+  upper += line(catmull([[467, 680], [540, 704], [613, 680]], 6, false), 2.6, P.line) + line(catmull([[540, 720], [540, 840]], 4, false), 2.4, P.line);
+  upper += sh(catmull([[656, 560], [725, 590], [442, 868], [385, 856]], 6, true), P.cloth, P.clothSh, -10, -4);
+  upper += sh(catmull([[462, 560], [510, 616], [540, 626], [570, 616], [618, 560], [598, 552], [540, 600], [482, 552]], 6, true), P.trim, P.trimSh, -6, -4);
+  upper += `<circle cx="540" cy="636" r="11" fill="${P.gem}" stroke="${INK}" stroke-width="2.5"/>`;
+  // arms through the joints: lap (dhyana) -> anjali
+  const Ls = [347, 610], Rs = [733, 610];
+  const Le = [L(300, 352), L(830, 850)], Re = [L(780, 728), L(830, 850)];
+  const Lw = [L(470, 516), L(1040, 800)], Rw = [L(610, 564), L(1040, 800)];
+  let arms = limb([Ls, [L(318, 330), 700], Le, Lw], [40, 38, 32, 26], P) + limb([Rs, [L(762, 750), 700], Re, Rw], [40, 38, 32, 26], P);
+  // hands: cupped one over the other in the lap, or pressed palms with fingers up (anjali)
+  if (k < 0.5) {
+    arms += sh(catmull([[470, 1030], [610, 1030], [630, 1062], [540, 1084], [450, 1062]], 6, true), P.skin, P.skinSh, -8, -6) + line(catmull([[476, 1046], [540, 1060], [604, 1046]], 4, false), 2.4, P.line);
+    if (o.bahi) arms += o.bahi(540, 1010);
+  } else {
+    arms += sh(catmull([[540, 690], [566, 712], [574, 800], [540, 818], [506, 800], [514, 712]], 6, true), P.skin, P.skinSh, -6, -4) + line([[540, 700], [540, 812]], 2.4, P.line);
+  }
+  if (o.chains) for (const w of [Lw, Rw]) { // iron cuffs with chains running to the wall behind
+    arms += `<ellipse cx="${w[0]}" cy="${w[1] - 18}" rx="34" ry="14" fill="#3b3f4a" stroke="${INK}" stroke-width="3"/>`;
+    const dir = w[0] < 540 ? -1 : 1; let x = w[0], y = w[1] - 18;
+    for (let i = 0; i < 9; i++) { x += dir * 34; y -= 10 + i * 2; arms += `<ellipse cx="${x}" cy="${y}" rx="18" ry="10" transform="rotate(${dir * -20} ${x} ${y})" fill="none" stroke="#596070" stroke-width="7"/><ellipse cx="${x}" cy="${y}" rx="18" ry="10" transform="rotate(${dir * -20} ${x} ${y})" fill="none" stroke="${INK}" stroke-width="2"/>`; }
+  }
+  const head = `<g transform="rotate(${o.headRot || 0} 540 470)">` + shaniHead(P, 540, 380, { look: 0, lid: o.lid ?? 1 }) + '</g>';
+  return g + `<g transform="${up}">${upper}${head}${arms}</g>`;
+}
+
+module.exports = { shani, shaniSeated, hanuman, PAL, trishul, crow, line, sh };
