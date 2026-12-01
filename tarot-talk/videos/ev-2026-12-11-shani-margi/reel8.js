@@ -1,0 +1,126 @@
+// Shani margi reel v8.1 (insight-rules cut, 43 s). Builds on reel.js shots. Guide voice: audio/guide_v8.wav (Sakshi records the final).
+// Rules applied: bright cold open with the hook on screen in frame 1 and Shani within 1 s; 43 s; earth-shake on "seedhe";
+// CTA sticker from ~18 s; follow card at the end; Anton gold text inside Instagram safe zones.
+// Render: DRAW_FPS=24 DUR=43 node ../../cartoon-puppet/render.js reel8.js out/v8.mp4
+const R = require('./reel').K;
+const { A, T, title, shotS4, shotPause, shotS6a, shotS6b, shotS7, bahi, cellPos, centreTile, GS, CARDS, SS } = R;
+const W = 1080, H = 1920, INK = '#14110f';
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+const easeOut = x => { x = clamp(x); return 1 - (1 - x) ** 3; };
+const backOut = x => { x = clamp(x); const c = 1.6; return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2; };
+const lerp = (a, b, k) => a + (b - a) * k;
+const hover = (t, a = 1) => ({ x: a * (6 * Math.sin(t * 0.37) + 3 * Math.sin(t * 0.83 + 1)), y: a * (5 * Math.sin(t * 0.29 + 2) + 2 * Math.sin(t * 0.71)) });
+
+// word times in the guide (faster-whisper small): the cues Sakshi's cue sheet repeats
+const WORD = { interview: 3.24, payment: 4.98, dhandha: 5.98, rishta: 7.10, visa: 7.66, promotion: 8.30, sab: 8.76, saza: 13.48, seedhe: 19.54, kadam: 28.54, hanuman: 30.84, link: 33.9, dost: 35.62 };
+const pill = (x, y, s, size = 40, fill = '#c4121f') => { const w = s.length * size * 0.52 + 60; return `<g transform="translate(${x} ${y})"><rect x="${-w / 2}" y="${-size * 0.85}" width="${w}" height="${size * 1.5}" rx="${size * 0.75}" fill="${fill}" stroke="#000" stroke-width="5"/>${A(0, size * 0.32, s, size, '#fff')}</g>`; };
+const punch = (x, y, s, size) => { const w = s.length * size * 0.5 + 70; return `<g transform="translate(${x} ${y}) rotate(-3) skewX(-10)"><rect x="${-w / 2}" y="${-size * 0.95}" width="${w}" height="${size * 1.35}" fill="#c4121f" stroke="#000" stroke-width="6"/>${A(0, size * 0.2, s, size, '#fff')}</g>`; };
+
+// ---------- S1 cold open 0-3.2: bright stuck grid, three stamps slam in a burst, Shani reading his bahi below, hook on screen from frame 1 ----------
+const BURST = [0.12, 0.38, 0.64]; // cards 1, 3, 6 take their stamps in the first second
+const BURSTC = [1, 3, 6];
+function grid(t, stampOf, dim = 0, cid = 'g') {
+  let o = centreTile(t, 8, false, 1);
+  for (let i = 0; i < 8; i++) { const [gx, gy] = cellPos(i); o += `<g transform="translate(${gx} ${gy}) scale(${GS}) translate(-450 -350)">${CARDS.card(i, { stamp: stampOf(i), short: true, dim, cid })}</g>`; }
+  return o;
+}
+function shotS1(t) {
+  const hv = hover(t, 0.8);
+  let hit = 0; for (const b of BURST) { const d = t - b - 0.12; if (d >= 0 && d < 0.3) hit = Math.max(hit, Math.exp(-d * 14)); }
+  const sh = 12 * hit, push = 1 + 0.035 * ease(t / 3.2);
+  let o = `<rect width="${W}" height="${H}" fill="#f4e2bc"/><circle cx="540" cy="900" r="900" fill="#fff6dc" opacity="0.7"/>`;
+  for (let k = 0; k < 16; k++) { const a = k / 16 * 6.283 + t * 0.15; o += `<path d="M540 960 L${540 + 1700 * Math.cos(a - 0.05)} ${960 + 1700 * Math.sin(a - 0.05)} L${540 + 1700 * Math.cos(a + 0.05)} ${960 + 1700 * Math.sin(a + 0.05)}Z" fill="#e8c88a" opacity="0.35"/>`; }
+  o += `<g transform="translate(${540 + hv.x + sh * Math.sin(t * 93)} ${960 + hv.y + sh * Math.cos(t * 71)}) scale(${push}) translate(-540 -960)">`;
+  o += grid(t, (i) => { const b = BURSTC.indexOf(i); return b < 0 ? 1 : clamp((t - BURST[b]) / 0.12); });
+  // Shani below the grid: calm, eyes lowered to his open bahi, face in warm gold light; never looking at the lens
+  o += `<circle cx="540" cy="1520" r="330" fill="#ffd58a" opacity="0.45"/>`;
+  o += `<g transform="translate(${540 + hv.x * 0.5} ${2330 + hv.y * 0.5}) scale(0.56) translate(-540 -1745)">${SS.draw({ vahana: 'crow', breath: 3 * Math.sin(t * 1.7), lid: 0.62, look: -6, headRot: -7 })}</g>`;
+  o += bahi(1, 0, 0.35 + 0.1 * Math.sin(t * 2), 540, 1790, 0.62);
+  o += '</g>';
+  if (hit > 0.05) o += `<rect width="${W}" height="${H}" fill="#fff" opacity="${0.25 * hit}"/>`;
+  // hook block, tilted ~3 deg, inside the top safe area, on screen from frame 1
+  o += `<g transform="rotate(-3 540 380)">${pill(540, 268, '11 DEC · SHANI MARGI', 36)}${A(540, 400, 'JULY SE KAAM', 104, 'url(#gold)')}${punch(540, 520, 'ATKA HAI?', 88)}</g>`;
+  return o;
+}
+
+// ---------- S2 3.2-10.0: each card pops out of the grid on its word, takes a fresh stamp, and goes back; the light drains ----------
+const POP = [['interview', [0]], ['payment', [1]], ['dhandha', [2]], ['rishta', [3]], ['visa', [4]], ['promotion', [5]], ['sab', [6, 7]]];
+function shotS2(t) {
+  const hv = hover(t, 0.8), drain = ease((t - 9.3) / 0.9);
+  let o = `<rect width="${W}" height="${H}" fill="${drain > 0.5 ? '#1a2030' : '#f4e2bc'}"/><rect width="${W}" height="${H}" fill="#1a2030" opacity="${drain}"/>`;
+  const active = []; let hit = 0;
+  POP.forEach(([w, ids], k) => { const t0 = WORD[w], t1 = k < POP.length - 1 ? WORD[POP[k + 1][0]] - 0.12 : 9.7; if (t >= t0 - 0.2 && t < t1 + 0.25) active.push([ids, t0, t1]); const d = t - t0 - 0.14; if (d >= 0 && d < 0.3) hit = Math.max(hit, Math.exp(-d * 14)); });
+  const busy = new Set(active.flatMap(a => a[0]));
+  o += `<g transform="translate(${hv.x + 8 * hit * Math.sin(t * 90)} ${hv.y + 8 * hit * Math.cos(t * 70)})">`;
+  o += centreTile(t, 8, false, 1);
+  for (let i = 0; i < 8; i++) if (!busy.has(i)) { const [gx, gy] = cellPos(i); o += `<g transform="translate(${gx} ${gy}) scale(${GS}) translate(-450 -350)">${CARDS.card(i, { stamp: 1, short: true, dim: 0.25 + 0.4 * drain, cid: 'g' })}</g>`; }
+  for (const [ids, t0, t1] of active) ids.forEach((i, j) => {
+    const up = easeOut((t - t0 + 0.2) / 0.2), down = ease((t - t1) / 0.25), k = up * (1 - down);
+    const [gx, gy] = cellPos(i), big = ids.length > 1 ? 0.62 : 0.98, bx = 540, by = ids.length > 1 ? 720 + j * 470 : 900;
+    const x = lerp(gx, bx, k), y = lerp(gy, by, k), s = lerp(GS, big, k);
+    o += `<g transform="translate(${x} ${y}) rotate(${(i % 2 ? 1.5 : -1.5) * k}) scale(${s}) translate(-450 -350)">${CARDS.card(i, { stamp: clamp((t - t0 - 0.02) / 0.12), short: k < 0.5, cid: 'b' + j })}</g>`;
+  });
+  o += '</g>';
+  if (hit > 0.05) o += `<rect width="${W}" height="${H}" fill="#fff" opacity="${0.2 * hit}"/>`;
+  o += pill(540, 268, '11 DEC · SHANI MARGI', 34);
+  return o;
+}
+
+// ---------- S4a turn with an earth-shake on "seedhe" (no RGB split: Shani is on screen) ----------
+function shotTurn(t) {
+  const T0 = WORD.seedhe - 2.5, u = t - WORD.seedhe; // shotS6a turns at its u = 2.5
+  const k = u >= 0 ? Math.exp(-u * 2.2) : 0, sh = 46 * k, roll = 2.2 * k * Math.sin(u * 23);
+  let o = `<g transform="translate(${sh * Math.sin(t * 61)} ${sh * Math.cos(t * 47)}) rotate(${roll} 540 960)">` + shotS6a(t, T0) + '</g>';
+  if (u >= 0 && u < 2.2) {
+    const [px, py] = R.ARC(0.29 + 0.5 * ease(u / 2.3)), r = 1400 * easeOut(u / 1.2);
+    o += `<ellipse cx="${px}" cy="${py}" rx="${r}" ry="${r * 0.6}" fill="none" stroke="#fff2c0" stroke-width="${40 * (1 - clamp(u / 1.2))}" opacity="${0.8 * (1 - clamp(u / 1.2))}"/>`; // dome shockwave
+    o += `<rect x="${px - 60 * (1 - clamp(u / 1.6))}" y="${py}" width="${120 * (1 - clamp(u / 1.6))}" height="${H}" fill="#fff6d0" opacity="${0.75 * (1 - clamp(u / 1.6))}"/>`; // light column down from the planet
+    for (let c = 0; c < 9; c++) { const a = -0.2 + c / 8 * (Math.PI + 0.4), len = 1300 * easeOut(u / 0.6); let d = `M${px} ${py}`; for (let s = 1; s <= 6; s++) { const q = len * s / 6; d += ` L${px + Math.cos(a) * q + 30 * Math.sin(s * 7 + c)} ${py + Math.sin(a) * q * 0.9 + 30 * Math.cos(s * 5 + c)}`; } o += `<path d="${d}" fill="none" stroke="#ffe7a0" stroke-width="${7 * (1 - clamp(u / 1.8))}" opacity="${0.9 * (1 - clamp(u / 1.8))}"/>`; } // light cracks racing out
+    if (u < 0.08 || (u > 0.32 && u < 0.38)) o += `<rect width="${W}" height="${H}" fill="#fff" opacity="0.5"/>`; // lightning flashes
+  }
+  return o;
+}
+
+// ---------- S6 CTA 32.6-39.8 and the follow card 39.8-43 ----------
+function shotCTA(t) {
+  const u = t - 32.6, hv = hover(t, 0.6), push = 1 + 0.03 * ease(u / 7.2);
+  let o = `<defs>${R.sunrise(1)}</defs><rect width="${W}" height="${H}" fill="url(#sr)"/><g transform="translate(540 1000) scale(${push}) translate(-540 -1000)">`;
+  o += `<g transform="translate(${hv.x * 0.4} ${hv.y * 0.4 + 120})">${R.orbit(0.12 + 0.76 * clamp(u / 7.2), 0.12, 1, '', '', t)}</g>`;
+  const k1 = ease((u - 0.05) / 0.35), pulse = 1 + 0.065 * Math.max(0, Math.sin(u * 5.5)) * (u > 1 ? 1 : 0);
+  o += `<g opacity="${k1}" transform="translate(540 1000) scale(${0.86 * (0.8 + 0.2 * backOut((u - 0.05) / 0.5))}) translate(-460 -260)">`;
+  o += `<rect x="12" y="16" width="920" height="520" rx="34" fill="#000" opacity="0.3"/><rect width="920" height="520" rx="34" fill="#fff6e4" stroke="#000" stroke-width="9"/>`;
+  o += A(460, 120, 'MARGI SHANI', 92, 'url(#gold)') + A(460, 220, 'APNI RASHI KA UPAAY', 62, '#fff');
+  o += `<g transform="translate(460 370) scale(${pulse})"><rect x="-320" y="-64" width="640" height="128" rx="64" fill="#1f7a3a" stroke="#000" stroke-width="7"/>${A(0, 26, 'LINK PAR CLICK', 66, '#fff')}</g>`;
+  const sw = ((u - 1.0) % 2.5) / 2.5; if (u > 1.0) o += `<clipPath id="ctaClip"><rect width="920" height="520" rx="34"/></clipPath><g clip-path="url(#ctaClip)"><rect x="${-300 + 1500 * sw}" y="-40" width="140" height="600" fill="#ffffff" opacity="0.35" transform="skewX(-22)"/></g>`;
+  o += `</g>`;
+  const k2 = ease((t - WORD.dost) / 0.3);
+  o += `<g opacity="${k2}" transform="translate(540 1385) scale(${0.85 + 0.15 * backOut((t - WORD.dost) / 0.45)})"><rect x="-370" y="-70" width="740" height="140" rx="30" fill="#2f6bff" stroke="#000" stroke-width="7"/>${A(-24, 28, '1 DOST KO BHEJIYE', 66, '#fff')}<path d="M300 -26 L346 0 L300 26Z" fill="#fff"/></g>`;
+  o += '</g>';
+  if (u < 0.125) o += `<rect width="${W}" height="${H}" fill="#2a1a10" opacity="${0.5 * (1 - u / 0.125)}"/>`;
+  return o + `<rect width="${W}" height="${H}" fill="url(#vig)" opacity="0.4"/>`;
+}
+function shotFollow(t) { // reason to follow, inside the safe area
+  const u = t - 39.8, hv = hover(t, 0.6), k = backOut(u / 0.45);
+  let o = `<defs>${R.sunrise(1)}</defs><rect width="${W}" height="${H}" fill="url(#sr)"/>`;
+  o += `<g transform="translate(${hv.x * 0.4} ${hv.y * 0.4 + 80})">${R.orbit(0.88 + 0.06 * clamp(u / 3), 0.12, 1, '', '', t)}</g>`;
+  o += `<g opacity="${clamp(u / 0.25)}" transform="translate(540 960) scale(${0.7 + 0.3 * k}) rotate(-3)">`;
+  o += A(0, -120, 'HAR GRAH KI CHAAL', 96, 'url(#gold)') + punch(0, 20, 'KA ASAR', 80) + A(0, 190, 'FOLLOW', 84, '#fff') + A(0, 290, 'TAROT TALK BY SAKSHI', 64, 'url(#gold)');
+  o += '</g>';
+  return o + `<rect width="${W}" height="${H}" fill="url(#vig)" opacity="0.4"/>`;
+}
+function sticker(t) { // CTA sticker from ~18 s until the CTA card takes over
+  const k = ease((t - 18.0) / 0.3) * (1 - ease((t - 32.4) / 0.2)), bob = 4 * Math.sin(t * 3);
+  if (k <= 0) return '';
+  return `<g opacity="${k}" transform="translate(540 ${1452 + bob}) scale(${0.9 + 0.1 * k})"><rect x="-360" y="-44" width="720" height="88" rx="44" fill="#1f7a3a" stroke="#000" stroke-width="5"/>${A(0, 18, 'MARGI SHANI UPAAY · LINK PAR CLICK', 44, '#fff')}</g>`;
+}
+
+const SHOTS = [[0, 3.2, shotS1], [3.2, 10.0, shotS2], [10.0, 16.8, (t) => shotS4(t, WORD.saza - 5.3)], [16.8, 17.4, (t) => shotPause(t, 16.8)],
+  [17.4, 20.9, shotTurn], [20.9, 25.2, (t) => shotS6b(t, 20.9)], [25.2, 32.6, (t) => shotS7(t, WORD.hanuman - 5.6)], [32.6, 39.8, shotCTA], [39.8, 43.0, shotFollow]];
+const DUR = +(process.env.DUR || 43);
+function svg(t) {
+  const s = SHOTS.find(([a, b]) => t >= a && t < b) || SHOTS[SHOTS.length - 1];
+  const body = s[2](t) + sticker(t);
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><defs>${R.DEFS}${CARDS.DEFS}</defs>${body}</svg>`;
+}
+module.exports = { DUR, svg };
