@@ -13,3 +13,6 @@
 
 # Reel draft 1 review, 1 Dec 2026 ~19:37 IST: 6.5/10, NOT APPROVED
 Blockers: Krishna on the wall under the sticker (end); static 34-37.9 s and 20.5-23.5 s; the door not visibly opening; the diya arriving before the hand and a crude hand; a ghosted loop and hook-text pop; chimes 1.1 s late. Smaller fixes: silence at 0-0.15 s, quiet moon montage, small text, cluttered step strip, card width, hook position, slow start at 13.5 s, rangoli size, frame-0 diya. All fixed in draft 2.
+
+# Reel draft 2 review, ~19:45 IST: 7.3/10, NOT APPROVED
+Blockers: the sticker overlapped the title (16.4-19.4 s) and the arriving diya (27.0-27.6 s). Partly fixed: the hand, the rangoli, the slow start at 13 s, the door timing. Small: silent gaps, the strike sound on a lit diya, near-static 29.75-31 s. All addressed in draft 3: the sticker now starts at 20.1 s; a new hand with fingertips and a thumbnail plus an eased retreat; the rangoli is hidden in the close-ups; a room-tone bed; a crackle and bell instead of the strike; slow pull-outs.
