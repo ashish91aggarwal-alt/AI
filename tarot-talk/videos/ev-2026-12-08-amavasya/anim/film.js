@@ -143,7 +143,7 @@ function courtyard(t, o) {
   s += `<rect x="-600" y="1420" width="2280" height="1200" fill="url(#floor)"/><rect x="-600" y="1420" width="2280" height="1200" fill="#141838" opacity="${f(.6 * (1 - warm))}"/>`;
   s += `<rect x="-600" y="1420" width="2280" height="22" fill="#d9a070" opacity=".55"/>`;
   // rangoli on the floor in front of the step (flat ellipse, poster colours)
-  { const cx = 540, cy = 1660, sc = .62; const ring = (r, c, n, rr) => { let o = ''; for (let i = 0; i < n; i++) { const a = i / n * 6.283; o += `<ellipse cx="${f(cx + Math.cos(a) * r)}" cy="${f(cy + Math.sin(a) * r * .32)}" rx="${rr}" ry="${f(rr * .4)}" fill="${c}"/>`; } return o; };
+  if (o.rangoli !== false) { const cx = 540, cy = 1660, sc = .62; const ring = (r, c, n, rr) => { let o = ''; for (let i = 0; i < n; i++) { const a = i / n * 6.283; o += `<ellipse cx="${f(cx + Math.cos(a) * r)}" cy="${f(cy + Math.sin(a) * r * .32)}" rx="${rr}" ry="${f(rr * .4)}" fill="${c}"/>`; } return o; };
     s += `<g transform="translate(${cx} ${cy}) scale(${sc}) translate(${-cx} ${-cy})"><ellipse cx="${cx}" cy="${cy}" rx="260" ry="84" fill="#f4efe4" opacity=".85"/><ellipse cx="${cx}" cy="${cy}" rx="214" ry="68" fill="#d4141c"/><ellipse cx="${cx}" cy="${cy}" rx="160" ry="51" fill="#ffb21c"/><ellipse cx="${cx}" cy="${cy}" rx="100" ry="32" fill="#2f6bd0"/><ellipse cx="${cx}" cy="${cy}" rx="44" ry="14" fill="#f4efe4"/>` + ring(237, '#ffffff', 22, 10) + ring(186, '#d4141c', 16, 14) + `</g>`; }
   // Mangal (Tuesday) red wash
   if (o.red) s += `<rect x="-600" y="480" width="2280" height="2200" fill="#e0302a" opacity="${f(.32 * o.red)}" style="mix-blend-mode:color"/>`;
@@ -162,8 +162,8 @@ function compass(cx, cy, r, t, t0, o = 1) {
 function handWithDiya(t, t0, x, y, s) {
   const u1 = seg(t, t0, t0 + 1.3), u2 = seg(t, t0 + 1.6, t0 + 2.4);
   // the diya travels down with the hand and rests on the floor; then the hand slides back out to the right
-  const dX = x + lerp(150, 0, u1) * s, dY = y - lerp(330, 0, u1) * s;
-  const hx = dX + 520 * u2 * s, hy = dY - 30 * u2 * s;
+  const dX = x + lerp(150, 0, u1) * s, dY = y - lerp(200, 0, u1) * s;
+  const eu = u2 * u2 * (3 - 2 * u2); const hx = dX + 560 * eu * s + 30 * Math.sin(u2 * Math.PI) * s, hy = dY - 60 * Math.sin(u2 * Math.PI) * s - 20 * eu * s;
   const skin = '#c98a5e', line = '#6a3a22', k = s;
   const P = (px, py) => `${f(hx + px * k)},${f(hy + py * k)}`;
   let back = '', front = '';
@@ -173,10 +173,11 @@ function handWithDiya(t, t0, x, y, s) {
     // flat palm under the bowl (seen from the side), little-finger edge toward us
     back += `<path d="M${P(118, 4)} C ${P(80, 0)} ${P(10, 30)} ${P(-40, 34)} C ${P(-70, 36)} ${P(-84, 28)} ${P(-78, 16)} C ${P(-60, 18)} ${P(-20, 14)} ${P(10, 8)} L ${P(118, -10)} Z" fill="${skin}" stroke="${line}" stroke-width="${f(3 * k)}" stroke-linejoin="round"/>`;
     back += `<path d="M${P(118, 10)} C ${P(80, 40)} ${P(20, 52)} ${P(-30, 46)} C ${P(-60, 44)} ${P(-80, 36)} ${P(-78, 22)}" fill="${skin}" stroke="${line}" stroke-width="${f(3 * k)}" stroke-linejoin="round"/>`;
-    // finger tips curling up the far side of the bowl
-    front += `<path d="M${P(-78, 22)} C ${P(-96, 14)} ${P(-96, -8)} ${P(-80, -14)} C ${P(-70, -16)} ${P(-64, -6)} ${P(-66, 6)}" fill="${skin}" stroke="${line}" stroke-width="${f(3 * k)}" stroke-linejoin="round"/>`;
-    // thumb resting over the near rim
-    front += `<path d="M${P(96, -12)} C ${P(80, -40)} ${P(56, -44)} ${P(40, -34)} C ${P(34, -28)} ${P(40, -20)} ${P(52, -22)} C ${P(66, -22)} ${P(78, -14)} ${P(90, 0)} Z" fill="${skin}" stroke="${line}" stroke-width="${f(3 * k)}" stroke-linejoin="round"/>`;
+    // four fingertips curling up the far side of the bowl, stacked (side view), each with a knuckle line
+    [[-74, 20, 13], [-82, 8, 12], [-86, -4, 11], [-84, -15, 9]].forEach(([fx, fy, r]) => {
+      front += `<path d="M${P(fx + 18, fy + r)} C ${P(fx - r, fy + r)} ${P(fx - r - 4, fy - r)} ${P(fx + 4, fy - r)} C ${P(fx + 12, fy - r)} ${P(fx + 16, fy - 2)} ${P(fx + 18, fy + r)} Z" fill="${skin}" stroke="${line}" stroke-width="${f(2.5 * k)}" stroke-linejoin="round"/>`; });
+    // thumb resting over the near rim, with a nail
+    front += `<path d="M${P(104, -10)} C ${P(92, -36)} ${P(70, -46)} ${P(50, -42)} C ${P(38, -40)} ${P(36, -28)} ${P(46, -24)} C ${P(62, -22)} ${P(80, -14)} ${P(92, 2)} Z" fill="${skin}" stroke="${line}" stroke-width="${f(2.8 * k)}" stroke-linejoin="round"/><path d="M${P(48, -38)} C ${P(56, -40)} ${P(60, -34)} ${P(56, -29)} C ${P(50, -28)} ${P(44, -31)} ${P(48, -38)} Z" fill="#e8b48e"/>`;
   }
   return `<g opacity="${f(1 - u2 * 0)}">${back}</g>` + diya(dX, dY, s, t, 1, 2) + (u2 < 1 ? `<g transform="translate(${f(520 * u2 * s * 0)} 0)">${front}</g>` : '');
 }
@@ -218,7 +219,7 @@ function frame(t) {
       const phases = [1, .62, .3, 0], i = Math.min(3, Math.floor((t - T.b2) / ((T.path - T.b2) / 4))), lt = phases[i];
       const lu = (t - T.b2) / (T.path - T.b2);
       s += shoot([{ svg: skyBands() + stars(t, 200, 13), k: .2 }, { svg: lt > 0 ? crescent(540, 900, 330, lt) : newMoon(540, 900, 330, t), k: .5 }, { svg: hills(1700), k: .9 }],
-        { zoom: lerp(1.0, 1.06, lu) });
+        { zoom: lerp(1.0, 1.14, lu) });
       s += pop(`<g filter="url(#ds)">${A('AMAVASYA', 540, 380, 110)}${redBox('PITRON KA DIN', 540, 500, 76)}</g>`, t, T.b2 + .1, 540, 420);
     } else {
       // S2b: a soft silver path falls from the dark moon to the family courtyard; the camera tilts down along it
@@ -236,17 +237,17 @@ function frame(t) {
     const ph = [seg(t, T.w1 - .1, T.w1 + .5), seg(t, T.w2 - .1, T.w2 + .5), seg(t, T.w3 - .1, T.w3 + .5)];
     s += shoot([{ svg: skyBands(), k: .3 }, { svg: courtyard(t, { warm: .15 + .5 * Math.max(...ph), photos: ph }), k: 1 },
       { svg: dust(t, { n: 40, col: '#ffe6b0', op: .4 }), k: 1.3 }],
-      { x: lerp(360, 720, u), y: lerp(920, 880, u), zoom: lerp(1.5, 1.6, u) });
+      { x: lerp(240, 720, 1 - (1 - u) * (1 - u)), y: lerp(940, 880, u), zoom: lerp(1.45, 1.6, u) });
     s += pop(`<g filter="url(#ds)">${A('MARKANDEYA PURANA', 540, 340, 66, '#ffffff')}</g>`, t, T.b3 + .2, 540, 310);
     const words = [['SEHAT', T.w1], ['DHAN', T.w2], ['LAMBI UMAR', T.w3]];
     s += words.map(([w, tw], i) => pop(`<g filter="url(#ds)">${A(w, 540, 1180 + i * 105, 96)}</g>`, t, tw, 540, 1150 + i * 105)).join('');
   } else if (t < T.b5) {
     // S4: Mangal red card flips in (Bhaumvati), then KARZ · GHAR KI KALAH and the door swings open with warm light
     const red = seg(t, T.b4 + .2, T.b4 + .6) * (1 - seg(t, T.kalah + .8, T.kalah + 1.8));
-    const door = seg(t, T.kalah + .5, T.kalah + 2.4);
+    const door = seg(t, T.kalah + .05, T.kalah + 1.4);
     s += shoot([{ svg: skyBands(), k: .3 }, { svg: courtyard(t, { warm: .35 + .4 * door, photos: [1, 1, 1], door, red }), k: 1 }],
-      { x: lerp(lerp(420, 300, (t - T.b4) / (T.kalah - T.b4)), -110, ease(seg(t, T.kalah, T.kalah + 1.6))), y: lerp(980, 1040, (t - T.b4) / (T.b5 - T.b4)), zoom: lerp(1.2, 1.55, (t - T.b4) / (T.b5 - T.b4)) });
-    const flip = seg(t, T.b4 + .15, T.b4 + .55), fx = Math.max(.02, Math.abs(Math.cos((1 - flip) * Math.PI / 2)));
+      { x: lerp(lerp(420, 300, (t - T.b4) / (T.kalah - T.b4)), -110, ease(seg(t, T.kalah - .3, T.kalah + 1.0))), y: lerp(980, 1040, (t - T.b4) / (T.b5 - T.b4)), zoom: lerp(1.2, 1.55, (t - T.b4) / (T.b5 - T.b4)) });
+    const flip = seg(t, T.b4, T.b4 + .38), fx = Math.max(.02, Math.abs(Math.cos((1 - flip) * Math.PI / 2)));
     if (flip > 0) s += `<g transform="translate(540 520) scale(${f(fx)} 1) translate(-540 -520)" filter="url(#ds)"><rect x="170" y="330" width="740" height="330" rx="22" fill="#b3121a" stroke="#ffcf6a" stroke-width="6"/>${A('MANGALWAR', 540, 450, 96, '#fff3d0')}${A('= BHAUMVATI AMAVASYA', 540, 590, 76, 'url(#gold)', 1, 680)}</g>`;
     s += pop(`<g filter="url(#ds)">${A('KARZ · GHAR KI KALAH', 540, 1320, 84, '#ffffff')}${A('KHAAS DIN', 540, 1420, 70)}</g>`, t, T.kalah, 540, 1360);
   } else if (t < T.b6) {
@@ -254,9 +255,9 @@ function frame(t) {
     const u = (t - T.b5) / (T.b6 - T.b5);
     const ph = 1;
     const wideU = seg(t, T.b6 - 2.2, T.b6);
-    const scene = courtyard(t, { warm: .55 + .35 * seg(t, T.b5 + 1.4, T.b5 + 3), photos: [ph, ph, ph] }) + handWithDiya(t, T.b5 + .1, 520, 1480, 1.2);
+    const scene = courtyard(t, { warm: .55 + .35 * seg(t, T.b5 + 1.4, T.b5 + 3), photos: [ph, ph, ph], rangoli: false }) + handWithDiya(t, T.b5 + .1, 520, 1480, 1.2);
     s += shoot([{ svg: skyBands() + stars(t, 100, 21), k: .3 }, { svg: scene, k: 1 }, { svg: embers(t, { n: 18, x0: 520, x1: 700, y0: 1380, rise: 90, seed: 9, size: .6, t0: T.b5 + 1.4 }), k: 1 }],
-      { x: lerp(620, 540, wideU), y: lerp(1360, 1080, wideU), zoom: lerp(2.0, 1.15, ease(wideU)) });
+      { x: lerp(620, 540, wideU), y: lerp(1360, 1080, wideU), zoom: lerp(lerp(2.0, 1.75, u), 1.15, ease(wideU)) });
     s += compass(190, 760, 100, t, T.b5 + 1.0, seg(t, T.b5 + .8, T.b5 + 1.2) * (1 - seg(t, T.b6 - 1.6, T.b6 - 1.2)));
     // a 2-row strip: SHAAM · DAKSHIN · 1 DIYA / NAAM · SHUKRIYA
     const rows = [[['SHAAM', 260], ['DAKSHIN', 540], ['1 DIYA', 820]], [['NAAM', 380], ['SHUKRIYA', 680]]];
@@ -287,7 +288,7 @@ function frame(t) {
   // hook text: frame 0 to the end of shot 1 (top safe area, matches the first spoken words)
   if (hookO > 0) s += `<g opacity="${f(hookO)}" transform="rotate(-3 540 390)" filter="url(#ds)">${A('8 DEC KI AMAVASYA', 540, 360, 104)}${redBox('KRISHNA KA MAHINA', 540, 490, 76)}</g>`;
   // SAVE + SHARE sticker (top right, below the 220 px band, above y 900)
-  const st = seg(t, T.sticker, T.sticker + .3) * (1 - seg(t, T.loop - .1, T.loop + .2));
+  const st = seg(t, T.b4 + .6, T.b4 + .9) * (1 - seg(t, T.loop - .1, T.loop + .2));
   if (st > 0) s += `<g opacity="${f(st)}" transform="rotate(4 826 275)"><rect x="676" y="236" width="300" height="78" rx="39" fill="#ffffff"/><text x="826" y="292" text-anchor="middle" font-family="Anton" font-size="46" fill="#d4141c" letter-spacing="1">SAVE + SHARE</text></g>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1920" viewBox="0 0 1080 1920">${X.fxDefs(t)}${defs()}${s}${X.post(t)}</svg>`;
 }
