@@ -108,3 +108,8 @@ Also requested by the owner and done in film.js:
 - Pass 3: NOT APPROVED 7.8 (rim seams inside the silhouette, plank arm).
 - Pass 4: APPROVED 8.2 (md5 4143d47a). Rim from one dilated union, shoulder caps, tapered arms, heads spaced and bobbing.
 - Polish noted: round the armpits / widen torso 10% at mid-height; pull commanding arm 60 px in to show the fist.
+
+## Stuck-since-July cards (owner 12:13 / 12:20 IST) — art review
+- v1: NOT APPROVED 6 (cut-out arms, mitten hands, worry unreadable, hood-like hair, stamps same spot).
+- v2: NOT APPROVED 6.5 (cardboard-wing sleeves, mitten grips, text labels instead of drawn props, generic court).
+- v3: APPROVED 8. Polish applied: CASE text clear of the thumb, groom pose differs from bride, kundli drawn as chart, FLAT text bigger, waist taper.
