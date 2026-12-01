@@ -199,12 +199,12 @@ function shotS5(t, t0) { // 25.2-31.0: the king walks through rain and cold towa
   // walks the whole time, slowing near the palace; enters fully in frame
   const pos = (q) => 130 + 420 * (1 - Math.exp(-q / 3.2)) / (1 - Math.exp(-D / 3.2));
   const wx = pos(u), ph = u * lerp(5.2, 3.4, clamp(u / D));
-  const crown = ease((u - 3.8) / 0.9), lean = lerp(12, 0, ease((u - 3.9) / 1.0));
+  const crown = ease((u - 3.6) / 0.8), lean = lerp(12, 0, ease((u - 3.9) / 1.0));
   o += walker(wx + hv.x * 0.5, 1330, 1.0, ph, crown, crown < 0.6, lean, u);
   if (crown > 0.6) o += `<circle cx="${wx + 20}" cy="${1330 - 470}" r="${150 * crown}" fill="#ffe7a0" opacity="${0.25 * crown}"/>`;
   o += '</g>';
   o += `<rect width="${W}" height="${H}" fill="#3a2008" opacity="0.12"/>`;
-  o += title(['RAJA VIKRAMADITYA'], 340, 70, ease((u - 0.2) / 0.4), '#2a1408');
+  o += `<g opacity="${ease((u - 0.2) / 0.4)}">${T(540, 340, 'RAJA VIKRAMADITYA', 66, '#2a1408', `stroke="#fff6e4" stroke-width="8" paint-order="stroke" letter-spacing="2"`)}</g>`;
   o += `<g>${T(540, 440, u < 2.8 ? 'SAB KHOYA…' : u < 4.0 ? 'DHEERAJ RAKHA…' : 'SAB WAPAS PAAYA', 54, u < 4.0 ? '#4a2a14' : '#b3122a', `stroke="#fff6e4" stroke-width="8" paint-order="stroke"`)}</g>`;
   return o + `<rect width="${W}" height="${H}" fill="url(#vig)"/>`;
 }
@@ -224,17 +224,17 @@ function sunrise(k) { // warm sky gradient strength 0..1
 }
 function shotS6a(t, t0) { // 31.8-36.6: the planet halts, then swings forward; 11 DECEMBER flares; sunrise floods behind Shani
   const u = t - t0, hv = hover(t, 1);
-  const halt = clamp(u / 1.2), fwd = ease((u - 1.3) / 3.0);
+  const halt = clamp(u / 2.4), fwd = ease((u - 2.5) / 2.3); // turns forward on "seedhe" (34.3 s)
   const kNow = 0.32 - 0.03 * easeOut(halt) + 0.5 * fwd; // last backward creep, stop, then forward
-  const sr = ease((u - 2.2) / 2.4);
+  const sr = ease((u - 2.6) / 2.0);
   let o = `<defs>${sunrise(sr)}</defs><rect width="${W}" height="${H}" fill="url(#sr)"/>` + `<g opacity="${1 - sr}">${stars(t)}</g>`;
   o += `<circle cx="540" cy="${1500 - 420 * sr}" r="${260 + 40 * sr}" fill="#fff1c2" opacity="${0.9 * sr}"/><circle cx="540" cy="${1500 - 420 * sr}" r="${620}" fill="url(#lampG)" opacity="${sr}"/>`;
   o += `<g transform="translate(${hv.x * 0.4} ${hv.y * 0.4})">${orbit(kNow, fwd > 0 ? 0.12 : 0.03, fwd > 0 ? 1 : -1, fwd > 0.05 ? '11 DECEMBER · MARGI ▶' : '', fwd > 0.05 ? '#fff6e4' : '#ffcf4a', t)}</g>`;
-  const flare = Math.exp(-Math.max(0, u - 1.4) * 4) * (u > 1.3 ? 1 : 0);
+  const flare = Math.exp(-Math.max(0, u - 2.5) * 4) * (u > 2.5 ? 1 : 0);
   if (flare > 0.02) { const [x, y] = ARC(kNow); o += `<circle cx="${x}" cy="${y}" r="${200 * flare + 60}" fill="#fff6d0" opacity="${0.8 * flare}"/>`; }
   o += `<g transform="translate(${540 + hv.x} ${1980 + hv.y}) scale(0.78) translate(-540 -1745)">${SS.draw({ vahana: 'crow', breath: BR(t), lid: lerp(1, 0.35, ease((u - 0.2) / 0.8)), headRot: 1.5 * Math.sin(u * 0.5) })}</g>`;
-  o += title(['SHANI SEEDHE CHALENGE'], 330, 60, ease((u - 1.4) / 0.3), sr > 0.5 ? '#2a1408' : '#fff6e4');
-  if (u > 1.4 && u < 1.55) o += `<rect width="${W}" height="${H}" fill="#fff" opacity="0.45"/>`; // drum-slam flash
+  o += title(['SHANI SEEDHE CHALENGE'], 330, 60, ease((u - 2.4) / 0.25), sr > 0.5 ? '#2a1408' : '#fff6e4');
+  if (u >= 2.5 && u < 2.58) o += `<rect width="${W}" height="${H}" fill="#fff" opacity="0.45"/>`; // drum-slam flash, 2 frames, on "seedhe"
   return o + `<rect width="${W}" height="${H}" fill="url(#vig)" opacity="${1 - 0.6 * sr}"/>`;
 }
 function roomDawn(t, u, look, phone, extra = '') { // the candidate's room at dawn: window light, clock running, calendar flipping to December
@@ -267,7 +267,7 @@ function bigCard(lines, sub, k, col = '#b3122a', icon = '') { // a do-this card 
   g += `<rect x="10" y="14" width="840" height="${sub ? 360 : 300}" rx="28" fill="#000" opacity="0.35"/><rect width="840" height="${sub ? 360 : 300}" rx="28" fill="#fff6e4" stroke="${INK}" stroke-width="8"/>`;
   g += `<rect width="840" height="90" rx="28" fill="${col}"/><rect y="60" width="840" height="30" fill="${col}"/>`;
   g += lines.map((l, i) => T(420, 64 + i * 110 + (i ? 70 : 0), l, i ? 64 : 46, i ? '#1a1410' : '#fff6e4')).join('');
-  if (sub) g += T(420, 300, sub, 46, col);
+  if (sub) g += T(420, 300, sub, sub.length > 20 ? 42 : 48, col, `stroke="#fff6e4" stroke-width="2" paint-order="stroke"`);
   return g + icon + '</g>';
 }
 function shotS7(t, t0) { // 40.4-48.8: he picks up the phone and sends one follow-up; only that card's bar starts moving; do-this cards
@@ -282,25 +282,28 @@ function shotS7(t, t0) { // 40.4-48.8: he picks up the phone and sends one follo
   if (mini > 0) o += `<g opacity="${mini}"><g transform="translate(540 420) scale(0.36) translate(-450 -350)">${CARDS.card(0, { stamp: 1 })}</g>`;
   o += `<g transform="translate(360 570)"><rect width="360" height="30" rx="15" fill="#2a2e36" stroke="${INK}" stroke-width="4"/><rect x="4" y="4" width="${352 * prog}" height="22" rx="11" fill="#3db86a"/>${T(180, 72, u > 1.8 ? 'FOLLOW-UP BHEJA ✓' : '', 32, '#fff6e4', `stroke="${INK}" stroke-width="6" paint-order="stroke"`)}</g>`;
   if (mini > 0) o += '</g>';
-  if (u > 2.7 && u < 5.2) o += bigCard(['DO THIS', '1 RUKA KAAM'], 'EK KADAM PHIR SE', ease((u - 2.8) / 0.35));
-  if (u > 5.1) o += bigCard(['SHANIVAAR 12 DEC', 'HANUMAN CHALISA'], 'kisi mehnatkash ko THANK YOU', ease((u - 5.2) / 0.35), '#c46a12', `<g transform="translate(760 40)"><path d="M0 -20 Q14 0 0 20 Q-14 0 0 -20Z" fill="#ffcf4a"/></g>`);
+  if (u > 2.7 && u < 5.6) o += bigCard(['DO THIS', '1 RUKA KAAM'], 'EK KADAM PHIR SE', ease((u - 2.8) / 0.35));
+  if (u > 5.5) o += bigCard(['SHANIVAAR 12 DEC', 'HANUMAN CHALISA'], 'kisi mehnatkash ko THANK YOU', ease((u - 5.6) / 0.35), '#c46a12', `<g transform="translate(760 40)"><path d="M0 -20 Q14 0 0 20 Q-14 0 0 -20Z" fill="#ffcf4a"/></g>`);
   return o + `<rect width="${W}" height="${H}" fill="url(#vig)" opacity="0.6"/>`;
 }
-function shotS8(t, t0) { // 48.8-59: CTA. Link card, then "1 dost ko bhejiye"; Shani's planet glides forward behind
-  const u = t - t0, hv = hover(t, 0.6);
-  let o = `<defs>${sunrise(1)}</defs><rect width="${W}" height="${H}" fill="url(#sr)"/>`;
-  o += `<g transform="translate(${hv.x * 0.4} ${hv.y * 0.4 + 120})">${orbit(0.45 + 0.3 * ease(u / 10), 0.12, 1, '', '', t)}</g>`;
-  const k1 = ease((u - 0.2) / 0.4), pulse = 1 + 0.04 * Math.sin(u * 6) * (u > 1 ? 1 : 0);
-  o += `<g opacity="${k1}" transform="translate(540 1000) scale(${(0.8 + 0.2 * backOut((u - 0.2) / 0.5))}) translate(-460 -260)">`;
+function shotS8(t, t0) { // 48.3-59: CTA. The planet glides forward through the whole shot; slow push-in; light sweeps the card; "1 dost" pops on "dost"
+  const u = t - t0, hv = hover(t, 0.6), push = 1 + 0.03 * ease(u / 10.7);
+  let o = `<defs>${sunrise(1)}</defs><rect width="${W}" height="${H}" fill="url(#sr)"/><g transform="translate(540 1000) scale(${push}) translate(-540 -1000)">`;
+  o += `<g transform="translate(${hv.x * 0.4} ${hv.y * 0.4 + 120})">${orbit(0.12 + 0.76 * clamp(u / 10.7), 0.12, 1, '', '', t)}</g>`;
+  const k1 = ease((u - 0.2) / 0.4), pulse = 1 + 0.065 * Math.max(0, Math.sin(u * 5.5)) * (u > 1 ? 1 : 0);
+  o += `<g opacity="${k1}" transform="translate(540 1000) scale(${0.9 * (0.8 + 0.2 * backOut((u - 0.2) / 0.5))}) translate(-460 -260)">`;
   o += `<rect x="12" y="16" width="920" height="520" rx="34" fill="#000" opacity="0.3"/><rect width="920" height="520" rx="34" fill="#fff6e4" stroke="${INK}" stroke-width="9"/>`;
   o += T(460, 110, 'MARGI SHANI', 76, '#b3122a') + T(460, 200, 'APNI RASHI KA UPAAY', 60, '#1a1410');
   o += `<g transform="translate(460 360) scale(${pulse})"><rect x="-330" y="-62" width="660" height="124" rx="62" fill="#1f7a3a" stroke="${INK}" stroke-width="7"/>${T(0, 22, 'LINK PAR CLICK', 58, '#fff')}</g>`;
+  const sw = ((u - 1.0) % 2.5) / 2.5; if (u > 1.0) o += `<clipPath id="ctaClip"><rect width="920" height="520" rx="34"/></clipPath><g clip-path="url(#ctaClip)"><rect x="${-300 + 1500 * sw}" y="-40" width="140" height="600" fill="#ffffff" opacity="0.35" transform="skewX(-22)"/></g>`;
   o += `</g>`;
-  const k2 = ease((u - 4.6) / 0.4);
-  o += `<g opacity="${k2}" transform="translate(540 1420) scale(${0.85 + 0.15 * backOut((u - 4.6) / 0.5)})"><rect x="-380" y="-70" width="760" height="140" rx="30" fill="#2f6bff" stroke="${INK}" stroke-width="7"/>${T(-30, 24, '1 DOST KO BHEJIYE', 60, '#fff') + `<path d="M300 -26 L346 0 L300 26Z" fill="#fff"/>`}</g>`;
+  const k2 = ease((u - 5.66) / 0.3);
+  o += `<g opacity="${k2}" transform="translate(540 1385) scale(${0.85 + 0.15 * backOut((u - 5.66) / 0.45)})"><rect x="-380" y="-70" width="760" height="140" rx="30" fill="#2f6bff" stroke="${INK}" stroke-width="7"/>${T(-30, 24, '1 DOST KO BHEJIYE', 60, '#fff')}<path d="M300 -26 L346 0 L300 26Z" fill="#fff"/></g>`;
+  o += '</g>';
+  if (u < 0.125) o += `<rect width="${W}" height="${H}" fill="#2a1a10" opacity="${0.55 * (1 - u / 0.125)}"/>`; // ease the brightness jump over 3 frames
   return o + `<rect width="${W}" height="${H}" fill="url(#vig)" opacity="0.5"/>`;
 }
-const SHOTS = [[0, 3.4, shotS1], [3.4, 13.8, shotS2], [13.8, 15.9, (t) => shotS3(t, 13.8)], [15.9, 25.2, (t) => shotS4(t, 15.9)], [25.2, 31.0, (t) => shotS5(t, 25.2)], [31.0, 31.8, (t) => shotPause(t, 31.0)], [31.8, 36.6, (t) => shotS6a(t, 31.8)], [36.6, 40.4, (t) => shotS6b(t, 36.6)], [40.4, 48.8, (t) => shotS7(t, 40.4)], [48.8, 59.0, (t) => shotS8(t, 48.8)]];
+const SHOTS = [[0, 3.4, shotS1], [3.4, 13.8, shotS2], [13.8, 15.9, (t) => shotS3(t, 13.8)], [15.9, 25.2, (t) => shotS4(t, 15.9)], [25.2, 31.0, (t) => shotS5(t, 25.2)], [31.0, 31.8, (t) => shotPause(t, 31.0)], [31.8, 36.6, (t) => shotS6a(t, 31.8)], [36.6, 40.4, (t) => shotS6b(t, 36.6)], [40.4, 48.3, (t) => shotS7(t, 40.4)], [48.3, 59.0, (t) => shotS8(t, 48.3)]];
 const DUR = +(process.env.DUR || 16.2);
 function svg(t) {
   const s = SHOTS.find(([a, b]) => t >= a && t < b) || SHOTS[SHOTS.length - 1];
