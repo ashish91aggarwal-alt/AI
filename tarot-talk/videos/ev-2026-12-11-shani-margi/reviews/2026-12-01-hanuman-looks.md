@@ -75,3 +75,29 @@ Art director checks:
 3. **PASS, 8 on all seven items.**
 
 Shani was widened by 15% after the reviewer said he looked frail next to Hanuman.
+
+## Shani from the scriptures (owner, 1 Dec 10:09 IST)
+New design in `shani_scripture.js`. Sources:
+- Matsya Purana 94.6
+- Shani dhyana (Vajrapanjara Kavacham)
+- Shani stotra: crown blazing upward like flame
+- BPHS 3.29
+
+Options:
+- A: four arms with a vulture, the Matsya form
+- B: two arms with a crow
+- C: four arms with a crow
+
+Art director checks:
+1. All three fail. A is best.
+2. Back-arm joins, grips, legs, vulture, dhoti and contrast fixed. A still fails on grips and the vulture.
+3. Grips pass. The vulture and the bow arm still fail.
+4. Only the vulture still fails.
+5. **A PASSES, 8–9 on all seven items.**
+
+B and C cannot reach 8 for scripture fidelity: the crow is later folk tradition, and B also has only two arms. The owner may still choose them.
+
+Also requested by the owner and done in film.js:
+- the grahas look like their planets
+- Ravan's ten heads sit in one line, with the main head biggest on the neck
+- the eclipse grade cools gradually

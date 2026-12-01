@@ -29,7 +29,7 @@ const DEFS = `
 function shotF1(t) {
   const D = 6.5, u = t / D;
   const ecl = ease((t - 3.6) / 2.0);          // moon slides in from off-frame, fully closed at 5.6 s (on "nahi")
-  const cold = ease((t - 5.5) / 0.7);          // grade turns cold steel after the closing
+  const cold = clamp(0.8 * ecl * ecl + 0.2 * ease((t - 5.6) / 0.9)); // the light cools gradually as the moon covers the sun
   const cam = 1 - (1 - u) * (1 - u);            // push-in from below, moving from frame 0, easing out
   const hv = hover(t);
   const SUN = [540, 560], R = 250;
@@ -153,14 +153,38 @@ function shotF2(t, T0) { // local t from 0; abs = T0 + t
 }
 
 // ---------- F3 RAVAN: the grahas bow to a ten-headed shadow, Shani does not; whip pan into the cell ----------
-function ravanShadow(x, y, s, sweep = 0) { // silhouette only: broad shoulders, ten crowned heads fanned above, one arm that sweeps
+function ravanShadow(x, y, s, sweep = 0) { // silhouette only. Ten heads in one straight line: the main head, biggest,
+  // sits on the neck in the middle; five more to his right and four to his left, smaller as they go out. One arm sweeps.
   let o = `<g transform="translate(${x} ${y}) scale(${s})" fill="#14060a">`;
-  o += `<path d="M-560 760 Q-560 330 -300 250 L300 250 Q560 330 560 760Z"/><path d="M-420 300 Q0 120 420 300Z"/>`;
-  for (let k = 0; k < 10; k++) { const th = Math.PI * (0.12 + 0.76 * k / 9), hx = -Math.cos(th) * 420, hy = 230 - Math.sin(th) * 180 + (k === 4 || k === 5 ? -20 : 0);
-    o += `<path d="M${-0} ${300} L${hx * 0.5} ${hy + 60}" stroke="#14060a" stroke-width="70"/>`;
-    o += `<ellipse cx="${hx}" cy="${hy}" rx="58" ry="70"/><path d="M${hx - 50} ${hy - 44} L${hx - 40} ${hy - 104} L${hx} ${hy - 136} L${hx + 40} ${hy - 104} L${hx + 50} ${hy - 44}Z"/>`; }
-  const ang = -30 + 120 * sweep; o += `<g transform="rotate(${ang} 420 360)"><path d="M400 330 L760 300 L780 380 L420 410Z"/><circle cx="790" cy="340" r="56"/></g>`;
+  o += `<path d="M-600 820 Q-600 400 -330 330 L330 330 Q600 400 600 820Z"/><path d="M-64 240 L64 240 L90 360 L-90 360Z"/>`; // shoulders, neck
+  const head = (hx, hy, k) => `<ellipse cx="${hx}" cy="${hy}" rx="${52 * k}" ry="${64 * k}"/><path d="M${hx - 46 * k} ${hy - 40 * k} L${hx - 34 * k} ${hy - 104 * k} L${hx - 14 * k} ${hy - 84 * k} L${hx} ${hy - 132 * k} L${hx + 14 * k} ${hy - 84 * k} L${hx + 34 * k} ${hy - 104 * k} L${hx + 46 * k} ${hy - 40 * k}Z"/>`;
+  const line = 300; // all heads share one line, resting on the shoulders
+  for (let i = 1; i <= 5; i++) o += head(-i * 100 - 30, line, 0.84 - 0.03 * i);
+  for (let i = 1; i <= 4; i++) o += head(i * 100 + 30, line, 0.84 - 0.03 * i);
+  o += head(0, 196, 1.35); // the main head, biggest, on the neck in the middle
+  const ang = -30 + 120 * sweep; o += `<g transform="rotate(${ang} 420 420)"><path d="M400 390 L760 360 L780 440 L420 470Z"/><circle cx="790" cy="400" r="56"/></g>`;
   return o + '</g>';
+}
+function planet(name, x, y, r, a) { // each graha drawn as its planet: Surya fiery, Chandra cratered, Mangal red, Budh grey, Guru banded,
+  // Shukra pale and clouded, Shani ringed, Rahu a dark eclipse disc with a red rim, Ketu a smoky comet with a tail
+  const id = 'pl' + name, cp = `<clipPath id="${id}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath>`;
+  const shade = `<circle cx="${x + r * 0.28}" cy="${y + r * 0.22}" r="${r}" fill="#000" opacity="0.32" clip-path="url(#${id})"/>`;
+  const rim = `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#120204" stroke-width="3"/>`;
+  const C2 = (cx, cy, rr, f, op = 1) => `<circle cx="${cx}" cy="${cy}" r="${rr}" fill="${f}" opacity="${op}"/>`;
+  let body = '';
+  if (name === 'Surya') { let fl = ''; for (let k = 0; k < 14; k++) { const th = k / 14 * Math.PI * 2 + a * 0.6, l = r * (1.28 + 0.1 * Math.sin(a * 5 + k)); fl += `<path d="M${x + Math.cos(th - 0.18) * r * 0.9} ${y + Math.sin(th - 0.18) * r * 0.9} L${x + Math.cos(th) * l} ${y + Math.sin(th) * l} L${x + Math.cos(th + 0.18) * r * 0.9} ${y + Math.sin(th + 0.18) * r * 0.9}Z" fill="#ff9a2a"/>`; }
+    return fl + C2(x, y, r, '#ffc93a') + C2(x - r * 0.2, y - r * 0.2, r * 0.6, '#ffe58a') + rim; }
+  if (name === 'Chandra') body = C2(x, y, r, '#e4e6ee') + C2(x - r * 0.3, y - r * 0.2, r * 0.22, '#b8bccb') + C2(x + r * 0.35, y + r * 0.1, r * 0.16, '#b8bccb') + C2(x - r * 0.05, y + r * 0.45, r * 0.12, '#b8bccb') + C2(x + r * 0.1, y - r * 0.5, r * 0.1, '#c6cad8');
+  if (name === 'Mangal') body = C2(x, y, r, '#c8452a') + `<path d="M${x - r} ${y + r * 0.1} Q${x} ${y - r * 0.2} ${x + r} ${y + r * 0.2} L${x + r} ${y + r * 0.45} Q${x} ${y + r * 0.1} ${x - r} ${y + r * 0.4}Z" fill="#8e2a18" clip-path="url(#${id})"/>` + `<ellipse cx="${x}" cy="${y - r * 0.92}" rx="${r * 0.35}" ry="${r * 0.12}" fill="#f4ece4" clip-path="url(#${id})"/>`;
+  if (name === 'Budh') body = C2(x, y, r, '#9a9688') + C2(x - r * 0.3, y + r * 0.2, r * 0.18, '#7e7a6e') + C2(x + r * 0.3, y - r * 0.3, r * 0.14, '#7e7a6e') + C2(x + r * 0.2, y + r * 0.45, r * 0.1, '#86827a');
+  if (name === 'Guru') { body = C2(x, y, r, '#e8cfa0'); for (const [dy, h, c] of [[-0.6, 0.16, '#c08a5a'], [-0.25, 0.14, '#b07448'], [0.12, 0.18, '#c99a66'], [0.5, 0.12, '#a86a40']]) body += `<rect x="${x - r}" y="${y + dy * r}" width="${2 * r}" height="${h * r}" fill="${c}" clip-path="url(#${id})"/>`; body += `<ellipse cx="${x + r * 0.3}" cy="${y + r * 0.3}" rx="${r * 0.2}" ry="${r * 0.11}" fill="#b0422a" clip-path="url(#${id})"/>`; }
+  if (name === 'Shukra') body = C2(x, y, r, '#f2e6c4') + `<path d="M${x - r} ${y - r * 0.2} Q${x} ${y - r * 0.5} ${x + r} ${y - r * 0.1}" stroke="#dcc898" stroke-width="${r * 0.14}" fill="none" clip-path="url(#${id})"/><path d="M${x - r} ${y + r * 0.3} Q${x} ${y} ${x + r} ${y + r * 0.4}" stroke="#e6d6aa" stroke-width="${r * 0.12}" fill="none" clip-path="url(#${id})"/>`;
+  if (name === 'Shani') { const ring = (front) => `<path d="M${x - r * 1.75} ${y + r * 0.1} A${r * 1.75} ${r * 0.42} 0 0 ${front ? 0 : 1} ${x + r * 1.75} ${y - r * 0.1}" fill="none" stroke="#d6c69a" stroke-width="${r * 0.16}" transform="rotate(-14 ${x} ${y})"/>`;
+    return cp + ring(false) + C2(x, y, r, '#d8c08a') + `<rect x="${x - r}" y="${y - r * 0.2}" width="${2 * r}" height="${r * 0.16}" fill="#b89a60" clip-path="url(#${id})"/><rect x="${x - r}" y="${y + r * 0.25}" width="${2 * r}" height="${r * 0.12}" fill="#c4a870" clip-path="url(#${id})"/>` + shade + rim + ring(true); }
+  if (name === 'Rahu') return C2(x, y, r * 1.18, '#c8401a', 0.55) + C2(x, y, r, '#0c0608') + `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#ff7a3a" stroke-width="3" opacity="0.8"/>`;
+  if (name === 'Ketu') { let tl = ''; for (let k = 0; k < 6; k++) tl += `<path d="M${x} ${y - r * 0.5 + k * r * 0.2} Q${x + r * 1.4} ${y - r * 0.9 + k * r * 0.15} ${x + r * 2.2} ${y - r * 1.8 + r * (k - 2.5) * 0.3}" stroke="#a8a0b8" stroke-width="${r * 0.16}" fill="none" opacity="${0.45 - k * 0.05}"/>`;
+    return tl + C2(x, y, r * 0.8, '#d8d0e6') + C2(x, y, r * 0.5, '#fff') ; }
+  return cp + body + shade + rim;
 }
 const GRAHA = [['#ffcf4a', 'Surya'], ['#eef2ff', 'Chandra'], ['#e0442a', 'Mangal'], ['#4ac06a', 'Budh'], ['#f3b324', 'Guru'], ['#ffd8e8', 'Shukra'], ['#2f6bff', 'Shani'], ['#6a6a7a', 'Rahu'], ['#9a8a7a', 'Ketu']];
 function ravanRoom(a, t, hv) {
@@ -173,10 +197,11 @@ function ravanRoom(a, t, hv) {
   o += `<g transform="rotate(${sway * 0.15} 540 1100)">` + ravanShadow(540 + hv.x * 0.3 + sway, 300 + hv.y * 0.3 - 30 * push + rise, 0.95, sweep) + '</g>';
   o += `<rect x="-500" y="1370" width="${W + 1000}" height="700" fill="#1e0406"/>`;
   GRAHA.forEach(([c, n], i) => {
-    const x = 92 + i * 112, isS = n === 'Shani', b = isS ? 0 : bow, y = 1240 + 80 * b + 3 * Math.sin(a * 2 + i);
+    const x = 100 + i * 110, isS = n === 'Shani', b = isS ? 0 : bow, y = 1250 + 80 * b + 3 * Math.sin(a * 2 + i);
     o += `<rect x="${x - 40}" y="1330" width="80" height="40" fill="#2a0a0c" stroke="#120204" stroke-width="3"/>`;
-    o += `<circle cx="${x}" cy="${y}" r="${isS ? 48 + 8 * stand : 46}" fill="${c}" opacity="${isS ? 1 : 1 - 0.65 * b}" stroke="#120204" stroke-width="4"/>`;
-    if (isS) o += `<circle cx="${x}" cy="${y}" r="${70 + 40 * stand}" fill="${c}" opacity="${0.25 * stand + 0.3 * hit}"/>`;
+    if (isS) o += `<circle cx="${x}" cy="${y}" r="${80 + 40 * stand}" fill="#5a8aff" opacity="${(0.22 * stand + 0.3 * hit).toFixed(3)}"/>`;
+    o += planet(n, x, y, isS ? 44 + 6 * stand : 42, a);
+    if (!isS && b > 0) o += `<circle cx="${x}" cy="${y}" r="${50}" fill="#2a0608" opacity="${(0.55 * b).toFixed(3)}"/>`; // the bowing grahas dim
   });
   return `<g transform="translate(540 1000) scale(${sc}) translate(-540 -1000)">${o}</g>`;
 }
