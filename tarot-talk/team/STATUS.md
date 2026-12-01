@@ -8,7 +8,7 @@ _Built by `team/team.py build`. Do not edit by hand._
 |---|---|---|---|---|
 | `abroad` | 22 Nov 20:20 IST | Abroad plan: lane choice, reach path from India, where the audience lives | Waiting for the owner's answers on the abroad plan | - |
 | `lead` | 22 Nov 20:13 IST | Moved all Tarot Talk work into one folder and set up the team system | Owner: git pull, reinstall the desktop app, and update the scheduled task's text | - |
-| `production` | 01 Dec 08:57 IST | Shani reel: batch 2 (0-28 s) approved, sent | batch 3: F5-F8 (28-59 s), then music+SFX mix | - |
+| `production` | 01 Dec 10:19 IST | Shani reel: scripture Shani options sent (A passes) | owner pick; then seated pose + re-render 0-28 s with new Shani, planets, Ravan | - |
 | `research` | 22 Nov 20:20 IST | Four research helpers and the outside-pages scout ran on 21 Nov; results reviewed and on the dashboard | Daily 9:04 pm run: study the 15 queued transcripts, India checks, more pages abroad | - |
 
 ## Tasks
