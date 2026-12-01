@@ -1,22 +1,19 @@
-# Sakshi voice-over cue sheet — Shani margi reel (script v7.1)
+# Sakshi voice-over cue sheet — Shani margi reel v8.1 (43 s)
 
-Record to the guide track `audio/guide_voice.wav` (headphones on, speak with it once, then record clean).
-Tone: tired and close for the stuck part (lines 1–3), grave for Shani (4–5), rising on line 6, warm for 7–8.
-Total length 59 s. Times are where each line starts and should end.
+Record to the guide track `audio/guide_v8.wav` (or the reel_v8_guide.mp4): listen once, then record clean.
+Tone: tired and close on lines 1–2, grave on 3, a breath of silence, rising on 4, warm and sure on 5–6.
 
 | # | Start–end (s) | Line | Picture cue |
 |---|---|---|---|
-| 1 | 0.0–3.0 | July se sab ruka hua lag raha hai? | Calendar stuck on JULY |
-| 2 | 3.4–13.4 | Interview hua, call nahi aaya. Payment atka, dhandha dheema. Rishta "baad mein dekhte hain" par ruka. Visa, promotion, registry, sab wahin ke wahin. | Each card lands on its word (see below) |
-| 3 | 13.8–15.9 | Mehnat poori, par result nahi. | Man with fists at his temples, clock stops on "nahi" |
-| 4 | 16.4–24.8 | Sattaais July se Shani vakri hain. Jyotish mein kehte hain, is samay woh saza nahi dete, purana hisaab dobara jaanchte hain. | Shani's planet runs backward; caption on "saza" (~21.2) |
-| 5 | 25.2–31.0 | Kehte hain, Raja Vikramaditya ne bhi sab khoya, par dheeraj rakha, aur sab wapas paaya. | King walks; crown settles on "wapas paaya" |
-| — | 31.0–31.8 | (silence) | Shani's eyes close |
-| 6 | 31.8–40.2 | Gyarah December ki subah Shani phir seedhe chalenge. Aur kehte hain, imaandaar mehnat ka ruka kaam phir chalne lagta hai. | Drum slam + flash on "seedhe" (~33.2) |
-| 7 | 40.6–48.6 | Haar mat maaniye. Gyarah ke baad ruke hue kaam ka ek kadam phir uthaiye, aur Shanivaar ko Hanuman Chalisa padhiye. | "1 ruka kaam" card ~43.2, Hanuman Chalisa card ~45.6 |
-| 8 | 49.0–57.8 | Rashi ka upaay jaanne ke liye link par click kijiye, aur yeh reel us dost ko bhejiye jiska kaam atka hai. | Link card, then "1 dost ko bhejiye" ~53.4 |
+| 1 | 0.0–3.0 | July se sab ruka hua lag raha hai? | Stamps slam on the grid; Shani reads his bahi |
+| 2 | 3.2–10.0 | Interview ka call, atki payment, dheema dhandha, ruka rishta, visa, promotion… sab wahin ke wahin. | Each card pops out on its word (below) |
+| 3 | 10.3–16.8 | Sattaais July se Shani vakri hain; kehte hain, woh saza nahi dete, purana hisaab dobara jaanchte hain. | "SAZA NAHI, HISAAB KI JAANCH" on "saza" (~13.5) |
+| — | 16.8–17.4 | (silence) | Shani's eyes close |
+| 4 | 17.4–25.2 | Gyarah December ki subah Shani seedhe chalenge, aur kehte hain, imaandaar mehnat ka ruka kaam phir chalne lagta hai. | Earth-shake on "seedhe" (~19.5); cards turn green PHIR SHURU |
+| 5 | 25.5–32.5 | Haar mat maaniye. Gyarah ke baad atke kaam ka ek kadam uthaiye, aur Shanivaar ko Hanuman Chalisa padhiye. | "1 ruka kaam" card on "ek kadam" (~28.5); Hanuman Chalisa card (~30.8) |
+| 6 | 32.8–39.8 | Upaay ke liye link par click kijiye, aur us dost ko bhejiye jiska kaam atka hai. | Link card; "1 DOST KO BHEJIYE" on "dost" (~35.6) |
+| end | 39.8–43.0 | (music) | Follow card |
 
-## Card words in line 2 (the card lands on the word)
-interview 3.5 · payment 5.6 · dhandha 6.56 · rishta 7.76 · visa 10.4 · promotion 10.78 · registry 11.4 · "sab wahin" 12.04
+Card words in line 2: interview 3.2 · payment 5.0 · dhandha 6.0 · rishta 7.1 · visa 7.7 · promotion 8.3 · "sab wahin" 8.8
 
-If her reading runs a little different, send the recording and I will re-time the cards and cuts to her words.
+If her reading runs a little different, send the recording: I re-time the cards and cuts to her words with faster-whisper.

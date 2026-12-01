@@ -15,9 +15,10 @@ const hover = (t, a = 1) => ({ x: a * (6 * Math.sin(t * 0.37) + 3 * Math.sin(t *
 const FONT = 'Poppins, Montserrat, Arial, sans-serif';
 const INK = '#14110f';
 const T = (x, y, s, size, col, o = '') => `<text x="${x}" y="${y}" font-family="${FONT}" font-weight="800" font-size="${size}" fill="${col}" text-anchor="middle" ${o}>${s}</text>`;
-const title = (lines, y, size, a = 1, col = '#fff6e4') => `<g opacity="${a}">` + lines.map((l, i) => T(540, y + i * size * 1.12, l, size, col, `stroke="${INK}" stroke-width="${size * 0.14}" paint-order="stroke" letter-spacing="1"`)).join('') + '</g>';
+const A = (x, y, s, size, fill, o = '') => `<text x="${x}" y="${y}" font-family="Anton, Impact, sans-serif" font-size="${size}" fill="${fill}" text-anchor="middle" stroke="#000" stroke-width="${size * 0.16}" paint-order="stroke" stroke-linejoin="round" letter-spacing="1" filter="url(#ds)" ${o}>${s}</text>`;
+const title = (lines, y, size, a = 1, col) => `<g opacity="${a}" transform="rotate(-2 540 ${y})">` + lines.map((l, i) => A(540, y + i * size * 1.1, l, size * 1.1, 'url(#gold)')).join('') + '</g>';
 
-const DEFS = `<radialGradient id="vig" cx="0.5" cy="0.45" r="0.75"><stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.7"/></radialGradient>
+const DEFS = `<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.5" stop-color="#ffcf3a"/><stop offset="1" stop-color="#e08a10"/></linearGradient><filter id="ds" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#000" flood-opacity="0.6"/></filter><radialGradient id="vig" cx="0.5" cy="0.45" r="0.75"><stop offset="0.5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.7"/></radialGradient>
 <radialGradient id="lampG" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffd58a" stop-opacity="0.55"/><stop offset="1" stop-color="#ffd58a" stop-opacity="0"/></radialGradient>`;
 
 // ---------- S1 hook: a wall calendar stuck on JULY; its pages lift and fall back but never turn ----------
@@ -269,7 +270,7 @@ function shotS6b(t, t0) { // 36.6-40.4: the same grid in morning light; card by 
     if (up) for (let q = 0; q < 6; q++) { const a = q / 6 * 6.28 + i, d = 60 + 160 * clamp((u - tf - 0.14) / 0.6); o += `<circle cx="${gx + Math.cos(a) * d}" cy="${gy + Math.sin(a) * d * 0.7}" r="${6 * (1 - clamp((u - tf - 0.14) / 0.6))}" fill="#ffcf4a"/>`; } // sparkle burst
   }
   o += '</g>';
-  o += `<g opacity="${ease((u - 0.1) / 0.3)}">${T(540, 440, 'RUKA KAAM, PHIR SE CHALE', 58, '#1f5a2a', `stroke="#fff6e4" stroke-width="9" paint-order="stroke"`)}</g>`;
+  o += title(['RUKA KAAM, PHIR SE CHALE'], 440, 58, ease((u - 0.1) / 0.3));
   return o + `<rect width="${W}" height="${H}" fill="url(#vig)" opacity="0.35"/>`;
 }
 function bigCard(lines, sub, k, col = '#b3122a', icon = '') { // a do-this card that pops in
@@ -324,4 +325,4 @@ function svg(t) {
   if (t >= 3.4 && t < 3.48) body += `<rect width="${W}" height="${H}" fill="#fff" opacity="0.5"/>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><defs>${DEFS}${CARDS.DEFS}</defs>${body}</svg>`;
 }
-module.exports = { DUR, svg };
+module.exports = { DUR, svg, K: { A, T, title, DEFS, shotS4, shotPause, shotS6a, shotS6b, shotS7, bahi, stars, sunrise, orbit, ARC, cellPos, centreTile, GS, CARDS, actor, SS, clockFace } };
