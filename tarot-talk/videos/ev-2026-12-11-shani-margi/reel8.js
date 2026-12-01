@@ -35,8 +35,7 @@ function shotS1(t) {
   o += grid(t, (i) => { const b = BURSTC.indexOf(i); return b < 0 ? 1 : clamp((t - BURST[b]) / 0.12); });
   // Shani below the grid: calm, eyes lowered to his open bahi, face in warm gold light; never looking at the lens
   o += `<circle cx="540" cy="1520" r="330" fill="#ffd58a" opacity="0.45"/>`;
-  o += `<g transform="translate(${540 + hv.x * 0.5} ${2330 + hv.y * 0.5}) scale(0.56) translate(-540 -1745)">${SS.draw({ vahana: 'crow', breath: 3 * Math.sin(t * 1.7), lid: 0.62, look: -6, headRot: -7 })}</g>`;
-  o += bahi(1, 0, 0.35 + 0.1 * Math.sin(t * 2), 540, 1790, 0.62);
+  o += `<image href="${R.artURI('shani_2_reading')}" x="${200 + hv.x * 0.5}" y="${1350 + hv.y * 0.5}" width="680" height="1020"/>`; // GPT still: Shani reading his bahi (no character motion; camera only)
   o += '</g>';
   if (hit > 0.05) o += `<rect width="${W}" height="${H}" fill="#fff" opacity="${0.25 * hit}"/>`;
   // hook block, tilted ~3 deg, inside the top safe area, on screen from frame 1
