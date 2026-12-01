@@ -218,3 +218,10 @@ Not in git on purpose: `out/`, `work/`, `cast/` (renders, option sheets) and voi
   - Mispronounced Hindi lines are voiced from Devanagari and checked with faster-whisper. Key words are timed to the action.
   - Text uses the Instagram safe zone (top 220, bottom 420, right x 940, max 780 px wide) in the bold Anton style.
   - Re-render only the changed ranges.
+
+**IMPORTANT: insight rules (from the Kaal Bhairav reel's numbers, 1 Dec 2026; see that reel's INSIGHTS.md)**
+- 66.8% skip rate came from a dark title-card opening. Cold open on the most dramatic moving shot, with the hook question as big text in frame 1.
+- Festival reels run 35-45 s.
+- The CTA sticker starts mid-reel; the only CTA must never come after the payoff.
+- Every reel gets a follow card and a share line.
+- Check insights at 2-3 h. If the skip rate is above 60%, recut and post it as a Trial reel the same day.
