@@ -130,8 +130,9 @@ function shani(o = {}) {
   g += sh(catmull([[655, 560], [724, 590], [436, 868], [379, 856]], 6, true), P.cloth, P.clothSh, -10, -4);
   g += sh(catmull([[462, 560], [510, 616], [540, 626], [570, 616], [618, 560], [598, 552], [540, 600], [482, 552]], 6, true), P.trim, P.trimSh, -6, -4);
   g += `<circle cx="540" cy="636" r="11" fill="${P.gem}" stroke="${INK}" stroke-width="2.5"/>`;
-  g += shaniHead(P, 540, 380, { look: o.look || 0, lid: o.lid });
-  g += crow(654, 560, 1.6);
+  const br = o.breath || 0; // shoulders rise with the breath; the head turns on the neck joint
+  g += `<g transform="translate(0 ${-br}) rotate(${o.headRot || 0} 540 470)">` + shaniHead(P, 540, 380, { look: o.look || 0, lid: o.lid }) + '</g>';
+  g += `<g transform="translate(0 ${-br})">` + crow(654, 560, 1.6) + '</g>';
   g += trishul(826, 1700, 150);
   g += limb([[733, 610], [779, 700], [816, 790], [828, 836]], [40, 38, 32, 26], P) + fist([828, 862], Math.PI / 2, P, 1.05);
   return g;
