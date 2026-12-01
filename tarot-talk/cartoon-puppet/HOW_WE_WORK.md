@@ -207,3 +207,14 @@ Not in git on purpose: `out/`, `work/`, `cast/` (renders, option sheets) and voi
 **Reviewing**
 - Resume the same Gate-3 reviewer for re-checks (it remembers its own measurements). The reviewer cannot hear tone: ask the owner to listen once.
 
+
+**Cinematic event reels (tt-event-cartoon cinematic mode, from 1 Dec 2026)**
+- Reference build: `videos/ev-2026-12-01-kaal-bhairav/` (code, cast, effects kit, mix, post kit). Read its README before starting an event reel.
+- The owner's rules from that reel, also in the tt-event-cartoon skill:
+  - No random-noise motion (it reads as twitching). Silhouettes come from the real cast models.
+  - The hook shows the deity from frame 1, with a big title card. The impact is a full "earth shakes" set.
+  - Tandav is locked to the beat, with moving props.
+  - Score and SFX come from ElevenLabs. Code-synthesised effects were rejected as kiddish.
+  - Mispronounced Hindi lines are voiced from Devanagari and checked with faster-whisper. Key words are timed to the action.
+  - Text uses the Instagram safe zone (top 220, bottom 420, right x 940, max 780 px wide) in the bold Anton style.
+  - Re-render only the changed ranges.
