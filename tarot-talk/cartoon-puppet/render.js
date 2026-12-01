@@ -3,7 +3,7 @@
 // then held to 24 fps. Usage: node render.js <scene.js> <out.mp4> [--stills=0.5,1.7]
 const { Worker, isMainThread, parentPort, workerData } = require('worker_threads');
 const os = require('os'), path = require('path'), fs = require('fs');
-const DRAW_FPS = 12, OUT_FPS = 24, W = 1080, H = 1920;
+const DRAW_FPS = +(process.env.DRAW_FPS || 12), OUT_FPS = 24, W = 1080, H = 1920;
 
 if (!isMainThread) {
   const { Resvg } = require('@resvg/resvg-js');
