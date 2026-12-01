@@ -140,7 +140,7 @@ function orbit(kNow, trail, dir, label, labCol, t) {
   for (let j = 1; j <= 10; j++) { const kk = clamp(kNow - dir * j * trail / 10); const [x, y] = ARC(kk); g += `<circle cx="${x}" cy="${y}" r="${30 - j * 2.4}" fill="#d8c08a" opacity="${0.22 - j * 0.02}"/>`; } // ghost trail behind the motion
   const [x, y] = ARC(kNow);
   g += `<circle cx="${x}" cy="${y}" r="110" fill="url(#lampG)" opacity="0.8"/>` + planet('Shani', x, y, 56, t);
-  if (label) g += T(x, y + 120, label, 40, labCol, `stroke="${INK}" stroke-width="7" paint-order="stroke"`);
+  if (label) g += T(x < 540 ? x + 312 : x - 312, y + 14, label, 40, labCol, `stroke="${INK}" stroke-width="7" paint-order="stroke"`);
   return g;
 }
 function bahi(open, flip, glow, x, y, s) { // red cloth ledger lying open; a page flips back over the spine; gold lines light up one by one
@@ -162,7 +162,7 @@ function shotS4(t, t0) { // 16.4-24.8: up into the night sky; Shani's planet run
   o += useArt ? artImg('shani_1_standing', 540 + hv.x, 520 + hv.y, 930) : `<g transform="translate(${540 + hv.x} ${1980 + hv.y}) scale(0.78) translate(-540 -1745)">${SS.draw({ vahana: 'crow', breath: BR(t), headRot: -2 + 1.5 * Math.sin(u * 0.6), lid: 0.55, look: 0 })}</g>`;
   // the bahi floats in front of him; pages flip back (right to left over the spine) from 20.4; gold lines from 21.2
   const fl = (u - 4.6) % 0.7 / 0.7, flipping = u > 4.6 && u < 6.7;
-  o += bahi(1, flipping ? 1 - fl : 0, ease((u - 4.8) / 3.0), 540 + hv.x * 1.3, 1480 + hv.y * 1.3 + 6 * Math.sin(u * 1.3), 0.95);
+  if (!useArt) o += bahi(1, flipping ? 1 - fl : 0, ease((u - 4.8) / 3.0), 540 + hv.x * 1.3, 1480 + hv.y * 1.3 + 6 * Math.sin(u * 1.3), 0.95);
   o += '</g>';
   o += title(['SAZA NAHI, HISAAB KI JAANCH'], 330, 54, ease((u - 5.3) / 0.4)) ;
   return o + `<rect width="${W}" height="${H}" fill="url(#vig)"/>`;
@@ -225,7 +225,7 @@ function shotPause(t, t0) { // 31.0-31.8: silence; Shani's eyes close; a held br
   const u = t - t0, hv = hover(t, 0.5);
   let o = `<rect width="${W}" height="${H}" fill="#070b18"/>` + stars(t, 50, 7);
   o += `<circle cx="540" cy="700" r="${500 + 120 * u}" fill="url(#lampG)" opacity="${0.4 + 0.5 * u}"/>`;
-  o += useArt ? artImg('shani_3_eyes_closed', 540 + hv.x, 150, 1100 + 40 * u) : `<g transform="translate(${540 + hv.x} ${2900}) scale(1.6) translate(-540 -1745)">${SS.draw({ vahana: 'crow', breath: BR(t), lid: lerp(0.55, 1, ease(u / 0.5)) })}</g>`;
+  o += useArt ? artImg('shani_3_eyes_closed', 540 + hv.x, 120, 1240 + 40 * u) : `<g transform="translate(${540 + hv.x} ${2900}) scale(1.6) translate(-540 -1745)">${SS.draw({ vahana: 'crow', breath: BR(t), lid: lerp(0.55, 1, ease(u / 0.5)) })}</g>`;
   return o + `<rect width="${W}" height="${H}" fill="url(#vig)"/>`;
 }
 
@@ -245,7 +245,7 @@ function shotS6a(t, t0) { // 31.8-36.6: the planet halts, then swings forward; 1
   o += `<g transform="translate(${hv.x * 0.4} ${hv.y * 0.4})">${orbit(kNow, fwd > 0 ? 0.12 : 0.03, fwd > 0 ? 1 : -1, fwd > 0.05 ? '11 DECEMBER · MARGI ▶' : '', fwd > 0.05 ? '#fff6e4' : '#ffcf4a', t)}</g>`;
   const flare = Math.exp(-Math.max(0, u - 2.5) * 4) * (u > 2.5 ? 1 : 0);
   if (flare > 0.02) { const [x, y] = ARC(kNow); o += `<circle cx="${x}" cy="${y}" r="${200 * flare + 60}" fill="#fff6d0" opacity="${0.8 * flare}"/>`; }
-  o += useArt ? (u < 2.5 ? artImg('shani_1_standing', 540 + hv.x, 520 + hv.y, 930) : artImg('shani_4_sunrise', 540 + hv.x, 330 + hv.y, 1060)) : `<g transform="translate(${540 + hv.x} ${1980 + hv.y}) scale(0.78) translate(-540 -1745)">${SS.draw({ vahana: 'crow', breath: BR(t), lid: lerp(1, 0.35, ease((u - 0.2) / 0.8)), headRot: 1.5 * Math.sin(u * 0.5) })}</g>`;
+  o += useArt ? (u < 2.5 ? `<g transform="translate(540 1300) scale(${1 + 0.045 * ease(u / 2.5)}) translate(-540 -1300)">` + `<circle cx="540" cy="900" r="${520 + 160 * ease(u / 2.5)}" fill="url(#lampG)" opacity="${0.4 + 0.6 * ease(u / 2.5)}"/>` + artImg('shani_1_standing', 540 + hv.x, 520 + hv.y, 930) + [...Array(22).keys()].map(q => `<circle cx="${(q * 149 + u * 60) % 1080}" cy="${1700 - ((q * 83 + u * 140) % 1300)}" r="${2 + q % 3}" fill="#fff2c0" opacity="${0.5 + 0.4 * Math.sin(u * 4 + q)}"/>`).join('') + '</g>' : artImg('shani_4_sunrise', 540 + hv.x, 330 + hv.y, 1060)) : `<g transform="translate(${540 + hv.x} ${1980 + hv.y}) scale(0.78) translate(-540 -1745)">${SS.draw({ vahana: 'crow', breath: BR(t), lid: lerp(1, 0.35, ease((u - 0.2) / 0.8)), headRot: 1.5 * Math.sin(u * 0.5) })}</g>`;
   o += title(['SHANI SEEDHE CHALENGE'], 330, 60, ease((u - 2.4) / 0.25), sr > 0.5 ? '#2a1408' : '#fff6e4');
   if (u >= 2.5 && u < 2.58) o += `<rect width="${W}" height="${H}" fill="#fff" opacity="0.45"/>`; // drum-slam flash, 2 frames, on "seedhe"
   return o + `<rect width="${W}" height="${H}" fill="url(#vig)" opacity="${1 - 0.6 * sr}"/>`;
