@@ -126,6 +126,12 @@ function shotS3(t, t0) {
 const SS = require(path.join(CP, 'shani_scripture'));
 const { planet } = require('./film');
 const BR = (t) => 3 * Math.sin(t * 1.7);
+// AI still art for Shani (owner 1 Dec 14:26 IST: static Shani shots may use GPT images); data URIs loaded once
+const fs = require('fs');
+const ART = {};
+const artURI = (name) => ART[name] || (ART[name] = 'data:image/png;base64,' + fs.readFileSync(path.join(__dirname, 'art', name + '.png')).toString('base64'));
+const useArt = process.env.ART !== '0';
+const artImg = (name, cx, top, w) => `<image href="${artURI(name)}" x="${cx - w / 2}" y="${top}" width="${w}" height="${w * 1.5}" preserveAspectRatio="xMidYMid meet"/>`;
 function stars(t, n = 90, seed = 3) { let g = ''; for (let k = 0; k < n; k++) { const x = (k * 137.5 + seed * 41) % W, y = (k * 89.3 + seed * 13) % 1500, tw = 0.5 + 0.5 * Math.sin(t * (1 + (k % 5) * 0.3) + k); g += `<circle cx="${x}" cy="${y}" r="${1.2 + (k % 3)}" fill="#fff" opacity="${0.25 + 0.6 * tw}"/>`; } return g; }
 // orbit arc across the sky: x from 80 to 1000, a gentle dome
 const ARC = (k) => [80 + 920 * k, 700 - 240 * Math.sin(Math.PI * k)];
@@ -153,7 +159,7 @@ function shotS4(t, t0) { // 16.4-24.8: up into the night sky; Shani's planet run
   const kNow = 0.72 - 0.4 * ease((u - 0.4) / 7.5); // retrograde: drifting back along the arc
   o += `<g transform="translate(${hv.x * 0.4} ${hv.y * 0.4})">${orbit(kNow, 0.12, -1, u > 0.8 ? '◀ VAKRI · 27 JULY SE' : '', '#ffcf4a', t)}</g>`;
   // Shani dev, four-armed, calm, crow at his side; breathing; eyes lowered to the ledger
-  o += `<g transform="translate(${540 + hv.x} ${1980 + hv.y}) scale(0.78) translate(-540 -1745)">${SS.draw({ vahana: 'crow', breath: BR(t), headRot: -2 + 1.5 * Math.sin(u * 0.6), lid: 0.55, look: 0 })}</g>`;
+  o += useArt ? artImg('shani_1_standing', 540 + hv.x, 520 + hv.y, 930) : `<g transform="translate(${540 + hv.x} ${1980 + hv.y}) scale(0.78) translate(-540 -1745)">${SS.draw({ vahana: 'crow', breath: BR(t), headRot: -2 + 1.5 * Math.sin(u * 0.6), lid: 0.55, look: 0 })}</g>`;
   // the bahi floats in front of him; pages flip back (right to left over the spine) from 20.4; gold lines from 21.2
   const fl = (u - 4.6) % 0.7 / 0.7, flipping = u > 4.6 && u < 6.7;
   o += bahi(1, flipping ? 1 - fl : 0, ease((u - 4.8) / 3.0), 540 + hv.x * 1.3, 1480 + hv.y * 1.3 + 6 * Math.sin(u * 1.3), 0.95);
@@ -219,7 +225,7 @@ function shotPause(t, t0) { // 31.0-31.8: silence; Shani's eyes close; a held br
   const u = t - t0, hv = hover(t, 0.5);
   let o = `<rect width="${W}" height="${H}" fill="#070b18"/>` + stars(t, 50, 7);
   o += `<circle cx="540" cy="700" r="${500 + 120 * u}" fill="url(#lampG)" opacity="${0.4 + 0.5 * u}"/>`;
-  o += `<g transform="translate(${540 + hv.x} ${2900}) scale(1.6) translate(-540 -1745)">${SS.draw({ vahana: 'crow', breath: BR(t), lid: lerp(0.55, 1, ease(u / 0.5)) })}</g>`;
+  o += useArt ? artImg('shani_3_eyes_closed', 540 + hv.x, 150, 1100 + 40 * u) : `<g transform="translate(${540 + hv.x} ${2900}) scale(1.6) translate(-540 -1745)">${SS.draw({ vahana: 'crow', breath: BR(t), lid: lerp(0.55, 1, ease(u / 0.5)) })}</g>`;
   return o + `<rect width="${W}" height="${H}" fill="url(#vig)"/>`;
 }
 
@@ -239,7 +245,7 @@ function shotS6a(t, t0) { // 31.8-36.6: the planet halts, then swings forward; 1
   o += `<g transform="translate(${hv.x * 0.4} ${hv.y * 0.4})">${orbit(kNow, fwd > 0 ? 0.12 : 0.03, fwd > 0 ? 1 : -1, fwd > 0.05 ? '11 DECEMBER · MARGI ▶' : '', fwd > 0.05 ? '#fff6e4' : '#ffcf4a', t)}</g>`;
   const flare = Math.exp(-Math.max(0, u - 2.5) * 4) * (u > 2.5 ? 1 : 0);
   if (flare > 0.02) { const [x, y] = ARC(kNow); o += `<circle cx="${x}" cy="${y}" r="${200 * flare + 60}" fill="#fff6d0" opacity="${0.8 * flare}"/>`; }
-  o += `<g transform="translate(${540 + hv.x} ${1980 + hv.y}) scale(0.78) translate(-540 -1745)">${SS.draw({ vahana: 'crow', breath: BR(t), lid: lerp(1, 0.35, ease((u - 0.2) / 0.8)), headRot: 1.5 * Math.sin(u * 0.5) })}</g>`;
+  o += useArt ? (u < 2.5 ? artImg('shani_1_standing', 540 + hv.x, 520 + hv.y, 930) : artImg('shani_4_sunrise', 540 + hv.x, 330 + hv.y, 1060)) : `<g transform="translate(${540 + hv.x} ${1980 + hv.y}) scale(0.78) translate(-540 -1745)">${SS.draw({ vahana: 'crow', breath: BR(t), lid: lerp(1, 0.35, ease((u - 0.2) / 0.8)), headRot: 1.5 * Math.sin(u * 0.5) })}</g>`;
   o += title(['SHANI SEEDHE CHALENGE'], 330, 60, ease((u - 2.4) / 0.25), sr > 0.5 ? '#2a1408' : '#fff6e4');
   if (u >= 2.5 && u < 2.58) o += `<rect width="${W}" height="${H}" fill="#fff" opacity="0.45"/>`; // drum-slam flash, 2 frames, on "seedhe"
   return o + `<rect width="${W}" height="${H}" fill="url(#vig)" opacity="${1 - 0.6 * sr}"/>`;
@@ -325,4 +331,4 @@ function svg(t) {
   if (t >= 3.4 && t < 3.48) body += `<rect width="${W}" height="${H}" fill="#fff" opacity="0.5"/>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><defs>${DEFS}${CARDS.DEFS}</defs>${body}</svg>`;
 }
-module.exports = { DUR, svg, K: { A, T, title, DEFS, shotS4, shotPause, shotS6a, shotS6b, shotS7, bahi, stars, sunrise, orbit, ARC, cellPos, centreTile, GS, CARDS, actor, SS, clockFace } };
+module.exports = { DUR, svg, K: { artURI, A, T, title, DEFS, shotS4, shotPause, shotS6a, shotS6b, shotS7, bahi, stars, sunrise, orbit, ARC, cellPos, centreTile, GS, CARDS, actor, SS, clockFace } };
