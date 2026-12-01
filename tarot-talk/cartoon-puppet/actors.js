@@ -180,6 +180,7 @@ function arms(sp, pose, o) {
   if (pose === 'chin') { one(-1, [-178, 286], [-92, 306], 'flat'); one(1, [120, 176], [44, -6], 'fist'); }
   if (pose === 'side') { one(-1, [-170, 240], [-150, 380], 'hang'); one(1, [170, 240], [150, 380], 'hang'); }
   if (pose === 'clasp') { one(-1, [-170, 262], [-26, 300], 'fist'); one(1, [170, 262], [26, 300], 'fist'); }
+  if (pose === 'head') { one(-1, [-176, 286], [-92, -150], 'fist'); one(1, [176, 286], [92, -150], 'fist'); } // elbows on the desk, fists at the temples
   if (pose === 'deskHold') { const p = o.pt || [170, 200]; one(-1, [-178, 286], [-92, 306], 'flat'); one(1, [184, 262], [p[0] + 56, p[1] + 10], 'edge'); }
   return { mass, d, front };
 }
