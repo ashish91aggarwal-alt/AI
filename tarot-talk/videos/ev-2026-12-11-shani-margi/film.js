@@ -310,4 +310,4 @@ function svg(t) {
   const sh = SHOTS.find(([a, b]) => t >= a && t < b) || SHOTS[SHOTS.length - 1];
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><defs>${DEFS}${HM.DEFS}${SS.DEFS}</defs><rect width="${W}" height="${H}" fill="#000"/>${sh[2](t - sh[0])}${t >= 6.5 ? `<rect width="${W}" height="${H}" fill="url(#vig)"/>` : ''}</svg>`;
 }
-module.exports = { DUR, svg };
+module.exports = { DUR, svg, planet };
