@@ -13,7 +13,7 @@ const lerp = (a, b, k) => a + (b - a) * k;
 const hover = (t, a = 1) => ({ x: a * (6 * Math.sin(t * 0.37) + 3 * Math.sin(t * 0.83 + 1)), y: a * (5 * Math.sin(t * 0.29 + 2) + 2 * Math.sin(t * 0.71)) });
 
 // word times in the guide (faster-whisper small): the cues Sakshi's cue sheet repeats
-const WORD = { interview: 3.24, payment: 4.98, dhandha: 5.98, rishta: 7.10, visa: 7.66, promotion: 8.30, sab: 8.76, saza: 13.48, seedhe: 19.54, kadam: 28.54, hanuman: 30.84, link: 33.9, dost: 35.62 };
+const WORD = { upaay: 25.4, kadam2: 27.46, shanivaar: 29.0, diya: 31.86, hanuman2: 33.4, mehnatkash: 35.2, dost2: 38.0,  interview: 3.24, payment: 4.98, dhandha: 5.98, rishta: 7.10, visa: 7.66, promotion: 8.30, sab: 8.76, saza: 13.48, seedhe: 19.54, kadam: 28.54, hanuman: 30.84, link: 33.9, dost: 35.62 };
 const pill = (x, y, s, size = 40, fill = '#c4121f') => { const w = s.length * size * 0.52 + 60; return `<g transform="translate(${x} ${y})"><rect x="${-w / 2}" y="${-size * 0.85}" width="${w}" height="${size * 1.5}" rx="${size * 0.75}" fill="${fill}" stroke="#000" stroke-width="5"/>${A(0, size * 0.32, s, size, '#fff')}</g>`; };
 const punch = (x, y, s, size) => { const w = s.length * size * 0.5 + 70; return `<g transform="translate(${x} ${y}) rotate(-3) skewX(-10)"><rect x="${-w / 2}" y="${-size * 0.95}" width="${w}" height="${size * 1.35}" fill="#c4121f" stroke="#000" stroke-width="6"/>${A(0, size * 0.2, s, size, '#fff')}</g>`; };
 
@@ -82,26 +82,42 @@ function shotTurn(t) {
   return o;
 }
 
-// ---------- S6 CTA 32.6-39.8 and the follow card 39.8-43 ----------
-function shotCTA(t) {
-  const u = t - 32.6, hv = hover(t, 0.6), push = 1 + 0.03 * ease(u / 7.2);
+// ---------- remedies (owner 15:02 IST: "Give remedies. No link.") ----------
+function remedyCard(n, l1, l2, k, col, icon = '', note = '') { // pops in with a back-out; Anton title, tradition line, optional safety note
+  const s = 0.6 + 0.4 * backOut(k), a = clamp(k * 3);
+  let g = `<g opacity="${a}" transform="scale(${s})">`;
+  g += `<rect x="-400" y="-150" width="800" height="${note ? 330 : 300}" rx="28" fill="#000" opacity="0.3" transform="translate(10 14)"/><rect x="-400" y="-150" width="800" height="${note ? 330 : 300}" rx="28" fill="#fff6e4" stroke="#000" stroke-width="8"/>`;
+  g += `<rect x="-400" y="-150" width="800" height="80" rx="28" fill="${col}"/><rect x="-400" y="-100" width="800" height="30" fill="${col}"/>`;
+  g += A(0, -92, `UPAAY ${n}`, 54, '#fff') + A(0, 2, l1, 58, 'url(#gold)') + T(0, 80, l2, l2.length > 26 ? 38 : 46, '#1a1410');
+  g += T(0, 128, 'PARAMPARA SE MAANA JAATA HAI', 22, '#7a5a3a');
+  if (note) g += T(0, 164, note, 24, '#b3122a');
+  return g + icon + '</g>';
+}
+const diyaIcon = (t) => `<g transform="translate(320 -10)"><path d="M-44 10 Q0 50 44 10 Z" fill="#b8602a" stroke="#000" stroke-width="4"/><path d="M0 ${-50 - 4 * Math.sin(t * 9)} Q16 -20 0 6 Q-16 -20 0 ${-50 - 4 * Math.sin(t * 9)}Z" fill="#ffb21a" stroke="#c46a12" stroke-width="2"/><circle cx="0" cy="-30" r="${40 + 4 * Math.sin(t * 7)}" fill="#ffd58a" opacity="0.35"/></g>`;
+const flagIcon = `<g transform="translate(330 -20)"><line x1="0" y1="-60" x2="0" y2="50" stroke="#5a3a1a" stroke-width="6"/><path d="M0 -60 L60 -40 L0 -18Z" fill="#f08a1a" stroke="#000" stroke-width="3"/></g>`;
+const namasteIcon = `<g transform="translate(330 -10)"><path d="M-6 50 L-24 -10 Q-26 -40 -8 -56 L-2 -10Z M6 50 L24 -10 Q26 -40 8 -56 L2 -10Z" fill="#c98a5e" stroke="#000" stroke-width="4"/></g>`;
+function shotRemedy1(t) { // 25.2-33.4: he takes the step (follow-up) in warm light; UPAAY 1 and 2 pop on their words
+  let o = shotS7(t, WORD.hanuman - 5.6, true);
+  const k1 = ease((t - (WORD.upaay - 0.1)) / 0.35) * (1 - ease((t - (WORD.shanivaar - 0.25)) / 0.25));
+  const k2 = ease((t - (WORD.shanivaar - 0.1)) / 0.35);
+  if (k1 > 0) o += `<g transform="translate(540 600)">${remedyCard(1, 'ATKE KAAM KA', 'EK KADAM UTHAIYE', k1, '#1f7a3a')}</g>`;
+  if (k2 > 0) o += `<g transform="translate(540 600)">${remedyCard(2, 'SHANIVAAR SHAAM', 'PEEPAL TALE SARSON TEL KA DIYA', k2, '#c46a12', diyaIcon(t), 'DIYA KO AKELA NA CHHODEIN')}</g>`;
+  return o;
+}
+function shotRemedy2(t) { // 33.4-40.5: UPAAY 3 and 4 stack on a warm sky; planet glides; then the share button on "dost"
+  const u = t - 33.4, hv = hover(t, 0.6), push = 1 + 0.03 * ease(u / 7.1);
   let o = `<defs>${R.sunrise(1)}</defs><rect width="${W}" height="${H}" fill="url(#sr)"/><g transform="translate(540 1000) scale(${push}) translate(-540 -1000)">`;
-  o += `<g transform="translate(${hv.x * 0.4} ${hv.y * 0.4 + 120})">${R.orbit(0.12 + 0.76 * clamp(u / 7.2), 0.12, 1, '', '', t)}</g>`;
-  const k1 = ease((u - 0.05) / 0.35), pulse = 1 + 0.065 * Math.max(0, Math.sin(u * 5.5)) * (u > 1 ? 1 : 0);
-  o += `<g opacity="${k1}" transform="translate(540 1000) scale(${0.84 * (0.8 + 0.2 * backOut((u - 0.05) / 0.5))}) translate(-460 -260)">`;
-  o += `<rect x="12" y="16" width="920" height="520" rx="34" fill="#000" opacity="0.3"/><rect width="920" height="520" rx="34" fill="#fff6e4" stroke="#000" stroke-width="9"/>`;
-  o += A(460, 120, 'MARGI SHANI', 92, 'url(#gold)') + A(460, 220, 'APNI RASHI KA UPAAY', 62, '#fff');
-  o += `<g transform="translate(460 370) scale(${pulse})"><rect x="-320" y="-64" width="640" height="128" rx="64" fill="#1f7a3a" stroke="#000" stroke-width="7"/>${A(0, 26, 'LINK PAR CLICK', 66, '#fff')}</g>`;
-  const sw = ((u - 1.0) % 2.5) / 2.5; if (u > 1.0) o += `<clipPath id="ctaClip"><rect width="920" height="520" rx="34"/></clipPath><g clip-path="url(#ctaClip)"><rect x="${-300 + 1500 * sw}" y="-40" width="140" height="600" fill="#ffffff" opacity="0.35" transform="skewX(-22)"/></g>`;
-  o += `</g>`;
-  const k2 = ease((t - WORD.dost) / 0.3);
-  o += `<g opacity="${k2}" transform="translate(540 1385) scale(${0.85 + 0.15 * backOut((t - WORD.dost) / 0.45)})"><rect x="-370" y="-70" width="740" height="140" rx="30" fill="#2f6bff" stroke="#000" stroke-width="7"/>${A(-24, 28, '1 DOST KO BHEJIYE', 66, '#fff')}<path d="M300 -26 L346 0 L300 26Z" fill="#fff"/></g>`;
+  o += `<g transform="translate(${hv.x * 0.4} ${hv.y * 0.4 - 60})">${R.orbit(0.12 + 0.76 * clamp(u / 7.1), 0.12, 1, '', '', t)}</g>`;
+  o += `<g transform="translate(540 ${660 + hv.y})">${remedyCard(3, 'SHANIVAAR', 'HANUMAN CHALISA PADHIYE', ease((t - (WORD.hanuman2 - 0.1)) / 0.35), '#c4121f', flagIcon)}</g>`;
+  o += `<g transform="translate(540 ${1010 + hv.y})">${remedyCard(4, 'KISI MEHNATKASH KO', 'SHUKRIYA KAHIYE', ease((t - (WORD.mehnatkash - 0.1)) / 0.35), '#2f6bff', namasteIcon)}</g>`;
+  const k2 = ease((t - WORD.dost2) / 0.3), pl = 1 + 0.05 * Math.max(0, Math.sin((t - WORD.dost2) * 5.5)) * (t > WORD.dost2 + 0.5 ? 1 : 0);
+  o += `<g opacity="${k2}" transform="translate(540 1330) scale(${(0.85 + 0.15 * backOut((t - WORD.dost2) / 0.45)) * pl})"><rect x="-370" y="-66" width="740" height="132" rx="30" fill="#2f6bff" stroke="#000" stroke-width="7"/>${A(-24, 26, '1 DOST KO BHEJIYE', 62, '#fff')}<path d="M300 -26 L346 0 L300 26Z" fill="#fff"/></g>`;
   o += '</g>';
   if (u < 0.125) o += `<rect width="${W}" height="${H}" fill="#2a1a10" opacity="${0.5 * (1 - u / 0.125)}"/>`;
   return o + `<rect width="${W}" height="${H}" fill="url(#vig)" opacity="0.4"/>`;
 }
 function shotFollow(t) { // reason to follow, inside the safe area; planet glides, slow push, FOLLOW pulses, light sweeps
-  const u = t - 39.8, hv = hover(t, 0.6), k = backOut(u / 0.45), push = 1 + 0.03 * ease(u / 3.2), pl = 1 + 0.055 * Math.max(0, Math.sin(u * 5.2));
+  const u = t - 40.5, hv = hover(t, 0.6), k = backOut(u / 0.45), push = 1 + 0.03 * ease(u / 3.2), pl = 1 + 0.055 * Math.max(0, Math.sin(u * 5.2));
   let o = `<defs>${R.sunrise(1)}</defs><rect width="${W}" height="${H}" fill="url(#sr)"/>`;
   o += `<g transform="translate(540 960) scale(${push}) translate(-540 -960)"><g transform="translate(${hv.x * 0.4} ${hv.y * 0.4 - 60})">${R.orbit(0.2 + 0.5 * clamp(u / 3.2), 0.12, 1, '', '', t)}</g>`;
   o += `<g opacity="${clamp(u / 0.25)}" transform="translate(540 1000) scale(${0.7 + 0.3 * k}) rotate(-3)">`;
@@ -111,14 +127,14 @@ function shotFollow(t) { // reason to follow, inside the safe area; planet glide
   return o + `<rect width="${W}" height="${H}" fill="url(#vig)" opacity="0.4"/>`;
 }
 function sticker(t) { // CTA sticker from ~18 s until the CTA card takes over
-  const k = ease((t - 18.0) / 0.3) * (1 - ease((t - 32.4) / 0.2)), bob = 4 * Math.sin(t * 3);
+  const k = ease((t - 18.0) / 0.3) * (1 - ease((t - 25.1) / 0.2)), bob = 4 * Math.sin(t * 3); // save ask until the remedies start
   if (k <= 0) return '';
-  return `<g opacity="${k}" transform="translate(540 ${1420 + bob}) scale(${0.9 + 0.1 * k})"><rect x="-360" y="-44" width="720" height="88" rx="44" fill="#1f7a3a" stroke="#000" stroke-width="5"/>${A(0, 18, 'MARGI SHANI UPAAY · LINK PAR CLICK', 44, '#fff')}</g>`;
+  return `<g opacity="${k}" transform="translate(540 ${1420 + bob}) scale(${0.9 + 0.1 * k})"><rect x="-360" y="-44" width="720" height="88" rx="44" fill="#1f7a3a" stroke="#000" stroke-width="5"/>${A(0, 18, '4 UPAAY AAGE · SAVE KARO', 48, '#fff')}</g>`;
 }
 
 const SHOTS = [[0, 3.2, shotS1], [3.2, 10.0, shotS2], [10.0, 16.8, (t) => shotS4(t, WORD.saza - 5.3)], [16.8, 17.4, (t) => shotPause(t, 16.8)],
-  [17.4, 20.9, shotTurn], [20.9, 25.2, (t) => shotS6b(t, 20.9)], [25.2, 32.6, (t) => shotS7(t, WORD.hanuman - 5.6)], [32.6, 39.8, shotCTA], [39.8, 43.0, shotFollow]];
-const DUR = +(process.env.DUR || 43);
+  [17.4, 20.9, shotTurn], [20.9, 25.2, (t) => shotS6b(t, 20.9)], [25.2, 33.4, shotRemedy1], [33.4, 40.5, shotRemedy2], [40.5, 43.5, shotFollow]];
+const DUR = +(process.env.DUR || 43.5);
 function svg(t) {
   const s = SHOTS.find(([a, b]) => t >= a && t < b) || SHOTS[SHOTS.length - 1];
   const body = s[2](t) + sticker(t);

@@ -288,7 +288,7 @@ function bigCard(lines, sub, k, col = '#b3122a', icon = '') { // a do-this card 
   if (sub) g += T(420, 300, sub, sub.length > 20 ? 42 : 48, col, `stroke="#fff6e4" stroke-width="2" paint-order="stroke"`);
   return g + icon + '</g>';
 }
-function shotS7(t, t0) { // 40.4-48.8: he picks up the phone and sends one follow-up; only that card's bar starts moving; do-this cards
+function shotS7(t, t0, noCards = false) { // 40.4-48.8: he picks up the phone and sends one follow-up; only that card's bar starts moving; do-this cards
   const u = t - t0, look = 1;
   const sent = ease((u - 1.4) / 0.4);
   const phone = `<g transform="translate(70 130) rotate(-10)"><rect x="-74" y="-126" width="148" height="244" rx="18" fill="#111" stroke="${INK}" stroke-width="5"/><rect x="-64" y="-112" width="128" height="212" fill="#e9edf3"/><rect x="-64" y="-112" width="128" height="38" fill="#3d5a80"/>` +
@@ -301,8 +301,8 @@ function shotS7(t, t0) { // 40.4-48.8: he picks up the phone and sends one follo
   if (mini > 0) o += `<g opacity="${mini}"><g transform="translate(540 420) scale(0.36) translate(-450 -350)">${CARDS.card(0, { stamp: 1 })}</g>`;
   o += `<g transform="translate(360 570)"><rect width="360" height="30" rx="15" fill="#2a2e36" stroke="${INK}" stroke-width="4"/><rect x="4" y="4" width="${352 * prog}" height="22" rx="11" fill="#3db86a"/>${T(180, 72, u > 1.8 ? 'FOLLOW-UP BHEJA ✓' : '', 32, '#fff6e4', `stroke="${INK}" stroke-width="6" paint-order="stroke"`)}</g>`;
   if (mini > 0) o += '</g>';
-  if (u > 2.7 && u < 5.6) o += bigCard(['DO THIS', '1 RUKA KAAM'], 'EK KADAM PHIR SE', ease((u - 2.8) / 0.35));
-  if (u > 5.5) o += bigCard(['SHANIVAAR 12 DEC', 'HANUMAN CHALISA'], 'kisi mehnatkash ko THANK YOU', ease((u - 5.6) / 0.35), '#c46a12', `<g transform="translate(760 40)"><path d="M0 -20 Q14 0 0 20 Q-14 0 0 -20Z" fill="#ffcf4a"/></g>`);
+  if (!noCards && u > 2.7 && u < 5.6) o += bigCard(['DO THIS', '1 RUKA KAAM'], 'EK KADAM PHIR SE', ease((u - 2.8) / 0.35));
+  if (!noCards && u > 5.5) o += bigCard(['SHANIVAAR 12 DEC', 'HANUMAN CHALISA'], 'kisi mehnatkash ko THANK YOU', ease((u - 5.6) / 0.35), '#c46a12', `<g transform="translate(760 40)"><path d="M0 -20 Q14 0 0 20 Q-14 0 0 -20Z" fill="#ffcf4a"/></g>`);
   return o + `<rect width="${W}" height="${H}" fill="url(#vig)" opacity="0.6"/>`;
 }
 function shotS8(t, t0) { // 48.3-59: CTA. The planet glides forward through the whole shot; slow push-in; light sweeps the card; "1 dost" pops on "dost"
