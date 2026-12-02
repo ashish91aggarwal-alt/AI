@@ -18,5 +18,10 @@ K1 carried from v1; K2-K6 regenerated. Independent review: only K3 passes. K3 is
 - Must-fix: re-render K1-K2 on K3's framing; K4 peepal heart leaves + A's root plate lifting out; K5 torn hole with root stubs + full-length fallen A; K6 thin sapling trunk (no buttress), lota at K5 offset; one lota material everywhere (K3 gold).
 - Nice: remove embedded lumps in dry soil; faint dry/wet tint already in K2; K3-K6 are 982x1602, centre-crop to 901x1602 (K5 shift ~10 px right).
 
-## frames/v3
-Re-render anchored on v2 K3, in progress.
+## frames/v3 (2 Dec, zip sha256 c7721869...)
+Review: K1, K2, K3 PASS. K4 FAIL (A leans right toward B, wind contradicts itself; lota drifts to ~89%), K5 FAIL (fallen A half size, bush crown, root ball beside the hole), K6 FAIL (lota ~1.7x too big for sapling).
+Edit-stage fixes: ground line creep K3-K5 ~1.5% (align in edit); K1-K2 crop 892 wide, K3-K6 crop 901 wide; soft dark gradient behind K6 end text.
+Nice: faint dry tint under A in K2; smooth clods in K3 dry soil; K6 smaller root spread, same skyline.
+
+## frames/v4
+K4-K6 redo, in progress.
