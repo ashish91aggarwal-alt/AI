@@ -11,12 +11,15 @@ The deliverable is only the high-definition images (plus a caption per language)
 
 All times are IST. Talk to the owner in simple, short text.
 
-## 0. Getting the kit into the session
+## 0. Getting the latest kit (every run)
 
-Everything needed is inside this skill's own folder (the "Base directory for this skill" shown when the skill loads): setup.sh, renderer/, tools/, sample/. At the start of every run:
-1. `rm -rf ~/tt-kit && cp -r "<skill base directory>" ~/tt-kit` (copy the files exactly; do not retype or "improve" them).
-2. `cd ~/tt-kit && bash setup.sh` → must print "setup ok". It needs network access for pip and npm (pyswisseph, playwright, Pillow and the free Google fonts). If network is off, tell the owner to turn on network access for code execution in her Claude settings.
-3. All commands below run from ~/tt-kit.
+The code and this skill's latest instructions live in git: repo `ashish91aggarwal-alt/AI`, branch `main`, folder `tarot-talk/horoscope/weekly-carousel/`. Always use that, never an old copy. At the start of every run:
+1. Get the latest code:
+   `rm -rf ~/tt-ai ~/tt-kit && git clone --depth 1 --filter=blob:none --sparse https://github.com/ashish91aggarwal-alt/AI ~/tt-ai && git -C ~/tt-ai sparse-checkout set tarot-talk/horoscope/weekly-carousel && cp -r ~/tt-ai/tarot-talk/horoscope/weekly-carousel ~/tt-kit`
+   (If the repo is private, the session needs GitHub access to it; if the clone fails, tell the owner and stop. Use the copy bundled in this skill's own folder only if the owner says so.)
+2. Read `~/tt-kit/SKILL.md`. If it differs from the instructions you loaded, follow the git version; it is the latest.
+3. `cd ~/tt-kit && bash setup.sh` → must print "setup ok". It needs network access for git, pip and npm. If network is off, tell the owner to turn on network access for code execution in Claude settings.
+4. All commands below run from ~/tt-kit. Say the git commit you used (`git -C ~/tt-ai log -1 --format=%h`) in the delivery message.
 
 ## 1. Schedule
 
