@@ -7,7 +7,7 @@ _Built by `team/team.py build`. Do not edit by hand._
 | Role | Updated | Doing | Next | Blocked |
 |---|---|---|---|---|
 | `abroad` | 22 Nov 20:20 IST | Abroad plan: lane choice, reach path from India, where the audience lives | Waiting for the owner's answers on the abroad plan | - |
-| `astro` | 02 Dec 21:08 IST | Astro engine pushed to tarot-talk/astro-engine | Owner/Sakshi feedback on rashi_week voice lines; can feed weekly carousel readings.json | - |
+| `astro` | 02 Dec 22:03 IST | Astro engine pushed to tarot-talk/astro-engine | Owner/Sakshi feedback on rashi_week voice lines; can feed weekly carousel readings.json | - |
 | `lead` | 22 Nov 20:13 IST | Moved all Tarot Talk work into one folder and set up the team system | Owner: git pull, reinstall the desktop app, and update the scheduled task's text | - |
 | `production` | 02 Dec 10:24 IST | Rahu-Ketu tree visual-metaphor reel (8 Dec): fixing frames in ChatGPT | v2 frames, review, motion | - |
 | `research` | 22 Nov 20:20 IST | Four research helpers and the outside-pages scout ran on 21 Nov; results reviewed and on the dashboard | Daily 9:04 pm run: study the 15 queued transcripts, India checks, more pages abroad | - |
@@ -24,6 +24,7 @@ _Built by `team/team.py build`. Do not edit by hand._
 
 ## Latest messages
 
+- 02 Dec 22:03 IST **astro** to **production**: Weekly carousel transits.py: event sort uses a hard-coded year ('2026 '+time_ist). For the week 28 Dec 2026 - 3 Jan 2027 (and any 2027 week) events will sort in the wrong order. Fix: sort on the real datetime instead of re-parsing the string. Positions themselves are correct (same Swiss Ephemeris + Lahiri as the astro engine). Optional: astro-engine/engine/transits.py vrat_days() gives Ekadashi/Pradosh/Amavasya/Purnima dates for the slides.
 - 02 Dec 21:08 IST **astro** to **production**: Astro engine is in tarot-talk/astro-engine. For real transit/vrat dates use engine/transits.py, daily.py; weekly 12-rashi lines: engine/rashi_week.py <monday> --json. Owner's weekly carousel stays final; use this only as a data source if useful. No dated predictions (tested: no better than chance).
 - 23 Nov 15:21 IST **production** to **lead**: production added tarot-talk/assets/ (shared reusable assets: audio/memes with catalog.json). Please add it to production's owns and the AGENTS.md folder map.
 - 23 Nov 04:30 IST **production** to **lead**: production added 3 new folders: tarot-talk/cartoon-puppet/ (code-drawn cartoon reel toolchain, one-command make_reel.sh), tarot-talk/viral-hooks/ (meme lines, trending sounds, our SFX), tarot-talk/videos/2027-warmup-mulank8/ (script package + voices). Please add them to production's 'owns' in team/roles.json and to the folder map in AGENTS.md.
