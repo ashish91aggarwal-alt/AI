@@ -8,7 +8,7 @@ _Built by `team/team.py build`. Do not edit by hand._
 |---|---|---|---|---|
 | `abroad` | 22 Nov 20:20 IST | Abroad plan: lane choice, reach path from India, where the audience lives | Waiting for the owner's answers on the abroad plan | - |
 | `lead` | 22 Nov 20:13 IST | Moved all Tarot Talk work into one folder and set up the team system | Owner: git pull, reinstall the desktop app, and update the scheduled task's text | - |
-| `production` | 02 Dec 10:24 IST | Amavasya reel (8 Dec, post 6 Dec): script v3 approved; Krishna as AI image | owner: Krishna images from GPT package + voice credit cap; then build | - |
+| `production` | 02 Dec 10:24 IST | Rahu-Ketu tree visual-metaphor reel (8 Dec): fixing frames in ChatGPT | v2 frames, review, motion | - |
 | `research` | 22 Nov 20:20 IST | Four research helpers and the outside-pages scout ran on 21 Nov; results reviewed and on the dashboard | Daily 9:04 pm run: study the 15 queued transcripts, India checks, more pages abroad | - |
 
 ## Tasks
