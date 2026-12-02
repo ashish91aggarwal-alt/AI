@@ -1,0 +1,94 @@
+<!doctype html><html><head><meta charset="utf-8">
+<script src="node_modules/p5/lib/p5.min.js"></script>
+<script src="node_modules/p5.brush/dist/p5.brush.js"></script>
+<style>body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<script>
+// p5.brush v2 test: high contrast, high definition (painted at 2x), lively colour.
+// Amavasya night in a family aangan: dark moon with a gold ring, elders' photos, the door ajar, the diya on the step.
+const W = 1080, H = 1920;
+const SEED = +(new URLSearchParams(location.search).get('seed') || 11);
+const T = +(new URLSearchParams(location.search).get('t') || 0);
+function cm(pts, n = 8, closed = true) { // smooth a polygon (catmull-rom)
+  const o = [], N = pts.length, S = closed ? N : N - 1, P = i => closed ? pts[(i + N) % N] : pts[Math.max(0, Math.min(N - 1, i))];
+  for (let s = 0; s < S; s++) { const a = P(s - 1), b = P(s), c = P(s + 1), d = P(s + 2);
+    for (let k = 0; k < n; k++) { const t = k / n, t2 = t * t, t3 = t2 * t; o.push([0, 1].map(j => .5 * (2 * b[j] + (-a[j] + c[j]) * t + (2 * a[j] - 5 * b[j] + 4 * c[j] - d[j]) * t2 + (-a[j] + 3 * b[j] - 3 * c[j] + d[j]) * t3))); } }
+  if (!closed) o.push(pts[N - 1]); return o; }
+const rect = (x, y, w, h) => [[x, y], [x + w, y], [x + w, y + h], [x, y + h]];
+const circ = (cx, cy, r, n = 32, ry = r) => [...Array(n)].map((_, i) => [cx + Math.cos(i / n * 6.283) * r, cy + Math.sin(i / n * 6.283) * ry]);
+function shp(pts) { brush.beginShape(); pts.forEach(p => brush.vertex(p[0], p[1])); brush.endShape(CLOSE); }
+// paint: watercolour fill passes (texture + bleed), value set by repeating passes
+function paint(col, pts, { op = 220, bleed = .12, tex = [.6, .4], passes = 2 } = {}) { brush.noStroke(); brush.noHatch(); for (let i = 0; i < passes; i++) { brush.fill(col, op); brush.fillBleed(bleed, 'out'); brush.fillTexture(tex[0], tex[1]); shp(pts); } brush.noFill(); }
+function flat(col, pts, op = 255) { brush.noStroke(); brush.noFill(); brush.noHatch(); brush.wash(col, op); shp(pts); brush.noWash(); }
+// ink: a firm, thick outline (never hairline)
+function ink(pts, w = 3, col = '#140a06', closed = true, name = 'rotring') { brush.noFill(); brush.noHatch(); brush.set(name, col, w); brush.beginShape(); pts.forEach(p => brush.vertex(p[0], p[1])); brush.endShape(closed ? CLOSE : undefined); }
+function hatch(col, pts, d = 7, ang = 35, w = 1) { brush.noStroke(); brush.noFill(); brush.set('2H', col, w); brush.hatch(d, ang, { rand: .1, continuous: true }); shp(pts); brush.noHatch(); }
+
+function setup() {
+  createCanvas(W, H, WEBGL); pixelDensity(2); randomSeed(SEED); noiseSeed(SEED); angleMode(DEGREES);
+  translate(-W / 2, -H / 2);
+  brush.scaleBrushes(2.4);
+  background('#0a0b22');
+  // ---- sky: deep indigo, almost black at the top; stars with a few bright ones
+  flat('#0a0b22', rect(-20, -20, W + 40, 820));
+  paint('#1c2370', [[-40, 260], [W + 40, 200], [W + 40, 820], [-40, 820]], { op: 160, bleed: .2, passes: 2 });
+  paint('#3a2a86', [[-40, 560], [W + 40, 520], [W + 40, 820], [-40, 820]], { op: 140, bleed: .25, passes: 2 });
+  for (let i = 0; i < 140; i++) { const x = random(W), y = random(30, 700), r = random() < .12 ? random(3, 5) : random(1, 2.4); flat('#fff4d6', circ(x, y, r, 10)); }
+  // ---- Amavasya: the moon is dark; a thick gold ring and an amber corona mark it
+  paint('#5a2a3a', circ(760, 330, 236, 48), { op: 120, passes: 1, bleed: .3 }); paint('#b5521e', circ(760, 330, 210, 48), { op: 160, passes: 1, bleed: .25 }); flat('#f08a2a', circ(760, 330, 186, 48));
+  paint('#070820', circ(760, 330, 168, 40), { op: 255, bleed: .02, passes: 3, tex: [.3, .5] });
+  ink(circ(760, 330, 172, 60), 6, '#ffd37a');
+  ink(circ(760, 330, 190, 60), 1.6, '#ffe7b0');
+  // ---- far hills (cool, layered)
+  paint('#151448', cm([[-40, 760], [150, 680], [330, 720], [520, 650], [700, 700], [900, 640], [1120, 690], [1120, 860], [-40, 860]]), { op: 240, passes: 3 });
+  // ---- wall: warm ochre lit from the diya below, cooling to indigo at the top
+  flat('#4a1e10', rect(-20, 800, W + 40, 800));
+  const pool = ['#5e2612', '#74301a', '#8c3c1c', '#a64a20', '#bf5c24', '#d4722a', '#e48a34', '#f0a444', '#f8bc58'];
+  pool.forEach((c, i) => { const k = 1 - i / pool.length; paint(c, circ(700, 1640, 120 + 760 * k, 56, 90 + 560 * k), { op: 150, passes: 1, bleed: .32, tex: [.7, .5] }); });
+  paint('#2a2464', [[-40, 800], [W + 40, 800], [W + 40, 1010], [-40, 1080]], { op: 200, passes: 3, bleed: .25 });
+  hatch('#7a3a1a', [[-20, 800], [W + 20, 800], [W + 20, 980], [-20, 1040]], 9, 30, 1.2);
+  flat('#5a2a14', rect(-20, 780, W + 40, 36)); ink([[-20, 816], [W + 20, 816]], 4, '#140a06', false);
+  // ---- door (left), leaves swung open, the room inside glowing
+  const dx = 40, dy = 1010, dw = 320, dh = 590;
+  const arch = cm([[dx, dy + dh], [dx, dy + 110], [dx + 40, dy + 30], [dx + dw / 2, dy - 10], [dx + dw - 40, dy + 30], [dx + dw, dy + 110], [dx + dw, dy + dh]], 6, false);
+  flat('#3a1a0c', arch.concat([[dx + dw + 26, dy + dh]]).map(([x, y]) => [x + (x - dx - dw / 2) * .08, y - 18]));
+  flat('#f0a040', arch); paint('#ffd27a', [[dx + 60, dy + dh], [dx + 120, dy + 160], [dx + 200, dy + 160], [dx + 260, dy + dh]], { op: 200, passes: 2 });
+  const leafL = [[dx, dy + dh], [dx, dy + 110], [dx + 70, dy + 50], [dx + 70, dy + dh]], leafR = [[dx + dw, dy + dh], [dx + dw, dy + 110], [dx + dw - 70, dy + 50], [dx + dw - 70, dy + dh]];
+  for (const lf of [leafL, leafR]) { flat('#7a3414', lf); hatch('#2a1006', lf, 6, 90, 1.2); ink(lf, 3.5); }
+  ink(arch, 4, '#140a06', false);
+  // toran: mango leaves and marigolds
+  for (let i = 0; i < 13; i++) { const u = i / 12, tx = dx - 30 + u * (dw + 60), ty = dy - 50 + Math.sin(u * Math.PI) * 34;
+    if (i % 2) { flat('#ff8a00', circ(tx, ty + 10, 14, 14)); flat('#ffd23a', circ(tx - 3, ty + 7, 6, 10)); }
+    else { const lf = cm([[tx, ty], [tx - 15, ty + 34], [tx, ty + 70], [tx + 15, ty + 34]], 6); flat('#2f8a2a', lf); ink(lf, 1.6, '#0f2a0c'); } }
+  ink(cm([[dx - 40, dy - 56], [dx + dw / 2, dy - 18], [dx + dw + 40, dy - 56]], 8, false), 2, '#3a1a0c', false);
+  // ---- three framed photos of the elders, garlanded and glowing warm
+  const frames = [[430, 930, 160, 200, 'dadi'], [640, 890, 180, 230, 'pagdi'], [870, 930, 160, 200, 'dada']];
+  for (const [x, y, w, h, kind] of frames) {
+    flat('#4a2010', rect(x - 18, y - 18, w + 36, h + 36)); ink(rect(x - 18, y - 18, w + 36, h + 36), 4);
+    flat('#f7c46a', rect(x, y, w, h)); paint('#ffe3a0', rect(x + 10, y + 10, w - 20, h * .5), { op: 160, passes: 1 });
+    const cx = x + w / 2, by = y + h;
+    const sil = kind === 'dadi' ? cm([[cx - w * .4, by], [cx - w * .32, by - h * .4], [cx - w * .24, by - h * .66], [cx, by - h * .84], [cx + w * .24, by - h * .66], [cx + w * .32, by - h * .4], [cx + w * .4, by]], 6)
+      : cm([[cx - w * .42, by], [cx - w * .3, by - h * .34], [cx - w * .12, by - h * .42], [cx - w * .17, by - h * .62], [cx, by - h * .76], [cx + w * .17, by - h * .62], [cx + w * .12, by - h * .42], [cx + w * .3, by - h * .34], [cx + w * .42, by]], 6);
+    flat('#4a2a1a', sil); if (kind === 'pagdi') { const pg = cm([[cx - w * .2, by - h * .66], [cx - w * .16, by - h * .84], [cx + w * .16, by - h * .84], [cx + w * .22, by - h * .66]], 6); flat('#d01a1a', pg); ink(pg, 2); }
+    ink(rect(x, y, w, h), 2.4, '#5a2a10');
+    for (let i = 0; i < 13; i++) { const u = i / 12, gx = x - 10 + u * (w + 20), gy = y - 6 + Math.sin(u * Math.PI) * h * .24; flat(i % 2 ? '#ff8a00' : '#ffc400', circ(gx, gy, 12, 12)); flat('#fff0a0', circ(gx - 3, gy - 3, 3.5, 8)); }
+  }
+  // ---- floor (deep terracotta), the step edge lit
+  flat('#5a2412', rect(-20, 1600, W + 40, 340));
+  paint('#8a3a1c', [[-40, 1600], [W + 40, 1600], [W + 40, 1700], [-40, 1680]], { op: 200, passes: 2 });
+  flat('#e0904a', rect(-20, 1594, W + 40, 14)); ink([[-20, 1608], [W + 20, 1608]], 3.5, '#140a06', false);
+  // rangoli: petals round the diya
+  for (let i = 0; i < 10; i++) { const a = i * 36, r1 = 150; const px = 560 + Math.cos(a * Math.PI / 180) * r1, py = 1780 + Math.sin(a * Math.PI / 180) * r1 * .32;
+    const pet = circ(px, py, 40, 18, 14); flat(i % 2 ? '#ff3a2a' : '#ffb21c', pet); }
+  flat('#f4f0e6', circ(560, 1780, 96, 32, 30)); flat('#1e5ad8', circ(560, 1780, 70, 32, 22));
+  // ---- the diya (big, front, on the rangoli) and its flame
+  const bx = 560, by2 = 1770;
+  const bowl = cm([[bx - 120, by2 - 30], [bx - 96, by2 + 30], [bx, by2 + 46], [bx + 104, by2 + 24], [bx + 170, by2 - 30], [bx + 110, by2 - 40], [bx, by2 - 46], [bx - 110, by2 - 42]], 6);
+  flat('#b8481e', bowl); paint('#e06a2a', bowl.map(([x, y]) => [x, y - 6]).slice(0, 30), { op: 140, passes: 1 }); hatch('#5a1a08', bowl.filter(p => p[1] > by2), 6, 0, 1); ink(bowl, 4);
+  flat('#ffc23a', circ(bx, by2 - 36, 96, 32, 14)); ink(circ(bx, by2 - 36, 96, 32, 14), 2.4, '#5a1a08');
+  const fl = .5 * Math.sin(T * 9) + .3 * Math.sin(T * 13.7), fx = bx + 150, fy = by2 - 46, fh = 130 * (1 + .07 * fl), lean = 8 * Math.sin(T * 2.3);
+  const flameO = cm([[fx, fy], [fx - 32, fy - fh * .3], [fx - 20, fy - fh * .7], [fx + lean, fy - fh], [fx + 20, fy - fh * .7], [fx + 32, fy - fh * .3]], 8);
+  const flameI = cm([[fx, fy - 6], [fx - 14, fy - fh * .28], [fx - 8, fy - fh * .56], [fx + lean * .6, fy - fh * .66], [fx + 8, fy - fh * .56], [fx + 14, fy - fh * .28]], 8);
+  flat('#ff7a14', flameO); flat('#ffd23a', cm(flameO.map(([x, y]) => [fx + (x - fx) * .78, fy + (y - fy) * .86]), 1)); flat('#fffbe6', flameI);
+  window.done = true;
+}
+</script></body></html>
