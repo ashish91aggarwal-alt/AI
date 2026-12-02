@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T15:38:45Z",
+ "built": "2026-12-02T16:33:24Z",
  "roles": {
   "lead": {
    "about": "Plans and decides for Tarot Talk: priorities, which ideas get made, strategy funnel, owner questions, and the dashboard and desktop app code.",
@@ -68,7 +68,7 @@
    "doing": "Astro engine pushed to tarot-talk/astro-engine",
    "next": "Owner/Sakshi feedback on rashi_week voice lines; can feed weekly carousel readings.json",
    "blocked": "",
-   "updated_at": "2026-12-02T15:38:43Z",
+   "updated_at": "2026-12-02T16:33:24Z",
    "compactions": 0,
    "session": {
     "link": null,
@@ -175,6 +175,12 @@
   }
  ],
  "messages": [
+  {
+   "to": "production",
+   "text": "Weekly carousel transits.py: event sort uses a hard-coded year ('2026 '+time_ist). For the week 28 Dec 2026 - 3 Jan 2027 (and any 2027 week) events will sort in the wrong order. Fix: sort on the real datetime instead of re-parsing the string. Positions themselves are correct (same Swiss Ephemeris + Lahiri as the astro engine). Optional: astro-engine/engine/transits.py vrat_days() gives Ekadashi/Pradosh/Amavasya/Purnima dates for the slides.",
+   "at": "2026-12-02T16:33:24Z",
+   "from": "astro"
+  },
   {
    "to": "production",
    "text": "Astro engine is in tarot-talk/astro-engine. For real transit/vrat dates use engine/transits.py, daily.py; weekly 12-rashi lines: engine/rashi_week.py <monday> --json. Owner's weekly carousel stays final; use this only as a data source if useful. No dated predictions (tested: no better than chance).",
