@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T15:38:40Z",
+ "built": "2026-12-02T15:38:43Z",
  "roles": {
   "lead": {
    "about": "Plans and decides for Tarot Talk: priorities, which ideas get made, strategy funnel, owner questions, and the dashboard and desktop app code.",
@@ -68,7 +68,7 @@
    "doing": "Astro engine pushed to tarot-talk/astro-engine",
    "next": "Owner/Sakshi feedback on rashi_week voice lines; can feed weekly carousel readings.json",
    "blocked": "",
-   "updated_at": "2026-12-02T15:38:40Z",
+   "updated_at": "2026-12-02T15:38:43Z",
    "compactions": 0,
    "session": {
     "link": null,
@@ -175,6 +175,12 @@
   }
  ],
  "messages": [
+  {
+   "to": "production",
+   "text": "Astro engine is in tarot-talk/astro-engine. For real transit/vrat dates use engine/transits.py, daily.py; weekly 12-rashi lines: engine/rashi_week.py <monday> --json. Owner's weekly carousel stays final; use this only as a data source if useful. No dated predictions (tested: no better than chance).",
+   "at": "2026-12-02T15:38:43Z",
+   "from": "astro"
+  },
   {
    "to": "lead",
    "text": "production added tarot-talk/assets/ (shared reusable assets: audio/memes with catalog.json). Please add it to production's owns and the AGENTS.md folder map.",
