@@ -1,0 +1,138 @@
+{
+ "job_start/logreg": {
+  "age only": {
+   "percentile": 54.29,
+   "auc": 0.5102,
+   "events": 2737
+  },
+  "age + real chart": {
+   "percentile": 50.07,
+   "auc": 0.4993,
+   "events": 2737
+  },
+  "age + random time": {
+   "percentile": 50.89,
+   "auc": 0.5071,
+   "events": 2737
+  }
+ },
+ "job_start/gbm": {
+  "age only": {
+   "percentile": 53.65,
+   "auc": 0.5376,
+   "events": 2737
+  },
+  "age + real chart": {
+   "percentile": 52.76,
+   "auc": 0.5299,
+   "events": 2737
+  },
+  "age + random time": {
+   "percentile": 52.04,
+   "auc": 0.5183,
+   "events": 2737
+  }
+ },
+ "child_birth/logreg": {
+  "age only": {
+   "percentile": 56.95,
+   "auc": 0.5282,
+   "events": 993
+  },
+  "age + real chart": {
+   "percentile": 52.17,
+   "auc": 0.5172,
+   "events": 993
+  },
+  "age + random time": {
+   "percentile": 51.23,
+   "auc": 0.5156,
+   "events": 993
+  }
+ },
+ "child_birth/gbm": {
+  "age only": {
+   "percentile": 53.8,
+   "auc": 0.5305,
+   "events": 993
+  },
+  "age + real chart": {
+   "percentile": 51.8,
+   "auc": 0.5203,
+   "events": 993
+  },
+  "age + random time": {
+   "percentile": 52.38,
+   "auc": 0.5199,
+   "events": 993
+  }
+ },
+ "promotion/logreg": {
+  "age only": {
+   "percentile": 53.94,
+   "auc": 0.5117,
+   "events": 836
+  },
+  "age + real chart": {
+   "percentile": 50.37,
+   "auc": 0.5041,
+   "events": 836
+  },
+  "age + random time": {
+   "percentile": 49.19,
+   "auc": 0.4918,
+   "events": 836
+  }
+ },
+ "promotion/gbm": {
+  "age only": {
+   "percentile": 50.97,
+   "auc": 0.5038,
+   "events": 836
+  },
+  "age + real chart": {
+   "percentile": 49.15,
+   "auc": 0.4934,
+   "events": 836
+  },
+  "age + random time": {
+   "percentile": 50.46,
+   "auc": 0.4987,
+   "events": 836
+  }
+ },
+ "marriage/logreg": {
+  "age only": {
+   "percentile": 54.55,
+   "auc": 0.5235,
+   "events": 259
+  },
+  "age + real chart": {
+   "percentile": 50.71,
+   "auc": 0.515,
+   "events": 259
+  },
+  "age + random time": {
+   "percentile": 48.14,
+   "auc": 0.4878,
+   "events": 259
+  }
+ },
+ "marriage/gbm": {
+  "age only": {
+   "percentile": 50.81,
+   "auc": 0.5124,
+   "events": 259
+  },
+  "age + real chart": {
+   "percentile": 53.75,
+   "auc": 0.5401,
+   "events": 259
+  },
+  "age + random time": {
+   "percentile": 49.54,
+   "auc": 0.4884,
+   "events": 259
+  }
+ }
+}

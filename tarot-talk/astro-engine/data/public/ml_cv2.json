@@ -1,0 +1,104 @@
+{
+ "job_start": {
+  "age only": {
+   "percentile": 52.36,
+   "auc": 0.5244,
+   "events": 2611
+  },
+  "age + real chart": {
+   "percentile": 52.24,
+   "auc": 0.5236,
+   "events": 2611
+  },
+  "age + random time": {
+   "percentile": 52.31,
+   "auc": 0.5218,
+   "events": 2611
+  }
+ },
+ "career_end": {
+  "age only": {
+   "percentile": 55.65,
+   "auc": 0.5599,
+   "events": 2322
+  },
+  "age + real chart": {
+   "percentile": 51.34,
+   "auc": 0.5115,
+   "events": 2322
+  },
+  "age + random time": {
+   "percentile": 50.65,
+   "auc": 0.5088,
+   "events": 2322
+  }
+ },
+ "child_birth": {
+  "age only": {
+   "percentile": 54.32,
+   "auc": 0.5335,
+   "events": 995
+  },
+  "age + real chart": {
+   "percentile": 51.83,
+   "auc": 0.5237,
+   "events": 995
+  },
+  "age + random time": {
+   "percentile": 52.35,
+   "auc": 0.52,
+   "events": 995
+  }
+ },
+ "promotion": {
+  "age only": {
+   "percentile": 50.7,
+   "auc": 0.5023,
+   "events": 860
+  },
+  "age + real chart": {
+   "percentile": 49.0,
+   "auc": 0.4898,
+   "events": 860
+  },
+  "age + random time": {
+   "percentile": 51.23,
+   "auc": 0.5097,
+   "events": 860
+  }
+ },
+ "marriage": {
+  "age only": {
+   "percentile": 49.41,
+   "auc": 0.4959,
+   "events": 257
+  },
+  "age + real chart": {
+   "percentile": 49.98,
+   "auc": 0.4987,
+   "events": 257
+  },
+  "age + random time": {
+   "percentile": 50.41,
+   "auc": 0.5001,
+   "events": 257
+  }
+ },
+ "marriage_end": {
+  "age only": {
+   "percentile": 51.42,
+   "auc": 0.508,
+   "events": 154
+  },
+  "age + real chart": {
+   "percentile": 53.68,
+   "auc": 0.5385,
+   "events": 154
+  },
+  "age + random time": {
+   "percentile": 53.43,
+   "auc": 0.5245,
+   "events": 154
+  }
+ }
+}

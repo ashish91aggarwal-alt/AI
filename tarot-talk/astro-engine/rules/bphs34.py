@@ -1,0 +1,53 @@
+"""
+BPHS ch. 34 (Yoga Karakas), sl. 19-44: lagna-wise lists, taken from the
+public-domain English rendering at sanskritdocuments.org
+(horaashaastraEng34-45). Text first; our derived rules fill only gaps.
+
+A = auspicious, M = malefic, YK = yoga-karaka, K = killer (maraka),
+N = neutral, X = mixed. 'notes' keeps conditions as the text gives them.
+"""
+TABLE = {
+ "Aries":   {"verses": "34.19-22", "A": ["Jupiter", "Sun"],
+             "M": ["Saturn", "Mercury", "Venus"], "YK": [],
+             "K": ["Venus"], "N": [], "X": [],
+             "notes": "Saturn kills only when associated with Venus."},
+ "Taurus":  {"verses": "34.23-24", "A": ["Saturn", "Sun"],
+             "M": ["Jupiter", "Venus", "Moon"], "YK": ["Saturn"],
+             "K": ["Jupiter", "Moon", "Venus", "Mars"], "N": [],
+             "X": ["Mercury"], "notes": "Mercury somewhat inauspicious."},
+ "Gemini":  {"verses": "34.25-26", "A": ["Venus"],
+             "M": ["Mars", "Jupiter", "Sun"], "YK": [], "K": ["Moon"],
+             "N": [], "X": [], "notes": "Moon killer depending on association."},
+ "Cancer":  {"verses": "34.27-28", "A": ["Mars", "Jupiter", "Moon"],
+             "M": ["Venus", "Mercury"], "YK": ["Mars"],
+             "K": ["Saturn", "Sun"], "N": [], "X": [],
+             "notes": "Killers' effects depend on association."},
+ "Leo":     {"verses": "34.29-30", "A": ["Mars", "Jupiter", "Sun"],
+             "M": ["Mercury", "Venus", "Saturn"], "YK": [],
+             "K": ["Saturn", "Moon"], "N": [], "X": [], "notes": ""},
+ "Virgo":   {"verses": "34.31-32", "A": ["Mercury", "Venus"],
+             "M": ["Mars", "Jupiter", "Moon"], "YK": ["Venus"],
+             "K": ["Venus"], "N": [], "X": ["Sun"],
+             "notes": "Venus gives yoga when conjunct Mercury."},
+ "Libra":   {"verses": "34.33-34", "A": ["Saturn", "Mercury"],
+             "M": ["Jupiter", "Sun", "Mars"], "YK": ["Moon", "Mercury"],
+             "K": ["Mars", "Jupiter"], "N": ["Venus"], "X": [], "notes": ""},
+ "Scorpio": {"verses": "34.35-36", "A": ["Jupiter", "Moon"],
+             "M": ["Venus", "Mercury", "Saturn"], "YK": ["Sun", "Moon"],
+             "K": ["Venus"], "N": ["Mars"], "X": [], "notes": ""},
+ "Sagittarius": {"verses": "34.37-38", "A": ["Mars", "Sun"], "M": ["Venus"],
+             "YK": ["Sun", "Mercury"], "K": ["Saturn", "Venus"],
+             "N": ["Jupiter"], "X": [], "notes": ""},
+ "Capricorn": {"verses": "34.39-40", "A": ["Venus", "Mercury"],
+             "M": ["Mars", "Jupiter", "Moon"], "YK": ["Venus"],
+             "K": ["Mars"], "N": ["Sun"], "X": [],
+             "notes": "Saturn does not kill on its own."},
+ "Aquarius": {"verses": "34.41-42", "A": ["Venus", "Saturn"],
+             "M": ["Jupiter", "Moon", "Mars"], "YK": ["Venus"],
+             "K": ["Jupiter", "Sun", "Mars"], "N": [], "X": ["Mercury"],
+             "notes": "Mercury gives meddling effects."},
+ "Pisces":  {"verses": "34.43-44", "A": ["Mars", "Moon"],
+             "M": ["Saturn", "Venus", "Sun", "Mercury"],
+             "YK": ["Mars", "Jupiter"], "K": ["Saturn", "Mercury"],
+             "N": [], "X": [], "notes": "Mars will not kill independently."},
+}
