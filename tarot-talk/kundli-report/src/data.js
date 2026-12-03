@@ -1,5 +1,5 @@
 // ================= data.js : tables (tradition text, written for this engine) =================
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 const SIGNS = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"];
 const SIGNS_HI = ["मेष","वृषभ","मिथुन","कर्क","सिंह","कन्या","तुला","वृश्चिक","धनु","मकर","कुंभ","मीन"];
 const SIGN_LORD = ["Mars","Venus","Mercury","Moon","Sun","Mercury","Venus","Mars","Jupiter","Saturn","Saturn","Jupiter"];
@@ -149,3 +149,8 @@ const DEPTH_INFO = [null,
  {label:"Date, time and place",gives:"Lagna, full kundli with houses, yogas, life areas from lagna, Lal Kitab and Vastu notes"}];
 const SCOPES = {complete:"Complete report",general:"General",overall:"Overall",life:"Life areas",periods:"Major periods",year:"Year",month:"Month"};
 const TIER_LABEL = {calc:"Calculated",A:"Classical text",B:"Established practice",C:"Popular belief"};
+// --- reading order: what matters to the reader comes first ---
+const PLAN = {snapshot:[10,"a"],nowperiod:[20,"b"],month:[22,"b"],year:[24,"b"],life:[30,"c"],remedies:[40,"d"],signature:[50,"e"],identity:[51,"e"],numbers:[52,"e"],basics:[54,"e"],
+ chart:[61,"f"],placements:[62,"f"],strength:[63,"f"],yogas:[64,"f"],elements:[65,"f"],panchang:[66,"f"],dasha:[70,"g"],sadesati:[72,"g"],about:[90,"h"]};
+const CHAPTERS = {a:["Your snapshot","सार"],b:["Where you are now","अभी का समय"],c:["Your life areas","जीवन के क्षेत्र"],d:["What to do","उपाय"],e:["Who you are","आपकी पहचान"],
+ f:["Your chart in detail","कुंडली विवरण"],g:["Your life timeline","दशा और साढ़े साती"],h:["About this report","रिपोर्ट के बारे में"]};

@@ -62,12 +62,8 @@ function buildReport(input) {
   const moonS = depth >= 2 && c.moonCertain ? P.Moon.sign : null;
   const age = ms => Math.floor((ms - c.birthMs) / YEAR_MS);
 
-  // ---------- 0. basis ----------
   const missing = depth === 4 ? null : depth === 3 ? "Add the place of birth for lagna, houses, yogas and life areas from the lagna." : depth === 2 ? "Add the time of birth for exact Moon sign, nakshatra and dasha periods. Add the place too for the full kundli." : "Add the date of birth for signs, numbers and monthly themes.";
-  sec("basis", "all", "What this report is built on", "आधार", "calc", basisTxt, [
-    { t: "depth", level: depth, labels: ["Name", "Date", "Time", "Place"], gives: DEPTH_INFO[depth].gives, next: missing },
-    ...R.warnings.map(w => ({ t: "note", kind: "warn", x: w })),
-    depth === 2 && !c.moonCertain ? { t: "note", kind: "warn", x: "The Moon changed sign on your birth date. Your Moon sign is either " + SIGNS[c.moonAlt[0]] + " or " + SIGNS[c.moonAlt[1]] + ". Sections that need the Moon sign are held back until you add the birth time." } : null]);
+  if (depth === 2 && !c.moonCertain) R.warnings.push("The Moon changed sign on your birth date. Your Moon sign is either " + SIGNS[c.moonAlt[0]] + " or " + SIGNS[c.moonAlt[1]] + ". Parts that need the Moon sign are held back until you add the birth time.");
 
   // ---------- 1. GENERAL ----------
   if (want("general")) {
@@ -83,7 +79,7 @@ function buildReport(input) {
       rows.push(["Bhagyank (destiny number)", bhag + ", ruled by " + MULANK_PLANET[bhag]]);
     }
     if (nmC) rows.push(["Name number", nmC.number + " (Chaldean)" + (nmP && nmP.number !== nmC.number ? ", " + nmP.number + " (Pythagorean)" : "")]);
-    sec("identity", "general", "Your birth details at a glance", "जन्म परिचय", "calc", basisTxt, [{ t: "kv", rows },
+    sec("identity", "general", "Birth details", "जन्म परिचय", "calc", basisTxt, [{ t: "kv", rows },
       depth >= 2 ? { t: "note", kind: "info", x: "Vedic astrology uses the sidereal zodiac, so your Vedic Sun sign is often one sign behind the Western one." } : null]);
 
     if (depth >= 3) {
@@ -144,7 +140,7 @@ function buildReport(input) {
 
     const yg = findYogas(c);
     sec("yogas", "overall", "Yogas and patterns", "योग", "A", basisTxt, [yg.length ? { t: "cards", items: yg } : { t: "p", x: "None of the checked patterns is present in this chart. That is normal and is not a weakness." },
-      { t: "note", kind: "info", x: "Checked: Budhaditya, Gajakesari, Chandra-Mangal" + (depth === 4 ? ", the five Mahapurusha yogas, Yogakaraka, Manglik" : "") + (depth >= 3 ? ", Kaal Sarp" : "") + ". Each card shows how strong its source is." }]);
+      { t: "note", kind: "info", x: "Checked: Budhaditya, Gajakesari, Chandra-Mangal" + (depth === 4 ? ", the five Mahapurusha yogas, Yogakaraka, Manglik" : "") + (depth >= 3 ? ", Kaal Sarp" : "") + "." }]);
 
     const ec = [0, 0, 0, 0]; for (const p of PL) if (!(p === "Moon" && moonS === null)) ec[P[p].sign % 4]++; if (depth === 4) ec[c.asc.sign % 4]++;
     const top = ec.indexOf(Math.max(...ec)), ELT = ["action and confidence", "practical, steady work", "ideas and communication", "feeling and intuition"];
@@ -154,7 +150,7 @@ function buildReport(input) {
 
   // ---------- 3. LIFE AREAS ----------
   if (want("life") && depth >= 2) {
-    if (!c.ref) sec("life", "life", "Life areas", "जीवन के क्षेत्र", "A", basisTxt, [lock("time of birth", "readings for career, money, marriage, home, children and more")]);
+    if (!c.ref) sec("life", "life", "Your life areas", "जीवन के क्षेत्र", "A", basisTxt, [lock("time of birth", "readings for career, money, marriage, home, children and more")]);
     else {
       const items = LIFE_AREAS.map(([label, house, kar, tip]) => {
         const H = c.houses[house - 1], lord = H.lord, lp = P[lord]; let score = c.strength[lord].score; const bits = [];
@@ -165,7 +161,7 @@ function buildReport(input) {
         bits.push(tone === "good" ? "Tradition reads this as one of the stronger areas of your chart." : tone === "care" ? "Tradition reads this as an area that asks for patience and steady effort. It rewards discipline." : "Tradition reads this as a balanced area: good results with planning and effort.");
         return { label, tone, line: bits.join(" "), tip: "What helps: " + tip };
       });
-      sec("life", "life", "Life areas", "जीवन के क्षेत्र", "A", c.ref === "lagna" ? basisTxt : "Moon sign (birth place missing)", [{ t: "tones", items },
+      sec("life", "life", "Your life areas", "जीवन के क्षेत्र", "A", c.ref === "lagna" ? basisTxt : "Moon sign (birth place missing)", [{ t: "tones", items },
         c.ref === "moon" ? lock("place of birth", "the same reading from your lagna, which is the main classical view") : null,
         { t: "note", kind: "info", x: "The wellbeing line is about routine only. It is not medical advice." }]);
     }
@@ -174,29 +170,31 @@ function buildReport(input) {
   // ---------- 4. MAJOR PERIODS ----------
   let md = null, ad = null, ads = null;
   if (depth >= 3) { md = periodAt(c.dashas, now); if (md) { ads = subPeriods(md); ad = periodAt(ads, now); } }
+  let sade = null, sadeNow = null, dhaiyaNow = null;
+  if (moonS !== null) { sade = saturnWindows(moonS, c.birthMs, c.birthMs + 95 * YEAR_MS); sadeNow = sade.sade.find(x => now >= x.start && now <= x.end); dhaiyaNow = sade.dhaiya.find(x => now >= x.start && now <= x.end); }
+  const sadeLine = moonS === null ? null : sadeNow ? "You are in Sade Sati now (" + fmtMonth(sadeNow.start) + " to " + fmtMonth(sadeNow.end) + "). Tradition treats it as a time for discipline and steady work, not for fear." : dhaiyaNow ? "You are in a Saturn dhaiya now (" + fmtMonth(dhaiyaNow.start) + " to " + fmtMonth(dhaiyaNow.end) + "), a shorter two-and-a-half-year Saturn phase that asks for routine and patience." : "You are not in Sade Sati or dhaiya right now.";
   if (want("periods") && depth >= 2) {
+    const nb = [];
+    if (md) {
+      let x = MD_TXT[md.lord];
+      if (depth === 4) { const ruled = c.houses.filter(h => h.lord === md.lord).map(h => h.n); x += " In your chart " + md.lord + " sits in the " + ord(P[md.lord].house) + " house" + (ruled.length ? " and rules the " + ruled.map(ord).join(" and ") + (ruled.length > 1 ? " houses" : " house") : "") + ", so this period switches on: " + [P[md.lord].house].concat(ruled).filter((v, i, a) => a.indexOf(v) === i).map(h => HOUSE_KEY[h - 1]).join("; ") + "."; }
+      if (md.lord !== "Rahu" && md.lord !== "Ketu") x += " " + md.lord + " is " + strengthWord(c.strength[md.lord].score) + " in your chart.";
+      nb.push({ t: "cards", items: [{ h: "You are in " + pn(md.lord) + " mahadasha, " + fmtMonth(md.start) + " to " + fmtMonth(md.end), x },
+        ad ? { h: "Sub-period now: " + md.lord + " – " + ad.lord + ", until " + fmtDate(ad.end), x: "The sub-period adds the flavour of " + ad.lord + ": " + PL_KEY[ad.lord] + "." } : null].filter(Boolean) });
+      const nxt = c.dashas[c.dashas.indexOf(md) + 1]; if (nxt) nb.push({ t: "p", x: "Next mahadasha: " + pn(nxt.lord) + " from " + fmtMonth(nxt.start) + ". " + MD_TXT[nxt.lord] });
+    } else if (depth === 2) nb.push(lock("time of birth", "the period of life you are in now and your full dasha timeline"));
+    if (sadeLine) nb.push({ t: "p", x: sadeLine });
+    sec("nowperiod", "periods", "The period you are in", "वर्तमान दशा", "A", basisTxt, nb);
     if (depth >= 3) {
       const tl = c.dashas.filter(x => x.end > c.birthMs && age(x.start) < 100).map(x => ({ lord: x.lord, start: Math.max(x.start, c.birthMs), end: x.end, now: md === x, label: fmtMonth(Math.max(x.start, c.birthMs)) + " to " + fmtMonth(x.end), age: age(Math.max(x.start, c.birthMs)) + " to " + age(x.end) }));
       const bl = [{ t: "dasha", items: tl }];
-      if (md) {
-        let x = MD_TXT[md.lord];
-        if (depth === 4) { const ruled = c.houses.filter(h => h.lord === md.lord).map(h => h.n); x += " In your chart " + md.lord + " sits in the " + ord(P[md.lord].house) + " house" + (ruled.length ? " and rules the " + ruled.map(ord).join(" and ") + (ruled.length > 1 ? " houses" : " house") : "") + ", so this period switches on: " + [P[md.lord].house].concat(ruled).filter((v, i, a) => a.indexOf(v) === i).map(h => HOUSE_KEY[h - 1]).join("; ") + "."; }
-        if (md.lord !== "Rahu" && md.lord !== "Ketu") x += " " + md.lord + " is " + strengthWord(c.strength[md.lord].score) + " in your chart.";
-        bl.push({ t: "cards", items: [{ h: "You are in " + pn(md.lord) + " mahadasha, " + fmtMonth(md.start) + " to " + fmtMonth(md.end), tag: "A", x },
-          ad ? { h: "Current sub-period: " + md.lord + " – " + ad.lord + ", until " + fmtDate(ad.end), tag: "A", x: "The sub-period adds the flavour of " + ad.lord + ": " + PL_KEY[ad.lord] + "." } : null].filter(Boolean) });
-        bl.push({ t: "table", head: ["Sub-period (antardasha)", "From", "To"], rows: ads.map(a => [(a === ad ? "▶ " : "") + md.lord + " – " + a.lord, fmtDate(a.start), fmtDate(a.end)]) });
-        const nxt = c.dashas[c.dashas.indexOf(md) + 1]; if (nxt) bl.push({ t: "p", x: "Next mahadasha: " + pn(nxt.lord) + " from " + fmtMonth(nxt.start) + ". " + MD_TXT[nxt.lord] });
-      }
-      bl.push({ t: "note", kind: "info", x: "Vimshottari dasha is counted from the Moon's exact position at birth. A birth time that is 4 minutes off moves these dates by about two to three weeks." });
-      sec("dasha", "periods", "Major periods (Vimshottari dasha)", "महादशा", "A", basisTxt, bl);
-    } else sec("dasha", "periods", "Major periods (Vimshottari dasha)", "महादशा", "A", basisTxt, [lock("time of birth", "your mahadasha and antardasha timeline for the whole of life")]);
-    if (moonS !== null) {
-      const w = saturnWindows(moonS, c.birthMs, c.birthMs + 95 * YEAR_MS), cur = w.sade.find(x => now >= x.start && now <= x.end), curD = w.dhaiya.find(x => now >= x.start && now <= x.end);
-      sec("sadesati", "periods", "Saturn's long transits (Sade Sati)", "साढ़े साती", "B", "Moon sign", [
-        { t: "p", x: cur ? "You are in Sade Sati now (" + fmtMonth(cur.start) + " to " + fmtMonth(cur.end) + ")." : curD ? "You are in a Saturn dhaiya now (" + fmtMonth(curD.start) + " to " + fmtMonth(curD.end) + "), a shorter two-and-a-half-year Saturn phase." : "You are not in Sade Sati or dhaiya right now." },
-        { t: "table", head: ["Sade Sati window", "Your age"], rows: w.sade.map(x => [(x === cur ? "▶ " : "") + fmtMonth(x.start) + " to " + fmtMonth(x.end), age(x.start) + " to " + age(x.end)]) },
-        { t: "p", x: "Sade Sati is Saturn's seven-and-a-half-year walk over the signs around your Moon. Tradition treats it as a time of responsibility, slower pace and maturity. Many people build their careers in it. It is a time for discipline, not for fear." }]);
+      if (md) bl.push({ t: "table", head: ["Sub-periods of " + md.lord, "From", "To"], rows: ads.map(a => [(a === ad ? "Now: " : "") + md.lord + " – " + a.lord, fmtDate(a.start), fmtDate(a.end)]) });
+      bl.push({ t: "note", kind: "info", x: "Dasha is counted from the Moon's exact position at birth. A birth time that is 4 minutes off moves these dates by about two to three weeks." });
+      sec("dasha", "periods", "Mahadasha timeline", "महादशा", "A", basisTxt, bl);
     }
+    if (sade) sec("sadesati", "periods", "Sade Sati windows", "साढ़े साती", "B", "Moon sign", [
+      { t: "table", head: ["Sade Sati", "Your age"], rows: sade.sade.map(x => [(x === sadeNow ? "Now: " : "") + fmtMonth(x.start) + " to " + fmtMonth(x.end), age(x.start) + " to " + age(x.end)]) },
+      { t: "p", x: "Sade Sati is Saturn's seven-and-a-half-year walk over the signs around your Moon. Tradition treats it as a time of responsibility, slower pace and maturity. Many people build their careers in it." }]);
   }
 
   // ---------- transit helpers ----------
@@ -241,12 +239,12 @@ function buildReport(input) {
     bl.push({ t: "cards", items: [{ h: "Personal year number " + py, tag: "C", x: "By numerology, " + Y + " is a year of " + PYEAR_TXT[py] + " for you." },
       bl.strained ? { h: "Practice for the year: " + pn(bl.strained), tag: "B", x: FREE_REMEDY[bl.strained] + " Best day: " + PL_DAY[bl.strained] + "." } : null].filter(Boolean) });
     bl.push({ t: "note", kind: "info", x: "The month strip shows the faster planets (Sun, Mars, Mercury, Venus) on top of the year's base tone. Transit themes are read from the Moon sign, so everyone with your Moon sign shares them. Your dasha is the personal layer. Read both together." });
-    sec("year", "year", "Year ahead: " + Y, "वार्षिक फल", "A", refs ? (depth >= 3 ? basisTxt : "Moon sign, date of birth") : basisTxt, bl);
+    sec("year", "year", "This year: " + Y, "वार्षिक फल", "A", refs ? (depth >= 3 ? basisTxt : "Moon sign, date of birth") : basisTxt, bl);
   }
 
   // ---------- 6. MONTH ----------
   if (want("month") && depth >= 2) {
-    const Y = inp.year, M = inp.month, m0 = localToUTC(Y, M, 1, 0, 0, 5.5), m1 = localToUTC(M === 12 ? Y + 1 : Y, M === 12 ? 1 : M + 1, 1, 0, 0, 5.5), mid = (m0 + m1) / 2, bl = [];
+    const Y = inp.year, M = inp.month, m0 = localToUTC(Y, M, 1, 0, 0, 5.5), m1 = localToUTC(M === 12 ? Y + 1 : Y, M === 12 ? 1 : M + 1, 1, 0, 0, 5.5), mid = localToUTC(Y, M, 15, 12, 0, 5.5), bl = [];
     const ph = moonPhases(m0, m1), ev = skyEvents(m0, m1, ["Sun", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu"], ["Mercury", "Venus", "Mars", "Jupiter", "Saturn"]).concat(ph, eclipses(m0, m1)).sort((a, b) => a.ms - b.ms);
     let practice = null;
     if (refs) {
@@ -265,7 +263,7 @@ function buildReport(input) {
       if (Pd) bl.push({ t: "p", x: "This month runs under " + Md.lord + " – " + Ad.lord + " – " + Pd.lord + ". The shortest period, " + Pd.lord + ", colours the weeks with " + PL_KEY[Pd.lord] + "." }); } }
     bl.push({ t: "table", head: ["Sky events this month", "Date (IST)"], rows: ev.map(e => [e.text, fmtDate(e.ms, 1)]) });
     if (practice) bl.push({ t: "cards", items: [{ h: "Practice for the month: " + pn(practice), tag: "B", x: FREE_REMEDY[practice] + " Home tip: " + VASTU_TIP[practice] }] });
-    sec("month", "month", "Month: " + MONTHS_FULL[M - 1] + " " + Y, "मासिक फल", "A", refs ? (depth >= 3 ? basisTxt : "Moon sign") : basisTxt, bl);
+    sec("month", "month", "This month: " + MONTHS_FULL[M - 1] + " " + Y, "मासिक फल", "A", refs ? (depth >= 3 ? basisTxt : "Moon sign") : basisTxt, bl);
   }
 
   // ---------- 7. REMEDIES ----------
@@ -281,10 +279,34 @@ function buildReport(input) {
     sec("remedies", "all", "Simple remedies", "सरल उपाय", "B", basisTxt, bl);
   }
 
-  // ---------- 8. reliability ----------
-  sec("reliability", "all", "How reliable is this report", "विश्वसनीयता", "calc", "", [{ t: "list", items: [
+  // ---------- 8. snapshot (built last, shown first) ----------
+  if ((inp.scope === "complete" || inp.scope === "overall") && depth >= 2) {
+    const g = [];
+    if (depth === 4) g.push({ k: "Lagna", v: sg(c.asc.sign) });
+    g.push({ k: "Moon sign", v: moonS !== null ? sg(moonS) : "Needs birth time" });
+    if (c.nakCertain) g.push({ k: "Birth star", v: NAK[P.Moon.nak][0] + " (" + NAK[P.Moon.nak][1] + ")" });
+    g.push({ k: "Strongest planet", v: pn(c.support), x: PL_KEY[c.support], tone: "good" });
+    g.push({ k: "Needs care", v: pn(c.care), x: PL_KEY[c.care], tone: "care" });
+    if (md) g.push({ k: "Period now", v: md.lord + (ad ? " – " + ad.lord : ""), x: ad ? "until " + fmtDate(ad.end) : "" });
+    if (refs) {
+      const mt = toneOf(gochar(transitSigns(localToUTC(inp.year, inp.month, 15, 12, 0, 5.5)), moonS, FAST).score); let ys = 0;
+      for (let m = 0; m < 12; m++) ys += gochar(transitSigns(localToUTC(inp.year, m + 1, 15, 12, 0, 5.5)), moonS, SLOW).score;
+      const yt = toneOf(ys / 12);
+      g.push({ k: MONTHS_FULL[inp.month - 1] + " " + inp.year, v: { good: "Lighter month", mixed: "Mixed month", care: "Heavier month" }[mt], tone: mt });
+      g.push({ k: "Year " + inp.year, v: { good: "Supportive year", mixed: "Mixed year", care: "Demanding year" }[yt], tone: yt });
+    }
+    g.push({ k: "Do this first", v: FREE_REMEDY[c.care], wide: true });
+    sec("snapshot", "overall", "Your snapshot", "सार", "calc", basisTxt, [{ t: "glance", items: g },
+      { t: "p", x: (depth === 4 ? LAGNA_TXT[c.asc.sign] + " " : "") + (moonS !== null ? MOON_TXT[moonS] : "Your core drive works through " + SUN_KEY[P.Sun.sign] + ".") }]);
+  }
+  // ---------- 9. about ----------
+  sec("about", "all", "About this report", "रिपोर्ट के बारे में", "calc", "", [
+    { t: "depth", level: depth, labels: ["Name", "Date", "Time", "Place"], gives: DEPTH_INFO[depth].gives, next: missing },
+    { t: "list", items: [
     "Planet positions, lagna and dasha dates are calculated. They were checked against the Swiss Ephemeris (Lahiri ayanamsa) on 400 full test charts: every sign, house and nakshatra matched, and dasha dates agreed to within about a day.",
-    "Each section shows what it used and how strong its source is: Calculated, Classical text, Established practice or Popular belief.",
+    "Yogas, dasha and transit readings follow the classical texts. Numerology, name numbers, favourable colours and the Kaal Sarp pattern are popular beliefs.",
     "The readings are traditional interpretations for reflection and planning. They are not guaranteed predictions, and not medical, legal or financial advice."] }]);
+  for (const s of S) { s.ord = s.id === "remedies" && inp.scope !== "complete" ? 85 : PLAN[s.id][0]; s.ch = PLAN[s.id][1]; }
+  S.sort((a, b) => a.ord - b.ord); R.chapters = CHAPTERS;
   return R;
 }

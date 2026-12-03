@@ -2,7 +2,7 @@
 (function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory(require('./astronomy.js'));else root.KundliEngine=factory(root.Astronomy);})(typeof self!=='undefined'?self:this,function(A){
 "use strict";
 // ================= data.js : tables (tradition text, written for this engine) =================
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 const SIGNS = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"];
 const SIGNS_HI = ["मेष","वृषभ","मिथुन","कर्क","सिंह","कन्या","तुला","वृश्चिक","धनु","मकर","कुंभ","मीन"];
 const SIGN_LORD = ["Mars","Venus","Mercury","Moon","Sun","Mercury","Venus","Mars","Jupiter","Saturn","Saturn","Jupiter"];
@@ -152,6 +152,11 @@ const DEPTH_INFO = [null,
  {label:"Date, time and place",gives:"Lagna, full kundli with houses, yogas, life areas from lagna, Lal Kitab and Vastu notes"}];
 const SCOPES = {complete:"Complete report",general:"General",overall:"Overall",life:"Life areas",periods:"Major periods",year:"Year",month:"Month"};
 const TIER_LABEL = {calc:"Calculated",A:"Classical text",B:"Established practice",C:"Popular belief"};
+// --- reading order: what matters to the reader comes first ---
+const PLAN = {snapshot:[10,"a"],nowperiod:[20,"b"],month:[22,"b"],year:[24,"b"],life:[30,"c"],remedies:[40,"d"],signature:[50,"e"],identity:[51,"e"],numbers:[52,"e"],basics:[54,"e"],
+ chart:[61,"f"],placements:[62,"f"],strength:[63,"f"],yogas:[64,"f"],elements:[65,"f"],panchang:[66,"f"],dasha:[70,"g"],sadesati:[72,"g"],about:[90,"h"]};
+const CHAPTERS = {a:["Your snapshot","सार"],b:["Where you are now","अभी का समय"],c:["Your life areas","जीवन के क्षेत्र"],d:["What to do","उपाय"],e:["Who you are","आपकी पहचान"],
+ f:["Your chart in detail","कुंडली विवरण"],g:["Your life timeline","दशा और साढ़े साती"],h:["About this report","रिपोर्ट के बारे में"]};
 
 // ================= astro.js : chart maths (checked against Swiss Ephemeris, Lahiri) =================
 const D2R = Math.PI / 180, R2D = 180 / Math.PI, DAY = 86400000, YEAR_MS = 365.25 * DAY, IST = 5.5 * 3600000;
@@ -413,12 +418,8 @@ function buildReport(input) {
   const moonS = depth >= 2 && c.moonCertain ? P.Moon.sign : null;
   const age = ms => Math.floor((ms - c.birthMs) / YEAR_MS);
 
-  // ---------- 0. basis ----------
   const missing = depth === 4 ? null : depth === 3 ? "Add the place of birth for lagna, houses, yogas and life areas from the lagna." : depth === 2 ? "Add the time of birth for exact Moon sign, nakshatra and dasha periods. Add the place too for the full kundli." : "Add the date of birth for signs, numbers and monthly themes.";
-  sec("basis", "all", "What this report is built on", "आधार", "calc", basisTxt, [
-    { t: "depth", level: depth, labels: ["Name", "Date", "Time", "Place"], gives: DEPTH_INFO[depth].gives, next: missing },
-    ...R.warnings.map(w => ({ t: "note", kind: "warn", x: w })),
-    depth === 2 && !c.moonCertain ? { t: "note", kind: "warn", x: "The Moon changed sign on your birth date. Your Moon sign is either " + SIGNS[c.moonAlt[0]] + " or " + SIGNS[c.moonAlt[1]] + ". Sections that need the Moon sign are held back until you add the birth time." } : null]);
+  if (depth === 2 && !c.moonCertain) R.warnings.push("The Moon changed sign on your birth date. Your Moon sign is either " + SIGNS[c.moonAlt[0]] + " or " + SIGNS[c.moonAlt[1]] + ". Parts that need the Moon sign are held back until you add the birth time.");
 
   // ---------- 1. GENERAL ----------
   if (want("general")) {
@@ -434,7 +435,7 @@ function buildReport(input) {
       rows.push(["Bhagyank (destiny number)", bhag + ", ruled by " + MULANK_PLANET[bhag]]);
     }
     if (nmC) rows.push(["Name number", nmC.number + " (Chaldean)" + (nmP && nmP.number !== nmC.number ? ", " + nmP.number + " (Pythagorean)" : "")]);
-    sec("identity", "general", "Your birth details at a glance", "जन्म परिचय", "calc", basisTxt, [{ t: "kv", rows },
+    sec("identity", "general", "Birth details", "जन्म परिचय", "calc", basisTxt, [{ t: "kv", rows },
       depth >= 2 ? { t: "note", kind: "info", x: "Vedic astrology uses the sidereal zodiac, so your Vedic Sun sign is often one sign behind the Western one." } : null]);
 
     if (depth >= 3) {
@@ -495,7 +496,7 @@ function buildReport(input) {
 
     const yg = findYogas(c);
     sec("yogas", "overall", "Yogas and patterns", "योग", "A", basisTxt, [yg.length ? { t: "cards", items: yg } : { t: "p", x: "None of the checked patterns is present in this chart. That is normal and is not a weakness." },
-      { t: "note", kind: "info", x: "Checked: Budhaditya, Gajakesari, Chandra-Mangal" + (depth === 4 ? ", the five Mahapurusha yogas, Yogakaraka, Manglik" : "") + (depth >= 3 ? ", Kaal Sarp" : "") + ". Each card shows how strong its source is." }]);
+      { t: "note", kind: "info", x: "Checked: Budhaditya, Gajakesari, Chandra-Mangal" + (depth === 4 ? ", the five Mahapurusha yogas, Yogakaraka, Manglik" : "") + (depth >= 3 ? ", Kaal Sarp" : "") + "." }]);
 
     const ec = [0, 0, 0, 0]; for (const p of PL) if (!(p === "Moon" && moonS === null)) ec[P[p].sign % 4]++; if (depth === 4) ec[c.asc.sign % 4]++;
     const top = ec.indexOf(Math.max(...ec)), ELT = ["action and confidence", "practical, steady work", "ideas and communication", "feeling and intuition"];
@@ -505,7 +506,7 @@ function buildReport(input) {
 
   // ---------- 3. LIFE AREAS ----------
   if (want("life") && depth >= 2) {
-    if (!c.ref) sec("life", "life", "Life areas", "जीवन के क्षेत्र", "A", basisTxt, [lock("time of birth", "readings for career, money, marriage, home, children and more")]);
+    if (!c.ref) sec("life", "life", "Your life areas", "जीवन के क्षेत्र", "A", basisTxt, [lock("time of birth", "readings for career, money, marriage, home, children and more")]);
     else {
       const items = LIFE_AREAS.map(([label, house, kar, tip]) => {
         const H = c.houses[house - 1], lord = H.lord, lp = P[lord]; let score = c.strength[lord].score; const bits = [];
@@ -516,7 +517,7 @@ function buildReport(input) {
         bits.push(tone === "good" ? "Tradition reads this as one of the stronger areas of your chart." : tone === "care" ? "Tradition reads this as an area that asks for patience and steady effort. It rewards discipline." : "Tradition reads this as a balanced area: good results with planning and effort.");
         return { label, tone, line: bits.join(" "), tip: "What helps: " + tip };
       });
-      sec("life", "life", "Life areas", "जीवन के क्षेत्र", "A", c.ref === "lagna" ? basisTxt : "Moon sign (birth place missing)", [{ t: "tones", items },
+      sec("life", "life", "Your life areas", "जीवन के क्षेत्र", "A", c.ref === "lagna" ? basisTxt : "Moon sign (birth place missing)", [{ t: "tones", items },
         c.ref === "moon" ? lock("place of birth", "the same reading from your lagna, which is the main classical view") : null,
         { t: "note", kind: "info", x: "The wellbeing line is about routine only. It is not medical advice." }]);
     }
@@ -525,29 +526,31 @@ function buildReport(input) {
   // ---------- 4. MAJOR PERIODS ----------
   let md = null, ad = null, ads = null;
   if (depth >= 3) { md = periodAt(c.dashas, now); if (md) { ads = subPeriods(md); ad = periodAt(ads, now); } }
+  let sade = null, sadeNow = null, dhaiyaNow = null;
+  if (moonS !== null) { sade = saturnWindows(moonS, c.birthMs, c.birthMs + 95 * YEAR_MS); sadeNow = sade.sade.find(x => now >= x.start && now <= x.end); dhaiyaNow = sade.dhaiya.find(x => now >= x.start && now <= x.end); }
+  const sadeLine = moonS === null ? null : sadeNow ? "You are in Sade Sati now (" + fmtMonth(sadeNow.start) + " to " + fmtMonth(sadeNow.end) + "). Tradition treats it as a time for discipline and steady work, not for fear." : dhaiyaNow ? "You are in a Saturn dhaiya now (" + fmtMonth(dhaiyaNow.start) + " to " + fmtMonth(dhaiyaNow.end) + "), a shorter two-and-a-half-year Saturn phase that asks for routine and patience." : "You are not in Sade Sati or dhaiya right now.";
   if (want("periods") && depth >= 2) {
+    const nb = [];
+    if (md) {
+      let x = MD_TXT[md.lord];
+      if (depth === 4) { const ruled = c.houses.filter(h => h.lord === md.lord).map(h => h.n); x += " In your chart " + md.lord + " sits in the " + ord(P[md.lord].house) + " house" + (ruled.length ? " and rules the " + ruled.map(ord).join(" and ") + (ruled.length > 1 ? " houses" : " house") : "") + ", so this period switches on: " + [P[md.lord].house].concat(ruled).filter((v, i, a) => a.indexOf(v) === i).map(h => HOUSE_KEY[h - 1]).join("; ") + "."; }
+      if (md.lord !== "Rahu" && md.lord !== "Ketu") x += " " + md.lord + " is " + strengthWord(c.strength[md.lord].score) + " in your chart.";
+      nb.push({ t: "cards", items: [{ h: "You are in " + pn(md.lord) + " mahadasha, " + fmtMonth(md.start) + " to " + fmtMonth(md.end), x },
+        ad ? { h: "Sub-period now: " + md.lord + " – " + ad.lord + ", until " + fmtDate(ad.end), x: "The sub-period adds the flavour of " + ad.lord + ": " + PL_KEY[ad.lord] + "." } : null].filter(Boolean) });
+      const nxt = c.dashas[c.dashas.indexOf(md) + 1]; if (nxt) nb.push({ t: "p", x: "Next mahadasha: " + pn(nxt.lord) + " from " + fmtMonth(nxt.start) + ". " + MD_TXT[nxt.lord] });
+    } else if (depth === 2) nb.push(lock("time of birth", "the period of life you are in now and your full dasha timeline"));
+    if (sadeLine) nb.push({ t: "p", x: sadeLine });
+    sec("nowperiod", "periods", "The period you are in", "वर्तमान दशा", "A", basisTxt, nb);
     if (depth >= 3) {
       const tl = c.dashas.filter(x => x.end > c.birthMs && age(x.start) < 100).map(x => ({ lord: x.lord, start: Math.max(x.start, c.birthMs), end: x.end, now: md === x, label: fmtMonth(Math.max(x.start, c.birthMs)) + " to " + fmtMonth(x.end), age: age(Math.max(x.start, c.birthMs)) + " to " + age(x.end) }));
       const bl = [{ t: "dasha", items: tl }];
-      if (md) {
-        let x = MD_TXT[md.lord];
-        if (depth === 4) { const ruled = c.houses.filter(h => h.lord === md.lord).map(h => h.n); x += " In your chart " + md.lord + " sits in the " + ord(P[md.lord].house) + " house" + (ruled.length ? " and rules the " + ruled.map(ord).join(" and ") + (ruled.length > 1 ? " houses" : " house") : "") + ", so this period switches on: " + [P[md.lord].house].concat(ruled).filter((v, i, a) => a.indexOf(v) === i).map(h => HOUSE_KEY[h - 1]).join("; ") + "."; }
-        if (md.lord !== "Rahu" && md.lord !== "Ketu") x += " " + md.lord + " is " + strengthWord(c.strength[md.lord].score) + " in your chart.";
-        bl.push({ t: "cards", items: [{ h: "You are in " + pn(md.lord) + " mahadasha, " + fmtMonth(md.start) + " to " + fmtMonth(md.end), tag: "A", x },
-          ad ? { h: "Current sub-period: " + md.lord + " – " + ad.lord + ", until " + fmtDate(ad.end), tag: "A", x: "The sub-period adds the flavour of " + ad.lord + ": " + PL_KEY[ad.lord] + "." } : null].filter(Boolean) });
-        bl.push({ t: "table", head: ["Sub-period (antardasha)", "From", "To"], rows: ads.map(a => [(a === ad ? "▶ " : "") + md.lord + " – " + a.lord, fmtDate(a.start), fmtDate(a.end)]) });
-        const nxt = c.dashas[c.dashas.indexOf(md) + 1]; if (nxt) bl.push({ t: "p", x: "Next mahadasha: " + pn(nxt.lord) + " from " + fmtMonth(nxt.start) + ". " + MD_TXT[nxt.lord] });
-      }
-      bl.push({ t: "note", kind: "info", x: "Vimshottari dasha is counted from the Moon's exact position at birth. A birth time that is 4 minutes off moves these dates by about two to three weeks." });
-      sec("dasha", "periods", "Major periods (Vimshottari dasha)", "महादशा", "A", basisTxt, bl);
-    } else sec("dasha", "periods", "Major periods (Vimshottari dasha)", "महादशा", "A", basisTxt, [lock("time of birth", "your mahadasha and antardasha timeline for the whole of life")]);
-    if (moonS !== null) {
-      const w = saturnWindows(moonS, c.birthMs, c.birthMs + 95 * YEAR_MS), cur = w.sade.find(x => now >= x.start && now <= x.end), curD = w.dhaiya.find(x => now >= x.start && now <= x.end);
-      sec("sadesati", "periods", "Saturn's long transits (Sade Sati)", "साढ़े साती", "B", "Moon sign", [
-        { t: "p", x: cur ? "You are in Sade Sati now (" + fmtMonth(cur.start) + " to " + fmtMonth(cur.end) + ")." : curD ? "You are in a Saturn dhaiya now (" + fmtMonth(curD.start) + " to " + fmtMonth(curD.end) + "), a shorter two-and-a-half-year Saturn phase." : "You are not in Sade Sati or dhaiya right now." },
-        { t: "table", head: ["Sade Sati window", "Your age"], rows: w.sade.map(x => [(x === cur ? "▶ " : "") + fmtMonth(x.start) + " to " + fmtMonth(x.end), age(x.start) + " to " + age(x.end)]) },
-        { t: "p", x: "Sade Sati is Saturn's seven-and-a-half-year walk over the signs around your Moon. Tradition treats it as a time of responsibility, slower pace and maturity. Many people build their careers in it. It is a time for discipline, not for fear." }]);
+      if (md) bl.push({ t: "table", head: ["Sub-periods of " + md.lord, "From", "To"], rows: ads.map(a => [(a === ad ? "Now: " : "") + md.lord + " – " + a.lord, fmtDate(a.start), fmtDate(a.end)]) });
+      bl.push({ t: "note", kind: "info", x: "Dasha is counted from the Moon's exact position at birth. A birth time that is 4 minutes off moves these dates by about two to three weeks." });
+      sec("dasha", "periods", "Mahadasha timeline", "महादशा", "A", basisTxt, bl);
     }
+    if (sade) sec("sadesati", "periods", "Sade Sati windows", "साढ़े साती", "B", "Moon sign", [
+      { t: "table", head: ["Sade Sati", "Your age"], rows: sade.sade.map(x => [(x === sadeNow ? "Now: " : "") + fmtMonth(x.start) + " to " + fmtMonth(x.end), age(x.start) + " to " + age(x.end)]) },
+      { t: "p", x: "Sade Sati is Saturn's seven-and-a-half-year walk over the signs around your Moon. Tradition treats it as a time of responsibility, slower pace and maturity. Many people build their careers in it." }]);
   }
 
   // ---------- transit helpers ----------
@@ -592,12 +595,12 @@ function buildReport(input) {
     bl.push({ t: "cards", items: [{ h: "Personal year number " + py, tag: "C", x: "By numerology, " + Y + " is a year of " + PYEAR_TXT[py] + " for you." },
       bl.strained ? { h: "Practice for the year: " + pn(bl.strained), tag: "B", x: FREE_REMEDY[bl.strained] + " Best day: " + PL_DAY[bl.strained] + "." } : null].filter(Boolean) });
     bl.push({ t: "note", kind: "info", x: "The month strip shows the faster planets (Sun, Mars, Mercury, Venus) on top of the year's base tone. Transit themes are read from the Moon sign, so everyone with your Moon sign shares them. Your dasha is the personal layer. Read both together." });
-    sec("year", "year", "Year ahead: " + Y, "वार्षिक फल", "A", refs ? (depth >= 3 ? basisTxt : "Moon sign, date of birth") : basisTxt, bl);
+    sec("year", "year", "This year: " + Y, "वार्षिक फल", "A", refs ? (depth >= 3 ? basisTxt : "Moon sign, date of birth") : basisTxt, bl);
   }
 
   // ---------- 6. MONTH ----------
   if (want("month") && depth >= 2) {
-    const Y = inp.year, M = inp.month, m0 = localToUTC(Y, M, 1, 0, 0, 5.5), m1 = localToUTC(M === 12 ? Y + 1 : Y, M === 12 ? 1 : M + 1, 1, 0, 0, 5.5), mid = (m0 + m1) / 2, bl = [];
+    const Y = inp.year, M = inp.month, m0 = localToUTC(Y, M, 1, 0, 0, 5.5), m1 = localToUTC(M === 12 ? Y + 1 : Y, M === 12 ? 1 : M + 1, 1, 0, 0, 5.5), mid = localToUTC(Y, M, 15, 12, 0, 5.5), bl = [];
     const ph = moonPhases(m0, m1), ev = skyEvents(m0, m1, ["Sun", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu"], ["Mercury", "Venus", "Mars", "Jupiter", "Saturn"]).concat(ph, eclipses(m0, m1)).sort((a, b) => a.ms - b.ms);
     let practice = null;
     if (refs) {
@@ -616,7 +619,7 @@ function buildReport(input) {
       if (Pd) bl.push({ t: "p", x: "This month runs under " + Md.lord + " – " + Ad.lord + " – " + Pd.lord + ". The shortest period, " + Pd.lord + ", colours the weeks with " + PL_KEY[Pd.lord] + "." }); } }
     bl.push({ t: "table", head: ["Sky events this month", "Date (IST)"], rows: ev.map(e => [e.text, fmtDate(e.ms, 1)]) });
     if (practice) bl.push({ t: "cards", items: [{ h: "Practice for the month: " + pn(practice), tag: "B", x: FREE_REMEDY[practice] + " Home tip: " + VASTU_TIP[practice] }] });
-    sec("month", "month", "Month: " + MONTHS_FULL[M - 1] + " " + Y, "मासिक फल", "A", refs ? (depth >= 3 ? basisTxt : "Moon sign") : basisTxt, bl);
+    sec("month", "month", "This month: " + MONTHS_FULL[M - 1] + " " + Y, "मासिक फल", "A", refs ? (depth >= 3 ? basisTxt : "Moon sign") : basisTxt, bl);
   }
 
   // ---------- 7. REMEDIES ----------
@@ -632,116 +635,157 @@ function buildReport(input) {
     sec("remedies", "all", "Simple remedies", "सरल उपाय", "B", basisTxt, bl);
   }
 
-  // ---------- 8. reliability ----------
-  sec("reliability", "all", "How reliable is this report", "विश्वसनीयता", "calc", "", [{ t: "list", items: [
+  // ---------- 8. snapshot (built last, shown first) ----------
+  if ((inp.scope === "complete" || inp.scope === "overall") && depth >= 2) {
+    const g = [];
+    if (depth === 4) g.push({ k: "Lagna", v: sg(c.asc.sign) });
+    g.push({ k: "Moon sign", v: moonS !== null ? sg(moonS) : "Needs birth time" });
+    if (c.nakCertain) g.push({ k: "Birth star", v: NAK[P.Moon.nak][0] + " (" + NAK[P.Moon.nak][1] + ")" });
+    g.push({ k: "Strongest planet", v: pn(c.support), x: PL_KEY[c.support], tone: "good" });
+    g.push({ k: "Needs care", v: pn(c.care), x: PL_KEY[c.care], tone: "care" });
+    if (md) g.push({ k: "Period now", v: md.lord + (ad ? " – " + ad.lord : ""), x: ad ? "until " + fmtDate(ad.end) : "" });
+    if (refs) {
+      const mt = toneOf(gochar(transitSigns(localToUTC(inp.year, inp.month, 15, 12, 0, 5.5)), moonS, FAST).score); let ys = 0;
+      for (let m = 0; m < 12; m++) ys += gochar(transitSigns(localToUTC(inp.year, m + 1, 15, 12, 0, 5.5)), moonS, SLOW).score;
+      const yt = toneOf(ys / 12);
+      g.push({ k: MONTHS_FULL[inp.month - 1] + " " + inp.year, v: { good: "Lighter month", mixed: "Mixed month", care: "Heavier month" }[mt], tone: mt });
+      g.push({ k: "Year " + inp.year, v: { good: "Supportive year", mixed: "Mixed year", care: "Demanding year" }[yt], tone: yt });
+    }
+    g.push({ k: "Do this first", v: FREE_REMEDY[c.care], wide: true });
+    sec("snapshot", "overall", "Your snapshot", "सार", "calc", basisTxt, [{ t: "glance", items: g },
+      { t: "p", x: (depth === 4 ? LAGNA_TXT[c.asc.sign] + " " : "") + (moonS !== null ? MOON_TXT[moonS] : "Your core drive works through " + SUN_KEY[P.Sun.sign] + ".") }]);
+  }
+  // ---------- 9. about ----------
+  sec("about", "all", "About this report", "रिपोर्ट के बारे में", "calc", "", [
+    { t: "depth", level: depth, labels: ["Name", "Date", "Time", "Place"], gives: DEPTH_INFO[depth].gives, next: missing },
+    { t: "list", items: [
     "Planet positions, lagna and dasha dates are calculated. They were checked against the Swiss Ephemeris (Lahiri ayanamsa) on 400 full test charts: every sign, house and nakshatra matched, and dasha dates agreed to within about a day.",
-    "Each section shows what it used and how strong its source is: Calculated, Classical text, Established practice or Popular belief.",
+    "Yogas, dasha and transit readings follow the classical texts. Numerology, name numbers, favourable colours and the Kaal Sarp pattern are popular beliefs.",
     "The readings are traditional interpretations for reflection and planning. They are not guaranteed predictions, and not medical, legal or financial advice."] }]);
+  for (const s of S) { s.ord = s.id === "remedies" && inp.scope !== "complete" ? 85 : PLAN[s.id][0]; s.ch = PLAN[s.id][1]; }
+  S.sort((a, b) => a.ord - b.ord); R.chapters = CHAPTERS;
   return R;
 }
 
-// ================= render.js : one renderer for the web page and the skill =================
+// ================= render.js : one renderer for the web page, the PDF and the skill =================
+// Theme rules (from reading research): dark text on a light ground, body 17px with 1.6 line height,
+// lines kept near 65 characters, every text colour at 4.5:1 contrast or better, warm kumkum-and-haldi accents.
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
 const REPORT_CSS = `
-.kr{--bg:#14112b;--surface:#1d1940;--raise:#262155;--line:#3b3572;--ink:#f1ecdf;--mute:#aca5cf;--gold:#d8b25c;--sindoor:#e8694a;--good:#7fd1a6;--care:#f2a55e;--mixed:#b9b3e0;
- font-family:"Mukta","Noto Sans Devanagari",system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.55;max-width:760px;margin:0 auto}
+.kr{--bg:#fffbf3;--card:#ffffff;--sand:#f8efe0;--line:#e6d6bd;--ink:#2a1a14;--mute:#6b5a50;--red:#9b1c2e;--red2:#7a1626;--gold:#c98a1b;--goldtx:#99590a;
+ --good:#1b6e45;--goodbg:#e3f3ea;--mid:#7d5700;--midbg:#fbefd0;--care:#a63f17;--carebg:#fbe4d8;
+ font-family:"Mukta","Noto Sans Devanagari",system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:17px;line-height:1.6;max-width:760px;margin:0 auto;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .kr *{box-sizing:border-box}.kr h1,.kr h2,.kr h3,.kr p{margin:0}
-.kr-head{padding:28px 20px 22px;border-bottom:1px solid var(--line);background:radial-gradient(120% 90% at 85% 0%,#2c2466 0%,transparent 60%)}
-.kr-brand{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
-.kr-head h1{font-family:"Rozha One","Mukta",serif;font-weight:400;font-size:34px;line-height:1.1;margin:6px 0 10px;text-wrap:balance}
-.kr-head h1 small{display:block;font-family:"Mukta",sans-serif;font-size:15px;color:var(--mute);font-weight:400;margin-top:6px}
-.kr-meta{display:flex;flex-wrap:wrap;gap:6px 8px;font-size:13px}
-.kr-chip{border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--mute);white-space:nowrap}
-.kr-chip.t-calc{color:var(--good);border-color:#3f6f63}.kr-chip.t-A{color:var(--gold);border-color:#6d5c33}.kr-chip.t-B{color:var(--mixed)}.kr-chip.t-C{color:var(--care);border-color:#6f5238}
-.kr-sec{padding:26px 20px 6px;border-bottom:1px solid var(--line)}
-.kr-sec>header{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
-.kr-sec h2{font-family:"Rozha One","Mukta",serif;font-weight:400;font-size:23px;line-height:1.2;text-wrap:balance}
-.kr-sec h2 span{font-family:"Mukta",sans-serif;font-size:15px;color:var(--gold);margin-left:8px}
-.kr-scope{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--sindoor)}
+.kr-head{padding:30px 22px 26px;background:linear-gradient(150deg,#7a1626 0%,#9b1c2e 62%,#b0362c 100%);color:#fff8ea;border-bottom:4px solid var(--gold)}
+.kr-brand{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#f6d488;font-weight:600}
+.kr-head h1{font-family:"Rozha One","Mukta",serif;font-weight:400;font-size:38px;line-height:1.12;margin:8px 0 8px;text-wrap:balance}
+.kr-sub{font-size:17px;color:#fff1dc}.kr-sub2{font-size:14.5px;color:#f3d9c4;margin-top:2px}
+.kr-top{padding:16px 20px 0}
+.kr-toc{padding:16px 20px 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px}
+.kr-toc b{flex-basis:100%;color:var(--mute);font-weight:600}
+.kr-toc a{color:var(--red);text-decoration:none;font-weight:600;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 12px}
+.kr-chap{padding:30px 20px 4px}
+.kr-chap>h2{font-family:"Rozha One","Mukta",serif;font-weight:400;font-size:28px;line-height:1.2;color:var(--red);padding-top:16px;border-top:3px solid var(--gold);display:table;text-wrap:balance;break-after:avoid;break-inside:avoid}
+.kr-chap>h2 span{display:block;font-family:"Mukta",sans-serif;font-size:16px;font-weight:600;color:var(--goldtx);margin-top:2px}
+.kr-sec{padding:18px 0 2px}
+.kr-sec>h3{font-size:21px;font-weight:700;line-height:1.3;margin-bottom:12px}
+.kr-sec>h3 span{font-size:15px;font-weight:600;color:var(--goldtx);margin-left:8px}
 .kr-b{margin:0 0 16px}.kr-p{max-width:65ch}
-.kr-kv{display:grid;grid-template-columns:minmax(120px,38%) 1fr;border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.kr-kv>div{padding:8px 12px;border-bottom:1px solid var(--line)}.kr-kv>div:nth-last-child(-n+2){border-bottom:0}.kr-kv .k{color:var(--mute);background:var(--surface)}
-.kr-tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
-.kr table{border-collapse:collapse;width:100%;font-size:14.5px;font-variant-numeric:tabular-nums}
-.kr th{font-weight:600;text-align:left;color:var(--gold);background:var(--surface);white-space:nowrap}.kr th,.kr td{padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}.kr tr:last-child td{border-bottom:0}
-.kr-cards{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
-.kr-card{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
-.kr-card.good{border-left-color:var(--good)}.kr-card.care{border-left-color:var(--care)}.kr-card.mixed{border-left-color:var(--mixed)}
-.kr-card h3{font-size:16px;font-weight:600;line-height:1.3}.kr-card p{font-size:15px;color:#ddd6ee}.kr-card .kr-chip{align-self:flex-start;font-size:11.5px}
-.kr-note{border-radius:10px;padding:10px 14px;font-size:14.5px;background:var(--surface);border:1px dashed var(--line);color:var(--mute)}
-.kr-note b{color:var(--ink);font-weight:600;margin-right:6px}.kr-note.lock{border-color:var(--gold)}.kr-note.lock b{color:var(--gold)}.kr-note.warn{border-color:var(--care)}.kr-note.warn b{color:var(--care)}
-.kr-depth{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
+.kr-glance{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.kr-tile{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.kr-tile span{font-size:14px;color:var(--mute);font-weight:600}.kr-tile b{font-size:19px;line-height:1.3;font-weight:700}.kr-tile small{font-size:14.5px;color:var(--mute)}
+.kr-tile.good{border-top-color:var(--good)}.kr-tile.care{border-top-color:var(--care)}.kr-tile.mixed{border-top-color:var(--mid)}
+.kr-tile.wide{grid-column:1/-1;background:var(--sand);border-top-color:var(--red)}.kr-tile.wide b{font-size:17.5px;font-weight:600}
+.kr-kv{display:grid;grid-template-columns:minmax(120px,38%) 1fr;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.kr-kv>div{padding:9px 14px;border-bottom:1px solid var(--line)}.kr-kv>div:nth-last-child(-n+2){border-bottom:0}.kr-kv .k{color:var(--mute);background:var(--sand);font-weight:600;font-size:15.5px}
+.kr-tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.kr table{border-collapse:collapse;width:100%;font-size:15.5px;font-variant-numeric:tabular-nums}
+.kr th{font-weight:700;text-align:left;color:var(--red2);background:var(--sand);white-space:nowrap}.kr th,.kr td{padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}.kr tr:last-child td{border-bottom:0}
+.kr-cards{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.kr-card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:13px 16px;display:flex;flex-direction:column;gap:5px}
+.kr-card.good{border-left-color:var(--good)}.kr-card.care{border-left-color:var(--care)}.kr-card.mixed{border-left-color:var(--mid)}
+.kr-card h3{font-size:17.5px;font-weight:700;line-height:1.35}.kr-card p{font-size:16.5px}
+.kr-note{border-radius:12px;padding:11px 15px;font-size:15.5px;background:var(--sand);border:1px dashed #d5bf9c;color:var(--mute)}
+.kr-note b{color:var(--ink);font-weight:700;margin-right:6px}.kr-note.lock{border-color:var(--gold)}.kr-note.lock b{color:var(--goldtx)}.kr-note.warn{border-color:var(--care);background:var(--carebg);color:var(--ink)}.kr-note.warn b{color:var(--care)}
+.kr-depth{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px}
 .kr-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px}
-.kr-step{font-size:12.5px;text-align:center;color:var(--mute);padding-top:9px;border-top:4px solid var(--line)}.kr-step.on{color:var(--ink);border-top-color:var(--gold)}
-.kr-depth p{font-size:14.5px}.kr-depth .next{color:var(--gold);margin-top:6px}
-.kr-kundli{display:flex;flex-direction:column;align-items:center;gap:6px}.kr-kundli svg{width:100%;max-width:340px;height:auto}
-.kr-kundli .ln{stroke:var(--gold);stroke-width:1.4;fill:none}.kr-kundli .sn{fill:var(--mute);font-size:11px}.kr-kundli .pt{fill:var(--ink);font-size:13.5px;font-weight:600}.kr-kundli .l1{fill:var(--sindoor);font-size:10px}
-.kr-cap{font-size:13px;color:var(--mute)}
-.kr-bars{display:grid;gap:8px}.kr-bar{display:grid;grid-template-columns:78px 1fr;gap:4px 10px;align-items:center;font-size:14.5px}
-.kr-track{height:10px;border-radius:5px;background:var(--raise);position:relative;overflow:hidden}.kr-fill{position:absolute;top:0;bottom:0;border-radius:5px;background:var(--gold)}.kr-fill.neg{background:var(--care)}
-.kr-bar small{grid-column:2;color:var(--mute);font-size:13px}
-.kr-dasha{display:flex;height:34px;border-radius:8px;overflow:hidden;border:1px solid var(--line);margin-bottom:10px}
-.kr-dasha div{display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--mute);background:var(--surface);border-right:1px solid var(--bg);min-width:0;overflow:hidden}
-.kr-dasha div.now{background:var(--gold);color:#201a05;font-weight:700}
+.kr-step{font-size:14px;text-align:center;color:var(--mute);padding-top:9px;border-top:5px solid var(--line)}.kr-step.on{color:var(--ink);font-weight:700;border-top-color:var(--red)}
+.kr-depth p{font-size:16px}.kr-depth .next{color:var(--goldtx);font-weight:600;margin-top:6px}
+.kr-kundli{display:flex;flex-direction:column;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}.kr-kundli svg{width:100%;max-width:360px;height:auto}
+.kr-cap{font-size:14.5px;color:var(--mute);text-align:center}
+.kr-bars{display:grid;gap:10px}.kr-bar{display:grid;grid-template-columns:84px 1fr;gap:3px 10px;align-items:center;font-size:16px;font-weight:600}
+.kr-track{height:12px;border-radius:6px;background:#efe2cc;position:relative;overflow:hidden}.kr-fill{position:absolute;top:0;bottom:0;border-radius:6px;background:var(--gold)}.kr-fill.neg{background:var(--care)}
+.kr-bar small{grid-column:2;color:var(--mute);font-size:14.5px;font-weight:400}
+.kr-dasha{display:flex;height:38px;border-radius:10px;overflow:hidden;border:1px solid var(--line);margin-bottom:10px}
+.kr-dasha div{display:flex;align-items:center;justify-content:center;font-size:13.5px;font-weight:600;color:var(--mute);background:var(--sand);border-right:1px solid #fff;min-width:0;overflow:hidden}
+.kr-dasha div.now{background:var(--red);color:#fff}
 .kr-months{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
-.kr-mon{border-radius:8px;padding:8px 4px;text-align:center;font-size:13px;background:var(--surface);border:1px solid var(--line);border-bottom-width:4px}
-.kr-mon b{display:block;font-weight:600}.kr-mon span{font-size:11px;color:var(--mute)}
-.kr-mon.good{border-bottom-color:var(--good)}.kr-mon.care{border-bottom-color:var(--care)}.kr-mon.mixed{border-bottom-color:var(--mixed)}
-.kr-cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;max-width:380px}
-.kr-cal i{font-style:normal;text-align:center;font-size:11.5px;color:var(--mute)}
-.kr-day{aspect-ratio:1;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px;position:relative;background:var(--surface);color:var(--mute);font-variant-numeric:tabular-nums}
-.kr-day.good{background:#2f5a4f;color:#eafff3;font-weight:600}.kr-day.rest{background:transparent;border:1px dashed var(--care);color:var(--care)}
-.kr-day sup{position:absolute;top:1px;right:4px;font-size:9px;color:var(--gold)}
-.kr-tones{display:grid;gap:10px}.kr-tone{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:12px 14px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
-.kr-tone h3{font-size:16px;font-weight:600}.kr-tone p{grid-column:1/-1;font-size:15px;color:#ddd6ee}.kr-tone p.tip{color:var(--gold);font-size:14.5px}
-.kr-pill{font-size:12px;border-radius:999px;padding:2px 10px;align-self:start;white-space:nowrap;font-weight:600}
-.kr-pill.good{background:#2f5a4f;color:#eafff3}.kr-pill.care{background:#5c3d22;color:#ffe2c4}.kr-pill.mixed{background:#3a3570;color:#e6e2ff}
-.kr-list{margin:0;padding-left:20px;display:grid;gap:6px;max-width:65ch}
-.kr-foot{padding:24px 20px 30px;display:grid;gap:10px}
-.kr-cta{border:1px solid var(--gold);border-radius:12px;padding:16px;background:var(--surface)}
-.kr-cta a{color:var(--gold);font-weight:600}.kr-cta strong{font-family:"Rozha One","Mukta",serif;font-weight:400;font-size:19px;display:block;margin-bottom:4px}
-.kr-small{font-size:12.5px;color:var(--mute)}
-@media(max-width:480px){.kr-head h1{font-size:28px}.kr-months{grid-template-columns:repeat(4,1fr)}.kr-sec{padding:22px 16px 4px}.kr-head,.kr-foot{padding-left:16px;padding-right:16px}}
-@media print{.kr{--bg:#fff;--surface:#f6f3ea;--raise:#e9e4d6;--line:#cfc8b4;--ink:#1c1830;--mute:#5c5670;--gold:#8a6a17;--sindoor:#b8431f;--good:#1f7a55;--care:#a85a12;--mixed:#4b4690;max-width:none}
- .kr-head{background:none}.kr-card p,.kr-tone p{color:var(--ink)}.kr-sec{break-inside:avoid-page}.kr-day.good{background:#cfeadd;color:#123}.kr-pill.good{background:#cfeadd;color:#123}.kr-pill.care{background:#f6dcc2;color:#421}.kr-pill.mixed{background:#dedbf5;color:#223}.kr-dasha div.now{color:#fff}}
+.kr-mon{border-radius:10px;padding:8px 4px;text-align:center;background:var(--card);border:1px solid var(--line);border-bottom-width:5px}
+.kr-mon b{display:block;font-weight:700;font-size:15.5px}.kr-mon span{font-size:13px;color:var(--mute)}
+.kr-mon.good{border-bottom-color:var(--good);background:var(--goodbg)}.kr-mon.care{border-bottom-color:var(--care);background:var(--carebg)}.kr-mon.mixed{border-bottom-color:#d9b453}
+.kr-cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;max-width:400px}
+.kr-cal i{font-style:normal;text-align:center;font-size:13.5px;color:var(--mute);font-weight:600}
+.kr-day{aspect-ratio:1;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:16px;position:relative;background:var(--sand);color:var(--mute);font-variant-numeric:tabular-nums}
+.kr-day.good{background:var(--goodbg);color:var(--good);font-weight:700;border:1.5px solid var(--good)}.kr-day.rest{background:var(--card);border:1.5px dashed var(--care);color:var(--care)}
+.kr-day sup{position:absolute;top:0;right:4px;font-size:10.5px;font-weight:700;color:var(--red)}
+.kr-tones{display:grid;gap:10px}.kr-tone{display:grid;grid-template-columns:1fr auto;gap:5px 10px;padding:13px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.kr-tone h3{font-size:18px;font-weight:700}.kr-tone p{grid-column:1/-1;font-size:16.5px}.kr-tone p.tip{color:var(--goldtx);font-weight:600;font-size:16px}
+.kr-pill{font-size:13.5px;border-radius:999px;padding:2px 12px;align-self:start;white-space:nowrap;font-weight:700}
+.kr-pill.good{background:var(--goodbg);color:var(--good)}.kr-pill.care{background:var(--carebg);color:var(--care)}.kr-pill.mixed{background:var(--midbg);color:var(--mid)}
+.kr-list{margin:0;padding-left:22px;display:grid;gap:7px;max-width:65ch}
+.kr-foot{padding:26px 20px 32px;display:grid;gap:12px}
+.kr-cta{border-radius:14px;padding:18px 20px;background:linear-gradient(150deg,#7a1626,#9b1c2e);color:#fff8ea;border-bottom:4px solid var(--gold)}
+.kr-cta a{color:#f6d488;font-weight:700}.kr-cta strong{font-family:"Rozha One","Mukta",serif;font-weight:400;font-size:22px;display:block;margin-bottom:4px}
+.kr-small{font-size:14px;color:var(--mute)}
+@media(max-width:480px){.kr-head h1{font-size:31px}.kr-months{grid-template-columns:repeat(4,1fr)}.kr-chap{padding:26px 16px 2px}.kr-head,.kr-foot,.kr-top,.kr-toc{padding-left:16px;padding-right:16px}.kr-chap>h2{font-size:25px}}
+@media print{.kr{max-width:none}.kr-toc{display:none}.kr-card,.kr-tone,.kr-tile,.kr-kundli,.kr-bar,.kr-note,.kr-depth,tr,.kr-months,.kr-cal{break-inside:avoid}.kr-chap>h2,.kr-sec>h3{break-after:avoid}}
 `;
 const HPOS = [[150, 78], [75, 34], [34, 78], [75, 152], [34, 228], [75, 272], [150, 228], [225, 272], [266, 228], [225, 152], [266, 78], [225, 34]];
 const NPOS = [[150, 132], [75, 64], [60, 78], [132, 154], [60, 228], [75, 244], [150, 176], [225, 244], [240, 228], [168, 154], [240, 78], [225, 64]];
 function kundliSVG(houses) {
-  let s = '<svg viewBox="0 0 300 300" role="img" aria-label="Kundli chart"><rect class="ln" x="2" y="2" width="296" height="296"/><path class="ln" d="M2 2L298 298M298 2L2 298M150 2L2 150L150 298L298 150Z"/>';
+  // colours are written on each element so the chart survives being drawn into a PDF
+  const F = ' font-family="Mukta, sans-serif" text-anchor="middle"';
+  let s = '<svg viewBox="0 0 300 300" role="img" aria-label="Kundli chart" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="296" height="296" fill="#fffdf8" stroke="#c98a1b" stroke-width="2"/><path d="M2 2L298 298M298 2L2 298M150 2L2 150L150 298L298 150Z" fill="none" stroke="#c98a1b" stroke-width="1.5"/>';
   houses.forEach((h, i) => {
-    s += '<text class="sn" text-anchor="middle" x="' + NPOS[i][0] + '" y="' + NPOS[i][1] + '">' + h.sign + "</text>";
+    s += "<text" + F + ' fill="#99590a" font-size="11" x="' + NPOS[i][0] + '" y="' + NPOS[i][1] + '">' + h.sign + "</text>";
     const pl = h.planets, side = [2, 4, 8, 10].includes(i), per = side ? 2 : 3, rows = [];
     for (let k = 0; k < pl.length; k += per) rows.push(pl.slice(k, k + per));
-    rows.forEach((r, k) => { s += '<text class="pt" text-anchor="middle"' + (side ? ' style="font-size:12px"' : "") + ' x="' + (side ? (HPOS[i][0] < 150 ? 38 : 262) : HPOS[i][0]) + '" y="' + (HPOS[i][1] + k * 14 - (rows.length - 1) * 7) + '">' + esc(r.join(" ")) + "</text>"; });
+    rows.forEach((r, k) => { s += "<text" + F + ' fill="#2a1a14" font-weight="700" font-size="' + (side ? 12 : 13.5) + '" x="' + (side ? (HPOS[i][0] < 150 ? 38 : 262) : HPOS[i][0]) + '" y="' + (HPOS[i][1] + k * 14 - (rows.length - 1) * 7) + '">' + esc(r.join(" ")) + "</text>"; });
   });
-  return s + '<text class="l1" text-anchor="middle" x="150" y="18">1st house</text></svg>';
+  return s + "<text" + F + ' fill="#9b1c2e" font-size="10" font-weight="600" x="150" y="18">1st house</text></svg>';
 }
 function blockHTML(b) {
   switch (b.t) {
     case "p": return '<p class="kr-b kr-p">' + esc(b.x) + "</p>";
+    case "glance": return '<div class="kr-b kr-glance">' + b.items.map(g => '<div class="kr-tile ' + (g.tone || "") + (g.wide ? " wide" : "") + '"><span>' + esc(g.k) + "</span><b>" + esc(g.v) + "</b>" + (g.x ? "<small>" + esc(g.x) + "</small>" : "") + "</div>").join("") + "</div>";
     case "kv": return '<div class="kr-b kr-kv">' + b.rows.map(r => '<div class="k">' + esc(r[0]) + "</div><div>" + esc(r[1]) + "</div>").join("") + "</div>";
     case "table": return '<div class="kr-b kr-tw"><table><thead><tr>' + b.head.map(h => "<th>" + esc(h) + "</th>").join("") + "</tr></thead><tbody>" + b.rows.map(r => "<tr>" + r.map(x => "<td>" + esc(x) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
-    case "cards": return '<div class="kr-b kr-cards">' + b.items.map(c => '<div class="kr-card ' + (c.tone || "") + '"><h3>' + esc(c.h) + "</h3><p>" + esc(c.x) + "</p>" + (c.tag ? '<span class="kr-chip t-' + c.tag + '">' + TIER_LABEL[c.tag] + "</span>" : "") + "</div>").join("") + "</div>";
-    case "note": return '<div class="kr-b kr-note ' + b.kind + '"><b>' + ({ lock: "Locked", warn: "Check", info: "Note" }[b.kind]) + "</b>" + esc(b.x) + "</div>";
+    case "cards": return '<div class="kr-b kr-cards">' + b.items.map(c => '<div class="kr-card ' + (c.tone || "") + '"><h3>' + esc(c.h) + "</h3><p>" + esc(c.x) + "</p></div>").join("") + "</div>";
+    case "note": return '<div class="kr-b kr-note ' + b.kind + '"><b>' + ({ lock: "Locked", warn: "Please check", info: "Note" }[b.kind]) + "</b>" + esc(b.x) + "</div>";
     case "list": return '<ul class="kr-b kr-list">' + b.items.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul>";
     case "depth": return '<div class="kr-b kr-depth"><div class="kr-steps">' + b.labels.map((l, i) => '<div class="kr-step' + (i < b.level ? " on" : "") + '">' + l + "</div>").join("") + "</div><p><b>Depth " + b.level + " of 4.</b> This report covers: " + esc(b.gives) + ".</p>" + (b.next ? '<p class="next">' + esc(b.next) + "</p>" : "") + "</div>";
     case "kundli": return '<figure class="kr-b kr-kundli" style="margin-left:0;margin-right:0">' + kundliSVG(b.houses) + '<figcaption class="kr-cap">' + esc(b.title) + ". Small numbers are signs (1 Aries to 12 Pisces).</figcaption></figure>";
     case "bars": return '<div class="kr-b kr-bars">' + b.items.map(it => { const span = b.max - b.min, z = (0 - b.min) / span * 100, v = (Math.max(b.min, Math.min(b.max, it.value)) - b.min) / span * 100, l = Math.min(z, v), w = Math.max(Math.abs(v - z), 1.5);
       return '<div class="kr-bar"><span>' + esc(it.label) + '</span><div class="kr-track"><div class="kr-fill' + (it.value < 0 ? " neg" : "") + '" style="left:' + l.toFixed(1) + "%;width:" + w.toFixed(1) + '%"></div></div><small>' + esc(it.note) + "</small></div>"; }).join("") + "</div>";
     case "dasha": { const t0 = b.items[0].start, t1 = b.items[b.items.length - 1].end;
-      return '<div class="kr-b"><div class="kr-dasha">' + b.items.map(d => '<div class="' + (d.now ? "now" : "") + '" style="flex:' + ((d.end - d.start) / (t1 - t0) * 100).toFixed(2) + ' 0 0">' + ((d.end - d.start) / (t1 - t0) > 0.045 ? ABBR[d.lord] : "") + "</div>").join("") + '</div><div class="kr-tw"><table><thead><tr><th>Mahadasha</th><th>Period</th><th>Age</th></tr></thead><tbody>' + b.items.map(d => "<tr><td>" + (d.now ? "▶ " : "") + esc(d.lord) + "</td><td>" + esc(d.label) + "</td><td>" + esc(d.age) + "</td></tr>").join("") + "</tbody></table></div></div>"; }
+      return '<div class="kr-b"><div class="kr-dasha">' + b.items.map(d => '<div class="' + (d.now ? "now" : "") + '" style="flex:' + ((d.end - d.start) / (t1 - t0) * 100).toFixed(2) + ' 0 0">' + ((d.end - d.start) / (t1 - t0) > 0.045 ? ABBR[d.lord] : "") + "</div>").join("") + '</div><div class="kr-tw"><table><thead><tr><th>Mahadasha</th><th>Period</th><th>Age</th></tr></thead><tbody>' + b.items.map(d => "<tr><td>" + (d.now ? "Now: " : "") + esc(d.lord) + "</td><td>" + esc(d.label) + "</td><td>" + esc(d.age) + "</td></tr>").join("") + "</tbody></table></div></div>"; }
     case "months": return '<div class="kr-b kr-months">' + b.items.map(m => '<div class="kr-mon ' + m.tone + '"><b>' + m.label + "</b><span>" + TONE_WORD[m.tone] + "</span></div>").join("") + "</div>";
-    case "cal": return '<div class="kr-b"><p class="kr-cap" style="margin-bottom:8px">' + esc(b.title) + '</p><div class="kr-cal">' + ["S", "M", "T", "W", "T", "F", "S"].map(d => "<i>" + d + "</i>").join("") + "<span></span>".repeat(b.startDow) + b.days.map(d => '<div class="kr-day ' + d.kind + '">' + d.d + (d.mark ? "<sup>" + d.mark + "</sup>" : "") + "</div>").join("") + "</div></div>";
+    case "cal": return '<div class="kr-b"><p class="kr-cap" style="margin-bottom:8px;text-align:left">' + esc(b.title) + '</p><div class="kr-cal">' + ["S", "M", "T", "W", "T", "F", "S"].map(d => "<i>" + d + "</i>").join("") + "<span></span>".repeat(b.startDow) + b.days.map(d => '<div class="kr-day ' + d.kind + '">' + d.d + (d.mark ? "<sup>" + d.mark + "</sup>" : "") + "</div>").join("") + "</div></div>";
     case "tones": return '<div class="kr-b kr-tones">' + b.items.map(t => '<div class="kr-tone"><h3>' + esc(t.label) + '</h3><span class="kr-pill ' + t.tone + '">' + TONE_WORD[t.tone] + "</span><p>" + esc(t.line) + "</p>" + (t.tip ? '<p class="tip">' + esc(t.tip) + "</p>" : "") + "</div>").join("") + "</div>";
   }
   return "";
 }
+function chapterGroups(R) { const g = []; for (const s of R.sections) { const l = g[g.length - 1]; if (l && l.ch === s.ch) l.items.push(s); else g.push({ ch: s.ch, items: [s] }); } for (const x of g) x.title = x.items.length === 1 ? [x.items[0].title, x.items[0].hi] : R.chapters[x.ch]; return g; }
 function renderHTML(R) {
-  if (R.error) return '<article class="kr"><div class="kr-sec"><div class="kr-note warn"><b>Check</b>' + esc(R.error) + "</div></div></article>";
-  const m = R.meta; let h = '<article class="kr"><div class="kr-head"><div class="kr-brand">' + esc(m.cta.name) + " · Kundli report</div><h1>" + esc(m.name || "Your report") + "<small>" + esc(m.scopeLabel) + (m.born ? " · born " + esc(m.born) : "") + '</small></h1><div class="kr-meta"><span class="kr-chip">Depth ' + m.depth + " of 4: " + esc(m.depthLabel) + '</span><span class="kr-chip">Made on ' + esc(m.generated) + "</span></div></div>";
-  for (const s of R.sections) {
-    h += '<section class="kr-sec" id="kr-' + s.id + '"><header>' + (s.scope !== "all" ? '<div class="kr-scope">' + esc(SCOPES[s.scope]) + "</div>" : "") + "<h2>" + esc(s.title) + "<span>" + esc(s.hi) + '</span></h2><div class="kr-meta"><span class="kr-chip t-' + s.tier + '">' + TIER_LABEL[s.tier] + "</span>" + (s.basis ? '<span class="kr-chip">Uses: ' + esc(s.basis) + "</span>" : "") + "</div></header>" + s.blocks.map(blockHTML).join("") + "</section>";
+  if (R.error) return '<article class="kr"><div class="kr-top"><div class="kr-note warn"><b>Please check</b>' + esc(R.error) + "</div></div></article>";
+  const m = R.meta, G = chapterGroups(R);
+  let h = '<article class="kr"><div class="kr-head"><div class="kr-brand">' + esc(m.cta.name) + "</div><h1>" + esc(m.name || "Your kundli report") + '</h1><p class="kr-sub">' + esc(m.scopeLabel) + (m.born ? " · Born " + esc(m.born) : "") + '</p><p class="kr-sub2">Kundli report, made on ' + esc(m.generated) + "</p></div>";
+  if (R.warnings.length) h += '<div class="kr-top">' + R.warnings.map(w => blockHTML({ t: "note", kind: "warn", x: w })).join("") + "</div>";
+  if (G.length > 3) h += '<nav class="kr-toc"><b>In this report</b>' + G.map(g => '<a href="#krc-' + g.ch + '">' + esc(g.title[0]) + "</a>").join("") + "</nav>";
+  for (const g of G) {
+    h += '<section class="kr-chap" id="krc-' + g.ch + '"><h2>' + esc(g.title[0]) + "<span>" + esc(g.title[1]) + "</span></h2>";
+    for (const s of g.items) h += '<div class="kr-sec" id="kr-' + s.id + '">' + (g.items.length > 1 ? "<h3>" + esc(s.title) + "<span>" + esc(s.hi) + "</span></h3>" : "") + s.blocks.map(blockHTML).join("") + "</div>";
+    h += "</section>";
   }
   h += '<div class="kr-foot"><div class="kr-cta"><strong>Talk it through with Sakshi</strong>' + esc(m.cta.line) + ' WhatsApp <a href="' + m.cta.url + '" target="_blank" rel="noopener">' + m.cta.phone + '</a>.</div><p class="kr-small">Traditional guidance for reflection, not a prediction. Report engine v' + R.version + ".</p></div></article>";
   return h;
@@ -749,10 +793,11 @@ function renderHTML(R) {
 function blockText(b) {
   switch (b.t) {
     case "p": return b.x;
+    case "glance": return b.items.map(g => "- " + g.k + ": " + g.v + (g.x ? " (" + g.x + ")" : "")).join("\n");
     case "kv": return b.rows.map(r => "- " + r[0] + ": " + r[1]).join("\n");
     case "table": return b.head.join(" | ") + "\n" + b.rows.map(r => r.join(" | ")).join("\n");
-    case "cards": return b.items.map(c => "- " + c.h + (c.tag ? " [" + TIER_LABEL[c.tag] + "]" : "") + "\n  " + c.x).join("\n");
-    case "note": return "(" + ({ lock: "Locked", warn: "Check", info: "Note" }[b.kind]) + ") " + b.x;
+    case "cards": return b.items.map(c => "- " + c.h + "\n  " + c.x).join("\n");
+    case "note": return "(" + ({ lock: "Locked", warn: "Please check", info: "Note" }[b.kind]) + ") " + b.x;
     case "list": return b.items.map(x => "- " + x).join("\n");
     case "depth": return "Depth " + b.level + " of 4. Covers: " + b.gives + "." + (b.next ? "\n" + b.next : "");
     case "kundli": return b.title + ":\n" + b.houses.map((h, i) => "  House " + (i + 1) + " (" + SIGNS[h.sign - 1] + "): " + (h.planets.join(" ") || "-")).join("\n");
@@ -766,13 +811,17 @@ function blockText(b) {
 }
 function renderText(R) {
   if (R.error) return R.error;
-  const m = R.meta; let o = "# Kundli report: " + (m.name || "") + "\n" + m.scopeLabel + (m.born ? " · born " + m.born : "") + " · depth " + m.depth + " of 4 (" + m.depthLabel + ") · made on " + m.generated + "\n";
-  for (const s of R.sections) o += "\n## " + s.title + " (" + s.hi + ")\n[" + TIER_LABEL[s.tier] + (s.basis ? "; uses: " + s.basis : "") + "]\n" + s.blocks.map(blockText).join("\n\n") + "\n";
+  const m = R.meta; let o = "KUNDLI REPORT: " + (m.name || "") + "\n" + m.scopeLabel + (m.born ? " · Born " + m.born : "") + " · made on " + m.generated + "\n";
+  for (const w of R.warnings) o += "\n(Please check) " + w + "\n";
+  for (const g of chapterGroups(R)) {
+    o += "\n# " + g.title[0] + " (" + g.title[1] + ")\n";
+    for (const s of g.items) o += (g.items.length > 1 ? "\n## " + s.title + " (" + s.hi + ")\n" : "") + s.blocks.map(blockText).join("\n\n") + "\n";
+  }
   return o + "\n" + m.cta.line + " WhatsApp " + m.cta.phone + " (" + m.cta.url + ")\nTraditional guidance for reflection, not a prediction.\n";
 }
 const FONT_LINK = '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Rozha+One&display=swap" rel="stylesheet">';
 function renderDocument(R) {
-  return '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kundli report' + (R.meta && R.meta.name ? " - " + esc(R.meta.name) : "") + "</title>" + FONT_LINK + "<style>html,body{margin:0;background:#14112b}@media print{html,body{background:#fff}}" + REPORT_CSS + "</style></head><body>" + renderHTML(R) + "</body></html>";
+  return '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kundli report' + (R.meta && R.meta.name ? " - " + esc(R.meta.name) : "") + "</title>" + FONT_LINK + "<style>html,body{margin:0;background:#fffbf3}@page{size:A4;margin:12mm}" + REPORT_CSS + "</style></head><body>" + renderHTML(R) + "</body></html>";
 }
 
 return {VERSION,SCOPES,DEPTH_INFO,depthOf,computeChart,buildReport:typeof buildReport==='function'?buildReport:null,renderHTML:typeof renderHTML==='function'?renderHTML:null,renderText:typeof renderText==='function'?renderText:null,REPORT_CSS,renderDocument,FONT_LINK,findCity:typeof findCity==='function'?findCity:null,
