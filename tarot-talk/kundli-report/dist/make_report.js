@@ -7,7 +7,7 @@ const a = {}; const argv = process.argv.slice(2);
 for (let i = 0; i < argv.length; i++) if (argv[i].startsWith("--")) { const k = argv[i].slice(2); a[k] = argv[i + 1] && !argv[i + 1].startsWith("--") ? argv[++i] : true; }
 if (a.help || (!a.name && !a.date)) {
   console.log("Usage: node make_report.js [--name N] [--date YYYY-MM-DD] [--time HH:MM] [--place City | --lat N --lon N --tz Area/City|hours]\n" +
-    "  [--scope complete|general|overall|life|periods|year|month] [--year YYYY] [--month 1-12] [--today YYYY-MM-DD]\n  [--format pdf|html|text|json] [--out file]\nScopes: " + Object.keys(K.SCOPES).join(", ")); process.exit(a.help ? 0 : 1);
+    "  [--scope complete|month|year|transition|overall|life|periods|general]\n  [--relation single|committed|married] [--work student|job|business|homemaker|notworking] [--kids yes|no|planning] [--debt yes|no] [--focus love|work|money|health|family|growth] [--year YYYY] [--month 1-12] [--today YYYY-MM-DD]\n  [--format pdf|html|text|json] [--out file]\nScopes: " + Object.keys(K.SCOPES).join(", ")); process.exit(a.help ? 0 : 1);
 }
 let place = null;
 if (a.lat && a.lon) place = { name: a.place && a.place !== true ? a.place : "", lat: +a.lat, lon: +a.lon, tz: a.tz ? (isNaN(+a.tz) ? a.tz : +a.tz) : "Asia/Kolkata" };
@@ -17,7 +17,8 @@ else if (a.place && a.place !== true) {
   place = { name: hits[0].name + ", " + hits[0].country, lat: hits[0].lat, lon: hits[0].lon, tz: hits[0].tz };
   if (hits.length > 1 && hits[1].name.toLowerCase() === hits[0].name.toLowerCase()) console.error("Note: more than one place is called " + hits[0].name + ". Used the largest (" + hits[0].country + ").");
 }
-const R = K.buildReport({ name: a.name === true ? "" : a.name, date: a.date === true ? null : a.date, time: a.time === true ? null : a.time, place, scope: a.scope, year: a.year, month: a.month, today: a.today === true ? null : a.today });
+const profile = { relation: a.relation, work: a.work, kids: a.kids, debt: a.debt, focus: a.focus };
+const R = K.buildReport({ profile, name: a.name === true ? "" : a.name, date: a.date === true ? null : a.date, time: a.time === true ? null : a.time, place, scope: a.scope, year: a.year, month: a.month, today: a.today === true ? null : a.today });
 const fmt = a.format || (a.out && /\.pdf$/.test(a.out) ? "pdf" : a.out && /\.html?$/.test(a.out) ? "html" : "text");
 if (fmt === "pdf") {
   const outPdf = a.out && a.out !== true ? a.out : "Kundli report.pdf", tmp = outPdf.replace(/\.pdf$/i, "") + ".html";
