@@ -1,0 +1,63 @@
+{
+  "_about": "Fixed layout for the real-Sakshi mol-bhaav format (look C, owner + Sakshi picked 3 Dec 2026 17:25 IST). Her own footage is the full background; cartoon deity, UI chips, memes and captions are drawn on top. No poster boards/cards. All numbers are pixels on the 1080x1920 reel unless marked. Every rashi reel in this format reads this file; change it here, not in a cut.",
+  "version": 1,
+  "frame": { "w": 1080, "h": 1920, "fps": 30 },
+
+  "safe_zones": {
+    "top_clear_y": 220,
+    "bottom_clear_y": 1536,
+    "right_clear_x": 950,
+    "_note": "Instagram covers the top bar, the bottom 20% (caption/audio) and the right button column. Nothing that must be read sits outside x 40-950, y 220-1536."
+  },
+
+  "sakshi": {
+    "source": "her own vertical video, plain wall, phone on tripod; used full-frame (scaled to 1080 wide, cropped top/bottom, never stretched)",
+    "body_center_x": [600, 700],
+    "eye_line_y": [600, 700],
+    "head_height": [300, 360],
+    "head_top_min_y": 300,
+    "free_left_zone": { "x": [0, 470], "y": [220, 1000], "_note": "kept empty in the shoot so Vishnu ji's portal never covers her" },
+    "eyeline_to_deity": "up-left, toward portal center",
+    "eyeline_pitch": "straight to lens (K18 pitch, verdict, share line)",
+    "check": "head_height and eye_line_y are measured on every take with face detection; a take outside the ranges is reframed (scale 1.00-1.15 and shift) before use, never stretched"
+  },
+
+  "vishnu": {
+    "portal": { "cx": 260, "cy": 560, "r": 215 },
+    "figure_height": 400,
+    "_scale_rule": "figure_height = 1.2 x Sakshi head_height (max 440) so he reads as a small divine visitor, never bigger than her",
+    "enter": "portal opens 0.7-1.4 s, he flies in 1.3-2.3 s; leaves after his last line (same timings as v4)",
+    "never_overlap": ["sakshi face box", "caption box", "demand chips"]
+  },
+
+  "demand_ui": {
+    "kind": "accepted/rejected status chips (no boards)",
+    "anchor": { "x": 40, "y": 1010, "w": 430 },
+    "row_h": 92,
+    "row_gap": 16,
+    "max_rows": 3,
+    "status": {
+      "accepted":   { "label": "MANZOOR",              "color": "#1f8a4c" },
+      "conditional":{ "label": "SHART KE SAATH",       "color": "#d98a00" },
+      "rejected":   { "label": "NAMANZOOR",            "color": "#c62f3b" }
+    },
+    "taurus_rows": [
+      { "id": "K07", "text": "Office ka drama band", "status": "conditional", "note": "Rahu 9th from 5 Dec · shortcut se bacho", "status_at": "V08 0.55" },
+      { "id": "K09", "text": "Ghar mein sukoon",     "status": "conditional", "note": "Guru 3rd 25 Jan-26 Jun, phir wapas 4th", "status_at": "V10 0.8" },
+      { "id": "K13", "text": "Sade Sati 1 saal aage", "status": "rejected",   "note": "Shuru: 3 June 2027", "status_at": "V14 0.3" }
+    ],
+    "motion": "chip slides in from the left edge on the demand line (0.25 s ease-out), status pill pops on status_at (0.2 s), nothing bounces near her face"
+  },
+
+  "meme_cloud": { "cx": 790, "cy": 330, "w": 380, "h": 230, "_note": "thought cloud above her head; tail points to her head" },
+
+  "captions": { "y": 1420, "max_w": 860, "size": 40, "style": "white text, dark rounded box 70% opacity" },
+
+  "hook_text": { "y": 260, "size": 64, "lines": 2, "from_frame": 0, "until": "K01 end", "text": "VRISHABH 2027:\\nSade Sati June se?" },
+
+  "cta_sticker": { "x": 40, "y": 1300, "w": 430, "h": 96, "from": "K18 0.7", "until": "end", "text": "Report + healing: link pe" },
+
+  "end_cards": { "share_line": "K19", "follow_card": { "from": "last 1.2 s", "text": "Follow Tarot Talk By Sakshi" } },
+
+  "layers_bottom_to_top": ["sakshi footage (graded)", "portal + Vishnu ji", "demand chips + cta sticker", "meme cloud", "hook text", "captions"]
+}
