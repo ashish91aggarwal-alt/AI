@@ -23,17 +23,17 @@ Format: God works like a busy office counter, calling one rashi at a time (serie
 **S02 Sakshi** (takes it, horrified): "Hey Bhagwan, kya zulm hai! Abhi toh ruko, pehle padhne toh do."
 *(she tears it open; a topic chip pops on the left for each heading, and Sakshi reacts silently to each line)*
 
-**V04 Vishnu ji:** "Kaam mein, Rahu dasve ghar se nikal gaye, toh office ka shor kam hoga. Par shortcut batane wale dost? Seedha block."
+**V04 Vishnu ji:** "Kaam mein, office ka shor kam ho sakta hai. Par shortcut batane wale dost? Seedha block."
 
-**V05 Vishnu ji:** "Mehnat ka hisaab ye hai ki January ke aakhir se June tak Guru teesre ghar mein hain, toh pehal karoge tabhi nateeja milega, 'kal dekhenge' se nahi."
+**V05 Vishnu ji:** "Mehnat mein, January ke aakhir se June tak pehal tumhe hi karni hogi. Nateeja mil sakta hai, par 'kal dekhenge' se nahi."
 
-**V06 Vishnu ji:** "Paise mein, June tak Shani labh ke ghar mein hain, toh kamai ke mauke banenge. Teen June se wo kharchon ke ghar mein jaayenge, isliye bachat abhi, shopping baad mein."
+**V06 Vishnu ji:** "Paise mein, June tak kamai ke mauke ban sakte hain. June ke baad kharche badh sakte hain, isliye bachat abhi, shopping baad mein."
 
-**V07 Vishnu ji:** "Pyaar mein, January se June tak Guru ki nazar saathi ke ghar pe hai, toh baat karo, muh mat phulao. Aur November ke aakhir se Guru pyaar ke ghar mein aayenge."
+**V07 Vishnu ji:** "Pyaar mein, saal ke pehle hisse mein baat karoge toh rishte sudhrenge, isliye muh mat phulao. Aur saal ke end mein pyaar mein mithaas aa sakti hai."
 
-**V08 Vishnu ji:** "Ghar-parivaar mein, June ke aakhir se November tak Guru phir chauthe ghar mein honge, toh ghar ke kaam ban sakte hain, bas faisla latkana band karo."
+**V08 Vishnu ji:** "Ghar-parivaar mein, July se November tak ghar ke kaam ban sakte hain, bas faisla latkana band karo."
 
-**V09 Vishnu ji:** "Aur sehat mein, teen June se Sade Sati shuru hogi, aur maanyata hai ki neend pe asar pad sakta hai, toh phone bed se door rakho, beta."
+**V09 Vishnu ji:** "Aur sehat mein, June se Sade Sati shuru hogi, aur maanyata hai ki neend pe asar pad sakta hai, toh phone bed se door rakho, beta."
 
 *(Sakshi freezes mid-reach for the samosa, silent panic look)*
 
@@ -51,7 +51,8 @@ Review: fresh independent review 7/10; its fixes applied (v8.1: spoken one-word 
 ## Sound plan
 Token bell (hook and end) · receipt printer + vine boom (V02) · paper tear (S02) · soft pop on each topic chip · light comic bed ducked under speech. No drama stings.
 
-## Facts (Moon sign Taurus, Lahiri, IST)
+## Facts behind the lines (Moon sign Taurus, Lahiri, IST). Owner 18:07 IST: no planet or house names in the dialogue, it confuses the audience; only plain outcomes and months. Sade Sati stays by name (known to the audience).
+- V04 kaam: Rahu leaves the 10th on 5 Dec 2026. V05 mehnat: Guru in the 3rd 25 Jan–26 Jun 2027. V06 paisa: Shani 11th until 3 Jun, 12th after. V07 pyaar: Guru's drishti on the 7th Jan–Jun, Guru into the 5th 26 Nov. V08 ghar: Guru back in the 4th 26 Jun–26 Nov. V09 sehat: Shani 12th from 3 Jun = Sade Sati phase 1.
 - Rahu: Aquarius = 10th in 2026; Capricorn = 9th from 5 Dec 2026. V04 says "nikal gaye", so post on or after 5 Dec 2026.
 - Guru: Leo = 4th until 25 Jan 2027; Cancer = 3rd 25 Jan to 26 Jun 2027 (its 5th drishti on the 7th, partner); Leo = 4th 26 Jun to 26 Nov 2027; Virgo = 5th (love) from 26 Nov 2027.
 - Shani: Pisces = 11th (gains) until 3 Jun 2027; Aries = 12th (expenses, sleep) from 3 Jun 2027 = Sade Sati phase 1.
