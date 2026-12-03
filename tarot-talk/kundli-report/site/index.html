@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kundli Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Rozha+One&display=swap" rel="stylesheet">
+<style>
+:root{/* Night-sky janam patrika: indigo ground, brass rules like a printed kundli, sindoor for markers. One column: form first, report below. */
+--bg:#14112b;--surface:#1d1940;--raise:#262155;--line:#3b3572;--ink:#f1ecdf;--mute:#aca5cf;--gold:#d8b25c;--sindoor:#e8694a;
+--display:"Rozha One","Mukta",serif;--body:"Mukta","Noto Sans Devanagari",system-ui,sans-serif;color-scheme:dark}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+*{box-sizing:border-box}
+.wrap{max-width:760px;margin:0 auto}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{.top,.card,.tools{display:none!important}html,body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<style>
+.top{position:relative;padding:34px 20px 22px;overflow:hidden}
+.top svg{position:absolute;right:-46px;top:-30px;width:230px;height:230px;opacity:.22;stroke:var(--gold);fill:none;stroke-width:1.2}
+.brand{margin:0;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.top h1{font-family:var(--display);font-weight:400;font-size:40px;line-height:1.08;margin:8px 0 4px;text-wrap:balance;max-width:11em}
+.top h1 span{display:block;font-size:22px;color:var(--gold);margin-top:6px}
+.lede{margin:10px 0 14px;max-width:34em;color:var(--mute);font-size:17px}
+.trust{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 8px;font-size:13px}
+.trust li{border:1px solid var(--line);border-radius:999px;padding:2px 11px;color:var(--mute)}
+@media(max-width:480px){.top h1{font-size:32px}.top{padding:26px 16px 18px}}
+</style>
+<header class="top">
+<svg viewBox="0 0 300 300" aria-hidden="true"><rect x="2" y="2" width="296" height="296"/><path d="M2 2L298 298M298 2L2 298M150 2L2 150L150 298L298 150Z"/></svg>
+<p class="brand">Tarot Talk By Sakshi</p>
+<h1>Janam Kundli Report <span lang="hi">जन्म कुंडली रिपोर्ट</span></h1>
+<p class="lede">Fill in what you know. Every detail you add opens a deeper report.</p>
+<ul class="trust"><li>Free</li><li>Made on your phone. Nothing is saved or sent.</li><li>Maths checked against Swiss Ephemeris</li></ul>
+</header>
+
+<style>
+.card{margin:0 16px 18px;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:14px;display:grid;gap:16px}
+.row{display:grid;gap:6px;min-width:0}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:480px){.two{grid-template-columns:1fr}.card{margin:0 12px 16px;padding:16px}}
+label,legend{font-size:14px;color:var(--mute);font-weight:600}
+input[type=text],input[type=date],input[type=time],input[type=number],select{width:100%;min-height:46px;padding:10px 12px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px}
+input::placeholder{color:#7d77a6}
+.chk{display:flex;align-items:center;gap:8px;font-weight:400;font-size:14px;min-height:30px}.chk input{width:18px;height:18px;accent-color:var(--gold)}
+.sug{display:grid;gap:4px}.sug button{font:inherit;text-align:left;color:var(--ink);background:var(--raise);border:1px solid var(--line);border-radius:8px;padding:9px 12px;cursor:pointer}
+.sug button small{color:var(--mute)}
+.hint{margin:0;font-size:13.5px;color:var(--gold)}
+details{font-size:14px;color:var(--mute)}summary{cursor:pointer;padding:4px 0}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.meter{border:1px dashed var(--line);border-radius:12px;padding:12px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:8px}
+.steps div{font-size:12.5px;text-align:center;color:var(--mute);padding-top:8px;border-top:4px solid var(--line);transition:border-color .2s}
+.steps div.on{color:var(--ink);border-top-color:var(--gold)}
+.meter p{margin:0;font-size:14.5px}.meter .next{color:var(--gold);margin-top:4px}
+fieldset{border:0;padding:0;margin:0;min-width:0}legend{padding:0;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;font-weight:600;font-size:14.5px;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;background:var(--bg)}
+.chips input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.chips label:has(input:checked){background:var(--gold);border-color:var(--gold);color:#201a05}
+.chips label:has(input:focus-visible){outline:2px solid var(--ink);outline-offset:2px}
+.go{font:inherit;font-weight:700;font-size:17px;min-height:52px;border:0;border-radius:12px;background:var(--gold);color:#201a05;cursor:pointer}
+.go:hover{filter:brightness(1.07)}
+.err{margin:0;color:var(--sindoor);font-size:14.5px;min-height:0}
+.tools{margin:0 16px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tools p{margin:0;flex:1 1 220px;font-size:14px;color:var(--gold)}
+.tools button{font:inherit;font-size:14.5px;font-weight:600;color:var(--ink);background:var(--raise);border:1px solid var(--line);border-radius:10px;padding:9px 14px;cursor:pointer}
+#out{border-top:1px solid var(--line)}
+</style>
+<form id="f" class="card" novalidate>
+<div class="row"><label for="name">Name</label><input id="name" type="text" autocomplete="off" placeholder="Full name"></div>
+<div class="two">
+<div class="row"><label for="dob">Date of birth</label><input id="dob" type="date" min="1900-01-01" max="2100-12-31"></div>
+<div class="row"><label for="tob">Time of birth</label><input id="tob" type="time"><label class="chk" for="notime"><input type="checkbox" id="notime"> I don't know my birth time</label></div>
+</div>
+<div class="row"><label for="place">Place of birth</label><input id="place" type="text" autocomplete="off" placeholder="Start typing a city, for example Jaipur">
+<div id="sug" class="sug"></div><p id="placeinfo" class="hint"></p>
+<details><summary>My town is not in the list</summary>
+<div class="three"><div class="row"><label for="lat">Latitude</label><input id="lat" type="number" step="any" placeholder="28.79"></div><div class="row"><label for="lon">Longitude</label><input id="lon" type="number" step="any" placeholder="76.14"></div><div class="row"><label for="utc">Hours from UTC</label><input id="utc" type="number" step="any" value="5.5"></div></div>
+</details></div>
+<div class="meter" aria-live="polite"><div class="steps" id="steps"><div>Name</div><div>Date</div><div>Time</div><div>Place</div></div><p id="gives">Enter a name or a date of birth to begin.</p><p id="next" class="next"></p></div>
+<fieldset><legend>Which report?</legend><div class="chips" id="scopes">
+<label><input type="radio" name="scope" value="complete" checked>Complete</label><label><input type="radio" name="scope" value="general">General</label><label><input type="radio" name="scope" value="overall">Overall</label><label><input type="radio" name="scope" value="life">Life areas</label><label><input type="radio" name="scope" value="periods">Major periods</label><label><input type="radio" name="scope" value="year">Year</label><label><input type="radio" name="scope" value="month">Month</label>
+</div></fieldset>
+<div class="two"><div class="row"><label for="year">Year to read</label><select id="year"></select></div><div class="row"><label for="month">Month to read</label><select id="month"></select></div></div>
+<button class="go" type="submit">Make my report</button>
+<p id="err" class="err" role="alert"></p>
+</form>
+<div class="tools" id="tools"><p id="note">Sample report for a made-up person, Meera Sharma. Fill the form to see yours.</p><button type="button" id="copy">Copy as text</button><button type="button" id="save" hidden>Download report</button><button type="button" id="print" hidden>Print or save as PDF</button></div>
+<main id="out"></main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
+<script src="kundli_engine.js"></script>
+<script>
+(function(){
+const E=window.KundliEngine,$=id=>document.getElementById(id),err=$('err');
+if(!E||!window.Astronomy){err.textContent='The calculation library did not load. Check your internet connection and reload the page.';return;}
+document.head.appendChild(Object.assign(document.createElement('style'),{textContent:E.REPORT_CSS}));
+let cities=null,place=null,lastInput=null,lastR=null,dl=null;
+fetch('cities.json').then(r=>r.json()).then(j=>{cities=j;}).catch(()=>{$('placeinfo').textContent='The city list did not load. Open "My town is not in the list" and enter latitude and longitude.';});
+const now=new Date(),MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+for(let y=now.getFullYear()-1;y<=now.getFullYear()+5;y++)$('year').add(new Option(y,y,false,y===now.getFullYear()));
+MN.forEach((m,i)=>$('month').add(new Option(m,i+1,false,i===now.getMonth())));
+const scope=()=>document.querySelector('input[name=scope]:checked').value;
+function manualPlace(){const la=parseFloat($('lat').value),lo=parseFloat($('lon').value);if(isFinite(la)&&isFinite(lo)&&Math.abs(la)<=66&&Math.abs(lo)<=180){const u=parseFloat($('utc').value);return{name:'',lat:la,lon:lo,tz:isFinite(u)?u:5.5};}return null;}
+function read(){return{name:$('name').value.trim(),date:$('dob').value||null,time:$('notime').checked?null:($('tob').value||null),place:place||manualPlace(),scope:scope(),year:+$('year').value,month:+$('month').value};}
+function meter(){const i=read(),hasD=!!i.date,hasT=!!i.time,hasP=!!i.place||$('place').value.trim().length>1;const lv=hasD?(hasT&&hasP?4:hasT?3:2):(i.name?1:0);
+ [...$('steps').children].forEach((d,k)=>d.classList.toggle('on',[!!i.name,hasD,hasD&&hasT,hasD&&hasT&&hasP][k]));
+ $('gives').textContent=lv?'You will get: '+E.DEPTH_INFO[lv].gives+'.':'Enter a name or a date of birth to begin.';
+ $('next').textContent=lv===4?'':lv===3?'Add the place of birth for the full kundli.':lv===2?'Add the time of birth for dasha periods.':lv===1?'Add the date of birth for signs and yearly themes.':'';}
+function suggest(){const q=$('place').value;place=null;$('placeinfo').textContent='';const box=$('sug');box.textContent='';if(!cities||q.trim().length<2){meter();return;}
+ for(const h of E.findCity(cities,q).slice(0,5)){const b=document.createElement('button');b.type='button';b.textContent=h.name+', ';const s=document.createElement('small');s.textContent=h.country;b.appendChild(s);
+  b.addEventListener('click',()=>{place={name:h.name+', '+h.country,lat:h.lat,lon:h.lon,tz:h.tz};$('place').value=place.name;box.textContent='';$('placeinfo').textContent='Using '+place.name+' ('+h.lat.toFixed(2)+', '+h.lon.toFixed(2)+').';meter();});box.appendChild(b);}
+ meter();}
+function make(scroll){err.textContent='';const typed=$('place').value.trim();
+ if(!place&&typed&&!manualPlace()){const h=cities?E.findCity(cities,typed):[];if(h.length){place={name:h[0].name+', '+h[0].country,lat:h[0].lat,lon:h[0].lon,tz:h[0].tz};$('place').value=place.name;$('sug').textContent='';$('placeinfo').textContent='Using '+place.name+'.';}
+  else{err.textContent='We could not find "'+typed+'". Pick a city from the list, or open "My town is not in the list" and enter latitude and longitude.';return;}}
+ const i=read();if(!i.name&&!i.date){err.textContent='Enter at least a name or a date of birth.';return;}
+ if(i.date&&!/^\d{4}-\d{2}-\d{2}$/.test(i.date)){err.textContent='Enter the date of birth as a full date.';return;}
+ try{lastInput=i;lastR=E.buildReport(i);$('out').innerHTML=E.renderHTML(lastR);$('note').textContent=lastR.meta.scopeLabel+', depth '+lastR.meta.depth+' of 4.';if(scroll)$('tools').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});}
+ catch(e){err.textContent='Something went wrong while making the report. Check the date and time, then try again.';}}
+$('f').addEventListener('submit',e=>{e.preventDefault();make(true);});
+$('place').addEventListener('input',suggest);
+['name','dob','tob','notime','lat','lon'].forEach(id=>$(id).addEventListener('input',meter));
+$('notime').addEventListener('change',()=>{$('tob').disabled=$('notime').checked;meter();});
+document.querySelectorAll('input[name=scope]').forEach(r=>r.addEventListener('change',()=>{if(lastInput)make(false);else sample();}));
+['year','month'].forEach(id=>$(id).addEventListener('change',()=>{if(lastInput)make(false);}));
+function flash(t){const n=$('note'),o=n.textContent;n.textContent=t;setTimeout(()=>{n.textContent=o;},2500);}
+$('copy').addEventListener('click',()=>{const t=E.renderText(lastR);(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>flash('Copied. Paste it into WhatsApp or notes.')).catch(()=>flash('Copy is blocked here. Long-press the report text to copy.'));});
+$('save').addEventListener('click',()=>{const html=E.renderDocument(lastR),fn='kundli-report'+(lastR.meta.name?'-'+lastR.meta.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''):'')+'.html';
+ if(dl){dl.save({filename:fn,data:html}).then(()=>flash('Report saved.')).catch(e=>{if(!e||e.code!=='declined')flash('Could not save here. Use Copy as text instead.');});}
+ else{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));a.download=fn;document.body.appendChild(a);a.click();a.remove();}});
+$('print').addEventListener('click',()=>{try{window.print();}catch(e){}});
+if(window.claude&&typeof window.claude.use==='function'){window.claude.use('downloads').then(d=>{if(d){dl=d;$('save').hidden=false;}}).catch(()=>{});}
+else{$('save').hidden=false;$('print').hidden=false;}
+function sample(){lastR=E.buildReport({name:'Meera Sharma',date:'1995-02-14',time:'10:20',place:{name:'Jaipur, India',lat:26.92,lon:75.788,tz:'Asia/Kolkata'},scope:scope()});$('out').innerHTML=E.renderHTML(lastR);}
+sample();meter();
+})();
+</script>
+</body>
+</html>
