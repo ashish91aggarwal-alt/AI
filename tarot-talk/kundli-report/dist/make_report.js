@@ -1,13 +1,13 @@
 #!/usr/bin/env node
 // Kundli report CLI. Same engine as the web page, so the report is identical.
-// node make_report.js --name "Meera" --date 1995-02-14 --time 10:20 --place Jaipur --scope complete --format html --out report.html
+// node make_report.js --name "Meera" --date 1995-02-14 --time 10:20 --place Jaipur --scope complete --out report.pdf
 const fs = require("fs"), path = require("path");
 const K = require("./kundli_engine.js");
 const a = {}; const argv = process.argv.slice(2);
 for (let i = 0; i < argv.length; i++) if (argv[i].startsWith("--")) { const k = argv[i].slice(2); a[k] = argv[i + 1] && !argv[i + 1].startsWith("--") ? argv[++i] : true; }
 if (a.help || (!a.name && !a.date)) {
   console.log("Usage: node make_report.js [--name N] [--date YYYY-MM-DD] [--time HH:MM] [--place City | --lat N --lon N --tz Area/City|hours]\n" +
-    "  [--scope complete|general|overall|life|periods|year|month] [--year YYYY] [--month 1-12] [--today YYYY-MM-DD]\n  [--format html|text|json] [--out file]\nScopes: " + Object.keys(K.SCOPES).join(", ")); process.exit(a.help ? 0 : 1);
+    "  [--scope complete|general|overall|life|periods|year|month] [--year YYYY] [--month 1-12] [--today YYYY-MM-DD]\n  [--format pdf|html|text|json] [--out file]\nScopes: " + Object.keys(K.SCOPES).join(", ")); process.exit(a.help ? 0 : 1);
 }
 let place = null;
 if (a.lat && a.lon) place = { name: a.place && a.place !== true ? a.place : "", lat: +a.lat, lon: +a.lon, tz: a.tz ? (isNaN(+a.tz) ? a.tz : +a.tz) : "Asia/Kolkata" };
@@ -18,6 +18,13 @@ else if (a.place && a.place !== true) {
   if (hits.length > 1 && hits[1].name.toLowerCase() === hits[0].name.toLowerCase()) console.error("Note: more than one place is called " + hits[0].name + ". Used the largest (" + hits[0].country + ").");
 }
 const R = K.buildReport({ name: a.name === true ? "" : a.name, date: a.date === true ? null : a.date, time: a.time === true ? null : a.time, place, scope: a.scope, year: a.year, month: a.month, today: a.today === true ? null : a.today });
-const fmt = a.format || (a.out && /\.html?$/.test(a.out) ? "html" : "text");
+const fmt = a.format || (a.out && /\.pdf$/.test(a.out) ? "pdf" : a.out && /\.html?$/.test(a.out) ? "html" : "text");
+if (fmt === "pdf") {
+  const outPdf = a.out && a.out !== true ? a.out : "Kundli report.pdf", tmp = outPdf.replace(/\.pdf$/i, "") + ".html";
+  fs.writeFileSync(tmp, K.renderDocument(R));
+  try { require("child_process").execFileSync("python3", [path.join(__dirname, "to_pdf.py"), tmp, outPdf], { stdio: ["ignore", "ignore", "pipe"] }); fs.unlinkSync(tmp); console.error("Wrote " + outPdf + " (depth " + R.meta.depth + " of 4, scope " + R.meta.scope + ")"); }
+  catch (e) { console.error("Could not make the PDF (Playwright is needed). The HTML report is at " + tmp + ". Open it in a browser and print to PDF."); process.exit(3); }
+  process.exit(0);
+}
 const out = fmt === "json" ? JSON.stringify(R, null, 1) : fmt === "html" ? K.renderDocument(R) : K.renderText(R);
 if (a.out && a.out !== true) { fs.writeFileSync(a.out, out); console.error("Wrote " + a.out + " (depth " + R.meta.depth + " of 4, scope " + R.meta.scope + ")"); } else process.stdout.write(out + "\n");

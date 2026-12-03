@@ -22,37 +22,42 @@ If the person is unsure of the birth time, treat it as unknown and say the repor
 
 ## 2. Pick the scope (the hierarchy)
 
-| `--scope` | Sections |
+| `--scope` | What the person gets |
 |---|---|
-| `general` | Birth details at a glance, birth panchang, numbers, favourable basics |
-| `overall` | Signature, kundli and planet table, planets in houses, planet strength, yogas, element balance |
+| `complete` | Everything, in reader-first order (default) |
+| `month` | This month: tone, seven area tones, personal Moon-day calendar, dasha to pratyantar, sky events. Takes `--year --month` |
+| `year` | This year: base tone, Jupiter and Saturn areas, month strip, dasha in the year, sky events, personal year number. Takes `--year` |
 | `life` | Nine life areas: career, money, gains, marriage, home, children, luck, routine, foreign and inner life |
-| `periods` | Vimshottari mahadasha timeline for life, current antardasha list, Sade Sati windows |
-| `year` | Base tone of the year, Jupiter and Saturn areas, month strip, dasha in the year, sky events, personal year number. Takes `--year` |
-| `month` | Month tone, seven area tones, personal Moon-day calendar, dasha to pratyantar, sky events. Takes `--year --month` |
-| `complete` | All of the above, in that order (default) |
+| `periods` | The period you are in, mahadasha timeline for life, sub-periods, Sade Sati windows |
+| `overall` | Snapshot, signature, kundli and planet table, planets in houses, strength, yogas, elements |
+| `general` | Signature basics: birth details, numbers, favourable basics, birth panchang |
 
-Every scope starts with "What this report is built on" and ends with "Simple remedies" and "How reliable is this report". Full template: `references/TEMPLATE.md`.
+Reading order in the complete report (what the reader cares about comes first):
+1. Your snapshot 2. Where you are now (period, month, year) 3. Your life areas 4. Simple remedies 5. Who you are 6. Your chart in detail 7. Your life timeline 8. About this report.
+
+Full template and theme rules: `references/TEMPLATE.md`.
 
 ## 3. Run it
 
-Needs Node 18 or newer. Nothing to install.
+Needs Node 18 or newer. PDF also needs Python with Playwright (Chromium).
 
 ```
 node scripts/make_report.js --name "Full Name" --date 1995-02-14 --time 10:20 --place Jaipur \
-  --scope complete --format html --out "Kundli report Full Name.html"
+  --scope complete --out "Kundli report Full Name.pdf"
 ```
 
+- The default deliverable is a PDF. The file type follows `--out` (`.pdf`, `.html`) or `--format pdf|html|text|json`.
+- If Playwright is missing the command leaves the HTML report and says so. Send that, or install with `pip install playwright && playwright install chromium`.
 - Leave out `--time` or `--place` when not known.
 - Place not found: pass `--lat 28.79 --lon 76.14 --tz Asia/Kolkata` (or `--tz 5.5`).
-- `--format text` for a chat or WhatsApp reply, `--format json` for the raw sections, `--format html` for the designed report (prints to PDF from any browser).
-- `--year 2027 --month 3` choose the period for the year and month scopes. `--today YYYY-MM-DD` fixes "now" for a repeatable run.
+- `--format text` gives a chat or WhatsApp version.
+- `--year 2027 --month 3` choose the period for the year and month parts. `--today YYYY-MM-DD` fixes "now" for a repeatable run.
 
 ## 4. Deliver
 
-1. Send the HTML file. Give a short summary in chat: depth, strongest support planet, planet that needs care, current mahadasha, and the one remedy.
-2. If the report shows a "Check" note (planet on a sign edge, lagna near a boundary, Moon changed sign that day), tell the person plainly and ask them to confirm the birth time.
-3. For a consultation, read in this order: built-on box, signature, strength, current period, year, month, remedies.
+1. Send the PDF. Give a short summary in chat: depth, strongest support planet, planet that needs care, current mahadasha, and the one remedy.
+2. If the report shows a "Please check" note (planet on a sign edge, lagna near a boundary, Moon changed sign that day), tell the person plainly and ask them to confirm the birth time.
+3. For a consultation, follow the report order: snapshot, where you are now, life areas, remedies. Open the chart chapters only when asked.
 
 ## 5. Rules that do not bend
 
@@ -66,14 +71,24 @@ node scripts/make_report.js --name "Full Name" --date 1995-02-14 --time 10:20 --
 
 ## 6. What makes this better than the big sites (keep it that way)
 
-- Depth meter: the person sees what their details unlocked and what the next detail adds.
-- One strength score feeds every section, so sections cannot contradict each other.
-- Every section shows what it used and how strong its source is: Calculated, Classical text, Established practice, Popular belief.
+- Reader-first order: the answer and the present come before the chart tables.
+- Depth follows the details given, with a "Locked" note saying what the next detail adds.
+- One strength score feeds every part, so parts cannot contradict each other.
 - Edge warnings for birth-time sensitivity instead of silent guesses.
 - Two transit layers named separately: base tone from slow planets, month movement from fast planets.
+- No source labels or chips on the page (owner's decision). The honesty lines live in "About this report". Do not add badges back.
+
+## 6b. Theme (owner approved direction: not blue, research-led)
+
+- Dark text on a light ivory ground. Reading studies favour dark-on-light for normal vision.
+- Body text 17px, line height 1.6, lines near 65 characters. Never shrink body text below 16px.
+- Every text colour must reach 4.5:1 contrast on its background. The check list is in `references/TEMPLATE.md`.
+- Kumkum maroon for the header, titles and the one main button. Haldi gold for rules. Green, amber and terracotta only for the three tones, always with the word next to the colour.
+- Fonts: Mukta for body (Hindi and English in one family), Rozha One only for the big titles.
 
 ## 7. The web page and the engine
 
 - Web page: the "Kundli Report" artifact. Its source is `assets/site/index.html`. It loads the same `kundli_engine.js` and `cities.json`.
 - Engine source, build and tests live in the AI repo at `tarot-talk/kundli-report/`. Change text or rules only in `src/`, run `node build.js`, then `node test_model.js` (must show 0 sign, house, nakshatra and dasha-lord mismatches against the Python model) before copying the new `kundli_engine.js` into this skill and republishing the page.
+- The page makes its PDF in the browser (html2canvas and jsPDF) and cuts pages only between cards, rows and blocks. The skill makes its PDF with `scripts/to_pdf.py`.
 - Never edit `kundli_engine.js` directly. The page and the skill must ship the same file.
