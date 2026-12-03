@@ -20,17 +20,30 @@ Ask once for whatever is missing, then go with what you have. Never block on mis
 
 If the person is unsure of the birth time, treat it as unknown and say the report is at depth 2. A guessed time gives a wrong lagna.
 
+### About the person (optional, makes the report specific)
+
+Ask only if it comes up naturally, or use what the person already said. Never press for these.
+
+| Argument | Values | What it changes |
+|---|---|---|
+| `--relation` | single, committed, married | Wording of the love area and the 7th-house reading |
+| `--work` | student, job, business, homemaker, notworking | Wording and planets of the work area, the 10th-house reading |
+| `--kids` | yes, no, planning | Family lines and the 5th-house reading |
+| `--debt` | yes, no | Adds debt lines to money and a 6th-house debt reading |
+| `--focus` | love, work, money, health, family, growth | That area is shown first everywhere |
+
 ## 2. Pick the scope (the hierarchy)
+
+The four the web page offers:
 
 | `--scope` | What the person gets |
 |---|---|
-| `complete` | Everything, in reader-first order (default) |
-| `month` | This month: tone, seven area tones, personal Moon-day calendar, dasha to pratyantar, sky events. Takes `--year --month` |
-| `year` | This year: base tone, Jupiter and Saturn areas, month strip, dasha in the year, sky events, personal year number. Takes `--year` |
-| `life` | Nine life areas: career, money, gains, marriage, home, children, luck, routine, foreign and inner life |
-| `periods` | The period you are in, mahadasha timeline for life, sub-periods, Sade Sati windows |
-| `overall` | Snapshot, signature, kundli and planet table, planets in houses, strength, yogas, elements |
-| `general` | Signature basics: birth details, numbers, favourable basics, birth panchang |
+| `complete` | Full report in reader-first order (default). From October it also carries next year |
+| `month` | One month: tone, six area readings, what each planet touches, Moon-day calendar, dasha to pratyantar, sky events. Takes `--year --month` |
+| `year` | One year: overall energy, six areas with lighter and go-steady months, month-by-area grid, every slow transit with what it touches and its remedy for those months, cautions, dasha, sky events. Takes `--year` |
+| `transition` | Year change: closing the year (what it was about, what to leave behind, what changes), December, then the full next year. `--year` is the year being closed |
+
+Extra scopes for the skill only: `overall` (chart), `life`, `periods`, `general`.
 
 Reading order in the complete report (what the reader cares about comes first):
 1. Your snapshot 2. Where you are now (period, month, year) 3. Your life areas 4. Simple remedies 5. Who you are 6. Your chart in detail 7. Your life timeline 8. About this report.

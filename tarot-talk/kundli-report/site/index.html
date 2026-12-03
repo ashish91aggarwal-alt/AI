@@ -62,6 +62,7 @@ fieldset{border:0;padding:0;margin:0;min-width:0}legend{padding:0;margin-bottom:
 .chips input{position:absolute;opacity:0;inset:0;cursor:pointer}
 .chips label:has(input:checked){background:var(--red);border-color:var(--red);color:#fff}
 .chips label:has(input:focus-visible){outline:3px solid var(--gold);outline-offset:2px}
+.opt{font-weight:400;color:var(--mute);font-size:15px}label.sm{font-size:15px;font-weight:600;color:var(--mute)}.shint{margin:10px 0 0;font-size:15.5px;color:var(--mute)}[hidden]{display:none!important}
 .go{font:inherit;font-weight:700;font-size:19px;min-height:56px;border:0;border-radius:12px;background:var(--red);color:#fff;cursor:pointer;box-shadow:0 3px 0 var(--red2)}
 .go:hover{background:#ad2236}
 .err{margin:0;color:var(--care);font-weight:600;font-size:16px}
@@ -83,10 +84,19 @@ fieldset{border:0;padding:0;margin:0;min-width:0}legend{padding:0;margin-bottom:
 <div class="three"><div class="row"><label for="lat">Latitude</label><input id="lat" type="number" step="any" placeholder="28.79"></div><div class="row"><label for="lon">Longitude</label><input id="lon" type="number" step="any" placeholder="76.14"></div><div class="row"><label for="utc">Hours from UTC</label><input id="utc" type="number" step="any" value="5.5"></div></div>
 </details></div>
 <div class="meter" aria-live="polite"><div class="steps" id="steps"><div>Name</div><div>Date</div><div>Time</div><div>Place</div></div><p id="gives">Enter a name or a date of birth to begin.</p><p id="next" class="next"></p></div>
+<fieldset><legend>About you <span class="opt">(optional, makes the report more specific)</span></legend>
+<div class="two">
+<div class="row"><label class="sm" for="rel">Relationship</label><select id="rel"><option value="">Skip</option><option value="single">Single</option><option value="committed">In a relationship</option><option value="married">Married</option></select></div>
+<div class="row"><label class="sm" for="work">Work</label><select id="work"><option value="">Skip</option><option value="student">Student</option><option value="job">Job</option><option value="business">Business</option><option value="homemaker">Homemaker</option><option value="notworking">Looking for work</option></select></div>
+<div class="row"><label class="sm" for="kids">Children</label><select id="kids"><option value="">Skip</option><option value="yes">Yes</option><option value="no">No</option><option value="planning">Planning</option></select></div>
+<div class="row"><label class="sm" for="debt">Loans or debt</label><select id="debt"><option value="">Skip</option><option value="yes">Yes</option><option value="no">No</option></select></div>
+</div>
+<div class="row" style="margin-top:14px"><label class="sm" for="focus">What matters most right now</label><select id="focus"><option value="">Skip</option><option value="love">Love or marriage</option><option value="work">Work or studies</option><option value="money">Money</option><option value="health">Health and routine</option><option value="family">Family</option><option value="growth">Personal growth</option></select></div>
+</fieldset>
 <fieldset><legend>Which report?</legend><div class="chips" id="scopes">
-<label><input type="radio" name="scope" value="complete" checked>Complete</label><label><input type="radio" name="scope" value="month">This month</label><label><input type="radio" name="scope" value="year">This year</label><label><input type="radio" name="scope" value="life">Life areas</label><label><input type="radio" name="scope" value="periods">Major periods</label><label><input type="radio" name="scope" value="overall">My chart</label><label><input type="radio" name="scope" value="general">Basics</label>
-</div></fieldset>
-<div class="two"><div class="row"><label for="year">Year to read</label><select id="year"></select></div><div class="row"><label for="month">Month to read</label><select id="month"></select></div></div>
+<label><input type="radio" name="scope" value="complete" checked>Full report</label><label><input type="radio" name="scope" value="month">One month</label><label><input type="radio" name="scope" value="year">One year</label><label><input type="radio" name="scope" value="transition"><span id="trl">Year change</span></label>
+</div><p id="scopehint" class="shint"></p></fieldset>
+<div class="two" id="pick" hidden><div class="row" id="pickY"><label for="year">Which year</label><select id="year"></select></div><div class="row" id="pickM"><label for="month">Which month</label><select id="month"></select></div></div>
 <button class="go" type="submit">Make my report</button>
 <p id="err" class="err" role="alert"></p>
 </form>
@@ -106,11 +116,18 @@ document.head.appendChild(Object.assign(document.createElement('style'),{textCon
 let cities=null,place=null,lastInput=null,lastR=null,dl=null;
 fetch('cities.json').then(r=>r.json()).then(j=>{cities=j;}).catch(()=>{$('placeinfo').textContent='The city list did not load. Open "My town is not in the list" and enter latitude and longitude.';});
 const now=new Date(),MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
-for(let y=now.getFullYear()-1;y<=now.getFullYear()+5;y++)$('year').add(new Option(y,y,false,y===now.getFullYear()));
+const NY=now.getFullYear(),NM=now.getMonth()+1,TRF=NM<=2?NY-1:NY,YDEF=NM>=11?NY+1:NY;
+for(let y=NY-1;y<=NY+5;y++)$('year').add(new Option(y,y,false,y===YDEF));
+$('trl').textContent=TRF+' to '+(TRF+1);
 MN.forEach((m,i)=>$('month').add(new Option(m,i+1,false,i===now.getMonth())));
 const scope=()=>document.querySelector('input[name=scope]:checked').value;
 function manualPlace(){const la=parseFloat($('lat').value),lo=parseFloat($('lon').value);if(isFinite(la)&&isFinite(lo)&&Math.abs(la)<=66&&Math.abs(lo)<=180){const u=parseFloat($('utc').value);return{name:'',lat:la,lon:lo,tz:isFinite(u)?u:5.5};}return null;}
-function read(){return{name:$('name').value.trim(),date:$('dob').value||null,time:$('notime').checked?null:($('tob').value||null),place:place||manualPlace(),scope:scope(),year:+$('year').value,month:+$('month').value};}
+function read(){const sc=scope();return{name:$('name').value.trim(),date:$('dob').value||null,time:$('notime').checked?null:($('tob').value||null),place:place||manualPlace(),scope:sc,
+ year:sc==='transition'?TRF:sc==='complete'?NY:+$('year').value,month:sc==='month'?+$('month').value:(sc==='complete'?NM:1),
+ profile:{relation:$('rel').value,work:$('work').value,kids:$('kids').value,debt:$('debt').value,focus:$('focus').value}};}
+const HINT={complete:'Everything: your snapshot, where you are now, life areas, remedies, chart and timeline.',month:'One month in detail, area by area, with your Moon-day calendar.',year:'One year, area by area and month by month, with every major transit.',transition:'Closing '+TRF+', December, and the full reading for '+(TRF+1)+'.'};
+let touchedY=false;
+function pickers(){const sc=scope();if(!touchedY)$('year').value=sc==='month'?NY:YDEF;$('pick').hidden=!(sc==='month'||sc==='year');$('pickM').hidden=sc!=='month';$('scopehint').textContent=HINT[sc];}
 function meter(){const i=read(),hasD=!!i.date,hasT=!!i.time,hasP=!!i.place||$('place').value.trim().length>1;const lv=hasD?(hasT&&hasP?4:hasT?3:2):(i.name?1:0);
  [...$('steps').children].forEach((d,k)=>d.classList.toggle('on',[!!i.name,hasD,hasD&&hasT,hasD&&hasT&&hasP][k]));
  $('gives').textContent=lv?'You will get: '+E.DEPTH_INFO[lv].gives+'.':'Enter a name or a date of birth to begin.';
@@ -130,8 +147,9 @@ $('f').addEventListener('submit',e=>{e.preventDefault();make(true);});
 $('place').addEventListener('input',suggest);
 ['name','dob','tob','notime','lat','lon'].forEach(id=>$(id).addEventListener('input',meter));
 $('notime').addEventListener('change',()=>{$('tob').disabled=$('notime').checked;meter();});
-document.querySelectorAll('input[name=scope]').forEach(r=>r.addEventListener('change',()=>{if(lastInput)make(false);else sample();}));
-['year','month'].forEach(id=>$(id).addEventListener('change',()=>{if(lastInput)make(false);}));
+document.querySelectorAll('input[name=scope]').forEach(r=>r.addEventListener('change',()=>{pickers();if(lastInput)make(false);else sample();}));
+$('year').addEventListener('change',()=>{touchedY=true;});
+['year','month','rel','work','kids','debt','focus'].forEach(id=>$(id).addEventListener('change',()=>{if(lastInput)make(false);}));
 function flash(t){const n=$('note'),o=n.dataset.base||n.textContent;n.dataset.base=o;n.textContent=t;clearTimeout(flash.t);flash.t=setTimeout(()=>{n.textContent=o;delete n.dataset.base;},3500);}
 $('copy').addEventListener('click',()=>{const t=E.renderText(lastR);(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>flash('Copied. Paste it into WhatsApp or notes.')).catch(()=>flash('Copy is blocked here. Long-press the report text to copy.'));});
 
@@ -172,8 +190,8 @@ $('save').addEventListener('click',async()=>{const btn=$('save');if(!window.html
  btn.disabled=false;btn.textContent=label;});
 const inArtifact=!!(window.claude&&typeof window.claude.use==='function');
 if(inArtifact){$('save').hidden=true;window.claude.use('downloads').then(d=>{if(d){dl=d;$('save').hidden=false;}}).catch(()=>{});}
-function sample(){lastR=E.buildReport({name:'Meera Sharma',date:'1995-02-14',time:'10:20',place:{name:'Jaipur, India',lat:26.92,lon:75.788,tz:'Asia/Kolkata'},scope:scope()});$('out').innerHTML=E.renderHTML(lastR);}
-sample();meter();
+function sample(){const i=read();lastR=E.buildReport({name:'Meera Sharma',date:'1995-02-14',time:'10:20',place:{name:'Jaipur, India',lat:26.92,lon:75.788,tz:'Asia/Kolkata'},scope:i.scope,year:i.year,month:i.month});$('out').innerHTML=E.renderHTML(lastR);}
+pickers();sample();meter();
 })();
 </script>
 </body>

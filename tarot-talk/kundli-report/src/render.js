@@ -50,6 +50,7 @@ const REPORT_CSS = `
 .kr-dasha{display:flex;height:38px;border-radius:10px;overflow:hidden;border:1px solid var(--line);margin-bottom:10px}
 .kr-dasha div{display:flex;align-items:center;justify-content:center;font-size:13.5px;font-weight:600;color:var(--mute);background:var(--sand);border-right:1px solid #fff;min-width:0;overflow:hidden}
 .kr-dasha div.now{background:var(--red);color:#fff}
+.kr table.kr-grid{font-size:13px;text-align:center;table-layout:fixed}.kr-grid th,.kr-grid td{padding:7px 1px;text-align:center;overflow:hidden}.kr-grid th{font-size:12px;white-space:nowrap}.kr-grid th:first-child,.kr-grid td:first-child{width:40px}.kr-grid td:first-child{font-weight:700;text-align:left;padding-left:8px}.kr-grid td.good{background:var(--goodbg);color:var(--good);font-weight:700}.kr-grid td.care{background:var(--carebg);color:var(--care);font-weight:700}.kr-grid td.mixed{color:var(--mid)}
 .kr-months{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
 .kr-mon{border-radius:10px;padding:8px 4px;text-align:center;background:var(--card);border:1px solid var(--line);border-bottom-width:5px}
 .kr-mon b{display:block;font-weight:700;font-size:15.5px}.kr-mon span{font-size:13px;color:var(--mute)}
@@ -100,6 +101,7 @@ function blockHTML(b) {
       return '<div class="kr-bar"><span>' + esc(it.label) + '</span><div class="kr-track"><div class="kr-fill' + (it.value < 0 ? " neg" : "") + '" style="left:' + l.toFixed(1) + "%;width:" + w.toFixed(1) + '%"></div></div><small>' + esc(it.note) + "</small></div>"; }).join("") + "</div>";
     case "dasha": { const t0 = b.items[0].start, t1 = b.items[b.items.length - 1].end;
       return '<div class="kr-b"><div class="kr-dasha">' + b.items.map(d => '<div class="' + (d.now ? "now" : "") + '" style="flex:' + ((d.end - d.start) / (t1 - t0) * 100).toFixed(2) + ' 0 0">' + ((d.end - d.start) / (t1 - t0) > 0.045 ? ABBR[d.lord] : "") + "</div>").join("") + '</div><div class="kr-tw"><table><thead><tr><th>Mahadasha</th><th>Period</th><th>Age</th></tr></thead><tbody>' + b.items.map(d => "<tr><td>" + (d.now ? "Now: " : "") + esc(d.lord) + "</td><td>" + esc(d.label) + "</td><td>" + esc(d.age) + "</td></tr>").join("") + "</tbody></table></div></div>"; }
+    case "grid": return '<div class="kr-b"><p class="kr-cap" style="margin-bottom:8px;text-align:left">' + esc(b.title) + '</p><div class="kr-tw"><table class="kr-grid"><thead><tr><th></th>' + b.cols.map(x => "<th>" + esc(x) + "</th>").join("") + "</tr></thead><tbody>" + b.rows.map(r => "<tr><td>" + r.label + "</td>" + r.cells.map(t => '<td class="' + t + '">' + { good: "Good", mixed: "Mix", care: "Slow" }[t] + "</td>").join("") + "</tr>").join("") + "</tbody></table></div><p class=\"kr-cap\" style=\"margin-top:6px;text-align:left\">Good: supportive. Mix: mixed. Slow: go steady.</p></div>";
     case "months": return '<div class="kr-b kr-months">' + b.items.map(m => '<div class="kr-mon ' + m.tone + '"><b>' + m.label + "</b><span>" + TONE_WORD[m.tone] + "</span></div>").join("") + "</div>";
     case "cal": return '<div class="kr-b"><p class="kr-cap" style="margin-bottom:8px;text-align:left">' + esc(b.title) + '</p><div class="kr-cal">' + ["S", "M", "T", "W", "T", "F", "S"].map(d => "<i>" + d + "</i>").join("") + "<span></span>".repeat(b.startDow) + b.days.map(d => '<div class="kr-day ' + d.kind + '">' + d.d + (d.mark ? "<sup>" + d.mark + "</sup>" : "") + "</div>").join("") + "</div></div>";
     case "tones": return '<div class="kr-b kr-tones">' + b.items.map(t => '<div class="kr-tone"><h3>' + esc(t.label) + '</h3><span class="kr-pill ' + t.tone + '">' + TONE_WORD[t.tone] + "</span><p>" + esc(t.line) + "</p>" + (t.tip ? '<p class="tip">' + esc(t.tip) + "</p>" : "") + "</div>").join("") + "</div>";
@@ -135,6 +137,7 @@ function blockText(b) {
     case "bars": return b.items.map(i => "- " + i.label + ": " + (Math.round(i.value * 10) / 10) + " (" + i.note + ")").join("\n");
     case "dasha": return b.items.map(d => (d.now ? "> " : "- ") + d.lord + ": " + d.label + " (age " + d.age + ")").join("\n");
     case "months": return b.items.map(m => m.label + ": " + TONE_WORD[m.tone]).join(", ");
+    case "grid": return b.title + "\n" + ["Month"].concat(b.cols).join(" | ") + "\n" + b.rows.map(r => [r.label].concat(r.cells.map(t => ({ good: "Good", mixed: "Mix", care: "Slow" }[t]))).join(" | ")).join("\n");
     case "cal": return b.title + "\n  Bright days: " + b.days.filter(d => d.kind === "good").map(d => d.d).join(", ") + "\n  Rest days: " + (b.days.filter(d => d.kind === "rest").map(d => d.d).join(", ") || "none");
     case "tones": return b.items.map(t => "- " + t.label + " [" + TONE_WORD[t.tone] + "]: " + t.line + (t.tip ? " " + t.tip : "")).join("\n");
   }

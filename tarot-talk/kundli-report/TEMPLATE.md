@@ -1,9 +1,13 @@
-# Kundli report template (v1.1)
+# Kundli report template (v1.2)
 
 One engine (`kundli_engine.js`) builds this template for the web page, the PDF and the skill. Order is fixed and reader-first.
 
 ## Inputs
 name, date of birth, time of birth, place of birth (city, or latitude, longitude and time zone), scope, year, month.
+
+Optional "about you": relationship (single, in a relationship, married), work (student, job, business, homemaker, looking for work), children (yes, no, planning), loans or debt (yes, no), what matters most (love, work, money, health, family, growth). These change wording and order only. They never change the maths.
+
+Report choices on the page: Full report, One month, One year, Year change (for example 2026 to 2027).
 
 ## Depth
 1 Name only → 2 Date → 3 Date and time → 4 Date, time and place. A part that needs more than the person gave shows a "Locked" note saying what to add. Birth-time risks show as "Please check" notes under the title.
@@ -14,8 +18,9 @@ name, date of birth, time of birth, place of birth (city, or latitude, longitude
 |---|---|---|---|---|
 | 1 Your snapshot | Snapshot | complete, overall | 2 | Lagna, Moon sign, birth star, strongest planet, planet that needs care, period now, month tone, year tone, one thing to do first |
 | 2 Where you are now | The period you are in | periods | 2 (3 for dasha) | Mahadasha and sub-period reading, next mahadasha, Sade Sati status |
-| | This month | month | 2 | Month tone, seven area tones, Moon-day calendar, dasha to pratyantar, sky events, practice |
-| | This year | year | 2 | Base tone, Jupiter and Saturn areas, 12-month strip, slow-planet table, dasha in the year, sky events, personal year, practice |
+| | Closing the year | transition | 2 | What the year was about, how next year compares, what to leave behind, what changes next year, a closing practice |
+| | This month | month | 2 | Month tone, six area readings worded for the person, what each planet touches, Moon-day calendar, dasha to pratyantar, sky events, practice |
+| | This year / Next year | year | 2 | Overall energy, Jupiter, Saturn and Rahu-Ketu areas, six areas with lighter and go-steady months, month-by-area grid, each slow transit with what it touches and a remedy for those months, be careful about, make use of, dasha in the year, sky events, personal year, main practice |
 | 3 Your life areas | Life areas | life | 2 (Moon sign known) | Nine areas, each with tone, reasons and "what helps" |
 | 4 Simple remedies | Remedies | all | 2 | Free remedy, Vastu tip and Lal Kitab relation for up to three planets, remedy rules |
 | 5 Who you are | Your signature | overall | 2 | Lagna, Moon, Sun and birth-star readings |
@@ -40,6 +45,8 @@ In a single-scope report, remedies move to just before "About this report". A ch
 - Year base tone uses Jupiter, Saturn, Rahu, Ketu from the Moon sign. Month movement uses Sun, Mars, Mercury, Venus on the 15th of the month. Both use the classical good-house table from the model. The snapshot, the year strip and the month part read the same values.
 - Dates are shown in IST. Rahu and Ketu use the mean node. Ayanamsa is Lahiri. Houses are whole-sign.
 - No source badges on parts or cards.
+- Six areas everywhere: love, work or studies, money, health and routine, family, personal growth. Tone comes from the classical transit table counted from the Moon sign. The life area a transit touches is counted from the lagna when the birth place is known.
+- Requested by Sakshi (3 Dec 2026): more on the coming year, month-wise and area-wise, love by relationship status, work by student, job or business, cautions, and remedies tied to each transit period.
 
 ## Theme
 | Token | Value | Use | Contrast |

@@ -1,5 +1,5 @@
 // ================= data.js : tables (tradition text, written for this engine) =================
-const VERSION = "1.1.0";
+const VERSION = "1.2.0";
 const SIGNS = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"];
 const SIGNS_HI = ["मेष","वृषभ","मिथुन","कर्क","सिंह","कन्या","तुला","वृश्चिक","धनु","मकर","कुंभ","मीन"];
 const SIGN_LORD = ["Mars","Venus","Mercury","Moon","Sun","Mercury","Venus","Mars","Jupiter","Saturn","Saturn","Jupiter"];
@@ -147,10 +147,39 @@ const DEPTH_INFO = [null,
  {label:"Date of birth",gives:"Numbers, planets in signs, Moon sign (if it did not change that day), yearly and monthly themes"},
  {label:"Date and time",gives:"Exact Moon sign and nakshatra, birth panchang, dasha periods, Moon chart"},
  {label:"Date, time and place",gives:"Lagna, full kundli with houses, yogas, life areas from lagna, Lal Kitab and Vastu notes"}];
-const SCOPES = {complete:"Complete report",general:"General",overall:"Overall",life:"Life areas",periods:"Major periods",year:"Year",month:"Month"};
+const SCOPES = {complete:"Full report",month:"One month",year:"One year",transition:"Year change",general:"Basics",overall:"My chart",life:"Life areas",periods:"Major periods"};
 const TIER_LABEL = {calc:"Calculated",A:"Classical text",B:"Established practice",C:"Popular belief"};
 // --- reading order: what matters to the reader comes first ---
-const PLAN = {snapshot:[10,"a"],nowperiod:[20,"b"],month:[22,"b"],year:[24,"b"],life:[30,"c"],remedies:[40,"d"],signature:[50,"e"],identity:[51,"e"],numbers:[52,"e"],basics:[54,"e"],
+const PLAN = {snapshot:[10,"a"],nowperiod:[20,"b"],closing:[21,"b"],month:[22,"b"],year:[24,"b"],year2:[25,"b"],life:[30,"c"],remedies:[40,"d"],signature:[50,"e"],identity:[51,"e"],numbers:[52,"e"],basics:[54,"e"],
  chart:[61,"f"],placements:[62,"f"],strength:[63,"f"],yogas:[64,"f"],elements:[65,"f"],panchang:[66,"f"],dasha:[70,"g"],sadesati:[72,"g"],about:[90,"h"]};
 const CHAPTERS = {a:["Your snapshot","सार"],b:["Where you are now","अभी का समय"],c:["Your life areas","जीवन के क्षेत्र"],d:["What to do","उपाय"],e:["Who you are","आपकी पहचान"],
  f:["Your chart in detail","कुंडली विवरण"],g:["Your life timeline","दशा और साढ़े साती"],h:["About this report","रिपोर्ट के बारे में"]};
+// --- areas of life for month and year readings. Wording changes with what the person told us about themselves ---
+const AREA_DEF = [
+ {id:"love",short:"Love",key:"relation",label:{_:"Love and relationships",single:"Love and finding a partner",committed:"Love and commitment",married:"Marriage"},planets:{_:["Venus","Mars","Moon","Jupiter"]},
+  lines:{_:["Closeness grows. Plan time together.","Talk openly and don't assume.","Avoid arguments on old topics. Give space."],
+   single:["A good time to meet people and say yes to introductions.","Stay open, but take your time before deciding about someone.","Don't rush into or chase a connection now. Work on yourself first."],
+   committed:["Good for honest talks about the future and for meeting families.","Keep small promises. Clear doubts by talking, not guessing.","Avoid ultimatums and comparing. Give the bond breathing space."],
+   married:["Warmth with your spouse. Plan something together.","Share the load at home and listen first.","Keep old issues and in-law matters out of arguments. Stay patient."]}},
+ {id:"work",short:"Work",key:"work",shortBy:{student:"Study",business:"Biz"},label:{_:"Work and career",student:"Studies",job:"Career and job",business:"Business",homemaker:"Home and your own plans",notworking:"Finding work"},
+  planets:{_:["Saturn","Sun","Mercury","Rahu","Jupiter"],student:["Mercury","Jupiter","Sun","Saturn"],business:["Mercury","Saturn","Jupiter","Rahu","Venus"]},
+  lines:{_:["Effort gets noticed. A good time to ask, present and finish.","A steady time. Finish pending tasks before starting new ones.","Go slow at work. Double-check papers and avoid ego clashes."],
+   student:["Focus is strong. Take on the hard subjects and tests.","Keep a fixed study routine and revise.","Distraction is likely. Cut screen time and study in short, fixed slots."],
+   business:["Good for pitching, new clients and launching offers.","Keep operations tight. Follow up on payments.","Avoid big stock, new partners and credit sales for now. Keep accounts written."],
+   homemaker:["Your plans for home and for yourself move well.","Take one thing at a time and ask for help.","Don't carry everyone's load. Keep time for your own rest."],
+   notworking:["A good window for applications, interviews and asking contacts.","Keep applying and build one skill meanwhile.","Replies may be slow. Keep the routine and don't lose heart."]}},
+ {id:"money",short:"Money",label:{_:"Money"},planets:{_:["Jupiter","Venus","Mercury","Saturn","Rahu"]},
+  lines:{_:["Inflow and savings are supported. Plan, don't splurge.","Income is steady. Keep expenses written down.","Avoid lending, new loans and impulse buys."]},
+  debt:[" A good time to pay extra toward the costliest loan."," Keep every EMI on time."," Don't take a new loan to close an old one. Talk to the lender early if an EMI is tight."]},
+ {id:"health",short:"Health",label:{_:"Health and routine"},planets:{_:["Sun","Mars","Saturn","Moon"]},
+  lines:{_:["Energy is good. Build one habit now: a daily walk or sleeping on time.","Keep meals and sleep on time.","Energy may dip. Rest more, avoid overwork, and see a doctor for any concern."]}},
+ {id:"family",short:"Family",label:{_:"Family and home"},planets:{_:["Moon","Jupiter","Venus","Mars"]},
+  lines:{_:["Warmth at home. A good time for family decisions.","Listen more at home. Small matters settle with patience.","Keep words soft at home and give elders time."]},
+  kids:[" Children's matters go well."," Give the children steady time."," Be patient with the children. Avoid pressure."]},
+ {id:"growth",short:"Self",label:{_:"Personal growth"},planets:{_:["Jupiter","Ketu","Saturn","Mercury"]},
+  lines:{_:["Thinking is clear. Good for learning, decisions and new commitments.","Take advice before big decisions. Keep learning one thing.","Delay big commitments if you can. Use the time for prayer, reading and reflection."]}}];
+const FOCUS_HOUSE = {love:7,work:10,money:2,health:6,family:4,growth:9};
+const T_CARE = {Jupiter:"Over-confidence and over-spending around",Saturn:"Shortcuts, delay and heaviness around",Rahu:"Over-ambition, risky bets and confusion around",Ketu:"Losing interest and giving up early in"};
+const T_USE = {Jupiter:"Say yes to learning, advice and growth in",Saturn:"Steady, patient work pays in",Rahu:"Bold, well-planned steps work in",Ketu:"Simplify and clear out what is not needed in"};
+const T_LEAVE = {Jupiter:"Over-promising and loose spending around",Saturn:"Pending duties and the heaviness around",Rahu:"Restless chasing and comparison around",Ketu:"Half-finished efforts and neglect of"};
+const PROFILE_WORD = {single:"Single",committed:"In a relationship",married:"Married",student:"Student",job:"Job",business:"Business",homemaker:"Homemaker",notworking:"Looking for work"};
