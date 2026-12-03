@@ -8,7 +8,7 @@ The joke engine: every wish is granted by the stars, but in the most inconvenien
 
 Hook text, frame 1: **VRISHABH 2027: Tathastu… terms & conditions apply**
 
-## Script (v5.2: review 1 6.5/10 → v5.1 7.5/10 → v5.2 with the reviewer's 4 fixes, expected 8.5 pass; ~88 s with beats)
+## Script (v5.2: review 1 6.5/10 → v5.1 7.5/10 → v5.2 with the reviewer's 4 fixes, expected 8.5 pass; ~87 s with beats; check the real take against 90 s before voice credits)
 
 **S01 Sakshi** (sunglasses on her head, coffee mug, eyes closed, living it: everything is already sorted):
 "2027 mera saal hai. Apna ghar, promotion, Europe trip, aur full peace. Sab sorted hai."
@@ -20,21 +20,21 @@ Hook text, frame 1: **VRISHABH 2027: Tathastu… terms & conditions apply**
 "Iss baar vision board bhi bana liya hai, Prabhu."
 
 **V02 Vishnu ji:**
-"2026 wale board pe gym ki photo thi. Saal bhar tumhara sabse lamba workout food app pe scroll tha."
+"2026 wale board pe gym ki photo thi. Saal bhar sabse lamba workout food app pe scroll tha."
 *(under S03 she quietly slides the board behind the sofa: sets up the last line)*
 
 **S03 Sakshi:**
 "Theek hai. Pehli wish, apna ghar."
 
 **V03 Vishnu ji:**
-"Tathastu. Par 2026 mein tumne teen flat dekhe, aur teeno pe bola 'soch ke batate hain'. January ke aakhir se Guru teesre ghar mein jaayenge, jo mehnat ka ghar hai. Ab broker ka phone khud uthana padega."
+"Tathastu. Par 2026 mein tumne teen flat dekhe, aur teeno pe bola 'soch ke batate hain'. January ke aakhir se Guru mehnat ke teesre ghar mein jaayenge. Ab broker ka phone khud uthana padega."
 *(chip: Apna ghar · SHART KE SAATH)*
 
 **S04 Sakshi:**
 "Doosri wish, promotion."
 
 **V04 Vishnu ji:**
-"2026 mein office drama Rahu karwa rahe the, aur popcorn tum kha rahi thi. Ab Rahu nauve ghar mein hain, toh drama kam hoga, par shortcut batane wale log zyada milenge. Aur tum toh 'paisa double' wale message bhi aage bhej deti ho."
+"2026 mein office drama Rahu karwa rahe the, aur popcorn tum kha rahi thi. Ab Rahu nauve ghar mein hain, toh drama kam hoga, par shortcut wale log zyada milenge. Aur tum toh 'paisa double' wale message bhi forward karti ho."
 *(chip: Promotion · SHART KE SAATH, stays on screen through the roast)*
 
 **S05 Sakshi** (dreamy again, whispering it like a secret):
