@@ -241,3 +241,11 @@ After testing (see data/public/README.md) the engine is NOT used for dated predi
 - engine/rashi_week.py: 12-rashi weekly content for the Tarot Talk horoscope videos/carousel - sections (work, friends,
   family, kids, decisions, love, travel), tone from classical gochar, Hinglish voice lines, English on-screen lines,
   cover (good days, good points), one simple safe remedy, footer disclaimer. `python3 engine/rashi_week.py 2026-12-07 [--json]`
+## Stage 11 - Links layer (numerology, Vastu, Lal Kitab)
+`rules/links.py` adds tradition links, each with a source tier (A classical, B established, C popular):
+- Numerology: mulank / bhagyank / name number (Chaldean + Pythagorean) -> planet (tier C).
+- Vastu: 8 directions -> planet + deity (tier B); rooms -> planet (toilet Rahu, bathroom Moon: tier C); a free home tip per planet. Ketu's direction is marked contested.
+- Lal Kitab: pakka ghar, friends/enemies, relatives per planet (tier B); animal links marked weak (C).
+- `remedy_answer.answer(text, birth)` now adds a "home and number links" block.
+- `python3 engine/mulank_series.py [--json]` prints the 9-reel "Mulank ke upay, reason ke saath" data.
+These links are for content and remedies. They were not tested as predictors.

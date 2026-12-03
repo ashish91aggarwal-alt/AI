@@ -14,6 +14,7 @@ from datetime import datetime
 sys.path.insert(0, os.path.dirname(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "rules"))
 from problems import detect_problem, PROBLEMS
+from links import mulank, MULANK_PLANET, VASTU_TIP, planet_links
 import solver
 
 BLOCK = re.compile(r"snake|rum|liquor|alcohol|wine|kill|blood|sacrific|ivory|gemstone|ratna|buy a ", re.I)
@@ -70,6 +71,13 @@ def answer(text: str, birth=None, today: datetime | None = None, max_items=4) ->
         if not g:
             L += ["  1. Hanuman Chalisa on Tuesdays and Saturdays / मंगल-शनि को हनुमान चालीसा",
                   "  2. A small daan you can easily afford, on the planet's day / अपनी सामर्थ्य के अनुसार छोटा दान"]
+    if birth is not None:      # numerology + Vastu + Lal Kitab links for the person
+        mp = MULANK_PLANET[mulank(birth.day)]
+        focus = items[0]["planet"] if items and items[0].get("planet") in VASTU_TIP else mp
+        L += ["", "HOME AND NUMBER LINKS / घर और अंक (tradition):",
+              f"  Mulank {mulank(birth.day)} -> {mp}: {planet_links(mp)['free_remedy']}",
+              f"  Vastu for {focus}: {VASTU_TIP[focus]}",
+              f"  Lal Kitab: {focus} stands for {planet_links(focus)['lk_relatives']} - keep those bonds good."]
     L += ["", f"NOTE: {DISCLAIMER[0]}", f"  {DISCLAIMER[1]}"]
     return "\n".join(L)
 
