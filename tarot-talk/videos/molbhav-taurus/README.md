@@ -6,3 +6,6 @@
 - **Cut:** `cartoon-puppet/cuts/molbhav-taurus.js` (v4 beats). Latest video `out/molbhav-taurus_v4.mp4` (88.7 s, not in git): full render + spliced polish (11–20 s, 61–68 s). Gate 3 PASS 8/10 (`reviews/`).
 - **Next:** owner sign-off. Polish left: Sakshi's body movement.
 - **Before posting:** the link must offer the personal 2027 report and healing booking; guide dates must match the reel.
+
+## 3 Dec 2026, 16:45 IST: format change to real Sakshi (v5, planning)
+Owner: real Sakshi footage replaces cartoon Sakshi; Vishnu ji stays cartoon. Plan: `LIVE_SAKSHI_PLAN.md`. Shoot sheet for Sakshi: `SHOOT_SHEET.md`. Next: look test (A natural / B printed / C her room) on an existing clip of Sakshi, owner picks, then shoot. v4 cartoon reel stays as the fallback.

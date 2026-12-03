@@ -225,3 +225,7 @@ Not in git on purpose: `out/`, `work/`, `cast/` (renders, option sheets) and voi
 - The CTA sticker starts mid-reel; the only CTA must never come after the payoff.
 - Every reel gets a follow card and a share line.
 - Check insights at 2-3 h. If the skip rate is above 60%, recut and post it as a Trial reel the same day.
+
+
+## Real-Sakshi format (from 3 Dec 2026)
+Owner wants real Sakshi footage cut out and placed into the poster scene instead of cartoon Sakshi; deities stay cartoon. First reel: Taurus v5, see `videos/molbhav-taurus/LIVE_SAKSHI_PLAN.md` and `SHOOT_SHEET.md`. Method: look test on an existing clip (3 looks, owner picks) → shoot with a guide track in one earbud (deity lines + beeps) → footage check → cut-out locally (green cloth: ffmpeg chroma key; plain wall: Robust Video Matting on CPU) → 3 layers (scene+deity / Sakshi / cards+captions) → Gate 3 with extra checks (edges, light match, lip sync, eyeline). Her own voice for her lines; reuse paid deity takes.
