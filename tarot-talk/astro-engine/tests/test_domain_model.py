@@ -129,8 +129,39 @@ def test_classical_links():
     print(f"classical links ok (badhaka houses, viparita gate on {n_vip} cases, unstable vargas dropped, dhana scoped)")
 
 
+def test_life_plan(n=25):
+    import life_plan as LP
+    from domain_model import _context, action_for, domain_reading
+    keys_all = [k for k in DOMAINS if not k.startswith("_")]
+    rng = random.Random(3)
+    dims = []
+    for b in charts(n, seed=21):
+        areas = rng.sample(keys_all, 4)
+        L = LP.life_plan(b, areas, datetime(2026, 12, 5, 12), rng.choice(["male", "female", None]))
+        dims.append(L["dimensions_covered"])
+        ctx = _context(b, "2026-12-05")
+        for ap in L["areas"]:
+            assert ap["do_first"], ap["area"]
+            assert all(x["tier"] in "ASB" for x in ap["do_first"][:1]) or ap["area"] in ("marriage_timing",), ap["area"]
+            assert all(x["tier"] != "D" for x in ap["live_by"] + ap["practice"]), "tradition only in optional"
+            rows = domain_reading(b, ap["area"], datetime(2026, 12, 5, 12), None, ctx)["planets"]
+            cat = {(e["planet"], e["text"]): e["direction"] for e in LP.CAT["planet_entries"]}
+            for x in ap["live_by"] + ap["practice"] + ap["optional"]:
+                d = cat[(x["planet"], x["text"])]
+                act = action_for(x["planet"], rows, ctx)[0]
+                if d == "calm":
+                    assert act.startswith("calm"), ("calm item for a planet not being calmed", x["planet"], act)
+                if d == "strengthen":
+                    assert act.startswith("strengthen"), ("strengthen item for a planet not to be strengthened", x["planet"], act)
+            vals = [x["value"] for x in ap["live_by"]]
+            assert vals == sorted(vals, reverse=True), "live-by is ranked"
+    print(f"life plan ok on {n} charts x 4 areas: directions safe, tradition kept to 'optional', "
+          f"median dimensions covered {sorted(dims)[len(dims)//2]}/20")
+
+
 if __name__ == "__main__":
     test_schema()
     test_gates_and_ranges()
     test_review_regressions()
     test_classical_links()
+    test_life_plan()

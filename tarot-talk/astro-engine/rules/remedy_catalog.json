@@ -1,0 +1,3935 @@
+{
+ "_meta": {
+  "tiers": {
+   "A": 1.0,
+   "S": 0.9,
+   "B": 0.75,
+   "C": 0.5,
+   "D": 0.3
+  },
+  "costs": {
+   "0": 1.0,
+   "1": 0.9,
+   "2": 0.7,
+   "3": 0.4
+  },
+  "dimensions": [
+   [
+    "name",
+    "Name and identity",
+    "नाम और पहचान"
+   ],
+   [
+    "thoughts",
+    "Thoughts and beliefs",
+    "विचार"
+   ],
+   [
+    "speech",
+    "Speech",
+    "वाणी"
+   ],
+   [
+    "conduct",
+    "Actions and conduct",
+    "आचरण"
+   ],
+   [
+    "habits",
+    "Daily habits and routine",
+    "दिनचर्या"
+   ],
+   [
+    "body",
+    "Body and health care",
+    "शरीर"
+   ],
+   [
+    "food",
+    "What you eat and consume",
+    "भोजन और उपभोग"
+   ],
+   [
+    "giving",
+    "What you give",
+    "दान और सेवा"
+   ],
+   [
+    "money",
+    "How you handle money",
+    "धन व्यवहार"
+   ],
+   [
+    "assets",
+    "Things you own and keep",
+    "वस्तुएँ और संपत्ति"
+   ],
+   [
+    "space",
+    "Home and the space you take",
+    "घर और स्थान"
+   ],
+   [
+    "clothing",
+    "What you wear",
+    "पहनावा"
+   ],
+   [
+    "people",
+    "People in your life",
+    "रिश्ते"
+   ],
+   [
+    "nature",
+    "Animals, plants and nature",
+    "प्रकृति और जीव"
+   ],
+   [
+    "worship",
+    "Worship and inner practice",
+    "उपासना"
+   ],
+   [
+    "time",
+    "Timing: days and hours",
+    "समय"
+   ],
+   [
+    "desires",
+    "Desires and goals",
+    "इच्छाएँ और लक्ष्य"
+   ],
+   [
+    "digital",
+    "Phone, screens and media",
+    "मोबाइल और मीडिया"
+   ],
+   [
+    "work",
+    "Work and profession",
+    "काम"
+   ],
+   [
+    "learning",
+    "Learning",
+    "सीखना"
+   ]
+  ],
+  "note": "Research tiers rank first; classical and tradition entries are kept but ranked lower."
+ },
+ "evidence": {
+  "implementation_intentions": {
+   "tier": "A",
+   "claim": "If-then plans ('if it is 7 am, then I ...') raise goal attainment; meta-analysis of 94 tests, d = 0.65",
+   "cite": "Gollwitzer & Sheeran 2006, Advances in Experimental Social Psychology 38",
+   "url": "https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f",
+   "outcomes": "*"
+  },
+  "commitment_savings": {
+   "tier": "A",
+   "claim": "A locked savings account the person chose raised savings balances by 81 percentage points after 12 months (RCT)",
+   "cite": "Ashraf, Karlan & Yin 2006, Quarterly Journal of Economics 121(2)",
+   "url": "https://isps.yale.edu/research/publications/isps06-009",
+   "outcomes": "money"
+  },
+  "earmarking": {
+   "tier": "A",
+   "claim": "Splitting cash savings into labelled envelopes raised savings among Indian construction workers (field experiment)",
+   "cite": "Soman & Cheema 2011, Journal of Marketing Research",
+   "url": "https://www.russellsage.org/sites/default/files/u137/jmr-C-s014-s021-online.pdf",
+   "outcomes": "money"
+  },
+  "save_more_tomorrow": {
+   "tier": "B",
+   "claim": "Pre-committing future raises to savings raised average saving from 4.4% to 10.6% of income (causal quality rated low)",
+   "cite": "Thaler & Benartzi 2004, Journal of Political Economy 112(S1)",
+   "url": "https://clear.dol.gov/study/save-more-tomorrow%E2%84%A2-using-behavioral-economics-increase-employee-saving-thaler-benartzi-2004",
+   "outcomes": "money"
+  },
+  "debt_small_wins": {
+   "tier": "B",
+   "claim": "Debtors who cleared small balances first were more likely to clear all debt (6,000 debt-settlement clients; observational). Paying the costliest first saves more interest.",
+   "cite": "Gal & McShane 2012, Journal of Marketing Research; Kellogg summary",
+   "url": "https://www.kellogg.northwestern.edu/news_articles/2012/snowball-approach.aspx",
+   "outcomes": "money"
+  },
+  "financial_education": {
+   "tier": "A",
+   "claim": "Financial education improves knowledge (~0.2 SD) and money behaviour (~0.1 SD); 76 RCTs, 160,000 people",
+   "cite": "Kaiser, Lusardi, Menkhoff & Urban 2022, Journal of Financial Economics 145(2)",
+   "url": "https://www.nber.org/papers/w27057",
+   "outcomes": "money"
+  },
+  "prosocial_spending": {
+   "tier": "A",
+   "claim": "Spending even small sums on others raised the giver's happiness more than spending on oneself (randomised)",
+   "cite": "Dunn, Aknin & Norton 2008, Science 319",
+   "url": "https://www.gsb.stanford.edu/insights/spending-happiness",
+   "outcomes": "health mind_learning relations"
+  },
+  "rhythmic_chanting": {
+   "tier": "B",
+   "claim": "Reciting a mantra or the rosary slowed breathing to ~6 a minute and raised baroreflex sensitivity (23 adults)",
+   "cite": "Bernardi et al. 2001, BMJ 323",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11751348/",
+   "outcomes": "health"
+  },
+  "meditation": {
+   "tier": "A",
+   "claim": "Meditation programmes give small-to-moderate drops in anxiety, depression and pain; evidence for mantra meditation alone was insufficient",
+   "cite": "Goyal et al. 2014, JAMA Internal Medicine 174(3)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24395196/",
+   "outcomes": "health mind_learning"
+  },
+  "exercise_mood": {
+   "tier": "A",
+   "claim": "Walking or jogging, yoga and strength training reduce depression, comparable to psychotherapy; 218 trials",
+   "cite": "Noetel et al. 2024, BMJ 384:e075847",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870815/",
+   "outcomes": "health mind_learning"
+  },
+  "nature_120": {
+   "tier": "B",
+   "claim": "People with 120+ minutes a week in nature more often reported good health and wellbeing (20,000 people; correlational)",
+   "cite": "White et al. 2019, Scientific Reports 9:7730",
+   "url": "https://ore.exeter.ac.uk/repository/handle/10871/37706?show=full",
+   "outcomes": "health mind_learning"
+  },
+  "ritual_anxiety": {
+   "tier": "A",
+   "claim": "Performing a ritual before a stressful task lowered anxiety and improved performance (series of experiments)",
+   "cite": "Brooks et al. 2016, Organizational Behavior and Human Decision Processes 137",
+   "url": "https://econpapers.repec.org/RePEc:eee:jobhdp:v:137:y:2016:i:c:p:71-85",
+   "outcomes": "work health mind_learning"
+  },
+  "community_worship": {
+   "tier": "B",
+   "claim": "Attending religious services more than weekly was linked with 33% lower mortality over 16 years (74,534 women; observational)",
+   "cite": "Li, Stampfer, Williams & VanderWeele 2016, JAMA Internal Medicine 176(6)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27183175/",
+   "outcomes": "health relations"
+  },
+  "declutter": {
+   "tier": "B",
+   "claim": "Women who described their homes as cluttered had flatter daily cortisol and more low mood (60 spouses; correlational)",
+   "cite": "Saxbe & Repetti 2010, Personality and Social Psychology Bulletin 36(1)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19934011/",
+   "outcomes": "health home"
+  },
+  "gratitude": {
+   "tier": "A",
+   "claim": "Expressing gratitude gives a small rise in wellbeing (25 RCTs, g = 0.22); smaller against active controls",
+   "cite": "Expressed gratitude meta-analysis 2023, Int J Applied Positive Psychology 8; Davis et al. 2016",
+   "url": "https://link.springer.com/10.1007/s41042-023-00086-6",
+   "outcomes": "health relations mind_learning"
+  },
+  "sleep_regularity": {
+   "tier": "B",
+   "claim": "Regular sleep-wake timing predicted lower mortality more strongly than sleep length (UK Biobank, 60,977 people)",
+   "cite": "Windred et al. 2023, SLEEP",
+   "url": "https://www.ukbiobank.ac.uk/publications/sleep-regularity-is-a-stronger-predictor-of-mortality-risk-than-sleep-duration-a-prospective-cohort-study/",
+   "outcomes": "health mind_learning"
+  },
+  "relationship_education": {
+   "tier": "A",
+   "claim": "Couple and relationship education improves relationship quality (d ~0.3) and communication (d ~0.45); 117 studies",
+   "cite": "Hawkins et al. 2008, Journal of Consulting and Clinical Psychology 76(5)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18837590/",
+   "outcomes": "relations"
+  },
+  "study_methods": {
+   "tier": "A",
+   "claim": "Self-testing and spaced practice have the highest utility of 10 study methods; rereading and highlighting do not",
+   "cite": "Dunlosky et al. 2013, Psychological Science in the Public Interest 14(1)",
+   "url": "https://scholars.duke.edu/publication/954654",
+   "outcomes": "mind_learning work"
+  },
+  "job_search": {
+   "tier": "A",
+   "claim": "Job-search programmes raised the odds of getting a job 2.67 times; best with skills, self-presentation and goal setting (47 studies)",
+   "cite": "Liu, Huang & Wang 2014, Psychological Bulletin 140(4)",
+   "url": "https://research.monash.edu/en/publications/effectiveness-of-job-search-interventions-a-meta-analytic-review/",
+   "outcomes": "work money"
+  },
+  "social_media_limit": {
+   "tier": "A",
+   "claim": "Limiting social media to ~30 minutes a day for 3 weeks reduced loneliness and depression (143 students, randomised)",
+   "cite": "Hunt et al. 2018, Journal of Social and Clinical Psychology",
+   "url": "https://penntoday.upenn.edu/news/social-media-use-increases-depression-and-loneliness",
+   "outcomes": "health mind_learning relations"
+  },
+  "enclothed": {
+   "tier": "B",
+   "claim": "Clothes can shift how the wearer thinks and acts; the first lab-coat study failed to replicate, later studies hold up",
+   "cite": "Horton, Adam & Galinsky 2023, Personality and Social Psychology Bulletin 51(2)",
+   "url": "https://researchportal.bath.ac.uk/en/publications/evaluating-the-evidence-for-enclothed-cognition-z-curve-and-meta-/",
+   "outcomes": "work"
+  },
+  "medical_care": {
+   "tier": "S",
+   "claim": "Diagnosis and treatment by a qualified doctor",
+   "cite": "standard of care",
+   "url": "",
+   "outcomes": "health relations"
+  },
+  "legal_counsel": {
+   "tier": "S",
+   "claim": "Advice from a qualified lawyer; keep documents",
+   "cite": "standard professional practice",
+   "url": "",
+   "outcomes": "work home money relations"
+  },
+  "accounting": {
+   "tier": "S",
+   "claim": "Written records, written contracts, separate accounts",
+   "cite": "standard professional practice",
+   "url": "",
+   "outcomes": "money work home"
+  },
+  "counselling": {
+   "tier": "S",
+   "claim": "Professional counselling or therapy for persistent distress",
+   "cite": "standard of care",
+   "url": "",
+   "outcomes": "health relations"
+  },
+  "due_diligence": {
+   "tier": "S",
+   "claim": "Title check, inspection, comparing options before a big purchase",
+   "cite": "standard professional practice",
+   "url": "",
+   "outcomes": "home money"
+  },
+  "bphs84": {
+   "tier": "C",
+   "claim": "Graha shanti: japa, samidh, dakshina and worship for a troubling planet",
+   "cite": "BPHS ch. 84",
+   "url": ""
+  },
+  "bphs_karaka": {
+   "tier": "C",
+   "claim": "Planet significations (people, things, places, colours, directions)",
+   "cite": "BPHS ch. 3 and 32",
+   "url": ""
+  },
+  "dharma_texts": {
+   "tier": "C",
+   "claim": "Conduct taught in classical dharma and jyotish texts (truth, service, respect for elders)",
+   "cite": "BPHS 84 intro; Phaladeepika 26",
+   "url": ""
+  },
+  "lal_kitab": {
+   "tier": "D",
+   "claim": "Lal Kitab upaay (folk tradition, 1939-52)",
+   "cite": "Lal Kitab",
+   "url": ""
+  },
+  "tradition": {
+   "tier": "D",
+   "claim": "Popular devotional or folk practice",
+   "cite": "tradition",
+   "url": ""
+  },
+  "vastu": {
+   "tier": "D",
+   "claim": "Vastu direction rules (tradition)",
+   "cite": "Vastu tradition; BPHS 3 directions",
+   "url": ""
+  }
+ },
+ "planet_entries": [
+  {
+   "planet": "Sun",
+   "dim": "name",
+   "direction": "both",
+   "text": "Keep your name and signature consistent and honourable; never let your name be used for anything dishonest",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Sun",
+   "dim": "thoughts",
+   "direction": "both",
+   "text": "Build confidence from facts and work done, not from others' approval; drop ego battles",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Sun",
+   "dim": "speech",
+   "direction": "both",
+   "text": "Speak briefly, truthfully, with facts first; no boasting, no talking down",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Sun",
+   "dim": "conduct",
+   "direction": "both",
+   "text": "Keep every promise; follow rules and pay government dues on time",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Sun",
+   "dim": "habits",
+   "direction": "both",
+   "text": "Wake before sunrise and get morning daylight; same wake time every day",
+   "how": "daily",
+   "evidence": [
+    "sleep_regularity",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Sun",
+   "dim": "body",
+   "direction": "both",
+   "text": "Yearly eye and heart check; morning walk in sunlight",
+   "how": "yearly / daily",
+   "evidence": [
+    "medical_care",
+    "exercise_mood"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Sun",
+   "dim": "food",
+   "direction": "calm",
+   "text": "Avoid eating in anger or haste; keep wheat and jaggery for giving on Sundays",
+   "how": "",
+   "evidence": [
+    "lal_kitab"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Sun",
+   "dim": "giving",
+   "direction": "calm",
+   "text": "Give wheat, jaggery or a copper item on Sundays, small and affordable",
+   "how": "Sunday",
+   "evidence": [
+    "bphs84",
+    "prosocial_spending"
+   ],
+   "cost": 1,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Sun",
+   "dim": "money",
+   "direction": "both",
+   "text": "Keep tax, government and official papers in order; no shortcuts with authorities",
+   "how": "",
+   "evidence": [
+    "accounting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Sun",
+   "dim": "assets",
+   "direction": "strengthen",
+   "text": "Keep a clean copper vessel for drinking water or arghya",
+   "how": "",
+   "evidence": [
+    "lal_kitab"
+   ],
+   "cost": 1,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Sun",
+   "dim": "space",
+   "direction": "both",
+   "text": "Keep the east of your home open, clean and well lit",
+   "how": "",
+   "evidence": [
+    "vastu"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Sun",
+   "dim": "clothing",
+   "direction": "strengthen",
+   "text": "Wear saffron, orange or copper tones for important meetings",
+   "how": "",
+   "evidence": [
+    "bphs_karaka",
+    "enclothed"
+   ],
+   "cost": 1,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Sun",
+   "dim": "people",
+   "direction": "both",
+   "text": "Respect and serve your father or father figures; take their blessing; be fair with bosses",
+   "how": "",
+   "evidence": [
+    "bphs_karaka",
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Sun",
+   "dim": "nature",
+   "direction": "both",
+   "text": "Offer water to the rising Sun (Surya arghya); tend an Arka (aak) plant only where it is safe",
+   "how": "sunrise",
+   "evidence": [
+    "bphs84",
+    "ritual_anxiety"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Sun",
+   "dim": "worship",
+   "direction": "both",
+   "text": "Aditya Hridayam or Gayatri at sunrise",
+   "how": "daily or Sunday",
+   "evidence": [
+    "bphs84",
+    "ritual_anxiety"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Sun",
+   "dim": "time",
+   "direction": "both",
+   "text": "Start important official or leadership work on a Sunday morning or in the first hours after sunrise",
+   "how": "",
+   "evidence": [
+    "tradition"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Sun",
+   "dim": "desires",
+   "direction": "both",
+   "text": "Seek respect through service and results, not titles",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Sun",
+   "dim": "digital",
+   "direction": "both",
+   "text": "No public arguments online; post only what you would sign your name to",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Sun",
+   "dim": "work",
+   "direction": "both",
+   "text": "Take ownership of one visible responsibility and deliver it fully",
+   "how": "",
+   "evidence": [
+    "job_search",
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Sun",
+   "dim": "learning",
+   "direction": "both",
+   "text": "Learn leadership and public speaking in a structured course",
+   "how": "",
+   "evidence": [
+    "job_search"
+   ],
+   "cost": 1,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Moon",
+   "dim": "name",
+   "direction": "both",
+   "text": "Use your name with warmth; let people feel cared for when they hear it",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Moon",
+   "dim": "thoughts",
+   "direction": "both",
+   "text": "Name your feelings before acting on them; write worries down at night",
+   "how": "",
+   "evidence": [
+    "meditation"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Moon",
+   "dim": "speech",
+   "direction": "both",
+   "text": "Soft, kind words at home; no hurtful sarcasm",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Moon",
+   "dim": "conduct",
+   "direction": "both",
+   "text": "Care for those who depend on you; keep your word to your mother",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Moon",
+   "dim": "habits",
+   "direction": "both",
+   "text": "Fixed sleep and wake times; no screens in the last hour before sleep",
+   "how": "daily",
+   "evidence": [
+    "sleep_regularity",
+    "social_media_limit"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Moon",
+   "dim": "body",
+   "direction": "both",
+   "text": "Drink enough water; rest when tired; see a doctor for sleep or mood trouble that lasts",
+   "how": "",
+   "evidence": [
+    "medical_care",
+    "sleep_regularity"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Moon",
+   "dim": "food",
+   "direction": "both",
+   "text": "Light, regular meals; milk, rice and water; avoid alcohol",
+   "how": "",
+   "evidence": [
+    "bphs_karaka",
+    "tradition"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Moon",
+   "dim": "giving",
+   "direction": "calm",
+   "text": "Give rice, milk, white cloth or water to those in need on Mondays",
+   "how": "Monday",
+   "evidence": [
+    "bphs84",
+    "prosocial_spending"
+   ],
+   "cost": 1,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Moon",
+   "dim": "money",
+   "direction": "both",
+   "text": "Keep an emergency fund of a few months' expenses in a separate, labelled account",
+   "how": "",
+   "evidence": [
+    "earmarking",
+    "commitment_savings"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Moon",
+   "dim": "assets",
+   "direction": "strengthen",
+   "text": "Keep a small silver item or a silver glass for water",
+   "how": "",
+   "evidence": [
+    "lal_kitab"
+   ],
+   "cost": 2,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Moon",
+   "dim": "space",
+   "direction": "both",
+   "text": "Keep the north-west airy; a clean water pot at home",
+   "how": "",
+   "evidence": [
+    "vastu"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Moon",
+   "dim": "clothing",
+   "direction": "strengthen",
+   "text": "Wear white or pearl tones on Mondays",
+   "how": "",
+   "evidence": [
+    "bphs_karaka",
+    "enclothed"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Moon",
+   "dim": "people",
+   "direction": "both",
+   "text": "Spend time with your mother or mother figures; touch her feet, take her blessing",
+   "how": "",
+   "evidence": [
+    "bphs_karaka",
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Moon",
+   "dim": "nature",
+   "direction": "both",
+   "text": "Time near water or greenery, two hours a week in total",
+   "how": "weekly",
+   "evidence": [
+    "nature_120"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Moon",
+   "dim": "worship",
+   "direction": "both",
+   "text": "Shiva puja or Om Namah Shivaya with slow breathing on Mondays",
+   "how": "Monday",
+   "evidence": [
+    "rhythmic_chanting",
+    "bphs84"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Moon",
+   "dim": "time",
+   "direction": "both",
+   "text": "Make emotional or family decisions after a night's sleep, not late at night",
+   "how": "",
+   "evidence": [
+    "sleep_regularity"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Moon",
+   "dim": "desires",
+   "direction": "both",
+   "text": "Want security, not certainty; plan for what you can control",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Moon",
+   "dim": "digital",
+   "direction": "both",
+   "text": "Turn off news and social feeds after 9 pm",
+   "how": "",
+   "evidence": [
+    "social_media_limit"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Moon",
+   "dim": "work",
+   "direction": "both",
+   "text": "Work that serves people directly suits you; keep a steady routine at work",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Moon",
+   "dim": "learning",
+   "direction": "both",
+   "text": "Learn a calming skill: music, breathing or a meditation course",
+   "how": "",
+   "evidence": [
+    "meditation"
+   ],
+   "cost": 1,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mars",
+   "dim": "name",
+   "direction": "both",
+   "text": "Let your name stand for courage used fairly; never for threats",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mars",
+   "dim": "thoughts",
+   "direction": "both",
+   "text": "Pause 10 seconds before reacting; turn anger into a plan",
+   "how": "",
+   "evidence": [
+    "implementation_intentions"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Mars",
+   "dim": "speech",
+   "direction": "both",
+   "text": "No harsh words or shouting, especially about money and at home",
+   "how": "",
+   "evidence": [
+    "dharma_texts",
+    "relationship_education"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Mars",
+   "dim": "conduct",
+   "direction": "both",
+   "text": "Protect the weak; use your energy for disciplined work, never for fights",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mars",
+   "dim": "habits",
+   "direction": "both",
+   "text": "Strength training or vigorous exercise three times a week",
+   "how": "3x a week",
+   "evidence": [
+    "exercise_mood"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mars",
+   "dim": "body",
+   "direction": "both",
+   "text": "Check blood pressure and blood counts yearly; donate blood if you are fit to",
+   "how": "yearly",
+   "evidence": [
+    "medical_care",
+    "prosocial_spending"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mars",
+   "dim": "food",
+   "direction": "calm",
+   "text": "Cut down very spicy food, alcohol and eating in anger",
+   "how": "",
+   "evidence": [
+    "tradition"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mars",
+   "dim": "giving",
+   "direction": "calm",
+   "text": "Give red lentils (masoor) or jaggery on Tuesdays, small and affordable",
+   "how": "Tuesday",
+   "evidence": [
+    "bphs84",
+    "prosocial_spending"
+   ],
+   "cost": 1,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Mars",
+   "dim": "money",
+   "direction": "both",
+   "text": "List every debt with its rate; clear one small balance first for momentum, then the costliest",
+   "how": "",
+   "evidence": [
+    "debt_small_wins",
+    "financial_education"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mars",
+   "dim": "assets",
+   "direction": "both",
+   "text": "Keep property papers and tools in order; no property bought on heavy loans",
+   "how": "",
+   "evidence": [
+    "due_diligence"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mars",
+   "dim": "space",
+   "direction": "both",
+   "text": "Keep the south of your home heavy and clean; no clutter or broken items there",
+   "how": "",
+   "evidence": [
+    "vastu",
+    "declutter"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mars",
+   "dim": "clothing",
+   "direction": "strengthen",
+   "text": "Wear red or coral tones for sport or bold tasks",
+   "how": "",
+   "evidence": [
+    "bphs_karaka",
+    "enclothed"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Mars",
+   "dim": "people",
+   "direction": "both",
+   "text": "Support your brothers and siblings; settle disputes with them calmly and in writing",
+   "how": "",
+   "evidence": [
+    "bphs_karaka",
+    "accounting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mars",
+   "dim": "nature",
+   "direction": "both",
+   "text": "Offer khadira (kattha) wood in a havan, the BPHS samidh for Mars; spend time outdoors in sport",
+   "how": "",
+   "evidence": [
+    "bphs84",
+    "nature_120"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mars",
+   "dim": "worship",
+   "direction": "both",
+   "text": "Hanuman Chalisa on Tuesdays; Rin Mochan Mangal Stotra when in debt",
+   "how": "Tuesday",
+   "evidence": [
+    "bphs84",
+    "ritual_anxiety"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Mars",
+   "dim": "time",
+   "direction": "both",
+   "text": "Do hard, physical or competitive tasks in the morning; avoid big money moves when angry",
+   "how": "",
+   "evidence": [
+    "implementation_intentions"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Mars",
+   "dim": "desires",
+   "direction": "both",
+   "text": "Channel the urge to win into sport or skill goals, not arguments",
+   "how": "",
+   "evidence": [
+    "exercise_mood"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Mars",
+   "dim": "digital",
+   "direction": "both",
+   "text": "Do not argue in comments or chats; step away and reply next day",
+   "how": "",
+   "evidence": [
+    "social_media_limit"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Mars",
+   "dim": "work",
+   "direction": "both",
+   "text": "Hands-on, technical or field work suits you; set clear, measurable targets",
+   "how": "",
+   "evidence": [
+    "implementation_intentions"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Mars",
+   "dim": "learning",
+   "direction": "both",
+   "text": "Learn a physical or technical skill with practice tests, not only reading",
+   "how": "",
+   "evidence": [
+    "study_methods"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mercury",
+   "dim": "name",
+   "direction": "both",
+   "text": "Write your name and signature clearly on every agreement",
+   "how": "",
+   "evidence": [
+    "accounting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mercury",
+   "dim": "thoughts",
+   "direction": "both",
+   "text": "Check facts before deciding; write pros and cons on paper",
+   "how": "",
+   "evidence": [
+    "financial_education"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Mercury",
+   "dim": "speech",
+   "direction": "both",
+   "text": "Clear, honest words; never mislead in trade; keep promises in writing",
+   "how": "",
+   "evidence": [
+    "accounting",
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mercury",
+   "dim": "conduct",
+   "direction": "both",
+   "text": "Honest dealing in every transaction; no half-truths",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mercury",
+   "dim": "habits",
+   "direction": "both",
+   "text": "Read or learn 20 minutes daily; review your accounts every week",
+   "how": "daily / weekly",
+   "evidence": [
+    "study_methods",
+    "financial_education"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mercury",
+   "dim": "body",
+   "direction": "both",
+   "text": "Care for skin and nerves: sleep, hydration; see a doctor for lasting symptoms",
+   "how": "",
+   "evidence": [
+    "medical_care"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mercury",
+   "dim": "food",
+   "direction": "both",
+   "text": "Green vegetables and moong; regular meal times",
+   "how": "",
+   "evidence": [
+    "tradition"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mercury",
+   "dim": "giving",
+   "direction": "calm",
+   "text": "Give books or stationery to students, or green moong, on Wednesdays",
+   "how": "Wednesday",
+   "evidence": [
+    "bphs84",
+    "prosocial_spending"
+   ],
+   "cost": 1,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Mercury",
+   "dim": "money",
+   "direction": "both",
+   "text": "Keep a written budget and record every inflow and outflow; read one personal-finance course",
+   "how": "",
+   "evidence": [
+    "financial_education",
+    "accounting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mercury",
+   "dim": "assets",
+   "direction": "both",
+   "text": "Keep phone, laptop, books and documents organised and backed up",
+   "how": "",
+   "evidence": [
+    "accounting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mercury",
+   "dim": "space",
+   "direction": "both",
+   "text": "Keep the north of your home and your desk clean and uncluttered",
+   "how": "",
+   "evidence": [
+    "vastu",
+    "declutter"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mercury",
+   "dim": "clothing",
+   "direction": "strengthen",
+   "text": "Wear green on Wednesdays or for negotiations",
+   "how": "",
+   "evidence": [
+    "bphs_karaka",
+    "enclothed"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Mercury",
+   "dim": "people",
+   "direction": "both",
+   "text": "Stay close to sisters, maternal relatives and younger people; mentor someone",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mercury",
+   "dim": "nature",
+   "direction": "both",
+   "text": "Keep green plants at home and feed birds (tradition); apamarga is Mercury's BPHS samidh",
+   "how": "",
+   "evidence": [
+    "tradition",
+    "bphs84"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mercury",
+   "dim": "worship",
+   "direction": "both",
+   "text": "Vishnu Sahasranama or Ganesha puja on Wednesdays",
+   "how": "Wednesday",
+   "evidence": [
+    "bphs84",
+    "ritual_anxiety"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Mercury",
+   "dim": "time",
+   "direction": "both",
+   "text": "Sign agreements and do paperwork on Wednesday mornings",
+   "how": "",
+   "evidence": [
+    "tradition"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mercury",
+   "dim": "desires",
+   "direction": "both",
+   "text": "Set learning and skill goals with a date and a test",
+   "how": "",
+   "evidence": [
+    "implementation_intentions",
+    "study_methods"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mercury",
+   "dim": "digital",
+   "direction": "both",
+   "text": "Keep digital accounts, passwords and bills organised; unsubscribe from noise",
+   "how": "",
+   "evidence": [
+    "accounting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mercury",
+   "dim": "work",
+   "direction": "both",
+   "text": "Trade, writing, analysis or teaching suit you; keep written records of every deal",
+   "how": "",
+   "evidence": [
+    "accounting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mercury",
+   "dim": "learning",
+   "direction": "both",
+   "text": "Study with self-tests and spaced revision",
+   "how": "",
+   "evidence": [
+    "study_methods"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "name",
+   "direction": "both",
+   "text": "Earn a name for good advice and fairness",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "thoughts",
+   "direction": "both",
+   "text": "Hold a long view; ask what is right before what is profitable",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "speech",
+   "direction": "both",
+   "text": "Speak with wisdom and encouragement; never mock teachers or elders",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "conduct",
+   "direction": "both",
+   "text": "Respect teachers, elders and the learned; keep your ethics in money matters",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "habits",
+   "direction": "both",
+   "text": "A short morning prayer or reading of a sacred or wisdom text",
+   "how": "daily",
+   "evidence": [
+    "ritual_anxiety",
+    "bphs84"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "body",
+   "direction": "both",
+   "text": "Watch weight, liver and sugar; yearly check-up; walk daily",
+   "how": "yearly / daily",
+   "evidence": [
+    "medical_care",
+    "exercise_mood"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "food",
+   "direction": "both",
+   "text": "Simple, sattvic food; avoid overeating and rich food",
+   "how": "",
+   "evidence": [
+    "tradition"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "giving",
+   "direction": "calm",
+   "text": "Give chana dal, turmeric or books, or support a child's education, on Thursdays",
+   "how": "Thursday",
+   "evidence": [
+    "bphs84",
+    "prosocial_spending"
+   ],
+   "cost": 1,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "money",
+   "direction": "both",
+   "text": "Invest for the long term through regulated, understood products; no lending without paper",
+   "how": "",
+   "evidence": [
+    "financial_education",
+    "accounting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "assets",
+   "direction": "strengthen",
+   "text": "Keep sacred books and a small gold or brass item in a clean place",
+   "how": "",
+   "evidence": [
+    "lal_kitab"
+   ],
+   "cost": 2,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "space",
+   "direction": "both",
+   "text": "Keep the north-east corner clean, light and free of heavy objects",
+   "how": "",
+   "evidence": [
+    "vastu",
+    "declutter"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "clothing",
+   "direction": "strengthen",
+   "text": "Wear yellow on Thursdays",
+   "how": "",
+   "evidence": [
+    "bphs_karaka",
+    "enclothed"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "people",
+   "direction": "both",
+   "text": "Serve teachers, priests and elders; spend time teaching your children",
+   "how": "",
+   "evidence": [
+    "bphs_karaka",
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "nature",
+   "direction": "both",
+   "text": "Water a banana or peepal tree on Thursdays",
+   "how": "Thursday",
+   "evidence": [
+    "bphs84",
+    "tradition"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "worship",
+   "direction": "both",
+   "text": "Vishnu Sahasranama or Guru stotra on Thursdays",
+   "how": "Thursday",
+   "evidence": [
+    "bphs84",
+    "ritual_anxiety"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "time",
+   "direction": "both",
+   "text": "Begin study, advice-giving or long-term plans on Thursday mornings",
+   "how": "",
+   "evidence": [
+    "tradition"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "desires",
+   "direction": "both",
+   "text": "Aim for growth that helps others too",
+   "how": "",
+   "evidence": [
+    "prosocial_spending"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "digital",
+   "direction": "both",
+   "text": "Follow teachers, not trolls; one hour a week of serious learning online",
+   "how": "",
+   "evidence": [
+    "social_media_limit"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "work",
+   "direction": "both",
+   "text": "Advising, teaching, finance, law or counselling suit you",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "learning",
+   "direction": "both",
+   "text": "Take one serious course a year; teach what you learn",
+   "how": "",
+   "evidence": [
+    "study_methods"
+   ],
+   "cost": 1,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Venus",
+   "dim": "name",
+   "direction": "both",
+   "text": "Be known for grace and fairness in relationships",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Venus",
+   "dim": "thoughts",
+   "direction": "both",
+   "text": "Appreciate what you have; notice and say what you value in your partner",
+   "how": "",
+   "evidence": [
+    "gratitude"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Venus",
+   "dim": "speech",
+   "direction": "both",
+   "text": "Thank and appreciate your spouse daily; no criticism in front of others",
+   "how": "",
+   "evidence": [
+    "gratitude",
+    "relationship_education"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Venus",
+   "dim": "conduct",
+   "direction": "both",
+   "text": "Respect women; be faithful; keep shared money transparent with your partner",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Venus",
+   "dim": "habits",
+   "direction": "both",
+   "text": "Daily grooming and clean surroundings; time for music or art",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Venus",
+   "dim": "body",
+   "direction": "both",
+   "text": "Care for kidneys and hormones: water, check-ups; see a doctor for lasting symptoms",
+   "how": "",
+   "evidence": [
+    "medical_care"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Venus",
+   "dim": "food",
+   "direction": "both",
+   "text": "Curd, rice and fresh food in moderation; sweets only small",
+   "how": "",
+   "evidence": [
+    "tradition"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Venus",
+   "dim": "giving",
+   "direction": "calm",
+   "text": "Give white sweets, rice, curd or clothes to women in need on Fridays",
+   "how": "Friday",
+   "evidence": [
+    "bphs84",
+    "prosocial_spending"
+   ],
+   "cost": 1,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Venus",
+   "dim": "money",
+   "direction": "both",
+   "text": "Set a monthly cap on comforts and luxuries; a 24-hour wait before any big purchase",
+   "how": "",
+   "evidence": [
+    "implementation_intentions",
+    "financial_education"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Venus",
+   "dim": "assets",
+   "direction": "both",
+   "text": "Keep your vehicle and home things clean and working; mend rather than replace",
+   "how": "",
+   "evidence": [
+    "declutter"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Venus",
+   "dim": "space",
+   "direction": "both",
+   "text": "Keep the bedroom and the south-east of the home tidy, fragrant and calm",
+   "how": "",
+   "evidence": [
+    "vastu",
+    "declutter"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Venus",
+   "dim": "clothing",
+   "direction": "strengthen",
+   "text": "Clean, pleasant clothes in white or pastel; a light fragrance",
+   "how": "",
+   "evidence": [
+    "bphs_karaka",
+    "enclothed"
+   ],
+   "cost": 1,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Venus",
+   "dim": "people",
+   "direction": "both",
+   "text": "Weekly time alone with your spouse; a couple's course if conflicts repeat",
+   "how": "weekly",
+   "evidence": [
+    "relationship_education"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Venus",
+   "dim": "nature",
+   "direction": "both",
+   "text": "Feed a cow on Fridays (tradition)",
+   "how": "Friday",
+   "evidence": [
+    "lal_kitab"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Venus",
+   "dim": "worship",
+   "direction": "both",
+   "text": "Lakshmi puja or Sri Suktam on Fridays",
+   "how": "Friday",
+   "evidence": [
+    "bphs84",
+    "ritual_anxiety"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Venus",
+   "dim": "time",
+   "direction": "both",
+   "text": "Plan family outings, art and purchases for comfort on Fridays",
+   "how": "",
+   "evidence": [
+    "tradition"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Venus",
+   "dim": "desires",
+   "direction": "both",
+   "text": "Want harmony more than winning at home",
+   "how": "",
+   "evidence": [
+    "relationship_education"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Venus",
+   "dim": "digital",
+   "direction": "both",
+   "text": "No comparing your life with others' posts; mute accounts that make you envious",
+   "how": "",
+   "evidence": [
+    "social_media_limit"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Venus",
+   "dim": "work",
+   "direction": "both",
+   "text": "Design, arts, hospitality or customer-facing work suit you",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Venus",
+   "dim": "learning",
+   "direction": "both",
+   "text": "Learn an art, music or design skill",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 1,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Saturn",
+   "dim": "name",
+   "direction": "both",
+   "text": "Earn a name for reliability: on time, every time",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Saturn",
+   "dim": "thoughts",
+   "direction": "both",
+   "text": "Accept slow progress; measure effort, not quick results",
+   "how": "",
+   "evidence": [
+    "implementation_intentions"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Saturn",
+   "dim": "speech",
+   "direction": "both",
+   "text": "Few words, no complaints; never insult workers or the poor",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Saturn",
+   "dim": "conduct",
+   "direction": "both",
+   "text": "Honesty, punctuality and hard work; pay workers fully and on time",
+   "how": "",
+   "evidence": [
+    "dharma_texts",
+    "bphs84"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Saturn",
+   "dim": "habits",
+   "direction": "both",
+   "text": "A fixed daily schedule with if-then plans for the hard tasks",
+   "how": "daily",
+   "evidence": [
+    "implementation_intentions",
+    "sleep_regularity"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Saturn",
+   "dim": "body",
+   "direction": "both",
+   "text": "Care for joints, bones and teeth: stretching, walking, dental check-ups",
+   "how": "",
+   "evidence": [
+    "medical_care",
+    "exercise_mood"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Saturn",
+   "dim": "food",
+   "direction": "calm",
+   "text": "Avoid alcohol and heavy non-vegetarian food (tradition); use sesame",
+   "how": "",
+   "evidence": [
+    "lal_kitab"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Saturn",
+   "dim": "giving",
+   "direction": "calm",
+   "text": "Give black sesame, mustard oil or a blanket to the poor or workers on Saturdays",
+   "how": "Saturday",
+   "evidence": [
+    "bphs84",
+    "prosocial_spending"
+   ],
+   "cost": 1,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Saturn",
+   "dim": "money",
+   "direction": "both",
+   "text": "Automate a fixed saving on payday into an account you agree not to touch",
+   "how": "monthly",
+   "evidence": [
+    "commitment_savings",
+    "save_more_tomorrow"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Saturn",
+   "dim": "assets",
+   "direction": "both",
+   "text": "Maintain machines and iron things; clear out old, broken, unused items",
+   "how": "",
+   "evidence": [
+    "declutter"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Saturn",
+   "dim": "space",
+   "direction": "both",
+   "text": "Keep the west of your home clean; no junk or leaking water there",
+   "how": "",
+   "evidence": [
+    "vastu",
+    "declutter"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Saturn",
+   "dim": "clothing",
+   "direction": "strengthen",
+   "text": "Simple, dark, durable clothes for work days",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Saturn",
+   "dim": "people",
+   "direction": "both",
+   "text": "Serve the elderly, workers and the poor; be fair to staff and helpers",
+   "how": "",
+   "evidence": [
+    "bphs_karaka",
+    "prosocial_spending"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Saturn",
+   "dim": "nature",
+   "direction": "both",
+   "text": "Water a peepal tree and feed crows on Saturdays (tradition)",
+   "how": "Saturday",
+   "evidence": [
+    "lal_kitab",
+    "tradition"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Saturn",
+   "dim": "worship",
+   "direction": "both",
+   "text": "Hanuman Chalisa or Dasharatha Shani Stotra on Saturdays",
+   "how": "Saturday",
+   "evidence": [
+    "bphs84",
+    "ritual_anxiety"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Saturn",
+   "dim": "time",
+   "direction": "both",
+   "text": "Long tasks and reviews on Saturdays; start long-term plans with patience",
+   "how": "",
+   "evidence": [
+    "tradition"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Saturn",
+   "dim": "desires",
+   "direction": "both",
+   "text": "Set long-term goals (5-10 years) and break them into weekly steps",
+   "how": "",
+   "evidence": [
+    "implementation_intentions"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Saturn",
+   "dim": "digital",
+   "direction": "both",
+   "text": "One fixed time a day for messages; no endless scrolling",
+   "how": "",
+   "evidence": [
+    "social_media_limit"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Saturn",
+   "dim": "work",
+   "direction": "both",
+   "text": "Systems, operations, manufacturing or service work suit you; build slowly",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Saturn",
+   "dim": "learning",
+   "direction": "both",
+   "text": "Learn by steady, spaced practice over months",
+   "how": "",
+   "evidence": [
+    "study_methods"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Rahu",
+   "dim": "name",
+   "direction": "both",
+   "text": "Do not inflate who you are; let your real record speak",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Rahu",
+   "dim": "thoughts",
+   "direction": "both",
+   "text": "Question big promises and schemes; sleep on every big decision",
+   "how": "",
+   "evidence": [
+    "financial_education"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Rahu",
+   "dim": "speech",
+   "direction": "both",
+   "text": "No lies, no exaggeration, no gossip",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Rahu",
+   "dim": "conduct",
+   "direction": "both",
+   "text": "No shortcuts, no deceit; follow the law even when no one checks",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Rahu",
+   "dim": "habits",
+   "direction": "both",
+   "text": "Cut intoxicants and late nights; set screen-time limits",
+   "how": "",
+   "evidence": [
+    "social_media_limit",
+    "sleep_regularity"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Rahu",
+   "dim": "body",
+   "direction": "both",
+   "text": "Avoid tobacco, alcohol and self-medication; get unclear symptoms checked",
+   "how": "",
+   "evidence": [
+    "medical_care"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Rahu",
+   "dim": "food",
+   "direction": "calm",
+   "text": "No alcohol, tobacco or stale food",
+   "how": "",
+   "evidence": [
+    "tradition"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Rahu",
+   "dim": "giving",
+   "direction": "calm",
+   "text": "Give a blanket, coconut or black urad to the needy on Saturdays",
+   "how": "Saturday",
+   "evidence": [
+    "bphs84",
+    "prosocial_spending"
+   ],
+   "cost": 1,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Rahu",
+   "dim": "money",
+   "direction": "both",
+   "text": "No speculation, betting or unverified schemes; never sign as guarantor without reading",
+   "how": "",
+   "evidence": [
+    "financial_education",
+    "accounting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Rahu",
+   "dim": "assets",
+   "direction": "both",
+   "text": "Keep electrical things working; do not keep broken gadgets or junk",
+   "how": "",
+   "evidence": [
+    "declutter"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Rahu",
+   "dim": "space",
+   "direction": "both",
+   "text": "Keep the south-west heavy, closed and clean; no storage of junk under stairs",
+   "how": "",
+   "evidence": [
+    "vastu",
+    "declutter"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Rahu",
+   "dim": "clothing",
+   "direction": "both",
+   "text": "Plain, clean clothes; avoid flashy display to impress",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Rahu",
+   "dim": "people",
+   "direction": "both",
+   "text": "Be clear and fair with in-laws, outsiders and foreign contacts; get terms in writing",
+   "how": "",
+   "evidence": [
+    "accounting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Rahu",
+   "dim": "nature",
+   "direction": "calm",
+   "text": "Offer durva grass at a Ganesha or Durga shrine (BPHS samidh for Rahu)",
+   "how": "",
+   "evidence": [
+    "bphs84"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Rahu",
+   "dim": "worship",
+   "direction": "both",
+   "text": "Durga Saptashati (Argala or Kavach) or Bhairava worship on Saturdays",
+   "how": "Saturday",
+   "evidence": [
+    "bphs84",
+    "ritual_anxiety"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Rahu",
+   "dim": "time",
+   "direction": "both",
+   "text": "Do not start important things in Rahu kaal",
+   "how": "",
+   "evidence": [
+    "tradition"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Rahu",
+   "dim": "desires",
+   "direction": "both",
+   "text": "Write down why you want each big goal; drop the ones that are only to impress",
+   "how": "",
+   "evidence": [
+    "implementation_intentions"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Rahu",
+   "dim": "digital",
+   "direction": "both",
+   "text": "Limit social media to about 30 minutes a day; no online gambling or trading tips",
+   "how": "",
+   "evidence": [
+    "social_media_limit"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Rahu",
+   "dim": "work",
+   "direction": "both",
+   "text": "Technology, research, foreign trade suit you, done ethically",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Rahu",
+   "dim": "learning",
+   "direction": "both",
+   "text": "Learn new technology properly, with tests, before investing money in it",
+   "how": "",
+   "evidence": [
+    "study_methods"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Ketu",
+   "dim": "name",
+   "direction": "both",
+   "text": "Let go of the need for credit; quiet good work is enough",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Ketu",
+   "dim": "thoughts",
+   "direction": "both",
+   "text": "Practise letting go of what you cannot change",
+   "how": "",
+   "evidence": [
+    "meditation"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Ketu",
+   "dim": "speech",
+   "direction": "both",
+   "text": "Speak less, listen more; no cutting remarks",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Ketu",
+   "dim": "conduct",
+   "direction": "both",
+   "text": "Finish what you start; do not abandon commitments suddenly",
+   "how": "",
+   "evidence": [
+    "implementation_intentions"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Ketu",
+   "dim": "habits",
+   "direction": "both",
+   "text": "A daily 10-15 minute meditation",
+   "how": "daily",
+   "evidence": [
+    "meditation"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Ketu",
+   "dim": "body",
+   "direction": "both",
+   "text": "Do not ignore small, odd symptoms; get them checked",
+   "how": "",
+   "evidence": [
+    "medical_care"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Ketu",
+   "dim": "food",
+   "direction": "both",
+   "text": "Simple food; occasional light fasting only if your doctor agrees",
+   "how": "",
+   "evidence": [
+    "tradition"
+   ],
+   "cost": 0,
+   "safety": "no fasting with diabetes, pregnancy or medical advice against it",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Ketu",
+   "dim": "giving",
+   "direction": "calm",
+   "text": "Give a multi-coloured blanket or feed a dog on Tuesdays or Saturdays",
+   "how": "",
+   "evidence": [
+    "bphs84",
+    "lal_kitab"
+   ],
+   "cost": 1,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Ketu",
+   "dim": "money",
+   "direction": "both",
+   "text": "No sudden large decisions; keep a cooling-off week before big commitments",
+   "how": "",
+   "evidence": [
+    "financial_education"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Ketu",
+   "dim": "assets",
+   "direction": "both",
+   "text": "Own less; give away what you do not use",
+   "how": "",
+   "evidence": [
+    "declutter"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Ketu",
+   "dim": "space",
+   "direction": "both",
+   "text": "Keep one quiet corner at home for prayer or silence",
+   "how": "",
+   "evidence": [
+    "tradition",
+    "ritual_anxiety"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Ketu",
+   "dim": "clothing",
+   "direction": "both",
+   "text": "Simple, clean clothes",
+   "how": "",
+   "evidence": [
+    "tradition"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Ketu",
+   "dim": "people",
+   "direction": "both",
+   "text": "Spend time with your grandparents' side of the family; respect spiritual teachers",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Ketu",
+   "dim": "nature",
+   "direction": "both",
+   "text": "Feed street dogs (tradition); offer kusha grass in worship (BPHS samidh)",
+   "how": "",
+   "evidence": [
+    "lal_kitab",
+    "bphs84"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Ketu",
+   "dim": "worship",
+   "direction": "both",
+   "text": "Ganesha worship; Om Gan Ganapataye Namah with slow breathing",
+   "how": "",
+   "evidence": [
+    "bphs84",
+    "rhythmic_chanting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Ketu",
+   "dim": "time",
+   "direction": "both",
+   "text": "Use quiet early mornings for reflection and planning",
+   "how": "",
+   "evidence": [
+    "tradition"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Ketu",
+   "dim": "desires",
+   "direction": "both",
+   "text": "Keep fewer, deeper goals",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Ketu",
+   "dim": "digital",
+   "direction": "both",
+   "text": "One screen-free day or half-day a week",
+   "how": "weekly",
+   "evidence": [
+    "social_media_limit"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Ketu",
+   "dim": "work",
+   "direction": "both",
+   "text": "Research, healing, spiritual or detailed technical work suit you",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Ketu",
+   "dim": "learning",
+   "direction": "both",
+   "text": "Study philosophy, spirituality or a deep technical subject",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Sun",
+   "dim": "food",
+   "direction": "both",
+   "text": "Regular meals, never skipping breakfast; less salt and fried food for heart health",
+   "how": "",
+   "evidence": [
+    "medical_care",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Moon",
+   "dim": "food",
+   "direction": "both",
+   "text": "Enough water through the day; no alcohol to calm the mind",
+   "how": "",
+   "evidence": [
+    "medical_care",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mars",
+   "dim": "food",
+   "direction": "both",
+   "text": "Balanced meals before exercise; no alcohol when angry or tired",
+   "how": "",
+   "evidence": [
+    "medical_care"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mercury",
+   "dim": "food",
+   "direction": "both",
+   "text": "Fresh vegetables daily; regular meal times",
+   "how": "",
+   "evidence": [
+    "medical_care",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "food",
+   "direction": "both",
+   "text": "Moderate portions; limit sugar and rich food",
+   "how": "",
+   "evidence": [
+    "medical_care",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Venus",
+   "dim": "food",
+   "direction": "both",
+   "text": "Fresh, home-cooked food; sweets only small",
+   "how": "",
+   "evidence": [
+    "medical_care",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Saturn",
+   "dim": "food",
+   "direction": "both",
+   "text": "Simple, regular meals; limit alcohol",
+   "how": "",
+   "evidence": [
+    "medical_care",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Rahu",
+   "dim": "food",
+   "direction": "both",
+   "text": "Avoid alcohol, tobacco and stale or junk food",
+   "how": "",
+   "evidence": [
+    "medical_care"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Ketu",
+   "dim": "food",
+   "direction": "both",
+   "text": "Simple, clean food; eat mindfully without screens",
+   "how": "",
+   "evidence": [
+    "medical_care"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Sun",
+   "dim": "clothing",
+   "direction": "both",
+   "text": "Neat, well-fitted clothes for official and public settings",
+   "how": "",
+   "evidence": [
+    "enclothed",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Moon",
+   "dim": "clothing",
+   "direction": "both",
+   "text": "Clean, comfortable clothes; light colours at home",
+   "how": "",
+   "evidence": [
+    "enclothed",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Mars",
+   "dim": "clothing",
+   "direction": "both",
+   "text": "Proper sportswear for exercise; no aggressive display in dress",
+   "how": "",
+   "evidence": [
+    "enclothed"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Mercury",
+   "dim": "clothing",
+   "direction": "both",
+   "text": "Neat, practical clothes for meetings and trade",
+   "how": "",
+   "evidence": [
+    "enclothed"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "clothing",
+   "direction": "both",
+   "text": "Modest, clean clothes for teaching, temple and elders",
+   "how": "",
+   "evidence": [
+    "enclothed",
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Venus",
+   "dim": "clothing",
+   "direction": "both",
+   "text": "Clean, pleasant clothes; mend rather than discard",
+   "how": "",
+   "evidence": [
+    "enclothed"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Saturn",
+   "dim": "clothing",
+   "direction": "both",
+   "text": "Clean, mended work clothes; never torn or dirty",
+   "how": "",
+   "evidence": [
+    "enclothed",
+    "tradition"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Sun",
+   "dim": "time",
+   "direction": "both",
+   "text": "A fixed wake-up time every day, including weekends",
+   "how": "",
+   "evidence": [
+    "sleep_regularity"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Mercury",
+   "dim": "time",
+   "direction": "both",
+   "text": "A fixed weekly slot for paperwork and accounts",
+   "how": "",
+   "evidence": [
+    "implementation_intentions",
+    "accounting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "time",
+   "direction": "both",
+   "text": "A fixed weekly study or reflection hour",
+   "how": "",
+   "evidence": [
+    "implementation_intentions"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Venus",
+   "dim": "time",
+   "direction": "both",
+   "text": "A fixed weekly family or couple time",
+   "how": "",
+   "evidence": [
+    "relationship_education"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Saturn",
+   "dim": "time",
+   "direction": "both",
+   "text": "A fixed weekly review of goals and money",
+   "how": "",
+   "evidence": [
+    "implementation_intentions"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Rahu",
+   "dim": "time",
+   "direction": "both",
+   "text": "No big decisions late at night; decide after sleep",
+   "how": "",
+   "evidence": [
+    "sleep_regularity"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Ketu",
+   "dim": "time",
+   "direction": "both",
+   "text": "A fixed quiet time each morning",
+   "how": "",
+   "evidence": [
+    "implementation_intentions"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": false
+  },
+  {
+   "planet": "Sun",
+   "dim": "worship",
+   "direction": "both",
+   "text": "Sun mantra ॐ ह्रां ह्रीं ह्रौं सः सूर्याय नमः, 108 times a day with slow, even breathing",
+   "how": "daily",
+   "evidence": [
+    "bphs84",
+    "rhythmic_chanting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Moon",
+   "dim": "worship",
+   "direction": "both",
+   "text": "Moon mantra ॐ श्रां श्रीं श्रौं सः चन्द्रमसे नमः, 108 times a day with slow, even breathing",
+   "how": "daily",
+   "evidence": [
+    "bphs84",
+    "rhythmic_chanting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Mars",
+   "dim": "worship",
+   "direction": "both",
+   "text": "Mars mantra ॐ क्रां क्रीं क्रौं सः भौमाय नमः, 108 times a day with slow, even breathing",
+   "how": "daily",
+   "evidence": [
+    "bphs84",
+    "rhythmic_chanting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Mercury",
+   "dim": "worship",
+   "direction": "both",
+   "text": "Mercury mantra ॐ ब्रां ब्रीं ब्रौं सः बुधाय नमः, 108 times a day with slow, even breathing",
+   "how": "daily",
+   "evidence": [
+    "bphs84",
+    "rhythmic_chanting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "worship",
+   "direction": "both",
+   "text": "Jupiter mantra ॐ ग्रां ग्रीं ग्रौं सः गुरवे नमः, 108 times a day with slow, even breathing",
+   "how": "daily",
+   "evidence": [
+    "bphs84",
+    "rhythmic_chanting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Venus",
+   "dim": "worship",
+   "direction": "both",
+   "text": "Venus mantra ॐ द्रां द्रीं द्रौं सः शुक्राय नमः, 108 times a day with slow, even breathing",
+   "how": "daily",
+   "evidence": [
+    "bphs84",
+    "rhythmic_chanting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Saturn",
+   "dim": "worship",
+   "direction": "both",
+   "text": "Saturn mantra ॐ प्रां प्रीं प्रौं सः शनैश्चराय नमः, 108 times a day with slow, even breathing",
+   "how": "daily",
+   "evidence": [
+    "bphs84",
+    "rhythmic_chanting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Rahu",
+   "dim": "worship",
+   "direction": "both",
+   "text": "Rahu mantra ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः, 108 times a day with slow, even breathing",
+   "how": "daily",
+   "evidence": [
+    "bphs84",
+    "rhythmic_chanting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  },
+  {
+   "planet": "Ketu",
+   "dim": "worship",
+   "direction": "both",
+   "text": "Ketu mantra ॐ स्रां स्रीं स्रौं सः केतवे नमः, 108 times a day with slow, even breathing",
+   "how": "daily",
+   "evidence": [
+    "bphs84",
+    "rhythmic_chanting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "mechanism_only": true
+  }
+ ],
+ "area_actions": {
+  "self_personality": [
+   {
+    "text": "Write one if-then plan for the habit you most want to change",
+    "how": "today",
+    "evidence": [
+     "implementation_intentions"
+    ],
+    "cost": 0,
+    "dim": "habits"
+   },
+   {
+    "text": "Exercise three times a week",
+    "how": "",
+    "evidence": [
+     "exercise_mood"
+    ],
+    "cost": 0,
+    "dim": "body"
+   },
+   {
+    "text": "Keep a short daily list of what went well",
+    "how": "nightly",
+    "evidence": [
+     "gratitude"
+    ],
+    "cost": 0,
+    "dim": "thoughts"
+   }
+  ],
+  "health_physical": [
+   {
+    "text": "See a qualified doctor first; follow the treatment",
+    "how": "",
+    "evidence": [
+     "medical_care"
+    ],
+    "cost": 0,
+    "dim": "body"
+   },
+   {
+    "text": "Walk, jog or do strength training most days",
+    "how": "",
+    "evidence": [
+     "exercise_mood"
+    ],
+    "cost": 0,
+    "dim": "body"
+   },
+   {
+    "text": "Same sleep and wake time every day",
+    "how": "",
+    "evidence": [
+     "sleep_regularity"
+    ],
+    "cost": 0,
+    "dim": "habits"
+   }
+  ],
+  "mental_health": [
+   {
+    "text": "If low mood lasts over two weeks, or there is any thought of self-harm, see a professional now",
+    "how": "",
+    "evidence": [
+     "counselling"
+    ],
+    "cost": 0,
+    "dim": "body"
+   },
+   {
+    "text": "Exercise: walking, yoga or strength training",
+    "how": "3x a week",
+    "evidence": [
+     "exercise_mood"
+    ],
+    "cost": 0,
+    "dim": "body"
+   },
+   {
+    "text": "A meditation programme, about 2-3 hours a week",
+    "how": "",
+    "evidence": [
+     "meditation"
+    ],
+    "cost": 0,
+    "dim": "worship"
+   },
+   {
+    "text": "Limit social media to about 30 minutes a day",
+    "how": "",
+    "evidence": [
+     "social_media_limit"
+    ],
+    "cost": 0,
+    "dim": "digital"
+   },
+   {
+    "text": "Two hours a week in nature",
+    "how": "weekly",
+    "evidence": [
+     "nature_120"
+    ],
+    "cost": 0,
+    "dim": "nature"
+   }
+  ],
+  "speech_communication": [
+   {
+    "text": "Practise key talks out loud beforehand; speak facts first, briefly",
+    "how": "",
+    "evidence": [
+     "ritual_anxiety"
+    ],
+    "cost": 0,
+    "dim": "speech"
+   },
+   {
+    "text": "Join a speaking or communication course",
+    "how": "",
+    "evidence": [
+     "job_search"
+    ],
+    "cost": 1,
+    "dim": "learning"
+   }
+  ],
+  "money_income": [
+   {
+    "text": "Build one steady income source; price your work properly",
+    "how": "",
+    "evidence": [
+     "job_search"
+    ],
+    "cost": 0,
+    "dim": "work"
+   },
+   {
+    "text": "Take a short personal-finance course",
+    "how": "",
+    "evidence": [
+     "financial_education"
+    ],
+    "cost": 1,
+    "dim": "learning"
+   },
+   {
+    "text": "Track every rupee that comes in",
+    "how": "weekly",
+    "evidence": [
+     "accounting"
+    ],
+    "cost": 0,
+    "dim": "money"
+   }
+  ],
+  "savings_retention": [
+   {
+    "text": "Move a fixed share to a separate account the day income arrives; agree not to touch it",
+    "how": "monthly",
+    "evidence": [
+     "commitment_savings"
+    ],
+    "cost": 0,
+    "dim": "money"
+   },
+   {
+    "text": "Split savings into labelled envelopes or accounts (emergency, children, home)",
+    "how": "",
+    "evidence": [
+     "earmarking"
+    ],
+    "cost": 0,
+    "dim": "money"
+   },
+   {
+    "text": "Pre-commit a share of every future raise to savings",
+    "how": "",
+    "evidence": [
+     "save_more_tomorrow"
+    ],
+    "cost": 0,
+    "dim": "money"
+   }
+  ],
+  "debt_loans": [
+   {
+    "text": "List every debt with its rate and minimum payment; keep all minimums current",
+    "how": "",
+    "evidence": [
+     "accounting",
+     "financial_education"
+    ],
+    "cost": 0,
+    "dim": "money"
+   },
+   {
+    "text": "Clear one small balance first for momentum, then put spare money on the costliest",
+    "how": "",
+    "evidence": [
+     "debt_small_wins"
+    ],
+    "cost": 0,
+    "dim": "money"
+   },
+   {
+    "text": "Negotiate rates or settlements in writing; no new loans to pay old ones",
+    "how": "",
+    "evidence": [
+     "accounting"
+    ],
+    "cost": 0,
+    "dim": "money"
+   }
+  ],
+  "expenses_losses": [
+   {
+    "text": "A written monthly cap for wants; a 24-hour wait before any big purchase",
+    "how": "",
+    "evidence": [
+     "implementation_intentions",
+     "financial_education"
+    ],
+    "cost": 0,
+    "dim": "money"
+   },
+   {
+    "text": "Keep spending money in a separate account from savings",
+    "how": "",
+    "evidence": [
+     "earmarking"
+    ],
+    "cost": 0,
+    "dim": "money"
+   }
+  ],
+  "career_job": [
+   {
+    "text": "Structured job search or growth plan: skills, self-presentation, weekly goals",
+    "how": "weekly",
+    "evidence": [
+     "job_search"
+    ],
+    "cost": 0,
+    "dim": "work"
+   },
+   {
+    "text": "If-then plans for the daily work habit you keep missing",
+    "how": "",
+    "evidence": [
+     "implementation_intentions"
+    ],
+    "cost": 0,
+    "dim": "habits"
+   }
+  ],
+  "business": [
+   {
+    "text": "Written partner terms, separate business and personal accounts, monthly profit and loss",
+    "how": "",
+    "evidence": [
+     "accounting"
+    ],
+    "cost": 0,
+    "dim": "money"
+   },
+   {
+    "text": "Fix pricing and cash flow before expanding",
+    "how": "",
+    "evidence": [
+     "financial_education"
+    ],
+    "cost": 0,
+    "dim": "money"
+   }
+  ],
+  "status_reputation": [
+   {
+    "text": "Deliver one visible result every month and keep every promise",
+    "how": "",
+    "evidence": [
+     "implementation_intentions"
+    ],
+    "cost": 0,
+    "dim": "conduct"
+   },
+   {
+    "text": "Prepare and rehearse key talks; facts first, briefly",
+    "how": "",
+    "evidence": [
+     "ritual_anxiety"
+    ],
+    "cost": 0,
+    "dim": "speech"
+   }
+  ],
+  "government_authority": [
+   {
+    "text": "Keep every official paper, tax and licence in order; use a professional",
+    "how": "",
+    "evidence": [
+     "accounting",
+     "legal_counsel"
+    ],
+    "cost": 0,
+    "dim": "money"
+   }
+  ],
+  "love_romance": [
+   {
+    "text": "Weekly time together with phones away; say what you appreciate",
+    "how": "weekly",
+    "evidence": [
+     "gratitude",
+     "relationship_education"
+    ],
+    "cost": 0,
+    "dim": "people"
+   }
+  ],
+  "marriage_timing": [
+   {
+    "text": "Meet through family and trusted networks; be clear about what you want",
+    "how": "",
+    "evidence": [
+     "tradition"
+    ],
+    "cost": 0,
+    "dim": "people"
+   },
+   {
+    "text": "Work on your own health, finances and habits now",
+    "how": "",
+    "evidence": [
+     "implementation_intentions"
+    ],
+    "cost": 0,
+    "dim": "habits"
+   }
+  ],
+  "marital_harmony": [
+   {
+    "text": "A couple's relationship course or counselling if conflicts repeat",
+    "how": "",
+    "evidence": [
+     "relationship_education"
+    ],
+    "cost": 1,
+    "dim": "people"
+   },
+   {
+    "text": "A weekly calm talk at a fixed time; appreciate one thing daily",
+    "how": "",
+    "evidence": [
+     "gratitude",
+     "relationship_education"
+    ],
+    "cost": 0,
+    "dim": "speech"
+   }
+  ],
+  "children_conception": [
+   {
+    "text": "Both partners see a fertility specialist; health checks",
+    "how": "",
+    "evidence": [
+     "medical_care"
+    ],
+    "cost": 2,
+    "dim": "body"
+   }
+  ],
+  "children_wellbeing": [
+   {
+    "text": "Daily one-to-one time with each child; praise effort",
+    "how": "daily",
+    "evidence": [
+     "tradition"
+    ],
+    "cost": 0,
+    "dim": "people"
+   },
+   {
+    "text": "Regular sleep and limited screens for children",
+    "how": "",
+    "evidence": [
+     "sleep_regularity",
+     "social_media_limit"
+    ],
+    "cost": 0,
+    "dim": "habits"
+   }
+  ],
+  "family_harmony": [
+   {
+    "text": "One calm family meeting a week; no money arguments at meals",
+    "how": "weekly",
+    "evidence": [
+     "relationship_education"
+    ],
+    "cost": 0,
+    "dim": "people"
+   },
+   {
+    "text": "Family time in nature or at a place of worship together",
+    "how": "weekly",
+    "evidence": [
+     "nature_120",
+     "community_worship"
+    ],
+    "cost": 0,
+    "dim": "people"
+   }
+  ],
+  "mother": [
+   {
+    "text": "Regular time and calls with your mother; share her health care",
+    "how": "",
+    "evidence": [
+     "medical_care"
+    ],
+    "cost": 0,
+    "dim": "people"
+   }
+  ],
+  "father": [
+   {
+    "text": "Regular time with your father; help with his papers and health checks",
+    "how": "",
+    "evidence": [
+     "medical_care"
+    ],
+    "cost": 0,
+    "dim": "people"
+   }
+  ],
+  "siblings": [
+   {
+    "text": "Settle shared money or property with siblings in writing, calmly",
+    "how": "",
+    "evidence": [
+     "accounting",
+     "legal_counsel"
+    ],
+    "cost": 0,
+    "dim": "people"
+   }
+  ],
+  "friends_networks": [
+   {
+    "text": "Meet friends in person regularly; join one group or community",
+    "how": "weekly",
+    "evidence": [
+     "community_worship"
+    ],
+    "cost": 0,
+    "dim": "people"
+   }
+  ],
+  "property_home": [
+   {
+    "text": "Title check, compare three options, budget within means, no heavy loans",
+    "how": "",
+    "evidence": [
+     "due_diligence"
+    ],
+    "cost": 0,
+    "dim": "assets"
+   },
+   {
+    "text": "Declutter the home one room at a time",
+    "how": "",
+    "evidence": [
+     "declutter"
+    ],
+    "cost": 0,
+    "dim": "space"
+   }
+  ],
+  "vehicles_comforts": [
+   {
+    "text": "Buy within budget after comparing; service on schedule",
+    "how": "",
+    "evidence": [
+     "due_diligence"
+    ],
+    "cost": 0,
+    "dim": "assets"
+   }
+  ],
+  "inheritance_sudden": [
+   {
+    "text": "Keep wills, nominations and insurance up to date",
+    "how": "",
+    "evidence": [
+     "legal_counsel"
+    ],
+    "cost": 0,
+    "dim": "assets"
+   }
+  ],
+  "education_school": [
+   {
+    "text": "Self-testing and spaced revision instead of rereading",
+    "how": "",
+    "evidence": [
+     "study_methods"
+    ],
+    "cost": 0,
+    "dim": "learning"
+   },
+   {
+    "text": "Fixed study times with if-then plans",
+    "how": "",
+    "evidence": [
+     "implementation_intentions"
+    ],
+    "cost": 0,
+    "dim": "habits"
+   }
+  ],
+  "higher_education": [
+   {
+    "text": "Self-testing and spaced revision; a study plan to the exam date",
+    "how": "",
+    "evidence": [
+     "study_methods"
+    ],
+    "cost": 0,
+    "dim": "learning"
+   }
+  ],
+  "luck_fortune": [
+   {
+    "text": "Act promptly on openings; respect teachers and elders",
+    "how": "",
+    "evidence": [
+     "dharma_texts"
+    ],
+    "cost": 0,
+    "dim": "conduct"
+   },
+   {
+    "text": "Give a little to others regularly",
+    "how": "",
+    "evidence": [
+     "prosocial_spending"
+    ],
+    "cost": 0,
+    "dim": "giving"
+   }
+  ],
+  "spirituality": [
+   {
+    "text": "A daily practice at a fixed time; join satsang or worship with others",
+    "how": "",
+    "evidence": [
+     "ritual_anxiety",
+     "community_worship"
+    ],
+    "cost": 0,
+    "dim": "worship"
+   },
+   {
+    "text": "A meditation programme",
+    "how": "",
+    "evidence": [
+     "meditation"
+    ],
+    "cost": 0,
+    "dim": "worship"
+   }
+  ],
+  "legal_disputes": [
+   {
+    "text": "Get a qualified lawyer; keep every document; prefer settlement where fair",
+    "how": "",
+    "evidence": [
+     "legal_counsel"
+    ],
+    "cost": 2,
+    "dim": "conduct"
+   }
+  ],
+  "enemies_competition": [
+   {
+    "text": "Document everything; stay calm in public; improve your own skills",
+    "how": "",
+    "evidence": [
+     "legal_counsel",
+     "job_search"
+    ],
+    "cost": 0,
+    "dim": "conduct"
+   }
+  ],
+  "accidents_safety": [
+   {
+    "text": "Seatbelt or helmet always; no driving tired or after drinking; insurance in order",
+    "how": "",
+    "evidence": [
+     "medical_care"
+    ],
+    "cost": 0,
+    "dim": "habits"
+   }
+  ],
+  "travel_foreign": [
+   {
+    "text": "Check visas, documents and employers through official channels only",
+    "how": "",
+    "evidence": [
+     "due_diligence"
+    ],
+    "cost": 0,
+    "dim": "assets"
+   }
+  ],
+  "general": [
+   {
+    "text": "If-then plans for your top three goals",
+    "how": "",
+    "evidence": [
+     "implementation_intentions"
+    ],
+    "cost": 0,
+    "dim": "habits"
+   },
+   {
+    "text": "Regular sleep, exercise and time in nature",
+    "how": "",
+    "evidence": [
+     "sleep_regularity",
+     "exercise_mood",
+     "nature_120"
+    ],
+    "cost": 0,
+    "dim": "body"
+   }
+  ]
+ },
+ "dim_weight": {
+  "money": {
+   "money": 1.0,
+   "habits": 0.8,
+   "conduct": 0.8,
+   "giving": 0.6,
+   "desires": 0.7,
+   "digital": 0.6,
+   "assets": 0.6,
+   "work": 0.8,
+   "speech": 0.5,
+   "thoughts": 0.6
+  },
+  "work": {
+   "work": 1.0,
+   "speech": 0.9,
+   "conduct": 0.9,
+   "habits": 0.8,
+   "learning": 0.8,
+   "name": 0.6,
+   "people": 0.6,
+   "clothing": 0.5,
+   "digital": 0.6,
+   "thoughts": 0.7
+  },
+  "relations": {
+   "people": 1.0,
+   "speech": 0.9,
+   "conduct": 0.8,
+   "thoughts": 0.7,
+   "habits": 0.6,
+   "space": 0.6,
+   "giving": 0.5,
+   "digital": 0.6,
+   "desires": 0.6
+  },
+  "health": {
+   "body": 1.0,
+   "habits": 0.9,
+   "food": 0.9,
+   "thoughts": 0.7,
+   "nature": 0.7,
+   "digital": 0.6,
+   "worship": 0.5,
+   "space": 0.5
+  },
+  "home": {
+   "assets": 1.0,
+   "space": 0.9,
+   "money": 0.8,
+   "conduct": 0.6,
+   "time": 0.5
+  },
+  "mind_learning": {
+   "learning": 1.0,
+   "habits": 0.8,
+   "worship": 0.8,
+   "thoughts": 0.8,
+   "digital": 0.7,
+   "people": 0.6
+  }
+ },
+ "groups": {
+  "money": [
+   "money_income",
+   "savings_retention",
+   "debt_loans",
+   "expenses_losses",
+   "business",
+   "luck_fortune",
+   "inheritance_sudden"
+  ],
+  "work": [
+   "career_job",
+   "status_reputation",
+   "government_authority",
+   "speech_communication",
+   "self_personality",
+   "enemies_competition",
+   "legal_disputes"
+  ],
+  "relations": [
+   "love_romance",
+   "marriage_timing",
+   "marital_harmony",
+   "family_harmony",
+   "mother",
+   "father",
+   "siblings",
+   "friends_networks",
+   "children_wellbeing",
+   "children_conception"
+  ],
+  "health": [
+   "health_physical",
+   "mental_health",
+   "accidents_safety"
+  ],
+  "home": [
+   "property_home",
+   "vehicles_comforts",
+   "travel_foreign"
+  ],
+  "mind_learning": [
+   "education_school",
+   "higher_education",
+   "spirituality",
+   "general"
+  ]
+ }
+}

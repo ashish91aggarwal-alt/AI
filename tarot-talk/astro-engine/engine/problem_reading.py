@@ -21,6 +21,7 @@ from datetime import datetime
 sys.path.insert(0, os.path.dirname(__file__))
 from chart import BirthData                                  # noqa: E402
 from domain_model import DOMAINS, PLANETS, domain_reading, combined_plan, _context   # noqa: E402
+import life_plan as LP                                                                # noqa: E402
 
 HOUSE_SHORT = {1: "self and body", 2: "money and family", 3: "effort and siblings", 4: "home and peace",
                5: "children and intellect", 6: "debts, illness and rivals", 7: "marriage and partners",
@@ -182,11 +183,23 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None) -> dict:
                       "avoid": [a.replace("no ", "Do not wear ", 1) for a in r["plan"]["avoid"]
                                 if "harmful planet" in a or "nodes never" in a or "safety gate" in a][:4],
                       "care": d.get("sensitive")})
+    lp = LP.life_plan(b, keys, today, gender)
+    def fmt(x):
+        h = x.get("how") or ""
+        return x["text"] + (f" ({h})" if h and h.split()[0].lower().rstrip("s") not in x["text"].lower() else "")
+    for a, ap in zip(areas, lp["areas"]):
+        a["do_first"] = [fmt(x) for x in ap["do_first"]]
+        a["live_by"] = [f"{LP.DIM_EN[x['dim']]}: {fmt(x)}" for x in ap["live_by"]]
+        a["practice"] = [fmt(x) for x in ap["practice"]]
+        a["optional"] = [fmt(x) for x in ap["optional"]]
+    life = [{"dim": d["en"], "hi": d["hi"], "items": [fmt(x) for x in d["items"]]} for d in lp["by_dimension"]]
+    research = [{"claim": v["claim"], "cite": v["cite"], "url": v["url"], "tier": v["tier"]}
+                for k, v in lp["evidence_used"].items() if v["tier"] in "AB"]
     routine = None
     if len(keys) > 1:
         cp = combined_plan(b, today, {k: (len(keys) - i) for i, k in enumerate(keys)}, gender)
         routine = [_item_text(i) for i in cp["items"] if i["kind"] not in ("practical", "gem")][:6]
-    return {"areas": areas, "routine": routine,
+    return {"areas": areas, "routine": routine, "life_plan": life, "research": research,
             "note": "Read from classical rules with expert weights. A guide for reflection and steady effort, not a forecast."}
 
 
@@ -211,8 +224,14 @@ def main(argv=None):
         for x in out["areas"]:
             print(f"\n## {x['title']} — {x['tone']}\n{x['now']}")
             for c in x["causes"]: print(" -", c)
-            for h in x["helps"] + x["practice"]: print(" *", h)
+            for h in x["do_first"]: print(" 1.", h)
+            for h in x["live_by"]: print(" 2.", h)
+            for h in x["practice"]: print(" 3.", h)
+            for h in x["optional"]: print(" 4. (tradition)", h)
             for v in x["avoid"]: print(" !", v)
+        print("\nYour life plan:")
+        for d in out["life_plan"]:
+            print(f" {d['dim']}: " + " | ".join(d["items"]))
         if out["routine"]:
             print("\nCombined routine:"); [print(" -", r) for r in out["routine"]]
     return 0
