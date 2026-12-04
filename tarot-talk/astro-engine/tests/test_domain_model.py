@@ -143,7 +143,7 @@ def test_life_plan(n=25):
         ctx = _context(b, "2026-12-05")
         for ap in L["areas"]:
             assert ap["do_first"], ap["area"]
-            if ap["area"] not in ("luck_fortune",):          # no study measures "luck"; its first step is honest practical advice
+            if ap["area"] not in ("luck_fortune", "status_reputation"):          # no study measures "luck"; its first step is honest practical advice
                 assert ap["do_first"][0]["tier"] in "ASB", ("first step lacks research or professional basis", ap["area"])
             if ap["area"] == "mental_health":
                 assert any("14416" in m for m in ap["must"]), "crisis line must always show"
@@ -187,7 +187,7 @@ def test_completeness_review():
     for k, d in DOMAINS.items():
         assert d.get("parent") in (None, *DOMAINS), k                     # hierarchy points at real areas
         assert k in C.AREA_ACTIONS, k
-        if k != "luck_fortune":
+        if k not in ("luck_fortune", "status_reputation"):   # no study measures luck or reputation; honest practical advice
             assert any(C.best_tier(x["evidence"]) in "ASB" for x in C.AREA_ACTIONS[k]), k
     assert len(C.DIM_KEYS) >= 40 and all(d in C.LAYER_OF for d in C.DIM_KEYS)
     for d in ["emotions", "values", "skills", "movement", "creativity", "community", "persona", "lineage", "caregiving", "leisure", "legacy"]:
@@ -201,11 +201,16 @@ def test_completeness_review():
     t = datetime(2026, 12, 5, 12)
     r = domain_reading(b, "domestic_safety", t)
     assert r["score_mode"] == "safety_only" and "safety" in r["verdict"]
+    for a in ("health_physical", "mental_health", "grief_loss", "addiction_recovery"):
+        assert domain_reading(b, a, t)["score_mode"] == "care_only", a
+    assert PR.resolve("khudkushi") == ["mental_health"]
     r = domain_reading(b, "accidents_safety", t)
     assert r["score_mode"] == "care_only" and "care only" in r["verdict"]
     for a in ["spirituality", "status_reputation", "marital_harmony", "money_income", "purpose_meaning"]:
         r = domain_reading(b, a, t)
         co = r["corroboration"]
-        assert abs(co["adjust"]) <= 0.12 + 1e-9 and r["confidence"] in ("high", "medium", "low")
-        assert abs(r["score"] - max(-1, min(1, r["score_raw"] + co["adjust"]))) < 1e-3
-        assert co["period"] is None or co["period"]["relation"] in ("same", "mixed", "cooperating", "neutral")
+        assert 0.85 <= co["capacity"] <= 1.10 and r["confidence"] in ("high", "medium", "low")
+        assert abs(r["score"] - max(-1, min(1, r["score_raw"] * co["capacity"]))) < 1e-3      # never flips direction
+        assert r["score"] * r["score_raw"] >= 0
+        assert co["period"] is None or co["period"]["relation"] in ("same", "friction", "no_friction")
+        assert all("factor" not in n for n in co["notes"])                                     # Jaimini notes are never scored

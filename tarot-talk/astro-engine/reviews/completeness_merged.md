@@ -89,3 +89,33 @@ LATER: affordability and time budget per client, completion/stop rules for long 
 ## 5. Honest limits (unchanged)
 Blind tests found no timing signal, so every number is an internal rule-aggregation score, not a probability.
 The model structures a reading and chooses safe actions; it does not predict.
+
+## 6. Re-review (ChatGPT, same day) and what changed
+Scores given: life areas 88%, parts of a person 92%, chart factors used 65%, remedy safety 76% (reviewer's
+estimates). Helplines 112, 181, 1930, 14416 verified correct. Study claims: Holt-Lunstad, Frattaroli, WHO pass;
+Okun limited to older adults (already worded so); Macnamara now includes education 4%; WHO now includes the
+vigorous-activity option.
+
+Fixed now:
+- Ashtakavarga, vargottama and baladi are CAPACITY only (x0.85..1.10 on the score, never flip direction);
+  8/12 bindu reversal removed (houses 8 and 12 skipped); Vriddha added.
+- Karakamsha read in D9 (swamsha) with signs de-duplicated; purpose and service marked "modern extension".
+- Jaimini benefic-minus-malefic counting removed from the score: karakamsha, AL (1st, 10th, 11th kept
+  separate) and UL (1st, 2nd) are shown as notes only.
+- Period lords: only 6/8 and 2/12 reported (friction); other distances no longer called "cooperating".
+- Agreement uses the lord's own condition and weighted karakas; missing birth-time data = low; an unstable
+  varga lowers it one step. Shown as "how much the chart signals agree", not confidence in an outcome.
+- Physical and mental health are now care-only (no verdict), like accidents, grief and addiction.
+- Safety lines: 112 vs Tele-MANAS separated; benzodiazepine withdrawal and emergency signs added; grief adds
+  112; abuse adds safe-device, children and not-warning steps; fraud gives the 1930 -> bank -> evidence ->
+  portal order; fasting rule extended (minors, breastfeeding, medicines, past eating problems); sleep adds
+  "never stop prescribed medicine".
+- Evidence grading: implementation intentions no longer credited for every outcome; reputation course and
+  phone-away step graded as practical advice; legacy ontology tiers A/B renamed C/D so they can never look
+  like research.
+- Crisis words (suicide, khudkushi, self harm) now always route to the mental-health safety line.
+
+Still LATER (reviewer's top 5, honest): full outcome-specific polarity per area; one person-level remedy
+arbiter (affordability, time budget, contraindications, stop rules, religious/secular preference); rule-based
+Jaimini (rashi drishti, karaka relations) instead of notes; an evidence ledger that removes double counting
+between house scores and planet links; Tajika/KP/Lal Kitab integration.

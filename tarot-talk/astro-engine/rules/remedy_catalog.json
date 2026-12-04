@@ -244,7 +244,7 @@
    "claim": "If-then plans ('if it is 7 am, then I ...') raise goal attainment; meta-analysis of 94 tests, d = 0.65",
    "cite": "Gollwitzer & Sheeran 2006, Advances in Experimental Social Psychology 38",
    "url": "https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f",
-   "outcomes": "*"
+   "outcomes": "money work health mind_learning"
   },
   "commitment_savings": {
    "tier": "A",
@@ -486,14 +486,14 @@
   },
   "deliberate_practice": {
    "tier": "B",
-   "claim": "Deliberate practice explained a large share of skill in games (26%), music (21%) and sport (18%), but little in professions (<1%) (88 studies)",
+   "claim": "Deliberate practice explained part of the skill differences in games (26%), music (21%) and sport (18%), little in education (4%) and almost none in professions (<1%) (88 studies)",
    "cite": "Macnamara, Hambrick, Oswald 2014, Psychological Science",
    "url": "https://doi.org/10.1177/0956797614535810",
    "outcomes": "work mind_learning"
   },
   "physical_activity": {
    "tier": "S",
-   "claim": "WHO guideline: adults 150-300 minutes of moderate activity a week plus muscle strengthening on 2+ days",
+   "claim": "WHO guideline: adults 150-300 minutes of moderate activity (or 75-150 vigorous) a week plus muscle strengthening on 2+ days; adjust with a doctor for health conditions",
    "cite": "WHO guidelines on physical activity 2020",
    "url": "https://www.who.int/publications/i/item/9789240015128",
    "outcomes": "health mind_learning"
@@ -7238,7 +7238,7 @@
     "text": "A structured course in communication and self-presentation",
     "how": "",
     "evidence": [
-     "job_search"
+     "practical_advice"
     ],
     "cost": 1,
     "dim": "learning"
@@ -8121,7 +8121,7 @@
   ],
   "pets_animals": [
    {
-    "text": "A vet you trust, vaccinations on time, daily walks",
+    "text": "A vet you trust, vaccinations on time, exercise and play suited to the animal",
     "how": "",
     "evidence": [
      "vet_care"
@@ -8144,7 +8144,7 @@
     "text": "Phone in another room during focused work",
     "how": "",
     "evidence": [
-     "social_media_limit"
+     "practical_advice"
     ],
     "cost": 0,
     "dim": "attention"
@@ -8413,17 +8413,17 @@
   ]
  ],
  "mandatory": {
-  "mental_health": "If you feel unsafe or think of harming yourself, call Tele-MANAS 14416 (free, 24x7) or 112 now.",
+  "mental_health": "If you are in immediate danger or have already harmed yourself, call 112 or go to the nearest hospital now. For support with thoughts of self-harm or distress, call Tele-MANAS 14416 (free, 24x7).",
   "health_physical": "See a qualified doctor for any health problem; nothing in this plan replaces treatment.",
   "relations": "If any relationship is abusive or unsafe, your safety comes first: these steps do not apply; call 112 or a local helpline.",
   "money": "Never give offerings or pay for rituals at the cost of food, rent, health or loan repayments.",
-  "domestic_safety": "If you are in danger now, call 112. Women Helpline 181 is free and open 24x7. No ritual or chart reading should keep you in an unsafe place.",
-  "fraud_cyber": "If money was taken, call 1930 or report on cybercrime.gov.in at once. Never pay anyone to 'remove a curse' or 'fix your stars'.",
-  "addiction_recovery": "Stopping heavy alcohol suddenly can be dangerous: see a doctor first. Tele-MANAS 14416 is free, 24x7.",
-  "grief_loss": "No loss was 'destined' by your chart. If grief feels unbearable, call Tele-MANAS 14416 (free, 24x7).",
+  "domestic_safety": "If you are in danger now, call 112. Women Helpline 181 is free and open 24x7. Use a phone or device the other person cannot check, clear call history if it is safe to do so, plan for children's safety too, and do not warn the other person before you leave. No ritual or chart reading should keep you in an unsafe place.",
+  "fraud_cyber": "If money was taken: call 1930 at once, then your bank to block the account or card, keep screenshots and messages, and file the full complaint on cybercrime.gov.in. Never pay anyone to 'remove a curse' or 'fix your stars'.",
+  "addiction_recovery": "Stopping heavy alcohol or sleeping pills / tranquillisers (benzodiazepines) suddenly can be dangerous: see a doctor first. Shaking, confusion, seeing things or a fit is an emergency: call 112. Tele-MANAS 14416 is free, 24x7.",
+  "grief_loss": "No loss was 'destined' by your chart. If grief feels unbearable, call Tele-MANAS 14416 (free, 24x7); if you are thinking of ending your life or are in danger, call 112 now.",
   "burnout_stress": "Long exhaustion can be a health problem: see a doctor; nothing here replaces treatment.",
-  "fitness_nutrition": "No fasting or diet rule here applies if you have a medical condition, are pregnant or have an eating problem, without your doctor.",
-  "sleep_recovery": "Sleep trouble lasting weeks needs a doctor; ask about CBT for insomnia before sleeping pills.",
+  "fitness_nutrition": "No fasting or diet rule here applies to children or teenagers, during pregnancy or breastfeeding, with diabetes or other medical conditions, with regular medicines, or with any past eating problem, without your doctor.",
+  "sleep_recovery": "Sleep trouble lasting weeks needs a doctor; ask about CBT for insomnia (CBT-I). Never stop a prescribed medicine on your own.",
   "healthy_ageing": "Nothing here predicts lifespan; regular check-ups only."
  },
  "universal": [

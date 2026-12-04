@@ -56,7 +56,8 @@ ALIASES = {
     "court": ["legal_disputes"], "case": ["legal_disputes"], "enemies": ["enemies_competition"],
     "competition": ["enemies_competition"], "foreign": ["travel_foreign"], "abroad": ["travel_foreign"],
     "videsh": ["travel_foreign"], "government": ["government_authority"], "speech": ["speech_communication"],
-    "confidence": ["self_personality"], "general": ["general"], "overall": ["general"],
+    "confidence": ["self_personality"], "suicide": ["mental_health"], "self harm": ["mental_health"],
+    "khudkushi": ["mental_health"], "marna chahta": ["mental_health"], "want to die": ["mental_health"], "general": ["general"], "overall": ["general"],
     # areas added after the completeness review (Dec 2026)
     "divorce": ["separation_divorce"], "talaq": ["separation_divorce"], "separation": ["separation_divorce"],
     "sasural": ["in_laws"], "saas": ["in_laws"], "in laws": ["in_laws"],
@@ -180,7 +181,7 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None) -> dict:
         if r.get("varga_note"):
             v = r["varga_note"].split()[0]
             causes.append(f"Birth-time check: the {v} chart changes if the birth time is off by a few minutes, so this reading leaves it out.")
-        for c in r["corroboration"]["checks"][:3]:
+        for c in (r["corroboration"]["checks"] + r["corroboration"]["notes"])[:4]:
             causes.append("Extra chart check: " + c["why"][0].upper() + c["why"][1:] + ".")
         drv = {x["planet"] for x in r["drivers"]}
         sup = {x["planet"] for x in r["supports"]}
@@ -192,7 +193,7 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None) -> dict:
                   "This period helps this area; use it for steady effort." if r["dasha_activation"] > 0.15 else
                   "This period is mixed for this area."))
         pp = r["corroboration"].get("period")
-        if pp and pp["relation"] in ("mixed", "cooperating"):
+        if pp and pp["relation"] == "friction":
             now += " " + pp["note"][0].upper() + pp["note"][1:] + "."
         items = [i for i in r["plan"]["items"] if i["kind"] != "gem"]
         helps = [_item_text(i) for i in items if i["kind"] in ("practical", "domain")][:3]
