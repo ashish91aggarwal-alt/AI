@@ -170,7 +170,8 @@ def life_plan(b, areas, today, gender=None, weights=None):
     for u in C.UNIVERSAL:
         by_dim.setdefault(u["dim"], []).append(dict(u, tier=credited_tier(u["evidence"], areas[0]), how="", planet=None))
     dims = [d for d in DIM_ORDER if d in by_dim]
-    dims.sort(key=lambda d: RANK[by_dim[d][0]["tier"]])
+    lorder = [k for k, _, _ in C.LAYERS]
+    dims.sort(key=lambda d: (lorder.index(C.LAYER_OF.get(d, "growth")), RANK[by_dim[d][0]["tier"]]))
 
     start = sorted(pool.values(), key=lambda x: (x["role"] != "area", RANK[x["tier"]], -x["weight"]))
     steps = []                                   # the best real-world step of each problem first
@@ -206,6 +207,7 @@ def life_plan(b, areas, today, gender=None, weights=None):
     used = sorted({k for x, a in shown for k in x["evidence"] if EV[k]["tier"] in "AB" and credited_tier([k], a) in "AB"})
     return {"areas": per_area, "must": musts,
             "start_with": {"steps": steps, "habits": habits, "practices": practices},
-            "by_dimension": [{"dim": d, "en": DIM_EN[d], "hi": DIM_HI[d], "items": by_dim[d]} for d in dims],
+            "by_dimension": [{"dim": d, "en": DIM_EN[d], "hi": DIM_HI[d], "layer": C.LAYER_OF.get(d, "growth"),
+                              "layer_en": {k: n for k, n, _ in C.LAYERS}[C.LAYER_OF.get(d, "growth")], "items": by_dim[d]} for d in dims],
             "dimensions_covered": len(dims), "dimensions_total": len(DIM_ORDER),
             "evidence_used": {k: EV[k] for k in used}}

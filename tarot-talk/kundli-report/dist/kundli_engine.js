@@ -736,7 +736,9 @@ function buildReport(input) {
         if (items.length) { bl.push({ t: "p", x: "Start with these (keep it to this until they are habits; review in 30 days):" }); bl.push({ t: "list", items }); }
       }
       for (const a of Q.areas) {
-        bl.push({ t: "tones", items: [{ label: a.title, tone: a.tone, line: a.now, tip: (a.do_first || a.helps || [])[0] || "" }] });
+        const scored = ["good", "mixed", "care"].includes(a.tone);
+        const conf = a.confidence ? " How sure: " + a.confidence + " (" + { high: "house, its lord and its natural signifier agree", medium: "two of the three chart signals agree", low: "the chart signals disagree, so read this lightly" }[a.confidence] + ")." : "";
+        bl.push({ t: "tones", items: [{ label: a.title, tone: scored ? a.tone : "care", line: scored ? a.now + conf : (a.tone === "safety_only" ? "Safety comes first here. This is not read from the chart." : "Care only: the chart is not used to judge this, only to choose supportive steps."), tip: (a.do_first || a.helps || [])[0] || "" }] });
         bl.push({ t: "list", items: a.causes.map(x => "Why: " + x) });
         const df = a.do_first || [];
         if (df.length) { bl.push({ t: "p", x: "Do first (steps shown to work in studies or standard professional practice):" }); bl.push({ t: "list", items: df }); }
@@ -747,7 +749,9 @@ function buildReport(input) {
       }
       if (Q.life_plan && Q.life_plan.length) {
         bl.push({ t: "p", x: "How to live: your life plan. Every part of your life, best step first, drawn from all your questions together:" });
-        bl.push({ t: "list", items: Q.life_plan.map(d => d.dim + " (" + d.hi + "): " + d.items.join("; ")) });
+        const layers = [];
+        Q.life_plan.forEach(d => { const L = d.layer || "Life"; let g = layers.find(x => x.L === L); if (!g) layers.push(g = { L, items: [] }); g.items.push(d.dim + " (" + d.hi + "): " + d.items.join("; ")); });
+        layers.forEach(g => { bl.push({ t: "p", x: g.L + ":" }); bl.push({ t: "list", items: g.items }); });
       }
       if (Q.research && Q.research.length) {
         bl.push({ t: "p", x: "Why this order: steps tested in research come first, then professional practice, then classical texts, then tradition. Research supports the practice itself, not its link to a planet. The studies:" });

@@ -1,0 +1,91 @@
+# Completeness review, merged (Dec 2026)
+
+Pack sent: `reviews/completeness_pack.md`. Reviewers: ChatGPT (Review A completeness, Review B logic audit),
+Gemini (MUST/SHOULD list). This file lists what they asked for and what we did. Status: DONE = built and
+tested now; EARLIER = already built before this review; LATER = recorded, not built, with the reason.
+
+## 1. Life areas (34 -> 65, now hierarchical)
+Every area may name a `parent`, so a client can ask broadly ("money") or narrowly ("insurance").
+
+| Asked for | Status | Area key |
+|---|---|---|
+| Separation and divorce | DONE | separation_divorce (UL, A7; never predicts divorce) |
+| In-laws (bhavat bhavam) | DONE | in_laws |
+| Intimacy (respectful, private) | DONE | intimacy_wellbeing |
+| Elder care | DONE | elder_care |
+| Grief and bereavement | DONE | grief_loss (care only, no verdict) |
+| Loneliness | DONE | loneliness |
+| Addiction and recovery | DONE | addiction_recovery (care only; doctor before stopping alcohol) |
+| Sleep | DONE | sleep_recovery |
+| Fitness and nutrition | DONE | fitness_nutrition (no fasting rule without a doctor) |
+| Burnout | DONE | burnout_stress |
+| Healthy ageing (instead of longevity) | DONE | healthy_ageing |
+| Domestic abuse and coercion | DONE | domestic_safety (safety only: 112, 181; no chart reading) |
+| Fraud, cyber safety | DONE | fraud_cyber (1930, cybercrime.gov.in) |
+| Insurance and protection | DONE | insurance_protection |
+| Tax and compliance | DONE | tax_compliance |
+| Inheritance disputes | DONE | inheritance_disputes |
+| Home construction | DONE | home_construction |
+| Rental and tenancy | DONE | rental_tenancy |
+| Domestic relocation | DONE | relocation |
+| Immigration and residence (split from travel) | DONE | immigration_settlement (D4 moved here) |
+| Entrepreneurship | DONE | entrepreneurship |
+| Leadership | DONE | leadership |
+| Negotiation and sales | DONE | sales_negotiation |
+| Public image, social media, persona | DONE | public_image_online (AL) |
+| Competitive exams | DONE | competitive_exams |
+| Creative expression | DONE | creative_expression |
+| Purpose and meaning | DONE | purpose_meaning (karakamsha) |
+| Community belonging | DONE | community_belonging |
+| Philanthropy and service | DONE | service_giving |
+| Pets | DONE | pets_animals |
+| Time and productivity | DONE | productivity_time |
+| Infertility, pregnancy, menopause, chronic illness, disability, surgery, trauma | LATER | medical topics: kept under health_physical / children_conception with "doctor first"; separate areas need a clinician review of the wording |
+| Younger vs elder siblings | LATER | siblings stays one area; 3rd vs 11th split planned |
+| Court defence vs claim, licensing, admissions, research, sports, cybersecurity as own areas | LATER | covered by legal_disputes, competitive_exams, higher_education, fraud_cyber |
+
+Fixes to old areas (Review B1): speech no longer re-counts D1; inheritance no longer re-counts D1; mental health no
+longer uses D9 as a "mind" chart; spirituality adds the 4th (moksha trine); foreign travel no longer uses D4 (moved
+to settling abroad); accidents is now care-only (no verdict).
+
+## 2. Parts of a person (24 -> 44, grouped in 8 layers)
+Layers (ChatGPT A5): Inner self, Body, Habits and conduct, People, Money and things, Surroundings, Growth and work,
+Meaning and roots. Every part sits in one layer; the client's life plan is printed layer by layer.
+
+- DONE, planet-linked (one safe line for each of the 9 planets): feelings, values, skills, movement, creativity,
+  community, persona (how you present yourself), roots/culture/language, caring for others, rest and play, legacy.
+- DONE, the same for everyone: purpose, decisions, attention, alcohol/tobacco, self-image, debts and duties,
+  emergency buffer and insurance, how you spend your hours, care for the environment. Consent joined "safety".
+- LATER: aesthetic taste, music, household organisation, personal archives (NICE).
+
+## 3. Chart factors now used by the life-area model (new corroboration layer)
+`engine/corroboration.py`; each check is per area, capped at +-0.12 in total; the raw score is kept next to it.
+
+| Factor | Status |
+|---|---|
+| Sarvashtakavarga of the area's main houses (8/12 reversed) | DONE |
+| House - lord - karaka agreement -> confidence high/medium/low | DONE |
+| Vargottama of the main house lord | DONE |
+| Baladi avastha of the main house lord | DONE |
+| Karakamsha for spirituality, purpose, career, service | DONE |
+| AL (and 10th/11th from AL) for image and status; UL and 2nd from UL for marriage | DONE |
+| Mahadasha-antardasha lords' places from each other | DONE (timing note) |
+| Birth-time stability (lagna and vargas) | EARLIER |
+| Dhana, parivartana, viparita, raja yogas, badhaka | EARLIER |
+| Yogakaraka, lord condition, upachaya per link, D1 not re-counted | EARLIER |
+| Sahams per area, argala/virodhargala, transit activation, Shadbala components, full avasthas, KP sub-lord cross-check | LATER: computed elsewhere in the engine; wiring them needs per-area rules and another test round |
+| School precedence rules (Parashari vs Jaimini vs KP vs Lal Kitab) | PARTIAL: Parashari is the scoring base; Jaimini only corroborates; KP not scored; Lal Kitab only in remedies (needs book tables) |
+| Outcome-specific polarity (e.g. 6th = win over rivals vs disputes) | PARTIAL: areas are now split finer; a full constructive/adverse split per area is LATER |
+
+## 4. Remedy system
+DONE: new study and standard-care keys (social connection, volunteering, expressive writing, deliberate practice,
+WHO activity guideline, addiction treatment, grief support, women's helpline 181, cyber helpline 1930, insurance,
+occupational health, vet care); safety lines for every new sensitive area; every area's first step is research or
+professional standard (luck the only exception, honestly marked).
+EARLIER: fixed tier order A > S > B > C > P > D; beej mantras only "with a teacher"; no gems for nodes; daan only as
+voluntary giving; no impact percentages.
+LATER: affordability and time budget per client, completion/stop rules for long practices, religious/secular preference.
+
+## 5. Honest limits (unchanged)
+Blind tests found no timing signal, so every number is an internal rule-aggregation score, not a probability.
+The model structures a reading and chooses safe actions; it does not predict.

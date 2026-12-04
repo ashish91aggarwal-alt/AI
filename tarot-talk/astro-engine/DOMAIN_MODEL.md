@@ -111,3 +111,13 @@ Still open: splitting areas (debt burden vs repayment, younger vs elder siblings
 | Safety lines where required | 100% |
 | Classical factor registry built | 72.9% built, 82.0% counting partial as half |
 | Prediction accuracy | Not measurable upward: blind tests found chance-level results |
+
+## Completeness review (Dec 2026, round 4)
+Full list and status: `reviews/completeness_merged.md`.
+- Life areas 34 -> 65, each may name a parent area (ask broadly or narrowly). Care-only areas (accidents, grief,
+  addiction) and the safety-only area (abuse at home) get no verdict.
+- Parts of a person 24 -> 44, grouped in 8 layers; the life plan is printed layer by layer.
+- New corroboration layer (`engine/corroboration.py`): ashtakavarga of the main houses, house-lord-karaka
+  agreement (confidence), vargottama, baladi avastha, karakamsha, AL/UL views, mahadasha-antardasha relation.
+  Capped at +-0.12; `score_raw` kept beside `score`.
+- Tests: `tests/test_domain_model.py::test_completeness_review`.

@@ -27,12 +27,13 @@ Dm = {}
 
 def D(id, en, hi, group, prim, sec, karakas, *, ref="lagna", chara=None, varga=None, arudha=(),
       special=(), polarity=(), sensitive=None, remedies=(), practical="", legacy=None, kp=None,
-      muhurta=None, keywords=(), src="", gender_karaka=False, invert=False):
+      muhurta=None, keywords=(), src="", gender_karaka=False, invert=False, parent=None, score_mode="scored"):
     Dm[id] = dict(en=en, hi=hi, group=group, houses=dict(primary=prim, secondary=sec), reference=ref,
                   karakas=karakas, gender_karaka=gender_karaka, chara=chara, varga=varga,
                   arudha=list(arudha), special=list(special), polarity=list(polarity), sensitive=sensitive,
                   remedies=[dict(name=n, how=h, tier=t) for n, h, t in remedies], practical=practical,
-                  legacy=legacy, kp=kp, muhurta=muhurta, keywords=list(keywords), src=src, invert=invert)
+                  legacy=legacy, kp=kp, muhurta=muhurta, keywords=list(keywords), src=src, invert=invert,
+                  parent=parent, score_mode=score_mode)
 
 
 UPACHAYA_MALEFIC = "natural malefics occupying 3/6/10/11 count as helping (upachaya rule, BPHS 34 / PD 8)"
@@ -58,15 +59,14 @@ D("health_physical", "Physical health", "शारीरिक स्वास�
   practical="see a qualified doctor first; follow treatment, sleep, food and movement - remedies only support",
   legacy="health", kp="recovery_from_illness", src="BPHS 11, 17 (6th), 19 (8th); PD 14 (diseases); BPHS 6-7 (D30)")
 D("mental_health", "Mind, stress and emotional balance", "मन, तनाव, भावनात्मक संतुलन", "mind",
-  {4: 1.0, 1: 0.5}, {5: 0.4, 12: 0.4, 8: 0.3}, {"Moon": 0.8, "Mercury": 0.5, "Jupiter": 0.3}, ref="moon",
-  varga=("D9", [4]), polarity=[DUSTHANA_LORD_HURTS],
+  {4: 1.0, 1: 0.5}, {5: 0.4, 12: 0.4, 8: 0.3}, {"Moon": 0.8, "Mercury": 0.5, "Jupiter": 0.3}, ref="moon", polarity=[DUSTHANA_LORD_HURTS],
   sensitive="never diagnose; if low mood lasts over two weeks or there is any thought of self-harm, see a professional now",
   remedies=[("Om Namah Shivaya with slow breathing", "15 minutes every morning", "B"),
             ("Chandra mantra on Mondays", "108", "B")],
   practical="sleep routine, daylight, exercise, talk to someone trusted; counsellor if it persists",
   legacy="mental_peace", src="BPHS 11, 14 (4th = mind), 32 (Moon = manas)")
 D("speech_communication", "Speech and communication", "वाणी, संवाद", "self",
-  {2: 1.0, 3: 0.7}, {1: 0.3, 10: 0.3}, {"Mercury": 0.8, "Jupiter": 0.3}, varga=("D1", [2]),
+  {2: 1.0, 3: 0.7}, {1: 0.3, 10: 0.3}, {"Mercury": 0.8, "Jupiter": 0.3}, arudha=["A2"],
   remedies=[("Saraswati vandana", "daily before work", "B"), ("Budha mantra", "Wednesdays, 108", "B")],
   practical="say the point first; practise short, factual speaking; listen fully before replying",
   src="BPHS 12 (2nd = speech), 13 (3rd = communication)")
@@ -189,7 +189,7 @@ D("vehicles_comforts", "Vehicles and comforts", "वाहन, सुख-सु�
   remedies=[("Shukra mantra", "Fridays", "B")], practical="buy within budget; maintain and insure",
   src="BPHS 14, 6-7 (D16)")
 D("inheritance_sudden", "Inheritance and sudden events", "विरासत, अचानक घटनाएं", "assets",
-  {8: 1.0}, {2: 0.4, 11: 0.3}, {"Saturn": 0.5, "Rahu": 0.3, "Ketu": 0.3}, varga=("D1", [8]),
+  {8: 1.0}, {2: 0.4, 11: 0.3}, {"Saturn": 0.5, "Rahu": 0.3, "Ketu": 0.3},
   sensitive="no predictions of death or accidents; frame as uncertainty and preparedness",
   remedies=[("Pitru tarpan on Amavasya", "monthly", "B")], practical="clear wills and documents; insurance; emergency fund",
   src="BPHS 19 (8th)")
@@ -208,7 +208,7 @@ D("luck_fortune", "Luck and fortune", "भाग्य", "learning",
   remedies=[("Vishnu Sahasranama", "Thursdays", "B")], practical="respect teachers and elders; act on opportunities promptly",
   src="BPHS 20 (9th = bhagya)")
 D("spirituality", "Spiritual growth and peace", "आध्यात्मिक उन्नति", "learning",
-  {9: 1.0, 12: 1.0}, {5: 0.4, 8: 0.4}, {"Jupiter": 0.6, "Ketu": 0.6}, chara="AK", varga=("D20", [1, 9]),
+  {9: 1.0, 12: 1.0}, {4: 0.5, 5: 0.4, 8: 0.4}, {"Jupiter": 0.6, "Ketu": 0.6}, chara="AK", varga=("D20", [1, 9]),
   special=["karakamsa"], polarity=[TWELFTH_HELPS, KETU_HELPS],
   remedies=[("Guru mantra / ishta devata japa", "daily", "B")], practical="fixed daily sadhana time, a trusted teacher, seva",
   legacy="spiritual", src="BPHS 20, 23 (12th = moksha); Jaimini (karakamsa)")
@@ -226,15 +226,156 @@ D("enemies_competition", "Enemies and competition", "शत्रु, प्र�
   legacy="enemies_competition", kp="win_dispute", src="BPHS 17, 34")
 D("accidents_safety", "Safety and injuries (care only)", "सुरक्षा, चोट से बचाव", "conflict",
   {8: 1.0, 6: 0.5}, {1: 0.4, 3: 0.3}, {"Mars": 0.6, "Saturn": 0.4, "Rahu": 0.3}, varga=("D30", [1, 8]),
-  sensitive="never predict an accident; only advise extra care in a period",
+  sensitive="never predict an accident; only advise extra care in a period", score_mode="care_only",
   remedies=[("Hanuman Chalisa", "daily", "B")], practical="safe driving, helmets/seatbelts, rest when tired",
   src="BPHS 19; PD 14")
 D("travel_foreign", "Foreign travel and settling abroad", "विदेश यात्रा, विदेश में बसना", "travel",
   {12: 1.0, 9: 0.7}, {3: 0.4, 7: 0.4, 8: 0.3}, {"Rahu": 0.6, "Saturn": 0.3, "Moon": 0.2},
-  varga=("D4", [12]), polarity=[TWELFTH_HELPS],
+  polarity=[TWELFTH_HELPS],
   remedies=[("Durga Saptashati path (Rahu)", "Saturdays", "B")], practical="documents early; language/credential tests; apply in the right window",
   legacy="foreign_travel", kp="foreign_travel_settle", muhurta="travel",
-  src="BPHS 20 (9th = long journeys), 23 (12th = foreign lands); D4 12th = leaving the home base (B)")
+  src="BPHS 20 (9th = long journeys), 23 (12th = foreign lands); settling abroad is now its own area (immigration_settlement)")
+
+# ---------------- added after the Dec 2026 completeness review (ChatGPT A4, Gemini): finer areas,
+# each with a parent so a client can ask broadly ('money') or narrowly ('insurance').
+SAFETY_FIRST = "safety first: no chart reading decides this; give the helpline and practical steps only"
+D("separation_divorce", "Separation and divorce", "अलगाव, तलाक", "relationships",
+  {7: 1.0}, {8: 0.4, 12: 0.4, 2: 0.3}, {"Venus": 0.5}, arudha=["UL", "A7"], parent="marital_harmony",
+  sensitive="never predict divorce; support the person's own decision; legal advice and counselling first",
+  remedies=[("Gauri-Shankar prayer for peace of mind", "Mondays", "D")], practical="counselling, a lawyer for rights, children's wellbeing first",
+  src="BPHS 18 (7th), Jaimini UL", keywords=["divorce", "talaq", "separation", "alag"])
+D("in_laws", "In-laws", "ससुराल", "relationships",
+  {4: 0.6, 10: 0.6}, {7: 0.5, 2: 0.3}, {"Moon": 0.3, "Saturn": 0.3}, parent="family_harmony",
+  remedies=[], practical="agree boundaries as a couple first; calm, respectful, brief talks",
+  src="bhavat bhavam: 4th from 7th (spouse's mother) = 10th, 9th from 7th (spouse's father) = 3rd", keywords=["in-laws", "sasural", "saas"])
+D("intimacy_wellbeing", "Closeness and intimacy in the couple", "दाम्पत्य निकटता", "relationships",
+  {7: 1.0}, {12: 0.6, 8: 0.3}, {"Venus": 0.8, "Mars": 0.3}, parent="marital_harmony",
+  sensitive="private: no explicit detail, consent always, medical help for physical problems",
+  remedies=[], practical="talk openly, rest, health check if a physical issue, couple counselling if needed",
+  src="BPHS 23 (12th = bed pleasures), 18 (7th)", keywords=["intimacy"])
+D("elder_care", "Caring for elderly parents", "बुज़ुर्ग माता-पिता की देखभाल", "relationships",
+  {4: 0.8, 9: 0.8}, {12: 0.4, 6: 0.3}, {"Moon": 0.4, "Sun": 0.4, "Saturn": 0.3}, parent="family_harmony",
+  sensitive="never predict a parent's death or illness; care and planning only",
+  remedies=[], practical="share care among siblings in writing; medical papers, insurance and wills in order; respite for the carer",
+  src="BPHS 14 (4th mother), 20 (9th father)", keywords=["parents care", "elder care", "budhape"])
+D("grief_loss", "Grief and loss", "शोक, बिछोह", "mind",
+  {4: 0.8, 12: 0.8}, {8: 0.5, 1: 0.3}, {"Moon": 0.8, "Saturn": 0.3}, ref="moon", parent="mental_health", score_mode="care_only",
+  sensitive="never say a death was destined; never predict more loss; support and professional help",
+  remedies=[("Gita chapter 2 reading", "daily", "D")], practical="talk to people you trust, grief support, routines, see a doctor if sleep or appetite fail for weeks",
+  src="BPHS 14 (4th = peace), 23 (12th = loss)", keywords=["grief", "loss", "death in family", "shok"])
+D("loneliness", "Loneliness and isolation", "अकेलापन", "relationships",
+  {11: 0.8, 4: 0.6}, {3: 0.4, 12: 0.4}, {"Moon": 0.6, "Mercury": 0.3}, ref="moon", parent="friends_networks",
+  remedies=[], practical="one regular group activity; call one person a day; volunteer",
+  src="BPHS 22 (11th = friends), 14 (4th)", keywords=["lonely", "akela", "loneliness"])
+D("addiction_recovery", "Addiction and recovery", "लत से मुक्ति", "body",
+  {12: 0.8, 6: 0.8}, {1: 0.5, 4: 0.4}, {"Moon": 0.5, "Rahu": 0.5, "Venus": 0.3}, parent="health_physical", score_mode="care_only",
+  sensitive="never blame planets; treatment and support groups first; never stop alcohol suddenly without a doctor",
+  remedies=[], practical="doctor or de-addiction centre; support group; remove triggers; a person to call",
+  src="BPHS 17, 23", keywords=["addiction", "nasha", "alcohol", "sharab", "smoking", "gambling"])
+D("sleep_recovery", "Sleep and recovery", "नींद", "body",
+  {12: 1.0}, {4: 0.5, 6: 0.3}, {"Moon": 0.6, "Saturn": 0.3}, ref="moon", parent="health_physical",
+  sensitive="if poor sleep lasts weeks, see a doctor (CBT for insomnia first)",
+  remedies=[], practical="fixed wake time, no screens in bed, daylight in the morning",
+  src="BPHS 23 (12th = sleep, bed)", keywords=["sleep", "neend", "insomnia"])
+D("fitness_nutrition", "Fitness and food", "फिटनेस, आहार", "body",
+  {1: 1.0, 6: 0.6}, {3: 0.4}, {"Sun": 0.4, "Mars": 0.5, "Moon": 0.3}, parent="health_physical",
+  sensitive="no fasting or diet rules for anyone with a medical condition, pregnancy or an eating problem without a doctor",
+  remedies=[], practical="150 minutes of movement a week, strength twice, plain home food",
+  src="BPHS 11 (1st = body), 17", keywords=["fitness", "weight", "gym", "diet"])
+D("burnout_stress", "Work stress and burnout", "काम का तनाव", "mind",
+  {6: 0.8, 10: 0.6}, {4: 0.5, 12: 0.4}, {"Saturn": 0.4, "Moon": 0.5}, parent="mental_health",
+  sensitive="persistent exhaustion: see a doctor; never quit treatment for remedies",
+  remedies=[], practical="fixed off-hours, one day off, talk to your manager about load, real breaks",
+  src="BPHS 17 (6th = service, strain), 21 (10th)", keywords=["burnout", "work stress", "thakan"])
+D("healthy_ageing", "Healthy ageing", "स्वस्थ बुढ़ापा", "body",
+  {1: 0.8, 8: 0.5}, {6: 0.4}, {"Saturn": 0.5, "Sun": 0.3}, parent="health_physical",
+  sensitive="never predict lifespan; regular check-ups only",
+  remedies=[], practical="yearly check-ups, strength and balance exercise, social ties",
+  src="BPHS 11, 19", keywords=["old age", "ageing"])
+D("domestic_safety", "Safety at home (abuse, threats)", "घर में सुरक्षा", "relationships",
+  {4: 1.0, 7: 0.8}, {}, {}, parent="family_harmony", score_mode="safety_only", sensitive=SAFETY_FIRST,
+  remedies=[], practical="call 112 in danger; Women Helpline 181; a safe person and a safe place; keep documents ready",
+  src="modern safeguarding; no astrological scoring", keywords=["abuse", "violence", "maarpeet", "unsafe at home"])
+D("fraud_cyber", "Fraud and online safety", "धोखाधड़ी, साइबर सुरक्षा", "money",
+  {2: 0.6, 12: 0.6}, {8: 0.4, 3: 0.3}, {"Mercury": 0.5, "Rahu": 0.4}, parent="expenses_losses",
+  sensitive="if money was taken: call 1930 or cybercrime.gov.in at once; never pay to 'remove a curse'",
+  remedies=[], practical="two-factor login, never share OTPs, verify every payment request by phone",
+  src="BPHS 23 (12th = losses), Rahu = deception (BPHS 3)", keywords=["fraud", "scam", "dhokha", "cyber", "otp"])
+D("insurance_protection", "Insurance and protection", "बीमा, सुरक्षा कवच", "money",
+  {8: 0.6, 2: 0.6}, {4: 0.4, 11: 0.3}, {"Saturn": 0.4, "Jupiter": 0.4}, parent="savings_retention",
+  remedies=[], practical="health and term cover first; an emergency fund of 3-6 months",
+  src="BPHS 19 (8th = joint/insured money), 12 (2nd)", keywords=["insurance", "bima"])
+D("tax_compliance", "Tax and paperwork", "टैक्स, कागज़ात", "money",
+  {6: 0.6, 10: 0.5}, {2: 0.4, 8: 0.4}, {"Saturn": 0.5, "Mercury": 0.4, "Sun": 0.3}, parent="government_authority",
+  remedies=[], practical="file on time with a qualified accountant; keep every receipt",
+  src="BPHS 17 (6th = dues), 21 (10th = state)", keywords=["tax", "itr", "gst", "notice"])
+D("inheritance_disputes", "Inheritance and family property disputes", "पैतृक संपत्ति विवाद", "assets",
+  {8: 0.8, 4: 0.8}, {6: 0.6, 2: 0.3}, {"Saturn": 0.4, "Mars": 0.4}, parent="inheritance_sudden",
+  sensitive="never predict a death; legal advice first",
+  remedies=[], practical="papers in order, a lawyer, written settlement among heirs",
+  src="BPHS 19 (8th), 14 (4th), 17 (6th = disputes)", keywords=["inheritance dispute", "jaydad", "partition"])
+D("home_construction", "Building or renovating a home", "घर बनाना, मरम्मत", "assets",
+  {4: 1.0}, {11: 0.4, 12: 0.3, 3: 0.3}, {"Mars": 0.6, "Saturn": 0.3, "Venus": 0.3}, varga=("D4", [1, 4]), parent="property_home",
+  remedies=[("Bhumi puja before starting", "on a chosen muhurta", "D")], practical="approved plan, licensed contractor, written contract, 15% buffer",
+  muhurta="griha_pravesh", src="BPHS 14; Mars = land (BPHS 3)", keywords=["construction", "renovation", "makaan banana"])
+D("rental_tenancy", "Renting and tenancy", "किराया", "assets",
+  {4: 0.8}, {7: 0.5, 6: 0.4}, {"Moon": 0.3, "Saturn": 0.3}, parent="property_home",
+  remedies=[], practical="registered rent agreement, police verification, receipts for every payment",
+  src="BPHS 14 (4th = dwelling), 7th = the other party", keywords=["rent", "kiraya", "tenant", "landlord"])
+D("relocation", "Moving city", "शहर बदलना", "travel",
+  {4: 0.6, 3: 0.6}, {12: 0.5, 9: 0.4}, {"Moon": 0.4, "Rahu": 0.3}, parent="travel_foreign",
+  remedies=[], practical="job or school fixed first, one visit before moving, budget for 3 months",
+  src="BPHS 13 (3rd = short journeys), 14 (4th = home)", keywords=["shifting", "relocation", "transfer", "move city"])
+D("immigration_settlement", "Settling abroad (visa, residence)", "विदेश में बसना", "travel",
+  {12: 1.0, 4: 0.5}, {9: 0.5, 7: 0.3}, {"Rahu": 0.6, "Saturn": 0.4, "Moon": 0.2}, varga=("D4", [12]),
+  polarity=[TWELFTH_HELPS], parent="travel_foreign",
+  remedies=[], practical="official channels only, licensed advisers, documents and language tests early",
+  src="BPHS 23 (12th = foreign lands); D4 12th = leaving the home base", keywords=["pr", "visa", "settle abroad", "green card", "immigration"])
+D("entrepreneurship", "Starting a venture", "नया काम शुरू करना", "work",
+  {3: 0.8, 10: 0.8, 7: 0.6}, {11: 0.5, 1: 0.4}, {"Mars": 0.4, "Mercury": 0.4, "Sun": 0.3}, varga=("D10", [1, 10]), parent="business",
+  remedies=[], practical="test with real customers before quitting; 12 months' cash; written partner terms",
+  src="BPHS 13 (3rd = initiative), 21, 18", keywords=["startup", "new business", "venture"])
+D("leadership", "Leadership and managing people", "नेतृत्व", "work",
+  {10: 1.0, 1: 0.5}, {6: 0.4, 11: 0.4}, {"Sun": 0.7, "Jupiter": 0.3}, chara="AmK", varga=("D10", [1, 10]), parent="career_job",
+  remedies=[], practical="clear goals, weekly one-to-ones, credit given in public, feedback in private",
+  src="BPHS 21; Sun = authority (BPHS 3)", keywords=["leadership", "manager", "team"])
+D("sales_negotiation", "Sales and negotiation", "बिक्री, मोलभाव", "work",
+  {3: 0.8, 7: 0.8}, {2: 0.5, 11: 0.4}, {"Mercury": 0.8}, parent="business",
+  remedies=[], practical="prepare your walk-away number; listen first; follow up in writing",
+  src="BPHS 13 (3rd), 18 (7th = trade, dealings)", keywords=["sales", "negotiation", "deal"])
+D("public_image_online", "Public image, social media, persona", "सार्वजनिक छवि, सोशल मीडिया", "work",
+  {10: 0.8, 3: 0.6}, {1: 0.4, 11: 0.4}, {"Sun": 0.4, "Mercury": 0.4, "Rahu": 0.3}, arudha=["AL"], parent="status_reputation",
+  remedies=[], practical="post one useful thing on a fixed schedule; never argue in public; protect your accounts",
+  src="Jaimini AL (how the world sees you), BPHS 13 (3rd = media)", keywords=["instagram", "social media", "followers", "image", "persona", "fame"])
+D("competitive_exams", "Competitive exams", "प्रतियोगी परीक्षा", "learning",
+  {6: 0.8, 4: 0.6, 5: 0.6}, {11: 0.4, 9: 0.3}, {"Mercury": 0.5, "Jupiter": 0.4, "Mars": 0.3}, varga=("D24", [1, 4, 5]), parent="education_school",
+  polarity=[UPACHAYA_MALEFIC], remedies=[], practical="mock tests every week, error log, spaced revision, sleep before the exam",
+  src="BPHS 17 (6th = competition), 14, 16", keywords=["upsc", "ssc", "neet", "jee", "competitive exam", "sarkari exam"])
+D("creative_expression", "Creative work (art, writing, music)", "रचनात्मक काम", "learning",
+  {5: 1.0, 3: 0.6}, {12: 0.3, 2: 0.3}, {"Venus": 0.6, "Moon": 0.4, "Mercury": 0.3}, parent="higher_education",
+  remedies=[("Saraswati vandana before practice", "daily", "D")], practical="a daily practice block; finish and share small pieces",
+  src="BPHS 16 (5th = intelligence, arts), 13 (3rd = skills)", keywords=["art", "music", "writing", "creative", "kala"])
+D("purpose_meaning", "Purpose and meaning", "जीवन का उद्देश्य", "learning",
+  {9: 0.8, 1: 0.6, 5: 0.5}, {10: 0.4, 12: 0.3}, {"Jupiter": 0.5, "Sun": 0.4}, chara="AK", varga=("D9", [1, 9]),
+  special=["karakamsa"], parent="spirituality",
+  remedies=[], practical="write what matters most to you; give one hour a week to it",
+  src="BPHS 20 (9th = dharma); Jaimini karakamsa", keywords=["purpose", "meaning", "direction", "uddeshya"])
+D("community_belonging", "Community and belonging", "समुदाय", "relationships",
+  {11: 1.0}, {3: 0.4, 9: 0.4}, {"Saturn": 0.4, "Jupiter": 0.3}, parent="friends_networks",
+  remedies=[], practical="one group that meets regularly (worship, sport, volunteer)",
+  src="BPHS 22 (11th = groups)", keywords=["community", "samaj"])
+D("service_giving", "Service and giving", "सेवा, दान", "learning",
+  {9: 0.8, 12: 0.6}, {11: 0.4, 6: 0.4}, {"Jupiter": 0.5, "Saturn": 0.3}, parent="spirituality", polarity=[TWELFTH_HELPS],
+  remedies=[], practical="a fixed small share of income or time for a cause you check first",
+  src="BPHS 20 (9th = dharma), 23 (12th = giving)", keywords=["charity", "daan", "seva", "volunteer"])
+D("pets_animals", "Pets and animal care", "पालतू जीव", "relationships",
+  {6: 0.8}, {4: 0.3}, {"Mercury": 0.3, "Saturn": 0.3}, parent="family_harmony",
+  remedies=[], practical="a vet you trust, vaccinations, daily walks",
+  src="BPHS 17 (6th = small animals)", keywords=["pet", "dog", "cat"])
+D("productivity_time", "Time and productivity", "समय, उत्पादकता", "work",
+  {3: 0.6, 6: 0.6, 10: 0.6}, {1: 0.3}, {"Mercury": 0.5, "Saturn": 0.5}, parent="career_job",
+  remedies=[], practical="plan tomorrow tonight; one deep-work block a day; phone in another room",
+  src="BPHS 13, 17, 21", keywords=["productivity", "time management", "procrastination", "laziness"])
 
 D("general", "Overall wellbeing", "समग्र कल्याण", "self",
   {1: 1.0}, {4: 0.4, 9: 0.4, 10: 0.4, 11: 0.4}, {"Sun": 0.4, "Moon": 0.4, "Jupiter": 0.4}, ref="both",
@@ -249,7 +390,7 @@ def build():
     for k, d in Dm.items():           # inherit legacy keywords so text detection keeps working
         if d["legacy"] and d["legacy"] in PROBLEMS:
             d["keywords"] = sorted(set(d["keywords"]) | set(PROBLEMS[d["legacy"]]["keywords"]))
-    meta = {"version": "1.0", "date": "2026-12-05", "count": len(Dm),
+    meta = {"version": "2.0", "hierarchy": "areas may name a parent area", "date": "2026-12-05", "count": len(Dm),
             "weights_note": "house and karaka weights are expert priors from the cited chapters, not fitted to outcomes",
             "chara_karakas": {"AK": "self", "AmK": "career", "BK": "siblings", "MK": "mother",
                               "PiK": "father", "PK": "children", "GK": "enemies, disease", "DK": "spouse"}}
