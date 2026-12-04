@@ -117,7 +117,9 @@ Full list and status: `reviews/completeness_merged.md`.
 - Life areas 34 -> 65, each may name a parent area (ask broadly or narrowly). Care-only areas (accidents, grief,
   addiction) and the safety-only area (abuse at home) get no verdict.
 - Parts of a person 24 -> 44, grouped in 8 layers; the life plan is printed layer by layer.
-- New corroboration layer (`engine/corroboration.py`): ashtakavarga of the main houses, house-lord-karaka
-  agreement (confidence), vargottama, baladi avastha, karakamsha, AL/UL views, mahadasha-antardasha relation.
-  Capped at +-0.12; `score_raw` kept beside `score`.
+- New corroboration layer (`engine/corroboration.py`): ashtakavarga, vargottama and baladi avastha change only
+  how fully results come (x0.85..1.10, never the direction); karakamsha (D9), AL and UL are notes, not scored;
+  period lords 6/8 or 2/12 flagged as friction; house-lord-karaka agreement shown as 'how much the chart
+  signals agree'. `score_raw` kept beside `score`. Physical and mental health are care-only.
+- Re-reviewed by ChatGPT the same day; fixes and the honest LATER list in `reviews/completeness_merged.md`.
 - Tests: `tests/test_domain_model.py::test_completeness_review`.
