@@ -7,7 +7,7 @@ _Built by `team/team.py build`. Do not edit by hand._
 | Role | Updated | Doing | Next | Blocked |
 |---|---|---|---|---|
 | `abroad` | 22 Nov 20:20 IST | Abroad plan: lane choice, reach path from India, where the audience lives | Waiting for the owner's answers on the abroad plan | - |
-| `astro` | 02 Dec 22:03 IST | Astro engine pushed to tarot-talk/astro-engine | Owner/Sakshi feedback on rashi_week voice lines; can feed weekly carousel readings.json | - |
+| `astro` | 05 Dec 00:57 IST | Astro engine pushed to tarot-talk/astro-engine | Owner/Sakshi feedback on rashi_week voice lines; can feed weekly carousel readings.json | - |
 | `lead` | 22 Nov 20:13 IST | Moved all Tarot Talk work into one folder and set up the team system | Owner: git pull, reinstall the desktop app, and update the scheduled task's text | - |
 | `production` | 03 Dec 16:34 IST | Taurus v5 real-Sakshi plan sent | look test on a Sakshi clip | - |
 | `research` | 22 Nov 20:20 IST | Four research helpers and the outside-pages scout ran on 21 Nov; results reviewed and on the dashboard | Daily 9:04 pm run: study the 15 queued transcripts, India checks, more pages abroad | - |
