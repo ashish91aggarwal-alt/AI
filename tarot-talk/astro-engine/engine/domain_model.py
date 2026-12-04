@@ -63,7 +63,8 @@ DUSTHANA = {6, 8, 12}
 DAYS = {"Sun": "Sunday", "Moon": "Monday", "Mars": "Tuesday", "Mercury": "Wednesday", "Jupiter": "Thursday",
         "Venus": "Friday", "Saturn": "Saturday", "Rahu": "Saturday", "Ketu": "Tuesday"}
 
-M = {  # every model constant in one place (expert priors, see module docstring)
+M = {
+    "lord_condition": 0.5,   # share of a house lord's own condition vs its functional label (reviewers, Dec 2026)  # every model constant in one place (expert priors, see module docstring)
     "lord": 1.0, "occupant": 0.8, "aspect": 0.4, "node_colord": 0.5, "chara": 0.5, "varga": 0.3,
     "arudha": 0.25, "node_dispositor": 0.5, "varga_dignity": 0.2, "drain": 0.5,
     "upachaya_malefic": 0.5, "vipareeta": 0.4, "dusthana_lord": -0.3, "twelfth_helps": 0.5, "ketu_helps": 0.6,
@@ -259,7 +260,10 @@ def domain_reading(b: BirthData, domain: str, today: datetime, gender=None, ctx=
         qp_up = M["presence_natural"] * qn_up + (1 - M["presence_natural"]) * q
         rel, rk = comp["lord"] + comp["presence"] + comp["presence_up"] + comp["other"], comp["karaka"]
         drain = comp["drain"]
-        c = ((comp["lord"] + comp["other"]) * q + comp["presence"] * qp + comp["presence_up"] * qp_up
+        # a house prospers when its lord is in good condition (BPHS bhava rules); the functional label
+        # (e.g. 11th lord = trishadaya "malefic") colours how results come, so it gets half the say
+        ql = M["lord_condition"] * qk + (1 - M["lord_condition"]) * q
+        c = (comp["lord"] * ql + comp["other"] * q + comp["presence"] * qp + comp["presence_up"] * qp_up
              + rk * qk - M["drain"] * drain * P[p]["S"])
         rows[p] = dict(r=round(rel + rk, 3), r_lordship=round(rel, 3), r_karaka=round(rk, 3), q=round(q, 3),
                        q_karaka=round(qk, 3), q_presence=round(qp, 3), drain=round(drain, 3), c=round(c, 3),
@@ -383,8 +387,10 @@ def combined_plan(b: BirthData, today: datetime, focus: dict, gender=None, max_i
     ctx = _context(b, today.date().isoformat())
     wsum = sum(focus.values()) or 1
     pool, acts, avoid = {}, {}, set()
+    scores = []
     for dom, w in focus.items():
         r = domain_reading(b, dom, today, gender, ctx)
+        scores.append(r["score"])
         for i in r["plan"]["items"]:
             key = (i["kind"], i["planet"], i["what"])
             e = pool.setdefault(key, dict(i, score=0.0, areas=[]))
@@ -400,13 +406,15 @@ def combined_plan(b: BirthData, today: datetime, focus: dict, gender=None, max_i
     items = [e for e in pool.values() if not (e["planet"] in conflicts and e["kind"] in {"daan", "gem"})]
     # one mantra / one stotra per planet is enough; cap the daily load
     items.sort(key=lambda e: -e["score"])
+    worst = min(scores) if scores else 0
+    max_m = 1 if worst > -0.2 else 2           # keep the daily load proportionate to how bad things look
     picked, seen_m = [], 0
     for e in items:
         if e["kind"] == "practical":      # real-world steps for every focus area always stay in
             picked.append(e)
             continue
         if e["kind"] in {"mantra", "puja_stotra"}:
-            if seen_m >= 3:
+            if seen_m >= max_m:
                 continue
             seen_m += 1
         if sum(x["kind"] != "practical" for x in picked) >= max_items:

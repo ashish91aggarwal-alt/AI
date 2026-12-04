@@ -50,4 +50,29 @@ For each planet and area:
 
 ## Known limits
 - Weights are priors, not learned. No outcome data exists that supports fitting them.
-- Not yet reviewed by an outside model (ChatGPT / Gemini).
+- Area weights for secondary houses are modelling choices, not classical prescriptions.
+
+## Outside review (Dec 2026)
+ChatGPT (full pack, 5.3/10, "major revision") and Gemini (rule check). Each point was checked before acting.
+
+Accepted and fixed:
+- Saturn is the Libra yogakaraka: a kendra+kona owner now wins over the BPHS 34 pair listing (Moon+Mercury = raja yoga together).
+- Lagna lord is never calmed; neutral planets get conduct only; Rahu/Ketu never get gems.
+- Expenses no longer globally inverted (benefic on 12th = good spending, malefic = loss; BPHS 23).
+- Upachaya benefit stays on the occupied house only.
+- House lords judged half by their own condition, half by functional label (so the 11th lord is not an income problem just for being "trishadaya").
+- D1 not double counted as a varga; Venus kept as marriage karaka for women, Jupiter added.
+- Moon by continuous illumination (no jump at new moon); dignity bonus halved (shadbala already has uchcha bala).
+- Practical step always first; priority bands instead of fake percentages.
+- Daily mantra load scaled: 1 if the focus areas are mild, 2 otherwise.
+- Coal in running water removed; node-aspect note matches the engine (7th only).
+- Regression tests T01 T02 T05 T10 T11 T12 T16 T18.
+
+Not accepted (with reason):
+- "No beej mantra for malefics": japa of a troubling planet is standard graha shanti (BPHS 84); kept and labelled as shanti japa. The beej form is later tradition; BPHS gives Vedic mantras.
+- Gemini "rule 1 wrong": its own reason says Saturn is the Libra yogakaraka, which is what the fix does.
+- Gemini "rule 5 wrong": misread; aspects of a malefic still count as malefic, only the upachaya bonus stays local.
+- Strength-scaled drain for savings kept (any strong 12th link drains savings).
+
+Still open (bigger work): yoga detectors (dhana, parivartana, vipareeta formation), badhaka, birth-time sensitivity for vargas, splitting areas (debt burden vs repayment, younger vs elder siblings), a node strength method separate from shadbala.
+
