@@ -1,0 +1,1894 @@
+{
+ "_meta": {
+  "version": "1.0",
+  "date": "2026-12-05",
+  "count": 34,
+  "weights_note": "house and karaka weights are expert priors from the cited chapters, not fitted to outcomes",
+  "chara_karakas": {
+   "AK": "self",
+   "AmK": "career",
+   "BK": "siblings",
+   "MK": "mother",
+   "PiK": "father",
+   "PK": "children",
+   "GK": "enemies, disease",
+   "DK": "spouse"
+  }
+ },
+ "self_personality": {
+  "en": "Self, confidence, personality",
+  "hi": "स्वयं, आत्मविश्वास, व्यक्तित्व",
+  "group": "self",
+  "houses": {
+   "primary": {
+    "1": 1.0
+   },
+   "secondary": {
+    "9": 0.4,
+    "5": 0.3
+   }
+  },
+  "reference": "both",
+  "karakas": {
+   "Sun": 0.6,
+   "Moon": 0.4
+  },
+  "gender_karaka": false,
+  "chara": "AK",
+  "varga": [
+   "D9",
+   [
+    1
+   ]
+  ],
+  "arudha": [
+   "AL"
+  ],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Surya arghya at sunrise",
+    "how": "daily, 40 days",
+    "tier": "B"
+   }
+  ],
+  "practical": "one daily commitment kept without fail; exercise; clear goals",
+  "legacy": "general",
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "aatmavishwas",
+   "confidence",
+   "general",
+   "life",
+   "overall",
+   "personality",
+   "sab theek",
+   "self",
+   "आत्मविश्वास"
+  ],
+  "src": "BPHS 11 (1st house), 32 (AK)",
+  "invert": false
+ },
+ "health_physical": {
+  "en": "Physical health",
+  "hi": "शारीरिक स्वास्थ्य",
+  "group": "body",
+  "houses": {
+   "primary": {
+    "1": 1.0,
+    "6": 0.8
+   },
+   "secondary": {
+    "8": 0.6,
+    "12": 0.3
+   }
+  },
+  "reference": "both",
+  "karakas": {
+   "Sun": 0.6,
+   "Moon": 0.4
+  },
+  "gender_karaka": false,
+  "chara": "GK",
+  "varga": [
+   "D30",
+   [
+    1,
+    6
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [
+   "lords of 6/8 are extra negative for this area",
+   "maraka (2nd/7th lord) in its own period = health-care period only, never a death prediction"
+  ],
+  "sensitive": "never predict death, longevity or a specific disease; say 'health-care period'; doctor first",
+  "remedies": [
+   {
+    "name": "Mahamrityunjaya mantra",
+    "how": "त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्। उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय माऽमृतात्॥ (Rigveda 7.59.12) - 108 daily",
+    "tier": "A"
+   },
+   {
+    "name": "Aditya Hridayam",
+    "how": "Sunday mornings",
+    "tier": "B"
+   }
+  ],
+  "practical": "see a qualified doctor first; follow treatment, sleep, food and movement - remedies only support",
+  "legacy": "health",
+  "kp": "recovery_from_illness",
+  "muhurta": null,
+  "keywords": [
+   "bimari",
+   "disease",
+   "health",
+   "hospital",
+   "illness",
+   "sick",
+   "surgery",
+   "बीमारी",
+   "रोग",
+   "स्वास्थ्य"
+  ],
+  "src": "BPHS 11, 17 (6th), 19 (8th); PD 14 (diseases); BPHS 6-7 (D30)",
+  "invert": false
+ },
+ "mental_health": {
+  "en": "Mind, stress and emotional balance",
+  "hi": "मन, तनाव, भावनात्मक संतुलन",
+  "group": "mind",
+  "houses": {
+   "primary": {
+    "4": 1.0,
+    "1": 0.5
+   },
+   "secondary": {
+    "5": 0.4,
+    "12": 0.4,
+    "8": 0.3
+   }
+  },
+  "reference": "moon",
+  "karakas": {
+   "Moon": 0.8,
+   "Mercury": 0.5,
+   "Jupiter": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D9",
+   [
+    4
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [
+   "lords of 6/8 are extra negative for this area"
+  ],
+  "sensitive": "never diagnose; if low mood lasts over two weeks or there is any thought of self-harm, see a professional now",
+  "remedies": [
+   {
+    "name": "Om Namah Shivaya with slow breathing",
+    "how": "15 minutes every morning",
+    "tier": "B"
+   },
+   {
+    "name": "Chandra mantra on Mondays",
+    "how": "108",
+    "tier": "B"
+   }
+  ],
+  "practical": "sleep routine, daylight, exercise, talk to someone trusted; counsellor if it persists",
+  "legacy": "mental_peace",
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "anxiety",
+   "chinta",
+   "depression",
+   "mann",
+   "neend",
+   "peace",
+   "sad",
+   "sleep",
+   "stress",
+   "tension",
+   "चिंता",
+   "डिप्रेशन",
+   "तनाव"
+  ],
+  "src": "BPHS 11, 14 (4th = mind), 32 (Moon = manas)",
+  "invert": false
+ },
+ "speech_communication": {
+  "en": "Speech and communication",
+  "hi": "वाणी, संवाद",
+  "group": "self",
+  "houses": {
+   "primary": {
+    "2": 1.0,
+    "3": 0.7
+   },
+   "secondary": {
+    "1": 0.3,
+    "10": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Mercury": 0.8,
+   "Jupiter": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D1",
+   [
+    2
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Saraswati vandana",
+    "how": "daily before work",
+    "tier": "B"
+   },
+   {
+    "name": "Budha mantra",
+    "how": "Wednesdays, 108",
+    "tier": "B"
+   }
+  ],
+  "practical": "say the point first; practise short, factual speaking; listen fully before replying",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [],
+  "src": "BPHS 12 (2nd = speech), 13 (3rd = communication)",
+  "invert": false
+ },
+ "money_income": {
+  "en": "Earning and income",
+  "hi": "कमाई, आय",
+  "group": "money",
+  "houses": {
+   "primary": {
+    "11": 1.0,
+    "2": 0.8
+   },
+   "secondary": {
+    "10": 0.5,
+    "9": 0.4,
+    "5": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Jupiter": 0.6,
+   "Venus": 0.3,
+   "Mercury": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D2",
+   [
+    1,
+    2,
+    11
+   ]
+  ],
+  "arudha": [
+   "A11",
+   "A2"
+  ],
+  "special": [
+   "indu_lagna",
+   "2nd_and_11th_from_AL"
+  ],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Sri Suktam (Lakshmi)",
+    "how": "Fridays",
+    "tier": "A"
+   },
+   {
+    "name": "Kubera mantra",
+    "how": "ॐ यक्षाय कुबेराय वैश्रवणाय धनधान्याधिपतये - 108 on Thursdays",
+    "tier": "B"
+   }
+  ],
+  "practical": "build one steady income source; price your work properly; track every inflow",
+  "legacy": "money_debt",
+  "kp": "business_gain",
+  "muhurta": null,
+  "keywords": [
+   "debt",
+   "emi",
+   "finance",
+   "karz",
+   "karza",
+   "loan",
+   "money",
+   "paisa",
+   "savings",
+   "ऋण",
+   "कर्ज",
+   "पैसा"
+  ],
+  "src": "BPHS 12 (2nd), 22 (11th), 6-7 (D2), 29 (arudha); PD 6 (dhana yogas)",
+  "invert": false
+ },
+ "savings_retention": {
+  "en": "Saving and keeping money",
+  "hi": "बचत, पैसा टिकना",
+  "group": "money",
+  "houses": {
+   "primary": {
+    "2": 1.0,
+    "11": 0.5
+   },
+   "secondary": {
+    "12": -0.6,
+    "4": 0.3,
+    "9": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Jupiter": 0.6,
+   "Venus": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D2",
+   [
+    1,
+    2
+   ]
+  ],
+  "arudha": [
+   "A2"
+  ],
+  "special": [
+   "2nd_and_12th_from_AL"
+  ],
+  "polarity": [
+   "a negative secondary weight means strength there drains this area (12th = outflow)"
+  ],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Sri Suktam / Lakshmi puja",
+    "how": "Fridays",
+    "tier": "A"
+   },
+   {
+    "name": "Kanakadhara Stotram",
+    "how": "Fridays",
+    "tier": "B"
+   }
+  ],
+  "practical": "pay yourself first: move a fixed share to savings the day income arrives; separate business and personal money",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [],
+  "src": "BPHS 12 (2nd = accumulated wealth), 23 (12th = expenditure)",
+  "invert": false
+ },
+ "debt_loans": {
+  "en": "Debt and loans",
+  "hi": "कर्ज, ऋण",
+  "group": "money",
+  "houses": {
+   "primary": {
+    "6": 1.0
+   },
+   "secondary": {
+    "8": 0.5,
+    "12": 0.4,
+    "2": 0.4,
+    "11": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Mars": 0.5,
+   "Saturn": 0.4,
+   "Jupiter": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [
+   "natural malefics occupying 3/6/10/11 count as helping (upachaya rule, BPHS 34 / PD 8)",
+   "lord of 6/8/12 placed in 6/8/12 counts as helping (vipareeta raja yoga, BPHS 36 / PD 6)"
+  ],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Rin Mochan Mangal Stotra",
+    "how": "Tuesdays, 11 weeks",
+    "tier": "B"
+   },
+   {
+    "name": "Hanuman Chalisa",
+    "how": "daily",
+    "tier": "B"
+   }
+  ],
+  "practical": "list all debts with rates; keep minimum payments current; attack the costliest first; negotiate settlements",
+  "legacy": "money_debt",
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "debt",
+   "emi",
+   "finance",
+   "karz",
+   "karza",
+   "loan",
+   "money",
+   "paisa",
+   "savings",
+   "ऋण",
+   "कर्ज",
+   "पैसा"
+  ],
+  "src": "BPHS 17 (6th = debts), 34 (upachaya), 36 (vipareeta); Rin Mochan: Skanda Purana attribution (B)",
+  "invert": false
+ },
+ "expenses_losses": {
+  "en": "Expenses and losses",
+  "hi": "खर्च, हानि",
+  "group": "money",
+  "houses": {
+   "primary": {
+    "12": 1.0
+   },
+   "secondary": {
+    "2": 0.4,
+    "8": 0.4
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Saturn": 0.4,
+   "Venus": 0.3,
+   "Ketu": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [
+   "benefic influence on the 12th = spending on good causes; malefic influence = losses"
+  ],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Kanakadhara Stotram",
+    "how": "Fridays",
+    "tier": "B"
+   },
+   {
+    "name": "Saturday seva to workers",
+    "how": "weekly",
+    "tier": "B"
+   }
+  ],
+  "practical": "monthly cap on discretionary spending; 24-hour rule before any big purchase",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [],
+  "src": "BPHS 23 (12th = expenditure, losses); inverted: a flourishing 12th means more outflow, so higher score = losses under control",
+  "invert": true
+ },
+ "career_job": {
+  "en": "Job and career",
+  "hi": "नौकरी, करियर",
+  "group": "work",
+  "houses": {
+   "primary": {
+    "10": 1.0,
+    "6": 0.6
+   },
+   "secondary": {
+    "2": 0.4,
+    "11": 0.4,
+    "1": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Sun": 0.5,
+   "Saturn": 0.5,
+   "Mercury": 0.3,
+   "Jupiter": 0.3
+  },
+  "gender_karaka": false,
+  "chara": "AmK",
+  "varga": [
+   "D10",
+   [
+    1,
+    10
+   ]
+  ],
+  "arudha": [
+   "A10"
+  ],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Surya arghya + Aditya Hridayam",
+    "how": "daily, 40 days",
+    "tier": "B"
+   }
+  ],
+  "practical": "update skills and CV, deliver visible results, network, apply on good days",
+  "legacy": "career_job",
+  "kp": "job_career",
+  "muhurta": "business_start",
+  "keywords": [
+   "boss",
+   "career",
+   "job",
+   "naukri",
+   "office",
+   "promotion",
+   "unemployed",
+   "work",
+   "करियर",
+   "नौकरी",
+   "प्रमोशन"
+  ],
+  "src": "BPHS 21 (10th), 6-7 (D10), 32 (AmK)",
+  "invert": false
+ },
+ "business": {
+  "en": "Business and trade",
+  "hi": "व्यापार",
+  "group": "work",
+  "houses": {
+   "primary": {
+    "7": 1.0,
+    "10": 0.8
+   },
+   "secondary": {
+    "11": 0.6,
+    "2": 0.4,
+    "3": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Mercury": 0.6,
+   "Jupiter": 0.3,
+   "Venus": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D10",
+   [
+    7,
+    10
+   ]
+  ],
+  "arudha": [
+   "A7",
+   "A10"
+  ],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Ganesha + Lakshmi puja at the workplace",
+    "how": "Wednesday/Friday morning",
+    "tier": "B"
+   }
+  ],
+  "practical": "review pricing, costs and customers; fix cash flow before expanding; written partnership terms",
+  "legacy": "business_loss",
+  "kp": "business_gain",
+  "muhurta": "business_start",
+  "keywords": [
+   "business",
+   "client",
+   "dhandha",
+   "dukan",
+   "loss in business",
+   "shop",
+   "vyapar",
+   "धंधा",
+   "व्यापार"
+  ],
+  "src": "BPHS 18 (7th = trade), 21 (10th)",
+  "invert": false
+ },
+ "status_reputation": {
+  "en": "Respect, status, reputation",
+  "hi": "मान-सम्मान, प्रतिष्ठा",
+  "group": "work",
+  "houses": {
+   "primary": {
+    "10": 1.0,
+    "1": 0.7
+   },
+   "secondary": {
+    "11": 0.4,
+    "9": 0.4
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Sun": 0.7,
+   "Jupiter": 0.4
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D10",
+   [
+    1,
+    10
+   ]
+  ],
+  "arudha": [
+   "AL",
+   "A10"
+  ],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Surya arghya + Aditya Hridayam",
+    "how": "daily",
+    "tier": "B"
+   }
+  ],
+  "practical": "speak early and briefly with facts; keep every promise; visible consistent work",
+  "legacy": "reputation",
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "fame",
+   "izzat",
+   "naam",
+   "reputation",
+   "respect",
+   "status",
+   "प्रतिष्ठा",
+   "मान",
+   "सम्मान"
+  ],
+  "src": "BPHS 21, 29 (AL = image)",
+  "invert": false
+ },
+ "government_authority": {
+  "en": "Dealings with government and authority",
+  "hi": "सरकार, अधिकारी",
+  "group": "work",
+  "houses": {
+   "primary": {
+    "10": 1.0,
+    "9": 0.5
+   },
+   "secondary": {
+    "6": 0.4,
+    "11": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Sun": 0.9
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D10",
+   [
+    10
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Surya arghya",
+    "how": "daily",
+    "tier": "B"
+   }
+  ],
+  "practical": "keep documents complete; follow procedure; respectful persistence",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [],
+  "src": "BPHS 3, 32 (Sun = king/government)",
+  "invert": false
+ },
+ "love_romance": {
+  "en": "Love and romance",
+  "hi": "प्रेम, रोमांस",
+  "group": "relationships",
+  "houses": {
+   "primary": {
+    "5": 1.0,
+    "7": 0.6
+   },
+   "secondary": {
+    "11": 0.4,
+    "12": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Venus": 0.8,
+   "Moon": 0.3,
+   "Mars": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D9",
+   [
+    5,
+    7
+   ]
+  ],
+  "arudha": [
+   "A7"
+  ],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Shukra mantra",
+    "how": "Fridays, 108",
+    "tier": "B"
+   },
+   {
+    "name": "Radha-Krishna or Gauri-Shankar worship",
+    "how": "Fridays/Mondays",
+    "tier": "C"
+   }
+  ],
+  "practical": "honest communication, shared time, respect boundaries",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [],
+  "src": "BPHS 16 (5th = romance), 18 (7th); PD 16",
+  "invert": false
+ },
+ "marriage_timing": {
+  "en": "Getting married, delays",
+  "hi": "विवाह, देरी",
+  "group": "relationships",
+  "houses": {
+   "primary": {
+    "7": 1.0
+   },
+   "secondary": {
+    "2": 0.5,
+    "11": 0.5,
+    "1": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Venus": 0.8
+  },
+  "gender_karaka": true,
+  "chara": "DK",
+  "varga": [
+   "D9",
+   [
+    1,
+    7
+   ]
+  ],
+  "arudha": [
+   "UL",
+   "A7"
+  ],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Katyayani mantra (for a bride-to-be)",
+    "how": "ॐ कात्यायनि महामाये महायोगिन्यधीश्वरि। नन्दगोपसुतं देवि पतिं मे कुरु ते नमः॥ (Bhagavata 10.22.4) - 108 daily for 40 days",
+    "tier": "B"
+   },
+   {
+    "name": "For a groom-to-be",
+    "how": "पत्नीं मनोरमां देहि मनोवृत्तानुसारिणीम्। तारिणीं दुर्गसंसारसागरस्य कुलोद्भवाम्॥ (Durga Saptashati, Argala) - 108 daily for 40 days",
+    "tier": "B"
+   }
+  ],
+  "practical": "widen the search, involve family and trusted matchmakers, meet people",
+  "legacy": "marriage_delay",
+  "kp": "marriage",
+  "muhurta": "marriage",
+  "keywords": [
+   "delay in marriage",
+   "marriage",
+   "not getting married",
+   "rishta",
+   "shaadi",
+   "shadi",
+   "vivah",
+   "रिश्ता",
+   "विवाह",
+   "शादी"
+  ],
+  "src": "BPHS 18, 30 (upapada), 32 (DK); K.N. Rao double transit",
+  "invert": false
+ },
+ "marital_harmony": {
+  "en": "Married life harmony",
+  "hi": "वैवाहिक सुख",
+  "group": "relationships",
+  "houses": {
+   "primary": {
+    "7": 1.0,
+    "2": 0.6,
+    "12": 0.5
+   },
+   "secondary": {
+    "4": 0.4,
+    "8": 0.4,
+    "1": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Venus": 0.7,
+   "Moon": 0.3
+  },
+  "gender_karaka": true,
+  "chara": "DK",
+  "varga": [
+   "D9",
+   [
+    1,
+    7
+   ]
+  ],
+  "arudha": [
+   "UL"
+  ],
+  "special": [
+   "2nd_from_UL"
+  ],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Uma-Maheshwar puja (couple together)",
+    "how": "on a Monday or Pradosh",
+    "tier": "B"
+   }
+  ],
+  "practical": "weekly calm talk at a fixed time; couples counselling if conflict repeats",
+  "legacy": "marital_discord",
+  "kp": "marriage",
+  "muhurta": null,
+  "keywords": [
+   "divorce",
+   "fight with husband",
+   "fight with wife",
+   "jhagda",
+   "marital",
+   "pati",
+   "patni",
+   "spouse",
+   "talaq",
+   "झगड़ा",
+   "तलाक"
+  ],
+  "src": "BPHS 18, 30 (2nd from UL = sustenance of marriage)",
+  "invert": false
+ },
+ "children_conception": {
+  "en": "Having children",
+  "hi": "संतान प्राप्ति",
+  "group": "relationships",
+  "houses": {
+   "primary": {
+    "5": 1.0
+   },
+   "secondary": {
+    "9": 0.5,
+    "2": 0.3,
+    "11": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Jupiter": 0.8
+  },
+  "gender_karaka": false,
+  "chara": "PK",
+  "varga": [
+   "D7",
+   [
+    1,
+    5
+   ]
+  ],
+  "arudha": [
+   "A5"
+  ],
+  "special": [],
+  "polarity": [],
+  "sensitive": "never predict childlessness; medical consultation first",
+  "remedies": [
+   {
+    "name": "Santan Gopal mantra",
+    "how": "ॐ देवकीसुत गोविन्द वासुदेव जगत्पते। देहि मे तनयं कृष्ण त्वामहं शरणं गतः॥ - 108 daily",
+    "tier": "B"
+   }
+  ],
+  "practical": "consult a fertility specialist; both partners' health checks",
+  "legacy": "children",
+  "kp": "children",
+  "muhurta": null,
+  "keywords": [
+   "baby",
+   "bachcha",
+   "child",
+   "conceive",
+   "pregnancy",
+   "putra",
+   "santan",
+   "गर्भ",
+   "बच्चा",
+   "संतान"
+  ],
+  "src": "BPHS 16 (5th), 6-7 (D7), 32 (PK)",
+  "invert": false
+ },
+ "children_wellbeing": {
+  "en": "Children's wellbeing and relationship",
+  "hi": "संतान का सुख",
+  "group": "relationships",
+  "houses": {
+   "primary": {
+    "5": 1.0
+   },
+   "secondary": {
+    "9": 0.4,
+    "11": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Jupiter": 0.8
+  },
+  "gender_karaka": false,
+  "chara": "PK",
+  "varga": [
+   "D7",
+   [
+    5
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Guru mantra / Vishnu worship",
+    "how": "Thursdays",
+    "tier": "B"
+   }
+  ],
+  "practical": "time and attention, encouragement, support studies",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [],
+  "src": "BPHS 16",
+  "invert": false
+ },
+ "family_harmony": {
+  "en": "Family peace",
+  "hi": "परिवार में शांति",
+  "group": "relationships",
+  "houses": {
+   "primary": {
+    "2": 1.0,
+    "4": 0.8
+   },
+   "secondary": {
+    "11": 0.3,
+    "1": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Moon": 0.5,
+   "Jupiter": 0.5
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Family aarti together",
+    "how": "Thursdays",
+    "tier": "C"
+   }
+  ],
+  "practical": "one calm family meeting a week; no money arguments at meals",
+  "legacy": "family_peace",
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "family",
+   "ghar mein kalah",
+   "in-laws",
+   "parents fight",
+   "parivar",
+   "sasural",
+   "कलह",
+   "परिवार",
+   "ससुराल"
+  ],
+  "src": "BPHS 12 (2nd = family), 14 (4th = home)",
+  "invert": false
+ },
+ "mother": {
+  "en": "Mother and her support",
+  "hi": "माता",
+  "group": "relationships",
+  "houses": {
+   "primary": {
+    "4": 1.0
+   },
+   "secondary": {
+    "10": 0.3,
+    "1": 0.2
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Moon": 0.9
+  },
+  "gender_karaka": false,
+  "chara": "MK",
+  "varga": [
+   "D12",
+   [
+    4
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": "no predictions about a parent's death; speak of health-care periods only",
+  "remedies": [
+   {
+    "name": "Chandra mantra / Durga worship",
+    "how": "Mondays",
+    "tier": "B"
+   }
+  ],
+  "practical": "regular time, care and health checks for her",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [],
+  "src": "BPHS 14, 32 (MK), 6-7 (D12)",
+  "invert": false
+ },
+ "father": {
+  "en": "Father and his support",
+  "hi": "पिता",
+  "group": "relationships",
+  "houses": {
+   "primary": {
+    "9": 1.0,
+    "10": 0.4
+   },
+   "secondary": {
+    "1": 0.2
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Sun": 0.9
+  },
+  "gender_karaka": false,
+  "chara": "PiK",
+  "varga": [
+   "D12",
+   [
+    9
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": "no predictions about a parent's death",
+  "remedies": [
+   {
+    "name": "Surya arghya",
+    "how": "daily",
+    "tier": "B"
+   },
+   {
+    "name": "Pitru tarpan on Amavasya (for ancestors)",
+    "how": "monthly",
+    "tier": "B"
+   }
+  ],
+  "practical": "respect, regular contact, help with his work or health",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [],
+  "src": "BPHS 20 (9th = father), 32 (PiK); 10th as father in some schools",
+  "invert": false
+ },
+ "siblings": {
+  "en": "Brothers and sisters",
+  "hi": "भाई-बहन",
+  "group": "relationships",
+  "houses": {
+   "primary": {
+    "3": 1.0,
+    "11": 0.7
+   },
+   "secondary": {}
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Mars": 0.8,
+   "Jupiter": 0.3
+  },
+  "gender_karaka": false,
+  "chara": "BK",
+  "varga": [
+   "D3",
+   [
+    3,
+    11
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Hanuman Chalisa",
+    "how": "Tuesdays",
+    "tier": "B"
+   }
+  ],
+  "practical": "clear money terms with siblings; regular contact",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [],
+  "src": "BPHS 13 (3rd = younger), 22 (11th = elder), 32 (BK), 6-7 (D3)",
+  "invert": false
+ },
+ "friends_networks": {
+  "en": "Friends, networks, gains from people",
+  "hi": "मित्र, नेटवर्क",
+  "group": "relationships",
+  "houses": {
+   "primary": {
+    "11": 1.0
+   },
+   "secondary": {
+    "3": 0.4,
+    "7": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Jupiter": 0.4,
+   "Mercury": 0.3,
+   "Venus": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [
+   "A11"
+  ],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Ganesha worship",
+    "how": "Wednesdays",
+    "tier": "C"
+   }
+  ],
+  "practical": "give before asking; keep in touch; no lending to friends without terms",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [],
+  "src": "BPHS 22 (11th)",
+  "invert": false
+ },
+ "property_home": {
+  "en": "Property and home",
+  "hi": "संपत्ति, मकान",
+  "group": "assets",
+  "houses": {
+   "primary": {
+    "4": 1.0
+   },
+   "secondary": {
+    "11": 0.4,
+    "12": 0.3,
+    "2": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Mars": 0.5,
+   "Venus": 0.3,
+   "Moon": 0.3,
+   "Saturn": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D4",
+   [
+    1,
+    4
+   ]
+  ],
+  "arudha": [
+   "A4"
+  ],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Bhumi / Vastu puja before purchase or move",
+    "how": "on a chosen muhurta",
+    "tier": "B"
+   }
+  ],
+  "practical": "legal title check; budget within means; compare 3 options; no heavy loans",
+  "legacy": "property_home",
+  "kp": "property_home",
+  "muhurta": "griha_pravesh",
+  "keywords": [
+   "car",
+   "flat",
+   "ghar",
+   "house",
+   "land",
+   "makan",
+   "plot",
+   "property",
+   "vehicle",
+   "घर",
+   "जमीन",
+   "मकान",
+   "संपत्ति"
+  ],
+  "src": "BPHS 14 (4th), 6-7 (D4)",
+  "invert": false
+ },
+ "vehicles_comforts": {
+  "en": "Vehicles and comforts",
+  "hi": "वाहन, सुख-सुविधा",
+  "group": "assets",
+  "houses": {
+   "primary": {
+    "4": 1.0
+   },
+   "secondary": {
+    "11": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Venus": 0.8
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D16",
+   [
+    1,
+    4
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Shukra mantra",
+    "how": "Fridays",
+    "tier": "B"
+   }
+  ],
+  "practical": "buy within budget; maintain and insure",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [],
+  "src": "BPHS 14, 6-7 (D16)",
+  "invert": false
+ },
+ "inheritance_sudden": {
+  "en": "Inheritance and sudden events",
+  "hi": "विरासत, अचानक घटनाएं",
+  "group": "assets",
+  "houses": {
+   "primary": {
+    "8": 1.0
+   },
+   "secondary": {
+    "2": 0.4,
+    "11": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Saturn": 0.5,
+   "Rahu": 0.3,
+   "Ketu": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D1",
+   [
+    8
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": "no predictions of death or accidents; frame as uncertainty and preparedness",
+  "remedies": [
+   {
+    "name": "Pitru tarpan on Amavasya",
+    "how": "monthly",
+    "tier": "B"
+   }
+  ],
+  "practical": "clear wills and documents; insurance; emergency fund",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [],
+  "src": "BPHS 19 (8th)",
+  "invert": false
+ },
+ "education_school": {
+  "en": "Studies and exams",
+  "hi": "पढ़ाई, परीक्षा",
+  "group": "learning",
+  "houses": {
+   "primary": {
+    "4": 1.0,
+    "5": 1.0
+   },
+   "secondary": {
+    "2": 0.4,
+    "9": 0.4
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Mercury": 0.6,
+   "Jupiter": 0.5
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D24",
+   [
+    1,
+    4,
+    5
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Saraswati vandana before study",
+    "how": "daily",
+    "tier": "B"
+   }
+  ],
+  "practical": "fixed study timetable, practice tests, sleep",
+  "legacy": "education",
+  "kp": "education",
+  "muhurta": "study_start",
+  "keywords": [
+   "admission",
+   "college",
+   "education",
+   "exam",
+   "padhai",
+   "result",
+   "study",
+   "पढ़ाई",
+   "परीक्षा",
+   "शिक्षा"
+  ],
+  "src": "BPHS 14, 16; 6-7 (D24)",
+  "invert": false
+ },
+ "higher_education": {
+  "en": "Higher education and research",
+  "hi": "उच्च शिक्षा",
+  "group": "learning",
+  "houses": {
+   "primary": {
+    "9": 1.0,
+    "5": 0.7
+   },
+   "secondary": {
+    "4": 0.4,
+    "12": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Jupiter": 0.7,
+   "Mercury": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D24",
+   [
+    9
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Dakshinamurthy / Guru stotra",
+    "how": "Thursdays",
+    "tier": "B"
+   }
+  ],
+  "practical": "mentor, structured research plan, applications on time",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [],
+  "src": "BPHS 20 (9th = higher learning)",
+  "invert": false
+ },
+ "luck_fortune": {
+  "en": "Luck and fortune",
+  "hi": "भाग्य",
+  "group": "learning",
+  "houses": {
+   "primary": {
+    "9": 1.0
+   },
+   "secondary": {
+    "5": 0.5,
+    "1": 0.4,
+    "11": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Jupiter": 0.7,
+   "Sun": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D9",
+   [
+    9
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Vishnu Sahasranama",
+    "how": "Thursdays",
+    "tier": "B"
+   }
+  ],
+  "practical": "respect teachers and elders; act on opportunities promptly",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [],
+  "src": "BPHS 20 (9th = bhagya)",
+  "invert": false
+ },
+ "spirituality": {
+  "en": "Spiritual growth and peace",
+  "hi": "आध्यात्मिक उन्नति",
+  "group": "learning",
+  "houses": {
+   "primary": {
+    "9": 1.0,
+    "12": 1.0
+   },
+   "secondary": {
+    "5": 0.4,
+    "8": 0.4
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Jupiter": 0.6,
+   "Ketu": 0.6
+  },
+  "gender_karaka": false,
+  "chara": "AK",
+  "varga": [
+   "D20",
+   [
+    1,
+    9
+   ]
+  ],
+  "arudha": [],
+  "special": [
+   "karakamsa"
+  ],
+  "polarity": [
+   "12th lord and 12th-house occupants count as helping (foreign/moksha matters)",
+   "Ketu counts as helping (moksha karaka)"
+  ],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Guru mantra / ishta devata japa",
+    "how": "daily",
+    "tier": "B"
+   }
+  ],
+  "practical": "fixed daily sadhana time, a trusted teacher, seva",
+  "legacy": "spiritual",
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "dhyan",
+   "meditation",
+   "moksha",
+   "sadhana",
+   "spiritual",
+   "आध्यात्मिक",
+   "ध्यान",
+   "साधना"
+  ],
+  "src": "BPHS 20, 23 (12th = moksha); Jaimini (karakamsa)",
+  "invert": false
+ },
+ "legal_disputes": {
+  "en": "Court cases and disputes",
+  "hi": "कोर्ट केस, विवाद",
+  "group": "conflict",
+  "houses": {
+   "primary": {
+    "6": 1.0
+   },
+   "secondary": {
+    "7": 0.5,
+    "12": 0.4,
+    "8": 0.3,
+    "11": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Mars": 0.5,
+   "Saturn": 0.4,
+   "Sun": 0.2
+  },
+  "gender_karaka": false,
+  "chara": "GK",
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [
+   "natural malefics occupying 3/6/10/11 count as helping (upachaya rule, BPHS 34 / PD 8)",
+   "lord of 6/8/12 placed in 6/8/12 counts as helping (vipareeta raja yoga, BPHS 36 / PD 6)"
+  ],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Hanuman Chalisa",
+    "how": "daily; 7 times on Tuesdays and Saturdays",
+    "tier": "B"
+   },
+   {
+    "name": "Baglamukhi worship (with a teacher)",
+    "how": "as advised",
+    "tier": "C"
+   }
+  ],
+  "practical": "good lawyer, documents ready, try settlement where sensible",
+  "legacy": "legal_dispute",
+  "kp": "win_dispute",
+  "muhurta": null,
+  "keywords": [
+   "case",
+   "court",
+   "dispute",
+   "kesh",
+   "legal",
+   "mukadma",
+   "police",
+   "कोर्ट",
+   "मुकदमा",
+   "विवाद"
+  ],
+  "src": "BPHS 17 (6th = litigation), 32 (GK)",
+  "invert": false
+ },
+ "enemies_competition": {
+  "en": "Enemies and competition",
+  "hi": "शत्रु, प्रतियोगिता",
+  "group": "conflict",
+  "houses": {
+   "primary": {
+    "6": 1.0
+   },
+   "secondary": {
+    "3": 0.5,
+    "11": 0.4
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Mars": 0.6,
+   "Sun": 0.3
+  },
+  "gender_karaka": false,
+  "chara": "GK",
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [
+   "natural malefics occupying 3/6/10/11 count as helping (upachaya rule, BPHS 34 / PD 8)"
+  ],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Hanuman Chalisa",
+    "how": "daily",
+    "tier": "B"
+   }
+  ],
+  "practical": "document everything; avoid open confrontation; build allies",
+  "legacy": "enemies_competition",
+  "kp": "win_dispute",
+  "muhurta": null,
+  "keywords": [
+   "competition",
+   "dushman",
+   "enemy",
+   "jealous",
+   "rival",
+   "shatru",
+   "दुश्मन",
+   "शत्रु"
+  ],
+  "src": "BPHS 17, 34",
+  "invert": false
+ },
+ "accidents_safety": {
+  "en": "Safety and injuries (care only)",
+  "hi": "सुरक्षा, चोट से बचाव",
+  "group": "conflict",
+  "houses": {
+   "primary": {
+    "8": 1.0,
+    "6": 0.5
+   },
+   "secondary": {
+    "1": 0.4,
+    "3": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Mars": 0.6,
+   "Saturn": 0.4,
+   "Rahu": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D30",
+   [
+    1,
+    8
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": "never predict an accident; only advise extra care in a period",
+  "remedies": [
+   {
+    "name": "Hanuman Chalisa",
+    "how": "daily",
+    "tier": "B"
+   }
+  ],
+  "practical": "safe driving, helmets/seatbelts, rest when tired",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [],
+  "src": "BPHS 19; PD 14",
+  "invert": false
+ },
+ "travel_foreign": {
+  "en": "Foreign travel and settling abroad",
+  "hi": "विदेश यात्रा, विदेश में बसना",
+  "group": "travel",
+  "houses": {
+   "primary": {
+    "12": 1.0,
+    "9": 0.7
+   },
+   "secondary": {
+    "3": 0.4,
+    "7": 0.4,
+    "8": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Rahu": 0.6,
+   "Saturn": 0.3,
+   "Moon": 0.2
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D4",
+   [
+    12
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [
+   "12th lord and 12th-house occupants count as helping (foreign/moksha matters)"
+  ],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Durga Saptashati path (Rahu)",
+    "how": "Saturdays",
+    "tier": "B"
+   }
+  ],
+  "practical": "documents early; language/credential tests; apply in the right window",
+  "legacy": "foreign_travel",
+  "kp": "foreign_travel_settle",
+  "muhurta": "travel",
+  "keywords": [
+   "abroad",
+   "canada",
+   "foreign",
+   "immigration",
+   "pr",
+   "uk",
+   "usa",
+   "videsh",
+   "visa",
+   "विदेश",
+   "वीज़ा"
+  ],
+  "src": "BPHS 20 (9th = long journeys), 23 (12th = foreign lands); D4 12th = leaving the home base (B)",
+  "invert": false
+ },
+ "general": {
+  "en": "Overall wellbeing",
+  "hi": "समग्र कल्याण",
+  "group": "self",
+  "houses": {
+   "primary": {
+    "1": 1.0
+   },
+   "secondary": {
+    "4": 0.4,
+    "9": 0.4,
+    "10": 0.4,
+    "11": 0.4
+   }
+  },
+  "reference": "both",
+  "karakas": {
+   "Sun": 0.4,
+   "Moon": 0.4,
+   "Jupiter": 0.4
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Daily prayer of your ishta devata",
+    "how": "morning",
+    "tier": "B"
+   }
+  ],
+  "practical": "sleep, health, savings and relationships basics",
+  "legacy": "general",
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "general",
+   "life",
+   "overall",
+   "sab theek"
+  ],
+  "src": "BPHS 11",
+  "invert": false
+ }
+}
