@@ -74,5 +74,15 @@ Not accepted (with reason):
 - Gemini "rule 5 wrong": misread; aspects of a malefic still count as malefic, only the upachaya bonus stays local.
 - Strength-scaled drain for savings kept (any strong 12th link drains savings).
 
-Still open (bigger work): yoga detectors (dhana, parivartana, vipareeta formation), badhaka, birth-time sensitivity for vargas, splitting areas (debt burden vs repayment, younger vs elder siblings), a node strength method separate from shadbala.
+## Chart patterns (`engine/classical_links.py`, added Dec 2026, reviewed twice)
+- Dhana yoga (BPHS 41): lords of 1, 2, 5, 9, 11 joined by conjunction, exchange or mutual aspect; delivers by their shadbala strength only (combustion and debilitation are already in it). Affects only income, savings, business, debt.
+- Parivartana (Phaladeepika 6.32-34): Maha / Khala / Dainya by the houses of the exchanged signs.
+- Viparita raja yoga (Uttara Kalamrita 4): strict form only: a 6/8/12 lord in ANOTHER dusthana, joined by no non-dusthana lord. A lagna lord in that position is shown as mixed, no bonus. The old per-planet vipareeta bonus was removed (no double count).
+- Raja yogas from the main analysis (kendra-kona, 5th-9th lords, not cancelled) feed career, status, business, luck, general.
+- Badhaka (11th movable, 9th fixed, 7th dual lagna): counts only where its lord is the main pressure planet of an area, more when it runs in the dasha.
+- Effect on an area: weight x overlap with its primary houses, capped at +-0.3, then x0.5. Raw and capped values are both reported.
+- Birth-time stability: lagna and Moon in every checked varga sampled every 30 s over +-5 min; any varga that changes is not used for that chart; if the D1 lagna itself changes, no gem is ever suggested.
+- Life-area problem readings for clients: `engine/problem_reading.py` (CLI) and the "Your questions" part of the kundli report skill.
+
+Still open: splitting areas (debt burden vs repayment, younger vs elder siblings), a node strength method separate from shadbala, separate Harsha/Sarala/Vimala own-house readings.
 
