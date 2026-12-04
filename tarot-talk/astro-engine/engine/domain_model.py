@@ -68,12 +68,21 @@ M = {
     "lord": 1.0, "occupant": 0.8, "aspect": 0.4, "node_colord": 0.5, "chara": 0.5, "varga": 0.3,
     "arudha": 0.25, "node_dispositor": 0.5, "varga_dignity": 0.2, "drain": 0.5,
     "upachaya_malefic": 0.5, "vipareeta": 0.4, "dusthana_lord": -0.3, "twelfth_helps": 0.5, "ketu_helps": 0.6,
-    "planet_part": 0.6, "house_part": 0.4, "natural": 0.6, "presence_natural": 0.6, "driver_cut": 0.15, "active_boost": 1.3,
+    "planet_part": 0.6, "house_part": 0.4, "patterns": 0.5, "natural": 0.6, "presence_natural": 0.6, "driver_cut": 0.15, "active_boost": 1.3,
     "dasha_levels": (0.45, 0.35, 0.20),
 }
 
 
 def _context(b: BirthData, on: str, r=None):
+    ctx = _base_context(b, on, r)
+    import classical_links as CL
+    ctx["patterns"] = CL.patterns(ctx)
+    ctx["stability"] = CL.birth_time_stability(b)
+    ctx["viparita"] = {m for p in ctx["patterns"] if "viparita" in p["name"] for m in p["members"]}
+    return ctx
+
+
+def _base_context(b: BirthData, on: str, r=None):
     r = r or analyse(b, on)
     ch = r["chart"]
     asc = SIGNS.index(ch["lagna"]["sign"])
@@ -148,7 +157,8 @@ def relevance(p, ctx, d, gender=None):
         comp["karaka"] += kar[p]; why.append(f"karaka ({kar[p]})")
     if d.get("chara") and ctx["chara"].get(d["chara"]) == p:
         comp["karaka"] += M["chara"]; why.append(f"chara karaka {d['chara']}")
-    if d.get("varga") and d["varga"][0] != "D1":       # D1 is already counted above
+    unstable = ctx.get("stability", {}).get("unstable_vargas", [])
+    if d.get("varga") and d["varga"][0] != "D1" and d["varga"][0] not in unstable:   # D1 counted above; unstable = birth time too uncertain
         vname, vh = d["varga"]
         vl = ctx["vg"]["Lagna"][vname]
         for h in vh:
@@ -193,7 +203,7 @@ def quality(p, ctx, d):
     prim = {int(h) for h in d["houses"]["primary"]}
     if "upachaya" in pol and p in NATURAL_MALEFIC and house in {3, 6, 10, 11} and house in prim:
         q += M["upachaya_malefic"] * P["S"]; why.append("malefic in upachaya helps here")
-    if "vipareeta" in pol and owns & DUSTHANA and house in DUSTHANA:
+    if "vipareeta" in pol and p in ctx.get("viparita", ()):
         q += M["vipareeta"]; why.append("vipareeta (dusthana lord in dusthana)")
     if "6/8 are extra negative" in pol and owns & {6, 8} and 1 not in owns:
         q += M["dusthana_lord"]; why.append("6th/8th lord hurts this area")
@@ -201,7 +211,8 @@ def quality(p, ctx, d):
         q += M["twelfth_helps"]; why.append("12th link helps this area")
     if "Ketu counts" in pol and p == "Ketu":
         q += M["ketu_helps"]; why.append("Ketu helps this area")
-    if d.get("varga") and p not in ("Rahu", "Ketu") and d["varga"][0] != "D2":   # D2 has only Leo/Cancer
+    if (d.get("varga") and p not in ("Rahu", "Ketu") and d["varga"][0] != "D2"   # D2 has only Leo/Cancer
+            and d["varga"][0] not in ctx.get("stability", {}).get("unstable_vargas", [])):
         vname = d["varga"][0]
         s = ctx["vg"][p][vname]
         dg = PLANETS[p]["dignity"]
@@ -274,10 +285,12 @@ def domain_reading(b: BirthData, domain: str, today: datetime, gender=None, ctx=
     hw = {int(h): w for h, w in {**d["houses"]["primary"], **d["houses"]["secondary"]}.items()}
     hsum = sum(abs(w) for w in hw.values()) or 1
     house_part = max(-1, min(1, sum(w * ctx["H"][h]["score"] for h, w in hw.items()) / hsum))
-    score = M["planet_part"] * planet_part + M["house_part"] * house_part
+    chain = _chain(ctx, b, today)
+    import classical_links as CL
+    pat_eff, pats_used = CL.pattern_effect(ctx.get("patterns", []), d, [c["lord"] for c in chain], domain)
+    score = max(-1, min(1, M["planet_part"] * planet_part + M["house_part"] * house_part + M["patterns"] * pat_eff))
     en, hi = W.label(score * 2)
 
-    chain = _chain(ctx, b, today)
     active = [c["lord"] for c in chain]
     cmax = max(abs(v["c"]) for v in rows.values()) or 1
     activation = sum(w * rows[c["lord"]]["c"] / cmax for w, c in zip(M["dasha_levels"], chain))
@@ -293,6 +306,9 @@ def domain_reading(b: BirthData, domain: str, today: datetime, gender=None, ctx=
             "planets": rows, "plan": plan, "sensitive": d.get("sensitive"),
             "varga": d.get("varga"), "chara_karaka": (d.get("chara"), ctx["chara"].get(d.get("chara"))),
             "arudha": {a: SIGNS[ctx["arudha"][a]] for a in d.get("arudha", []) if a in ctx["arudha"]},
+            "patterns": pats_used,
+            "varga_note": (f"{d['varga'][0]} not used: it changes if the birth time is off by "
+                           f"{ctx['stability']['minutes']} minutes") if d.get("varga") and d["varga"][0] in ctx.get("stability", {}).get("unstable_vargas", []) else None,
             "note": "expert-prior weights; a structured reading, not a forecast"}
 
 

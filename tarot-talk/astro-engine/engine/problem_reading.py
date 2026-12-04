@@ -155,6 +155,12 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None) -> dict:
         d = DOMAINS[k]
         causes = [cause_line(x["planet"], x, False) for x in r["drivers"][:2]]
         causes += [cause_line(x["planet"], x, True) for x in r["supports"][:1]]
+        for pt in r.get("patterns", [])[:3]:
+            nm = "Obstruction planet" if pt["name"] == "Badhaka lord" else "Pattern: " + pt["name"]
+            causes.append(f"{nm}. {pt['why'][0].upper() + pt['why'][1:]}.")
+        if r.get("varga_note"):
+            v = r["varga_note"].split()[0]
+            causes.append(f"Birth-time check: the {v} chart changes if the birth time is off by a few minutes, so this reading leaves it out.")
         drv = {x["planet"] for x in r["drivers"]}
         sup = {x["planet"] for x in r["supports"]}
         md, ad = r["running_dasha"][0], r["running_dasha"][1]
