@@ -1,73 +1,66 @@
 """
 Life plan: turns a client's problems into a ranked plan across every part of their life.
+Rebuilt after the Dec 2026 review (ChatGPT 5.7/10, Gemini attribution check).
 
-For each problem (life area):
-  1 Do first      the real-world steps for that problem, research or professional practice first
-  2 Live by       chart-specific guidance across the 20 life dimensions (name, thoughts, speech,
-                  habits, food, money, things owned, home, clothes, people, giving, worship ...)
-                  for the planets pressing on the area and the one helping it
-  3 Practice      at most two devotional practices
-  4 Optional      folk-tradition items, clearly marked, ranked last
-Then one whole-life plan merges all problems: one or two lines per dimension, best first.
+Order is fixed, never a single multiplied score (so tradition can never outrank research):
+  0 Must know     safety lines that are never ranked away (crisis line, doctor first, abuse, money limits)
+  1 Do first      real-world steps for the problem: research (A) > professional standard (S) >
+                  related research (B) > classical (C) > practical advice (P)
+  2 Live by       chart-linked conduct across life dimensions, practical kind only, one per dimension
+  3 Practice      at most two devotional practices (stotras), pressure planets first
+  4 Optional      symbolic and folk items (colours, metals, planet-day offerings, beej mantra with a teacher)
+Then a whole-life plan built ONLY from what was chosen above, plus four universal dimensions,
+and a short "start with these" list (3 steps, up to 5 habits, up to 2 practices).
 
-Ranking (every number is an expert prior, stated in DOMAIN_MODEL.md):
-  value = need x dimension_weight(area, dimension) x evidence_weight x cost_weight
-  need  = the planet's share of the pressure (or support) in that area, x1.2 if it runs in the dasha
-  evidence_weight: A 1.0 > S 0.9 > B 0.75 > C 0.5 > D 0.3 (+0.05 when research and text agree)
-Safety: a planet that helps the chart never gets 'calm' items (giving away its things);
-'strengthen' items (its colour, its metal) go only to a weak helpful planet; gems are never here.
+Evidence: a study gives credit only when it tested this very practice for this kind of problem;
+otherwise the entry stands on its classical or practical basis. The planetary link is never
+called "research-backed": research is about the practice, not the planet.
+Within a section the key is (evidence tier, -need x dimension weight, cost). need is absolute:
+min(1, |planet contribution| / 0.6), x1.2 if the planet runs in the dasha.
 """
 from __future__ import annotations
 
-import json
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "rules"))
+import remedy_catalog as C                                                   # noqa: E402
 from domain_model import DOMAINS, domain_reading, action_for, _context, _chain   # noqa: E402
 
-RULES = os.path.join(os.path.dirname(__file__), "..", "rules")
-CAT = json.load(open(os.path.join(RULES, "remedy_catalog.json"), encoding="utf-8"))
-EV, TIER_W, COST_W = CAT["evidence"], CAT["_meta"]["tiers"], {int(k): v for k, v in CAT["_meta"]["costs"].items()}
-DIM_EN = {d[0]: d[1] for d in CAT["_meta"]["dimensions"]}
-DIM_HI = {d[0]: d[2] for d in CAT["_meta"]["dimensions"]}
-DIM_ORDER = [d[0] for d in CAT["_meta"]["dimensions"]]
+EV = C.EVIDENCE
+CAT = {"planet_entries": C.PLANET_ENTRIES, "area_actions": C.AREA_ACTIONS}   # kept for tests
+DIM_EN = {d[0]: d[1] for d in C.DIMENSIONS}
+DIM_HI = {d[0]: d[2] for d in C.DIMENSIONS}
+DIM_ORDER = [d[0] for d in C.DIMENSIONS]
+RANK = {t: i for i, t in enumerate(C.TIER_ORDER)}
 
 
 def _group(area):
-    for g, areas in CAT["groups"].items():
-        if area in areas:
-            return g
-    return "mind_learning"
+    return C.group_of(area)
 
 
 def dim_weight(area, dim):
-    return CAT["dim_weight"][_group(area)].get(dim, 0.4)
+    return C.dim_weight(area, dim)
 
 
-def _tier_for(k, area):
-    """a research source counts at full strength only for the kind of problem it measured"""
-    t = EV[k]["tier"]
-    o = EV[k].get("outcomes")
-    if t in "AS" and o and o != "*" and area and _group(area) not in o.split():
-        return "B"
-    return t
-
-
-def ev_weight(keys, area=None, mech=False):
-    tiers = [_tier_for(k, area) for k in keys]
-    if mech:
-        tiers = ["B" if t in "AS" else t for t in tiers]
-    best = max(TIER_W[t] for t in tiers)
-    both = any(t in "ASB" for t in tiers) and any(t in "CD" for t in tiers)
-    return min(1.0, best + (0.05 if both else 0.0))
-
-
-def tier(keys, area=None, mech=False):
-    ts = [_tier_for(k, area) for k in keys]
-    if mech:
-        ts = ["B" if t in "AS" else t for t in ts]
-    return max(ts, key=lambda t: TIER_W[t])
+def credited_tier(keys, area, research_keys=None):
+    """best tier that actually applies: research only for its measured outcome group"""
+    g = _group(area)
+    best = "D"
+    for k in keys:
+        t = EV[k]["tier"]
+        if t in "ASB":
+            if research_keys is not None and k not in research_keys:
+                continue
+            o = EV[k].get("outcomes", "*")
+            if o != "*" and g not in o.split():
+                continue
+        if RANK[t] < RANK[best]:
+            best = t
+    if best == "D" and not any(EV[k]["tier"] == "D" for k in keys):
+        best = "P"                       # a practical step whose study measured something else
+    return best
 
 
 def allowed_directions(act, daan_ok):
@@ -75,7 +68,20 @@ def allowed_directions(act, daan_ok):
         return {"calm", "both"} if daan_ok else {"both"}
     if act.startswith("strengthen"):
         return {"strengthen", "both"}
-    return {"both"}                      # protect / neutral: conduct only
+    return {"both"}
+
+
+def _must(area):
+    m = C.MANDATORY
+    out = []
+    if area in m:
+        out.append(m[area])
+    g = _group(area)
+    if g == "relations":
+        out.append(m["relations"])
+    if g == "money":
+        out.append(m["money"])
+    return out
 
 
 def area_plan(b, area, today, gender=None, ctx=None):
@@ -84,79 +90,122 @@ def area_plan(b, area, today, gender=None, ctx=None):
     rows = r["planets"]
     active = set(c["lord"] for c in _chain(ctx, b, today))
     focus = [(x["planet"], "pressure") for x in r["drivers"][:2]] + [(x["planet"], "support") for x in r["supports"][:1]]
-    mx = max([abs(rows[p]["c"]) for p, _ in focus] or [1]) or 1
 
     do_first = []
-    for a in CAT["area_actions"].get(area, []):
-        w = ev_weight(a["evidence"], area) * COST_W[a["cost"]]
-        do_first.append(dict(text=a["text"], how=a["how"], dim=a["dim"], tier=tier(a["evidence"], area),
-                             evidence=a["evidence"], value=round(1.5 * w, 3), planet=None, role="area"))
-    do_first.sort(key=lambda x: -x["value"])
+    for a in C.AREA_ACTIONS.get(area, []):
+        t = credited_tier(a["evidence"], area)
+        do_first.append(dict(id="area_" + area + "_" + str(len(do_first)), text=a["text"], how=a["how"], dim=a["dim"],
+                             tier=t, evidence=a["evidence"], cost=a["cost"], planet=None, role="area", kind="practical"))
+    do_first.sort(key=lambda x: (RANK[x["tier"]], x["cost"]))
 
-    scored = []
+    cands = []
     for p, role in focus:
         act, gem_ok, daan_ok = action_for(p, rows, ctx)
         dirs = allowed_directions(act, daan_ok) if role == "pressure" else ({"strengthen", "both"} if act.startswith("strengthen") else {"both"})
-        need = abs(rows[p]["c"]) / mx * (1.2 if p in active else 1.0) * (1.0 if role == "pressure" else 0.6)
-        for e in CAT["planet_entries"]:
+        need = min(1.0, abs(rows[p]["c"]) / 0.6) * (1.2 if p in active else 1.0) * (1.0 if role == "pressure" else 0.7)
+        for e in C.PLANET_ENTRIES:
             if e["planet"] != p or e["direction"] not in dirs:
                 continue
-            mech = e.get("mechanism_only", False)
-            v = need * dim_weight(area, e["dim"]) * ev_weight(e["evidence"], area, mech) * COST_W[e["cost"]]
-            scored.append(dict(text=e["text"], how=e["how"], dim=e["dim"], tier=tier(e["evidence"], area, mech), evidence=e["evidence"],
-                               value=round(v, 3), planet=p, role=role, action=act, safety=e.get("safety", "")))
-    scored.sort(key=lambda x: -x["value"])
+            t = credited_tier(e["evidence"], area, e["research"])
+            cands.append(dict(id=e["id"], text=e["text"], how=e["how"], dim=e["dim"], tier=t, evidence=e["evidence"],
+                              cost=e["cost"], planet=p, role=role, action=act, kind=e["kind"], safety=e.get("safety", ""),
+                              rel=round(need * dim_weight(area, e["dim"]), 3)))
+    key = lambda x: (RANK[x["tier"]], -x["rel"], x["cost"])
+    first_dims = {x["dim"] for x in do_first[:3]}
 
-    def _words(t):
-        return set(w.strip(".,;:()").lower() for w in t.split() if len(w) > 3)
-    first = [_words(x["text"]) for x in do_first[:3]]
-    live_by, practice, optional, seen_dim = [], [], [], {}
-    for s in scored:
-        w = _words(s["text"])
-        if any(len(w & f) / max(1, min(len(w), len(f))) > 0.5 for f in first):
-            continue                       # already said in "do first"
-        if s["tier"] == "D":
-            if len(optional) < 3:
-                optional.append(s)
+    live_by, seen = [], set()
+    for x in sorted([c for c in cands if c["kind"] == "practical"], key=key):
+        if x["dim"] in seen or x["dim"] in first_dims or len(live_by) >= 6:
             continue
-        if s["dim"] == "worship":
-            if len(practice) < 2:
-                practice.append(s)
+        seen.add(x["dim"])
+        live_by.append(x)
+    practice, pl = [], set()
+    for x in sorted([c for c in cands if c["kind"] == "devotional"], key=lambda x: (x["role"] != "pressure", -x["rel"])):
+        if x["planet"] in pl or len(practice) >= 2:
             continue
-        if seen_dim.get(s["dim"], 0) >= 1 or len(live_by) >= 8:
+        pl.add(x["planet"])
+        practice.append(x)
+    optional = []
+    for x in sorted([c for c in cands if c["kind"] in ("tradition", "teacher")], key=lambda x: (-x["rel"], x["cost"])):
+        if len(optional) >= 3 or any(o["dim"] == x["dim"] and o["planet"] == x["planet"] for o in optional):
             continue
-        seen_dim[s["dim"]] = seen_dim.get(s["dim"], 0) + 1
-        live_by.append(s)
-    return {"area": area, "title": DOMAINS[area]["en"], "score": r["score"], "do_first": do_first[:3],
-            "live_by": live_by, "practice": practice, "optional": optional,
+        if x["kind"] == "teacher":
+            x = dict(x, text=x["text"] + " (traditionally learned from a teacher)")
+        optional.append(x)
+    eligible = sorted([c for c in cands if c["kind"] == "practical"], key=key)
+    return {"area": area, "title": DOMAINS[area]["en"], "score": r["score"], "must": _must(area), "eligible": eligible,
+            "do_first": do_first[:3], "live_by": live_by, "practice": practice, "optional": optional,
             "planets": [{"planet": p, "role": role, "action": action_for(p, rows, ctx)[0]} for p, role in focus],
-            "avoid": r["plan"]["avoid"], "all_scored": scored}
+            "avoid": r["plan"]["avoid"]}
 
 
 def life_plan(b, areas, today, gender=None, weights=None):
-    """one plan across all the client's problems: per dimension, the best one or two lines"""
+    """one plan across all problems, built only from what each area plan already chose"""
     ctx = _context(b, today.date().isoformat())
-    weights = weights or {a: len(areas) - i for i, a in enumerate(areas)}
-    tot = sum(weights.values()) or 1
+    weights = weights or {a: 1.0 for a in areas}                 # equal unless the client says otherwise
     per_area = [area_plan(b, a, today, gender, ctx) for a in areas]
     pool = {}
     for ap in per_area:
-        w = weights[ap["area"]] / tot
-        for s in ap["all_scored"] + ap["do_first"]:
-            key = (s["text"], s.get("planet"))
-            e = pool.setdefault(key, dict(s, value=0.0, areas=[]))
-            e["value"] += s["value"] * w
+        w = weights.get(ap["area"], 1.0)
+        for x in ap["do_first"] + ap["live_by"]:
+            e = pool.setdefault(x["id"], dict(x, weight=0.0, areas=[]))
+            e["weight"] += w
             e["areas"].append(ap["area"])
+            if RANK[x["tier"]] < RANK[e["tier"]]:
+                e["tier"] = x["tier"]
     by_dim = {}
-    for e in sorted(pool.values(), key=lambda x: -x["value"]):
-        if e["tier"] == "D":
-            continue
+    for e in sorted(pool.values(), key=lambda x: (RANK[x["tier"]], -x["weight"], -x.get("rel", 1))):
         lst = by_dim.setdefault(e["dim"], [])
         if len(lst) < 2:
             lst.append(e)
-    dims = sorted(by_dim, key=lambda d: -by_dim[d][0]["value"])
-    used = sorted({k for ap in per_area for x in ap["do_first"] + ap["live_by"] + ap["practice"] + ap["optional"] for k in x["evidence"]})
-    return {"areas": per_area,
+    # every other part of life gets its best eligible line from the same safe candidates (reference, not homework)
+    for ap in per_area:
+        for x in ap["eligible"]:
+            if x["dim"] not in by_dim:
+                by_dim[x["dim"]] = [dict(x, weight=0.0, areas=[ap["area"]])]
+    if "worship" not in by_dim:
+        wp = [x for ap in per_area for x in ap["practice"]]
+        if wp:
+            by_dim["worship"] = [dict(x, weight=0.0, areas=[]) for x in wp[:2]]
+    for u in C.UNIVERSAL:
+        by_dim.setdefault(u["dim"], []).append(dict(u, tier=credited_tier(u["evidence"], areas[0]), how="", planet=None))
+    dims = [d for d in DIM_ORDER if d in by_dim]
+    dims.sort(key=lambda d: RANK[by_dim[d][0]["tier"]])
+
+    start = sorted(pool.values(), key=lambda x: (x["role"] != "area", RANK[x["tier"]], -x["weight"]))
+    steps = []                                   # the best real-world step of each problem first
+    for ap in per_area:
+        if ap["do_first"] and len(steps) < max(3, min(4, len(per_area))):
+            steps.append(pool[ap["do_first"][0]["id"]])
+    for x in start:
+        if x["role"] == "area" and x not in steps and len(steps) < 3:
+            steps.append(x)
+    def _w(t):
+        return set(w.strip(".,;:()").lower() for w in t.split() if len(w) > 3)
+    habits = []
+    for x in start:
+        if x["role"] == "area" or len(habits) >= 5:
+            continue
+        if any(len(_w(x["text"]) & _w(y["text"])) / max(1, min(len(_w(x["text"])), len(_w(y["text"])))) > 0.4
+               for y in steps + habits):
+            continue                          # same advice already in the list
+        habits.append(x)
+    practices, seen = [], set()
+    for ap in per_area:
+        for x in ap["practice"]:
+            if x["id"] not in seen and len(practices) < 2:
+                seen.add(x["id"])
+                practices.append(x)
+    musts = []
+    for ap in per_area:
+        for m in ap["must"]:
+            if m not in musts:
+                musts.append(m)
+
+    shown = [(x, ap["area"]) for ap in per_area for x in ap["do_first"] + ap["live_by"] + ap["practice"] + ap["optional"]]
+    used = sorted({k for x, a in shown for k in x["evidence"] if EV[k]["tier"] in "AB" and credited_tier([k], a) in "AB"})
+    return {"areas": per_area, "must": musts,
+            "start_with": {"steps": steps, "habits": habits, "practices": practices},
             "by_dimension": [{"dim": d, "en": DIM_EN[d], "hi": DIM_HI[d], "items": by_dim[d]} for d in dims],
             "dimensions_covered": len(dims), "dimensions_total": len(DIM_ORDER),
             "evidence_used": {k: EV[k] for k in used}}
