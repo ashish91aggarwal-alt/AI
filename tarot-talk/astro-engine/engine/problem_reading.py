@@ -157,7 +157,7 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None) -> dict:
         causes += [cause_line(x["planet"], x, True) for x in r["supports"][:1]]
         for pt in r.get("patterns", [])[:3]:
             nm = "Obstruction planet" if pt["name"] == "Badhaka lord" else "Pattern: " + pt["name"]
-            causes.append(f"{nm}. {pt['why'][0].upper() + pt['why'][1:]}.")
+            w_ = pt['why'].replace('_', ' '); causes.append(f"{nm}. {w_[0].upper() + w_[1:]}.")
         if r.get("varga_note"):
             v = r["varga_note"].split()[0]
             causes.append(f"Birth-time check: the {v} chart changes if the birth time is off by a few minutes, so this reading leaves it out.")
