@@ -17,6 +17,7 @@ Report choices on the page: Full report, One month, One year, Year change (for e
 | Chapter | Part | Scope | Min depth | What it holds |
 |---|---|---|---|---|
 | 1 Your snapshot | Snapshot | complete, overall | 2 | Lagna, Moon sign, birth star, strongest planet, planet that needs care, period now, month tone, year tone, one thing to do first |
+| Your questions | Your questions | complete, life | 4 | Only when the person asked about problems (`--problems`, skill only): per problem a tone, the period now, why (pressure and support planets), what helps (practical step, one mantra, conduct, offering, stotra), care line for sensitive areas; then gems to avoid and one combined routine. From the life-area model in `astro-engine` |
 | 2 Where you are now | The period you are in | periods | 2 (3 for dasha) | Mahadasha and sub-period reading, next mahadasha, Sade Sati status |
 | | Closing the year | transition | 2 | What the year was about, how next year compares, what to leave behind, what changes next year, a closing practice |
 | | This month | month | 2 | Month tone, six area readings worded for the person, what each planet touches, Moon-day calendar, dasha to pratyantar, sky events, practice |

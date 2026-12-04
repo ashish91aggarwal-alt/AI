@@ -1,0 +1,216 @@
+"""
+Problem readings for a client: the same chart read separately for each problem the person brings
+(money, health, marriage ...), in plain words, with a remedy plan per problem and one combined routine.
+
+Feeds the kundli report ("Your questions" part). Gems are never printed in a report (report rule);
+the avoid list still says which gems must not be worn.
+
+CLI:
+  python3 problem_reading.py --date 1991-11-04 --time 06:35 --lat 28.79 --lon 76.13 --tz 5.5 \
+      --problems "money, debt, health" [--gender male|female] [--today 2026-12-05] [--json]
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import sys
+from datetime import datetime
+
+sys.path.insert(0, os.path.dirname(__file__))
+from chart import BirthData                                  # noqa: E402
+from domain_model import DOMAINS, PLANETS, domain_reading, combined_plan, _context   # noqa: E402
+
+HOUSE_SHORT = {1: "self and body", 2: "money and family", 3: "effort and siblings", 4: "home and peace",
+               5: "children and intellect", 6: "debts, illness and rivals", 7: "marriage and partners",
+               8: "sudden events", 9: "luck and father", 10: "career and status", 11: "income and gains",
+               12: "expenses and foreign lands"}
+ORD = {1: "1st", 2: "2nd", 3: "3rd"}
+
+# simple words a client uses -> area keys (checked before the keyword lists in domains.json)
+ALIASES = {
+    "money": ["money_income", "savings_retention"], "paisa": ["money_income", "savings_retention"],
+    "income": ["money_income"], "earning": ["money_income"], "kamai": ["money_income"],
+    "savings": ["savings_retention"], "saving": ["savings_retention"], "bachat": ["savings_retention"],
+    "money not staying": ["savings_retention", "expenses_losses"], "paisa nahi tikta": ["savings_retention", "expenses_losses"],
+    "debt": ["debt_loans"], "loan": ["debt_loans"], "karz": ["debt_loans"], "emi": ["debt_loans"],
+    "expenses": ["expenses_losses"], "kharcha": ["expenses_losses"], "loss": ["expenses_losses"],
+    "job": ["career_job"], "career": ["career_job"], "naukri": ["career_job"], "promotion": ["career_job"],
+    "business": ["business"], "dhandha": ["business"], "vyapar": ["business"],
+    "respect": ["status_reputation"], "izzat": ["status_reputation"], "status": ["status_reputation"],
+    "love": ["love_romance"], "relationship": ["love_romance"], "pyaar": ["love_romance"],
+    "marriage": ["marriage_timing"], "shaadi": ["marriage_timing"], "rishta": ["marriage_timing"],
+    "married life": ["marital_harmony"], "husband": ["marital_harmony"], "wife": ["marital_harmony"],
+    "children": ["children_conception", "children_wellbeing"], "child": ["children_wellbeing"],
+    "pregnancy": ["children_conception"], "santan": ["children_conception"],
+    "health": ["health_physical"], "sehat": ["health_physical"],
+    "stress": ["mental_health"], "mind": ["mental_health"], "anxiety": ["mental_health"], "sleep": ["mental_health"],
+    "family": ["family_harmony"], "parivar": ["family_harmony"], "in-laws": ["family_harmony"],
+    "mother": ["mother"], "father": ["father"], "siblings": ["siblings"], "friends": ["friends_networks"],
+    "property": ["property_home"], "house": ["property_home"], "ghar": ["property_home"], "car": ["vehicles_comforts"],
+    "studies": ["education_school"], "exam": ["education_school"], "padhai": ["education_school"],
+    "higher studies": ["higher_education"], "phd": ["higher_education"],
+    "luck": ["luck_fortune"], "bhagya": ["luck_fortune"], "spiritual": ["spirituality"],
+    "court": ["legal_disputes"], "case": ["legal_disputes"], "enemies": ["enemies_competition"],
+    "competition": ["enemies_competition"], "foreign": ["travel_foreign"], "abroad": ["travel_foreign"],
+    "videsh": ["travel_foreign"], "government": ["government_authority"], "speech": ["speech_communication"],
+    "confidence": ["self_personality"], "general": ["general"], "overall": ["general"],
+}
+
+
+def resolve(problems: str) -> list:
+    """free text ('money, shaadi, sehat') -> ordered unique area keys"""
+    out = []
+    for part in [p.strip().lower() for p in re.split(r"[,;/\n]+", problems) if p.strip()]:
+        keys = [part] if part in DOMAINS else ALIASES.get(part)
+        if not keys:
+            keys = [k for k, d in DOMAINS.items() if not k.startswith("_") and
+                    any(w and (w in part or part in w) for w in d.get("keywords", []))][:2]
+        for k in keys or []:
+            if k not in out:
+                out.append(k)
+    return out
+
+
+def _tone(score):
+    return "good" if score >= 0.15 else "care" if score <= -0.15 else "mixed"
+
+
+def _links(why):
+    """technical reasons -> short plain phrases"""
+    out = []
+    for w in why:
+        sup = "(supporting)" in w
+        w = w.replace(" (supporting)", "")
+        m = re.match(r"(rules|sits in|aspects) (\d+)", w)
+        if m:
+            verb, h = m.group(1), int(m.group(2))
+            if not sup or verb == "rules":
+                out.append(f"{ {'rules': 'rules', 'sits in': 'sits in', 'aspects': 'looks at'}[verb]} your "
+                           f"{ORD.get(h, str(h) + 'th')} house ({HOUSE_SHORT[h]})")
+        elif w.startswith("karaka") or w.startswith("chara karaka"):
+            out.append("is a natural signifier of this area")
+        elif w.startswith("via dispositor"):
+            out.append("acts through " + w.split()[-1])
+    return out[:2]
+
+
+def _condition(row, karaka_why):
+    bits = []
+    dign = [w for w in karaka_why if w in ("exalted", "own", "moolatrikona", "debilitated")]
+    if dign:
+        bits.append({"exalted": "exalted (very strong)", "own": "in its own sign", "moolatrikona": "in its best sign",
+                     "debilitated": "debilitated (weak)"}[dign[0]])
+    elif row["S"] < 0.9:
+        bits.append("weak")
+    elif row["S"] > 1.2:
+        bits.append("strong")
+    if any(w.startswith("combust") for w in karaka_why):
+        bits.append("too close to the Sun")
+    role = {"yogakaraka": "the best planet for your lagna", "auspicious": "a helpful planet for your lagna",
+            "benefic": "a helpful planet for your lagna", "malefic": "a difficult planet for your lagna",
+            "neutral": "neutral for your lagna", "mixed": "mixed for your lagna"}.get(row["role"])
+    if 1 in row["owns"]:
+        role = "your lagna lord"
+    if row["role"] == "node":
+        role = "a shadow planet that gives its sign lord's results"
+    return ", ".join(bits), role
+
+
+def cause_line(planet, row, helps: bool):
+    links = _links(row["why_relevant"])
+    if planet in ("Rahu", "Ketu"):          # node co-lordship is a school-specific convention
+        links = [l.replace("rules your", "co-rules your", 1) for l in links]
+    cond, role = _condition(row, row["why_karaka"])
+    s = planet + " " + (" and ".join(links) if links else "is linked to this area")
+    s += f". It is {role}" if role else ""
+    s += f", {cond}" if cond else ""
+    s += ". So it " + ("supports this area." if helps else "is the main pressure here.")
+    return s
+
+
+def _item_text(i):
+    k, p = i["kind"], i["planet"]
+    if k == "practical":
+        return i["what"][0].upper() + i["what"][1:] + "."
+    if k == "domain":
+        return f"{i['what']} ({i['how']})" if i["how"] else i["what"]
+    if k == "mantra":
+        return f"{p} mantra {i['what']}, 108 times a day" + (" as a calming (shanti) practice" if "shanti" in i["how"] else "")
+    if k == "daan":
+        return f"Small offering for {p}: {i['what']}, {i['how']}"
+    if k == "behaviour":
+        return f"For {p}: " + i["what"].replace("; avoid: ", ". Avoid ").replace("channel ", "")
+    if k == "puja_stotra":
+        return f"For {p}: {i['what']} ({i['how'].split(' (')[0]})"
+    return i["what"]
+
+
+def reading(b: BirthData, keys: list, today: datetime, gender=None) -> dict:
+    ctx = _context(b, today.date().isoformat())
+    areas = []
+    for k in keys:
+        r = domain_reading(b, k, today, gender, ctx)
+        d = DOMAINS[k]
+        causes = [cause_line(x["planet"], x, False) for x in r["drivers"][:2]]
+        causes += [cause_line(x["planet"], x, True) for x in r["supports"][:1]]
+        drv = {x["planet"] for x in r["drivers"]}
+        sup = {x["planet"] for x in r["supports"]}
+        md, ad = r["running_dasha"][0], r["running_dasha"][1]
+        role = lambda p: "a pressure planet here" if p in drv else "a support here" if p in sup else "not central here"
+        now = (f"Running period: {md} major, {ad} sub-period. {md} is {role(md)}; {ad} is {role(ad)}. "
+               + ("This period presses on this area, so go steady and keep the practical steps going."
+                  if r["dasha_activation"] < -0.15 else
+                  "This period helps this area; use it for steady effort." if r["dasha_activation"] > 0.15 else
+                  "This period is mixed for this area."))
+        items = [i for i in r["plan"]["items"] if i["kind"] != "gem"]
+        helps = [_item_text(i) for i in items if i["kind"] in ("practical", "domain")][:3]
+        # one of each kind keeps the daily load small: the top mantra, conduct, offering and stotra
+        practice, seen = [], set()
+        for i in items:
+            if i["kind"] in ("mantra", "behaviour", "daan", "puja_stotra") and i["kind"] not in seen:
+                seen.add(i["kind"]); practice.append(_item_text(i))
+        areas.append({"key": k, "title": d["en"], "hi": d["hi"], "tone": _tone(r["score"]), "score": r["score"],
+                      "now": now, "causes": causes, "helps": helps, "practice": practice,
+                      "avoid": [a.replace("no ", "Do not wear ", 1) for a in r["plan"]["avoid"]
+                                if "harmful planet" in a or "nodes never" in a or "safety gate" in a][:4],
+                      "care": d.get("sensitive")})
+    routine = None
+    if len(keys) > 1:
+        cp = combined_plan(b, today, {k: (len(keys) - i) for i, k in enumerate(keys)}, gender)
+        routine = [_item_text(i) for i in cp["items"] if i["kind"] not in ("practical", "gem")][:6]
+    return {"areas": areas, "routine": routine,
+            "note": "Read from classical rules with expert weights. A guide for reflection and steady effort, not a forecast."}
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--date", required=True); ap.add_argument("--time", required=True)
+    ap.add_argument("--lat", type=float, required=True); ap.add_argument("--lon", type=float, required=True)
+    ap.add_argument("--tz", type=float, default=5.5); ap.add_argument("--problems", required=True)
+    ap.add_argument("--gender"); ap.add_argument("--today"); ap.add_argument("--json", action="store_true")
+    a = ap.parse_args(argv)
+    y, m, d = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
+    b = BirthData(y, m, d, hh, mm, a.tz, a.lat, a.lon)
+    today = datetime.fromisoformat(a.today) if a.today else datetime.now()
+    keys = resolve(a.problems)
+    if not keys:
+        print(json.dumps({"error": f"no life area matched '{a.problems}'", "areas_available": [k for k in DOMAINS if not k.startswith('_')]}))
+        return 2
+    out = reading(b, keys, today.replace(hour=12), a.gender)
+    if a.json:
+        print(json.dumps(out, ensure_ascii=False, indent=1))
+    else:
+        for x in out["areas"]:
+            print(f"\n## {x['title']} — {x['tone']}\n{x['now']}")
+            for c in x["causes"]: print(" -", c)
+            for h in x["helps"] + x["practice"]: print(" *", h)
+            for v in x["avoid"]: print(" !", v)
+        if out["routine"]:
+            print("\nCombined routine:"); [print(" -", r) for r in out["routine"]]
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
