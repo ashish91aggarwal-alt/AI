@@ -1,0 +1,1921 @@
+{
+ "_meta": {
+  "version": "1.0",
+  "date": "2026-12-05",
+  "domains_vocabulary": [
+   "self",
+   "health",
+   "mind",
+   "money",
+   "debt",
+   "career",
+   "business",
+   "status",
+   "love",
+   "marriage",
+   "children",
+   "education",
+   "family",
+   "siblings",
+   "mother",
+   "father",
+   "property",
+   "vehicles",
+   "travel_foreign",
+   "legal_enemies",
+   "friends_gains",
+   "spirituality",
+   "speech",
+   "sudden_events",
+   "expenses_losses"
+  ],
+  "remedy_kinds": {
+   "behaviour": "improves results; always allowed",
+   "worship_stotra": "calms and steadies; always allowed",
+   "seva": "calms; always allowed",
+   "beej_mantra": "invokes; 108/day allowed for any planet; high counts with a teacher",
+   "fast": "calms; only if health allows",
+   "daan": "calms (propitiation); gated: not for a planet that is helping the chart (Lal Kitab precaution)",
+   "yantra": "strengthen or protect depending on the yantra; gated like strengthening",
+   "gemstone": "strengthens strongly; gated: only clear functional benefic / yogakaraka / lagna lord, not maraka, not 6/8/12 lord, after trial",
+   "homa": "calms; costly; optional, one at a time"
+  },
+  "tiers": {
+   "A": "classical text",
+   "B": "established practice",
+   "C": "popular / Lal Kitab-style"
+  }
+ },
+ "Sun": {
+  "identity": {
+   "hi": "सूर्य",
+   "sanskrit": [
+    "Surya",
+    "Ravi",
+    "Aditya",
+    "Bhanu"
+   ],
+   "symbol": "☉"
+  },
+  "classification": {
+   "natural": "malefic (mild, krura)",
+   "guna": "sattva",
+   "element": "fire (agni)",
+   "gender": "male",
+   "varna": "kshatriya",
+   "dosha": "pitta",
+   "cabinet": "king",
+   "age_years": 50,
+   "governs": "soul (atma)"
+  },
+  "correspondences": {
+   "deity_bphs": "Agni",
+   "deity_worship": "Surya (Aditya Hridayam)",
+   "direction": "East",
+   "colour": "copper-red",
+   "metal": "copper (also gold)",
+   "gem": "ruby",
+   "grain": "wheat",
+   "taste": "pungent (katu)",
+   "season": "grishma (summer)",
+   "abode": "temple",
+   "day": "Sunday",
+   "cloth": "coarse red/saffron"
+  },
+  "body": {
+   "dhatu": "bones (asthi)",
+   "parts": [
+    "heart",
+    "bones",
+    "right eye (male)",
+    "head",
+    "spine"
+   ],
+   "sense": "sight",
+   "diseases": [
+    "fevers",
+    "bile disorders",
+    "heart trouble",
+    "eye trouble",
+    "bone weakness",
+    "headache",
+    "burns",
+    "low vitality"
+   ]
+  },
+  "dignity": {
+   "exalt": [
+    "Aries",
+    10
+   ],
+   "debil": [
+    "Libra",
+    10
+   ],
+   "moolatrikona": [
+    "Leo",
+    0,
+    20
+   ],
+   "own": [
+    "Leo"
+   ],
+   "friends": [
+    "Moon",
+    "Mars",
+    "Jupiter"
+   ],
+   "neutral": [
+    "Mercury"
+   ],
+   "enemies": [
+    "Venus",
+    "Saturn"
+   ]
+  },
+  "motion": {
+   "mean_deg_per_day": 0.9856,
+   "per_sign": "about 30 days",
+   "retrograde": "never",
+   "combust_orb": null,
+   "note": "defines combustion for others"
+  },
+  "multiplication": {
+   "aspects": [
+    7
+   ],
+   "dig_bala_house": 10,
+   "strong_when": [
+    "day birth",
+    "uttarayana",
+    "in 10th"
+   ],
+   "maturity_age": 22,
+   "vimshottari_years": 6,
+   "nakshatras": [
+    "Krittika",
+    "Uttara Phalguni",
+    "Uttara Ashadha"
+   ],
+   "naisargika_virupa": 60.0,
+   "required_shadbala_rupa": 6.5,
+   "karaka_bhava_nashaya": "Sun in 9th can harm father matters (karaka in own karaka-house)",
+   "conjunction_effect": "burns (combusts) planets near it: they lose independent voice but join its authority",
+   "result_style": "quick, visible, through authority and status"
+  },
+  "karakatva": {
+   "self": [
+    "vitality",
+    "confidence",
+    "soul",
+    "willpower"
+   ],
+   "health": [
+    "heart",
+    "eyes",
+    "bones",
+    "immunity"
+   ],
+   "father": [
+    "father",
+    "paternal line"
+   ],
+   "career": [
+    "government",
+    "administration",
+    "leadership",
+    "politics",
+    "medicine"
+   ],
+   "status": [
+    "fame",
+    "authority",
+    "honour from rulers"
+   ],
+   "money": [
+    "income through state or seniors"
+   ],
+   "spirituality": [
+    "dharma through duty",
+    "Surya worship"
+   ],
+   "mind": [],
+   "debt": [],
+   "business": [],
+   "love": [],
+   "marriage": [],
+   "children": [],
+   "education": [],
+   "family": [],
+   "siblings": [],
+   "mother": [],
+   "property": [],
+   "vehicles": [],
+   "travel_foreign": [],
+   "legal_enemies": [],
+   "friends_gains": [],
+   "speech": [],
+   "sudden_events": [],
+   "expenses_losses": []
+  },
+  "karma": {
+   "rewards": [
+    "honesty and integrity",
+    "taking responsibility",
+    "respecting father and seniors",
+    "punctuality",
+    "fair leadership"
+   ],
+   "provokes": [
+    "ego and arrogance",
+    "cheating the state or employer",
+    "disrespecting father",
+    "avoiding duty"
+   ]
+  },
+  "bhava_karaka": [
+   1,
+   9,
+   10
+  ],
+  "sthira_karaka": "father",
+  "src": {
+   "classification": "A: BPHS 3; PD 2",
+   "dignity": "A: BPHS 3",
+   "motion": "astronomical",
+   "multiplication": "A: BPHS 3, 27 (dig bala), PD 2 (maturity ages)",
+   "body": "A: BPHS 3; PD 2; B for disease list",
+   "karakatva": "A: BPHS 32-33; PD 2",
+   "karma": "C: popular / Lal Kitab-style teaching"
+  },
+  "remedies": {
+   "mantra": "ॐ ह्रां ह्रीं ह्रौं सः सूर्याय नमः",
+   "japa_bphs84": 7000,
+   "day": "Sunday / रविवार",
+   "daan": "wheat, jaggery, copper, red/saffron cloth / गेहूं, गुड़, तांबा, लाल वस्त्र",
+   "fast": "Sunday",
+   "gem": "Ruby / माणिक्य",
+   "behaviour": "respect and serve father and seniors; Surya arghya at sunrise / पिता व वरिष्ठों का सम्मान; सूर्य को अर्घ्य",
+   "lal_kitab": "flow a copper coin in running water / बहते पानी में तांबे का सिक्का प्रवाहित करें",
+   "samidh_bphs84": "Arka (aak)",
+   "dakshina_bphs84": "cow (or its value to a gaushala)",
+   "deity": "Surya",
+   "stotra": "Aditya Hridayam",
+   "src": "A: BPHS 84.19-25 (japa, samidh, dakshina); B: deity/stotra; C: Lal Kitab items"
+  }
+ },
+ "Moon": {
+  "identity": {
+   "hi": "चंद्र",
+   "sanskrit": [
+    "Chandra",
+    "Soma",
+    "Indu"
+   ],
+   "symbol": "☽"
+  },
+  "classification": {
+   "natural": "benefic when waxing, malefic when waning (krishna paksha)",
+   "guna": "sattva",
+   "element": "water (jala)",
+   "gender": "female",
+   "varna": "vaishya",
+   "dosha": "kapha and vata",
+   "cabinet": "queen",
+   "age_years": 70,
+   "governs": "mind (manas)"
+  },
+  "correspondences": {
+   "deity_bphs": "Varuna (water)",
+   "deity_worship": "Shiva, Parvati",
+   "direction": "North-west",
+   "colour": "white",
+   "metal": "silver",
+   "gem": "pearl",
+   "grain": "rice",
+   "taste": "salty",
+   "season": "varsha (rains)",
+   "abode": "watery places",
+   "day": "Monday",
+   "cloth": "new white"
+  },
+  "body": {
+   "dhatu": "blood (rakta)",
+   "parts": [
+    "mind",
+    "chest and lungs fluids",
+    "left eye (male)",
+    "breasts",
+    "stomach fluids"
+   ],
+   "sense": "taste",
+   "diseases": [
+    "colds and cough",
+    "water retention",
+    "anaemia",
+    "sleep and mood problems",
+    "anxiety",
+    "menstrual irregularity",
+    "lung congestion"
+   ]
+  },
+  "dignity": {
+   "exalt": [
+    "Taurus",
+    3
+   ],
+   "debil": [
+    "Scorpio",
+    3
+   ],
+   "moolatrikona": [
+    "Taurus",
+    4,
+    30
+   ],
+   "own": [
+    "Cancer"
+   ],
+   "friends": [
+    "Sun",
+    "Mercury"
+   ],
+   "neutral": [
+    "Mars",
+    "Jupiter",
+    "Venus",
+    "Saturn"
+   ],
+   "enemies": []
+  },
+  "motion": {
+   "mean_deg_per_day": 13.18,
+   "per_sign": "about 2.25 days",
+   "retrograde": "never",
+   "combust_orb": 12,
+   "note": "paksha (phase) changes its nature every fortnight"
+  },
+  "multiplication": {
+   "aspects": [
+    7
+   ],
+   "dig_bala_house": 4,
+   "strong_when": [
+    "night birth",
+    "waxing",
+    "near full"
+   ],
+   "maturity_age": 24,
+   "vimshottari_years": 10,
+   "nakshatras": [
+    "Rohini",
+    "Hasta",
+    "Shravana"
+   ],
+   "naisargika_virupa": 51.43,
+   "required_shadbala_rupa": 6.0,
+   "karaka_bhava_nashaya": "Moon in 4th is generally fine; most texts do not apply the rule strongly",
+   "conjunction_effect": "absorbs the nature of planets with it (mind takes their colour)",
+   "result_style": "fluctuating, emotional, through public and mother"
+  },
+  "karakatva": {
+   "mind": [
+    "mind",
+    "emotions",
+    "peace",
+    "sleep",
+    "memory"
+   ],
+   "mother": [
+    "mother",
+    "nurturing"
+   ],
+   "health": [
+    "body fluids",
+    "chest",
+    "stomach"
+   ],
+   "property": [
+    "home comfort"
+   ],
+   "status": [
+    "public popularity"
+   ],
+   "career": [
+    "public-facing work",
+    "hospitality",
+    "dairy, water, liquids"
+   ],
+   "travel_foreign": [
+    "short journeys over water"
+   ],
+   "self": [],
+   "money": [],
+   "debt": [],
+   "business": [],
+   "love": [],
+   "marriage": [],
+   "children": [],
+   "education": [],
+   "family": [],
+   "siblings": [],
+   "father": [],
+   "vehicles": [],
+   "legal_enemies": [],
+   "friends_gains": [],
+   "spirituality": [],
+   "speech": [],
+   "sudden_events": [],
+   "expenses_losses": []
+  },
+  "karma": {
+   "rewards": [
+    "caring for mother",
+    "emotional honesty",
+    "giving water and food",
+    "calm routines"
+   ],
+   "provokes": [
+    "neglecting mother",
+    "emotional manipulation",
+    "insulting elderly women"
+   ]
+  },
+  "bhava_karaka": [
+   4
+  ],
+  "sthira_karaka": "mother",
+  "src": {
+   "classification": "A: BPHS 3; PD 2",
+   "dignity": "A: BPHS 3",
+   "motion": "astronomical",
+   "multiplication": "A: BPHS 3, 27; PD 2",
+   "body": "A: BPHS 3; B for disease list",
+   "karakatva": "A: BPHS 32-33; PD 2",
+   "karma": "C: popular teaching"
+  },
+  "remedies": {
+   "mantra": "ॐ श्रां श्रीं श्रौं सः चन्द्रमसे नमः",
+   "japa_bphs84": 11000,
+   "day": "Monday / सोमवार",
+   "daan": "rice, milk, white cloth, silver / चावल, दूध, सफेद वस्त्र, चांदी",
+   "fast": "Monday",
+   "gem": "Pearl / मोती",
+   "behaviour": "serve and take blessings of mother / माता की सेवा, आशीर्वाद",
+   "lal_kitab": "keep a small piece of silver; drink water from a silver glass / चांदी पास रखें, चांदी के गिलास में पानी",
+   "samidh_bphs84": "Palasha",
+   "dakshina_bphs84": "conch",
+   "deity": "Shiva / Parvati",
+   "stotra": "Chandra kavach or Om Namah Shivaya",
+   "src": "A: BPHS 84.19-25 (japa, samidh, dakshina); B: deity/stotra; C: Lal Kitab items"
+  }
+ },
+ "Mars": {
+  "identity": {
+   "hi": "मंगल",
+   "sanskrit": [
+    "Mangala",
+    "Kuja",
+    "Bhauma",
+    "Angaraka"
+   ],
+   "symbol": "♂"
+  },
+  "classification": {
+   "natural": "malefic",
+   "guna": "tamas",
+   "element": "fire (agni)",
+   "gender": "male",
+   "varna": "kshatriya",
+   "dosha": "pitta",
+   "cabinet": "commander",
+   "age_years": 16,
+   "governs": "strength and courage"
+  },
+  "correspondences": {
+   "deity_bphs": "Skanda (Kartikeya)",
+   "deity_worship": "Hanuman, Kartikeya",
+   "direction": "South",
+   "colour": "blood-red",
+   "metal": "copper",
+   "gem": "red coral",
+   "grain": "red lentil (masoor)",
+   "taste": "bitter (tikta)",
+   "season": "grishma (summer)",
+   "abode": "place of fire",
+   "day": "Tuesday",
+   "cloth": "red"
+  },
+  "body": {
+   "dhatu": "marrow (majja)",
+   "parts": [
+    "blood",
+    "muscle energy",
+    "head injuries",
+    "genitals (with Venus)"
+   ],
+   "sense": "sight (with Sun)",
+   "diseases": [
+    "cuts and wounds",
+    "burns",
+    "fevers",
+    "inflammation",
+    "high blood pressure",
+    "accidents",
+    "surgery"
+   ]
+  },
+  "dignity": {
+   "exalt": [
+    "Capricorn",
+    28
+   ],
+   "debil": [
+    "Cancer",
+    28
+   ],
+   "moolatrikona": [
+    "Aries",
+    0,
+    12
+   ],
+   "own": [
+    "Aries",
+    "Scorpio"
+   ],
+   "friends": [
+    "Sun",
+    "Moon",
+    "Jupiter"
+   ],
+   "neutral": [
+    "Venus",
+    "Saturn"
+   ],
+   "enemies": [
+    "Mercury"
+   ]
+  },
+  "motion": {
+   "mean_deg_per_day": 0.524,
+   "per_sign": "about 45 days (months when retrograde)",
+   "retrograde": "about 2 to 2.5 months, every 26 months",
+   "combust_orb": 17
+  },
+  "multiplication": {
+   "aspects": [
+    4,
+    7,
+    8
+   ],
+   "dig_bala_house": 10,
+   "strong_when": [
+    "night birth",
+    "in 10th",
+    "in own or exalted sign"
+   ],
+   "maturity_age": 28,
+   "vimshottari_years": 7,
+   "nakshatras": [
+    "Mrigashira",
+    "Chitra",
+    "Dhanishta"
+   ],
+   "naisargika_virupa": 17.14,
+   "required_shadbala_rupa": 5.0,
+   "planetary_war": true,
+   "karaka_bhava_nashaya": "Mars in 3rd can harm sibling matters",
+   "conjunction_effect": "adds heat, speed and conflict to what it touches",
+   "result_style": "fast, forceful, sudden starts"
+  },
+  "karakatva": {
+   "siblings": [
+    "younger siblings"
+   ],
+   "property": [
+    "land",
+    "real estate"
+   ],
+   "legal_enemies": [
+    "courage against enemies",
+    "police, army, litigation"
+   ],
+   "career": [
+    "engineering",
+    "army, police",
+    "surgery",
+    "sports",
+    "real estate"
+   ],
+   "health": [
+    "blood",
+    "injuries"
+   ],
+   "debt": [
+    "debt repayment drive (Rin Mochan)"
+   ],
+   "self": [
+    "courage",
+    "energy",
+    "drive"
+   ],
+   "mind": [],
+   "money": [],
+   "business": [],
+   "status": [],
+   "love": [],
+   "marriage": [],
+   "children": [],
+   "education": [],
+   "family": [],
+   "mother": [],
+   "father": [],
+   "vehicles": [],
+   "travel_foreign": [],
+   "friends_gains": [],
+   "spirituality": [],
+   "speech": [],
+   "sudden_events": [],
+   "expenses_losses": []
+  },
+  "karma": {
+   "rewards": [
+    "disciplined courage",
+    "protecting the weak",
+    "exercise",
+    "helping brothers"
+   ],
+   "provokes": [
+    "anger and violence",
+    "fighting with siblings",
+    "reckless risk"
+   ]
+  },
+  "bhava_karaka": [
+   3,
+   6
+  ],
+  "sthira_karaka": "younger siblings, land",
+  "src": {
+   "classification": "A: BPHS 3; PD 2",
+   "dignity": "A: BPHS 3",
+   "motion": "astronomical",
+   "multiplication": "A: BPHS 3, 26-27; PD 2",
+   "body": "A/B",
+   "karakatva": "A: BPHS 32-33",
+   "karma": "C"
+  },
+  "remedies": {
+   "mantra": "ॐ क्रां क्रीं क्रौं सः भौमाय नमः",
+   "japa_bphs84": 10000,
+   "day": "Tuesday / मंगलवार",
+   "daan": "red lentils (masoor), jaggery, red cloth / मसूर दाल, गुड़, लाल वस्त्र",
+   "fast": "Tuesday",
+   "gem": "Red coral / मूंगा",
+   "behaviour": "good relations with brothers; control anger / भाइयों से अच्छे संबंध, क्रोध पर नियंत्रण",
+   "lal_kitab": "offer sweets (e.g. batashe) in running water / बहते पानी में बताशे प्रवाहित करें",
+   "samidh_bphs84": "Khadira (khair)",
+   "dakshina_bphs84": "bull (or support to a farmer)",
+   "deity": "Hanuman / Kartikeya",
+   "stotra": "Hanuman Chalisa; Rin Mochan Mangal Stotra for debt",
+   "src": "A: BPHS 84.19-25 (japa, samidh, dakshina); B: deity/stotra; C: Lal Kitab items"
+  }
+ },
+ "Mercury": {
+  "identity": {
+   "hi": "बुध",
+   "sanskrit": [
+    "Budha",
+    "Saumya"
+   ],
+   "symbol": "☿"
+  },
+  "classification": {
+   "natural": "benefic; malefic when joined with malefics",
+   "guna": "rajas",
+   "element": "earth (prithvi)",
+   "gender": "neuter",
+   "varna": "vaishya (mixed in some texts)",
+   "dosha": "all three (tridosha)",
+   "cabinet": "prince",
+   "age_years": 20,
+   "governs": "speech and intellect"
+  },
+  "correspondences": {
+   "deity_bphs": "Vishnu",
+   "deity_worship": "Vishnu, Ganesha",
+   "direction": "North",
+   "colour": "green",
+   "metal": "bell-metal / brass",
+   "gem": "emerald",
+   "grain": "green gram (moong)",
+   "taste": "mixed",
+   "season": "sharad (autumn)",
+   "abode": "playground / market",
+   "day": "Wednesday",
+   "cloth": "black-green"
+  },
+  "body": {
+   "dhatu": "skin (tvak)",
+   "parts": [
+    "nervous system",
+    "skin",
+    "speech organs",
+    "lungs (breath)",
+    "arms"
+   ],
+   "sense": "smell",
+   "diseases": [
+    "nervous complaints",
+    "skin trouble",
+    "speech problems",
+    "anxiety",
+    "allergies"
+   ]
+  },
+  "dignity": {
+   "exalt": [
+    "Virgo",
+    15
+   ],
+   "debil": [
+    "Pisces",
+    15
+   ],
+   "moolatrikona": [
+    "Virgo",
+    16,
+    20
+   ],
+   "own": [
+    "Gemini",
+    "Virgo"
+   ],
+   "friends": [
+    "Sun",
+    "Venus"
+   ],
+   "neutral": [
+    "Mars",
+    "Jupiter",
+    "Saturn"
+   ],
+   "enemies": [
+    "Moon"
+   ]
+  },
+  "motion": {
+   "mean_deg_per_day": 1.38,
+   "per_sign": "about 2 to 8 weeks",
+   "retrograde": "about 3 weeks, 3-4 times a year",
+   "combust_orb": 14,
+   "combust_orb_retro": 12
+  },
+  "multiplication": {
+   "aspects": [
+    7
+   ],
+   "dig_bala_house": 1,
+   "strong_when": [
+    "always (day or night)",
+    "in 1st",
+    "in own or exalted sign"
+   ],
+   "maturity_age": 32,
+   "vimshottari_years": 17,
+   "nakshatras": [
+    "Ashlesha",
+    "Jyeshtha",
+    "Revati"
+   ],
+   "naisargika_virupa": 25.7,
+   "required_shadbala_rupa": 7.0,
+   "planetary_war": true,
+   "karaka_bhava_nashaya": "not strongly applied",
+   "conjunction_effect": "takes the nature of its companions: good with benefics, harmful with malefics",
+   "result_style": "adaptive, through communication, trade and documents"
+  },
+  "karakatva": {
+   "speech": [
+    "speech",
+    "writing",
+    "communication"
+   ],
+   "education": [
+    "learning",
+    "mathematics",
+    "analysis"
+   ],
+   "business": [
+    "trade",
+    "accounts",
+    "commerce",
+    "negotiation"
+   ],
+   "career": [
+    "writing",
+    "teaching",
+    "IT",
+    "accounting",
+    "media"
+   ],
+   "health": [
+    "nerves",
+    "skin"
+   ],
+   "family": [
+    "maternal uncle",
+    "sisters, aunts, daughters (popular)"
+   ],
+   "money": [
+    "accounts and bookkeeping"
+   ],
+   "self": [],
+   "mind": [],
+   "debt": [],
+   "status": [],
+   "love": [],
+   "marriage": [],
+   "children": [],
+   "siblings": [],
+   "mother": [],
+   "father": [],
+   "property": [],
+   "vehicles": [],
+   "travel_foreign": [],
+   "legal_enemies": [],
+   "friends_gains": [],
+   "spirituality": [],
+   "sudden_events": [],
+   "expenses_losses": []
+  },
+  "karma": {
+   "rewards": [
+    "honest trade and speech",
+    "keeping accounts",
+    "learning",
+    "respect for sisters, aunts, daughters"
+   ],
+   "provokes": [
+    "lying",
+    "cheating in trade",
+    "gossip",
+    "misusing intellect"
+   ]
+  },
+  "bhava_karaka": [
+   4,
+   10
+  ],
+  "sthira_karaka": "maternal relatives",
+  "src": {
+   "classification": "A: BPHS 3; PD 2",
+   "dignity": "A: BPHS 3",
+   "motion": "astronomical",
+   "multiplication": "A: BPHS 3, 27; PD 2",
+   "body": "A/B",
+   "karakatva": "A: BPHS 32-33; PD 2",
+   "karma": "C"
+  },
+  "remedies": {
+   "mantra": "ॐ ब्रां ब्रीं ब्रौं सः बुधाय नमः",
+   "japa_bphs84": 9000,
+   "day": "Wednesday / बुधवार",
+   "daan": "green moong, green cloth / हरी मूंग, हरा वस्त्र",
+   "fast": "Wednesday",
+   "gem": "Emerald / पन्ना",
+   "behaviour": "respect sisters, daughters, aunts; keep speech clean / बहन, बेटी, बुआ का सम्मान; वाणी शुद्ध रखें",
+   "lal_kitab": "feed green grass/spinach to a cow / गाय को हरा चारा खिलाएं",
+   "samidh_bphs84": "Apamarga",
+   "dakshina_bphs84": "gold (small gold item)",
+   "deity": "Vishnu / Ganesha",
+   "stotra": "Vishnu Sahasranama",
+   "src": "A: BPHS 84.19-25 (japa, samidh, dakshina); B: deity/stotra; C: Lal Kitab items"
+  }
+ },
+ "Jupiter": {
+  "identity": {
+   "hi": "गुरु / बृहस्पति",
+   "sanskrit": [
+    "Guru",
+    "Brihaspati",
+    "Jeeva"
+   ],
+   "symbol": "♃"
+  },
+  "classification": {
+   "natural": "great benefic",
+   "guna": "sattva",
+   "element": "ether (akasha)",
+   "gender": "male",
+   "varna": "brahmin",
+   "dosha": "kapha",
+   "cabinet": "minister / guru",
+   "age_years": 30,
+   "governs": "wisdom and happiness"
+  },
+  "correspondences": {
+   "deity_bphs": "Indra",
+   "deity_worship": "Vishnu, Brihaspati, Dakshinamurthy",
+   "direction": "North-east",
+   "colour": "yellow",
+   "metal": "gold",
+   "gem": "yellow sapphire",
+   "grain": "chickpea (chana dal)",
+   "taste": "sweet",
+   "season": "hemanta (pre-winter)",
+   "abode": "treasury",
+   "day": "Thursday",
+   "cloth": "yellow"
+  },
+  "body": {
+   "dhatu": "fat (vasa/meda)",
+   "parts": [
+    "liver",
+    "fat",
+    "thighs",
+    "ears",
+    "arteries"
+   ],
+   "sense": "hearing",
+   "diseases": [
+    "liver trouble",
+    "obesity",
+    "diabetes (with Venus)",
+    "ear trouble",
+    "growths"
+   ]
+  },
+  "dignity": {
+   "exalt": [
+    "Cancer",
+    5
+   ],
+   "debil": [
+    "Capricorn",
+    5
+   ],
+   "moolatrikona": [
+    "Sagittarius",
+    0,
+    10
+   ],
+   "own": [
+    "Sagittarius",
+    "Pisces"
+   ],
+   "friends": [
+    "Sun",
+    "Moon",
+    "Mars"
+   ],
+   "neutral": [
+    "Saturn"
+   ],
+   "enemies": [
+    "Mercury",
+    "Venus"
+   ]
+  },
+  "motion": {
+   "mean_deg_per_day": 0.083,
+   "per_sign": "about 1 year",
+   "retrograde": "about 4 months every year",
+   "combust_orb": 11
+  },
+  "multiplication": {
+   "aspects": [
+    5,
+    7,
+    9
+   ],
+   "dig_bala_house": 1,
+   "strong_when": [
+    "day birth",
+    "in 1st",
+    "in own or exalted sign"
+   ],
+   "maturity_age": 16,
+   "vimshottari_years": 16,
+   "nakshatras": [
+    "Punarvasu",
+    "Vishakha",
+    "Purva Bhadrapada"
+   ],
+   "naisargika_virupa": 34.29,
+   "required_shadbala_rupa": 6.5,
+   "planetary_war": true,
+   "karaka_bhava_nashaya": "Jupiter in 5th can delay or reduce children (karaka in its own house)",
+   "conjunction_effect": "protects and expands what it touches; its aspect is the main shield in a chart",
+   "result_style": "expanding, gradual, through teachers, advice and ethics"
+  },
+  "karakatva": {
+   "children": [
+    "children (putra karaka)"
+   ],
+   "money": [
+    "wealth",
+    "treasury",
+    "banking"
+   ],
+   "education": [
+    "higher learning",
+    "scriptures"
+   ],
+   "spirituality": [
+    "guru",
+    "dharma",
+    "faith"
+   ],
+   "marriage": [
+    "husband (in a woman's chart)"
+   ],
+   "career": [
+    "teaching",
+    "law",
+    "finance",
+    "counselling",
+    "priesthood"
+   ],
+   "friends_gains": [
+    "gains (11th karaka)"
+   ],
+   "status": [
+    "respect as a wise person"
+   ],
+   "self": [],
+   "health": [],
+   "mind": [],
+   "debt": [],
+   "business": [],
+   "love": [],
+   "family": [],
+   "siblings": [],
+   "mother": [],
+   "father": [],
+   "property": [],
+   "vehicles": [],
+   "travel_foreign": [],
+   "legal_enemies": [],
+   "speech": [],
+   "sudden_events": [],
+   "expenses_losses": []
+  },
+  "karma": {
+   "rewards": [
+    "learning and teaching",
+    "respecting gurus and elders",
+    "ethics",
+    "charity",
+    "keeping promises"
+   ],
+   "provokes": [
+    "disrespecting teachers",
+    "hypocrisy",
+    "misusing trust",
+    "false advice"
+   ]
+  },
+  "bhava_karaka": [
+   2,
+   5,
+   9,
+   10,
+   11
+  ],
+  "sthira_karaka": "children, guru",
+  "src": {
+   "classification": "A: BPHS 3; PD 2",
+   "dignity": "A: BPHS 3",
+   "motion": "astronomical",
+   "multiplication": "A: BPHS 3, 26-27; PD 2",
+   "body": "A/B",
+   "karakatva": "A: BPHS 32-33; PD 2",
+   "karma": "C"
+  },
+  "remedies": {
+   "mantra": "ॐ ग्रां ग्रीं ग्रौं सः गुरवे नमः",
+   "japa_bphs84": 19000,
+   "day": "Thursday / गुरुवार",
+   "daan": "chana dal, turmeric, yellow cloth / चने की दाल, हल्दी, पीला वस्त्र",
+   "fast": "Thursday",
+   "gem": "Yellow sapphire / पुखराज",
+   "behaviour": "respect teachers, elders, priests / गुरु, बुजुर्गों का सम्मान",
+   "lal_kitab": "apply saffron/turmeric tilak / केसर या हल्दी का तिलक",
+   "samidh_bphs84": "Pippala (peepal)",
+   "dakshina_bphs84": "cloth (yellow)",
+   "deity": "Brihaspati / Vishnu / Dakshinamurti",
+   "stotra": "Guru stotra; Vishnu Sahasranama",
+   "src": "A: BPHS 84.19-25 (japa, samidh, dakshina); B: deity/stotra; C: Lal Kitab items"
+  }
+ },
+ "Venus": {
+  "identity": {
+   "hi": "शुक्र",
+   "sanskrit": [
+    "Shukra",
+    "Bhrigu",
+    "Kavi"
+   ],
+   "symbol": "♀"
+  },
+  "classification": {
+   "natural": "benefic",
+   "guna": "rajas",
+   "element": "water (jala)",
+   "gender": "female",
+   "varna": "brahmin",
+   "dosha": "kapha and vata",
+   "cabinet": "minister (guru of asuras)",
+   "age_years": 16,
+   "governs": "desire, love and comforts"
+  },
+  "correspondences": {
+   "deity_bphs": "Shachi / Indrani",
+   "deity_worship": "Lakshmi",
+   "direction": "South-east",
+   "colour": "white / variegated",
+   "metal": "silver",
+   "gem": "diamond",
+   "grain": "rice, white beans (popular)",
+   "taste": "sour",
+   "season": "vasanta (spring)",
+   "abode": "bedroom",
+   "day": "Friday",
+   "cloth": "fine white silk"
+  },
+  "body": {
+   "dhatu": "reproductive tissue (shukra)",
+   "parts": [
+    "reproductive system",
+    "kidneys",
+    "face and complexion",
+    "throat"
+   ],
+   "sense": "taste (with Moon)",
+   "diseases": [
+    "reproductive and urinary trouble",
+    "kidney trouble",
+    "diabetes (with Jupiter)",
+    "hormonal imbalance",
+    "skin lustre loss"
+   ]
+  },
+  "dignity": {
+   "exalt": [
+    "Pisces",
+    27
+   ],
+   "debil": [
+    "Virgo",
+    27
+   ],
+   "moolatrikona": [
+    "Libra",
+    0,
+    15
+   ],
+   "own": [
+    "Taurus",
+    "Libra"
+   ],
+   "friends": [
+    "Mercury",
+    "Saturn"
+   ],
+   "neutral": [
+    "Mars",
+    "Jupiter"
+   ],
+   "enemies": [
+    "Sun",
+    "Moon"
+   ]
+  },
+  "motion": {
+   "mean_deg_per_day": 1.2,
+   "per_sign": "about 4 weeks",
+   "retrograde": "about 6 weeks, every 19 months",
+   "combust_orb": 10,
+   "combust_orb_retro": 8
+  },
+  "multiplication": {
+   "aspects": [
+    7
+   ],
+   "dig_bala_house": 4,
+   "strong_when": [
+    "day birth",
+    "in 4th",
+    "in own or exalted sign"
+   ],
+   "maturity_age": 25,
+   "vimshottari_years": 20,
+   "nakshatras": [
+    "Bharani",
+    "Purva Phalguni",
+    "Purva Ashadha"
+   ],
+   "naisargika_virupa": 42.86,
+   "required_shadbala_rupa": 5.5,
+   "planetary_war": true,
+   "karaka_bhava_nashaya": "Venus in 7th can strain marriage matters",
+   "conjunction_effect": "adds charm, comfort and appetite; with malefics, indulgence",
+   "result_style": "pleasant, through relationships, beauty and comfort"
+  },
+  "karakatva": {
+   "love": [
+    "romance",
+    "attraction"
+   ],
+   "marriage": [
+    "wife (in a man's chart)",
+    "marital happiness"
+   ],
+   "vehicles": [
+    "vehicles",
+    "luxuries"
+   ],
+   "money": [
+    "comforts that wealth buys",
+    "jewellery"
+   ],
+   "career": [
+    "arts",
+    "fashion",
+    "textiles",
+    "beauty",
+    "hospitality",
+    "design"
+   ],
+   "health": [
+    "reproductive health",
+    "kidneys"
+   ],
+   "expenses_losses": [
+    "bed pleasures and spending (12th)"
+   ],
+   "self": [],
+   "mind": [],
+   "debt": [],
+   "business": [],
+   "status": [],
+   "children": [],
+   "education": [],
+   "family": [],
+   "siblings": [],
+   "mother": [],
+   "father": [],
+   "property": [],
+   "travel_foreign": [],
+   "legal_enemies": [],
+   "friends_gains": [],
+   "spirituality": [],
+   "speech": [],
+   "sudden_events": []
+  },
+  "karma": {
+   "rewards": [
+    "respecting spouse and women",
+    "cleanliness",
+    "art and beauty",
+    "balanced pleasure"
+   ],
+   "provokes": [
+    "infidelity",
+    "exploiting women",
+    "over-indulgence",
+    "uncleanliness"
+   ]
+  },
+  "bhava_karaka": [
+   7
+  ],
+  "sthira_karaka": "spouse",
+  "src": {
+   "classification": "A: BPHS 3; PD 2",
+   "dignity": "A: BPHS 3",
+   "motion": "astronomical",
+   "multiplication": "A: BPHS 3, 27; PD 2",
+   "body": "A/B",
+   "karakatva": "A: BPHS 32-33; PD 2",
+   "karma": "C"
+  },
+  "remedies": {
+   "mantra": "ॐ द्रां द्रीं द्रौं सः शुक्राय नमः",
+   "japa_bphs84": 16000,
+   "day": "Friday / शुक्रवार",
+   "daan": "curd, ghee, white sweets, white cloth, perfume / दही, घी, सफेद मिठाई, सफेद वस्त्र, इत्र",
+   "fast": "Friday",
+   "gem": "Diamond / हीरा (or white sapphire)",
+   "behaviour": "respect spouse and women; cleanliness / जीवनसाथी व स्त्रियों का सम्मान; स्वच्छता",
+   "lal_kitab": "feed a cow; donate jowar / गाय को भोजन, ज्वार दान",
+   "samidh_bphs84": "Udumbara (gular)",
+   "dakshina_bphs84": "horse (or its value in charity)",
+   "deity": "Lakshmi / Durga",
+   "stotra": "Sri Suktam",
+   "src": "A: BPHS 84.19-25 (japa, samidh, dakshina); B: deity/stotra; C: Lal Kitab items"
+  }
+ },
+ "Saturn": {
+  "identity": {
+   "hi": "शनि",
+   "sanskrit": [
+    "Shani",
+    "Manda",
+    "Sauri"
+   ],
+   "symbol": "♄"
+  },
+  "classification": {
+   "natural": "great malefic",
+   "guna": "tamas",
+   "element": "air (vayu)",
+   "gender": "neuter",
+   "varna": "shudra",
+   "dosha": "vata",
+   "cabinet": "servant",
+   "age_years": 100,
+   "governs": "sorrow and endurance"
+  },
+  "correspondences": {
+   "deity_bphs": "Brahma (Yama in some texts)",
+   "deity_worship": "Shani, Hanuman, Shiva",
+   "direction": "West",
+   "colour": "black / dark blue",
+   "metal": "iron",
+   "gem": "blue sapphire",
+   "grain": "sesame, black urad",
+   "taste": "astringent",
+   "season": "shishira (winter)",
+   "abode": "refuse places",
+   "day": "Saturday",
+   "cloth": "old, black"
+  },
+  "body": {
+   "dhatu": "sinews (snayu)",
+   "parts": [
+    "joints",
+    "legs and knees",
+    "teeth",
+    "nerves (vata)",
+    "bones (with Sun)"
+   ],
+   "sense": "touch",
+   "diseases": [
+    "chronic illness",
+    "arthritis and joint pain",
+    "nerve weakness",
+    "paralysis",
+    "dental trouble",
+    "fatigue and depression"
+   ]
+  },
+  "dignity": {
+   "exalt": [
+    "Libra",
+    20
+   ],
+   "debil": [
+    "Aries",
+    20
+   ],
+   "moolatrikona": [
+    "Aquarius",
+    0,
+    20
+   ],
+   "own": [
+    "Capricorn",
+    "Aquarius"
+   ],
+   "friends": [
+    "Mercury",
+    "Venus"
+   ],
+   "neutral": [
+    "Jupiter"
+   ],
+   "enemies": [
+    "Sun",
+    "Moon",
+    "Mars"
+   ]
+  },
+  "motion": {
+   "mean_deg_per_day": 0.033,
+   "per_sign": "about 2.5 years",
+   "retrograde": "about 4.5 months every year",
+   "combust_orb": 15
+  },
+  "multiplication": {
+   "aspects": [
+    3,
+    7,
+    10
+   ],
+   "dig_bala_house": 7,
+   "strong_when": [
+    "night birth",
+    "in 7th",
+    "in own or exalted sign"
+   ],
+   "maturity_age": 36,
+   "vimshottari_years": 19,
+   "nakshatras": [
+    "Pushya",
+    "Anuradha",
+    "Uttara Bhadrapada"
+   ],
+   "naisargika_virupa": 8.57,
+   "required_shadbala_rupa": 5.0,
+   "planetary_war": true,
+   "karaka_bhava_nashaya": "Saturn in 8th is an exception: it tends to give long life",
+   "conjunction_effect": "delays, restricts and makes durable what it touches",
+   "result_style": "slow, late, lasting; rewards persistence"
+  },
+  "karakatva": {
+   "career": [
+    "service",
+    "labour",
+    "manufacturing",
+    "mining",
+    "oil",
+    "agriculture",
+    "law and justice systems"
+   ],
+   "health": [
+    "chronic conditions",
+    "longevity (only as health care)"
+   ],
+   "debt": [
+    "long-term obligations"
+   ],
+   "property": [
+    "old property",
+    "land (with Mars)"
+   ],
+   "spirituality": [
+    "renunciation through hardship"
+   ],
+   "self": [
+    "discipline",
+    "patience",
+    "endurance"
+   ],
+   "legal_enemies": [
+    "servants, workers"
+   ],
+   "mind": [],
+   "money": [],
+   "business": [],
+   "status": [],
+   "love": [],
+   "marriage": [],
+   "children": [],
+   "education": [],
+   "family": [],
+   "siblings": [],
+   "mother": [],
+   "father": [],
+   "vehicles": [],
+   "travel_foreign": [],
+   "friends_gains": [],
+   "speech": [],
+   "sudden_events": [],
+   "expenses_losses": []
+  },
+  "karma": {
+   "rewards": [
+    "hard work",
+    "honesty",
+    "serving workers, the poor and elderly",
+    "patience",
+    "punctuality"
+   ],
+   "provokes": [
+    "exploiting workers",
+    "laziness",
+    "cheating",
+    "alcohol",
+    "cruelty to the weak"
+   ]
+  },
+  "bhava_karaka": [
+   6,
+   8,
+   12
+  ],
+  "sthira_karaka": "longevity, servants",
+  "src": {
+   "classification": "A: BPHS 3; PD 2",
+   "dignity": "A: BPHS 3",
+   "motion": "astronomical",
+   "multiplication": "A: BPHS 3, 26-27; PD 2",
+   "body": "A/B",
+   "karakatva": "A: BPHS 32-33; PD 2",
+   "karma": "C"
+  },
+  "remedies": {
+   "mantra": "ॐ प्रां प्रीं प्रौं सः शनैश्चराय नमः",
+   "japa_bphs84": 23000,
+   "day": "Saturday / शनिवार",
+   "daan": "black sesame, mustard oil, black urad, iron, black cloth / काले तिल, सरसों तेल, उड़द, लोहा, काला वस्त्र",
+   "fast": "Saturday",
+   "gem": "Blue sapphire / नीलम",
+   "behaviour": "help workers and the needy; honesty; no alcohol / मजदूरों व जरूरतमंदों की मदद; ईमानदारी; शराब से दूर",
+   "lal_kitab": "feed crows; offer mustard oil / कौओं को भोजन, सरसों तेल दान",
+   "samidh_bphs84": "Shami",
+   "dakshina_bphs84": "black cow (or its value)",
+   "deity": "Shani / Hanuman / Shiva",
+   "stotra": "Dasharatha Shani Stotra; Hanuman Chalisa",
+   "src": "A: BPHS 84.19-25 (japa, samidh, dakshina); B: deity/stotra; C: Lal Kitab items"
+  }
+ },
+ "Rahu": {
+  "identity": {
+   "hi": "राहु",
+   "sanskrit": [
+    "Rahu",
+    "Svarbhanu"
+   ],
+   "symbol": "☊"
+  },
+  "classification": {
+   "natural": "malefic",
+   "guna": "tamas",
+   "element": "air (vayu)",
+   "gender": "female (some texts)",
+   "varna": "outcaste (mleccha)",
+   "dosha": "vata",
+   "cabinet": "army",
+   "age_years": 100,
+   "governs": "obsession, illusion and the foreign"
+  },
+  "correspondences": {
+   "deity_bphs": "Sarpa (serpent) in some texts",
+   "deity_worship": "Durga, Bhairava",
+   "direction": "South-west",
+   "colour": "smoky / dark blue",
+   "metal": "lead",
+   "gem": "hessonite (gomed)",
+   "grain": "black urad, mustard",
+   "taste": "sour-pungent (popular)",
+   "season": "-",
+   "abode": "anthills, snake holes",
+   "day": "Saturday",
+   "cloth": "multi-coloured / blue-black"
+  },
+  "body": {
+   "dhatu": "-",
+   "parts": [
+    "no fixed body; acts through its sign lord"
+   ],
+   "sense": "-",
+   "diseases": [
+    "poisoning",
+    "undiagnosed or confusing illness",
+    "phobias",
+    "addictions",
+    "infections",
+    "skin eruptions"
+   ]
+  },
+  "dignity": {
+   "exalt": [
+    "Taurus",
+    null
+   ],
+   "debil": [
+    "Scorpio",
+    null
+   ],
+   "moolatrikona": null,
+   "own": [
+    "Aquarius (co-lord, some schools)"
+   ],
+   "friends": [
+    "Venus",
+    "Saturn",
+    "Mercury"
+   ],
+   "neutral": [
+    "Jupiter"
+   ],
+   "enemies": [
+    "Sun",
+    "Moon",
+    "Mars"
+   ],
+   "variants": "exaltation Gemini / debilitation Sagittarius in some schools; friendships are popular, not BPHS"
+  },
+  "motion": {
+   "mean_deg_per_day": -0.053,
+   "per_sign": "about 18 months",
+   "retrograde": "always (mean node)",
+   "combust_orb": null,
+   "note": "true node wobbles; engine uses mean node unless asked"
+  },
+  "multiplication": {
+   "aspects": [
+    5,
+    7,
+    9
+   ],
+   "aspects_note": "school-dependent; THIS ENGINE uses the 7th only (conservative Parashari); 5/9 kept as a listed variant",
+   "dig_bala_house": 10,
+   "strong_when": [
+    "in 3rd, 6th, 10th, 11th",
+    "with its dispositor strong"
+   ],
+   "maturity_age": 42,
+   "vimshottari_years": 18,
+   "nakshatras": [
+    "Ardra",
+    "Swati",
+    "Shatabhisha"
+   ],
+   "naisargika_virupa": null,
+   "required_shadbala_rupa": null,
+   "conjunction_effect": "amplifies and distorts the planet it joins; eclipses Sun or Moon",
+   "result_style": "sudden, unconventional, exaggerated; gives the results of its sign lord (BPHS 34.16)"
+  },
+  "karakatva": {
+   "travel_foreign": [
+    "foreign lands",
+    "foreigners",
+    "migration"
+   ],
+   "career": [
+    "technology",
+    "media",
+    "aviation",
+    "research",
+    "politics"
+   ],
+   "money": [
+    "sudden gains",
+    "speculation"
+   ],
+   "sudden_events": [
+    "sudden events",
+    "scandal"
+   ],
+   "family": [
+    "maternal grandfather (popular)"
+   ],
+   "mind": [
+    "obsession",
+    "anxiety"
+   ],
+   "self": [],
+   "health": [],
+   "debt": [],
+   "business": [],
+   "status": [],
+   "love": [],
+   "marriage": [],
+   "children": [],
+   "education": [],
+   "siblings": [],
+   "mother": [],
+   "father": [],
+   "property": [],
+   "vehicles": [],
+   "legal_enemies": [],
+   "friends_gains": [],
+   "spirituality": [],
+   "speech": [],
+   "expenses_losses": []
+  },
+  "karma": {
+   "rewards": [
+    "ethical research and innovation",
+    "helping outcasts",
+    "honest ambition"
+   ],
+   "provokes": [
+    "deceit",
+    "shortcuts",
+    "intoxicants",
+    "betrayal"
+   ]
+  },
+  "bhava_karaka": [],
+  "sthira_karaka": "-",
+  "src": {
+   "classification": "A/B: BPHS 3 (limited); B",
+   "dignity": "B (schools differ)",
+   "motion": "astronomical",
+   "multiplication": "A: BPHS 34.16-17 (results via dispositor); B for aspects",
+   "body": "B",
+   "karakatva": "B",
+   "karma": "C"
+  },
+  "remedies": {
+   "mantra": "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः",
+   "japa_bphs84": 18000,
+   "day": "Saturday / शनिवार",
+   "daan": "black/blue cloth, coconut, mustard, blanket / नीला-काला वस्त्र, नारियल, सरसों, कंबल",
+   "fast": "Saturday",
+   "gem": "Hessonite / गोमेद",
+   "behaviour": "avoid deceit, intoxicants and shortcuts / छल, नशा, शॉर्टकट से बचें",
+   "lal_kitab": "flow a little barley in running water (no coal or other polluting items) / बहते पानी में थोड़े जौ प्रवाहित करें",
+   "samidh_bphs84": "Durva",
+   "dakshina_bphs84": "iron",
+   "deity": "Durga / Bhairava",
+   "stotra": "Durga Saptashati (Argala/Kavach) or Rahu stotra",
+   "src": "A: BPHS 84.19-25 (japa, samidh, dakshina); B: deity/stotra; C: Lal Kitab items"
+  }
+ },
+ "Ketu": {
+  "identity": {
+   "hi": "केतु",
+   "sanskrit": [
+    "Ketu",
+    "Shikhi"
+   ],
+   "symbol": "☋"
+  },
+  "classification": {
+   "natural": "malefic",
+   "guna": "tamas",
+   "element": "fire (agni)",
+   "gender": "neuter",
+   "varna": "mixed / outcaste",
+   "dosha": "pitta",
+   "cabinet": "army",
+   "age_years": 100,
+   "governs": "detachment, liberation and past karma"
+  },
+  "correspondences": {
+   "deity_bphs": "Brahma / Chitragupta (texts differ)",
+   "deity_worship": "Ganesha",
+   "direction": "-",
+   "colour": "multi-coloured / smoky",
+   "metal": "-",
+   "gem": "cat's eye (lehsunia)",
+   "grain": "sesame",
+   "taste": "-",
+   "season": "-",
+   "abode": "corners, ruins",
+   "day": "Tuesday or Saturday",
+   "cloth": "patched / variegated"
+  },
+  "body": {
+   "dhatu": "-",
+   "parts": [
+    "no fixed body; acts through its sign lord"
+   ],
+   "sense": "-",
+   "diseases": [
+    "mysterious or viral illness",
+    "wounds",
+    "nervous complaints",
+    "accidents",
+    "parasites"
+   ]
+  },
+  "dignity": {
+   "exalt": [
+    "Scorpio",
+    null
+   ],
+   "debil": [
+    "Taurus",
+    null
+   ],
+   "moolatrikona": null,
+   "own": [
+    "Scorpio (co-lord, some schools)"
+   ],
+   "friends": [
+    "Mars",
+    "Venus",
+    "Saturn"
+   ],
+   "neutral": [
+    "Mercury",
+    "Jupiter"
+   ],
+   "enemies": [
+    "Sun",
+    "Moon"
+   ],
+   "variants": "exaltation Sagittarius in some schools"
+  },
+  "motion": {
+   "mean_deg_per_day": -0.053,
+   "per_sign": "about 18 months",
+   "retrograde": "always (mean node)",
+   "combust_orb": null
+  },
+  "multiplication": {
+   "aspects": [
+    5,
+    7,
+    9
+   ],
+   "aspects_note": "school-dependent; THIS ENGINE uses the 7th only; 5/9 kept as a listed variant",
+   "dig_bala_house": null,
+   "strong_when": [
+    "in 3rd, 6th, 11th, 12th"
+   ],
+   "maturity_age": 48,
+   "vimshottari_years": 7,
+   "nakshatras": [
+    "Ashwini",
+    "Magha",
+    "Mula"
+   ],
+   "naisargika_virupa": null,
+   "required_shadbala_rupa": null,
+   "conjunction_effect": "cuts off, detaches or spiritualises what it joins",
+   "result_style": "sudden cuts, separations, insight; gives the results of its sign lord"
+  },
+  "karakatva": {
+   "spirituality": [
+    "moksha",
+    "detachment",
+    "intuition"
+   ],
+   "sudden_events": [
+    "sudden losses or cuts"
+   ],
+   "health": [
+    "mysterious illness",
+    "surgery (with Mars)"
+   ],
+   "career": [
+    "research",
+    "occult",
+    "healing"
+   ],
+   "family": [
+    "paternal grandfather (popular)"
+   ],
+   "expenses_losses": [
+    "loss through neglect"
+   ],
+   "self": [],
+   "mind": [],
+   "money": [],
+   "debt": [],
+   "business": [],
+   "status": [],
+   "love": [],
+   "marriage": [],
+   "children": [],
+   "education": [],
+   "siblings": [],
+   "mother": [],
+   "father": [],
+   "property": [],
+   "vehicles": [],
+   "travel_foreign": [],
+   "legal_enemies": [],
+   "friends_gains": [],
+   "speech": []
+  },
+  "karma": {
+   "rewards": [
+    "spiritual practice",
+    "detachment",
+    "caring for dogs",
+    "honouring ancestors"
+   ],
+   "provokes": [
+    "neglecting spiritual duties or ancestors",
+    "cruelty to animals"
+   ]
+  },
+  "bhava_karaka": [
+   12
+  ],
+  "sthira_karaka": "-",
+  "src": {
+   "classification": "A/B",
+   "dignity": "B (schools differ)",
+   "motion": "astronomical",
+   "multiplication": "A: BPHS 34.16; B",
+   "body": "B",
+   "karakatva": "B",
+   "karma": "C"
+  },
+  "remedies": {
+   "mantra": "ॐ स्रां स्रीं स्रौं सः केतवे नमः",
+   "japa_bphs84": 17000,
+   "day": "Tuesday/Saturday",
+   "daan": "multi-coloured blanket, sesame / कई रंगों का कंबल, तिल",
+   "fast": "Tuesday",
+   "gem": "Cat's eye / लहसुनिया",
+   "behaviour": "spiritual practice; care for dogs / साधना; कुत्तों की देखभाल",
+   "lal_kitab": "feed a dog / कुत्ते को रोटी खिलाएं",
+   "samidh_bphs84": "Kusha",
+   "dakshina_bphs84": "goat (or its value to an animal shelter)",
+   "deity": "Ganesha",
+   "stotra": "Ganesh Atharvashirsha",
+   "src": "A: BPHS 84.19-25 (japa, samidh, dakshina); B: deity/stotra; C: Lal Kitab items"
+  }
+ }
+}

@@ -99,6 +99,17 @@ def functional_nature(planet, lagna_sign_name, houses):
     ref = f"BPHS {t['verses']}"
     roles = [r for r in ("YK", "A", "M", "N", "X") if planet in t[r]]
     killer = planet in t["K"]
+    hs = set(houses)
+    if hs & {4, 7, 10} and hs & {5, 9}:          # BPHS 34.13: owner of a kendra and a kona = yogakaraka
+        F, why = W.FUNCTIONAL["yogakaraka"]
+        return {"F": F, "role": "yogakaraka", "source": f"BPHS 34.13 ({ref})", "why": why,
+                "maraka": killer, "text_note": t["notes"]}
+    if roles and roles[0] == "YK" and len(t["YK"]) > 1:
+        # the table names a PAIR that gives raja yoga together (e.g. Moon+Mercury for Libra):
+        # each is auspicious, not a yogakaraka on its own
+        F, why = W.FUNCTIONAL["auspicious"]
+        return {"F": F, "role": "auspicious", "source": ref, "why": why + "; raja yoga when combined with " +
+                "/".join(x for x in t["YK"] if x != planet), "maraka": killer, "text_note": t["notes"]}
     if roles:
         r = roles[0]
         key = {"YK": "yogakaraka", "A": "auspicious", "M": "malefic",
