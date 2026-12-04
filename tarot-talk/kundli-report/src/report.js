@@ -338,6 +338,26 @@ function buildReport(input) {
     sec("remedies", "all", "Simple remedies", "सरल उपाय", "B", basisTxt, bl);
   }
 
+  // ---------- 7b. your questions: per-problem readings from the Python life-area model ----------
+  // The skill CLI computes these (astro-engine/engine/problem_reading.py) and passes them in as input.problems.
+  // The web page has no Python, so it shows this part only when the readings are supplied.
+  if (input.problems && input.problems.areas && input.problems.areas.length && (inp.scope === "complete" || inp.scope === "life")) {
+    const Q = input.problems, bl = [];
+    if (depth < 4) bl.push(lock("time and place of birth", "readings for the questions you asked"));
+    else {
+      for (const a of Q.areas) {
+        bl.push({ t: "tones", items: [{ label: a.title, tone: a.tone, line: a.now, tip: a.helps[0] || "" }] });
+        bl.push({ t: "list", items: a.causes.map(x => "Why: " + x) });
+        bl.push({ t: "list", items: a.helps.slice(1).concat(a.practice).map(x => "What helps: " + x) });
+        if (a.care) bl.push({ t: "note", kind: "info", x: a.care.charAt(0).toUpperCase() + a.care.slice(1) + "." });
+      }
+      const avoid = [...new Set(Q.areas.flatMap(a => a.avoid))];
+      if (avoid.length) { bl.push({ t: "p", x: "Gems to stay away from (they would feed a pressure planet in your chart):" }); bl.push({ t: "list", items: avoid }); }
+      if (Q.routine && Q.routine.length) { bl.push({ t: "p", x: "One daily routine for all your questions together (keep it small and steady):" }); bl.push({ t: "list", items: Q.routine }); }
+      bl.push({ t: "note", kind: "info", x: Q.note + " No gemstone is suggested in a report." });
+    }
+    sec("questions", "life", "Your questions", "आपके सवाल", "B", basisTxt, bl);
+  }
   // ---------- 8. snapshot (built last, shown first) ----------
   if ((inp.scope === "complete" || inp.scope === "overall") && depth >= 2) {
     const g = [];

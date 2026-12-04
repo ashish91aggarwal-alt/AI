@@ -32,6 +32,14 @@ Ask only if it comes up naturally, or use what the person already said. Never pr
 | `--debt` | yes, no | Adds debt lines to money and a 6th-house debt reading |
 | `--focus` | love, work, money, health, family, growth | That area is shown first everywhere |
 
+### The person's questions (optional, the most useful part for a paid reading)
+
+If the person names problems ("money is not staying", "shaadi mein deri", "sehat"), pass them as `--problems "money, marriage, health"` with `--gender male|female` if known. Simple words in English or Hinglish work (money, savings, debt, kharcha, job, business, izzat, love, shaadi, married life, children, health, stress, family, property, padhai, abroad, court ...).
+
+Each problem gets its own reading from the life-area model in `scripts/astro-engine` (34 areas, each with its own houses, signifying planets and divisional chart): a tone, the period now, why (the two planets pressing on it and the one helping), what helps (the practical step first, then one mantra, one conduct rule, one small offering, one stotra), and one combined daily routine when there are several problems. Gems are never suggested; the part lists only the gems to stay away from.
+
+Needs date, time and place, and Python with `pyswisseph` (`pip install pyswisseph`). Without them the part is left out and the rest of the report is unchanged. The web page does not make this part (no Python there); make it here.
+
 ## 2. Pick the scope (the hierarchy)
 
 The four the web page offers:
@@ -62,13 +70,14 @@ node scripts/make_report.js --name "Full Name" --date 1995-02-14 --time 10:20 --
 - The default deliverable is a PDF. The file type follows `--out` (`.pdf`, `.html`) or `--format pdf|html|text|json`.
 - If Playwright is missing the command leaves the HTML report and says so. Send that, or install with `pip install playwright && playwright install chromium`.
 - Leave out `--time` or `--place` when not known.
+- `--problems "money, health"` adds "Your questions" right after the snapshot (scopes `complete` and `life`). `--gender` sharpens marriage readings.
 - Place not found: pass `--lat 28.79 --lon 76.14 --tz Asia/Kolkata` (or `--tz 5.5`).
 - `--format text` gives a chat or WhatsApp version.
 - `--year 2027 --month 3` choose the period for the year and month parts. `--today YYYY-MM-DD` fixes "now" for a repeatable run.
 
 ## 4. Deliver
 
-1. Send the PDF. Give a short summary in chat: depth, strongest support planet, planet that needs care, current mahadasha, and the one remedy.
+1. Send the PDF. Give a short summary in chat: depth, strongest support planet, planet that needs care, current mahadasha, and the one remedy. If there were questions, add one line per question: its tone and the first thing to do.
 2. If the report shows a "Please check" note (planet on a sign edge, lagna near a boundary, Moon changed sign that day), tell the person plainly and ask them to confirm the birth time.
 3. For a consultation, follow the report order: snapshot, where you are now, life areas, remedies. Open the chart chapters only when asked.
 
@@ -77,6 +86,7 @@ node scripts/make_report.js --name "Full Name" --date 1995-02-14 --time 10:20 --
 - Never change numbers, dates, signs or tones by hand. If something looks wrong, rerun or report the bug.
 - Never add a prediction the engine did not write. No death, illness, accident, divorce or "you will" lines. Say "tradition reads this as" or "maana jaata hai".
 - No fear, no secrecy, no guaranteed results. No medical, legal or investment advice.
+- Health, mind, children, parents and safety questions keep their care line as printed (doctor or counsellor first, no disease, death or accident predictions).
 - No gemstone, costly puja or yantra from a report. Remedies are the free ones the engine prints.
 - The owner's tests found that astrological timing does not beat chance on public birth data. The report is traditional guidance for reflection, and it says so. Do not present it as a tested forecast.
 - A client's birth details are private. Never put them in the public repo, in project docs, or in memory. Delete the working copy when the person asks.

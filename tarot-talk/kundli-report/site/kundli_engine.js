@@ -153,9 +153,9 @@ const DEPTH_INFO = [null,
 const SCOPES = {complete:"Full report",month:"One month",year:"One year",transition:"Year change",general:"Basics",overall:"My chart",life:"Life areas",periods:"Major periods"};
 const TIER_LABEL = {calc:"Calculated",A:"Classical text",B:"Established practice",C:"Popular belief"};
 // --- reading order: what matters to the reader comes first ---
-const PLAN = {snapshot:[10,"a"],nowperiod:[20,"b"],closing:[21,"b"],month:[22,"b"],year:[24,"b"],year2:[25,"b"],life:[30,"c"],remedies:[40,"d"],signature:[50,"e"],identity:[51,"e"],numbers:[52,"e"],basics:[54,"e"],
+const PLAN = {snapshot:[10,"a"],questions:[15,"q"],nowperiod:[20,"b"],closing:[21,"b"],month:[22,"b"],year:[24,"b"],year2:[25,"b"],life:[30,"c"],remedies:[40,"d"],signature:[50,"e"],identity:[51,"e"],numbers:[52,"e"],basics:[54,"e"],
  chart:[61,"f"],placements:[62,"f"],strength:[63,"f"],yogas:[64,"f"],elements:[65,"f"],panchang:[66,"f"],dasha:[70,"g"],sadesati:[72,"g"],about:[90,"h"]};
-const CHAPTERS = {a:["Your snapshot","सार"],b:["Where you are now","अभी का समय"],c:["Your life areas","जीवन के क्षेत्र"],d:["What to do","उपाय"],e:["Who you are","आपकी पहचान"],
+const CHAPTERS = {a:["Your snapshot","सार"],q:["Your questions","आपके सवाल"],b:["Where you are now","अभी का समय"],c:["Your life areas","जीवन के क्षेत्र"],d:["What to do","उपाय"],e:["Who you are","आपकी पहचान"],
  f:["Your chart in detail","कुंडली विवरण"],g:["Your life timeline","दशा और साढ़े साती"],h:["About this report","रिपोर्ट के बारे में"]};
 // --- areas of life for month and year readings. Wording changes with what the person told us about themselves ---
 const AREA_DEF = [
@@ -723,6 +723,26 @@ function buildReport(input) {
     sec("remedies", "all", "Simple remedies", "सरल उपाय", "B", basisTxt, bl);
   }
 
+  // ---------- 7b. your questions: per-problem readings from the Python life-area model ----------
+  // The skill CLI computes these (astro-engine/engine/problem_reading.py) and passes them in as input.problems.
+  // The web page has no Python, so it shows this part only when the readings are supplied.
+  if (input.problems && input.problems.areas && input.problems.areas.length && (inp.scope === "complete" || inp.scope === "life")) {
+    const Q = input.problems, bl = [];
+    if (depth < 4) bl.push(lock("time and place of birth", "readings for the questions you asked"));
+    else {
+      for (const a of Q.areas) {
+        bl.push({ t: "tones", items: [{ label: a.title, tone: a.tone, line: a.now, tip: a.helps[0] || "" }] });
+        bl.push({ t: "list", items: a.causes.map(x => "Why: " + x) });
+        bl.push({ t: "list", items: a.helps.slice(1).concat(a.practice).map(x => "What helps: " + x) });
+        if (a.care) bl.push({ t: "note", kind: "info", x: a.care.charAt(0).toUpperCase() + a.care.slice(1) + "." });
+      }
+      const avoid = [...new Set(Q.areas.flatMap(a => a.avoid))];
+      if (avoid.length) { bl.push({ t: "p", x: "Gems to stay away from (they would feed a pressure planet in your chart):" }); bl.push({ t: "list", items: avoid }); }
+      if (Q.routine && Q.routine.length) { bl.push({ t: "p", x: "One daily routine for all your questions together (keep it small and steady):" }); bl.push({ t: "list", items: Q.routine }); }
+      bl.push({ t: "note", kind: "info", x: Q.note + " No gemstone is suggested in a report." });
+    }
+    sec("questions", "life", "Your questions", "आपके सवाल", "B", basisTxt, bl);
+  }
   // ---------- 8. snapshot (built last, shown first) ----------
   if ((inp.scope === "complete" || inp.scope === "overall") && depth >= 2) {
     const g = [];
