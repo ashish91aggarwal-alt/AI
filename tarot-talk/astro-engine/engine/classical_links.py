@@ -60,27 +60,23 @@ def patterns(ctx) -> list:
 
     # dhana yogas: wealth-house lords joined
     wealth = {1, 2, 5, 9, 11}
-    seen = set()
+    pairs = {}
     for h1 in sorted(wealth):
         for h2 in sorted(wealth):
             p, q = L[h1], L[h2]
-            if h1 >= h2 or p == q or (p, q) in seen or (q, p) in seen:
+            if h1 >= h2 or p == q:
                 continue
             r = relation(p, q, so)
-            if not r:
-                continue
-            seen.add((p, q))
-            spoil = [m for m in (p, q) if (_owned(m, asc) & DUSTHANA) and 1 not in _owned(m, asc)]
-            hurt = [m for m in (p, q) if P[m].get("dignity") == "debilitated" or "combust" in P[m].get("strength_notes", [])]
-            w = W["dhana"] * W["relation"][r] * S([p, q]) * (0.5 if spoil else 1.0) * (0.5 if hurt else 1.0)
-            why = f"{_ord(h1)} lord {p} and {_ord(h2)} lord {q} by {r.replace('_', ' ')}"
-            if spoil:
-                why += f"; weakened, {', '.join(spoil)} also owns 6/8/12"
-            if hurt:
-                why += f"; weakened, {' and '.join(hurt)} {'is' if len(hurt) == 1 else 'are'} debilitated or combust"
-            out.append(dict(name="Dhana yoga", kind=1, members=[p, q], houses=[2, 11], weight=round(w, 3), why=why,
-                            areas=["money_income", "savings_retention", "business", "debt_loans"],
-                            src="BPHS 41"))
+            if r:
+                key = tuple(sorted((p, q)))
+                pairs.setdefault(key, {"r": r, "roles": set()})["roles"] |= {(p, h1), (q, h2)}
+    for (p, q), v in pairs.items():
+        # strength (shadbala, already reduced for combustion and debilitation) sets how much it delivers
+        w = W["dhana"] * W["relation"][v["r"]] * S([p, q])
+        roles = ", ".join(f"{_ord(h)} lord {m}" for m, h in sorted(v["roles"], key=lambda x: x[1]))
+        out.append(dict(name="Dhana yoga", kind=1, members=[p, q], houses=[2, 11], weight=round(w, 3),
+                        why=f"{roles} joined by {v['r'].replace('_', ' ')}; delivers in proportion to their strength",
+                        areas=["money_income", "savings_retention", "business", "debt_loans"], src="BPHS 41"))
 
     # parivartana (sign exchange)
     for i, p in enumerate(SEVEN):
@@ -99,24 +95,40 @@ def patterns(ctx) -> list:
                                 src="Phaladeepika 6.32-34"))
 
     # viparita, with the spoiling condition
-    good_lords = {L[1]} | {L[h] for h in (5, 9) if not (_owned(L[h], asc) & DUSTHANA)}
+    dus_lords = {L[h] for h in DUSTHANA}
     for dh, nm in ((6, "Harsha"), (8, "Sarala"), (12, "Vimala")):
         l = L[dh]
-        if P[l]["house"] not in DUSTHANA or 1 in _owned(l, asc):
+        h_in = P[l]["house"]
+        if h_in not in DUSTHANA:
             continue
-        spoilers = [g for g in good_lords if g != l and so[g] == so[l]]
-        if spoilers:
+        if 1 in _owned(l, asc):
+            out.append(dict(name=f"{nm} (mixed)", kind=0, members=[l], houses=[dh, h_in], weight=0.0,
+                            why=f"{_ord(dh)} lord {l} in house {h_in}, but {l} is also the lagna lord: read as mixed, no bonus",
+                            src="engine policy (conservative)"))
             continue
-        out.append(dict(name=f"{nm} (viparita)", kind=1, members=[l], houses=[dh, P[l]["house"]],
+        if h_in == dh:
+            continue                          # own-house dusthana: not the strict viparita raja yoga
+        joined = [g for g in SEVEN if g != l and so[g] == so[l] and g not in dus_lords]
+        if joined:
+            continue                          # association with a non-dusthana lord spoils it
+        out.append(dict(name=f"Viparita raja yoga ({nm})", kind=1, members=[l], houses=[dh, h_in],
                         weight=round(W["viparita"] * min(1.2, P[l]["S"]), 3),
-                        why=f"{_ord(dh)} lord {l} in house {P[l]['house']}, not joined with lagna or trikona lords",
+                        why=f"{_ord(dh)} lord {l} in the {_ord(h_in)}, another dusthana, joined by no other lord",
+                        areas=["debt_loans", "enemies_competition", "legal_disputes", "status_reputation", "general"],
                         src="Uttara Kalamrita 4; BPHS 36"))
+
+    # raja yogas already found by the main analysis (kendra-kona and 5th-9th lords), not cancelled
+    for y in ctx.get("r", {}).get("yogas", []):
+        if y["yoga"].startswith("Raja yoga") and not y.get("cancelled_because"):
+            out.append(dict(name=y["yoga"], kind=1, members=y["members"], houses=[10, 1, 9],
+                            weight=round(0.3 * min(1.0, abs(y["effective_weight"])), 3), why=y["why"],
+                            areas=["career_job", "status_reputation", "government_authority", "business", "general", "luck_fortune"],
+                            src=y["source"]))
 
     # badhaka
     bh = 11 if asc in MOVABLE else (9 if asc in FIXED else 7)
     bl = L[bh]
-    out.append(dict(name="Badhaka lord", kind=-1, members=[bl], houses=[bh],
-                    weight=W["badhaka"], why=f"{bl} rules the {_ord(bh)}, the obstruction (badhaka) house for this lagna",
+    out.append(dict(name="Badhaka lord", kind=-1, members=[bl], houses=[bh], weight=W["badhaka"], scored_by="drivers", why=f"{bl} rules the {_ord(bh)}, the obstruction (badhaka) house for this lagna",
                     src="Prashna Marga 15 (tradition)"))
     return out
 
@@ -129,15 +141,15 @@ def pattern_effect(pats, d, active, key=None):
     for p in pats:
         if p.get("areas") and key not in p["areas"]:
             continue
+        if p.get("scored_by") or not p["weight"]:
+            continue
         ov = max((hw.get(h, 0) for h in p["houses"]), default=0)
         if not ov:
             continue
         w = p["weight"] * ov
-        if p["name"] == "Badhaka lord":
-            w *= 1.5 if p["members"][0] in active else 1.0
         tot += w
         used.append({**p, "effect": round(w, 3)})
-    return max(-0.3, min(0.3, tot)), used
+    return max(-0.3, min(0.3, tot)), used, round(tot, 3)
 
 
 VARGAS_CHECKED = ["D2", "D3", "D4", "D7", "D9", "D10", "D12", "D16", "D20", "D24", "D30"]
@@ -145,12 +157,15 @@ VARGAS_CHECKED = ["D2", "D3", "D4", "D7", "D9", "D10", "D12", "D16", "D20", "D24
 
 def birth_time_stability(b: BirthData, minutes: int = 5) -> dict:
     """lagna sign and each varga lagna at birth time -/+ minutes. Unstable ones are not to be trusted."""
-    def lagna_at(delta):
-        u = b.utc() + timedelta(minutes=delta) + timedelta(hours=b.tz_hours)
-        b2 = BirthData(u.year, u.month, u.day, u.hour, u.minute, b.tz_hours, b.lat, b.lon, second=b.second)
-        return vedic_chart(b2)["lagna"]["longitude"]
-    lons = [lagna_at(-minutes), lagna_at(0), lagna_at(minutes)]
-    vs = [V.all_vargas({"Lagna": l})["Lagna"] for l in lons]
-    unstable = [v for v in VARGAS_CHECKED if len({x[v] for x in vs}) > 1]
-    return {"minutes": minutes, "lagna_stable": len({int(l // 30) for l in lons}) == 1,
-            "unstable_vargas": unstable, "lagna_longitude": round(lons[1], 3)}
+    def at(sec):
+        u = b.utc() + timedelta(seconds=sec) + timedelta(hours=b.tz_hours)
+        b2 = BirthData(u.year, u.month, u.day, u.hour, u.minute, b.tz_hours, b.lat, b.lon, second=u.second)
+        v = vedic_chart(b2)
+        moon = [p["longitude"] for p in v["planets"] if p["name"] == "Moon"][0]
+        return v["lagna"]["longitude"], moon
+    samples = [at(s) for s in range(-minutes * 60, minutes * 60 + 1, 30)]
+    lag = [V.all_vargas({"Lagna": l})["Lagna"] for l, _ in samples]
+    moo = [V.all_vargas({"Moon": m})["Moon"] for _, m in samples]
+    unstable = [v for v in VARGAS_CHECKED if len({x[v] for x in lag}) > 1 or len({x[v] for x in moo}) > 1]
+    return {"minutes": minutes, "step_seconds": 30, "lagna_stable": len({int(l // 30) for l, _ in samples}) == 1,
+            "unstable_vargas": unstable, "lagna_longitude": round(samples[len(samples) // 2][0], 3)}

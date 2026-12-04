@@ -116,7 +116,7 @@ def test_classical_links():
     for b in charts(40, seed=11):
         ctx = _context(b, "2026-12-05")
         for p in ctx["patterns"]:
-            if "viparita" in p["name"]:
+            if p["name"].startswith("Viparita raja yoga"):
                 n_vip += 1
                 l = p["members"][0]
                 assert 1 not in ctx["P"][l]["owns"]
