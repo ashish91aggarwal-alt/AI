@@ -203,8 +203,6 @@ def quality(p, ctx, d):
     prim = {int(h) for h in d["houses"]["primary"]}
     if "upachaya" in pol and p in NATURAL_MALEFIC and house in {3, 6, 10, 11} and house in prim:
         q += M["upachaya_malefic"] * P["S"]; why.append("malefic in upachaya helps here")
-    if "vipareeta" in pol and p in ctx.get("viparita", ()):
-        q += M["vipareeta"]; why.append("vipareeta (dusthana lord in dusthana)")
     if "6/8 are extra negative" in pol and owns & {6, 8} and 1 not in owns:
         q += M["dusthana_lord"]; why.append("6th/8th lord hurts this area")
     if "12th lord" in pol and (12 in owns or house == 12):
@@ -287,7 +285,7 @@ def domain_reading(b: BirthData, domain: str, today: datetime, gender=None, ctx=
     house_part = max(-1, min(1, sum(w * ctx["H"][h]["score"] for h, w in hw.items()) / hsum))
     chain = _chain(ctx, b, today)
     import classical_links as CL
-    pat_eff, pats_used = CL.pattern_effect(ctx.get("patterns", []), d, [c["lord"] for c in chain], domain)
+    pat_eff, pats_used, pat_raw = CL.pattern_effect(ctx.get("patterns", []), d, [c["lord"] for c in chain], domain)
     score = max(-1, min(1, M["planet_part"] * planet_part + M["house_part"] * house_part + M["patterns"] * pat_eff))
     en, hi = W.label(score * 2)
 
@@ -297,6 +295,13 @@ def domain_reading(b: BirthData, domain: str, today: datetime, gender=None, ctx=
     drivers = sorted([p for p in rows if rows[p]["c"] < -M["driver_cut"]],
                      key=lambda p: rows[p]["c"] * (M["active_boost"] if p in active else 1))[:3]
     supports = sorted([p for p in rows if rows[p]["c"] > M["driver_cut"]], key=lambda p: -rows[p]["c"])[:3]
+    # badhaka counts only where its lord is actually pressing on this area (review, Dec 2026)
+    for pt in ctx.get("patterns", []):
+        if pt.get("scored_by") == "drivers" and drivers and pt["members"][0] == drivers[0]:   # main pressure only
+            w = pt["weight"] * (1.5 if pt["members"][0] in active else 1.0)
+            score = max(-1, min(1, score + M["patterns"] * w))
+            pats_used.append({**pt, "effect": round(w, 3)})
+    en, hi = W.label(score * 2)
     plan = remedy_plan(d, rows, ctx, drivers, supports, active)
     return {"domain": domain, "en": d["en"], "hi": d["hi"], "score": round(score, 3), "verdict": en, "verdict_hi": hi,
             "planet_part": round(planet_part, 3), "house_part": round(house_part, 3),
@@ -306,7 +311,7 @@ def domain_reading(b: BirthData, domain: str, today: datetime, gender=None, ctx=
             "planets": rows, "plan": plan, "sensitive": d.get("sensitive"),
             "varga": d.get("varga"), "chara_karaka": (d.get("chara"), ctx["chara"].get(d.get("chara"))),
             "arudha": {a: SIGNS[ctx["arudha"][a]] for a in d.get("arudha", []) if a in ctx["arudha"]},
-            "patterns": pats_used,
+            "patterns": pats_used, "patterns_raw": pat_raw,
             "varga_note": (f"{d['varga'][0]} not used: it changes if the birth time is off by "
                            f"{ctx['stability']['minutes']} minutes") if d.get("varga") and d["varga"][0] in ctx.get("stability", {}).get("unstable_vargas", []) else None,
             "note": "expert-prior weights; a structured reading, not a forecast"}
@@ -327,7 +332,7 @@ def action_for(p, rows, ctx):
         act = "neutral: conduct only"
     else:
         act = "calm (propitiate)"
-    gem_ok = (act == "strengthen gently" and p not in ("Rahu", "Ketu") and (p, "gemstone") not in blocked and v["F"] >= W.REMEDY["gem_min_F"]
+    gem_ok = (act == "strengthen gently" and p not in ("Rahu", "Ketu") and ctx.get("stability", {}).get("lagna_stable", True) and (p, "gemstone") not in blocked and v["F"] >= W.REMEDY["gem_min_F"]
               and not v["maraka"] and not (owns & DUSTHANA) and v["house"] not in DUSTHANA)
     daan_ok = act.startswith("calm") and (p, "daan") not in blocked
     return act, gem_ok, daan_ok
