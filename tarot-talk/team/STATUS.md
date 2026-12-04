@@ -7,7 +7,7 @@ _Built by `team/team.py build`. Do not edit by hand._
 | Role | Updated | Doing | Next | Blocked |
 |---|---|---|---|---|
 | `abroad` | 22 Nov 20:20 IST | Abroad plan: lane choice, reach path from India, where the audience lives | Waiting for the owner's answers on the abroad plan | - |
-| `astro` | 05 Dec 00:57 IST | Life-area problem readings into kundli report skill; then yogas/badhaka/birth-time pieces; then owner life-area report | kundli report 'Your questions' part | - |
+| `astro` | 05 Dec 01:07 IST | Owner life-area report (Doc) | send report | - |
 | `lead` | 22 Nov 20:13 IST | Moved all Tarot Talk work into one folder and set up the team system | Owner: git pull, reinstall the desktop app, and update the scheduled task's text | - |
 | `production` | 03 Dec 16:34 IST | Taurus v5 real-Sakshi plan sent | look test on a Sakshi clip | - |
 | `research` | 22 Nov 20:20 IST | Four research helpers and the outside-pages scout ran on 21 Nov; results reviewed and on the dashboard | Daily 9:04 pm run: study the 15 queued transcripts, India checks, more pages abroad | - |
