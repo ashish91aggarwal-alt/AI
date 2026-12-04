@@ -97,7 +97,7 @@ EVIDENCE = {
 # which kind of outcome each research or professional source actually measured; when an entry is
 # used for a different kind of problem, its research counts only as a related mechanism (tier B)
 OUTCOMES = {
-    "implementation_intentions": "*", "commitment_savings": "money", "earmarking": "money", "save_more_tomorrow": "money",
+    "implementation_intentions": "money work health mind_learning", "commitment_savings": "money", "earmarking": "money", "save_more_tomorrow": "money",
     "debt_small_wins": "money", "financial_education": "money", "accounting": "money work home",
     "prosocial_spending": "health mind_learning relations", "rhythmic_chanting": "health", "meditation": "health mind_learning",
     "exercise_mood": "health mind_learning", "nature_120": "health mind_learning", "ritual_anxiety": "work health mind_learning",
@@ -115,8 +115,8 @@ EVIDENCE.update({
     "social_connection": dict(tier="B", claim="People with stronger social relationships had about 50% higher odds of survival over the study periods (148 studies, 308,849 people; observational)", cite="Holt-Lunstad, Smith, Layton 2010, PLoS Medicine", url="https://doi.org/10.1371/journal.pmed.1000316", outcomes="health relations mind_learning"),
     "volunteering": dict(tier="B", claim="Older adults who volunteered had about 24% lower mortality risk (meta-analysis; observational, not proof)", cite="Okun, Yeung, Brown 2013, Psychology and Aging", url="https://doi.org/10.1037/a0031519", outcomes="health relations mind_learning"),
     "expressive_writing": dict(tier="A", claim="Writing about feelings and difficult events gave a small overall benefit to wellbeing and health (146 randomised studies, r = 0.075)", cite="Frattaroli 2006, Psychological Bulletin", url="https://doi.org/10.1037/0033-2909.132.6.823", outcomes="health mind_learning"),
-    "deliberate_practice": dict(tier="B", claim="Deliberate practice explained a large share of skill in games (26%), music (21%) and sport (18%), but little in professions (<1%) (88 studies)", cite="Macnamara, Hambrick, Oswald 2014, Psychological Science", url="https://doi.org/10.1177/0956797614535810", outcomes="work mind_learning"),
-    "physical_activity": dict(tier="S", claim="WHO guideline: adults 150-300 minutes of moderate activity a week plus muscle strengthening on 2+ days", cite="WHO guidelines on physical activity 2020", url="https://www.who.int/publications/i/item/9789240015128", outcomes="health mind_learning"),
+    "deliberate_practice": dict(tier="B", claim="Deliberate practice explained part of the skill differences in games (26%), music (21%) and sport (18%), little in education (4%) and almost none in professions (<1%) (88 studies)", cite="Macnamara, Hambrick, Oswald 2014, Psychological Science", url="https://doi.org/10.1177/0956797614535810", outcomes="work mind_learning"),
+    "physical_activity": dict(tier="S", claim="WHO guideline: adults 150-300 minutes of moderate activity (or 75-150 vigorous) a week plus muscle strengthening on 2+ days; adjust with a doctor for health conditions", cite="WHO guidelines on physical activity 2020", url="https://www.who.int/publications/i/item/9789240015128", outcomes="health mind_learning"),
     "addiction_treatment": dict(tier="S", claim="Medical assessment, supervised withdrawal where needed, counselling and support groups are the standard of care for addiction", cite="standard of care", url="", outcomes="health relations mind_learning"),
     "grief_support": dict(tier="S", claim="Support from people and, where grief stays intense for many months, grief counselling, is standard care", cite="standard of care", url="", outcomes="health mind_learning relations"),
     "safety_helpline": dict(tier="S", claim="India: emergency 112; Women Helpline 181 (24x7) for violence at home", cite="Ministry of Women and Child Development; ERSS 112", url="", outcomes="relations health"),
@@ -651,7 +651,7 @@ EVIDENCE.update({
     "digital_safety": dict(tier="S", claim="Two-factor login, a password manager and verifying payment requests prevent most account fraud", cite="standard cybersecurity guidance", url="", outcomes="money work"),
     "crisis_line": dict(tier="S", claim="Tele-MANAS: free 24x7 Government of India mental-health helpline, 14416 or 1-800-891-4416; emergency 112", cite="Ministry of Health and Family Welfare", url="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/oct/doc20241013415701.pdf", outcomes="health relations mind_learning"),
 })
-AREA_ACTIONS["status_reputation"].append(A("A structured course in communication and self-presentation", "", ("job_search",), 1, "learning"))
+AREA_ACTIONS["status_reputation"].append(A("A structured course in communication and self-presentation", "", ("practical_advice",), 1, "learning"))
 AREA_ACTIONS["marriage_timing"].append(A("A pre-marriage relationship education course once a match is near", "", ("relationship_education",), 1, "people"))
 AREA_ACTIONS["mental_health"].insert(1, A("Talking therapy such as CBT or behavioural activation with a qualified professional", "", ("cbt",), 1, "body"))
 AREA_ACTIONS["mental_health"].append(A("For sleep trouble lasting weeks, ask for CBT for insomnia before sleeping pills", "", ("cbt_i",), 1, "habits"))
@@ -663,7 +663,7 @@ AREA_ACTIONS["money_income"].append(A("Two-factor login and a password manager; 
 
 # must-show lines: never ranked away, shown first
 MANDATORY = {
-    "mental_health": "If you feel unsafe or think of harming yourself, call Tele-MANAS 14416 (free, 24x7) or 112 now.",
+    "mental_health": "If you are in immediate danger or have already harmed yourself, call 112 or go to the nearest hospital now. For support with thoughts of self-harm or distress, call Tele-MANAS 14416 (free, 24x7).",
     "health_physical": "See a qualified doctor for any health problem; nothing in this plan replaces treatment.",
     "relations": "If any relationship is abusive or unsafe, your safety comes first: these steps do not apply; call 112 or a local helpline.",
     "money": "Never give offerings or pay for rituals at the cost of food, rent, health or loan repayments.",
@@ -768,18 +768,18 @@ AREA_ACTIONS.update({
                         A("Volunteer for a cause you care about", "", ("volunteering",), 0, "giving")],
     "community_belonging": [A("One group that meets regularly (worship, sport, volunteering)", "weekly", ("social_connection", "community_worship"), 0, "community")],
     "service_giving": [A("A fixed small share of income or time for a checked cause", "monthly", ("prosocial_spending", "volunteering"), 0, "giving")],
-    "pets_animals": [A("A vet you trust, vaccinations on time, daily walks", "", ("vet_care",), 1, "nature")],
+    "pets_animals": [A("A vet you trust, vaccinations on time, exercise and play suited to the animal", "", ("vet_care",), 1, "nature")],
     "productivity_time": [A("Plan tomorrow tonight with if-then plans; one deep-work block a day", "daily", ("implementation_intentions",), 0, "time_use"),
-                          A("Phone in another room during focused work", "", ("social_media_limit",), 0, "attention")],
+                          A("Phone in another room during focused work", "", ("practical_advice",), 0, "attention")],
 })
 MANDATORY.update({
-    "domestic_safety": "If you are in danger now, call 112. Women Helpline 181 is free and open 24x7. No ritual or chart reading should keep you in an unsafe place.",
-    "fraud_cyber": "If money was taken, call 1930 or report on cybercrime.gov.in at once. Never pay anyone to 'remove a curse' or 'fix your stars'.",
-    "addiction_recovery": "Stopping heavy alcohol suddenly can be dangerous: see a doctor first. Tele-MANAS 14416 is free, 24x7.",
-    "grief_loss": "No loss was 'destined' by your chart. If grief feels unbearable, call Tele-MANAS 14416 (free, 24x7).",
+    "domestic_safety": "If you are in danger now, call 112. Women Helpline 181 is free and open 24x7. Use a phone or device the other person cannot check, clear call history if it is safe to do so, plan for children's safety too, and do not warn the other person before you leave. No ritual or chart reading should keep you in an unsafe place.",
+    "fraud_cyber": "If money was taken: call 1930 at once, then your bank to block the account or card, keep screenshots and messages, and file the full complaint on cybercrime.gov.in. Never pay anyone to 'remove a curse' or 'fix your stars'.",
+    "addiction_recovery": "Stopping heavy alcohol or sleeping pills / tranquillisers (benzodiazepines) suddenly can be dangerous: see a doctor first. Shaking, confusion, seeing things or a fit is an emergency: call 112. Tele-MANAS 14416 is free, 24x7.",
+    "grief_loss": "No loss was 'destined' by your chart. If grief feels unbearable, call Tele-MANAS 14416 (free, 24x7); if you are thinking of ending your life or are in danger, call 112 now.",
     "burnout_stress": "Long exhaustion can be a health problem: see a doctor; nothing here replaces treatment.",
-    "fitness_nutrition": "No fasting or diet rule here applies if you have a medical condition, are pregnant or have an eating problem, without your doctor.",
-    "sleep_recovery": "Sleep trouble lasting weeks needs a doctor; ask about CBT for insomnia before sleeping pills.",
+    "fitness_nutrition": "No fasting or diet rule here applies to children or teenagers, during pregnancy or breastfeeding, with diabetes or other medical conditions, with regular medicines, or with any past eating problem, without your doctor.",
+    "sleep_recovery": "Sleep trouble lasting weeks needs a doctor; ask about CBT for insomnia (CBT-I). Never stop a prescribed medicine on your own.",
     "healthy_ageing": "Nothing here predicts lifespan; regular check-ups only.",
 })
 

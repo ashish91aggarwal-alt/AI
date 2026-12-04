@@ -304,7 +304,7 @@ def domain_reading(b: BirthData, domain: str, today: datetime, gender=None, ctx=
     import corroboration as CO
     corr = CO.corroborate(ctx, d, domain, rows, chain)
     score_raw = score
-    score = max(-1, min(1, score + corr["adjust"]))
+    score = max(-1, min(1, score * corr["capacity"]))   # capacity only: never flips direction
     en, hi = W.label(score * 2)
     mode = d.get("score_mode", "scored")
     if mode != "scored":                  # care-only and safety-only areas get no verdict (review B1-32, A6)
