@@ -7,7 +7,7 @@ _Built by `team/team.py build`. Do not edit by hand._
 | Role | Updated | Doing | Next | Blocked |
 |---|---|---|---|---|
 | `abroad` | 22 Nov 20:20 IST | Abroad plan: lane choice, reach path from India, where the audience lives | Waiting for the owner's answers on the abroad plan | - |
-| `astro` | 05 Dec 04:08 IST | stopped: remedy catalog + life plan + scorecard shipped | classical registry 82%->97% (needs Lal Kitab tables); outside review of catalog when browser is back | - |
+| `astro` | 05 Dec 04:17 IST | completeness review rework: 65 areas, 44 parts, corroboration layer; second review running | apply review fixes, resend skill | - |
 | `lead` | 22 Nov 20:13 IST | Moved all Tarot Talk work into one folder and set up the team system | Owner: git pull, reinstall the desktop app, and update the scheduled task's text | - |
 | `production` | 03 Dec 16:34 IST | Taurus v5 real-Sakshi plan sent | look test on a Sakshi clip | - |
 | `research` | 22 Nov 20:20 IST | Four research helpers and the outside-pages scout ran on 21 Nov; results reviewed and on the dashboard | Daily 9:04 pm run: study the 15 queued transcripts, India checks, more pages abroad | - |
