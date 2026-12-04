@@ -251,10 +251,11 @@ function frame(t) {
   const LAYER = process.env.LAYER || '';   // live-Sakshi format: 'bg' = scene + Vishnu ji, 'fg' = cards/clouds/captions on transparent
   let body = '';
   if (LAYER === 'vis') { body += portal(t, PX, PY, pr(t)); body += vishnuNow(t); }
+  else if (LAYER === 'vonly') { body += vishnuNow(t); }   // Vishnu ji alone (diagonal split-screen format)
   else if (LAYER !== 'fg') { body += plateTaurus(t) + paper(); body += portal(t, PX, PY, pr(t)); body += vishnuNow(t); }
   if (!LAYER) body += sakshiNow(t);
-  if (LAYER !== 'bg' && LAYER !== 'vis') body += (memeAt(t) ? '' : complaintScroll(t)) + cards(t) + thought(t);
-  const cap = (LAYER === 'bg' || LAYER === 'vis') ? '' : K.caption(t);
+  if (LAYER !== 'bg' && LAYER !== 'vis' && LAYER !== 'vonly') body += (memeAt(t) ? '' : complaintScroll(t)) + cards(t) + thought(t);
+  const cap = (LAYER === 'bg' || LAYER === 'vis' || LAYER === 'vonly') ? '' : K.caption(t);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"><defs><radialGradient id="halo"><stop offset="0" stop-color="#fff4c4"/><stop offset="1" stop-color="#ffe07a" stop-opacity="0"/></radialGradient>${PAPER_DEFS}</defs>${body}${cap}</svg>`;
 }
 module.exports = { DUR, svg: frame };
