@@ -86,3 +86,21 @@ Not accepted (with reason):
 
 Still open: splitting areas (debt burden vs repayment, younger vs elder siblings), a node strength method separate from shadbala, separate Harsha/Sarala/Vimala own-house readings.
 
+
+## Remedy catalog and life plan (Dec 2026)
+- `rules/remedy_catalog.py` → `remedy_catalog.json`: 274 entries. Every planet × 20 life dimensions (name, thoughts, speech, conduct, habits, body, food, giving, money, things owned, home and space, clothing, people, nature, worship, timing, desires, phone and media, work, learning), plus 2-5 real-world steps for each of the 34 areas.
+- Every entry is graded: A trials or meta-analyses on the outcome (1.0), S standard professional practice (0.9), B related research or observational (0.75), C classical text (0.5), D folk tradition (0.3). Research counts at full strength only for the kind of problem it measured; otherwise it counts as B. 24 sources, each checked and linked.
+- `engine/life_plan.py` ranks: value = need × dimension weight for the area × evidence weight × cost weight. Delivered as: Do first (research or professional steps), Live by (chart-specific, one line per dimension), Practice (max two), Optional (folk tradition, marked), then one whole-life plan across all problems and the research list.
+- Safety: calm items (giving away a planet's things) only for planets being calmed; strengthen items (its colour, its metal) only for a weak helpful planet; gems never in the plan.
+
+## Scorecard (`tools/scorecard.py`, 5 Dec 2026)
+| Check | Result |
+|---|---|
+| Report engine vs Swiss Ephemeris, 400 charts | 0 mismatches in lagna, sign, house, nakshatra, pada, navamsa, dasha lord; 1 retrograde flag in 3,600; dasha dates within 1.1 days |
+| Planet × life-dimension cells filled | 100% |
+| Areas with a research or professional first step | 100% (34/34) |
+| Entries graded and research linked to a source | 100% |
+| Readings with every part (why, do first, live by, practice) | 100% of 40 random charts |
+| Life dimensions in each client plan | 100% (20/20) |
+| Classical factor registry built | 72.9% built, 82.0% counting partial as half (24 partial, 6 later, 6 need the Lal Kitab book tables) |
+| Prediction accuracy | Not measurable upward: blind tests found chance-level results |
