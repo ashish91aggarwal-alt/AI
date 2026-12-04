@@ -46,8 +46,8 @@ ALIASES = {
     "children": ["children_conception", "children_wellbeing"], "child": ["children_wellbeing"],
     "pregnancy": ["children_conception"], "santan": ["children_conception"],
     "health": ["health_physical"], "sehat": ["health_physical"],
-    "stress": ["mental_health"], "mind": ["mental_health"], "anxiety": ["mental_health"], "sleep": ["mental_health"],
-    "family": ["family_harmony"], "parivar": ["family_harmony"], "in-laws": ["family_harmony"],
+    "stress": ["mental_health"], "mind": ["mental_health"], "anxiety": ["mental_health"], "sleep": ["sleep_recovery"],
+    "family": ["family_harmony"], "parivar": ["family_harmony"], "in-laws": ["in_laws"],
     "mother": ["mother"], "father": ["father"], "siblings": ["siblings"], "friends": ["friends_networks"],
     "property": ["property_home"], "house": ["property_home"], "ghar": ["property_home"], "car": ["vehicles_comforts"],
     "studies": ["education_school"], "exam": ["education_school"], "padhai": ["education_school"],
@@ -57,6 +57,24 @@ ALIASES = {
     "competition": ["enemies_competition"], "foreign": ["travel_foreign"], "abroad": ["travel_foreign"],
     "videsh": ["travel_foreign"], "government": ["government_authority"], "speech": ["speech_communication"],
     "confidence": ["self_personality"], "general": ["general"], "overall": ["general"],
+    # areas added after the completeness review (Dec 2026)
+    "divorce": ["separation_divorce"], "talaq": ["separation_divorce"], "separation": ["separation_divorce"],
+    "sasural": ["in_laws"], "saas": ["in_laws"], "in laws": ["in_laws"],
+    "elder parents": ["elder_care"], "parents health": ["elder_care"], "grief": ["grief_loss"], "loss of loved one": ["grief_loss"],
+    "lonely": ["loneliness"], "akelapan": ["loneliness"], "addiction": ["addiction_recovery"], "nasha": ["addiction_recovery"],
+    "sharab": ["addiction_recovery"], "alcohol": ["addiction_recovery"], "neend": ["sleep_recovery"], "insomnia": ["sleep_recovery"],
+    "weight": ["fitness_nutrition"], "fitness": ["fitness_nutrition"], "burnout": ["burnout_stress"], "work stress": ["burnout_stress"],
+    "abuse": ["domestic_safety"], "violence": ["domestic_safety"], "maarpeet": ["domestic_safety"],
+    "fraud": ["fraud_cyber"], "scam": ["fraud_cyber"], "dhokha": ["fraud_cyber"], "insurance": ["insurance_protection"],
+    "tax": ["tax_compliance"], "gst": ["tax_compliance"], "jaydad": ["inheritance_disputes"], "property dispute": ["inheritance_disputes"],
+    "construction": ["home_construction"], "renovation": ["home_construction"], "rent": ["rental_tenancy"], "kiraya": ["rental_tenancy"],
+    "shifting": ["relocation"], "transfer": ["relocation"], "pr": ["immigration_settlement"], "visa": ["immigration_settlement"],
+    "settle abroad": ["immigration_settlement"], "startup": ["entrepreneurship"], "leadership": ["leadership"],
+    "sales": ["sales_negotiation"], "instagram": ["public_image_online"], "social media": ["public_image_online"],
+    "image": ["public_image_online"], "upsc": ["competitive_exams"], "neet": ["competitive_exams"], "jee": ["competitive_exams"],
+    "art": ["creative_expression"], "music": ["creative_expression"], "purpose": ["purpose_meaning"],
+    "community": ["community_belonging"], "seva": ["service_giving"], "daan": ["service_giving"], "pet": ["pets_animals"],
+    "productivity": ["productivity_time"], "procrastination": ["productivity_time"],
 }
 
 
@@ -162,6 +180,8 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None) -> dict:
         if r.get("varga_note"):
             v = r["varga_note"].split()[0]
             causes.append(f"Birth-time check: the {v} chart changes if the birth time is off by a few minutes, so this reading leaves it out.")
+        for c in r["corroboration"]["checks"][:3]:
+            causes.append("Extra chart check: " + c["why"][0].upper() + c["why"][1:] + ".")
         drv = {x["planet"] for x in r["drivers"]}
         sup = {x["planet"] for x in r["supports"]}
         md, ad = r["running_dasha"][0], r["running_dasha"][1]
@@ -171,6 +191,9 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None) -> dict:
                   if r["dasha_activation"] < -0.15 else
                   "This period helps this area; use it for steady effort." if r["dasha_activation"] > 0.15 else
                   "This period is mixed for this area."))
+        pp = r["corroboration"].get("period")
+        if pp and pp["relation"] in ("mixed", "cooperating"):
+            now += " " + pp["note"][0].upper() + pp["note"][1:] + "."
         items = [i for i in r["plan"]["items"] if i["kind"] != "gem"]
         helps = [_item_text(i) for i in items if i["kind"] in ("practical", "domain")][:3]
         # one of each kind keeps the daily load small: the top mantra, conduct, offering and stotra
@@ -178,7 +201,9 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None) -> dict:
         for i in items:
             if i["kind"] in ("mantra", "behaviour", "daan", "puja_stotra") and i["kind"] not in seen:
                 seen.add(i["kind"]); practice.append(_item_text(i))
-        areas.append({"key": k, "title": d["en"], "hi": d["hi"], "tone": _tone(r["score"]), "score": r["score"],
+        tone = _tone(r["score"]) if r["score_mode"] == "scored" else r["score_mode"]
+        areas.append({"key": k, "title": d["en"], "hi": d["hi"], "tone": tone, "score": r["score"],
+                      "confidence": r["confidence"], "parent": d.get("parent"),
                       "now": now, "causes": causes, "helps": helps, "practice": practice,
                       "avoid": [a.replace("no ", "Do not wear ", 1) for a in r["plan"]["avoid"]
                                 if "harmful planet" in a or "nodes never" in a or "safety gate" in a][:4],
@@ -194,7 +219,7 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None) -> dict:
         a["live_by"] = [f"{LP.DIM_EN[x['dim']]}: {fmt(x)}" for x in ap["live_by"]]
         a["practice"] = [fmt(x) for x in ap["practice"]]
         a["optional"] = [fmt(x) for x in ap["optional"]]
-    life = [{"dim": d["en"], "hi": d["hi"], "items": [fmt(x) for x in d["items"]]} for d in lp["by_dimension"]]
+    life = [{"dim": d["en"], "hi": d["hi"], "layer": d["layer_en"], "items": [fmt(x) for x in d["items"]]} for d in lp["by_dimension"]]
     sw = lp["start_with"]
     start = {"steps": [fmt(x) for x in sw["steps"]], "habits": [fmt(x) for x in sw["habits"]],
              "practices": [fmt(x) for x in sw["practices"]]}

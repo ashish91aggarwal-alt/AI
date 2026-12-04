@@ -301,9 +301,19 @@ def domain_reading(b: BirthData, domain: str, today: datetime, gender=None, ctx=
             w = pt["weight"] * (1.5 if pt["members"][0] in active else 1.0)
             score = max(-1, min(1, score + M["patterns"] * w))
             pats_used.append({**pt, "effect": round(w, 3)})
+    import corroboration as CO
+    corr = CO.corroborate(ctx, d, domain, rows, chain)
+    score_raw = score
+    score = max(-1, min(1, score + corr["adjust"]))
     en, hi = W.label(score * 2)
+    mode = d.get("score_mode", "scored")
+    if mode != "scored":                  # care-only and safety-only areas get no verdict (review B1-32, A6)
+        en, hi = ({"care_only": ("care only, not scored", "केवल सावधानी"),
+                   "safety_only": ("safety first, not read from the chart", "पहले सुरक्षा")}[mode])
     plan = remedy_plan(d, rows, ctx, drivers, supports, active)
-    return {"domain": domain, "en": d["en"], "hi": d["hi"], "score": round(score, 3), "verdict": en, "verdict_hi": hi,
+    return {"domain": domain, "en": d["en"], "hi": d["hi"], "score": round(score, 3), "score_raw": round(score_raw, 3),
+            "score_mode": mode, "parent": d.get("parent"), "corroboration": corr, "confidence": corr["confidence"],
+            "verdict": en, "verdict_hi": hi,
             "planet_part": round(planet_part, 3), "house_part": round(house_part, 3),
             "running_dasha": active, "dasha_activation": round(activation, 3),
             "drivers": [{"planet": p, **rows[p]} for p in drivers],

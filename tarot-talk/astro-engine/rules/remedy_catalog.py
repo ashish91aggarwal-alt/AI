@@ -110,6 +110,22 @@ OUTCOMES = {
 for _k, _o in OUTCOMES.items():
     EVIDENCE[_k]["outcomes"] = _o
 
+# studies and standard steps added for the new areas and parts of life (Dec 2026 completeness review)
+EVIDENCE.update({
+    "social_connection": dict(tier="B", claim="People with stronger social relationships had about 50% higher odds of survival over the study periods (148 studies, 308,849 people; observational)", cite="Holt-Lunstad, Smith, Layton 2010, PLoS Medicine", url="https://doi.org/10.1371/journal.pmed.1000316", outcomes="health relations mind_learning"),
+    "volunteering": dict(tier="B", claim="Older adults who volunteered had about 24% lower mortality risk (meta-analysis; observational, not proof)", cite="Okun, Yeung, Brown 2013, Psychology and Aging", url="https://doi.org/10.1037/a0031519", outcomes="health relations mind_learning"),
+    "expressive_writing": dict(tier="A", claim="Writing about feelings and difficult events gave a small overall benefit to wellbeing and health (146 randomised studies, r = 0.075)", cite="Frattaroli 2006, Psychological Bulletin", url="https://doi.org/10.1037/0033-2909.132.6.823", outcomes="health mind_learning"),
+    "deliberate_practice": dict(tier="B", claim="Deliberate practice explained a large share of skill in games (26%), music (21%) and sport (18%), but little in professions (<1%) (88 studies)", cite="Macnamara, Hambrick, Oswald 2014, Psychological Science", url="https://doi.org/10.1177/0956797614535810", outcomes="work mind_learning"),
+    "physical_activity": dict(tier="S", claim="WHO guideline: adults 150-300 minutes of moderate activity a week plus muscle strengthening on 2+ days", cite="WHO guidelines on physical activity 2020", url="https://www.who.int/publications/i/item/9789240015128", outcomes="health mind_learning"),
+    "addiction_treatment": dict(tier="S", claim="Medical assessment, supervised withdrawal where needed, counselling and support groups are the standard of care for addiction", cite="standard of care", url="", outcomes="health relations mind_learning"),
+    "grief_support": dict(tier="S", claim="Support from people and, where grief stays intense for many months, grief counselling, is standard care", cite="standard of care", url="", outcomes="health mind_learning relations"),
+    "safety_helpline": dict(tier="S", claim="India: emergency 112; Women Helpline 181 (24x7) for violence at home", cite="Ministry of Women and Child Development; ERSS 112", url="", outcomes="relations health"),
+    "cyber_helpline": dict(tier="S", claim="India: report online fraud at once on 1930 or cybercrime.gov.in; quick reports can freeze the money", cite="Indian Cyber Crime Coordination Centre (MHA)", url="https://cybercrime.gov.in", outcomes="money"),
+    "insurance_planning": dict(tier="S", claim="Health and term-life cover and a 3-6 month emergency fund are standard financial protection", cite="standard financial practice", url="", outcomes="money home"),
+    "vet_care": dict(tier="S", claim="A qualified vet, vaccinations and regular check-ups are the standard of care for pets", cite="standard veterinary practice", url="", outcomes="relations"),
+    "occupational_health": dict(tier="S", claim="Workload, recovery time and a doctor's review are the standard first steps for work-related exhaustion", cite="standard practice", url="", outcomes="health work"),
+})
+
 # ---------------------------------------------------------------- the 20 life dimensions
 DIMENSIONS = [
     ("name", "Name and identity", "नाम और पहचान"),
@@ -408,6 +424,124 @@ for e in [
     E("Rahu", "nature", "both", "Do not harm snakes or wildlife; keep your surroundings clean", ev=("tradition",)),
 ]: add(e)
 
+
+# ----- 11 more parts of a person, added after the Dec 2026 completeness review (ChatGPT A5, Gemini):
+# emotions, values, skills, movement, creativity, community, persona, lineage, caregiving, leisure, legacy.
+# Each planet gets one safe line per part, from its significations (BPHS 3, 32) and plain good conduct.
+_MORE = {
+ "emotions": {"Sun": "Notice pride and hurt pride; cool down before you answer",
+              "Moon": "Name the feeling in one word before acting on it; write it down at night",
+              "Mars": "When angry, wait ten breaths or walk away; return to the talk later",
+              "Mercury": "Talk worries through with one trusted person instead of overthinking alone",
+              "Jupiter": "Hope with a plan: write one next step whenever you feel low",
+              "Venus": "Let yourself enjoy small good moments; share them with someone",
+              "Saturn": "Accept slow seasons; sadness that lasts two weeks needs a professional",
+              "Rahu": "When restless or craving, delay ten minutes and change the place you are in",
+              "Ketu": "When you feel empty or detached, reach out to one person the same day"},
+ "values": {"Sun": "Write your three most important values; check big choices against them",
+            "Moon": "Put family care and kindness into your weekly plan, not just words",
+            "Mars": "Stand up for what is right calmly and lawfully",
+            "Mercury": "Be honest in small things: bills, counts, promises",
+            "Jupiter": "Choose fairness over gain when the two pull apart",
+            "Venus": "Keep loyalty and respect in every relationship",
+            "Saturn": "Treat workers and the weak fairly; pay dues on time",
+            "Rahu": "Refuse shortcuts that need hiding",
+            "Ketu": "Act without needing credit; keep your word quietly"},
+ "skills": {"Sun": "Build one skill that makes you the person others rely on",
+            "Moon": "Learn a caring or people skill (listening, first aid, cooking)",
+            "Mars": "Learn a hands-on or technical skill with weekly practice",
+            "Mercury": "Practise writing, numbers or a language 20 minutes a day",
+            "Jupiter": "Learn to teach or mentor: explain what you know to someone",
+            "Venus": "Develop a craft or design skill that brings income",
+            "Saturn": "Pick one slow, deep skill and practise it for a year",
+            "Rahu": "Learn a modern tool (software, AI, data) from a structured course",
+            "Ketu": "Go deep in one narrow area instead of many shallow ones"},
+ "movement": {"Sun": "A morning walk in daylight, 30 minutes",
+              "Moon": "Gentle movement: walking, swimming or stretching",
+              "Mars": "Strength training twice a week; a sport you enjoy",
+              "Mercury": "Short movement breaks every hour at the desk",
+              "Jupiter": "Daily walking; keep weight in a healthy range with a doctor's advice",
+              "Venus": "Dance, yoga or any movement you enjoy",
+              "Saturn": "Stretching and joint-care exercise every day, slowly",
+              "Rahu": "Try a new kind of exercise rather than none",
+              "Ketu": "Yoga or tai chi with slow breathing"},
+ "creativity": {"Sun": "Lead one creative project from start to finish",
+                "Moon": "Keep a journal, sing or cook something new",
+                "Mars": "Make or build with your hands",
+                "Mercury": "Write, design or play with words and ideas weekly",
+                "Jupiter": "Teach or share a creative tradition you know",
+                "Venus": "Daily time for music, art or decoration",
+                "Saturn": "Restore or repair something old",
+                "Rahu": "Try a new medium (video, digital art)",
+                "Ketu": "Quiet, detailed work: drawing, calligraphy, crafts"},
+ "community": {"Sun": "Take a responsible role in a local group or society",
+               "Moon": "Keep in touch with neighbours; help in local events",
+               "Mars": "Join a sports club or a volunteer team",
+               "Mercury": "Join a learning, reading or professional group",
+               "Jupiter": "Join satsang, a study circle or mentoring group",
+               "Venus": "Host or join gatherings that bring people together",
+               "Saturn": "Volunteer with workers, elders or the poor",
+               "Rahu": "Join a community with people from other backgrounds",
+               "Ketu": "Join seva at a temple, gurudwara or shelter"},
+ "persona": {"Sun": "Show up on time, well prepared; let work speak",
+             "Moon": "Be warm and approachable; remember people's names",
+             "Mars": "Be direct but never aggressive in public",
+             "Mercury": "Keep your profile, bio and messages clear and accurate",
+             "Jupiter": "Be known for good advice and fairness",
+             "Venus": "Neat, pleasant presentation; good manners",
+             "Saturn": "Be known for reliability over years, not flash",
+             "Rahu": "Never fake an image online; real results only",
+             "Ketu": "Keep a low, steady profile; avoid show"},
+ "lineage": {"Sun": "Respect your father and forefathers; keep family records",
+             "Moon": "Keep family food, songs and festivals alive",
+             "Mars": "Settle family property matters fairly and in writing",
+             "Mercury": "Record family stories and recipes for the next generation",
+             "Jupiter": "Honour teachers and family traditions; pass on what is good",
+             "Venus": "Keep heirlooms cared for and shared fairly",
+             "Saturn": "Remember ancestors on family days with simple rites",
+             "Rahu": "Learn about your roots and keep ties with distant family",
+             "Ketu": "Shraddha and remembrance as your family practises it"},
+ "caregiving": {"Sun": "Take responsibility for parents' papers and health checks",
+                "Moon": "Care for the family's health; ask for help so you do not burn out",
+                "Mars": "Handle practical tasks: repairs, hospital runs",
+                "Mercury": "Keep a shared list of medicines, appointments and contacts",
+                "Jupiter": "Guide children's studies and values with patience",
+                "Venus": "Make the home comfortable for the ones you care for",
+                "Saturn": "Care for elders with patience; share the load in writing",
+                "Rahu": "Use reminders and apps to organise care",
+                "Ketu": "Quiet daily care without complaint, plus rest for yourself"},
+ "leisure": {"Sun": "A weekly outdoor activity in sunlight",
+             "Moon": "Time near water or with family, phones away",
+             "Mars": "A sport or active hobby",
+             "Mercury": "Puzzles, reading or games with friends",
+             "Jupiter": "Visits to temples, nature or places of learning",
+             "Venus": "Music, art, good food with loved ones",
+             "Saturn": "Quiet hobbies: gardening, long walks",
+             "Rahu": "Travel somewhere new once in a while, within budget",
+             "Ketu": "Silent time alone in nature"},
+ "legacy": {"Sun": "Build a reputation your children are proud of",
+            "Moon": "Leave warm memories: time with family counts",
+            "Mars": "Build something lasting: a home, a skill, a business",
+            "Mercury": "Write down what you know for others",
+            "Jupiter": "Teach and mentor; a will and nominations in order",
+            "Venus": "Leave beauty: a garden, art, a well-kept home",
+            "Saturn": "Long-term savings and duties done; papers in order",
+            "Rahu": "Use your reach for something useful to many",
+            "Ketu": "Quiet service that outlasts you"},
+}
+_RES = {("Mars", "movement"): ("exercise_mood",), ("Venus", "movement"): ("exercise_mood",), ("Sun", "movement"): ("exercise_mood",),
+        ("Jupiter", "movement"): ("exercise_mood",), ("Ketu", "movement"): ("exercise_mood",), ("Saturn", "movement"): ("exercise_mood",),
+        ("Moon", "movement"): ("exercise_mood",), ("Moon", "emotions"): ("expressive_writing",),
+        ("Mercury", "emotions"): ("social_connection",), ("Ketu", "emotions"): ("social_connection",),
+        ("Saturn", "emotions"): ("counselling",), ("Moon", "creativity"): ("expressive_writing",),
+        ("Saturn", "skills"): ("deliberate_practice",), ("Mercury", "skills"): ("deliberate_practice",),
+        ("Mars", "skills"): ("deliberate_practice",), ("Saturn", "community"): ("volunteering",),
+        ("Ketu", "community"): ("volunteering",), ("Mars", "community"): ("volunteering",),
+        ("Moon", "community"): ("social_connection",), ("Venus", "community"): ("social_connection",)}
+for _d, _row in _MORE.items():
+    for _p, _t in _row.items():
+        add(E(_p, _d, "both", _t, ev=_RES.get((_p, _d), ()) + ("bphs_karaka",)))
+
 # beej mantra per planet, from the planet ontology (BPHS 84 gives japa counts; the beej form is later tradition)
 _P = json.load(open(os.path.join(os.path.dirname(__file__), "planets.json"), encoding="utf-8"))
 for _p in ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]:
@@ -526,6 +660,7 @@ AREA_ACTIONS["children_wellbeing"].append(A("A structured parenting programme if
 AREA_ACTIONS["business"].append(A("A 13-week cash-flow forecast; collect dues on time; control stock", "", ("accounting",), 0, "money"))
 AREA_ACTIONS["money_income"].append(A("Two-factor login and a password manager; verify every payment request by phone", "", ("digital_safety",), 0, "digital"))
 
+
 # must-show lines: never ranked away, shown first
 MANDATORY = {
     "mental_health": "If you feel unsafe or think of harming yourself, call Tele-MANAS 14416 (free, 24x7) or 112 now.",
@@ -543,24 +678,133 @@ UNIVERSAL = [
 ]
 DIMENSIONS += [("safety", "Safety and boundaries", "सुरक्षा और सीमाएँ"), ("rest", "Rest and recovery", "आराम"),
                ("review", "Tracking and review", "समीक्षा"), ("environment", "Support around you", "आसपास का सहारा")]
+DIMENSIONS = [d if d[0] != "safety" else ("safety", "Safety, boundaries and consent", "सुरक्षा, सीमाएँ, सहमति") for d in DIMENSIONS]
+
+# completeness review (Dec 2026): 11 planet-linked parts and 9 universal parts of a person
+DIMENSIONS += [("emotions", "Feelings", "भावनाएँ"), ("values", "Values and ethics", "मूल्य"),
+               ("skills", "Skills", "कौशल"), ("movement", "Movement and exercise", "व्यायाम"),
+               ("creativity", "Creativity", "रचनात्मकता"), ("community", "Community", "समुदाय"),
+               ("persona", "How you present yourself", "छवि"), ("lineage", "Roots, culture and language", "परंपरा और जड़ें"),
+               ("caregiving", "Caring for others", "देखभाल"), ("leisure", "Rest, play and enjoyment", "मनोरंजन"),
+               ("legacy", "What you leave behind", "विरासत"),
+               ("purpose", "Purpose", "उद्देश्य"), ("decisions", "Decisions", "निर्णय"), ("attention", "Attention and focus", "ध्यान"),
+               ("substances", "Alcohol, tobacco and other substances", "नशा"), ("self_image", "Self-image and body image", "आत्म-छवि"),
+               ("obligations", "Debts, duties and commitments", "दायित्व"), ("resilience", "Emergency buffer and protection", "आपात सुरक्षा"),
+               ("time_use", "How you spend your hours", "समय का उपयोग"), ("sustainability", "Care for the environment", "पर्यावरण")]
+UNIVERSAL += [
+    dict(dim="purpose", text="Write the one or two things that matter most in your life; give them a fixed hour each week", evidence=["implementation_intentions"]),
+    dict(dim="decisions", text="For big decisions: sleep on it, write pros and cons, ask one person who has done it", evidence=["practical_advice"]),
+    dict(dim="attention", text="One focused block a day with the phone in another room; one task at a time", evidence=["social_media_limit"]),
+    dict(dim="substances", text="Keep alcohol and tobacco low or none; if you cannot cut down, see a doctor", evidence=["addiction_treatment"]),
+    dict(dim="self_image", text="Judge yourself by effort and values, not looks or followers; limit comparison feeds", evidence=["social_media_limit"]),
+    dict(dim="obligations", text="List every debt, EMI and promise with its date; pay or renegotiate before the date, not after", evidence=["accounting"]),
+    dict(dim="resilience", text="Health and term cover first, then a 3-6 month emergency fund before any risky investment", evidence=["insurance_planning"]),
+    dict(dim="time_use", text="Plan tomorrow tonight: three tasks, in order; leave white space for family and rest", evidence=["implementation_intentions"]),
+    dict(dim="sustainability", text="Offerings and rituals never pollute water or harm animals; use less plastic and waste less food", evidence=["practical_advice"]),
+]
 DIM_KEYS = [d[0] for d in DIMENSIONS]
+
+# 8 layers of a person (ChatGPT A5 hierarchy), used to group the life plan
+LAYERS = [
+    ("inner", "Inner self", ["thoughts", "emotions", "values", "purpose", "desires", "self_image"]),
+    ("physical", "Body", ["body", "food", "movement", "rest", "substances"]),
+    ("behaviour", "Habits and conduct", ["habits", "conduct", "speech", "attention", "decisions", "time_use", "time"]),
+    ("relations", "People", ["people", "caregiving", "community", "safety"]),
+    ("material", "Money and things", ["money", "assets", "obligations", "resilience", "clothing", "giving"]),
+    ("environment", "Surroundings", ["space", "nature", "digital", "environment", "sustainability"]),
+    ("growth", "Growth and work", ["work", "learning", "skills", "creativity", "persona", "review", "leisure"]),
+    ("meaning", "Meaning and roots", ["worship", "name", "lineage", "legacy"]),
+]
+LAYER_OF = {d: k for k, _, ds in LAYERS for d in ds}
+
+# actions for the areas added after the completeness review
+AREA_ACTIONS.update({
+    "separation_divorce": [A("See a family lawyer about your rights before deciding anything; keep documents", "", ("legal_counsel",), 2, "conduct"),
+                           A("Individual or couple counselling to decide calmly; children's wellbeing first", "", ("counselling", "relationship_education"), 1, "people")],
+    "in_laws": [A("Agree boundaries with your spouse first; then calm, brief, respectful talks", "", ("relationship_education",), 0, "people")],
+    "intimacy_wellbeing": [A("Talk openly as a couple; a doctor for any physical problem; couple counselling if needed", "", ("relationship_education", "medical_care"), 1, "people")],
+    "elder_care": [A("Share care among siblings in writing; keep medical papers, insurance and will in order", "", ("legal_counsel", "medical_care"), 0, "caregiving"),
+                   A("Take regular breaks as a carer; ask family or paid help to cover", "weekly", ("social_connection",), 1, "rest")],
+    "grief_loss": [A("Stay with people you trust; keep simple routines of sleep and meals", "", ("grief_support", "social_connection"), 0, "people"),
+                   A("Write about the loss for 15-20 minutes on a few days", "", ("expressive_writing",), 0, "emotions"),
+                   A("If grief stays intense for many months or sleep and appetite fail, see a doctor or grief counsellor", "", ("grief_support",), 1, "body")],
+    "loneliness": [A("One group that meets every week (sport, worship, volunteering)", "weekly", ("social_connection", "volunteering"), 0, "community"),
+                   A("Limit social media to about 30 minutes a day", "", ("social_media_limit",), 0, "digital")],
+    "addiction_recovery": [A("See a doctor or de-addiction centre; never stop heavy drinking suddenly without medical care", "", ("addiction_treatment",), 1, "substances"),
+                           A("Join a support group and name one person to call when cravings hit", "", ("addiction_treatment", "social_connection"), 0, "people"),
+                           A("If-then plans for trigger moments ('if I pass the shop, then I call ...')", "", ("implementation_intentions",), 0, "habits")],
+    "sleep_recovery": [A("Same wake time every day, including weekends", "daily", ("sleep_regularity",), 0, "rest"),
+                       A("For sleep trouble lasting weeks, ask a doctor for CBT for insomnia", "", ("cbt_i",), 1, "body")],
+    "fitness_nutrition": [A("150 minutes of movement a week and strength work twice", "weekly", ("physical_activity", "exercise_mood"), 0, "movement"),
+                          A("Any diet change or fasting only with a doctor if you have a health condition", "", ("medical_care",), 0, "food")],
+    "burnout_stress": [A("Talk to your manager about workload; fixed off-hours and one full day off", "", ("occupational_health",), 0, "time_use"),
+                       A("Exercise and time in nature each week", "weekly", ("exercise_mood", "nature_120"), 0, "movement"),
+                       A("If exhaustion or low mood lasts, see a doctor", "", ("counselling",), 1, "body")],
+    "healthy_ageing": [A("Yearly check-ups as your doctor advises", "yearly", ("medical_care",), 1, "body"),
+                       A("Strength and balance exercise; stay socially active", "weekly", ("physical_activity", "social_connection"), 0, "movement")],
+    "domestic_safety": [A("If you are in danger call 112; Women Helpline 181 (24x7)", "", ("safety_helpline",), 0, "safety"),
+                        A("Tell one trusted person; keep IDs, money and phone ready in a safe place", "", ("safety_helpline",), 0, "safety")],
+    "fraud_cyber": [A("If money was taken, call 1930 or report on cybercrime.gov.in at once, and call your bank", "", ("cyber_helpline",), 0, "money"),
+                    A("Two-factor login, a password manager; never share OTPs", "", ("digital_safety",), 0, "digital")],
+    "insurance_protection": [A("Health and term cover first, then a 3-6 month emergency fund", "", ("insurance_planning",), 1, "resilience")],
+    "tax_compliance": [A("File on time with a qualified accountant; keep every receipt", "", ("accounting",), 1, "obligations")],
+    "inheritance_disputes": [A("Collect papers and see a lawyer; aim for a written settlement among heirs", "", ("legal_counsel",), 2, "assets")],
+    "home_construction": [A("Approved plan, licensed contractor, written contract, 15% budget buffer", "", ("due_diligence", "legal_counsel"), 1, "assets")],
+    "rental_tenancy": [A("Registered rent agreement, police verification, a receipt for every payment", "", ("legal_counsel", "accounting"), 0, "assets")],
+    "relocation": [A("Job or school fixed before moving; visit once; budget for 3 months", "", ("due_diligence",), 0, "space")],
+    "immigration_settlement": [A("Use official channels and licensed advisers only; prepare documents and language tests early", "", ("due_diligence",), 1, "assets")],
+    "entrepreneurship": [A("Test with paying customers before quitting; keep 12 months of cash; written partner terms", "", ("accounting",), 0, "money"),
+                         A("A basic finance and business course", "", ("financial_education",), 1, "learning")],
+    "leadership": [A("Clear goals and weekly one-to-ones; credit in public, feedback in private", "weekly", ("practical_advice",), 0, "conduct"),
+                   A("If-then plans for your own leadership habits", "", ("implementation_intentions",), 0, "habits")],
+    "sales_negotiation": [A("Prepare your walk-away number; listen first; follow up in writing", "", ("practical_advice",), 0, "speech"),
+                          A("Practise pitches out loud and record yourself", "weekly", ("deliberate_practice",), 0, "skills")],
+    "public_image_online": [A("Two-factor login on every account; never argue in public", "", ("digital_safety",), 0, "digital"),
+                            A("Post one useful thing on a fixed schedule; track one number monthly", "", ("implementation_intentions",), 0, "persona")],
+    "competitive_exams": [A("Weekly mock tests, an error log and spaced revision", "weekly", ("study_methods",), 0, "learning"),
+                          A("Fixed study times with if-then plans; sleep before the exam", "", ("implementation_intentions", "sleep_regularity"), 0, "habits")],
+    "creative_expression": [A("A daily practice block with feedback from someone better than you", "daily", ("deliberate_practice",), 0, "creativity")],
+    "purpose_meaning": [A("Write what matters most to you; give it one fixed hour a week", "weekly", ("implementation_intentions",), 0, "purpose"),
+                        A("Volunteer for a cause you care about", "", ("volunteering",), 0, "giving")],
+    "community_belonging": [A("One group that meets regularly (worship, sport, volunteering)", "weekly", ("social_connection", "community_worship"), 0, "community")],
+    "service_giving": [A("A fixed small share of income or time for a checked cause", "monthly", ("prosocial_spending", "volunteering"), 0, "giving")],
+    "pets_animals": [A("A vet you trust, vaccinations on time, daily walks", "", ("vet_care",), 1, "nature")],
+    "productivity_time": [A("Plan tomorrow tonight with if-then plans; one deep-work block a day", "daily", ("implementation_intentions",), 0, "time_use"),
+                          A("Phone in another room during focused work", "", ("social_media_limit",), 0, "attention")],
+})
+MANDATORY.update({
+    "domestic_safety": "If you are in danger now, call 112. Women Helpline 181 is free and open 24x7. No ritual or chart reading should keep you in an unsafe place.",
+    "fraud_cyber": "If money was taken, call 1930 or report on cybercrime.gov.in at once. Never pay anyone to 'remove a curse' or 'fix your stars'.",
+    "addiction_recovery": "Stopping heavy alcohol suddenly can be dangerous: see a doctor first. Tele-MANAS 14416 is free, 24x7.",
+    "grief_loss": "No loss was 'destined' by your chart. If grief feels unbearable, call Tele-MANAS 14416 (free, 24x7).",
+    "burnout_stress": "Long exhaustion can be a health problem: see a doctor; nothing here replaces treatment.",
+    "fitness_nutrition": "No fasting or diet rule here applies if you have a medical condition, are pregnant or have an eating problem, without your doctor.",
+    "sleep_recovery": "Sleep trouble lasting weeks needs a doctor; ask about CBT for insomnia before sleeping pills.",
+    "healthy_ageing": "Nothing here predicts lifespan; regular check-ups only.",
+})
 
 # how much each dimension matters for each group of areas (0..1); default 0.5
 GROUP = {
-    "money": ["money_income", "savings_retention", "debt_loans", "expenses_losses", "business", "luck_fortune", "inheritance_sudden"],
-    "work": ["career_job", "status_reputation", "government_authority", "speech_communication", "self_personality", "enemies_competition", "legal_disputes"],
-    "relations": ["love_romance", "marriage_timing", "marital_harmony", "family_harmony", "mother", "father", "siblings", "friends_networks", "children_wellbeing", "children_conception"],
-    "health": ["health_physical", "mental_health", "accidents_safety"],
-    "home": ["property_home", "vehicles_comforts", "travel_foreign"],
-    "mind_learning": ["education_school", "higher_education", "spirituality", "general"],
+    "money": ["money_income", "savings_retention", "debt_loans", "expenses_losses", "business", "luck_fortune", "inheritance_sudden",
+              "fraud_cyber", "insurance_protection", "tax_compliance", "entrepreneurship"],
+    "work": ["career_job", "status_reputation", "government_authority", "speech_communication", "self_personality", "enemies_competition", "legal_disputes",
+             "leadership", "sales_negotiation", "public_image_online", "productivity_time", "burnout_stress"],
+    "relations": ["love_romance", "marriage_timing", "marital_harmony", "family_harmony", "mother", "father", "siblings", "friends_networks", "children_wellbeing", "children_conception",
+                  "separation_divorce", "in_laws", "intimacy_wellbeing", "elder_care", "loneliness", "domestic_safety", "community_belonging", "pets_animals"],
+    "health": ["health_physical", "mental_health", "accidents_safety", "grief_loss", "addiction_recovery", "sleep_recovery",
+               "fitness_nutrition", "healthy_ageing"],
+    "home": ["property_home", "vehicles_comforts", "travel_foreign", "inheritance_disputes", "home_construction", "rental_tenancy",
+             "relocation", "immigration_settlement"],
+    "mind_learning": ["education_school", "higher_education", "spirituality", "general", "competitive_exams", "creative_expression",
+                      "purpose_meaning", "service_giving"],
 }
 DIM_WEIGHT = {
-    "money": {"money": 1.0, "habits": 0.8, "conduct": 0.8, "giving": 0.6, "desires": 0.7, "digital": 0.6, "assets": 0.6, "work": 0.8, "speech": 0.5, "thoughts": 0.6},
-    "work": {"work": 1.0, "speech": 0.9, "conduct": 0.9, "habits": 0.8, "learning": 0.8, "name": 0.6, "people": 0.6, "clothing": 0.5, "digital": 0.6, "thoughts": 0.7},
-    "relations": {"people": 1.0, "speech": 0.9, "conduct": 0.8, "thoughts": 0.7, "habits": 0.6, "space": 0.6, "giving": 0.5, "digital": 0.6, "desires": 0.6},
-    "health": {"body": 1.0, "habits": 0.9, "food": 0.9, "thoughts": 0.7, "nature": 0.7, "digital": 0.6, "worship": 0.5, "space": 0.5},
-    "home": {"assets": 1.0, "space": 0.9, "money": 0.8, "conduct": 0.6, "time": 0.5},
-    "mind_learning": {"learning": 1.0, "habits": 0.8, "worship": 0.8, "thoughts": 0.8, "digital": 0.7, "people": 0.6},
+    "money": {"obligations": 0.9, "resilience": 0.9, "decisions": 0.7, "money": 1.0, "habits": 0.8, "conduct": 0.8, "giving": 0.6, "desires": 0.7, "digital": 0.6, "assets": 0.6, "work": 0.8, "speech": 0.5, "thoughts": 0.6},
+    "work": {"skills": 0.9, "persona": 0.8, "attention": 0.8, "time_use": 0.8, "emotions": 0.5, "work": 1.0, "speech": 0.9, "conduct": 0.9, "habits": 0.8, "learning": 0.8, "name": 0.6, "people": 0.6, "clothing": 0.5, "digital": 0.6, "thoughts": 0.7},
+    "relations": {"emotions": 0.9, "caregiving": 0.8, "community": 0.7, "values": 0.7, "safety": 1.0, "people": 1.0, "speech": 0.9, "conduct": 0.8, "thoughts": 0.7, "habits": 0.6, "space": 0.6, "giving": 0.5, "digital": 0.6, "desires": 0.6},
+    "health": {"movement": 0.9, "emotions": 0.8, "substances": 0.9, "rest": 0.9, "leisure": 0.6, "body": 1.0, "habits": 0.9, "food": 0.9, "thoughts": 0.7, "nature": 0.7, "digital": 0.6, "worship": 0.5, "space": 0.5},
+    "home": {"obligations": 0.7, "resilience": 0.7, "lineage": 0.5, "assets": 1.0, "space": 0.9, "money": 0.8, "conduct": 0.6, "time": 0.5},
+    "mind_learning": {"skills": 0.8, "purpose": 0.9, "creativity": 0.8, "values": 0.8, "legacy": 0.6, "learning": 1.0, "habits": 0.8, "worship": 0.8, "thoughts": 0.8, "digital": 0.7, "people": 0.6},
 }
 
 
@@ -619,7 +863,7 @@ def build():
     out = {"_meta": {"tiers": TIER_W, "costs": COST_W, "dimensions": DIMENSIONS,
                      "note": "Research tiers rank first; classical and tradition entries are kept but ranked lower."},
            "evidence": EVIDENCE, "planet_entries": PLANET_ENTRIES, "area_actions": AREA_ACTIONS,
-           "dim_weight": DIM_WEIGHT, "groups": GROUP, "mandatory": MANDATORY, "universal": UNIVERSAL}
+           "dim_weight": DIM_WEIGHT, "groups": GROUP, "layers": LAYERS, "mandatory": MANDATORY, "universal": UNIVERSAL}
     p = os.path.join(os.path.dirname(__file__), "remedy_catalog.json")
     with open(p, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)

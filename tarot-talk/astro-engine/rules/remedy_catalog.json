@@ -117,8 +117,8 @@
    ],
    [
     "safety",
-    "Safety and boundaries",
-    "सुरक्षा और सीमाएँ"
+    "Safety, boundaries and consent",
+    "सुरक्षा, सीमाएँ, सहमति"
    ],
    [
     "rest",
@@ -134,6 +134,106 @@
     "environment",
     "Support around you",
     "आसपास का सहारा"
+   ],
+   [
+    "emotions",
+    "Feelings",
+    "भावनाएँ"
+   ],
+   [
+    "values",
+    "Values and ethics",
+    "मूल्य"
+   ],
+   [
+    "skills",
+    "Skills",
+    "कौशल"
+   ],
+   [
+    "movement",
+    "Movement and exercise",
+    "व्यायाम"
+   ],
+   [
+    "creativity",
+    "Creativity",
+    "रचनात्मकता"
+   ],
+   [
+    "community",
+    "Community",
+    "समुदाय"
+   ],
+   [
+    "persona",
+    "How you present yourself",
+    "छवि"
+   ],
+   [
+    "lineage",
+    "Roots, culture and language",
+    "परंपरा और जड़ें"
+   ],
+   [
+    "caregiving",
+    "Caring for others",
+    "देखभाल"
+   ],
+   [
+    "leisure",
+    "Rest, play and enjoyment",
+    "मनोरंजन"
+   ],
+   [
+    "legacy",
+    "What you leave behind",
+    "विरासत"
+   ],
+   [
+    "purpose",
+    "Purpose",
+    "उद्देश्य"
+   ],
+   [
+    "decisions",
+    "Decisions",
+    "निर्णय"
+   ],
+   [
+    "attention",
+    "Attention and focus",
+    "ध्यान"
+   ],
+   [
+    "substances",
+    "Alcohol, tobacco and other substances",
+    "नशा"
+   ],
+   [
+    "self_image",
+    "Self-image and body image",
+    "आत्म-छवि"
+   ],
+   [
+    "obligations",
+    "Debts, duties and commitments",
+    "दायित्व"
+   ],
+   [
+    "resilience",
+    "Emergency buffer and protection",
+    "आपात सुरक्षा"
+   ],
+   [
+    "time_use",
+    "How you spend your hours",
+    "समय का उपयोग"
+   ],
+   [
+    "sustainability",
+    "Care for the environment",
+    "पर्यावरण"
    ]
   ],
   "note": "Research tiers rank first; classical and tradition entries are kept but ranked lower."
@@ -362,6 +462,90 @@
    "claim": "Vastu direction rules (tradition)",
    "cite": "Vastu tradition; BPHS 3 directions",
    "url": ""
+  },
+  "social_connection": {
+   "tier": "B",
+   "claim": "People with stronger social relationships had about 50% higher odds of survival over the study periods (148 studies, 308,849 people; observational)",
+   "cite": "Holt-Lunstad, Smith, Layton 2010, PLoS Medicine",
+   "url": "https://doi.org/10.1371/journal.pmed.1000316",
+   "outcomes": "health relations mind_learning"
+  },
+  "volunteering": {
+   "tier": "B",
+   "claim": "Older adults who volunteered had about 24% lower mortality risk (meta-analysis; observational, not proof)",
+   "cite": "Okun, Yeung, Brown 2013, Psychology and Aging",
+   "url": "https://doi.org/10.1037/a0031519",
+   "outcomes": "health relations mind_learning"
+  },
+  "expressive_writing": {
+   "tier": "A",
+   "claim": "Writing about feelings and difficult events gave a small overall benefit to wellbeing and health (146 randomised studies, r = 0.075)",
+   "cite": "Frattaroli 2006, Psychological Bulletin",
+   "url": "https://doi.org/10.1037/0033-2909.132.6.823",
+   "outcomes": "health mind_learning"
+  },
+  "deliberate_practice": {
+   "tier": "B",
+   "claim": "Deliberate practice explained a large share of skill in games (26%), music (21%) and sport (18%), but little in professions (<1%) (88 studies)",
+   "cite": "Macnamara, Hambrick, Oswald 2014, Psychological Science",
+   "url": "https://doi.org/10.1177/0956797614535810",
+   "outcomes": "work mind_learning"
+  },
+  "physical_activity": {
+   "tier": "S",
+   "claim": "WHO guideline: adults 150-300 minutes of moderate activity a week plus muscle strengthening on 2+ days",
+   "cite": "WHO guidelines on physical activity 2020",
+   "url": "https://www.who.int/publications/i/item/9789240015128",
+   "outcomes": "health mind_learning"
+  },
+  "addiction_treatment": {
+   "tier": "S",
+   "claim": "Medical assessment, supervised withdrawal where needed, counselling and support groups are the standard of care for addiction",
+   "cite": "standard of care",
+   "url": "",
+   "outcomes": "health relations mind_learning"
+  },
+  "grief_support": {
+   "tier": "S",
+   "claim": "Support from people and, where grief stays intense for many months, grief counselling, is standard care",
+   "cite": "standard of care",
+   "url": "",
+   "outcomes": "health mind_learning relations"
+  },
+  "safety_helpline": {
+   "tier": "S",
+   "claim": "India: emergency 112; Women Helpline 181 (24x7) for violence at home",
+   "cite": "Ministry of Women and Child Development; ERSS 112",
+   "url": "",
+   "outcomes": "relations health"
+  },
+  "cyber_helpline": {
+   "tier": "S",
+   "claim": "India: report online fraud at once on 1930 or cybercrime.gov.in; quick reports can freeze the money",
+   "cite": "Indian Cyber Crime Coordination Centre (MHA)",
+   "url": "https://cybercrime.gov.in",
+   "outcomes": "money"
+  },
+  "insurance_planning": {
+   "tier": "S",
+   "claim": "Health and term-life cover and a 3-6 month emergency fund are standard financial protection",
+   "cite": "standard financial practice",
+   "url": "",
+   "outcomes": "money home"
+  },
+  "vet_care": {
+   "tier": "S",
+   "claim": "A qualified vet, vaccinations and regular check-ups are the standard of care for pets",
+   "cite": "standard veterinary practice",
+   "url": "",
+   "outcomes": "relations"
+  },
+  "occupational_health": {
+   "tier": "S",
+   "claim": "Workload, recovery time and a doctor's review are the standard first steps for work-related exhaustion",
+   "cite": "standard practice",
+   "url": "",
+   "outcomes": "health work"
   },
   "cbt": {
    "tier": "S",
@@ -4590,6 +4774,1947 @@
   },
   {
    "planet": "Sun",
+   "dim": "emotions",
+   "direction": "both",
+   "text": "Notice pride and hurt pride; cool down before you answer",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_emotions_7b025d"
+  },
+  {
+   "planet": "Moon",
+   "dim": "emotions",
+   "direction": "both",
+   "text": "Name the feeling in one word before acting on it; write it down at night",
+   "how": "",
+   "evidence": [
+    "expressive_writing",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "expressive_writing"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Moon_emotions_91e5af"
+  },
+  {
+   "planet": "Mars",
+   "dim": "emotions",
+   "direction": "both",
+   "text": "When angry, wait ten breaths or walk away; return to the talk later",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mars_emotions_f73700"
+  },
+  {
+   "planet": "Mercury",
+   "dim": "emotions",
+   "direction": "both",
+   "text": "Talk worries through with one trusted person instead of overthinking alone",
+   "how": "",
+   "evidence": [
+    "social_connection",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "social_connection"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mercury_emotions_ad2a64"
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "emotions",
+   "direction": "both",
+   "text": "Hope with a plan: write one next step whenever you feel low",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_emotions_b7abd5"
+  },
+  {
+   "planet": "Venus",
+   "dim": "emotions",
+   "direction": "both",
+   "text": "Let yourself enjoy small good moments; share them with someone",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Venus_emotions_c47056"
+  },
+  {
+   "planet": "Saturn",
+   "dim": "emotions",
+   "direction": "both",
+   "text": "Accept slow seasons; sadness that lasts two weeks needs a professional",
+   "how": "",
+   "evidence": [
+    "counselling",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "counselling"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Saturn_emotions_a08135"
+  },
+  {
+   "planet": "Rahu",
+   "dim": "emotions",
+   "direction": "both",
+   "text": "When restless or craving, delay ten minutes and change the place you are in",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_emotions_3548f5"
+  },
+  {
+   "planet": "Ketu",
+   "dim": "emotions",
+   "direction": "both",
+   "text": "When you feel empty or detached, reach out to one person the same day",
+   "how": "",
+   "evidence": [
+    "social_connection",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "social_connection"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Ketu_emotions_a14c95"
+  },
+  {
+   "planet": "Sun",
+   "dim": "values",
+   "direction": "both",
+   "text": "Write your three most important values; check big choices against them",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_values_6be191"
+  },
+  {
+   "planet": "Moon",
+   "dim": "values",
+   "direction": "both",
+   "text": "Put family care and kindness into your weekly plan, not just words",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Moon_values_0f7665"
+  },
+  {
+   "planet": "Mars",
+   "dim": "values",
+   "direction": "both",
+   "text": "Stand up for what is right calmly and lawfully",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mars_values_39e231"
+  },
+  {
+   "planet": "Mercury",
+   "dim": "values",
+   "direction": "both",
+   "text": "Be honest in small things: bills, counts, promises",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mercury_values_036bd6"
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "values",
+   "direction": "both",
+   "text": "Choose fairness over gain when the two pull apart",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_values_e06e49"
+  },
+  {
+   "planet": "Venus",
+   "dim": "values",
+   "direction": "both",
+   "text": "Keep loyalty and respect in every relationship",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Venus_values_7267a7"
+  },
+  {
+   "planet": "Saturn",
+   "dim": "values",
+   "direction": "both",
+   "text": "Treat workers and the weak fairly; pay dues on time",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Saturn_values_8b9625"
+  },
+  {
+   "planet": "Rahu",
+   "dim": "values",
+   "direction": "both",
+   "text": "Refuse shortcuts that need hiding",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_values_9cf90c"
+  },
+  {
+   "planet": "Ketu",
+   "dim": "values",
+   "direction": "both",
+   "text": "Act without needing credit; keep your word quietly",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Ketu_values_b9f959"
+  },
+  {
+   "planet": "Sun",
+   "dim": "skills",
+   "direction": "both",
+   "text": "Build one skill that makes you the person others rely on",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_skills_8395d7"
+  },
+  {
+   "planet": "Moon",
+   "dim": "skills",
+   "direction": "both",
+   "text": "Learn a caring or people skill (listening, first aid, cooking)",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Moon_skills_207f96"
+  },
+  {
+   "planet": "Mars",
+   "dim": "skills",
+   "direction": "both",
+   "text": "Learn a hands-on or technical skill with weekly practice",
+   "how": "",
+   "evidence": [
+    "deliberate_practice",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "deliberate_practice"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mars_skills_46c8e2"
+  },
+  {
+   "planet": "Mercury",
+   "dim": "skills",
+   "direction": "both",
+   "text": "Practise writing, numbers or a language 20 minutes a day",
+   "how": "",
+   "evidence": [
+    "deliberate_practice",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "deliberate_practice"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mercury_skills_2f2dc7"
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "skills",
+   "direction": "both",
+   "text": "Learn to teach or mentor: explain what you know to someone",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_skills_a77e5c"
+  },
+  {
+   "planet": "Venus",
+   "dim": "skills",
+   "direction": "both",
+   "text": "Develop a craft or design skill that brings income",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Venus_skills_ce0199"
+  },
+  {
+   "planet": "Saturn",
+   "dim": "skills",
+   "direction": "both",
+   "text": "Pick one slow, deep skill and practise it for a year",
+   "how": "",
+   "evidence": [
+    "deliberate_practice",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "deliberate_practice"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Saturn_skills_bba987"
+  },
+  {
+   "planet": "Rahu",
+   "dim": "skills",
+   "direction": "both",
+   "text": "Learn a modern tool (software, AI, data) from a structured course",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_skills_cd1349"
+  },
+  {
+   "planet": "Ketu",
+   "dim": "skills",
+   "direction": "both",
+   "text": "Go deep in one narrow area instead of many shallow ones",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Ketu_skills_b73619"
+  },
+  {
+   "planet": "Sun",
+   "dim": "movement",
+   "direction": "both",
+   "text": "A morning walk in daylight, 30 minutes",
+   "how": "",
+   "evidence": [
+    "exercise_mood",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "exercise_mood"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Sun_movement_4eeb7c"
+  },
+  {
+   "planet": "Moon",
+   "dim": "movement",
+   "direction": "both",
+   "text": "Gentle movement: walking, swimming or stretching",
+   "how": "",
+   "evidence": [
+    "exercise_mood",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "exercise_mood"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Moon_movement_f77409"
+  },
+  {
+   "planet": "Mars",
+   "dim": "movement",
+   "direction": "both",
+   "text": "Strength training twice a week; a sport you enjoy",
+   "how": "",
+   "evidence": [
+    "exercise_mood",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "exercise_mood"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mars_movement_ec0d0a"
+  },
+  {
+   "planet": "Mercury",
+   "dim": "movement",
+   "direction": "both",
+   "text": "Short movement breaks every hour at the desk",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mercury_movement_8cddfd"
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "movement",
+   "direction": "both",
+   "text": "Daily walking; keep weight in a healthy range with a doctor's advice",
+   "how": "",
+   "evidence": [
+    "exercise_mood",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "exercise_mood"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Jupiter_movement_56ac32"
+  },
+  {
+   "planet": "Venus",
+   "dim": "movement",
+   "direction": "both",
+   "text": "Dance, yoga or any movement you enjoy",
+   "how": "",
+   "evidence": [
+    "exercise_mood",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "exercise_mood"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Venus_movement_033191"
+  },
+  {
+   "planet": "Saturn",
+   "dim": "movement",
+   "direction": "both",
+   "text": "Stretching and joint-care exercise every day, slowly",
+   "how": "",
+   "evidence": [
+    "exercise_mood",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "exercise_mood"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Saturn_movement_2e12d9"
+  },
+  {
+   "planet": "Rahu",
+   "dim": "movement",
+   "direction": "both",
+   "text": "Try a new kind of exercise rather than none",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_movement_e657fd"
+  },
+  {
+   "planet": "Ketu",
+   "dim": "movement",
+   "direction": "both",
+   "text": "Yoga or tai chi with slow breathing",
+   "how": "",
+   "evidence": [
+    "exercise_mood",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "exercise_mood"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Ketu_movement_d92428"
+  },
+  {
+   "planet": "Sun",
+   "dim": "creativity",
+   "direction": "both",
+   "text": "Lead one creative project from start to finish",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_creativity_7f48a3"
+  },
+  {
+   "planet": "Moon",
+   "dim": "creativity",
+   "direction": "both",
+   "text": "Keep a journal, sing or cook something new",
+   "how": "",
+   "evidence": [
+    "expressive_writing",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "expressive_writing"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Moon_creativity_70a849"
+  },
+  {
+   "planet": "Mars",
+   "dim": "creativity",
+   "direction": "both",
+   "text": "Make or build with your hands",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mars_creativity_7ac36a"
+  },
+  {
+   "planet": "Mercury",
+   "dim": "creativity",
+   "direction": "both",
+   "text": "Write, design or play with words and ideas weekly",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mercury_creativity_8895ea"
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "creativity",
+   "direction": "both",
+   "text": "Teach or share a creative tradition you know",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_creativity_273140"
+  },
+  {
+   "planet": "Venus",
+   "dim": "creativity",
+   "direction": "both",
+   "text": "Daily time for music, art or decoration",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Venus_creativity_7dd518"
+  },
+  {
+   "planet": "Saturn",
+   "dim": "creativity",
+   "direction": "both",
+   "text": "Restore or repair something old",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Saturn_creativity_57651b"
+  },
+  {
+   "planet": "Rahu",
+   "dim": "creativity",
+   "direction": "both",
+   "text": "Try a new medium (video, digital art)",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_creativity_d3b080"
+  },
+  {
+   "planet": "Ketu",
+   "dim": "creativity",
+   "direction": "both",
+   "text": "Quiet, detailed work: drawing, calligraphy, crafts",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Ketu_creativity_41d3cd"
+  },
+  {
+   "planet": "Sun",
+   "dim": "community",
+   "direction": "both",
+   "text": "Take a responsible role in a local group or society",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_community_79c841"
+  },
+  {
+   "planet": "Moon",
+   "dim": "community",
+   "direction": "both",
+   "text": "Keep in touch with neighbours; help in local events",
+   "how": "",
+   "evidence": [
+    "social_connection",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "social_connection"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Moon_community_b24d95"
+  },
+  {
+   "planet": "Mars",
+   "dim": "community",
+   "direction": "both",
+   "text": "Join a sports club or a volunteer team",
+   "how": "",
+   "evidence": [
+    "volunteering",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "volunteering"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mars_community_ea3078"
+  },
+  {
+   "planet": "Mercury",
+   "dim": "community",
+   "direction": "both",
+   "text": "Join a learning, reading or professional group",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mercury_community_80c693"
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "community",
+   "direction": "both",
+   "text": "Join satsang, a study circle or mentoring group",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_community_0496b5"
+  },
+  {
+   "planet": "Venus",
+   "dim": "community",
+   "direction": "both",
+   "text": "Host or join gatherings that bring people together",
+   "how": "",
+   "evidence": [
+    "social_connection",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "social_connection"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Venus_community_341e87"
+  },
+  {
+   "planet": "Saturn",
+   "dim": "community",
+   "direction": "both",
+   "text": "Volunteer with workers, elders or the poor",
+   "how": "",
+   "evidence": [
+    "volunteering",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "volunteering"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Saturn_community_d9429f"
+  },
+  {
+   "planet": "Rahu",
+   "dim": "community",
+   "direction": "both",
+   "text": "Join a community with people from other backgrounds",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_community_962817"
+  },
+  {
+   "planet": "Ketu",
+   "dim": "community",
+   "direction": "both",
+   "text": "Join seva at a temple, gurudwara or shelter",
+   "how": "",
+   "evidence": [
+    "volunteering",
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "volunteering"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Ketu_community_03ff9c"
+  },
+  {
+   "planet": "Sun",
+   "dim": "persona",
+   "direction": "both",
+   "text": "Show up on time, well prepared; let work speak",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_persona_9a8ad9"
+  },
+  {
+   "planet": "Moon",
+   "dim": "persona",
+   "direction": "both",
+   "text": "Be warm and approachable; remember people's names",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Moon_persona_84cafc"
+  },
+  {
+   "planet": "Mars",
+   "dim": "persona",
+   "direction": "both",
+   "text": "Be direct but never aggressive in public",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mars_persona_ff0b9a"
+  },
+  {
+   "planet": "Mercury",
+   "dim": "persona",
+   "direction": "both",
+   "text": "Keep your profile, bio and messages clear and accurate",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mercury_persona_8de21c"
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "persona",
+   "direction": "both",
+   "text": "Be known for good advice and fairness",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_persona_c6d319"
+  },
+  {
+   "planet": "Venus",
+   "dim": "persona",
+   "direction": "both",
+   "text": "Neat, pleasant presentation; good manners",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Venus_persona_1d89fc"
+  },
+  {
+   "planet": "Saturn",
+   "dim": "persona",
+   "direction": "both",
+   "text": "Be known for reliability over years, not flash",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Saturn_persona_40eab1"
+  },
+  {
+   "planet": "Rahu",
+   "dim": "persona",
+   "direction": "both",
+   "text": "Never fake an image online; real results only",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_persona_f8af23"
+  },
+  {
+   "planet": "Ketu",
+   "dim": "persona",
+   "direction": "both",
+   "text": "Keep a low, steady profile; avoid show",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Ketu_persona_d85179"
+  },
+  {
+   "planet": "Sun",
+   "dim": "lineage",
+   "direction": "both",
+   "text": "Respect your father and forefathers; keep family records",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_lineage_7af4e7"
+  },
+  {
+   "planet": "Moon",
+   "dim": "lineage",
+   "direction": "both",
+   "text": "Keep family food, songs and festivals alive",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Moon_lineage_155485"
+  },
+  {
+   "planet": "Mars",
+   "dim": "lineage",
+   "direction": "both",
+   "text": "Settle family property matters fairly and in writing",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mars_lineage_b801cb"
+  },
+  {
+   "planet": "Mercury",
+   "dim": "lineage",
+   "direction": "both",
+   "text": "Record family stories and recipes for the next generation",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mercury_lineage_dcf1d7"
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "lineage",
+   "direction": "both",
+   "text": "Honour teachers and family traditions; pass on what is good",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_lineage_1d1046"
+  },
+  {
+   "planet": "Venus",
+   "dim": "lineage",
+   "direction": "both",
+   "text": "Keep heirlooms cared for and shared fairly",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Venus_lineage_3f0205"
+  },
+  {
+   "planet": "Saturn",
+   "dim": "lineage",
+   "direction": "both",
+   "text": "Remember ancestors on family days with simple rites",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Saturn_lineage_d1e0b7"
+  },
+  {
+   "planet": "Rahu",
+   "dim": "lineage",
+   "direction": "both",
+   "text": "Learn about your roots and keep ties with distant family",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_lineage_8c1747"
+  },
+  {
+   "planet": "Ketu",
+   "dim": "lineage",
+   "direction": "both",
+   "text": "Shraddha and remembrance as your family practises it",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Ketu_lineage_09712b"
+  },
+  {
+   "planet": "Sun",
+   "dim": "caregiving",
+   "direction": "both",
+   "text": "Take responsibility for parents' papers and health checks",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_caregiving_78d795"
+  },
+  {
+   "planet": "Moon",
+   "dim": "caregiving",
+   "direction": "both",
+   "text": "Care for the family's health; ask for help so you do not burn out",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Moon_caregiving_fd7e61"
+  },
+  {
+   "planet": "Mars",
+   "dim": "caregiving",
+   "direction": "both",
+   "text": "Handle practical tasks: repairs, hospital runs",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mars_caregiving_68827c"
+  },
+  {
+   "planet": "Mercury",
+   "dim": "caregiving",
+   "direction": "both",
+   "text": "Keep a shared list of medicines, appointments and contacts",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mercury_caregiving_ffd73f"
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "caregiving",
+   "direction": "both",
+   "text": "Guide children's studies and values with patience",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_caregiving_d77fb8"
+  },
+  {
+   "planet": "Venus",
+   "dim": "caregiving",
+   "direction": "both",
+   "text": "Make the home comfortable for the ones you care for",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Venus_caregiving_d8ef5e"
+  },
+  {
+   "planet": "Saturn",
+   "dim": "caregiving",
+   "direction": "both",
+   "text": "Care for elders with patience; share the load in writing",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Saturn_caregiving_df6640"
+  },
+  {
+   "planet": "Rahu",
+   "dim": "caregiving",
+   "direction": "both",
+   "text": "Use reminders and apps to organise care",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_caregiving_fa38b0"
+  },
+  {
+   "planet": "Ketu",
+   "dim": "caregiving",
+   "direction": "both",
+   "text": "Quiet daily care without complaint, plus rest for yourself",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Ketu_caregiving_8ad79b"
+  },
+  {
+   "planet": "Sun",
+   "dim": "leisure",
+   "direction": "both",
+   "text": "A weekly outdoor activity in sunlight",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_leisure_09a8b0"
+  },
+  {
+   "planet": "Moon",
+   "dim": "leisure",
+   "direction": "both",
+   "text": "Time near water or with family, phones away",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Moon_leisure_2e27a0"
+  },
+  {
+   "planet": "Mars",
+   "dim": "leisure",
+   "direction": "both",
+   "text": "A sport or active hobby",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mars_leisure_4c24eb"
+  },
+  {
+   "planet": "Mercury",
+   "dim": "leisure",
+   "direction": "both",
+   "text": "Puzzles, reading or games with friends",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mercury_leisure_215aa1"
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "leisure",
+   "direction": "both",
+   "text": "Visits to temples, nature or places of learning",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_leisure_4cb589"
+  },
+  {
+   "planet": "Venus",
+   "dim": "leisure",
+   "direction": "both",
+   "text": "Music, art, good food with loved ones",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Venus_leisure_770f2d"
+  },
+  {
+   "planet": "Saturn",
+   "dim": "leisure",
+   "direction": "both",
+   "text": "Quiet hobbies: gardening, long walks",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Saturn_leisure_410e41"
+  },
+  {
+   "planet": "Rahu",
+   "dim": "leisure",
+   "direction": "both",
+   "text": "Travel somewhere new once in a while, within budget",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_leisure_b7367e"
+  },
+  {
+   "planet": "Ketu",
+   "dim": "leisure",
+   "direction": "both",
+   "text": "Silent time alone in nature",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Ketu_leisure_9b013c"
+  },
+  {
+   "planet": "Sun",
+   "dim": "legacy",
+   "direction": "both",
+   "text": "Build a reputation your children are proud of",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_legacy_e9f2d1"
+  },
+  {
+   "planet": "Moon",
+   "dim": "legacy",
+   "direction": "both",
+   "text": "Leave warm memories: time with family counts",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Moon_legacy_c3bc27"
+  },
+  {
+   "planet": "Mars",
+   "dim": "legacy",
+   "direction": "both",
+   "text": "Build something lasting: a home, a skill, a business",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mars_legacy_4a4f3f"
+  },
+  {
+   "planet": "Mercury",
+   "dim": "legacy",
+   "direction": "both",
+   "text": "Write down what you know for others",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mercury_legacy_495746"
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "legacy",
+   "direction": "both",
+   "text": "Teach and mentor; a will and nominations in order",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_legacy_f343f4"
+  },
+  {
+   "planet": "Venus",
+   "dim": "legacy",
+   "direction": "both",
+   "text": "Leave beauty: a garden, art, a well-kept home",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Venus_legacy_31b9bc"
+  },
+  {
+   "planet": "Saturn",
+   "dim": "legacy",
+   "direction": "both",
+   "text": "Long-term savings and duties done; papers in order",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Saturn_legacy_82f5b5"
+  },
+  {
+   "planet": "Rahu",
+   "dim": "legacy",
+   "direction": "both",
+   "text": "Use your reach for something useful to many",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_legacy_1e8275"
+  },
+  {
+   "planet": "Ketu",
+   "dim": "legacy",
+   "direction": "both",
+   "text": "Quiet service that outlasts you",
+   "how": "",
+   "evidence": [
+    "bphs_karaka"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Ketu_legacy_04c1e6"
+  },
+  {
+   "planet": "Sun",
    "dim": "worship",
    "direction": "both",
    "text": "Sun mantra ॐ ह्रां ह्रीं ह्रौं सः सूर्याय नमः, 108 times a day with slow, even breathing",
@@ -5480,10 +7605,557 @@
     "cost": 0,
     "dim": "body"
    }
+  ],
+  "separation_divorce": [
+   {
+    "text": "See a family lawyer about your rights before deciding anything; keep documents",
+    "how": "",
+    "evidence": [
+     "legal_counsel"
+    ],
+    "cost": 2,
+    "dim": "conduct"
+   },
+   {
+    "text": "Individual or couple counselling to decide calmly; children's wellbeing first",
+    "how": "",
+    "evidence": [
+     "counselling",
+     "relationship_education"
+    ],
+    "cost": 1,
+    "dim": "people"
+   }
+  ],
+  "in_laws": [
+   {
+    "text": "Agree boundaries with your spouse first; then calm, brief, respectful talks",
+    "how": "",
+    "evidence": [
+     "relationship_education"
+    ],
+    "cost": 0,
+    "dim": "people"
+   }
+  ],
+  "intimacy_wellbeing": [
+   {
+    "text": "Talk openly as a couple; a doctor for any physical problem; couple counselling if needed",
+    "how": "",
+    "evidence": [
+     "relationship_education",
+     "medical_care"
+    ],
+    "cost": 1,
+    "dim": "people"
+   }
+  ],
+  "elder_care": [
+   {
+    "text": "Share care among siblings in writing; keep medical papers, insurance and will in order",
+    "how": "",
+    "evidence": [
+     "legal_counsel",
+     "medical_care"
+    ],
+    "cost": 0,
+    "dim": "caregiving"
+   },
+   {
+    "text": "Take regular breaks as a carer; ask family or paid help to cover",
+    "how": "weekly",
+    "evidence": [
+     "social_connection"
+    ],
+    "cost": 1,
+    "dim": "rest"
+   }
+  ],
+  "grief_loss": [
+   {
+    "text": "Stay with people you trust; keep simple routines of sleep and meals",
+    "how": "",
+    "evidence": [
+     "grief_support",
+     "social_connection"
+    ],
+    "cost": 0,
+    "dim": "people"
+   },
+   {
+    "text": "Write about the loss for 15-20 minutes on a few days",
+    "how": "",
+    "evidence": [
+     "expressive_writing"
+    ],
+    "cost": 0,
+    "dim": "emotions"
+   },
+   {
+    "text": "If grief stays intense for many months or sleep and appetite fail, see a doctor or grief counsellor",
+    "how": "",
+    "evidence": [
+     "grief_support"
+    ],
+    "cost": 1,
+    "dim": "body"
+   }
+  ],
+  "loneliness": [
+   {
+    "text": "One group that meets every week (sport, worship, volunteering)",
+    "how": "weekly",
+    "evidence": [
+     "social_connection",
+     "volunteering"
+    ],
+    "cost": 0,
+    "dim": "community"
+   },
+   {
+    "text": "Limit social media to about 30 minutes a day",
+    "how": "",
+    "evidence": [
+     "social_media_limit"
+    ],
+    "cost": 0,
+    "dim": "digital"
+   }
+  ],
+  "addiction_recovery": [
+   {
+    "text": "See a doctor or de-addiction centre; never stop heavy drinking suddenly without medical care",
+    "how": "",
+    "evidence": [
+     "addiction_treatment"
+    ],
+    "cost": 1,
+    "dim": "substances"
+   },
+   {
+    "text": "Join a support group and name one person to call when cravings hit",
+    "how": "",
+    "evidence": [
+     "addiction_treatment",
+     "social_connection"
+    ],
+    "cost": 0,
+    "dim": "people"
+   },
+   {
+    "text": "If-then plans for trigger moments ('if I pass the shop, then I call ...')",
+    "how": "",
+    "evidence": [
+     "implementation_intentions"
+    ],
+    "cost": 0,
+    "dim": "habits"
+   }
+  ],
+  "sleep_recovery": [
+   {
+    "text": "Same wake time every day, including weekends",
+    "how": "daily",
+    "evidence": [
+     "sleep_regularity"
+    ],
+    "cost": 0,
+    "dim": "rest"
+   },
+   {
+    "text": "For sleep trouble lasting weeks, ask a doctor for CBT for insomnia",
+    "how": "",
+    "evidence": [
+     "cbt_i"
+    ],
+    "cost": 1,
+    "dim": "body"
+   }
+  ],
+  "fitness_nutrition": [
+   {
+    "text": "150 minutes of movement a week and strength work twice",
+    "how": "weekly",
+    "evidence": [
+     "physical_activity",
+     "exercise_mood"
+    ],
+    "cost": 0,
+    "dim": "movement"
+   },
+   {
+    "text": "Any diet change or fasting only with a doctor if you have a health condition",
+    "how": "",
+    "evidence": [
+     "medical_care"
+    ],
+    "cost": 0,
+    "dim": "food"
+   }
+  ],
+  "burnout_stress": [
+   {
+    "text": "Talk to your manager about workload; fixed off-hours and one full day off",
+    "how": "",
+    "evidence": [
+     "occupational_health"
+    ],
+    "cost": 0,
+    "dim": "time_use"
+   },
+   {
+    "text": "Exercise and time in nature each week",
+    "how": "weekly",
+    "evidence": [
+     "exercise_mood",
+     "nature_120"
+    ],
+    "cost": 0,
+    "dim": "movement"
+   },
+   {
+    "text": "If exhaustion or low mood lasts, see a doctor",
+    "how": "",
+    "evidence": [
+     "counselling"
+    ],
+    "cost": 1,
+    "dim": "body"
+   }
+  ],
+  "healthy_ageing": [
+   {
+    "text": "Yearly check-ups as your doctor advises",
+    "how": "yearly",
+    "evidence": [
+     "medical_care"
+    ],
+    "cost": 1,
+    "dim": "body"
+   },
+   {
+    "text": "Strength and balance exercise; stay socially active",
+    "how": "weekly",
+    "evidence": [
+     "physical_activity",
+     "social_connection"
+    ],
+    "cost": 0,
+    "dim": "movement"
+   }
+  ],
+  "domestic_safety": [
+   {
+    "text": "If you are in danger call 112; Women Helpline 181 (24x7)",
+    "how": "",
+    "evidence": [
+     "safety_helpline"
+    ],
+    "cost": 0,
+    "dim": "safety"
+   },
+   {
+    "text": "Tell one trusted person; keep IDs, money and phone ready in a safe place",
+    "how": "",
+    "evidence": [
+     "safety_helpline"
+    ],
+    "cost": 0,
+    "dim": "safety"
+   }
+  ],
+  "fraud_cyber": [
+   {
+    "text": "If money was taken, call 1930 or report on cybercrime.gov.in at once, and call your bank",
+    "how": "",
+    "evidence": [
+     "cyber_helpline"
+    ],
+    "cost": 0,
+    "dim": "money"
+   },
+   {
+    "text": "Two-factor login, a password manager; never share OTPs",
+    "how": "",
+    "evidence": [
+     "digital_safety"
+    ],
+    "cost": 0,
+    "dim": "digital"
+   }
+  ],
+  "insurance_protection": [
+   {
+    "text": "Health and term cover first, then a 3-6 month emergency fund",
+    "how": "",
+    "evidence": [
+     "insurance_planning"
+    ],
+    "cost": 1,
+    "dim": "resilience"
+   }
+  ],
+  "tax_compliance": [
+   {
+    "text": "File on time with a qualified accountant; keep every receipt",
+    "how": "",
+    "evidence": [
+     "accounting"
+    ],
+    "cost": 1,
+    "dim": "obligations"
+   }
+  ],
+  "inheritance_disputes": [
+   {
+    "text": "Collect papers and see a lawyer; aim for a written settlement among heirs",
+    "how": "",
+    "evidence": [
+     "legal_counsel"
+    ],
+    "cost": 2,
+    "dim": "assets"
+   }
+  ],
+  "home_construction": [
+   {
+    "text": "Approved plan, licensed contractor, written contract, 15% budget buffer",
+    "how": "",
+    "evidence": [
+     "due_diligence",
+     "legal_counsel"
+    ],
+    "cost": 1,
+    "dim": "assets"
+   }
+  ],
+  "rental_tenancy": [
+   {
+    "text": "Registered rent agreement, police verification, a receipt for every payment",
+    "how": "",
+    "evidence": [
+     "legal_counsel",
+     "accounting"
+    ],
+    "cost": 0,
+    "dim": "assets"
+   }
+  ],
+  "relocation": [
+   {
+    "text": "Job or school fixed before moving; visit once; budget for 3 months",
+    "how": "",
+    "evidence": [
+     "due_diligence"
+    ],
+    "cost": 0,
+    "dim": "space"
+   }
+  ],
+  "immigration_settlement": [
+   {
+    "text": "Use official channels and licensed advisers only; prepare documents and language tests early",
+    "how": "",
+    "evidence": [
+     "due_diligence"
+    ],
+    "cost": 1,
+    "dim": "assets"
+   }
+  ],
+  "entrepreneurship": [
+   {
+    "text": "Test with paying customers before quitting; keep 12 months of cash; written partner terms",
+    "how": "",
+    "evidence": [
+     "accounting"
+    ],
+    "cost": 0,
+    "dim": "money"
+   },
+   {
+    "text": "A basic finance and business course",
+    "how": "",
+    "evidence": [
+     "financial_education"
+    ],
+    "cost": 1,
+    "dim": "learning"
+   }
+  ],
+  "leadership": [
+   {
+    "text": "Clear goals and weekly one-to-ones; credit in public, feedback in private",
+    "how": "weekly",
+    "evidence": [
+     "practical_advice"
+    ],
+    "cost": 0,
+    "dim": "conduct"
+   },
+   {
+    "text": "If-then plans for your own leadership habits",
+    "how": "",
+    "evidence": [
+     "implementation_intentions"
+    ],
+    "cost": 0,
+    "dim": "habits"
+   }
+  ],
+  "sales_negotiation": [
+   {
+    "text": "Prepare your walk-away number; listen first; follow up in writing",
+    "how": "",
+    "evidence": [
+     "practical_advice"
+    ],
+    "cost": 0,
+    "dim": "speech"
+   },
+   {
+    "text": "Practise pitches out loud and record yourself",
+    "how": "weekly",
+    "evidence": [
+     "deliberate_practice"
+    ],
+    "cost": 0,
+    "dim": "skills"
+   }
+  ],
+  "public_image_online": [
+   {
+    "text": "Two-factor login on every account; never argue in public",
+    "how": "",
+    "evidence": [
+     "digital_safety"
+    ],
+    "cost": 0,
+    "dim": "digital"
+   },
+   {
+    "text": "Post one useful thing on a fixed schedule; track one number monthly",
+    "how": "",
+    "evidence": [
+     "implementation_intentions"
+    ],
+    "cost": 0,
+    "dim": "persona"
+   }
+  ],
+  "competitive_exams": [
+   {
+    "text": "Weekly mock tests, an error log and spaced revision",
+    "how": "weekly",
+    "evidence": [
+     "study_methods"
+    ],
+    "cost": 0,
+    "dim": "learning"
+   },
+   {
+    "text": "Fixed study times with if-then plans; sleep before the exam",
+    "how": "",
+    "evidence": [
+     "implementation_intentions",
+     "sleep_regularity"
+    ],
+    "cost": 0,
+    "dim": "habits"
+   }
+  ],
+  "creative_expression": [
+   {
+    "text": "A daily practice block with feedback from someone better than you",
+    "how": "daily",
+    "evidence": [
+     "deliberate_practice"
+    ],
+    "cost": 0,
+    "dim": "creativity"
+   }
+  ],
+  "purpose_meaning": [
+   {
+    "text": "Write what matters most to you; give it one fixed hour a week",
+    "how": "weekly",
+    "evidence": [
+     "implementation_intentions"
+    ],
+    "cost": 0,
+    "dim": "purpose"
+   },
+   {
+    "text": "Volunteer for a cause you care about",
+    "how": "",
+    "evidence": [
+     "volunteering"
+    ],
+    "cost": 0,
+    "dim": "giving"
+   }
+  ],
+  "community_belonging": [
+   {
+    "text": "One group that meets regularly (worship, sport, volunteering)",
+    "how": "weekly",
+    "evidence": [
+     "social_connection",
+     "community_worship"
+    ],
+    "cost": 0,
+    "dim": "community"
+   }
+  ],
+  "service_giving": [
+   {
+    "text": "A fixed small share of income or time for a checked cause",
+    "how": "monthly",
+    "evidence": [
+     "prosocial_spending",
+     "volunteering"
+    ],
+    "cost": 0,
+    "dim": "giving"
+   }
+  ],
+  "pets_animals": [
+   {
+    "text": "A vet you trust, vaccinations on time, daily walks",
+    "how": "",
+    "evidence": [
+     "vet_care"
+    ],
+    "cost": 1,
+    "dim": "nature"
+   }
+  ],
+  "productivity_time": [
+   {
+    "text": "Plan tomorrow tonight with if-then plans; one deep-work block a day",
+    "how": "daily",
+    "evidence": [
+     "implementation_intentions"
+    ],
+    "cost": 0,
+    "dim": "time_use"
+   },
+   {
+    "text": "Phone in another room during focused work",
+    "how": "",
+    "evidence": [
+     "social_media_limit"
+    ],
+    "cost": 0,
+    "dim": "attention"
+   }
   ]
  },
  "dim_weight": {
   "money": {
+   "obligations": 0.9,
+   "resilience": 0.9,
+   "decisions": 0.7,
    "money": 1.0,
    "habits": 0.8,
    "conduct": 0.8,
@@ -5496,6 +8168,11 @@
    "thoughts": 0.6
   },
   "work": {
+   "skills": 0.9,
+   "persona": 0.8,
+   "attention": 0.8,
+   "time_use": 0.8,
+   "emotions": 0.5,
    "work": 1.0,
    "speech": 0.9,
    "conduct": 0.9,
@@ -5508,6 +8185,11 @@
    "thoughts": 0.7
   },
   "relations": {
+   "emotions": 0.9,
+   "caregiving": 0.8,
+   "community": 0.7,
+   "values": 0.7,
+   "safety": 1.0,
    "people": 1.0,
    "speech": 0.9,
    "conduct": 0.8,
@@ -5519,6 +8201,11 @@
    "desires": 0.6
   },
   "health": {
+   "movement": 0.9,
+   "emotions": 0.8,
+   "substances": 0.9,
+   "rest": 0.9,
+   "leisure": 0.6,
    "body": 1.0,
    "habits": 0.9,
    "food": 0.9,
@@ -5529,6 +8216,9 @@
    "space": 0.5
   },
   "home": {
+   "obligations": 0.7,
+   "resilience": 0.7,
+   "lineage": 0.5,
    "assets": 1.0,
    "space": 0.9,
    "money": 0.8,
@@ -5536,6 +8226,11 @@
    "time": 0.5
   },
   "mind_learning": {
+   "skills": 0.8,
+   "purpose": 0.9,
+   "creativity": 0.8,
+   "values": 0.8,
+   "legacy": 0.6,
    "learning": 1.0,
    "habits": 0.8,
    "worship": 0.8,
@@ -5552,7 +8247,11 @@
    "expenses_losses",
    "business",
    "luck_fortune",
-   "inheritance_sudden"
+   "inheritance_sudden",
+   "fraud_cyber",
+   "insurance_protection",
+   "tax_compliance",
+   "entrepreneurship"
   ],
   "work": [
    "career_job",
@@ -5561,7 +8260,12 @@
    "speech_communication",
    "self_personality",
    "enemies_competition",
-   "legal_disputes"
+   "legal_disputes",
+   "leadership",
+   "sales_negotiation",
+   "public_image_online",
+   "productivity_time",
+   "burnout_stress"
   ],
   "relations": [
    "love_romance",
@@ -5573,30 +8277,154 @@
    "siblings",
    "friends_networks",
    "children_wellbeing",
-   "children_conception"
+   "children_conception",
+   "separation_divorce",
+   "in_laws",
+   "intimacy_wellbeing",
+   "elder_care",
+   "loneliness",
+   "domestic_safety",
+   "community_belonging",
+   "pets_animals"
   ],
   "health": [
    "health_physical",
    "mental_health",
-   "accidents_safety"
+   "accidents_safety",
+   "grief_loss",
+   "addiction_recovery",
+   "sleep_recovery",
+   "fitness_nutrition",
+   "healthy_ageing"
   ],
   "home": [
    "property_home",
    "vehicles_comforts",
-   "travel_foreign"
+   "travel_foreign",
+   "inheritance_disputes",
+   "home_construction",
+   "rental_tenancy",
+   "relocation",
+   "immigration_settlement"
   ],
   "mind_learning": [
    "education_school",
    "higher_education",
    "spirituality",
-   "general"
+   "general",
+   "competitive_exams",
+   "creative_expression",
+   "purpose_meaning",
+   "service_giving"
   ]
  },
+ "layers": [
+  [
+   "inner",
+   "Inner self",
+   [
+    "thoughts",
+    "emotions",
+    "values",
+    "purpose",
+    "desires",
+    "self_image"
+   ]
+  ],
+  [
+   "physical",
+   "Body",
+   [
+    "body",
+    "food",
+    "movement",
+    "rest",
+    "substances"
+   ]
+  ],
+  [
+   "behaviour",
+   "Habits and conduct",
+   [
+    "habits",
+    "conduct",
+    "speech",
+    "attention",
+    "decisions",
+    "time_use",
+    "time"
+   ]
+  ],
+  [
+   "relations",
+   "People",
+   [
+    "people",
+    "caregiving",
+    "community",
+    "safety"
+   ]
+  ],
+  [
+   "material",
+   "Money and things",
+   [
+    "money",
+    "assets",
+    "obligations",
+    "resilience",
+    "clothing",
+    "giving"
+   ]
+  ],
+  [
+   "environment",
+   "Surroundings",
+   [
+    "space",
+    "nature",
+    "digital",
+    "environment",
+    "sustainability"
+   ]
+  ],
+  [
+   "growth",
+   "Growth and work",
+   [
+    "work",
+    "learning",
+    "skills",
+    "creativity",
+    "persona",
+    "review",
+    "leisure"
+   ]
+  ],
+  [
+   "meaning",
+   "Meaning and roots",
+   [
+    "worship",
+    "name",
+    "lineage",
+    "legacy"
+   ]
+  ]
+ ],
  "mandatory": {
   "mental_health": "If you feel unsafe or think of harming yourself, call Tele-MANAS 14416 (free, 24x7) or 112 now.",
   "health_physical": "See a qualified doctor for any health problem; nothing in this plan replaces treatment.",
   "relations": "If any relationship is abusive or unsafe, your safety comes first: these steps do not apply; call 112 or a local helpline.",
-  "money": "Never give offerings or pay for rituals at the cost of food, rent, health or loan repayments."
+  "money": "Never give offerings or pay for rituals at the cost of food, rent, health or loan repayments.",
+  "domestic_safety": "If you are in danger now, call 112. Women Helpline 181 is free and open 24x7. No ritual or chart reading should keep you in an unsafe place.",
+  "fraud_cyber": "If money was taken, call 1930 or report on cybercrime.gov.in at once. Never pay anyone to 'remove a curse' or 'fix your stars'.",
+  "addiction_recovery": "Stopping heavy alcohol suddenly can be dangerous: see a doctor first. Tele-MANAS 14416 is free, 24x7.",
+  "grief_loss": "No loss was 'destined' by your chart. If grief feels unbearable, call Tele-MANAS 14416 (free, 24x7).",
+  "burnout_stress": "Long exhaustion can be a health problem: see a doctor; nothing here replaces treatment.",
+  "fitness_nutrition": "No fasting or diet rule here applies if you have a medical condition, are pregnant or have an eating problem, without your doctor.",
+  "sleep_recovery": "Sleep trouble lasting weeks needs a doctor; ask about CBT for insomnia before sleeping pills.",
+  "healthy_ageing": "Nothing here predicts lifespan; regular check-ups only."
  },
  "universal": [
   {
@@ -5625,6 +8453,69 @@
    "text": "Not everything is in your hands: use the systems around you (bank, employer, doctor, legal aid, family) before blaming yourself",
    "evidence": [
     "accounting"
+   ]
+  },
+  {
+   "dim": "purpose",
+   "text": "Write the one or two things that matter most in your life; give them a fixed hour each week",
+   "evidence": [
+    "implementation_intentions"
+   ]
+  },
+  {
+   "dim": "decisions",
+   "text": "For big decisions: sleep on it, write pros and cons, ask one person who has done it",
+   "evidence": [
+    "practical_advice"
+   ]
+  },
+  {
+   "dim": "attention",
+   "text": "One focused block a day with the phone in another room; one task at a time",
+   "evidence": [
+    "social_media_limit"
+   ]
+  },
+  {
+   "dim": "substances",
+   "text": "Keep alcohol and tobacco low or none; if you cannot cut down, see a doctor",
+   "evidence": [
+    "addiction_treatment"
+   ]
+  },
+  {
+   "dim": "self_image",
+   "text": "Judge yourself by effort and values, not looks or followers; limit comparison feeds",
+   "evidence": [
+    "social_media_limit"
+   ]
+  },
+  {
+   "dim": "obligations",
+   "text": "List every debt, EMI and promise with its date; pay or renegotiate before the date, not after",
+   "evidence": [
+    "accounting"
+   ]
+  },
+  {
+   "dim": "resilience",
+   "text": "Health and term cover first, then a 3-6 month emergency fund before any risky investment",
+   "evidence": [
+    "insurance_planning"
+   ]
+  },
+  {
+   "dim": "time_use",
+   "text": "Plan tomorrow tonight: three tasks, in order; leave white space for family and rest",
+   "evidence": [
+    "implementation_intentions"
+   ]
+  },
+  {
+   "dim": "sustainability",
+   "text": "Offerings and rituals never pollute water or harm animals; use less plastic and waste less food",
+   "evidence": [
+    "practical_advice"
    ]
   }
  ]

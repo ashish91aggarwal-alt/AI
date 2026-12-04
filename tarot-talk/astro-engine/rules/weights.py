@@ -121,7 +121,7 @@ DAILY = {   # personal day score (each part is roughly -1..+1)
     "dasha_level_weights": [0.30, 0.25, 0.20, 0.15, 0.10],
 }
 
-TIER = {"A": 1.0, "B": 0.7, "C": 0.4}   # source weight for adopted teacher-note rules
+TIER = {"A": 1.0, "B": 0.7, "C": 0.4, "D": 0.3}   # source weight (D = folk tradition) for adopted teacher-note rules
 NOTES = {   # values for rules adopted from the teacher's notes (see rules/teacher_notes.py)
     "mks": 0.85,                 # marana karaka sthana (tier B)
     "pushkara": 1.1,             # pushkara navamsa / bhaga (tier B)

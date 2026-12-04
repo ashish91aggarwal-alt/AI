@@ -176,3 +176,36 @@ if __name__ == "__main__":
     test_review_regressions()
     test_classical_links()
     test_life_plan()
+
+
+def test_completeness_review():
+    """Dec 2026 completeness review: finer areas, more parts of a person, corroboration layer"""
+    import remedy_catalog as C
+    import problem_reading as PR
+    from domain_model import DOMAINS, domain_reading
+    assert len(DOMAINS) >= 60
+    for k, d in DOMAINS.items():
+        assert d.get("parent") in (None, *DOMAINS), k                     # hierarchy points at real areas
+        assert k in C.AREA_ACTIONS, k
+        if k != "luck_fortune":
+            assert any(C.best_tier(x["evidence"]) in "ASB" for x in C.AREA_ACTIONS[k]), k
+    assert len(C.DIM_KEYS) >= 40 and all(d in C.LAYER_OF for d in C.DIM_KEYS)
+    for d in ["emotions", "values", "skills", "movement", "creativity", "community", "persona", "lineage", "caregiving", "leisure", "legacy"]:
+        assert {e["planet"] for e in C.PLANET_ENTRIES if e["dim"] == d and e["direction"] == "both"} >= \
+            {"Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"}, d
+    for a, word in [("domestic_safety", "181"), ("fraud_cyber", "1930"), ("addiction_recovery", "doctor"), ("grief_loss", "14416")]:
+        assert word in C.MANDATORY[a]
+    assert PR.resolve("talaq, nasha, scam, upsc, instagram") == \
+        ["separation_divorce", "addiction_recovery", "fraud_cyber", "competitive_exams", "public_image_online"]
+    b = BirthData(1991, 11, 4, 6, 35, 5.5, 28.79, 76.13)
+    t = datetime(2026, 12, 5, 12)
+    r = domain_reading(b, "domestic_safety", t)
+    assert r["score_mode"] == "safety_only" and "safety" in r["verdict"]
+    r = domain_reading(b, "accidents_safety", t)
+    assert r["score_mode"] == "care_only" and "care only" in r["verdict"]
+    for a in ["spirituality", "status_reputation", "marital_harmony", "money_income", "purpose_meaning"]:
+        r = domain_reading(b, a, t)
+        co = r["corroboration"]
+        assert abs(co["adjust"]) <= 0.12 + 1e-9 and r["confidence"] in ("high", "medium", "low")
+        assert abs(r["score"] - max(-1, min(1, r["score_raw"] + co["adjust"]))) < 1e-3
+        assert co["period"] is None or co["period"]["relation"] in ("same", "mixed", "cooperating", "neutral")

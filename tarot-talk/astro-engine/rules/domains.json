@@ -1,8 +1,9 @@
 {
  "_meta": {
-  "version": "1.0",
+  "version": "2.0",
+  "hierarchy": "areas may name a parent area",
   "date": "2026-12-05",
-  "count": 34,
+  "count": 65,
   "weights_note": "house and karaka weights are expert priors from the cited chapters, not fitted to outcomes",
   "chara_karakas": {
    "AK": "self",
@@ -70,7 +71,9 @@
    "आत्मविश्वास"
   ],
   "src": "BPHS 11 (1st house), 32 (AK)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "health_physical": {
   "en": "Physical health",
@@ -136,7 +139,9 @@
    "स्वास्थ्य"
   ],
   "src": "BPHS 11, 17 (6th), 19 (8th); PD 14 (diseases); BPHS 6-7 (D30)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "mental_health": {
   "en": "Mind, stress and emotional balance",
@@ -161,12 +166,7 @@
   },
   "gender_karaka": false,
   "chara": null,
-  "varga": [
-   "D9",
-   [
-    4
-   ]
-  ],
+  "varga": null,
   "arudha": [],
   "special": [],
   "polarity": [
@@ -205,7 +205,9 @@
    "तनाव"
   ],
   "src": "BPHS 11, 14 (4th = mind), 32 (Moon = manas)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "speech_communication": {
   "en": "Speech and communication",
@@ -228,13 +230,10 @@
   },
   "gender_karaka": false,
   "chara": null,
-  "varga": [
-   "D1",
-   [
-    2
-   ]
+  "varga": null,
+  "arudha": [
+   "A2"
   ],
-  "arudha": [],
   "special": [],
   "polarity": [],
   "sensitive": null,
@@ -256,7 +255,9 @@
   "muhurta": null,
   "keywords": [],
   "src": "BPHS 12 (2nd = speech), 13 (3rd = communication)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "money_income": {
   "en": "Earning and income",
@@ -330,7 +331,9 @@
    "पैसा"
   ],
   "src": "BPHS 12 (2nd), 22 (11th), 6-7 (D2), 29 (arudha); PD 6 (dhana yogas)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "savings_retention": {
   "en": "Saving and keeping money",
@@ -389,7 +392,9 @@
   "muhurta": null,
   "keywords": [],
   "src": "BPHS 12 (2nd = accumulated wealth), 23 (12th = expenditure)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "debt_loans": {
   "en": "Debt and loans",
@@ -453,7 +458,9 @@
    "पैसा"
   ],
   "src": "BPHS 17 (6th = debts), 34 (upachaya), 36 (vipareeta); Rin Mochan: Skanda Purana attribution (B)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "expenses_losses": {
   "en": "Expenses and losses",
@@ -501,7 +508,9 @@
   "muhurta": null,
   "keywords": [],
   "src": "BPHS 23 (12th = expenditure, losses). Not inverted: benefic influence on the 12th = spending on good causes (+), malefic influence = losses/leakage (-)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "career_job": {
   "en": "Job and career",
@@ -565,7 +574,9 @@
    "प्रमोशन"
   ],
   "src": "BPHS 21 (10th), 6-7 (D10), 32 (AmK)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "business": {
   "en": "Business and trade",
@@ -627,7 +638,9 @@
    "व्यापार"
   ],
   "src": "BPHS 18 (7th = trade), 21 (10th)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "status_reputation": {
   "en": "Respect, status, reputation",
@@ -687,7 +700,9 @@
    "सम्मान"
   ],
   "src": "BPHS 21, 29 (AL = image)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "government_authority": {
   "en": "Dealings with government and authority",
@@ -732,7 +747,9 @@
   "muhurta": null,
   "keywords": [],
   "src": "BPHS 3, 32 (Sun = king/government)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "love_romance": {
   "en": "Love and romance",
@@ -787,7 +804,9 @@
   "muhurta": null,
   "keywords": [],
   "src": "BPHS 16 (5th = romance), 18 (7th); PD 16",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "marriage_timing": {
   "en": "Getting married, delays",
@@ -852,7 +871,9 @@
    "शादी"
   ],
   "src": "BPHS 18, 30 (upapada), 32 (DK); K.N. Rao double transit",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "marital_harmony": {
   "en": "Married life harmony",
@@ -917,7 +938,9 @@
    "तलाक"
   ],
   "src": "BPHS 18, 30 (2nd from UL = sustenance of marriage)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "children_conception": {
   "en": "Having children",
@@ -976,7 +999,9 @@
    "संतान"
   ],
   "src": "BPHS 16 (5th), 6-7 (D7), 32 (PK)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "children_wellbeing": {
   "en": "Children's wellbeing and relationship",
@@ -1020,7 +1045,9 @@
   "muhurta": null,
   "keywords": [],
   "src": "BPHS 16",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "family_harmony": {
   "en": "Family peace",
@@ -1071,7 +1098,9 @@
    "ससुराल"
   ],
   "src": "BPHS 12 (2nd = family), 14 (4th = home)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "mother": {
   "en": "Mother and her support",
@@ -1115,7 +1144,9 @@
   "muhurta": null,
   "keywords": [],
   "src": "BPHS 14, 32 (MK), 6-7 (D12)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "father": {
   "en": "Father and his support",
@@ -1164,7 +1195,9 @@
   "muhurta": null,
   "keywords": [],
   "src": "BPHS 20 (9th = father), 32 (PiK); 10th as father in some schools",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "siblings": {
   "en": "Brothers and sisters",
@@ -1208,7 +1241,9 @@
   "muhurta": null,
   "keywords": [],
   "src": "BPHS 13 (3rd = younger), 22 (11th = elder), 32 (BK), 6-7 (D3)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "friends_networks": {
   "en": "Friends, networks, gains from people",
@@ -1251,7 +1286,9 @@
   "muhurta": null,
   "keywords": [],
   "src": "BPHS 22 (11th)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "property_home": {
   "en": "Property and home",
@@ -1316,7 +1353,9 @@
    "संपत्ति"
   ],
   "src": "BPHS 14 (4th), 6-7 (D4)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "vehicles_comforts": {
   "en": "Vehicles and comforts",
@@ -1360,7 +1399,9 @@
   "muhurta": null,
   "keywords": [],
   "src": "BPHS 14, 6-7 (D16)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "inheritance_sudden": {
   "en": "Inheritance and sudden events",
@@ -1383,12 +1424,7 @@
   },
   "gender_karaka": false,
   "chara": null,
-  "varga": [
-   "D1",
-   [
-    8
-   ]
-  ],
+  "varga": null,
   "arudha": [],
   "special": [],
   "polarity": [],
@@ -1406,7 +1442,9 @@
   "muhurta": null,
   "keywords": [],
   "src": "BPHS 19 (8th)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "education_school": {
   "en": "Studies and exams",
@@ -1465,7 +1503,9 @@
    "शिक्षा"
   ],
   "src": "BPHS 14, 16; 6-7 (D24)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "higher_education": {
   "en": "Higher education and research",
@@ -1511,7 +1551,9 @@
   "muhurta": null,
   "keywords": [],
   "src": "BPHS 20 (9th = higher learning)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "luck_fortune": {
   "en": "Luck and fortune",
@@ -1557,7 +1599,9 @@
   "muhurta": null,
   "keywords": [],
   "src": "BPHS 20 (9th = bhagya)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "spirituality": {
   "en": "Spiritual growth and peace",
@@ -1569,6 +1613,7 @@
     "12": 1.0
    },
    "secondary": {
+    "4": 0.5,
     "5": 0.4,
     "8": 0.4
    }
@@ -1618,7 +1663,9 @@
    "साधना"
   ],
   "src": "BPHS 20, 23 (12th = moksha); Jaimini (karakamsa)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "legal_disputes": {
   "en": "Court cases and disputes",
@@ -1680,7 +1727,9 @@
    "विवाद"
   ],
   "src": "BPHS 17 (6th = litigation), 32 (GK)",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "enemies_competition": {
   "en": "Enemies and competition",
@@ -1731,7 +1780,9 @@
    "शत्रु"
   ],
   "src": "BPHS 17, 34",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  },
  "accidents_safety": {
   "en": "Safety and injuries (care only)",
@@ -1779,7 +1830,9 @@
   "muhurta": null,
   "keywords": [],
   "src": "BPHS 19; PD 14",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "care_only"
  },
  "travel_foreign": {
   "en": "Foreign travel and settling abroad",
@@ -1804,12 +1857,7 @@
   },
   "gender_karaka": false,
   "chara": null,
-  "varga": [
-   "D4",
-   [
-    12
-   ]
-  ],
+  "varga": null,
   "arudha": [],
   "special": [],
   "polarity": [
@@ -1840,8 +1888,1371 @@
    "विदेश",
    "वीज़ा"
   ],
-  "src": "BPHS 20 (9th = long journeys), 23 (12th = foreign lands); D4 12th = leaving the home base (B)",
-  "invert": false
+  "src": "BPHS 20 (9th = long journeys), 23 (12th = foreign lands); settling abroad is now its own area (immigration_settlement)",
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
+ },
+ "separation_divorce": {
+  "en": "Separation and divorce",
+  "hi": "अलगाव, तलाक",
+  "group": "relationships",
+  "houses": {
+   "primary": {
+    "7": 1.0
+   },
+   "secondary": {
+    "8": 0.4,
+    "12": 0.4,
+    "2": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Venus": 0.5
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [
+   "UL",
+   "A7"
+  ],
+  "special": [],
+  "polarity": [],
+  "sensitive": "never predict divorce; support the person's own decision; legal advice and counselling first",
+  "remedies": [
+   {
+    "name": "Gauri-Shankar prayer for peace of mind",
+    "how": "Mondays",
+    "tier": "D"
+   }
+  ],
+  "practical": "counselling, a lawyer for rights, children's wellbeing first",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "divorce",
+   "talaq",
+   "separation",
+   "alag"
+  ],
+  "src": "BPHS 18 (7th), Jaimini UL",
+  "invert": false,
+  "parent": "marital_harmony",
+  "score_mode": "scored"
+ },
+ "in_laws": {
+  "en": "In-laws",
+  "hi": "ससुराल",
+  "group": "relationships",
+  "houses": {
+   "primary": {
+    "4": 0.6,
+    "10": 0.6
+   },
+   "secondary": {
+    "7": 0.5,
+    "2": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Moon": 0.3,
+   "Saturn": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [],
+  "practical": "agree boundaries as a couple first; calm, respectful, brief talks",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "in-laws",
+   "sasural",
+   "saas"
+  ],
+  "src": "bhavat bhavam: 4th from 7th (spouse's mother) = 10th, 9th from 7th (spouse's father) = 3rd",
+  "invert": false,
+  "parent": "family_harmony",
+  "score_mode": "scored"
+ },
+ "intimacy_wellbeing": {
+  "en": "Closeness and intimacy in the couple",
+  "hi": "दाम्पत्य निकटता",
+  "group": "relationships",
+  "houses": {
+   "primary": {
+    "7": 1.0
+   },
+   "secondary": {
+    "12": 0.6,
+    "8": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Venus": 0.8,
+   "Mars": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": "private: no explicit detail, consent always, medical help for physical problems",
+  "remedies": [],
+  "practical": "talk openly, rest, health check if a physical issue, couple counselling if needed",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "intimacy"
+  ],
+  "src": "BPHS 23 (12th = bed pleasures), 18 (7th)",
+  "invert": false,
+  "parent": "marital_harmony",
+  "score_mode": "scored"
+ },
+ "elder_care": {
+  "en": "Caring for elderly parents",
+  "hi": "बुज़ुर्ग माता-पिता की देखभाल",
+  "group": "relationships",
+  "houses": {
+   "primary": {
+    "4": 0.8,
+    "9": 0.8
+   },
+   "secondary": {
+    "12": 0.4,
+    "6": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Moon": 0.4,
+   "Sun": 0.4,
+   "Saturn": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": "never predict a parent's death or illness; care and planning only",
+  "remedies": [],
+  "practical": "share care among siblings in writing; medical papers, insurance and wills in order; respite for the carer",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "parents care",
+   "elder care",
+   "budhape"
+  ],
+  "src": "BPHS 14 (4th mother), 20 (9th father)",
+  "invert": false,
+  "parent": "family_harmony",
+  "score_mode": "scored"
+ },
+ "grief_loss": {
+  "en": "Grief and loss",
+  "hi": "शोक, बिछोह",
+  "group": "mind",
+  "houses": {
+   "primary": {
+    "4": 0.8,
+    "12": 0.8
+   },
+   "secondary": {
+    "8": 0.5,
+    "1": 0.3
+   }
+  },
+  "reference": "moon",
+  "karakas": {
+   "Moon": 0.8,
+   "Saturn": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": "never say a death was destined; never predict more loss; support and professional help",
+  "remedies": [
+   {
+    "name": "Gita chapter 2 reading",
+    "how": "daily",
+    "tier": "D"
+   }
+  ],
+  "practical": "talk to people you trust, grief support, routines, see a doctor if sleep or appetite fail for weeks",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "grief",
+   "loss",
+   "death in family",
+   "shok"
+  ],
+  "src": "BPHS 14 (4th = peace), 23 (12th = loss)",
+  "invert": false,
+  "parent": "mental_health",
+  "score_mode": "care_only"
+ },
+ "loneliness": {
+  "en": "Loneliness and isolation",
+  "hi": "अकेलापन",
+  "group": "relationships",
+  "houses": {
+   "primary": {
+    "11": 0.8,
+    "4": 0.6
+   },
+   "secondary": {
+    "3": 0.4,
+    "12": 0.4
+   }
+  },
+  "reference": "moon",
+  "karakas": {
+   "Moon": 0.6,
+   "Mercury": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [],
+  "practical": "one regular group activity; call one person a day; volunteer",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "lonely",
+   "akela",
+   "loneliness"
+  ],
+  "src": "BPHS 22 (11th = friends), 14 (4th)",
+  "invert": false,
+  "parent": "friends_networks",
+  "score_mode": "scored"
+ },
+ "addiction_recovery": {
+  "en": "Addiction and recovery",
+  "hi": "लत से मुक्ति",
+  "group": "body",
+  "houses": {
+   "primary": {
+    "12": 0.8,
+    "6": 0.8
+   },
+   "secondary": {
+    "1": 0.5,
+    "4": 0.4
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Moon": 0.5,
+   "Rahu": 0.5,
+   "Venus": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": "never blame planets; treatment and support groups first; never stop alcohol suddenly without a doctor",
+  "remedies": [],
+  "practical": "doctor or de-addiction centre; support group; remove triggers; a person to call",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "addiction",
+   "nasha",
+   "alcohol",
+   "sharab",
+   "smoking",
+   "gambling"
+  ],
+  "src": "BPHS 17, 23",
+  "invert": false,
+  "parent": "health_physical",
+  "score_mode": "care_only"
+ },
+ "sleep_recovery": {
+  "en": "Sleep and recovery",
+  "hi": "नींद",
+  "group": "body",
+  "houses": {
+   "primary": {
+    "12": 1.0
+   },
+   "secondary": {
+    "4": 0.5,
+    "6": 0.3
+   }
+  },
+  "reference": "moon",
+  "karakas": {
+   "Moon": 0.6,
+   "Saturn": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": "if poor sleep lasts weeks, see a doctor (CBT for insomnia first)",
+  "remedies": [],
+  "practical": "fixed wake time, no screens in bed, daylight in the morning",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "sleep",
+   "neend",
+   "insomnia"
+  ],
+  "src": "BPHS 23 (12th = sleep, bed)",
+  "invert": false,
+  "parent": "health_physical",
+  "score_mode": "scored"
+ },
+ "fitness_nutrition": {
+  "en": "Fitness and food",
+  "hi": "फिटनेस, आहार",
+  "group": "body",
+  "houses": {
+   "primary": {
+    "1": 1.0,
+    "6": 0.6
+   },
+   "secondary": {
+    "3": 0.4
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Sun": 0.4,
+   "Mars": 0.5,
+   "Moon": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": "no fasting or diet rules for anyone with a medical condition, pregnancy or an eating problem without a doctor",
+  "remedies": [],
+  "practical": "150 minutes of movement a week, strength twice, plain home food",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "fitness",
+   "weight",
+   "gym",
+   "diet"
+  ],
+  "src": "BPHS 11 (1st = body), 17",
+  "invert": false,
+  "parent": "health_physical",
+  "score_mode": "scored"
+ },
+ "burnout_stress": {
+  "en": "Work stress and burnout",
+  "hi": "काम का तनाव",
+  "group": "mind",
+  "houses": {
+   "primary": {
+    "6": 0.8,
+    "10": 0.6
+   },
+   "secondary": {
+    "4": 0.5,
+    "12": 0.4
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Saturn": 0.4,
+   "Moon": 0.5
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": "persistent exhaustion: see a doctor; never quit treatment for remedies",
+  "remedies": [],
+  "practical": "fixed off-hours, one day off, talk to your manager about load, real breaks",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "burnout",
+   "work stress",
+   "thakan"
+  ],
+  "src": "BPHS 17 (6th = service, strain), 21 (10th)",
+  "invert": false,
+  "parent": "mental_health",
+  "score_mode": "scored"
+ },
+ "healthy_ageing": {
+  "en": "Healthy ageing",
+  "hi": "स्वस्थ बुढ़ापा",
+  "group": "body",
+  "houses": {
+   "primary": {
+    "1": 0.8,
+    "8": 0.5
+   },
+   "secondary": {
+    "6": 0.4
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Saturn": 0.5,
+   "Sun": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": "never predict lifespan; regular check-ups only",
+  "remedies": [],
+  "practical": "yearly check-ups, strength and balance exercise, social ties",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "old age",
+   "ageing"
+  ],
+  "src": "BPHS 11, 19",
+  "invert": false,
+  "parent": "health_physical",
+  "score_mode": "scored"
+ },
+ "domestic_safety": {
+  "en": "Safety at home (abuse, threats)",
+  "hi": "घर में सुरक्षा",
+  "group": "relationships",
+  "houses": {
+   "primary": {
+    "4": 1.0,
+    "7": 0.8
+   },
+   "secondary": {}
+  },
+  "reference": "lagna",
+  "karakas": {},
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": "safety first: no chart reading decides this; give the helpline and practical steps only",
+  "remedies": [],
+  "practical": "call 112 in danger; Women Helpline 181; a safe person and a safe place; keep documents ready",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "abuse",
+   "violence",
+   "maarpeet",
+   "unsafe at home"
+  ],
+  "src": "modern safeguarding; no astrological scoring",
+  "invert": false,
+  "parent": "family_harmony",
+  "score_mode": "safety_only"
+ },
+ "fraud_cyber": {
+  "en": "Fraud and online safety",
+  "hi": "धोखाधड़ी, साइबर सुरक्षा",
+  "group": "money",
+  "houses": {
+   "primary": {
+    "2": 0.6,
+    "12": 0.6
+   },
+   "secondary": {
+    "8": 0.4,
+    "3": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Mercury": 0.5,
+   "Rahu": 0.4
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": "if money was taken: call 1930 or cybercrime.gov.in at once; never pay to 'remove a curse'",
+  "remedies": [],
+  "practical": "two-factor login, never share OTPs, verify every payment request by phone",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "fraud",
+   "scam",
+   "dhokha",
+   "cyber",
+   "otp"
+  ],
+  "src": "BPHS 23 (12th = losses), Rahu = deception (BPHS 3)",
+  "invert": false,
+  "parent": "expenses_losses",
+  "score_mode": "scored"
+ },
+ "insurance_protection": {
+  "en": "Insurance and protection",
+  "hi": "बीमा, सुरक्षा कवच",
+  "group": "money",
+  "houses": {
+   "primary": {
+    "8": 0.6,
+    "2": 0.6
+   },
+   "secondary": {
+    "4": 0.4,
+    "11": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Saturn": 0.4,
+   "Jupiter": 0.4
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [],
+  "practical": "health and term cover first; an emergency fund of 3-6 months",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "insurance",
+   "bima"
+  ],
+  "src": "BPHS 19 (8th = joint/insured money), 12 (2nd)",
+  "invert": false,
+  "parent": "savings_retention",
+  "score_mode": "scored"
+ },
+ "tax_compliance": {
+  "en": "Tax and paperwork",
+  "hi": "टैक्स, कागज़ात",
+  "group": "money",
+  "houses": {
+   "primary": {
+    "6": 0.6,
+    "10": 0.5
+   },
+   "secondary": {
+    "2": 0.4,
+    "8": 0.4
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Saturn": 0.5,
+   "Mercury": 0.4,
+   "Sun": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [],
+  "practical": "file on time with a qualified accountant; keep every receipt",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "tax",
+   "itr",
+   "gst",
+   "notice"
+  ],
+  "src": "BPHS 17 (6th = dues), 21 (10th = state)",
+  "invert": false,
+  "parent": "government_authority",
+  "score_mode": "scored"
+ },
+ "inheritance_disputes": {
+  "en": "Inheritance and family property disputes",
+  "hi": "पैतृक संपत्ति विवाद",
+  "group": "assets",
+  "houses": {
+   "primary": {
+    "8": 0.8,
+    "4": 0.8
+   },
+   "secondary": {
+    "6": 0.6,
+    "2": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Saturn": 0.4,
+   "Mars": 0.4
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": "never predict a death; legal advice first",
+  "remedies": [],
+  "practical": "papers in order, a lawyer, written settlement among heirs",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "inheritance dispute",
+   "jaydad",
+   "partition"
+  ],
+  "src": "BPHS 19 (8th), 14 (4th), 17 (6th = disputes)",
+  "invert": false,
+  "parent": "inheritance_sudden",
+  "score_mode": "scored"
+ },
+ "home_construction": {
+  "en": "Building or renovating a home",
+  "hi": "घर बनाना, मरम्मत",
+  "group": "assets",
+  "houses": {
+   "primary": {
+    "4": 1.0
+   },
+   "secondary": {
+    "11": 0.4,
+    "12": 0.3,
+    "3": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Mars": 0.6,
+   "Saturn": 0.3,
+   "Venus": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D4",
+   [
+    1,
+    4
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Bhumi puja before starting",
+    "how": "on a chosen muhurta",
+    "tier": "D"
+   }
+  ],
+  "practical": "approved plan, licensed contractor, written contract, 15% buffer",
+  "legacy": null,
+  "kp": null,
+  "muhurta": "griha_pravesh",
+  "keywords": [
+   "construction",
+   "renovation",
+   "makaan banana"
+  ],
+  "src": "BPHS 14; Mars = land (BPHS 3)",
+  "invert": false,
+  "parent": "property_home",
+  "score_mode": "scored"
+ },
+ "rental_tenancy": {
+  "en": "Renting and tenancy",
+  "hi": "किराया",
+  "group": "assets",
+  "houses": {
+   "primary": {
+    "4": 0.8
+   },
+   "secondary": {
+    "7": 0.5,
+    "6": 0.4
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Moon": 0.3,
+   "Saturn": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [],
+  "practical": "registered rent agreement, police verification, receipts for every payment",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "rent",
+   "kiraya",
+   "tenant",
+   "landlord"
+  ],
+  "src": "BPHS 14 (4th = dwelling), 7th = the other party",
+  "invert": false,
+  "parent": "property_home",
+  "score_mode": "scored"
+ },
+ "relocation": {
+  "en": "Moving city",
+  "hi": "शहर बदलना",
+  "group": "travel",
+  "houses": {
+   "primary": {
+    "4": 0.6,
+    "3": 0.6
+   },
+   "secondary": {
+    "12": 0.5,
+    "9": 0.4
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Moon": 0.4,
+   "Rahu": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [],
+  "practical": "job or school fixed first, one visit before moving, budget for 3 months",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "shifting",
+   "relocation",
+   "transfer",
+   "move city"
+  ],
+  "src": "BPHS 13 (3rd = short journeys), 14 (4th = home)",
+  "invert": false,
+  "parent": "travel_foreign",
+  "score_mode": "scored"
+ },
+ "immigration_settlement": {
+  "en": "Settling abroad (visa, residence)",
+  "hi": "विदेश में बसना",
+  "group": "travel",
+  "houses": {
+   "primary": {
+    "12": 1.0,
+    "4": 0.5
+   },
+   "secondary": {
+    "9": 0.5,
+    "7": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Rahu": 0.6,
+   "Saturn": 0.4,
+   "Moon": 0.2
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D4",
+   [
+    12
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [
+   "12th lord and 12th-house occupants count as helping (foreign/moksha matters)"
+  ],
+  "sensitive": null,
+  "remedies": [],
+  "practical": "official channels only, licensed advisers, documents and language tests early",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "pr",
+   "visa",
+   "settle abroad",
+   "green card",
+   "immigration"
+  ],
+  "src": "BPHS 23 (12th = foreign lands); D4 12th = leaving the home base",
+  "invert": false,
+  "parent": "travel_foreign",
+  "score_mode": "scored"
+ },
+ "entrepreneurship": {
+  "en": "Starting a venture",
+  "hi": "नया काम शुरू करना",
+  "group": "work",
+  "houses": {
+   "primary": {
+    "3": 0.8,
+    "10": 0.8,
+    "7": 0.6
+   },
+   "secondary": {
+    "11": 0.5,
+    "1": 0.4
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Mars": 0.4,
+   "Mercury": 0.4,
+   "Sun": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D10",
+   [
+    1,
+    10
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [],
+  "practical": "test with real customers before quitting; 12 months' cash; written partner terms",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "startup",
+   "new business",
+   "venture"
+  ],
+  "src": "BPHS 13 (3rd = initiative), 21, 18",
+  "invert": false,
+  "parent": "business",
+  "score_mode": "scored"
+ },
+ "leadership": {
+  "en": "Leadership and managing people",
+  "hi": "नेतृत्व",
+  "group": "work",
+  "houses": {
+   "primary": {
+    "10": 1.0,
+    "1": 0.5
+   },
+   "secondary": {
+    "6": 0.4,
+    "11": 0.4
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Sun": 0.7,
+   "Jupiter": 0.3
+  },
+  "gender_karaka": false,
+  "chara": "AmK",
+  "varga": [
+   "D10",
+   [
+    1,
+    10
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [],
+  "practical": "clear goals, weekly one-to-ones, credit given in public, feedback in private",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "leadership",
+   "manager",
+   "team"
+  ],
+  "src": "BPHS 21; Sun = authority (BPHS 3)",
+  "invert": false,
+  "parent": "career_job",
+  "score_mode": "scored"
+ },
+ "sales_negotiation": {
+  "en": "Sales and negotiation",
+  "hi": "बिक्री, मोलभाव",
+  "group": "work",
+  "houses": {
+   "primary": {
+    "3": 0.8,
+    "7": 0.8
+   },
+   "secondary": {
+    "2": 0.5,
+    "11": 0.4
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Mercury": 0.8
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [],
+  "practical": "prepare your walk-away number; listen first; follow up in writing",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "sales",
+   "negotiation",
+   "deal"
+  ],
+  "src": "BPHS 13 (3rd), 18 (7th = trade, dealings)",
+  "invert": false,
+  "parent": "business",
+  "score_mode": "scored"
+ },
+ "public_image_online": {
+  "en": "Public image, social media, persona",
+  "hi": "सार्वजनिक छवि, सोशल मीडिया",
+  "group": "work",
+  "houses": {
+   "primary": {
+    "10": 0.8,
+    "3": 0.6
+   },
+   "secondary": {
+    "1": 0.4,
+    "11": 0.4
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Sun": 0.4,
+   "Mercury": 0.4,
+   "Rahu": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [
+   "AL"
+  ],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [],
+  "practical": "post one useful thing on a fixed schedule; never argue in public; protect your accounts",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "instagram",
+   "social media",
+   "followers",
+   "image",
+   "persona",
+   "fame"
+  ],
+  "src": "Jaimini AL (how the world sees you), BPHS 13 (3rd = media)",
+  "invert": false,
+  "parent": "status_reputation",
+  "score_mode": "scored"
+ },
+ "competitive_exams": {
+  "en": "Competitive exams",
+  "hi": "प्रतियोगी परीक्षा",
+  "group": "learning",
+  "houses": {
+   "primary": {
+    "6": 0.8,
+    "4": 0.6,
+    "5": 0.6
+   },
+   "secondary": {
+    "11": 0.4,
+    "9": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Mercury": 0.5,
+   "Jupiter": 0.4,
+   "Mars": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": [
+   "D24",
+   [
+    1,
+    4,
+    5
+   ]
+  ],
+  "arudha": [],
+  "special": [],
+  "polarity": [
+   "natural malefics occupying 3/6/10/11 count as helping (upachaya rule, BPHS 34 / PD 8)"
+  ],
+  "sensitive": null,
+  "remedies": [],
+  "practical": "mock tests every week, error log, spaced revision, sleep before the exam",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "upsc",
+   "ssc",
+   "neet",
+   "jee",
+   "competitive exam",
+   "sarkari exam"
+  ],
+  "src": "BPHS 17 (6th = competition), 14, 16",
+  "invert": false,
+  "parent": "education_school",
+  "score_mode": "scored"
+ },
+ "creative_expression": {
+  "en": "Creative work (art, writing, music)",
+  "hi": "रचनात्मक काम",
+  "group": "learning",
+  "houses": {
+   "primary": {
+    "5": 1.0,
+    "3": 0.6
+   },
+   "secondary": {
+    "12": 0.3,
+    "2": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Venus": 0.6,
+   "Moon": 0.4,
+   "Mercury": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [
+   {
+    "name": "Saraswati vandana before practice",
+    "how": "daily",
+    "tier": "D"
+   }
+  ],
+  "practical": "a daily practice block; finish and share small pieces",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "art",
+   "music",
+   "writing",
+   "creative",
+   "kala"
+  ],
+  "src": "BPHS 16 (5th = intelligence, arts), 13 (3rd = skills)",
+  "invert": false,
+  "parent": "higher_education",
+  "score_mode": "scored"
+ },
+ "purpose_meaning": {
+  "en": "Purpose and meaning",
+  "hi": "जीवन का उद्देश्य",
+  "group": "learning",
+  "houses": {
+   "primary": {
+    "9": 0.8,
+    "1": 0.6,
+    "5": 0.5
+   },
+   "secondary": {
+    "10": 0.4,
+    "12": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Jupiter": 0.5,
+   "Sun": 0.4
+  },
+  "gender_karaka": false,
+  "chara": "AK",
+  "varga": [
+   "D9",
+   [
+    1,
+    9
+   ]
+  ],
+  "arudha": [],
+  "special": [
+   "karakamsa"
+  ],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [],
+  "practical": "write what matters most to you; give one hour a week to it",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "purpose",
+   "meaning",
+   "direction",
+   "uddeshya"
+  ],
+  "src": "BPHS 20 (9th = dharma); Jaimini karakamsa",
+  "invert": false,
+  "parent": "spirituality",
+  "score_mode": "scored"
+ },
+ "community_belonging": {
+  "en": "Community and belonging",
+  "hi": "समुदाय",
+  "group": "relationships",
+  "houses": {
+   "primary": {
+    "11": 1.0
+   },
+   "secondary": {
+    "3": 0.4,
+    "9": 0.4
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Saturn": 0.4,
+   "Jupiter": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [],
+  "practical": "one group that meets regularly (worship, sport, volunteer)",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "community",
+   "samaj"
+  ],
+  "src": "BPHS 22 (11th = groups)",
+  "invert": false,
+  "parent": "friends_networks",
+  "score_mode": "scored"
+ },
+ "service_giving": {
+  "en": "Service and giving",
+  "hi": "सेवा, दान",
+  "group": "learning",
+  "houses": {
+   "primary": {
+    "9": 0.8,
+    "12": 0.6
+   },
+   "secondary": {
+    "11": 0.4,
+    "6": 0.4
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Jupiter": 0.5,
+   "Saturn": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [
+   "12th lord and 12th-house occupants count as helping (foreign/moksha matters)"
+  ],
+  "sensitive": null,
+  "remedies": [],
+  "practical": "a fixed small share of income or time for a cause you check first",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "charity",
+   "daan",
+   "seva",
+   "volunteer"
+  ],
+  "src": "BPHS 20 (9th = dharma), 23 (12th = giving)",
+  "invert": false,
+  "parent": "spirituality",
+  "score_mode": "scored"
+ },
+ "pets_animals": {
+  "en": "Pets and animal care",
+  "hi": "पालतू जीव",
+  "group": "relationships",
+  "houses": {
+   "primary": {
+    "6": 0.8
+   },
+   "secondary": {
+    "4": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Mercury": 0.3,
+   "Saturn": 0.3
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [],
+  "practical": "a vet you trust, vaccinations, daily walks",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "pet",
+   "dog",
+   "cat"
+  ],
+  "src": "BPHS 17 (6th = small animals)",
+  "invert": false,
+  "parent": "family_harmony",
+  "score_mode": "scored"
+ },
+ "productivity_time": {
+  "en": "Time and productivity",
+  "hi": "समय, उत्पादकता",
+  "group": "work",
+  "houses": {
+   "primary": {
+    "3": 0.6,
+    "6": 0.6,
+    "10": 0.6
+   },
+   "secondary": {
+    "1": 0.3
+   }
+  },
+  "reference": "lagna",
+  "karakas": {
+   "Mercury": 0.5,
+   "Saturn": 0.5
+  },
+  "gender_karaka": false,
+  "chara": null,
+  "varga": null,
+  "arudha": [],
+  "special": [],
+  "polarity": [],
+  "sensitive": null,
+  "remedies": [],
+  "practical": "plan tomorrow tonight; one deep-work block a day; phone in another room",
+  "legacy": null,
+  "kp": null,
+  "muhurta": null,
+  "keywords": [
+   "productivity",
+   "time management",
+   "procrastination",
+   "laziness"
+  ],
+  "src": "BPHS 13, 17, 21",
+  "invert": false,
+  "parent": "career_job",
+  "score_mode": "scored"
  },
  "general": {
   "en": "Overall wellbeing",
@@ -1889,6 +3300,8 @@
    "sab theek"
   ],
   "src": "BPHS 11",
-  "invert": false
+  "invert": false,
+  "parent": null,
+  "score_mode": "scored"
  }
 }
