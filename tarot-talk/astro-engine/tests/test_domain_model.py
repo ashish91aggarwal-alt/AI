@@ -102,7 +102,35 @@ def test_review_regressions():
     print("review regressions ok (T01 T02 T05 T10 T11 T12 T16 T18)")
 
 
+def test_classical_links():
+    import classical_links as CL
+    from domain_model import _context, domain_reading
+    # badhaka house by lagna type
+    for asc, bh in ((0, 11), (1, 9), (2, 7)):
+        ctx = {"asc": asc, "sign_of": {p: 0 for p in CL.SEVEN + ["Rahu", "Ketu"]},
+               "P": {p: {"S": 1.0, "house": 1, "dignity": "", "strength_notes": []} for p in CL.SEVEN}}
+        b_ = [x for x in CL.patterns(ctx) if x["name"] == "Badhaka lord"][0]
+        assert b_["houses"] == [bh], (asc, b_)
+    # viparita never formed by a lagna lord, and spoiled by a trikona lord sitting with it
+    n_vip = 0
+    for b in charts(40, seed=11):
+        ctx = _context(b, "2026-12-05")
+        for p in ctx["patterns"]:
+            if "viparita" in p["name"]:
+                n_vip += 1
+                l = p["members"][0]
+                assert 1 not in ctx["P"][l]["owns"]
+        st = ctx["stability"]
+        r = domain_reading(b, "career_job", datetime(2026, 12, 5, 12), None, ctx)
+        if "D10" in st["unstable_vargas"]:
+            assert r["varga_note"] and not any(w.startswith("D10") for v in r["planets"].values() for w in v["why_relevant"])
+        m = domain_reading(b, "children_wellbeing", datetime(2026, 12, 5, 12), None, ctx)
+        assert not any(p["name"] == "Dhana yoga" for p in m["patterns"]), "dhana stays in money areas"
+    print(f"classical links ok (badhaka houses, viparita gate on {n_vip} cases, unstable vargas dropped, dhana scoped)")
+
+
 if __name__ == "__main__":
     test_schema()
     test_gates_and_ranges()
     test_review_regressions()
+    test_classical_links()
