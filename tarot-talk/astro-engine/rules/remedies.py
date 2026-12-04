@@ -69,7 +69,7 @@ PLANET_REMEDIES = {
   "daan": "black/blue cloth, coconut, mustard, blanket / नीला-काला वस्त्र, नारियल, सरसों, कंबल",
   "fast": "Saturday", "gem": "Hessonite / गोमेद",
   "behaviour": "avoid deceit, intoxicants and shortcuts / छल, नशा, शॉर्टकट से बचें",
-  "lalkitab": "flow coal or barley in running water / बहते पानी में कोयला या जौ प्रवाहित करें"},
+  "lalkitab": "flow a little barley in running water (no coal or other polluting items) / बहते पानी में थोड़े जौ प्रवाहित करें"},
  "Ketu": {
   "mantra": "ॐ स्रां स्रीं स्रौं सः केतवे नमः", "japa": 17000,
   "day": "Tuesday/Saturday",

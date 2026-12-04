@@ -37,6 +37,7 @@ NOT fitted to outcomes (our blind tests found no timing signal to fit them to).
 The model is for structured reading and remedy selection, not for prediction.
 """
 from __future__ import annotations
+import math
 
 import json
 import os
@@ -102,11 +103,10 @@ def _house_links(p, ctx, houses: dict):
     lordship (judged by functional nature), presence = occupying/aspecting (judged mostly by
     natural nature, BPHS bhava rules), drain (houses with negative weight)"""
     asc, so = ctx["asc"], ctx["sign_of"]
-    L = dict(lord=0.0, occ=0.0, asp=0.0, drain=0.0)
+    L = dict(lord=0.0, occ=0.0, occ_up=0.0, asp=0.0, drain=0.0)
     why = []
     asp = {(s - asc) % 12 + 1 for s in (aspects_of(p, so[p]) if p not in ("Rahu", "Ketu") else {(so[p] + 6) % 12})}
     my_house = (so[p] - asc) % 12 + 1
-    occ_upachaya = False
     for h, w in houses.items():
         h = int(h)
         lw = _lords_of((asc + h - 1) % 12).get(p, 0)
@@ -117,12 +117,13 @@ def _house_links(p, ctx, houses: dict):
             if v:
                 why.append({"lord": f"rules {h}", "occ": f"sits in {h}", "asp": f"aspects {h}"}[k])
                 if w >= 0:
-                    L[k] += v * w
+                    if k == "occ" and h in (3, 6, 10, 11):
+                        L["occ_up"] += v * w      # upachaya benefit stays on this one link
+                    else:
+                        L[k] += v * w
                 else:
                     L["drain"] += v * abs(w)
-        if my_house == h and w > 0 and h in (3, 6, 10, 11):
-            occ_upachaya = True
-    L["occ_upachaya"] = occ_upachaya
+    L["occ_upachaya"] = L["occ_up"] > 0
     return L, why
 
 
@@ -133,19 +134,20 @@ def relevance(p, ctx, d, gender=None):
     B, why2 = _house_links(p, ctx, sec)
     why += [w + " (supporting)" for w in why2]
     comp = dict(lord=A["lord"] + B["lord"], presence=A["occ"] + B["occ"] + A["asp"] + B["asp"],
+                presence_up=A["occ_up"] + B["occ_up"],
                 drain=A["drain"] + B["drain"], other=0.0, karaka=0.0,
                 upachaya=A["occ_upachaya"] or B["occ_upachaya"])
     kar = dict(d["karakas"])
     if d.get("gender_karaka"):
         if gender == "female":
-            kar = {"Jupiter": 0.8, **{k: v for k, v in kar.items() if k != "Venus"}}
+            kar = {**kar, "Jupiter": 0.8, "Venus": kar.get("Venus", 0.8) * 0.6}   # Venus stays: marriage karaka
         elif gender is None:
-            kar = {"Venus": 0.5, "Jupiter": 0.5, **{k: v for k, v in kar.items() if k != "Venus"}}
+            kar = {**kar, "Jupiter": 0.4}
     if p in kar:
         comp["karaka"] += kar[p]; why.append(f"karaka ({kar[p]})")
     if d.get("chara") and ctx["chara"].get(d["chara"]) == p:
         comp["karaka"] += M["chara"]; why.append(f"chara karaka {d['chara']}")
-    if d.get("varga"):
+    if d.get("varga") and d["varga"][0] != "D1":       # D1 is already counted above
         vname, vh = d["varga"]
         vl = ctx["vg"]["Lagna"][vname]
         for h in vh:
@@ -217,9 +219,9 @@ def karaka_quality(p, ctx):
     q = max(-1.0, min(1.0, (P["S"] - 1.0) * 1.2))
     why = [f"strength S={P['S']}"]
     dig = P.get("dignity", "")
-    bonus = {"exalted": 0.5, "moolatrikona": 0.4, "own": 0.3, "debilitated": -0.5}.get(dig, 0.0)
+    bonus = {"exalted": 0.25, "moolatrikona": 0.2, "own": 0.15, "debilitated": -0.25}.get(dig, 0.0)
     if dig == "debilitated" and P.get("neecha_bhanga"):
-        bonus = -0.2
+        bonus = -0.1
     if bonus:
         q += bonus; why.append(f"{dig}")
     orb = PLANETS[p]["motion"].get("combust_orb")
@@ -229,8 +231,8 @@ def karaka_quality(p, ctx):
             q -= 0.3; why.append(f"combust ({dist:.1f} deg)")
     if p == "Moon":
         el = (ctx["lons"]["Moon"] - ctx["lons"]["Sun"]) % 360
-        if el > 180:
-            q -= 0.2 * (1 - abs(el - 360) / 180 if el > 270 else 0.5); why.append("waning")
+        illum = (1 - math.cos(math.radians(el))) / 2        # 0 new .. 1 full, continuous
+        q += 0.3 * (illum - 0.5); why.append(f"illumination {illum:.2f}")
     if "papa kartari" in " ".join(P.get("strength_notes", [])):
         q -= 0.15; why.append("hemmed by malefics")
     return max(-1.5, min(1.5, q)), why
@@ -251,13 +253,14 @@ def domain_reading(b: BirthData, domain: str, today: datetime, gender=None, ctx=
         comp, rwhy = relevance(p, ctx, d, gender)
         q, qwhy = quality(p, ctx, d)
         qk, kwhy = karaka_quality(p, ctx)
-        qn = natural_quality(p, ctx, comp["upachaya"])
+        qn = natural_quality(p, ctx, False)
+        qn_up = natural_quality(p, ctx, True)
         qp = M["presence_natural"] * qn + (1 - M["presence_natural"]) * q
-        rel, rk = comp["lord"] + comp["presence"] + comp["other"], comp["karaka"]
+        qp_up = M["presence_natural"] * qn_up + (1 - M["presence_natural"]) * q
+        rel, rk = comp["lord"] + comp["presence"] + comp["presence_up"] + comp["other"], comp["karaka"]
         drain = comp["drain"]
-        c = (comp["lord"] + comp["other"]) * q + comp["presence"] * qp + rk * qk - M["drain"] * drain * P[p]["S"]
-        if d.get("invert"):        # e.g. expenses: a flourishing 12th = more outflow
-            c = -c
+        c = ((comp["lord"] + comp["other"]) * q + comp["presence"] * qp + comp["presence_up"] * qp_up
+             + rk * qk - M["drain"] * drain * P[p]["S"])
         rows[p] = dict(r=round(rel + rk, 3), r_lordship=round(rel, 3), r_karaka=round(rk, 3), q=round(q, 3),
                        q_karaka=round(qk, 3), q_presence=round(qp, 3), drain=round(drain, 3), c=round(c, 3),
                        why_relevant=rwhy, why_quality=qwhy, why_karaka=kwhy, role=P[p]["role"], F=P[p]["F"], S=P[p]["S"], E=P[p]["E"],
@@ -267,8 +270,6 @@ def domain_reading(b: BirthData, domain: str, today: datetime, gender=None, ctx=
     hw = {int(h): w for h, w in {**d["houses"]["primary"], **d["houses"]["secondary"]}.items()}
     hsum = sum(abs(w) for w in hw.values()) or 1
     house_part = max(-1, min(1, sum(w * ctx["H"][h]["score"] for h, w in hw.items()) / hsum))
-    if d.get("invert"):
-        house_part = -house_part
     score = M["planet_part"] * planet_part + M["house_part"] * house_part
     en, hi = W.label(score * 2)
 
@@ -296,15 +297,19 @@ def action_for(p, rows, ctx):
     v = rows[p]
     blocked = {(x["planet"], x["kind"]) for x in ctx["r"]["remedies"]["blocked"]}
     owns = set(v["owns"])
-    if v["F"] > 0 and v["S"] < 1.0:
+    if 1 in owns:                     # lagna lord: always protected, never suppressed
+        act = "strengthen gently" if v["S"] < 1.0 else "protect (already strong)"
+    elif v["F"] > 0 and v["S"] < 1.0:
         act = "strengthen gently"
     elif v["F"] > 0:
         act = "protect (already strong)"
+    elif v["F"] == 0:
+        act = "neutral: conduct only"
     else:
-        act = "calm"
-    gem_ok = (act == "strengthen gently" and (p, "gemstone") not in blocked and v["F"] >= W.REMEDY["gem_min_F"]
+        act = "calm (propitiate)"
+    gem_ok = (act == "strengthen gently" and p not in ("Rahu", "Ketu") and (p, "gemstone") not in blocked and v["F"] >= W.REMEDY["gem_min_F"]
               and not v["maraka"] and not (owns & DUSTHANA) and v["house"] not in DUSTHANA)
-    daan_ok = act == "calm" and (p, "daan") not in blocked
+    daan_ok = act.startswith("calm") and (p, "daan") not in blocked
     return act, gem_ok, daan_ok
 
 
@@ -324,15 +329,16 @@ def remedy_plan(d, rows, ctx, drivers, supports, active):
         R = PLANETS[p]["remedies"]
         need = abs(rows[p]["c"])
         act, gem_ok, daan_ok = action_for(p, rows, ctx)
-        if d.get("invert") and rows[p]["F"] > 0:
-            # a helpful planet that drives outflow is channelled through conduct, never calmed or given away
+        if act.startswith("neutral") or act.startswith("protect"):
+            # helpful or neutral planet showing up as a driver: guide its energy through conduct, do not push or suppress it
             add("behaviour", p, f"channel {p}: " + PLANETS[p]["karma"]["rewards"][0],
-                "it rules the outflow house but helps the chart: guide its energy, do not suppress it", "B", need)
+                f"{act}: guide this planet's energy, no gem, no daan", "B", need)
             continue
         add("behaviour", p, PLANETS[p]["karma"]["rewards"][0] + "; avoid: " + PLANETS[p]["karma"]["provokes"][0],
             "daily conduct", "B", need)
         add("puja_stotra", p, f"{R['deity']}: {R['stotra']}", f"every {DAYS[p]} ({act})", "B", need)
-        add("mantra", p, R["mantra"], "108 a day (high counts only with a teacher)", "A", need)
+        add("mantra", p, R["mantra"], ("108 a day as shanti (propitiation) japa; " if act.startswith("calm") else "108 a day; ")
+            + "beej form is later tradition, BPHS 84 gives a Vedic mantra; high counts only with a teacher", "A", need)
         if daan_ok:
             add("daan", p, R["daan"].split(" / ")[0], f"on {DAYS[p]}s, small and affordable", "B", need)
         if gem_ok:
@@ -346,16 +352,20 @@ def remedy_plan(d, rows, ctx, drivers, supports, active):
     for i in items:
         i["impact_pct"] = round(100 * i["raw"] / tot, 1)
         del i["raw"]
-    items.sort(key=lambda i: -i["impact_pct"])
+    items.sort(key=lambda i: (i["kind"] != "practical", -i["impact_pct"]))
+    for i in items:
+        i["priority"] = ("essential" if i["kind"] == "practical" else
+                         "main" if i["impact_pct"] >= 10 else "support" if i["impact_pct"] >= 5 else "optional")
     avoid = []
     for p in set(drivers) | set(supports):
         act, gem_ok, daan_ok = action_for(p, rows, ctx)
         if not gem_ok:
             gem = PLANETS[p]['remedies']['gem'].split(' /')[0]
-            why = {"calm": "it would feed a harmful planet",
+            why = "nodes never get a gem automatically" if p in ("Rahu", "Ketu") else {"calm (propitiate)": "it would feed a harmful planet",
+                   "neutral: conduct only": "neutral planet, no gem",
                    "protect (already strong)": "not needed, already strong"}.get(act, "fails the safety gate (maraka / 6-8-12 link)")
             avoid.append(f"no {gem} for {p}: {why}")
-        if act != "calm":
+        if not act.startswith("calm"):
             avoid.append(f"no daan of {p}'s items ({p} is helping or needs strengthening)")
     return {"items": items, "avoid": sorted(set(avoid))}
 
@@ -402,6 +412,7 @@ def combined_plan(b: BirthData, today: datetime, focus: dict, gender=None, max_i
         if sum(x["kind"] != "practical" for x in picked) >= max_items:
             continue
         picked.append(e)
+    picked.sort(key=lambda e: (e["kind"] != "practical", -e["score"]))
     tot = sum(e["score"] for e in picked) or 1
     for e in picked:
         e["share_pct"] = round(100 * e["score"] / tot, 1)

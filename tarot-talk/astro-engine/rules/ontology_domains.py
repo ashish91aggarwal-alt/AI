@@ -96,7 +96,7 @@ D("expenses_losses", "Expenses and losses", "खर्च, हानि", "money
   polarity=["benefic influence on the 12th = spending on good causes; malefic influence = losses"],
   remedies=[("Kanakadhara Stotram", "Fridays", "B"), ("Saturday seva to workers", "weekly", "B")],
   practical="monthly cap on discretionary spending; 24-hour rule before any big purchase",
-  invert=True, src="BPHS 23 (12th = expenditure, losses); inverted: a flourishing 12th means more outflow, so higher score = losses under control")
+  src="BPHS 23 (12th = expenditure, losses). Not inverted: benefic influence on the 12th = spending on good causes (+), malefic influence = losses/leakage (-)")
 
 # ---------------- work
 D("career_job", "Job and career", "नौकरी, करियर", "work",
