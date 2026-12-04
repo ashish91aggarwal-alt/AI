@@ -1,0 +1,856 @@
+You are reviewing a Vedic astrology (Parashari) remedy model. Be a strict classical-jyotish reviewer AND a model-logic reviewer. Do not be polite; list real errors.
+
+Context: Lahiri, whole-sign houses. Net planet effect E = F x S (F = functional nature for the lagna per BPHS ch.34, S = shadbala ratio; strength scales, never flips). Model reads ONE chart separately for 34 life areas. Honest limit: blind tests showed no predictive power, weights are expert priors; the aim is a structured reading and SAFE remedy choice.
+
+Please answer:
+1. Area map: for each of the 34 areas, are the houses, karakas, chara karaka, varga, arudha correct per BPHS/Jaimini/standard practice? List wrong or missing ones with the fix.
+2. Polarity rules (upachaya, vipareeta, 12th for foreign/moksha, Ketu for moksha, 6/8 lords hurt health, expenses inverted): correct? missing any important ones (e.g. 2nd/7th maraka for health, 8th for longevity vs inheritance, 5th/9th trines)?
+3. Scoring logic in the code: any double counting, sign errors, or wrong weights? Is lordship=functional, presence=0.6 natural+0.4 functional, karaka=own condition reasonable?
+4. Remedy gates: gem only for a weak clear functional benefic, not maraka, not 6/8/12 lord, not in 6/8/12; daan only to calm malefics; inverted area benefic drivers get conduct only. Safe? anything missing?
+5. Planet ontology sample (Saturn, Rahu): factual errors?
+6. Sample output for a Libra-lagna chart (4 Nov 1991 06:35 IST, Bhiwani): does any area reading look wrong classically?
+Reply as a numbered list of concrete issues + fixes, most important first.
+
+=== AREAS ===
+self_personality: houses={'primary': {'1': 1.0}, 'secondary': {'9': 0.4, '5': 0.3}} karakas={'Sun': 0.6, 'Moon': 0.4} gender=False chara=AK varga=['D9', [1]] arudha=['AL'] polarity=[] invert=False
+health_physical: houses={'primary': {'1': 1.0, '6': 0.8}, 'secondary': {'8': 0.6, '12': 0.3}} karakas={'Sun': 0.6, 'Moon': 0.4} gender=False chara=GK varga=['D30', [1, 6]] arudha=[] polarity=['lords of 6/8 are extra negative for this area', 'maraka (2nd/7th lord) in its own period = health-care period only, never a death prediction'] invert=False
+mental_health: houses={'primary': {'4': 1.0, '1': 0.5}, 'secondary': {'5': 0.4, '12': 0.4, '8': 0.3}} karakas={'Moon': 0.8, 'Mercury': 0.5, 'Jupiter': 0.3} gender=False chara=None varga=['D9', [4]] arudha=[] polarity=['lords of 6/8 are extra negative for this area'] invert=False
+speech_communication: houses={'primary': {'2': 1.0, '3': 0.7}, 'secondary': {'1': 0.3, '10': 0.3}} karakas={'Mercury': 0.8, 'Jupiter': 0.3} gender=False chara=None varga=['D1', [2]] arudha=[] polarity=[] invert=False
+money_income: houses={'primary': {'11': 1.0, '2': 0.8}, 'secondary': {'10': 0.5, '9': 0.4, '5': 0.3}} karakas={'Jupiter': 0.6, 'Venus': 0.3, 'Mercury': 0.3} gender=False chara=None varga=['D2', [1, 2, 11]] arudha=['A11', 'A2'] polarity=[] invert=False
+savings_retention: houses={'primary': {'2': 1.0, '11': 0.5}, 'secondary': {'12': -0.6, '4': 0.3, '9': 0.3}} karakas={'Jupiter': 0.6, 'Venus': 0.3} gender=False chara=None varga=['D2', [1, 2]] arudha=['A2'] polarity=['a negative secondary weight means strength there drains this area (12th = outflow)'] invert=False
+debt_loans: houses={'primary': {'6': 1.0}, 'secondary': {'8': 0.5, '12': 0.4, '2': 0.4, '11': 0.3}} karakas={'Mars': 0.5, 'Saturn': 0.4, 'Jupiter': 0.3} gender=False chara=None varga=None arudha=[] polarity=['natural malefics occupying 3/6/10/11 count as helping (upachaya rule, BPHS 34 / PD 8)', 'lord of 6/8/12 placed in 6/8/12 counts as helping (vipareeta raja yoga, BPHS 36 / PD 6)'] invert=False
+expenses_losses: houses={'primary': {'12': 1.0}, 'secondary': {'2': 0.4, '8': 0.4}} karakas={'Saturn': 0.4, 'Venus': 0.3, 'Ketu': 0.3} gender=False chara=None varga=None arudha=[] polarity=['benefic influence on the 12th = spending on good causes; malefic influence = losses'] invert=True
+career_job: houses={'primary': {'10': 1.0, '6': 0.6}, 'secondary': {'2': 0.4, '11': 0.4, '1': 0.3}} karakas={'Sun': 0.5, 'Saturn': 0.5, 'Mercury': 0.3, 'Jupiter': 0.3} gender=False chara=AmK varga=['D10', [1, 10]] arudha=['A10'] polarity=[] invert=False
+business: houses={'primary': {'7': 1.0, '10': 0.8}, 'secondary': {'11': 0.6, '2': 0.4, '3': 0.3}} karakas={'Mercury': 0.6, 'Jupiter': 0.3, 'Venus': 0.3} gender=False chara=None varga=['D10', [7, 10]] arudha=['A7', 'A10'] polarity=[] invert=False
+status_reputation: houses={'primary': {'10': 1.0, '1': 0.7}, 'secondary': {'11': 0.4, '9': 0.4}} karakas={'Sun': 0.7, 'Jupiter': 0.4} gender=False chara=None varga=['D10', [1, 10]] arudha=['AL', 'A10'] polarity=[] invert=False
+government_authority: houses={'primary': {'10': 1.0, '9': 0.5}, 'secondary': {'6': 0.4, '11': 0.3}} karakas={'Sun': 0.9} gender=False chara=None varga=['D10', [10]] arudha=[] polarity=[] invert=False
+love_romance: houses={'primary': {'5': 1.0, '7': 0.6}, 'secondary': {'11': 0.4, '12': 0.3}} karakas={'Venus': 0.8, 'Moon': 0.3, 'Mars': 0.3} gender=False chara=None varga=['D9', [5, 7]] arudha=['A7'] polarity=[] invert=False
+marriage_timing: houses={'primary': {'7': 1.0}, 'secondary': {'2': 0.5, '11': 0.5, '1': 0.3}} karakas={'Venus': 0.8} gender=True chara=DK varga=['D9', [1, 7]] arudha=['UL', 'A7'] polarity=[] invert=False
+marital_harmony: houses={'primary': {'7': 1.0, '2': 0.6, '12': 0.5}, 'secondary': {'4': 0.4, '8': 0.4, '1': 0.3}} karakas={'Venus': 0.7, 'Moon': 0.3} gender=True chara=DK varga=['D9', [1, 7]] arudha=['UL'] polarity=[] invert=False
+children_conception: houses={'primary': {'5': 1.0}, 'secondary': {'9': 0.5, '2': 0.3, '11': 0.3}} karakas={'Jupiter': 0.8} gender=False chara=PK varga=['D7', [1, 5]] arudha=['A5'] polarity=[] invert=False
+children_wellbeing: houses={'primary': {'5': 1.0}, 'secondary': {'9': 0.4, '11': 0.3}} karakas={'Jupiter': 0.8} gender=False chara=PK varga=['D7', [5]] arudha=[] polarity=[] invert=False
+family_harmony: houses={'primary': {'2': 1.0, '4': 0.8}, 'secondary': {'11': 0.3, '1': 0.3}} karakas={'Moon': 0.5, 'Jupiter': 0.5} gender=False chara=None varga=None arudha=[] polarity=[] invert=False
+mother: houses={'primary': {'4': 1.0}, 'secondary': {'10': 0.3, '1': 0.2}} karakas={'Moon': 0.9} gender=False chara=MK varga=['D12', [4]] arudha=[] polarity=[] invert=False
+father: houses={'primary': {'9': 1.0, '10': 0.4}, 'secondary': {'1': 0.2}} karakas={'Sun': 0.9} gender=False chara=PiK varga=['D12', [9]] arudha=[] polarity=[] invert=False
+siblings: houses={'primary': {'3': 1.0, '11': 0.7}, 'secondary': {}} karakas={'Mars': 0.8, 'Jupiter': 0.3} gender=False chara=BK varga=['D3', [3, 11]] arudha=[] polarity=[] invert=False
+friends_networks: houses={'primary': {'11': 1.0}, 'secondary': {'3': 0.4, '7': 0.3}} karakas={'Jupiter': 0.4, 'Mercury': 0.3, 'Venus': 0.3} gender=False chara=None varga=None arudha=['A11'] polarity=[] invert=False
+property_home: houses={'primary': {'4': 1.0}, 'secondary': {'11': 0.4, '12': 0.3, '2': 0.3}} karakas={'Mars': 0.5, 'Venus': 0.3, 'Moon': 0.3, 'Saturn': 0.3} gender=False chara=None varga=['D4', [1, 4]] arudha=['A4'] polarity=[] invert=False
+vehicles_comforts: houses={'primary': {'4': 1.0}, 'secondary': {'11': 0.3}} karakas={'Venus': 0.8} gender=False chara=None varga=['D16', [1, 4]] arudha=[] polarity=[] invert=False
+inheritance_sudden: houses={'primary': {'8': 1.0}, 'secondary': {'2': 0.4, '11': 0.3}} karakas={'Saturn': 0.5, 'Rahu': 0.3, 'Ketu': 0.3} gender=False chara=None varga=['D1', [8]] arudha=[] polarity=[] invert=False
+education_school: houses={'primary': {'4': 1.0, '5': 1.0}, 'secondary': {'2': 0.4, '9': 0.4}} karakas={'Mercury': 0.6, 'Jupiter': 0.5} gender=False chara=None varga=['D24', [1, 4, 5]] arudha=[] polarity=[] invert=False
+higher_education: houses={'primary': {'9': 1.0, '5': 0.7}, 'secondary': {'4': 0.4, '12': 0.3}} karakas={'Jupiter': 0.7, 'Mercury': 0.3} gender=False chara=None varga=['D24', [9]] arudha=[] polarity=[] invert=False
+luck_fortune: houses={'primary': {'9': 1.0}, 'secondary': {'5': 0.5, '1': 0.4, '11': 0.3}} karakas={'Jupiter': 0.7, 'Sun': 0.3} gender=False chara=None varga=['D9', [9]] arudha=[] polarity=[] invert=False
+spirituality: houses={'primary': {'9': 1.0, '12': 1.0}, 'secondary': {'5': 0.4, '8': 0.4}} karakas={'Jupiter': 0.6, 'Ketu': 0.6} gender=False chara=AK varga=['D20', [1, 9]] arudha=[] polarity=['12th lord and 12th-house occupants count as helping (foreign/moksha matters)', 'Ketu counts as helping (moksha karaka)'] invert=False
+legal_disputes: houses={'primary': {'6': 1.0}, 'secondary': {'7': 0.5, '12': 0.4, '8': 0.3, '11': 0.3}} karakas={'Mars': 0.5, 'Saturn': 0.4, 'Sun': 0.2} gender=False chara=GK varga=None arudha=[] polarity=['natural malefics occupying 3/6/10/11 count as helping (upachaya rule, BPHS 34 / PD 8)', 'lord of 6/8/12 placed in 6/8/12 counts as helping (vipareeta raja yoga, BPHS 36 / PD 6)'] invert=False
+enemies_competition: houses={'primary': {'6': 1.0}, 'secondary': {'3': 0.5, '11': 0.4}} karakas={'Mars': 0.6, 'Sun': 0.3} gender=False chara=GK varga=None arudha=[] polarity=['natural malefics occupying 3/6/10/11 count as helping (upachaya rule, BPHS 34 / PD 8)'] invert=False
+accidents_safety: houses={'primary': {'8': 1.0, '6': 0.5}, 'secondary': {'1': 0.4, '3': 0.3}} karakas={'Mars': 0.6, 'Saturn': 0.4, 'Rahu': 0.3} gender=False chara=None varga=['D30', [1, 8]] arudha=[] polarity=[] invert=False
+travel_foreign: houses={'primary': {'12': 1.0, '9': 0.7}, 'secondary': {'3': 0.4, '7': 0.4, '8': 0.3}} karakas={'Rahu': 0.6, 'Saturn': 0.3, 'Moon': 0.2} gender=False chara=None varga=['D4', [12]] arudha=[] polarity=['12th lord and 12th-house occupants count as helping (foreign/moksha matters)'] invert=False
+general: houses={'primary': {'1': 1.0}, 'secondary': {'4': 0.4, '9': 0.4, '10': 0.4, '11': 0.4}} karakas={'Sun': 0.4, 'Moon': 0.4, 'Jupiter': 0.4} gender=False chara=None varga=None arudha=[] polarity=[] invert=False
+
+=== PLANET SAMPLE ===
+{
+"Saturn": {
+"identity": {
+"hi": "शनि",
+"sanskrit": [
+"Shani",
+"Manda",
+"Sauri"
+],
+"symbol": "♄"
+},
+"classification": {
+"natural": "great malefic",
+"guna": "tamas",
+"element": "air (vayu)",
+"gender": "neuter",
+"varna": "shudra",
+"dosha": "vata",
+"cabinet": "servant",
+"age_years": 100,
+"governs": "sorrow and endurance"
+},
+"correspondences": {
+"deity_bphs": "Brahma (Yama in some texts)",
+"deity_worship": "Shani, Hanuman, Shiva",
+"direction": "West",
+"colour": "black / dark blue",
+"metal": "iron",
+"gem": "blue sapphire",
+"grain": "sesame, black urad",
+"taste": "astringent",
+"season": "shishira (winter)",
+"abode": "refuse places",
+"day": "Saturday",
+"cloth": "old, black"
+},
+"body": {
+"dhatu": "sinews (snayu)",
+"parts": [
+"joints",
+"legs and knees",
+"teeth",
+"nerves (vata)",
+"bones (with Sun)"
+],
+"sense": "touch",
+"diseases": [
+"chronic illness",
+"arthritis and joint pain",
+"nerve weakness",
+"paralysis",
+"dental trouble",
+"fatigue and depression"
+]
+},
+"dignity": {
+"exalt": [
+"Libra",
+20
+],
+"debil": [
+"Aries",
+20
+],
+"moolatrikona": [
+"Aquarius",
+0,
+20
+],
+"own": [
+"Capricorn",
+"Aquarius"
+],
+"friends": [
+"Mercury",
+"Venus"
+],
+"neutral": [
+"Jupiter"
+],
+"enemies": [
+"Sun",
+"Moon",
+"Mars"
+]
+},
+"motion": {
+"mean_deg_per_day": 0.033,
+"per_sign": "about 2.5 years",
+"retrograde": "about 4.5 months every year",
+"combust_orb": 15
+},
+"multiplication": {
+"aspects": [
+3,
+7,
+10
+],
+"dig_bala_house": 7,
+"strong_when": [
+"night birth",
+"in 7th",
+"in own or exalted sign"
+],
+"maturity_age": 36,
+"vimshottari_years": 19,
+"nakshatras": [
+"Pushya",
+"Anuradha",
+"Uttara Bhadrapada"
+],
+"naisargika_virupa": 8.57,
+"required_shadbala_rupa": 5.0,
+"planetary_war": true,
+"karaka_bhava_nashaya": "Saturn in 8th is an exception: it tends to give long life",
+"conjunction_effect": "delays, restricts and makes durable what it touches",
+"result_style": "slow, late, lasting; rewards persistence"
+},
+"karakatva": {
+"career": [
+"service",
+"labour",
+"manufacturing",
+"mining",
+"oil",
+"agriculture",
+"law and justice systems"
+],
+"health": [
+"chronic conditions",
+"longevity (only as health care)"
+],
+"debt": [
+"long-term obligations"
+],
+"property": [
+"old property",
+"land (with Mars)"
+],
+"spirituality": [
+"renunciation through hardship"
+],
+"self": [
+"discipline",
+"patience",
+"endurance"
+],
+"legal_enemies": [
+"servants, workers"
+],
+"mind": [],
+"money": [],
+"business": [],
+"status": [],
+"love": [],
+"marriage": [],
+"children": [],
+"education": [],
+"family": [],
+"siblings": [],
+"mother": [],
+"father": [],
+"vehicles": [],
+"travel_foreign": [],
+"friends_gains": [],
+"speech": [],
+"sudden_events": [],
+"expenses_losses": []
+},
+"karma": {
+"rewards": [
+"hard work",
+"honesty",
+"serving workers, the poor and elderly",
+"patience",
+"punctuality"
+],
+"provokes": [
+"exploiting workers",
+"laziness",
+"cheating",
+"alcohol",
+"cruelty to the weak"
+]
+},
+"bhava_karaka": [
+6,
+8,
+12
+],
+"sthira_karaka": "longevity, servants",
+"src": {
+"classification": "A: BPHS 3; PD 2",
+"dignity": "A: BPHS 3",
+"motion": "astronomical",
+"multiplication": "A: BPHS 3, 26-27; PD 2",
+"body": "A/B",
+"karakatva": "A: BPHS 32-33; PD 2",
+"karma": "C"
+},
+"remedies": {
+"mantra": "ॐ प्रां प्रीं प्रौं सः शनैश्चराय नमः",
+"japa_bphs84": 23000,
+"day": "Saturday / शनिवार",
+"daan": "black sesame, mustard oil, black urad, iron, black cloth / काले तिल, सरसों तेल, उड़द, लोहा, काला वस्त्र",
+"fast": "Saturday",
+"gem": "Blue sapphire / नीलम",
+"behaviour": "help workers and the needy; honesty; no alcohol / मजदूरों व जरूरतमंदों की मदद; ईमानदारी; शराब से दूर",
+"lal_kitab": "feed crows; offer mustard oil / कौओं को भोजन, सरसों तेल दान",
+"samidh_bphs84": "Shami",
+"dakshina_bphs84": "black cow (or its value)",
+"deity": "Shani / Hanuman / Shiva",
+"stotra": "Dasharatha Shani Stotra; Hanuman Chalisa",
+"src": "A: BPHS 84.19-25 (japa, samidh, dakshina); B: deity/stotra; C: Lal Kitab items"
+}
+},
+"Rahu": {
+"identity": {
+"hi": "राहु",
+"sanskrit": [
+"Rahu",
+"Svarbhanu"
+],
+"symbol": "☊"
+},
+"classification": {
+"natural": "malefic",
+"guna": "tamas",
+"element": "air (vayu)",
+"gender": "female (some texts)",
+"varna": "outcaste (mleccha)",
+"dosha": "vata",
+"cabinet": "army",
+"age_years": 100,
+"governs": "obsession, illusion and the foreign"
+},
+"correspondences": {
+"deity_bphs": "Sarpa (serpent) in some texts",
+"deity_worship": "Durga, Bhairava",
+"direction": "South-west",
+"colour": "smoky / dark blue",
+"metal": "lead",
+"gem": "hessonite (gomed)",
+"grain": "black urad, mustard",
+"taste": "sour-pungent (popular)",
+"season": "-",
+"abode": "anthills, snake holes",
+"day": "Saturday",
+"cloth": "multi-coloured / blue-black"
+},
+"body": {
+"dhatu": "-",
+"parts": [
+"no fixed body; acts through its sign lord"
+],
+"sense": "-",
+"diseases": [
+"poisoning",
+"undiagnosed or confusing illness",
+"phobias",
+"addictions",
+"infections",
+"skin eruptions"
+]
+},
+"dignity": {
+"exalt": [
+"Taurus",
+null
+],
+"debil": [
+"Scorpio",
+null
+],
+"moolatrikona": null,
+"own": [
+"Aquarius (co-lord, some schools)"
+],
+"friends": [
+"Venus",
+"Saturn",
+"Mercury"
+],
+"neutral": [
+"Jupiter"
+],
+"enemies": [
+"Sun",
+"Moon",
+"Mars"
+],
+"variants": "exaltation Gemini / debilitation Sagittarius in some schools; friendships are popular, not BPHS"
+},
+"motion": {
+"mean_deg_per_day": -0.053,
+"per_sign": "about 18 months",
+"retrograde": "always (mean node)",
+"combust_orb": null,
+"note": "true node wobbles; engine uses mean node unless asked"
+},
+"multiplication": {
+"aspects": [
+5,
+7,
+9
+],
+"aspects_note": "school-dependent; many Parashari readers use only the 7th",
+"dig_bala_house": 10,
+"strong_when": [
+"in 3rd, 6th, 10th, 11th",
+"with its dispositor strong"
+],
+"maturity_age": 42,
+"vimshottari_years": 18,
+"nakshatras": [
+"Ardra",
+"Swati",
+"Shatabhisha"
+],
+"naisargika_virupa": null,
+"required_shadbala_rupa": null,
+"conjunction_effect": "amplifies and distorts the planet it joins; eclipses Sun or Moon",
+"result_style": "sudden, unconventional, exaggerated; gives the results of its sign lord (BPHS 34.16)"
+},
+"karakatva": {
+"travel_foreign": [
+"foreign lands",
+"foreigners",
+"migration"
+],
+"career": [
+"technology",
+"media",
+"aviation",
+"research",
+"politics"
+],
+"money": [
+"sudden gains",
+"speculation"
+],
+"sudden_events": [
+"sudden events",
+"scandal"
+],
+"family": [
+"maternal grandfather (popular)"
+],
+"mind": [
+"obsession",
+"anxiety"
+],
+"self": [],
+"health": [],
+"debt": [],
+"business": [],
+"status": [],
+"love": [],
+"marriage": [],
+"children": [],
+"education": [],
+"siblings": [],
+"mother": [],
+"father": [],
+"property": [],
+"vehicles": [],
+"legal_enemies": [],
+"friends_gains": [],
+"spirituality": [],
+"speech": [],
+"expenses_losses": []
+},
+"karma": {
+"rewards": [
+"ethical research and innovation",
+"helping outcasts",
+"honest ambition"
+],
+"provokes": [
+"deceit",
+"shortcuts",
+"intoxicants",
+"betrayal"
+]
+},
+"bhava_karaka": [],
+"sthira_karaka": "-",
+"src": {
+"classification": "A/B: BPHS 3 (limited); B",
+"dignity": "B (schools differ)",
+"motion": "astronomical",
+"multiplication": "A: BPHS 34.16-17 (results via dispositor); B for aspects",
+"body": "B",
+"karakatva": "B",
+"karma": "C"
+},
+"remedies": {
+"mantra": "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः",
+"japa_bphs84": 18000,
+"day": "Saturday / शनिवार",
+"daan": "black/blue cloth, coconut, mustard, blanket / नीला-काला वस्त्र, नारियल, सरसों, कंबल",
+"fast": "Saturday",
+"gem": "Hessonite / गोमेद",
+"behaviour": "avoid deceit, intoxicants and shortcuts / छल, नशा, शॉर्टकट से बचें",
+"lal_kitab": "flow coal or barley in running water / बहते पानी में कोयला या जौ प्रवाहित करें",
+"samidh_bphs84": "Durva",
+"dakshina_bphs84": "iron",
+"deity": "Durga / Bhairava",
+"stotra": "Durga Saptashati (Argala/Kavach) or Rahu stotra",
+"src": "A: BPHS 84.19-25 (japa, samidh, dakshina); B: deity/stotra; C: Lal Kitab items"
+}
+}
+}
+
+=== CORE CODE ===
+M = {  # every model constant in one place (expert priors, see module docstring)
+    "lord": 1.0, "occupant": 0.8, "aspect": 0.4, "node_colord": 0.5, "chara": 0.5, "varga": 0.3,
+    "arudha": 0.25, "node_dispositor": 0.5, "varga_dignity": 0.2, "drain": 0.5,
+    "upachaya_malefic": 0.5, "vipareeta": 0.4, "dusthana_lord": -0.3, "twelfth_helps": 0.5, "ketu_helps": 0.6,
+    "planet_part": 0.6, "house_part": 0.4, "natural": 0.6, "presence_natural": 0.6, "driver_cut": 0.15, "active_boost": 1.3,
+    "dasha_levels": (0.45, 0.35, 0.20),
+}
+
+def _house_links(p, ctx, houses: dict):
+    """link strength of planet p to a {house: weight} map, split by link type:
+    lordship (judged by functional nature), presence = occupying/aspecting (judged mostly by
+    natural nature, BPHS bhava rules), drain (houses with negative weight)"""
+    asc, so = ctx["asc"], ctx["sign_of"]
+    L = dict(lord=0.0, occ=0.0, asp=0.0, drain=0.0)
+    why = []
+    asp = {(s - asc) % 12 + 1 for s in (aspects_of(p, so[p]) if p not in ("Rahu", "Ketu") else {(so[p] + 6) % 12})}
+    my_house = (so[p] - asc) % 12 + 1
+    occ_upachaya = False
+    for h, w in houses.items():
+        h = int(h)
+        lw = _lords_of((asc + h - 1) % 12).get(p, 0)
+        parts = dict(lord=M["lord"] * lw if lw else 0.0,
+                     occ=M["occupant"] if my_house == h else 0.0,
+                     asp=M["aspect"] if h in asp else 0.0)
+        for k, v in parts.items():
+            if v:
+                why.append({"lord": f"rules {h}", "occ": f"sits in {h}", "asp": f"aspects {h}"}[k])
+                if w >= 0:
+                    L[k] += v * w
+                else:
+                    L["drain"] += v * abs(w)
+        if my_house == h and w > 0 and h in (3, 6, 10, 11):
+            occ_upachaya = True
+    L["occ_upachaya"] = occ_upachaya
+    return L, why
+
+def relevance(p, ctx, d, gender=None):
+    """returns link components (see module docstring) and the reasons"""
+    prim, sec = d["houses"]["primary"], d["houses"]["secondary"]
+    A, why = _house_links(p, ctx, prim)
+    B, why2 = _house_links(p, ctx, sec)
+    why += [w + " (supporting)" for w in why2]
+    comp = dict(lord=A["lord"] + B["lord"], presence=A["occ"] + B["occ"] + A["asp"] + B["asp"],
+                drain=A["drain"] + B["drain"], other=0.0, karaka=0.0,
+                upachaya=A["occ_upachaya"] or B["occ_upachaya"])
+    kar = dict(d["karakas"])
+    if d.get("gender_karaka"):
+        if gender == "female":
+            kar = {"Jupiter": 0.8, **{k: v for k, v in kar.items() if k != "Venus"}}
+        elif gender is None:
+            kar = {"Venus": 0.5, "Jupiter": 0.5, **{k: v for k, v in kar.items() if k != "Venus"}}
+    if p in kar:
+        comp["karaka"] += kar[p]; why.append(f"karaka ({kar[p]})")
+    if d.get("chara") and ctx["chara"].get(d["chara"]) == p:
+        comp["karaka"] += M["chara"]; why.append(f"chara karaka {d['chara']}")
+    if d.get("varga"):
+        vname, vh = d["varga"]
+        vl = ctx["vg"]["Lagna"][vname]
+        for h in vh:
+            s = (vl + h - 1) % 12
+            if SIGN_LORD[s] == p or ctx["vg"][p][vname] == s:
+                comp["other"] += M["varga"]; why.append(f"{vname} house {h}"); break
+    for a in d.get("arudha", []):
+        s = ctx["arudha"].get(a)
+        if s is not None and (SIGN_LORD[s] == p or ctx["sign_of"][p] == s):
+            comp["other"] += M["arudha"]; why.append(f"arudha {a}")
+    if p in ("Rahu", "Ketu"):
+        disp = SIGN_LORD[ctx["sign_of"][p]]
+        Dl, _ = _house_links(disp, ctx, {**prim, **{k: v for k, v in sec.items() if v > 0}})
+        dp = Dl["lord"] + Dl["occ"] + Dl["asp"]
+        if dp:
+            comp["other"] += M["node_dispositor"] * dp; why.append(f"via dispositor {disp}")
+    return comp, why
+
+def natural_quality(p, ctx, upachaya: bool):
+    """occupants/aspects: natural benefics help a house, natural malefics hurt it,
+    except malefics occupying upachaya houses (3, 6, 10, 11)"""
+    P = ctx["P"][p]
+    so, lons = ctx["sign_of"], ctx["lons"]
+    benefic = p in ("Jupiter", "Venus")
+    if p == "Mercury":
+        benefic = not any(so[q] == so["Mercury"] for q in NATURAL_MALEFIC if q != "Mercury")
+    if p == "Moon":
+        benefic = ((lons["Moon"] - lons["Sun"]) % 360) <= 180
+    base = M["natural"] if benefic else -M["natural"]
+    if not benefic and upachaya:
+        base = M["natural"] * 0.5
+    return base * P["S"]
+
+def quality(p, ctx, d):
+    P = ctx["P"][p]
+    q, why = P["E"], [f"base E={P['E']:+.2f} ({P['role']}, S={P['S']})"]
+    pol = " ".join(d.get("polarity", []))
+    house = P["house"]
+    owns = set(P.get("owns", []))
+    prim = {int(h) for h in d["houses"]["primary"]}
+    if "upachaya" in pol and p in NATURAL_MALEFIC and house in {3, 6, 10, 11} and house in prim:
+        q += M["upachaya_malefic"] * P["S"]; why.append("malefic in upachaya helps here")
+    if "vipareeta" in pol and owns & DUSTHANA and house in DUSTHANA:
+        q += M["vipareeta"]; why.append("vipareeta (dusthana lord in dusthana)")
+    if "6/8 are extra negative" in pol and owns & {6, 8} and 1 not in owns:
+        q += M["dusthana_lord"]; why.append("6th/8th lord hurts this area")
+    if "12th lord" in pol and (12 in owns or house == 12):
+        q += M["twelfth_helps"]; why.append("12th link helps this area")
+    if "Ketu counts" in pol and p == "Ketu":
+        q += M["ketu_helps"]; why.append("Ketu helps this area")
+    if d.get("varga") and p not in ("Rahu", "Ketu") and d["varga"][0] != "D2":   # D2 has only Leo/Cancer
+        vname = d["varga"][0]
+        s = ctx["vg"][p][vname]
+        dg = PLANETS[p]["dignity"]
+        ex, db = dg["exalt"][0], dg["debil"][0]
+        if SIGNS[s] == ex or SIGNS[s] in dg["own"]:
+            q *= 1 + M["varga_dignity"]; why.append(f"strong in {vname} ({SIGNS[s]}): effect x{1 + M['varga_dignity']}")
+        elif SIGNS[s] == db:
+            q *= 1 - M["varga_dignity"]; why.append(f"debilitated in {vname}: effect x{1 - M['varga_dignity']}")
+    return q, why
+
+def karaka_quality(p, ctx):
+    """a karaka is judged by its own condition (dignity, strength, combustion, affliction),
+    not by the houses it rules from this lagna (BPHS 32-33; standard practice)"""
+    P = ctx["P"][p]
+    q = max(-1.0, min(1.0, (P["S"] - 1.0) * 1.2))
+    why = [f"strength S={P['S']}"]
+    dig = P.get("dignity", "")
+    bonus = {"exalted": 0.5, "moolatrikona": 0.4, "own": 0.3, "debilitated": -0.5}.get(dig, 0.0)
+    if dig == "debilitated" and P.get("neecha_bhanga"):
+        bonus = -0.2
+    if bonus:
+        q += bonus; why.append(f"{dig}")
+    orb = PLANETS[p]["motion"].get("combust_orb")
+    if orb and p != "Sun":
+        dist = abs((ctx["lons"][p] - ctx["lons"]["Sun"] + 180) % 360 - 180)
+        if dist < orb:
+            q -= 0.3; why.append(f"combust ({dist:.1f} deg)")
+    if p == "Moon":
+        el = (ctx["lons"]["Moon"] - ctx["lons"]["Sun"]) % 360
+        if el > 180:
+            q -= 0.2 * (1 - abs(el - 360) / 180 if el > 270 else 0.5); why.append("waning")
+    if "papa kartari" in " ".join(P.get("strength_notes", [])):
+        q -= 0.15; why.append("hemmed by malefics")
+    return max(-1.5, min(1.5, q)), why
+
+def domain_reading(b: BirthData, domain: str, today: datetime, gender=None, ctx=None) -> dict:
+    d = DOMAINS[domain]
+    on = today.date().isoformat()
+    ctx = ctx or _context(b, on)
+    P = ctx["P"]
+    rows = {}
+    for p in P:
+        comp, rwhy = relevance(p, ctx, d, gender)
+        q, qwhy = quality(p, ctx, d)
+        qk, kwhy = karaka_quality(p, ctx)
+        qn = natural_quality(p, ctx, comp["upachaya"])
+        qp = M["presence_natural"] * qn + (1 - M["presence_natural"]) * q
+        rel, rk = comp["lord"] + comp["presence"] + comp["other"], comp["karaka"]
+        drain = comp["drain"]
+        c = (comp["lord"] + comp["other"]) * q + comp["presence"] * qp + rk * qk - M["drain"] * drain * P[p]["S"]
+        if d.get("invert"):        # e.g. expenses: a flourishing 12th = more outflow
+            c = -c
+        rows[p] = dict(r=round(rel + rk, 3), r_lordship=round(rel, 3), r_karaka=round(rk, 3), q=round(q, 3),
+                       q_karaka=round(qk, 3), q_presence=round(qp, 3), drain=round(drain, 3), c=round(c, 3),
+                       why_relevant=rwhy, why_quality=qwhy, why_karaka=kwhy, role=P[p]["role"], F=P[p]["F"], S=P[p]["S"], E=P[p]["E"],
+                       maraka=P[p].get("maraka", False), owns=P[p].get("owns", []), house=P[p]["house"])
+    rsum = sum(v["r"] for v in rows.values()) or 1
+    planet_part = max(-1, min(1, sum(v["c"] for v in rows.values()) / rsum))
+    hw = {int(h): w for h, w in {**d["houses"]["primary"], **d["houses"]["secondary"]}.items()}
+    hsum = sum(abs(w) for w in hw.values()) or 1
+    house_part = max(-1, min(1, sum(w * ctx["H"][h]["score"] for h, w in hw.items()) / hsum))
+    if d.get("invert"):
+        house_part = -house_part
+    score = M["planet_part"] * planet_part + M["house_part"] * house_part
+    en, hi = W.label(score * 2)
+
+    chain = _chain(ctx, b, today)
+    active = [c["lord"] for c in chain]
+    cmax = max(abs(v["c"]) for v in rows.values()) or 1
+    activation = sum(w * rows[c["lord"]]["c"] / cmax for w, c in zip(M["dasha_levels"], chain))
+    drivers = sorted([p for p in rows if rows[p]["c"] < -M["driver_cut"]],
+                     key=lambda p: rows[p]["c"] * (M["active_boost"] if p in active else 1))[:3]
+    supports = sorted([p for p in rows if rows[p]["c"] > M["driver_cut"]], key=lambda p: -rows[p]["c"])[:3]
+    plan = remedy_plan(d, rows, ctx, drivers, supports, active)
+    return {"domain": domain, "en": d["en"], "hi": d["hi"], "score": round(score, 3), "verdict": en, "verdict_hi": hi,
+            "planet_part": round(planet_part, 3), "house_part": round(house_part, 3),
+            "running_dasha": active, "dasha_activation": round(activation, 3),
+            "drivers": [{"planet": p, **rows[p]} for p in drivers],
+            "supports": [{"planet": p, **rows[p]} for p in supports],
+            "planets": rows, "plan": plan, "sensitive": d.get("sensitive"),
+            "varga": d.get("varga"), "chara_karaka": (d.get("chara"), ctx["chara"].get(d.get("chara"))),
+            "arudha": {a: SIGNS[ctx["arudha"][a]] for a in d.get("arudha", []) if a in ctx["arudha"]},
+            "note": "expert-prior weights; a structured reading, not a forecast"}
+
+def action_for(p, rows, ctx):
+    """strengthen / calm / protect, following the remedy rule book gates"""
+    v = rows[p]
+    blocked = {(x["planet"], x["kind"]) for x in ctx["r"]["remedies"]["blocked"]}
+    owns = set(v["owns"])
+    if v["F"] > 0 and v["S"] < 1.0:
+        act = "strengthen gently"
+    elif v["F"] > 0:
+        act = "protect (already strong)"
+    else:
+        act = "calm"
+    gem_ok = (act == "strengthen gently" and (p, "gemstone") not in blocked and v["F"] >= W.REMEDY["gem_min_F"]
+              and not v["maraka"] and not (owns & DUSTHANA) and v["house"] not in DUSTHANA)
+    daan_ok = act == "calm" and (p, "daan") not in blocked
+    return act, gem_ok, daan_ok
+
+def remedy_plan(d, rows, ctx, drivers, supports, active):
+    items = []
+    E, T = W.REMEDY_EFFICACY, W.TIER
+
+    def add(kind, planet, what, how, tier, need):
+        boost = M["active_boost"] if planet in active else 1.0
+        items.append(dict(kind=kind, planet=planet, what=what, how=how, tier=tier,
+                          raw=need * E.get(kind, 0.6) * T[tier] * boost))
+    base = max([abs(rows[p]["c"]) for p in drivers] + [0.5])
+    add("practical", None, d["practical"], "the main lever; remedies only support it", "A", base * 1.2)
+    for n, h, t in [(x["name"], x["how"], x["tier"]) for x in d["remedies"]]:
+        add("domain", None, n, h, t, base * 0.8)
+    for p in drivers:
+        R = PLANETS[p]["remedies"]
+        need = abs(rows[p]["c"])
+        act, gem_ok, daan_ok = action_for(p, rows, ctx)
+        if d.get("invert") and rows[p]["F"] > 0:
+            # a helpful planet that drives outflow is channelled through conduct, never calmed or given away
+            add("behaviour", p, f"channel {p}: " + PLANETS[p]["karma"]["rewards"][0],
+                "it rules the outflow house but helps the chart: guide its energy, do not suppress it", "B", need)
+            continue
+        add("behaviour", p, PLANETS[p]["karma"]["rewards"][0] + "; avoid: " + PLANETS[p]["karma"]["provokes"][0],
+            "daily conduct", "B", need)
+        add("puja_stotra", p, f"{R['deity']}: {R['stotra']}", f"every {DAYS[p]} ({act})", "B", need)
+        add("mantra", p, R["mantra"], "108 a day (high counts only with a teacher)", "A", need)
+        if daan_ok:
+            add("daan", p, R["daan"].split(" / ")[0], f"on {DAYS[p]}s, small and affordable", "B", need)
+        if gem_ok:
+            add("gem", p, R["gem"], "consider only after a consultant reviews and a small trial (see rule book)", "B", need * 0.6)
+    for p in supports:
+        act, _, _ = action_for(p, rows, ctx)
+        if act.startswith("strengthen"):
+            R = PLANETS[p]["remedies"]
+            add("puja_stotra", p, f"{R['deity']}: {R['stotra']}", f"every {DAYS[p]} (strengthen a helper)", "B", rows[p]["c"] * 0.6)
+    tot = sum(i["raw"] for i in items) or 1
+    for i in items:
+        i["impact_pct"] = round(100 * i["raw"] / tot, 1)
+        del i["raw"]
+    items.sort(key=lambda i: -i["impact_pct"])
+    avoid = []
+    for p in set(drivers) | set(supports):
+        act, gem_ok, daan_ok = action_for(p, rows, ctx)
+        if not gem_ok:
+            gem = PLANETS[p]['remedies']['gem'].split(' /')[0]
+            why = {"calm": "it would feed a harmful planet",
+                   "protect (already strong)": "not needed, already strong"}.get(act, "fails the safety gate (maraka / 6-8-12 link)")
+            avoid.append(f"no {gem} for {p}: {why}")
+        if act != "calm":
+            avoid.append(f"no daan of {p}'s items ({p} is helping or needs strengthening)")
+    return {"items": items, "avoid": sorted(set(avoid))}
+
+=== SAMPLE OUTPUT (Libra lagna) ===
+
+== money_income +0.15 mixed | dasha ['Jupiter', 'Mercury', 'Rahu'] act=0.127
+  drivers: [('Rahu', -1.23), ('Sun', -1.18), ('Mars', -1.08)]
+  supports: ['Mercury', 'Ketu', 'Moon']
+   - [practical] None: build one steady income source; price your work properly; track every inflo (11.8%)
+   - [mantra] Rahu: ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः (11.5%)
+   - [mantra] Sun: ॐ ह्रां ह्रीं ह्रौं सः सूर्याय नमः (8.4%)
+   - [mantra] Mars: ॐ क्रां क्रीं क्रौं सः भौमाय नमः (7.8%)
+   - [behaviour] Rahu: ethical research and innovation; avoid: deceit (7.1%)
+   - [daan] Rahu: black/blue cloth, coconut, mustard, blanket (6.7%)
+   - [puja_stotra] Rahu: Durga / Bhairava: Durga Saptashati (Argala/Kavach) or Rahu stotra (6.2%)
+  avoid: ["no Cat's eye (Ketu: protect (already strong))", 'no Emerald (Mercury: protect (already strong))', 'no Hessonite (Rahu: calm)']
+
+== savings_retention +0.17 mixed | dasha ['Jupiter', 'Mercury', 'Rahu'] act=0.252
+  drivers: [('Mars', -1.37), ('Rahu', -0.57), ('Sun', -0.73)]
+  supports: ['Mercury', 'Ketu', 'Saturn']
+   - [practical] None: pay yourself first: move a fixed share to savings the day income arrives; s (16.5%)
+   - [mantra] Mars: ॐ क्रां क्रीं क्रौं सः भौमाय नमः (12.4%)
+   - [domain] None: Sri Suktam / Lakshmi puja (7.7%)
+   - [behaviour] Mars: disciplined courage; avoid: anger and violence (7.7%)
+   - [daan] Mars: red lentils (masoor), jaggery, red cloth (7.2%)
+   - [puja_stotra] Mars: Hanuman / Kartikeya: Hanuman Chalisa; Rin Mochan Mangal Stotra for debt (6.7%)
+   - [mantra] Rahu: ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः (6.7%)
+  avoid: ['no Blue sapphire (Saturn: protect (already strong))', "no Cat's eye (Ketu: protect (already strong))", 'no Emerald (Mercury: protect (already strong))']
+
+== debt_loans +0.12 mixed | dasha ['Jupiter', 'Mercury', 'Rahu'] act=-0.217
+  drivers: [('Jupiter', -1.27), ('Rahu', -0.59), ('Mars', -0.7)]
+  supports: ['Mercury', 'Ketu', 'Venus']
+   - [practical] None: list all debts with rates; keep minimum payments current; attack the costli (14.9%)
+   - [mantra] Jupiter: ॐ ग्रां ग्रीं ग्रौं सः गुरवे नमः (14.5%)
+   - [behaviour] Jupiter: learning and teaching; avoid: disrespecting teachers (9.0%)
+   - [daan] Jupiter: chana dal, turmeric, yellow cloth (8.5%)
+   - [puja_stotra] Jupiter: Brihaspati / Vishnu / Dakshinamurti: Guru stotra; Vishnu Sahasranama (7.9%)
+   - [mantra] Rahu: ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः (6.7%)
+   - [mantra] Mars: ॐ क्रां क्रीं क्रौं सः भौमाय नमः (6.2%)
+  avoid: ["no Cat's eye (Ketu: protect (already strong))", 'no Diamond (Venus: calm)', 'no Emerald (Mercury: protect (already strong))']
+
+== expenses_losses -0.46 challenging | dasha ['Jupiter', 'Mercury', 'Rahu'] act=-0.35
+  drivers: [('Mercury', -2.11), ('Ketu', -1.25), ('Saturn', -0.35)]
+  supports: ['Mars']
+   - [practical] None: monthly cap on discretionary spending; 24-hour rule before any big purchase (38.3%)
+   - [behaviour] Mercury: channel Mercury: honest trade and speech (23.2%)
+   - [domain] None: Kanakadhara Stotram (12.5%)
+   - [domain] None: Saturday seva to workers (12.5%)
+   - [behaviour] Ketu: channel Ketu: spiritual practice (10.6%)
+   - [behaviour] Saturn: channel Saturn: hard work (2.9%)
+  avoid: ['no Blue sapphire (Saturn: protect (already strong))', "no Cat's eye (Ketu: protect (already strong))", 'no Emerald (Mercury: protect (already strong))']
+
+== health_physical -0.25 challenging | dasha ['Jupiter', 'Mercury', 'Rahu'] act=-0.354
+  drivers: [('Jupiter', -2.25), ('Sun', -1.01), ('Mars', -0.78)]
+  supports: ['Mercury', 'Ketu', 'Venus']
+   - [practical] None: see a qualified doctor first; follow treatment, sleep, food and movement -  (16.4%)
+   - [mantra] Jupiter: ॐ ग्रां ग्रीं ग्रौं सः गुरवे नमः (15.9%)
+   - [behaviour] Jupiter: learning and teaching; avoid: disrespecting teachers (9.9%)
+   - [daan] Jupiter: chana dal, turmeric, yellow cloth (9.3%)
+   - [puja_stotra] Jupiter: Brihaspati / Vishnu / Dakshinamurti: Guru stotra; Vishnu Sahasranama (8.7%)
+   - [domain] None: Mahamrityunjaya mantra (7.6%)
+   - [mantra] Sun: ॐ ह्रां ह्रीं ह्रौं सः सूर्याय नमः (5.5%)
+  avoid: ["no Cat's eye (Ketu: protect (already strong))", 'no Diamond (Venus: calm)', 'no Emerald (Mercury: protect (already strong))']
+
+== mental_health +0.15 mixed | dasha ['Jupiter', 'Mercury', 'Rahu'] act=0.122
+  drivers: [('Mars', -0.69), ('Moon', -0.4), ('Rahu', -0.27)]
+  supports: ['Saturn', 'Mercury', 'Ketu']
+   - [practical] None: sleep routine, daylight, exercise, talk to someone trusted; counsellor if i (17.6%)
+   - [mantra] Mars: ॐ क्रां क्रीं क्रौं सः भौमाय नमः (13.2%)
+   - [behaviour] Mars: disciplined courage; avoid: anger and violence (8.2%)
+   - [daan] Mars: red lentils (masoor), jaggery, red cloth (7.7%)
+   - [mantra] Moon: ॐ श्रां श्रीं श्रौं सः चन्द्रमसे नमः (7.6%)
+   - [puja_stotra] Mars: Hanuman / Kartikeya: Hanuman Chalisa; Rin Mochan Mangal Stotra for debt (7.2%)
+   - [mantra] Rahu: ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः (6.6%)
+  avoid: ['no Blue sapphire (Saturn: protect (already strong))', "no Cat's eye (Ketu: protect (already strong))", 'no Emerald (Mercury: protect (already strong))']
+
+== love_romance +0.02 mixed | dasha ['Jupiter', 'Mercury', 'Rahu'] act=-0.033
+  drivers: [('Rahu', -0.93), ('Mars', -0.87), ('Sun', -0.8)]
+  supports: ['Saturn', 'Mercury', 'Moon']
+   - [practical] None: honest communication, shared time, respect boundaries (12.6%)
+   - [mantra] Rahu: ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः (12.3%)
+   - [mantra] Mars: ॐ क्रां क्रीं क्रौं सः भौमाय नमः (8.8%)
+   - [mantra] Sun: ॐ ह्रां ह्रीं ह्रौं सः सूर्याय नमः (8.1%)
+   - [behaviour] Rahu: ethical research and innovation; avoid: deceit (7.6%)
+   - [daan] Rahu: black/blue cloth, coconut, mustard, blanket (7.1%)
+   - [puja_stotra] Rahu: Durga / Bhairava: Durga Saptashati (Argala/Kavach) or Rahu stotra (6.7%)
+  avoid: ['no Blue sapphire (Saturn: protect (already strong))', 'no Emerald (Mercury: protect (already strong))', 'no Hessonite (Rahu: calm)']
+
+== marital_harmony +0.04 mixed | dasha ['Jupiter', 'Mercury', 'Rahu'] act=0.194
+  drivers: [('Mars', -2.3), ('Venus', -0.97), ('Sun', -0.71)]
+  supports: ['Mercury', 'Saturn', 'Ketu']
+   - [practical] None: weekly calm talk at a fixed time; couples counselling if conflict repeats (20.4%)
+   - [mantra] Mars: ॐ क्रां क्रीं क्रौं सः भौमाय नमः (15.3%)
+   - [behaviour] Mars: disciplined courage; avoid: anger and violence (9.5%)
+   - [daan] Mars: red lentils (masoor), jaggery, red cloth (8.9%)
+   - [puja_stotra] Mars: Hanuman / Kartikeya: Hanuman Chalisa; Rin Mochan Mangal Stotra for debt (8.3%)
+   - [domain] None: Uma-Maheshwar puja (couple together) (6.7%)
+   - [mantra] Venus: ॐ द्रां द्रीं द्रौं सः शुक्राय नमः (6.5%)
+  avoid: ['no Blue sapphire (Saturn: protect (already strong))', "no Cat's eye (Ketu: protect (already strong))", 'no Diamond (Venus: calm)']
+
+== children_wellbeing +0.28 favourable | dasha ['Jupiter', 'Mercury', 'Rahu'] act=0.13
+  drivers: [('Rahu', -0.91), ('Sun', -0.27)]
+  supports: ['Saturn', 'Mercury', 'Jupiter']
+   - [practical] None: time and attention, encouragement, support studies (21.6%)
+   - [mantra] Rahu: ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः (21.1%)
+   - [behaviour] Rahu: ethical research and innovation; avoid: deceit (13.1%)
+   - [daan] Rahu: black/blue cloth, coconut, mustard, blanket (12.3%)
+   - [puja_stotra] Rahu: Durga / Bhairava: Durga Saptashati (Argala/Kavach) or Rahu stotra (11.5%)
+   - [domain] None: Guru mantra / Vishnu worship (7.1%)
+   - [mantra] Sun: ॐ ह्रां ह्रीं ह्रौं सः सूर्याय नमः (4.8%)
+  avoid: ['no Blue sapphire (Saturn: protect (already strong))', 'no Emerald (Mercury: protect (already strong))', 'no Hessonite (Rahu: calm)']
+
+== career_job -0.01 mixed | dasha ['Jupiter', 'Mercury', 'Rahu'] act=-0.225
+  drivers: [('Jupiter', -0.85), ('Mars', -0.97), ('Sun', -0.96)]
+  supports: ['Moon', 'Ketu', 'Mercury']
+   - [practical] None: update skills and CV, deliver visible results, network, apply on good days (12.5%)
+   - [mantra] Jupiter: ॐ ग्रां ग्रीं ग्रौं सः गुरवे नमः (10.7%)
+   - [mantra] Mars: ॐ क्रां क्रीं क्रौं सः भौमाय नमः (9.4%)
+   - [mantra] Sun: ॐ ह्रां ह्रीं ह्रौं सः सूर्याय नमः (9.2%)
+   - [behaviour] Jupiter: learning and teaching; avoid: disrespecting teachers (6.6%)
+   - [daan] Jupiter: chana dal, turmeric, yellow cloth (6.2%)
+   - [puja_stotra] Jupiter: Brihaspati / Vishnu / Dakshinamurti: Guru stotra; Vishnu Sahasranama (5.8%)
+  avoid: ["no Cat's eye (Ketu: protect (already strong))", 'no Emerald (Mercury: protect (already strong))', 'no Pearl (Moon: strengthen gently)']
+
+== status_reputation -0.10 mixed | dasha ['Jupiter', 'Mercury', 'Rahu'] act=0.087
+  drivers: [('Sun', -1.47), ('Mars', -0.76), ('Jupiter', -0.41)]
+  supports: ['Moon', 'Mercury', 'Ketu']
+   - [practical] None: speak early and briefly with facts; keep every promise; visible consistent  (18.5%)
+   - [mantra] Sun: ॐ ह्रां ह्रीं ह्रौं सः सूर्याय नमः (13.9%)
+   - [behaviour] Sun: honesty and integrity; avoid: ego and arrogance (8.6%)
+   - [daan] Sun: wheat, jaggery, copper, red/saffron cloth (8.1%)
+   - [puja_stotra] Sun: Surya: Aditya Hridayam (7.6%)
+   - [mantra] Mars: ॐ क्रां क्रीं क्रौं सः भौमाय नमः (7.2%)
+   - [domain] None: Surya arghya + Aditya Hridayam (6.1%)
+  avoid: ["no Cat's eye (Ketu: protect (already strong))", 'no Emerald (Mercury: protect (already strong))', 'no Pearl (Moon: strengthen gently)']
+
