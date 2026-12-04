@@ -87,20 +87,27 @@ Not accepted (with reason):
 Still open: splitting areas (debt burden vs repayment, younger vs elder siblings), a node strength method separate from shadbala, separate Harsha/Sarala/Vimala own-house readings.
 
 
-## Remedy catalog and life plan (Dec 2026)
-- `rules/remedy_catalog.py` → `remedy_catalog.json`: 274 entries. Every planet × 20 life dimensions (name, thoughts, speech, conduct, habits, body, food, giving, money, things owned, home and space, clothing, people, nature, worship, timing, desires, phone and media, work, learning), plus 2-5 real-world steps for each of the 34 areas.
-- Every entry is graded: A trials or meta-analyses on the outcome (1.0), S standard professional practice (0.9), B related research or observational (0.75), C classical text (0.5), D folk tradition (0.3). Research counts at full strength only for the kind of problem it measured; otherwise it counts as B. 24 sources, each checked and linked.
-- `engine/life_plan.py` ranks: value = need × dimension weight for the area × evidence weight × cost weight. Delivered as: Do first (research or professional steps), Live by (chart-specific, one line per dimension), Practice (max two), Optional (folk tradition, marked), then one whole-life plan across all problems and the research list.
-- Safety: calm items (giving away a planet's things) only for planets being calmed; strengthen items (its colour, its metal) only for a weak helpful planet; gems never in the plan.
+## Remedy catalog and life plan (Dec 2026, rebuilt after review 3)
+- `rules/remedy_catalog.py`: 295 entries. Every planet x 20 life dimensions, each cell with at least one safe line that is good whatever the planet's state, plus 4 universal dimensions (safety and boundaries, rest, tracking and review, support around you) and 2-6 real-world steps for each of the 34 areas.
+- Each entry has: kind (practical / devotional / tradition / teacher), research keys (credited only when the study tested this very practice for this kind of problem), and its classical or folk basis. Research supports the practice, never its link to a planet.
+- Tiers, ranked in this fixed order (never multiplied): A trials or meta-analyses > S professional standard > B related or observational research > C classical text > P practical advice > D folk tradition.
+- `engine/life_plan.py`: 0 Must know (crisis line Tele-MANAS 14416 / 112, doctor first, abuse safety, money limits; never ranked away), 1 Do first, 2 Live by (practical only, one per dimension), 3 Practice (max 2 stotras), 4 Optional (colours, metals, planet-day offerings; beej mantra only with a teacher). Then a short "start with these" list (one step per problem, up to 5 habits, up to 2 practices) and a whole-life reference covering all 24 parts of life, built only from items that passed the safety gates.
+- Safety: calm items only for planets being calmed; strengthen items only for a weak helpful planet; no gems; no planet-based medical screening; no structural Vastu changes; animal feeding through welfare groups; arghya without looking at the Sun; alcohol dependence only with medical help.
+
+## Reviews of the catalog
+- ChatGPT, 5.7/10 (third review): accepted and fixed: separate research from planetary basis; mandatory safety lines; lexicographic ranking; research only for the measured outcome; corrected study wording (offer effect for locked savings, observational debt result, exercise as a complement, mindfulness not mantra meditation, gratitude vs neutral controls); BPHS 84 no longer cited for planet-day offerings or stotras; beej mantras out of automatic practice; planet-based medical checks removed; abuse exception; emergency fund before locked savings; consolidation allowed when cheaper; careers as suggestions; equal area weights; absolute need; whole-life plan from filtered items; canonical ids; added CBT, CBT-I, debt counselling, parenting programmes, digital safety; four new dimensions.
+- Gemini: samidh, directions and days confirmed; flagged safety (arghya, covered water pot, street dogs) and folk vs classical mixing: fixed.
+- Not done: outcome tracking per client beyond the 30-day review line; Lal Kitab house-conditional remedies (need the book tables).
 
 ## Scorecard (`tools/scorecard.py`, 5 Dec 2026)
 | Check | Result |
 |---|---|
 | Report engine vs Swiss Ephemeris, 400 charts | 0 mismatches in lagna, sign, house, nakshatra, pada, navamsa, dasha lord; 1 retrograde flag in 3,600; dasha dates within 1.1 days |
-| Planet × life-dimension cells filled | 100% |
-| Areas with a research or professional first step | 100% (34/34) |
-| Entries graded and research linked to a source | 100% |
-| Readings with every part (why, do first, live by, practice) | 100% of 40 random charts |
-| Life dimensions in each client plan | 100% (20/20) |
-| Classical factor registry built | 72.9% built, 82.0% counting partial as half (24 partial, 6 later, 6 need the Lal Kitab book tables) |
+| Planet x life-dimension cells with a safe line | 100% |
+| Areas with a research or professional first step | 100% (luck has only practical advice; no study measures luck) |
+| Research entries linked to a source | 100% |
+| Readings with every part | 100% of 40 random charts |
+| Life parts in each client plan | 100% (24/24) |
+| Safety lines where required | 100% |
+| Classical factor registry built | 72.9% built, 82.0% counting partial as half |
 | Prediction accuracy | Not measurable upward: blind tests found chance-level results |

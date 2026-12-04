@@ -345,6 +345,11 @@ function buildReport(input) {
     const Q = input.problems, bl = [];
     if (depth < 4) bl.push(lock("time and place of birth", "readings for the questions you asked"));
     else {
+      if (Q.must && Q.must.length) Q.must.forEach(m => bl.push({ t: "note", kind: "safety", x: m }));
+      if (Q.start_with) {
+        const s = Q.start_with, items = [].concat(s.steps || [], s.habits || [], s.practices || []);
+        if (items.length) { bl.push({ t: "p", x: "Start with these (keep it to this until they are habits; review in 30 days):" }); bl.push({ t: "list", items }); }
+      }
       for (const a of Q.areas) {
         bl.push({ t: "tones", items: [{ label: a.title, tone: a.tone, line: a.now, tip: (a.do_first || a.helps || [])[0] || "" }] });
         bl.push({ t: "list", items: a.causes.map(x => "Why: " + x) });
@@ -352,7 +357,7 @@ function buildReport(input) {
         if (df.length) { bl.push({ t: "p", x: "Do first (steps shown to work in studies or standard professional practice):" }); bl.push({ t: "list", items: df }); }
         if (a.live_by && a.live_by.length) { bl.push({ t: "p", x: "Live by (what your chart asks of you, across your life):" }); bl.push({ t: "list", items: a.live_by }); }
         if (a.practice && a.practice.length) { bl.push({ t: "p", x: "Practice (classical; keep it small and regular):" }); bl.push({ t: "list", items: a.practice }); }
-        if (a.optional && a.optional.length) { bl.push({ t: "p", x: "Optional (folk tradition, no research behind it):" }); bl.push({ t: "list", items: a.optional }); }
+        if (a.optional && a.optional.length) { bl.push({ t: "p", x: "Optional (symbolic or folk tradition; no research behind it):" }); bl.push({ t: "list", items: a.optional }); }
         if (a.care) bl.push({ t: "note", kind: "info", x: a.care.charAt(0).toUpperCase() + a.care.slice(1) + "." });
       }
       if (Q.life_plan && Q.life_plan.length) {
@@ -360,7 +365,7 @@ function buildReport(input) {
         bl.push({ t: "list", items: Q.life_plan.map(d => d.dim + " (" + d.hi + "): " + d.items.join("; ")) });
       }
       if (Q.research && Q.research.length) {
-        bl.push({ t: "p", x: "Why this order: steps backed by research come first. The studies behind them:" });
+        bl.push({ t: "p", x: "Why this order: steps tested in research come first, then professional practice, then classical texts, then tradition. Research supports the practice itself, not its link to a planet. The studies:" });
         bl.push({ t: "list", items: Q.research.map(x => x.claim + " (" + x.cite + ")") });
       }
       const avoid = [...new Set(Q.areas.flatMap(a => a.avoid))];

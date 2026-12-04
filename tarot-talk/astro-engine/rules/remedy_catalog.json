@@ -5,6 +5,7 @@
    "S": 0.9,
    "B": 0.75,
    "C": 0.5,
+   "P": 0.45,
    "D": 0.3
   },
   "costs": {
@@ -113,6 +114,26 @@
     "learning",
     "Learning",
     "सीखना"
+   ],
+   [
+    "safety",
+    "Safety and boundaries",
+    "सुरक्षा और सीमाएँ"
+   ],
+   [
+    "rest",
+    "Rest and recovery",
+    "आराम"
+   ],
+   [
+    "review",
+    "Tracking and review",
+    "समीक्षा"
+   ],
+   [
+    "environment",
+    "Support around you",
+    "आसपास का सहारा"
    ]
   ],
   "note": "Research tiers rank first; classical and tradition entries are kept but ranked lower."
@@ -127,7 +148,7 @@
   },
   "commitment_savings": {
    "tier": "A",
-   "claim": "A locked savings account the person chose raised savings balances by 81 percentage points after 12 months (RCT)",
+   "claim": "Being OFFERED a locked savings account (28% took it) raised average savings balances by 81 percentage points vs control after 12 months (Philippines, randomised)",
    "cite": "Ashraf, Karlan & Yin 2006, Quarterly Journal of Economics 121(2)",
    "url": "https://isps.yale.edu/research/publications/isps06-009",
    "outcomes": "money"
@@ -141,14 +162,14 @@
   },
   "save_more_tomorrow": {
    "tier": "B",
-   "claim": "Pre-committing future raises to savings raised average saving from 4.4% to 10.6% of income (causal quality rated low)",
+   "claim": "At one US firm, offering pre-commitment of future raises lifted average saving from 4.4% to 10.6% of income (causal quality rated low)",
    "cite": "Thaler & Benartzi 2004, Journal of Political Economy 112(S1)",
    "url": "https://clear.dol.gov/study/save-more-tomorrow%E2%84%A2-using-behavioral-economics-increase-employee-saving-thaler-benartzi-2004",
    "outcomes": "money"
   },
   "debt_small_wins": {
    "tier": "B",
-   "claim": "Debtors who cleared small balances first were more likely to clear all debt (6,000 debt-settlement clients; observational). Paying the costliest first saves more interest.",
+   "claim": "Among ~6,000 debt-settlement clients, closing small accounts early was associated with clearing all debt (observational, not proof). Paying the highest rate first costs the least interest.",
    "cite": "Gal & McShane 2012, Journal of Marketing Research; Kellogg summary",
    "url": "https://www.kellogg.northwestern.edu/news_articles/2012/snowball-approach.aspx",
    "outcomes": "money"
@@ -176,14 +197,14 @@
   },
   "meditation": {
    "tier": "A",
-   "claim": "Meditation programmes give small-to-moderate drops in anxiety, depression and pain; evidence for mantra meditation alone was insufficient",
+   "claim": "Mindfulness programmes gave small-to-moderate drops in anxiety, depression and pain; evidence for mantra-meditation programmes was insufficient",
    "cite": "Goyal et al. 2014, JAMA Internal Medicine 174(3)",
    "url": "https://pubmed.ncbi.nlm.nih.gov/24395196/",
    "outcomes": "health mind_learning"
   },
   "exercise_mood": {
    "tier": "A",
-   "claim": "Walking or jogging, yoga and strength training reduce depression, comparable to psychotherapy; 218 trials",
+   "claim": "Walking or jogging, yoga and strength training reduced depressive symptoms in 218 trials; confidence varied; a complement to, not a replacement for, treatment",
    "cite": "Noetel et al. 2024, BMJ 384:e075847",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870815/",
    "outcomes": "health mind_learning"
@@ -204,7 +225,7 @@
   },
   "community_worship": {
    "tier": "B",
-   "claim": "Attending religious services more than weekly was linked with 33% lower mortality over 16 years (74,534 women; observational)",
+   "claim": "US female nurses attending services more than weekly had 33% lower mortality than never-attenders over 16 years (observational; not proof that worship extends life)",
    "cite": "Li, Stampfer, Williams & VanderWeele 2016, JAMA Internal Medicine 176(6)",
    "url": "https://pubmed.ncbi.nlm.nih.gov/27183175/",
    "outcomes": "health relations"
@@ -218,7 +239,7 @@
   },
   "gratitude": {
    "tier": "A",
-   "claim": "Expressing gratitude gives a small rise in wellbeing (25 RCTs, g = 0.22); smaller against active controls",
+   "claim": "Expressing gratitude gave a small rise in subjective wellbeing vs neutral comparison groups (25 RCTs, g = 0.22)",
    "cite": "Expressed gratitude meta-analysis 2023, Int J Applied Positive Psychology 8; Davis et al. 2016",
    "url": "https://link.springer.com/10.1007/s41042-023-00086-6",
    "outcomes": "health relations mind_learning"
@@ -265,6 +286,12 @@
    "url": "https://researchportal.bath.ac.uk/en/publications/evaluating-the-evidence-for-enclothed-cognition-z-curve-and-meta-/",
    "outcomes": "work"
   },
+  "practical_advice": {
+   "tier": "P",
+   "claim": "Common-sense practical advice; not studied as such",
+   "cite": "practical advice",
+   "url": ""
+  },
   "medical_care": {
    "tier": "S",
    "claim": "Diagnosis and treatment by a qualified doctor",
@@ -302,7 +329,7 @@
   },
   "bphs84": {
    "tier": "C",
-   "claim": "Graha shanti: japa, samidh, dakshina and worship for a troubling planet",
+   "claim": "Graha shanti: Vedic mantra japa counts, samidh woods, dakshina for a troubling planet",
    "cite": "BPHS ch. 84",
    "url": ""
   },
@@ -326,7 +353,7 @@
   },
   "tradition": {
    "tier": "D",
-   "claim": "Popular devotional or folk practice",
+   "claim": "Popular devotional or folk practice (planet-day offerings, stotras linked to planets)",
    "cite": "tradition",
    "url": ""
   },
@@ -335,6 +362,48 @@
    "claim": "Vastu direction rules (tradition)",
    "cite": "Vastu tradition; BPHS 3 directions",
    "url": ""
+  },
+  "cbt": {
+   "tier": "S",
+   "claim": "Cognitive behavioural therapy and behavioural activation are first-line talking treatments for depression and anxiety",
+   "cite": "standard of care (e.g. NICE guidance)",
+   "url": "",
+   "outcomes": "health mind_learning"
+  },
+  "cbt_i": {
+   "tier": "S",
+   "claim": "CBT for insomnia is the first-line treatment for chronic insomnia",
+   "cite": "standard of care (e.g. ACP 2016 guideline)",
+   "url": "",
+   "outcomes": "health"
+  },
+  "debt_counselling": {
+   "tier": "S",
+   "claim": "Free or low-cost debt counselling helps build a repayment plan and talk to lenders",
+   "cite": "standard practice",
+   "url": "",
+   "outcomes": "money"
+  },
+  "parenting_programme": {
+   "tier": "S",
+   "claim": "Structured parenting programmes are standard support for children's behaviour and family stress",
+   "cite": "standard practice",
+   "url": "",
+   "outcomes": "relations"
+  },
+  "digital_safety": {
+   "tier": "S",
+   "claim": "Two-factor login, a password manager and verifying payment requests prevent most account fraud",
+   "cite": "standard cybersecurity guidance",
+   "url": "",
+   "outcomes": "money work"
+  },
+  "crisis_line": {
+   "tier": "S",
+   "claim": "Tele-MANAS: free 24x7 Government of India mental-health helpline, 14416 or 1-800-891-4416; emergency 112",
+   "cite": "Ministry of Health and Family Welfare",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/oct/doc20241013415701.pdf",
+   "outcomes": "health relations mind_learning"
   }
  },
  "planet_entries": [
@@ -349,7 +418,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_name_ca2947"
   },
   {
    "planet": "Sun",
@@ -362,7 +437,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_thoughts_3af58e"
   },
   {
    "planet": "Sun",
@@ -375,7 +456,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_speech_2f5bc5"
   },
   {
    "planet": "Sun",
@@ -388,7 +475,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_conduct_afe92e"
   },
   {
    "planet": "Sun",
@@ -402,21 +495,34 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "sleep_regularity"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Sun_habits_a0bbb0"
   },
   {
    "planet": "Sun",
    "dim": "body",
    "direction": "both",
-   "text": "Yearly eye and heart check; morning walk in sunlight",
-   "how": "yearly / daily",
+   "text": "Age-appropriate check-ups as your doctor advises; a daily walk",
+   "how": "",
    "evidence": [
-    "medical_care",
-    "exercise_mood"
+    "medical_care"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "medical_care"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Sun_body_b50e84"
   },
   {
    "planet": "Sun",
@@ -429,7 +535,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "lal_kitab"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Sun_food_83299b"
   },
   {
    "planet": "Sun",
@@ -438,12 +550,18 @@
    "text": "Give wheat, jaggery or a copper item on Sundays, small and affordable",
    "how": "Sunday",
    "evidence": [
-    "bphs84",
+    "tradition",
     "prosocial_spending"
    ],
    "cost": 1,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Sun_giving_b1c50a"
   },
   {
    "planet": "Sun",
@@ -456,20 +574,32 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "accounting"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Sun_money_bda188"
   },
   {
    "planet": "Sun",
    "dim": "assets",
    "direction": "strengthen",
-   "text": "Keep a clean copper vessel for drinking water or arghya",
+   "text": "Keep a clean copper kalash for worship (tradition)",
    "how": "",
    "evidence": [
-    "lal_kitab"
+    "tradition"
    ],
    "cost": 1,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Sun_assets_47caff"
   },
   {
    "planet": "Sun",
@@ -482,7 +612,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "vastu"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Sun_space_f1533b"
   },
   {
    "planet": "Sun",
@@ -496,7 +632,13 @@
    ],
    "cost": 1,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Sun_clothing_e7bb49"
   },
   {
    "planet": "Sun",
@@ -510,13 +652,20 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "bphs_karaka",
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_people_8eaf90"
   },
   {
    "planet": "Sun",
    "dim": "nature",
    "direction": "both",
-   "text": "Offer water to the rising Sun (Surya arghya); tend an Arka (aak) plant only where it is safe",
+   "text": "Offer water to the rising Sun (Surya arghya) without looking at the Sun",
    "how": "sunrise",
    "evidence": [
     "bphs84",
@@ -524,7 +673,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs84"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_nature_fa0616"
   },
   {
    "planet": "Sun",
@@ -533,25 +688,37 @@
    "text": "Aditya Hridayam or Gayatri at sunrise",
    "how": "daily or Sunday",
    "evidence": [
-    "bphs84",
+    "tradition",
     "ritual_anxiety"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "devotional",
+   "id": "Sun_worship_2bde7d"
   },
   {
    "planet": "Sun",
    "dim": "time",
    "direction": "both",
-   "text": "Start important official or leadership work on a Sunday morning or in the first hours after sunrise",
+   "text": "Do important work in the morning hours; never delay legal, medical or money deadlines for a good day",
    "how": "",
    "evidence": [
     "tradition"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Sun_time_07b5da"
   },
   {
    "planet": "Sun",
@@ -564,7 +731,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_desires_eb7229"
   },
   {
    "planet": "Sun",
@@ -577,7 +750,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_digital_c49a63"
   },
   {
    "planet": "Sun",
@@ -591,7 +770,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_work_db9ccb"
   },
   {
    "planet": "Sun",
@@ -604,7 +789,11 @@
    ],
    "cost": 1,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_learning_8613f5"
   },
   {
    "planet": "Moon",
@@ -617,7 +806,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Moon_name_fb976e"
   },
   {
    "planet": "Moon",
@@ -630,7 +825,11 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Moon_thoughts_168435"
   },
   {
    "planet": "Moon",
@@ -643,7 +842,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Moon_speech_67513f"
   },
   {
    "planet": "Moon",
@@ -656,7 +861,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Moon_conduct_9683c3"
   },
   {
    "planet": "Moon",
@@ -670,7 +881,14 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "sleep_regularity",
+    "social_media_limit"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Moon_habits_2cfea2"
   },
   {
    "planet": "Moon",
@@ -684,7 +902,14 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "medical_care",
+    "sleep_regularity"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Moon_body_a98aa8"
   },
   {
    "planet": "Moon",
@@ -698,7 +923,14 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "bphs_karaka",
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Moon_food_a634bb"
   },
   {
    "planet": "Moon",
@@ -707,12 +939,18 @@
    "text": "Give rice, milk, white cloth or water to those in need on Mondays",
    "how": "Monday",
    "evidence": [
-    "bphs84",
+    "tradition",
     "prosocial_spending"
    ],
    "cost": 1,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Moon_giving_05d930"
   },
   {
    "planet": "Moon",
@@ -726,33 +964,52 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "earmarking",
+    "commitment_savings"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Moon_money_e1bb2c"
   },
   {
    "planet": "Moon",
    "dim": "assets",
    "direction": "strengthen",
-   "text": "Keep a small silver item or a silver glass for water",
+   "text": "Keep a small silver item, clean (tradition)",
    "how": "",
    "evidence": [
-    "lal_kitab"
+    "tradition"
    ],
    "cost": 2,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Moon_assets_a7bd4b"
   },
   {
    "planet": "Moon",
    "dim": "space",
    "direction": "both",
-   "text": "Keep the north-west airy; a clean water pot at home",
+   "text": "Keep the north-west airy; any water pot at home clean and covered",
    "how": "",
    "evidence": [
     "vastu"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "vastu"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Moon_space_8e775d"
   },
   {
    "planet": "Moon",
@@ -766,7 +1023,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Moon_clothing_9ca0ed"
   },
   {
    "planet": "Moon",
@@ -780,7 +1043,14 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "bphs_karaka",
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Moon_people_5f2682"
   },
   {
    "planet": "Moon",
@@ -793,7 +1063,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "nature_120"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Moon_nature_3ab888"
   },
   {
    "planet": "Moon",
@@ -802,12 +1078,18 @@
    "text": "Shiva puja or Om Namah Shivaya with slow breathing on Mondays",
    "how": "Monday",
    "evidence": [
-    "rhythmic_chanting",
-    "bphs84"
+    "tradition",
+    "rhythmic_chanting"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "devotional",
+   "id": "Moon_worship_7e8a6c"
   },
   {
    "planet": "Moon",
@@ -820,7 +1102,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "sleep_regularity"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Moon_time_c9ca77"
   },
   {
    "planet": "Moon",
@@ -833,7 +1121,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Moon_desires_00b90d"
   },
   {
    "planet": "Moon",
@@ -846,20 +1140,30 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Moon_digital_9e741c"
   },
   {
    "planet": "Moon",
    "dim": "work",
    "direction": "both",
-   "text": "Work that serves people directly suits you; keep a steady routine at work",
+   "text": "Worth exploring if it fits your skills: Work that serves people directly (keep a steady routine at work)",
    "how": "",
    "evidence": [
     "bphs_karaka"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Moon_work_7e5da1"
   },
   {
    "planet": "Moon",
@@ -872,7 +1176,13 @@
    ],
    "cost": 1,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "meditation"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Moon_learning_30d33e"
   },
   {
    "planet": "Mars",
@@ -885,7 +1195,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mars_name_74646d"
   },
   {
    "planet": "Mars",
@@ -898,7 +1214,11 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mars_thoughts_206f7d"
   },
   {
    "planet": "Mars",
@@ -912,7 +1232,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mars_speech_6215d7"
   },
   {
    "planet": "Mars",
@@ -925,34 +1251,51 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mars_conduct_28ead8"
   },
   {
    "planet": "Mars",
    "dim": "habits",
    "direction": "both",
-   "text": "Strength training or vigorous exercise three times a week",
+   "text": "Strength training or brisk exercise three times a week, adapted to your fitness and any medical advice",
    "how": "3x a week",
    "evidence": [
     "exercise_mood"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "exercise_mood"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mars_habits_438dfe"
   },
   {
    "planet": "Mars",
    "dim": "body",
    "direction": "both",
-   "text": "Check blood pressure and blood counts yearly; donate blood if you are fit to",
-   "how": "yearly",
+   "text": "Exercise adapted to your fitness; donate blood only if the blood bank finds you eligible",
+   "how": "",
    "evidence": [
-    "medical_care",
-    "prosocial_spending"
+    "medical_care"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "medical_care"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mars_body_d4e8df"
   },
   {
    "planet": "Mars",
@@ -965,7 +1308,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Mars_food_0de06f"
   },
   {
    "planet": "Mars",
@@ -974,26 +1323,39 @@
    "text": "Give red lentils (masoor) or jaggery on Tuesdays, small and affordable",
    "how": "Tuesday",
    "evidence": [
-    "bphs84",
+    "tradition",
     "prosocial_spending"
    ],
    "cost": 1,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Mars_giving_78e41d"
   },
   {
    "planet": "Mars",
    "dim": "money",
    "direction": "both",
-   "text": "List every debt with its rate; clear one small balance first for momentum, then the costliest",
+   "text": "List every debt with its rate; pay the highest rate first to save interest, or the smallest first if you need quick wins",
    "how": "",
    "evidence": [
     "debt_small_wins",
-    "financial_education"
+    "accounting"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "debt_small_wins",
+    "accounting"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mars_money_8328b1"
   },
   {
    "planet": "Mars",
@@ -1006,13 +1368,19 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "due_diligence"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mars_assets_f4021d"
   },
   {
    "planet": "Mars",
    "dim": "space",
    "direction": "both",
-   "text": "Keep the south of your home heavy and clean; no clutter or broken items there",
+   "text": "Keep the south of your home clean; no clutter or broken items there (no structural changes needed)",
    "how": "",
    "evidence": [
     "vastu",
@@ -1020,7 +1388,15 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "declutter"
+   ],
+   "basis": [
+    "vastu"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mars_space_062c86"
   },
   {
    "planet": "Mars",
@@ -1034,7 +1410,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Mars_clothing_64aae7"
   },
   {
    "planet": "Mars",
@@ -1048,13 +1430,21 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "accounting"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mars_people_87121b"
   },
   {
    "planet": "Mars",
    "dim": "nature",
    "direction": "both",
-   "text": "Offer khadira (kattha) wood in a havan, the BPHS samidh for Mars; spend time outdoors in sport",
+   "text": "Time outdoors in sport; khadira is Mars's BPHS samidh, for a supervised havan only",
    "how": "",
    "evidence": [
     "bphs84",
@@ -1062,7 +1452,15 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "nature_120"
+   ],
+   "basis": [
+    "bphs84"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mars_nature_8069ef"
   },
   {
    "planet": "Mars",
@@ -1071,12 +1469,18 @@
    "text": "Hanuman Chalisa on Tuesdays; Rin Mochan Mangal Stotra when in debt",
    "how": "Tuesday",
    "evidence": [
-    "bphs84",
+    "tradition",
     "ritual_anxiety"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "devotional",
+   "id": "Mars_worship_2a1034"
   },
   {
    "planet": "Mars",
@@ -1089,7 +1493,11 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mars_time_cdbd80"
   },
   {
    "planet": "Mars",
@@ -1102,7 +1510,11 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mars_desires_f384b4"
   },
   {
    "planet": "Mars",
@@ -1115,20 +1527,28 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mars_digital_c87636"
   },
   {
    "planet": "Mars",
    "dim": "work",
    "direction": "both",
-   "text": "Hands-on, technical or field work suits you; set clear, measurable targets",
+   "text": "Worth exploring if it fits your skills: Hands-on, technical or field work (set clear, measurable targets)",
    "how": "",
    "evidence": [
     "implementation_intentions"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mars_work_b49d5c"
   },
   {
    "planet": "Mars",
@@ -1141,7 +1561,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "study_methods"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mars_learning_1c7c48"
   },
   {
    "planet": "Mercury",
@@ -1154,7 +1580,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "accounting"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mercury_name_02688f"
   },
   {
    "planet": "Mercury",
@@ -1167,7 +1599,11 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mercury_thoughts_bc5597"
   },
   {
    "planet": "Mercury",
@@ -1181,7 +1617,15 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "accounting"
+   ],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mercury_speech_cbe3fb"
   },
   {
    "planet": "Mercury",
@@ -1194,7 +1638,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mercury_conduct_2eb6e4"
   },
   {
    "planet": "Mercury",
@@ -1208,20 +1658,33 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "study_methods",
+    "financial_education"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mercury_habits_db8037"
   },
   {
    "planet": "Mercury",
    "dim": "body",
    "direction": "both",
-   "text": "Care for skin and nerves: sleep, hydration; see a doctor for lasting symptoms",
+   "text": "Enough sleep and water; see a doctor for symptoms that last",
    "how": "",
    "evidence": [
     "medical_care"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "medical_care"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mercury_body_bafc5e"
   },
   {
    "planet": "Mercury",
@@ -1234,7 +1697,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Mercury_food_552469"
   },
   {
    "planet": "Mercury",
@@ -1243,12 +1712,18 @@
    "text": "Give books or stationery to students, or green moong, on Wednesdays",
    "how": "Wednesday",
    "evidence": [
-    "bphs84",
+    "tradition",
     "prosocial_spending"
    ],
    "cost": 1,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Mercury_giving_426fa6"
   },
   {
    "planet": "Mercury",
@@ -1262,7 +1737,14 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "financial_education",
+    "accounting"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mercury_money_39384e"
   },
   {
    "planet": "Mercury",
@@ -1275,7 +1757,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "accounting"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mercury_assets_9708ba"
   },
   {
    "planet": "Mercury",
@@ -1289,7 +1777,15 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "declutter"
+   ],
+   "basis": [
+    "vastu"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mercury_space_66c000"
   },
   {
    "planet": "Mercury",
@@ -1303,7 +1799,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Mercury_clothing_e21f37"
   },
   {
    "planet": "Mercury",
@@ -1316,7 +1818,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mercury_people_59fa28"
   },
   {
    "planet": "Mercury",
@@ -1330,7 +1838,14 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition",
+    "bphs84"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mercury_nature_cdb3fd"
   },
   {
    "planet": "Mercury",
@@ -1339,12 +1854,18 @@
    "text": "Vishnu Sahasranama or Ganesha puja on Wednesdays",
    "how": "Wednesday",
    "evidence": [
-    "bphs84",
+    "tradition",
     "ritual_anxiety"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "devotional",
+   "id": "Mercury_worship_f7ce76"
   },
   {
    "planet": "Mercury",
@@ -1357,7 +1878,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Mercury_time_c05a64"
   },
   {
    "planet": "Mercury",
@@ -1371,7 +1898,14 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "implementation_intentions",
+    "study_methods"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mercury_desires_e514a5"
   },
   {
    "planet": "Mercury",
@@ -1384,20 +1918,32 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "accounting"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mercury_digital_610319"
   },
   {
    "planet": "Mercury",
    "dim": "work",
    "direction": "both",
-   "text": "Trade, writing, analysis or teaching suit you; keep written records of every deal",
+   "text": "Worth exploring if it fits your skills: Trade, writing, analysis or teaching (keep written records of every deal)",
    "how": "",
    "evidence": [
     "accounting"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "accounting"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mercury_work_163697"
   },
   {
    "planet": "Mercury",
@@ -1410,7 +1956,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "study_methods"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mercury_learning_61850e"
   },
   {
    "planet": "Jupiter",
@@ -1423,7 +1975,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_name_588223"
   },
   {
    "planet": "Jupiter",
@@ -1436,7 +1994,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_thoughts_a89b02"
   },
   {
    "planet": "Jupiter",
@@ -1449,7 +2013,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_speech_227b93"
   },
   {
    "planet": "Jupiter",
@@ -1462,7 +2032,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_conduct_0ca83a"
   },
   {
    "planet": "Jupiter",
@@ -1476,21 +2052,32 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs84"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_habits_4d0c15"
   },
   {
    "planet": "Jupiter",
    "dim": "body",
    "direction": "both",
-   "text": "Watch weight, liver and sugar; yearly check-up; walk daily",
-   "how": "yearly / daily",
+   "text": "Age-appropriate check-ups as your doctor advises; walk daily",
+   "how": "",
    "evidence": [
-    "medical_care",
-    "exercise_mood"
+    "medical_care"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "medical_care"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Jupiter_body_2bb11d"
   },
   {
    "planet": "Jupiter",
@@ -1503,7 +2090,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Jupiter_food_6269a1"
   },
   {
    "planet": "Jupiter",
@@ -1512,12 +2105,18 @@
    "text": "Give chana dal, turmeric or books, or support a child's education, on Thursdays",
    "how": "Thursday",
    "evidence": [
-    "bphs84",
+    "tradition",
     "prosocial_spending"
    ],
    "cost": 1,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Jupiter_giving_e87367"
   },
   {
    "planet": "Jupiter",
@@ -1531,7 +2130,14 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "financial_education",
+    "accounting"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Jupiter_money_324ac6"
   },
   {
    "planet": "Jupiter",
@@ -1544,7 +2150,13 @@
    ],
    "cost": 2,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "lal_kitab"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Jupiter_assets_772981"
   },
   {
    "planet": "Jupiter",
@@ -1558,7 +2170,15 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "declutter"
+   ],
+   "basis": [
+    "vastu"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Jupiter_space_73aa7d"
   },
   {
    "planet": "Jupiter",
@@ -1572,7 +2192,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Jupiter_clothing_791e4e"
   },
   {
    "planet": "Jupiter",
@@ -1586,21 +2212,33 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "bphs_karaka",
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_people_34df9b"
   },
   {
    "planet": "Jupiter",
    "dim": "nature",
    "direction": "both",
-   "text": "Water a banana or peepal tree on Thursdays",
+   "text": "Water a peepal tree on Thursdays (pippala is Jupiter's BPHS samidh; the practice itself is tradition)",
    "how": "Thursday",
    "evidence": [
-    "bphs84",
     "tradition"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Jupiter_nature_8bbbf5"
   },
   {
    "planet": "Jupiter",
@@ -1609,12 +2247,18 @@
    "text": "Vishnu Sahasranama or Guru stotra on Thursdays",
    "how": "Thursday",
    "evidence": [
-    "bphs84",
+    "tradition",
     "ritual_anxiety"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "devotional",
+   "id": "Jupiter_worship_e2a2da"
   },
   {
    "planet": "Jupiter",
@@ -1627,7 +2271,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Jupiter_time_5ef14c"
   },
   {
    "planet": "Jupiter",
@@ -1640,7 +2290,11 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_desires_d8a207"
   },
   {
    "planet": "Jupiter",
@@ -1653,20 +2307,30 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_digital_2a88c8"
   },
   {
    "planet": "Jupiter",
    "dim": "work",
    "direction": "both",
-   "text": "Advising, teaching, finance, law or counselling suit you",
+   "text": "Worth exploring if it fits your skills: Advising, teaching, finance, law or counselling",
    "how": "",
    "evidence": [
     "bphs_karaka"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_work_f4b465"
   },
   {
    "planet": "Jupiter",
@@ -1679,7 +2343,13 @@
    ],
    "cost": 1,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "study_methods"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Jupiter_learning_92d2f4"
   },
   {
    "planet": "Venus",
@@ -1692,7 +2362,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Venus_name_855d09"
   },
   {
    "planet": "Venus",
@@ -1705,7 +2381,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "gratitude"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Venus_thoughts_0be683"
   },
   {
    "planet": "Venus",
@@ -1719,7 +2401,14 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "gratitude",
+    "relationship_education"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Venus_speech_b04bc8"
   },
   {
    "planet": "Venus",
@@ -1732,7 +2421,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Venus_conduct_d57f22"
   },
   {
    "planet": "Venus",
@@ -1745,20 +2440,32 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Venus_habits_df84ba"
   },
   {
    "planet": "Venus",
    "dim": "body",
    "direction": "both",
-   "text": "Care for kidneys and hormones: water, check-ups; see a doctor for lasting symptoms",
+   "text": "Enough water; regular check-ups as your doctor advises",
    "how": "",
    "evidence": [
     "medical_care"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "medical_care"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Venus_body_dd0bc1"
   },
   {
    "planet": "Venus",
@@ -1771,7 +2478,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Venus_food_a6ec41"
   },
   {
    "planet": "Venus",
@@ -1780,12 +2493,20 @@
    "text": "Give white sweets, rice, curd or clothes to women in need on Fridays",
    "how": "Friday",
    "evidence": [
-    "bphs84",
+    "tradition",
     "prosocial_spending"
    ],
    "cost": 1,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "prosocial_spending"
+   ],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Venus_giving_191302"
   },
   {
    "planet": "Venus",
@@ -1799,7 +2520,14 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "implementation_intentions",
+    "financial_education"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Venus_money_cfd404"
   },
   {
    "planet": "Venus",
@@ -1812,7 +2540,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "declutter"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Venus_assets_70f67f"
   },
   {
    "planet": "Venus",
@@ -1826,7 +2560,15 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "declutter"
+   ],
+   "basis": [
+    "vastu"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Venus_space_7680fa"
   },
   {
    "planet": "Venus",
@@ -1840,7 +2582,13 @@
    ],
    "cost": 1,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Venus_clothing_d5b7b7"
   },
   {
    "planet": "Venus",
@@ -1853,7 +2601,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "relationship_education"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Venus_people_1c8cf4"
   },
   {
    "planet": "Venus",
@@ -1866,7 +2620,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "lal_kitab"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Venus_nature_171e4b"
   },
   {
    "planet": "Venus",
@@ -1875,12 +2635,18 @@
    "text": "Lakshmi puja or Sri Suktam on Fridays",
    "how": "Friday",
    "evidence": [
-    "bphs84",
+    "tradition",
     "ritual_anxiety"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "devotional",
+   "id": "Venus_worship_20d438"
   },
   {
    "planet": "Venus",
@@ -1893,7 +2659,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Venus_time_74b9ad"
   },
   {
    "planet": "Venus",
@@ -1906,7 +2678,11 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Venus_desires_0c4928"
   },
   {
    "planet": "Venus",
@@ -1919,20 +2695,30 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Venus_digital_4d5630"
   },
   {
    "planet": "Venus",
    "dim": "work",
    "direction": "both",
-   "text": "Design, arts, hospitality or customer-facing work suit you",
+   "text": "Worth exploring if it fits your skills: Design, arts, hospitality or customer-facing work",
    "how": "",
    "evidence": [
     "bphs_karaka"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Venus_work_562533"
   },
   {
    "planet": "Venus",
@@ -1945,7 +2731,13 @@
    ],
    "cost": 1,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Venus_learning_dd2c2a"
   },
   {
    "planet": "Saturn",
@@ -1958,7 +2750,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Saturn_name_88e927"
   },
   {
    "planet": "Saturn",
@@ -1971,7 +2769,11 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Saturn_thoughts_a97045"
   },
   {
    "planet": "Saturn",
@@ -1984,7 +2786,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Saturn_speech_4960f8"
   },
   {
    "planet": "Saturn",
@@ -1998,7 +2806,14 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts",
+    "bphs84"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Saturn_conduct_8ccb4a"
   },
   {
    "planet": "Saturn",
@@ -2012,21 +2827,33 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "implementation_intentions",
+    "sleep_regularity"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Saturn_habits_59edec"
   },
   {
    "planet": "Saturn",
    "dim": "body",
    "direction": "both",
-   "text": "Care for joints, bones and teeth: stretching, walking, dental check-ups",
+   "text": "Stretching and walking; regular dental check-ups",
    "how": "",
    "evidence": [
-    "medical_care",
-    "exercise_mood"
+    "medical_care"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "medical_care"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Saturn_body_220eb1"
   },
   {
    "planet": "Saturn",
@@ -2039,7 +2866,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "lal_kitab"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Saturn_food_4b14bd"
   },
   {
    "planet": "Saturn",
@@ -2048,18 +2881,24 @@
    "text": "Give black sesame, mustard oil or a blanket to the poor or workers on Saturdays",
    "how": "Saturday",
    "evidence": [
-    "bphs84",
+    "tradition",
     "prosocial_spending"
    ],
    "cost": 1,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Saturn_giving_cabab5"
   },
   {
    "planet": "Saturn",
    "dim": "money",
    "direction": "both",
-   "text": "Automate a fixed saving on payday into an account you agree not to touch",
+   "text": "After a small emergency fund, automate a fixed saving on payday into a separate account",
    "how": "monthly",
    "evidence": [
     "commitment_savings",
@@ -2067,7 +2906,14 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "commitment_savings",
+    "save_more_tomorrow"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Saturn_money_1e8db1"
   },
   {
    "planet": "Saturn",
@@ -2080,7 +2926,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "declutter"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Saturn_assets_9dfb3c"
   },
   {
    "planet": "Saturn",
@@ -2094,7 +2946,15 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "declutter"
+   ],
+   "basis": [
+    "vastu"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Saturn_space_5c50a1"
   },
   {
    "planet": "Saturn",
@@ -2107,7 +2967,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Saturn_clothing_7286bd"
   },
   {
    "planet": "Saturn",
@@ -2121,7 +2987,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Saturn_people_07b199"
   },
   {
    "planet": "Saturn",
@@ -2135,7 +3007,14 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "lal_kitab",
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Saturn_nature_8ab3d4"
   },
   {
    "planet": "Saturn",
@@ -2144,12 +3023,18 @@
    "text": "Hanuman Chalisa or Dasharatha Shani Stotra on Saturdays",
    "how": "Saturday",
    "evidence": [
-    "bphs84",
+    "tradition",
     "ritual_anxiety"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "devotional",
+   "id": "Saturn_worship_b75995"
   },
   {
    "planet": "Saturn",
@@ -2162,7 +3047,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Saturn_time_ac8c91"
   },
   {
    "planet": "Saturn",
@@ -2175,7 +3066,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "implementation_intentions"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Saturn_desires_bbc110"
   },
   {
    "planet": "Saturn",
@@ -2188,20 +3085,30 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Saturn_digital_a8c5a5"
   },
   {
    "planet": "Saturn",
    "dim": "work",
    "direction": "both",
-   "text": "Systems, operations, manufacturing or service work suit you; build slowly",
+   "text": "Worth exploring if it fits your skills: Systems, operations, manufacturing or service work (build slowly)",
    "how": "",
    "evidence": [
     "bphs_karaka"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Saturn_work_1b26d7"
   },
   {
    "planet": "Saturn",
@@ -2214,7 +3121,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "study_methods"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Saturn_learning_5d2ef6"
   },
   {
    "planet": "Rahu",
@@ -2227,7 +3140,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_name_20a38b"
   },
   {
    "planet": "Rahu",
@@ -2240,7 +3159,11 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_thoughts_0b6662"
   },
   {
    "planet": "Rahu",
@@ -2253,7 +3176,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_speech_43d916"
   },
   {
    "planet": "Rahu",
@@ -2266,13 +3195,19 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_conduct_724e99"
   },
   {
    "planet": "Rahu",
    "dim": "habits",
    "direction": "both",
-   "text": "Cut intoxicants and late nights; set screen-time limits",
+   "text": "Cut intoxicants and late nights (if you depend on alcohol, stop only with medical help); set screen-time limits",
    "how": "",
    "evidence": [
     "social_media_limit",
@@ -2280,7 +3215,14 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "social_media_limit",
+    "sleep_regularity"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Rahu_habits_c5ddc1"
   },
   {
    "planet": "Rahu",
@@ -2293,7 +3235,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "medical_care"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Rahu_body_9f6344"
   },
   {
    "planet": "Rahu",
@@ -2306,7 +3254,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Rahu_food_cb723f"
   },
   {
    "planet": "Rahu",
@@ -2315,12 +3269,18 @@
    "text": "Give a blanket, coconut or black urad to the needy on Saturdays",
    "how": "Saturday",
    "evidence": [
-    "bphs84",
+    "tradition",
     "prosocial_spending"
    ],
    "cost": 1,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Rahu_giving_f6629c"
   },
   {
    "planet": "Rahu",
@@ -2334,7 +3294,14 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "financial_education",
+    "accounting"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Rahu_money_939230"
   },
   {
    "planet": "Rahu",
@@ -2347,13 +3314,19 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "declutter"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Rahu_assets_cd0ed7"
   },
   {
    "planet": "Rahu",
    "dim": "space",
    "direction": "both",
-   "text": "Keep the south-west heavy, closed and clean; no storage of junk under stairs",
+   "text": "Keep the south-west clean and uncluttered; no junk under the stairs (no structural changes needed)",
    "how": "",
    "evidence": [
     "vastu",
@@ -2361,7 +3334,15 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "declutter"
+   ],
+   "basis": [
+    "vastu"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Rahu_space_73e767"
   },
   {
    "planet": "Rahu",
@@ -2374,7 +3355,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_clothing_9936c0"
   },
   {
    "planet": "Rahu",
@@ -2387,20 +3374,32 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "accounting"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Rahu_people_98ccff"
   },
   {
    "planet": "Rahu",
    "dim": "nature",
    "direction": "calm",
-   "text": "Offer durva grass at a Ganesha or Durga shrine (BPHS samidh for Rahu)",
+   "text": "Offer durva grass at a Ganesha shrine (durva is Rahu's BPHS samidh; the offering is tradition)",
    "how": "",
    "evidence": [
-    "bphs84"
+    "tradition"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Rahu_nature_e6b47f"
   },
   {
    "planet": "Rahu",
@@ -2409,12 +3408,18 @@
    "text": "Durga Saptashati (Argala or Kavach) or Bhairava worship on Saturdays",
    "how": "Saturday",
    "evidence": [
-    "bphs84",
+    "tradition",
     "ritual_anxiety"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "devotional",
+   "id": "Rahu_worship_2a58bf"
   },
   {
    "planet": "Rahu",
@@ -2427,7 +3432,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Rahu_time_5d00be"
   },
   {
    "planet": "Rahu",
@@ -2440,7 +3451,11 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_desires_d261c2"
   },
   {
    "planet": "Rahu",
@@ -2453,20 +3468,32 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "social_media_limit"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Rahu_digital_9eaacc"
   },
   {
    "planet": "Rahu",
    "dim": "work",
    "direction": "both",
-   "text": "Technology, research, foreign trade suit you, done ethically",
+   "text": "Worth exploring if it fits your skills: Technology, research, foreign trade (ethically)",
    "how": "",
    "evidence": [
     "bphs_karaka"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_work_fdd012"
   },
   {
    "planet": "Rahu",
@@ -2479,7 +3506,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "study_methods"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Rahu_learning_5eed7b"
   },
   {
    "planet": "Ketu",
@@ -2492,7 +3525,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Ketu_name_eec368"
   },
   {
    "planet": "Ketu",
@@ -2505,7 +3544,11 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Ketu_thoughts_3e93f1"
   },
   {
    "planet": "Ketu",
@@ -2518,7 +3561,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Ketu_speech_e38f4f"
   },
   {
    "planet": "Ketu",
@@ -2531,7 +3580,11 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Ketu_conduct_46b069"
   },
   {
    "planet": "Ketu",
@@ -2544,7 +3597,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "meditation"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Ketu_habits_c3304f"
   },
   {
    "planet": "Ketu",
@@ -2557,7 +3616,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "medical_care"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Ketu_body_d4ff3c"
   },
   {
    "planet": "Ketu",
@@ -2570,21 +3635,32 @@
    ],
    "cost": 0,
    "safety": "no fasting with diabetes, pregnancy or medical advice against it",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Ketu_food_e1c187"
   },
   {
    "planet": "Ketu",
    "dim": "giving",
    "direction": "calm",
-   "text": "Give a multi-coloured blanket or feed a dog on Tuesdays or Saturdays",
+   "text": "Give a multi-coloured blanket, or support a local animal shelter",
    "how": "",
    "evidence": [
-    "bphs84",
-    "lal_kitab"
+    "tradition"
    ],
    "cost": 1,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Ketu_giving_59b337"
   },
   {
    "planet": "Ketu",
@@ -2597,7 +3673,11 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Ketu_money_2e6d8e"
   },
   {
    "planet": "Ketu",
@@ -2610,7 +3690,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "declutter"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Ketu_assets_abc7b4"
   },
   {
    "planet": "Ketu",
@@ -2624,7 +3710,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Ketu_space_b9a057"
   },
   {
    "planet": "Ketu",
@@ -2637,34 +3729,53 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Ketu_clothing_eab60c"
   },
   {
    "planet": "Ketu",
    "dim": "people",
    "direction": "both",
-   "text": "Spend time with your grandparents' side of the family; respect spiritual teachers",
+   "text": "Respect spiritual teachers and family elders",
    "how": "",
    "evidence": [
-    "bphs_karaka"
+    "tradition"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Ketu_people_638f88"
   },
   {
    "planet": "Ketu",
    "dim": "nature",
    "direction": "both",
-   "text": "Feed street dogs (tradition); offer kusha grass in worship (BPHS samidh)",
+   "text": "Help dogs through an animal-welfare group (tradition); kusha is Ketu's BPHS samidh, for a supervised havan only",
    "how": "",
    "evidence": [
-    "lal_kitab",
+    "tradition",
     "bphs84"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition",
+    "bphs84"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Ketu_nature_11c6a9"
   },
   {
    "planet": "Ketu",
@@ -2673,12 +3784,18 @@
    "text": "Ganesha worship; Om Gan Ganapataye Namah with slow breathing",
    "how": "",
    "evidence": [
-    "bphs84",
+    "tradition",
     "rhythmic_chanting"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "devotional",
+   "id": "Ketu_worship_a74996"
   },
   {
    "planet": "Ketu",
@@ -2691,7 +3808,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Ketu_time_cc06b6"
   },
   {
    "planet": "Ketu",
@@ -2704,7 +3827,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Ketu_desires_aaf288"
   },
   {
    "planet": "Ketu",
@@ -2717,20 +3846,30 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Ketu_digital_f95c7b"
   },
   {
    "planet": "Ketu",
    "dim": "work",
    "direction": "both",
-   "text": "Research, healing, spiritual or detailed technical work suit you",
+   "text": "Worth exploring if it fits your skills: Research, healing, spiritual or detailed technical work",
    "how": "",
    "evidence": [
     "bphs_karaka"
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Ketu_work_0b3f82"
   },
   {
    "planet": "Ketu",
@@ -2743,7 +3882,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Ketu_learning_16b011"
   },
   {
    "planet": "Sun",
@@ -2757,7 +3902,15 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "medical_care"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Sun_food_0a8061"
   },
   {
    "planet": "Moon",
@@ -2771,7 +3924,15 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "medical_care"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Moon_food_ea4756"
   },
   {
    "planet": "Mars",
@@ -2784,7 +3945,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "medical_care"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mars_food_b7011c"
   },
   {
    "planet": "Mercury",
@@ -2798,7 +3965,15 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "medical_care"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mercury_food_4f5862"
   },
   {
    "planet": "Jupiter",
@@ -2812,7 +3987,15 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "medical_care"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Jupiter_food_2709e8"
   },
   {
    "planet": "Venus",
@@ -2826,7 +4009,15 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "medical_care"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Venus_food_b8ca36"
   },
   {
    "planet": "Saturn",
@@ -2840,7 +4031,15 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "medical_care"
+   ],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Saturn_food_6d8438"
   },
   {
    "planet": "Rahu",
@@ -2853,7 +4052,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "medical_care"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Rahu_food_d914c7"
   },
   {
    "planet": "Ketu",
@@ -2866,7 +4071,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "medical_care"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Ketu_food_be43b3"
   },
   {
    "planet": "Sun",
@@ -2880,7 +4091,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_clothing_9c32e0"
   },
   {
    "planet": "Moon",
@@ -2894,7 +4111,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs_karaka"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Moon_clothing_c8b789"
   },
   {
    "planet": "Mars",
@@ -2907,7 +4130,11 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mars_clothing_94adf2"
   },
   {
    "planet": "Mercury",
@@ -2920,7 +4147,11 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mercury_clothing_da64a9"
   },
   {
    "planet": "Jupiter",
@@ -2934,7 +4165,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_clothing_06d6ba"
   },
   {
    "planet": "Venus",
@@ -2947,7 +4184,11 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Venus_clothing_bee1fb"
   },
   {
    "planet": "Saturn",
@@ -2961,7 +4202,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Saturn_clothing_cd2d02"
   },
   {
    "planet": "Sun",
@@ -2974,7 +4221,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "sleep_regularity"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Sun_time_c81fbf"
   },
   {
    "planet": "Mercury",
@@ -2988,7 +4241,14 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "implementation_intentions",
+    "accounting"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Mercury_time_22c31d"
   },
   {
    "planet": "Jupiter",
@@ -3001,7 +4261,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "implementation_intentions"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Jupiter_time_18c55f"
   },
   {
    "planet": "Venus",
@@ -3014,7 +4280,11 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Venus_time_a3763c"
   },
   {
    "planet": "Saturn",
@@ -3027,7 +4297,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "implementation_intentions"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Saturn_time_ad9cf6"
   },
   {
    "planet": "Rahu",
@@ -3040,7 +4316,11 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_time_f5b8a2"
   },
   {
    "planet": "Ketu",
@@ -3053,7 +4333,260 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": false
+   "research": [
+    "implementation_intentions"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Ketu_time_f9bc84"
+  },
+  {
+   "planet": "Sun",
+   "dim": "giving",
+   "direction": "both",
+   "text": "Help someone with official paperwork or a job application, for free",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Sun_giving_6e2e68"
+  },
+  {
+   "planet": "Moon",
+   "dim": "giving",
+   "direction": "both",
+   "text": "Give time to someone who is unwell or alone",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Moon_giving_565e0b"
+  },
+  {
+   "planet": "Mars",
+   "dim": "giving",
+   "direction": "both",
+   "text": "Offer physical help: shifting, repairs or coaching a sport",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mars_giving_f4e6c2"
+  },
+  {
+   "planet": "Mercury",
+   "dim": "giving",
+   "direction": "both",
+   "text": "Teach a skill or help a student for free",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Mercury_giving_c106d9"
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "giving",
+   "direction": "both",
+   "text": "Guide someone's studies or career with your time",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Jupiter_giving_8ff7db"
+  },
+  {
+   "planet": "Venus",
+   "dim": "giving",
+   "direction": "both",
+   "text": "Host or help with a meal or gathering that brings people together",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Venus_giving_74898b"
+  },
+  {
+   "planet": "Saturn",
+   "dim": "giving",
+   "direction": "both",
+   "text": "Volunteer at an elder-care home or help a worker in need",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Saturn_giving_0a9de3"
+  },
+  {
+   "planet": "Rahu",
+   "dim": "giving",
+   "direction": "both",
+   "text": "Warn and help someone who is being drawn into a scam or bad scheme",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Rahu_giving_b98b3f"
+  },
+  {
+   "planet": "Ketu",
+   "dim": "giving",
+   "direction": "both",
+   "text": "Quiet service without credit, at a temple, gurudwara or shelter",
+   "how": "",
+   "evidence": [
+    "dharma_texts"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "dharma_texts"
+   ],
+   "mechanism_only": true,
+   "kind": "practical",
+   "id": "Ketu_giving_bc5abc"
+  },
+  {
+   "planet": "Sun",
+   "dim": "assets",
+   "direction": "both",
+   "text": "Keep IDs, certificates and official papers in one safe place, with copies",
+   "how": "",
+   "evidence": [
+    "accounting"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "accounting"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Sun_assets_ca45aa"
+  },
+  {
+   "planet": "Moon",
+   "dim": "assets",
+   "direction": "both",
+   "text": "Keep a home first-aid kit and family contacts ready",
+   "how": "",
+   "evidence": [
+    "medical_care"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "medical_care"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Moon_assets_dc999f"
+  },
+  {
+   "planet": "Jupiter",
+   "dim": "assets",
+   "direction": "both",
+   "text": "Keep a will, nominations and important papers up to date",
+   "how": "",
+   "evidence": [
+    "legal_counsel"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [
+    "legal_counsel"
+   ],
+   "basis": [],
+   "mechanism_only": false,
+   "kind": "practical",
+   "id": "Jupiter_assets_f2b9cd"
+  },
+  {
+   "planet": "Rahu",
+   "dim": "nature",
+   "direction": "both",
+   "text": "Do not harm snakes or wildlife; keep your surroundings clean",
+   "how": "",
+   "evidence": [
+    "tradition"
+   ],
+   "cost": 0,
+   "safety": "",
+   "research": [],
+   "basis": [
+    "tradition"
+   ],
+   "mechanism_only": true,
+   "kind": "tradition",
+   "id": "Rahu_nature_9cbeff"
   },
   {
    "planet": "Sun",
@@ -3067,7 +4600,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs84"
+   ],
+   "mechanism_only": true,
+   "kind": "teacher",
+   "id": "Sun_worship_44e346"
   },
   {
    "planet": "Moon",
@@ -3081,7 +4620,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs84"
+   ],
+   "mechanism_only": true,
+   "kind": "teacher",
+   "id": "Moon_worship_a0a03f"
   },
   {
    "planet": "Mars",
@@ -3095,7 +4640,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs84"
+   ],
+   "mechanism_only": true,
+   "kind": "teacher",
+   "id": "Mars_worship_fbd3f5"
   },
   {
    "planet": "Mercury",
@@ -3109,7 +4660,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs84"
+   ],
+   "mechanism_only": true,
+   "kind": "teacher",
+   "id": "Mercury_worship_07980b"
   },
   {
    "planet": "Jupiter",
@@ -3123,7 +4680,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs84"
+   ],
+   "mechanism_only": true,
+   "kind": "teacher",
+   "id": "Jupiter_worship_84ccf8"
   },
   {
    "planet": "Venus",
@@ -3137,7 +4700,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs84"
+   ],
+   "mechanism_only": true,
+   "kind": "teacher",
+   "id": "Venus_worship_87759c"
   },
   {
    "planet": "Saturn",
@@ -3151,7 +4720,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs84"
+   ],
+   "mechanism_only": true,
+   "kind": "teacher",
+   "id": "Saturn_worship_59bf9c"
   },
   {
    "planet": "Rahu",
@@ -3165,7 +4740,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs84"
+   ],
+   "mechanism_only": true,
+   "kind": "teacher",
+   "id": "Rahu_worship_ff032e"
   },
   {
    "planet": "Ketu",
@@ -3179,7 +4760,13 @@
    ],
    "cost": 0,
    "safety": "",
-   "mechanism_only": true
+   "research": [],
+   "basis": [
+    "bphs84"
+   ],
+   "mechanism_only": true,
+   "kind": "teacher",
+   "id": "Ketu_worship_5c87f8"
   }
  ],
  "area_actions": {
@@ -3252,6 +4839,15 @@
     "dim": "body"
    },
    {
+    "text": "Talking therapy such as CBT or behavioural activation with a qualified professional",
+    "how": "",
+    "evidence": [
+     "cbt"
+    ],
+    "cost": 1,
+    "dim": "body"
+   },
+   {
     "text": "Exercise: walking, yoga or strength training",
     "how": "3x a week",
     "evidence": [
@@ -3286,6 +4882,15 @@
     ],
     "cost": 0,
     "dim": "nature"
+   },
+   {
+    "text": "For sleep trouble lasting weeks, ask for CBT for insomnia before sleeping pills",
+    "how": "",
+    "evidence": [
+     "cbt_i"
+    ],
+    "cost": 1,
+    "dim": "habits"
    }
   ],
   "speech_communication": [
@@ -3293,7 +4898,7 @@
     "text": "Practise key talks out loud beforehand; speak facts first, briefly",
     "how": "",
     "evidence": [
-     "ritual_anxiety"
+     "practical_advice"
     ],
     "cost": 0,
     "dim": "speech"
@@ -3313,7 +4918,7 @@
     "text": "Build one steady income source; price your work properly",
     "how": "",
     "evidence": [
-     "job_search"
+     "practical_advice"
     ],
     "cost": 0,
     "dim": "work"
@@ -3335,11 +4940,20 @@
     ],
     "cost": 0,
     "dim": "money"
+   },
+   {
+    "text": "Two-factor login and a password manager; verify every payment request by phone",
+    "how": "",
+    "evidence": [
+     "digital_safety"
+    ],
+    "cost": 0,
+    "dim": "digital"
    }
   ],
   "savings_retention": [
    {
-    "text": "Move a fixed share to a separate account the day income arrives; agree not to touch it",
+    "text": "Keep a small emergency fund you can reach; then move a fixed share to a locked or separate account the day income arrives",
     "how": "monthly",
     "evidence": [
      "commitment_savings"
@@ -3378,19 +4992,29 @@
     "dim": "money"
    },
    {
-    "text": "Clear one small balance first for momentum, then put spare money on the costliest",
+    "text": "Put spare money on the highest-rate debt (least interest), or clear the smallest first if quick wins keep you going",
     "how": "",
     "evidence": [
-     "debt_small_wins"
+     "debt_small_wins",
+     "accounting"
     ],
     "cost": 0,
     "dim": "money"
    },
    {
-    "text": "Negotiate rates or settlements in writing; no new loans to pay old ones",
+    "text": "Negotiate rates or settlements in writing; consolidate only if it clearly costs less in total; free debt counselling if overwhelmed",
     "how": "",
     "evidence": [
      "accounting"
+    ],
+    "cost": 0,
+    "dim": "money"
+   },
+   {
+    "text": "If repayments feel impossible, get free debt counselling before borrowing more",
+    "how": "",
+    "evidence": [
+     "debt_counselling"
     ],
     "cost": 0,
     "dim": "money"
@@ -3451,7 +5075,16 @@
     "text": "Fix pricing and cash flow before expanding",
     "how": "",
     "evidence": [
-     "financial_education"
+     "accounting"
+    ],
+    "cost": 0,
+    "dim": "money"
+   },
+   {
+    "text": "A 13-week cash-flow forecast; collect dues on time; control stock",
+    "how": "",
+    "evidence": [
+     "accounting"
     ],
     "cost": 0,
     "dim": "money"
@@ -3462,7 +5095,7 @@
     "text": "Deliver one visible result every month and keep every promise",
     "how": "",
     "evidence": [
-     "implementation_intentions"
+     "practical_advice"
     ],
     "cost": 0,
     "dim": "conduct"
@@ -3471,10 +5104,19 @@
     "text": "Prepare and rehearse key talks; facts first, briefly",
     "how": "",
     "evidence": [
-     "ritual_anxiety"
+     "practical_advice"
     ],
     "cost": 0,
     "dim": "speech"
+   },
+   {
+    "text": "A structured course in communication and self-presentation",
+    "how": "",
+    "evidence": [
+     "job_search"
+    ],
+    "cost": 1,
+    "dim": "learning"
    }
   ],
   "government_authority": [
@@ -3506,7 +5148,7 @@
     "text": "Meet through family and trusted networks; be clear about what you want",
     "how": "",
     "evidence": [
-     "tradition"
+     "practical_advice"
     ],
     "cost": 0,
     "dim": "people"
@@ -3515,10 +5157,19 @@
     "text": "Work on your own health, finances and habits now",
     "how": "",
     "evidence": [
-     "implementation_intentions"
+     "practical_advice"
     ],
     "cost": 0,
     "dim": "habits"
+   },
+   {
+    "text": "A pre-marriage relationship education course once a match is near",
+    "how": "",
+    "evidence": [
+     "relationship_education"
+    ],
+    "cost": 1,
+    "dim": "people"
    }
   ],
   "marital_harmony": [
@@ -3558,7 +5209,7 @@
     "text": "Daily one-to-one time with each child; praise effort",
     "how": "daily",
     "evidence": [
-     "tradition"
+     "practical_advice"
     ],
     "cost": 0,
     "dim": "people"
@@ -3567,11 +5218,19 @@
     "text": "Regular sleep and limited screens for children",
     "how": "",
     "evidence": [
-     "sleep_regularity",
-     "social_media_limit"
+     "practical_advice"
     ],
     "cost": 0,
     "dim": "habits"
+   },
+   {
+    "text": "A structured parenting programme if behaviour or stress at home is hard",
+    "how": "",
+    "evidence": [
+     "parenting_programme"
+    ],
+    "cost": 1,
+    "dim": "people"
    }
   ],
   "family_harmony": [
@@ -3718,6 +5377,7 @@
     "text": "Act promptly on openings; respect teachers and elders",
     "how": "",
     "evidence": [
+     "practical_advice",
      "dharma_texts"
     ],
     "cost": 0,
@@ -3931,5 +5591,41 @@
    "spirituality",
    "general"
   ]
- }
+ },
+ "mandatory": {
+  "mental_health": "If you feel unsafe or think of harming yourself, call Tele-MANAS 14416 (free, 24x7) or 112 now.",
+  "health_physical": "See a qualified doctor for any health problem; nothing in this plan replaces treatment.",
+  "relations": "If any relationship is abusive or unsafe, your safety comes first: these steps do not apply; call 112 or a local helpline.",
+  "money": "Never give offerings or pay for rituals at the cost of food, rent, health or loan repayments."
+ },
+ "universal": [
+  {
+   "dim": "safety",
+   "text": "Your safety and consent come first in every relationship and deal; leave or get help where you are not safe",
+   "evidence": [
+    "crisis_line"
+   ]
+  },
+  {
+   "dim": "rest",
+   "text": "Protect sleep and recovery: a fixed sleep time and at least one lighter day a week",
+   "evidence": [
+    "sleep_regularity"
+   ]
+  },
+  {
+   "dim": "review",
+   "text": "Pick one number to track for each problem (e.g. total debt, sleep hours); review it every 30 days and drop what does not help",
+   "evidence": [
+    "implementation_intentions"
+   ]
+  },
+  {
+   "dim": "environment",
+   "text": "Not everything is in your hands: use the systems around you (bank, employer, doctor, legal aid, family) before blaming yourself",
+   "evidence": [
+    "accounting"
+   ]
+  }
+ ]
 }

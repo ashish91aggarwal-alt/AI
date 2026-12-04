@@ -37,7 +37,7 @@ const REPORT_CSS = `
 .kr-card.good{border-left-color:var(--good)}.kr-card.care{border-left-color:var(--care)}.kr-card.mixed{border-left-color:var(--mid)}
 .kr-card h3{font-size:17.5px;font-weight:700;line-height:1.35}.kr-card p{font-size:16.5px}
 .kr-note{border-radius:12px;padding:11px 15px;font-size:15.5px;background:var(--sand);border:1px dashed #d5bf9c;color:var(--mute)}
-.kr-note b{color:var(--ink);font-weight:700;margin-right:6px}.kr-note.lock{border-color:var(--gold)}.kr-note.lock b{color:var(--goldtx)}.kr-note.warn{border-color:var(--care);background:var(--carebg);color:var(--ink)}.kr-note.warn b{color:var(--care)}
+.kr-note b{color:var(--ink);font-weight:700;margin-right:6px}.kr-note.lock{border-color:var(--gold)}.kr-note.lock b{color:var(--goldtx)}.kr-note.warn{border-color:var(--care);background:var(--carebg);color:var(--ink)}.kr-note.warn b{color:var(--care)}.kr-note.safety{border-color:var(--care);background:var(--carebg);color:var(--ink)}.kr-note.safety b{color:var(--care)}
 .kr-depth{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px}
 .kr-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px}
 .kr-step{font-size:14px;text-align:center;color:var(--mute);padding-top:9px;border-top:5px solid var(--line)}.kr-step.on{color:var(--ink);font-weight:700;border-top-color:var(--red)}
@@ -93,7 +93,7 @@ function blockHTML(b) {
     case "kv": return '<div class="kr-b kr-kv">' + b.rows.map(r => '<div class="k">' + esc(r[0]) + "</div><div>" + esc(r[1]) + "</div>").join("") + "</div>";
     case "table": return '<div class="kr-b kr-tw"><table><thead><tr>' + b.head.map(h => "<th>" + esc(h) + "</th>").join("") + "</tr></thead><tbody>" + b.rows.map(r => "<tr>" + r.map(x => "<td>" + esc(x) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
     case "cards": return '<div class="kr-b kr-cards">' + b.items.map(c => '<div class="kr-card ' + (c.tone || "") + '"><h3>' + esc(c.h) + "</h3><p>" + esc(c.x) + "</p></div>").join("") + "</div>";
-    case "note": return '<div class="kr-b kr-note ' + b.kind + '"><b>' + ({ lock: "Locked", warn: "Please check", info: "Note" }[b.kind]) + "</b>" + esc(b.x) + "</div>";
+    case "note": return '<div class="kr-b kr-note ' + b.kind + '"><b>' + ({ lock: "Locked", warn: "Please check", info: "Note", safety: "Important" }[b.kind]) + "</b>" + esc(b.x) + "</div>";
     case "list": return '<ul class="kr-b kr-list">' + b.items.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul>";
     case "depth": return '<div class="kr-b kr-depth"><div class="kr-steps">' + b.labels.map((l, i) => '<div class="kr-step' + (i < b.level ? " on" : "") + '">' + l + "</div>").join("") + "</div><p><b>Depth " + b.level + " of 4.</b> This report covers: " + esc(b.gives) + ".</p>" + (b.next ? '<p class="next">' + esc(b.next) + "</p>" : "") + "</div>";
     case "kundli": return '<figure class="kr-b kr-kundli" style="margin-left:0;margin-right:0">' + kundliSVG(b.houses) + '<figcaption class="kr-cap">' + esc(b.title) + ". Small numbers are signs (1 Aries to 12 Pisces).</figcaption></figure>";
@@ -130,7 +130,7 @@ function blockText(b) {
     case "kv": return b.rows.map(r => "- " + r[0] + ": " + r[1]).join("\n");
     case "table": return b.head.join(" | ") + "\n" + b.rows.map(r => r.join(" | ")).join("\n");
     case "cards": return b.items.map(c => "- " + c.h + "\n  " + c.x).join("\n");
-    case "note": return "(" + ({ lock: "Locked", warn: "Please check", info: "Note" }[b.kind]) + ") " + b.x;
+    case "note": return "(" + ({ lock: "Locked", warn: "Please check", info: "Note", safety: "Important" }[b.kind]) + ") " + b.x;
     case "list": return b.items.map(x => "- " + x).join("\n");
     case "depth": return "Depth " + b.level + " of 4. Covers: " + b.gives + "." + (b.next ? "\n" + b.next : "");
     case "kundli": return b.title + ":\n" + b.houses.map((h, i) => "  House " + (i + 1) + " (" + SIGNS[h.sign - 1] + "): " + (h.planets.join(" ") || "-")).join("\n");

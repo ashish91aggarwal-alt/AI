@@ -135,6 +135,7 @@ def test_life_plan(n=25):
     keys_all = [k for k in DOMAINS if not k.startswith("_")]
     rng = random.Random(3)
     dims = []
+    cat = {e["id"]: e for e in LP.CAT["planet_entries"]}
     for b in charts(n, seed=21):
         areas = rng.sample(keys_all, 4)
         L = LP.life_plan(b, areas, datetime(2026, 12, 5, 12), rng.choice(["male", "female", None]))
@@ -142,21 +143,31 @@ def test_life_plan(n=25):
         ctx = _context(b, "2026-12-05")
         for ap in L["areas"]:
             assert ap["do_first"], ap["area"]
-            assert all(x["tier"] in "ASB" for x in ap["do_first"][:1]) or ap["area"] in ("marriage_timing",), ap["area"]
-            assert all(x["tier"] != "D" for x in ap["live_by"] + ap["practice"]), "tradition only in optional"
+            if ap["area"] not in ("luck_fortune",):          # no study measures "luck"; its first step is honest practical advice
+                assert ap["do_first"][0]["tier"] in "ASB", ("first step lacks research or professional basis", ap["area"])
+            if ap["area"] == "mental_health":
+                assert any("14416" in m for m in ap["must"]), "crisis line must always show"
+            if LP._group(ap["area"]) == "relations":
+                assert any("abusive" in m for m in ap["must"]), "abuse safety line must show"
+            assert all(x["kind"] == "practical" for x in ap["live_by"]), "only practical items in live-by"
+            assert all(x["kind"] == "devotional" for x in ap["practice"]) and len(ap["practice"]) <= 2
+            ranks = [LP.RANK[x["tier"]] for x in ap["live_by"]]
+            assert ranks == sorted(ranks), "evidence order holds in live-by"
             rows = domain_reading(b, ap["area"], datetime(2026, 12, 5, 12), None, ctx)["planets"]
-            cat = {(e["planet"], e["text"]): e["direction"] for e in LP.CAT["planet_entries"]}
             for x in ap["live_by"] + ap["practice"] + ap["optional"]:
-                d = cat[(x["planet"], x["text"])]
+                d = cat[x["id"]]["direction"]
                 act = action_for(x["planet"], rows, ctx)[0]
                 if d == "calm":
                     assert act.startswith("calm"), ("calm item for a planet not being calmed", x["planet"], act)
                 if d == "strengthen":
                     assert act.startswith("strengthen"), ("strengthen item for a planet not to be strengthened", x["planet"], act)
-            vals = [x["value"] for x in ap["live_by"]]
-            assert vals == sorted(vals, reverse=True), "live-by is ranked"
-    print(f"life plan ok on {n} charts x 4 areas: directions safe, tradition kept to 'optional', "
-          f"median dimensions covered {sorted(dims)[len(dims)//2]}/20")
+        sw = L["start_with"]
+        assert len(sw["steps"]) <= 4 and len(sw["habits"]) <= 5 and len(sw["practices"]) <= 2
+    for e in LP.CAT["planet_entries"]:
+        import re as _re
+        assert not _re.search(r"\b(heart check|blood counts?|liver|kidneys?)\b", e["text"].lower()), ("planet-based medical screening", e["text"])
+    print(f"life plan ok on {n} charts x 4 areas: safety lines always shown, evidence order held, directions safe, "
+          f"start list capped; median life parts covered {sorted(dims)[len(dims)//2]}/{len(LP.DIM_ORDER)}")
 
 
 if __name__ == "__main__":

@@ -32,6 +32,7 @@ def main(n=40):
     out = {}
     cov = C.coverage()
     out["remedy_catalog_planet_x_dimension"] = cov["pct"]
+    out["safe_entry_in_every_planet_dimension_cell"] = cov["safe_both_cells_pct"]
     out["areas_with_research_or_professional_first_step"] = pct(cov["areas_with_research_action"], cov["areas_total"])
     out["entries_graded_with_evidence"] = 100.0 if cov["every_entry_graded"] else 0.0
     research = [v for v in C.EVIDENCE.values() if v["tier"] in "AB"]
@@ -44,10 +45,15 @@ def main(n=40):
         areas = rng.sample(keys, 3)
         r = PR.reading(b, areas, datetime(2026, 12, 5, 12), rng.choice(["male", "female", None]))
         ok = all(a["causes"] and a["do_first"] and a["live_by"] and a["practice"] for a in r["areas"])
-        full += ok
+        ok = ok and r["start_with"]["steps"] and all(m for m in r["must"]) if r["must"] else ok
+        full += bool(ok)
         dims += len(r["life_plan"])
     out["readings_with_all_parts"] = pct(full, n)
     out["life_dimensions_covered_per_client"] = pct(dims, n * len(C.DIM_KEYS))
+    import life_plan as _LP
+    safety_ok = sum(1 for a in keys for line in [_LP._must(a)] if (a != "mental_health" or any("14416" in x for x in line))
+                    and (_LP._group(a) != "relations" or any("abusive" in x for x in line)))
+    out["safety_lines_where_required"] = pct(safety_ok, len(keys))
 
     counts = {}
     for f in F.FACTORS:
