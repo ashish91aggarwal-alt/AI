@@ -251,6 +251,8 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
                     + (f" ({', '.join(sd['adverse']['planets'])})" if sd['adverse']['planets'] else "") + ".")
         areas.append({"key": k, "title": d["en"], "hi": d["hi"], "tone": tone, "score": r["score"],
                       "confidence": r["confidence"], "parent": d.get("parent"), "both_sides": both,
+                      "sides": [{"what": sd["constructive"]["what"], "level": sd["constructive"]["level"]},
+                                {"what": sd["adverse"]["what"], "level": sd["adverse"]["level"]}] if r["score_mode"] == "scored" else None,
                       "now": now, "causes": causes, "helps": helps[:1], "faults": [c["id"] for c in faults if any(t["area"] == k for t in c["touches"])][:3],
                       "avoid": [a.replace("no ", "Do not wear ", 1) for a in r["plan"]["avoid"]
                                 if "harmful planet" in a or "nodes never" in a or "safety gate" in a][:4],

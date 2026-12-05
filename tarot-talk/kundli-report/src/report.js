@@ -387,59 +387,56 @@ function buildReport(input) {
     if (depth < 4) bl.push(lock("time and place of birth", "readings for the questions you asked"));
     else {
       if (Q.must && Q.must.length) Q.must.forEach(m => bl.push({ t: "note", kind: "safety", x: m }));
-      // 1. the answer first: one line per question
-      if (Q.period) bl.push({ t: "p", x: Q.period });
-      const toneOf = a => ["good", "mixed", "care"].includes(a.tone) ? a.tone : "care";
+      // professional structure (NN/g long-form guidance): summary first, numbered sub-sections, callouts, cards
+      const scoredT = a => ["good", "mixed", "care"].includes(a.tone);
+      const toneOf = a => scoredT(a) ? a.tone : "care";
+      const words = { good: "supportive", mixed: "mixed", care: "asks for care" };
+      const sc = Q.areas.filter(scoredT), byTone = t => sc.filter(a => a.tone === t).map(a => a.title.toLowerCase());
+      const parts = ["good", "mixed", "care"].filter(t => byTone(t).length).map(t => "**" + joinAnd(byTone(t)) + "** " + (byTone(t).length > 1 ? "are " : "is ") + words[t]);
+      const f0 = Q.faults && Q.faults[0];
+      bl.push({ t: "callout", x: "**In short:** " + (parts.length ? parts.join("; ") + "." : "Your questions are read for care, not judged from the chart.") +
+        (f0 ? " Most of the pressure traces to **" + f0.planet + "** (" + f0.id + ")" + (Q.faults[1] ? " and **" + Q.faults[1].planet + "** (" + Q.faults[1].id + ")" : "") + ". " : " ") +
+        (Q.start_with && Q.start_with.daily_minutes ? "Your plan takes about **" + Q.start_with.daily_minutes + " minutes a day**." : "") });
+      // 1. at a glance
+      bl.push({ t: "h4", n: "1", x: "Your questions at a glance", sub: Q.period ? Q.period.replace(/^Your period now: /, "").replace(/\.$/, "") : "" });
       bl.push({ t: "tones", items: Q.areas.map(a => ({ label: a.title, tone: toneOf(a),
-        line: ["good", "mixed", "care"].includes(a.tone) ? a.now : (a.tone === "safety_only" ? "Safety comes first here. This is not read from the chart." : "Care only: the chart is not used to judge this, only to choose supportive steps."),
-        tip: "" })) });
-      bl.push({ t: "p", x: "How sure each reading is: high = the house, its lord and its natural signifier agree; medium = two of the three agree; low = they disagree, so read it lightly." });
-      // 2. the funnel: each chart fault once, what it means, your part, which questions it touches, its remedies
+        line: scoredT(a) ? a.now : (a.tone === "safety_only" ? "Safety comes first here. This is not read from the chart." : "Care only: the chart is not used to judge this, only to choose supportive steps."), tip: "" })) });
+      // 2. the funnel
       if (Q.faults && Q.faults.length) {
-        bl.push({ t: "p", x: "What in your chart is behind these questions. Each fault is explained once, with remedies that fit that kind of fault, so two faults never repeat the same advice:" });
-        for (const f of Q.faults) {
-          bl.push({ t: "p", x: f.id + " · " + f.planet + (f.hi ? " (" + f.hi + ")" : "") + (f.is_lagna_lord ? " · your lagna lord, so this is about you yourself" : "") });
-          const L = [];
-          L.push("In your chart: " + f.facts.join("; ") + ".");
-          L.push("Who this planet is: " + f.role + ". Think of it as " + f.metaphor + ". Gift: " + f.gift + ". Shadow: " + f.shadow + ".");
-          L.push("In charge of: " + f.in_charge_of.join(", ") + ".");
-          f.means.forEach(m => L.push((m.cancelled ? "What the fall would mean, now eased (" : "What the fault means (") + m.fault.replace("_", " ") + "): " + m.means + ". It can show as " + m.effects.join(", ") + ". Your part: " + m.your_part + "."));
-          if (f.touches.length) L.push("Touches your questions: " + f.touches.map(t => t.title).join(", ") + ".");
-          bl.push({ t: "list", items: L });
-          const tag = fr => fr === "add-later" ? " (in your plan: add later)" : fr === "fallback" ? " (in your fallback plan)" : fr ? " (in your " + fr + " plan)" : "";
-          bl.push({ t: "list", items: f.remedies.map(r => r.axis.charAt(0).toUpperCase() + r.axis.slice(1) + " step: " + r.text.charAt(0).toUpperCase() + r.text.slice(1) + "." + tag(r.in_plan))
-            .concat(["Worship (optional): " + f.worship + "." + tag(f.worship_in_plan)], (f.lal_kitab || []).map(t => "Lal Kitab (optional folk tradition): " + t)) });
-        }
+        bl.push({ t: "h4", n: "2", x: "What in your chart is behind them", sub: Q.faults.length + " chart faults" });
+        bl.push({ t: "p", x: "Each card names one planet, the **fault** it has in your chart, **what it means** in daily life, **your part**, and steps chosen for that kind of fault. Tags show which steps are in your plan." });
+        for (const f of Q.faults) bl.push({ t: "fault", f });
       }
-      // 3. per question: both sides, why, and the real-world steps only (planet remedies live on the fault cards)
+      // 3. question by question
+      bl.push({ t: "h4", n: "3", x: "Question by question", sub: "how sure: high, medium or low" });
       for (const a of Q.areas) {
-        const conf = a.confidence && ["good", "mixed", "care"].includes(a.tone) ? "How sure: " + a.confidence + "." : null;
-        bl.push({ t: "p", x: a.title + (a.faults && a.faults.length ? " · linked faults: " + a.faults.join(", ") : "") });
-        const L = [].concat(a.both_sides ? [a.both_sides] : [], conf ? [conf] : [], a.causes.map(x => "Why: " + x),
-          (a.do_first || []).map(x => "Do: " + x));
-        bl.push({ t: "list", items: L });
         const careTxt = (a.care || "").split(/;\s*/).filter(x => !/^never |^no chart reading|^say /i.test(x.trim())).join("; ");
-        if (careTxt) bl.push({ t: "note", kind: "info", x: careTxt.charAt(0).toUpperCase() + careTxt.slice(1) + "." });
+        bl.push({ t: "qcard", a: { title: a.title, tone: toneOf(a), conf: scoredT(a) ? a.confidence : null, faults: a.faults,
+          sides: a.sides ? a.sides : null, line: scoredT(a) ? a.now : null, why: a.causes, do: a.do_first || [],
+          care: careTxt ? careTxt.charAt(0).toUpperCase() + careTxt.slice(1) + "." : null } });
       }
-      // 4. one plan for all questions together
+      // 4. one plan
       if (Q.start_with) {
         const s = Q.start_with;
-        bl.push({ t: "p", x: "Your plan, all questions together (each step listed once):" });
-        if (s.once && s.once.length) { bl.push({ t: "p", x: "Do once, this month:" }); bl.push({ t: "list", items: s.once }); }
-        if (s.daily && s.daily.length) { bl.push({ t: "p", x: "Every day (about " + s.daily_minutes + " minutes in all):" }); bl.push({ t: "list", items: s.daily }); }
-        if (s.weekly && s.weekly.length) { bl.push({ t: "p", x: "Every week or month:" }); bl.push({ t: "list", items: s.weekly }); }
-        if (s.later && s.later.length) { bl.push({ t: "p", x: "Add later, once the first steps are easy:" }); bl.push({ t: "list", items: s.later.map(x => x.text) }); }
-        if (s.dropped && s.dropped.length) { bl.push({ t: "p", x: "Left out for you, and why:" }); bl.push({ t: "list", items: s.dropped.slice(0, 6).map(x => x.text + " (" + x.why + ")") }); }
-        if (s.stop_rules) { bl.push({ t: "p", x: "Rules for every practice:" }); bl.push({ t: "list", items: s.stop_rules }); }
+        bl.push({ t: "h4", n: "4", x: "Your plan", sub: "every step listed once" });
+        bl.push({ t: "plan", cols: [
+          { h: "Once, this month", items: s.once || [] },
+          { h: "Every day", sub: "about " + s.daily_minutes + " minutes", items: s.daily || [] },
+          { h: "Every week or month", items: s.weekly || [] },
+          { h: "Add later", sub: "once the first steps are easy", items: (s.later || []).map(x => x.text) }] });
+        if (s.dropped && s.dropped.length) bl.push({ t: "note", kind: "info", x: "**Left out for you:** " + s.dropped.slice(0, 6).map(x => x.text + " (" + x.why + ")").join("; ") + "." });
+        if (s.stop_rules) bl.push({ t: "callout", x: "**Rules for every practice.** " + s.stop_rules.join(" ") });
         if (s.fallback) {
           const fb = s.fallback;
-          bl.push({ t: "p", x: "If things do not improve (fallback plan). " + fb.how_to_judge });
-          fb.stages.forEach(st => { bl.push({ t: "p", x: st.when + ":" }); bl.push({ t: "list", items: st.do }); });
+          bl.push({ t: "h4", n: "5", x: "If things do not improve", sub: "your fallback plan" });
+          bl.push({ t: "p", x: fb.how_to_judge });
+          bl.push({ t: "ladder", items: fb.stages });
           fb.never.forEach(n => bl.push({ t: "note", kind: "safety", x: n }));
         }
       }
       if (Q.research && Q.research.length) {
-        bl.push({ t: "p", x: "Why this order: steps tested in research come first, then professional practice, then classical texts, then tradition. Research supports the practice itself, not its link to a planet. The studies:" });
+        bl.push({ t: "h4", n: "6", x: "Why this order", sub: "the evidence" });
+        bl.push({ t: "p", x: "Steps tested in research come first, then professional practice, then classical texts, then tradition. Research supports the practice itself, not its link to a planet." });
         bl.push({ t: "list", items: Q.research.filter(x => !/mortality|survival|lifespan/i.test(x.claim)).map(x => x.claim + " (" + x.cite + ")") });
       }
       const avoid = [...new Set(Q.areas.flatMap(a => a.avoid))];

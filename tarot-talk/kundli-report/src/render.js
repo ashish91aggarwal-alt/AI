@@ -2,6 +2,8 @@
 // Theme rules (from reading research): dark text on a light ground, body 17px with 1.6 line height,
 // lines kept near 65 characters, every text colour at 4.5:1 contrast or better, warm kumkum-and-haldi accents.
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");          // **key words** in bold
+const plain = s => String(s == null ? "" : s).replace(/\*\*(.+?)\*\*/g, "$1");
 const REPORT_CSS = `
 .kr{--bg:#fffbf3;--card:#ffffff;--sand:#f8efe0;--line:#e6d6bd;--ink:#2a1a14;--mute:#6b5a50;--red:#9b1c2e;--red2:#7a1626;--gold:#c98a1b;--goldtx:#99590a;
  --good:#1b6e45;--goodbg:#e3f3ea;--mid:#7d5700;--midbg:#fbefd0;--care:#a63f17;--carebg:#fbe4d8;
@@ -16,8 +18,9 @@ const REPORT_CSS = `
 .kr-toc b{flex-basis:100%;color:var(--mute);font-weight:600}
 .kr-toc a{color:var(--red);text-decoration:none;font-weight:600;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 12px}
 .kr-chap{padding:30px 20px 4px}
-.kr-chap>h2{font-family:"Rozha One","Mukta",serif;font-weight:400;font-size:28px;line-height:1.2;color:var(--red);padding-top:16px;border-top:3px solid var(--gold);display:table;text-wrap:balance;break-after:avoid;break-inside:avoid}
-.kr-chap>h2 span{display:block;font-family:"Mukta",sans-serif;font-size:16px;font-weight:600;color:var(--goldtx);margin-top:2px}
+.kr-eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--goldtx);margin-top:6px}
+.kr-chhead{break-inside:avoid;break-after:avoid}.kr-chhead>h2,.kr-chap>h2{font-family:"Rozha One","Mukta",serif;font-weight:400;font-size:28px;line-height:1.2;color:var(--red);padding-top:16px;border-top:3px solid var(--gold);display:table;text-wrap:balance;break-after:avoid;break-inside:avoid}
+.kr-chhead>h2 span,.kr-chap>h2 span{display:block;font-family:"Mukta",sans-serif;font-size:16px;font-weight:600;color:var(--goldtx);margin-top:2px}
 .kr-sec{padding:18px 0 2px}
 .kr-sec>h3{font-size:21px;font-weight:700;line-height:1.3;margin-bottom:12px}
 .kr-sec>h3 span{font-size:15px;font-weight:600;color:var(--goldtx);margin-left:8px}
@@ -69,7 +72,46 @@ const REPORT_CSS = `
 .kr-cta{border-radius:14px;padding:18px 20px;background:linear-gradient(150deg,#7a1626,#9b1c2e);color:#fff8ea;border-bottom:4px solid var(--gold)}
 .kr-cta a{color:#f6d488;font-weight:700}.kr-cta strong{font-family:"Rozha One","Mukta",serif;font-weight:400;font-size:22px;display:block;margin-bottom:4px}
 .kr-small{font-size:14px;color:var(--mute)}
-@media(max-width:480px){.kr-head h1{font-size:31px}.kr-months{grid-template-columns:repeat(4,1fr)}.kr-chap{padding:26px 16px 2px}.kr-head,.kr-foot,.kr-top,.kr-toc{padding-left:16px;padding-right:16px}.kr-chap>h2{font-size:25px}}
+.kr-chhead>.kr-eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--goldtx);margin-bottom:2px}
+.kr-lead{font-size:18px;line-height:1.5;color:var(--ink);margin:10px 0 6px;max-width:62ch;font-weight:600}
+.kr-h4{display:flex;align-items:center;gap:10px;margin:22px 0 10px;font-size:18.5px;font-weight:700;color:var(--red2);break-after:avoid}
+.kr-h4 i{font-style:normal;flex:0 0 28px;height:28px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px}
+.kr-h4 small{font-weight:600;font-size:14.5px;color:var(--mute);margin-left:auto}
+.kr-callout{border-radius:12px;padding:14px 18px;background:#fff6e2;border-left:6px solid var(--gold);font-size:17px}
+.kr-callout b,.kr-callout strong{color:var(--red2)}
+.kr-fault{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.kr-fh{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--sand);border-bottom:1px solid var(--line)}
+.kr-fid{font-weight:700;font-size:13px;background:var(--red);color:#fff;border-radius:6px;padding:2px 8px}
+.kr-fh h3{font-size:19px;font-weight:700;line-height:1.25}.kr-fh h3 span{font-weight:600;color:var(--goldtx);font-size:15px;margin-left:6px}
+.kr-chips{display:flex;flex-wrap:wrap;gap:6px;margin-left:auto}.kr-chip{font-size:12.5px;font-weight:700;border-radius:999px;padding:2px 10px;background:var(--carebg);color:var(--care)}
+.kr-chip.soft{background:var(--goodbg);color:var(--good)}.kr-chip.you{background:var(--red);color:#fff}
+.kr-fb{padding:12px 16px;display:grid;gap:8px}
+.kr-meta{font-size:15.5px;color:var(--mute);font-style:italic}
+.kr-dl{display:grid;grid-template-columns:132px 1fr;gap:6px 14px;font-size:16px}.kr-dl dt{font-weight:700;color:var(--red2)}.kr-dl dd{margin:0}
+.kr-rem{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:6px}
+.kr-rem li{display:grid;grid-template-columns:86px 1fr auto;gap:8px;align-items:start;padding:7px 10px;border-radius:9px;background:#fffdf8;border:1px solid var(--line);font-size:16px}
+.kr-rem li b{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--goldtx);padding-top:2px}
+.kr-tag{font-size:12.5px;font-weight:700;border-radius:999px;padding:1px 9px;background:var(--goodbg);color:var(--good);white-space:nowrap}.kr-tag.off{background:var(--sand);color:var(--mute)}
+.kr-q{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--mid);border-radius:12px;padding:12px 16px;display:grid;gap:8px;break-inside:avoid}
+.kr-q.good{border-left-color:var(--good)}.kr-q.care{border-left-color:var(--care)}
+.kr-qh{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.kr-qh h3{font-size:18.5px;font-weight:700;margin-right:auto}
+.kr-sides{display:grid;grid-template-columns:1fr 1fr;gap:8px}.kr-side{border-radius:9px;padding:8px 10px;font-size:15px;background:var(--goodbg)}.kr-side.adv{background:var(--carebg)}
+.kr-side b{display:block;font-size:12.5px;text-transform:uppercase;letter-spacing:.06em}.kr-side.pos b{color:var(--good)}.kr-side.adv b{color:var(--care)}
+.kr-why{margin:0;padding-left:20px;font-size:15.5px;color:var(--mute);display:grid;gap:4px}
+.kr-do{margin:0;padding:0;list-style:none;display:grid;gap:5px}.kr-do li{padding-left:24px;position:relative;font-size:16.5px}.kr-do li:before{content:"→";position:absolute;left:2px;color:var(--red);font-weight:700}
+.kr-plan{display:grid;gap:10px}
+.kr-pcol{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;break-inside:avoid}
+.kr-pcol h4{margin:0 0 8px;font-size:16px;text-transform:uppercase;letter-spacing:.08em;color:var(--red2);display:flex;gap:8px;align-items:center}
+.kr-pcol h4 small{text-transform:none;letter-spacing:0;color:var(--mute);font-weight:600;margin-left:auto;font-size:14px}
+.kr-check{list-style:none;margin:0;padding:0;display:grid;gap:6px}.kr-check li{padding-left:28px;position:relative;font-size:16.5px}
+.kr-check li:before{content:"";position:absolute;left:2px;top:4px;width:15px;height:15px;border:2px solid var(--gold);border-radius:4px}
+.kr-check li em{font-style:normal;font-size:13.5px;color:var(--goldtx);font-weight:600}
+.kr-ladder{list-style:none;margin:0;padding:0 0 0 18px;border-left:3px solid var(--line);display:grid;gap:12px}
+.kr-ladder>li{position:relative;padding-left:14px}.kr-ladder>li:before{content:attr(data-n);position:absolute;left:-33px;top:0;width:26px;height:26px;border-radius:50%;background:var(--gold);color:#fff;font-weight:700;font-size:13.5px;display:flex;align-items:center;justify-content:center}
+.kr-ladder h5{margin:0 0 4px;font-size:16.5px;font-weight:700}.kr-ladder ul{margin:0;padding-left:18px;display:grid;gap:4px;font-size:16px}
+@media(max-width:560px){.kr-dl{grid-template-columns:1fr}.kr-dl dt{margin-top:4px}.kr-sides{grid-template-columns:1fr}.kr-rem li{grid-template-columns:1fr}.kr-chips{margin-left:0}}
+@media print{.kr-fault{break-inside:auto}.kr-fh,.kr-meta{break-after:avoid}.kr-rem li,.kr-dl dd,.kr-q,.kr-pcol,.kr-callout,.kr-ladder>li{break-inside:avoid}.kr-h4{break-after:avoid}}
+@media(max-width:480px){.kr-head h1{font-size:31px}.kr-months{grid-template-columns:repeat(4,1fr)}.kr-chap{padding:26px 16px 2px}.kr-head,.kr-foot,.kr-top,.kr-toc{padding-left:16px;padding-right:16px}.kr-chhead>h2{font-size:25px}}
 @media print{.kr{max-width:none}.kr-toc{display:none}.kr-card,.kr-tone,.kr-tile,.kr-kundli,.kr-bar,.kr-note,.kr-depth,tr,.kr-months,.kr-cal{break-inside:avoid}.kr-chap>h2,.kr-sec>h3{break-after:avoid}}
 `;
 const HPOS = [[150, 78], [75, 34], [34, 78], [75, 152], [34, 228], [75, 272], [150, 228], [225, 272], [266, 228], [225, 152], [266, 78], [225, 34]];
@@ -88,13 +130,36 @@ function kundliSVG(houses) {
 }
 function blockHTML(b) {
   switch (b.t) {
-    case "p": return '<p class="kr-b kr-p">' + esc(b.x) + "</p>";
+    case "p": return '<p class="kr-b kr-p">' + rich(b.x) + "</p>";
+    case "h4": return '<h4 class="kr-h4">' + (b.n ? "<i>" + esc(b.n) + "</i>" : "") + esc(b.x) + (b.sub ? "<small>" + esc(b.sub) + "</small>" : "") + "</h4>";
+    case "callout": return '<div class="kr-b kr-callout">' + rich(b.x) + "</div>";
+    case "fault": { const f = b.f, tag = r => r.in_plan ? '<span class="kr-tag">' + esc(r.in_plan === "add-later" ? "add later" : r.in_plan === "fallback" ? "fallback" : r.in_plan) + "</span>" : '<span class="kr-tag off">extra</span>';
+      return '<div class="kr-b kr-fault"><div class="kr-fh"><span class="kr-fid">' + esc(f.id) + "</span><h3>" + esc(f.planet) + "<span>" + esc(f.hi || "") + "</span></h3>" +
+        '<div class="kr-chips">' + (f.is_lagna_lord ? '<span class="kr-chip you">your lagna lord</span>' : "") + f.means.map(m => '<span class="kr-chip' + (m.cancelled ? " soft" : "") + '">' + esc(m.fault.replace("_", " ")) + (m.cancelled ? " (eased)" : "") + "</span>").join("") + "</div></div>" +
+        '<div class="kr-fb"><p class="kr-meta">' + esc(f.role) + ": " + esc(f.metaphor) + ".</p><dl class=\"kr-dl\">" +
+        "<dt>In your chart</dt><dd>" + esc(f.facts.join("; ")) + ".</dd>" +
+        "<dt>In charge of</dt><dd>" + esc(f.in_charge_of.join(", ")) + ".</dd>" +
+        "<dt>Gift · shadow</dt><dd>" + esc(f.gift) + " · " + esc(f.shadow) + ".</dd>" +
+        f.means.map(m => "<dt>" + (m.cancelled ? "Eased fault" : "What it means") + "</dt><dd><strong>" + esc(m.means.charAt(0).toUpperCase() + m.means.slice(1)) + ".</strong> Can show as " + esc(m.effects.join(", ")) + ".</dd><dt>Your part</dt><dd>" + esc(m.your_part.charAt(0).toUpperCase() + m.your_part.slice(1)) + ".</dd>").join("") +
+        (f.touches && f.touches.length ? "<dt>Touches</dt><dd>" + esc(f.touches.map(t => t.title).join(", ")) + ".</dd>" : "") + "</dl>" +
+        '<ul class="kr-rem">' + f.remedies.map(r => "<li><b>" + esc(r.axis) + "</b><span>" + esc(r.text.charAt(0).toUpperCase() + r.text.slice(1)) + ".</span>" + tag(r) + "</li>").join("") +
+        "<li><b>worship</b><span>" + esc(f.worship) + " (optional).</span>" + (f.worship_in_plan ? '<span class="kr-tag">' + esc(f.worship_in_plan) + "</span>" : '<span class="kr-tag off">extra</span>') + "</li>" +
+        (f.lal_kitab || []).map(t => "<li><b>lal kitab</b><span>" + esc(t.replace(/^[A-Za-z]+ in house \d+: /, "")) + " (optional folk tradition).</span><span class=\"kr-tag off\">extra</span></li>").join("") + "</ul></div></div>"; }
+    case "qcard": { const a = b.a;
+      return '<div class="kr-b kr-q ' + a.tone + '"><div class="kr-qh"><h3>' + esc(a.title) + '</h3><span class="kr-pill ' + a.tone + '">' + TONE_WORD[a.tone] + "</span>" + (a.conf ? '<span class="kr-pill mixed">sure: ' + esc(a.conf) + "</span>" : "") + (a.faults && a.faults.length ? '<span class="kr-pill mixed">' + esc(a.faults.join(" ")) + "</span>" : "") + "</div>" +
+        (a.sides ? '<div class="kr-sides"><div class="kr-side pos"><b>Helps · ' + esc(a.sides[0].level) + "</b>" + esc(a.sides[0].what) + "</div><div class=\"kr-side adv\"><b>Presses · " + esc(a.sides[1].level) + "</b>" + esc(a.sides[1].what) + "</div></div>" : "") +
+        (a.line ? "<p>" + rich(a.line) + "</p>" : "") +
+        (a.why && a.why.length ? '<ul class="kr-why">' + a.why.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul>" : "") +
+        (a.do && a.do.length ? '<ul class="kr-do">' + a.do.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul>" : "") +
+        (a.care ? '<p class="kr-meta">' + esc(a.care) + "</p>" : "") + "</div>"; }
+    case "plan": return '<div class="kr-b kr-plan">' + b.cols.filter(c => c.items.length).map(c => '<div class="kr-pcol"><h4>' + esc(c.h) + (c.sub ? "<small>" + esc(c.sub) + "</small>" : "") + '</h4><ul class="kr-check">' + c.items.map(x => "<li>" + esc(x).replace(/\(([A-Z][a-z]+ card)\)$/, "<em>$1</em>") + "</li>").join("") + "</ul></div>").join("") + "</div>";
+    case "ladder": return '<ol class="kr-b kr-ladder">' + b.items.map((st, i) => '<li data-n="' + (i + 1) + '"><h5>' + esc(st.when) + "</h5><ul>" + st.do.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul></li>").join("") + "</ol>";
     case "glance": return '<div class="kr-b kr-glance">' + b.items.map(g => '<div class="kr-tile ' + (g.tone || "") + (g.wide ? " wide" : "") + '"><span>' + esc(g.k) + "</span><b>" + esc(g.v) + "</b>" + (g.x ? "<small>" + esc(g.x) + "</small>" : "") + "</div>").join("") + "</div>";
     case "kv": return '<div class="kr-b kr-kv">' + b.rows.map(r => '<div class="k">' + esc(r[0]) + "</div><div>" + esc(r[1]) + "</div>").join("") + "</div>";
     case "table": return '<div class="kr-b kr-tw"><table><thead><tr>' + b.head.map(h => "<th>" + esc(h) + "</th>").join("") + "</tr></thead><tbody>" + b.rows.map(r => "<tr>" + r.map(x => "<td>" + esc(x) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
     case "cards": return '<div class="kr-b kr-cards">' + b.items.map(c => '<div class="kr-card ' + (c.tone || "") + '"><h3>' + esc(c.h) + "</h3><p>" + esc(c.x) + "</p></div>").join("") + "</div>";
-    case "note": return '<div class="kr-b kr-note ' + b.kind + '"><b>' + ({ lock: "Locked", warn: "Please check", info: "Note", safety: "Important" }[b.kind]) + "</b>" + esc(b.x) + "</div>";
-    case "list": return '<ul class="kr-b kr-list">' + b.items.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul>";
+    case "note": return '<div class="kr-b kr-note ' + b.kind + '"><b>' + ({ lock: "Locked", warn: "Please check", info: "Note", safety: "Important" }[b.kind]) + "</b>" + rich(b.x) + "</div>";
+    case "list": return '<ul class="kr-b kr-list">' + b.items.map(x => "<li>" + rich(x) + "</li>").join("") + "</ul>";
     case "depth": return '<div class="kr-b kr-depth"><div class="kr-steps">' + b.labels.map((l, i) => '<div class="kr-step' + (i < b.level ? " on" : "") + '">' + l + "</div>").join("") + "</div><p><b>Depth " + b.level + " of 4.</b> This report covers: " + esc(b.gives) + ".</p>" + (b.next ? '<p class="next">' + esc(b.next) + "</p>" : "") + "</div>";
     case "kundli": return '<figure class="kr-b kr-kundli" style="margin-left:0;margin-right:0">' + kundliSVG(b.houses) + '<figcaption class="kr-cap">' + esc(b.title) + ". Small numbers are signs (1 Aries to 12 Pisces).</figcaption></figure>";
     case "bars": return '<div class="kr-b kr-bars">' + b.items.map(it => { const span = b.max - b.min, z = (0 - b.min) / span * 100, v = (Math.max(b.min, Math.min(b.max, it.value)) - b.min) / span * 100, l = Math.min(z, v), w = Math.max(Math.abs(v - z), 1.5);
@@ -115,23 +180,39 @@ function renderHTML(R) {
   let h = '<article class="kr"><div class="kr-head"><div class="kr-brand">' + esc(m.cta.name) + "</div><h1>" + esc(m.name || "Your kundli report") + '</h1><p class="kr-sub">' + esc(m.scopeLabel) + (m.born ? " · Born " + esc(m.born) : "") + '</p><p class="kr-sub2">Kundli report, made on ' + esc(m.generated) + "</p></div>";
   if (R.warnings.length) h += '<div class="kr-top">' + R.warnings.map(w => blockHTML({ t: "note", kind: "warn", x: w })).join("") + "</div>";
   if (G.length > 3) h += '<nav class="kr-toc"><b>In this report</b>' + G.map(g => '<a href="#krc-' + g.ch + '">' + esc(g.title[0]) + "</a>").join("") + "</nav>";
-  for (const g of G) {
-    h += '<section class="kr-chap" id="krc-' + g.ch + '"><h2>' + esc(g.title[0]) + "<span>" + esc(g.title[1]) + "</span></h2>";
+  G.forEach((g, gi) => {
+    const lead = (typeof CHAPTER_LEAD !== "undefined" && CHAPTER_LEAD[g.ch]) || "";
+    h += '<section class="kr-chap" id="krc-' + g.ch + '"><header class="kr-chhead"><div class="kr-eyebrow">Part ' + (gi + 1) + "</div><h2>" + esc(g.title[0]) + "<span>" + esc(g.title[1]) + "</span></h2>" + (lead ? '<p class="kr-lead">' + esc(lead) + "</p>" : "") + "</header>";
     for (const s of g.items) h += '<div class="kr-sec" id="kr-' + s.id + '">' + (g.items.length > 1 ? "<h3>" + esc(s.title) + "<span>" + esc(s.hi) + "</span></h3>" : "") + s.blocks.map(blockHTML).join("") + "</div>";
     h += "</section>";
-  }
+  });
   h += '<div class="kr-foot"><div class="kr-cta"><strong>Talk it through with Sakshi</strong>' + esc(m.cta.line) + ' WhatsApp <a href="' + m.cta.url + '" target="_blank" rel="noopener">' + m.cta.phone + '</a>.</div><p class="kr-small">Traditional guidance for reflection, not a prediction. Report engine v' + R.version + ".</p></div></article>";
   return h;
 }
 function blockText(b) {
   switch (b.t) {
-    case "p": return b.x;
+    case "p": return plain(b.x);
+    case "h4": return "### " + (b.n ? b.n + ". " : "") + b.x + (b.sub ? " (" + b.sub + ")" : "");
+    case "callout": return "> " + plain(b.x);
+    case "fault": { const f = b.f;
+      return "[" + f.id + "] " + f.planet + (f.is_lagna_lord ? " (your lagna lord)" : "") + " · " + f.means.map(m => m.fault.replace("_", " ") + (m.cancelled ? " (eased)" : "")).join(", ") +
+        "\n  " + f.role + ": " + f.metaphor + ".\n  In your chart: " + f.facts.join("; ") + ".\n  In charge of: " + f.in_charge_of.join(", ") + "." +
+        f.means.map(m => "\n  What it means: " + m.means + ". Can show as " + m.effects.join(", ") + ". Your part: " + m.your_part + ".").join("") +
+        (f.touches && f.touches.length ? "\n  Touches: " + f.touches.map(t => t.title).join(", ") + "." : "") +
+        f.remedies.map(r => "\n  - " + r.axis + ": " + r.text + (r.in_plan ? " [" + r.in_plan + "]" : "")).join("") + "\n  - worship: " + f.worship + " (optional)" +
+        (f.lal_kitab || []).map(t => "\n  - Lal Kitab (optional): " + t).join(""); }
+    case "qcard": { const a = b.a;
+      return "[" + a.title + "] " + TONE_WORD[a.tone] + (a.conf ? " · sure: " + a.conf : "") + (a.faults && a.faults.length ? " · " + a.faults.join(" ") : "") +
+        (a.sides ? "\n  Helps (" + a.sides[0].level + "): " + a.sides[0].what + "; presses (" + a.sides[1].level + "): " + a.sides[1].what : "") +
+        (a.line ? "\n  " + plain(a.line) : "") + (a.why || []).map(x => "\n  · " + x).join("") + (a.do || []).map(x => "\n  -> " + x).join("") + (a.care ? "\n  " + a.care : ""); }
+    case "plan": return b.cols.filter(c => c.items.length).map(c => c.h + (c.sub ? " (" + c.sub + ")" : "") + ":\n" + c.items.map(x => "  [ ] " + x).join("\n")).join("\n");
+    case "ladder": return b.items.map((st, i) => (i + 1) + ". " + st.when + "\n" + st.do.map(x => "   - " + x).join("\n")).join("\n");
     case "glance": return b.items.map(g => "- " + g.k + ": " + g.v + (g.x ? " (" + g.x + ")" : "")).join("\n");
     case "kv": return b.rows.map(r => "- " + r[0] + ": " + r[1]).join("\n");
     case "table": return b.head.join(" | ") + "\n" + b.rows.map(r => r.join(" | ")).join("\n");
     case "cards": return b.items.map(c => "- " + c.h + "\n  " + c.x).join("\n");
-    case "note": return "(" + ({ lock: "Locked", warn: "Please check", info: "Note", safety: "Important" }[b.kind]) + ") " + b.x;
-    case "list": return b.items.map(x => "- " + x).join("\n");
+    case "note": return "(" + ({ lock: "Locked", warn: "Please check", info: "Note", safety: "Important" }[b.kind]) + ") " + plain(b.x);
+    case "list": return b.items.map(x => "- " + plain(x)).join("\n");
     case "depth": return "Depth " + b.level + " of 4. Covers: " + b.gives + "." + (b.next ? "\n" + b.next : "");
     case "kundli": return b.title + ":\n" + b.houses.map((h, i) => "  House " + (i + 1) + " (" + SIGNS[h.sign - 1] + "): " + (h.planets.join(" ") || "-")).join("\n");
     case "bars": return b.items.map(i => "- " + i.label + ": " + (Math.round(i.value * 10) / 10) + " (" + i.note + ")").join("\n");
