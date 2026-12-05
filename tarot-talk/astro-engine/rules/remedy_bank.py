@@ -72,6 +72,82 @@ for name, pl in O.BEEJA.items():
     add("Beej mantra (teacher only)", name, pl, source="remedy_ontology.py", cost="free", client="no (only with a teacher)")
 for name, (pl, sub) in O.GEM.items():
     add("Gem (never advised; listed to warn)", name + (" (substitute)" if sub else ""), pl, source="remedy_ontology.py", cost="paid", client="never")
+# ---- every other remedy table in the engine, harvested generically (registered in SOURCES; tests/test_remedy_bank.py
+# fails if a remedy table exists anywhere in rules/ or engine/ that is neither in SOURCES, COVERED nor IGNORED)
+PLANETS9 = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
+SOURCES = {   # module.CONST -> category label, who sees it
+    "remedies.PLANET_REMEDIES": ("Planet remedy sheet (mantra, japa, daan, fast, conduct, Lal Kitab)", "per field"),
+    "remedies.DEITY": ("Deity stotra per planet", "yes"),
+    "remedies.BPHS84": ("BPHS 84 samidh and dakshina", "Sakshi copy"),
+    "remedies.LAL_KITAB_RULES": ("Lal Kitab rules of practice", "yes"),
+    "problems.PROBLEMS": ("Mantra / puja per worry (classical)", "yes"),
+    "planet_persona.PERSONA": ("Planet persona (remedy and conduct lines)", "when tied to a fault line"),
+    "planet_persona.RETRO": ("Retrograde planet conduct", "Sakshi copy"),
+    "links.ROOM_PLANET": ("Vastu (room and its planet)", "Sakshi copy"),
+    "links.DIRECTION_DEITY": ("Vastu (direction deity)", "Sakshi copy"),
+    "links.KETU_DIRECTION": ("Vastu (Ketu direction)", "Sakshi copy"),
+    "links.LK_ANIMAL": ("Lal Kitab animal to feed", "Sakshi copy"),
+    "links.COLOUR": ("Planet colour", "Sakshi copy"),
+    "festivals.FESTIVALS": ("Festival day (calendar)", "yes (month view)"),
+    "festivals.VRAT": ("Vrat / fast day (calendar)", "yes (month view)"),
+    "rashi_week.REMEDY": ("Weekly rashi remedy (reels)", "reels"),
+    "reels.DAY_PRACTICE": ("Day practice (reels)", "reels"),
+    "reels.VRAT_NOTE": ("Vrat note (reels)", "reels"),
+    "notes_layer.RIN": ("Lal Kitab rin (family debt) types", "yes"),
+    "notes_layer.GEM_WEAR": ("Gem wearing rule (never advised; listed to warn)", "never"),
+    "ontology_planets.P": ("Planet ontology (worship and remedy words)", "Sakshi copy"),
+    "safety_gate.LINES": ("Safety helpline lines", "always"),
+}
+
+
+def _flat(o, path=()):
+    if isinstance(o, str):
+        yield path, o
+    elif isinstance(o, dict):
+        for k, v in o.items():
+            yield from _flat(v, path + (k,))
+    elif isinstance(o, (list, tuple, set)):
+        if isinstance(o, tuple) and all(isinstance(x, str) for x in o) and len(o) <= 4:
+            yield path, " — ".join(o)
+        elif all(isinstance(x, str) for x in o) and len(o) <= 6 and sum(len(x) for x in o) < 160:
+            yield path, ", ".join(o)
+        else:
+            for i, v in enumerate(o):
+                yield from _flat(v, path + (i,))
+    elif isinstance(o, (int, float)) and path and str(path[-1]) in ("japa",):
+        yield path, str(o)
+
+
+FIELDS = {   # only these fields of a mixed table are remedies; the rest describe the planet or the worry
+    "planet_persona.PERSONA": r"worship|remedies|your_part",
+    "ontology_planets.P": r"deity_worship|grain|cloth|deity_bphs|remed|mantra|daan|gem",
+    "problems.PROBLEMS": r"domain|practical",
+}
+import importlib  # noqa: E402
+import re as _re  # noqa: E402
+have = {r["Remedy"].lower()[:50] for r in rows}
+for src, (cat, client) in SOURCES.items():
+    mod, const = src.split(".")
+    obj = getattr(importlib.import_module(mod), const)
+    if src == "notes_layer.RIN":
+        obj = {name: f"({hi}) shown by {', '.join(pl)} in houses {', '.join(map(str, hs))}; family remedy: equal small contribution from blood relatives, offered together ({note})"
+               for name, hi, pl, hs, note in obj}
+    for path, text in _flat(obj):
+        if src in FIELDS and not _re.search(FIELDS[src], " / ".join(str(x) for x in path)):
+            continue
+        if len(text.strip()) < 3 or text.lower()[:50] in have:
+            continue
+        have.add(text.lower()[:50])
+        pl = next((str(x) for x in path if str(x) in PLANETS9), "")
+        if not pl:
+            pl = next((x for x in PLANETS9 if x in text and cat.startswith(("Vastu", "Lal Kitab rin"))), "")
+        field = " / ".join(str(x) for x in path if str(x) not in PLANETS9 and not isinstance(x, int))
+        add(cat, (field + ": " if field else "") + text, pl, area=str(path[0]) if src == "problems.PROBLEMS" else "", source=src,
+            client=client if client != "per field" else ("never" if "gem" in field else "yes"))
+# lines the client copy builds itself (kundli-report/src/client.js), kept here so the bank is the whole list
+add("Care support (client copy)", "Support the Moon: water to a Shivling or Om Namah Shivaya on Mondays; time with your mother; keep drinking water clean", "Moon", area="mind and stress", day="Monday", source="kundli-report/src/client.js", cost="free")
+add("Care support (client copy)", "Support the Sun: offer water to the rising Sun on Sundays (Aditya Hridayam if you like); keep a fixed wake-up time", "Sun", area="health", day="Sunday", source="kundli-report/src/client.js", cost="free")
+add("Care support (client copy)", "Saturn rewards order: list every loan with its rate, keep every minimum payment current, put spare money on the costliest loan first and speak to your lender early; never skip a payment or borrow for a remedy", "Saturn", area="debt", source="kundli-report/src/client.js", cost="free")
 add("Lal Kitab rin (family debt)", "Family remedy: equal small contribution from blood relatives, offered together at a place of worship or charity", source="Lal Kitab (via notes_layer)", tier="C+", cost="small")
 
 out = os.path.join(HERE, "remedy_bank.csv")
