@@ -34,6 +34,9 @@ for (const p of PEOPLE) {
   if (nw[1] && (nw[2].match(/^- /gm) || []).length !== { one: 1, two: 2, three: 3 }[nw[1]]) bad(p.name + ": page 1 promises " + nw[1] + " steps but lists " + (nw[2].match(/^- /gm) || []).length);
   if (/(Health|Marriage|Children|Mind)[^\n]*tradition reads the phase/i.test(letter)) bad(p.name + ": timing line for health, marriage, children or mind on page 1");
   if (!/not a date when things improve/.test(letter)) bad(p.name + ": page 1 lacks the 'not a date' line");
+  // remedy kinds in Sakshi's copy must also reach the client copy
+  for (const [k, reA, reB] of [["Vastu", /Vastu/, /Vastu for /], ["tree remedy", /Tree remedy/, /Tree remedy/], ["Lal Kitab rin", /Lal Kitab family debt \(rin\)/, /Family debt \(Lal Kitab rin\)/], ["good days to begin", /Good days to begin/, /Good days to begin/], ["Lal Kitab remedy", /Lal Kitab/, /Lal Kitab/]])
+    if (reA.test(sk) && !reB.test(t)) bad(p.name + ": " + k + " is in Sakshi's copy but missing from the client copy");
   if (!/What the client copy says/.test(sk) || !/Left out of the client copy/.test(sk)) bad(p.name + ": Sakshi copy lacks the client summary or the filter log");
   console.log(p.name + ": " + words + " words, " + cards.length + " answer cards");
 }
