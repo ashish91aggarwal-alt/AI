@@ -77,6 +77,7 @@ YOGA_MEANING = {   # plain meaning a client can use; the name match is by prefix
     "Pravrajya": "a pull towards spiritual life and simplicity",
     "Mangal dosha": "a popular rule, not in BPHS; it is not a reason to fear or delay marriage",
     "Kaal Sarp": "a modern popular idea, not in the classical texts; no costly puja is needed",
+    "Guru-chandal": "a popular rule (Jupiter with Rahu), not in BPHS: keep advice and faith grounded, and check facts before trusting a guru or scheme",
 }
 
 
@@ -187,6 +188,8 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
         seen.add(key)
         level = "popular" if kind == "popular" else "cancelled" if w is None else "strong" if abs(w) >= 0.55 else "moderate" if abs(w) >= 0.38 else "mild"
         ms = [P[m]["S"] for m in members if m in P]
+        if level in ("strong", "moderate") and members and all(P[m]["house"] in (6, 8, 12) for m in members if m in P) and not name.startswith(("Sarala", "Vimala", "Harsha", "Viparita")):
+            level = "mild"                             # all its planets sit in hidden houses
         if level in ("strong", "moderate") and ms and min(ms) < 0.85:
             level = "mild"                             # a yoga is only as strong as its weakest planet
         elif level == "strong" and ms and min(ms) < 1.0:
@@ -194,7 +197,7 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
         ys.append({"name": name, "hi": hi, "members": members, "why": why, "level": level, "kind": kind,
                    "meaning": yoga_meaning(name), "source": src, "status": status})
     for y in r["yogas"]:
-        k = "popular" if "popular" in (y.get("source_status") or "") else "good" if y["base_weight"] > 0 else "hard"
+        k = "popular" if "popular" in (y.get("source_status") or "") or y["yoga"].startswith(("Guru-chandal", "Kaal Sarp")) else "good" if y["base_weight"] > 0 else "hard"
         add(y["yoga"], y.get("yoga_hi", ""), y["members"], y["why"] + (f"; cancelled: {y['cancelled_because']}" if y.get("cancelled_because") else ""),
             None if y.get("cancelled_because") else y["effective_weight"], y["source"], k, y.get("source_status", ""))
     ctx = _context(b, on)
@@ -222,7 +225,8 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
 
     # ---------- classical verse gists (Phaladeepika 18 conjunctions, 20 dasha), softened and fear-filtered
     from texts import conj_text, dasha_text, client_text
-    FEAR = ("ill", "injur", "death", "die", "theft", "accident", "disease", "loss of", "danger", "enemy attack", "poison", "surgery")
+    FEAR = ("ill", "injur", "death", "die", "theft", "accident", "disease", "loss of", "danger", "enemy attack", "poison", "surgery",
+            "health", "bad news", "worr", "ear", "eye", "fever", "wound", "debt trap", "jail", "separation", "grief")
     safe = lambda t: t and not any(f in t.lower() for f in FEAR)
     conj = []
     for i, a_ in enumerate(SEVEN):
@@ -233,6 +237,7 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
                     conj.append({"pair": [a_, c_], "gist": client_text(ct["gist"]), "verse": ct["verse"]})
     md_lord = r["dasha"][0]["md"] if r.get("dasha") else None
     dasha_gists = []
+    positive = md_lord in SEVEN and P[md_lord]["E"] > 0
     if md_lord in SEVEN:
         for hh in P[md_lord]["owns"]:
             dt_ = dasha_text(hh, P[md_lord]["E"] > 0)
@@ -297,7 +302,7 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
         "strength": {"planets": st, "helper": helper, "pressure": pressure, "weakest": weakest},
         "yogas": ys,
         "house_lords": lords,
-        "conjunctions": conj, "dasha_gists": {"lord": md_lord, "items": dasha_gists},
+        "conjunctions": conj, "dasha_gists": {"lord": md_lord, "items": dasha_gists, "positive": positive},
         "work": {"direction": lv["main_indication"], "via": lv["navamsa_dispositor_of_10th_lord"], "d9_shaky": d9_shaky,
                  "study": ss["fields"], "study_via": ss["stronger"]},
         "marriage": marriage,

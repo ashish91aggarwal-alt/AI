@@ -67,8 +67,16 @@ function gocharOne(p, signs, moonSign) {
     for (const o of (SLOW.includes(p) ? SLOW : PL.filter(x => x !== "Moon"))) { if (o === p || TR.no_vedha.some(x => x.includes(o) && x.includes(p)) || !(TR.vedha[o] || o === "Rahu" || o === "Ketu")) continue;
       if (houseFrom(signs[o], moonSign) === vh) { vedha = o; break; } } }
   if (vedha) good = false;
+  let relieved = null;                                   // vipareeta vedha: a planet in the paired house relieves a bad position
+  if (!good && !vedha && TR && TR.vedha[p]) {
+    const pool = SLOW.includes(p) ? SLOW : PL.filter(x => x !== "Moon");
+    for (const [gh, vh] of Object.entries(TR.vedha[p])) if (vh === h) for (const o of pool) {
+      if (o === p || TR.no_vedha.some(x => x.includes(o) && x.includes(p))) continue;
+      if (houseFrom(signs[o], moonSign) === +gh) { relieved = o; break; } }
+  }
+  if (relieved) good = true;
   const bindus = TR && TR.bav[p] ? TR.bav[p][signs[p]] : null;
-  return { p, h, good, vedha, bindus, v: (good ? 1 : -1) + (bindus === null ? 0 : Math.max(-0.5, Math.min(0.5, (bindus - 4) / 8))) };
+  return { p, h, good, vedha, relieved, bindus, v: (good ? 1 : -1) + (bindus === null ? 0 : Math.max(-0.5, Math.min(0.5, (bindus - 4) / 8))) };
 }
 function gochar(signs, moonSign, planets) {
   let s = 0, w = 0; const rows = [];

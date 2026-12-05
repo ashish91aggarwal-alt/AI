@@ -179,7 +179,7 @@ function buildReport(input) {
 
     if (K) {
       const lv = { strong: "strong", moderate: "moderate", mild: "mild", cancelled: "cancelled", pattern: "general pattern", popular: "popular belief" };
-      const items = K.yogas.map(y => ({ h: y.name.replace(/ \([^)]*\)$/, "") + (y.members.length ? " (" + y.members.join(" + ") + ")" : y.hi && y.hi !== y.name ? " (" + y.hi + ")" : "") + " · " + lv[y.level], tag: "", tone: y.kind === "good" ? (y.level === "mild" ? "mixed" : "good") : y.kind === "hard" ? "care" : "mixed",
+      const items = K.yogas.filter(y => y.level !== "cancelled").map(y => ({ h: y.name.replace(/ \([^)]*\)$/, "") + (y.members.length ? " (" + y.members.join(" + ") + ")" : y.hi && y.hi !== y.name ? " (" + y.hi + ")" : "") + " · " + lv[y.level], tag: "", tone: y.kind === "good" ? (y.level === "mild" ? "mixed" : "good") : y.kind === "hard" ? "care" : "mixed",
         x: cap1(y.meaning || "a classical pattern") + "." + (y.members.length ? " Formed by " + y.members.join(" and ") + "." : "") + (y.level === "cancelled" ? " It does not work in your chart." : y.level === "mild" ? " It is weak here, so expect a small effect." : y.level === "pattern" ? " A pattern of the whole chart, read as a general tendency." : "") }));
       sec("yogas", "overall", "Yogas and patterns", "योग", "A", basisTxt, [{ t: "cards", items },
         { t: "note", kind: "info", x: "Each yoga is weighed by the strength of its planets, so a weak yoga is marked mild. Popular rules (Mangal dosha, Kaal Sarp) are named as popular, not classical." }]);
@@ -245,7 +245,7 @@ function buildReport(input) {
       const nxt = c.dashas[c.dashas.indexOf(md) + 1]; if (nxt) nb.push({ t: "p", x: "Next mahadasha: " + pn(nxt.lord) + " from " + fmtMonth(nxt.start) + ". " + MD_TXT[nxt.lord] });
     } else if (depth === 2) nb.push(lock("time of birth", "the period of life you are in now and your full dasha timeline"));
     if (sadeLine) nb.push({ t: "p", x: sadeLine });
-    if (K && md && K.dasha_gists.lord === md.lord && K.dasha_gists.items.length) nb.push({ t: "p", x: "Classical watch-points for this period (Phaladeepika 20, as lord of your " + K.dasha_gists.items.map(x => ord(x.house)).join(" and ") + " house): " + K.dasha_gists.items.map(x => x.gist).join("; ") + ". These are tendencies to handle with patience, not events that must happen." });
+    if (K && md && K.dasha_gists.lord === md.lord && K.dasha_gists.items.length) nb.push({ t: "p", x: (K.dasha_gists.positive ? "What classical texts say this period favours" : "Classical watch-points for this period") + " (Phaladeepika 20, as lord of your " + K.dasha_gists.items.map(x => ord(x.house)).join(" and ") + " house): " + K.dasha_gists.items.map(x => x.gist).join("; ") + "." + (K.dasha_gists.positive ? "" : " These are tendencies to handle with patience, not events that must happen.") });
     if (K && K.yogini) nb.push({ t: "p", x: "A second dasha system, **Yogini dasha**, runs " + K.yogini.lord + "'s period (named " + K.yogini.yogini + ") until " + fmtDate(Date.parse(K.yogini.end)) + ". " + (md && K.yogini.lord === md.lord ? "Both systems point to " + md.lord + ", so its themes are louder now." : "So " + K.yogini.lord + "'s themes (" + PL_KEY[K.yogini.lord] + ") run alongside " + (md ? md.lord + "'s" : "the main period") + " now.") });
     sec("nowperiod", "periods", "The period you are in", "वर्तमान दशा", "A", basisTxt, nb);
     if (depth >= 3) {
@@ -274,9 +274,9 @@ function buildReport(input) {
   const slowRows = (startMs, endMs) => {
     const ev = skyEvents(startMs, endMs, ["Jupiter", "Saturn", "Rahu"], []), rows = [];
     for (const p of ["Jupiter", "Saturn", "Rahu", "Ketu"]) {
-      const src = p === "Ketu" ? "Rahu" : p; let t = startMs; const cuts = ev.filter(e => e.p === src).map(e => e.ms).concat([endMs]);
+      let t = startMs; const cuts = ev.map(e => e.ms).filter((m, i, a) => a.indexOf(m) === i).sort((a, b) => a - b).concat([endMs]);   // any slow ingress can start or end a vedha
       for (const cut of cuts) { const sg_ = transitSigns((t + cut) / 2), s = sg_[p], g = gocharOne(p, sg_, moonS), h = g.h, good = g.good;
-        rows.push({ p, sign: s, from: t, to: cut, h, good, vedha: g.vedha, bindus: g.bindus, hl: depth === 4 ? houseFrom(s, c.asc.sign) : null }); t = cut; }
+        rows.push({ p, sign: s, from: t, to: cut, h, good, vedha: g.vedha, relieved: g.relieved, bindus: g.bindus, hl: depth === 4 ? houseFrom(s, c.asc.sign) : null }); t = cut; }
     }
     return rows;
   };
@@ -306,6 +306,7 @@ function buildReport(input) {
         const T = K.transits, dts = T.double_transit.map(d => ord(d.house) + " house (" + d.area + ")");
         if (dts.length && Y === inp.nowY + (inp.nowM >= 10 ? 1 : 0)) bl.push({ t: "p", x: "**Jupiter and Saturn together** touch your " + dts.join(" and ") + " now. A modern rule (double transit) reads this as bringing that area forward, if the birth chart promises it." + (T.double_transit.some(d => [6, 8, 12].includes(d.house)) ? " For a house of work, change or expenses this simply means giving it attention: routine, paperwork, check-ups and planning." : "") });
         if (T.over_natal.length && Y === inp.nowY + (inp.nowM >= 10 ? 1 : 0)) bl.push({ t: "p", x: "Slow planets passing over your birth planets now: " + T.over_natal.map(x => x.transit + " over your " + x.over).join(", ") + ". Tradition reads this as that birth planet's themes being stirred." });
+        bl.push({ t: "note", kind: "info", x: "Transits are read from your Moon sign (Phaladeepika 26), with vedha (obstruction and relief) and your Ashtakavarga points. By our convention a slow planet is obstructed only by another slow planet, since a fast planet passes in days." });
         if (T.eclipses.length) bl.push({ t: "p", x: "Eclipses that touch your birth planets: " + T.eclipses.map(e => e.date + " (" + e.kind + ", on " + e.touches_natal.join(", ") + ")").join("; ") + ". If you like, pick a quieter day near these dates for big decisions; this is optional." });
       }
       // area by area, month by month
@@ -319,10 +320,11 @@ function buildReport(input) {
       bl.push({ t: "grid", title: "Month by month, area by area", cols: ["All"].concat(AREAS.map(a => a.short)), rows: grid });
       // transits and what they touch
       const segs0 = rows.slice().sort((a, b) => a.from - b.from || GW[b.p] - GW[a.p]), segs = [];
-      for (const r of segs0) { const g = segs.find(x => x.p === r.p && x.sign === r.sign && x.good === r.good); if (g) g.spans.push([r.from, r.to]); else segs.push(Object.assign({}, r, { spans: [[r.from, r.to]] })); }
+      for (const r of segs0) { const g = segs.find(x => x.p === r.p && x.sign === r.sign && x.good === r.good); if (g) { const last = g.spans[g.spans.length - 1]; if (last[1] === r.from) last[1] = r.to; else g.spans.push([r.from, r.to]); } else segs.push(Object.assign({}, r, { spans: [[r.from, r.to]] })); }
       bl.push({ t: "p", x: "Transits of " + Y + " and what they touch in your life:" });
       bl.push({ t: "cards", items: segs.map(r => ({ h: r.p + " in " + SIGNS[r.sign] + " · " + r.spans.map(sp => fmtDate(sp[0], 1) + " to " + fmtDate(sp[1] - DAY, 1)).join(", "), tone: r.good ? "good" : "care",
-        x: "Touches " + place(r.sign).txt + ". " + (r.bindus !== null && r.bindus !== undefined ? "Ashtakavarga gives it " + r.bindus + " of 8 points here" + (r.bindus >= 5 ? " (well supported). " : r.bindus <= 3 ? " (thin support). " : ". ") : "") + (r.vedha ? "Normally helpful, but " + r.vedha + " blocks it (vedha). " : "") + (r.good ? "Supportive. " + T_USE[r.p] + " this area." :
+        x: "Touches " + place(r.sign).txt + ". " + (r.bindus !== null && r.bindus !== undefined ? "Ashtakavarga gives it " + r.bindus + " of 8 points here" + (r.bindus >= 5 ? " (well supported). " : r.bindus <= 3 ? " (thin support). " : ". ") : "") + (r.vedha ? "Normally helpful, but " + r.vedha + " blocks it (vedha). " : "") + (r.relieved ? "Normally a hard position, but " + r.relieved + " relieves it (vipareeta vedha). " : "") +
+          (!r.good && r.bindus >= 5 ? "Mixed: a hard position, softened by strong support. " + T_CARE[r.p] + " this area, gently." : r.good && r.bindus !== null && r.bindus !== undefined && r.bindus <= 2 ? "Mixed: a good position with thin support. " + T_USE[r.p] + " this area, step by step." : r.good ? "Supportive. " + T_USE[r.p] + " this area." :
           "Go steady. " + (seenCare.has(r.p) ? "Same watch-points as " + r.p + "'s earlier stretch." : (seenCare.add(r.p), "Watch for: " + T_CARE[r.p].toLowerCase() + " this area.")) +
           (() => { const t = RP.text(r.p); if (t) return " For these months: " + t; const fc = Qf.find(f => f.planet === r.p); return fc ? " For these months: keep the steps on the " + r.p + " card (" + fc.id + ")." : ""; })()) })) });
 
@@ -546,6 +548,7 @@ function buildReport(input) {
         ["Ishta minus kashta", PL.filter(p => ks[p].ishta_kashta !== null).map(p => p + " " + (ks[p].ishta_kashta > 0 ? "+" : "") + Math.round(ks[p].ishta_kashta)).join(", ")],
         ["Jaimini", "Atmakaraka " + A_.jaimini.atmakaraka + "; karakamsa " + A_.jaimini.karakamsa + "; arudha lagna " + A_.jaimini.AL + "; upapada " + A_.jaimini.UL + (A_.jaimini.chara_dasha_now ? "; chara dasha " + A_.jaimini.chara_dasha_now.sign + " to " + A_.jaimini.chara_dasha_now.end : "")],
         ["Badhaka lord", A_.badhaka],
+        K.yogas.some(y => y.level === "cancelled") ? ["Yogas formed but cancelled", K.yogas.filter(y => y.level === "cancelled").map(y => y.name + " (" + y.members.join(" + ") + ")").join("; ")] : null,
         ["Gulika", "house " + A_.gulika],
         A_.karaka_alerts.length ? ["Jaimini karaka notes", A_.karaka_alerts.join("; ")] : null,
         ["Birth panchang yogas", A_.birth_panchang_yogas.join(", ") || "none"],
