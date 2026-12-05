@@ -28,3 +28,5 @@ cat sleeping by fireplace snow; calm piano sleep music fireplace; cozy winter ca
 
 ## For the next videos
 - 3 h length, "3 Hours" in the title; add a soft purr layer as an option; keep story caption + keyword tail.
+
+- 6 Dec 01:45 IST: trimmed the first 12 s of video 1 in Studio Editor (new length 1:37:55, processing) and moved chapters 12 s earlier (12:53, 24:09, 38:16, 48:53, 1:00:49, 1:14:23, 1:25:15). Studio since publish: 37 impressions, CTR 5.4%, 5 views, AVD 0:14; suggested from 'Warm Fireplace Ambience' and 'Heavy Autumn Rain in a Cozy Cabin'.
