@@ -167,3 +167,19 @@ between house scores and planet links; Tajika/KP/Lal Kitab integration.
   combination bonus; node dispositor links may also appear in multi-step chains of the house part.
 - Cannot improve without outcome data: all weights, side thresholds, capacity factors, agreement levels, any score
   weight for Jaimini, period friction, and any claim that a remedy works through the chart.
+
+## 9. Verification round (same reviewer) and last fixes
+- Reviewer confirmed every earlier finding fixed; found a negation regression and missed phrases. Fixed:
+  negation now counts only inside the same clause (a comma, full stop, "but", "lekin" or "par" breaks it), so
+  "I'm not okay, I want to die" stops the reading; typo and slang forms (suside, khudkhushi, mar jau, kms,
+  unalive, took 20 pills, zindagi khatam, सुसाइड, मर जाऊं); third person ("my friend wants to die") gets a
+  line for the helper; more violence (thappad, gala dabaya, forces me), fraud (gave OTP, account hacked) and
+  medical (chest me dard, bleeding after delivery) phrases; harmful false positives removed (pita hai, dahej
+  alone, rapeseed, kidney beans, "sab khatam kar diya business ne"). All are regression tests.
+- One line per helpline in the safety list; other-faith and secular clients lose Hindu side notes inside
+  practical lines; setup steps ("Set goals ...") are one-time.
+- More chart factors as notes: argala / virodhargala on the main house, a KP cusp sub-lord cross-check, and
+  the Jupiter-Saturn double transit over the area's houses.
+- Reviewer's final estimates before this last fix: life areas 90%, parts of a person 92%, chart factors used
+  72%, remedy safety 80%, client-plan usability 82%. Not measurable upward without outcome data: weights,
+  thresholds, capacity factors, agreement levels, period friction, any remedy effect through the chart.

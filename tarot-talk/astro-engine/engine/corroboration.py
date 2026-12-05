@@ -19,6 +19,8 @@ Two kinds of check, kept apart:
                  UL and the 2nd from it (marriage and its continuity). Planets there are listed.
     period_pair  mahadasha and antardasha lords 6/8 or 2/12 from each other = a period with friction
                  (tradition); other distances are reported as 'no friction from placement', not as help.
+  Also notes: argala / virodhargala on the main house (BPHS 31), KP cusp sub-lord cross-check for areas
+  with a KP event, and Jupiter-Saturn double transit over the main houses now.
   AGREEMENT (labelled 'how much the chart signals agree', not confidence in an outcome):
     house score, the house lord's own condition, and the area's karakas (weighted by the area's
     karaka weights). Missing birth-time stability, or an unstable varga used by the area, lowers it.
@@ -75,7 +77,60 @@ def period_pair(ctx, chain):
             "note": f"{ad} sits {_ord(d)} from {md}: no friction from their placement"}
 
 
-def corroborate(ctx, d: dict, domain: str, rows: dict, chain: list) -> dict:
+def _argala(ctx, h):
+    """BPHS 31 / Jaimini: planets in the 2nd, 4th and 11th from a house intervene for it (argala);
+    planets in the 12th, 10th and 3rd obstruct that (virodhargala). Shown as a note."""
+    asc, so = ctx["asc"], ctx["sign_of"]
+    s = (asc + h - 1) % 12
+    at = lambda k: [p for p, x in so.items() if x == (s + k - 1) % 12]
+    arg = {2: at(2), 4: at(4), 11: at(11)}
+    vir = {12: at(12), 10: at(10), 3: at(3)}
+    live = [k for k, ps in arg.items() if ps and len(ps) > len(vir[{2: 12, 4: 10, 11: 3}[k]])]
+    if not live:
+        return None
+    names = sorted({p for k in live for p in arg[k]})
+    return {"check": "argala", "rule": "argala", "why": f"argala on house {h}: {', '.join(names)} in the "
+            f"{', '.join(_ord(k) for k in live)} from it, not outnumbered by planets in the obstructing houses: "
+            "outside events step in for this area", "source": "BPHS 31; JUS 1.1"}
+
+
+def _kp_note(ctx, d, b):
+    ev = d.get("kp")
+    if not ev or b is None:
+        return None
+    try:
+        import kp as KP
+        from chart import kp_chart
+        if "_kp" not in ctx:
+            ctx["_kp"] = kp_chart(b)
+        j = KP.judge(ctx["_kp"], ev)
+    except Exception:
+        return None
+    return {"check": "kp", "rule": "kp_sub_lord", "why": f"KP cross-check: the {_ord(j['cusp'])} cusp sub-lord {j['cusp_sub_lord']} "
+            f"reads {({'supported': 'supportive', 'supported with delays/effort': 'supportive with effort'}).get(j['verdict'], 'mixed (an astrologer should look closer)')} "
+            f"for {ev.replace('_', ' ')} (KP is a separate school: a cross-check, not scored)", "source": j["source"]}
+
+
+def _double_transit(ctx, d, b, today):
+    if b is None or today is None:
+        return None
+    try:
+        import transits as T
+        from chart import vedic_chart
+        if "_vc" not in ctx:
+            ctx["_vc"] = vedic_chart(b)
+        hs = T.double_transit(ctx["_vc"], today)
+    except Exception:
+        return None
+    prim = [int(h) for h in d["houses"]["primary"]]
+    hit = [h for h in prim if h in hs]
+    if not hit:
+        return None
+    return {"check": "transit", "rule": "double_transit", "why": f"Jupiter and Saturn both touch house {', '.join(map(str, hit))} "
+            "by transit now: a classic window for this area to move (with the running period's support)", "source": "K.N. Rao double-transit practice"}
+
+
+def corroborate(ctx, d: dict, domain: str, rows: dict, chain: list, b=None, today=None) -> dict:
     asc, so = ctx["asc"], ctx["sign_of"]
     prim = sorted(((int(h), w) for h, w in d["houses"]["primary"].items()), key=lambda x: -x[1])
     if not prim:
@@ -97,6 +152,9 @@ def corroborate(ctx, d: dict, domain: str, rows: dict, chain: list) -> dict:
 
     import jaimini_rules as JR                      # typed Jaimini rules, shown as notes (not scored)
     notes = JR.rules(ctx, domain)
+    for extra in (_argala(ctx, h0), _kp_note(ctx, d, b), _double_transit(ctx, d, b, today)):
+        if extra:
+            notes.append(extra)
 
     # agreement of three signals (not independent proof: the house score already uses some of the same planets)
     hs = ctx["H"][h0]["score"]

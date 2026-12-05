@@ -63,6 +63,8 @@ def _freq(x):
     if x.get("role") == "area":       # real-world steps are one-time unless they read as a habit
         habit = r"\b(regular|regularly|keep|routine|habit|limit|avoid|each|every|always|stay|track)\b"
         return "daily" if re.search(habit, re.split(r"[;(]", x.get("text", "").lower())[0]) else "once"
+    if re.match(r"(set|write|make a|choose|list|draw up|plan) ", x.get("text", "").lower()):
+        return "once"                                   # a one-time setup step, then reviewed on day 30
     return "daily"
 
 
@@ -124,6 +126,15 @@ def arbitrate(lp: dict, profile: dict | None = None) -> dict:
                 return why
         return None
 
+    def strip_tradition(x):
+        """secular or other-faith client: a practical line keeps its main clause and loses a Hindu side note"""
+        if (pf["preference"] == "secular" or pf["faith"] != "hindu") and x.get("kind", "practical") == "practical":
+            parts = re.split(r"\s*;\s*", x["text"])
+            keep = [parts[0]] + [q for q in parts[1:] if not re.search(RITUAL, q.lower()) and not re.search(r"\bon (mon|tues|wednes|thurs|fri|satur|sun)days?\b|samidh|\bgiving\b", q.lower())]
+            if len(keep) < len(parts):
+                return dict(x, text="; ".join(keep))
+        return x
+
     def cheap(x):
         if x.get("role") == "area" and x.get("cost", 0) > max_cost:
             t = x["text"].lower()
@@ -153,7 +164,7 @@ def arbitrate(lp: dict, profile: dict | None = None) -> dict:
                 kept.append(dict(x, id="own_tradition", text="A short daily prayer or quiet reflection from your own tradition",
                                  how="10 minutes", tier="P", kind="devotional", freq="daily", minutes=10))
             continue
-        kept.append(dict(cheap(x), freq=_freq(x), minutes=minutes(x)))
+        kept.append(dict(cheap(strip_tradition(x)), freq=_freq(x), minutes=minutes(x)))
 
     # backfill: if the start list is thin (after the filters), add the best practical lines each problem
     # already chose (live by), so a secular or restricted plan is not left near-empty
@@ -186,7 +197,7 @@ def arbitrate(lp: dict, profile: dict | None = None) -> dict:
             if why:
                 dropped.append({"text": x["text"], "why": why})
             else:
-                out.append(cheap(x))
+                out.append(cheap(strip_tradition(x)))
         return out
     areas = [dict(ap, do_first=filt(ap["do_first"]), live_by=filt(ap["live_by"]), practice=filt(ap["practice"]),
                   optional=filt(ap["optional"])) for ap in lp["areas"]]
