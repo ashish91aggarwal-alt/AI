@@ -60,6 +60,9 @@ Full template and theme rules: `tarot-talk/kundli-report/TEMPLATE.md` in the rep
 
 ## 0. Where the report comes from (rule)
 
+- With date, time and place, every chart chapter reads the **deep model** (`astro-engine/engine/report_pack.py`): six-fold strength with each planet's role for the lagna, classical yogas weighed by their weakest planet, house lords (BPHS 24), work direction (Phaladeepika 5), the 7th-house chapter, the Tajika year chart and Yogini dasha, transits with vedha and Ashtakavarga points, a birth-time check, good days to begin remedies, and a "For your astrologer" appendix. The web page (no Python) shows the simple view and says so.
+- `rules/factors.py` records, for every built factor, whether it reaches the report or is kept out on purpose (with the reason); a test fails if any has no decision.
+
 - This skill holds **no copy** of the engine, the remedies or any report text. Only this file and `scripts/kundli.sh`.
 - Every run, `scripts/kundli.sh` takes the live AI repo (the session's copy, or a fresh clone of github.com/ashish91aggarwal-alt/AI), builds the engine from `src/` and the **remedy rulebook** (`tarot-talk/astro-engine/rules/remedy_rulebook.json`, rebuilt from its Python sources each time), runs `test_model.js` and `content_gate.js`, and only then makes the report.
 - If the repo cannot be reached, or a gate fails, there is **no report**. Say so; never write a report by hand or from an old file.
