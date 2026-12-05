@@ -196,7 +196,7 @@ def _phases(b, today):
         out[area] = {"name": d["name"], "now": f(now), "next": f(nxt), "next_good": f(good)}
     return out
 
-def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str | None = None) -> dict:
+def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str | None = None, live=None) -> dict:
     on = today.date().isoformat()
     r = analyse(b, on)
     v = r["chart"]
@@ -353,7 +353,7 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
     start = {}
     for p in PL:
         try:
-            rt = remedy_timing(b, p, today, 30, b.lat, b.lon, b.tz_hours)
+            rt = remedy_timing(b, p, today, 60, *((live or (b.lat, b.lon, b.tz_hours))[:3]))
             start[p] = {k: rt.get(k) for k in ("date", "vara", "time", "why")}
         except Exception:
             pass
@@ -433,11 +433,15 @@ def main(argv=None):
     ap.add_argument("--date", required=True); ap.add_argument("--time", required=True)
     ap.add_argument("--lat", type=float, required=True); ap.add_argument("--lon", type=float, required=True)
     ap.add_argument("--tz", type=float, default=5.5); ap.add_argument("--today"); ap.add_argument("--relation"); ap.add_argument("--gender")
+    ap.add_argument("--live", default=None, help="lat,lon,tz,name of where the person lives now (start-day times)")
     a = ap.parse_args(argv)
     y, m, d = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
     b = BirthData(y, m, d, hh, mm, a.tz, a.lat, a.lon)
     today = (datetime.fromisoformat(a.today) if a.today else datetime.now()).replace(hour=12)
-    print(json.dumps(pack(b, today, a.relation, a.gender), ensure_ascii=False, default=str))
+    live = None
+    if a.live:
+        la, lo, tzl = a.live.split(",")[:3]; live = (float(la), float(lo), float(tzl))
+    print(json.dumps(pack(b, today, a.relation, a.gender, live), ensure_ascii=False, default=str))
 
 
 if __name__ == "__main__":

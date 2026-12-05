@@ -1501,7 +1501,7 @@ function buildClientReport(input) {
   const letterLine = (G, c) => { const a0 = G.areas[0], w = (WARM.find(x => G.areas.some(a => x[0].test(a.key))) || [])[1];
     if (!G.j) return "**" + c.h + ":** " + short(a0);
     const l = G.j.lines;
-    return "**" + c.h + ":** " + (w ? w + " " : "") + (l.length ? "Your chart shows: " + l.slice(0, 2).map(x => "**" + (x.label || LENS[x.lens]).toLowerCase() + "**, " + (x.short || x.fact)).join("; ") + "." : "No strong fault line shows here.") +
+    return "**" + c.h + ":** " + (w ? w + " " : "") + (l.length ? "Your chart shows: " + l.slice(0, 1).map(x => "**" + (x.label || LENS[x.lens]).toLowerCase() + "**, " + (x.short || x.fact)).join("; ") + "." : "No strong fault line shows here.") +
       (c.side ? " On your side: " + (/^(Your|A |The )/.test(c.side) ? c.side.charAt(0).toLowerCase() + c.side.slice(1) : c.side) + "." : ""); };
   const week = [];
   for (const r of weekRem) { if (week.length >= 3) break; if (!week.some(x => x.planet === r.planet)) week.push(r); }
@@ -1546,10 +1546,7 @@ function buildClientReport(input) {
     (LK_REL[p] && !secular ? " Lal Kitab ties " + p + " to " + LK_REL[p] + "; keep those bonds warm." : ""); });
   if (!secular && K.lal_kitab_rin && K.lal_kitab_rin.length) home.push("**Family debt (Lal Kitab rin):** " + K.lal_kitab_rin.map(r => r.rin + ", shown by " + r.planets.join(" and ") + ". Remedy: " + r.remedy.replace(/\s*\(Lal Kitab practice\)/, "")).join("; ") + ". This is folk tradition, done once, small and shared.");
   if (!secular && K.trees) home.push("**Tree remedy:** your birth-star tree is " + K.trees.birth_star_tree + (homeP.length ? "; the trees for the planets above are " + homeP.map(p => p + ": " + String(K.trees.planet_trees[p] || "").split(" (")[0]).filter(x => !/: $/.test(x)).join(", ") : "") + ". Plant or adopt one and water it regularly.");
-  const starts = (K.remedy_start ? fp.slice(0, 3).filter(p => K.remedy_start[p] && K.remedy_start[p].date).map(p => p + " remedies: " + K.remedy_start[p].vara + " " + fmtD(K.remedy_start[p].date).replace(/^(\w+) /, K.remedy_start[p].date.slice(8, 10).replace(/^0/, "") + " $1 ") + ", " + K.remedy_start[p].time) : []);
-  if (home.length || starts.length) sec("home", "Home, Vastu and family remedies", "घर, वास्तु और परिवार", [
-    home.length ? { t: "list", items: home } : null,
-    starts.length ? { t: "p", x: "**Good days to begin** (the planet's own weekday and hour, waxing Moon, a good star for you): " + starts.join("; ") + ". Starting on another day is fine; doing it steadily matters more." } : null]);
+  if (home.length) sec("home", "Home, Vastu and family remedies", "घर, वास्तु और परिवार", [{ t: "list", items: home }]);   // remedy start days moved to "Good days to act"
 
   // 4. planets in two lines (max three) + the support planet
   const pf = (Q.faults || []).slice(0, 3);
@@ -1570,6 +1567,19 @@ function buildClientReport(input) {
       { t: "list", items: useful.map(i => "**" + i.cn + ":** " + (i.light.length ? "lighter months in " + yr + ": " + i.light.join(", ") : "no month stands out as lighter") + (i.slow.length ? "; slower months " + i.slow.join(", ") + " (keep plans simple then)" : "") + ".") },
       { t: "note", kind: "info", x: "These months come from the planets' movement over your Moon sign, so everyone with your Moon sign shares them. Use them for pacing only, not for money or health decisions." }]);
   }
+
+  // 6b. good days to act: elective timing for the step each worry asks for (Muhurta tradition), never for health, marriage, children or the mind
+  const dayStr = d => { const x = new Date(d.date + "T12:00:00Z"); return d.vara.slice(0, 3) + " " + x.getUTCDate() + " " + MONTHS_FULL[x.getUTCMonth()].slice(0, 3) + (d.window ? ", " + d.window.replace(/\s*\(?(Labh|Amrit|Shubh|Char|Mars hour)\)?$/, "").trim() : ""); };
+  const tasks = [], seenT = new Set();
+  for (const a of Q.areas) { const t = a.task_days; if (t && t.dates.length && !seenT.has(t.task)) { seenT.add(t.task); tasks.push(t); } }
+  const taskDates = new Set(tasks.flatMap(t => t.dates.map(d => d.date)));
+  const WDAY = { Sun: "Sunday", Moon: "Monday", Mars: "Tuesday", Mercury: "Wednesday", Jupiter: "Thursday", Venus: "Friday", Saturn: "Saturday", Rahu: "Saturday", Ketu: "Tuesday" };
+  const noDay = K.remedy_start ? fp.slice(0, 3).filter(p => K.remedy_start[p] && !K.remedy_start[p].date) : [];
+  for (const p of noDay) hidden.push(["good days", p + " remedies", "no " + WDAY[p] + " in the next 60 days passed every check (waxing Moon, good star for the person, no Rikta tithi, bad yoga, Bhadra or eclipse); the client copy says any " + WDAY[p] + " at sunrise"]);
+  const startRow = K.remedy_start ? fp.slice(0, 3).filter(p => K.remedy_start[p] && K.remedy_start[p].date && !taskDates.has(K.remedy_start[p].date)).map(p => p + ": " + dayStr({ date: K.remedy_start[p].date, vara: K.remedy_start[p].vara, window: (K.remedy_start[p].time || "").replace(/\s*\(.*\)$/, "") })) : [];
+  if (tasks.length || startRow.length || noDay.length) sec("days", "Good days to act", "शुभ दिन", [
+    { t: "list", items: (startRow.length || noDay.length ? ["**Good days to begin your remedies** (each planet's own day and hour): " + startRow.concat(noDay.map(p => p + ": any " + WDAY[p] + " at sunrise")).join("; ") + "."] : []).concat(tasks.map(t => "**" + t.label + ":** " + t.dates.map(dayStr).join("; ") + ". Why: " + t.rule + "." + (t.avoid ? " " + t.avoid : ""))) },
+    { t: "note", kind: "info", x: "Good days help the start; they do not decide the result. Your steady effort does." + (Q.live_place ? " Times for " + Q.live_place + "." : "") }]);
 
   // 7. care box (gentle, after the answers)
   if (mindAsked) sec("care", "Looking after yourself", "अपना ध्यान", [{ t: "p", x: "Stress shows up in the body and the mind, and it is common. Talking to someone you trust helps. If it ever feels too heavy, you do not have to carry it alone: Tele-MANAS **14416** is free and open day and night." }]);
@@ -1593,9 +1603,11 @@ function buildClientReport(input) {
     { t: "list", items: groups.map((G, i) => letterLine(G, cards[i]) + " [" + CTONE[cards[i].tone] + "]") },
     { t: "p", x: "**Left out of the client copy (relevance filter):**" },
     hidden.length ? { t: "table", head: ["Where", "Item", "Why hidden"], rows: hidden } : { t: "p", x: "Nothing was hidden." },
+    Q.areas.some(a => a.task_days_error) ? { t: "p", x: "**Good days to act could not be worked out for:** " + Q.areas.filter(a => a.task_days_error).map(a => a.title + " (" + a.task_days_error + ")").join("; ") } : null,
+    tasks.length ? { t: "p", x: "**Good days to act (in the client copy, next 90 days" + (tasks[0].place ? ", times for " + tasks[0].place : "") + "):** " + tasks.map(t => t.label + ": " + t.dates.map(d => d.date + " " + (d.window || "") + " [" + d.why + "]").join("; ")).join(" | ") } : null,
     { t: "p", x: "**Timeline model by area (not shown to the client; timing is a traditional reading only):**" },
     { t: "kv", rows: tl },
-    { t: "p", x: "**Likely WhatsApp questions:** when will it ease (see the timeline rows); is my birth time right (see Birth details); which 3 things daily (see Your plan); what about " + words.join(", ") + " specifically." }] }].concat(R.sections);
+    { t: "p", x: "**Likely WhatsApp questions:** when will it ease (see the timeline rows); is my birth time right (see Birth details); which 3 things daily (see Your plan); what about " + words.join(", ") + " specifically." }].filter(Boolean) }].concat(R.sections);
   sk.chapters = Object.assign({ s0: ["For Sakshi", "साक्षी के लिए"] }, R.chapters);
   return { client, sakshi: sk, hidden };
 }

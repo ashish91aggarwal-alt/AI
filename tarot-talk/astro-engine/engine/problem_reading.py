@@ -341,8 +341,19 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
     import jyotish_diagnosis as JD                 # the chart's own answer per worry: build / leak / obstruct / burn + remedies
     for a in areas:
         a["jyotish"] = JD.diagnose(ctx["r"], a["key"], gender)
+    from muhurta import task_days                  # good days to act on the step a worry asks for (elective, not a forecast)
+    live = (profile or {}).get("live")
+    for a in areas:
+        try:
+            td = task_days(b, a["key"], today, live=live)
+        except Exception as e:                     # never silent: Sakshi's copy shows the error
+            a["task_days_error"] = f"{type(e).__name__}: {e}"
+            td = None
+        if td and td["dates"]:
+            a["task_days"] = td
     chart_faults = {p: [[t, f] for t, f in FF.detect(p, ctx)] for p in ctx["P"]}
     return {"safety_first": bool(gate["lines"]), "mode": gate["mode"], "faults": faults, "chart_faults": chart_faults,
+            "live_place": ((profile or {}).get("live") or (None,) * 4)[3],
             "period": f"Your period now: {md0} major period, {ad0} sub-period.", "areas": areas, "must": must, "start_with": start, "life_plan": life, "research": research,
             "note": "A traditional reading to guide reflection and steady effort, not a forecast."}
 
@@ -380,6 +391,7 @@ def main(argv=None):
     ap.add_argument("--flags", default="", help="comma list: pregnant, breastfeeding, minor, medical, eating")
     ap.add_argument("--relation", default=None, help="single, committed or married (spouse steps only for married)")
     ap.add_argument("--debt", default=None, help="yes or no (debt steps only when yes or a debt question)")
+    ap.add_argument("--live", default=None, help="lat,lon,tz,name of where the person lives now (times for good days); default birth place")
     a = ap.parse_args(argv)
     y, m, d = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
     b = BirthData(y, m, d, hh, mm, a.tz, a.lat, a.lon)
@@ -391,6 +403,9 @@ def main(argv=None):
     text = a.problems + " " + a.notes
     profile = {"minutes_per_day": a.minutes, "budget": a.budget, "preference": a.preference, "faith": a.faith, "relation": a.relation, "debt": a.debt,
                **{f.strip(): True for f in a.flags.split(",") if f.strip()}}
+    if a.live:
+        la, lo, tzl, nm = (a.live.split(",", 3) + [""])[:4]
+        profile["live"] = (float(la), float(lo), float(tzl), nm.strip() or None)
     if SG.scan(text)["mode"] == "stop":
         keys = keys or ["mental_health"]
     if not keys:

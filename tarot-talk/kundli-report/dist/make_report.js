@@ -12,7 +12,7 @@ const K = require("./kundli_engine.js");
 const a = {}; const argv = process.argv.slice(2);
 for (let i = 0; i < argv.length; i++) if (argv[i].startsWith("--")) { const k = argv[i].slice(2); a[k] = argv[i + 1] && !argv[i + 1].startsWith("--") ? argv[++i] : true; }
 if (a.help || (!a.name && !a.date)) {
-  console.log("Usage: node make_report.js [--name N] [--date YYYY-MM-DD] [--time HH:MM] [--place City | --lat N --lon N --tz Area/City|hours]\n" +
+  console.log("Usage: node make_report.js [--name N] [--date YYYY-MM-DD] [--time HH:MM] [--place City | --lat N --lon N --tz Area/City|hours] [--live-place City | --live-lat --live-lon --live-tz]\n" +
     "  [--scope complete|month|year|transition|overall|life|periods|general]\n  [--relation single|committed|married] [--work student|job|business|homemaker|notworking] [--kids yes|no|planning] [--debt yes|no] [--focus love|work|money|health|family|growth] [--year YYYY] [--month 1-12] [--today YYYY-MM-DD] [--past (include periods already over)]\n  [--problems \"money, health, marriage\"] [--gender male|female] [--notes \"client's own words\"]\n  [--minutes 20] [--budget free|small|any] [--preference both|secular|devotional] [--faith hindu|other] [--flags pregnant,medical,minor,breastfeeding,eating]\n  [--copy both|client|sakshi] [--page phone|a4] [--format pdf|html|text|json] [--out file]\nScopes: " + Object.keys(K.SCOPES).join(", ")); process.exit(a.help ? 0 : 1);
 }
 let place = null;
@@ -23,6 +23,16 @@ else if (a.place && a.place !== true) {
   place = { name: hits[0].name + ", " + hits[0].country, lat: hits[0].lat, lon: hits[0].lon, tz: hits[0].tz };
   if (hits.length > 1 && hits[1].name.toLowerCase() === hits[0].name.toLowerCase()) console.error("Note: more than one place is called " + hits[0].name + ". Used the largest (" + hits[0].country + ").");
 }
+  // where the person lives now: good-day times are local to it (--live-place City, or --live-lat --live-lon --live-tz); default the birth place
+  let live = place;
+  if (a["live-lat"] && a["live-lon"]) live = { name: a["live-place"] && a["live-place"] !== true ? a["live-place"] : "where you live", lat: +a["live-lat"], lon: +a["live-lon"], tz: a["live-tz"] ? (isNaN(+a["live-tz"]) ? a["live-tz"] : +a["live-tz"]) : "Asia/Kolkata" };
+  else if (a["live-place"] && a["live-place"] !== true) {
+    const cities = JSON.parse(fs.readFileSync(path.join(__dirname, "cities.json"), "utf8")), hits = K.findCity(cities, a["live-place"]);
+    if (!hits.length) { console.error('Place "' + a["live-place"] + '" not found in the city list. Pass --live-lat --live-lon --live-tz instead.'); process.exit(2); }
+    live = { name: hits[0].name + ", " + hits[0].country, lat: hits[0].lat, lon: hits[0].lon, tz: hits[0].tz };
+  }
+  const ltz = !live ? null : typeof live.tz === "number" ? live.tz : K._t.tzOffsetMin(live.tz, Date.now()) / 60;
+const liveArg = live ? [live.lat, live.lon, ltz, String(live.name || "").replace(/,.*$/, "")].join(",") : null;
 const profile = { relation: a.relation, work: a.work, kids: a.kids, debt: a.debt, focus: a.focus, preference: a.preference };
 // --problems "money, health": per-problem readings from the Python life-area model (needs date, time and place)
 let problems = null;
@@ -34,6 +44,7 @@ if (a.problems && a.problems !== true) {
     const tz = typeof place.tz === "number" ? place.tz : K._t.tzOffsetMin(place.tz, Date.parse(a.date + "T" + a.time + ":00Z")) / 60;
     const args = [eng, "--date", a.date, "--time", a.time, "--lat", String(place.lat), "--lon", String(place.lon), "--tz", String(tz), "--problems", a.problems, "--json"];
     if (a.gender && a.gender !== true) args.push("--gender", a.gender);
+    args.push("--live", liveArg);
     for (const k of ["notes", "minutes", "budget", "preference", "faith", "flags", "relation", "debt"]) if (a[k] && a[k] !== true) args.push("--" + k, String(a[k]));
     if (a.today && a.today !== true) args.push("--today", a.today);
     try { problems = JSON.parse(require("child_process").execFileSync("python3", args, { encoding: "utf8" })); }
@@ -56,6 +67,7 @@ let pack = null;
 if (a.date && a.time && place && a.date !== true && a.time !== true) {
   const tz = typeof place.tz === "number" ? place.tz : K._t.tzOffsetMin(place.tz, Date.parse(a.date + "T" + a.time + ":00Z")) / 60;
   const args = [path.join(ENGINE_DIR, "engine", "report_pack.py"), "--date", a.date, "--time", a.time, "--lat", String(place.lat), "--lon", String(place.lon), "--tz", String(tz)];
+  if (liveArg) args.push("--live", liveArg);
   if (a.relation && a.relation !== true) args.push("--relation", a.relation);
   if (a.gender && a.gender !== true) args.push("--gender", a.gender);
   if (a.today && a.today !== true) args.push("--today", a.today);
