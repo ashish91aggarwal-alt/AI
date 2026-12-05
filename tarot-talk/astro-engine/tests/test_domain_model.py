@@ -342,3 +342,46 @@ def test_lal_kitab_and_fallback():
     assert not re.search(r"gem|puja for|dosha removal", s2)
     q = AR.arbitrate(lp, {"preference": "secular"})
     assert not any("Lal Kitab" in x for st in q["fallback"]["stages"] for x in st["do"])
+
+
+def test_persona_and_fault_funnel():
+    """Dec 2026: planet persona JSON; fault cards; no remedy printed twice in a reading"""
+    import json as _j
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools"))
+    import planet_persona as PP
+    import problem_reading as PR
+    from scorecard import charts
+    data = _j.load(open(os.path.join(os.path.dirname(__file__), "..", "rules", "planet_persona.json"), encoding="utf-8"))
+    assert not PP.check()                                              # no two faults of a planet share a remedy
+    for p in ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]:
+        d = data[p]
+        for k in ("role", "metaphor", "images", "drive", "gift", "shadow", "in_charge_of", "worship", "faults"):
+            assert d[k], (p, k)
+        assert len(d["faults"]) >= 5
+        for ft, f in d["faults"].items():
+            assert len(set(f["remedies"])) == 3 and f["means"] and f["effects"] and f["your_part"], (p, ft)
+    norm = lambda t: re.sub(r"\W+", " ", t.lower()).strip()
+    keys = ["money_income", "debt_loans", "career_job", "marital_harmony", "health_physical", "family_harmony"]
+    for b in charts(20, seed=7):
+        r = PR.reading(b, keys[:4], datetime(2026, 12, 5, 12))
+        assert r["faults"], "every reading explains at least one chart fault"
+        texts = [x["text"] for f in r["faults"] for x in f["remedies"]] + [f["worship"] for f in r["faults"]]
+        texts += [t for a in r["areas"] for t in a["do_first"]]
+        texts += r["start_with"]["once"] + r["start_with"]["daily"] + r["start_with"]["weekly"]
+        n = [norm(t) for t in texts]
+        assert len(n) == len(set(n)), [t for t in set(n) if n.count(t) > 1]
+        for f in r["faults"]:
+            assert f["facts"] and f["means"] and f["remedies"] and f["in_charge_of"]
+
+
+def test_persona_remedies_not_alike():
+    """no two persona remedies (any planet, any fault) overlap by more than half their words
+    (the shared frame of a doctor's check-up does not count: the body parts differ by planet)"""
+    import planet_persona as PP
+    stop = set("a an the and or of to in for your you on with as at by be is it one each no not any from check ups doctor advises health".split())
+    W = lambda t: {w for w in re.findall(r"[a-z]+", t.lower()) if w not in stop}
+    items = [(p, ft, t) for p, d in PP.PERSONA.items() for ft, f in d["faults"].items() for t in f["remedies"].values()]
+    for i, a in enumerate(items):
+        for b in items[i + 1:]:
+            A, B = W(a[2]), W(b[2])
+            assert len(A & B) / max(1, len(A | B)) < 0.5, (a, b)
