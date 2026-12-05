@@ -321,7 +321,7 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
     chart_faults = {p: [[t, f] for t, f in FF.detect(p, ctx)] for p in ctx["P"]}
     return {"safety_first": bool(gate["lines"]), "mode": gate["mode"], "faults": faults, "chart_faults": chart_faults,
             "period": f"Your period now: {md0} major period, {ad0} sub-period.", "areas": areas, "must": must, "start_with": start, "life_plan": life, "research": research,
-            "note": "Read from classical rules with expert weights. A guide for reflection and steady effort, not a forecast."}
+            "note": "A traditional reading to guide reflection and steady effort, not a forecast."}
 
 
 def main(argv=None):
