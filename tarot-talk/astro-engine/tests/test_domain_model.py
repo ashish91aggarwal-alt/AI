@@ -316,3 +316,29 @@ def test_second_review_safety_phrases():
     q = AR.arbitrate(lp, {"faith": "muslim"})
     txt = " ".join(x["text"] for ap in q["areas"] for x in ap["do_first"] + ap["live_by"] + ap["practice"]).lower()
     assert "sundays" not in txt and "jaggery for giving" not in txt
+
+
+def test_lal_kitab_and_fallback():
+    import lal_kitab as LKB
+    import life_plan as LP
+    import arbiter as AR
+    assert LKB.coverage()["pct"] >= 99
+    banned = r"river|canal|gutter|snake|monkey|deer|cow urine|cremation|private part|nose|widow|untouchable|marry|lead nail|pyre"
+    for p, hs in LKB.LK.items():
+        for h, items in hs.items():
+            for t in items:
+                assert not re.search(banned, t.lower()), (p, h, t)
+    b = BirthData(1991, 11, 4, 6, 35, 5.5, 28.79, 76.13)
+    t = datetime(2026, 12, 5, 12)
+    lp = LP.life_plan(b, ["debt_loans", "marital_harmony"], t)
+    for ap in lp["areas"]:
+        for x in ap["lal_kitab"]:
+            assert x["tier"] == "D" and x["action"].startswith("calm") and x["role"] == "pressure"
+    p = AR.arbitrate(lp, {})
+    fb = p["fallback"]
+    assert len(fb["stages"]) == 4 and fb["never"]
+    s2 = " ".join(fb["stages"][2]["do"]).lower()
+    assert "counsell" in s2                                   # professional help comes before more ritual
+    assert not re.search(r"gem|puja for|dosha removal", s2)
+    q = AR.arbitrate(lp, {"preference": "secular"})
+    assert not any("Lal Kitab" in x for st in q["fallback"]["stages"] for x in st["do"])

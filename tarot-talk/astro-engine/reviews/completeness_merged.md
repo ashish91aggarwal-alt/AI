@@ -183,3 +183,18 @@ between house scores and planet links; Tajika/KP/Lal Kitab integration.
 - Reviewer's final estimates before this last fix: life areas 90%, parts of a person 92%, chart factors used
   72%, remedy safety 80%, client-plan usability 82%. Not measurable upward without outcome data: weights,
   thresholds, capacity factors, agreement levels, period friction, any remedy effect through the chart.
+
+## 10. Lal Kitab and fallback plan (owner request, Dec 2026)
+- Lal Kitab: the book (1939-52) is still under copyright in India (author d. 1982), so no copy is downloaded.
+  The best free source with a full planet-in-house remedy set is AstroSage's Lal Kitab e-book pages. Their 108
+  cells were read and rewritten in our own words in `rules/lal_kitab.py` (107/108 cells have a safe item;
+  the empty one falls back to Lal Kitab general rules). Left out by rule: intimate or spouse/child orders,
+  marriage-age orders, anything thrown into water, milk to snakes, monkeys, deer, cow urine, heated gold in milk,
+  medicines, lead, cremation-ground rites, and discriminatory lines. Offered as tier D, optional, only for a
+  planet being calmed in the client's problem area, by its house. Registry: lk_house_effects -> partial.
+- Fallback plan (`arbiter.fallback`): rate each problem 0-10 on day 1 and day 30. Improved by 2+: keep going.
+  Done on fewer than 2 days in 3: shrink to the top 2 steps, tie them to fixed times, 30 more days. Done and no
+  change: plan 2 adds the professional step for each problem group, swaps in the next-best unused steps and one
+  alternative practice. Day 60 still no change: plan 3 is a full review with Sakshi (birth time, reading,
+  ratings), a second professional opinion, more next steps, optional free/low-cost Lal Kitab items. Never
+  escalates to costly pujas, gems or 'dosha removal'; anything worse = stop and get help.

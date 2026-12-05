@@ -21,11 +21,13 @@ min(1, |planet contribution| / 0.6), x1.2 if the planet runs in the dasha.
 from __future__ import annotations
 
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "rules"))
 import remedy_catalog as C                                                   # noqa: E402
+import lal_kitab as LKB                                                      # noqa: E402
 from domain_model import DOMAINS, domain_reading, action_for, _context, _chain   # noqa: E402
 
 EV = C.EVIDENCE
@@ -138,9 +140,21 @@ def area_plan(b, area, today, gender=None, ctx=None):
         if x["kind"] == "teacher":
             x = dict(x, text=x["text"] + " (traditionally learned from a teacher)")
         optional.append(x)
+    # Lal Kitab house remedies: only for a planet this area is calming, for the house it sits in
+    lal_kitab = []
+    for p, role in focus:
+        act = action_for(p, rows, ctx)[0]
+        if role != "pressure" or not act.startswith("calm"):
+            continue
+        h = rows[p]["house"]
+        for i, t in enumerate(LKB.remedies(p, h)[:2]):
+            cost = 2 if "gold" in t.lower() else 1 if re.search(r"silver|give|copper|ghee|almond", t.lower()) else 0
+            lal_kitab.append(dict(id=f"lk_{p}_{h}_{i}", text=t, how="", dim="giving" if t.lower().startswith("give") else "conduct",
+                                  tier="D", evidence=["lal_kitab"], cost=cost, planet=p, role=role, action=act, kind="tradition",
+                                  direction="calm", lk_house=h, rel=0.0))
     eligible = sorted([c for c in cands if c["kind"] == "practical"], key=key)
     return {"area": area, "title": DOMAINS[area]["en"], "score": r["score"], "must": _must(area), "eligible": eligible,
-            "do_first": do_first[:3], "live_by": live_by, "practice": practice, "optional": optional,
+            "do_first": do_first[:3], "live_by": live_by, "practice": practice, "optional": optional, "lal_kitab": lal_kitab[:3],
             "planets": [{"planet": p, "role": role, "action": action_for(p, rows, ctx)[0]} for p, role in focus],
             "avoid": r["plan"]["avoid"]}
 

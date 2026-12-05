@@ -31,7 +31,7 @@ CONTRA = [  # (pattern, blocked when profile has any of, reason)
      {"pregnant", "breastfeeding", "minor", "medical", "eating"},
      "fasting is not advised with pregnancy, breastfeeding, age under 18, a medical condition or an eating problem"),
     (r"copper (vessel|water)|\bherbs?\b|ayurved|\btulsi|kadha|raw garlic|\bdetox|\bcleanse|\bneem\b|ashwagandha|giloy|triphala|"
-     r"turmeric milk|haldi doodh", {"medical", "pregnant", "breastfeeding", "eating", "minor"},
+     r"turmeric milk|haldi doodh|\bhoney\b", {"medical", "pregnant", "breastfeeding", "eating", "minor"},
      "special food or drink rules need your doctor's OK with a medical condition, pregnancy, breastfeeding, age under 18 or an eating problem"),
     (r"\blamp|\bdiya|\bfire|\bhavan|\bhoma|\bincense|\bdhoop", {"minor"}, "fire rituals only with an adult present"),
     (r"cold (bath|shower|water)|ice bath|breath[- ]?hold|kumbhaka|bhastrika|kapalbhati", {"pregnant", "medical"},
@@ -200,7 +200,7 @@ def arbitrate(lp: dict, profile: dict | None = None) -> dict:
                 out.append(cheap(strip_tradition(x)))
         return out
     areas = [dict(ap, do_first=filt(ap["do_first"]), live_by=filt(ap["live_by"]), practice=filt(ap["practice"]),
-                  optional=filt(ap["optional"])) for ap in lp["areas"]]
+                  optional=filt(ap["optional"]), lal_kitab=filt(ap.get("lal_kitab", []))) for ap in lp["areas"]]
     by_dim = []
     for d in lp["by_dimension"]:
         items = filt(d["items"])
@@ -220,4 +220,62 @@ def arbitrate(lp: dict, profile: dict | None = None) -> dict:
         "later": later, "dropped": dropped, "conflicts": sorted(conflict),
         "review_day": REVIEW_DAYS, "evidence_used": lp["evidence_used"], "stop_rules": STOP_RULES, "profile_used": {k: pf[k] for k in DEFAULT} | {"flags": sorted(flags)},
     }
+    plan["fallback"] = fallback(plan, areas, pf)
     return plan
+
+
+PRO = {  # professional escalation per group of problems (stage 2), standard practice in India
+    "money": "Book a session with a debt counsellor (many banks run free Financial Literacy and Credit Counselling Centres) and bring your debt list",
+    "work": "Ask a mentor or career counsellor to review your plan; get one skill certified",
+    "relations": "Try counselling (individual or couple); many hospitals and NGOs offer low-cost sessions",
+    "health": "See a doctor again and say plainly that the problem has not improved; ask about the next step or a specialist",
+    "home": "Get the papers checked by a lawyer or a registered property consultant; free legal aid: NALSA 15100",
+    "mind_learning": "Talk to a teacher, counsellor or mentor about what is blocking you",
+}
+NEVER = ["Never move to costly pujas, gemstones or paying someone to 'remove a dosha' because steps did not work yet.",
+         "If anything gets worse (health, money, safety), stop the new steps and get professional help first."]
+
+
+def fallback(plan, areas, pf):
+    """what to do if the problems have not improved by day 30, then day 60 (owner request, Dec 2026).
+    Order: first check the plan was actually done; then add professional help; then swap in the next-best
+    steps not used yet; tradition comes last and only if the client wants it. Never escalate cost or ritual."""
+    import life_plan as _LP
+    used = {x["text"] for x in plan["once"] + plan["daily"] + plan["weekly"]}
+    nxt, seen = [], set(used)
+    for ap in areas:
+        for x in ap["do_first"][1:] + ap["live_by"]:
+            if x["text"] not in seen and len(nxt) < 4:
+                seen.add(x["text"]); nxt.append(x["text"])
+    for x in plan["later"]:
+        if x["text"] not in seen and len(nxt) < 5:
+            seen.add(x["text"]); nxt.append(x["text"])
+    groups = list(dict.fromkeys(_LP._group(ap["area"]) for ap in areas))
+    pros = [PRO[g] for g in groups if g in PRO]
+    alt_practice = []
+    if pf["preference"] != "secular":
+        for ap in areas:
+            for x in ap["practice"][1:] + ap["optional"]:
+                if x["text"] not in seen and len(alt_practice) < 2:
+                    seen.add(x["text"]); alt_practice.append(x["text"])
+    lk = [] if pf["preference"] == "secular" or pf["faith"] != "hindu" else \
+        list(dict.fromkeys(f"{x['planet']} in house {x['lk_house']}: {x['text']}" for ap in areas for x in ap.get("lal_kitab", [])))[:3]
+    return {
+        "how_to_judge": "On day 1 and day 30, rate each problem from 0 (worst) to 10 (best) and tick how many days you did the daily steps.",
+        "stages": [
+            {"when": "Day 30, if a problem improved by 2 points or more", "do": ["Keep the same plan for another 30 days; add one step from 'Add later'."]},
+            {"when": "Day 30, if you did the steps on fewer than 2 days in 3", "do": [
+                "Do not change the plan yet: a plan not done cannot be judged.",
+                "Keep only the top 2 steps, tie each to a fixed time (if-then plan), and try 30 more days."]},
+            {"when": "Day 30, if you did the steps and nothing improved (fallback plan 2, days 31-60)", "do":
+                pros + [f"Replace one daily step with: {t}" for t in nxt[:3]]
+                + [f"Swap in this tradition step instead of the current one: {t}" for t in alt_practice[:1]]},
+            {"when": "Day 60, still no change (fallback plan 3, days 61-90)", "do":
+                ["Book a full review with Sakshi: re-check the birth time and the reading, and share your day-1 and day-60 ratings.",
+                 "Get a second professional opinion on the main problem (doctor, lawyer, counsellor or financial adviser)."]
+                + [f"Next step to add: {t}" for t in nxt[3:5]]
+                + ([f"Lal Kitab, optional and free or low cost: {t}" for t in lk] if lk else [])
+                + [f"Optional practice: {t}" for t in alt_practice[1:2]]},
+        ],
+        "never": NEVER,
+    }
