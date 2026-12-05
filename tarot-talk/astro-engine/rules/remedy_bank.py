@@ -56,6 +56,22 @@ for u in C["universal"]:
     add("Universal (whole life)", u["text"], source="remedy_catalog", tier=",".join(u.get("evidence", [])), cost="free", client="Sakshi copy")
 for k, t in C["mandatory"].items():
     add("Safety line (always shown)", t, area=k, source="remedy_catalog", cost="free")
+# remedy ontology: the vocabulary the engine uses to recognise and weigh remedies (items, recipients, trees, symbols, mantras, gems)
+import remedy_ontology as O  # noqa: E402
+top = lambda w: max(w, key=w.get) if isinstance(w, dict) else w
+for name, (w, tier, note) in O.SUBSTANCE.items():
+    add("Daan item (ontology)", f"{name}" + (f" ({note})" if note else ""), top(w), source="remedy_ontology.py", tier=tier, cost="small", client="when its planet is calmed")
+for name, (w, tier, note) in O.RECIPIENT.items():
+    add("Who to feed or serve (ontology)", f"{name}" + (f" ({note})" if note else ""), top(w), source="remedy_ontology.py", tier=tier, cost="small", client="when its planet is calmed")
+for name, (w, tier, note) in O.TREE.items():
+    add("Tree (ontology: plant, water or worship)", f"{name}" + (f" ({note})" if note else ""), ", ".join(f"{k} {v}" for k, v in w.items()) if len(w) > 1 else top(w),
+        source="remedy_ontology.py", tier=tier, cost="small", client="planet tree when its planet is a fault line")
+for name, (w, tier, note) in O.SYMBOL.items():
+    add("Symbol / object kept (ontology)", f"{name}" + (f" ({note})" if note else ""), top(w), source="remedy_ontology.py", tier=tier, cost="small", client="Sakshi copy")
+for name, pl in O.BEEJA.items():
+    add("Beej mantra (teacher only)", name, pl, source="remedy_ontology.py", cost="free", client="no (only with a teacher)")
+for name, (pl, sub) in O.GEM.items():
+    add("Gem (never advised; listed to warn)", name + (" (substitute)" if sub else ""), pl, source="remedy_ontology.py", cost="paid", client="never")
 add("Lal Kitab rin (family debt)", "Family remedy: equal small contribution from blood relatives, offered together at a place of worship or charity", source="Lal Kitab (via notes_layer)", tier="C+", cost="small")
 
 out = os.path.join(HERE, "remedy_bank.csv")
