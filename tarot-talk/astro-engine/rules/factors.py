@@ -144,7 +144,7 @@ F("lk_teva", "Lal Kitab teva and pakka ghar", "लाल किताब टे�
 F("lk_sleeping", "Sleeping planets and houses (soya grah/ghar)", "सोया ग्रह", "lal_kitab", [L], ALL, "Lal Kitab", "book", "needs_book"),
 F("lk_blind_minor", "Andha teva, nabalig teva, dharmi teva", "अंधा, नाबालिग टेवा", "lal_kitab", [L], ALL, "Lal Kitab", "book", "needs_book"),
 F("lk_rin", "Rin (karmic/ancestral debts)", "ऋण (पितृ ऋण आदि)", "lal_kitab", [L], ["parents", "all"], "Lal Kitab", "book", "partial"),
-F("lk_house_effects", "Planet-in-house effects and remedies", "ग्रह-भाव फल, उपाय", "lal_kitab", [L], ALL, "Lal Kitab farmans", "book", "needs_book"),
+F("lk_house_effects", "Planet-in-house effects and remedies", "ग्रह-भाव फल, उपाय", "lal_kitab", [L], ALL, "Lal Kitab farmans; remedies via AstroSage e-book pages (rules/lal_kitab.py)", "book", "partial"),
 F("lk_varshphal", "Lal Kitab varshphal (120-year table)", "लाल किताब वर्षफल", "lal_kitab", [Y, M], ALL, "Lal Kitab", "book", "needs_book"),
 F("lk_dasha", "Lal Kitab 35-year planet cycle", "लाल किताब दशा", "lal_kitab", [L], ALL, "Lal Kitab", "book", "needs_book"),
 F("lk_aspects_friendship", "Lal Kitab aspects and friendship tables", "लाल किताब दृष्टि, मैत्री", "lal_kitab", [L], ALL, "Lal Kitab", "book", "needs_book"),

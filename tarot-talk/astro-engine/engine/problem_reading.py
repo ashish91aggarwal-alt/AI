@@ -238,10 +238,12 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
         a["live_by"] = [f"{LP.DIM_EN[x['dim']]}: {fmt(x)}" for x in ap["live_by"]]
         a["practice"] = [fmt(x) for x in ap["practice"]]
         a["optional"] = [fmt(x) for x in ap["optional"]]
+        a["lal_kitab"] = [f"{x['planet']} in house {x['lk_house']}: {x['text']}" for x in ap.get("lal_kitab", [])]
     life = [{"dim": d["en"], "hi": d["hi"], "layer": d["layer_en"], "items": [fmt(x) for x in d["items"]]} for d in lp["by_dimension"]]
     start = {"once": [fmt(x) for x in lp["once"]], "daily": [fmt(x) for x in lp["daily"]],
              "weekly": [fmt(x) for x in lp["weekly"]], "daily_minutes": lp["daily_minutes"],
              "later": lp["later"], "dropped": lp["dropped"], "review_day": lp["review_day"], "stop_rules": lp["stop_rules"],
+             "fallback": lp["fallback"],
              "profile": lp["profile_used"]}
     research = [{"claim": v["claim"], "cite": v["cite"], "url": v["url"], "tier": v["tier"]}
                 for k, v in lp["evidence_used"].items()]
@@ -290,12 +292,18 @@ def main(argv=None):
             for h in x["live_by"]: print(" 2.", h)
             for h in x["practice"]: print(" 3.", h)
             for h in x["optional"]: print(" 4. (tradition)", h)
+            for h in x.get("lal_kitab", []): print(" 5. (Lal Kitab)", h)
             for v in x["avoid"]: print(" !", v)
         sw = out["start_with"]
         print("\nOnce:"); [print(" -", s) for s in sw["once"]]
         print(f"Daily ({sw['daily_minutes']} min):"); [print(" -", s) for s in sw["daily"]]
         print("Weekly:"); [print(" -", s) for s in sw["weekly"]]
         for x in sw["dropped"]: print(" x", x["text"], "->", x["why"])
+        fb = sw["fallback"]
+        print("\nIf it does not improve:", fb["how_to_judge"])
+        for st in fb["stages"]:
+            print(" *", st["when"]); [print("    -", t) for t in st["do"]]
+        for t in fb["never"]: print(" !", t)
         print("\nYour life plan:")
         for d in out["life_plan"]:
             print(f" {d['dim']}: " + " | ".join(d["items"]))

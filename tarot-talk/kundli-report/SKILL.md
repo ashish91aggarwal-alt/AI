@@ -72,6 +72,8 @@ node scripts/make_report.js --name "Full Name" --date 1995-02-14 --time 10:20 --
 - Leave out `--time` or `--place` when not known.
 - `--notes "client's own words"` is read by a safety gate first: crisis or violence stops the reading and shows only safety steps.
 - `--minutes 20 --budget free|small|any --preference both|secular|devotional --faith hindu|other --flags pregnant,medical,minor,breastfeeding,eating` shape one manageable plan (once / daily / weekly, review on day 30, stop rules).
+- Every plan ends with a fallback ladder: rate each problem 0-10 on day 1 and day 30; if steps were not done, shrink the plan; if done and no change, plan 2 adds professional help and swaps in the next-best steps; day 60 brings a full review with Sakshi and a second professional opinion. Never escalates to costly pujas or gems.
+- Lal Kitab house remedies (free web source, safety-filtered, rules/lal_kitab.py) appear as optional folk tradition only for a planet the area is calming.
 - `--problems "money, health"` adds "Your questions" right after the snapshot (scopes `complete` and `life`). `--gender` sharpens marriage readings.
 - Place not found: pass `--lat 28.79 --lon 76.14 --tz Asia/Kolkata` (or `--tz 5.5`).
 - `--format text` gives a chat or WhatsApp version.

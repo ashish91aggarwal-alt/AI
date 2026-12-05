@@ -359,6 +359,12 @@ function buildReport(input) {
         if (s.later && s.later.length) { bl.push({ t: "p", x: "Add later, once the first steps are easy:" }); bl.push({ t: "list", items: s.later.map(x => x.text) }); }
         if (s.dropped && s.dropped.length) { bl.push({ t: "p", x: "Left out for you, and why:" }); bl.push({ t: "list", items: s.dropped.slice(0, 8).map(x => x.text + " (" + x.why + ")") }); }
         if (s.stop_rules) { bl.push({ t: "p", x: "Rules for every practice:" }); bl.push({ t: "list", items: s.stop_rules }); }
+        if (s.fallback) {
+          const fb = s.fallback;
+          bl.push({ t: "p", x: "If things do not improve (fallback plan). " + fb.how_to_judge });
+          fb.stages.forEach(st => { bl.push({ t: "p", x: st.when + ":" }); bl.push({ t: "list", items: st.do }); });
+          fb.never.forEach(n => bl.push({ t: "note", kind: "safety", x: n }));
+        }
         if (s.steps) { const items = [].concat(s.steps || [], s.habits || [], s.practices || []); if (items.length) { bl.push({ t: "p", x: "Start with these (review in 30 days):" }); bl.push({ t: "list", items }); } }
       }
       for (const a of Q.areas) {
@@ -371,6 +377,7 @@ function buildReport(input) {
         if (a.live_by && a.live_by.length) { bl.push({ t: "p", x: "Live by (what your chart asks of you, across your life):" }); bl.push({ t: "list", items: a.live_by }); }
         if (a.practice && a.practice.length) { bl.push({ t: "p", x: "Practice (classical; keep it small and regular):" }); bl.push({ t: "list", items: a.practice }); }
         if (a.optional && a.optional.length) { bl.push({ t: "p", x: "Optional (symbolic or folk tradition; no research behind it):" }); bl.push({ t: "list", items: a.optional }); }
+        if (a.lal_kitab && a.lal_kitab.length) { bl.push({ t: "p", x: "Lal Kitab (folk tradition, optional; for the planet pressing on this problem, by the house it sits in):" }); bl.push({ t: "list", items: a.lal_kitab }); }
         if (a.care) bl.push({ t: "note", kind: "info", x: a.care.charAt(0).toUpperCase() + a.care.slice(1) + "." });
       }
       if (Q.life_plan && Q.life_plan.length) {

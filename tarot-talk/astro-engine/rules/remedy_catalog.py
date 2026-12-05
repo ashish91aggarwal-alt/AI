@@ -89,7 +89,7 @@ EVIDENCE = {
     "bphs84": dict(tier="C", claim="Graha shanti: Vedic mantra japa counts, samidh woods, dakshina for a troubling planet", cite="BPHS ch. 84", url=""),
     "bphs_karaka": dict(tier="C", claim="Planet significations (people, things, places, colours, directions)", cite="BPHS ch. 3 and 32", url=""),
     "dharma_texts": dict(tier="C", claim="Conduct taught in classical dharma and jyotish texts (truth, service, respect for elders)", cite="BPHS 84 intro; Phaladeepika 26", url=""),
-    "lal_kitab": dict(tier="D", claim="Lal Kitab upaay (folk tradition, 1939-52)", cite="Lal Kitab", url=""),
+    "lal_kitab": dict(tier="D", claim="Lal Kitab upaay (folk tradition, 1939-52); house remedies as given in AstroSage's Lal Kitab pages", cite="Lal Kitab (via AstroSage e-book pages)", url="https://astrosage.com/lalkitab/LKRemedies.asp"),
     "tradition": dict(tier="D", claim="Popular devotional or folk practice (planet-day offerings, stotras linked to planets)", cite="tradition", url=""),
     "vastu": dict(tier="D", claim="Vastu direction rules (tradition)", cite="Vastu tradition; BPHS 3 directions", url=""),
 }
