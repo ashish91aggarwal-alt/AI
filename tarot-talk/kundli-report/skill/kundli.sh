@@ -13,7 +13,7 @@ if [ -z "$DIR" ]; then
   if [ -d "$DIR/.git" ]; then git -C "$DIR" pull -q --ff-only >&2
   else git clone -q --depth 1 --filter=blob:none --sparse "$REPO_URL" "$DIR" >&2 && git -C "$DIR" sparse-checkout set tarot-talk/kundli-report tarot-talk/astro-engine >&2; fi
 else
-  git -C "$DIR" pull -q --ff-only >&2 || echo "Note: could not update $DIR; using its current engine." >&2
+  git -C "$DIR" pull -q --ff-only >&2 || { echo "Could not update the engine from the repo, so no report (it would not be the latest engine)." >&2; exit 5; }
 fi
 K="$DIR/tarot-talk/kundli-report"
 echo "Engine: $(git -C "$DIR" log -1 --format='%h %cd' --date=short)" >&2
