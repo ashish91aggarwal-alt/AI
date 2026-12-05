@@ -13,7 +13,7 @@ const a = {}; const argv = process.argv.slice(2);
 for (let i = 0; i < argv.length; i++) if (argv[i].startsWith("--")) { const k = argv[i].slice(2); a[k] = argv[i + 1] && !argv[i + 1].startsWith("--") ? argv[++i] : true; }
 if (a.help || (!a.name && !a.date)) {
   console.log("Usage: node make_report.js [--name N] [--date YYYY-MM-DD] [--time HH:MM] [--place City | --lat N --lon N --tz Area/City|hours]\n" +
-    "  [--scope complete|month|year|transition|overall|life|periods|general]\n  [--relation single|committed|married] [--work student|job|business|homemaker|notworking] [--kids yes|no|planning] [--debt yes|no] [--focus love|work|money|health|family|growth] [--year YYYY] [--month 1-12] [--today YYYY-MM-DD] [--past (include periods already over)]\n  [--problems \"money, health, marriage\"] [--gender male|female] [--notes \"client's own words\"]\n  [--minutes 20] [--budget free|small|any] [--preference both|secular|devotional] [--faith hindu|other] [--flags pregnant,medical,minor,breastfeeding,eating]\n  [--copy both|client|sakshi] [--format pdf|html|text|json] [--out file]\nScopes: " + Object.keys(K.SCOPES).join(", ")); process.exit(a.help ? 0 : 1);
+    "  [--scope complete|month|year|transition|overall|life|periods|general]\n  [--relation single|committed|married] [--work student|job|business|homemaker|notworking] [--kids yes|no|planning] [--debt yes|no] [--focus love|work|money|health|family|growth] [--year YYYY] [--month 1-12] [--today YYYY-MM-DD] [--past (include periods already over)]\n  [--problems \"money, health, marriage\"] [--gender male|female] [--notes \"client's own words\"]\n  [--minutes 20] [--budget free|small|any] [--preference both|secular|devotional] [--faith hindu|other] [--flags pregnant,medical,minor,breastfeeding,eating]\n  [--copy both|client|sakshi] [--page phone|a4] [--format pdf|html|text|json] [--out file]\nScopes: " + Object.keys(K.SCOPES).join(", ")); process.exit(a.help ? 0 : 1);
 }
 let place = null;
 if (a.lat && a.lon) place = { name: a.place && a.place !== true ? a.place : "", lat: +a.lat, lon: +a.lon, tz: a.tz ? (isNaN(+a.tz) ? a.tz : +a.tz) : "Asia/Kolkata" };
@@ -71,7 +71,7 @@ const SAK = C2 && copy === "both" && C2.sakshi !== C2.client ? C2.sakshi : null;
 const fmt = a.format || (a.out && /\.pdf$/.test(a.out) ? "pdf" : a.out && /\.html?$/.test(a.out) ? "html" : "text");
 if (fmt === "pdf") {
   const outPdf = a.out && a.out !== true ? a.out : "Kundli report.pdf", tmp = outPdf.replace(/\.pdf$/i, "") + ".html";
-  fs.writeFileSync(tmp, K.renderDocument(R));
+  fs.writeFileSync(tmp, K.renderDocument(R, { phone: a.page ? a.page === "phone" : R.meta.copy === "client" }));   // client copy: phone page; --page a4|phone overrides
   try { require("child_process").execFileSync("python3", [path.join(__dirname, "to_pdf.py"), tmp, outPdf], { stdio: ["ignore", "ignore", "pipe"] }); fs.unlinkSync(tmp); console.error("Wrote " + outPdf + " (depth " + R.meta.depth + " of 4, scope " + R.meta.scope + (C2 ? ", " + R.meta.copy + " copy" : "") + ")");
     if (SAK) { const sp = outPdf.replace(/\.pdf$/i, "") + " (Sakshi copy).pdf", st = sp.replace(/\.pdf$/i, ".html"); fs.writeFileSync(st, K.renderDocument(SAK));
       require("child_process").execFileSync("python3", [path.join(__dirname, "to_pdf.py"), st, sp], { stdio: ["ignore", "ignore", "pipe"] }); fs.unlinkSync(st); console.error("Wrote " + sp + " (Sakshi's consultation copy, full detail)"); } }

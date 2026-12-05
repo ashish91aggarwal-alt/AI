@@ -1351,8 +1351,16 @@ function renderText(R) {
   return o + "\n" + m.cta.line + " WhatsApp " + m.cta.phone + " (" + m.cta.url + ")\nTraditional guidance for reflection, not a prediction.\n";
 }
 const FONT_LINK = '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Rozha+One&display=swap" rel="stylesheet">';
-function renderDocument(R) {
-  return '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kundli report' + (R.meta && R.meta.name ? " - " + esc(R.meta.name) : "") + "</title>" + FONT_LINK + "<style>html,body{margin:0;background:#fffbf3}@page{size:A4;margin:12mm}" + REPORT_CSS + "</style></head><body>" + renderHTML(R) + "</body></html>";
+// Phone page (client copy): the PDF page is phone-shaped (108 x 192 mm, about 400 CSS px wide), so a phone shows it
+// at about 100% zoom with no pinching. Body text 19px, nothing below 15px (phone reading guidance: 16px minimum body).
+const PHONE_CSS = "@page{size:108mm 192mm;margin:5mm 4mm}" +
+  ".kr p,.kr li,.kr td,.kr dd,.kr-kv div,.kr-ans-s,.kr-callout,.kr-card p,.kr-tone p{font-size:19px!important;line-height:1.55!important}" +
+  ".kr-note,.kr-note b,.kr-ans-c{font-size:17px!important;line-height:1.5!important}.kr small,.kr-cap,.kr-why,.kr-tag,.kr-pill,.kr-sub,.kr-sub2,.kr-eyebrow,.kr-brand,.kr-small,.kr-ans h3 span,.kr-tile span,.kr-tile small{font-size:15.5px!important}" +
+  ".kr-ans h3,.kr-sec>h3{font-size:21px!important}.kr-chap>header h2,.kr-chhead h2{font-size:27px!important}.kr-head h1{font-size:30px!important}" +
+  ".kr-ans-h{font-size:18px!important}.kr-chap{padding:18px 10px 2px!important}.kr-head,.kr-foot,.kr-top{padding-left:12px!important;padding-right:12px!important}.kr-ans{padding:12px 12px!important}";
+function renderDocument(R, opts) {
+  const phone = opts && opts.phone;
+  return '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kundli report' + (R.meta && R.meta.name ? " - " + esc(R.meta.name) : "") + "</title>" + FONT_LINK + "<style>html,body{margin:0;background:#fffbf3}" + (phone ? "" : "@page{size:A4;margin:12mm}") + REPORT_CSS + (phone ? PHONE_CSS : "") + "</style></head><body>" + renderHTML(R) + "</body></html>";
 }
 
 // ================= client.js : the two copies (client copy + Sakshi's consultation copy) =================
