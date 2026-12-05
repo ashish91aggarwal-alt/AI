@@ -54,7 +54,7 @@ LK = {
   9: ["Keep a small square piece of silver in your cupboard", "Give milk to workers"],
   10: ["Visit a place of worship", "Avoid milk at night; avoid alcohol and meat"],
   11: ["Give milk at a Bhairav temple or to the needy"],
-  12: ["Visit places of worship", "Avoid funding free schools or feeding sadhus as a remedy"],
+  12: ["Visit places of worship"],
  },
  "Mars": {
   1: ["Avoid taking things free when you can pay; keep away from lies and wrong deeds"],
@@ -62,7 +62,7 @@ LK = {
   3: ["Be soft-hearted, never arrogant; treat brothers well", "Wear a silver ring on the left hand"],
   4: ["Offer sweetened milk at the roots of a banyan tree", "Keep a square piece of silver"],
   5: ["Keep a clean moral life", "Keep a pot of water by your bed at night and pour it on a plant in the morning", "Offer shraddha to ancestors and plant a neem tree"],
-  6: ["Give salt instead of sweets on a son's birth", "Worship Ganesha"],
+  6: ["Worship Ganesha"],
   7: ["Keep a solid piece of silver at home", "Give sweets to daughters, sisters and their families"],
   8: ["Wear a silver chain", "Give sweet tandoori roti to dogs through a shelter", "Eat meals in the kitchen"],
   9: ["Respect your elder brother and his family", "Follow family customs; give rice, milk and jaggery at a place of worship"],

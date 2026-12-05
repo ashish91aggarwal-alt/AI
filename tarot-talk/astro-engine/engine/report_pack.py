@@ -124,12 +124,51 @@ def lord_text(h: int, k: int) -> str:
     return f"Its lord sits in your {ordn(k)} house, so {a} are tied to {b}."
 
 
+TAJ_RANK = ["Kuttha", "Ithasala", "Duhphali-kuttha", "Nakta", "Yamaya", "Dutthottha-davira", "Tambira", "Radda", "Manau",
+            "Ishrafa", "Durupha"]
+TAJ_NET = {"Kuttha": "are well placed to succeed", "Ithasala": "are coming together", "Duhphali-kuttha": "come with effort, carried by the stronger side",
+           "Nakta": "come through a go-between", "Yamaya": "come through an elder or authority", "Dutthottha-davira": "come with help from others",
+           "Tambira": "are delayed, then come", "Radda": "start but are held back", "Manau": "are promised but obstructed; expect delay",
+           "Ishrafa": "have passed their peak", "Durupha": "are not supported this year"}
+
+
 def _taj(ts):
-    out = {}
+    """one net verdict per pair of planets (Kamboola only adds 'the Moon helps'); chart-wide yogas kept as they are."""
+    pairs, wide = {}, []
     for t in ts:
-        k = (t["yoga"], tuple(t["between"]), t["meaning"])
-        out.setdefault(k, []).append(t["house_matter"])
-    return [{"yoga": k[0], "between": list(k[1]), "houses": hs, "meaning": k[2]} for k, hs in out.items()]
+        if not t["between"] or t["yoga"] in ("Khallasara", "Gairi-kamboola"):
+            wide.append({"yoga": t["yoga"], "between": list(t["between"]), "houses": [t["house_matter"]], "meaning": t["meaning"]})
+            continue
+        k = tuple(t["between"])
+        g = pairs.setdefault(k, {"yogas": set(), "houses": set()})
+        g["yogas"].add(t["yoga"]); g["houses"].add(t["house_matter"])
+    out = []
+    for k, g in pairs.items():
+        main = next((y for y in TAJ_RANK if y in g["yogas"]), None)
+        if not main:
+            continue
+        m = "these matters " + TAJ_NET[main]
+        if "Kamboola" in g["yogas"] and main not in ("Ishrafa", "Durupha"):
+            m += "; the Moon helps"
+        out.append({"yoga": main, "between": list(k), "houses": sorted(g["houses"]), "meaning": m, "rank": TAJ_RANK.index(main)})
+    out.sort(key=lambda x: x["rank"])
+    return out[:2] + [w for w in wide if w["yoga"] in ("Ikkavala", "Induvara")]
+
+
+def _sahams_good(yv):
+    """a saham counts as supported only if its house is good AND its sign lord in the year chart is not in 6/8/12."""
+    yp = yv["planets"]
+    vl = SIGNS.index(yv["varsha_lagna"])
+    good = []
+    for k, x in yv["sahams"].items():
+        lord = SIGN_LORD_[SIGNS.index(x["sign"])]
+        lh = yp.get(lord, {}).get("house") or ((SIGNS.index(yp[lord]["sign"]) - vl) % 12 + 1 if lord in yp else 0)
+        if x["reading"] == "supported this year" and lh not in (6, 8, 12) and "health" not in k:
+            good.append(k.split(" (")[1].rstrip(")"))
+    return good[:3]
+
+
+SIGN_LORD_ = ["Mars", "Venus", "Mercury", "Moon", "Sun", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Saturn", "Jupiter"]
 
 
 def strength_word(s):
@@ -275,7 +314,7 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
                       "muntha_house": yv["muntha_house"], "muntha_area": HOUSE_KEY[yv["muntha_house"] - 1],
                       "muntha_reading": yv["muntha_reading"], "year_lord": yv["year_lord"], "mudda_now": md,
                       "tajika": _taj(yv["tajika_yogas"]),
-                      "sahams_supported": [k.split(" (")[1].rstrip(")") for k, x in yv["sahams"].items() if x["reading"] == "supported this year"],
+                      "sahams_supported": _sahams_good(yv),
                       "sahams_weak": [k.split(" (")[1].rstrip(")") for k, x in yv["sahams"].items() if x["reading"] == "weak this year" and "health" not in k]})
     yd = yogini_dasha(lons["Moon"], b.utc(), on)
     at = ashtottari(v, b.utc(), on)

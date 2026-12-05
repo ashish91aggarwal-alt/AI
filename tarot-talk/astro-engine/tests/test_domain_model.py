@@ -478,3 +478,18 @@ def test_every_built_factor_has_a_report_decision():
     built = {f["id"] for f in F.FACTORS if f["status"] == "built"}
     assert not (built - F.IN_REPORT - set(F.NOT_IN_REPORT_ON_PURPOSE))
     assert F.IN_REPORT <= {f["id"] for f in F.FACTORS}
+
+
+def test_extra_layers():
+    """B1-B6: conditional dasha conditions, Kalachakra tables, Tajika, festivals, LK rules."""
+    import extra_dashas as XD, festivals as FE
+    from datetime import datetime
+    # Shodashottari: Sun's hora in Shukla or Moon's hora in Krishna (vedicastrologer.org table; saravali)
+    ctx = {"lagna_lon": 5.0, "lons": {"Sun": 100.0, "Moon": 120.0}, "lord_house": {}, "day_birth": True, "shukla": True}
+    assert XD.conditions(ctx)["Shodashottari"]                       # Aries 5 deg: Sun's hora, Shukla
+    ctx["shukla"] = False
+    assert not XD.conditions(ctx)["Shodashottari"]
+    for g in (XD.SAVYA1, XD.SAVYA2, XD.APA1, XD.APA2):
+        assert sorted(sum(XD.YRS[x] for x in seq) for seq in g) == [83, 85, 86, 100]
+    cal = FE.year_calendar(2026, start=datetime(2026, 11, 1), end=datetime(2026, 11, 12))
+    assert any(x.get("festival", "").startswith("Diwali") and x["date"] == "2026-11-08" for x in cal)

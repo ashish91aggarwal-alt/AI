@@ -19,10 +19,10 @@ from chart import (SIGN_LORD, OWN, BirthData, norm, _planet_longitudes,
 SEVEN = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
 
 SHADBALA_NOTES = [
-    "Abda (year lord, 15) and Masa (month lord, 30) bala not yet included: "
-    "software uses different epochs; added after cross-check.",
-    "Yuddha (planetary war) bala not included (only matters when two planets "
-    "are within 1 degree).",
+    "Abda (15) and Masa (30) bala use the Kali-yuga ahargana (epoch JD 588465.5, a Friday), as in B.V. Raman; "
+    "software with another epoch can differ by these amounts.",
+    "Yuddha bala: two of Mars-Saturn within 1 degree; the more northerly wins; the difference of sthana + dig + "
+    "kala bala moves from loser to winner.",
     "Chesta bala for Mars-Saturn uses BPHS's eight motion types from actual "
     "speed, not the cheshta-kendra formula.",
     "Kendra bala uses whole-sign houses.",
@@ -322,7 +322,9 @@ def shadbala(b: BirthData) -> dict:
         for q in TARA[i + 1:]:
             if abs((lons[a] - lons[q] + 180) % 360 - 180) < 1.0:
                 win, lose = (a, q) if lat.get(a, 0) >= lat.get(q, 0) else (q, a)
-                d = sum(out[win]["_c"].values()) - sum(out[lose]["_c"].values())
+                SDK = ("uchcha", "saptavargaja", "ojayugma", "kendra", "drekkana", "dig", "nathonnata", "paksha",
+                       "tribhaga", "abda", "masa", "vara", "hora", "ayana")          # sthana + dig + kala (Raman)
+                d = sum(out[win]["_c"].get(k, 0) for k in SDK) - sum(out[lose]["_c"].get(k, 0) for k in SDK)
                 d = abs(d)
                 out[win]["_c"]["yuddha"] = out[win]["_c"].get("yuddha", 0) + d
                 out[lose]["_c"]["yuddha"] = out[lose]["_c"].get("yuddha", 0) - d
