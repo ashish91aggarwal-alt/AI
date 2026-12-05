@@ -84,6 +84,10 @@ def _must(area):
     return out
 
 
+CAREER_AREAS = {"career_job", "business", "money_income", "entrepreneurship", "leadership", "sales_negotiation",
+                "purpose_meaning", "general", "self_personality", "status_reputation"}
+
+
 def area_plan(b, area, today, gender=None, ctx=None):
     ctx = ctx or _context(b, today.date().isoformat())
     r = domain_reading(b, area, today, gender, ctx)
@@ -106,9 +110,11 @@ def area_plan(b, area, today, gender=None, ctx=None):
         for e in C.PLANET_ENTRIES:
             if e["planet"] != p or e["direction"] not in dirs:
                 continue
+            if e["text"].startswith("Worth exploring") and area not in CAREER_AREAS:
+                continue                                  # career ideas only where the question is about work or income
             t = credited_tier(e["evidence"], area, e["research"])
             cands.append(dict(id=e["id"], text=e["text"], how=e["how"], dim=e["dim"], tier=t, evidence=e["evidence"],
-                              cost=e["cost"], planet=p, role=role, action=act, kind=e["kind"], safety=e.get("safety", ""),
+                              cost=e["cost"], planet=p, role=role, action=act, kind=e["kind"], safety=e.get("safety", ""), direction=e["direction"],
                               rel=round(need * dim_weight(area, e["dim"]), 3)))
     key = lambda x: (RANK[x["tier"]], -x["rel"], x["cost"])
     first_dims = {x["dim"] for x in do_first[:3]}
@@ -205,7 +211,7 @@ def life_plan(b, areas, today, gender=None, weights=None):
 
     shown = [(x, ap["area"]) for ap in per_area for x in ap["do_first"] + ap["live_by"] + ap["practice"] + ap["optional"]]
     used = sorted({k for x, a in shown for k in x["evidence"] if EV[k]["tier"] in "AB" and credited_tier([k], a) in "AB"})
-    return {"areas": per_area, "must": musts,
+    return {"areas": per_area, "area_keys": [ap["area"] for ap in per_area], "must": musts,
             "start_with": {"steps": steps, "habits": habits, "practices": practices},
             "by_dimension": [{"dim": d, "en": DIM_EN[d], "hi": DIM_HI[d], "layer": C.LAYER_OF.get(d, "growth"),
                               "layer_en": {k: n for k, n, _ in C.LAYERS}[C.LAYER_OF.get(d, "growth")], "items": by_dim[d]} for d in dims],

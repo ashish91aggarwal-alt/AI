@@ -144,7 +144,7 @@ D("marital_harmony", "Married life harmony", "वैवाहिक सुख", 
   legacy="marital_discord", kp="marriage", src="BPHS 18, 30 (2nd from UL = sustenance of marriage)")
 D("children_conception", "Having children", "संतान प्राप्ति", "relationships",
   {5: 1.0}, {9: 0.5, 2: 0.3, 11: 0.3}, {"Jupiter": 0.8}, chara="PK", varga=("D7", [1, 5]), arudha=["A5"],
-  sensitive="never predict childlessness; medical consultation first",
+  sensitive="never predict childlessness; medical consultation first", score_mode="care_only",
   remedies=[("Santan Gopal mantra", "ॐ देवकीसुत गोविन्द वासुदेव जगत्पते। देहि मे तनयं कृष्ण त्वामहं शरणं गतः॥ - 108 daily", "D")],
   practical="consult a fertility specialist; both partners' health checks",
   legacy="children", kp="children", src="BPHS 16 (5th), 6-7 (D7), 32 (PK)")
@@ -241,7 +241,7 @@ D("travel_foreign", "Foreign travel and settling abroad", "विदेश य�
 # each with a parent so a client can ask broadly ('money') or narrowly ('insurance').
 SAFETY_FIRST = "safety first: no chart reading decides this; give the helpline and practical steps only"
 D("separation_divorce", "Separation and divorce", "अलगाव, तलाक", "relationships",
-  {7: 1.0}, {8: 0.4, 12: 0.4, 2: 0.3}, {"Venus": 0.5}, arudha=["UL", "A7"], parent="marital_harmony",
+  {7: 1.0}, {8: 0.4, 12: 0.4, 2: 0.3}, {"Venus": 0.5}, arudha=["UL", "A7"], parent="marital_harmony", score_mode="care_only",
   sensitive="never predict divorce; support the person's own decision; legal advice and counselling first",
   remedies=[("Gauri-Shankar prayer for peace of mind", "Mondays", "D")], practical="counselling, a lawyer for rights, children's wellbeing first",
   src="BPHS 18 (7th), Jaimini UL", keywords=["divorce", "talaq", "separation", "alag"])
@@ -298,7 +298,7 @@ D("domestic_safety", "Safety at home (abuse, threats)", "घर में सु
   remedies=[], practical="call 112 in danger; Women Helpline 181; a safe person and a safe place; keep documents ready",
   src="modern safeguarding; no astrological scoring", keywords=["abuse", "violence", "maarpeet", "unsafe at home"])
 D("fraud_cyber", "Fraud and online safety", "धोखाधड़ी, साइबर सुरक्षा", "money",
-  {2: 0.6, 12: 0.6}, {8: 0.4, 3: 0.3}, {"Mercury": 0.5, "Rahu": 0.4}, parent="expenses_losses",
+  {2: 0.6, 12: 0.6}, {8: 0.4, 3: 0.3}, {"Mercury": 0.5, "Rahu": 0.4}, parent="expenses_losses", score_mode="care_only",
   sensitive="if money was taken: call 1930 or cybercrime.gov.in at once; never pay to 'remove a curse'",
   remedies=[], practical="two-factor login, never share OTPs, verify every payment request by phone",
   src="BPHS 23 (12th = losses), Rahu = deception (BPHS 3)", keywords=["fraud", "scam", "dhokha", "cyber", "otp"])
@@ -422,6 +422,43 @@ SIDES = {
     "speech_communication": ("clear, kind speech", "harsh or careless words"),
     "self_personality": ("confidence and health of self", "self-doubt and strain"),
 }
+
+SIDES.update({
+    "health_physical": ("recovery and vitality", "strain on the body"),
+    "mental_health": ("calm and resilience", "worry and low mood"),
+    "accidents_safety": ("care and protection", "risk moments"),
+    "vehicles_comforts": ("comforts and vehicles", "costs and wear"),
+    "mother": ("closeness with mother", "worry or distance"),
+    "father": ("support from father", "friction or distance"),
+    "children_wellbeing": ("bond with children", "worries about children"),
+    "luck_fortune": ("support from fortune and elders", "missed chances"),
+    "general": ("what supports your life overall", "what presses on it"),
+    "in_laws": ("good ties with in-laws", "friction with in-laws"),
+    "intimacy_wellbeing": ("closeness", "distance"),
+    "elder_care": ("strength to care", "strain of caring"),
+    "grief_loss": ("comfort and support", "weight of loss"),
+    "loneliness": ("connection", "isolation"),
+    "addiction_recovery": ("strength to recover", "pull of the habit"),
+    "sleep_recovery": ("rest", "restless nights"),
+    "fitness_nutrition": ("energy and fitness", "strain and low energy"),
+    "burnout_stress": ("recovery from work", "work strain"),
+    "healthy_ageing": ("vitality with age", "wear with age"),
+    "domestic_safety": ("safety", "danger"),
+    "fraud_cyber": ("alertness and protection", "exposure to fraud"),
+    "insurance_protection": ("cover and buffers", "gaps in protection"),
+    "tax_compliance": ("order in papers", "notices and penalties"),
+    "home_construction": ("building smoothly", "delays and overruns"),
+    "rental_tenancy": ("fair rent deals", "rent disputes"),
+    "relocation": ("a good move", "costs and unsettling"),
+    "leadership": ("ability to lead", "friction with teams"),
+    "sales_negotiation": ("winning deals", "lost or bad deals"),
+    "creative_expression": ("creative flow", "blocks"),
+    "purpose_meaning": ("clarity of purpose", "drift"),
+    "community_belonging": ("belonging", "feeling left out"),
+    "service_giving": ("giving that helps", "giving beyond means"),
+    "pets_animals": ("care for animals", "worries about pets"),
+    "productivity_time": ("focus and output", "scatter and delay"),
+})
 
 
 def build():

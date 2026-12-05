@@ -1,6 +1,6 @@
 """
 Problem readings for a client: the same chart read separately for each problem the person brings
-(money, health, marriage ...), in plain words, with a remedy plan per problem and one combined routine.
+(money, health, marriage ...), in plain words, with a remedy plan per problem and one person-level plan (arbiter.py).
 
 Feeds the kundli report ("Your questions" part). Gems are never printed in a report (report rule);
 the avoid list still says which gems must not be worn.
@@ -22,7 +22,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from chart import BirthData                                  # noqa: E402
 import safety_gate as SG                                     # noqa: E402
 import arbiter as AR                                         # noqa: E402
-from domain_model import DOMAINS, PLANETS, domain_reading, combined_plan, _context   # noqa: E402
+from domain_model import DOMAINS, PLANETS, domain_reading, _context   # noqa: E402
 import life_plan as LP                                                                # noqa: E402
 
 HOUSE_SHORT = {1: "self and body", 2: "money and family", 3: "effort and siblings", 4: "home and peace",
@@ -230,7 +230,9 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
     def fmt(x):
         h = x.get("how") or ""
         return x["text"] + (f" ({h})" if h and h.split()[0].lower().rstrip("s") not in x["text"].lower() else "")
-    for a, ap in zip(areas, lp["areas"]):
+    by_key = {ap["area"]: ap for ap in lp["areas"]}
+    for a in areas:
+        ap = by_key[a["key"]]                       # match by key, never by position
         a["must"] = ap["must"]
         a["do_first"] = [fmt(x) for x in ap["do_first"]]
         a["live_by"] = [f"{LP.DIM_EN[x['dim']]}: {fmt(x)}" for x in ap["live_by"]]
@@ -244,11 +246,7 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
     research = [{"claim": v["claim"], "cite": v["cite"], "url": v["url"], "tier": v["tier"]}
                 for k, v in lp["evidence_used"].items()]
     must = gate["lines"] + [m for m in lp["must"] if m not in gate["lines"]]
-    routine = None
-    if len(keys) > 1:
-        cp = combined_plan(b, today, {k: (len(keys) - i) for i, k in enumerate(keys)}, gender)
-        routine = [_item_text(i) for i in cp["items"] if i["kind"] not in ("practical", "gem")][:6]
-    return {"safety_first": bool(gate["lines"]), "mode": gate["mode"], "areas": areas, "routine": None, "must": must, "start_with": start, "life_plan": life, "research": research,
+    return {"safety_first": bool(gate["lines"]), "mode": gate["mode"], "areas": areas, "must": must, "start_with": start, "life_plan": life, "research": research,
             "note": "Read from classical rules with expert weights. A guide for reflection and steady effort, not a forecast."}
 
 
@@ -300,8 +298,6 @@ def main(argv=None):
         print("\nYour life plan:")
         for d in out["life_plan"]:
             print(f" {d['dim']}: " + " | ".join(d["items"]))
-        if out["routine"]:
-            print("\nCombined routine:"); [print(" -", r) for r in out["routine"]]
     return 0
 
 

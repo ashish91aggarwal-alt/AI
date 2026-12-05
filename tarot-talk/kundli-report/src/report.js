@@ -385,7 +385,6 @@ function buildReport(input) {
       }
       const avoid = [...new Set(Q.areas.flatMap(a => a.avoid))];
       if (avoid.length) { bl.push({ t: "p", x: "Gems to stay away from (they would feed a pressure planet in your chart):" }); bl.push({ t: "list", items: avoid }); }
-      if (Q.routine && Q.routine.length) { bl.push({ t: "p", x: "One daily routine for all your questions together (keep it small and steady):" }); bl.push({ t: "list", items: Q.routine }); }
       bl.push({ t: "note", kind: "info", x: Q.note + " No gemstone is suggested in a report." });
     }
     sec("questions", "life", "Your questions", "आपके सवाल", "B", basisTxt, bl);
