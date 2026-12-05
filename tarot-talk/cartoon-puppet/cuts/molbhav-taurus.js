@@ -76,7 +76,7 @@ function vishnuNow(t) {
   const lean = t < FLY_IN[1] ? 7 * Math.sin(Math.PI * st.u) : t < FLY_IN[1] + 0.8 ? -5 * Math.sin(Math.PI * (t - FLY_IN[1]) / 0.8) : t > FLY_OUT[0] ? -7 * Math.sin(Math.PI * st.u) : 0;
   const tilt = (t < FLY_IN[1] ? 4 : t > FLY_OUT[0] ? -4 : 0) * Math.sin(Math.PI * st.u) + nod + shake;
   const laugh = laughs.some(([a, b]) => t > a && t < b);
-  const f = blendF(t, VF, VD);
+  const f = { ...blendF(t, VF, VD), ...(process.env.VFACE ? JSON.parse(process.env.VFACE) : {}) };   // VFACE: expression test override
   const pose = { ...kind, ...f, lean, tilt: Math.max(-5, Math.min(5, tilt + f.tiltF)), armR, armL, lookX: f.lookX, lookY: f.lookY };
   if (spin) { const W = armR.W, a = Math.atan2(W[1] - armR.E[1], W[0] - armR.E[0]), fx = W[0] + Math.cos(a) * 95, fy = W[1] + Math.sin(a) * 95; pose.chakra = { x: fx + 30 * Math.cos(t * 8), y: fy - 10 + 18 * Math.sin(t * 8), spin: t * 9, scale: 0.8 }; }   // twirls round the fingertip like a keychain
   const vj = `<g transform="translate(${st.x.toFixed(1)} ${st.y.toFixed(1)}) scale(${(st.s / 0.46).toFixed(4)}) translate(${-PX} ${-(PY + 230)})">${vishnu(pose, PX, PY + 230, 0.46, t)}</g>`;
