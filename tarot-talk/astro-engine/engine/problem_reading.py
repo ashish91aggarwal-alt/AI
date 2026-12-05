@@ -245,7 +245,8 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
              "profile": lp["profile_used"]}
     research = [{"claim": v["claim"], "cite": v["cite"], "url": v["url"], "tier": v["tier"]}
                 for k, v in lp["evidence_used"].items()]
-    must = gate["lines"] + [m for m in lp["must"] if m not in gate["lines"]]
+    nums = set(re.findall(r"\b(?:1930|181|14416)\b", " ".join(gate["lines"])))   # one line per helpline
+    must = gate["lines"] + [m for m in lp["must"] if m not in gate["lines"] and not (nums & set(re.findall(r"\b(?:1930|181|14416)\b", m)))]
     return {"safety_first": bool(gate["lines"]), "mode": gate["mode"], "areas": areas, "must": must, "start_with": start, "life_plan": life, "research": research,
             "note": "Read from classical rules with expert weights. A guide for reflection and steady effort, not a forecast."}
 

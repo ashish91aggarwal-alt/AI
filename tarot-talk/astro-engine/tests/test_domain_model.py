@@ -253,7 +253,7 @@ def test_efficiency_round():
         r = domain_reading(b, a, t, ctx=ctx)
         assert set(r["sides"]) == {"constructive", "adverse"} and r["sides"]["constructive"]["what"] != "what supports this"
         assert any(x["counted_in"].startswith("not counted again") for x in r["ledger"])
-        assert all(n["check"] == "jaimini" and n["rule"].startswith("J") for n in r["corroboration"]["notes"])
+        assert all(n["check"] in ("jaimini", "argala", "kp", "transit") and "factor" not in n for n in r["corroboration"]["notes"])
         assert all(c["check"] != "sav" for c in r["corroboration"]["checks"])          # SAV counted once (house part)
     assert any(n["rule"] == "J1_ak_amk" for n in JR.rules(ctx, "career_job"))
 
@@ -294,3 +294,25 @@ def test_independent_review_fixes():
     assert AR._freq({"role": "area", "text": "See a lawyer before signing"}) == "once"
     r = PR.reading(b, ["fraud_cyber"], t)
     assert not any("Worth exploring" in x for a in r["areas"] for x in a["live_by"])
+
+
+def test_second_review_safety_phrases():
+    import safety_gate as SG
+    import arbiter as AR
+    import life_plan as LP
+    for t in ["I'm not okay, I want to die", "suside kar lunga", "khudkhushi", "mar jau to accha", "मर जाऊं", "zindagi khatam karni hai",
+              "sab khatam kar lena chahta hoon", "mar jana chahta hu", "खुद को खत्म कर लूंगी", "सुसाइड", "kms", "unalive myself",
+              "took 20 pills", "pati ne thappad maara", "husband ne gala dabaya", "he forces me"]:
+        assert SG.scan(t)["mode"] == "stop", t
+    assert SG.scan("my friend wants to die")["stop"] == ["self_harm_other"]
+    assert SG.scan("he wants to die and I want to die too")["stop"] == ["self_harm"]
+    for t in ["I gave OTP to caller", "account was hacked and money gone", "chest me dard", "bleeding a lot after delivery"]:
+        assert SG.scan(t)["mode"] == "first", t
+    for t in ["mere pita hai bahut acche", "dahej ke bina shaadi hui", "rapeseed oil business", "kidney beans", "sab khatam kar diya business ne"]:
+        r = SG.scan(t)
+        assert r["mode"] == "normal" and not r["profile"], t
+    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.79, 76.13)
+    lp = LP.life_plan(b, ["health_physical", "debt_loans"], datetime(2026, 12, 5, 12))
+    q = AR.arbitrate(lp, {"faith": "muslim"})
+    txt = " ".join(x["text"] for ap in q["areas"] for x in ap["do_first"] + ap["live_by"] + ap["practice"]).lower()
+    assert "sundays" not in txt and "jaggery for giving" not in txt

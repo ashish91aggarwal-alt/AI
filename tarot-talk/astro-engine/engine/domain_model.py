@@ -318,7 +318,7 @@ def domain_reading(b: BirthData, domain: str, today: datetime, gender=None, ctx=
              "adverse": {"what": sides_lbl[1], "level": lvl(neg, 0.15, 0.25), "raw": round(neg, 3),
                          "planets": [p for p, v in sorted(rows.items(), key=lambda kv: kv[1]["c"]) if v["c"] < -0.15][:3]}}
     import corroboration as CO
-    corr = CO.corroborate(ctx, d, domain, rows, chain)
+    corr = CO.corroborate(ctx, d, domain, rows, chain, b, today)
     ledger = []                                         # every chart fact once, with the path it is counted in
     for p_, v in rows.items():
         for w_ in v["why_relevant"]:

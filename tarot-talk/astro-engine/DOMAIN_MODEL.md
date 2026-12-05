@@ -132,4 +132,7 @@ Details: `reviews/completeness_merged.md` section 7.
 - Both sides of every area (constructive vs adverse, light / moderate / strong).
 - Evidence ledger; house part limited to SAV and multi-step chains so nothing is counted twice.
 - Typed Jaimini rules with rashi drishti (`engine/jaimini_rules.py`), notes only.
-- Tests: `tests/test_domain_model.py::test_efficiency_round`.
+- Independent review and verification, same day: wider safety gate with clause-bound negation and third-person
+  lines; arbiter filters everywhere; baladi shares; Jaimini fixes; no badhaka double count; argala, KP cross-check
+  and double transit as notes. Details: `reviews/completeness_merged.md` sections 8-9.
+- Tests: `tests/test_domain_model.py` (9 tests, incl. every safety phrase found by reviewers).
