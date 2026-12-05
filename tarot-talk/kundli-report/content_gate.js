@@ -51,6 +51,10 @@ for (const c of CHARTS) {
     ["1. Who ", "2. In your chart", "3. Strategy", "4. What to do"].forEach(s => { if (!x.includes(s)) fails.push(c.name + " " + id + ": missing '" + s + "'"); });
     if (!/Daan: |Seva \(instead of daan/.test(x)) fails.push(c.name + " " + id + ": no daan or seva"); });
   if (!/Traditional practice/.test(t)) fails.push(c.name + ": no traditional practice on any question");
+  // one engine, one verdict: a life area and the same question may never show different tones
+  const lifeT = {}; for (const m of t.matchAll(/^- [^\[\n]+\[([^\]]+)\][^\n]*All factors together \(([^)]+)\)/gm)) lifeT[m[2]] = m[1];
+  for (const m of t.matchAll(/^- ([^\[\n]+?) \[([^\]]+)\]: /gm)) { const k = m[1].trim().toLowerCase(); if (lifeT[k] && lifeT[k] !== m[2]) fails.push(c.name + ": '" + k + "' is " + lifeT[k] + " in Life areas but " + m[2] + " in Your questions"); }
+  if (!Object.keys(lifeT).length) fails.push(c.name + ": life areas not read by the deep model");
   // secular plan hides ritual and nothing else
   const s = run(c, ["--preference", "secular"]);
   if (/Daan: |Rin Mochan Mangal/.test(s.replace(/Left out for you:[^\n]*/g, ""))) fails.push(c.name + ": secular plan still shows ritual");

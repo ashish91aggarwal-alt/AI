@@ -1,9 +1,9 @@
 # Coverage map: everything that can affect a person
 
-Total factors: 142. built: 97, partial: 24, next: 0, later: 6, needs_book: 6, not_computable: 3, outside_astrology: 6
+Total factors: 142. built: 97, partial: 25, next: 0, later: 6, needs_book: 5, not_computable: 3, outside_astrology: 6
 
 By time scale:
-- life: built 63, partial 19, later 6, needs_book 5, not_computable 2
+- life: built 63, partial 20, later 6, needs_book 4, not_computable 2
 - year: built 25, partial 6, needs_book 1, outside_astrology 1
 - month: built 12, needs_book 1, outside_astrology 2
 - day: built 24, partial 1, outside_astrology 3
@@ -132,6 +132,7 @@ By time scale:
 - Prashna (question chart) / प्रश्न कुंडली [moment] (Prashna Marga; needs question_time)
 - Festivals, ekadashi, vrat days / त्योहार, व्रत [day] (panchang; needs date)
 - Rin (karmic/ancestral debts) / ऋण (पितृ ऋण आदि) [life] (Lal Kitab; needs book)
+- Planet-in-house effects and remedies / ग्रह-भाव फल, उपाय [life] (Lal Kitab farmans; remedies via AstroSage e-book pages (rules/lal_kitab.py); needs book)
 - Chart-to-chart links (spouse, partner, child) / कुंडली तुलना [life, year] (derived; needs partner_birth)
 - Tree planting/worship remedies (samidh trees, neem, nakshatra trees) / वृक्ष उपाय [life] (BPHS 84.21; popular; Brihat Samhita planned; needs birth)
 
@@ -148,7 +149,6 @@ By time scale:
 ## needs_book
 - Sleeping planets and houses (soya grah/ghar) / सोया ग्रह [life] (Lal Kitab; needs book)
 - Andha teva, nabalig teva, dharmi teva / अंधा, नाबालिग टेवा [life] (Lal Kitab; needs book)
-- Planet-in-house effects and remedies / ग्रह-भाव फल, उपाय [life] (Lal Kitab farmans; needs book)
 - Lal Kitab varshphal (120-year table) / लाल किताब वर्षफल [year, month] (Lal Kitab; needs book)
 - Lal Kitab 35-year planet cycle / लाल किताब दशा [life] (Lal Kitab; needs book)
 - Lal Kitab aspects and friendship tables / लाल किताब दृष्टि, मैत्री [life] (Lal Kitab; needs book)

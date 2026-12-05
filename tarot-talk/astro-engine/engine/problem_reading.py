@@ -83,8 +83,9 @@ ALIASES = {
 }
 
 
-def resolve(problems: str) -> list:
-    """free text ('money, shaadi, sehat') -> ordered unique area keys"""
+def resolve(problems: str, relation: str | None = None) -> list:
+    """free text ('money, shaadi, sehat') -> ordered unique area keys.
+    'marriage' means married-life harmony for someone already married, not marriage timing."""
     out = []
     for part in [p.strip().lower() for p in re.split(r"[,;/\n]+", problems) if p.strip()]:
         keys = [part] if part in DOMAINS else ALIASES.get(part)
@@ -97,6 +98,8 @@ def resolve(problems: str) -> list:
                 if best:
                     hits.append((best, k))
             keys = [k for _, k in sorted(hits, key=lambda x: -x[0])][:2]
+        if relation == "married":
+            keys = ["marital_harmony" if k == "marriage_timing" else k for k in (keys or [])]
         for k in keys or []:
             if k not in out:
                 out.append(k)
@@ -336,11 +339,32 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
             "note": "A traditional reading to guide reflection and steady effort, not a forecast."}
 
 
+LIFE_HOUSE_AREA = {2: "savings_retention", 4: "property_home", 5: "children_wellbeing", 6: "health_physical",
+                   9: "luck_fortune", 10: "career_job", 11: "money_income", 12: "travel_foreign"}
+
+
+def life_tones(b: BirthData, today: datetime, gender=None, relation=None) -> dict:
+    """one verdict per house-based life area from the deep model, so the report's life-areas chapter
+    and its questions can never disagree (owner: one engine, one priority order)."""
+    ctx = _context(b, today.date().isoformat())
+    m = {**LIFE_HOUSE_AREA, 7: "marital_harmony" if relation == "married" else "love_romance" if relation == "committed" else "marriage_timing"}
+    out = {}
+    for h, k in m.items():
+        r = domain_reading(b, k, today, gender, ctx)
+        sd = r["sides"]
+        out[str(h)] = {"key": k, "title": DOMAINS[k]["en"], "mode": r["score_mode"], "confidence": r["confidence"],
+                       "tone": _tone(r["score"]) if r["score_mode"] == "scored" else r["score_mode"],
+                       "helps": sd["constructive"]["what"] if r["score_mode"] == "scored" else None,
+                       "presses": sd["adverse"]["what"] if r["score_mode"] == "scored" else None}
+    return out
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", required=True); ap.add_argument("--time", required=True)
     ap.add_argument("--lat", type=float, required=True); ap.add_argument("--lon", type=float, required=True)
-    ap.add_argument("--tz", type=float, default=5.5); ap.add_argument("--problems", required=True)
+    ap.add_argument("--tz", type=float, default=5.5); ap.add_argument("--problems", default="")
+    ap.add_argument("--life-tones", action="store_true", help="only the per-house life-area verdicts")
     ap.add_argument("--gender"); ap.add_argument("--today"); ap.add_argument("--json", action="store_true")
     ap.add_argument("--notes", default="", help="client's own words; read by the safety gate first")
     ap.add_argument("--minutes", type=int, default=20); ap.add_argument("--budget", default="small", choices=["free", "small", "any"])
@@ -352,7 +376,10 @@ def main(argv=None):
     y, m, d = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
     b = BirthData(y, m, d, hh, mm, a.tz, a.lat, a.lon)
     today = datetime.fromisoformat(a.today) if a.today else datetime.now()
-    keys = resolve(a.problems)
+    if a.life_tones:
+        print(json.dumps(life_tones(b, today.replace(hour=12), a.gender, a.relation), ensure_ascii=False))
+        return 0
+    keys = resolve(a.problems, a.relation)
     text = a.problems + " " + a.notes
     profile = {"minutes_per_day": a.minutes, "budget": a.budget, "preference": a.preference, "faith": a.faith, "relation": a.relation, "debt": a.debt,
                **{f.strip(): True for f in a.flags.split(",") if f.strip()}}
@@ -362,6 +389,8 @@ def main(argv=None):
         print(json.dumps({"error": f"no life area matched '{a.problems}'", "areas_available": [k for k in DOMAINS if not k.startswith('_')]}))
         return 2
     out = reading(b, keys, today.replace(hour=12), a.gender, text, profile)
+    if out.get("mode") != "stop":
+        out["life_tones"] = life_tones(b, today.replace(hour=12), a.gender, a.relation)
     if a.json:
         print(json.dumps(out, ensure_ascii=False, indent=1))
     elif out["mode"] == "stop":

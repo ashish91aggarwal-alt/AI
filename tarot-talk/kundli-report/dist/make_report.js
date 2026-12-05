@@ -40,7 +40,18 @@ if (a.problems && a.problems !== true) {
     catch (e) { console.error("Note: the life-area model failed (" + String(e.message).split("\n")[0] + "); 'Your questions' left out."); }
   }
 }
-const R = K.buildReport({ problems, profile, name: a.name === true ? "" : a.name, date: a.date === true ? null : a.date, time: a.time === true ? null : a.time, place, scope: a.scope, year: a.year, month: a.month, past: !!a.past, today: a.today === true ? null : a.today });
+// life-areas chapter: verdicts from the same deep model as the questions (one engine, one priority order)
+let lifeTones = problems && problems.life_tones ? problems.life_tones : null;
+if (!lifeTones && a.date && a.time && place && a.date !== true && a.time !== true) {
+  const tz = typeof place.tz === "number" ? place.tz : K._t.tzOffsetMin(place.tz, Date.parse(a.date + "T" + a.time + ":00Z")) / 60;
+  const args = [path.join(ENGINE_DIR, "engine", "problem_reading.py"), "--date", a.date, "--time", a.time, "--lat", String(place.lat), "--lon", String(place.lon), "--tz", String(tz), "--life-tones"];
+  if (a.gender && a.gender !== true) args.push("--gender", a.gender);
+  if (a.relation && a.relation !== true) args.push("--relation", a.relation);
+  if (a.today && a.today !== true) args.push("--today", a.today);
+  try { lifeTones = JSON.parse(require("child_process").execFileSync("python3", args, { encoding: "utf8" })); }
+  catch (e) { console.error("Note: the deep model could not read the life areas (" + String(e.message).split("\n")[0] + "); the simple house reading is used."); }
+}
+const R = K.buildReport({ problems, lifeTones, profile, name: a.name === true ? "" : a.name, date: a.date === true ? null : a.date, time: a.time === true ? null : a.time, place, scope: a.scope, year: a.year, month: a.month, past: !!a.past, today: a.today === true ? null : a.today });
 const fmt = a.format || (a.out && /\.pdf$/.test(a.out) ? "pdf" : a.out && /\.html?$/.test(a.out) ? "html" : "text");
 if (fmt === "pdf") {
   const outPdf = a.out && a.out !== true ? a.out : "Kundli report.pdf", tmp = outPdf.replace(/\.pdf$/i, "") + ".html";
