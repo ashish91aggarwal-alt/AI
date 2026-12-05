@@ -183,6 +183,8 @@ def cards(ctx, readings: dict, max_cards=6, sensitive=False, relation=None, debt
             "drive": per["drive"], "gift": per["gift"], "shadow": per["shadow"],
             "in_charge_of": per["in_charge_of"], "means": means,
             "is_lagna_lord": p == lagna_lord,
+            "sign": ctx["P"][p].get("sign"), "house": ctx["P"][p].get("house"), "owns": ctx["P"][p].get("owns", []),
+            "with": [q for q in ctx["P"] if q != p and ctx["P"][q].get("house") == ctx["P"][p].get("house") and ctx["P"][q].get("house")],
             "touches": touches, "remedies": rem[:5],
             "worship": per["worship"], "day": per["day"],
             "lal_kitab": [f"{p} in house {ctx['P'][p]['house']}: {t}" for t in lk if t not in seen_txt],
