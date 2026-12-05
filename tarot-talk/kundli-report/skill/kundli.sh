@@ -23,5 +23,6 @@ node "$K/build.js" >&2
 node "$K/test_model.js" >/dev/null 2>&1 || { echo "test_model failed: engine maths disagrees with the Python model. No report." >&2; exit 4; }
 node "$K/content_gate.js" >/dev/null 2>&1 || { node "$K/content_gate.js" 2>/dev/null | tail -20 >&2; echo "content gate failed: something went missing. No report." >&2; exit 4; }
 node "$K/client_gate.js" >/dev/null 2>&1 || { node "$K/client_gate.js" 2>/dev/null | tail -20 >&2; echo "client gate failed: the client copy broke a wording, length or safety rule. No report." >&2; exit 4; }
+python3 "$DIR/tarot-talk/astro-engine/tests/test_remedy_bank.py" >/dev/null 2>&1 || { python3 "$DIR/tarot-talk/astro-engine/tests/test_remedy_bank.py" 2>/dev/null | tail -10 >&2; echo "remedy bank gate failed: a remedy table is not in the bank. No report." >&2; exit 4; }
 # 3. the report itself
 node "$K/dist/make_report.js" "$@"
