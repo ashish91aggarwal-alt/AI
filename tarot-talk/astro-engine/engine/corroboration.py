@@ -8,9 +8,9 @@ Two kinds of check, kept apart:
   CAPACITY (how fully the area's results come, good or bad) - scales the score toward or away from zero,
   never flips or adds a direction. Factor stays within 0.85..1.10.
     (SAV bindus were here; removed because the house part already counts them: evidence ledger dedupe)
-    vargottama   main house lord in the same sign in D1 and D9 = steadier, fuller results       x1.03
-    baladi       main house lord's age state; share of results 1/4, 1/2, full, small, nil
-                 (Bala, Kumara, Yuva, Vriddha, Mrita, BPHS 45)                    x0.90 Mrita, x0.95 Bala/Vriddha
+    baladi       main house lord's age state; share of results 1/4, 1/2, full, 1/4, nil
+                 (Bala, Kumara, Yuva, Vriddha, Mrita, BPHS 45)               factor 0.85 + 0.15 x share
+    (vargottama removed: shadbala's saptavargaja bala already holds D9 dignity)
   NOTES (shown, never scored): typed Jaimini rules in jaimini_rules.py (AK-AmK link, karakamsha 10th/12th,
   AL 11th/12th/3rd/6th, UL and 2nd from UL, all with rashi drishti). Earlier version, kept for the record:
     karakamsha   AK's navamsa sign (swamsha, read in D9) and planets in D9 in it or in the 10th
@@ -34,7 +34,8 @@ KARAKAMSHA_AREAS = {"spirituality": (12, "classical"), "career_job": (10, "class
                     "purpose_meaning": (1, "modern extension"), "service_giving": (12, "modern extension")}
 AL_AREAS = {"status_reputation", "public_image_online", "self_personality", "leadership"}
 UL_AREAS = {"marital_harmony", "marriage_timing", "separation_divorce"}
-BALADI_SHARE = {"Bala": 0.95, "Kumara": 1.0, "Yuva": 1.0, "Vriddha": 0.95, "Mrita": 0.90}
+BALADI_SHARE = {"Bala": 0.25, "Kumara": 0.5, "Yuva": 1.0, "Vriddha": 0.25, "Mrita": 0.0}   # BPHS 45, as classical.py
+BALADI_FACTOR = lambda share: round(0.85 + 0.15 * share, 3)          # share 1 -> x1.00, 0 -> x0.85
 
 
 def _sav(ctx):
@@ -84,14 +85,14 @@ def corroborate(ctx, d: dict, domain: str, rows: dict, chain: list) -> dict:
     h0 = prim[0][0]
     # SAV bindus are already in the house part (domain_model), so they are not counted again here
     lord = SIGN_LORD[(asc + h0 - 1) % 12]
-    if ctx["vg"].get(lord, {}).get("D9") == so[lord]:
-        cap *= 1.03
-        checks.append({"check": "vargottama", "factor": 1.03, "why": f"{lord}, lord of house {h0}, is vargottama: steadier results"})
+    # vargottama is not added: shadbala's saptavargaja bala already counts D9 dignity (independent review)
     st = _baladi(ctx["lons"][lord])
     if BALADI_SHARE[st] < 1:
-        cap *= BALADI_SHARE[st]
-        checks.append({"check": "baladi", "factor": BALADI_SHARE[st],
-                       "why": f"{lord}, lord of house {h0}, is in {st} avastha: it gives only part of its results"})
+        f = BALADI_FACTOR(BALADI_SHARE[st])
+        cap *= f
+        checks.append({"check": "baladi", "factor": f,
+                       "why": f"{lord}, lord of house {h0}, is in {st} avastha: classically it gives "
+                              f"{ {0.5: 'half', 0.25: 'a quarter', 0.0: 'little'}[BALADI_SHARE[st]] } of its results"})
     cap = max(CAP_LO, min(CAP_HI, cap))
 
     import jaimini_rules as JR                      # typed Jaimini rules, shown as notes (not scored)

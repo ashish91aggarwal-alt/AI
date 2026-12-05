@@ -27,11 +27,17 @@ STOP_RULES = ["Review on day 30: keep what helped, drop what did not.",
               "No practice replaces a doctor, lawyer or financial adviser."]
 
 CONTRA = [  # (pattern, blocked when profile has any of, reason)
-    (r"\bfast|upvas|vrat|skip (a )?meal", {"pregnant", "breastfeeding", "minor", "medical", "eating"},
+    (r"\bfast(ing|s)?\b(?! decision)|upvas|\bvrat\b|nirjala|ekadashi|\broza\b|one meal|skip (a )?meal|no salt|only (fruit|milk|water)",
+     {"pregnant", "breastfeeding", "minor", "medical", "eating"},
      "fasting is not advised with pregnancy, breastfeeding, age under 18, a medical condition or an eating problem"),
-    (r"copper (vessel|water)|\bherb|ayurved|\btulsi|kadha|raw garlic|\bdetox|\bcleanse|only (fruit|milk|water)", {"medical", "pregnant", "breastfeeding", "eating", "minor"},
+    (r"copper (vessel|water)|\bherbs?\b|ayurved|\btulsi|kadha|raw garlic|\bdetox|\bcleanse|\bneem\b|ashwagandha|giloy|triphala|"
+     r"turmeric milk|haldi doodh", {"medical", "pregnant", "breastfeeding", "eating", "minor"},
      "special food or drink rules need your doctor's OK with a medical condition, pregnancy, breastfeeding, age under 18 or an eating problem"),
     (r"\blamp|\bdiya|\bfire|\bhavan|\bhoma|\bincense|\bdhoop", {"minor"}, "fire rituals only with an adult present"),
+    (r"cold (bath|shower|water)|ice bath|breath[- ]?hold|kumbhaka|bhastrika|kapalbhati", {"pregnant", "medical"},
+     "cold-water and breath-holding practices need your doctor's OK in pregnancy or with a medical condition"),
+    (r"\bjog|\brun\b|running|\bhiit\b|vigorous|heavy (lifting|weights)", {"pregnant", "medical"},
+     "vigorous exercise only as your doctor advises in pregnancy or with a medical condition; walking is the safe start"),
 ]
 WORSHIP = {"devotional", "tradition", "teacher"}
 
@@ -40,8 +46,8 @@ DAILY = r"daily|every day|each day|most days|each morning|every morning|at night
 WEEKLY = r"weekly|each week|every week|once a week|on (mon|tues|wednes|thurs|fri|satur|sun)days?|(mon|tues|wednes|thurs|fri|satur|sun)days"
 MONTHLY = r"monthly|each month|every month|once a month"
 RITUAL = (r"stotra|stotram|mantra|chalisa|\bpuja|worship|sahasranama|gayatri|arghya|\btemple|peepal|\bdiya|\blamp|"
-          r"\bjapa|path\b|saptashati|havan|homa|\bvrat|\bfast|\bgive .* on (mon|tues|wednes|thurs|fri|satur|sun)day|"
-          r"\bwear |gemstone|rudraksha|yantra|tilak|\bdaan\b|offer")
+          r"\bjapa|\bpaath\b|saptashati|havan|homa|\bvrat\b|\bfast(ing)?\b(?! decision)|\bgive .* on (mon|tues|wednes|thurs|fri|satur|sun)day|"
+          r"\bwear |gemstone|rudraksha|yantra|tilak|\bdaan\b|offering|offer (water|flowers|food|prayers?|milk|sweets|arghya)")
 
 
 def _freq(x):
@@ -54,7 +60,10 @@ def _freq(x):
         return "weekly"
     if re.search(MONTHLY, h):
         return "monthly"
-    return "once" if x.get("role") == "area" else "daily"
+    if x.get("role") == "area":       # real-world steps are one-time unless they read as a habit
+        habit = r"\b(regular|regularly|keep|routine|habit|limit|avoid|each|every|always|stay|track)\b"
+        return "daily" if re.search(habit, re.split(r"[;(]", x.get("text", "").lower())[0]) else "once"
+    return "daily"
 
 
 def minutes(x):
@@ -73,12 +82,20 @@ def minutes(x):
 
 
 def is_ritual(x):
+    """a line is a ritual if its main clause is one; a practical line with a side note on tradition
+    ('Time outdoors in sport; khadira is ...') stays practical, and safety rules about rituals are not rituals"""
     t = ((x.get("text") or "") + " " + (x.get("how") or "")).lower()
-    return bool(re.search(RITUAL, t)) and not re.search(r"\bnever\b", t)     # safety lines about rituals are not rituals
+    if re.match(r"(offerings and rituals never|no ritual|never )", t):
+        return False
+    if x.get("kind", "practical") == "practical":
+        t = re.split(r"[;(]", t)[0]
+    return bool(re.search(RITUAL, t))
 
 
 def arbitrate(lp: dict, profile: dict | None = None) -> dict:
-    pf = dict(DEFAULT, **(profile or {}))
+    pf = dict(DEFAULT, **{k: v for k, v in (profile or {}).items() if v is not None})
+    pf["faith"] = str(pf["faith"]).strip().lower() or "hindu"
+    pf["preference"] = str(pf["preference"]).strip().lower()
     flags = {k for k in ("pregnant", "breastfeeding", "minor", "medical", "eating") if pf.get(k)}
     max_cost = COST_OK.get(pf["budget"], 1)
     dropped, kept = [], []
@@ -98,7 +115,9 @@ def arbitrate(lp: dict, profile: dict | None = None) -> dict:
             return "costs more than your chosen budget"      # real-world steps (doctor, lawyer) are never budgeted away
         if pf["preference"] == "secular" and is_ritual(x):
             return "you asked for a plan without worship or ritual"
-        if x.get("planet") in conflict and x.get("action", "").split()[0] in ("calm", "strengthen") and x.get("kind") != "practical":
+        if pf["faith"] != "hindu" and is_ritual(x):
+            return "a Hindu practice; a prayer or reflection from your own tradition is suggested instead"
+        if x.get("planet") in conflict and x.get("direction") in ("calm", "strengthen"):
             return f"{x['planet']} is calmed in one problem and strengthened in another, so neither is done"
         for pat, bad, why in CONTRA:
             if flags & bad and re.search(pat, t.lower()):
@@ -129,12 +148,11 @@ def arbitrate(lp: dict, profile: dict | None = None) -> dict:
         why = check(x)
         if why:
             dropped.append({"text": x["text"], "why": why})
+            if pf["faith"] != "hindu" and is_ritual(x) and pf["preference"] != "secular" and "own tradition" not in seen:
+                seen.add("own tradition")
+                kept.append(dict(x, id="own_tradition", text="A short daily prayer or quiet reflection from your own tradition",
+                                 how="10 minutes", tier="P", kind="devotional", freq="daily", minutes=10))
             continue
-        if pf["faith"] != "hindu" and is_ritual(x):
-            if "own tradition" in seen:
-                continue
-            seen.add("own tradition")
-            x = dict(x, text="A short daily prayer or quiet reflection from your own tradition", how="10 minutes", tier="P")
         kept.append(dict(cheap(x), freq=_freq(x), minutes=minutes(x)))
 
     # backfill: if the start list is thin (after the filters), add the best practical lines each problem
@@ -151,11 +169,13 @@ def arbitrate(lp: dict, profile: dict | None = None) -> dict:
     # daily time budget, best tiers first; one-time and weekly steps do not use the daily budget
     order = "ASBCPD"
     daily, later, used = [], [], 0
-    for x in sorted([k for k in kept if k["freq"] == "daily"], key=lambda k: order.index(k.get("tier", "P"))):
+    dev_first = pf["preference"] == "devotional"
+    for x in sorted([k for k in kept if k["freq"] == "daily"],
+                    key=lambda k: (not (dev_first and k.get("slot") == "practice"), order.index(k.get("tier", "P")))):
         left = pf["minutes_per_day"] - used
         if x["minutes"] <= left:
             daily.append(x); used += x["minutes"]
-        elif left >= 10 and x["minutes"] >= 20:          # a long habit fits as a shorter start
+        elif left >= 2 and (x["minutes"] >= 20 or not daily):   # a long habit fits as a shorter start
             daily.append(dict(x, how=f"start with {left} minutes a day", minutes=left)); used += left
         else:
             later.append({"text": x["text"], "why": f"over your {pf['minutes_per_day']} minutes a day; add after day 30 if the first steps are easy"})

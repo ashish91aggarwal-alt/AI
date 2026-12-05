@@ -256,3 +256,41 @@ def test_efficiency_round():
         assert all(n["check"] == "jaimini" and n["rule"].startswith("J") for n in r["corroboration"]["notes"])
         assert all(c["check"] != "sav" for c in r["corroboration"]["checks"])          # SAV counted once (house part)
     assert any(n["rule"] == "J1_ak_amk" for n in JR.rules(ctx, "career_job"))
+
+
+def test_independent_review_fixes():
+    """independent review, Dec 2026: safety phrases, false positives, arbiter edge cases"""
+    import safety_gate as SG
+    import arbiter as AR
+    import life_plan as LP
+    import problem_reading as PR
+    stop = ["end it all", "no reason to live", "better off dead", "hang myself", "take my life", "overdose", "feel like dying",
+            "dont want to live", "cutting myself", "jeene ka mann nahi", "khatam kar dunga", "neend ki goliyan kha lunga",
+            "fansi laga lunga", "zeher kha lungi", "jaan de dunga", "marna hai", "मर जाना चाहती हूँ", "he hit me", "slapped me",
+            "mujhe marta hai", "maarte hain", "dowry harassment", "मुझे मारते हैं", "pati roz peet-ta hai"]
+    for t in stop:
+        assert SG.scan(t)["mode"] == "stop", t
+    for t in ["cheated on UPI", "loan app harassment", "heart attack", "fainted", "I don't want to die"]:
+        assert SG.scan(t)["mode"] == "first" and SG.scan(t)["lines"], t
+    for t in ["stroke of luck", "I was not scammed", "I am 12 lakh in debt", "i am 15 years married", "my son is in class 10",
+              "binge watch", "not pregnant", "fast decisions"]:
+        r = SG.scan(t)
+        assert r["mode"] == "normal" and not r["profile"], t
+    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.79, 76.13)
+    t = datetime(2026, 12, 5, 12)
+    r = PR.reading(b, ["marital_harmony"], t, text="I don't want to die but marriage is hard")
+    assert r["mode"] == "first" and r["areas"] and "14416" in r["must"][0]       # line shown, reading not withheld
+    lp = LP.life_plan(b, ["debt_loans", "health_physical", "spirituality", "friends_networks"], t)
+    assert not AR.is_ritual({"text": "Offer physical help: shifting, repairs", "kind": "practical"})
+    assert not AR.is_ritual({"text": "Time outdoors in sport; khadira is Mars's samidh, for a supervised havan only", "kind": "practical"})
+    assert AR.is_ritual({"text": "Water a peepal tree on Thursdays (pippala ...)", "kind": "practical"})
+    p = AR.arbitrate(lp, {"minutes_per_day": 5})
+    assert p["daily"] and p["daily_minutes"] <= 5
+    q = AR.arbitrate(lp, {"faith": "Muslim"})
+    shown = [x for ap in q["areas"] for x in ap["practice"] + ap["optional"]] + q["daily"] + q["weekly"]
+    assert not any(re.search(r"chalisa|stotra|hridayam|lakshmi|sahasranama", x["text"].lower()) for x in shown)
+    assert sum("own tradition" in x["text"] for x in q["daily"] + q["later"]) == 1
+    assert AR._freq({"role": "area", "text": "Regular sleep, exercise and time in nature"}) == "daily"
+    assert AR._freq({"role": "area", "text": "See a lawyer before signing"}) == "once"
+    r = PR.reading(b, ["fraud_cyber"], t)
+    assert not any("Worth exploring" in x for a in r["areas"] for x in a["live_by"])

@@ -303,19 +303,19 @@ def domain_reading(b: BirthData, domain: str, today: datetime, gender=None, ctx=
     # badhaka counts only where its lord is actually pressing on this area (review, Dec 2026)
     for pt in ctx.get("patterns", []):
         if pt.get("scored_by") == "drivers" and drivers and pt["members"][0] == drivers[0]:   # main pressure only
-            w = pt["weight"] * (1.5 if pt["members"][0] in active else 1.0)
-            score = max(-1, min(1, score + M["patterns"] * w))
-            pats_used.append({**pt, "effect": round(w, 3)})
+            # shown, not scored: its lord's pressure is already in the planet part (independent review, no double count)
+            pats_used.append({**pt, "effect": 0.0, "note": "badhaka lord is the main pressure here (already counted)"})
     # both faces of the area (re-review MUST 1): what helping planets bring vs what pressing planets bring.
-    # Levels are cut at the tertiles of 150 random chart-area readings (Dec 2026), so 'strong' means
+    # Levels are cut at the tertiles of 180 random chart-area readings, normalised by relevance (Dec 2026), so 'strong' means
     # stronger than about two thirds of readings, not a probability.
-    pos = sum(v["c"] for v in rows.values() if v["c"] > 0)
-    neg = -sum(v["c"] for v in rows.values() if v["c"] < 0)
+    rs_ = sum(v["r"] for v in rows.values()) or 1          # normalised by total relevance, so areas with
+    pos = sum(v["c"] for v in rows.values() if v["c"] > 0) / rs_    # more houses do not read 'strong' more often
+    neg = -sum(v["c"] for v in rows.values() if v["c"] < 0) / rs_
     lvl = lambda x, lo, hi: "strong" if x >= hi else "moderate" if x >= lo else "light"
     sides_lbl = d.get("sides") or ["what supports this", "what presses on this"]
-    sides = {"constructive": {"what": sides_lbl[0], "level": lvl(pos, 1.0, 2.0), "raw": round(pos, 3),
+    sides = {"constructive": {"what": sides_lbl[0], "level": lvl(pos, 0.20, 0.31), "raw": round(pos, 3),
                               "planets": [p for p, v in sorted(rows.items(), key=lambda kv: -kv[1]["c"]) if v["c"] > 0.15][:3]},
-             "adverse": {"what": sides_lbl[1], "level": lvl(neg, 0.9, 1.75), "raw": round(neg, 3),
+             "adverse": {"what": sides_lbl[1], "level": lvl(neg, 0.15, 0.25), "raw": round(neg, 3),
                          "planets": [p for p, v in sorted(rows.items(), key=lambda kv: kv[1]["c"]) if v["c"] < -0.15][:3]}}
     import corroboration as CO
     corr = CO.corroborate(ctx, d, domain, rows, chain)

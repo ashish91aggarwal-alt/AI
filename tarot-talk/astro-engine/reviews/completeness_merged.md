@@ -140,3 +140,30 @@ between house scores and planet links; Tajika/KP/Lal Kitab integration.
    such as NALSA 15100 and government hospitals are named), secular / devotional preference, other faiths
    (own-tradition prayer instead of Hindu stotras), contraindications (fasting, special food or drink, fire with
    minors), planet direction conflicts across problems, once / daily / weekly slots, a day-30 review and stop rules.
+
+## 8. Independent review of the efficiency round (fresh reviewer, same day) and fixes
+- Safety gate widened: ~40 more English, Hinglish and Hindi crisis, violence, fraud and medical phrases; word
+  boundaries; NFC normalisation; Devanagari matras handled. Negated phrases ("I don't want to die") now show the
+  line and continue gently instead of withholding the reading. False positives fixed ("stroke of luck",
+  "not scammed", "12 lakh", "15 years married", "class 10" for a child, "binge watch", "not pregnant").
+  Every phrase is a regression test.
+- Arbiter: faith and secular filters now apply to every list, not just the start list; faith is case-insensitive;
+  one own-tradition prayer replaces Hindu practices; "offer" no longer drops "offer physical help"; practical
+  lines with a side note on tradition stay; under-10-minute budgets get a shortened start; real-world steps are
+  one-time unless they read as a habit; planet conflicts drop only calm/strengthen lines, keeping safe ones;
+  devotional preference puts practices first; more contraindications (nirjala, ekadashi, roza, herbs, cold baths,
+  breath-holding, vigorous exercise in pregnancy or illness).
+- Areas matched by key, not position; the unused combined routine removed; career ideas only for work and income
+  questions.
+- Classical: baladi shares now 1/4, 1/2, full, 1/4, nil (as classical.py); vargottama removed (already in
+  shadbala); AK-AmK link includes trines; karakamsha itself read for work, 10th from it marked a modern extension;
+  AL 12th uses aspects; benefics in 3rd/6th from AL read; mixed 11th from AL; malefics aspecting the 2nd from UL
+  counted; D9 benefic test uses D9 signs.
+- Double counting: badhaka is shown, not scored (its lord is already the main pressure); both-sides levels are
+  normalised by relevance and cut at new tertiles.
+- Fraud, conception and separation are now care-only (no chart verdict); accidents and inheritance disputes got
+  safety lines; every area has its own two sides.
+- Known overlaps kept and documented: dhana and raja yogas re-use lordships as a capped (x0.5, max 0.3)
+  combination bonus; node dispositor links may also appear in multi-step chains of the house part.
+- Cannot improve without outcome data: all weights, side thresholds, capacity factors, agreement levels, any score
+  weight for Jaimini, period friction, and any claim that a remedy works through the chart.
