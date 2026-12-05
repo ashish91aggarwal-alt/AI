@@ -385,3 +385,39 @@ def test_persona_remedies_not_alike():
         for b in items[i + 1:]:
             A, B = W(a[2]), W(b[2])
             assert len(A & B) / max(1, len(A | B)) < 0.5, (a, b)
+
+
+def test_fault_review_fixes():
+    """independent review of the funnel, Dec 2026: classical detection and safety invariants on random charts"""
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools"))
+    import fault_funnel as FF
+    import problem_reading as PR
+    from domain_model import _context
+    from scorecard import charts
+    for b in charts(25, seed=11):
+        ctx = _context(b, "2026-12-05")
+        P = ctx["P"]
+        for p in P:
+            types = [t for t, _ in FF.detect(p, ctx)]
+            owns = set(P[p].get("owns", []))
+            if "hard_lord" in types:
+                assert not owns & {1, 5, 9} and P[p]["F"] < 0, (p, owns)
+                assert not (p in ("Sun", "Moon") and owns & {6, 8, 12} == {8})
+            hard = {h for h in owns & {6, 8, 12} if not (h == 8 and p in ("Sun", "Moon"))}
+            if hard and P[p]["house"] in (6, 8, 12) and 1 not in owns:
+                assert "hard_lord" not in types and "hidden_house" not in types       # viparita
+            for _, fact in FF.detect(p, ctx):
+                for m in ("Rahu", "Ketu"):
+                    assert f"aspected by {m}" not in fact                             # nodes count by conjunction only
+                for m in [q for q in P if P[q].get("role") == "yogakaraka"]:
+                    assert f"by {m}" not in fact                                      # a yogakaraka is not an afflicter
+        r = PR.reading(b, ["mental_health", "marital_harmony", "children_conception", "money_income"], datetime(2026, 12, 5, 12),
+                       text="feeling low", profile={"relation": "single"})
+        for a in r["areas"]:
+            if a["key"] in ("mental_health", "children_conception"):
+                assert not a["causes"] and not a["faults"], a["key"]                  # care-only: no chart blame
+        txt = " ".join(x["text"] for f in r["faults"] for x in f["remedies"]).lower()
+        assert not re.search(r"sharp|driv|accident|injur", txt)                       # mind question asked
+        assert not re.search(r"spouse|partner|wife|husband", txt)                     # not married
+        fb = " ".join(" ".join(st["do"]) for st in r["start_with"]["fallback"]["stages"]).lower()
+        assert "gold" not in fb

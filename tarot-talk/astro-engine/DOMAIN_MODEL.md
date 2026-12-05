@@ -156,3 +156,12 @@ same remedies. Cause: remedies were keyed by planet only, and each part of the r
   remedies each get a different step, and planets already carded are not repeated.
 - Measured on a sample complete report: repeated sentences 311 -> 93 (remaining are short labels, tone lines
   and the snapshot's summary of later sections), length 902 -> 741 lines.
+- Independent review of round 6 and fixes: hard lord only when functionally difficult (no trine lordship, not
+  the lagna lord, Sun/Moon free of 8th-lord blame); viparita (a 6/8/12 lord in 6/8/12, not the lagna lord) is
+  not a fault; a cancelled fall (neecha bhanga or retrograde) ranks low and is worded as eased; yogakarakas and
+  functional benefics are not afflicters; nodes afflict by conjunction only; care-only questions get no chart
+  blame; injury/driving lines never go to clients in distress; spouse steps only for married clients and never
+  with a separation question; theme check stops near-duplicates (screens, writing, exercise, finishing, sleep,
+  Vastu direction...); transits only use remedies for faults the chart has; the plan prints full steps tagged
+  with their card, and each card marks which steps are in the plan; writer rules and mortality figures are kept
+  out of client text; Rahu's broom line replaced with a public clean-up.

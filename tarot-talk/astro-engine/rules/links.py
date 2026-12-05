@@ -111,7 +111,7 @@ FREE_REMEDY = {   # safe, free/cheap, widely given
     "Jupiter": "Respect teachers/elders; small yellow daan on Thursday.",
     "Venus": "Keep home clean and fragrant; respect women; Lakshmi aarti on Friday.",
     "Saturn": "Help workers and the needy on Saturday; fix what is broken; be punctual.",
-    "Rahu": "Keep toilet and corners clean; give a broom to a sweeper; Om Raam Rahave Namah.",
+    "Rahu": "Keep toilet and corners clean; join a clean-up of a public place once a month; Om Raam Rahave Namah.",
     "Ketu": "Feed a stray dog; Ganesh puja; a few minutes of silence daily.",
 }
 
