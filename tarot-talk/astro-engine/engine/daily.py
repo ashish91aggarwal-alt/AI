@@ -79,7 +79,7 @@ VEDHA = {"Sun": {3: 9, 6: 12, 10: 4, 11: 5},
          "Saturn": {3: 12, 6: 9, 11: 5},
          "Rahu": {3: 12, 6: 9, 11: 5}, "Ketu": {3: 12, 6: 9, 11: 5}}
 # verified against two independent gochara tables (Phaladeepika 26 tradition)
-NO_VEDHA_PAIRS = [{"Sun", "Saturn"}, {"Moon", "Mercury"}]
+NO_VEDHA_PAIRS = [{"Sun", "Saturn"}, {"Moon", "Mercury"}, {"Rahu", "Ketu"}]   # the nodes are always 7 apart, so they never obstruct each other
 
 
 def _jd(dt_local: datetime, tz: float) -> float:

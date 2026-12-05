@@ -235,7 +235,8 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
                   "This period helps this area; use it for steady effort." if r["dasha_activation"] > 0.15 else
                   "This period is mixed for this area."))
         pp = r["corroboration"].get("period")
-        if pp and pp["relation"] == "friction":
+        if pp and pp["relation"] == "friction" and "period_friction" not in said:   # said once, not in every question
+            said.add("period_friction")
             now += " " + pp["note"][0].upper() + pp["note"][1:] + "."
         items = [i for i in r["plan"]["items"] if i["kind"] != "gem"]
         helps = [_item_text(i) for i in items if i["kind"] in ("practical", "domain")][:3]

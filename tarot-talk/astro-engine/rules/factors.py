@@ -40,7 +40,7 @@ F("dignity", "Exaltation, debility, own, moolatrikona", "उच्च-नीच-
 F("combustion", "Combustion (asta)", "अस्त", "vedic", [L, Y, D], ALL, "classical", "birth", "built"),
 F("retrograde", "Retrograde planets", "वक्री", "vedic", [L, M, D], ALL, "BPHS 27 (chesta)", "birth", "built"),
 F("functional_nature", "Functional benefic/malefic by lagna", "कारक-अकारक", "vedic", [L], ALL, "BPHS 34", "birth", "built"),
-F("bhava_lords", "Effects of house lords placed in houses", "भावेश फल", "vedic", [L], ALL, "BPHS 24", "birth", "partial", "scored; per-combination text results not yet loaded"),
+F("bhava_lords", "Effects of house lords placed in houses", "भावेश फल", "vedic", [L], ALL, "BPHS 24", "birth", "built", "house-lord placement read for all 12 houses in plain words (BPHS 24 principle, rule-based); verse text still to add"),
 F("bhava_effects", "Effects of each of the 12 houses", "भाव फल", "vedic", [L], ALL, "BPHS 11-23, Phaladeepika 15-16", "birth", "partial"),
 F("karakas_fixed", "Fixed significators (karakatwa)", "स्थिर कारक", "vedic", [L], ALL, "BPHS 32-33", "birth", "built"),
 F("shadbala", "Six-fold strength", "षड्बल", "vedic", [L], ALL, "BPHS 27", "birth", "partial", "abda/masa/yuddha bala pending"),
@@ -68,17 +68,17 @@ F("av_shodhana", "Trikona/ekadhipatya shodhana, pinda", "शोधन, पिं
 F("rays", "Planetary rays (rashmi)", "रश्मि", "vedic", [L], ALL, "BPHS 73", "birth", "later", "minor factor"),
 F("sudarshana", "Sudarshana chakra (lagna, Moon, Sun together)", "सुदर्शन चक्र", "vedic", [L, Y], ALL, "BPHS 74", "birth", "partial"),
 F("elements_gunas", "Elements and gunas of the chart", "तत्व, गुण", "vedic", [L], ["mind", "self_health"], "BPHS 76-77", "birth", "built"),
-F("yogas_raja", "Raja yogas", "राज योग", "vedic", [L], ["career", "wealth"], "BPHS 34,39-40", "birth", "partial"),
+F("yogas_raja", "Raja yogas", "राज योग", "vedic", [L], ["career", "wealth"], "BPHS 34,39-40", "birth", "built", "kendra-kona, 5-9, viparita family, neecha bhanga; weighted by the weakest member planet"),
 F("yogas_nabhasa", "Nabhasa yogas (32 shape patterns)", "नाभस योग", "vedic", [L], ALL, "BPHS 35", "birth", "partial"),
 F("yogas_moon_sun", "Moon and Sun yogas (sunapha, anapha, vesi...)", "चंद्र-सूर्य योग", "vedic", [L], ["mind", "wealth"], "BPHS 37-38", "birth", "built"),
 F("yogas_wealth_penury", "Wealth and poverty combinations", "धन-दारिद्र्य योग", "vedic", [L], ["wealth"], "BPHS 41-42", "birth", "partial"),
 F("yogas_mahapurusha", "Pancha mahapurusha", "पंच महापुरुष", "vedic", [L], ALL, "BPHS 75", "birth", "built"),
 F("yogas_ascetic", "Renunciation/spiritual yogas", "संन्यास योग", "vedic", [L], ["spiritual"], "BPHS 79, Phaladeepika 27", "birth", "partial"),
 F("conjunction_results", "Results of two-planet conjunctions", "युति फल", "vedic", [L], ALL, "Phaladeepika 18", "birth", "built", "Phaladeepika 18, paraphrased"),
-F("livelihood", "Source of livelihood / profession", "आजीविका", "vedic", [L], ["career"], "Phaladeepika 5", "birth", "partial"),
+F("livelihood", "Source of livelihood / profession", "आजीविका", "vedic", [L], ["career"], "Phaladeepika 5", "birth", "built", "Phaladeepika 5 method in the report; skipped when D9 is birth-time sensitive"),
 F("disease", "Disease tendencies (for health care, not diagnosis)", "रोग प्रवृत्ति", "vedic", [L, Y], ["self_health"], "Phaladeepika 14, Prashna Marga", "birth", "partial", "always advise doctor"),
 F("female_horoscopy", "Female horoscopy chapters", "स्त्री जातक", "vedic", [L], ["marriage", "children"], "BPHS 80, Phaladeepika 11", "birth", "later", "old text has dated gender assumptions; needs careful modern review"),
-F("seventh_house", "7th house / marriage matters", "विवाह", "vedic", [L], ["marriage"], "Phaladeepika 10", "birth", "partial"),
+F("seventh_house", "7th house / marriage matters", "विवाह", "vedic", [L], ["marriage"], "Phaladeepika 10", "birth", "built", "7th lord, Venus (and Jupiter for women), planets in 7th, upapada; married-life harmony area"),
 F("children", "Birth of children (5th house)", "संतान", "vedic", [L], ["children"], "Phaladeepika 12, BPHS 16", "birth", "partial"),
 F("longevity", "Longevity calculations", "आयु", "vedic", [L], ["self_health"], "BPHS 43, Phaladeepika 13", "birth", "not_computable", "INTERNAL ONLY: never told to clients"),
 F("maraka", "Maraka periods -> shown only as 'health care period'", "मारक", "vedic", [L], ["self_health"], "BPHS 44", "birth", "built"),
@@ -100,7 +100,7 @@ F("dasha_effects_text", "Text results for each MD-AD pair", "दशा फल", 
 # ------------------------------------------------ year
 F("varshaphal", "Annual chart (solar return)", "वर्षफल", "tajika", [Y], ALL, "Tajika Neelakanthi", "birth+date+place", "built"),
 F("muntha", "Muntha (progressed lagna, 1 sign/year)", "मुंथा", "tajika", [Y], ALL, "Tajika Neelakanthi", "birth+date", "built"),
-F("year_lord", "Lord of the year", "वर्षेश", "tajika", [Y], ALL, "Tajika Neelakanthi", "birth+date+place", "partial"),
+F("year_lord", "Lord of the year", "वर्षेश", "tajika", [Y], ALL, "Tajika Neelakanthi", "birth+date+place", "built", "Tajika year chart in the report: varsha lagna, year lord, muntha, mudda dasha"),
 F("tajika_yogas", "16 Tajika yogas (ithasala etc.)", "ताजिक योग", "tajika", [Y], ALL, "Tajika Neelakanthi", "birth+date+place", "partial", "Ithasala/Ishrafa built; other 14 later"),
 F("sahams", "Sahams (sensitive points per life area)", "सहम", "tajika", [Y], ALL, "Tajika Neelakanthi", "birth+date+place", "partial"),
 F("mudda_dasha", "Mudda dasha (dasha inside the year)", "मुद्दा दशा", "tajika", [Y, M], ALL, "Tajika Neelakanthi", "birth+date", "built"),
@@ -201,3 +201,35 @@ def coverage():
         for s in f["scope"]:
             by_scope.setdefault(s, Counter())[f["status"]] += 1
     return st, by_scope
+
+
+# factors whose result reaches the client kundli report (5 Dec 2026). tools_coverage prints the gap.
+IN_REPORT = {"lagna", "planet_sign_house", "nakshatra_pada", "dignity", "combustion", "retrograde", "functional_nature",
+             "karakas_fixed", "shadbala", "vimshopaka", "ishta_kashta", "bhava_lords", "yogas_raja", "yogas_nabhasa",
+             "yogas_moon_sun", "yogas_mahapurusha", "yogas_wealth_penury", "livelihood", "seventh_house", "varshaphal", "muntha",
+             "year_lord", "tajika_yogas", "mudda_dasha", "vimshottari", "pratyantar", "yogini", "conditional_dashas", "sade_sati",
+             "gochara_moon", "double_transit", "eclipses", "arudha_padas", "upapada", "chara_karakas", "karakamsa", "chara_dasha",
+             "special_lagnas", "badhaka", "pushkara", "neecha_bhanga_full", "named_viparita", "sav_flow", "solar_months",
+             "study_subject", "lk_pakka_ghar" if False else "lk_teva", "lk_rin", "lk_house_effects", "remedy_ranking", "remedy_timing",
+             "d9", "vargas_16", "argala", "kp_judgement", "relations_graph", "tithi", "vara", "day_nakshatra", "nitya_yoga", "karana",
+             "life_sleep", "life_medical", "life_mental", "life_money", "life_relationships", "life_skills_work", "avasthas",
+             # used inside the scores or the timing, not printed as their own section
+             "ashtakavarga", "av_transit", "vedha", "graha_drishti", "rashi_drishti", "d10", "d4_d7_d12_d24", "maraka",
+             "dasha_association", "gem_wearing", "tarabala", "hora", "elements_gunas", "karaka_bindus", "dt_event_map",
+             "conjunction_results", "dasha_effects_text", "amala_parvata_chamara", "panchang_special_yogas", "transit_over_natal",
+             "ingress_stations", "upagrahas", "jaimini_karaka_houses", "age_progression"}
+
+# built but kept out of the client report on purpose (reason shown by tools_coverage)
+NOT_IN_REPORT_ON_PURPOSE = {
+    "inauspicious_birth": "consultant only: easily read as fear", "bija_kshetra": "consultant only: fertility",
+    "sensitive_points": "consultant only: health timing", "d60": "needs birth time within a minute",
+    "ashtakoota": "separate product: kundli matching", "mangal_matching": "separate product: kundli matching",
+    "kp_cusps_subs": "consultant only", "kp_significators": "consultant only", "kp_horary": "question charts, not birth reports",
+    "kp_ruling": "daily product", "moment_lagna": "daily product", "rahu_kaal": "daily product", "choghadiya": "daily product",
+    "abhijit": "daily product", "panchaka": "daily product", "chandrabala": "daily product", "sookshma_prana": "daily product",
+    "guru_shukra_asta": "event muhurta product", "event_muhurta": "event muhurta product", "uparatna": "no gems from a report",
+    "remedies_bphs": "costly rituals are not suggested from a report", "problem_solver": "replaced by problem_reading",
+    "remedy_evaluator": "internal test tool", "marana_karaka": "used only as a caution inside scores",
+    "bhavat_bhavam": "no client-safe reading written yet",
+}
+

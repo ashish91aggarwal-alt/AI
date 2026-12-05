@@ -1,10 +1,10 @@
 # Coverage map: everything that can affect a person
 
-Total factors: 142. built: 97, partial: 25, next: 0, later: 6, needs_book: 5, not_computable: 3, outside_astrology: 6
+Total factors: 142. built: 102, partial: 20, next: 0, later: 6, needs_book: 5, not_computable: 3, outside_astrology: 6
 
 By time scale:
-- life: built 63, partial 20, later 6, needs_book 4, not_computable 2
-- year: built 25, partial 6, needs_book 1, outside_astrology 1
+- life: built 67, partial 16, later 6, needs_book 4, not_computable 2
+- year: built 26, partial 5, needs_book 1, outside_astrology 1
 - month: built 12, needs_book 1, outside_astrology 2
 - day: built 24, partial 1, outside_astrology 3
 - hour: built 8
@@ -18,6 +18,7 @@ By time scale:
 - Combustion (asta) / अस्त [life, year, day] (classical; needs birth)
 - Retrograde planets / वक्री [life, month, day] (BPHS 27 (chesta); needs birth)
 - Functional benefic/malefic by lagna / कारक-अकारक [life] (BPHS 34; needs birth)
+- Effects of house lords placed in houses / भावेश फल [life] (BPHS 24; needs birth) — house-lord placement read for all 12 houses in plain words (BPHS 24 principle, rule-based); verse text still to add
 - Fixed significators (karakatwa) / स्थिर कारक [life] (BPHS 32-33; needs birth)
 - Ishta/Kashta phala (good vs bad capacity) / इष्ट-कष्ट फल [life] (BPHS 28; needs birth)
 - Vimshopaka 20-point varga strength / विंशोपक बल [life] (BPHS 7; needs birth)
@@ -38,9 +39,12 @@ By time scale:
 - All planet/house relationships, chains, axes / संबंध [life] (BPHS 3,26,31,34; needs birth)
 - Ashtakavarga bindus / अष्टकवर्ग [life, year, month, day] (BPHS 66-72; needs birth)
 - Elements and gunas of the chart / तत्व, गुण [life] (BPHS 76-77; needs birth)
+- Raja yogas / राज योग [life] (BPHS 34,39-40; needs birth) — kendra-kona, 5-9, viparita family, neecha bhanga; weighted by the weakest member planet
 - Moon and Sun yogas (sunapha, anapha, vesi...) / चंद्र-सूर्य योग [life] (BPHS 37-38; needs birth)
 - Pancha mahapurusha / पंच महापुरुष [life] (BPHS 75; needs birth)
 - Results of two-planet conjunctions / युति फल [life] (Phaladeepika 18; needs birth) — Phaladeepika 18, paraphrased
+- Source of livelihood / profession / आजीविका [life] (Phaladeepika 5; needs birth) — Phaladeepika 5 method in the report; skipped when D9 is birth-time sensitive
+- 7th house / marriage matters / विवाह [life] (Phaladeepika 10; needs birth) — 7th lord, Venus (and Jupiter for women), planets in 7th, upapada; married-life harmony area
 - Maraka periods -> shown only as 'health care period' / मारक [life] (BPHS 44; needs birth)
 - Inauspicious birth: amavasya, krishna chaturdashi, bhadra, gandanta, sankranti, eclipse, mula/jyeshtha / अशुभ जन्म [life] (BPHS 85-94; needs birth) — with their shanti remedies
 - Remedies for malefic planets / ग्रह शांति [life, year, day] (BPHS 84; needs birth) — japa counts, homa wood, dakshina verified in Sanskrit
@@ -52,6 +56,7 @@ By time scale:
 - Text results for each MD-AD pair / दशा फल [life, year] (BPHS 52-60, Phaladeepika 19-21; needs birth) — Phaladeepika 20 house-lord dashas + bhukti rules
 - Annual chart (solar return) / वर्षफल [year] (Tajika Neelakanthi; needs birth+date+place)
 - Muntha (progressed lagna, 1 sign/year) / मुंथा [year] (Tajika Neelakanthi; needs birth+date)
+- Lord of the year / वर्षेश [year] (Tajika Neelakanthi; needs birth+date+place) — Tajika year chart in the report: varsha lagna, year lord, muntha, mudda dasha
 - Mudda dasha (dasha inside the year) / मुद्दा दशा [year, month] (Tajika Neelakanthi; needs birth+date)
 - Planet maturity ages / age periods / ग्रह परिपक्वता आयु [life] (Phaladeepika 2 (ages of planets); needs birth)
 - Transits counted from natal Moon (good/bad houses) / गोचर (चंद्र से) [year, month, day] (Phaladeepika 26; needs birth+date)
@@ -110,23 +115,18 @@ By time scale:
 - Problem -> weighted diagnosis -> remedy plan with impact % / समस्या समाधान [life, year, day] (this system; needs birth+problem)
 
 ## partial
-- Effects of house lords placed in houses / भावेश फल [life] (BPHS 24; needs birth) — scored; per-combination text results not yet loaded
 - Effects of each of the 12 houses / भाव फल [life] (BPHS 11-23, Phaladeepika 15-16; needs birth)
 - Six-fold strength / षड्बल [life] (BPHS 27; needs birth) — abda/masa/yuddha bala pending
 - House strength (bhava bala) / भाव बल [life] (BPHS 27; needs birth) — simplified
 - Planet states (baladi, jagradadi, deeptadi, lajjitadi) / अवस्था [life] (BPHS 45; needs birth)
 - Trikona/ekadhipatya shodhana, pinda / शोधन, पिंड [life] (BPHS 67-69; needs birth)
 - Sudarshana chakra (lagna, Moon, Sun together) / सुदर्शन चक्र [life, year] (BPHS 74; needs birth)
-- Raja yogas / राज योग [life] (BPHS 34,39-40; needs birth)
 - Nabhasa yogas (32 shape patterns) / नाभस योग [life] (BPHS 35; needs birth)
 - Wealth and poverty combinations / धन-दारिद्र्य योग [life] (BPHS 41-42; needs birth)
 - Renunciation/spiritual yogas / संन्यास योग [life] (BPHS 79, Phaladeepika 27; needs birth)
-- Source of livelihood / profession / आजीविका [life] (Phaladeepika 5; needs birth)
 - Disease tendencies (for health care, not diagnosis) / रोग प्रवृत्ति [life, year] (Phaladeepika 14, Prashna Marga; needs birth) — always advise doctor
-- 7th house / marriage matters / विवाह [life] (Phaladeepika 10; needs birth)
 - Birth of children (5th house) / संतान [life] (Phaladeepika 12, BPHS 16; needs birth)
 - Ashtottari, Dwisaptati, Shodashottari etc. / सशर्त दशाएँ [life] (BPHS 46; needs birth) — Ashtottari built; others later
-- Lord of the year / वर्षेश [year] (Tajika Neelakanthi; needs birth+date+place)
 - 16 Tajika yogas (ithasala etc.) / ताजिक योग [year] (Tajika Neelakanthi; needs birth+date+place) — Ithasala/Ishrafa built; other 14 later
 - Sahams (sensitive points per life area) / सहम [year] (Tajika Neelakanthi; needs birth+date+place)
 - Prashna (question chart) / प्रश्न कुंडली [moment] (Prashna Marga; needs question_time)
@@ -165,3 +165,33 @@ By time scale:
 - Debt, savings, money habits / धन प्रबंधन [month] (evidence-based; needs observation) — refer to financial advisor
 - Family/partner communication / संबंध [day] (evidence-based; needs observation)
 - Skills, effort, job search / कौशल, प्रयास [month] (evidence-based; needs observation)
+
+## Reaches the client kundli report
+
+77 of 102 built factors reach the report; 25 are kept out on purpose; 0 have no decision.
+
+- kept out: Shashtiamsa (past karma) (needs birth time within a minute)
+- kept out: Inauspicious birth: amavasya, krishna chaturdashi, bhadra, gandanta, sankranti, eclipse, mula/jyeshtha (consultant only: easily read as fear)
+- kept out: Remedies for malefic planets (costly rituals are not suggested from a report)
+- kept out: Sookshma and prana dasha (days-hours) (daily product)
+- kept out: Chandrabala (day Moon from birth Moon) (daily product)
+- kept out: Rahu kaal, Yamaganda, Gulika kaal (daily product)
+- kept out: Choghadiya (8 day + 8 night slots) (daily product)
+- kept out: Abhijit muhurta (midday window) (daily product)
+- kept out: Panchaka (Moon in Dhanishta 2nd half to Revati) (daily product)
+- kept out: Jupiter/Venus combust (no marriage etc.) (event muhurta product)
+- kept out: Muhurta for marriage, griha pravesh, travel, business, vehicle, surgery date (event muhurta product)
+- kept out: Rising sign right now (daily product)
+- kept out: KP ruling planets of the moment (daily product)
+- kept out: KP horary number 1-249 (question charts, not birth reports)
+- kept out: KP cusps, star/sub/sub-sub lords (consultant only)
+- kept out: KP 4-level significators (consultant only)
+- kept out: Marriage matching (36 gunas) (separate product: kundli matching)
+- kept out: Mangal dosha matching and cancellation (separate product: kundli matching)
+- kept out: Marana karaka sthana (used only as a caution inside scores)
+- kept out: Bija / kshetra sphuta (child capacity, consultant only) (consultant only: fertility)
+- kept out: 22nd drekkana, 64th navamsa (health-care timing) (consultant only: health timing)
+- kept out: House lord counted from its own house (no client-safe reading written yet)
+- kept out: Weigh any remedy (trees, animals, food, gems, days) out of 100 for a chart (internal test tool)
+- kept out: Substitute gems (uparatna) (no gems from a report)
+- kept out: Problem -> weighted diagnosis -> remedy plan with impact % (replaced by problem_reading)
