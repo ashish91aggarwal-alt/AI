@@ -297,13 +297,13 @@ def nabhasa_yogas(chart: dict) -> list:
     add(sank[n], sank[n], f"planets occupy {n} signs", "sankhya")
     H = houses
     akriti = [
-        ("Gada", any(H <= {a, b} for a, b in [(1, 4), (4, 7), (7, 10), (10, 1)]), "two successive kendras"),
-        ("Shakata", H <= {1, 7}, "only 1st and 7th"),
-        ("Vihaga", H <= {4, 10}, "only 4th and 10th"),
-        ("Shringataka", H <= {1, 5, 9}, "only trines"),
-        ("Hala", any(H <= t for t in ({2, 6, 10}, {3, 7, 11}, {4, 8, 12})), "other trines"),
+        ("Gada", any(H == {a, b} for a, b in [(1, 4), (4, 7), (7, 10), (10, 1)]), "two successive kendras"),
+        ("Shakata", H == {1, 7}, "only 1st and 7th"),
+        ("Vihaga", H == {4, 10}, "only 4th and 10th"),
+        ("Shringataka", H == {1, 5, 9}, "only trines"),
+        ("Hala", any(H == t for t in ({2, 6, 10}, {3, 7, 11}, {4, 8, 12})), "other trines"),
         ("Kamala", H <= {1, 4, 7, 10} and len(H) == 4, "all four kendras"),
-        ("Vapi", H <= {2, 5, 8, 11} or H <= {3, 6, 9, 12}, "all outside kendras"),
+        ("Vapi", (H <= {2, 5, 8, 11} or H <= {3, 6, 9, 12}) and len(H) >= 3, "all outside kendras"),
         ("Yupa", H <= {1, 2, 3, 4} and len(H) == 4, "houses 1-4"),
         ("Shara", H <= {4, 5, 6, 7} and len(H) == 4, "houses 4-7"),
         ("Shakti", H <= {7, 8, 9, 10} and len(H) == 4, "houses 7-10"),
@@ -311,6 +311,17 @@ def nabhasa_yogas(chart: dict) -> list:
         ("Chakra", H <= {1, 3, 5, 7, 9, 11} and len(H) == 6, "alternate houses from 1"),
         ("Samudra", H <= {2, 4, 6, 8, 10, 12} and len(H) == 6, "alternate houses from 2"),
     ]
+    bset = {(P[q] - asc) % 12 + 1 for q in ("Jupiter", "Venus", "Mercury", "Moon")}
+    mset = {(P[q] - asc) % 12 + 1 for q in ("Sun", "Mars", "Saturn")}
+    akriti += [
+        ("Vajra", bset <= {1, 7} and mset <= {4, 10}, "benefics in 1st and 7th, malefics in 4th and 10th"),
+        ("Yava", mset <= {1, 7} and bset <= {4, 10}, "malefics in 1st and 7th, benefics in 4th and 10th"),
+    ]
+    for start in (2, 3, 5, 6, 8, 9, 11, 12):          # Ardhachandra: 7 consecutive houses from a non-kendra
+        span = {(start + k - 1) % 12 + 1 for k in range(7)}
+        if H <= span and start in H and ((start + 5) % 12 + 1) in H:
+            akriti.append(("Ardhachandra", True, f"7 consecutive houses from {start}"))
+            break
     for name, ok, why in akriti:
         if ok:
             add(name, name, why, "akriti")
@@ -379,14 +390,34 @@ def wealth_ascetic_yogas(chart: dict, planets: dict) -> list:
         out.append({"yoga": "Daridra tendency", "yoga_hi": "दरिद्र योग (प्रवृत्ति)",
                     "why": "11th lord in 6/8/12 with weak lagna lord",
                     "base_weight": -0.4, "source": "BPHS 42", "status": "verse_to_verify"})
+    # BPHS 41 (selected, general forms)
+    if P[lord[1]] == (asc + 1) % 12 and P[lord[2]] == asc:
+        out.append({"yoga": "Dhana yoga", "yoga_hi": "धन योग", "why": "lagna lord and 2nd lord exchange signs",
+                    "base_weight": 0.6, "source": "BPHS 41", "status": "rule"})
+    if lord[2] == lord[11] or (P[lord[2]] == P[lord[11]] and planets[lord[2]]["house"] in (1, 4, 5, 7, 9, 10, 11)):
+        out.append({"yoga": "Dhana yoga", "yoga_hi": "धन योग", "why": "2nd and 11th lords together in a good house",
+                    "base_weight": 0.5, "source": "BPHS 41", "status": "rule"})
+    # BPHS 42 (poverty tendencies; always shown as a tendency, never a fate)
+    if P[lord[1]] == (asc + 11) % 12 and P[lord[12]] == asc:
+        out.append({"yoga": "Daridra tendency", "yoga_hi": "दरिद्र योग (प्रवृत्ति)", "why": "lagna lord and 12th lord exchange signs",
+                    "base_weight": -0.4, "source": "BPHS 42", "status": "rule"})
+    if planets[lord[1]]["house"] in (6, 8, 12) and planets[lord[2]]["house"] in (6, 8, 12) and planets[lord[1]]["S"] < 1:
+        out.append({"yoga": "Daridra tendency", "yoga_hi": "दरिद्र योग (प्रवृत्ति)", "why": "weak lagna lord and 2nd lord both in hidden houses",
+                    "base_weight": -0.4, "source": "BPHS 42", "status": "rule"})
+    # BPHS 79 Pravrajya: four or more planets in one sign, with the 10th lord among them; the strongest names the path
     by = {}
     for q in SEVEN:
         by.setdefault(P[q], []).append(q)
-    for s, mem in by.items():
-        if len(mem) >= 4:
-            out.append({"yoga": "Pravrajya (renunciation) tendency",
-                        "yoga_hi": "प्रव्रज्या योग", "why": f"{len(mem)} planets in {SIGNS[s]}",
-                        "base_weight": 0.3, "source": "BPHS 79", "status": "verse_to_verify"})
+    PATH = {"Sun": "devotion to Shiva or the Sun, austere discipline", "Moon": "pilgrimage and devotion to the Goddess",
+            "Mars": "ascetic discipline", "Mercury": "scholarly or philosophical renunciation", "Jupiter": "renunciation through knowledge and teaching",
+            "Venus": "devotion to Vishnu, temple service", "Saturn": "strict austerity"}
+    for s_, mem in by.items():
+        if len(mem) >= 4 and lord[10] in mem:
+            strongest = max(mem, key=lambda q: planets[q]["S"])
+            comb = strongest != "Sun" and abs((P[strongest] - P["Sun"])) == 0 and planets[strongest].get("dignity") == "combust"
+            out.append({"yoga": "Pravrajya (renunciation) tendency", "yoga_hi": "प्रव्रज्या योग",
+                        "why": f"{len(mem)} planets in {SIGNS[s_]} with the 10th lord; strongest {strongest}: {PATH[strongest]}" + ("; weakened by combustion" if comb else ""),
+                        "base_weight": 0.3, "source": "BPHS 79", "status": "rule"})
     return out
 
 
