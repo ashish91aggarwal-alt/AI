@@ -1,5 +1,6 @@
 """Tests for the domain model: safety gates, ranges, coverage, and that areas differ.
 Run: python3 tests/test_domain_model.py"""
+import re
 import os
 import random
 import sys
@@ -214,3 +215,44 @@ def test_completeness_review():
         assert r["score"] * r["score_raw"] >= 0
         assert co["period"] is None or co["period"]["relation"] in ("same", "friction", "no_friction")
         assert all("factor" not in n for n in co["notes"])                                     # Jaimini notes are never scored
+
+
+def test_efficiency_round():
+    """re-review MUSTs: safety gate, person-level arbiter, both sides, evidence ledger, typed Jaimini"""
+    import safety_gate as SG
+    import arbiter as AR
+    import life_plan as LP
+    import problem_reading as PR
+    import jaimini_rules as JR
+    from domain_model import domain_reading, _context
+    # 1 safety gate reads the client's words before any chart work
+    for t in ["I want to die", "mujhe jeena nahi", "khudkushi ka mann", "husband maarta hai"]:
+        assert SG.scan(t)["mode"] == "stop", t
+    assert SG.scan("got scammed, shared otp")["mode"] == "first"
+    assert SG.scan("money and career")["mode"] == "normal"
+    assert SG.scan("I am pregnant")["profile"] == {"pregnant": True}
+    b = BirthData(1991, 11, 4, 6, 35, 5.5, 28.79, 76.13)
+    t = datetime(2026, 12, 5, 12)
+    r = PR.reading(b, ["debt_loans"], t, text="debt, i want to die")
+    assert r["mode"] == "stop" and not r["areas"] and "112" in r["must"][0]
+    r = PR.reading(b, ["fraud_cyber"], t, text="scammed yesterday")
+    assert r["must"][0].startswith("Call 1930")
+    # 2 arbiter: budget, preference, contraindications, conflicts, stop rules
+    lp = LP.life_plan(b, ["debt_loans", "health_physical", "spirituality"], t)
+    p = AR.arbitrate(lp, {"preference": "secular", "minutes_per_day": 15, "pregnant": True})
+    assert p["daily_minutes"] <= 15 and p["stop_rules"] and p["review_day"] == 30
+    allx = p["once"] + p["daily"] + p["weekly"]
+    assert not any(AR.is_ritual(x) for x in allx)
+    assert not any(re.search(r"\bfast|upvas|vrat", x["text"].lower()) for x in allx)
+    assert lp["must"] == p["must"]                                   # safety lines never dropped
+    q = AR.arbitrate(lp, {"faith": "christian"})
+    assert sum("own tradition" in x["text"] for x in q["once"] + q["daily"] + q["weekly"] + q["later"]) <= 1
+    # 3 both sides, 4 ledger, 5 Jaimini as typed notes
+    ctx = _context(b, "2026-12-05")
+    for a in ["debt_loans", "legal_disputes", "career_job", "marital_harmony", "public_image_online"]:
+        r = domain_reading(b, a, t, ctx=ctx)
+        assert set(r["sides"]) == {"constructive", "adverse"} and r["sides"]["constructive"]["what"] != "what supports this"
+        assert any(x["counted_in"].startswith("not counted again") for x in r["ledger"])
+        assert all(n["check"] == "jaimini" and n["rule"].startswith("J") for n in r["corroboration"]["notes"])
+        assert all(c["check"] != "sav" for c in r["corroboration"]["checks"])          # SAV counted once (house part)
+    assert any(n["rule"] == "J1_ak_amk" for n in JR.rules(ctx, "career_job"))

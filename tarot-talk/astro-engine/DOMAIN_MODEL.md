@@ -123,3 +123,13 @@ Full list and status: `reviews/completeness_merged.md`.
   signals agree'. `score_raw` kept beside `score`. Physical and mental health are care-only.
 - Re-reviewed by ChatGPT the same day; fixes and the honest LATER list in `reviews/completeness_merged.md`.
 - Tests: `tests/test_domain_model.py::test_completeness_review`.
+
+## Efficiency round (Dec 2026, round 5)
+Details: `reviews/completeness_merged.md` section 7.
+- Safety gate on the client's words first (`engine/safety_gate.py`); crisis = no chart, no remedies.
+- One person-level plan (`engine/arbiter.py`): time and money budget, preference, faith, health flags, conflicts,
+  once / daily / weekly, review on day 30, stop rules.
+- Both sides of every area (constructive vs adverse, light / moderate / strong).
+- Evidence ledger; house part limited to SAV and multi-step chains so nothing is counted twice.
+- Typed Jaimini rules with rashi drishti (`engine/jaimini_rules.py`), notes only.
+- Tests: `tests/test_domain_model.py::test_efficiency_round`.
