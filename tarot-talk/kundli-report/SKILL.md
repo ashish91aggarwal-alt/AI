@@ -78,6 +78,7 @@ node scripts/make_report.js --name "Full Name" --date 1995-02-14 --time 10:20 --
 - `--problems "money, health"` adds "Your questions" right after the snapshot (scopes `complete` and `life`). `--gender` sharpens marriage readings.
 - Place not found: pass `--lat 28.79 --lon 76.14 --tz Asia/Kolkata` (or `--tz 5.5`).
 - `--format text` gives a chat or WhatsApp version.
+- Reports look forward from today: the current year starts from this month (in December the month part covers it), and the dasha timeline, sub-periods, Sade Sati and sky events leave out what is already over. Add `--past` to include them; `--scope year` for a named year and `--scope transition` show the whole year as asked.
 - `--year 2027 --month 3` choose the period for the year and month parts. `--today YYYY-MM-DD` fixes "now" for a repeatable run.
 
 ## 4. Deliver
