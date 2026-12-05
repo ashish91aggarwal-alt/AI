@@ -56,6 +56,7 @@ def build() -> dict:
             "seva": pick("giving", "both"),          # service: for a planet that must not be weakened (lagna lord)
             "worship": pick("worship", "both"),
             "lal_kitab": {str(h): LKM.LK[p].get(h, []) for h in range(1, 13)} if p in LKM.LK else {},
+            "lal_kitab_effect": {str(h): LKM.EFFECT[p][h] for h in range(1, 13)} if p in LKM.EFFECT else {},
             "catalog": [e for e in entries if e["planet"] == p],
         }
     areas = {k: {"title": d.get("en"), "practice": d.get("remedies") or [], "practical": d.get("practical")} for k, d in DOMAINS.items()}
