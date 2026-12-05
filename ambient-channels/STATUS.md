@@ -1,12 +1,12 @@
 # STATUS
 
-_Generated 2026-12-05T20:15:53Z by `scripts/agent.py build`. Do not edit._
+_Generated 2026-12-05T20:31:45Z by `scripts/agent.py build`. Do not edit._
 
 ## Sessions
 
 | Role | Updated | Doing | Next | Blocked | Last commit |
 |---|---|---|---|---|---|
-| `orchestrator` | 0m ago | moved ambient-channels into AI/ambient-channels | owner adds YOUTUBE_API_KEY secret to the AI repo; then disable the old repo's tracker | - | 24603af [orchestrator] video 1: first 12 s trimmed, chapte |
+| `orchestrator` | 16m ago | moved ambient-channels into AI/ambient-channels | owner adds YOUTUBE_API_KEY secret to the AI repo; then disable the old repo's tracker | - | - |
 | `reviewer` | 18d ago | brand gate: avatars + banners (fantasy, worship) | write reviews/brand/*-art-2026-11-17.md | - | - |
 | `channel-fantasy` | 18d ago | not started | Claim F1; generate base plate + fox element in ChatGPT from channels/fantasy/pilots/F1.md; pass G1 | waiting for G0 sign-off on F1 | - |
 | `channel-worship` | 18d ago | not started | Claim W3; build local piano/strings render setup (Salamander Grand) and arrange Silent Night + O Holy Night; G3 measurement | waiting for G0 sign-off on W3 | - |
@@ -39,6 +39,6 @@ _Generated 2026-12-05T20:15:53Z by `scripts/agent.py build`. Do not edit._
 
 ## Tracking
 
-- Last tracker run: 2026-12-05T07:48:53Z (12h ago)
+- Last tracker run: 2026-12-05T20:30:51Z (0m ago)
 - Channels tracked: 33
 
