@@ -82,7 +82,28 @@ def avasthas(chart: dict, planets_rel: dict) -> dict:
             laj.append("Mudita (delighted)")
         if "Sun" in mates and p != "Sun" and [q for q in asp_by if q in NAT_MAL]:
             laj.append("Kshobhita (agitated)")
-        out[p] = {"baladi": baladi, "jagradadi": {"state": jag[0], "result_share": jag[1]},
+        # Deeptadi (Phaladeepika 3): by dignity, combustion and company
+        sun_gap = abs((lons[p] - lons["Sun"] + 180) % 360 - 180)
+        comb_orb = {"Moon": 12, "Mars": 17, "Mercury": 14, "Jupiter": 11, "Venus": 10, "Saturn": 15}.get(p, 0)
+        if p != "Sun" and sun_gap < comb_orb:
+            deep = "Vikala (eclipsed by the Sun)"
+        elif s == EXALT_SIGN[p]:
+            deep = "Deepta (shining)"
+        elif s in OWN[p]:
+            deep = "Swastha (at ease)"
+        elif s == (EXALT_SIGN[p] + 6) % 12:
+            deep = "Khala (low)"
+        elif rel[p].get(lord, 0) >= 2:
+            deep = "Mudita (glad)"
+        elif rel[p].get(lord, 0) == 1:
+            deep = "Shanta (calm)"
+        elif rel[p].get(lord, 0) <= -2:
+            deep = "Peedita (troubled)"
+        elif rel[p].get(lord, 0) == -1:
+            deep = "Duhkhita (unhappy)"
+        else:
+            deep = "Deena (meek)"
+        out[p] = {"baladi": baladi, "jagradadi": {"state": jag[0], "result_share": jag[1]}, "deeptadi": deep,
                   "lajjitadi": laj or ["none"],
                   "source": "BPHS 45", "status": "baladi/jagradadi verified; lajjitadi verse_to_verify"}
     return out
@@ -221,7 +242,7 @@ def ekadhipatya_shodhana(row, occupied: set):
                 r[hi_] = r[lo]
         else:
             occ, emp = (a, b) if oa else (b, a)
-            if r[occ] > r[emp]:
+            if r[occ] >= r[emp]:
                 r[emp] = 0
             else:
                 r[emp] = r[occ]
@@ -243,7 +264,7 @@ def av_pinda(bav: dict, sign_of: dict) -> dict:
         out[p] = {"after_trikona": t, "after_ekadhipatya": e, "rashi_pinda": rp,
                   "graha_pinda": gp, "shodhya_pinda": rp + gp}
     return {"planets": out, "source": "BPHS 67-69",
-            "status": "trikona verified; ekadhipatya rules simplified (verse_to_verify)"}
+            "status": "BPHS 67-69 rules: trikona; ekadhipatya (both empty: equal->0, else larger->smaller; one occupied: occupied >= empty -> empty 0, else empty->occupied; both occupied: none)"}
 
 
 # ------------------------------------------------ Yogas: Nabhasa (BPHS 35)
@@ -481,22 +502,68 @@ def maturity(age: int) -> dict:
 
 
 # ------------------------------------------------ Bhava bala (BPHS 27, simplified)
-def bhava_bala(chart: dict, shadbala_res: dict, edges: list) -> dict:
-    """Bhavadhipati bala (lord's shadbala) + bhava drishti bala (aspects on
-    the house, benefic +, malefic -) + dig component by sign type.
-    Simplified, labelled; full BPHS method pending."""
+def bhava_bala(chart: dict, shadbala_res: dict, edges: list = None) -> dict:
+    """BPHS 27 (method as in B.V. Raman, Graha and Bhava Balas): bhavadhipati bala (lord's shadbala)
+    + bhava dig bala (by the kind of sign on the cusp) + bhava drishti bala (aspects on the cusp:
+    Jupiter and Mercury in full, other benefics +1/4, malefics -1/4) + occupation (+60 Jupiter/Mercury,
+    -60 Saturn/Mars/Sun). Equal houses with cusps at the middle of each sign from the lagna degree."""
+    from strength import drishti_value
     asc = chart_lagna_sign(chart)
+    asc_deg = chart["lagna"]["longitude"] % 30
+    lons = {p["name"]: p["longitude"] for p in chart["planets"]}
+    occ = {}
+    for p in SEVEN:
+        occ.setdefault((int(lons[p] // 30) - asc) % 12 + 1, []).append(p)
+    elong = (lons["Moon"] - lons["Sun"]) % 360
+    ben = {"Jupiter", "Venus", "Mercury"} | ({"Moon"} if 90 <= elong <= 270 else set())
+
+    def kind(s, deg):
+        if s in (2, 5, 6, 10) or (s == 8 and deg < 15):
+            return "nara", 1
+        if s in (3, 11) or (s == 9 and deg >= 15):
+            return "jala", 4
+        if s == 7:
+            return "keeta", 7
+        return "pashu", 10                      # Aries, Taurus, Leo, 2nd half Sagittarius, 1st half Capricorn
     out = {}
     for h in range(1, 13):
         s = (asc + h - 1) % 12
+        cusp = s * 30 + asc_deg
         lord = SIGN_LORD[s]
-        lord_v = shadbala_res["planets"][lord]["total_virupa"] if lord in SEVEN else 300
+        lord_v = shadbala_res["planets"][lord]["total_virupa"]
+        k, strong_h = kind(s, asc_deg)
+        dist = min((h - strong_h) % 12, (strong_h - h) % 12)          # 0..6 houses away
+        dig = 60 - 10 * dist
         drik = 0.0
-        for e in edges:
-            if e["type"] == "aspects_house" and e["b"] == f"H{h}":
-                drik += 15 if e["a"] in ("Jupiter", "Venus", "Mercury", "Moon") else -15
-        dig = 60 if ((s in {2, 5, 6, 10} or (s == 8)) and h == 1) or \
-            (s in {3, 7, 11} and h == 4) or (s in {0, 1, 4, 8, 9} and h == 10) else 20
-        tot = lord_v + drik + dig
-        out[h] = {"lord": lord, "virupa": round(tot, 1), "rupas": round(tot / 60, 2)}
-    return {"houses": out, "source": "BPHS 27", "status": "partial (simplified dig and drishti)"}
+        for q in SEVEN:
+            v = drishti_value(q, (cusp - lons[q]) % 360)
+            if q in ("Jupiter", "Mercury"):
+                drik += v
+            else:
+                drik += v / 4 if q in ben else -v / 4
+        o = sum(60 for q in occ.get(h, []) if q in ("Jupiter", "Mercury")) - sum(60 for q in occ.get(h, []) if q in ("Saturn", "Mars", "Sun"))
+        tot = lord_v + dig + drik + o
+        out[h] = {"lord": lord, "virupa": round(tot, 1), "rupas": round(tot / 60, 2),
+                  "parts": {"lord": round(lord_v, 1), "dig": dig, "drishti": round(drik, 1), "occupation": o, "sign_kind": k}}
+    ranked = sorted(out, key=lambda h: -out[h]["virupa"])
+    return {"houses": out, "strongest": ranked[:3], "weakest": ranked[-3:], "source": "BPHS 27",
+            "status": "built (Raman method; equal houses)"}
+
+
+# ------------------------------------------------ Rashmi (planetary rays), BPHS 73
+MAX_RAYS = {"Sun": 10, "Moon": 9, "Mars": 5, "Mercury": 5, "Jupiter": 7, "Venus": 8, "Saturn": 5}
+DEEP_EX = {"Sun": 10, "Moon": 33, "Mars": 298, "Mercury": 165, "Jupiter": 95, "Venus": 357, "Saturn": 200}
+
+
+def rashmi(chart: dict) -> dict:
+    """Rays are full at deep exaltation and zero at deep debilitation, linear in between; doubled in own
+    or exalted sign is NOT applied here (schools differ). Total rays: < 5 poor, 5-10 ordinary,
+    10-20 comfortable, 20-30 prominent, > 30 eminent (BPHS 73, tradition's reading)."""
+    lons = {p["name"]: p["longitude"] for p in chart["planets"]}
+    rays = {}
+    for p, mx in MAX_RAYS.items():
+        d = abs((lons[p] - (DEEP_EX[p] + 180) + 180) % 360 - 180)       # distance from deep debilitation, 0..180
+        rays[p] = round(mx * d / 180, 2)
+    tot = round(sum(rays.values()), 1)
+    band = "poor" if tot < 5 else "ordinary" if tot < 10 else "comfortable" if tot < 20 else "prominent" if tot < 30 else "eminent"
+    return {"planets": rays, "total": tot, "band": band, "source": "BPHS 73", "status": "built (linear rays; no own-sign doubling)"}
