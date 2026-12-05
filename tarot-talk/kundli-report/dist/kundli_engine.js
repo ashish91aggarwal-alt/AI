@@ -73,7 +73,7 @@ const PERSONA = {
    "afflicted": {
     "means": "a crown under a cloud (Sun with Saturn, Rahu, Ketu or Mars)",
     "effects": [
-     "recognition that comes late",
+     "recognition that takes time",
      "friction with a father figure or boss"
     ],
     "your_part": "earn authority through service, not demands",
@@ -201,7 +201,7 @@ const PERSONA = {
     }
    },
    "hidden_house": {
-    "means": "the queen in a far room of the palace",
+    "means": "a quiet mind that needs its own room",
     "effects": [
      "feeling alone even with people around",
      "sleep or stomach upset under stress"
@@ -592,7 +592,7 @@ const PERSONA = {
    "hard_lord": {
     "means": "the banker pulled into debts and disputes",
     "effects": [
-     "lending or borrowing in good faith and losing",
+     "lending or borrowing on trust without paperwork",
      "over-spending on display"
     ],
     "your_part": "be generous within limits",
@@ -711,7 +711,7 @@ const PERSONA = {
     "means": "the queen's chamber, private and costly (Venus in the 6th, 8th or 12th)",
     "effects": [
      "spending on comforts in secret",
-     "pleasures that tire the body"
+     "late nights that drain energy"
     ],
     "your_part": "keep comforts honest and moderate",
     "remedies": {
@@ -980,7 +980,7 @@ const PERSONA = {
     }
    },
    "overbright": {
-    "means": "an eclipse that never ends",
+    "means": "a spotlight that is hard to switch off",
     "effects": [
      "obsession and over-reach"
     ],
@@ -1925,8 +1925,9 @@ function buildReport(input) {
         line: scoredT(a) ? (a.sides ? "Helped by " + a.sides[0].what + "; watch " + a.sides[1].what + ". " : "") + effect(a.now) : (a.tone === "safety_only" ? "Safety comes first here; this is not read from the chart." : "Read for care, not judged from the chart; supportive steps are below."), tip: "" })) });
       // 2. the funnel
       if (Q.faults && Q.faults.length) {
-        bl.push({ t: "h4", n: "2", x: "What in your chart is behind them", sub: Q.faults.length + " chart faults" });
-        bl.push({ t: "p", x: "Each card names one planet, the **fault** it has in your chart, **what it means** in daily life, **your part**, and steps chosen for that kind of fault. Tags show which steps are in your plan." });
+        bl.push({ t: "h4", n: "2", x: "What in your chart is behind them", sub: Q.faults.length + " planets" });
+        bl.push({ t: "p", x: "One card per planet, always in the same four steps: **who the planet is**, **how it behaves in your chart**, **your strategy**, and **what to do**. Tags show steps that are already in your plan." });
+        bl.push({ t: "callout", x: "**How to read the cards.** Your chart has 12 houses, each one an area of life (money, home, work and so on). A planet **sits** in one house and **manages** one or two others, so it shapes all of them. Planets sitting together mix their effects, for good and bad. What a card says a planet can show is a tendency, not a fixed outcome. Tags: **daily**, **weekly**, **once** are in your plan now; **add later** comes once those are easy; **plan 2** only if nothing improves by day 30. Grey tags are extra steps, not in your plan; they show how often to do them if you choose to." });
         for (const f of Q.faults) bl.push({ t: "fault", f });
       }
       // 3. question by question
@@ -2009,6 +2010,60 @@ function buildReport(input) {
 // lines kept near 65 characters, every text colour at 4.5:1 contrast or better, warm kumkum-and-haldi accents.
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
 const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");          // **key words** in bold
+
+// one planet, told as a story in four steps: who it is, how it behaves in this chart, strategy, what to do
+const FAULT_NAME = { debilitated: "Uncomfortable sign", combust: "Too close to the Sun", afflicted: "Pressed by another planet",
+  hard_lord: "Manages a hard area", hidden_house: "Placed in a hidden area", retrograde: "Moving backward (retrograde)",
+  weak: "Low strength", overbright: "Too strong for its own good" };
+const TAG_NAME = { daily: "daily", weekly: "weekly", once: "once", monthly: "monthly", "add-later": "add later", fallback: "plan 2" };
+const cap1 = t => t ? t.charAt(0).toUpperCase() + t.slice(1) : t;
+const noParen = t => (t || "").replace(/\s*\([^)]*\)/g, "").trim();
+const andList = (a, sep = "; ") => a.length < 2 ? (a[0] || "") : a.slice(0, -1).join(sep) + " and " + a[a.length - 1];
+const FREQ = t => /\b(daily|every day|each day|on waking|every morning)\b/i.test(t) ? "daily" : /\b(week|weekly|mondays|tuesdays|wednesdays|thursdays|fridays|saturdays|sundays)\b/i.test(t) ? "weekly" : /\bmonth/i.test(t) ? "monthly" : /^(no|never|avoid|do not|don.t)\b/i.test(t) ? "always" : "when you can";
+const ordN = n => n + (n === 1 ? "st" : n === 2 ? "nd" : n === 3 ? "rd" : "th");
+const PNAME = p => /^(Sun|Moon)$/.test(p) ? "the " + p : p;
+function plainFact(x) {
+  return x.replace(/^(\w+) is debilitated in (\w+)$/, "$2 is a sign where $1 feels uncomfortable")
+    .replace(/is in its sign of fall \((\w+)\), but the fall is cancelled \([^)]*\): tradition reads it as rising after a struggle/, "is in $1, a sign where it feels uncomfortable, but other parts of your chart repair this, so results come after effort")
+    .replace(/is very active in your chart but difficult for your lagna, so it can overdo its themes/, "is strong in your chart but not naturally on your side, so it tends to overdo its themes")
+    .replace(/is combust \(too close to the Sun\)/, "sits too close to the Sun, so its own voice gets drowned out")
+    .replace(/is joined by (\w+)/, "shares its house with $1, so the two mix their effects"); }
+function planetStory(f) {
+  const P = f.planet, nm = PNAME(P), seen = new Set();
+  const tag = noParen(f.metaphor.split(":")[0]);
+  const who = [cap1(nm) + " is " + tag + ". It looks after " + (c => c.length < 2 ? c[0] : c.slice(0, -1).join("; ") + "; and " + c[c.length - 1])(f.in_charge_of.map(noParen)) + ".",
+    "It wants " + f.drive.replace(/^to /, "to ") + (f.images && f.images[0] ? "; think of " + f.images[0] : "") + "."];
+  const best = "At its best: " + f.gift + ".", worst = "When strained: " + f.shadow + ".";
+  const key = h => HOUSE_KEY[h - 1];
+  let place = "";
+  if (f.house) {
+    place = cap1(nm) + " sits in " + f.sign + ", in your " + ordN(f.house) + " house, the part of life about " + andList(key(f.house).split(", "), ", ") + ".";
+    const own = (f.owns || []).filter(h => h !== f.house);
+    if (own.length) place += " It also manages your " + own.map(h => ordN(h) + " house (" + key(h).split(",")[0] + ")").join(" and ") + ".";
+    if (f.with && f.with.length) place += " It sits together with " + andList(f.with.map(PNAME), ", ") + ".";
+  }
+  const rest = f.facts.filter(x => !(place && /sits in your \d+|rules your \d+(st|nd|rd|th) house|is joined by/.test(x))).map(plainFact).map(x => x.replace(/^(Sun|Moon)\b/, "the $1").replace(/ (Sun|Moon) feels/, " the $1 feels"));
+  const intro = (f.is_lagna_lord ? cap1(nm) + " is your lagna lord, the planet that stands for you yourself. " : "") + place + " " + rest.map(x => cap1(x) + ".").join(" ");
+  const introT = intro.trim();
+  const live = f.means.filter(m => !m.cancelled);
+  const faults = live.map(m => {
+    const eff = m.effects.filter(e => !seen.has(e)); eff.forEach(e => seen.add(e));
+    return { name: m.fault === "afflicted" && f.with && f.with.length ? "Pressed by " + andList(f.with.map(PNAME), ", ") + ", sitting next to it" : FAULT_NAME[m.fault] || cap1(m.fault.replace("_", " ")), like: noParen(m.means), notice: eff, rule: m.your_part }; });
+  const rules = [...new Set(f.means.map(x => x.your_part))].map(cap1);
+  const why = "Following " + (rules.length > 1 ? "these rules" : "this rule") + " turns " + f.shadow.split(",")[0].trim() + " back into " + f.gift.split(",")[0].trim() + ".";
+  const first = f.remedies.find(r => r.in_plan === "daily") || f.remedies.find(r => r.in_plan === "weekly") || f.remedies.find(r => r.in_plan) || f.remedies[0];
+  const sign = faults.map(x => x.notice[0]).filter(Boolean)[0];
+  const fq = first ? (first.in_plan || FREQ(first.text)) : "";
+  const inPlan = first && first.in_plan;
+  const check = first ? (inPlan ? "" : "This planet's steps are not in your plan yet. If you take them on, ") + (fq === "always" ? (inPlan ? "Did you keep the rule (“" : "check: did you keep the rule (“") : (inPlan ? "Did you do the first step (“" : "check: did you do the first step (“")) + first.text + "”) " + ((first.in_plan || FREQ(first.text)) === "daily" ? "on at least 20 days" : (first.in_plan || FREQ(first.text)) === "weekly" ? "at least 3 weeks out of 4" : (first.in_plan || FREQ(first.text)) === "always" ? "all month" : "as planned") + "?" + (sign ? " Have you noticed any change in this: " + sign + "?" : "") : "";
+  const words = t => new Set(t.toLowerCase().match(/[a-z]{4,}/g) || []);
+  const near = (a, b) => { const A = words(a), B = words(b); let n = 0; A.forEach(w => B.has(w) && n++); return n >= 3; };
+  const doList = f.remedies.map(r => ({ x: cap1(r.text), tag: /doctor/i.test(r.text) ? "x:yearly" : r.in_plan || "x:" + FREQ(r.text) }));
+  if (f.worship) doList.push({ x: "Worship: " + f.worship, tag: f.worship_in_plan || "x:" + FREQ(f.worship) });
+  (f.lal_kitab || []).map(t => t.replace(/^[A-Za-z]+ in house \d+: /, "")).filter(t => !f.remedies.some(r => near(r.text, t)))
+    .forEach(t => doList.push({ x: "Lal Kitab (folk tradition): " + t.toLowerCase(), tag: "x:" + FREQ(t) }));
+  return { nm, tag, who, best, worst, intro: introT, faults, rules, why, check, doList, touches: (f.touches || []).map(t => t.title) };
+}
 const plain = s => String(s == null ? "" : s).replace(/\*\*(.+?)\*\*/g, "$1");
 const REPORT_CSS = `
 .kr{--bg:#fffbf3;--card:#ffffff;--sand:#f8efe0;--line:#e6d6bd;--ink:#2a1a14;--mute:#6b5a50;--red:#9b1c2e;--red2:#7a1626;--gold:#c98a1b;--goldtx:#99590a;
@@ -2094,6 +2149,12 @@ const REPORT_CSS = `
 .kr-fb{padding:12px 16px;display:grid;gap:8px}
 .kr-meta{font-size:15.5px;color:var(--mute);font-style:italic}
 .kr-dl{display:grid;grid-template-columns:132px 1fr;gap:6px 14px;font-size:16px}.kr-dl dt{font-weight:700;color:var(--red2)}.kr-dl dd{margin:0}
+.kr-pst{margin:12px 0 4px}.kr-pst h5{font-size:16.5px;font-weight:700;color:var(--red);display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.kr-pst h5 i{font-style:normal;font-size:12.5px;color:#fff;background:var(--gold);border-radius:50%;width:21px;height:21px;display:inline-flex;align-items:center;justify-content:center}
+.kr-pst p{margin:4px 0}.kr-two{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:15.5px}.kr-two span{border-radius:8px;padding:6px 10px}.kr-two .g{background:var(--goodbg)}.kr-two .s{background:var(--carebg)}
+.kr-flt{margin:6px 0;padding-left:18px}.kr-flt li{margin:4px 0}.kr-small{font-size:15px;color:var(--mute)}
+.kr-todo{list-style:none;padding:0;margin:4px 0;display:grid;gap:6px}.kr-todo li{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;padding:7px 10px;border-radius:9px;background:#fffdf8;border:1px solid var(--line);font-size:16px}
+@media(max-width:560px){.kr-two{grid-template-columns:1fr}}
 .kr-rem{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:6px}
 .kr-rem li{display:grid;grid-template-columns:86px 1fr auto;gap:8px;align-items:start;padding:7px 10px;border-radius:9px;background:#fffdf8;border:1px solid var(--line);font-size:16px}
 .kr-rem li b{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--goldtx);padding-top:2px}
@@ -2117,7 +2178,7 @@ const REPORT_CSS = `
 .kr-ladder h5{margin:0 0 4px;font-size:16.5px;font-weight:700}.kr-ladder ul{margin:0;padding-left:18px;display:grid;gap:4px;font-size:16px}
 @media(max-width:560px){.kr-dl{grid-template-columns:1fr}.kr-dl dt{margin-top:4px}.kr-sides{grid-template-columns:1fr}.kr-rem li{grid-template-columns:1fr}.kr-chips{margin-left:0}}
 @media print{.kr-fault,.kr-q,.kr-pcol{break-inside:auto}.kr-fh,.kr-qh,.kr-meta,.kr-sec>h3,.kr-h4,.kr-pcol h4,.kr-cap{break-after:avoid-page}
- .kr-fh{break-inside:avoid}.kr-fault .kr-fb>*:first-child,.kr-q>*:nth-child(2){break-before:avoid-page}.kr-rem li,.kr-dl dd,.kr-callout,.kr-ladder>li,.kr-sides,.kr-check li,.kr-calw{break-inside:avoid}
+ .kr-fh{break-inside:avoid}.kr-fault .kr-fb>*:first-child,.kr-q>*:nth-child(2){break-before:avoid-page}.kr-rem li,.kr-dl dd,.kr-callout,.kr-ladder>li,.kr-sides,.kr-check li,.kr-calw,.kr-todo li,.kr-flt li,.kr-two{break-inside:avoid}.kr-pst h5{break-after:avoid-page}
  .kr-ladder{border-left-color:transparent}.kr-ladder>li{border-left:3px solid var(--line);margin-left:-21px;padding-left:32px}.kr-ladder>li:before{left:-14px}}
 .kr-num{font-style:normal;font-size:14px;font-weight:700;color:#fff;background:var(--gold);border-radius:6px;padding:1px 7px;margin-right:9px;vertical-align:2px}
 .kr-astro{font-size:14px;color:var(--mute);background:var(--sand);border-radius:8px;padding:6px 10px}.kr-astro b{color:var(--goldtx)}
@@ -2144,18 +2205,18 @@ function blockHTML(b) {
     case "p": return '<p class="kr-b kr-p">' + rich(b.x) + "</p>";
     case "h4": return '<h4 class="kr-h4">' + (b.n ? "<i>" + esc(b.n) + "</i>" : "") + esc(b.x) + (b.sub ? "<small>" + esc(b.sub) + "</small>" : "") + "</h4>";
     case "callout": return '<div class="kr-b kr-callout">' + rich(b.x) + "</div>";
-    case "fault": { const f = b.f, tag = r => r.in_plan ? '<span class="kr-tag">' + esc(r.in_plan === "add-later" ? "add later" : r.in_plan === "fallback" ? "fallback" : r.in_plan) + "</span>" : "";
+    case "fault": { const f = b.f, S = planetStory(f), tg = t => t ? '<span class="kr-tag' + (/^x:/.test(t) ? " off" : "") + '">' + esc(TAG_NAME[t] || t.replace(/^x:/, "")) + "</span>" : "";
+      const step = (n, h, body) => '<div class="kr-pst"><h5><i>' + n + "</i>" + esc(h) + "</h5>" + body + "</div>";
       return '<div class="kr-b kr-fault"><div class="kr-fh"><span class="kr-fid">' + esc(f.id) + "</span><h3>" + esc(f.planet) + "<span>" + esc(f.hi || "") + "</span></h3>" +
-        '<div class="kr-chips">' + (f.is_lagna_lord ? '<span class="kr-chip you">your lagna lord</span>' : "") + f.means.map(m => '<span class="kr-chip' + (m.cancelled ? " soft" : "") + '">' + esc(m.fault.replace("_", " ")) + (m.cancelled ? " (eased)" : "") + "</span>").join("") + "</div></div>" +
-        '<div class="kr-fb"><p class="kr-meta">' + esc(f.role.replace(/\s*\(BPHS[^)]*\)/, "")) + ": " + esc(f.metaphor) + ".</p><dl class=\"kr-dl\">" +
-        "<dt>In your chart</dt><dd>" + esc(f.facts.join("; ")) + ".</dd>" +
-        "<dt>In charge of</dt><dd>" + esc(f.in_charge_of.join(", ")) + ".</dd>" +
-        "<dt>Gift · shadow</dt><dd>" + esc(f.gift) + " · " + esc(f.shadow) + ".</dd>" +
-        f.means.map(m => "<dt>" + (m.cancelled ? "Eased fault" : "What it means") + "</dt><dd><strong>" + esc(m.means.charAt(0).toUpperCase() + m.means.slice(1)) + ".</strong> Can show as " + esc(m.effects.join(", ")) + ".</dd><dt>Your part</dt><dd>" + esc(m.your_part.charAt(0).toUpperCase() + m.your_part.slice(1)) + ".</dd>").join("") +
-        (f.touches && f.touches.length ? "<dt>Touches</dt><dd>" + esc(f.touches.map(t => t.title).join(", ")) + ".</dd>" : "") + "</dl>" +
-        '<ul class="kr-rem">' + f.remedies.map(r => "<li><b>" + esc(r.axis) + "</b><span>" + esc(r.text.charAt(0).toUpperCase() + r.text.slice(1)) + ".</span>" + tag(r) + "</li>").join("") +
-        "<li><b>worship</b><span>" + esc(f.worship) + " (optional).</span>" + (f.worship_in_plan ? '<span class="kr-tag">' + esc(f.worship_in_plan) + "</span>" : "") + "</li>" +
-        (f.lal_kitab || []).map(t => "<li><b>lal kitab</b><span>" + esc(t.replace(/^[A-Za-z]+ in house \d+: /, "")) + " (optional folk tradition).</span></li>").join("") + "</ul></div></div>"; }
+        '<div class="kr-chips">' + (f.is_lagna_lord ? '<span class="kr-chip you">your main planet (lagna lord)</span>' : "") + "</div></div>" +
+        '<div class="kr-fb"><p class="kr-meta">' + esc(cap1(S.tag)) + "</p>" +
+        step(1, "Who " + S.nm + " is", "<p>" + esc(S.who.join(" ")) + '</p><p class="kr-two"><span class="g">' + esc(S.best) + '</span><span class="s">' + esc(S.worst) + "</span></p>") +
+        step(2, "How " + S.nm + " behaves in your chart", "<p>" + esc(S.intro) + "</p>" + (S.faults.length ? '<ul class="kr-flt">' +
+          S.faults.map(x => "<li><b>" + esc(x.name) + ".</b> Like " + esc(x.like) + "." + (x.notice.length ? " It can show as " + esc(x.notice.join("; ")) + "." : "") + "</li>").join("") + "</ul>" : "") +
+          (S.touches.length ? '<p class="kr-small">Shows up in your questions: <b>' + esc(S.touches.join(", ")) + "</b>.</p>" : "")) +
+        step(3, "Your strategy", '<p><b>Your rule' + (S.rules.length > 1 ? "s" : "") + ".</b> " + esc(S.rules.join(". ")) + ". " + esc(S.why) + "</p>" + (S.check ? '<p><b>Day-30 check.</b> ' + esc(S.check) + "</p>" : "")) +
+        step(4, "What to do", '<ul class="kr-todo">' + S.doList.map(r => "<li><span>" + esc(r.x) + ".</span>" + tg(r.tag) + "</li>").join("") + "</ul>") +
+        "</div></div>"; }
     case "qcard": { const a = b.a;
       return '<div class="kr-b kr-q ' + a.tone + '"><div class="kr-qh"><h3>' + esc(a.title) + '</h3><span class="kr-pill ' + a.tone + '">' + TONE_WORD[a.tone] + "</span>" + (a.conf ? '<span class="kr-pill mixed">sure: ' + esc(a.conf) + "</span>" : "") + (a.faults && a.faults.length ? '<span class="kr-pill mixed">' + esc(a.faults.join(" ")) + "</span>" : "") + "</div>" +
         (a.sides ? '<div class="kr-sides"><div class="kr-side pos"><b>Helps · ' + esc(a.sides[0].level) + "</b>" + esc(a.sides[0].what) + "</div><div class=\"kr-side adv\"><b>Presses · " + esc(a.sides[1].level) + "</b>" + esc(a.sides[1].what) + "</div></div>" : "") +
@@ -2206,13 +2267,13 @@ function blockText(b) {
     case "p": return plain(b.x);
     case "h4": return "### " + (b.n ? b.n + ". " : "") + b.x + (b.sub ? " (" + b.sub + ")" : "");
     case "callout": return "> " + plain(b.x);
-    case "fault": { const f = b.f;
-      return "[" + f.id + "] " + f.planet + (f.is_lagna_lord ? " (your lagna lord)" : "") + " · " + f.means.map(m => m.fault.replace("_", " ") + (m.cancelled ? " (eased)" : "")).join(", ") +
-        "\n  " + f.role + ": " + f.metaphor + ".\n  In your chart: " + f.facts.join("; ") + ".\n  In charge of: " + f.in_charge_of.join(", ") + "." +
-        f.means.map(m => "\n  What it means: " + m.means + ". Can show as " + m.effects.join(", ") + ". Your part: " + m.your_part + ".").join("") +
-        (f.touches && f.touches.length ? "\n  Touches: " + f.touches.map(t => t.title).join(", ") + "." : "") +
-        f.remedies.map(r => "\n  - " + r.axis + ": " + r.text + (r.in_plan ? " [" + r.in_plan + "]" : "")).join("") + "\n  - worship: " + f.worship + " (optional)" +
-        (f.lal_kitab || []).map(t => "\n  - Lal Kitab (optional): " + t).join(""); }
+    case "fault": { const f = b.f, S = planetStory(f);
+      return "[" + f.id + "] " + f.planet + (f.is_lagna_lord ? " (your lagna lord)" : "") + " · " + S.tag +
+        "\n  1. Who " + S.nm + " is: " + S.who.join(" ") + " " + S.best + " " + S.worst +
+        "\n  2. In your chart: " + S.intro + S.faults.map(x => "\n   · " + x.name + ". Like " + x.like + "." + (x.notice.length ? " It can show as " + x.notice.join("; ") + "." : "")).join("") +
+        (S.touches.length ? "\n   Shows up in: " + S.touches.join(", ") + "." : "") +
+        "\n  3. Strategy: " + S.rules.join(". ") + ". " + S.why + (S.check ? " Day-30 check: " + S.check : "") +
+        "\n  4. What to do:" + S.doList.map(r => "\n   -> " + r.x + " [" + (TAG_NAME[r.tag] || r.tag.replace(/^x:/, "extra, ")) + "]").join(""); }
     case "qcard": { const a = b.a;
       return "[" + a.title + "] " + TONE_WORD[a.tone] + (a.conf ? " · sure: " + a.conf : "") + (a.faults && a.faults.length ? " · " + a.faults.join(" ") : "") +
         (a.sides ? "\n  Helps (" + a.sides[0].level + "): " + a.sides[0].what + "; presses (" + a.sides[1].level + "): " + a.sides[1].what : "") +

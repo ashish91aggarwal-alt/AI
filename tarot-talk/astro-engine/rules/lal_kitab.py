@@ -58,7 +58,7 @@ LK = {
   12: ["Visit places of worship", "Avoid funding free schools or feeding sadhus as a remedy"],
  },
  "Mars": {
-  1: ["Avoid free gifts and charity received; avoid lies and wrong deeds"],
+  1: ["Avoid taking things free when you can pay; keep away from lies and wrong deeds"],
   2: ["A trade linked to the Moon (cloth, dairy) suits you", "Help provide drinking water for the public"],
   3: ["Be soft-hearted, never arrogant; treat brothers well", "Wear a silver ring on the left hand"],
   4: ["Offer sweetened milk at the roots of a banyan tree", "Keep a square piece of silver"],

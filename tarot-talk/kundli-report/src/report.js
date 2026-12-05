@@ -406,8 +406,9 @@ function buildReport(input) {
         line: scoredT(a) ? (a.sides ? "Helped by " + a.sides[0].what + "; watch " + a.sides[1].what + ". " : "") + effect(a.now) : (a.tone === "safety_only" ? "Safety comes first here; this is not read from the chart." : "Read for care, not judged from the chart; supportive steps are below."), tip: "" })) });
       // 2. the funnel
       if (Q.faults && Q.faults.length) {
-        bl.push({ t: "h4", n: "2", x: "What in your chart is behind them", sub: Q.faults.length + " chart faults" });
-        bl.push({ t: "p", x: "Each card names one planet, the **fault** it has in your chart, **what it means** in daily life, **your part**, and steps chosen for that kind of fault. Tags show which steps are in your plan." });
+        bl.push({ t: "h4", n: "2", x: "What in your chart is behind them", sub: Q.faults.length + " planets" });
+        bl.push({ t: "p", x: "One card per planet, always in the same four steps: **who the planet is**, **how it behaves in your chart**, **your strategy**, and **what to do**. Tags show steps that are already in your plan." });
+        bl.push({ t: "callout", x: "**How to read the cards.** Your chart has 12 houses, each one an area of life (money, home, work and so on). A planet **sits** in one house and **manages** one or two others, so it shapes all of them. Planets sitting together mix their effects, for good and bad. What a card says a planet can show is a tendency, not a fixed outcome. Tags: **daily**, **weekly**, **once** are in your plan now; **add later** comes once those are easy; **plan 2** only if nothing improves by day 30. Grey tags are extra steps, not in your plan; they show how often to do them if you choose to." });
         for (const f of Q.faults) bl.push({ t: "fault", f });
       }
       // 3. question by question
