@@ -32,6 +32,7 @@ from transits import over_natal, double_transit, eclipses_on_natal  # noqa: E402
 from muhurta import remedy_timing                      # noqa: E402
 from kp import judge_all                               # noqa: E402
 from domain_model import _context                      # noqa: E402
+from daily import VEDHA, NO_VEDHA_PAIRS                # noqa: E402
 
 PL = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
 HOUSE_KEY = ["self, body and personality", "family, savings and speech", "courage, siblings and skills",
@@ -175,13 +176,21 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
     # ---------- yogas: classical, with their effective (strength-adjusted) weight; popular ones labelled
     ys, seen = [], set()
     def add(name, hi, members, why, w, src, kind, status=""):
-        key = (name.split()[0], tuple(sorted(members)))
+        fam = "Viparita" if name.split()[0] in ("Vimala", "Sarala", "Harsha", "Viparita") else name.split()[0]
+        key = (fam, tuple(sorted(members)))
+        if not members and any(k[0] == fam for k in seen):
+            return                                     # a same-family yoga with named planets is already listed
         if w is None and kind == "hard":
             return                                     # a cancelled hard yoga is not shown to the client
         if key in seen:
             return
         seen.add(key)
         level = "popular" if kind == "popular" else "cancelled" if w is None else "strong" if abs(w) >= 0.55 else "moderate" if abs(w) >= 0.38 else "mild"
+        ms = [P[m]["S"] for m in members if m in P]
+        if level in ("strong", "moderate") and ms and min(ms) < 0.85:
+            level = "mild"                             # a yoga is only as strong as its weakest planet
+        elif level == "strong" and ms and min(ms) < 1.0:
+            level = "moderate"
         ys.append({"name": name, "hi": hi, "members": members, "why": why, "level": level, "kind": kind,
                    "meaning": yoga_meaning(name), "source": src, "status": status})
     for y in r["yogas"]:
@@ -194,10 +203,13 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
             continue
         add(p["name"], "", p["members"], p["why"], p.get("weight", 0.2) * (1 if p.get("kind", 1) > 0 else -1), p.get("src", ""),
             "good" if p.get("kind", 1) > 0 else "hard")
+    for y in NL.extra_yogas(P, sign_of, asc_i, lons):         # Amala, Parvata, Chamara, named viparita
+        add(y["yoga"], y.get("yoga_hi", ""), y.get("members", []), y["why"], y.get("base_weight", 0.3) * min([P[m]["S"] for m in y.get("members", []) if m in P] or [1]),
+            y.get("source", ""), "good" if y.get("base_weight", 0.3) > 0 else "hard")
     for y in C.nabhasa_yogas(v) + C.moon_sun_yogas(v) + C.wealth_ascetic_yogas(v, P):
         add(y["yoga"], y.get("yoga_hi", ""), y.get("members", []), y["why"], 0.2, y.get("source", ""),
             "hard" if y["yoga"].split()[0] in ("Sarpa", "Kemadruma", "Daridra") else "good", y.get("status", ""))
-        if y.get("type") in ("dala", "sankhya", "akriti", "ashraya") or not y.get("members"):
+        if y.get("type") in ("dala", "sankhya", "akriti", "ashraya") or (not y.get("members") and not y["yoga"].startswith(("Dhana", "Lakshmi", "Daridra"))):
             ys[-1]["level"] = "pattern"            # shape patterns have no strength weighting
 
     if sign_of["Sun"] == sign_of["Mercury"]:
@@ -207,6 +219,26 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
     if sign_of["Moon"] == sign_of["Mars"]:
         add("Chandra-Mangal", "चंद्र-मंगल", ["Moon", "Mars"], "Moon and Mars together",
             0.3 * min(P["Moon"]["S"], P["Mars"]["S"]), "classical", "good")
+
+    # ---------- classical verse gists (Phaladeepika 18 conjunctions, 20 dasha), softened and fear-filtered
+    from texts import conj_text, dasha_text, client_text
+    FEAR = ("ill", "injur", "death", "die", "theft", "accident", "disease", "loss of", "danger", "enemy attack", "poison", "surgery")
+    safe = lambda t: t and not any(f in t.lower() for f in FEAR)
+    conj = []
+    for i, a_ in enumerate(SEVEN):
+        for c_ in SEVEN[i + 1:]:
+            if sign_of[a_] == sign_of[c_]:
+                ct = conj_text(a_, c_)
+                if ct and not ct["internal_only"] and safe(client_text(ct["gist"])):
+                    conj.append({"pair": [a_, c_], "gist": client_text(ct["gist"]), "verse": ct["verse"]})
+    md_lord = r["dasha"][0]["md"] if r.get("dasha") else None
+    dasha_gists = []
+    if md_lord in SEVEN:
+        for hh in P[md_lord]["owns"]:
+            dt_ = dasha_text(hh, P[md_lord]["E"] > 0)
+            g = client_text(dt_["gist"])
+            if safe(g):
+                dasha_gists.append({"house": hh, "gist": g, "verse": dt_["verse"]})
 
     # ---------- house lords (BPHS 24 principle)
     order = [10, 2, 11, 7, 1, 4, 5, 9, 6, 3, 8, 12]           # what clients ask about first
@@ -265,12 +297,15 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
         "strength": {"planets": st, "helper": helper, "pressure": pressure, "weakest": weakest},
         "yogas": ys,
         "house_lords": lords,
+        "conjunctions": conj, "dasha_gists": {"lord": md_lord, "items": dasha_gists},
         "work": {"direction": lv["main_indication"], "via": lv["navamsa_dispositor_of_10th_lord"], "d9_shaky": d9_shaky,
                  "study": ss["fields"], "study_via": ss["stronger"]},
         "marriage": marriage,
         "years": years,
         "yogini": yd["now"], "ashtottari": at["now"] if at.get("applies_to_this_chart") else None,
         "transits": trans,
+        "transit_rules": {"vedha": {g: {str(h): v for h, v in t.items()} for g, t in VEDHA.items()},
+                          "no_vedha": [sorted(x) for x in NO_VEDHA_PAIRS], "bav": r["ashtakavarga"]["bav"]},
         "birth_time": {"lagna_stable": bts["lagna_stable"], "unstable_vargas": bts["unstable_vargas"], "minutes": bts["minutes"]},
         "remedy_start": start,
         "care": {"body_areas": C.body_areas(v, r["houses"], P)["look_after"],
@@ -281,6 +316,9 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
                         "UL": j["upapada"]["sign"], "chara_dasha_now": j.get("chara_dasha_now")},
             "shadbala_rupas": {p: round(P[p].get("shadbala_rupas") or 0, 2) for p in SEVEN},
             "badhaka": NL.badhaka_lord(asc_i)[1],
+            "gulika": C.upagrahas(b, v)["Gulika"]["house"],
+            "karaka_alerts": NL.karaka_alerts(j["chara_karakas"], sign_of),
+            "birth_panchang_yogas": [y["yoga"] for y in NL.panchang_yogas(int(__import__("strength")._sun_events(b)[0] + b.tz_hours / 24 + 1.5) % 7, lons["Moon"], lons["Sun"], __import__("daily").limbs(b.jd_ut())["tithi_no"])],
             "special_lagnas": {k: x["sign"] for k, x in C.special_lagnas(b).items() if isinstance(x, dict) and "sign" in x},
             "consultant_only": {"inauspicious_birth": [x["condition"] for x in C.inauspicious_birth(b, v)],
                                 "kp_events": {e: x["verdict"] for e, x in kp["events"].items()}},

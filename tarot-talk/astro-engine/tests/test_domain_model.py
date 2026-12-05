@@ -470,3 +470,11 @@ def test_traditional_layer_kept():
     assert not any(c.get("is_lagna_lord") and "Give " in (c.get("daan") or "") for c in r["faults"])
     s = PR.reading(b, ["debt_loans"], datetime(2026, 12, 5), "male", profile={"preference": "secular"})
     assert not any(a["practice"] for a in s["areas"]) and not any(c.get("daan") for c in s["faults"])
+
+
+def test_every_built_factor_has_a_report_decision():
+    """Owner rule: nothing built may silently stay out of the client report."""
+    import factors as F
+    built = {f["id"] for f in F.FACTORS if f["status"] == "built"}
+    assert not (built - F.IN_REPORT - set(F.NOT_IN_REPORT_ON_PURPOSE))
+    assert F.IN_REPORT <= {f["id"] for f in F.FACTORS}

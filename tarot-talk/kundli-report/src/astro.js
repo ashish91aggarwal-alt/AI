@@ -58,9 +58,21 @@ function subPeriods(p) {
 }
 const periodAt = (list, ms) => list.find(x => ms >= x.start && ms < x.end) || null;
 function transitSigns(ms) { const o = {}; for (const p of PL) o[p] = signOf(sidLon(p, ms)); return o; }
+// classical refinements from the deep model when it is available (skill): vedha (obstruction) and Ashtakavarga bindus
+let TR = null;
+function gocharOne(p, signs, moonSign) {
+  const h = houseFrom(signs[p], moonSign); let good = GOOD[p].includes(h), vedha = null;
+  if (good && TR && TR.vedha[p] && TR.vedha[p][h]) { const vh = TR.vedha[p][h];
+    // a slow planet is obstructed only by slow planets; the fast Moon at one instant is never counted
+    for (const o of (SLOW.includes(p) ? SLOW : PL.filter(x => x !== "Moon"))) { if (o === p || TR.no_vedha.some(x => x.includes(o) && x.includes(p)) || !(TR.vedha[o] || o === "Rahu" || o === "Ketu")) continue;
+      if (houseFrom(signs[o], moonSign) === vh) { vedha = o; break; } } }
+  if (vedha) good = false;
+  const bindus = TR && TR.bav[p] ? TR.bav[p][signs[p]] : null;
+  return { p, h, good, vedha, bindus, v: (good ? 1 : -1) + (bindus === null ? 0 : Math.max(-0.5, Math.min(0.5, (bindus - 4) / 8))) };
+}
 function gochar(signs, moonSign, planets) {
   let s = 0, w = 0; const rows = [];
-  for (const p of planets) { const h = houseFrom(signs[p], moonSign), good = GOOD[p].includes(h); s += GW[p] * (good ? 1 : -1); w += GW[p]; rows.push({ p, h, good }); }
+  for (const p of planets) { const r = gocharOne(p, signs, moonSign); s += GW[p] * r.v; w += GW[p]; rows.push(r); }
   return { score: s / w, rows };
 }
 const toneOf = sc => (sc > 0.1 ? "good" : sc < -0.6 ? "care" : "mixed");

@@ -27,7 +27,7 @@ const TRACK = {
   "section: sade sati": /## Sade Sati/, "section: about": /# About this report/,
   "questions: at a glance": /at a glance/, "questions: planet cards": /\[F1\]/, "questions: plan daily": /Every day/,
   "questions: fallback plan": /If things do not improve/, "questions: whole-life reference": /Your whole life, part by part/,
-  "questions: evidence": /Why this order/, "questions: gems to avoid": /Gems to avoid/,
+  "questions: evidence": /The research behind your steps/, "questions: gems to avoid": /Gems to avoid/,
   "card: who": /1\. Who /, "card: in your chart": /2\. In your chart/, "card: strategy": /3\. Strategy/, "card: what to do": /4\. What to do/,
   "card: daan": /Daan: /, "card: seva for lagna lord": /Seva \(instead of daan/, "card: worship": /Worship: /, "card: lal kitab": /Lal Kitab \(folk tradition\)/,
   "card: day-30 check": /Day-30 check/,
@@ -39,7 +39,7 @@ const TRACK = {
   "transits: next-year transits": /Transits of \d{4}/, "calendar: Moon days": /Your Moon days/,
   "cta: WhatsApp": /70429 07118/, "cta: price": /₹99/,
   "deep: house lords": /## Where your house lords sit/, "deep: strength helper": /Your strongest helper/, "deep: strength pressure": /Your strongest pressure/,
-  "deep: yogas weighed": /· (strong|moderate|mild|shape pattern)/, "deep: Tajika year chart": /Tajika varshaphal/, "deep: Yogini dasha": /Yogini dasha/,
+  "deep: yogas weighed": /· (strong|moderate|mild|general pattern)/, "deep: Tajika year chart": /Tajika varshaphal/, "deep: Yogini dasha": /Yogini dasha/,
   "deep: work direction": /Work direction/, "deep: marriage chapter": /Marriage and partnership \(7th house\)/, "deep: birth-time check": /Birth-time check/,
   "deep: start dates": /Good days to begin/, "deep: astrologer appendix": /## For your astrologer/,
 };
