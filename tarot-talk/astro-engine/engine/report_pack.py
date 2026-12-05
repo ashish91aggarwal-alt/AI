@@ -274,7 +274,9 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
         years.append({"from": yv["return_moment_local"], "year": y, "varsha_lagna": yv["varsha_lagna"],
                       "muntha_house": yv["muntha_house"], "muntha_area": HOUSE_KEY[yv["muntha_house"] - 1],
                       "muntha_reading": yv["muntha_reading"], "year_lord": yv["year_lord"], "mudda_now": md,
-                      "tajika": _taj(yv["tajika_yogas"])})
+                      "tajika": _taj(yv["tajika_yogas"]),
+                      "sahams_supported": [k.split(" (")[1].rstrip(")") for k, x in yv["sahams"].items() if x["reading"] == "supported this year"],
+                      "sahams_weak": [k.split(" (")[1].rstrip(")") for k, x in yv["sahams"].items() if x["reading"] == "weak this year" and "health" not in k]})
     yd = yogini_dasha(lons["Moon"], b.utc(), on)
     at = ashtottari(v, b.utc(), on)
 
@@ -297,6 +299,28 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
             pass
 
     kp = judge_all(b, on)
+    # ---------- extra layers (B1-B6)
+    import extra_dashas as XD, readings_extra as RX, lal_kitab_rules as LKR, festivals as FE
+    from trees import tree_remedy
+    bb = C.bhava_bala(v, sb)
+    for L_ in lords:
+        L_["strength_rank"] = sorted(bb["houses"], key=lambda h: -bb["houses"][h]["virupa"]).index(L_["house"]) + 1
+    asp = {(e["a"], e["b"]) for e in r["relations"]["edges"] if e["type"] == "aspect"}
+    av = C.avasthas(v, asp)
+    bu = b.utc().replace(tzinfo=None)
+    moon_lon = lons["Moon"]
+    cond_ctx = {"lagna_lon": v["lagna"]["longitude"], "lons": lons, "lord_house": {p: P[p]["house"] for p in P},
+                "day_birth": sb["is_day_birth"], "shukla": ((lons["Moon"] - lons["Sun"]) % 360) < 180}
+    applies = [n for n, ok in XD.conditions(cond_ctx).items() if ok]
+    cond = {n: (XD.conditional_dasha(n, moon_lon, bu, today)["now"] or {}).get("lord") for n in applies}
+    kc = XD.kalachakra(moon_lon, bu, today)
+    nd = XD.narayana(asc_i, sign_of, bu, today)
+    lk = LKR.analyse_teva(v, bu, today)
+    birth_nak = int(moon_lon // (360 / 27))
+    try:
+        fest = FE.year_calendar(today.year, b.lat, b.lon, b.tz_hours, start=today, end=today + __import__("datetime").timedelta(days=62))
+    except Exception:
+        fest = []
     return {
         "_meta": {"model": "astro-engine report_pack", "on": on},
         "strength": {"planets": st, "helper": helper, "pressure": pressure, "weakest": weakest},
@@ -316,6 +340,11 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
         "care": {"body_areas": C.body_areas(v, r["houses"], P)["look_after"],
                  "next_maturity": C.maturity(today.year - b.year)["next"]},
         "lal_kitab_rin": NL.lk_rin(P),
+        "children": RX.children(r, j, r["ashtakavarga"]["sav"], gender, "D7" in bts["unstable_vargas"]),
+        "trees": tree_remedy(birth_nak, PL),
+        "festivals": fest,
+        "lal_kitab": {"sleeping_houses": lk["sleeping_houses"], "nabalig": lk["nabalig"], "dharmi": lk["dharmi"], "andha": lk["andha"],
+                      "dasha_now": lk["lk_dasha_now"]},
         "astrologer": {
             "jaimini": {"atmakaraka": j["atmakaraka"], "karakamsa": j["karakamsa"], "AL": j["arudha_padas"]["AL"]["sign"],
                         "UL": j["upapada"]["sign"], "chara_dasha_now": j.get("chara_dasha_now")},
@@ -325,7 +354,13 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
             "karaka_alerts": NL.karaka_alerts(j["chara_karakas"], sign_of),
             "birth_panchang_yogas": [y["yoga"] for y in NL.panchang_yogas(int(__import__("strength")._sun_events(b)[0] + b.tz_hours / 24 + 1.5) % 7, lons["Moon"], lons["Sun"], __import__("daily").limbs(b.jd_ut())["tithi_no"])],
             "special_lagnas": {k: x["sign"] for k, x in C.special_lagnas(b).items() if isinstance(x, dict) and "sign" in x},
-            "consultant_only": {"inauspicious_birth": [x["condition"] for x in C.inauspicious_birth(b, v)],
+            "bhava_bala": {"strongest": bb["strongest"], "weakest": bb["weakest"]},
+            "rays": C.rashmi(v),
+            "deeptadi": {p: x["deeptadi"] for p, x in av.items()},
+            "abda_masa": [sb["abda_lord"], sb["masa_lord"]], "planetary_war": sb["war"],
+            "conditional_dashas": cond, "kalachakra_now": kc["now"], "narayana_now": nd["now"],
+            "lk_sleeping_planets": lk["sleeping_planets"],
+            "consultant_only": {"shapa": RX.shapa(r),"inauspicious_birth": [x["condition"] for x in C.inauspicious_birth(b, v)],
                                 "kp_events": {e: x["verdict"] for e, x in kp["events"].items()}},
         },
     }

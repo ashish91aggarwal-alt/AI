@@ -42,6 +42,8 @@ const TRACK = {
   "deep: yogas weighed": /· (strong|moderate|mild|general pattern)/, "deep: Tajika year chart": /Tajika varshaphal/, "deep: Yogini dasha": /Yogini dasha/,
   "deep: work direction": /Work direction/, "deep: marriage chapter": /Marriage and partnership \(7th house\)/, "deep: birth-time check": /Birth-time check/,
   "deep: start dates": /Good days to begin/, "deep: astrologer appendix": /## For your astrologer/,
+  "deep: children chapter": /Children \(5th house\)/, "deep: festivals": /Festivals and vrat days/, "deep: tree remedy": /Tree remedy/,
+  "deep: Lal Kitab notes": /Lal Kitab (notes|cycle)|sleeping houses/, "deep: conditional dashas": /Kalachakra dasha/, "deep: house strength": /House strength \(bhava bala\)/,
 };
 const count = t => Object.fromEntries(Object.entries(TRACK).map(([k, rx]) => [k, (t.match(new RegExp(rx.source, rx.flags.includes("g") ? rx.flags : rx.flags + "g")) || []).length]));
 

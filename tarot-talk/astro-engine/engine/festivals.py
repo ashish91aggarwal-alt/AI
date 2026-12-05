@@ -36,7 +36,9 @@ KALA = {"Diwali (Lakshmi Puja)": "pradosh", "Dhanteras": "pradosh", "Holika Daha
         "Pradosh": "pradosh"}
 
 
-def year_calendar(year: int, lat=28.6139, lon=77.2090, tz=5.5) -> list:
+def year_calendar(year: int, lat=28.6139, lon=77.2090, tz=5.5, start: datetime | None = None, end: datetime | None = None) -> list:
+    """festivals and vrat days of a year, or of [start, end) when given (the month name is found from the
+    new moon before start)."""
     from daily import panchang
     import swisseph as swe
     from daily import limbs
@@ -55,8 +57,10 @@ def year_calendar(year: int, lat=28.6139, lon=77.2090, tz=5.5) -> list:
         swe.set_sid_mode(swe.SIDM_LAHIRI)
         return int(swe.calc_ut(jd, swe.SUN, swe.FLG_MOSEPH | swe.FLG_SIDEREAL)[0][0] // 30)
     # start from the new moon before 1 Jan
-    k = datetime(year - 1, 12, 1)
-    while k < datetime(year + 1, 1, 1):
+    k = (start - timedelta(days=35)) if start else datetime(year - 1, 12, 1)
+    stop = end or datetime(year + 1, 1, 1)
+    lo = start or datetime(year, 1, 1)
+    while k < stop:
         t = panchang(k, lat, lon, tz)["tithi_no"]
         if prev_t is not None and t < prev_t:                     # a new month began (tithi wrapped past Amavasya)
             ss = sun_sign(k)
@@ -69,7 +73,7 @@ def year_calendar(year: int, lat=28.6139, lon=77.2090, tz=5.5) -> list:
         while (x % 30) + 1 != nxt and len(present) < 3:
             x = (x % 30) + 1
             present.append(x)
-        if k.year == year and month:
+        if k >= lo and month:
             pk = panchang(k, lat, lon, tz)
             for (mo, tt), f in FESTIVALS.items():
                 if mo != month or adhika or (f, month) in seen:
@@ -82,7 +86,9 @@ def year_calendar(year: int, lat=28.6139, lon=77.2090, tz=5.5) -> list:
             for tt in present:
                 if tt in VRAT and (VRAT[tt], month, tt) not in seen:
                     kala = KALA.get(VRAT[tt], "udaya")
-                    if kala == "udaya" or tithi_at(pk, kala) == tt:
+                    ok = kala == "udaya" or tithi_at(pk, kala) == tt or (
+                        tt == t and tithi_at(panchang(k + timedelta(days=1), lat, lon, tz), kala) != tt)   # not at its time on either day: sunrise rule
+                    if ok:
                         out.append({"date": k.date().isoformat(), "vrat": VRAT[tt], "month": month + (" (adhika)" if adhika else "")})
                         seen.add((VRAT[tt], month, tt))
         prev_t = t
