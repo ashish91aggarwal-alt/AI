@@ -1,0 +1,68 @@
+// CONTENT GATE: a report may never silently lose content.
+// 1. Must-have checks on test charts (sections, remedies, safety lines, every planet card complete).
+// 2. Inventory diff against content_baseline.json: any tracked item that drops to zero fails the gate.
+//    If a removal is intended, run with --accept and say why in the commit message.
+// Run: node content_gate.js            (must print PASS before any commit, republish or skill rebuild)
+const { execFileSync } = require("child_process");
+const fs = require("fs"), path = require("path");
+const ENGINE = process.env.ASTRO_ENGINE || path.join(__dirname, "../astro-engine");
+const CHARTS = [   // synthetic test people, not clients
+  { name: "Test One", date: "1990-10-22", time: "06:50", place: "Rohtak", gender: "male", extra: ["--relation", "married", "--debt", "yes", "--kids", "yes"] },
+  { name: "Test Two", date: "1987-03-21", time: "14:10", place: "Jaipur", gender: "female", extra: ["--relation", "single"] },
+  { name: "Test Three", date: "2000-08-15", time: "22:45", place: "Lucknow", gender: "male", extra: [] },
+];
+const PROBLEMS = "money, debt, career, health, family, marriage, stress";
+const run = (c, more = []) => execFileSync("node", [path.join(__dirname, "dist/make_report.js"), "--name", c.name, "--date", c.date, "--time", c.time,
+  "--place", c.place, "--scope", "complete", "--problems", PROBLEMS, "--gender", c.gender, "--today", "2026-12-05", "--format", "text",
+  "--out", "/tmp/gate_" + c.name.replace(/ /g, "_") + ".txt", ...c.extra, ...more], { env: { ...process.env, ASTRO_ENGINE: ENGINE } }) &&
+  fs.readFileSync("/tmp/gate_" + c.name.replace(/ /g, "_") + ".txt", "utf8");
+
+// item -> regex; counted in every report
+const TRACK = {
+  "section: snapshot": /# Your snapshot/, "section: questions": /# Your questions/, "section: period": /## The period you are in/,
+  "section: month": /## This month/, "section: next year": /## Next year/, "section: life areas": /# Your life areas/,
+  "section: remedies": /# (Simple|Home and family) remedies/, "section: who you are": /# Who you are/, "section: numbers": /## Your numbers/,
+  "section: kundli": /## Your kundli/, "section: houses": /## Planets in your houses/, "section: strength": /## Planet strength/,
+  "section: yogas": /## Yogas and patterns/, "section: panchang": /## Birth panchang/, "section: mahadasha": /## Mahadasha timeline/,
+  "section: sade sati": /## Sade Sati/, "section: about": /# About this report/,
+  "questions: at a glance": /at a glance/, "questions: planet cards": /\[F1\]/, "questions: plan daily": /Every day/,
+  "questions: fallback plan": /If things do not improve/, "questions: whole-life reference": /Your whole life, part by part/,
+  "questions: evidence": /Why this order/, "questions: gems to avoid": /Gems to avoid/,
+  "card: who": /1\. Who /, "card: in your chart": /2\. In your chart/, "card: strategy": /3\. Strategy/, "card: what to do": /4\. What to do/,
+  "card: daan": /Daan: /, "card: seva for lagna lord": /Seva \(instead of daan/, "card: worship": /Worship: /, "card: lal kitab": /Lal Kitab \(folk tradition\)/,
+  "card: day-30 check": /Day-30 check/,
+  "practice: traditional per question": /Traditional practice \(optional\)/, "practice: Rin Mochan for debt": /Rin Mochan/,
+  "practice: Sri Suktam / Lakshmi": /Sri Suktam|Lakshmi/, "practice: Hanuman Chalisa": /Hanuman Chalisa/,
+  "remedies: vastu home tip": /home \(Vastu, |Home \(Vastu, /, "remedies: lal kitab family ties": /Lal Kitab ties /, "remedies: pakka ghar note": /pakka ghar/,
+  "safety: never borrow for a remedy": /Never borrow money for a remedy/, "safety: no gemstone from a report": /No gemstone/,
+  "safety: doctor first": /doctor/i, "safety: Tele-MANAS": /14416/, "safety: lawyer or CA": /lawyer or CA/,
+  "transits: next-year transits": /Transits of \d{4}/, "calendar: Moon days": /Your Moon days/,
+  "cta: WhatsApp": /70429 07118/, "cta: price": /₹99/,
+};
+const count = t => Object.fromEntries(Object.entries(TRACK).map(([k, rx]) => [k, (t.match(new RegExp(rx.source, rx.flags.includes("g") ? rx.flags : rx.flags + "g")) || []).length]));
+
+const fails = [], inv = {};
+for (const c of CHARTS) {
+  const t = run(c), n = count(t);
+  for (const [k, v] of Object.entries(n)) inv[k] = (inv[k] || 0) + v;
+  // every planet card must carry all four steps and a daan or seva line
+  const cards = t.split(/\n(?=\[F\d\])/).filter(x => /^\[F\d\]/.test(x)).map(x => x.split(/\n#/)[0]);
+  cards.forEach(x => { const id = x.slice(0, 4);
+    ["1. Who ", "2. In your chart", "3. Strategy", "4. What to do"].forEach(s => { if (!x.includes(s)) fails.push(c.name + " " + id + ": missing '" + s + "'"); });
+    if (!/Daan: |Seva \(instead of daan/.test(x)) fails.push(c.name + " " + id + ": no daan or seva"); });
+  if (!/Traditional practice/.test(t)) fails.push(c.name + ": no traditional practice on any question");
+  // secular plan hides ritual and nothing else
+  const s = run(c, ["--preference", "secular"]);
+  if (/Daan: |Rin Mochan Mangal/.test(s.replace(/Left out for you:[^\n]*/g, ""))) fails.push(c.name + ": secular plan still shows ritual");
+  if (!/Never borrow money for a remedy/.test(s) || !/Your whole life, part by part/.test(s)) fails.push(c.name + ": secular plan lost non-ritual content");
+}
+const basePath = path.join(__dirname, "content_baseline.json");
+const base = fs.existsSync(basePath) ? JSON.parse(fs.readFileSync(basePath, "utf8")) : {};
+for (const [k, v] of Object.entries(base)) {
+  if (v > 0 && !(inv[k] > 0)) fails.push("LOST since baseline: " + k + " (" + v + " -> 0)");
+  else if (v >= 6 && inv[k] < v / 2) fails.push("HALVED since baseline: " + k + " (" + v + " -> " + inv[k] + ")");
+}
+for (const [k, v] of Object.entries(inv)) if (!v && !(k in base && base[k] === 0)) fails.push("never present: " + k);
+if (process.argv.includes("--accept")) { fs.writeFileSync(basePath, JSON.stringify(inv, null, 1)); console.log("baseline written (" + Object.keys(inv).length + " items)"); }
+if (fails.length) { console.log("FAIL\n- " + fails.join("\n- ")); process.exit(1); }
+console.log("PASS: " + Object.keys(TRACK).length + " items tracked on " + CHARTS.length + " charts, every card complete, secular mode checked");
