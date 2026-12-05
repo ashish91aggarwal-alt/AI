@@ -95,7 +95,7 @@ bash scripts/kundli.sh --name "Full Name" --date 1995-02-14 --time 10:20 --place
 ## 4. Deliver
 
 When the person asked questions (`--problems`), the run writes **two copies** (`--copy both`, the default):
-- `Name.pdf`: the **client copy**, about 6-8 pages: a letter that names their questions, one answer card per question, "when does it ease" (traditional phase reading with the honesty line), a short plan, planets in two lines, small remedies, chart at a glance, talk to Sakshi. This is what the client gets.
+- `Name.pdf`: the **client copy**, about 7-9 pages. Each worry is answered by the chart itself (`astro-engine/engine/jyotish_diagnosis.py`): where it is **leaking, burning, blocked or not building** (house lords, dignity, malefics, karakas, Ashtakavarga, the running dasha), what is **on your side**, then **Jyotish remedies aimed at those exact planets** (support a planet that rules the worry, calm one that troubles it, the worry's classical stotra, one Lal Kitab remedy) and **conduct from the chart**, each with its reason. Then the remedy week by day, planets in two lines, chart at a glance, talk to Sakshi. Practical steps are not the answer in the client copy; only a short safety line stays (e.g. keep loan minimums current, never borrow for a remedy).
 - `Name (Sakshi copy).pdf`: the **full report** for Sakshi's consultation, opening with what the client copy said and everything the relevance filter left out (and why). Send this to the owner, not to the client.
 `--copy client` or `--copy sakshi` makes just one. Without questions there is one copy (the full report).
 

@@ -28,3 +28,16 @@ Still open after review 3 (owner):
 - Sign-off on the two new in-law steps and "say it silently" for the worship line.
 - Sakshi's copy still lists Lal Kitab items such as "wear a silver chain (costs a little)" and "water from a silver glass". The reviewer wants them removed; they are traditional low-cost items, so this is the owner's call.
 - Clients still want "when exactly". The honest answer is the phase reading plus a talk with Sakshi.
+
+## Jyotish answer per worry (owner's direction, 5 Dec 2026)
+
+Owner: a client with debt does not need a payment plan from a kundli; he wants the chart's answer (what blocks, leaks, burns, does not build) and Jyotish remedies aimed at it, with behaviour changes only when they come from the chart, with reasons.
+
+- New engine module `astro-engine/engine/jyotish_diagnosis.py`, attached to every question by problem_reading.py (`areas[].jyotish`).
+- Lenses per worry: build houses (money 2/11, business 7/10/11, career 10/11/6, marriage 7/2/11, family 4/2, in-laws 10/3/7 by bhavat bhavam), leak 12, obstruct 6/8, burn = malefic pressure; karakas (Jupiter for wealth, Venus and the 7th lord for marriage for every chart, Moon for home).
+- Rules (after the scholar review): lordship before occupancy; lagna lord, 5th/9th lords, yogakaraka and viparita planets are never fault lines; malefics in 3/6/11 are not damage; Rahu's aspect not used; neecha bhanga stated; Ashtakavarga 12th vs 11th for money; running dasha lord marked "active now"; support picks only planets with no weakness and not in 6/8/12; the yoga shown is the one that fits the worry (Gajakesari for marriage, Harsha for family...); 7th-lord period noted for marriage.
+- Remedies: a planet that rules the worry, or the lagna lord, is supported (its prayer on its day, honouring what it stands for); a planet that troubles it is calmed (prayer and small daan within means); the worry's stotra (Rin Mochan only when Mars or the 6th lord is involved); one Lal Kitab remedy per report, 43 days. Every remedy carries its chart reason. No gems, costly pujas or yantras.
+- Client copy: one card per worry group (money and debt share houses, so one card), remedy week by day with no repeated prayers, care cards for health and mind give Sun/Moon support plus one light step and the doctor line, debt keeps one practical safety line. Practical plans moved to Sakshi's copy (logged).
+- Reviews: design review by a Jyotish scholar, mock-client read, scholar check of the three charts, final combined check (reviews/2026-12-jyotish-answer/). Mock clients: "this is MY chart" 7/10, trust in remedies 6-7, worth it 6.
+
+Still open for the owner: strength of the debt lord (e.g. an exalted 6th lord) is not yet read; Sakshi's consultation should cover it. A real phone read by two people is still needed.

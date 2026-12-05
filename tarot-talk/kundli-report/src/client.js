@@ -31,6 +31,7 @@ function relevanceRules(prof, keys) {
     { re: /\b(raise|salary|appraisal|promotion)\b/i, ok: prof.work === "job" || has(/career|job/), why: "salary lines only for someone in a job" },
     { re: /pre-marriage|once a match/i, ok: has(/marri|shaadi/) && prof.relation !== "single", why: "pre-marriage course only once a match is near" },
     { re: /helmet|seat belt|safety gear/i, ok: has(/accident|travel|vehicle|driv/), why: "road-safety lines only when travel or accidents were asked" },
+    { re: /\b(workers|employees|staff|government dues)\b/i, ok: prof.work === "job" || prof.work === "business", why: "workplace lines only for someone who works or runs a business" },
     { re: /pregnan|conceiv|fertility/i, ok: prof.kids === "planning" || has(/child|conception/), why: "pregnancy lines only when planning a child" }];
 }
 
@@ -84,10 +85,40 @@ function buildClientReport(input) {
     for (const t of (a.do_first || []).concat(a.live_by || [], a.helps || [])) { if (out.length >= 2 && (a.helps || []).includes(t)) continue; const x = noParen(t); if (shownSteps.has(x)) continue; if (out.length >= 3) { hidden.push([a.title, x, "past the 3-step cap of the card"]); continue; } if (!keep(t, a.title)) continue; out.push(x); shownSteps.add(x); }
     return out; };
 
-  // 1. letter
-  const sw = Q.start_with || {}, week = [];
-  const byNeed = Q.areas.slice().sort((x, y) => ({ care: 0, mixed: 1, good: 2 }[x.tone] ?? 1) - ({ care: 0, mixed: 1, good: 2 }[y.tone] ?? 1));
-  for (const t of (sw.once || []).slice(0, 1).concat(...byNeed.map(a => (a.do_first || []).concat(a.helps || [])))) { if (week.length >= 3) break; if (/card\)$/.test(t)) continue; const x = noParen(t); if (!week.includes(x) && keep(t, "this week")) week.push(x); }
+  // groups: one card per chart reading (money and debt read the same houses, so they share a card)
+  const GK = g => g === "debt" ? "money" : g;
+  const groups = [];
+  for (const a of Q.areas) { const jd = a.jyotish, k = jd ? GK(jd.group) : "care:" + a.key; let G = groups.find(x => x.k === k);
+    if (!G) groups.push(G = { k, areas: [], j: null }); G.areas.push(a); if (jd && (!G.j || jd.group === "debt")) G.j = jd; }
+  const LENS = { LEAK: "Leaking", BURN: "Burning", OBSTRUCT: "Blocked", "NOT BUILDING": "Not building" };
+  const shownRem = new Set(), weekRem = [], shownLine = new Set(), shownActive = new Set();
+  const toneOfG = G => G.areas.some(a => a.tone === "care") ? "care" : G.areas.every(a => a.tone === "good") ? "good" : CTONE[G.areas[0].tone] ? "mixed" : "careonly";
+  const gCard = G => { const jd = G.j, a0 = G.areas[0], title = G.areas.map(a => a.title).join(" · ");
+    for (const a of G.areas) if (jd) for (const t of (a.do_first || []).concat(a.helps || [])) hidden.push([a.title, noParen(t), "practical step: in Sakshi's copy; the client copy answers with the chart"]);
+    if (!jd) { const mind = /mental|stress|mind|sleep|grief/.test(a0.key), pl = mind ? "Moon" : "Sun", F = (Q.faults || []).find(f => f.planet === pl), ch = Q.chart_faults && Q.chart_faults[pl];
+      const TP = { debilitated: "is in its weakest sign", combust: "sits too close to the Sun", afflicted: "is pressed by a harsh planet", hidden_house: "sits in a hidden house", weak: "has low strength", retrograde: "moves backward" };
+      const state = ch && ch.length && TP[ch[0][0]] ? "In your chart the " + pl + " " + TP[ch[0][0]] + ", so it needs this support." : "";
+      const sup = mind ? { x: "Support the Moon: water to a Shivling or Om Namah Shivaya on Mondays; time with your mother; keep drinking water clean.", why: "Tradition links the mind to the Moon. " + state }
+                       : { x: "Support the Sun: offer water to the rising Sun on Sundays (Aditya Hridayam if you like); keep a fixed wake-up time.", why: "Tradition links the body's vitality to the Sun. " + state };
+      const st = steps(a0).filter(x => !/social media/i.test(x)).slice(0, 1);
+      const fresh = !shownRem.has(sup.x.split(":")[0]);
+      if (fresh) { shownRem.add(sup.x.split(":")[0]); weekRem.push({ text: sup.x, day: mind ? "Monday" : "Sunday", worry: a0.title }); }
+      return { t: "answer", h: title, hi: a0.hi, tone: "careonly", short: short(a0), rem: fresh ? [sup] : [], steps: st, care: careTxt(a0.care) }; }
+    const lines = jd.lines.filter(l => { const k = l.short || l.fact; if (shownLine.has(k)) return false; shownLine.add(k); return true; })
+      .map(l => "**" + LENS[l.lens] + ":** " + cap1(l.short || l.fact) + "." + (l.active_now && !shownActive.has(l.planet) && shownActive.add(l.planet) ? " " + l.planet + " runs your current period, so tradition reads this line as active now." : ""));
+    const side = (jd.side || "").split(/\. You also have |^Your chart has /).filter(Boolean).filter(x => !shownLine.has(x) && shownLine.add(x)).map((x, i, A) => i || !/^a /.test(x) ? x : "your chart has " + x).join(". You also have ") || null;
+    const rkey = r => r.lk ? "LK" : (r.text.split(/ on |:/)[0].replace(/ with the family/, "")).trim();
+    const rem = jd.remedies.filter(r => !shownRem.has(rkey(r)) && keep(r.text, title)).slice(0, 3); rem.forEach(r => { shownRem.add(rkey(r)); weekRem.push(Object.assign({ worry: ({ money: jd.group === "debt" ? "money and loans" : "money", business: "business", career: "work", marriage: "marriage", family: "family peace", in_laws: "sasural" })[GK(jd.group)] || G.areas[0].title }, r)); });
+    const cond = jd.conduct.filter(c => !shownRem.has(c.text) && keep(c.text, title)).slice(0, 2); cond.forEach(c => shownRem.add(c.text));
+    return { t: "answer", h: title, hi: G.areas.map(a => a.hi).join(" · "), tone: toneOfG(G), diag: lines, side,
+      rem: rem.map(r => ({ x: r.text, why: r.why })), cond: cond.map(c => ({ x: cap1(c.text), why: c.why })),
+      safe: G.areas.some(a => /debt/.test(a.key)) ? "Saturn rewards order: list every loan with its rate, keep every minimum payment current, put spare money on the costliest loan first and speak to your lender early; free credit counselling is there if it feels like too much. Never skip a payment or borrow for a remedy." : null,
+      care: G.areas.map(a => careTxt(a.care)).filter(Boolean)[0] || null };
+  };
+  const cards = groups.map(gCard);
+  for (const c of cards) if (c.care && (c.steps || []).some(x => /doctor/i.test(x)) && /doctor/i.test(c.care)) c.care = null;   // said once per card
+
+  // 1. letter: the chart's answer per worry
   const mindAsked = keys.some(k => MIND_KEYS.test(k));
   const md = Q.period ? Q.period.replace(/^Your period now:\s*/, "").replace(/\.$/, "") : "";
   const anyPh = Object.values(phases).find(p => p && p.now), whenLines = [], wSeen = new Set();
@@ -95,42 +126,47 @@ function buildClientReport(input) {
     if (/health|marriage|children|mental/.test(ta)) { hidden.push(["where you are now", ph.name + " phase reading", "no timing for health, marriage, children or the mind in the client copy"]); continue; }
     const d = ph.now.direction;
     if (whenLines.length < 3) whenLines.push("**" + cap1(ph.name.replace("/", " and ")) + ":** tradition reads the phase till " + fmtD(ph.now.end) + " as " + (d < -0.3 ? "asking more effort" : d > 0.3 ? "supportive" : "fairly steady") + " here."); }
-  const WARM = [[/marriage_timing/, "Waiting is hard, and it says nothing about your worth."], [/marital|love/, "Every close relationship goes through tired phases; small daily care rebuilds it."],
-    [/in_laws/, "Sasural tension is one of the most common worries we hear, and boundaries agreed with your spouse usually help."], [/debt/, "Loans feel heavy, but a clear list and a fixed plan make them lighter month by month."],
-    [/business/, "Many businesses go through a loss phase; what matters now is cash flow and pricing."], [/saving|expens|money/, "Money that does not stay usually leaks through small, regular gaps that can be closed."],
-    [/career|job/, "Growth at work usually follows visible results and the right people knowing about them."], [/family/, "Family peace usually comes back through small, calm routines."]];
+  const WARM = [[/marriage_timing/, "Waiting is hard, and it says nothing about your worth."], [/marital|love/, "Every close relationship goes through tired phases."],
+    [/in_laws/, "Sasural tension is one of the most common worries we hear."], [/debt/, "Loans feel heavy, and your chart shows where the pressure comes from."],
+    [/business/, "Many businesses go through a loss phase."], [/saving|expens|money/, "When money does not stay, the chart usually shows where it slips away."],
+    [/career|job/, "Growth at work has its own houses in the chart."], [/family/, "Family peace has its own houses in the chart."]];
   const helper = K.strength && K.strength.helper;
-  const shortOf = {}; for (const a of Q.areas) { const w = (WARM.find(x => x[0].test(a.key)) || [])[1], sd = a.sides || [], st = (a.do_first || []).concat(a.helps || []).find(x => keep(x, "letter"));
-    shortOf[a.key] = (w ? w + " " : "") + short(a) + (CTONE[a.tone] && helper && !shortOf._h && (shortOf._h = 1) ? " On your side: " + PNAME(helper) + " (" + PLAIN[helper] + "), the strongest planet in your chart." : "") + (st ? " What helps most: " + noParen(st).charAt(0).toLowerCase() + noParen(st).slice(1).replace(/\.$/, "") + "." : ""); }
+  const letterLine = (G, c) => { const a0 = G.areas[0], w = (WARM.find(x => G.areas.some(a => x[0].test(a.key))) || [])[1];
+    if (!G.j) return "**" + c.h + ":** " + short(a0);
+    const l = G.j.lines;
+    return "**" + c.h + ":** " + (w ? w + " " : "") + (l.length ? "Your chart shows: " + l.slice(0, 2).map(x => "**" + LENS[x.lens].toLowerCase() + "**, " + (x.short || x.fact)).join("; ") + "." : "No strong fault line shows here.") +
+      (c.side ? " On your side: " + (/^(Your|A |The )/.test(c.side) ? c.side.charAt(0).toLowerCase() + c.side.slice(1) : c.side) + "." : ""); };
+  const week = [];
+  for (const r of weekRem) { if (week.length >= 3) break; if (!week.some(x => x.planet === r.planet)) week.push(r); }
   sec("letter", "Your reading", "आपकी रीडिंग", [
     { t: "p", x: "Dear " + (first || "friend") + "," },
-    { t: "p", x: "You asked about **" + andList(words, ", ") + "**. I have read your chart with these questions in mind. Here is the short answer to each, then a simple plan." },
-    { t: "list", items: Q.areas.map(a => "**" + a.title + ":** " + shortOf[a.key]) },
-    week.length ? { t: "p", x: "**Start this week with " + ["", "one step", "two steps", "three steps"][week.length] + ":**" } : null, week.length ? { t: "list", items: week.map(w => w.replace(/\.$/, "")) } : null,
+    { t: "p", x: "You asked about **" + andList(words, ", ") + "**. I have read your chart for exactly these. Here is what it shows for each: where things leak, burn, get blocked or do not build, and what is on your side." },
+    { t: "list", items: groups.map((G, i) => letterLine(G, cards[i])) },
+    week.length ? { t: "p", x: "**Start this week with " + ["", "one remedy", "two remedies", "three remedies"][week.length] + ":**" } : null,
+    week.length ? { t: "list", items: week.map(r => (r.worry ? "For " + r.worry.toLowerCase() + ": " : "") + r.text.replace(/\.$/, "")) } : null,
     { t: "p", x: "**Where you are now:** your chart is in its " + md + " phase" + (anyPh ? " until " + fmtD(anyPh.now.end) : "") + "." + (whenLines.length ? " How tradition reads it for your questions:" : "") },
     whenLines.length ? { t: "list", items: whenLines } : null,
-    { t: "p", x: "This is a reading, not a date when things improve, and I cannot tell you when a problem will clear. Our own tests found that astrological timing does not beat chance. What changes things is the steps. Sakshi can talk timing through with you." },
-    { t: "p", x: "Please read this as guidance, not a verdict. Small steady steps change more than any single remedy. — Sakshi" },
-    { t: "note", kind: "info", x: "This is traditional guidance for reflection and planning. It is not a tested forecast, and not medical, legal or financial advice." }]);
+    { t: "p", x: "This is a reading, not a date when things improve, and I cannot tell you when a problem will clear. Our own tests found that astrological timing does not beat chance. Sakshi can talk timing through with you." },
+    { t: "p", x: "Please read this as guidance, not a verdict. — Sakshi" },
+    { t: "note", kind: "info", x: "This is traditional guidance for reflection. It is not a tested forecast, and not medical, legal or financial advice." }]);
 
   // 2. answer cards
-  const cards = Q.areas.map(a => ({ t: "answer", h: a.title, hi: a.hi, tone: CTONE[a.tone] ? a.tone : "careonly", short: null, why: why(a), steps: steps(a), phase: null,
-    care: careTxt(a.care) }));
-  for (const c of cards) if (c.care && c.steps.some(x => /doctor/i.test(x)) && /doctor/i.test(c.care)) c.care = null;   // said once per card
-  sec("answers", "Your questions, one by one", "आपके सवाल", [{ t: "answers", items: cards },
-    { t: "note", kind: "info", x: "Phase readings come from the dasha tradition. Our own tests found that astrological timing does not beat chance, so treat them as a guide for effort, not a date." }]);
+  sec("answers", "What your chart shows, worry by worry", "आपके सवाल", [{ t: "answers", items: cards },
+    { t: "p", x: "**How the remedies work:** tradition supports a planet that works for your chart (its prayer on its own day, and honouring what it stands for) and calms a planet that troubles it (its prayer, and small giving of its things). Lal Kitab adds a remedy for a planet in a particular house. Living a planet's virtue is counted as the steadiest remedy of all." },
+    { t: "note", kind: "info", x: "These readings and remedies follow classical Jyotish and Lal Kitab tradition. Our own tests found that astrological timing does not beat chance, so read them as guidance for where to put your effort." }]);
 
-  // 3. plan: one clear checklist
-  const pl = { daily: [], weekly: [], once: [] };
-  for (const t of (sw.once || []).concat(sw.daily || [], sw.weekly || [])) { const x = t.replace(/\s*\((\w+) card\)$/, ""), f = FREQ(x), k = f === "daily" || f === "always" ? "daily" : f === "weekly" || f === "monthly" ? "weekly" : "once";
-    if (/card\)$/.test(t)) { hidden.push(["plan", t, "planet-card habit: kept for Sakshi's consultation, not in the short plan"]); continue; }
-    if (shownSteps.has(noParen(x))) continue; if (pl[k].length >= 3) { hidden.push(["plan", x, "past 3 items in this column"]); continue; } if (keep(t, "plan")) { pl[k].push(x.replace(/\s*\((weekly|daily|monthly)\)$/, "")); shownSteps.add(noParen(x)); } }
-  const dm = sw.daily_minutes;
-  sec("plan", "Your plan", "आपकी योजना", [
-    { t: "plan", cols: [{ h: "Once, this month", items: pl.once }, { h: "Every day", sub: dm ? "about " + dm + " minutes" : "", items: pl.daily }, { h: "Every week", items: pl.weekly }] },
-    { t: "p", x: "**Why these steps:** each one is a practical habit known to help with this kind of worry; your chart shows where to put the effort first." },
-    { t: "p", x: "**Day 30 check:** give each worry a score from 0 to 10 today and again on day 30. If nothing moved, or the steps feel too many, message Sakshi and we will shorten the plan together." },
-    (Q.must || []).length ? { t: "list", items: Q.must.filter((x, i, A) => A.indexOf(x) === i).filter(x => !/Tele-MANAS|112/.test(x)) } : null]);
+  // 3. remedy week: every remedy shown, by its day, plus the chart conduct for every day
+  const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+  const PRAYERS = ["Om Namah Shivaya", "Aditya Hridayam", "Hanuman Chalisa", "Sri Suktam", "Vishnu Sahasranama", "Durga Chalisa", "Rin Mochan"];
+  const byDay = {}; for (const r of weekRem) { const d = DAYS.find(x => (r.day || "").startsWith(x)) || DAYS.find(x => (r.text || "").includes(x)), L = (byDay[d || "Any day"] = byDay[d || "Any day"] || []);
+    const pr = PRAYERS.filter(w => r.text.includes(w)); if (pr.length && pr.every(w => L.some(x => x.includes(w)))) continue; L.push(r.text.replace(/\.$/, "")); }
+  const condAll = cards.flatMap(c => (c.cond || []).map(x => x.x));
+  sec("plan", "Your remedy week", "उपाय का सप्ताह", [
+    { t: "list", items: DAYS.concat(["Any day"]).filter(d => byDay[d]).map(d => "**" + d + ":** " + byDay[d].join("; ")) },
+    condAll.length ? { t: "p", x: "**Every day, from your chart:** " + condAll.join("; ") + "." } : null,
+    { t: "p", x: "Do the remedies with a calm mind; a prayer can also be said silently. Keep one Lal Kitab remedy at a time, for 43 days." },
+    { t: "p", x: "**Day 43 check:** give each worry a score from 0 to 10 today and again after 43 days, and message Sakshi with both numbers." },
+    { t: "list", items: ["Never borrow, or pay big money, for any remedy. Small giving within your means is what tradition asks."].concat((Q.must || []).filter((x, i, A) => A.indexOf(x) === i).filter(x => !/Tele-MANAS|112|borrow|rituals/i.test(x))) }]);
 
   // 4. planets in two lines (max three) + the support planet
   const pf = (Q.faults || []).slice(0, 3);
@@ -138,13 +174,6 @@ function buildClientReport(input) {
     const m = (f.means || [])[0], part = m && m.your_part;
     return "**" + cap1(PNAME(f.planet)) + "** stands for " + PL_KEY[f.planet] + ". Tradition reads that in your chart it " + (f.types.includes("combust") ? "sits right next to the Sun, so its results come quietly and need patience" : f.types.includes("debilitated") ? "is in a sign where it works slowly; results come after effort" : f.types.includes("hidden_house") ? "sits in a hidden part of the chart, so its gifts show late" : "asks a little care") + (part ? ". What it asks of you: " + part + "." : ".");
   }).concat(helper && !pf.some(f => f.planet === helper) ? ["**" + cap1(PNAME(helper)) + "** is your strongest support. It stands for " + PL_KEY[helper] + "; time given to these recharges you when other things feel slow."] : []) }]);
-
-  // 5. small remedies (3-5 free items, one worship day)
-  const rem = [];
-  if (pf[0] && pf[0].worship && keep(pf[0].worship, "remedies")) rem.push(pf[0].worship + ". You can also say it silently in your mind.");
-  for (const f of pf) for (const r of f.remedies || []) { if (r.axis !== "giving") continue; if (rem.length >= 2) { hidden.push(["remedies", r.text, "past 2 remedies (one worship, one giving)"]); continue; } if (/fallback|add-later/.test(r.in_plan || "")) continue; const x = cap1(r.text); if (shownSteps.has(noParen(x))) continue; if (/silver|gold|copper|wear /i.test(x)) { hidden.push(["remedies", x, "no metals or things to wear in the client copy"]); continue; } if (keep(x, "remedies")) { rem.push(x); shownSteps.add(noParen(x)); } }
-  rem.push("Never borrow, or pay big money, for any remedy. Free steps done regularly are enough.");
-  sec("remedies", "Small daily remedies", "छोटे उपाय", [{ t: "list", items: rem }]);
 
   // 6. months ahead, labelled honestly (shared by everyone with the same Moon sign)
   const gridS = R.sections.find(s => s.blocks.some(b => b.t === "grid")), gridB = gridS && gridS.blocks.find(b => b.t === "grid");
@@ -167,7 +196,7 @@ function buildClientReport(input) {
   const rows = kv ? kv.rows.filter(r => /Lagna|Moon sign|Birth star/.test(r[0])) : [];
   if (md) rows.push(["Phase now", md + (anyPh ? ", until " + fmtD(anyPh.now.end) : "")]);
   sec("chart", "Your chart at a glance", "आपकी कुंडली", [{ t: "kv", rows }, kd || null,
-    K.birth_time && !K.birth_time.lagna_stable ? { t: "p", x: "**One small check:** your rising sign sits close to a boundary, so a few minutes' difference in birth time can change some details. If your hospital record shows a different time, message us and Sakshi will re-check it free." } : null]);
+    (K.birth_time && !K.birth_time.lagna_stable) || rows.some(r => /Lagna/.test(r[0]) && (m => m && (+m[1] < 3 || +m[1] > 27))(String(r[1]).match(/([\d.]+)°/))) ? { t: "p", x: "**One small check:** your rising sign sits close to a boundary, so a few minutes' difference in birth time can change some details. If your hospital record shows a different time, message us and Sakshi will re-check it free." } : null]);
   sec("talk", "Talk to Sakshi", "साक्षी से बात करें", [{ t: "p", x: "Message Sakshi if you want to go deeper on timing, if your birth time differs, or if nothing eases by day 30. You can write: \"Hi Sakshi, I am " + (first || "…") + ", I got my report about " + words[0] + ". Can we talk?\"" },
     { t: "note", kind: "info", x: "Feeling very low or unsafe at any time? Tele-MANAS 14416 (free, day and night). Emergency: 112." }]);
 
@@ -178,7 +207,7 @@ function buildClientReport(input) {
   const sk = Object.assign({}, R, { meta: Object.assign({}, R.meta, { scopeLabel: "Sakshi's consultation copy (full detail)", copy: "sakshi" }) });
   const tl = Object.entries(phases).map(([k, p]) => [p.name, p.now.md + "-" + p.now.ad + " till " + p.now.end + " (" + p.now.reading + ", " + p.now.direction + ")" + (p.next ? "; next " + p.next.ad + " " + p.next.start + " (" + p.next.reading + ")" : "") + (p.next_good ? "; next strong good " + p.next_good.md + "-" + p.next_good.ad + " " + p.next_good.start : "")]);
   sk.sections = [{ id: "for_sakshi", ch: "s0", title: "What the client copy says", hi: "क्लाइंट को क्या बताया", blocks: [
-    { t: "list", items: Q.areas.map((a, i) => "**" + a.title + "** (" + CTONE[cards[i].tone] + "): " + shortOf[a.key] + "") },
+    { t: "list", items: groups.map((G, i) => letterLine(G, cards[i]) + " [" + CTONE[cards[i].tone] + "]") },
     { t: "p", x: "**Left out of the client copy (relevance filter):**" },
     hidden.length ? { t: "table", head: ["Where", "Item", "Why hidden"], rows: hidden } : { t: "p", x: "Nothing was hidden." },
     { t: "p", x: "**Timeline model by area (not shown to the client; timing is a traditional reading only):**" },

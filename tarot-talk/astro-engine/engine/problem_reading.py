@@ -338,6 +338,9 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
                 seen_steps.add(n); keep.append(t)
         a["do_first"] = keep
     md0, ad0 = R[keys[0]]["running_dasha"][0], R[keys[0]]["running_dasha"][1]
+    import jyotish_diagnosis as JD                 # the chart's own answer per worry: build / leak / obstruct / burn + remedies
+    for a in areas:
+        a["jyotish"] = JD.diagnose(ctx["r"], a["key"], gender)
     chart_faults = {p: [[t, f] for t, f in FF.detect(p, ctx)] for p in ctx["P"]}
     return {"safety_first": bool(gate["lines"]), "mode": gate["mode"], "faults": faults, "chart_faults": chart_faults,
             "period": f"Your period now: {md0} major period, {ad0} sub-period.", "areas": areas, "must": must, "start_with": start, "life_plan": life, "research": research,

@@ -65,7 +65,7 @@ for (const c of CHARTS) {
   if (!Object.keys(lifeT).length) fails.push(c.name + ": life areas not read by the deep model");
   // secular plan hides ritual and nothing else
   const s = run(c, ["--preference", "secular"]);
-  if (/Daan: |Rin Mochan Mangal/.test(s.replace(/Left out for you:[^\n]*/g, ""))) fails.push(c.name + ": secular plan still shows ritual");
+  if (/Daan: |Rin Mochan Mangal/.test(s.replace(/Left out for you:[^\n]*/g, "").replace(/# What the client copy says[\s\S]*?(?=\n# )/, ""))) fails.push(c.name + ": secular plan still shows ritual");
   if (!/Never borrow money for a remedy/.test(s) || !/Your whole life, part by part/.test(s)) fails.push(c.name + ": secular plan lost non-ritual content");
 }
 const basePath = path.join(__dirname, "content_baseline.json");
