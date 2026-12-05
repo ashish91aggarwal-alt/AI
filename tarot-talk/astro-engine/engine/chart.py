@@ -341,12 +341,15 @@ def lal_kitab_chart(vedic: dict) -> dict:
     for p in vedic["planets"]:
         houses[p["house"]].append(p["name"])
     # Pakka ghar (permanent houses) as given in Lal Kitab
+    import os as _os, sys as _sys                             # one pakka ghar table for the whole engine (rules/links.py)
+    _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), "rules"))
+    from links import LK_PAKKA_GHAR as _PK
     pakka = {"Sun": 1, "Moon": 4, "Mars": 3, "Mercury": 7, "Jupiter": 2,
              "Venus": 7, "Saturn": 10, "Rahu": 12, "Ketu": 6}
     # Mars 8 also listed; Jupiter also 5, 9, 12 as kaarak houses in some readings
     planets = [{"planet": p["name"], "planet_hi": p["name_hi"],
                 "house": p["house"],
-                "in_pakka_ghar": p["house"] == pakka[p["name"]]}
+                "in_pakka_ghar": p["house"] in _PK.get(p["name"], [pakka[p["name"]]])}
                for p in vedic["planets"]]
     empty = [h for h, v in houses.items() if not v]
     return {"system": "Lal Kitab",
