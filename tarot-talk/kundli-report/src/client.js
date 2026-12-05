@@ -168,6 +168,21 @@ function buildClientReport(input) {
     { t: "p", x: "**Day 43 check:** give each worry a score from 0 to 10 today and again after 43 days, and message Sakshi with both numbers." },
     { t: "list", items: ["Never borrow, or pay big money, for any remedy. Small giving within your means is what tradition asks."].concat((Q.must || []).filter((x, i, A) => A.indexOf(x) === i).filter(x => !/Tele-MANAS|112|borrow|rituals/i.test(x))) }]);
 
+  // 3b. home, Vastu and family remedies for the same planets (nothing from the full report's remedy chapter is dropped)
+  const fp = []; for (const c of groups) for (const l of (c.j ? c.j.lines : [])) if (!fp.includes(l.planet)) fp.push(l.planet);
+  const homeP = fp.filter(p => VASTU_TIP[p]).slice(0, 3);
+  const LENSV = { LEAK: "drains", BURN: "burns", OBSTRUCT: "blocks", "NOT BUILDING": "holds back" };
+  const lineOfP = p => { for (const c of groups) for (const l of (c.j ? c.j.lines : [])) if (l.planet === p) return { l, w: c.areas[0].title.toLowerCase() }; return null; };
+  const home = homeP.map(p => { const x = lineOfP(p); return "**Vastu for " + p + " (" + DIRECTION[p] + " of your home):** " + VASTU_TIP[p] +
+    " Why: " + p + " " + (x ? LENSV[x.l.lens] + " your " + x.w : "is behind your questions") + ", and tradition gives each planet a direction of the house." +
+    (LK_REL[p] && !secular ? " Lal Kitab ties " + p + " to " + LK_REL[p] + "; keep those bonds warm." : ""); });
+  if (!secular && K.lal_kitab_rin && K.lal_kitab_rin.length) home.push("**Family debt (Lal Kitab rin):** " + K.lal_kitab_rin.map(r => r.rin + ", shown by " + r.planets.join(" and ") + ". Remedy: " + r.remedy.replace(/\s*\(Lal Kitab practice\)/, "")).join("; ") + ". This is folk tradition, done once, small and shared.");
+  if (!secular && K.trees) home.push("**Tree remedy:** your birth-star tree is " + K.trees.birth_star_tree + (homeP.length ? "; the trees for the planets above are " + homeP.map(p => p + ": " + String(K.trees.planet_trees[p] || "").split(" (")[0]).filter(x => !/: $/.test(x)).join(", ") : "") + ". Plant or adopt one and water it regularly.");
+  const starts = (K.remedy_start ? fp.slice(0, 3).filter(p => K.remedy_start[p] && K.remedy_start[p].date).map(p => p + " remedies: " + K.remedy_start[p].vara + " " + fmtD(K.remedy_start[p].date).replace(/^(\w+) /, K.remedy_start[p].date.slice(8, 10).replace(/^0/, "") + " $1 ") + ", " + K.remedy_start[p].time) : []);
+  if (home.length || starts.length) sec("home", "Home, Vastu and family remedies", "घर, वास्तु और परिवार", [
+    home.length ? { t: "list", items: home } : null,
+    starts.length ? { t: "p", x: "**Good days to begin** (the planet's own weekday and hour, waxing Moon, a good star for you): " + starts.join("; ") + ". Starting on another day is fine; doing it steadily matters more." } : null]);
+
   // 4. planets in two lines (max three) + the support planet
   const pf = (Q.faults || []).slice(0, 3);
   sec("planets", "Your planets in two lines", "आपके ग्रह", [{ t: "list", items: pf.map(f => {
