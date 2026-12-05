@@ -12,7 +12,7 @@ def test_numbers():
 def test_maps_complete():
     assert set(MULANK_PLANET.values()) == set(PLANETS)
     assert len(DIRECTION_PLANET) == 8 and set(LK_PAKKA_GHAR) == set(PLANETS)
-    assert sorted(h for v in LK_PAKKA_GHAR.values() for h in v if h not in (5, 9, 11, 6)) == [1, 2, 3, 4, 7, 7, 8, 8, 10, 12, 12]
+    assert sorted(h for v in LK_PAKKA_GHAR.values() for h in v if h not in (5, 9, 11, 6)) == [1, 2, 3, 4, 7, 7, 8, 8, 10, 12]   # 12th is Rahu only (house karaka table)
 
 def test_rahu_chain():
     c = mulank_card(4)

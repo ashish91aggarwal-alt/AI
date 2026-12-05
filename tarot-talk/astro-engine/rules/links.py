@@ -74,7 +74,8 @@ VASTU_TIP = {  # report wording; the one source for the report, reels and remedy
 }
 
 # ---------------- Lal Kitab ----------------
-LK_PAKKA_GHAR = {"Sun": [1], "Jupiter": [2, 5, 9, 11, 12], "Mars": [3, 8], "Moon": [4], "Ketu": [6], "Mercury": [6, 7],
+# house karaka table (astrobix): the 12th is Rahu's, so Jupiter is 2, 5, 9, 11
+LK_PAKKA_GHAR = {"Sun": [1], "Jupiter": [2, 5, 9, 11], "Mars": [3, 8], "Moon": [4], "Ketu": [6], "Mercury": [6, 7],
                  "Venus": [7], "Saturn": [8, 10], "Rahu": [12]}
 LK_TIER = ("B", "Lal Kitab (1939-52) as tabulated by later practitioners (astrobix/astrosage summaries)")
 LK_FRIENDS = {

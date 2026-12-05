@@ -91,6 +91,9 @@ def eclipses_on_natal(chart: dict, start: datetime, months=12, orb=5.0) -> list:
             if jm > end:
                 break
             pt = L(jm)["Sun" if kind == "solar" else "Moon"][0]
+            if kind == "lunar" and not (r[0] & (swe.ECL_TOTAL | swe.ECL_PARTIAL)):
+                t = jm + 10                       # penumbral only: classically not an eclipse
+                continue
             hits = [n for n, l in natal.items() if abs((pt - l + 180) % 360 - 180) <= orb]
             out.append({"kind": kind, "date": _local(jm).date().isoformat(),
                         "sign": SIGNS[int(pt // 30)], "touches_natal": hits})

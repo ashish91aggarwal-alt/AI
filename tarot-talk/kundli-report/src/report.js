@@ -71,6 +71,7 @@ function buildReport(input) {
   const K = c.ref === "lagna" && input.pack ? input.pack : null;   // the deep model's chart pack (skill); null on the web page
   if (K) { c.support = K.strength.helper; c.care = K.strength.pressure; }
   const kStr = p => K && K.strength.planets[p];
+  const sw = p => kStr(p) ? kStr(p).word : strengthWord(c.strength[p].score);   // one strength word everywhere
   const RP = makePicker(c, given);
   for (const f of Qf) { for (const r of f.remedies || []) RP.once(r.text); RP.once(f.worship); }
   const carded = new Set(Qf.map(f => f.planet));
@@ -155,7 +156,7 @@ function buildReport(input) {
 
     if (K) sec("lords", "overall", "Where your house lords sit", "भावेश फल", "A", basisTxt, [
       { t: "p", x: "Each house is a part of life, and its **lord** carries that part of life to wherever the lord sits (BPHS 24). Read your career, money and marriage houses first." },
-      { t: "list", items: K.house_lords.map(h => "**" + ord(h.house) + " house** (" + h.sign + ", lord " + h.lord + "): " + h.text.replace(/^The lord of your \d+\w+ house \([^)]*\) /, "its lord ") ) }]);
+      { t: "list", items: K.house_lords.map(h => "**" + ord(h.house) + " house, " + h.area + "** (" + h.sign + ", lord " + h.lord + " in the " + ord(h.in) + "): " + h.text) }]);
     const sc = PL.filter(p => p !== "Rahu" && p !== "Ketu");
     if (K) {
       const ks = K.strength.planets, roleT = p => ks[p].role, rs = p => (ks[p].why.length ? ks[p].why.join("; ") : "no special factor");
@@ -200,13 +201,13 @@ function buildReport(input) {
         bits.push("The " + ord(house) + " house" + (c.ref === "moon" ? " from the Moon" : "") + " is " + SIGNS[H.sign] + ", ruled by " + lord + ". " + lord + " sits in the " + ord(lp.house) + " house (" + HOUSE_KEY[lp.house - 1] + ")" + ({ exalted: ", exalted", debilitated: ", debilitated", "own sign": ", in its own sign", "friend's sign": ", in a friend's sign", "enemy's sign": ", in an enemy's sign" }[lp.dignity] || "") + ".");
         for (const p of H.planets) { const up = [3, 6, 10, 11].includes(house); score += MALEFIC.has(p) ? (up ? 0.5 : -0.5) : 0.5; bits.push(c.ref === "lagna" ? p + " sits here: " + PIH[p][house - 1] + "." : p + " sits here."); }
         const k = kar[0]; score += 0.5 * c.strength[k].score;
-        if (!(c.ref === "lagna" && input.lifeTones && input.lifeTones[String(house)])) bits.push(k + ", the natural significator, is " + strengthWord(c.strength[k].score) + ".");
+        if (!(c.ref === "lagna" && input.lifeTones && input.lifeTones[String(house)])) bits.push(k + ", the natural significator, is " + sw(k) + ".");
         let tone = score >= 1.5 ? "good" : score <= -1 ? "care" : "mixed";
         const deep = c.ref === "lagna" && input.lifeTones ? input.lifeTones[String(house)] : null;   // the deep model's verdict wins
         if (deep) tone = deep.mode === "scored" ? deep.tone : "care";
         const l6 = c.houses[5].lord, extra = house === 7 ? { single: "As you are single, tradition reads this house and Venus for the kind of partner who suits you: someone marked by " + SUN_KEY[H.sign] + ".", committed: "As you are in a relationship, read this for how the bond settles. Patience and clear talk about the future help.", married: "As you are married, read this for harmony with your spouse, not for timing." }[prof.relation]
           : house === 10 ? { student: "As a student, your studies are read from the 5th house (see Children and learning). This house shows the career you are building toward.", business: "For a business owner, the 7th house (clients and partners) and the 11th (gains) matter as much as this one. Read all three together.", job: "For a job, the 6th house (daily work and colleagues) supports this one.", homemaker: "As a homemaker, read this house for your standing and your own plans beyond daily duties.", notworking: "While you look for work, this house shows the kind of role to aim for." }[prof.work]
-          : house === 2 && prof.debt ? "You mentioned loans. Tradition reads debt from the 6th house, ruled here by " + l6 + ", which is " + strengthWord(c.strength[l6].score) + ". Practical rule: list every loan, pay the costliest first, and never borrow for a remedy."
+          : house === 2 && prof.debt ? "You mentioned loans. Tradition reads debt from the 6th house, ruled here by " + l6 + ", which is " + sw(l6) + ". Practical rule: list every loan, pay the costliest first, and never borrow for a remedy."
           : house === 5 ? { yes: "As a parent, read this house for your children's matters and your bond with them.", planning: "As you are planning a child, tradition reads this house and Jupiter. For anything medical, your doctor's advice comes first.", no: "Without children in the picture, read this house for learning, creativity and giving advice." }[prof.kids] : null;
         if (extra) bits.push(extra);
         if (deep && deep.mode !== "scored") bits.push("Health is read for care only, never judged from the chart. See a doctor for anything medical.");
@@ -218,9 +219,9 @@ function buildReport(input) {
       sec("life", "life", "Your life areas", "जीवन के क्षेत्र", "A", c.ref === "lagna" ? basisTxt : "Moon sign (birth place missing)", [{ t: "tones", items },
         c.ref === "moon" ? lock("place of birth", "the same reading from your lagna, which is the main classical view") : null,
         K ? { t: "cards", items: [
-          { h: "Work direction (आजीविका)", tag: "", x: "Classical method (Phaladeepika 5): your 10th lord's navamsa points to " + K.work.direction + " (via " + K.work.via + "). Fields of study that suit you: " + K.work.study + ". Use this as a direction, not a rule." },
-          { h: "Marriage and partnership (7th house)", tag: "", x: "Your 7th house is " + K.marriage.seventh_sign + ", ruled by " + K.marriage.seventh_lord + ". " + K.marriage.lord_text + " Venus, the significator of marriage, is " + K.marriage.venus.word + "; Jupiter is " + K.marriage.jupiter.word + ". " + (K.marriage.planets_in_7th.length ? K.marriage.planets_in_7th.join(", ") + " sit in the 7th. " : "") + (K.marriage.manglik ? K.marriage.manglik_note : "") }] } : null,
-        { t: "note", kind: "info", x: "The wellbeing line is about routine only. It is not medical advice." }]);
+          { h: "Work direction (आजीविका)", tag: "", x: K.work.d9_shaky ? "The classical method for work direction uses the navamsa chart, which changes if your birth time is a few minutes off, so it is left out. Fields of study from your 4th and 5th lords: " + K.work.study + "." : "Classical method (Phaladeepika 5): your 10th lord's navamsa points to work in " + K.work.direction + " (through " + K.work.via + "). Separately, your 4th and 5th lords point to these fields of study: " + K.work.study + ". Use both as directions, not rules." },
+          { h: "Marriage and partnership (7th house)", tag: "", x: "Your 7th house is " + K.marriage.seventh_sign + ", ruled by " + K.marriage.seventh_lord + ". " + K.marriage.lord_text + " Venus, the significator of marriage, is " + K.marriage.venus.word + (K.marriage.jupiter ? "; Jupiter, the significator of the husband, is " + K.marriage.jupiter.word : "") + ". " + (K.marriage.planets_in_7th.length ? K.marriage.planets_in_7th.join(" and ") + (K.marriage.planets_in_7th.length > 1 ? " sit" : " sits") + " in the 7th. " : "") + (K.marriage.manglik ? K.marriage.manglik_note : "") }] } : null,
+        { t: "note", kind: "info", x: "Life areas show what your birth chart promises over a lifetime. The year and month sections show timing, so an area can be supportive here and go-steady in a particular year. The wellbeing line is about routine only. It is not medical advice." }]);
     }
   }
 
@@ -236,13 +237,13 @@ function buildReport(input) {
       let x = MD_TXT[md.lord]; RP.once(x);
       if (depth === 4) { const ruled = c.houses.filter(h => h.lord === md.lord).map(h => h.n); x += " In your chart " + md.lord + " sits in the " + ord(P[md.lord].house) + " house" + (ruled.length ? " and rules the " + ruled.map(ord).join(" and ") + (ruled.length > 1 ? " houses" : " house") : "") + ", so this period switches on: " + [P[md.lord].house].concat(ruled).filter((v, i, a) => a.indexOf(v) === i).map(h => HOUSE_KEY[h - 1]).join("; ") + "."; }
       if (kStr(md.lord)) x += " " + md.lord + " is " + kStr(md.lord).word + " in your chart and " + kStr(md.lord).role + ".";
-      else if (md.lord !== "Rahu" && md.lord !== "Ketu") x += " " + md.lord + " is " + strengthWord(c.strength[md.lord].score) + " in your chart.";
+      else if (md.lord !== "Rahu" && md.lord !== "Ketu") x += " " + md.lord + " is " + sw(md.lord) + " in your chart.";
       nb.push({ t: "cards", items: [{ h: "You are in " + pn(md.lord) + " mahadasha, " + fmtMonth(md.start) + " to " + fmtMonth(md.end), x },
         ad ? { h: "Sub-period now: " + md.lord + " – " + ad.lord + ", until " + fmtDate(ad.end), x: "The sub-period adds the flavour of " + ad.lord + ": " + PL_KEY[ad.lord] + "." } : null].filter(Boolean) });
       const nxt = c.dashas[c.dashas.indexOf(md) + 1]; if (nxt) nb.push({ t: "p", x: "Next mahadasha: " + pn(nxt.lord) + " from " + fmtMonth(nxt.start) + ". " + MD_TXT[nxt.lord] });
     } else if (depth === 2) nb.push(lock("time of birth", "the period of life you are in now and your full dasha timeline"));
     if (sadeLine) nb.push({ t: "p", x: sadeLine });
-    if (K && K.yogini) nb.push({ t: "p", x: "A second dasha system agrees or adds colour: in **Yogini dasha** you are in " + K.yogini.yogini + " (" + K.yogini.yogini_hi + "), ruled by " + K.yogini.lord + ", until " + K.yogini.end + ". When both systems point to the same planet, its themes are louder." });
+    if (K && K.yogini) nb.push({ t: "p", x: "A second dasha system, **Yogini dasha**, runs " + K.yogini.lord + "'s period (named " + K.yogini.yogini + ") until " + fmtDate(Date.parse(K.yogini.end)) + ". " + (md && K.yogini.lord === md.lord ? "Both systems point to " + md.lord + ", so its themes are louder now." : "So " + K.yogini.lord + "'s themes (" + PL_KEY[K.yogini.lord] + ") run alongside " + (md ? md.lord + "'s" : "the main period") + " now.") });
     sec("nowperiod", "periods", "The period you are in", "वर्तमान दशा", "A", basisTxt, nb);
     if (depth >= 3) {
       const tl = c.dashas.filter(x => x.end > (inp.past ? c.birthMs : now) && age(x.start) < 100).map(x => ({ lord: x.lord, start: Math.max(x.start, c.birthMs), end: x.end, now: md === x, label: fmtMonth(Math.max(x.start, c.birthMs)) + " to " + fmtMonth(x.end), age: age(Math.max(x.start, c.birthMs)) + " to " + age(x.end) }));
@@ -297,10 +298,10 @@ function buildReport(input) {
       if (K) {
         const yrs = K.years.filter(v => +v.from.slice(0, 4) === Y || (+v.from.slice(0, 4) === Y - 1));
         for (const v of yrs) bl.push({ t: "cards", items: [{ h: "Your year chart (Tajika varshaphal) from " + fmtDate(Date.parse(v.from + ":00+05:30")), tone: /caution|effort/.test(v.muntha_reading) ? "care" : /growth/.test(v.muntha_reading) ? "good" : "mixed",
-          x: "Each birthday starts a new year chart. This one rises in " + v.varsha_lagna + ". The year lord is **" + v.year_lord + "**, so " + PL_KEY[v.year_lord] + " lead the year. The muntha (the year's focus point) falls in your " + ord(v.muntha_house) + " house (" + v.muntha_area + "). Tradition reads it as " + ({ "effort/caution year": "a year that asks effort and care", "growth year": "a year of growth", "mixed year": "a mixed year" }[v.muntha_reading] || v.muntha_reading) + " in that area." +
-          (v.tajika.length ? " Tajika yogas: " + [...new Set(v.tajika.map(t => t.yoga + " between " + t.between.join(" and ") + " for your " + ord(t.house) + " house (" + HOUSE_KEY[t.house - 1] + "): " + (t.meaning.startsWith("matter of this house") ? t.meaning.replace("matter of this house ", "") : t.meaning)))].join("; ") + "." : "") }] });
+          x: "Each birthday starts a new year chart. This one rises in " + v.varsha_lagna + ". The year lord is **" + v.year_lord + "**, so " + PL_KEY[v.year_lord] + " lead the year. The muntha (the year's focus point) falls in the " + ord(v.muntha_house) + " house of this year chart (" + v.muntha_area + "). Tradition reads it as " + ({ "effort/caution year": "a year that asks effort and care", "growth year": "a year of growth", "mixed year": "a mixed year" }[v.muntha_reading] || v.muntha_reading) + " in that area." +
+          (v.tajika.length ? " Tajika yogas: " + v.tajika.map(t => t.yoga + " between " + t.between.join(" and ") + ", for " + t.houses.map(h => HOUSE_KEY[h - 1].split(",")[0]).join(" and ") + ": " + (t.meaning.startsWith("matter of this house") ? "these matters " + t.meaning.replace("matter of this house ", "") : t.meaning)).join("; ") + "." : "") }] });
         const T = K.transits, dts = T.double_transit.map(d => ord(d.house) + " house (" + d.area + ")");
-        if (dts.length && Y === inp.nowY + (inp.nowM >= 10 ? 1 : 0)) bl.push({ t: "p", x: "**Jupiter and Saturn together** touch your " + dts.join(" and ") + " now. Tradition reads this double transit as the strongest switch for events in that area, if the birth chart promises them." });
+        if (dts.length && Y === inp.nowY + (inp.nowM >= 10 ? 1 : 0)) bl.push({ t: "p", x: "**Jupiter and Saturn together** touch your " + dts.join(" and ") + " now. A modern rule (double transit) reads this as bringing that area forward, if the birth chart promises it." + (T.double_transit.some(d => [6, 8, 12].includes(d.house)) ? " For a house of work, change or expenses this simply means giving it attention: routine, paperwork, check-ups and planning." : "") });
         if (T.eclipses.length) bl.push({ t: "p", x: "Eclipses that touch your birth planets: " + T.eclipses.map(e => e.date + " (" + e.kind + ", on " + e.touches_natal.join(", ") + ")").join("; ") + ". Keep big decisions a few days away from these dates." });
       }
       // area by area, month by month
@@ -419,7 +420,7 @@ function buildReport(input) {
     if (carded.size) bl.push({ t: "p", x: "The planets behind your questions (" + [...carded].join(", ") + ") have their daily steps, daan and worship on their cards in Your questions. Here are their home and family remedies:" });
     if (home.length) bl.push({ t: "list", items: home });
     if (items.length) { if (carded.size) bl.push({ t: "p", x: "Other planets that matter now:" }); bl.push({ t: "cards", items }); }
-    if (K && K.lal_kitab_rin && K.lal_kitab_rin.length && !secularPlan) bl.push({ t: "p", x: "Lal Kitab family debt (rin): " + K.lal_kitab_rin.map(r => r.rin + ", shown by " + r.planets.join(" and ") + ". Remedy: " + r.remedy).join(" ") + " (folk tradition, optional)." });
+    if (K && K.lal_kitab_rin && K.lal_kitab_rin.length && !secularPlan) bl.push({ t: "p", x: "Lal Kitab family debt (rin): " + K.lal_kitab_rin.map(r => r.rin + ", shown by " + r.planets.join(" and ") + ". Optional folk remedy: " + r.remedy.replace(/^family remedy: /, "").replace(/equal small contribution/, "a small, voluntary, equal contribution")).join(" ") + " Nobody should be pressed to give." });
     if (depth === 4) { const pk = PL.filter(p => LK_PAKKA[p].includes(P[p].house)); bl.push({ t: "p", x: pk.length ? "Lal Kitab note: " + pk.join(", ") + (pk.length > 1 ? " sit" : " sits") + " in a pakka ghar (permanent house), which Lal Kitab reads as a settled, dependable planet." : "Lal Kitab note: no planet sits in its pakka ghar (permanent house) in your chart. Lal Kitab then relies more on keeping the related family bonds good." }); }
     bl.push({ t: "list", items: ["Every remedy here is free or costs very little. Never borrow money for a remedy.", "No gemstone, costly puja or yantra is suggested from a report. Those need a personal reading, and are never compulsory.", "A remedy is a support for faith and habit. For health, legal or money problems, also see a doctor, lawyer or CA."] });
     sec("remedies", "all", carded.size ? "Home and family remedies" : "Simple remedies", "सरल उपाय", "B", basisTxt, bl);
@@ -539,15 +540,12 @@ function buildReport(input) {
         ["Vimshopaka (of 20)", PL.filter(p => ks[p].vimshopaka !== null).map(p => p + " " + ks[p].vimshopaka).join(", ")],
         ["Ishta minus kashta", PL.filter(p => ks[p].ishta_kashta !== null).map(p => p + " " + (ks[p].ishta_kashta > 0 ? "+" : "") + Math.round(ks[p].ishta_kashta)).join(", ")],
         ["Jaimini", "Atmakaraka " + A_.jaimini.atmakaraka + "; karakamsa " + A_.jaimini.karakamsa + "; arudha lagna " + A_.jaimini.AL + "; upapada " + A_.jaimini.UL + (A_.jaimini.chara_dasha_now ? "; chara dasha " + A_.jaimini.chara_dasha_now.sign + " to " + A_.jaimini.chara_dasha_now.end : "")],
-        ["KP event promises", Object.entries(A_.kp_events).map(([e, v]) => e.replace(/_/g, " ") + ": " + v).join("; ")],
         ["Badhaka lord", A_.badhaka],
         ["Special lagnas", Object.entries(A_.special_lagnas).map(([k, v]) => k.replace(/_/g, " ") + " " + v).join(", ")],
         K.ashtottari ? ["Ashtottari dasha", K.ashtottari.lord + " until " + K.ashtottari.end] : null,
         ["SAV, houses 9-12", Object.entries(K.transits.sav_flow.values).map(([h, v]) => h + ": " + v).join(", ")],
         ["Good solar months to start", "Sun in " + K.transits.good_months.best_sun_signs.join(", ")],
-        A_.inauspicious_birth.length ? ["Birth conditions", A_.inauspicious_birth.join("; ") + " (describe gently, never as fear)"] : null,
-        K.care.next_maturity ? ["Next planet to mature (popular)", K.care.next_maturity.planet + " at " + K.care.next_maturity.age] : null,
-        ["Check-up areas (care only)", K.care.body_areas.map(b => b.area).join("; ") + ". Never a diagnosis."]].filter(Boolean) }]);
+        K.care.next_maturity ? ["Next planet to mature (popular)", K.care.next_maturity.planet + " at " + K.care.next_maturity.age] : null].filter(Boolean) }]);
   }
   sec("about", "all", "About this report", "रिपोर्ट के बारे में", "calc", "", [
     { t: "depth", level: depth, labels: ["Name", "Date", "Time", "Place"], gives: DEPTH_INFO[depth].gives, next: missing },

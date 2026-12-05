@@ -90,24 +90,51 @@ def ordn(n):
     return f"{n}{'st' if n == 1 else 'nd' if n == 2 else 'rd' if n == 3 else 'th'}"
 
 
+AREA = ["your own life path", "family money and speech", "courage and skills", "home and peace of mind", "children and learning",
+        "daily work, health habits and debts", "marriage and partnerships", "sudden changes and joint money", "luck, teachers and faith",
+        "career and status", "gains and friendships", "expenses and foreign links"]
+
+
 def lord_text(h: int, k: int) -> str:
-    """BPHS 24 principle: the lord of house h carries h's matters into house k (rule-based, plain words)."""
-    a, b = HOUSE_KEY[h - 1], HOUSE_KEY[k - 1]
+    """BPHS 24 principle in plain words: the lord of house h carries h's matters into house k."""
+    a, b = AREA[h - 1], ("your own effort and personality" if k == 1 else AREA[k - 1])
     if h == k:
-        return f"The {ordn(h)} lord sits in its own house: {SHORT[h-1]} matters are self-supporting and steady."
-    tail = {"angle": "they show up openly and carry weight", "trine": "they are blessed and grow with effort",
-            "hard": "they come with effort, costs or hidden turns; viparita-style gains are possible when the lord is weak",
-            "growth": "they grow slowly with steady effort", "neutral": "they tie to family resources and speech"}[KIND[k]]
-    if KIND[h] == "hard" and KIND[k] == "hard":
-        tail = "two hard houses meet: tradition reads this as trouble cancelling trouble (viparita), gains after struggle"
-    return f"The lord of your {ordn(h)} house ({a}) sits in your {ordn(k)} ({b}): {SHORT[h-1]} matters work through {SHORT[k-1]}; {tail}."
+        return f"Its lord sits at home, so {a} stay steady and self-supporting."
+    hard_h, hard_k = h in (6, 8, 12), k in (6, 8, 12)
+    if hard_h and hard_k:
+        return f"Its lord sits in another hard house (the {ordn(k)}): tradition reads trouble cancelling trouble, so problems around {a} tend to resolve after struggle (viparita)."
+    if hard_h:
+        return f"Its lord sits in your {ordn(k)} house, so the strain of {a} touches {b}; keep that area organised."
+    if hard_k and h == 1:
+        return {6: "You are drawn to service, hard work and solving problems; effort shapes your path.",
+                8: "Your path has ups and downs and sudden turns; adaptability is your strength.",
+                12: "You are drawn to faraway places, spending on others and quiet inner work; guard your expenses."}[k]
+    if hard_k:
+        return {6: f"{a.capitalize()} come through effort, service and handling rivals or loans.",
+                8: f"{a.capitalize()} go through ups and downs and sudden turns; plan for change.",
+                12: f"{a.capitalize()} link to {b}: they may cost money or take you away from home, and can grow abroad or behind the scenes."}[k]
+    if k in (1, 4, 7, 10):
+        return f"Its lord sits in a strong angle house (the {ordn(k)}), so {a} show up openly in {b}."
+    if k in (5, 9):
+        return f"Its lord sits in a blessed house (the {ordn(k)}), so {a} grow through {b}."
+    if k in (3, 11):
+        return f"Its lord sits in a growth house (the {ordn(k)}), so {a} improve steadily through {b}."
+    return f"Its lord sits in your {ordn(k)} house, so {a} are tied to {b}."
+
+
+def _taj(ts):
+    out = {}
+    for t in ts:
+        k = (t["yoga"], tuple(t["between"]), t["meaning"])
+        out.setdefault(k, []).append(t["house_matter"])
+    return [{"yoga": k[0], "between": list(k[1]), "houses": hs, "meaning": k[2]} for k, hs in out.items()]
 
 
 def strength_word(s):
     return "strong" if s >= 1.2 else "good" if s >= 1.0 else "average" if s >= 0.85 else "weak"
 
 
-def pack(b: BirthData, today: datetime, relation: str | None = None) -> dict:
+def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str | None = None) -> dict:
     on = today.date().isoformat()
     r = analyse(b, on)
     v = r["chart"]
@@ -119,6 +146,8 @@ def pack(b: BirthData, today: datetime, relation: str | None = None) -> dict:
     vs = vimshopaka({p: lons[p] for p in SEVEN})
     ik = C.ishta_kashta(sb)
 
+    bts = CL.birth_time_stability(b)
+    d9_shaky = "D9" in bts["unstable_vargas"]
     # ---------- strength: one model (S = shadbala-based, F = good or bad for this lagna, E = net effect)
     st = {}
     for p in PL:
@@ -128,7 +157,8 @@ def pack(b: BirthData, today: datetime, relation: str | None = None) -> dict:
                  "pushkara": "in a lucky degree (pushkara)", "own": "in its own sign", "vargottama": "same sign in navamsa (vargottama)",
                  "exalted": "exalted", "debilitated": "in a sign where it feels uncomfortable", "combust": "too close to the Sun"}
         raw = [d.get("dignity") if d.get("dignity") not in (None, "", "neutral", "friend", "enemy") else None,
-               "retrograde" if d.get("retrograde") else None, *(d.get("strength_notes") or [])]
+               "retrograde" if d.get("retrograde") and p not in ("Rahu", "Ketu") else None,
+               *[x for x in (d.get("strength_notes") or []) if not (d9_shaky and x == "vargottama")]]
         why = [PLAIN.get(x, x) for x in raw if x and not str(x).startswith("neecha bhanga")]
         if d.get("neecha_bhanga"):
             why.append("but the weakness is repaired (neecha bhanga)")
@@ -145,11 +175,13 @@ def pack(b: BirthData, today: datetime, relation: str | None = None) -> dict:
     # ---------- yogas: classical, with their effective (strength-adjusted) weight; popular ones labelled
     ys, seen = [], set()
     def add(name, hi, members, why, w, src, kind, status=""):
-        key = (name.split(" (")[0], tuple(sorted(members)))
+        key = (name.split()[0], tuple(sorted(members)))
+        if w is None and kind == "hard":
+            return                                     # a cancelled hard yoga is not shown to the client
         if key in seen:
             return
         seen.add(key)
-        level = "popular" if kind == "popular" else "cancelled" if w is None else "strong" if abs(w) >= 0.45 else "moderate" if abs(w) >= 0.2 else "mild"
+        level = "popular" if kind == "popular" else "cancelled" if w is None else "strong" if abs(w) >= 0.55 else "moderate" if abs(w) >= 0.38 else "mild"
         ys.append({"name": name, "hi": hi, "members": members, "why": why, "level": level, "kind": kind,
                    "meaning": yoga_meaning(name), "source": src, "status": status})
     for y in r["yogas"]:
@@ -165,7 +197,7 @@ def pack(b: BirthData, today: datetime, relation: str | None = None) -> dict:
     for y in C.nabhasa_yogas(v) + C.moon_sun_yogas(v) + C.wealth_ascetic_yogas(v, P):
         add(y["yoga"], y.get("yoga_hi", ""), y.get("members", []), y["why"], 0.2, y.get("source", ""),
             "hard" if y["yoga"].split()[0] in ("Sarpa", "Kemadruma", "Daridra") else "good", y.get("status", ""))
-        if y.get("type") in ("dala", "sankhya", "akriti", "ashraya"):
+        if y.get("type") in ("dala", "sankhya", "akriti", "ashraya") or not y.get("members"):
             ys[-1]["level"] = "pattern"            # shape patterns have no strength weighting
 
     if sign_of["Sun"] == sign_of["Mercury"]:
@@ -177,8 +209,10 @@ def pack(b: BirthData, today: datetime, relation: str | None = None) -> dict:
             0.3 * min(P["Moon"]["S"], P["Mars"]["S"]), "classical", "good")
 
     # ---------- house lords (BPHS 24 principle)
-    lords = [{"house": h["house"], "sign": h["sign"], "lord": h["lord"], "in": h["lord_in_house"],
-              "text": lord_text(h["house"], h["lord_in_house"]), "verdict": h["verdict"]} for h in r["houses"]]
+    order = [10, 2, 11, 7, 1, 4, 5, 9, 6, 3, 8, 12]           # what clients ask about first
+    hs = sorted(r["houses"], key=lambda h: order.index(h["house"]))
+    lords = [{"house": h["house"], "area": AREA[h["house"] - 1], "sign": h["sign"], "lord": h["lord"], "in": h["lord_in_house"],
+              "text": lord_text(h["house"], h["lord_in_house"]), "verdict": h["verdict"]} for h in hs]
 
     # ---------- work, study, marriage
     lv = C.livelihood(v, P)
@@ -187,7 +221,8 @@ def pack(b: BirthData, today: datetime, relation: str | None = None) -> dict:
     l7 = r["houses"][6]
     manglik = next((y for y in r["yogas"] if y["yoga"].startswith("Mangal dosha")), None)
     marriage = {"seventh_sign": l7["sign"], "seventh_lord": l7["lord"], "lord_in": l7["lord_in_house"],
-                "lord_text": lord_text(7, l7["lord_in_house"]), "venus": st["Venus"], "jupiter": st["Jupiter"],
+                "lord_text": lord_text(7, l7["lord_in_house"]), "venus": st["Venus"],
+                "jupiter": st["Jupiter"] if gender == "female" else None,     # Jupiter signifies the husband (female charts only)
                 "upapada": j["upapada"]["sign"], "upapada_house": j["upapada"]["house_from_lagna"],
                 "planets_in_7th": [p for p in PL if P[p]["house"] == 7],
                 "manglik": bool(manglik), "manglik_note": "Mangal dosha is a popular rule, not in BPHS; it is not a reason to fear or delay marriage."
@@ -202,8 +237,7 @@ def pack(b: BirthData, today: datetime, relation: str | None = None) -> dict:
         years.append({"from": yv["return_moment_local"], "year": y, "varsha_lagna": yv["varsha_lagna"],
                       "muntha_house": yv["muntha_house"], "muntha_area": HOUSE_KEY[yv["muntha_house"] - 1],
                       "muntha_reading": yv["muntha_reading"], "year_lord": yv["year_lord"], "mudda_now": md,
-                      "tajika": [{"yoga": t["yoga"], "between": t["between"], "house": t["house_matter"], "meaning": t["meaning"]}
-                                 for t in yv["tajika_yogas"]]})
+                      "tajika": _taj(yv["tajika_yogas"])})
     yd = yogini_dasha(lons["Moon"], b.utc(), on)
     at = ashtottari(v, b.utc(), on)
 
@@ -216,8 +250,7 @@ def pack(b: BirthData, today: datetime, relation: str | None = None) -> dict:
              "sav": r["ashtakavarga"]["sav"], "sav_flow": NL.sav_flow(r["ashtakavarga"]["sav"], asc_i),
              "good_months": NL.good_months(r["ashtakavarga"]["bav"])}
 
-    # ---------- birth-time check and remedy start dates
-    bts = CL.birth_time_stability(b)
+    # ---------- remedy start dates
     start = {}
     for p in PL:
         try:
@@ -232,7 +265,8 @@ def pack(b: BirthData, today: datetime, relation: str | None = None) -> dict:
         "strength": {"planets": st, "helper": helper, "pressure": pressure, "weakest": weakest},
         "yogas": ys,
         "house_lords": lords,
-        "work": {"direction": lv["main_indication"], "via": lv["navamsa_dispositor_of_10th_lord"], "study": ss["fields"], "study_via": ss["stronger"]},
+        "work": {"direction": lv["main_indication"], "via": lv["navamsa_dispositor_of_10th_lord"], "d9_shaky": d9_shaky,
+                 "study": ss["fields"], "study_via": ss["stronger"]},
         "marriage": marriage,
         "years": years,
         "yogini": yd["now"], "ashtottari": at["now"] if at.get("applies_to_this_chart") else None,
@@ -243,13 +277,13 @@ def pack(b: BirthData, today: datetime, relation: str | None = None) -> dict:
                  "next_maturity": C.maturity(today.year - b.year)["next"]},
         "lal_kitab_rin": NL.lk_rin(P),
         "astrologer": {
-            "kp_events": {e: x["verdict"] for e, x in kp["events"].items()},
             "jaimini": {"atmakaraka": j["atmakaraka"], "karakamsa": j["karakamsa"], "AL": j["arudha_padas"]["AL"]["sign"],
                         "UL": j["upapada"]["sign"], "chara_dasha_now": j.get("chara_dasha_now")},
             "shadbala_rupas": {p: round(P[p].get("shadbala_rupas") or 0, 2) for p in SEVEN},
             "badhaka": NL.badhaka_lord(asc_i)[1],
             "special_lagnas": {k: x["sign"] for k, x in C.special_lagnas(b).items() if isinstance(x, dict) and "sign" in x},
-            "inauspicious_birth": [x["condition"] for x in C.inauspicious_birth(b, v)],
+            "consultant_only": {"inauspicious_birth": [x["condition"] for x in C.inauspicious_birth(b, v)],
+                                "kp_events": {e: x["verdict"] for e, x in kp["events"].items()}},
         },
     }
 
@@ -258,12 +292,12 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", required=True); ap.add_argument("--time", required=True)
     ap.add_argument("--lat", type=float, required=True); ap.add_argument("--lon", type=float, required=True)
-    ap.add_argument("--tz", type=float, default=5.5); ap.add_argument("--today"); ap.add_argument("--relation")
+    ap.add_argument("--tz", type=float, default=5.5); ap.add_argument("--today"); ap.add_argument("--relation"); ap.add_argument("--gender")
     a = ap.parse_args(argv)
     y, m, d = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
     b = BirthData(y, m, d, hh, mm, a.tz, a.lat, a.lon)
     today = (datetime.fromisoformat(a.today) if a.today else datetime.now()).replace(hour=12)
-    print(json.dumps(pack(b, today, a.relation), ensure_ascii=False, default=str))
+    print(json.dumps(pack(b, today, a.relation, a.gender), ensure_ascii=False, default=str))
 
 
 if __name__ == "__main__":

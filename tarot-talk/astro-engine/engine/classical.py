@@ -266,10 +266,11 @@ def nabhasa_yogas(chart: dict) -> list:
     ben = [P[q] for q in ("Jupiter", "Venus", "Mercury", "Moon")]
     mal = [P[q] for q in ("Sun", "Mars", "Saturn")]
     kendra = {(asc + k) % 12 for k in (0, 3, 6, 9)}
-    if set(ben) <= kendra and not set(mal) & kendra:
-        add("Mala", "माला", "benefics in kendras, malefics outside", "dala")
-    if set(mal) <= kendra and not set(ben) & kendra:
-        add("Sarpa", "सर्प", "malefics in kendras, benefics outside", "dala")
+    # BPHS 35: Mala / Sarpa need the benefics / malefics spread over three kendras
+    if set(ben) <= kendra and not set(mal) & kendra and len(set(ben)) >= 3:
+        add("Mala", "माला", "benefics in three kendras, malefics outside", "dala")
+    if set(mal) <= kendra and not set(ben) & kendra and len(set(mal)) >= 3:
+        add("Sarpa", "सर्प", "malefics in three kendras, benefics outside", "dala")
     n = len(signs)
     sank = {7: "Vallaki", 6: "Daama", 5: "Paasha", 4: "Kedara", 3: "Shoola", 2: "Yuga", 1: "Gola"}
     add(sank[n], sank[n], f"planets occupy {n} signs", "sankhya")

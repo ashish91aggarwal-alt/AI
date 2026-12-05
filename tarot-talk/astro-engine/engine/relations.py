@@ -256,8 +256,9 @@ def build(planets: dict, chart: dict, b, asc_sign: int) -> dict:
                           "house": (s - asc_sign) % 12 + 1,
                           "weight": round(sum(E[m] for m in mem) / len(mem), 3),
                           "source": "classical (multi-planet yuti)"})
-    mal = {p for p in NINE if planets[p]["F"] < 0}
-    ben = {p for p in NINE if planets[p]["F"] > 0}
+    # kartari is judged with natural malefics and benefics (classical), not functional ones
+    mal = {"Sun", "Mars", "Saturn", "Rahu", "Ketu"}
+    ben = {"Jupiter", "Venus", "Mercury", "Moon"}
     for h in range(1, 13):
         before = [p for p in NINE if house[p] == (h - 2) % 12 + 1]
         after = [p for p in NINE if house[p] == h % 12 + 1]
