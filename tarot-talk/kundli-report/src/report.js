@@ -176,13 +176,17 @@ function buildReport(input) {
         bits.push("The " + ord(house) + " house" + (c.ref === "moon" ? " from the Moon" : "") + " is " + SIGNS[H.sign] + ", ruled by " + lord + ". " + lord + " sits in the " + ord(lp.house) + " house (" + HOUSE_KEY[lp.house - 1] + ")" + ({ exalted: ", exalted", debilitated: ", debilitated", "own sign": ", in its own sign", "friend's sign": ", in a friend's sign", "enemy's sign": ", in an enemy's sign" }[lp.dignity] || "") + ".");
         for (const p of H.planets) { const up = [3, 6, 10, 11].includes(house); score += MALEFIC.has(p) ? (up ? 0.5 : -0.5) : 0.5; bits.push(c.ref === "lagna" ? p + " sits here: " + PIH[p][house - 1] + "." : p + " sits here."); }
         const k = kar[0]; score += 0.5 * c.strength[k].score; bits.push(k + ", the natural significator, is " + strengthWord(c.strength[k].score) + ".");
-        const tone = score >= 1.5 ? "good" : score <= -1 ? "care" : "mixed";
+        let tone = score >= 1.5 ? "good" : score <= -1 ? "care" : "mixed";
+        const deep = c.ref === "lagna" && input.lifeTones ? input.lifeTones[String(house)] : null;   // the deep model's verdict wins
+        if (deep) tone = deep.mode === "scored" ? deep.tone : "care";
         const l6 = c.houses[5].lord, extra = house === 7 ? { single: "As you are single, tradition reads this house and Venus for the kind of partner who suits you: someone marked by " + SUN_KEY[H.sign] + ".", committed: "As you are in a relationship, read this for how the bond settles. Patience and clear talk about the future help.", married: "As you are married, read this for harmony with your spouse, not for timing." }[prof.relation]
           : house === 10 ? { student: "As a student, your studies are read from the 5th house (see Children and learning). This house shows the career you are building toward.", business: "For a business owner, the 7th house (clients and partners) and the 11th (gains) matter as much as this one. Read all three together.", job: "For a job, the 6th house (daily work and colleagues) supports this one.", homemaker: "As a homemaker, read this house for your standing and your own plans beyond daily duties.", notworking: "While you look for work, this house shows the kind of role to aim for." }[prof.work]
           : house === 2 && prof.debt ? "You mentioned loans. Tradition reads debt from the 6th house, ruled here by " + l6 + ", which is " + strengthWord(c.strength[l6].score) + ". Practical rule: list every loan, pay the costliest first, and never borrow for a remedy."
           : house === 5 ? { yes: "As a parent, read this house for your children's matters and your bond with them.", planning: "As you are planning a child, tradition reads this house and Jupiter. For anything medical, your doctor's advice comes first.", no: "Without children in the picture, read this house for learning, creativity and giving advice." }[prof.kids] : null;
         if (extra) bits.push(extra);
-        bits.push(tone === "good" ? "One of the stronger areas of your chart." : tone === "care" ? "Asks for patience and steady effort; rewards discipline." : "Balanced: good results with planning and effort.");
+        if (deep && deep.mode !== "scored") bits.push("Health is read for care only, never judged from the chart. See a doctor for anything medical.");
+        else if (deep) bits.push("All factors together (" + deep.title.toLowerCase() + "): helped by " + deep.helps + "; watch " + deep.presses + ". How sure: " + deep.confidence + ".");
+        else bits.push(tone === "good" ? "One of the stronger areas of your chart." : tone === "care" ? "Asks for patience and steady effort; rewards discipline." : "Balanced: good results with planning and effort.");
         return { label, tone, line: bits.join(" "), tip: "What helps: " + tip, house };
       });
       if (prof.focus) items.sort((a, b) => (b.house === FOCUS_HOUSE[prof.focus]) - (a.house === FOCUS_HOUSE[prof.focus]));
