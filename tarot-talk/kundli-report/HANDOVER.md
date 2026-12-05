@@ -1,0 +1,62 @@
+# Kundli report: handover (5 Dec 2026, 21:30 IST)
+
+Read this first in a new session. Then CLIENT_COPY.md (decisions and reviews) and SKILL.md (how to run).
+
+## Where things are
+
+- Repo: github ashish91aggarwal-alt/AI (public), branch main. Work in `tarot-talk/kundli-report` (JS report) and `tarot-talk/astro-engine` (Python engine).
+- Commit with the session's Co-Authored-By lines, then `git pull --rebase -q && git -c push.negotiate=true push -q`, then `python3 tarot-talk/team/team.py sync -m "..."`.
+- Kundli Report web page (artifact, public): slug f883e3a9-caa4-4264-862b-0ce02c5f9899. Republish only `kundli_engine.js` from `kundli-report/dist` with shared_live "public", artifact_title "Kundli Report". Get the live version with list_files first.
+- Remedy bank Sheet: https://claude.ai/artifact/WBF41tpiz4VBjgzFydVpP5 (slug ec471e62-3594-4bb9-a928-1ef57c4bcd3c, workbook node f9cb7fbc-61d8). Tabs "Summary" and "All remedies". Refresh by building an .xlsx from `astro-engine/rules/remedy_bank.csv`, upload_asset, importFile, then delete the old two tabs.
+- Skill tt-kundli-report = SKILL.md + scripts/kundli.sh only. Rebuild the .skill zip from `kundli-report/SKILL.md` and `kundli-report/skill/kundli.sh` after any change to either.
+- Project doc: claude/kundli-report-client-copy-2026-12.md (copy of CLIENT_COPY.md).
+
+## How a report is made
+
+`node kundli-report/dist/make_report.js --name --date --time --place --problems "..." [--relation --work --kids --debt --gender]`
+- It rebuilds the engine (`node build.js`: src/data.js, astro.js, faults.js, report.js, render.js, client.js plus the remedy rulebook) and calls Python: `problem_reading.py` (each question gets `areas[].jyotish` from `engine/jyotish_diagnosis.py`) and `engine/report_pack.py` (deep pack).
+- With questions it writes two copies:
+  - **Client copy**: phone-shaped PDF, 108 x 192 mm, body 19 px.
+  - **Sakshi copy**: A4, the full report. It opens with what the client was told and a log of everything the client copy left out.
+- Client copy order:
+  1. letter
+  2. worry cards: leaking / burning / blocked / not building, on your side, Jyotish remedies with why, conduct from the chart, debt safety line
+  3. remedy week by day
+  4. home, Vastu and family remedies (Vastu, rin, tree, good days to begin)
+  5. planets in two lines
+  6. months ahead (only when useful, never health or love)
+  7. care (only when stress was asked)
+  8. chart at a glance (with a birth-time check near a sign edge)
+  9. talk to Sakshi, with Tele-MANAS 14416
+
+## Checks that must pass before any commit, republish or skill rebuild
+
+- `node test_model.js`: 0 mismatches against the Python model.
+- `node content_gate.js`: nothing lost from the full copy (66 tracked items). Use `--accept` only for an intended removal, with a reason.
+- `node client_gate.js`: client copy length, banned jargon and fear words, no repeated lines, the step count matches page 1, no timing for health, marriage, children or the mind, the "not a date" line, and every remedy kind in Sakshi's copy also in the client copy.
+- `python3 astro-engine/tests/test_remedy_bank.py`: every remedy table in rules/ and engine/ is in the bank (now 1,536 rows). A new table must be added to SOURCES, COVERED or IGNORED.
+- The Python tests in astro-engine/tests: test_domain_model, test_content, test_links, test_validate, test_extras. test_remedy_eval fails, and it failed before this work too.
+- The launcher (`skill/kundli.sh`) runs test_model, content_gate, client_gate and the remedy-bank test, and stops the report on any failure.
+
+## Owner's decisions (do not undo)
+
+- The client copy answers each worry with the chart itself and Jyotish remedies aimed at the fault planets, each with its reason. Practical plans are not the answer; only a short safety line stays.
+- Nothing may silently disappear. Anything moved out of the client copy goes to Sakshi's copy with a logged reason.
+- The skill copies nothing; it builds from the engine every time.
+- No gems, costly pujas or yantras. Never borrow for a remedy. No death, disease, accident or divorce predictions. Care lines always kept. CTA: WhatsApp 70429 07118, guidance from ₹99.
+- Client birth details are never put in the repo, project docs or memory. The sample people (Neha, Priya, Rohit) are mock clients.
+- Replies to the owner: short, plain bullets, IST times, do the work in the same reply, research and independent review before changes.
+
+## Open items (owner's call)
+
+- Hope line: should the client copy say "tradition reads the next period as lighter" for money and work? The owner's own blind test found timing no better than chance, so currently it does not.
+- Sign-off needed: two new in-law steps in remedy_catalog.py, and "a prayer can be said silently".
+- Silver chain and silver-glass Lal Kitab items in Sakshi's copy: the reviewer wants them removed; owner to decide.
+- Not yet read by the engine: the strength of the debt lord (e.g. an exalted 6th lord), Harsha yoga, Jupiter's aspect on the 4th house.
+- Remedy bank: add a column for which remedies can actually reach a report, and which are only reference.
+- Before launch: two real people read a client copy on a phone. Mock-client scores so far: "my chart" 7, trust in remedies 6-7, worth ₹499 about 6.
+
+## Lessons from this session (why the owner lost confidence)
+
+- Each rebuild dropped content: Rin Mochan and daan, then Vastu, then remedy tables missing from the bank. Every one of these is now a gate. When you change a report section, first list what it held and check that each item still appears somewhere.
+- Do not rush. Build, run every gate, have it reviewed by someone who did not build it, then tell the owner.
