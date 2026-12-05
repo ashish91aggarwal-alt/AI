@@ -343,7 +343,8 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
         "children": RX.children(r, j, r["ashtakavarga"]["sav"], gender, "D7" in bts["unstable_vargas"]),
         "trees": tree_remedy(birth_nak, PL),
         "festivals": fest,
-        "lal_kitab": {"sleeping_houses": lk["sleeping_houses"], "nabalig": lk["nabalig"], "dharmi": lk["dharmi"], "andha": lk["andha"],
+        "lal_kitab": {"effects": {p_: __import__("lal_kitab").EFFECT[p_][P[p_]["house"]] for p_ in PL},
+                      "sleeping_houses": lk["sleeping_houses"], "nabalig": lk["nabalig"], "dharmi": lk["dharmi"], "andha": lk["andha"],
                       "dasha_now": lk["lk_dasha_now"]},
         "astrologer": {
             "jaimini": {"atmakaraka": j["atmakaraka"], "karakamsa": j["karakamsa"], "AL": j["arudha_padas"]["AL"]["sign"],

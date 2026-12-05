@@ -144,7 +144,7 @@ F("lk_teva", "Lal Kitab teva and pakka ghar", "लाल किताब टे�
 F("lk_sleeping", "Sleeping planets and houses (soya grah/ghar)", "सोया ग्रह", "lal_kitab", [L], ALL, "Lal Kitab", "book", "built", "from free secondary sources (AstroSage): sleeping planets and houses with waking planets"),
 F("lk_blind_minor", "Andha teva, nabalig teva, dharmi teva", "अंधा, नाबालिग टेवा", "lal_kitab", [L], ALL, "Lal Kitab", "book", "built", "nabalig and dharmi rules; andha only in the documented form (Sun 4, Saturn 7)"),
 F("lk_rin", "Rin (karmic/ancestral debts)", "ऋण (पितृ ऋण आदि)", "lal_kitab", [L], ["parents", "all"], "Lal Kitab", "book", "built", "from secondary sources agreed by 2+ sites; check against the 1952 edition"),
-F("lk_house_effects", "Planet-in-house effects and remedies", "ग्रह-भाव फल, उपाय", "lal_kitab", [L], ALL, "Lal Kitab farmans; remedies via AstroSage e-book pages (rules/lal_kitab.py)", "book", "partial"),
+F("lk_house_effects", "Planet-in-house effects and remedies", "ग्रह-भाव फल, उपाय", "lal_kitab", [L], ALL, "Lal Kitab farmans; remedies via AstroSage e-book pages (rules/lal_kitab.py)", "book", "built", "108 planet-in-house effects in our own words (AstroSage pages) plus safety-filtered remedies"),
 F("lk_varshphal", "Lal Kitab varshphal (120-year table)", "लाल किताब वर्षफल", "lal_kitab", [Y, M], ALL, "Lal Kitab", "book", "partial", "rows 1-4 of the 120-year table from a free source; the rest needs the book"),
 F("lk_dasha", "Lal Kitab 35-year planet cycle", "लाल किताब दशा", "lal_kitab", [L], ALL, "Lal Kitab", "book", "built", "35-year cycle as published by astromitra"),
 F("lk_aspects_friendship", "Lal Kitab aspects and friendship tables", "लाल किताब दृष्टि, मैत्री", "lal_kitab", [L], ALL, "Lal Kitab", "book", "built", "LK drishti (100/50/25 percent) and friendship table (links.py)"),
@@ -219,7 +219,7 @@ IN_REPORT = {"lagna", "planet_sign_house", "nakshatra_pada", "dignity", "combust
              "conjunction_results", "dasha_effects_text", "amala_parvata_chamara", "panchang_special_yogas", "transit_over_natal",
              "ingress_stations", "upagrahas", "jaimini_karaka_houses", "age_progression",
              "bhava_effects", "bhava_bala", "rays", "yogas_ascetic", "children", "kalachakra", "rashi_dashas", "sahams",
-             "festivals_vrat", "lk_sleeping", "lk_blind_minor", "lk_dasha", "lk_aspects_friendship", "tree_remedies", "av_shodhana"}
+             "festivals_vrat", "lk_house_effects", "lk_sleeping", "lk_blind_minor", "lk_dasha", "lk_aspects_friendship", "tree_remedies", "av_shodhana"}
 
 # built but kept out of the client report on purpose (reason shown by tools_coverage)
 NOT_IN_REPORT_ON_PURPOSE = {

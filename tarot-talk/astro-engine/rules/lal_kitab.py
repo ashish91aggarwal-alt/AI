@@ -25,7 +25,7 @@ Each cell keeps 1-3 safe items; 'avoid' items (alcohol, lies, quarrels) are cond
 from __future__ import annotations
 
 SRC = "https://astrosage.com/lalkitab/LK{p}.asp"
-from links import LK_PAKKA_GHAR as PAKKA_GHAR   # one table for the whole engine (Mercury 6-7, Jupiter 2,5,9,11,12: astrobix fixed-house table)
+from links import LK_PAKKA_GHAR as PAKKA_GHAR   # one table for the whole engine (Mercury 6-7, Jupiter 2,5,9,11: astrobix fixed-house table)
 
 LK = {
  "Sun": {
@@ -179,3 +179,52 @@ def coverage() -> dict:
 
 if __name__ == "__main__":
     print(coverage())
+
+
+# Planet-in-house effects, Lal Kitab, in our own short words (paraphrased from AstroSage's free Lal Kitab pages,
+# Dec 2026); fear, health and death lines left out on purpose. Read with the remedies above; folk tradition.
+EFFECT = {
+ "Sun": {1: "charitable, steady earner who trusts own judgement", 2: "self-reliant, skilled, helpful to family",
+         3: "independent, good with numbers and study", 4: "wise manager; steady income and trade gains",
+         5: "family and children prosper; favour from authorities", 6: "good fortune and help from official quarters",
+         7: "success through service or government work; keep ego out of marriage", 8: "honest, can win official favour; watch temper and money",
+         9: "lucky and kind; helping others brings return", 10: "official benefits and comfort", 11: "gains from authority and a growing family",
+         12: "steady income and family harmony when afflictions are absent"},
+ "Moon": {1: "soft-hearted, mother's blessings help", 2: "good education; Moon-type work (milk, water, travel) helps",
+          3: "long-term gains; education does well", 4: "respected, prosperous and generous", 5: "honest effort brings official favour; avoid greed and secrecy",
+          6: "learning comes through effort", 7: "steady money; keep peace between spouse and mother", 8: "studies and inherited property need care; avoid gambling",
+          9: "kind and devout; drawn to pilgrimage", 10: "good fortune; simple religious visits help", 11: "family matters need attention and simple remedies",
+          12: "restless thoughts; charity and calm routines help"},
+ "Mars": {1: "good-natured; prosperity rises from the late twenties", 2: "gains through in-laws; keep dealings straight",
+          3: "humility brings reward; siblings and in-laws prosper", 4: "temper and jealousy can disturb home peace; keep calm",
+          5: "children bring credit; prosperity grows with age", 6: "courageous and fair; gains through trade", 7: "ambition succeeds; family grows",
+          8: "keeps commitments whatever the cost; support younger siblings", 9: "elders' blessings bring early respect", 10: "very good for prosperity and recognition",
+          11: "good for trade; courage and fairness", 12: "good overall; sweets and sharing are the traditional aids"},
+ "Mercury": {1: "diplomatic and persuasive", 2: "sharp mind and money sense; avoid self-centredness", 3: "sibling and father's money matters need care",
+             4: "good for trade and official favour", 5: "happiness, money and wisdom, depending on other planets", 6: "self-made success through land, trade or print",
+             7: "helpful to spouse's family; avoid partnership business", 8: "a demanding placement; simple remedies ease it",
+             9: "restless mind; guard your reputation", 10: "official favour and good livelihood", 11: "money and reputation need care; children study well",
+             12: "rest can be disturbed; calm routines help"},
+ "Jupiter": {1: "wealth and self-made progress; luck through marriage and official help", 2: "gains from respect and inheritance; look after Venus matters",
+             3: "learning and steady income; avoid unfriendly company", 4: "wealth, property and honour; help in hard times", 5: "prosperity grows with children; honest work pays",
+             6: "piety and generosity help; avoid selfishness", 7: "luck rises after marriage; faith helps", 8: "comforts and help in hard times",
+             9: "fame and money; known for keeping one's word", 10: "disciplined, shrewd conduct brings status", 11: "keep the family together; avoid debts",
+             12: "good conduct and faith bring comfort and money"},
+ "Venus": {1: "attractive and popular; lead the family gently", 2: "money grows over time; keep conduct clean", 3: "charm and popularity; a supportive spouse",
+           4: "a comfortable life; avoid family quarrels", 5: "early ups and downs; good character brings later success", 6: "money grows when the partner is cared for; finish what you start",
+           7: "good for marriage and partnership", 8: "partnerships bring strain; never stand guarantee for others", 9: "money comes through hard work",
+           10: "craft and practical skill; spouse's advice protects", 11: "spouse's family, especially brothers-in-law, help", 12: "a supportive spouse; spiritual and literary talent"},
+ "Saturn": {1: "mixed; depends on the 3rd, 7th and 10th houses", 2: "wise, kind and well-off; keep in-law ties warm", 3: "good intuition; avoid alcohol and meat",
+            4: "devoted to parents; keep the home peaceful", 5: "take pride lightly; plan house-building carefully", 6: "good when work is steady and marriage is not rushed",
+            7: "very good; work with machinery or iron and a harmonious marriage", 8: "family ties, especially brothers, need care", 9: "success in travel, trade or engineering; helping others pays",
+            10: "very good: money, official favour and ambition", 11: "income through shrewdness; depends on Rahu and Ketu", 12: "money and few enemies; keep habits clean"},
+ "Rahu": {1: "good for status and official dealings", 2: "money and prestige when calm; avoid family strain", 3: "progress and money; guard speech and spending by relatives",
+          4: "intelligence and money; look after mother and home", 5: "wisdom and income; give time to children and spouse", 6: "intelligence and victory over rivals",
+          7: "money, with care in marriage; avoid risky electrical trade", 8: "plan for legal and unexpected costs; keep family close", 9: "keep faith and family ties strong; avoid disputes",
+          10: "respect when Saturn is well placed", 11: "gains with father's support; choose friends with care", 12: "restless mind and heavy spending; protect your sleep"},
+ "Ketu": {1: "hard-working and well-off; travel and transfers likely", 2: "family property and fruitful travel; watch spending", 3: "good children and a devout nature",
+          4: "devout, gives sound advice; keep family peace", 5: "ease with money when supported", 6: "good for children and advice; avoid needless trips and disputes",
+          7: "money and respect even from rivals; avoid false promises", 8: "family stability; patience in marriage", 9: "obedient and lucky; time abroad; help the maternal family",
+          10: "luck and self-reliance", 11: "very good for money", 12: "money, status and charity"},
+}
+assert all(len(v) == 12 for v in EFFECT.values())

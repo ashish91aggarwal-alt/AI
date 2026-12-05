@@ -436,6 +436,7 @@ function buildReport(input) {
     if (K && K.lal_kitab) { const lk = K.lal_kitab, bits = [];
       if (lk.sleeping_houses.length) bits.push("sleeping houses " + lk.sleeping_houses.map(x => x.house + " (woken by " + x.awaken_with + ")").join(", "));
       if (lk.dasha_now) bits.push("the Lal Kitab cycle is in " + lk.dasha_now.lord + "'s years until " + fmtDate(Date.parse(lk.dasha_now.end)));
+      if (lk.effects && carded.size) bits.push("for the planets behind your questions, Lal Kitab reads: " + [...carded].map(p => p + " in your " + ord(P[p].house) + ", " + lk.effects[p]).join("; "));
       if (lk.dharmi) bits.push("a dharmi (religious) teva: Jupiter and Saturn together");
       if (lk.nabalig) bits.push("a nabalig teva: the first 12 years were read year by year");
       if (bits.length) bl.push({ t: "p", x: "Lal Kitab notes: " + bits.join("; ") + ". Remedies for a sleeping house use its waking planet's simple steps (folk tradition)." }); }
