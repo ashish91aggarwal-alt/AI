@@ -127,6 +127,7 @@ When the person asked questions (`--problems`), the run writes **two copies** (`
 
 - Dark text on a light ivory ground. Reading studies favour dark-on-light for normal vision.
 - Body text 17px, line height 1.6, lines near 65 characters. Never shrink body text below 16px.
+- The client copy PDF uses a **phone-shaped page** (108 x 192 mm, about 400 px wide) so a phone shows it at full size with no pinching: body 19px, notes 17px, nothing below 15.5px. Sakshi's copy stays A4. `--page phone|a4` overrides.
 - Every text colour must reach 4.5:1 contrast on its background. The check list is in the repo's `tarot-talk/kundli-report/TEMPLATE.md`.
 - Kumkum maroon for the header, titles and the one main button. Haldi gold for rules. Green, amber and terracotta only for the three tones, always with the word next to the colour.
 - Fonts: Mukta for body (Hindi and English in one family), Rozha One only for the big titles.
