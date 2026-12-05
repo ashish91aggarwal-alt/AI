@@ -23,7 +23,7 @@ else if (a.place && a.place !== true) {
   place = { name: hits[0].name + ", " + hits[0].country, lat: hits[0].lat, lon: hits[0].lon, tz: hits[0].tz };
   if (hits.length > 1 && hits[1].name.toLowerCase() === hits[0].name.toLowerCase()) console.error("Note: more than one place is called " + hits[0].name + ". Used the largest (" + hits[0].country + ").");
 }
-const profile = { relation: a.relation, work: a.work, kids: a.kids, debt: a.debt, focus: a.focus };
+const profile = { relation: a.relation, work: a.work, kids: a.kids, debt: a.debt, focus: a.focus, preference: a.preference };
 // --problems "money, health": per-problem readings from the Python life-area model (needs date, time and place)
 let problems = null;
 if (a.problems && a.problems !== true) {
