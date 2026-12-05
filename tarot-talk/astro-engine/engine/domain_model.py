@@ -228,7 +228,7 @@ def karaka_quality(p, ctx):
     P = ctx["P"][p]
     q = max(-1.0, min(1.0, (P["S"] - 1.0) * 1.2))
     why = [f"strength S={P['S']}"]
-    dig = P.get("dignity", "")
+    dig = (P.get("dignity") or "").replace("moolatrikona_sign", "moolatrikona")   # chart.py's label
     bonus = {"exalted": 0.25, "moolatrikona": 0.2, "own": 0.15, "debilitated": -0.25}.get(dig, 0.0)
     if dig == "debilitated" and P.get("neecha_bhanga"):
         bonus = -0.1

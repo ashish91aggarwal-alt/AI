@@ -105,11 +105,13 @@ function buildClientReport(input) {
       if (fresh) { shownRem.add(sup.x.split(":")[0]); weekRem.push({ text: sup.x, day: mind ? "Monday" : "Sunday", worry: a0.title }); }
       return { t: "answer", h: title, hi: a0.hi, tone: "careonly", short: short(a0), rem: fresh ? [sup] : [], steps: st, care: careTxt(a0.care) }; }
     const lines = jd.lines.filter(l => { const k = l.short || l.fact; if (shownLine.has(k)) return false; shownLine.add(k); return true; })
-      .map(l => "**" + LENS[l.lens] + ":** " + cap1(l.short || l.fact) + "." + (l.active_now && !shownActive.has(l.planet) && shownActive.add(l.planet) ? " " + l.planet + " runs your current period, so tradition reads this line as active now." : ""));
-    const side = (jd.side || "").split(/\. You also have |^Your chart has /).filter(Boolean).filter(x => !shownLine.has(x) && shownLine.add(x)).map((x, i, A) => i || !/^a /.test(x) ? x : "your chart has " + x).join(". You also have ") || null;
+      .map(l => "**" + (l.label || LENS[l.lens]) + ":** " + cap1(l.short || l.fact) + "." + (l.active_now && !shownActive.has(l.planet) && shownActive.add(l.planet) ? " " + l.planet + " runs your current period, so tradition reads this line as active now." : ""));
+    const side = (jd.side || "").split(/\. You also have |^Your chart has /).filter(Boolean).filter(x => !shownLine.has(x) && shownLine.add(x)).map((x, i, A) => i || !/^a |^Jupiter \(wisdom, children and blessings\) (casting|sitting)/.test(x) ? x : "your chart has " + x).join(". You also have ") || null;
     const rkey = r => r.lk ? "LK" : (r.text.split(/ on |:/)[0].replace(/ with the family/, "")).trim();
-    const rem = jd.remedies.filter(r => !shownRem.has(rkey(r)) && keep(r.text, title)).slice(0, 3); rem.forEach(r => { shownRem.add(rkey(r)); weekRem.push(Object.assign({ worry: ({ money: jd.group === "debt" ? "money and loans" : "money", business: "business", career: "work", marriage: "marriage", family: "family peace", in_laws: "sasural" })[GK(jd.group)] || G.areas[0].title }, r)); });
-    const cond = jd.conduct.filter(c => !shownRem.has(c.text) && keep(c.text, title)).slice(0, 2); cond.forEach(c => shownRem.add(c.text));
+    const remAll = jd.remedies.filter(r => !shownRem.has(rkey(r)) && keep(r.text, title)), rem = remAll.slice(0, 3);
+    for (const r of remAll.slice(3)) hidden.push([title, r.text, "past the 3-remedy cap of the card"]); rem.forEach(r => { shownRem.add(rkey(r)); weekRem.push(Object.assign({ worry: ({ money: jd.group === "debt" ? "money and loans" : "money", business: "business", career: "work", marriage: "marriage", family: "family peace", in_laws: "sasural" })[GK(jd.group)] || G.areas[0].title }, r)); });
+    const condAll = jd.conduct.filter(c => !shownRem.has(c.text) && keep(c.text, title)), cond = condAll.slice(0, 2);
+    for (const c of condAll.slice(2)) hidden.push([title, c.text, "past the 2-line cap for living it from the chart"]); cond.forEach(c => shownRem.add(c.text));
     return { t: "answer", h: title, hi: G.areas.map(a => a.hi).join(" · "), tone: toneOfG(G), diag: lines, side,
       rem: rem.map(r => ({ x: r.text, why: r.why })), cond: cond.map(c => ({ x: cap1(c.text), why: c.why })),
       safe: G.areas.some(a => /debt/.test(a.key)) ? "Saturn rewards order: list every loan with its rate, keep every minimum payment current, put spare money on the costliest loan first and speak to your lender early; free credit counselling is there if it feels like too much. Never skip a payment or borrow for a remedy." : null,
@@ -134,7 +136,7 @@ function buildClientReport(input) {
   const letterLine = (G, c) => { const a0 = G.areas[0], w = (WARM.find(x => G.areas.some(a => x[0].test(a.key))) || [])[1];
     if (!G.j) return "**" + c.h + ":** " + short(a0);
     const l = G.j.lines;
-    return "**" + c.h + ":** " + (w ? w + " " : "") + (l.length ? "Your chart shows: " + l.slice(0, 2).map(x => "**" + LENS[x.lens].toLowerCase() + "**, " + (x.short || x.fact)).join("; ") + "." : "No strong fault line shows here.") +
+    return "**" + c.h + ":** " + (w ? w + " " : "") + (l.length ? "Your chart shows: " + l.slice(0, 2).map(x => "**" + (x.label || LENS[x.lens]).toLowerCase() + "**, " + (x.short || x.fact)).join("; ") + "." : "No strong fault line shows here.") +
       (c.side ? " On your side: " + (/^(Your|A |The )/.test(c.side) ? c.side.charAt(0).toLowerCase() + c.side.slice(1) : c.side) + "." : ""); };
   const week = [];
   for (const r of weekRem) { if (week.length >= 3) break; if (!week.some(x => x.planet === r.planet)) week.push(r); }
@@ -170,11 +172,12 @@ function buildClientReport(input) {
 
   // 3b. home, Vastu and family remedies for the same planets (nothing from the full report's remedy chapter is dropped)
   const fp = []; for (const c of groups) for (const l of (c.j ? c.j.lines : [])) if (!fp.includes(l.planet)) fp.push(l.planet);
-  const homeP = fp.filter(p => VASTU_TIP[p]).slice(0, 3);
+  const homeAll = fp.filter(p => VASTU_TIP[p]), homeP = homeAll.slice(0, 3);
+  for (const p of homeAll.slice(3)) hidden.push(["home (Vastu)", "Vastu for " + p + " (" + DIRECTION[p] + "): " + VASTU_TIP[p], "past the 3-planet cap; the three planets most behind the worries are shown"]);
   const LENSV = { LEAK: "drains", BURN: "burns", OBSTRUCT: "blocks", "NOT BUILDING": "holds back" };
-  const lineOfP = p => { for (const c of groups) for (const l of (c.j ? c.j.lines : [])) if (l.planet === p) return { l, w: c.areas[0].title.toLowerCase() }; return null; };
+  const lineOfP = p => { for (const c of groups) for (const l of (c.j ? c.j.lines : [])) if (l.planet === p) return { l, w: l.about || c.areas[0].title.toLowerCase() }; return null; };
   const home = homeP.map(p => { const x = lineOfP(p); return "**Vastu for " + p + " (" + DIRECTION[p] + " of your home):** " + VASTU_TIP[p] +
-    " Why: " + p + " " + (x ? LENSV[x.l.lens] + " your " + x.w : "is behind your questions") + ", and tradition gives each planet a direction of the house." +
+    " Why: " + p + " " + (x ? (x.l.verb ? x.l.verb.replace("%", "your " + x.w) : LENSV[x.l.lens] + " your " + x.w) : "is behind your questions") + ", and tradition gives each planet a direction of the house." +
     (LK_REL[p] && !secular ? " Lal Kitab ties " + p + " to " + LK_REL[p] + "; keep those bonds warm." : ""); });
   if (!secular && K.lal_kitab_rin && K.lal_kitab_rin.length) home.push("**Family debt (Lal Kitab rin):** " + K.lal_kitab_rin.map(r => r.rin + ", shown by " + r.planets.join(" and ") + ". Remedy: " + r.remedy.replace(/\s*\(Lal Kitab practice\)/, "")).join("; ") + ". This is folk tradition, done once, small and shared.");
   if (!secular && K.trees) home.push("**Tree remedy:** your birth-star tree is " + K.trees.birth_star_tree + (homeP.length ? "; the trees for the planets above are " + homeP.map(p => p + ": " + String(K.trees.planet_trees[p] || "").split(" (")[0]).filter(x => !/: $/.test(x)).join(", ") : "") + ". Plant or adopt one and water it regularly.");

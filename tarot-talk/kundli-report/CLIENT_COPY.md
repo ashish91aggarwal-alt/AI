@@ -40,7 +40,7 @@ Owner: a client with debt does not need a payment plan from a kundli; he wants t
 - Client copy: one card per worry group (money and debt share houses, so one card), remedy week by day with no repeated prayers, care cards for health and mind give Sun/Moon support plus one light step and the doctor line, debt keeps one practical safety line. Practical plans moved to Sakshi's copy (logged).
 - Reviews: design review by a Jyotish scholar, mock-client read, scholar check of the three charts, final combined check (reviews/2026-12-jyotish-answer/). Mock clients: "this is MY chart" 7/10, trust in remedies 6-7, worth it 6.
 
-Still open for the owner: strength of the debt lord (e.g. an exalted 6th lord) is not yet read; Sakshi's consultation should cover it. A real phone read by two people is still needed.
+Debt-lord strength, Jupiter's protective glance and the moolatrikona fix were added on 5 Dec night (see HANDOVER.md). Still open: a real phone read by two people.
 
 ## Vastu and home remedies restored (5 Dec 2026)
 - The Jyotish rebuild dropped the Vastu, rin, tree and good-days lines from the client copy (they stayed only in Sakshi's copy). Restored as "Home, Vastu and family remedies", tied to the same fault planets with reasons.
