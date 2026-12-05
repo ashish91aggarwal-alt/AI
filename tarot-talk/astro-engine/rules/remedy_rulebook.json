@@ -1,14 +1,15 @@
 {
  "_meta": {
   "name": "Tarot Talk remedy rulebook",
-  "source_hash": "82680b4e0dfd9fc3",
+  "source_hash": "9d4d75d9ce93f319",
   "sources": [
    "planet_persona.py",
    "remedy_catalog.py",
    "lal_kitab.py",
    "links.py",
    "ontology_domains.py",
-   "transit_advice.py"
+   "transit_advice.py",
+   "trees.py"
   ],
   "order": "research first, professional practice next, classical texts, then folk tradition",
   "never": [
@@ -8598,5 +8599,48 @@
    "Rahu": "Restless chasing and comparison around",
    "Saturn": "Pending duties and the heaviness around"
   }
+ },
+ "trees": {
+  "nakshatra": [
+   "Kuchla (nux-vomica; poisonous seeds, plant with care or choose Amla)",
+   "Amla (Indian gooseberry)",
+   "Gular (cluster fig)",
+   "Jamun",
+   "Khair (cutch tree)",
+   "Agar (agarwood)",
+   "Bamboo",
+   "Peepal",
+   "Nagkesar",
+   "Banyan",
+   "Palash (flame of the forest)",
+   "Pakar (a fig tree)",
+   "Chameli (jasmine) or Neem",
+   "Bel",
+   "Arjun",
+   "Kaith (wood apple)",
+   "Bakul (maulsari)",
+   "Cane or Semal (regional lists differ)",
+   "Sal",
+   "Jal-vetas (willow) or Giloy",
+   "Kathal (jackfruit)",
+   "Aak (milkweed; latex is harmful, plant with care)",
+   "Shami",
+   "Kadamb",
+   "Mango (regional lists differ)",
+   "Neem (regional lists differ)",
+   "Mahua"
+  ],
+  "planet": {
+   "Sun": "Aak (milkweed; latex is harmful)",
+   "Moon": "Palash",
+   "Mars": "Khair",
+   "Mercury": "Apamarg (chirchita)",
+   "Jupiter": "Peepal",
+   "Venus": "Gular (cluster fig)",
+   "Saturn": "Shami",
+   "Rahu": "Durva grass",
+   "Ketu": "Kusha grass"
+  },
+  "safety": "never eat or handle seeds, sap or latex of Kuchla or Aak"
  }
 }

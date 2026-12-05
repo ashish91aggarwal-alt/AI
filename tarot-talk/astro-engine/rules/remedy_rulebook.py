@@ -22,7 +22,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 OUT = os.path.join(HERE, "remedy_rulebook.json")
-SOURCES = ["planet_persona.py", "remedy_catalog.py", "lal_kitab.py", "links.py", "ontology_domains.py", "transit_advice.py"]
+SOURCES = ["planet_persona.py", "remedy_catalog.py", "lal_kitab.py", "links.py", "ontology_domains.py", "transit_advice.py", "trees.py"]
 
 
 def source_hash() -> str:
@@ -39,6 +39,7 @@ def build() -> dict:
     import lal_kitab as LKM
     import links as L
     import transit_advice as TA
+    import trees as TR
     sys.path.insert(0, os.path.join(os.path.dirname(HERE), "engine"))
     from domain_model import DOMAINS
 
@@ -66,6 +67,7 @@ def build() -> dict:
         "areas": areas,
         "lal_kitab_general": LKM.GENERAL,
         "transit": {"care": TA.CARE, "use": TA.USE, "leave": TA.LEAVE},
+        "trees": {"nakshatra": TR.NAK_TREE, "planet": TR.PLANET_TREE, "safety": "never eat or handle seeds, sap or latex of Kuchla or Aak"},
     }
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(book, f, ensure_ascii=False, indent=1)
