@@ -205,10 +205,17 @@ def shadbala(b: BirthData) -> dict:
     wk_jd = rise + b.tz_hours / 24
     weekday = int(wk_jd + 1.5) % 7          # 0 = Sunday
     vara_lord = WEEKDAY_LORD[weekday]
+    # abda and masa lords (BPHS 27): weekday lord of the first day of the running 360-day year and
+    # 30-day month, counted from the Kali yuga epoch (ahargana; convention as in B.V. Raman's Graha and Bhava Balas)
+    KALI = 588465.5
+    day0 = math.floor(rise + b.tz_hours / 24 + 0.5) - 0.5          # local civil day of the sunrise
+    ah = int(day0 - KALI)
+    abda_lord = WEEKDAY_LORD[int(KALI + 360 * (ah // 360) + 1.5) % 7]
+    masa_lord = WEEKDAY_LORD[int(KALI + 30 * (ah // 30) + 1.5) % 7]
     hora_idx = int((jd - rise) * 24)
     hora_lord = HORA_SEQ[(HORA_SEQ.index(vara_lord) + hora_idx) % 7]
 
-    out = {}
+    out, sv_all = {}, {}
     for p in SEVEN:
         lon = lons[p]
         sign = int(lon // 30)
@@ -216,6 +223,7 @@ def shadbala(b: BirthData) -> dict:
         # --- Sthana bala
         c["uchcha"] = (180 - abs((lon - DEEP_EXALT[p] + 180) % 360 - 180)) / 3
         c["saptavargaja"], sv_detail = saptavargaja(p, lon, rel)
+        sv_all[p] = sv_detail
         fem = p in ("Moon", "Venus")
         oj = 0
         for s in (sign, navamsa_sign(lon)):
@@ -255,6 +263,8 @@ def shadbala(b: BirthData) -> dict:
                 int(3 * (jd - (sset - 1)) / (rise - (sset - 1)))
             tri += 60 if p == ["Moon", "Venus", "Mars"][max(0, min(part, 2))] else 0
         c["tribhaga"] = tri
+        c["abda"] = 15 if p == abda_lord else 0       # lord of the 360-day year (Kali ahargana)
+        c["masa"] = 30 if p == masa_lord else 0       # lord of the 30-day month
         c["vara"] = 45 if p == vara_lord else 0
         c["hora"] = 60 if p == hora_lord else 0
         kr = math.degrees(math.asin(math.sin(math.radians(eps)) *
@@ -301,6 +311,25 @@ def shadbala(b: BirthData) -> dict:
             net += v if q in ben else -v
         c["drik"] = net / 4
 
+        out[p] = {"_c": c}
+    # yuddha bala (BPHS 27): two of Mars..Saturn within 1 degree are at war; the planet further north
+    # in latitude wins, and the difference of their totals moves from the loser to the winner
+    from chart import SWE_ID, FLAGS
+    lat = {p: swe.calc_ut(jd, SWE_ID[p], FLAGS | swe.FLG_SIDEREAL)[0][1] for p in SEVEN}
+    war = []
+    TARA = ["Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
+    for i, a in enumerate(TARA):
+        for q in TARA[i + 1:]:
+            if abs((lons[a] - lons[q] + 180) % 360 - 180) < 1.0:
+                win, lose = (a, q) if lat.get(a, 0) >= lat.get(q, 0) else (q, a)
+                d = sum(out[win]["_c"].values()) - sum(out[lose]["_c"].values())
+                d = abs(d)
+                out[win]["_c"]["yuddha"] = out[win]["_c"].get("yuddha", 0) + d
+                out[lose]["_c"]["yuddha"] = out[lose]["_c"].get("yuddha", 0) - d
+                war.append({"winner": win, "loser": lose, "virupa": round(d, 2)})
+    for p in SEVEN:
+        c = out[p].pop("_c")
+        sv_detail = sv_all[p]
         total = sum(c.values())
         rupas = total / 60
         out[p] = {"components_virupa": {k: round(v, 2) for k, v in c.items()},
@@ -309,7 +338,7 @@ def shadbala(b: BirthData) -> dict:
                   "rupas": round(rupas, 3),
                   "required_rupas": REQUIRED_RUPAS[p],
                   "ratio": round(rupas / REQUIRED_RUPAS[p], 3)}
-    return {"planets": out, "is_day_birth": is_day, "vara_lord": vara_lord,
+    return {"planets": out, "is_day_birth": is_day, "vara_lord": vara_lord, "abda_lord": abda_lord, "masa_lord": masa_lord, "war": war,
             "hora_lord": hora_lord, "notes": SHADBALA_NOTES}
 
 
