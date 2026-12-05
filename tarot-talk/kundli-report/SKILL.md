@@ -118,6 +118,6 @@ node scripts/make_report.js --name "Full Name" --date 1995-02-14 --time 10:20 --
 ## 7. The web page and the engine
 
 - Web page: the "Kundli Report" artifact. Its source is `assets/site/index.html`. It loads the same `kundli_engine.js` and `cities.json`.
-- Engine source, build and tests live in the AI repo at `tarot-talk/kundli-report/`. Change text or rules only in `src/`, run `node build.js`, then `node test_model.js` (must show 0 sign, house, nakshatra and dasha-lord mismatches against the Python model) before copying the new `kundli_engine.js` into this skill and republishing the page.
+- Engine source, build and tests live in the AI repo at `tarot-talk/kundli-report/`. Change text or rules only in `src/`, run `node build.js`, then `node test_model.js` (must show 0 sign, house, nakshatra and dasha-lord mismatches against the Python model), then `node content_gate.js` (must print PASS; it fails if any section, remedy such as daan or Rin Mochan, safety line or card step disappears; an intended removal needs `--accept` and a reason in the commit) before copying the new `kundli_engine.js` into this skill and republishing the page.
 - The page makes its PDF in the browser (html2canvas and jsPDF) and cuts pages only between cards, rows and blocks. The skill makes its PDF with `scripts/to_pdf.py`.
 - Never edit `kundli_engine.js` directly. The page and the skill must ship the same file.

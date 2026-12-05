@@ -1795,7 +1795,7 @@ function buildReport(input) {
       bl.push({ t: "cards", items: segs.map(r => ({ h: r.p + " in " + SIGNS[r.sign] + " · " + r.spans.map(sp => fmtDate(sp[0], 1) + " to " + fmtDate(sp[1] - DAY, 1)).join(", "), tone: r.good ? "good" : "care",
         x: "Touches " + place(r.sign).txt + ". " + (r.good ? "Supportive. " + T_USE[r.p] + " this area." :
           "Go steady. " + (seenCare.has(r.p) ? "Same watch-points as " + r.p + "'s earlier stretch." : (seenCare.add(r.p), "Watch for: " + T_CARE[r.p].toLowerCase() + " this area.")) +
-          (() => { const t = RP.text(r.p); return t ? " For these months: " + t : ""; })()) })) });
+          (() => { const t = RP.text(r.p); if (t) return " For these months: " + t; const fc = Qf.find(f => f.planet === r.p); return fc ? " For these months: keep the steps on the " + r.p + " card (" + fc.id + ")." : ""; })()) })) });
 
       const bad = rows.filter(r => !r.good).sort((a, b) => GW[b.p] * (b.to - b.from) - GW[a.p] * (a.to - a.from)), good = rows.filter(r => r.good).sort((a, b) => GW[b.p] * (b.to - b.from) - GW[a.p] * (a.to - a.from));
       const uniq = arr => arr.filter((r, i, a) => a.findIndex(x => x.p === r.p) === i).slice(0, 3);
@@ -1878,6 +1878,8 @@ function buildReport(input) {
   // ---------- 7. REMEDIES ----------
   if (depth >= 2) {
     const items = [], seen = new Set();
+    const home = [];
+    [...carded].forEach(p => { if (VASTU_TIP[p]) home.push("**" + pn(p) + "** · home (Vastu, " + DIRECTION[p] + "): " + VASTU_TIP[p] + " Lal Kitab ties " + p + " to " + LK_REL[p] + ", so keep those bonds warm. Day: " + PL_DAY[p] + "."); });
     const add = (p, why) => { if (seen.has(p) || carded.has(p)) return; seen.add(p);
       const per = PERSONA[p] || {}, fl = chartFaults(c, p, given), steps = RP.text(p, 2), w = RP.once(per.worship || ""), v = RP.once(VASTU_TIP[p]);
       const fx = fl.length ? "In your chart: " + fl.map(x => x[1]).join("; ") + ". " + per.faults[fl[0][0]].means.charAt(0).toUpperCase() + per.faults[fl[0][0]].means.slice(1) + "; your part: " + per.faults[fl[0][0]].your_part + ". " : "";
@@ -1887,11 +1889,12 @@ function buildReport(input) {
     if (md) add(md.lord, "your current mahadasha lord");
     add(MULANK_PLANET[mul], "your mulank planet");
     const bl = [];
-    if (carded.size) bl.push({ t: "p", x: "The planets behind your questions (" + [...carded].join(", ") + ") are covered with their own steps in Your questions." + (items.length ? " Here are the other planets that matter now:" : "") });
-    if (items.length) bl.push({ t: "cards", items });
+    if (carded.size) bl.push({ t: "p", x: "The planets behind your questions (" + [...carded].join(", ") + ") have their daily steps, daan and worship on their cards in Your questions. Here are their home and family remedies:" });
+    if (home.length) bl.push({ t: "list", items: home });
+    if (items.length) { if (carded.size) bl.push({ t: "p", x: "Other planets that matter now:" }); bl.push({ t: "cards", items }); }
     if (depth === 4) { const pk = PL.filter(p => LK_PAKKA[p].includes(P[p].house)); bl.push({ t: "p", x: pk.length ? "Lal Kitab note: " + pk.join(", ") + (pk.length > 1 ? " sit" : " sits") + " in a pakka ghar (permanent house), which Lal Kitab reads as a settled, dependable planet." : "Lal Kitab note: no planet sits in its pakka ghar (permanent house) in your chart. Lal Kitab then relies more on keeping the related family bonds good." }); }
     bl.push({ t: "list", items: ["Every remedy here is free or costs very little. Never borrow money for a remedy.", "No gemstone, costly puja or yantra is suggested from a report. Those need a personal reading, and are never compulsory.", "A remedy is a support for faith and habit. For health, legal or money problems, also see a doctor, lawyer or CA."] });
-    if (items.length || !carded.size) sec("remedies", "all", "Simple remedies", "सरल उपाय", "B", basisTxt, bl);
+    sec("remedies", "all", carded.size ? "Home and family remedies" : "Simple remedies", "सरल उपाय", "B", basisTxt, bl);
   }
 
   // ---------- 7b. your questions: per-problem readings from the Python life-area model ----------
@@ -1960,8 +1963,15 @@ function buildReport(input) {
           fb.never.forEach(n => bl.push({ t: "note", kind: "safety", x: n }));
         }
       }
+      if (Q.life_plan && Q.life_plan.length) {
+        bl.push({ t: "h4", n: "6", x: "Your whole life, part by part", sub: Q.life_plan.length + " parts in 8 groups" });
+        bl.push({ t: "p", x: "A reference, not a to-do list. Each part of life gets one or two steps that suit your chart. Pick from here only after your plan above feels easy." });
+        const layers = [];
+        Q.life_plan.forEach(d => { const L = d.layer || "Life"; let g = layers.find(x => x.L === L); if (!g) layers.push(g = { L, items: [] }); g.items.push("**" + d.dim + "** (" + d.hi + "): " + d.items.join("; ")); });
+        layers.forEach(g => { bl.push({ t: "p", x: "**" + g.L + "**" }); bl.push({ t: "list", items: g.items }); });
+      }
       if (Q.research && Q.research.length) {
-        bl.push({ t: "h4", n: "6", x: "Why this order", sub: "the evidence" });
+        bl.push({ t: "h4", n: Q.life_plan && Q.life_plan.length ? "7" : "6", x: "Why this order", sub: "the evidence" });
         bl.push({ t: "p", x: "Steps tested in research come first, then professional practice, then classical texts, then tradition. Research supports the practice itself, not its link to a planet." });
         bl.push({ t: "list", items: Q.research.filter(x => !/mortality|survival|lifespan/i.test(x.claim)).map(x => x.claim + " (" + x.cite + ")") });
       }
