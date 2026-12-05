@@ -25,8 +25,7 @@ Each cell keeps 1-3 safe items; 'avoid' items (alcohol, lies, quarrels) are cond
 from __future__ import annotations
 
 SRC = "https://astrosage.com/lalkitab/LK{p}.asp"
-PAKKA_GHAR = {"Sun": [1], "Moon": [4], "Mars": [3, 8], "Mercury": [7], "Jupiter": [2, 5, 9, 12],
-              "Venus": [7], "Saturn": [8, 10], "Rahu": [12], "Ketu": [6]}   # standard Lal Kitab table
+from links import LK_PAKKA_GHAR as PAKKA_GHAR   # one table for the whole engine (Mercury 6-7, Jupiter 2,5,9,11,12: astrobix fixed-house table)
 
 LK = {
  "Sun": {

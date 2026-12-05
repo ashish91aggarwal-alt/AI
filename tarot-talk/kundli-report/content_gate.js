@@ -5,7 +5,7 @@
 // Run: node content_gate.js            (must print PASS before any commit, republish or skill rebuild)
 const { execFileSync } = require("child_process");
 const fs = require("fs"), path = require("path");
-const ENGINE = process.env.ASTRO_ENGINE || path.join(__dirname, "../astro-engine");
+const ENGINE = path.join(__dirname, "../astro-engine");
 const CHARTS = [   // synthetic test people, not clients
   { name: "Test One", date: "1991-11-04", time: "06:35", place: "Bhiwani", gender: "male", extra: ["--relation", "married", "--debt", "yes", "--kids", "yes"] },
   { name: "Test Two", date: "1987-03-21", time: "14:10", place: "Jaipur", gender: "female", extra: ["--relation", "single"] },

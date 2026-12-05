@@ -280,7 +280,8 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
     # (giving away its items calms a pressing planet; the lagna lord is never weakened, so it gets service instead),
     # each question gets its classical stotra. Skipped when the client chose a secular plan.
     secular = (profile or {}).get("preference") == "secular" or (profile or {}).get("faith") == "other"
-    _cat = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "rules", "remedy_catalog.json")))["planet_entries"]
+    import remedy_catalog as RC                 # the catalog source itself, never a compiled copy
+    _cat = RC.R
     for c in faults:
         want = "both" if c.get("is_lagna_lord") else "calm"
         g = [e for e in _cat if e["planet"] == c["planet"] and e["dim"] == "giving" and e["direction"] == want]
