@@ -48,7 +48,8 @@ ALIASES = {
     "married life": ["marital_harmony"], "husband": ["marital_harmony"], "wife": ["marital_harmony"],
     "children": ["children_conception", "children_wellbeing"], "child": ["children_wellbeing"],
     "pregnancy": ["children_conception"], "santan": ["children_conception"],
-    "health": ["health_physical"], "sehat": ["health_physical"],
+    "health": ["health_physical"], "sehat": ["health_physical"], "mental health": ["mental_health"], "mental": ["mental_health"],
+    "depression": ["mental_health"], "tension": ["mental_health"], "overthinking": ["mental_health"],
     "stress": ["mental_health"], "mind": ["mental_health"], "anxiety": ["mental_health"], "sleep": ["sleep_recovery"],
     "family": ["family_harmony"], "parivar": ["family_harmony"], "in-laws": ["in_laws"],
     "mother": ["mother"], "father": ["father"], "siblings": ["siblings"], "friends": ["friends_networks"],
@@ -87,9 +88,15 @@ def resolve(problems: str) -> list:
     out = []
     for part in [p.strip().lower() for p in re.split(r"[,;/\n]+", problems) if p.strip()]:
         keys = [part] if part in DOMAINS else ALIASES.get(part)
-        if not keys:
-            keys = [k for k, d in DOMAINS.items() if not k.startswith("_") and
-                    any(w and (w in part or part in w) for w in d.get("keywords", []))][:2]
+        if not keys:                               # the longest matching keyword wins ('mental health' over 'health')
+            hits = []
+            for k, d in DOMAINS.items():
+                if k.startswith("_"):
+                    continue
+                best = max((len(w) for w in d.get("keywords", []) if w and (w in part or part in w)), default=0)
+                if best:
+                    hits.append((best, k))
+            keys = [k for _, k in sorted(hits, key=lambda x: -x[0])][:2]
         for k in keys or []:
             if k not in out:
                 out.append(k)
@@ -183,7 +190,8 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
     for k in keys:
         R[k] = domain_reading(b, k, today, gender, ctx)
     sensitive = bool(gate["lines"]) or any(k in ("mental_health", "grief_loss", "addiction_recovery", "domestic_safety") for k in keys)
-    faults = FF.cards(ctx, R, sensitive=sensitive, relation=(profile or {}).get("relation"))   # chart fault -> remedy funnel
+    faults = FF.cards(ctx, R, sensitive=sensitive, relation=(profile or {}).get("relation"),
+                      debt=("debt_loans" in keys or (profile or {}).get("debt") == "yes"))   # chart fault -> remedy funnel
     fid = {c["planet"]: c["id"] for c in faults}
     said = set()                                   # every explanation is given once across all questions
     def once(key, full, short=None):
@@ -243,11 +251,16 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
                     + (f" ({', '.join(sd['adverse']['planets'])})" if sd['adverse']['planets'] else "") + ".")
         areas.append({"key": k, "title": d["en"], "hi": d["hi"], "tone": tone, "score": r["score"],
                       "confidence": r["confidence"], "parent": d.get("parent"), "both_sides": both,
-                      "now": now, "causes": causes, "helps": helps[:1], "faults": [c["id"] for c in faults if any(t["area"] == k for t in c["touches"])],
+                      "now": now, "causes": causes, "helps": helps[:1], "faults": [c["id"] for c in faults if any(t["area"] == k for t in c["touches"])][:3],
                       "avoid": [a.replace("no ", "Do not wear ", 1) for a in r["plan"]["avoid"]
                                 if "harmful planet" in a or "nodes never" in a or "safety gate" in a][:4],
                       "care": d.get("sensitive")})
     lp0 = LP.life_plan(b, keys, today, gender)
+    # a real-world step for a question wins over a card step on the same theme (e.g. exercise), so it is said once
+    step_themes = set().union(*[FF._theme(x["text"]) for ap in lp0["areas"] for x in ap["do_first"]]) if lp0["areas"] else set()
+    for c in faults:
+        keep = [x for x in c["remedies"] if not (FF._theme(x["text"]) & step_themes)]
+        c["remedies"] = keep or c["remedies"][:1]
     # the daily plan draws its habits from the fault cards (each fault its own advice) and its practices from
     # the worship line of the two most important faults; real-world steps still come from each problem
     habits = []
@@ -303,7 +316,8 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
                 seen_steps.add(n); keep.append(t)
         a["do_first"] = keep
     md0, ad0 = R[keys[0]]["running_dasha"][0], R[keys[0]]["running_dasha"][1]
-    return {"safety_first": bool(gate["lines"]), "mode": gate["mode"], "faults": faults,
+    chart_faults = {p: [[t, f] for t, f in FF.detect(p, ctx)] for p in ctx["P"]}
+    return {"safety_first": bool(gate["lines"]), "mode": gate["mode"], "faults": faults, "chart_faults": chart_faults,
             "period": f"Your period now: {md0} major period, {ad0} sub-period.", "areas": areas, "must": must, "start_with": start, "life_plan": life, "research": research,
             "note": "Read from classical rules with expert weights. A guide for reflection and steady effort, not a forecast."}
 
@@ -319,13 +333,14 @@ def main(argv=None):
     ap.add_argument("--preference", default="both", choices=["both", "secular", "devotional"]); ap.add_argument("--faith", default="hindu")
     ap.add_argument("--flags", default="", help="comma list: pregnant, breastfeeding, minor, medical, eating")
     ap.add_argument("--relation", default=None, help="single, committed or married (spouse steps only for married)")
+    ap.add_argument("--debt", default=None, help="yes or no (debt steps only when yes or a debt question)")
     a = ap.parse_args(argv)
     y, m, d = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
     b = BirthData(y, m, d, hh, mm, a.tz, a.lat, a.lon)
     today = datetime.fromisoformat(a.today) if a.today else datetime.now()
     keys = resolve(a.problems)
     text = a.problems + " " + a.notes
-    profile = {"minutes_per_day": a.minutes, "budget": a.budget, "preference": a.preference, "faith": a.faith, "relation": a.relation,
+    profile = {"minutes_per_day": a.minutes, "budget": a.budget, "preference": a.preference, "faith": a.faith, "relation": a.relation, "debt": a.debt,
                **{f.strip(): True for f in a.flags.split(",") if f.strip()}}
     if SG.scan(text)["mode"] == "stop":
         keys = keys or ["mental_health"]

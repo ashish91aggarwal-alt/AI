@@ -421,3 +421,31 @@ def test_fault_review_fixes():
         assert not re.search(r"spouse|partner|wife|husband", txt)                     # not married
         fb = " ".join(" ".join(st["do"]) for st in r["start_with"]["fallback"]["stages"]).lower()
         assert "gold" not in fb
+
+
+def test_fault_verification_fixes():
+    """second review of the funnel: divorce wording, mental-health mapping, node conjunctions, debt, frequency"""
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools"))
+    import fault_funnel as FF
+    import arbiter as AR
+    import problem_reading as PR
+    from domain_model import _context
+    from scorecard import charts
+    assert PR.resolve("mental health") == ["mental_health"]
+    assert AR._freq({"text": "Donate blood if your doctor agrees"}) == "once"
+    found_node = False
+    for b in charts(25, seed=3):
+        ctx = _context(b, "2026-12-05")
+        for p in ctx["P"]:
+            for m in ("Rahu", "Ketu"):
+                if m != p and ctx["sign_of"][m] == ctx["sign_of"][p] and p not in ("Rahu", "Ketu"):
+                    found_node = True
+                    assert any(f"joined by {m}" in fact for _, fact in FF.detect(p, ctx)), (p, m)
+        r = PR.reading(b, ["separation_divorce", "savings_retention"], datetime(2026, 12, 5, 12), profile={"relation": "married"})
+        words = " ".join([x["text"] for f in r["faults"] for x in f["remedies"]] +
+                         [e for f in r["faults"] for m in f["means"] for e in m["effects"] + [m["your_part"]]]).lower()
+        assert not re.search(FF.SPOUSE, words), words
+        assert not re.search(FF.DEBT, " ".join(x["text"] for f in r["faults"] for x in f["remedies"]).lower())
+        fb = " ".join(" ".join(st["do"]) for st in r["start_with"]["fallback"]["stages"]).lower()
+        assert "silver" not in fb and "gold" not in fb
+    assert found_node

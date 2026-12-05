@@ -65,7 +65,7 @@ def _freq(x):
             return "once"
         habit = r"\b(regular|regularly|keep|routine|habit|limit|avoid|each|every|always|stay|track)\b"
         return "daily" if re.search(habit, re.split(r"[;(]", x.get("text", "").lower())[0]) else "once"
-    if re.match(r"(set|write|make a|choose|list|draw up|plan) ", x.get("text", "").lower()):
+    if re.match(r"(set|write|make a|choose|list|draw up|plan|donate|book|get|mend|settle|reconnect|repay|re-read) ", x.get("text", "").lower()):
         return "once"                                   # a one-time setup step, then reviewed on day 30
     return "daily"
 
@@ -228,7 +228,7 @@ def arbitrate(lp: dict, profile: dict | None = None, faults: list | None = None)
 
 
 PRO = {  # professional escalation per group of problems (stage 2), standard practice in India
-    "money": "Book a session with a debt counsellor (many banks run free Financial Literacy and Credit Counselling Centres) and bring your debt list",
+    "money": "Book a session with a qualified financial planner; if you have debts, a debt counsellor (many banks run free Financial Literacy and Credit Counselling Centres)",
     "work": "Ask a mentor or career counsellor to review your plan; get one skill certified",
     "relations": "Try counselling (individual or couple); many hospitals and NGOs offer low-cost sessions",
     "health": "See a doctor again and say plainly that the problem has not improved; ask about the next step or a specialist",
@@ -281,8 +281,8 @@ def fallback(plan, areas, pf, faults=()):
                 ["Book a full review with Sakshi: re-check the birth time and the reading, and share your day-1 and day-60 ratings.",
                  "Get a second professional opinion on the main problem (doctor, lawyer, counsellor or financial adviser)."]
                 + (["Next steps to add: " + "; ".join(nxt[3:5])] if nxt[3:5] else [])
-                + (["Lal Kitab, optional and free or low cost: " + "; ".join(t for t in lk if not re.search(r"\bgold\b", t.lower()))]
-                   if [t for t in lk if not re.search(r"\bgold\b", t.lower())] else [])
+                + (["Lal Kitab, optional and free or low cost: " + "; ".join(t for t in lk if not re.search(r"\bgold\b|\bsilver\b|costs a little", t.lower()))]
+                   if [t for t in lk if not re.search(r"\bgold\b|\bsilver\b|costs a little", t.lower())] else [])
                 + [f"Optional practice: {t}" for t in alt_practice[1:2]]},
         ],
         "never": NEVER,

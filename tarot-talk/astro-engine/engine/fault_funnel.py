@@ -37,7 +37,7 @@ def _afflicted_by(p, ctx):
     for m, asp in MALEFIC.items():
         if m == p or m not in so or {m, p} == {"Rahu", "Ketu"}:
             continue
-        if m in P and (P[m].get("role") == "yogakaraka" or P[m].get("F", 0) > 0):
+        if m not in ("Rahu", "Ketu") and m in P and (P[m].get("role") == "yogakaraka" or P[m].get("F", 0) > 0):
             continue                                   # e.g. Mars for Cancer lagna, Saturn for Libra lagna
         if so[m] == so[p]:
             out.append(f"joined by {m}")
@@ -96,19 +96,21 @@ def viparita_note(p, ctx):
 # themes: two remedies on the same theme count as the same advice (independent review, Dec 2026)
 THEMES = {
     "screens": r"screen|social media|news|phone|app-free|notification", "writing": r"in writing|written|writing|term sheet|document",
-    "exercise": r"exercise|sport|running|run\b|walk|strength training|sweat|stretching|yoga", "finish": r"finish|half-done|backlog|pending",
+    "exercise": r"exercise|sport|running|run\b|walk|strength training|sweat|stretching|yoga", "finish": r"finish|half-done|backlog|pending|old commitment|old dues?",
     "northeast": r"north-east", "sleep": r"sleep|bedtime|bedroom", "checkup": r"check-up|checkups|check of", "sunlight": r"sunlight|daylight",
     "silence": r"silence|meditation|breathing", "budget": r"budget|fixed monthly amount|written plan to repay", "elders": r"elder|senior|father",
 }
 SENSITIVE_DROP = r"sharp|driv|accident|injur|helmet|seat belt"          # not for a client in distress (safety gate)
-SPOUSE = r"spouse|partner|marriage|wife|husband|in-law"
+SPOUSE = r"spouse|partner|marriage|married|wife|husband|in-law|flirt|romance|romantic|\blove\b|affection|faithful|adultery|couple"
+DEBT = r"\bdebt|\bloan|borrow|repay|\bdues?\b"
+COSTLY = r"\bgold\b|\bsilver\b"
 
 
 def _theme(t):
     return {k for k, rx in THEMES.items() if re.search(rx, t.lower())}
 
 
-def cards(ctx, readings: dict, max_cards=6, sensitive=False, relation=None):
+def cards(ctx, readings: dict, max_cards=6, sensitive=False, relation=None, debt=False):
     """readings: {area_key: domain_reading}. Cards for planets pressing on the asked problems.
     sensitive: the safety gate fired or a mind question was asked -> no injury or driving lines.
     relation: 'married' allows spouse steps; otherwise (or with a separation question) they are left out."""
@@ -152,6 +154,8 @@ def cards(ctx, readings: dict, max_cards=6, sensitive=False, relation=None):
                     continue
                 if not spouse_ok and re.search(SPOUSE, txt.lower()):
                     continue
+                if not debt and re.search(DEBT, txt.lower()):
+                    continue
                 axes.add(ax); seen_txt.add(key); seen_theme |= th
                 rem.append({"axis": ax, "text": txt, "fault": t})
         if not rem:
@@ -159,12 +163,17 @@ def cards(ctx, readings: dict, max_cards=6, sensitive=False, relation=None):
         # the questions this fault presses on most (top two), so 'touches' says something specific
         tops = sorted(press[p], key=lambda x: x[2]["c"])[:2]
         touches = [{"area": k, "title": r["en"], "how": "; ".join(row["why_relevant"][:2])} for k, r, row in tops]
-        lk = [t for t in LKB.remedies(p, ctx["P"][p]["house"])[:2]
+        lk = [t + (" (costs a little)" if re.search(COSTLY, t.lower()) else "") for t in LKB.remedies(p, ctx["P"][p]["house"])[:2]
               if not re.search(r"\bgold\b", t.lower()) and (spouse_ok or not re.search(SPOUSE, t.lower()))][:1]
         means = []
         for t, fact in fl:
             m = per["faults"][t]
-            means.append({"fault": t, "means": m["means"], "effects": m["effects"], "your_part": m["your_part"],
+            eff, part = m["effects"], m["your_part"]
+            if not spouse_ok:                               # no couple wording for single clients or a separation question
+                eff = [e for e in eff if not re.search(SPOUSE, e.lower())] or ["less ease in close relationships"]
+                if re.search(SPOUSE, part.lower()):
+                    part = "keep warmth in the relationships that matter to you"
+            means.append({"fault": t, "means": m["means"], "effects": eff, "your_part": part,
                           "cancelled": "cancelled" in fact})
         vn = viparita_note(p, ctx)
         out.append({

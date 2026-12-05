@@ -1578,7 +1578,9 @@ function buildReport(input) {
   const P = c.planets, basisTxt = ["", "name", "date of birth", "date and time of birth", "date, time and place of birth"][depth];
   // one remedy picker for the whole report: each remedy is printed once, chosen by the planet's own faults
   const Qf = input.problems && input.problems.faults ? input.problems.faults : [];
-  const given = {}; for (const f of Qf) given[f.planet] = f.types.map((t, i) => [t, f.facts[i]]);
+  // the Python engine's fault list (with neecha bhanga, functional nature, viparita) is used for every planet when given
+  const given = {}; const cf = input.problems && input.problems.chart_faults;
+  if (cf) for (const p in cf) given[p] = cf[p]; else for (const f of Qf) given[f.planet] = f.types.map((t, i) => [t, f.facts[i]]);
   const RP = makePicker(c, given);
   for (const f of Qf) { for (const r of f.remedies || []) RP.once(r.text); RP.once(f.worship); }
   const carded = new Set(Qf.map(f => f.planet));
@@ -1916,7 +1918,7 @@ function buildReport(input) {
         const L = [].concat(a.both_sides ? [a.both_sides] : [], conf ? [conf] : [], a.causes.map(x => "Why: " + x),
           (a.do_first || []).map(x => "Do: " + x));
         bl.push({ t: "list", items: L });
-        const careTxt = (a.care || "").split(/;\s*/).filter(x => !/^never predict|^no chart reading/i.test(x.trim())).join("; ");
+        const careTxt = (a.care || "").split(/;\s*/).filter(x => !/^never |^no chart reading|^say /i.test(x.trim())).join("; ");
         if (careTxt) bl.push({ t: "note", kind: "info", x: careTxt.charAt(0).toUpperCase() + careTxt.slice(1) + "." });
       }
       // 4. one plan for all questions together
@@ -1925,7 +1927,7 @@ function buildReport(input) {
         bl.push({ t: "p", x: "Your plan, all questions together (each step listed once):" });
         if (s.once && s.once.length) { bl.push({ t: "p", x: "Do once, this month:" }); bl.push({ t: "list", items: s.once }); }
         if (s.daily && s.daily.length) { bl.push({ t: "p", x: "Every day (about " + s.daily_minutes + " minutes in all):" }); bl.push({ t: "list", items: s.daily }); }
-        if (s.weekly && s.weekly.length) { bl.push({ t: "p", x: "Every week:" }); bl.push({ t: "list", items: s.weekly }); }
+        if (s.weekly && s.weekly.length) { bl.push({ t: "p", x: "Every week or month:" }); bl.push({ t: "list", items: s.weekly }); }
         if (s.later && s.later.length) { bl.push({ t: "p", x: "Add later, once the first steps are easy:" }); bl.push({ t: "list", items: s.later.map(x => x.text) }); }
         if (s.dropped && s.dropped.length) { bl.push({ t: "p", x: "Left out for you, and why:" }); bl.push({ t: "list", items: s.dropped.slice(0, 6).map(x => x.text + " (" + x.why + ")") }); }
         if (s.stop_rules) { bl.push({ t: "p", x: "Rules for every practice:" }); bl.push({ t: "list", items: s.stop_rules }); }
