@@ -501,7 +501,7 @@ function buildReport(input) {
           { h: "Every day", sub: "about " + s.daily_minutes + " minutes", items: s.daily || [] },
           { h: "Every week or month", items: s.weekly || [] },
           { h: "Add later", sub: "once the first steps are easy", items: (s.later || []).map(x => x.text) }] });
-        if (K && K.remedy_start) { const st = Q.faults.slice(0, 3).map(f => K.remedy_start[f.planet] ? "**" + f.planet + " card:** " + K.remedy_start[f.planet].vara + " " + K.remedy_start[f.planet].date + ", " + K.remedy_start[f.planet].time : null).filter(Boolean);
+        if (K && K.remedy_start) { const st = Q.faults.slice(0, 3).map(f => (K.remedy_start[f.planet] && K.remedy_start[f.planet].date) ? "**" + f.planet + " card:** " + K.remedy_start[f.planet].vara + " " + K.remedy_start[f.planet].date + ", " + K.remedy_start[f.planet].time : null).filter(Boolean);
           if (st.length) bl.push({ t: "callout", x: "**Good days to begin** (the planet's weekday and hour, waxing Moon, a good star for you): " + st.join("; ") + ". Starting on another day is fine; steady practice matters more than the date." }); }
         if (s.dropped && s.dropped.length) bl.push({ t: "note", kind: "info", x: "**Left out for you:** " + s.dropped.slice(0, 6).map(x => x.text + " (" + x.why + ")").join("; ") + "." });
         if (s.stop_rules) bl.push({ t: "callout", x: "**Rules for every practice.** " + s.stop_rules.join(" ") });
@@ -521,7 +521,7 @@ function buildReport(input) {
         layers.forEach(g => { bl.push({ t: "p", x: "**" + g.L + "**" }); bl.push({ t: "list", items: g.items }); });
       }
       const avoid = [...new Set(Q.areas.flatMap(a => a.avoid))];
-      if (avoid.length) bl.push({ t: "note", kind: "info", x: "**Gems to avoid:** " + avoid.map(a => a.replace(/^Do not wear /, "").replace(/\s*\(.*$/, "").replace(/:.*$/, "")).join(", ") + ". They would strengthen a planet that is pressing on your questions." });
+      if (avoid.length) bl.push({ t: "note", kind: "info", x: "**Gems to avoid (never advice; listed only so you can warn against them):** " + avoid.map(a => a.replace(/^Do not wear /, "").replace(/\s*\(.*$/, "").replace(/:.*$/, "")).join(", ") + ". They would strengthen a planet that is pressing on your questions." });
       bl.push({ t: "note", kind: "info", x: Q.note + " No gemstone is suggested in a report." });
     }
     sec("questions", "life", "Your questions", "आपके सवाल", "B", basisTxt, bl);
