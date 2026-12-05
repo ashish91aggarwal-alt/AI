@@ -214,7 +214,7 @@ const PERSONA = {
     }
    },
    "hard_lord": {
-    "means": "the mind tied to debts, illness or losses",
+    "means": "the mind busy with dues, health worries or losses",
     "effects": [
      "worrying about money or health at night",
      "emotional spending"
@@ -307,8 +307,8 @@ const PERSONA = {
    "afflicted": {
     "means": "a fire near dry grass (Mars with Saturn, Rahu or Ketu)",
     "effects": [
-     "accident-prone haste",
-     "fights that escalate"
+     "haste where care is needed",
+     "arguments that grow bigger than the issue"
     ],
     "your_part": "slow down where risk is high",
     "remedies": {
@@ -840,7 +840,7 @@ const PERSONA = {
    "hidden_house": {
     "means": "the slow builder in the basement",
     "effects": [
-     "long-standing debts or illnesses",
+     "old dues and pending matters that drag on",
      "work without recognition"
     ],
     "your_part": "clear old backlogs one by one",
@@ -898,7 +898,7 @@ const PERSONA = {
     "your_part": "clear the backlog patiently",
     "remedies": {
      "time": "one hour a week on old pending work",
-     "work": "finish half-done tasks before taking new ones",
+     "work": "keep a list of old commitments and tick one off each week",
      "home": "repair one old thing in the house each month"
     }
    }
@@ -942,7 +942,7 @@ const PERSONA = {
     }
    },
    "afflicted": {
-    "means": "smoke in a closed room (Rahu with Mars, Saturn or the Sun/Moon)",
+    "means": "smoke in a closed room (Rahu joined by Mars or Saturn)",
     "effects": [
      "confusion, fear or sudden events",
      "scams and wrong advice"
@@ -988,7 +988,7 @@ const PERSONA = {
     "remedies": {
      "money": "no speculation or gambling",
      "time": "a fixed end to the working day",
-     "giving": "give a broom or cleaning help to sweepers, small and affordable"
+     "giving": "join a clean-up of a public place (park, temple, street) once a month"
     }
    }
   }
@@ -1031,14 +1031,14 @@ const PERSONA = {
     }
    },
    "afflicted": {
-    "means": "a flag torn in a storm (Ketu with Mars, Saturn or the Sun/Moon)",
+    "means": "a flag torn in a storm (Ketu joined by Mars or Saturn)",
     "effects": [
-     "sudden breaks or confusion",
-     "injuries from carelessness"
+     "sudden changes of mind",
+     "losing focus at the wrong moment"
     ],
     "your_part": "slow down and stay present",
     "remedies": {
-     "body": "be careful with sharp tools and driving",
+     "body": "slow, careful movement in daily tasks; no rushing",
      "mind": "one grounding practice when confused: walk, breathe, name five things you see",
      "giving": "care for dogs through a shelter"
     }
@@ -1204,7 +1204,7 @@ const PL_COLOUR = {Sun:"orange, copper",Moon:"white, silver",Mars:"red",Mercury:
 const FREE_REMEDY = {Sun:"Offer water to the Sun at sunrise. Respect your father and seniors.",Moon:"Respect your mother. Keep drinking water clean. Om Namah Shivaya on Monday.",
  Mars:"Hanuman Chalisa on Tuesday. Count to ten when angry.",Mercury:"Green grass to a cow on Wednesday. Help a child study.",
  Jupiter:"Respect teachers and elders. A small yellow daan on Thursday.",Venus:"Keep the home clean and fragrant. Respect women. Lakshmi aarti on Friday.",
- Saturn:"Help workers and the needy on Saturday. Fix what is broken. Be punctual.",Rahu:"Keep the toilet and corners clean. Give a broom to a sweeper. Om Raam Rahave Namah.",
+ Saturn:"Help workers and the needy on Saturday. Fix what is broken. Be punctual.",Rahu:"Keep the toilet and corners clean. Join a clean-up of a public place once a month.",
  Ketu:"Feed a stray dog. Ganesh puja. A few minutes of silence daily."};
 // --- gochar (transit from Moon) table from the model: Phaladeepika good houses + weights ---
 const GOOD = {Sun:[3,6,10,11],Moon:[1,3,6,7,10,11],Mars:[3,6,11],Mercury:[2,4,6,8,10,11],Jupiter:[2,5,7,9,11],Venus:[1,2,3,4,5,8,9,11,12],Saturn:[3,6,11],Rahu:[3,6,10,11],Ketu:[3,6,11]};
@@ -1470,38 +1470,46 @@ function computeChart(inp) {
 // different advice, and the picker never prints the same remedy twice in one report.
 const FAULT_SEV = ["debilitated", "combust", "afflicted", "hard_lord", "hidden_house", "retrograde", "weak", "overbright"];
 const FAULT_ASPECT = { Saturn: [3, 7, 10], Mars: [4, 7, 8], Rahu: [5, 7, 9], Ketu: [5, 7, 9] };
-function chartFaults(c, p) {
+function chartFaults(c, p, given) {
+  // when the Python engine has already read this planet (the question cards), use its exact fault list
+  if (given && given[p]) return given[p];
   const pl = c.planets[p], f = [];
   if (!pl) return f;
-  if (pl.dignity === "debilitated") f.push(["debilitated", p + " is debilitated in " + SIGNS[pl.sign]]);
+  const owns = c.ref === "lagna" && c.houses ? c.houses.filter(h => h.lord === p).map(h => h.n) : [];
+  const yk = q => { const o = c.houses ? c.houses.filter(h => h.lord === q).map(h => h.n) : []; return o.some(n => [4, 7, 10].includes(n)) && o.some(n => [5, 9].includes(n)); };
+  const hard = owns.filter(n => [6, 8, 12].includes(n) && !(n === 8 && (p === "Sun" || p === "Moon")));
+  const viparita = hard.length > 0 && [6, 8, 12].includes(pl.house) && !owns.includes(1);
+  if (pl.dignity === "debilitated") f.push(["debilitated", p + " is debilitated in " + SIGNS[pl.sign] + (pl.retro ? " (retrograde: tradition reads this as lifting the fall)" : "")]);
   if (pl.combust) f.push(["combust", p + " is close to the Sun (combust)"]);
   const aff = [];
-  for (const m in FAULT_ASPECT) { if (m === p || (m + p).match(/RahuKetu|KetuRahu/)) continue;
-    const d = (pl.sign - c.planets[m].sign + 12) % 12 + 1; if (c.planets[m].sign === pl.sign) aff.push("joined by " + m); else if (FAULT_ASPECT[m].includes(d)) aff.push("aspected by " + m); }
+  for (const m in FAULT_ASPECT) { if (m === p || (m + p).match(/RahuKetu|KetuRahu/) || yk(m)) continue;
+    const d = (pl.sign - c.planets[m].sign + 12) % 12 + 1;
+    if (c.planets[m].sign === pl.sign) aff.push("joined by " + m); else if (!["Rahu", "Ketu"].includes(m) && FAULT_ASPECT[m].includes(d)) aff.push("aspected by " + m); }
   if (aff.length) f.push(["afflicted", p + " is " + aff.join(", ")]);
-  if (c.ref === "lagna" && c.houses) {
-    const owns = c.houses.filter(h => h.lord === p).map(h => h.n);
-    const hard = owns.filter(n => [6, 8, 12].includes(n));
-    if (hard.length && !owns.includes(1)) f.push(["hard_lord", p + " rules your " + hard.map(ord).join(", ") + " house"]);
-    if ([6, 8, 12].includes(pl.house)) f.push(["hidden_house", p + " sits in your " + ord(pl.house) + " house"]);
-  }
-  if (pl.retro && !["Sun", "Moon", "Rahu", "Ketu"].includes(p)) f.push(["retrograde", p + " is retrograde"]);
+  if (hard.length && !owns.includes(1) && !owns.some(n => n === 5 || n === 9) && !viparita) f.push(["hard_lord", p + " rules your " + hard.map(ord).join(", ") + " house"]);
+  if (pl.house && [6, 8, 12].includes(pl.house) && !viparita) f.push(["hidden_house", p + " sits in your " + ord(pl.house) + " house"]);
+  if (pl.retro && !["Sun", "Moon", "Rahu", "Ketu"].includes(p) && pl.dignity !== "debilitated") f.push(["retrograde", p + " is retrograde"]);
   if (!f.length && c.strength && c.strength[p] && c.strength[p].score < 0) f.push(["weak", p + " is weak (" + (c.strength[p].why.join(", ") || "low strength") + ")"]);
   const known = (PERSONA[p] && PERSONA[p].faults) || {};
   return f.filter(x => known[x[0]]).sort((a, b) => FAULT_SEV.indexOf(a[0]) - FAULT_SEV.indexOf(b[0]));
 }
-function makePicker(c) {
-  const used = new Set();
+const THEME_RX = { screens: /screen|social media|news|phone|app-free|notification/, writing: /in writing|written|writing|term sheet|document/,
+  exercise: /exercise|sport|running|\brun\b|walk|strength training|sweat|stretching|yoga/, finish: /finish|half-done|backlog|pending/,
+  northeast: /north-east/, sleep: /sleep|bedtime|bedroom/, checkup: /check-up|checkups|check of/, sunlight: /sunlight|daylight/,
+  silence: /silence|meditation|breathing/, elders: /elder|senior|father/ };
+const themesOf = t => Object.keys(THEME_RX).filter(k => THEME_RX[k].test(t.toLowerCase()));
+function makePicker(c, given) {
+  const used = new Set(), usedTheme = new Set();
   const norm = t => t.toLowerCase().replace(/\W+/g, " ").trim();
-  // order of a planet's remedies: its own chart faults first (most serious first), then its other faults
+  // only remedies for faults this chart really has: a transit of a planet without faults gets no borrowed advice
   const pool = p => { const P_ = PERSONA[p]; if (!P_) return [];
-    const mine = chartFaults(c, p).map(x => x[0]), rest = FAULT_SEV.filter(t => P_.faults[t] && !mine.includes(t));
-    return mine.concat(rest).flatMap(t => Object.entries(P_.faults[t].remedies).map(([ax, tx]) => ({ ax, t: tx, fault: t }))); };
+    return chartFaults(c, p, given).map(x => x[0]).flatMap(t => Object.entries(P_.faults[t].remedies).map(([ax, tx]) => ({ ax, t: tx, fault: t }))); };
+  const fresh = t => { const k = norm(t), th = themesOf(t); if (used.has(k) || th.some(x => usedTheme.has(x))) return false; used.add(k); th.forEach(x => usedTheme.add(x)); return true; };
   return {
     used,
-    next(p, n = 1) { const out = []; for (const r of pool(p)) { if (out.length >= n) break; const k = norm(r.t); if (used.has(k)) continue; used.add(k); out.push(r); } return out; },
+    next(p, n = 1) { const out = []; for (const r of pool(p)) { if (out.length >= n) break; if (fresh(r.t)) out.push(r); } return out; },
     text(p, n = 1) { return this.next(p, n).map(r => r.t.charAt(0).toUpperCase() + r.t.slice(1) + ".").join(" "); },
-    once(t) { const k = norm(t); if (used.has(k)) return ""; used.add(k); return t; },
+    once(t) { return t && fresh(t) ? t : ""; },
   };
 }
 
@@ -1569,7 +1577,9 @@ function buildReport(input) {
   if (!depth) { R.error = "Enter at least a name or a date of birth."; return R; }
   const P = c.planets, basisTxt = ["", "name", "date of birth", "date and time of birth", "date, time and place of birth"][depth];
   // one remedy picker for the whole report: each remedy is printed once, chosen by the planet's own faults
-  const RP = makePicker(c), Qf = input.problems && input.problems.faults ? input.problems.faults : [];
+  const Qf = input.problems && input.problems.faults ? input.problems.faults : [];
+  const given = {}; for (const f of Qf) given[f.planet] = f.types.map((t, i) => [t, f.facts[i]]);
+  const RP = makePicker(c, given);
   for (const f of Qf) { for (const r of f.remedies || []) RP.once(r.text); RP.once(f.worship); }
   const carded = new Set(Qf.map(f => f.planet));
   const firstStep = (() => { const sw = input.problems && input.problems.start_with; const t = sw && ((sw.once || [])[0] || (sw.daily || [])[0]);
@@ -1776,8 +1786,7 @@ function buildReport(input) {
       bl.push({ t: "note", kind: "info", x: "Supportive and go-steady are the classical transit readings from your Moon sign; each go-steady stretch gets its own step, so nothing repeats." });
       const bad = rows.filter(r => !r.good).sort((a, b) => GW[b.p] * (b.to - b.from) - GW[a.p] * (a.to - a.from)), good = rows.filter(r => r.good).sort((a, b) => GW[b.p] * (b.to - b.from) - GW[a.p] * (a.to - a.from));
       const uniq = arr => arr.filter((r, i, a) => a.findIndex(x => x.p === r.p) === i).slice(0, 3);
-      if (bad.length) { bl.push({ t: "p", x: "Be careful about:" }); bl.push({ t: "list", items: uniq(bad).map(r => T_CARE[r.p] + " " + place(r.sign).key + ".") }); }
-      if (good.length) { bl.push({ t: "p", x: "Make use of:" }); bl.push({ t: "list", items: uniq(good).map(r => T_USE[r.p] + " " + place(r.sign).key + ".") }); }
+      // (the transit cards above already carry each watch-point and use; no second list)
       strainedP = bad.length ? bad[0].p : null;
     } else bl.push(lock("time of birth", "the year's reading from your Moon sign, area by area and month by month"));
     if (depth >= 3) {
@@ -1848,7 +1857,7 @@ function buildReport(input) {
   if (depth >= 2) {
     const items = [], seen = new Set();
     const add = (p, why) => { if (seen.has(p) || carded.has(p)) return; seen.add(p);
-      const per = PERSONA[p] || {}, fl = chartFaults(c, p), steps = RP.text(p, 2), w = RP.once(per.worship || ""), v = RP.once(VASTU_TIP[p]);
+      const per = PERSONA[p] || {}, fl = chartFaults(c, p, given), steps = RP.text(p, 2), w = RP.once(per.worship || ""), v = RP.once(VASTU_TIP[p]);
       const fx = fl.length ? "In your chart: " + fl.map(x => x[1]).join("; ") + ". " + per.faults[fl[0][0]].means.charAt(0).toUpperCase() + per.faults[fl[0][0]].means.slice(1) + "; your part: " + per.faults[fl[0][0]].your_part + ". " : "";
       items.push({ h: pn(p) + " · " + why, tag: "B", x: (per.metaphor ? "Think of " + p + " as " + per.metaphor + ". " : "") + fx + (steps ? "Steps: " + steps + " " : "") +
         (w ? "Worship (optional): " + w + ". " : "") + (v ? "Home (Vastu, " + DIRECTION[p] + "): " + v + " " : "") + "Lal Kitab ties " + p + " to " + LK_REL[p] + ", so keep those bonds warm." }); };
@@ -1856,7 +1865,7 @@ function buildReport(input) {
     if (md) add(md.lord, "your current mahadasha lord");
     add(MULANK_PLANET[mul], "your mulank planet");
     const bl = [];
-    if (carded.size) bl.push({ t: "p", x: "The planets behind your questions (" + [...carded].join(", ") + ") are covered with their own steps in Your questions. Here are the other planets that matter now:" });
+    if (carded.size) bl.push({ t: "p", x: "The planets behind your questions (" + [...carded].join(", ") + ") are covered with their own steps in Your questions." + (items.length ? " Here are the other planets that matter now:" : "") });
     if (items.length) bl.push({ t: "cards", items });
     if (depth === 4) { const pk = PL.filter(p => LK_PAKKA[p].includes(P[p].house)); bl.push({ t: "p", x: pk.length ? "Lal Kitab note: " + pk.join(", ") + (pk.length > 1 ? " sit" : " sits") + " in a pakka ghar (permanent house), which Lal Kitab reads as a settled, dependable planet." : "Lal Kitab note: no planet sits in its pakka ghar (permanent house) in your chart. Lal Kitab then relies more on keeping the related family bonds good." }); }
     bl.push({ t: "list", items: ["Every remedy here is free or costs very little. Never borrow money for a remedy.", "No gemstone, costly puja or yantra is suggested from a report. Those need a personal reading, and are never compulsory.", "A remedy is a support for faith and habit. For health, legal or money problems, also see a doctor, lawyer or CA."] });
@@ -1892,11 +1901,12 @@ function buildReport(input) {
           L.push("In your chart: " + f.facts.join("; ") + ".");
           L.push("Who this planet is: " + f.role + ". Think of it as " + f.metaphor + ". Gift: " + f.gift + ". Shadow: " + f.shadow + ".");
           L.push("In charge of: " + f.in_charge_of.join(", ") + ".");
-          f.means.forEach(m => L.push("What the fault means (" + m.fault.replace("_", " ") + "): " + m.means + ". It can show as " + m.effects.join(", ") + ". Your part: " + m.your_part + "."));
+          f.means.forEach(m => L.push((m.cancelled ? "What the fall would mean, now eased (" : "What the fault means (") + m.fault.replace("_", " ") + "): " + m.means + ". It can show as " + m.effects.join(", ") + ". Your part: " + m.your_part + "."));
           if (f.touches.length) L.push("Touches your questions: " + f.touches.map(t => t.title).join(", ") + ".");
           bl.push({ t: "list", items: L });
-          bl.push({ t: "list", items: f.remedies.map(r => r.axis.charAt(0).toUpperCase() + r.axis.slice(1) + " step: " + r.text.charAt(0).toUpperCase() + r.text.slice(1) + ".")
-            .concat(["Worship (optional): " + f.worship + "."], (f.lal_kitab || []).map(t => "Lal Kitab (optional folk tradition): " + t)) });
+          const tag = fr => fr === "add-later" ? " (in your plan: add later)" : fr === "fallback" ? " (in your fallback plan)" : fr ? " (in your " + fr + " plan)" : "";
+          bl.push({ t: "list", items: f.remedies.map(r => r.axis.charAt(0).toUpperCase() + r.axis.slice(1) + " step: " + r.text.charAt(0).toUpperCase() + r.text.slice(1) + "." + tag(r.in_plan))
+            .concat(["Worship (optional): " + f.worship + "." + tag(f.worship_in_plan)], (f.lal_kitab || []).map(t => "Lal Kitab (optional folk tradition): " + t)) });
         }
       }
       // 3. per question: both sides, why, and the real-world steps only (planet remedies live on the fault cards)
@@ -1906,7 +1916,8 @@ function buildReport(input) {
         const L = [].concat(a.both_sides ? [a.both_sides] : [], conf ? [conf] : [], a.causes.map(x => "Why: " + x),
           (a.do_first || []).map(x => "Do: " + x));
         bl.push({ t: "list", items: L });
-        if (a.care) bl.push({ t: "note", kind: "info", x: a.care.charAt(0).toUpperCase() + a.care.slice(1) + "." });
+        const careTxt = (a.care || "").split(/;\s*/).filter(x => !/^never predict|^no chart reading/i.test(x.trim())).join("; ");
+        if (careTxt) bl.push({ t: "note", kind: "info", x: careTxt.charAt(0).toUpperCase() + careTxt.slice(1) + "." });
       }
       // 4. one plan for all questions together
       if (Q.start_with) {
@@ -1927,7 +1938,7 @@ function buildReport(input) {
       }
       if (Q.research && Q.research.length) {
         bl.push({ t: "p", x: "Why this order: steps tested in research come first, then professional practice, then classical texts, then tradition. Research supports the practice itself, not its link to a planet. The studies:" });
-        bl.push({ t: "list", items: Q.research.map(x => x.claim + " (" + x.cite + ")") });
+        bl.push({ t: "list", items: Q.research.filter(x => !/mortality|survival|lifespan/i.test(x.claim)).map(x => x.claim + " (" + x.cite + ")") });
       }
       const avoid = [...new Set(Q.areas.flatMap(a => a.avoid))];
       if (avoid.length) bl.push({ t: "p", x: "Gems to stay away from (they would feed a pressure planet in your chart): " + avoid.map(a => a.replace(/^Do not wear /, "").replace(/\s*\(.*$/, "").replace(/:.*$/, "")).join("; ") + "." });

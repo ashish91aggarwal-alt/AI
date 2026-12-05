@@ -44,7 +44,10 @@ def main(n=40):
     for b in charts(n, seed=33):
         areas = rng.sample(keys, 3)
         r = PR.reading(b, areas, datetime(2026, 12, 5, 12), rng.choice(["male", "female", None]))
-        ok = all(a["causes"] and a["do_first"] and a["live_by"] and a["practice"] for a in r["areas"])
+        # every scored question has a reason; the reading has fault cards with remedies; planet remedies live
+        # once on the cards (Dec 2026), so per-question lists only need their real-world steps or the plan
+        ok = all((a["causes"] or a["tone"] not in ("good", "mixed", "care")) for a in r["areas"]) and \
+            bool(r["faults"]) and all(f["remedies"] for f in r["faults"])
         ok = ok and (r["start_with"]["once"] or r["start_with"]["daily"]) and all(m for m in r["must"]) if r["must"] else ok
         full += bool(ok)
         dims += len(r["life_plan"])

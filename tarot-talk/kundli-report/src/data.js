@@ -119,7 +119,7 @@ const PL_COLOUR = {Sun:"orange, copper",Moon:"white, silver",Mars:"red",Mercury:
 const FREE_REMEDY = {Sun:"Offer water to the Sun at sunrise. Respect your father and seniors.",Moon:"Respect your mother. Keep drinking water clean. Om Namah Shivaya on Monday.",
  Mars:"Hanuman Chalisa on Tuesday. Count to ten when angry.",Mercury:"Green grass to a cow on Wednesday. Help a child study.",
  Jupiter:"Respect teachers and elders. A small yellow daan on Thursday.",Venus:"Keep the home clean and fragrant. Respect women. Lakshmi aarti on Friday.",
- Saturn:"Help workers and the needy on Saturday. Fix what is broken. Be punctual.",Rahu:"Keep the toilet and corners clean. Give a broom to a sweeper. Om Raam Rahave Namah.",
+ Saturn:"Help workers and the needy on Saturday. Fix what is broken. Be punctual.",Rahu:"Keep the toilet and corners clean. Join a clean-up of a public place once a month.",
  Ketu:"Feed a stray dog. Ganesh puja. A few minutes of silence daily."};
 // --- gochar (transit from Moon) table from the model: Phaladeepika good houses + weights ---
 const GOOD = {Sun:[3,6,10,11],Moon:[1,3,6,7,10,11],Mars:[3,6,11],Mercury:[2,4,6,8,10,11],Jupiter:[2,5,7,9,11],Venus:[1,2,3,4,5,8,9,11,12],Saturn:[3,6,11],Rahu:[3,6,10,11],Ketu:[3,6,11]};

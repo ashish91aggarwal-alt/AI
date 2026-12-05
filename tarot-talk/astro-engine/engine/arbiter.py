@@ -191,7 +191,8 @@ def arbitrate(lp: dict, profile: dict | None = None, faults: list | None = None)
         elif (left >= 10 and x["minutes"] >= 20) or (not daily and left >= 2):   # a long habit fits as a shorter start
             daily.append(dict(x, how=f"start with {left} minutes a day", minutes=left)); used += left
         else:
-            later.append({"text": x["text"], "why": f"over your {pf['minutes_per_day']} minutes a day; add after day 30 if the first steps are easy"})
+            later.append({"text": x["text"], "id": x.get("id"), "role": x.get("role"), "fault": x.get("fault"),
+                          "why": f"over your {pf['minutes_per_day']} minutes a day; add after day 30 if the first steps are easy"})
     def filt(lst):
         out = []
         for x in lst:
@@ -247,16 +248,14 @@ def fallback(plan, areas, pf, faults=()):
     nxt, seen = [], set(used)
     for c in faults:                                  # unused fault remedies first: they target the cause
         for x in c["remedies"][2:]:
-            t = f"{c['id']} ({c['planet']}) {x['axis']} step"          # its words are on the fault card
-            if t not in seen and len(nxt) < 4:
-                seen.add(t); nxt.append(t)
+            t = x["text"][0].upper() + x["text"][1:] + f" ({c['planet']} card)"
+            if x["text"] not in seen and t not in seen and len(nxt) < 4:
+                seen.add(t); nxt.append(t); x["in_plan"] = "fallback"
     for ap in areas:
         for x in ap["do_first"][1:] + ap["live_by"]:
             if x["text"] not in seen and len(nxt) < 4:
                 seen.add(x["text"]); nxt.append(x["text"])
-    for x in plan["later"]:
-        if x["text"] not in seen and len(nxt) < 5:
-            seen.add(x["text"]); nxt.append(x["text"])
+    seen |= {x["text"] for x in plan["later"]}            # 'Add later' already lists these
     groups = list(dict.fromkeys(_LP._group(ap["area"]) for ap in areas))
     pros = [PRO[g] for g in groups if g in PRO]
     alt_practice = []
@@ -282,7 +281,8 @@ def fallback(plan, areas, pf, faults=()):
                 ["Book a full review with Sakshi: re-check the birth time and the reading, and share your day-1 and day-60 ratings.",
                  "Get a second professional opinion on the main problem (doctor, lawyer, counsellor or financial adviser)."]
                 + (["Next steps to add: " + "; ".join(nxt[3:5])] if nxt[3:5] else [])
-                + (["Lal Kitab, optional and free or low cost: " + "; ".join(lk)] if lk else [])
+                + (["Lal Kitab, optional and free or low cost: " + "; ".join(t for t in lk if not re.search(r"\bgold\b", t.lower()))]
+                   if [t for t in lk if not re.search(r"\bgold\b", t.lower())] else [])
                 + [f"Optional practice: {t}" for t in alt_practice[1:2]]},
         ],
         "never": NEVER,

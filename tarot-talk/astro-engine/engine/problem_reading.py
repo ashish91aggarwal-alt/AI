@@ -182,7 +182,8 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
     areas, R = [], {}
     for k in keys:
         R[k] = domain_reading(b, k, today, gender, ctx)
-    faults = FF.cards(ctx, R)                     # chart fault -> remedy funnel, shared by all problems
+    sensitive = bool(gate["lines"]) or any(k in ("mental_health", "grief_loss", "addiction_recovery", "domestic_safety") for k in keys)
+    faults = FF.cards(ctx, R, sensitive=sensitive, relation=(profile or {}).get("relation"))   # chart fault -> remedy funnel
     fid = {c["planet"]: c["id"] for c in faults}
     said = set()                                   # every explanation is given once across all questions
     def once(key, full, short=None):
@@ -193,7 +194,7 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
     for k in keys:
         r = R[k]
         d = DOMAINS[k]
-        pr = [x["planet"] for x in r["drivers"][:3] if x["planet"] in fid]
+        pr = [x["planet"] for x in r["drivers"][:3] if x["planet"] in fid and any(t["area"] == k for c in faults if c["planet"] == x["planet"] for t in c["touches"])]
         causes = []
         if pr:
             causes.append("Pressed by " + ", ".join(f"{p} ({fid[p]})" for p in pr) + ".")
@@ -211,11 +212,13 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
         for c in (r["corroboration"]["checks"] + r["corroboration"]["notes"])[:2]:
             causes.append(once(("c", c["why"]), "Extra chart check: " + c["why"][0].upper() + c["why"][1:] + ".", None))
         causes = [x for x in causes if x]
+        if r["score_mode"] != "scored":
+            causes = []                           # the chart is not used to judge a care-only or safety question
         drv = {x["planet"] for x in r["drivers"]}
         sup = {x["planet"] for x in r["supports"]}
         md, ad = r["running_dasha"][0], r["running_dasha"][1]
         role = lambda p: "a pressure planet here" if p in drv else "a support here" if p in sup else "not central here"
-        roles = [f"{x} is {role(x)}" for x in (md, ad) if role(x) != "not central here"]
+        roles = [f"{x} is {role(x)}" for x in dict.fromkeys((md, ad)) if role(x) != "not central here"]
         now = ((", ".join(roles) + ". ") if roles else "") + (("This period presses on this area, so go steady and keep the practical steps going."
                   if r["dasha_activation"] < -0.15 else
                   "This period helps this area; use it for steady effort." if r["dasha_activation"] > 0.15 else
@@ -240,7 +243,7 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
                     + (f" ({', '.join(sd['adverse']['planets'])})" if sd['adverse']['planets'] else "") + ".")
         areas.append({"key": k, "title": d["en"], "hi": d["hi"], "tone": tone, "score": r["score"],
                       "confidence": r["confidence"], "parent": d.get("parent"), "both_sides": both,
-                      "now": now, "causes": causes, "helps": helps[:1], "faults": [fid[p] for p in fid if any(t["area"] == k for c in faults if c["planet"] == p for t in c["touches"])],
+                      "now": now, "causes": causes, "helps": helps[:1], "faults": [c["id"] for c in faults if any(t["area"] == k for t in c["touches"])],
                       "avoid": [a.replace("no ", "Do not wear ", 1) for a in r["plan"]["avoid"]
                                 if "harmful planet" in a or "nodes never" in a or "safety gate" in a][:4],
                       "care": d.get("sensitive")})
@@ -260,11 +263,9 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
     lp = AR.arbitrate(lp0, profile, faults)
 
     def fmt(x):
-        if x.get("role") == "fault":              # its words are on the fault card; the plan only schedules it
-            c = next((f for f in faults if f["id"] == x["fault"]), None)
-            if c is not None and x.get("dim") == "worship":
-                return f"{x['fault']} ({c['planet']}): the worship line on its card"
-            return f"{x['fault']} ({c['planet'] if c else ''}): the {x.get('dim', '')} step on its card"
+        if x.get("role") == "fault":              # the step in full, tagged with its card; the card marks it as planned
+            c = next((f for f in faults if f["id"] == x.get("fault")), None)
+            return x["text"].rstrip(".") + (f" ({c['planet']} card)" if c else "")
         h = x.get("how") or ""
         return x["text"] + (f" ({h})" if h and h.split()[0].lower().rstrip("s") not in x["text"].lower() else "")
     by_key = {ap["area"]: ap for ap in lp["areas"]}
@@ -277,13 +278,21 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
     life = [{"dim": d["en"], "hi": d["hi"], "layer": d["layer_en"], "items": [fmt(x) for x in d["items"]]} for d in lp["by_dimension"]]
     start = {"once": [fmt(x) for x in lp["once"]], "daily": [fmt(x) for x in lp["daily"]],
              "weekly": [fmt(x) for x in lp["weekly"]], "daily_minutes": lp["daily_minutes"],
-             "later": lp["later"], "dropped": lp["dropped"], "review_day": lp["review_day"], "stop_rules": lp["stop_rules"],
+             "later": [dict(x, text=fmt(x)) for x in lp["later"]], "dropped": lp["dropped"], "review_day": lp["review_day"], "stop_rules": lp["stop_rules"],
              "fallback": lp["fallback"],
              "profile": lp["profile_used"]}
     research = [{"claim": v["claim"], "cite": v["cite"], "url": v["url"], "tier": v["tier"]}
                 for k, v in lp["evidence_used"].items()]
     nums = set(re.findall(r"\b(?:1930|181|14416)\b", " ".join(gate["lines"])))   # one line per helpline
     must = gate["lines"] + [m for m in lp["must"] if m not in gate["lines"] and not (nums & set(re.findall(r"\b(?:1930|181|14416)\b", m)))]
+    planned = {x["id"]: x["freq"] for x in lp["once"] + lp["daily"] + lp["weekly"] if x.get("role") == "fault"}
+    planned.update({x["id"]: "add-later" for x in lp["later"] if x.get("role") == "fault" and x.get("id")})
+    for c in faults:
+        for i, x in enumerate(c["remedies"]):
+            if f"{c['id']}_{i}" in planned:
+                x["in_plan"] = planned[f"{c['id']}_{i}"]
+        if f"{c['id']}_w" in planned:
+            c["worship_in_plan"] = planned[f"{c['id']}_w"]
     # one more pass: a real-world step is listed once: in the plan, or under one question
     seen_steps = {re.sub(r"\W+", " ", t.lower()).strip() for t in start["once"] + start["daily"] + start["weekly"]}
     for a in areas:
@@ -309,13 +318,14 @@ def main(argv=None):
     ap.add_argument("--minutes", type=int, default=20); ap.add_argument("--budget", default="small", choices=["free", "small", "any"])
     ap.add_argument("--preference", default="both", choices=["both", "secular", "devotional"]); ap.add_argument("--faith", default="hindu")
     ap.add_argument("--flags", default="", help="comma list: pregnant, breastfeeding, minor, medical, eating")
+    ap.add_argument("--relation", default=None, help="single, committed or married (spouse steps only for married)")
     a = ap.parse_args(argv)
     y, m, d = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
     b = BirthData(y, m, d, hh, mm, a.tz, a.lat, a.lon)
     today = datetime.fromisoformat(a.today) if a.today else datetime.now()
     keys = resolve(a.problems)
     text = a.problems + " " + a.notes
-    profile = {"minutes_per_day": a.minutes, "budget": a.budget, "preference": a.preference, "faith": a.faith,
+    profile = {"minutes_per_day": a.minutes, "budget": a.budget, "preference": a.preference, "faith": a.faith, "relation": a.relation,
                **{f.strip(): True for f in a.flags.split(",") if f.strip()}}
     if SG.scan(text)["mode"] == "stop":
         keys = keys or ["mental_health"]
