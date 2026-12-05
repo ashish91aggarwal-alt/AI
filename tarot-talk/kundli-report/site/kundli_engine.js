@@ -726,20 +726,31 @@ function buildReport(input) {
   // ---------- 7b. your questions: per-problem readings from the Python life-area model ----------
   // The skill CLI computes these (astro-engine/engine/problem_reading.py) and passes them in as input.problems.
   // The web page has no Python, so it shows this part only when the readings are supplied.
-  if (input.problems && input.problems.areas && input.problems.areas.length && (inp.scope === "complete" || inp.scope === "life")) {
+  if (input.problems && input.problems.mode === "stop") {
+    // safety gate: crisis or danger in the client's words -> only safety steps, no chart reading, no remedies
+    const bl = input.problems.must.map(m => ({ t: "note", kind: "safety", x: m }));
+    bl.push({ t: "p", x: input.problems.note });
+    sec("questions", "life", "Your safety first", "पहले आपकी सुरक्षा", "B", basisTxt, bl);
+  } else if (input.problems && input.problems.areas && input.problems.areas.length && (inp.scope === "complete" || inp.scope === "life")) {
     const Q = input.problems, bl = [];
     if (depth < 4) bl.push(lock("time and place of birth", "readings for the questions you asked"));
     else {
       if (Q.must && Q.must.length) Q.must.forEach(m => bl.push({ t: "note", kind: "safety", x: m }));
       if (Q.start_with) {
-        const s = Q.start_with, items = [].concat(s.steps || [], s.habits || [], s.practices || []);
-        if (items.length) { bl.push({ t: "p", x: "Start with these (keep it to this until they are habits; review in 30 days):" }); bl.push({ t: "list", items }); }
+        const s = Q.start_with;
+        if (s.once && s.once.length) { bl.push({ t: "p", x: "Do once, this month:" }); bl.push({ t: "list", items: s.once }); }
+        if (s.daily && s.daily.length) { bl.push({ t: "p", x: "Every day (about " + s.daily_minutes + " minutes in all):" }); bl.push({ t: "list", items: s.daily }); }
+        if (s.weekly && s.weekly.length) { bl.push({ t: "p", x: "Every week:" }); bl.push({ t: "list", items: s.weekly }); }
+        if (s.later && s.later.length) { bl.push({ t: "p", x: "Add later, once the first steps are easy:" }); bl.push({ t: "list", items: s.later.map(x => x.text) }); }
+        if (s.dropped && s.dropped.length) { bl.push({ t: "p", x: "Left out for you, and why:" }); bl.push({ t: "list", items: s.dropped.slice(0, 8).map(x => x.text + " (" + x.why + ")") }); }
+        if (s.stop_rules) { bl.push({ t: "p", x: "Rules for every practice:" }); bl.push({ t: "list", items: s.stop_rules }); }
+        if (s.steps) { const items = [].concat(s.steps || [], s.habits || [], s.practices || []); if (items.length) { bl.push({ t: "p", x: "Start with these (review in 30 days):" }); bl.push({ t: "list", items }); } }
       }
       for (const a of Q.areas) {
         const scored = ["good", "mixed", "care"].includes(a.tone);
         const conf = a.confidence ? " How sure: " + a.confidence + " (" + { high: "house, its lord and its natural signifier agree", medium: "two of the three chart signals agree", low: "the chart signals disagree, so read this lightly" }[a.confidence] + ")." : "";
         bl.push({ t: "tones", items: [{ label: a.title, tone: scored ? a.tone : "care", line: scored ? a.now + conf : (a.tone === "safety_only" ? "Safety comes first here. This is not read from the chart." : "Care only: the chart is not used to judge this, only to choose supportive steps."), tip: (a.do_first || a.helps || [])[0] || "" }] });
-        bl.push({ t: "list", items: a.causes.map(x => "Why: " + x) });
+        bl.push({ t: "list", items: (a.both_sides ? [a.both_sides] : []).concat(a.causes.map(x => "Why: " + x)) });
         const df = a.do_first || [];
         if (df.length) { bl.push({ t: "p", x: "Do first (steps shown to work in studies or standard professional practice):" }); bl.push({ t: "list", items: df }); }
         if (a.live_by && a.live_by.length) { bl.push({ t: "p", x: "Live by (what your chart asks of you, across your life):" }); bl.push({ t: "list", items: a.live_by }); }
@@ -790,6 +801,9 @@ function buildReport(input) {
     "Yogas, dasha and transit readings follow the classical texts. Numerology, name numbers, favourable colours and the Kaal Sarp pattern are popular beliefs.",
     "The readings are traditional interpretations for reflection and planning. They are not guaranteed predictions, and not medical, legal or financial advice."] }]);
   for (const s of S) { s.ord = s.id === "remedies" && inp.scope !== "complete" ? 85 : PLAN[s.id][0]; s.ch = PLAN[s.id][1]; }
+  if (input.problems && input.problems.mode === "stop") {     // crisis: the rest of the reading waits
+    for (let i = S.length - 1; i >= 0; i--) if (!["identity", "questions"].includes(S[i].id)) S.splice(i, 1);
+  }
   S.sort((a, b) => a.ord - b.ord); R.chapters = inp.scope === "transition" ? Object.assign({}, CHAPTERS, { b: ["From " + inp.year + " into " + (inp.year + 1), "साल का बदलाव"] }) : CHAPTERS;
   return R;
 }

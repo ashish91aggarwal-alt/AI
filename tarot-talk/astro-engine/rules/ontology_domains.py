@@ -384,10 +384,52 @@ D("general", "Overall wellbeing", "समग्र कल्याण", "self",
   legacy="general", src="BPHS 11")
 
 
+
+# Outcome-specific sides (re-review MUST 1). Many houses have two faces: the 6th is beating rivals AND
+# having disputes; the 12th is foreign residence AND loss. Each area names what its helping planets bring
+# (constructive) and what its pressing planets bring (adverse), so a reading reports both instead of one
+# net number. Fallback: "what supports this" / "what presses on this".
+SIDES = {
+    "debt_loans": ("ability to repay and to get fair credit", "pressure of borrowing and dues"),
+    "expenses_losses": ("spending that builds (home, learning, giving)", "leaks and losses"),
+    "savings_retention": ("keeping and growing savings", "drains on savings"),
+    "money_income": ("earning power and gains", "irregular or blocked income"),
+    "legal_disputes": ("winning or settling cases", "getting pulled into disputes"),
+    "enemies_competition": ("strength to compete and win", "rivalry and hostility"),
+    "competitive_exams": ("strength to compete and clear exams", "stress and setbacks in exams"),
+    "travel_foreign": ("chances to go abroad", "costs and uprooting of travel"),
+    "immigration_settlement": ("chances to settle abroad", "costs, delays and loneliness of moving"),
+    "inheritance_sudden": ("joint money and inheritance", "sudden changes and disruption"),
+    "inheritance_disputes": ("fair share and settlement", "disputes among heirs"),
+    "marital_harmony": ("closeness and support in marriage", "friction and distance"),
+    "separation_divorce": ("calm, fair handling of the decision", "conflict and strain"),
+    "marriage_timing": ("support for marriage", "delays and obstacles"),
+    "love_romance": ("attraction and affection", "confusion and heartbreak"),
+    "career_job": ("work, rise and recognition", "pressure, delays and changes at work"),
+    "business": ("trade and partnerships that grow", "losses and partner trouble"),
+    "entrepreneurship": ("initiative and backing for a venture", "risk and overreach"),
+    "siblings": ("help and courage from siblings", "rivalry with siblings"),
+    "friends_networks": ("helpful friends and gains", "costly friends and over-ambition"),
+    "spirituality": ("inner growth and letting go", "restlessness and isolation"),
+    "property_home": ("home and property", "property trouble and unrest at home"),
+    "status_reputation": ("respect and standing", "criticism and loss of face"),
+    "public_image_online": ("reach and good name", "trolling and over-exposure"),
+    "government_authority": ("support from authority", "trouble with authority"),
+    "children_conception": ("support for children", "delays and worries"),
+    "family_harmony": ("family support", "family friction"),
+    "education_school": ("learning and results", "distraction and setbacks"),
+    "higher_education": ("higher study and research", "breaks and obstacles in study"),
+    "speech_communication": ("clear, kind speech", "harsh or careless words"),
+    "self_personality": ("confidence and health of self", "self-doubt and strain"),
+}
+
+
 def build():
     import sys
     sys.path.insert(0, os.path.dirname(__file__))
     from problems import PROBLEMS
+    for k, d in Dm.items():
+        d["sides"] = list(SIDES.get(k, ("what supports this", "what presses on this")))
     for k, d in Dm.items():           # inherit legacy keywords so text detection keeps working
         if d["legacy"] and d["legacy"] in PROBLEMS:
             d["keywords"] = sorted(set(d["keywords"]) | set(PROBLEMS[d["legacy"]]["keywords"]))

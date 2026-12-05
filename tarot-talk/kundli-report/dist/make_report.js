@@ -7,7 +7,7 @@ const a = {}; const argv = process.argv.slice(2);
 for (let i = 0; i < argv.length; i++) if (argv[i].startsWith("--")) { const k = argv[i].slice(2); a[k] = argv[i + 1] && !argv[i + 1].startsWith("--") ? argv[++i] : true; }
 if (a.help || (!a.name && !a.date)) {
   console.log("Usage: node make_report.js [--name N] [--date YYYY-MM-DD] [--time HH:MM] [--place City | --lat N --lon N --tz Area/City|hours]\n" +
-    "  [--scope complete|month|year|transition|overall|life|periods|general]\n  [--relation single|committed|married] [--work student|job|business|homemaker|notworking] [--kids yes|no|planning] [--debt yes|no] [--focus love|work|money|health|family|growth] [--year YYYY] [--month 1-12] [--today YYYY-MM-DD]\n  [--problems \"money, health, marriage\"] [--gender male|female]\n  [--format pdf|html|text|json] [--out file]\nScopes: " + Object.keys(K.SCOPES).join(", ")); process.exit(a.help ? 0 : 1);
+    "  [--scope complete|month|year|transition|overall|life|periods|general]\n  [--relation single|committed|married] [--work student|job|business|homemaker|notworking] [--kids yes|no|planning] [--debt yes|no] [--focus love|work|money|health|family|growth] [--year YYYY] [--month 1-12] [--today YYYY-MM-DD]\n  [--problems \"money, health, marriage\"] [--gender male|female] [--notes \"client's own words\"]\n  [--minutes 20] [--budget free|small|any] [--preference both|secular|devotional] [--faith hindu|other] [--flags pregnant,medical,minor,breastfeeding,eating]\n  [--format pdf|html|text|json] [--out file]\nScopes: " + Object.keys(K.SCOPES).join(", ")); process.exit(a.help ? 0 : 1);
 }
 let place = null;
 if (a.lat && a.lon) place = { name: a.place && a.place !== true ? a.place : "", lat: +a.lat, lon: +a.lon, tz: a.tz ? (isNaN(+a.tz) ? a.tz : +a.tz) : "Asia/Kolkata" };
@@ -29,6 +29,7 @@ if (a.problems && a.problems !== true) {
     const tz = typeof place.tz === "number" ? place.tz : K._t.tzOffsetMin(place.tz, Date.parse(a.date + "T" + a.time + ":00Z")) / 60;
     const args = [eng, "--date", a.date, "--time", a.time, "--lat", String(place.lat), "--lon", String(place.lon), "--tz", String(tz), "--problems", a.problems, "--json"];
     if (a.gender && a.gender !== true) args.push("--gender", a.gender);
+    for (const k of ["notes", "minutes", "budget", "preference", "faith", "flags"]) if (a[k] && a[k] !== true) args.push("--" + k, String(a[k]));
     if (a.today && a.today !== true) args.push("--today", a.today);
     try { problems = JSON.parse(require("child_process").execFileSync("python3", args, { encoding: "utf8" })); }
     catch (e) { console.error("Note: the life-area model failed (" + String(e.message).split("\n")[0] + "); 'Your questions' left out."); }

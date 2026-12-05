@@ -20,6 +20,8 @@ from datetime import datetime
 
 sys.path.insert(0, os.path.dirname(__file__))
 from chart import BirthData                                  # noqa: E402
+import safety_gate as SG                                     # noqa: E402
+import arbiter as AR                                         # noqa: E402
 from domain_model import DOMAINS, PLANETS, domain_reading, combined_plan, _context   # noqa: E402
 import life_plan as LP                                                                # noqa: E402
 
@@ -167,7 +169,14 @@ def _item_text(i):
     return i["what"]
 
 
-def reading(b: BirthData, keys: list, today: datetime, gender=None) -> dict:
+def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = "", profile: dict | None = None) -> dict:
+    """text = the client's own words (safety gate reads them first); profile = time, budget, preference, health flags"""
+    gate = SG.scan(text)
+    if gate["mode"] == "stop":                     # crisis or danger now: no chart, no remedies
+        return {"safety_first": True, "mode": "stop", "must": gate["lines"], "areas": [], "start_with": None,
+                "life_plan": [], "research": [], "plan": None,
+                "note": "Your safety comes first. When you are safe and ready, the chart reading can wait for another day."}
+    profile = dict(profile or {}, **gate["profile"])
     ctx = _context(b, today.date().isoformat())
     areas = []
     for k in keys:
@@ -203,13 +212,20 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None) -> dict:
             if i["kind"] in ("mantra", "behaviour", "daan", "puja_stotra") and i["kind"] not in seen:
                 seen.add(i["kind"]); practice.append(_item_text(i))
         tone = _tone(r["score"]) if r["score_mode"] == "scored" else r["score_mode"]
+        sd = r["sides"]
+        both = None
+        if r["score_mode"] == "scored":
+            both = (f"Both sides: {sd['constructive']['what']}: {sd['constructive']['level']}"
+                    + (f" ({', '.join(sd['constructive']['planets'])})" if sd['constructive']['planets'] else "")
+                    + f"; {sd['adverse']['what']}: {sd['adverse']['level']}"
+                    + (f" ({', '.join(sd['adverse']['planets'])})" if sd['adverse']['planets'] else "") + ".")
         areas.append({"key": k, "title": d["en"], "hi": d["hi"], "tone": tone, "score": r["score"],
-                      "confidence": r["confidence"], "parent": d.get("parent"),
+                      "confidence": r["confidence"], "parent": d.get("parent"), "both_sides": both,
                       "now": now, "causes": causes, "helps": helps, "practice": practice,
                       "avoid": [a.replace("no ", "Do not wear ", 1) for a in r["plan"]["avoid"]
                                 if "harmful planet" in a or "nodes never" in a or "safety gate" in a][:4],
                       "care": d.get("sensitive")})
-    lp = LP.life_plan(b, keys, today, gender)
+    lp = AR.arbitrate(LP.life_plan(b, keys, today, gender), profile)
 
     def fmt(x):
         h = x.get("how") or ""
@@ -221,16 +237,18 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None) -> dict:
         a["practice"] = [fmt(x) for x in ap["practice"]]
         a["optional"] = [fmt(x) for x in ap["optional"]]
     life = [{"dim": d["en"], "hi": d["hi"], "layer": d["layer_en"], "items": [fmt(x) for x in d["items"]]} for d in lp["by_dimension"]]
-    sw = lp["start_with"]
-    start = {"steps": [fmt(x) for x in sw["steps"]], "habits": [fmt(x) for x in sw["habits"]],
-             "practices": [fmt(x) for x in sw["practices"]]}
+    start = {"once": [fmt(x) for x in lp["once"]], "daily": [fmt(x) for x in lp["daily"]],
+             "weekly": [fmt(x) for x in lp["weekly"]], "daily_minutes": lp["daily_minutes"],
+             "later": lp["later"], "dropped": lp["dropped"], "review_day": lp["review_day"], "stop_rules": lp["stop_rules"],
+             "profile": lp["profile_used"]}
     research = [{"claim": v["claim"], "cite": v["cite"], "url": v["url"], "tier": v["tier"]}
                 for k, v in lp["evidence_used"].items()]
+    must = gate["lines"] + [m for m in lp["must"] if m not in gate["lines"]]
     routine = None
     if len(keys) > 1:
         cp = combined_plan(b, today, {k: (len(keys) - i) for i, k in enumerate(keys)}, gender)
         routine = [_item_text(i) for i in cp["items"] if i["kind"] not in ("practical", "gem")][:6]
-    return {"areas": areas, "routine": None, "must": lp["must"], "start_with": start, "life_plan": life, "research": research,
+    return {"safety_first": bool(gate["lines"]), "mode": gate["mode"], "areas": areas, "routine": None, "must": must, "start_with": start, "life_plan": life, "research": research,
             "note": "Read from classical rules with expert weights. A guide for reflection and steady effort, not a forecast."}
 
 
@@ -240,18 +258,31 @@ def main(argv=None):
     ap.add_argument("--lat", type=float, required=True); ap.add_argument("--lon", type=float, required=True)
     ap.add_argument("--tz", type=float, default=5.5); ap.add_argument("--problems", required=True)
     ap.add_argument("--gender"); ap.add_argument("--today"); ap.add_argument("--json", action="store_true")
+    ap.add_argument("--notes", default="", help="client's own words; read by the safety gate first")
+    ap.add_argument("--minutes", type=int, default=20); ap.add_argument("--budget", default="small", choices=["free", "small", "any"])
+    ap.add_argument("--preference", default="both", choices=["both", "secular", "devotional"]); ap.add_argument("--faith", default="hindu")
+    ap.add_argument("--flags", default="", help="comma list: pregnant, breastfeeding, minor, medical, eating")
     a = ap.parse_args(argv)
     y, m, d = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
     b = BirthData(y, m, d, hh, mm, a.tz, a.lat, a.lon)
     today = datetime.fromisoformat(a.today) if a.today else datetime.now()
     keys = resolve(a.problems)
+    text = a.problems + " " + a.notes
+    profile = {"minutes_per_day": a.minutes, "budget": a.budget, "preference": a.preference, "faith": a.faith,
+               **{f.strip(): True for f in a.flags.split(",") if f.strip()}}
+    if SG.scan(text)["mode"] == "stop":
+        keys = keys or ["mental_health"]
     if not keys:
         print(json.dumps({"error": f"no life area matched '{a.problems}'", "areas_available": [k for k in DOMAINS if not k.startswith('_')]}))
         return 2
-    out = reading(b, keys, today.replace(hour=12), a.gender)
+    out = reading(b, keys, today.replace(hour=12), a.gender, text, profile)
     if a.json:
         print(json.dumps(out, ensure_ascii=False, indent=1))
+    elif out["mode"] == "stop":
+        for m in out["must"]: print("!!", m)
+        print(out["note"])
     else:
+        for m in out["must"]: print("!!", m)
         for x in out["areas"]:
             print(f"\n## {x['title']} — {x['tone']}\n{x['now']}")
             for c in x["causes"]: print(" -", c)
@@ -261,7 +292,11 @@ def main(argv=None):
             for h in x["practice"]: print(" 3.", h)
             for h in x["optional"]: print(" 4. (tradition)", h)
             for v in x["avoid"]: print(" !", v)
-        print("\nStart with:"); [print(" -", s) for s in out["start_with"]["steps"] + out["start_with"]["habits"] + out["start_with"]["practices"]]
+        sw = out["start_with"]
+        print("\nOnce:"); [print(" -", s) for s in sw["once"]]
+        print(f"Daily ({sw['daily_minutes']} min):"); [print(" -", s) for s in sw["daily"]]
+        print("Weekly:"); [print(" -", s) for s in sw["weekly"]]
+        for x in sw["dropped"]: print(" x", x["text"], "->", x["why"])
         print("\nYour life plan:")
         for d in out["life_plan"]:
             print(f" {d['dim']}: " + " | ".join(d["items"]))

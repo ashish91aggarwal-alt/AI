@@ -1,0 +1,192 @@
+"""
+Person-level remedy arbiter (re-review MUST 5, Dec 2026).
+
+Takes the life plan (already safety-gated per area) and the client's circumstances, and returns ONE
+manageable plan:
+  - time budget: daily minutes (default 20); steps beyond it move to 'later', best tiers kept first
+  - money budget: free / small / any (default small); costly items dropped with the reason
+  - preference: both (default) / secular (no worship or tradition) / devotional; other faiths get
+    'a prayer from your own tradition' in place of Hindu stotras
+  - contraindications: fasting, food or drink rules, fire and water offerings, animal feeding are
+    checked against pregnancy, breastfeeding, minors, medical conditions and eating problems
+  - conflicts: if one area calms a planet and another strengthens it, both directions are dropped for
+    that planet and only 'good whatever its state' lines stay
+  - frequency: one-time steps, daily, weekly; each practice gets a review day and stop rules
+Must-know safety lines are never dropped, never counted against the budget.
+"""
+from __future__ import annotations
+
+import re
+
+DEFAULT = {"minutes_per_day": 20, "budget": "small", "preference": "both", "faith": "hindu"}
+COST_OK = {"free": 0, "small": 1, "any": 2}
+MIN = {"practical": 10, "devotional": 10, "tradition": 5, "teacher": 15}
+REVIEW_DAYS = 30
+STOP_RULES = ["Review on day 30: keep what helped, drop what did not.",
+              "Stop any practice that adds stress, costs more than planned, or takes time from treatment, work or family.",
+              "No practice replaces a doctor, lawyer or financial adviser."]
+
+CONTRA = [  # (pattern, blocked when profile has any of, reason)
+    (r"\bfast|upvas|vrat|skip (a )?meal", {"pregnant", "breastfeeding", "minor", "medical", "eating"},
+     "fasting is not advised with pregnancy, breastfeeding, age under 18, a medical condition or an eating problem"),
+    (r"copper (vessel|water)|\bherb|ayurved|\btulsi|kadha|raw garlic|\bdetox|\bcleanse|only (fruit|milk|water)", {"medical", "pregnant", "breastfeeding", "eating", "minor"},
+     "special food or drink rules need your doctor's OK with a medical condition, pregnancy, breastfeeding, age under 18 or an eating problem"),
+    (r"\blamp|\bdiya|\bfire|\bhavan|\bhoma|\bincense|\bdhoop", {"minor"}, "fire rituals only with an adult present"),
+]
+WORSHIP = {"devotional", "tradition", "teacher"}
+
+
+DAILY = r"daily|every day|each day|most days|each morning|every morning|at night|before bed|at sunrise|each evening|a day\b"
+WEEKLY = r"weekly|each week|every week|once a week|on (mon|tues|wednes|thurs|fri|satur|sun)days?|(mon|tues|wednes|thurs|fri|satur|sun)days"
+MONTHLY = r"monthly|each month|every month|once a month"
+RITUAL = (r"stotra|stotram|mantra|chalisa|\bpuja|worship|sahasranama|gayatri|arghya|\btemple|peepal|\bdiya|\blamp|"
+          r"\bjapa|path\b|saptashati|havan|homa|\bvrat|\bfast|\bgive .* on (mon|tues|wednes|thurs|fri|satur|sun)day|"
+          r"\bwear |gemstone|rudraksha|yantra|tilak|\bdaan\b|offer")
+
+
+def _freq(x):
+    h = ((x.get("how") or "") + " " + x.get("text", "")).lower()
+    if "worth exploring" in h:
+        return "once"                                   # a career idea, not a habit
+    if re.search(DAILY, h):
+        return "daily"
+    if re.search(WEEKLY, h):
+        return "weekly"
+    if re.search(MONTHLY, h):
+        return "monthly"
+    return "once" if x.get("role") == "area" else "daily"
+
+
+def minutes(x):
+    """rough daily minutes a step takes; conduct rules ('avoid', 'keep', 'say') cost almost no time"""
+    t = ((x.get("text") or "") + " " + (x.get("how") or "")).lower().strip()
+    m = re.search(r"(\d+)\s*(min|minutes)", t)
+    if m:
+        return min(60, int(m.group(1)))
+    if re.search(r"\bwalk|exercise|jog|yoga|strength|sport|swim|dance", t):
+        return 30
+    if re.search(r"stotra|chalisa|sahasranama|saptashati|path\b|japa|mantra", t):
+        return 15
+    if re.search(r"^(avoid|no |never|keep|be |say|speak|appreciate|accept|refuse|treat|protect|respect|question|notice)", t):
+        return 2
+    return MIN.get(x.get("kind", "practical"), 10)
+
+
+def is_ritual(x):
+    t = ((x.get("text") or "") + " " + (x.get("how") or "")).lower()
+    return bool(re.search(RITUAL, t)) and not re.search(r"\bnever\b", t)     # safety lines about rituals are not rituals
+
+
+def arbitrate(lp: dict, profile: dict | None = None) -> dict:
+    pf = dict(DEFAULT, **(profile or {}))
+    flags = {k for k in ("pregnant", "breastfeeding", "minor", "medical", "eating") if pf.get(k)}
+    max_cost = COST_OK.get(pf["budget"], 1)
+    dropped, kept = [], []
+
+    # planet direction conflicts across areas
+    acts = {}
+    for ap in lp["areas"]:
+        for p in ap["planets"]:
+            a = p["action"]
+            kind = "calm" if a.startswith("calm") else "strengthen" if a.startswith("strengthen") else "other"
+            acts.setdefault(p["planet"], set()).add(kind)
+    conflict = {p for p, s in acts.items() if {"calm", "strengthen"} <= s}
+
+    def check(x):
+        t = x.get("text", "") + " " + (x.get("how") or "")
+        if x.get("cost", 0) > max_cost and x.get("role") != "area":
+            return "costs more than your chosen budget"      # real-world steps (doctor, lawyer) are never budgeted away
+        if pf["preference"] == "secular" and is_ritual(x):
+            return "you asked for a plan without worship or ritual"
+        if x.get("planet") in conflict and x.get("action", "").split()[0] in ("calm", "strengthen") and x.get("kind") != "practical":
+            return f"{x['planet']} is calmed in one problem and strengthened in another, so neither is done"
+        for pat, bad, why in CONTRA:
+            if flags & bad and re.search(pat, t.lower()):
+                return why
+        return None
+
+    def cheap(x):
+        if x.get("role") == "area" and x.get("cost", 0) > max_cost:
+            t = x["text"].lower()
+            hint = (" (free legal aid: NALSA helpline 15100)" if re.search(r"lawyer|legal", t) else
+                    " (government hospitals and health centres cost little or nothing)" if re.search(r"doctor|medical|check-up|hospital", t) else
+                    " (look for free or low-cost options first)")
+            return dict(x, text=x["text"] + hint)
+        return x
+
+    cands = []
+    for s in lp["start_with"]["steps"]:
+        cands.append(dict(s, slot="step"))
+    for h in lp["start_with"]["habits"]:
+        cands.append(dict(h, slot="habit"))
+    for p in lp["start_with"]["practices"]:
+        cands.append(dict(p, slot="practice"))
+    seen = set()
+    for x in cands:
+        if x.get("id") in seen:
+            continue
+        seen.add(x.get("id"))
+        why = check(x)
+        if why:
+            dropped.append({"text": x["text"], "why": why})
+            continue
+        if pf["faith"] != "hindu" and is_ritual(x):
+            if "own tradition" in seen:
+                continue
+            seen.add("own tradition")
+            x = dict(x, text="A short daily prayer or quiet reflection from your own tradition", how="10 minutes", tier="P")
+        kept.append(dict(cheap(x), freq=_freq(x), minutes=minutes(x)))
+
+    # backfill: if the start list is thin (after the filters), add the best practical lines each problem
+    # already chose (live by), so a secular or restricted plan is not left near-empty
+    have = {x.get("id") for x in kept} | {x["text"] for x in kept}
+    for ap in lp["areas"]:
+        for x in ap["live_by"]:
+            if len(kept) >= 9:
+                break
+            if x.get("id") in have or x["text"] in have or check(x):
+                continue
+            have.add(x.get("id"))
+            kept.append(dict(x, slot="habit", freq=_freq(x), minutes=minutes(x)))
+    # daily time budget, best tiers first; one-time and weekly steps do not use the daily budget
+    order = "ASBCPD"
+    daily, later, used = [], [], 0
+    for x in sorted([k for k in kept if k["freq"] == "daily"], key=lambda k: order.index(k.get("tier", "P"))):
+        left = pf["minutes_per_day"] - used
+        if x["minutes"] <= left:
+            daily.append(x); used += x["minutes"]
+        elif left >= 10 and x["minutes"] >= 20:          # a long habit fits as a shorter start
+            daily.append(dict(x, how=f"start with {left} minutes a day", minutes=left)); used += left
+        else:
+            later.append({"text": x["text"], "why": f"over your {pf['minutes_per_day']} minutes a day; add after day 30 if the first steps are easy"})
+    def filt(lst):
+        out = []
+        for x in lst:
+            why = check(dict(x, kind=x.get("kind", "practical")))
+            if why:
+                dropped.append({"text": x["text"], "why": why})
+            else:
+                out.append(cheap(x))
+        return out
+    areas = [dict(ap, do_first=filt(ap["do_first"]), live_by=filt(ap["live_by"]), practice=filt(ap["practice"]),
+                  optional=filt(ap["optional"])) for ap in lp["areas"]]
+    by_dim = []
+    for d in lp["by_dimension"]:
+        items = filt(d["items"])
+        if items:
+            by_dim.append(dict(d, items=items))
+    uniq, seen_t = [], set()
+    for x in dropped:
+        if x["text"] not in seen_t:
+            seen_t.add(x["text"]); uniq.append(x)
+    dropped = uniq
+    plan = {
+        "areas": areas, "by_dimension": by_dim,
+        "must": lp["must"],
+        "once": [x for x in kept if x["freq"] == "once"],
+        "daily": daily, "daily_minutes": used,
+        "weekly": [x for x in kept if x["freq"] in ("weekly", "monthly")],
+        "later": later, "dropped": dropped, "conflicts": sorted(conflict),
+        "review_day": REVIEW_DAYS, "evidence_used": lp["evidence_used"], "stop_rules": STOP_RULES, "profile_used": {k: pf[k] for k in DEFAULT} | {"flags": sorted(flags)},
+    }
+    return plan

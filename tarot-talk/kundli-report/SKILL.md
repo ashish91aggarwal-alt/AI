@@ -70,6 +70,8 @@ node scripts/make_report.js --name "Full Name" --date 1995-02-14 --time 10:20 --
 - The default deliverable is a PDF. The file type follows `--out` (`.pdf`, `.html`) or `--format pdf|html|text|json`.
 - If Playwright is missing the command leaves the HTML report and says so. Send that, or install with `pip install playwright && playwright install chromium`.
 - Leave out `--time` or `--place` when not known.
+- `--notes "client's own words"` is read by a safety gate first: crisis or violence stops the reading and shows only safety steps.
+- `--minutes 20 --budget free|small|any --preference both|secular|devotional --faith hindu|other --flags pregnant,medical,minor,breastfeeding,eating` shape one manageable plan (once / daily / weekly, review on day 30, stop rules).
 - `--problems "money, health"` adds "Your questions" right after the snapshot (scopes `complete` and `life`). `--gender` sharpens marriage readings.
 - Place not found: pass `--lat 28.79 --lon 76.14 --tz Asia/Kolkata` (or `--tz 5.5`).
 - `--format text` gives a chat or WhatsApp version.

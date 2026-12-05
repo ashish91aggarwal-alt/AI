@@ -7,14 +7,12 @@ Two kinds of check, kept apart:
 
   CAPACITY (how fully the area's results come, good or bad) - scales the score toward or away from zero,
   never flips or adds a direction. Factor stays within 0.85..1.10.
-    sav          Sarvashtakavarga bindus of the area's first main house: 28+ (the conventional mark,
-                 about 337/12) = fuller results, 24 or less = thinner. Houses 8 and 12 are skipped:
-                 their bindu rules depend on the outcome asked (BPHS 66-72)                     x1.05 / x0.95
+    (SAV bindus were here; removed because the house part already counts them: evidence ledger dedupe)
     vargottama   main house lord in the same sign in D1 and D9 = steadier, fuller results       x1.03
     baladi       main house lord's age state; share of results 1/4, 1/2, full, small, nil
                  (Bala, Kumara, Yuva, Vriddha, Mrita, BPHS 45)                    x0.90 Mrita, x0.95 Bala/Vriddha
-  NOTES (shown, never scored) - the reviewers found that counting benefics minus malefics is not a
-  Jaimini rule, so these are listed for the reader and the astrologer, with the convention named:
+  NOTES (shown, never scored): typed Jaimini rules in jaimini_rules.py (AK-AmK link, karakamsha 10th/12th,
+  AL 11th/12th/3rd/6th, UL and 2nd from UL, all with rashi drishti). Earlier version, kept for the record:
     karakamsha   AK's navamsa sign (swamsha, read in D9) and planets in D9 in it or in the 10th
                  (work) / 12th (moksha) from it. Purpose (1st) and service (12th) are modern extensions.
     arudha       AL with the 10th and 11th from it (image, work and gains as seen, kept separate);
@@ -84,14 +82,7 @@ def corroborate(ctx, d: dict, domain: str, rows: dict, chain: list) -> dict:
                 "period": period_pair(ctx, chain)}
     checks, notes, cap = [], [], 1.0
     h0 = prim[0][0]
-    if h0 not in (8, 12):
-        b = _sav(ctx)[(asc + h0 - 1) % 12]
-        if b >= 28 or b <= 24:
-            f = 1.05 if b >= 28 else 0.95
-            cap *= f
-            checks.append({"check": "sav", "factor": f, "why": f"house {h0} has {b} ashtakavarga points "
-                           f"({'at or above' if b >= 28 else 'below'} the usual mark of 28), so its results come "
-                           f"{'more' if b >= 28 else 'less'} fully"})
+    # SAV bindus are already in the house part (domain_model), so they are not counted again here
     lord = SIGN_LORD[(asc + h0 - 1) % 12]
     if ctx["vg"].get(lord, {}).get("D9") == so[lord]:
         cap *= 1.03
@@ -103,24 +94,8 @@ def corroborate(ctx, d: dict, domain: str, rows: dict, chain: list) -> dict:
                        "why": f"{lord}, lord of house {h0}, is in {st} avastha: it gives only part of its results"})
     cap = max(CAP_LO, min(CAP_HI, cap))
 
-    if domain in KARAKAMSHA_AREAS and "AK" in ctx["chara"]:
-        n, conv = KARAKAMSHA_AREAS[domain]
-        ak = ctx["chara"]["AK"]
-        d9 = {p: v["D9"] for p, v in ctx["vg"].items() if p != "Lagna" and "D9" in v}
-        kl = d9.get(ak)
-        if kl is not None:
-            ps = _in_signs(d9, [kl, (kl + n - 1) % 12])
-            notes.append({"check": "karakamsha", "convention": f"swamsha (D9); house {n} from it ({conv})",
-                          "why": f"karakamsha {SIGNS[kl]}" + (f"; in D9 there or {_ord(n)} from it: {', '.join(ps)}" if ps
-                                                            else "; no planet there or in the house that matters from it")})
-    for key, offs, label in (("AL", [(0, "image"), (9, "work as others see it"), (10, "gains as others see them")], AL_AREAS),
-                             ("UL", [(0, "marriage"), (1, "continuity of marriage")], UL_AREAS)):
-        if domain in label and ctx["arudha"].get(key) is not None:
-            a = ctx["arudha"][key]
-            for o, what in offs:
-                ps = _in_signs(so, [(a + o) % 12])
-                if ps:
-                    notes.append({"check": "arudha", "why": f"{what}: {', '.join(ps)} in {SIGNS[(a + o) % 12]} ({_ord(o + 1)} from {key})"})
+    import jaimini_rules as JR                      # typed Jaimini rules, shown as notes (not scored)
+    notes = JR.rules(ctx, domain)
 
     # agreement of three signals (not independent proof: the house score already uses some of the same planets)
     hs = ctx["H"][h0]["score"]

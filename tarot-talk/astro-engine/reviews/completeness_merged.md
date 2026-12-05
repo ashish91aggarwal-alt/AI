@@ -119,3 +119,24 @@ Still LATER (reviewer's top 5, honest): full outcome-specific polarity per area;
 arbiter (affordability, time budget, contraindications, stop rules, religious/secular preference); rule-based
 Jaimini (rashi drishti, karaka relations) instead of notes; an evidence ledger that removes double counting
 between house scores and planet links; Tajika/KP/Lal Kitab integration.
+
+## 7. Efficiency round (the reviewer's top 5 MUSTs)
+1. Outcome-specific sides: every area names what its helping planets bring and what its pressing planets bring
+   (e.g. debt: "ability to repay" vs "pressure of borrowing"; legal: "winning or settling" vs "getting pulled into
+   disputes"), each rated light / moderate / strong (tertiles of 150 random readings). Shown as "Both sides".
+   Limit: this splits planet contributions by sign; a full rule per manifestation is still open.
+2. Safety-first gate (`engine/safety_gate.py`): reads the client's own words (English, Hinglish, Hindi) before
+   any chart work. Crisis or violence now -> no chart reading, no remedies, the report keeps only birth details
+   and safety steps. Fraud just happened or medical emergency signs -> safety steps on top. Pregnancy,
+   breastfeeding, age under 18, medical condition, eating problem -> passed to the arbiter.
+3. Typed Jaimini rules (`engine/jaimini_rules.py`): AK-AmK link (conjunction, rashi drishti, kendra); Ketu,
+   benefics or malefics in the 12th from karakamsha; 10th from karakamsha; 11th, 12th, 3rd and 6th from AL;
+   UL and the 2nd from UL; all with rashi drishti and contextual Moon/Mercury. Shown as notes, not scored.
+4. Evidence ledger: each area returns every chart fact once with where it is counted. The house part now uses
+   only what the planet part does not already count (ashtakavarga bindus and multi-step chains); the house lord,
+   occupants, aspects and karaka are not counted twice. SAV left the capacity checks for the same reason.
+5. Person-level arbiter (`engine/arbiter.py`): one plan across all problems with a daily-minutes budget
+   (default 20), a money budget (free / small / any; doctors and lawyers are never budgeted away, free options
+   such as NALSA 15100 and government hospitals are named), secular / devotional preference, other faiths
+   (own-tradition prayer instead of Hindu stotras), contraindications (fasting, special food or drink, fire with
+   minors), planet direction conflicts across problems, once / daily / weekly slots, a day-30 review and stop rules.
