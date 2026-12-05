@@ -61,6 +61,8 @@ def _freq(x):
     if re.search(MONTHLY, h):
         return "monthly"
     if x.get("role") == "area":       # real-world steps are one-time unless they read as a habit
+        if re.match(r"(list|see|call|file|book|visit|get|collect|write|prepare|register|agree|choose|check|consult|open|set up|take a|ask|report|talk to)\b", x.get("text", "").lower()):
+            return "once"
         habit = r"\b(regular|regularly|keep|routine|habit|limit|avoid|each|every|always|stay|track)\b"
         return "daily" if re.search(habit, re.split(r"[;(]", x.get("text", "").lower())[0]) else "once"
     if re.match(r"(set|write|make a|choose|list|draw up|plan) ", x.get("text", "").lower()):
