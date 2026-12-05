@@ -273,8 +273,20 @@ def personal_day(b: BirthData, day: datetime, lat: float, lon: float,
                     blocked_by = o
                     break
         bav = av["bav"][g][s] if g in av["bav"] else None
+        relieved_by = None                                  # vipareeta vedha (Phaladeepika 26): a planet in the
+        if not good and g in VEDHA:                         # paired house relieves a planet in a bad house
+            for gh, vh in VEDHA[g].items():
+                if vh == h:
+                    for o in L:
+                        if o == g or {o, g} in NO_VEDHA_PAIRS:
+                            continue
+                        if (int(L[o][0] // 30) - nm_sign) % 12 + 1 == gh:
+                            relieved_by = o
+                            break
+                if relieved_by:
+                    break
         goch.append({"planet": g, "sign": SIGNS[s], "house_from_moon": h,
-                     "good": good and not blocked_by, "vedha_by": blocked_by,
+                     "good": (good and not blocked_by) or bool(relieved_by), "vedha_by": blocked_by, "relieved_by": relieved_by,
                      "bindus": bav})
     sat_h = next(x for x in goch if x["planet"] == "Saturn")["house_from_moon"]
     sade = {12: "Sade sati - phase 1", 1: "Sade sati - phase 2 (peak)",
