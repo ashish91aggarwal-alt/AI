@@ -54,7 +54,7 @@ D("self_personality", "Self, confidence, personality", "स्वयं, आत�
 D("health_physical", "Physical health", "शारीरिक स्वास्थ्य", "body",
   {1: 1.0, 6: 0.8}, {8: 0.6, 12: 0.3}, {"Sun": 0.6, "Moon": 0.4}, ref="both", chara="GK", score_mode="care_only",
   varga=("D30", [1, 6]), polarity=[DUSTHANA_LORD_HURTS, MARAKA_CARE],
-  sensitive="never predict death, longevity or a specific disease; say 'health-care period'; doctor first",
+  sensitive="never predict death, longevity or a specific disease; say 'health-care period'; see a qualified doctor first",
   remedies=[("Mahamrityunjaya mantra", "त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्। उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय माऽमृतात्॥ (Rigveda 7.59.12) - 108 daily", "C"),
             ("Aditya Hridayam", "Sunday mornings", "D")],
   practical="see a qualified doctor first; follow treatment, sleep, food and movement - remedies only support",

@@ -155,7 +155,7 @@ function buildReport(input) {
       { t: "cards", items: [
         { h: "Your strongest support: " + pn(c.support), tag: "", tone: "good", x: "Lean on " + PL_KEY[c.support] + ". Reasons: " + (c.strength[c.support].why.join("; ") || "no weakening factor") + "." },
         { h: "Needs care: " + pn(c.care), tag: "", tone: "care", x: "Matters of " + PL_KEY[c.care] + " ask for more conscious effort. Reasons: " + (c.strength[c.care].why.join("; ") || "no strengthening factor") + ". See the remedies section." }] },
-      { t: "note", kind: "info", x: "One strength score is used across this whole report, so no two sections can contradict each other." + (depth < 4 ? " With the birth place added, house position is also counted." : "") }]);
+      depth < 4 ? { t: "note", kind: "info", x: "With the birth place added, house positions are also counted." } : null]);
 
     const yg = findYogas(c);
     sec("yogas", "overall", "Yogas and patterns", "योग", "A", basisTxt, [yg.length ? { t: "cards", items: yg } : { t: "p", x: "None of the checked patterns is present in this chart. That is normal and is not a weakness." },
@@ -277,7 +277,7 @@ function buildReport(input) {
         x: "Touches " + place(r.sign).txt + ". " + (r.good ? "Supportive. " + T_USE[r.p] + " this area." :
           "Go steady. " + (seenCare.has(r.p) ? "Same watch-points as " + r.p + "'s earlier stretch." : (seenCare.add(r.p), "Watch for: " + T_CARE[r.p].toLowerCase() + " this area.")) +
           (() => { const t = RP.text(r.p); return t ? " For these months: " + t : ""; })()) })) });
-      bl.push({ t: "note", kind: "info", x: "Supportive and go-steady are the classical transit readings from your Moon sign; each go-steady stretch gets its own step, so nothing repeats." });
+
       const bad = rows.filter(r => !r.good).sort((a, b) => GW[b.p] * (b.to - b.from) - GW[a.p] * (a.to - a.from)), good = rows.filter(r => r.good).sort((a, b) => GW[b.p] * (b.to - b.from) - GW[a.p] * (a.to - a.from));
       const uniq = arr => arr.filter((r, i, a) => a.findIndex(x => x.p === r.p) === i).slice(0, 3);
       // (the transit cards above already carry each watch-point and use; no second list)
@@ -286,13 +286,13 @@ function buildReport(input) {
     if (depth >= 3) {
       const segs = []; for (const M of c.dashas) for (const a of subPeriods(M)) if (a.end > Math.max(y0, inp.past ? 0 : now) && a.start < y1) segs.push([M.lord + " – " + a.lord, fmtDate(Math.max(a.start, y0)), fmtDate(Math.min(a.end, y1) - 1)]);
       bl.push({ t: "table", head: ["Dasha running in " + Y, "From", "To"], rows: segs });
-      const m0 = periodAt(c.dashas, (y0 + y1) / 2); if (m0) bl.push({ t: "p", x: "Main period of the year: " + pn(m0.lord) + ". " + (RP.once(MD_TXT[m0.lord]) || "Its themes are described in The period you are in.") });
+      const m0 = periodAt(c.dashas, (y0 + y1) / 2); if (m0) bl.push({ t: "p", x: "Main period of the year: **" + pn(m0.lord) + "**. " + (RP.once(MD_TXT[m0.lord]) || "") });
     }
     const ev = skyEvents(y0, y1, ["Jupiter", "Saturn", "Rahu"], ["Mercury", "Jupiter", "Saturn"]).concat(eclipses(y0, y1)).sort((a, b) => a.ms - b.ms);
     const evY = ev.filter(e => inp.past || e.ms >= now - DAY);
     if (evY.length) bl.push({ t: "table", head: ["Sky events in " + Y, "Date (IST)"], rows: evY.map(e => [e.text, fmtDate(e.ms, 1)]) });
     bl.push({ t: "cards", items: [{ h: "Personal year number " + py, x: "By numerology, " + Y + " is a year of " + PYEAR_TXT[py] + " for you." },
-      strainedP ? { h: "Main practice for " + Y + ": " + pn(strainedP), x: (RP.text(strainedP) || "Keep the steps already given for " + strainedP + ".") + " " + (RP.once(PERSONA[strainedP].worship) ? PERSONA[strainedP].worship + "." : "Best day: " + PL_DAY[strainedP] + ".") } : null].filter(Boolean) });
+      strainedP ? { h: "Main practice for " + Y + ": " + pn(strainedP), x: (RP.text(strainedP) || "") + " " + (RP.once(PERSONA[strainedP].worship) ? PERSONA[strainedP].worship + "." : "Best day: " + PL_DAY[strainedP] + ".") } : null].filter(Boolean) });
     bl.push({ t: "note", kind: "info", x: "Tones come from the classical transit rules counted from your Moon sign, so people with your Moon sign share them. " + (depth === 4 ? "The life area each transit touches is counted from your lagna, which is personal to you. " : "") + "Your dasha is the personal layer. Read them together." });
     sec(id, "year", title, "वार्षिक फल", "A", basisTxt, bl);
   }
@@ -321,6 +321,7 @@ function buildReport(input) {
     if (evF.length) bl.push({ t: "table", head: ["Sky events " + (evF.length < ev.length ? "from today" : "this month"), "Date (IST)"], rows: evF.map(e => [e.text, fmtDate(e.ms, 1)]) });
     if (practice) { const t = RP.text(practice), v = RP.once(VASTU_TIP[practice]);
       if (t || v) bl.push({ t: "cards", items: [{ h: "Practice for the month: " + pn(practice), x: (t || "") + (v ? " Home tip: " + v : "") }] }); }
+    if (Y === inp.nowY && M === 12 && inp.scope === "complete" && !inp.past) bl.unshift({ t: "callout", x: "December is the last month of " + Y + ", so this month's reading covers the rest of the year. The full reading for " + (Y + 1) + " follows." });
     sec("month", "month", title, "मासिक फल", "A", basisTxt, bl);
   }
 
@@ -371,7 +372,7 @@ function buildReport(input) {
     if (items.length) bl.push({ t: "cards", items });
     if (depth === 4) { const pk = PL.filter(p => LK_PAKKA[p].includes(P[p].house)); bl.push({ t: "p", x: pk.length ? "Lal Kitab note: " + pk.join(", ") + (pk.length > 1 ? " sit" : " sits") + " in a pakka ghar (permanent house), which Lal Kitab reads as a settled, dependable planet." : "Lal Kitab note: no planet sits in its pakka ghar (permanent house) in your chart. Lal Kitab then relies more on keeping the related family bonds good." }); }
     bl.push({ t: "list", items: ["Every remedy here is free or costs very little. Never borrow money for a remedy.", "No gemstone, costly puja or yantra is suggested from a report. Those need a personal reading, and are never compulsory.", "A remedy is a support for faith and habit. For health, legal or money problems, also see a doctor, lawyer or CA."] });
-    sec("remedies", "all", "Simple remedies", "सरल उपाय", "B", basisTxt, bl);
+    if (items.length || !carded.size) sec("remedies", "all", "Simple remedies", "सरल उपाय", "B", basisTxt, bl);
   }
 
   // ---------- 7b. your questions: per-problem readings from the Python life-area model ----------
@@ -386,7 +387,7 @@ function buildReport(input) {
     const Q = input.problems, bl = [];
     if (depth < 4) bl.push(lock("time and place of birth", "readings for the questions you asked"));
     else {
-      if (Q.must && Q.must.length) Q.must.forEach(m => bl.push({ t: "note", kind: "safety", x: m }));
+      const mustBox = Q.must && Q.must.length ? { t: "note", kind: "safety", x: Q.must.join(" ") } : null;
       // professional structure (NN/g long-form guidance): summary first, numbered sub-sections, callouts, cards
       const scoredT = a => ["good", "mixed", "care"].includes(a.tone);
       const toneOf = a => scoredT(a) ? a.tone : "care";
@@ -397,10 +398,12 @@ function buildReport(input) {
       bl.push({ t: "callout", x: "**In short:** " + (parts.length ? parts.join("; ") + "." : "Your questions are read for care, not judged from the chart.") +
         (f0 ? " Most of the pressure traces to **" + f0.planet + "** (" + f0.id + ")" + (Q.faults[1] ? " and **" + Q.faults[1].planet + "** (" + Q.faults[1].id + ")" : "") + ". " : " ") +
         (Q.start_with && Q.start_with.daily_minutes ? "Your plan takes about **" + Q.start_with.daily_minutes + " minutes a day**." : "") });
+      if (mustBox) bl.push(mustBox);
       // 1. at a glance
       bl.push({ t: "h4", n: "1", x: "Your questions at a glance", sub: Q.period ? Q.period.replace(/^Your period now: /, "").replace(/\.$/, "") : "" });
+      const effect = t => { const m = (t || "").match(/This period[^.]*\./); return m ? m[0].replace(/^This period /, "Right now this period ") : t; };
       bl.push({ t: "tones", items: Q.areas.map(a => ({ label: a.title, tone: toneOf(a),
-        line: scoredT(a) ? a.now : (a.tone === "safety_only" ? "Safety comes first here. This is not read from the chart." : "Care only: the chart is not used to judge this, only to choose supportive steps."), tip: "" })) });
+        line: scoredT(a) ? (a.sides ? "Helped by " + a.sides[0].what + "; watch " + a.sides[1].what + ". " : "") + effect(a.now) : (a.tone === "safety_only" ? "Safety comes first here; this is not read from the chart." : "Read for care, not judged from the chart; supportive steps are below."), tip: "" })) });
       // 2. the funnel
       if (Q.faults && Q.faults.length) {
         bl.push({ t: "h4", n: "2", x: "What in your chart is behind them", sub: Q.faults.length + " chart faults" });
@@ -412,7 +415,10 @@ function buildReport(input) {
       for (const a of Q.areas) {
         const careTxt = (a.care || "").split(/;\s*/).filter(x => !/^never |^no chart reading|^say /i.test(x.trim())).join("; ");
         bl.push({ t: "qcard", a: { title: a.title, tone: toneOf(a), conf: scoredT(a) ? a.confidence : null, faults: a.faults,
-          sides: a.sides ? a.sides : null, line: scoredT(a) ? a.now : null, why: a.causes, do: a.do_first || [],
+          sides: a.sides ? a.sides : null, line: scoredT(a) ? a.now : null,
+          why: a.causes.filter(x => !/^(Extra chart check|Pattern|Birth-time check|Obstruction planet)/.test(x)),
+          notes: a.causes.filter(x => /^(Extra chart check|Pattern|Birth-time check|Obstruction planet)/.test(x)).map(x => x.replace(/^Extra chart check: /, "")),
+          do: a.do_first || [],
           care: careTxt ? careTxt.charAt(0).toUpperCase() + careTxt.slice(1) + "." : null } });
       }
       // 4. one plan
@@ -440,7 +446,7 @@ function buildReport(input) {
         bl.push({ t: "list", items: Q.research.filter(x => !/mortality|survival|lifespan/i.test(x.claim)).map(x => x.claim + " (" + x.cite + ")") });
       }
       const avoid = [...new Set(Q.areas.flatMap(a => a.avoid))];
-      if (avoid.length) bl.push({ t: "p", x: "Gems to stay away from (they would feed a pressure planet in your chart): " + avoid.map(a => a.replace(/^Do not wear /, "").replace(/\s*\(.*$/, "").replace(/:.*$/, "")).join("; ") + "." });
+      if (avoid.length) bl.push({ t: "note", kind: "info", x: "**Gems to avoid:** " + avoid.map(a => a.replace(/^Do not wear /, "").replace(/\s*\(.*$/, "").replace(/:.*$/, "")).join(", ") + ". They would strengthen a planet that is pressing on your questions." });
       bl.push({ t: "note", kind: "info", x: Q.note + " No gemstone is suggested in a report." });
     }
     sec("questions", "life", "Your questions", "आपके सवाल", "B", basisTxt, bl);
