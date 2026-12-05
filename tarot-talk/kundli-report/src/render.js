@@ -132,7 +132,7 @@ const REPORT_CSS = `
 .kr-h4{display:flex;align-items:center;gap:10px;margin:22px 0 10px;font-size:18.5px;font-weight:700;color:var(--red2);break-after:avoid}
 .kr-h4 i{font-style:normal;flex:0 0 28px;height:28px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px}
 .kr-h4 small{font-weight:600;font-size:14.5px;color:var(--mute);margin-left:auto}
-.kr-ans{border:1px solid #e6dcc8;border-left:6px solid var(--gold);border-radius:12px;padding:14px 18px;margin:14px 0;break-inside:avoid}.kr-ans.good{border-left-color:#2e6b3a}.kr-ans.care{border-left-color:#a4472c}.kr-ans h3{margin:0 0 6px;font-size:20px}.kr-ans h3 span{font-weight:400;font-size:15px;margin-left:8px;color:#5b4a3a}.kr-ans-s{font-size:18px;margin:8px 0}.kr-ans-h{font-weight:700;margin:10px 0 2px}.kr-ans-p{background:#fbf5e8;border-radius:8px;padding:8px 12px;margin:10px 0 0}.kr-ans-c{font-size:16px;color:#4a3b2c;margin:8px 0 0}
+.kr-ans{border:1px solid #e6dcc8;border-left:6px solid var(--gold);border-radius:12px;padding:14px 18px;margin:14px 0;break-inside:avoid}.kr-ans.good{border-left-color:#2e6b3a}.kr-ans.care{border-left-color:#a4472c}.kr-ans h3{margin:0 0 6px;font-size:20px}.kr-ans h3 span{font-weight:400;font-size:15px;margin-left:8px;color:#5b4a3a}.kr-ans-s{font-size:18px;margin:8px 0}.kr-ans-h{font-weight:700;margin:10px 0 2px}.kr-ans-p{background:#fbf5e8;border-radius:8px;padding:8px 12px;margin:10px 0 0}.kr-ans-c{font-size:16px;color:#4a3b2c;margin:8px 0 0}.kr-why{display:block;font-size:15px;color:#5b4a3a;margin-top:2px}
 .kr-callout{border-radius:12px;padding:14px 18px;background:#fff6e2;border-left:6px solid var(--gold);font-size:17px}
 .kr-callout b,.kr-callout strong{color:var(--red2)}
 .kr-fault{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
@@ -200,7 +200,10 @@ function blockHTML(b) {
   switch (b.t) {
     case "p": return '<p class="kr-b kr-p">' + rich(b.x) + "</p>";
     case "answers": return b.items.map(a => '<div class="kr-b kr-ans ' + a.tone + '"><h3>' + esc(a.h) + (a.hi ? "<span>" + esc(a.hi) + "</span>" : "") + '</h3><b class="kr-pill ' + a.tone + '">' + CTONE[a.tone] + '</b>' + (a.short ? '<p class="kr-ans-s">' + rich(a.short) + "</p>" : "") + (a.why ? '<p class="kr-ans-w">' + rich(a.why) + "</p>" : "") +
-      (a.steps.length ? '<p class="kr-ans-h">What to do</p><ul class="kr-check">' + a.steps.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul>" : "") + (a.phase ? '<p class="kr-ans-p">' + rich(a.phase) + "</p>" : "") + (a.care ? '<p class="kr-ans-c">' + rich(a.care) + "</p>" : "") + "</div>").join("");
+      (a.diag && a.diag.length ? '<p class="kr-ans-h">What your chart shows</p><ul class="kr-list">' + a.diag.map(x => "<li>" + rich(x) + "</li>").join("") + "</ul>" : "") + (a.side ? '<p class="kr-ans-p"><b>On your side:</b> ' + rich(a.side) + ".</p>" : "") +
+      (a.rem && a.rem.length ? '<p class="kr-ans-h">Jyotish remedies for this</p><ul class="kr-check">' + a.rem.map(r => "<li>" + rich(r.x) + '<small class="kr-why">Why: ' + esc(r.why) + "</small></li>").join("") + "</ul>" : "") +
+      (a.cond && a.cond.length ? '<p class="kr-ans-h">Live it from your chart</p><ul class="kr-check">' + a.cond.map(r => "<li>" + rich(r.x) + '<small class="kr-why">Why: ' + esc(r.why) + "</small></li>").join("") + "</ul>" : "") +
+      (a.steps && a.steps.length ? '<p class="kr-ans-h">What to do</p><ul class="kr-check">' + a.steps.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul>" : "") + (a.safe ? '<p class="kr-ans-c">' + rich(a.safe) + "</p>" : "") + (a.phase ? '<p class="kr-ans-p">' + rich(a.phase) + "</p>" : "") + (a.care ? '<p class="kr-ans-c">' + rich(a.care) + "</p>" : "") + "</div>").join("");
     case "h4": return '<h4 class="kr-h4">' + (b.n ? "<i>" + esc(b.n) + "</i>" : "") + esc(b.x) + (b.sub ? "<small>" + esc(b.sub) + "</small>" : "") + "</h4>";
     case "callout": return '<div class="kr-b kr-callout">' + rich(b.x) + "</div>";
     case "fault": { const f = b.f, S = planetStory(f), tg = t => t ? '<span class="kr-tag' + (/^x:/.test(t) ? " off" : "") + '">' + esc(TAG_NAME[t] || t.replace(/^x:/, "")) + "</span>" : "";
@@ -265,7 +268,7 @@ function renderHTML(R) {
 function blockText(b) {
   switch (b.t) {
     case "p": return plain(b.x);
-    case "answers": return b.items.map(a => "## " + a.h + " [" + CTONE[a.tone] + "]" + (a.short ? "\n" + plain(a.short) : "") + (a.why ? "\n" + plain(a.why) : "") + (a.steps.length ? "\nWhat to do:\n" + a.steps.map(x => "  [ ] " + x).join("\n") : "") + (a.phase ? "\n" + plain(a.phase) : "") + (a.care ? "\n(Care) " + plain(a.care) : "")).join("\n\n");
+    case "answers": return b.items.map(a => "## " + a.h + " [" + CTONE[a.tone] + "]" + (a.short ? "\n" + plain(a.short) : "") + (a.why ? "\n" + plain(a.why) : "") + (a.diag && a.diag.length ? "\nWhat your chart shows:\n" + a.diag.map(x => "  - " + plain(x)).join("\n") : "") + (a.side ? "\nOn your side: " + plain(a.side) + "." : "") + (a.rem && a.rem.length ? "\nJyotish remedies for this:\n" + a.rem.map(r => "  [ ] " + plain(r.x) + "\n      Why: " + r.why).join("\n") : "") + (a.cond && a.cond.length ? "\nLive it from your chart:\n" + a.cond.map(r => "  [ ] " + plain(r.x) + "\n      Why: " + r.why).join("\n") : "") + (a.steps && a.steps.length ? "\nWhat to do:\n" + a.steps.map(x => "  [ ] " + x).join("\n") : "") + (a.safe ? "\n(Practical) " + plain(a.safe) : "") + (a.phase ? "\n" + plain(a.phase) : "") + (a.care ? "\n(Care) " + plain(a.care) : "")).join("\n\n");
     case "h4": return "### " + (b.n ? b.n + ". " : "") + b.x + (b.sub ? " (" + b.sub + ")" : "");
     case "callout": return "> " + plain(b.x);
     case "fault": { const f = b.f, S = planetStory(f);
