@@ -168,4 +168,18 @@ def synastry(a: dict, b: dict) -> list:
     la, lb = SIGNS.index(a["lagna"]["sign"]), SIGNS.index(b["lagna"]["sign"])
     if (la + 6) % 12 == lb or (lb + 6) % 12 == la:
         out.append({"a": "Lagna", "b": "7th", "link": "one's 7th sign is the other's lagna", "tier": "C"})
+    # house overlays: where each person's key planets fall in the other's chart
+    for who, X, Y, ly in (("B in A", B, A, la), ("A in B", A, B, lb)):
+        for p in ("Moon", "Venus", "Jupiter", "Saturn", "Mars"):
+            h = (X[p] - ly) % 12 + 1
+            if h in (1, 5, 7, 9, 11) and p in ("Moon", "Venus", "Jupiter"):
+                out.append({"a": p, "b": f"house {h}", "link": f"{who}: {p} supports house {h}", "tier": "C"})
+            if h in (1, 7, 8) and p in ("Saturn", "Mars"):
+                out.append({"a": p, "b": f"house {h}", "link": f"{who}: {p} presses house {h}; needs patience", "tier": "C"})
+    # lagna lords' friendship (naisargika)
+    FR = {"Sun": {"Moon", "Mars", "Jupiter"}, "Moon": {"Sun", "Mercury"}, "Mars": {"Sun", "Moon", "Jupiter"}, "Mercury": {"Sun", "Venus"},
+          "Jupiter": {"Sun", "Moon", "Mars"}, "Venus": {"Mercury", "Saturn"}, "Saturn": {"Mercury", "Venus"}}
+    a1, b1 = SL[la], SL[lb]
+    rel = "friends" if (b1 in FR[a1] and a1 in FR[b1]) or a1 == b1 else "one-sided" if (b1 in FR[a1] or a1 in FR[b1]) else "neutral or opposed"
+    out.append({"a": f"lagna lord {a1}", "b": f"lagna lord {b1}", "link": f"temperaments: {rel}", "tier": "C"})
     return out
