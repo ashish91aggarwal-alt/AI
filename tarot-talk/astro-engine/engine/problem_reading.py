@@ -276,6 +276,15 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
                  for c in faults[:2]]
     lp0["start_with"] = dict(lp0["start_with"], habits=habits[:6], practices=practices)
     lp = AR.arbitrate(lp0, profile, faults)
+    # traditional layer kept visible (owner: Rin Mochan, daan etc. must not vanish): each planet card gets its daan
+    # (giving away its items calms a pressing planet; the lagna lord is never weakened, so it gets service instead),
+    # each question gets its classical stotra. Skipped when the client chose a secular plan.
+    secular = (profile or {}).get("preference") == "secular" or (profile or {}).get("faith") == "other"
+    _cat = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "rules", "remedy_catalog.json")))["planet_entries"]
+    for c in faults:
+        want = "both" if c.get("is_lagna_lord") else "calm"
+        g = [e for e in _cat if e["planet"] == c["planet"] and e["dim"] == "giving" and e["direction"] == want]
+        c["daan"] = None if secular or not g else g[0]["text"]
 
     def fmt(x):
         if x.get("role") == "fault":              # the step in full, tagged with its card; the card marks it as planned
@@ -290,6 +299,8 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
         a["do_first"] = [fmt(x) for x in ap["do_first"]]
         # planet remedies live once, on the fault cards; per problem only real-world steps are listed
         a["live_by"], a["practice"], a["optional"], a["lal_kitab"] = [], [], [], []
+        if not secular and a["tone"] not in ("safety_only",):
+            a["practice"] = [f"{r['name']} ({r['how']})" if r.get("how") else r["name"] for r in (DOMAINS[a["key"]].get("remedies") or [])][:2]
     life = [{"dim": d["en"], "hi": d["hi"], "layer": d["layer_en"], "items": [fmt(x) for x in d["items"]]} for d in lp["by_dimension"]]
     start = {"once": [fmt(x) for x in lp["once"]], "daily": [fmt(x) for x in lp["daily"]],
              "weekly": [fmt(x) for x in lp["weekly"]], "daily_minutes": lp["daily_minutes"],
