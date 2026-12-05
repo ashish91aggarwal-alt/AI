@@ -61,6 +61,13 @@ function buildReport(input) {
     generated: fmtDate(now), cta: CTA }, sections: S, warnings: (c.warnings || []) };
   if (!depth) { R.error = "Enter at least a name or a date of birth."; return R; }
   const P = c.planets, basisTxt = ["", "name", "date of birth", "date and time of birth", "date, time and place of birth"][depth];
+  // one remedy picker for the whole report: each remedy is printed once, chosen by the planet's own faults
+  const RP = makePicker(c), Qf = input.problems && input.problems.faults ? input.problems.faults : [];
+  for (const f of Qf) { for (const r of f.remedies || []) RP.once(r.text); RP.once(f.worship); }
+  const carded = new Set(Qf.map(f => f.planet));
+  const firstStep = (() => { const sw = input.problems && input.problems.start_with; const t = sw && ((sw.once || [])[0] || (sw.daily || [])[0]);
+    if (t) return t; const r = RP.next(c.care)[0]; return r ? r.t.charAt(0).toUpperCase() + r.t.slice(1) + "." : FREE_REMEDY[c.care]; })();
+  const seenCare = new Set();
   const mul = inp.date ? reduce9(inp.date[2]) : null, bhag = inp.date ? reduce9(String(inp.date[0]) + inp.date[1] + inp.date[2]) : null;
   const nmC = inp.name ? nameNumber(inp.name, "chaldean") : null, nmP = inp.name ? nameNumber(inp.name, "pythagorean") : null;
   const moonS = depth >= 2 && c.moonCertain ? P.Moon.sign : null;
@@ -169,7 +176,7 @@ function buildReport(input) {
           : house === 2 && prof.debt ? "You mentioned loans. Tradition reads debt from the 6th house, ruled here by " + l6 + ", which is " + strengthWord(c.strength[l6].score) + ". Practical rule: list every loan, pay the costliest first, and never borrow for a remedy."
           : house === 5 ? { yes: "As a parent, read this house for your children's matters and your bond with them.", planning: "As you are planning a child, tradition reads this house and Jupiter. For anything medical, your doctor's advice comes first.", no: "Without children in the picture, read this house for learning, creativity and giving advice." }[prof.kids] : null;
         if (extra) bits.push(extra);
-        bits.push(tone === "good" ? "Tradition reads this as one of the stronger areas of your chart." : tone === "care" ? "Tradition reads this as an area that asks for patience and steady effort. It rewards discipline." : "Tradition reads this as a balanced area: good results with planning and effort.");
+        bits.push(tone === "good" ? "One of the stronger areas of your chart." : tone === "care" ? "Asks for patience and steady effort; rewards discipline." : "Balanced: good results with planning and effort.");
         return { label, tone, line: bits.join(" "), tip: "What helps: " + tip, house };
       });
       if (prof.focus) items.sort((a, b) => (b.house === FOCUS_HOUSE[prof.focus]) - (a.house === FOCUS_HOUSE[prof.focus]));
@@ -188,7 +195,7 @@ function buildReport(input) {
   if (want("periods") && depth >= 2) {
     const nb = [];
     if (md) {
-      let x = MD_TXT[md.lord];
+      let x = MD_TXT[md.lord]; RP.once(x);
       if (depth === 4) { const ruled = c.houses.filter(h => h.lord === md.lord).map(h => h.n); x += " In your chart " + md.lord + " sits in the " + ord(P[md.lord].house) + " house" + (ruled.length ? " and rules the " + ruled.map(ord).join(" and ") + (ruled.length > 1 ? " houses" : " house") : "") + ", so this period switches on: " + [P[md.lord].house].concat(ruled).filter((v, i, a) => a.indexOf(v) === i).map(h => HOUSE_KEY[h - 1]).join("; ") + "."; }
       if (md.lord !== "Rahu" && md.lord !== "Ketu") x += " " + md.lord + " is " + strengthWord(c.strength[md.lord].score) + " in your chart.";
       nb.push({ t: "cards", items: [{ h: "You are in " + pn(md.lord) + " mahadasha, " + fmtMonth(md.start) + " to " + fmtMonth(md.end), x },
@@ -252,10 +259,14 @@ function buildReport(input) {
         return { label: a.label, tone: t, line: lineOf(a, t), tip: (gm.length ? "Lighter months: " + gm.join(", ") + ". " : "") + (cm.length ? "Go-steady months: " + cm.join(", ") + "." : gm.length ? "" : "No month stands out. Keep a steady pace all year.") }; }) });
       bl.push({ t: "grid", title: "Month by month, area by area", cols: ["All"].concat(AREAS.map(a => a.short)), rows: grid });
       // transits and what they touch
-      const segs = rows.slice().sort((a, b) => a.from - b.from || GW[b.p] - GW[a.p]);
+      const segs0 = rows.slice().sort((a, b) => a.from - b.from || GW[b.p] - GW[a.p]), segs = [];
+      for (const r of segs0) { const g = segs.find(x => x.p === r.p && x.sign === r.sign && x.good === r.good); if (g) g.spans.push([r.from, r.to]); else segs.push(Object.assign({}, r, { spans: [[r.from, r.to]] })); }
       bl.push({ t: "p", x: "Transits of " + Y + " and what they touch in your life:" });
-      bl.push({ t: "cards", items: segs.map(r => ({ h: r.p + " in " + SIGNS[r.sign] + " · " + fmtDate(r.from, 1) + " to " + fmtDate(r.to - DAY, 1), tone: r.good ? "good" : "care",
-        x: "Touches " + place(r.sign).txt + ". " + (r.good ? "Tradition reads this stretch as supportive. " + T_USE[r.p] + " this area." : "Tradition reads this stretch as go-steady. Watch for: " + T_CARE[r.p].toLowerCase() + " this area. Remedy for these months: " + FREE_REMEDY[r.p]) })) });
+      bl.push({ t: "cards", items: segs.map(r => ({ h: r.p + " in " + SIGNS[r.sign] + " · " + r.spans.map(sp => fmtDate(sp[0], 1) + " to " + fmtDate(sp[1] - DAY, 1)).join(", "), tone: r.good ? "good" : "care",
+        x: "Touches " + place(r.sign).txt + ". " + (r.good ? "Supportive. " + T_USE[r.p] + " this area." :
+          "Go steady. " + (seenCare.has(r.p) ? "Same watch-points as " + r.p + "'s earlier stretch." : (seenCare.add(r.p), "Watch for: " + T_CARE[r.p].toLowerCase() + " this area.")) +
+          (() => { const t = RP.text(r.p); return t ? " For these months: " + t : ""; })()) })) });
+      bl.push({ t: "note", kind: "info", x: "Supportive and go-steady are the classical transit readings from your Moon sign; each go-steady stretch gets its own step, so nothing repeats." });
       const bad = rows.filter(r => !r.good).sort((a, b) => GW[b.p] * (b.to - b.from) - GW[a.p] * (a.to - a.from)), good = rows.filter(r => r.good).sort((a, b) => GW[b.p] * (b.to - b.from) - GW[a.p] * (a.to - a.from));
       const uniq = arr => arr.filter((r, i, a) => a.findIndex(x => x.p === r.p) === i).slice(0, 3);
       if (bad.length) { bl.push({ t: "p", x: "Be careful about:" }); bl.push({ t: "list", items: uniq(bad).map(r => T_CARE[r.p] + " " + place(r.sign).key + ".") }); }
@@ -265,12 +276,12 @@ function buildReport(input) {
     if (depth >= 3) {
       const segs = []; for (const M of c.dashas) for (const a of subPeriods(M)) if (a.end > y0 && a.start < y1) segs.push([M.lord + " – " + a.lord, fmtDate(Math.max(a.start, y0)), fmtDate(Math.min(a.end, y1) - 1)]);
       bl.push({ t: "table", head: ["Dasha running in " + Y, "From", "To"], rows: segs });
-      const m0 = periodAt(c.dashas, (y0 + y1) / 2); if (m0) bl.push({ t: "p", x: "Main period of the year: " + pn(m0.lord) + ". " + MD_TXT[m0.lord] });
+      const m0 = periodAt(c.dashas, (y0 + y1) / 2); if (m0) bl.push({ t: "p", x: "Main period of the year: " + pn(m0.lord) + ". " + (RP.once(MD_TXT[m0.lord]) || "Its themes are described in The period you are in.") });
     }
     const ev = skyEvents(y0, y1, ["Jupiter", "Saturn", "Rahu"], ["Mercury", "Jupiter", "Saturn"]).concat(eclipses(y0, y1)).sort((a, b) => a.ms - b.ms);
     bl.push({ t: "table", head: ["Sky events in " + Y, "Date (IST)"], rows: ev.map(e => [e.text, fmtDate(e.ms, 1)]) });
     bl.push({ t: "cards", items: [{ h: "Personal year number " + py, x: "By numerology, " + Y + " is a year of " + PYEAR_TXT[py] + " for you." },
-      strainedP ? { h: "Main practice for " + Y + ": " + pn(strainedP), x: FREE_REMEDY[strainedP] + " Best day: " + PL_DAY[strainedP] + "." } : null].filter(Boolean) });
+      strainedP ? { h: "Main practice for " + Y + ": " + pn(strainedP), x: (RP.text(strainedP) || "Keep the steps already given for " + strainedP + ".") + " " + (RP.once(PERSONA[strainedP].worship) ? PERSONA[strainedP].worship + "." : "Best day: " + PL_DAY[strainedP] + ".") } : null].filter(Boolean) });
     bl.push({ t: "note", kind: "info", x: "Tones come from the classical transit rules counted from your Moon sign, so people with your Moon sign share them. " + (depth === 4 ? "The life area each transit touches is counted from your lagna, which is personal to you. " : "") + "Your dasha is the personal layer. Read them together." });
     sec(id, "year", title, "वार्षिक फल", "A", basisTxt, bl);
   }
@@ -296,7 +307,8 @@ function buildReport(input) {
       bl.push({ t: "kv", rows: [["Mahadasha", pn(Md.lord)], ["Antardasha", Ad ? pn(Ad.lord) + ", until " + fmtDate(Ad.end) : ""], ["Pratyantar", Pd ? pn(Pd.lord) + ", until " + fmtDate(Pd.end) : ""]] });
       if (Pd) bl.push({ t: "p", x: "This month runs under " + Md.lord + " – " + Ad.lord + " – " + Pd.lord + ". The shortest period, " + Pd.lord + ", colours the weeks with " + PL_KEY[Pd.lord] + "." }); } }
     bl.push({ t: "table", head: ["Sky events this month", "Date (IST)"], rows: ev.map(e => [e.text, fmtDate(e.ms, 1)]) });
-    if (practice) bl.push({ t: "cards", items: [{ h: "Practice for the month: " + pn(practice), x: FREE_REMEDY[practice] + " Home tip: " + VASTU_TIP[practice] }] });
+    if (practice) { const t = RP.text(practice), v = RP.once(VASTU_TIP[practice]);
+      if (t || v) bl.push({ t: "cards", items: [{ h: "Practice for the month: " + pn(practice), x: (t || "") + (v ? " Home tip: " + v : "") }] }); }
     sec("month", "month", title, "मासिक फल", "A", basisTxt, bl);
   }
 
@@ -317,7 +329,7 @@ function buildReport(input) {
     bl.push({ t: "p", x: "What changes in " + (Y + 1) + ":" });
     bl.push({ t: "list", items: items.length ? items : ["No slow planet changes sign in " + (Y + 1) + ". The themes of " + Y + " continue."] });
     const care = bad.length ? bad[0].p : c.care;
-    bl.push({ t: "cards", items: [{ h: "A closing practice for the last weeks of " + Y, x: "Finish or drop one pending thing. Thank one person who helped you this year. " + FREE_REMEDY[care] }] });
+    bl.push({ t: "cards", items: [{ h: "A closing practice for the last weeks of " + Y, x: "Finish or drop one pending thing. Thank one person who helped you this year. " + RP.text(care) }] });
     sec("closing", "transition", "Closing " + Y, "साल की विदाई", "A", basisTxt, bl);
   }
   if (depth >= 2) {
@@ -328,11 +340,17 @@ function buildReport(input) {
   // ---------- 7. REMEDIES ----------
   if (depth >= 2) {
     const items = [], seen = new Set();
-    const add = (p, why) => { if (seen.has(p)) return; seen.add(p); items.push({ h: pn(p) + " · " + why, tag: "B", x: FREE_REMEDY[p] + " Home (Vastu, " + DIRECTION[p] + "): " + VASTU_TIP[p] + " Lal Kitab ties " + p + " to " + LK_REL[p] + ", so keep those bonds warm. Day: " + PL_DAY[p] + "." }); };
+    const add = (p, why) => { if (seen.has(p) || carded.has(p)) return; seen.add(p);
+      const per = PERSONA[p] || {}, fl = chartFaults(c, p), steps = RP.text(p, 2), w = RP.once(per.worship || ""), v = RP.once(VASTU_TIP[p]);
+      const fx = fl.length ? "In your chart: " + fl.map(x => x[1]).join("; ") + ". " + per.faults[fl[0][0]].means.charAt(0).toUpperCase() + per.faults[fl[0][0]].means.slice(1) + "; your part: " + per.faults[fl[0][0]].your_part + ". " : "";
+      items.push({ h: pn(p) + " · " + why, tag: "B", x: (per.metaphor ? "Think of " + p + " as " + per.metaphor + ". " : "") + fx + (steps ? "Steps: " + steps + " " : "") +
+        (w ? "Worship (optional): " + w + ". " : "") + (v ? "Home (Vastu, " + DIRECTION[p] + "): " + v + " " : "") + "Lal Kitab ties " + p + " to " + LK_REL[p] + ", so keep those bonds warm." }); };
     add(c.care, "needs care in your chart");
     if (md) add(md.lord, "your current mahadasha lord");
     add(MULANK_PLANET[mul], "your mulank planet");
-    const bl = [{ t: "cards", items }];
+    const bl = [];
+    if (carded.size) bl.push({ t: "p", x: "The planets behind your questions (" + [...carded].join(", ") + ") are covered with their own steps in Your questions. Here are the other planets that matter now:" });
+    if (items.length) bl.push({ t: "cards", items });
     if (depth === 4) { const pk = PL.filter(p => LK_PAKKA[p].includes(P[p].house)); bl.push({ t: "p", x: pk.length ? "Lal Kitab note: " + pk.join(", ") + (pk.length > 1 ? " sit" : " sits") + " in a pakka ghar (permanent house), which Lal Kitab reads as a settled, dependable planet." : "Lal Kitab note: no planet sits in its pakka ghar (permanent house) in your chart. Lal Kitab then relies more on keeping the related family bonds good." }); }
     bl.push({ t: "list", items: ["Every remedy here is free or costs very little. Never borrow money for a remedy.", "No gemstone, costly puja or yantra is suggested from a report. Those need a personal reading, and are never compulsory.", "A remedy is a support for faith and habit. For health, legal or money problems, also see a doctor, lawyer or CA."] });
     sec("remedies", "all", "Simple remedies", "सरल उपाय", "B", basisTxt, bl);
@@ -351,13 +369,47 @@ function buildReport(input) {
     if (depth < 4) bl.push(lock("time and place of birth", "readings for the questions you asked"));
     else {
       if (Q.must && Q.must.length) Q.must.forEach(m => bl.push({ t: "note", kind: "safety", x: m }));
+      // 1. the answer first: one line per question
+      if (Q.period) bl.push({ t: "p", x: Q.period });
+      const toneOf = a => ["good", "mixed", "care"].includes(a.tone) ? a.tone : "care";
+      bl.push({ t: "tones", items: Q.areas.map(a => ({ label: a.title, tone: toneOf(a),
+        line: ["good", "mixed", "care"].includes(a.tone) ? a.now : (a.tone === "safety_only" ? "Safety comes first here. This is not read from the chart." : "Care only: the chart is not used to judge this, only to choose supportive steps."),
+        tip: "" })) });
+      bl.push({ t: "p", x: "How sure each reading is: high = the house, its lord and its natural signifier agree; medium = two of the three agree; low = they disagree, so read it lightly." });
+      // 2. the funnel: each chart fault once, what it means, your part, which questions it touches, its remedies
+      if (Q.faults && Q.faults.length) {
+        bl.push({ t: "p", x: "What in your chart is behind these questions. Each fault is explained once, with remedies that fit that kind of fault, so two faults never repeat the same advice:" });
+        for (const f of Q.faults) {
+          bl.push({ t: "p", x: f.id + " · " + f.planet + (f.hi ? " (" + f.hi + ")" : "") + (f.is_lagna_lord ? " · your lagna lord, so this is about you yourself" : "") });
+          const L = [];
+          L.push("In your chart: " + f.facts.join("; ") + ".");
+          L.push("Who this planet is: " + f.role + ". Think of it as " + f.metaphor + ". Gift: " + f.gift + ". Shadow: " + f.shadow + ".");
+          L.push("In charge of: " + f.in_charge_of.join(", ") + ".");
+          f.means.forEach(m => L.push("What the fault means (" + m.fault.replace("_", " ") + "): " + m.means + ". It can show as " + m.effects.join(", ") + ". Your part: " + m.your_part + "."));
+          if (f.touches.length) L.push("Touches your questions: " + f.touches.map(t => t.title).join(", ") + ".");
+          bl.push({ t: "list", items: L });
+          bl.push({ t: "list", items: f.remedies.map(r => r.axis.charAt(0).toUpperCase() + r.axis.slice(1) + " step: " + r.text.charAt(0).toUpperCase() + r.text.slice(1) + ".")
+            .concat(["Worship (optional): " + f.worship + "."], (f.lal_kitab || []).map(t => "Lal Kitab (optional folk tradition): " + t)) });
+        }
+      }
+      // 3. per question: both sides, why, and the real-world steps only (planet remedies live on the fault cards)
+      for (const a of Q.areas) {
+        const conf = a.confidence && ["good", "mixed", "care"].includes(a.tone) ? "How sure: " + a.confidence + "." : null;
+        bl.push({ t: "p", x: a.title + (a.faults && a.faults.length ? " · linked faults: " + a.faults.join(", ") : "") });
+        const L = [].concat(a.both_sides ? [a.both_sides] : [], conf ? [conf] : [], a.causes.map(x => "Why: " + x),
+          (a.do_first || []).map(x => "Do: " + x));
+        bl.push({ t: "list", items: L });
+        if (a.care) bl.push({ t: "note", kind: "info", x: a.care.charAt(0).toUpperCase() + a.care.slice(1) + "." });
+      }
+      // 4. one plan for all questions together
       if (Q.start_with) {
         const s = Q.start_with;
+        bl.push({ t: "p", x: "Your plan, all questions together (each step listed once):" });
         if (s.once && s.once.length) { bl.push({ t: "p", x: "Do once, this month:" }); bl.push({ t: "list", items: s.once }); }
         if (s.daily && s.daily.length) { bl.push({ t: "p", x: "Every day (about " + s.daily_minutes + " minutes in all):" }); bl.push({ t: "list", items: s.daily }); }
         if (s.weekly && s.weekly.length) { bl.push({ t: "p", x: "Every week:" }); bl.push({ t: "list", items: s.weekly }); }
         if (s.later && s.later.length) { bl.push({ t: "p", x: "Add later, once the first steps are easy:" }); bl.push({ t: "list", items: s.later.map(x => x.text) }); }
-        if (s.dropped && s.dropped.length) { bl.push({ t: "p", x: "Left out for you, and why:" }); bl.push({ t: "list", items: s.dropped.slice(0, 8).map(x => x.text + " (" + x.why + ")") }); }
+        if (s.dropped && s.dropped.length) { bl.push({ t: "p", x: "Left out for you, and why:" }); bl.push({ t: "list", items: s.dropped.slice(0, 6).map(x => x.text + " (" + x.why + ")") }); }
         if (s.stop_rules) { bl.push({ t: "p", x: "Rules for every practice:" }); bl.push({ t: "list", items: s.stop_rules }); }
         if (s.fallback) {
           const fb = s.fallback;
@@ -365,33 +417,13 @@ function buildReport(input) {
           fb.stages.forEach(st => { bl.push({ t: "p", x: st.when + ":" }); bl.push({ t: "list", items: st.do }); });
           fb.never.forEach(n => bl.push({ t: "note", kind: "safety", x: n }));
         }
-        if (s.steps) { const items = [].concat(s.steps || [], s.habits || [], s.practices || []); if (items.length) { bl.push({ t: "p", x: "Start with these (review in 30 days):" }); bl.push({ t: "list", items }); } }
-      }
-      for (const a of Q.areas) {
-        const scored = ["good", "mixed", "care"].includes(a.tone);
-        const conf = a.confidence ? " How sure: " + a.confidence + " (" + { high: "house, its lord and its natural signifier agree", medium: "two of the three chart signals agree", low: "the chart signals disagree, so read this lightly" }[a.confidence] + ")." : "";
-        bl.push({ t: "tones", items: [{ label: a.title, tone: scored ? a.tone : "care", line: scored ? a.now + conf : (a.tone === "safety_only" ? "Safety comes first here. This is not read from the chart." : "Care only: the chart is not used to judge this, only to choose supportive steps."), tip: (a.do_first || a.helps || [])[0] || "" }] });
-        bl.push({ t: "list", items: (a.both_sides ? [a.both_sides] : []).concat(a.causes.map(x => "Why: " + x)) });
-        const df = a.do_first || [];
-        if (df.length) { bl.push({ t: "p", x: "Do first (steps shown to work in studies or standard professional practice):" }); bl.push({ t: "list", items: df }); }
-        if (a.live_by && a.live_by.length) { bl.push({ t: "p", x: "Live by (what your chart asks of you, across your life):" }); bl.push({ t: "list", items: a.live_by }); }
-        if (a.practice && a.practice.length) { bl.push({ t: "p", x: "Practice (classical; keep it small and regular):" }); bl.push({ t: "list", items: a.practice }); }
-        if (a.optional && a.optional.length) { bl.push({ t: "p", x: "Optional (symbolic or folk tradition; no research behind it):" }); bl.push({ t: "list", items: a.optional }); }
-        if (a.lal_kitab && a.lal_kitab.length) { bl.push({ t: "p", x: "Lal Kitab (folk tradition, optional; for the planet pressing on this problem, by the house it sits in):" }); bl.push({ t: "list", items: a.lal_kitab }); }
-        if (a.care) bl.push({ t: "note", kind: "info", x: a.care.charAt(0).toUpperCase() + a.care.slice(1) + "." });
-      }
-      if (Q.life_plan && Q.life_plan.length) {
-        bl.push({ t: "p", x: "How to live: your life plan. Every part of your life, best step first, drawn from all your questions together:" });
-        const layers = [];
-        Q.life_plan.forEach(d => { const L = d.layer || "Life"; let g = layers.find(x => x.L === L); if (!g) layers.push(g = { L, items: [] }); g.items.push(d.dim + " (" + d.hi + "): " + d.items.join("; ")); });
-        layers.forEach(g => { bl.push({ t: "p", x: g.L + ":" }); bl.push({ t: "list", items: g.items }); });
       }
       if (Q.research && Q.research.length) {
         bl.push({ t: "p", x: "Why this order: steps tested in research come first, then professional practice, then classical texts, then tradition. Research supports the practice itself, not its link to a planet. The studies:" });
         bl.push({ t: "list", items: Q.research.map(x => x.claim + " (" + x.cite + ")") });
       }
       const avoid = [...new Set(Q.areas.flatMap(a => a.avoid))];
-      if (avoid.length) { bl.push({ t: "p", x: "Gems to stay away from (they would feed a pressure planet in your chart):" }); bl.push({ t: "list", items: avoid }); }
+      if (avoid.length) bl.push({ t: "p", x: "Gems to stay away from (they would feed a pressure planet in your chart): " + avoid.map(a => a.replace(/^Do not wear /, "").replace(/\s*\(.*$/, "").replace(/:.*$/, "")).join("; ") + "." });
       bl.push({ t: "note", kind: "info", x: Q.note + " No gemstone is suggested in a report." });
     }
     sec("questions", "life", "Your questions", "आपके सवाल", "B", basisTxt, bl);
@@ -410,7 +442,7 @@ function buildReport(input) {
       g.push({ k: MONTHS_FULL[inp.month - 1] + " " + inp.year, v: { good: "Lighter month", mixed: "Mixed month", care: "Heavier month" }[mt], tone: mt });
       g.push({ k: "Year " + inp.year, v: { good: "Supportive year", mixed: "Mixed year", care: "Demanding year" }[yt], tone: yt });
     }
-    g.push({ k: "Do this first", v: FREE_REMEDY[c.care], wide: true });
+    g.push({ k: "Do this first", v: firstStep, wide: true });
     sec("snapshot", "overall", "Your snapshot", "सार", "calc", basisTxt, [{ t: "glance", items: g },
       { t: "p", x: (depth === 4 ? LAGNA_TXT[c.asc.sign] + " " : "") + (moonS !== null ? MOON_TXT[moonS] : "Your core drive works through " + SUN_KEY[P.Sun.sign] + ".") }]);
   }

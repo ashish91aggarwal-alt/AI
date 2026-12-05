@@ -136,3 +136,23 @@ Details: `reviews/completeness_merged.md` section 7.
   lines; arbiter filters everywhere; baladi shares; Jaimini fixes; no badhaka double count; argala, KP cross-check
   and double transit as notes. Details: `reviews/completeness_merged.md` sections 8-9.
 - Tests: `tests/test_domain_model.py` (9 tests, incl. every safety phrase found by reviewers).
+
+## Planet persona and the fault -> remedy funnel (Dec 2026, round 6)
+Owner's findings: the same suggestions appeared under different headings, and different chart faults got the
+same remedies. Cause: remedies were keyed by planet only, and each part of the report picked its own copy.
+- `rules/planet_persona.py` -> `planet_persona.json`: each planet as a character (cabinet role from BPHS 3,
+  metaphor, everyday images, drive, gift, shadow, what it is in charge of, element, sense, day, time, one
+  worship line) and, for each KIND of fault (debilitated, combust, afflicted, hard lord of 6/8/12, sits in
+  6/8/12, retrograde, weak, overbright), what it means, how it can show, your part, and three remedies on
+  three different parts of the day (morning, speech, food, body, money, work, people, home, mind, giving,
+  digital, clothing, time). Tests: no two faults share a remedy and no two remedies overlap by half their words.
+- `engine/fault_funnel.py`: finds the faults of the planets pressing on the client's questions (lagna lord
+  first, then main pressures) and writes one card each: fact in the chart -> who the planet is -> what it is in
+  charge of -> what this fault means -> your part -> which questions it touches -> remedies (one per part of
+  the day, most serious fault first) -> worship -> Lal Kitab for its house. Each remedy is printed once.
+- The report: questions at a glance -> fault cards -> per question (both sides, why, real-world steps not
+  already in the plan) -> one plan that schedules the card steps by reference (no repeated wording) ->
+  fallback. The rest of the report uses one remedy picker, so transits, the month, the year and Simple
+  remedies each get a different step, and planets already carded are not repeated.
+- Measured on a sample complete report: repeated sentences 311 -> 93 (remaining are short labels, tone lines
+  and the snapshot's summary of later sections), length 902 -> 741 lines.

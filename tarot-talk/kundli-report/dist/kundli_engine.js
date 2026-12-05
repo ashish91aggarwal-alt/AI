@@ -1,6 +1,1088 @@
 /* Tarot Talk By Sakshi - Kundli report engine. One engine for the web page and the skill. */
 (function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory(require('./astronomy.js'));else root.KundliEngine=factory(root.Astronomy);})(typeof self!=='undefined'?self:this,function(A){
 "use strict";
+const PERSONA = {
+ "_meta": {
+  "version": "1.0",
+  "date": "2026-12",
+  "axes": [
+   "morning",
+   "speech",
+   "food",
+   "body",
+   "money",
+   "work",
+   "people",
+   "home",
+   "mind",
+   "giving",
+   "digital",
+   "clothing",
+   "time"
+  ],
+  "severity_order": [
+   "debilitated",
+   "combust",
+   "afflicted",
+   "hard_lord",
+   "hidden_house",
+   "retrograde",
+   "weak",
+   "overbright"
+  ],
+  "sources": "BPHS 3, 45; Phaladeepika 2-4; Saravali 4; fault readings are interpretive",
+  "note": "remedies are keyed by planet AND fault type; each fault uses different axes"
+ },
+ "Sun": {
+  "role": "the King (BPHS 3: the Sun and Moon are royalty)",
+  "metaphor": "the light switch of your life: what you stand for and how clearly you are seen",
+  "images": [
+   "a king's signature on a decree",
+   "the morning sun that sets everyone's clock",
+   "a father's name on the door"
+  ],
+  "drive": "to be seen, to lead and to stand for something",
+  "gift": "clarity, dignity, integrity",
+  "shadow": "ego, rigidity, need for approval",
+  "in_charge_of": [
+   "self-respect and confidence",
+   "your father and people in authority",
+   "reputation and government matters",
+   "heart, eyes and bones (with a doctor for any concern)",
+   "clear decisions"
+  ],
+  "element": "fire",
+  "sense": "sight (with Mars)",
+  "day": "Sunday",
+  "time": "sunrise",
+  "worship": "Water to the rising sun (without staring at it) or Aditya Hridayam on Sundays",
+  "faults": {
+   "debilitated": {
+    "means": "a king seated in someone else's court (Sun in Libra)",
+    "effects": [
+     "deciding only after others approve",
+     "swinging between pleasing seniors and resenting them"
+    ],
+    "your_part": "make your own decisions and own their results",
+    "remedies": {
+     "morning": "decide one thing before 10 am without asking anyone's approval",
+     "speech": "say 'I have decided' instead of 'is it okay if'",
+     "people": "respect your father or seniors without waiting for their praise"
+    }
+   },
+   "afflicted": {
+    "means": "a crown under a cloud (Sun with Saturn, Rahu, Ketu or Mars)",
+    "effects": [
+     "recognition that comes late",
+     "friction with a father figure or boss"
+    ],
+    "your_part": "earn authority through service, not demands",
+    "remedies": {
+     "work": "deliver one visible result each month and keep a record of it",
+     "people": "settle one old tension with a senior through a calm talk",
+     "body": "10 minutes of early sunlight on waking"
+    }
+   },
+   "hidden_house": {
+    "means": "a king working behind the scenes",
+    "effects": [
+     "good work that goes unseen",
+     "credit taken by others"
+    ],
+    "your_part": "make your work visible without boasting",
+    "remedies": {
+     "work": "send a short weekly note of what you finished",
+     "digital": "keep your CV or profile updated every quarter",
+     "body": "the eye and heart check-ups your doctor advises"
+    }
+   },
+   "hard_lord": {
+    "means": "the king's power pulled into fights, debts or hidden matters",
+    "effects": [
+     "ego clashes over small things",
+     "dues to the state or seniors left pending"
+    ],
+    "your_part": "use authority for fairness, not for winning",
+    "remedies": {
+     "speech": "no orders in anger; ask, then decide",
+     "money": "pay taxes, fines and government dues on time",
+     "time": "one quiet hour on Sunday to review where pride cost you"
+    }
+   },
+   "weak": {
+    "means": "a dim lamp",
+    "effects": [
+     "low confidence and energy",
+     "giving in too easily"
+    ],
+    "your_part": "build self-trust with small kept promises",
+    "remedies": {
+     "body": "a morning walk in daylight",
+     "food": "a proper breakfast, no skipping meals",
+     "mind": "write one thing you did well each night"
+    }
+   },
+   "overbright": {
+    "means": "noon glare: too much sun",
+    "effects": [
+     "rigid views",
+     "others feel overruled"
+    ],
+    "your_part": "lead by listening",
+    "remedies": {
+     "speech": "let others speak first in meetings",
+     "people": "name the people who helped you when you present results",
+     "clothing": "simple, unshowy dress at work"
+    }
+   }
+  }
+ },
+ "Moon": {
+  "role": "the Queen (BPHS 3)",
+  "metaphor": "the tide of your mind: how you feel, rest and care",
+  "images": [
+   "a mother's kitchen at night",
+   "the tide that rises and falls",
+   "a cup of milk before sleep"
+  ],
+  "drive": "to feel safe and to care",
+  "gift": "empathy, memory, nurture",
+  "shadow": "moods, worry, dependence",
+  "in_charge_of": [
+   "peace of mind and sleep",
+   "your mother and home comforts",
+   "fluids and rest of the body (with a doctor)",
+   "public mood and popularity",
+   "habits of care"
+  ],
+  "element": "water",
+  "sense": "taste (with Venus)",
+  "day": "Monday",
+  "time": "night",
+  "worship": "Om Namah Shivaya or a Shiva prayer on Mondays",
+  "faults": {
+   "debilitated": {
+    "means": "the queen in a crowded, cold place (Moon in Scorpio)",
+    "effects": [
+     "feelings held inside until they burst",
+     "trust that breaks easily"
+    ],
+    "your_part": "name your feelings early and calmly",
+    "remedies": {
+     "mind": "write three lines about how you feel each night",
+     "people": "tell one trusted person what is bothering you each week",
+     "home": "a calm, lit corner at home where no one argues"
+    }
+   },
+   "combust": {
+    "means": "the moon at new moon: the mind outshone by duty or ego",
+    "effects": [
+     "feelings ignored for work",
+     "tiredness that is not noticed"
+    ],
+    "your_part": "make room for rest and feeling",
+    "remedies": {
+     "time": "one evening a week with no work at all",
+     "food": "warm, simple dinner at a fixed time",
+     "people": "call your mother or a motherly person weekly"
+    }
+   },
+   "afflicted": {
+    "means": "a lake stirred by storms (Moon with Saturn, Rahu, Ketu or Mars)",
+    "effects": [
+     "worry or restlessness",
+     "mood swings under pressure"
+    ],
+    "your_part": "steady the mind before solving problems",
+    "remedies": {
+     "morning": "5 minutes of slow breathing before the phone",
+     "digital": "no news or social media for the last hour of the day",
+     "body": "regular sleep and wake times"
+    }
+   },
+   "hidden_house": {
+    "means": "the queen in a far room of the palace",
+    "effects": [
+     "feeling alone even with people around",
+     "sleep or stomach upset under stress"
+    ],
+    "your_part": "stay connected and look after rest",
+    "remedies": {
+     "people": "one meal a week with family or friends",
+     "home": "clean water and a tidy bedroom",
+     "body": "see a doctor if sleep is poor for weeks"
+    }
+   },
+   "hard_lord": {
+    "means": "the mind tied to debts, illness or losses",
+    "effects": [
+     "worrying about money or health at night",
+     "emotional spending"
+    ],
+    "your_part": "keep worries on paper, not in the head",
+    "remedies": {
+     "money": "no buying when upset; wait 24 hours",
+     "mind": "a worry list at 7 pm, then close it",
+     "giving": "share water or milk with those who need it"
+    }
+   },
+   "weak": {
+    "means": "a thin crescent",
+    "effects": [
+     "low mood and tiredness",
+     "needing reassurance"
+    ],
+    "your_part": "build a gentle routine",
+    "remedies": {
+     "food": "milk, rice or curd in meals if they suit you",
+     "body": "a short walk at dusk",
+     "time": "fixed bedtime"
+    }
+   },
+   "overbright": {
+    "means": "a flood tide",
+    "effects": [
+     "taking everything personally",
+     "over-caring"
+    ],
+    "your_part": "care without carrying",
+    "remedies": {
+     "people": "say no to one extra demand a week",
+     "speech": "pause before replying when hurt",
+     "home": "keep a no-guilt rest day"
+    }
+   }
+  }
+ },
+ "Mars": {
+  "role": "the Commander (BPHS 3: army chief)",
+  "metaphor": "the engine and the brakes: drive, courage and anger",
+  "images": [
+   "a soldier's boots by the door",
+   "a match: lights a fire or burns a hand",
+   "a brother who fights for you"
+  ],
+  "drive": "to act, protect and win",
+  "gift": "courage, energy, skill with hands",
+  "shadow": "anger, haste, conflict",
+  "in_charge_of": [
+   "energy and courage",
+   "brothers and teammates",
+   "land and property",
+   "blood and muscles (with a doctor)",
+   "technical and physical skills"
+  ],
+  "element": "fire",
+  "sense": "sight",
+  "day": "Tuesday",
+  "time": "noon",
+  "worship": "Hanuman Chalisa on Tuesdays",
+  "faults": {
+   "debilitated": {
+    "means": "a soldier without a battlefield (Mars in Cancer)",
+    "effects": [
+     "anger turned inward or at family",
+     "starting things and stopping"
+    ],
+    "your_part": "give energy a clear task",
+    "remedies": {
+     "body": "hard exercise three times a week",
+     "work": "finish one physical or technical task each week",
+     "home": "no arguments in the kitchen"
+    }
+   },
+   "combust": {
+    "means": "courage hidden under someone else's authority",
+    "effects": [
+     "holding back, then exploding",
+     "conflict with seniors"
+    ],
+    "your_part": "speak up early and calmly",
+    "remedies": {
+     "speech": "raise a problem within a day, in a calm tone",
+     "body": "sport or running to clear tension",
+     "people": "stand by your siblings in small ways"
+    }
+   },
+   "afflicted": {
+    "means": "a fire near dry grass (Mars with Saturn, Rahu or Ketu)",
+    "effects": [
+     "accident-prone haste",
+     "fights that escalate"
+    ],
+    "your_part": "slow down where risk is high",
+    "remedies": {
+     "time": "leave 10 minutes early; never drive angry",
+     "speech": "count to ten before replying in a fight",
+     "body": "safety gear: helmet, seat belt, gloves"
+    }
+   },
+   "hidden_house": {
+    "means": "the army fighting hidden battles",
+    "effects": [
+     "hidden enemies or office politics",
+     "debts or disputes that drag"
+    ],
+    "your_part": "fight with paperwork, not tempers",
+    "remedies": {
+     "money": "keep every loan and dispute in writing",
+     "work": "document decisions and agreements",
+     "body": "donate blood if your doctor agrees"
+    }
+   },
+   "hard_lord": {
+    "means": "the commander assigned to debts and disputes",
+    "effects": [
+     "quarrels over property or money",
+     "rash borrowing"
+    ],
+    "your_part": "settle, don't fight",
+    "remedies": {
+     "money": "no new loan for the next 90 days unless it lowers total cost",
+     "people": "settle property matters in writing with family",
+     "giving": "give sweets or red lentils to workers on Tuesdays, small and affordable"
+    }
+   },
+   "weak": {
+    "means": "a tired soldier",
+    "effects": [
+     "low drive",
+     "fear of conflict"
+    ],
+    "your_part": "build courage in small steps",
+    "remedies": {
+     "body": "strength training twice a week",
+     "work": "take one small risk at work each month",
+     "mind": "list what you are avoiding and do the smallest one"
+    }
+   },
+   "overbright": {
+    "means": "a fire without a hearth",
+    "effects": [
+     "impatience and aggression"
+    ],
+    "your_part": "channel heat into work",
+    "remedies": {
+     "speech": "no shouting at home, ever",
+     "body": "daily sweat: sport or brisk walk",
+     "time": "make no big decision in anger; wait a day"
+    }
+   },
+   "retrograde": {
+    "means": "a soldier marching back over old ground",
+    "effects": [
+     "old fights and property matters return",
+     "energy that starts and stalls"
+    ],
+    "your_part": "finish old battles before new ones",
+    "remedies": {
+     "money": "settle one old dispute or due before starting a new venture",
+     "body": "steady exercise on a fixed schedule, not bursts",
+     "people": "mend one old rift with a brother or teammate"
+    }
+   }
+  }
+ },
+ "Mercury": {
+  "role": "the Prince (BPHS 3)",
+  "metaphor": "the messenger and the accountant: words, numbers and deals",
+  "images": [
+   "a notebook and a calculator",
+   "a parrot that learns fast",
+   "a young trader at the counter"
+  ],
+  "drive": "to learn, connect and trade",
+  "gift": "wit, speech, numbers, adaptability",
+  "shadow": "nervousness, scattered mind, clever lies",
+  "in_charge_of": [
+   "speech and writing",
+   "accounts, trade and contracts",
+   "learning and skills",
+   "nerves and skin (with a doctor)",
+   "sisters, maternal relatives and friends"
+  ],
+  "element": "earth",
+  "sense": "smell",
+  "day": "Wednesday",
+  "time": "morning",
+  "worship": "Vishnu Sahasranama or a Ganesha prayer on Wednesdays",
+  "faults": {
+   "debilitated": {
+    "means": "a poet forced to do accounts (Mercury in Pisces)",
+    "effects": [
+     "mistakes in numbers and papers",
+     "saying yes before reading"
+    ],
+    "your_part": "slow down with details",
+    "remedies": {
+     "money": "read every paper fully and check twice before signing",
+     "work": "keep one checklist for repeated tasks",
+     "mind": "learn one practical skill step by step"
+    }
+   },
+   "combust": {
+    "means": "a messenger who speaks the king's words, not his own",
+    "effects": [
+     "your ideas credited to others",
+     "speaking without thinking"
+    ],
+    "your_part": "find your own voice",
+    "remedies": {
+     "speech": "write your point before a meeting",
+     "digital": "post or share your own work under your name",
+     "work": "sign and date your drafts"
+    }
+   },
+   "afflicted": {
+    "means": "a messenger on a stormy road (Mercury with Saturn, Mars, Rahu or Ketu)",
+    "effects": [
+     "nervous over-thinking",
+     "misunderstandings and harsh words"
+    ],
+    "your_part": "check before you send",
+    "remedies": {
+     "digital": "re-read every important message before sending",
+     "speech": "no sarcasm in writing",
+     "mind": "one task at a time; close extra tabs"
+    }
+   },
+   "hidden_house": {
+    "means": "the accountant locked in the back office",
+    "effects": [
+     "hidden paperwork trouble",
+     "skills not shown"
+    ],
+    "your_part": "keep papers in order",
+    "remedies": {
+     "money": "one fixed weekly slot for accounts and bills",
+     "home": "a single file or folder for all documents",
+     "work": "show one skill to your team each quarter"
+    }
+   },
+   "hard_lord": {
+    "means": "the clever mind used on debts and disputes",
+    "effects": [
+     "over-clever deals",
+     "signing in a hurry"
+    ],
+    "your_part": "be plainly honest in trade",
+    "remedies": {
+     "money": "no deal without a written term sheet",
+     "speech": "never promise what is not written",
+     "giving": "pay for a child's books or fees, small and affordable"
+    }
+   },
+   "weak": {
+    "means": "a quiet student",
+    "effects": [
+     "hesitant speech",
+     "forgetting details"
+    ],
+    "your_part": "train the mind daily",
+    "remedies": {
+     "mind": "a daily word, number or language exercise",
+     "speech": "practise saying your point in one minute",
+     "food": "regular meals with green vegetables"
+    }
+   },
+   "overbright": {
+    "means": "a chatterbox merchant",
+    "effects": [
+     "talking more than doing",
+     "too many plans"
+    ],
+    "your_part": "finish before starting",
+    "remedies": {
+     "time": "one project at a time to completion",
+     "speech": "listen twice as long as you talk",
+     "digital": "limit messaging to set times"
+    }
+   },
+   "retrograde": {
+    "means": "a messenger re-reading old letters",
+    "effects": [
+     "second thoughts in deals",
+     "repeated paperwork"
+    ],
+    "your_part": "think twice, sign once",
+    "remedies": {
+     "work": "re-check figures and contracts before sending",
+     "digital": "back up phone and files every month",
+     "speech": "confirm important talks in writing afterwards"
+    }
+   }
+  }
+ },
+ "Jupiter": {
+  "role": "the Minister and Guru of the gods (BPHS 3)",
+  "metaphor": "the teacher and the banker of blessings: wisdom, children and growth",
+  "images": [
+   "a teacher's hand on your head",
+   "a banyan tree's shade",
+   "a family elder's advice"
+  ],
+  "drive": "to grow, teach and protect dharma",
+  "gift": "wisdom, faith, generosity",
+  "shadow": "preaching, over-confidence, excess",
+  "in_charge_of": [
+   "wisdom and teachers",
+   "children and their growth",
+   "wealth that grows slowly",
+   "liver and fat (with a doctor)",
+   "faith, ethics and good counsel"
+  ],
+  "element": "ether (space)",
+  "sense": "hearing",
+  "day": "Thursday",
+  "time": "morning",
+  "worship": "A guru or Vishnu prayer on Thursdays",
+  "faults": {
+   "debilitated": {
+    "means": "a teacher without students (Jupiter in Capricorn)",
+    "effects": [
+     "good advice ignored, or poor advice followed",
+     "faith shaken by hard times"
+    ],
+    "your_part": "find a real mentor and learn humbly",
+    "remedies": {
+     "people": "meet a mentor or elder once a month and take notes",
+     "mind": "read one chapter of a wise book each week",
+     "giving": "teach someone something free for one hour a month"
+    }
+   },
+   "combust": {
+    "means": "the guru's light hidden by the king's ego",
+    "effects": [
+     "knowing but not following your own advice",
+     "pride in learning"
+    ],
+    "your_part": "practise what you know",
+    "remedies": {
+     "time": "each Thursday, act on one piece of advice you already know",
+     "speech": "ask more questions than you answer",
+     "people": "respect your teachers and elders openly"
+    }
+   },
+   "afflicted": {
+    "means": "a priest in a noisy market (Jupiter with Saturn, Rahu, Ketu or Mars)",
+    "effects": [
+     "wrong advisers",
+     "over-trust or broken trust"
+    ],
+    "your_part": "check advice before acting on it",
+    "remedies": {
+     "money": "get a second opinion before any big money move",
+     "people": "avoid advisers who promise quick gains",
+     "mind": "write your values and test choices against them"
+    }
+   },
+   "hidden_house": {
+    "means": "a guru in a cave",
+    "effects": [
+     "blessings that come late or quietly",
+     "wisdom used for others, not you"
+    ],
+    "your_part": "turn knowledge into steady practice",
+    "remedies": {
+     "morning": "10 minutes of reading or prayer on waking",
+     "giving": "support a school or a student's fees, small and affordable",
+     "body": "liver and weight check-ups as your doctor advises"
+    }
+   },
+   "hard_lord": {
+    "means": "the banker pulled into debts and disputes",
+    "effects": [
+     "lending or borrowing in good faith and losing",
+     "over-spending on display"
+    ],
+    "your_part": "be generous within limits",
+    "remedies": {
+     "money": "no guaranteeing loans for others",
+     "giving": "fixed monthly giving only from surplus",
+     "home": "keep the North-East of the home clean and light"
+    }
+   },
+   "weak": {
+    "means": "a thin book",
+    "effects": [
+     "low faith and direction",
+     "few mentors"
+    ],
+    "your_part": "seek guidance and learn",
+    "remedies": {
+     "mind": "one course or study circle",
+     "people": "spend time with elders",
+     "food": "simple sattvic meals; less fried and sweet food"
+    }
+   },
+   "overbright": {
+    "means": "too much ghee: excess",
+    "effects": [
+     "over-confidence",
+     "over-eating or over-spending"
+    ],
+    "your_part": "add limits to plenty",
+    "remedies": {
+     "food": "no second helpings",
+     "money": "a written budget for gifts and functions",
+     "speech": "no unasked advice"
+    }
+   },
+   "retrograde": {
+    "means": "a teacher revising old lessons",
+    "effects": [
+     "faith and plans re-examined",
+     "old mentors coming back"
+    ],
+    "your_part": "learn again what you think you know",
+    "remedies": {
+     "mind": "re-read one book that once helped you",
+     "people": "reconnect with an old teacher or elder",
+     "giving": "repay an old kindness"
+    }
+   }
+  }
+ },
+ "Venus": {
+  "role": "the Minister and Guru of the asuras (BPHS 3)",
+  "metaphor": "the artist and the host: love, beauty, comfort and agreements",
+  "images": [
+   "a well-set dining table",
+   "fragrance in a clean home",
+   "a couple's quiet laugh"
+  ],
+  "drive": "to enjoy, attract and harmonise",
+  "gift": "charm, taste, love, diplomacy",
+  "shadow": "indulgence, vanity, pleasing at any cost",
+  "in_charge_of": [
+   "marriage and partnership",
+   "comforts, vehicles and the home's beauty",
+   "arts and pleasant speech",
+   "reproductive health and kidneys (with a doctor)",
+   "money from agreements and luxury trade"
+  ],
+  "element": "water",
+  "sense": "taste",
+  "day": "Friday",
+  "time": "evening",
+  "worship": "Lakshmi aarti or Sri Suktam on Fridays",
+  "faults": {
+   "debilitated": {
+    "means": "an artist forced to be an auditor (Venus in Virgo)",
+    "effects": [
+     "criticising loved ones instead of enjoying them",
+     "perfectionism that kills joy",
+     "comfort spending that does not satisfy"
+    ],
+    "your_part": "appreciate before you correct",
+    "remedies": {
+     "speech": "say one sincere appreciation to your spouse every day before any correction",
+     "home": "keep one corner of the home beautiful: flowers, fragrance, order",
+     "money": "a fixed monthly amount for joy and gifts, nothing above it"
+    }
+   },
+   "combust": {
+    "means": "love outshone by ego or duty",
+    "effects": [
+     "partner feels unseen",
+     "romance replaced by work"
+    ],
+    "your_part": "make love visible",
+    "remedies": {
+     "time": "one fixed weekly evening with your spouse, phones away",
+     "people": "give your partner credit in front of others",
+     "clothing": "dress well for your partner, not only for outsiders"
+    }
+   },
+   "afflicted": {
+    "means": "a rose among thorns (Venus with Saturn, Mars, Rahu or Ketu)",
+    "effects": [
+     "tension or distance in marriage",
+     "costly comforts or wrong company"
+    ],
+    "your_part": "protect the relationship with clear rules",
+    "remedies": {
+     "people": "discuss money and family matters with your spouse calmly, weekly",
+     "money": "no luxury buys on credit",
+     "digital": "no flirting or secret chats online"
+    }
+   },
+   "hidden_house": {
+    "means": "the queen's chamber, private and costly (Venus in the 6th, 8th or 12th)",
+    "effects": [
+     "spending on comforts in secret",
+     "pleasures that tire the body"
+    ],
+    "your_part": "keep comforts honest and moderate",
+    "remedies": {
+     "money": "write down every comfort or luxury expense",
+     "body": "health check of kidneys and hormones as your doctor advises",
+     "home": "a tidy, fragrant bedroom"
+    }
+   },
+   "hard_lord": {
+    "means": "the host serving debts and disputes",
+    "effects": [
+     "money arguments with spouse or partners",
+     "agreements that turn sour"
+    ],
+    "your_part": "keep agreements fair and written",
+    "remedies": {
+     "work": "put every partnership term in writing",
+     "money": "separate personal and business money",
+     "giving": "give clothes or food to women in need, small and affordable"
+    }
+   },
+   "weak": {
+    "means": "a faded painting",
+    "effects": [
+     "little joy or affection",
+     "self-neglect"
+    ],
+    "your_part": "make room for beauty",
+    "remedies": {
+     "clothing": "clean, pleasant clothes daily",
+     "time": "one hobby hour a week (music, art)",
+     "food": "share a sweet with family on Fridays"
+    }
+   },
+   "overbright": {
+    "means": "too much perfume",
+    "effects": [
+     "indulgence",
+     "people-pleasing"
+    ],
+    "your_part": "enjoy with limits",
+    "remedies": {
+     "food": "sweets only once a week",
+     "money": "no shopping when bored",
+     "speech": "say no kindly when you mean no"
+    }
+   },
+   "retrograde": {
+    "means": "an artist revisiting old loves and tastes",
+    "effects": [
+     "old relationships or habits of comfort return",
+     "regret over spending"
+    ],
+    "your_part": "choose comforts with care",
+    "remedies": {
+     "money": "no luxury purchase without a week's wait",
+     "people": "close old relationship matters kindly and clearly",
+     "clothing": "wear and repair what you already own"
+    }
+   }
+  }
+ },
+ "Saturn": {
+  "role": "the Servant (BPHS 3)",
+  "metaphor": "the judge and the slow builder: time, duty and consequences",
+  "images": [
+   "an old clock that never stops",
+   "a labourer laying bricks",
+   "a judge's register"
+  ],
+  "drive": "to endure, order and finish",
+  "gift": "patience, discipline, justice",
+  "shadow": "fear, delay, harshness, gloom",
+  "in_charge_of": [
+   "work, discipline and long-term results",
+   "servants, workers and the poor",
+   "delays and endurance",
+   "bones, joints and teeth (with a doctor)",
+   "old age and old things"
+  ],
+  "element": "air",
+  "sense": "touch",
+  "day": "Saturday",
+  "time": "evening",
+  "worship": "Hanuman Chalisa or Shani prayer on Saturdays",
+  "faults": {
+   "debilitated": {
+    "means": "a judge without a court (Saturn in Aries)",
+    "effects": [
+     "impatience with slow work",
+     "rules broken in a hurry"
+    ],
+    "your_part": "build patience on purpose",
+    "remedies": {
+     "time": "keep one long task going daily for 30 minutes",
+     "work": "finish what you start before taking new work",
+     "people": "treat helpers and workers with respect and pay them on time"
+    }
+   },
+   "combust": {
+    "means": "the servant crushed by the king (Saturn near the Sun)",
+    "effects": [
+     "clashes between duty and authority",
+     "a father or boss who is hard to please"
+    ],
+    "your_part": "do your duty without bitterness",
+    "remedies": {
+     "work": "keep promises to the letter",
+     "mind": "drop one grudge each month",
+     "giving": "give food or a blanket to a worker on Saturdays, small and affordable"
+    }
+   },
+   "afflicted": {
+    "means": "a heavy load on weak shoulders (Saturn with Mars, Rahu or Ketu)",
+    "effects": [
+     "fatigue and chronic strain",
+     "delays that feel unfair"
+    ],
+    "your_part": "pace yourself",
+    "remedies": {
+     "body": "stretching and joint care daily",
+     "time": "plan in 90-day steps, not in weeks",
+     "home": "fix leaks and broken things at home"
+    }
+   },
+   "hidden_house": {
+    "means": "the slow builder in the basement",
+    "effects": [
+     "long-standing debts or illnesses",
+     "work without recognition"
+    ],
+    "your_part": "clear old backlogs one by one",
+    "remedies": {
+     "money": "pay one old due each month",
+     "home": "clear junk and old unused items",
+     "body": "joint, bone and teeth check-ups as your doctor advises"
+    }
+   },
+   "hard_lord": {
+    "means": "the judge handling your debts and losses",
+    "effects": [
+     "burdens taken on for others",
+     "fear about money"
+    ],
+    "your_part": "carry only your own load",
+    "remedies": {
+     "money": "a written plan to repay debt, smallest or costliest first",
+     "people": "say no to new responsibilities you cannot carry",
+     "mind": "write fears down and one step for each"
+    }
+   },
+   "weak": {
+    "means": "a broken clock",
+    "effects": [
+     "delays and low stamina",
+     "giving up early"
+    ],
+    "your_part": "small daily discipline",
+    "remedies": {
+     "morning": "wake at a fixed time",
+     "work": "one hour of focused work before noon",
+     "clothing": "simple, clean, dark clothes on Saturdays if you like"
+    }
+   },
+   "overbright": {
+    "means": "winter without spring",
+    "effects": [
+     "over-work and gloom",
+     "harsh rules"
+    ],
+    "your_part": "add warmth to discipline",
+    "remedies": {
+     "people": "one relaxed social evening a week",
+     "speech": "praise as often as you correct",
+     "time": "a real weekly day off"
+    }
+   },
+   "retrograde": {
+    "means": "a judge reopening old files",
+    "effects": [
+     "old duties and debts come due",
+     "delays that repeat"
+    ],
+    "your_part": "clear the backlog patiently",
+    "remedies": {
+     "time": "one hour a week on old pending work",
+     "work": "finish half-done tasks before taking new ones",
+     "home": "repair one old thing in the house each month"
+    }
+   }
+  }
+ },
+ "Rahu": {
+  "role": "the shadow that hungers (BPHS 3: Rahu and Ketu are the army)",
+  "metaphor": "a magnifying glass and a smoke screen: ambition, foreign things and illusion",
+  "images": [
+   "a city at night full of neon",
+   "an eclipse",
+   "a smartphone that never sleeps"
+  ],
+  "drive": "to have more, try the new and break limits",
+  "gift": "ambition, innovation, foreign links",
+  "shadow": "obsession, deception, addiction, confusion",
+  "in_charge_of": [
+   "ambition and big leaps",
+   "foreign lands and technology",
+   "in-laws and outsiders",
+   "addictions and illusions",
+   "sudden gains and sudden losses"
+  ],
+  "element": "air (shadow)",
+  "sense": "none (shadow planet)",
+  "day": "Saturday",
+  "time": "night",
+  "worship": "Durga prayer or Om Raam Rahave Namah (with a teacher for japa)",
+  "faults": {
+   "debilitated": {
+    "means": "ambition in the wrong place (Rahu in Scorpio, by common tradition)",
+    "effects": [
+     "chasing hidden or risky gains",
+     "trust issues"
+    ],
+    "your_part": "keep everything above board",
+    "remedies": {
+     "money": "no secret deals or cash you cannot show",
+     "digital": "two-factor login and no sharing of OTPs",
+     "mind": "one honest review of your goals each month"
+    }
+   },
+   "afflicted": {
+    "means": "smoke in a closed room (Rahu with Mars, Saturn or the Sun/Moon)",
+    "effects": [
+     "confusion, fear or sudden events",
+     "scams and wrong advice"
+    ],
+    "your_part": "verify before you trust",
+    "remedies": {
+     "money": "verify every payment request by phone",
+     "digital": "no screens in the last hour before sleep",
+     "home": "keep corners, toilets and drains clean and dry"
+    }
+   },
+   "hidden_house": {
+    "means": "a shadow in the hidden houses",
+    "effects": [
+     "hidden fears or habits",
+     "sudden expenses"
+    ],
+    "your_part": "bring hidden habits into the light",
+    "remedies": {
+     "body": "cut alcohol and tobacco; see a doctor if you cannot",
+     "money": "an emergency buffer before any risk",
+     "time": "no late nights out"
+    }
+   },
+   "weak": {
+    "means": "a restless shadow",
+    "effects": [
+     "scattered ambitions"
+    ],
+    "your_part": "focus your hunger",
+    "remedies": {
+     "work": "one big goal a year, written",
+     "digital": "one app-free day each week",
+     "mind": "before any new plan, write what you will drop for it"
+    }
+   },
+   "overbright": {
+    "means": "an eclipse that never ends",
+    "effects": [
+     "obsession and over-reach"
+    ],
+    "your_part": "set limits on wanting",
+    "remedies": {
+     "money": "no speculation or gambling",
+     "time": "a fixed end to the working day",
+     "giving": "give a broom or cleaning help to sweepers, small and affordable"
+    }
+   }
+  }
+ },
+ "Ketu": {
+  "role": "the headless seeker (BPHS 3: Rahu and Ketu are the army)",
+  "metaphor": "a flag without a pole: detachment, intuition and letting go",
+  "images": [
+   "a monk's empty bowl",
+   "a flag in the wind",
+   "a dog that knows the way home"
+  ],
+  "drive": "to let go and go inward",
+  "gift": "intuition, focus, freedom from greed",
+  "shadow": "confusion, withdrawal, sudden cuts",
+  "in_charge_of": [
+   "detachment and spirituality",
+   "past habits and endings",
+   "maternal uncles and grandchildren",
+   "sudden separations or cuts",
+   "deep, narrow skills"
+  ],
+  "element": "fire (shadow)",
+  "sense": "none (shadow planet)",
+  "day": "Tuesday",
+  "time": "dawn",
+  "worship": "Ganesha prayer (with a teacher for japa)",
+  "faults": {
+   "debilitated": {
+    "means": "letting go of the wrong things (Ketu in Taurus, by common tradition)",
+    "effects": [
+     "dropping comforts or relations too fast",
+     "neglecting money"
+    ],
+    "your_part": "stay connected while you go inward",
+    "remedies": {
+     "money": "keep basic savings and insurance even if money feels unimportant",
+     "people": "call family regularly",
+     "mind": "ten minutes of meditation daily"
+    }
+   },
+   "afflicted": {
+    "means": "a flag torn in a storm (Ketu with Mars, Saturn or the Sun/Moon)",
+    "effects": [
+     "sudden breaks or confusion",
+     "injuries from carelessness"
+    ],
+    "your_part": "slow down and stay present",
+    "remedies": {
+     "body": "be careful with sharp tools and driving",
+     "mind": "one grounding practice when confused: walk, breathe, name five things you see",
+     "giving": "care for dogs through a shelter"
+    }
+   },
+   "hidden_house": {
+    "means": "a seeker in a cave",
+    "effects": [
+     "withdrawal and loneliness",
+     "hidden worries"
+    ],
+    "your_part": "keep one door open to people",
+    "remedies": {
+     "people": "one regular group activity",
+     "home": "a small, calm prayer or quiet corner",
+     "body": "see a doctor for any unexplained symptom"
+    }
+   },
+   "weak": {
+    "means": "a loose thread",
+    "effects": [
+     "lack of focus"
+    ],
+    "your_part": "go deep in one thing",
+    "remedies": {
+     "work": "one narrow skill, practised daily",
+     "time": "a fixed hour for one interest, same time each day",
+     "digital": "turn off notifications for deep work"
+    }
+   },
+   "overbright": {
+    "means": "a monk in a marketplace",
+    "effects": [
+     "detachment from duties"
+    ],
+    "your_part": "balance inner and outer life",
+    "remedies": {
+     "work": "keep daily work commitments",
+     "people": "share meals with family",
+     "money": "review household money weekly"
+    }
+   }
+  }
+ }
+};
 // ================= data.js : tables (tradition text, written for this engine) =================
 const VERSION = "1.2.0";
 const SIGNS = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"];
@@ -383,6 +1465,46 @@ function computeChart(inp) {
   return c;
 }
 
+// ---------- chart faults and a report-wide remedy picker (Dec 2026) ----------
+// Each planet's remedies come from its persona, keyed by the KIND of fault, so different faults give
+// different advice, and the picker never prints the same remedy twice in one report.
+const FAULT_SEV = ["debilitated", "combust", "afflicted", "hard_lord", "hidden_house", "retrograde", "weak", "overbright"];
+const FAULT_ASPECT = { Saturn: [3, 7, 10], Mars: [4, 7, 8], Rahu: [5, 7, 9], Ketu: [5, 7, 9] };
+function chartFaults(c, p) {
+  const pl = c.planets[p], f = [];
+  if (!pl) return f;
+  if (pl.dignity === "debilitated") f.push(["debilitated", p + " is debilitated in " + SIGNS[pl.sign]]);
+  if (pl.combust) f.push(["combust", p + " is close to the Sun (combust)"]);
+  const aff = [];
+  for (const m in FAULT_ASPECT) { if (m === p || (m + p).match(/RahuKetu|KetuRahu/)) continue;
+    const d = (pl.sign - c.planets[m].sign + 12) % 12 + 1; if (c.planets[m].sign === pl.sign) aff.push("joined by " + m); else if (FAULT_ASPECT[m].includes(d)) aff.push("aspected by " + m); }
+  if (aff.length) f.push(["afflicted", p + " is " + aff.join(", ")]);
+  if (c.ref === "lagna" && c.houses) {
+    const owns = c.houses.filter(h => h.lord === p).map(h => h.n);
+    const hard = owns.filter(n => [6, 8, 12].includes(n));
+    if (hard.length && !owns.includes(1)) f.push(["hard_lord", p + " rules your " + hard.map(ord).join(", ") + " house"]);
+    if ([6, 8, 12].includes(pl.house)) f.push(["hidden_house", p + " sits in your " + ord(pl.house) + " house"]);
+  }
+  if (pl.retro && !["Sun", "Moon", "Rahu", "Ketu"].includes(p)) f.push(["retrograde", p + " is retrograde"]);
+  if (!f.length && c.strength && c.strength[p] && c.strength[p].score < 0) f.push(["weak", p + " is weak (" + (c.strength[p].why.join(", ") || "low strength") + ")"]);
+  const known = (PERSONA[p] && PERSONA[p].faults) || {};
+  return f.filter(x => known[x[0]]).sort((a, b) => FAULT_SEV.indexOf(a[0]) - FAULT_SEV.indexOf(b[0]));
+}
+function makePicker(c) {
+  const used = new Set();
+  const norm = t => t.toLowerCase().replace(/\W+/g, " ").trim();
+  // order of a planet's remedies: its own chart faults first (most serious first), then its other faults
+  const pool = p => { const P_ = PERSONA[p]; if (!P_) return [];
+    const mine = chartFaults(c, p).map(x => x[0]), rest = FAULT_SEV.filter(t => P_.faults[t] && !mine.includes(t));
+    return mine.concat(rest).flatMap(t => Object.entries(P_.faults[t].remedies).map(([ax, tx]) => ({ ax, t: tx, fault: t }))); };
+  return {
+    used,
+    next(p, n = 1) { const out = []; for (const r of pool(p)) { if (out.length >= n) break; const k = norm(r.t); if (used.has(k)) continue; used.add(k); out.push(r); } return out; },
+    text(p, n = 1) { return this.next(p, n).map(r => r.t.charAt(0).toUpperCase() + r.t.slice(1) + ".").join(" "); },
+    once(t) { const k = norm(t); if (used.has(k)) return ""; used.add(k); return t; },
+  };
+}
+
 // ================= report.js : builds the report (same sections, same order, every time) =================
 const ord = n => n + (n % 10 === 1 && n !== 11 ? "st" : n % 10 === 2 && n !== 12 ? "nd" : n % 10 === 3 && n !== 13 ? "rd" : "th");
 const sg = i => SIGNS[i] + " (" + SIGNS_HI[i] + ")";
@@ -446,6 +1568,13 @@ function buildReport(input) {
     generated: fmtDate(now), cta: CTA }, sections: S, warnings: (c.warnings || []) };
   if (!depth) { R.error = "Enter at least a name or a date of birth."; return R; }
   const P = c.planets, basisTxt = ["", "name", "date of birth", "date and time of birth", "date, time and place of birth"][depth];
+  // one remedy picker for the whole report: each remedy is printed once, chosen by the planet's own faults
+  const RP = makePicker(c), Qf = input.problems && input.problems.faults ? input.problems.faults : [];
+  for (const f of Qf) { for (const r of f.remedies || []) RP.once(r.text); RP.once(f.worship); }
+  const carded = new Set(Qf.map(f => f.planet));
+  const firstStep = (() => { const sw = input.problems && input.problems.start_with; const t = sw && ((sw.once || [])[0] || (sw.daily || [])[0]);
+    if (t) return t; const r = RP.next(c.care)[0]; return r ? r.t.charAt(0).toUpperCase() + r.t.slice(1) + "." : FREE_REMEDY[c.care]; })();
+  const seenCare = new Set();
   const mul = inp.date ? reduce9(inp.date[2]) : null, bhag = inp.date ? reduce9(String(inp.date[0]) + inp.date[1] + inp.date[2]) : null;
   const nmC = inp.name ? nameNumber(inp.name, "chaldean") : null, nmP = inp.name ? nameNumber(inp.name, "pythagorean") : null;
   const moonS = depth >= 2 && c.moonCertain ? P.Moon.sign : null;
@@ -554,7 +1683,7 @@ function buildReport(input) {
           : house === 2 && prof.debt ? "You mentioned loans. Tradition reads debt from the 6th house, ruled here by " + l6 + ", which is " + strengthWord(c.strength[l6].score) + ". Practical rule: list every loan, pay the costliest first, and never borrow for a remedy."
           : house === 5 ? { yes: "As a parent, read this house for your children's matters and your bond with them.", planning: "As you are planning a child, tradition reads this house and Jupiter. For anything medical, your doctor's advice comes first.", no: "Without children in the picture, read this house for learning, creativity and giving advice." }[prof.kids] : null;
         if (extra) bits.push(extra);
-        bits.push(tone === "good" ? "Tradition reads this as one of the stronger areas of your chart." : tone === "care" ? "Tradition reads this as an area that asks for patience and steady effort. It rewards discipline." : "Tradition reads this as a balanced area: good results with planning and effort.");
+        bits.push(tone === "good" ? "One of the stronger areas of your chart." : tone === "care" ? "Asks for patience and steady effort; rewards discipline." : "Balanced: good results with planning and effort.");
         return { label, tone, line: bits.join(" "), tip: "What helps: " + tip, house };
       });
       if (prof.focus) items.sort((a, b) => (b.house === FOCUS_HOUSE[prof.focus]) - (a.house === FOCUS_HOUSE[prof.focus]));
@@ -573,7 +1702,7 @@ function buildReport(input) {
   if (want("periods") && depth >= 2) {
     const nb = [];
     if (md) {
-      let x = MD_TXT[md.lord];
+      let x = MD_TXT[md.lord]; RP.once(x);
       if (depth === 4) { const ruled = c.houses.filter(h => h.lord === md.lord).map(h => h.n); x += " In your chart " + md.lord + " sits in the " + ord(P[md.lord].house) + " house" + (ruled.length ? " and rules the " + ruled.map(ord).join(" and ") + (ruled.length > 1 ? " houses" : " house") : "") + ", so this period switches on: " + [P[md.lord].house].concat(ruled).filter((v, i, a) => a.indexOf(v) === i).map(h => HOUSE_KEY[h - 1]).join("; ") + "."; }
       if (md.lord !== "Rahu" && md.lord !== "Ketu") x += " " + md.lord + " is " + strengthWord(c.strength[md.lord].score) + " in your chart.";
       nb.push({ t: "cards", items: [{ h: "You are in " + pn(md.lord) + " mahadasha, " + fmtMonth(md.start) + " to " + fmtMonth(md.end), x },
@@ -637,10 +1766,14 @@ function buildReport(input) {
         return { label: a.label, tone: t, line: lineOf(a, t), tip: (gm.length ? "Lighter months: " + gm.join(", ") + ". " : "") + (cm.length ? "Go-steady months: " + cm.join(", ") + "." : gm.length ? "" : "No month stands out. Keep a steady pace all year.") }; }) });
       bl.push({ t: "grid", title: "Month by month, area by area", cols: ["All"].concat(AREAS.map(a => a.short)), rows: grid });
       // transits and what they touch
-      const segs = rows.slice().sort((a, b) => a.from - b.from || GW[b.p] - GW[a.p]);
+      const segs0 = rows.slice().sort((a, b) => a.from - b.from || GW[b.p] - GW[a.p]), segs = [];
+      for (const r of segs0) { const g = segs.find(x => x.p === r.p && x.sign === r.sign && x.good === r.good); if (g) g.spans.push([r.from, r.to]); else segs.push(Object.assign({}, r, { spans: [[r.from, r.to]] })); }
       bl.push({ t: "p", x: "Transits of " + Y + " and what they touch in your life:" });
-      bl.push({ t: "cards", items: segs.map(r => ({ h: r.p + " in " + SIGNS[r.sign] + " · " + fmtDate(r.from, 1) + " to " + fmtDate(r.to - DAY, 1), tone: r.good ? "good" : "care",
-        x: "Touches " + place(r.sign).txt + ". " + (r.good ? "Tradition reads this stretch as supportive. " + T_USE[r.p] + " this area." : "Tradition reads this stretch as go-steady. Watch for: " + T_CARE[r.p].toLowerCase() + " this area. Remedy for these months: " + FREE_REMEDY[r.p]) })) });
+      bl.push({ t: "cards", items: segs.map(r => ({ h: r.p + " in " + SIGNS[r.sign] + " · " + r.spans.map(sp => fmtDate(sp[0], 1) + " to " + fmtDate(sp[1] - DAY, 1)).join(", "), tone: r.good ? "good" : "care",
+        x: "Touches " + place(r.sign).txt + ". " + (r.good ? "Supportive. " + T_USE[r.p] + " this area." :
+          "Go steady. " + (seenCare.has(r.p) ? "Same watch-points as " + r.p + "'s earlier stretch." : (seenCare.add(r.p), "Watch for: " + T_CARE[r.p].toLowerCase() + " this area.")) +
+          (() => { const t = RP.text(r.p); return t ? " For these months: " + t : ""; })()) })) });
+      bl.push({ t: "note", kind: "info", x: "Supportive and go-steady are the classical transit readings from your Moon sign; each go-steady stretch gets its own step, so nothing repeats." });
       const bad = rows.filter(r => !r.good).sort((a, b) => GW[b.p] * (b.to - b.from) - GW[a.p] * (a.to - a.from)), good = rows.filter(r => r.good).sort((a, b) => GW[b.p] * (b.to - b.from) - GW[a.p] * (a.to - a.from));
       const uniq = arr => arr.filter((r, i, a) => a.findIndex(x => x.p === r.p) === i).slice(0, 3);
       if (bad.length) { bl.push({ t: "p", x: "Be careful about:" }); bl.push({ t: "list", items: uniq(bad).map(r => T_CARE[r.p] + " " + place(r.sign).key + ".") }); }
@@ -650,12 +1783,12 @@ function buildReport(input) {
     if (depth >= 3) {
       const segs = []; for (const M of c.dashas) for (const a of subPeriods(M)) if (a.end > y0 && a.start < y1) segs.push([M.lord + " – " + a.lord, fmtDate(Math.max(a.start, y0)), fmtDate(Math.min(a.end, y1) - 1)]);
       bl.push({ t: "table", head: ["Dasha running in " + Y, "From", "To"], rows: segs });
-      const m0 = periodAt(c.dashas, (y0 + y1) / 2); if (m0) bl.push({ t: "p", x: "Main period of the year: " + pn(m0.lord) + ". " + MD_TXT[m0.lord] });
+      const m0 = periodAt(c.dashas, (y0 + y1) / 2); if (m0) bl.push({ t: "p", x: "Main period of the year: " + pn(m0.lord) + ". " + (RP.once(MD_TXT[m0.lord]) || "Its themes are described in The period you are in.") });
     }
     const ev = skyEvents(y0, y1, ["Jupiter", "Saturn", "Rahu"], ["Mercury", "Jupiter", "Saturn"]).concat(eclipses(y0, y1)).sort((a, b) => a.ms - b.ms);
     bl.push({ t: "table", head: ["Sky events in " + Y, "Date (IST)"], rows: ev.map(e => [e.text, fmtDate(e.ms, 1)]) });
     bl.push({ t: "cards", items: [{ h: "Personal year number " + py, x: "By numerology, " + Y + " is a year of " + PYEAR_TXT[py] + " for you." },
-      strainedP ? { h: "Main practice for " + Y + ": " + pn(strainedP), x: FREE_REMEDY[strainedP] + " Best day: " + PL_DAY[strainedP] + "." } : null].filter(Boolean) });
+      strainedP ? { h: "Main practice for " + Y + ": " + pn(strainedP), x: (RP.text(strainedP) || "Keep the steps already given for " + strainedP + ".") + " " + (RP.once(PERSONA[strainedP].worship) ? PERSONA[strainedP].worship + "." : "Best day: " + PL_DAY[strainedP] + ".") } : null].filter(Boolean) });
     bl.push({ t: "note", kind: "info", x: "Tones come from the classical transit rules counted from your Moon sign, so people with your Moon sign share them. " + (depth === 4 ? "The life area each transit touches is counted from your lagna, which is personal to you. " : "") + "Your dasha is the personal layer. Read them together." });
     sec(id, "year", title, "वार्षिक फल", "A", basisTxt, bl);
   }
@@ -681,7 +1814,8 @@ function buildReport(input) {
       bl.push({ t: "kv", rows: [["Mahadasha", pn(Md.lord)], ["Antardasha", Ad ? pn(Ad.lord) + ", until " + fmtDate(Ad.end) : ""], ["Pratyantar", Pd ? pn(Pd.lord) + ", until " + fmtDate(Pd.end) : ""]] });
       if (Pd) bl.push({ t: "p", x: "This month runs under " + Md.lord + " – " + Ad.lord + " – " + Pd.lord + ". The shortest period, " + Pd.lord + ", colours the weeks with " + PL_KEY[Pd.lord] + "." }); } }
     bl.push({ t: "table", head: ["Sky events this month", "Date (IST)"], rows: ev.map(e => [e.text, fmtDate(e.ms, 1)]) });
-    if (practice) bl.push({ t: "cards", items: [{ h: "Practice for the month: " + pn(practice), x: FREE_REMEDY[practice] + " Home tip: " + VASTU_TIP[practice] }] });
+    if (practice) { const t = RP.text(practice), v = RP.once(VASTU_TIP[practice]);
+      if (t || v) bl.push({ t: "cards", items: [{ h: "Practice for the month: " + pn(practice), x: (t || "") + (v ? " Home tip: " + v : "") }] }); }
     sec("month", "month", title, "मासिक फल", "A", basisTxt, bl);
   }
 
@@ -702,7 +1836,7 @@ function buildReport(input) {
     bl.push({ t: "p", x: "What changes in " + (Y + 1) + ":" });
     bl.push({ t: "list", items: items.length ? items : ["No slow planet changes sign in " + (Y + 1) + ". The themes of " + Y + " continue."] });
     const care = bad.length ? bad[0].p : c.care;
-    bl.push({ t: "cards", items: [{ h: "A closing practice for the last weeks of " + Y, x: "Finish or drop one pending thing. Thank one person who helped you this year. " + FREE_REMEDY[care] }] });
+    bl.push({ t: "cards", items: [{ h: "A closing practice for the last weeks of " + Y, x: "Finish or drop one pending thing. Thank one person who helped you this year. " + RP.text(care) }] });
     sec("closing", "transition", "Closing " + Y, "साल की विदाई", "A", basisTxt, bl);
   }
   if (depth >= 2) {
@@ -713,11 +1847,17 @@ function buildReport(input) {
   // ---------- 7. REMEDIES ----------
   if (depth >= 2) {
     const items = [], seen = new Set();
-    const add = (p, why) => { if (seen.has(p)) return; seen.add(p); items.push({ h: pn(p) + " · " + why, tag: "B", x: FREE_REMEDY[p] + " Home (Vastu, " + DIRECTION[p] + "): " + VASTU_TIP[p] + " Lal Kitab ties " + p + " to " + LK_REL[p] + ", so keep those bonds warm. Day: " + PL_DAY[p] + "." }); };
+    const add = (p, why) => { if (seen.has(p) || carded.has(p)) return; seen.add(p);
+      const per = PERSONA[p] || {}, fl = chartFaults(c, p), steps = RP.text(p, 2), w = RP.once(per.worship || ""), v = RP.once(VASTU_TIP[p]);
+      const fx = fl.length ? "In your chart: " + fl.map(x => x[1]).join("; ") + ". " + per.faults[fl[0][0]].means.charAt(0).toUpperCase() + per.faults[fl[0][0]].means.slice(1) + "; your part: " + per.faults[fl[0][0]].your_part + ". " : "";
+      items.push({ h: pn(p) + " · " + why, tag: "B", x: (per.metaphor ? "Think of " + p + " as " + per.metaphor + ". " : "") + fx + (steps ? "Steps: " + steps + " " : "") +
+        (w ? "Worship (optional): " + w + ". " : "") + (v ? "Home (Vastu, " + DIRECTION[p] + "): " + v + " " : "") + "Lal Kitab ties " + p + " to " + LK_REL[p] + ", so keep those bonds warm." }); };
     add(c.care, "needs care in your chart");
     if (md) add(md.lord, "your current mahadasha lord");
     add(MULANK_PLANET[mul], "your mulank planet");
-    const bl = [{ t: "cards", items }];
+    const bl = [];
+    if (carded.size) bl.push({ t: "p", x: "The planets behind your questions (" + [...carded].join(", ") + ") are covered with their own steps in Your questions. Here are the other planets that matter now:" });
+    if (items.length) bl.push({ t: "cards", items });
     if (depth === 4) { const pk = PL.filter(p => LK_PAKKA[p].includes(P[p].house)); bl.push({ t: "p", x: pk.length ? "Lal Kitab note: " + pk.join(", ") + (pk.length > 1 ? " sit" : " sits") + " in a pakka ghar (permanent house), which Lal Kitab reads as a settled, dependable planet." : "Lal Kitab note: no planet sits in its pakka ghar (permanent house) in your chart. Lal Kitab then relies more on keeping the related family bonds good." }); }
     bl.push({ t: "list", items: ["Every remedy here is free or costs very little. Never borrow money for a remedy.", "No gemstone, costly puja or yantra is suggested from a report. Those need a personal reading, and are never compulsory.", "A remedy is a support for faith and habit. For health, legal or money problems, also see a doctor, lawyer or CA."] });
     sec("remedies", "all", "Simple remedies", "सरल उपाय", "B", basisTxt, bl);
@@ -736,13 +1876,47 @@ function buildReport(input) {
     if (depth < 4) bl.push(lock("time and place of birth", "readings for the questions you asked"));
     else {
       if (Q.must && Q.must.length) Q.must.forEach(m => bl.push({ t: "note", kind: "safety", x: m }));
+      // 1. the answer first: one line per question
+      if (Q.period) bl.push({ t: "p", x: Q.period });
+      const toneOf = a => ["good", "mixed", "care"].includes(a.tone) ? a.tone : "care";
+      bl.push({ t: "tones", items: Q.areas.map(a => ({ label: a.title, tone: toneOf(a),
+        line: ["good", "mixed", "care"].includes(a.tone) ? a.now : (a.tone === "safety_only" ? "Safety comes first here. This is not read from the chart." : "Care only: the chart is not used to judge this, only to choose supportive steps."),
+        tip: "" })) });
+      bl.push({ t: "p", x: "How sure each reading is: high = the house, its lord and its natural signifier agree; medium = two of the three agree; low = they disagree, so read it lightly." });
+      // 2. the funnel: each chart fault once, what it means, your part, which questions it touches, its remedies
+      if (Q.faults && Q.faults.length) {
+        bl.push({ t: "p", x: "What in your chart is behind these questions. Each fault is explained once, with remedies that fit that kind of fault, so two faults never repeat the same advice:" });
+        for (const f of Q.faults) {
+          bl.push({ t: "p", x: f.id + " · " + f.planet + (f.hi ? " (" + f.hi + ")" : "") + (f.is_lagna_lord ? " · your lagna lord, so this is about you yourself" : "") });
+          const L = [];
+          L.push("In your chart: " + f.facts.join("; ") + ".");
+          L.push("Who this planet is: " + f.role + ". Think of it as " + f.metaphor + ". Gift: " + f.gift + ". Shadow: " + f.shadow + ".");
+          L.push("In charge of: " + f.in_charge_of.join(", ") + ".");
+          f.means.forEach(m => L.push("What the fault means (" + m.fault.replace("_", " ") + "): " + m.means + ". It can show as " + m.effects.join(", ") + ". Your part: " + m.your_part + "."));
+          if (f.touches.length) L.push("Touches your questions: " + f.touches.map(t => t.title).join(", ") + ".");
+          bl.push({ t: "list", items: L });
+          bl.push({ t: "list", items: f.remedies.map(r => r.axis.charAt(0).toUpperCase() + r.axis.slice(1) + " step: " + r.text.charAt(0).toUpperCase() + r.text.slice(1) + ".")
+            .concat(["Worship (optional): " + f.worship + "."], (f.lal_kitab || []).map(t => "Lal Kitab (optional folk tradition): " + t)) });
+        }
+      }
+      // 3. per question: both sides, why, and the real-world steps only (planet remedies live on the fault cards)
+      for (const a of Q.areas) {
+        const conf = a.confidence && ["good", "mixed", "care"].includes(a.tone) ? "How sure: " + a.confidence + "." : null;
+        bl.push({ t: "p", x: a.title + (a.faults && a.faults.length ? " · linked faults: " + a.faults.join(", ") : "") });
+        const L = [].concat(a.both_sides ? [a.both_sides] : [], conf ? [conf] : [], a.causes.map(x => "Why: " + x),
+          (a.do_first || []).map(x => "Do: " + x));
+        bl.push({ t: "list", items: L });
+        if (a.care) bl.push({ t: "note", kind: "info", x: a.care.charAt(0).toUpperCase() + a.care.slice(1) + "." });
+      }
+      // 4. one plan for all questions together
       if (Q.start_with) {
         const s = Q.start_with;
+        bl.push({ t: "p", x: "Your plan, all questions together (each step listed once):" });
         if (s.once && s.once.length) { bl.push({ t: "p", x: "Do once, this month:" }); bl.push({ t: "list", items: s.once }); }
         if (s.daily && s.daily.length) { bl.push({ t: "p", x: "Every day (about " + s.daily_minutes + " minutes in all):" }); bl.push({ t: "list", items: s.daily }); }
         if (s.weekly && s.weekly.length) { bl.push({ t: "p", x: "Every week:" }); bl.push({ t: "list", items: s.weekly }); }
         if (s.later && s.later.length) { bl.push({ t: "p", x: "Add later, once the first steps are easy:" }); bl.push({ t: "list", items: s.later.map(x => x.text) }); }
-        if (s.dropped && s.dropped.length) { bl.push({ t: "p", x: "Left out for you, and why:" }); bl.push({ t: "list", items: s.dropped.slice(0, 8).map(x => x.text + " (" + x.why + ")") }); }
+        if (s.dropped && s.dropped.length) { bl.push({ t: "p", x: "Left out for you, and why:" }); bl.push({ t: "list", items: s.dropped.slice(0, 6).map(x => x.text + " (" + x.why + ")") }); }
         if (s.stop_rules) { bl.push({ t: "p", x: "Rules for every practice:" }); bl.push({ t: "list", items: s.stop_rules }); }
         if (s.fallback) {
           const fb = s.fallback;
@@ -750,33 +1924,13 @@ function buildReport(input) {
           fb.stages.forEach(st => { bl.push({ t: "p", x: st.when + ":" }); bl.push({ t: "list", items: st.do }); });
           fb.never.forEach(n => bl.push({ t: "note", kind: "safety", x: n }));
         }
-        if (s.steps) { const items = [].concat(s.steps || [], s.habits || [], s.practices || []); if (items.length) { bl.push({ t: "p", x: "Start with these (review in 30 days):" }); bl.push({ t: "list", items }); } }
-      }
-      for (const a of Q.areas) {
-        const scored = ["good", "mixed", "care"].includes(a.tone);
-        const conf = a.confidence ? " How sure: " + a.confidence + " (" + { high: "house, its lord and its natural signifier agree", medium: "two of the three chart signals agree", low: "the chart signals disagree, so read this lightly" }[a.confidence] + ")." : "";
-        bl.push({ t: "tones", items: [{ label: a.title, tone: scored ? a.tone : "care", line: scored ? a.now + conf : (a.tone === "safety_only" ? "Safety comes first here. This is not read from the chart." : "Care only: the chart is not used to judge this, only to choose supportive steps."), tip: (a.do_first || a.helps || [])[0] || "" }] });
-        bl.push({ t: "list", items: (a.both_sides ? [a.both_sides] : []).concat(a.causes.map(x => "Why: " + x)) });
-        const df = a.do_first || [];
-        if (df.length) { bl.push({ t: "p", x: "Do first (steps shown to work in studies or standard professional practice):" }); bl.push({ t: "list", items: df }); }
-        if (a.live_by && a.live_by.length) { bl.push({ t: "p", x: "Live by (what your chart asks of you, across your life):" }); bl.push({ t: "list", items: a.live_by }); }
-        if (a.practice && a.practice.length) { bl.push({ t: "p", x: "Practice (classical; keep it small and regular):" }); bl.push({ t: "list", items: a.practice }); }
-        if (a.optional && a.optional.length) { bl.push({ t: "p", x: "Optional (symbolic or folk tradition; no research behind it):" }); bl.push({ t: "list", items: a.optional }); }
-        if (a.lal_kitab && a.lal_kitab.length) { bl.push({ t: "p", x: "Lal Kitab (folk tradition, optional; for the planet pressing on this problem, by the house it sits in):" }); bl.push({ t: "list", items: a.lal_kitab }); }
-        if (a.care) bl.push({ t: "note", kind: "info", x: a.care.charAt(0).toUpperCase() + a.care.slice(1) + "." });
-      }
-      if (Q.life_plan && Q.life_plan.length) {
-        bl.push({ t: "p", x: "How to live: your life plan. Every part of your life, best step first, drawn from all your questions together:" });
-        const layers = [];
-        Q.life_plan.forEach(d => { const L = d.layer || "Life"; let g = layers.find(x => x.L === L); if (!g) layers.push(g = { L, items: [] }); g.items.push(d.dim + " (" + d.hi + "): " + d.items.join("; ")); });
-        layers.forEach(g => { bl.push({ t: "p", x: g.L + ":" }); bl.push({ t: "list", items: g.items }); });
       }
       if (Q.research && Q.research.length) {
         bl.push({ t: "p", x: "Why this order: steps tested in research come first, then professional practice, then classical texts, then tradition. Research supports the practice itself, not its link to a planet. The studies:" });
         bl.push({ t: "list", items: Q.research.map(x => x.claim + " (" + x.cite + ")") });
       }
       const avoid = [...new Set(Q.areas.flatMap(a => a.avoid))];
-      if (avoid.length) { bl.push({ t: "p", x: "Gems to stay away from (they would feed a pressure planet in your chart):" }); bl.push({ t: "list", items: avoid }); }
+      if (avoid.length) bl.push({ t: "p", x: "Gems to stay away from (they would feed a pressure planet in your chart): " + avoid.map(a => a.replace(/^Do not wear /, "").replace(/\s*\(.*$/, "").replace(/:.*$/, "")).join("; ") + "." });
       bl.push({ t: "note", kind: "info", x: Q.note + " No gemstone is suggested in a report." });
     }
     sec("questions", "life", "Your questions", "आपके सवाल", "B", basisTxt, bl);
@@ -795,7 +1949,7 @@ function buildReport(input) {
       g.push({ k: MONTHS_FULL[inp.month - 1] + " " + inp.year, v: { good: "Lighter month", mixed: "Mixed month", care: "Heavier month" }[mt], tone: mt });
       g.push({ k: "Year " + inp.year, v: { good: "Supportive year", mixed: "Mixed year", care: "Demanding year" }[yt], tone: yt });
     }
-    g.push({ k: "Do this first", v: FREE_REMEDY[c.care], wide: true });
+    g.push({ k: "Do this first", v: firstStep, wide: true });
     sec("snapshot", "overall", "Your snapshot", "सार", "calc", basisTxt, [{ t: "glance", items: g },
       { t: "p", x: (depth === 4 ? LAGNA_TXT[c.asc.sign] + " " : "") + (moonS !== null ? MOON_TXT[moonS] : "Your core drive works through " + SUN_KEY[P.Sun.sign] + ".") }]);
   }
