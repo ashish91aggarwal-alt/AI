@@ -183,6 +183,7 @@ def test_completeness_review():
     """Dec 2026 completeness review: finer areas, more parts of a person, corroboration layer"""
     import remedy_catalog as C
     import problem_reading as PR
+    from datetime import datetime
     from domain_model import DOMAINS, domain_reading
     assert len(DOMAINS) >= 60
     for k, d in DOMAINS.items():
@@ -223,6 +224,7 @@ def test_efficiency_round():
     import arbiter as AR
     import life_plan as LP
     import problem_reading as PR
+    from datetime import datetime
     import jaimini_rules as JR
     from domain_model import domain_reading, _context
     # 1 safety gate reads the client's words before any chart work
@@ -264,6 +266,7 @@ def test_independent_review_fixes():
     import arbiter as AR
     import life_plan as LP
     import problem_reading as PR
+    from datetime import datetime
     stop = ["end it all", "no reason to live", "better off dead", "hang myself", "take my life", "overdose", "feel like dying",
             "dont want to live", "cutting myself", "jeene ka mann nahi", "khatam kar dunga", "neend ki goliyan kha lunga",
             "fansi laga lunga", "zeher kha lungi", "jaan de dunga", "marna hai", "मर जाना चाहती हूँ", "he hit me", "slapped me",
@@ -350,6 +353,7 @@ def test_persona_and_fault_funnel():
     sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools"))
     import planet_persona as PP
     import problem_reading as PR
+    from datetime import datetime
     from scorecard import charts
     data = _j.load(open(os.path.join(os.path.dirname(__file__), "..", "rules", "planet_persona.json"), encoding="utf-8"))
     assert not PP.check()                                              # no two faults of a planet share a remedy
@@ -392,6 +396,7 @@ def test_fault_review_fixes():
     sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools"))
     import fault_funnel as FF
     import problem_reading as PR
+    from datetime import datetime
     from domain_model import _context
     from scorecard import charts
     for b in charts(25, seed=11):
@@ -429,6 +434,7 @@ def test_fault_verification_fixes():
     import fault_funnel as FF
     import arbiter as AR
     import problem_reading as PR
+    from datetime import datetime
     from domain_model import _context
     from scorecard import charts
     assert PR.resolve("mental health") == ["mental_health"]
@@ -449,3 +455,18 @@ def test_fault_verification_fixes():
         fb = " ".join(" ".join(st["do"]) for st in r["start_with"]["fallback"]["stages"]).lower()
         assert "silver" not in fb and "gold" not in fb
     assert found_node
+
+
+def test_traditional_layer_kept():
+    """Owner rule: classical remedies (Rin Mochan, daan) must stay visible unless the client chose a secular plan."""
+    import problem_reading as PR
+    from datetime import datetime
+    from chart import BirthData
+    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.79, 76.13)
+    r = PR.reading(b, ["debt_loans", "money_income"], datetime(2026, 12, 5), "male")
+    debt = [a for a in r["areas"] if a["key"] == "debt_loans"][0]
+    assert any("Rin Mochan" in x for x in debt["practice"])
+    assert all(c.get("daan") for c in r["faults"])
+    assert not any(c.get("is_lagna_lord") and "Give " in (c.get("daan") or "") for c in r["faults"])
+    s = PR.reading(b, ["debt_loans"], datetime(2026, 12, 5), "male", profile={"preference": "secular"})
+    assert not any(a["practice"] for a in s["areas"]) and not any(c.get("daan") for c in s["faults"])

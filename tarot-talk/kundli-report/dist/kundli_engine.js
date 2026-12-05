@@ -1938,7 +1938,7 @@ function buildReport(input) {
           sides: a.sides ? a.sides : null, line: scoredT(a) ? a.now : null,
           why: a.causes.filter(x => !/^(Extra chart check|Pattern|Birth-time check|Obstruction planet)/.test(x)),
           notes: a.causes.filter(x => /^(Extra chart check|Pattern|Birth-time check|Obstruction planet)/.test(x)).map(x => x.replace(/^Extra chart check: /, "")),
-          do: a.do_first || [],
+          do: a.do_first || [], practice: a.practice || [],
           care: careTxt ? careTxt.charAt(0).toUpperCase() + careTxt.slice(1) + "." : null } });
       }
       // 4. one plan
@@ -2060,6 +2060,7 @@ function planetStory(f) {
   const near = (a, b) => { const A = words(a), B = words(b); let n = 0; A.forEach(w => B.has(w) && n++); return n >= 3; };
   const doList = f.remedies.map(r => ({ x: cap1(r.text), tag: /doctor/i.test(r.text) ? "x:yearly" : r.in_plan || "x:" + FREQ(r.text) }));
   if (f.worship) doList.push({ x: "Worship: " + f.worship, tag: f.worship_in_plan || "x:" + FREQ(f.worship) });
+  if (f.daan) doList.push({ x: (f.is_lagna_lord ? "Seva (instead of daan, since this is your main planet): " : "Daan: ") + f.daan.replace(/^Give /, "give "), tag: "x:" + FREQ(f.daan) });
   (f.lal_kitab || []).map(t => t.replace(/^[A-Za-z]+ in house \d+: /, "")).filter(t => !f.remedies.some(r => near(r.text, t)))
     .forEach(t => doList.push({ x: "Lal Kitab (folk tradition): " + t.toLowerCase(), tag: "x:" + FREQ(t) }));
   return { nm, tag, who, best, worst, intro: introT, faults, rules, why, check, doList, touches: (f.touches || []).map(t => t.title) };
@@ -2181,6 +2182,7 @@ const REPORT_CSS = `
  .kr-fh{break-inside:avoid}.kr-fault .kr-fb>*:first-child,.kr-q>*:nth-child(2){break-before:avoid-page}.kr-rem li,.kr-dl dd,.kr-callout,.kr-ladder>li,.kr-sides,.kr-check li,.kr-calw,.kr-todo li,.kr-flt li,.kr-two{break-inside:avoid}.kr-pst h5{break-after:avoid-page}
  .kr-ladder{border-left-color:transparent}.kr-ladder>li{border-left:3px solid var(--line);margin-left:-21px;padding-left:32px}.kr-ladder>li:before{left:-14px}}
 .kr-num{font-style:normal;font-size:14px;font-weight:700;color:#fff;background:var(--gold);border-radius:6px;padding:1px 7px;margin-right:9px;vertical-align:2px}
+.kr-trad{font-size:15.5px;background:#fbf3e2;border-left:3px solid var(--gold);border-radius:6px;padding:6px 10px}
 .kr-astro{font-size:14px;color:var(--mute);background:var(--sand);border-radius:8px;padding:6px 10px}.kr-astro b{color:var(--goldtx)}
 .kr-zero{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--mute)}
 @media(max-width:480px){.kr-head h1{font-size:31px}.kr-months{grid-template-columns:repeat(4,1fr)}.kr-chap{padding:26px 16px 2px}.kr-head,.kr-foot,.kr-top,.kr-toc{padding-left:16px;padding-right:16px}.kr-chhead>h2{font-size:25px}}
@@ -2223,6 +2225,7 @@ function blockHTML(b) {
         (a.line ? "<p>" + rich(a.line) + "</p>" : "") +
         (a.why && a.why.length ? '<ul class="kr-why">' + a.why.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul>" : "") +
         (a.do && a.do.length ? '<ul class="kr-do">' + a.do.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul>" : "") +
+        (a.practice && a.practice.length ? '<p class="kr-trad"><b>Traditional practice (optional):</b> ' + esc(a.practice.join("; or ")) + ".</p>" : "") +
         (a.notes && a.notes.length ? '<p class="kr-astro"><b>For your astrologer:</b> ' + esc(a.notes.join(" ")) + "</p>" : "") +
         (a.care ? '<p class="kr-meta">' + esc(a.care) + "</p>" : "") + "</div>"; }
     case "plan": return '<div class="kr-b kr-plan">' + b.cols.filter(c => c.items.length).map(c => '<div class="kr-pcol"><h4>' + esc(c.h) + (c.sub ? "<small>" + esc(c.sub) + "</small>" : "") + '</h4><ul class="kr-check">' + c.items.map(x => "<li>" + esc(x).replace(/\(([A-Z][a-z]+ card)\)$/, "<em>$1</em>") + "</li>").join("") + "</ul></div>").join("") + "</div>";
@@ -2277,7 +2280,7 @@ function blockText(b) {
     case "qcard": { const a = b.a;
       return "[" + a.title + "] " + TONE_WORD[a.tone] + (a.conf ? " · sure: " + a.conf : "") + (a.faults && a.faults.length ? " · " + a.faults.join(" ") : "") +
         (a.sides ? "\n  Helps (" + a.sides[0].level + "): " + a.sides[0].what + "; presses (" + a.sides[1].level + "): " + a.sides[1].what : "") +
-        (a.line ? "\n  " + plain(a.line) : "") + (a.why || []).map(x => "\n  · " + x).join("") + (a.do || []).map(x => "\n  -> " + x).join("") + (a.notes && a.notes.length ? "\n  For your astrologer: " + a.notes.join(" ") : "") + (a.care ? "\n  " + a.care : ""); }
+        (a.line ? "\n  " + plain(a.line) : "") + (a.why || []).map(x => "\n  · " + x).join("") + (a.do || []).map(x => "\n  -> " + x).join("") + (a.practice && a.practice.length ? "\n  Traditional practice (optional): " + a.practice.join("; or ") : "") + (a.notes && a.notes.length ? "\n  For your astrologer: " + a.notes.join(" ") : "") + (a.care ? "\n  " + a.care : ""); }
     case "plan": return b.cols.filter(c => c.items.length).map(c => c.h + (c.sub ? " (" + c.sub + ")" : "") + ":\n" + c.items.map(x => "  [ ] " + x).join("\n")).join("\n");
     case "ladder": return b.items.map((st, i) => (i + 1) + ". " + st.when + "\n" + st.do.map(x => "   - " + x).join("\n")).join("\n");
     case "glance": return b.items.map(g => "- " + g.k + ": " + g.v + (g.x ? " (" + g.x + ")" : "")).join("\n");

@@ -419,7 +419,7 @@ function buildReport(input) {
           sides: a.sides ? a.sides : null, line: scoredT(a) ? a.now : null,
           why: a.causes.filter(x => !/^(Extra chart check|Pattern|Birth-time check|Obstruction planet)/.test(x)),
           notes: a.causes.filter(x => /^(Extra chart check|Pattern|Birth-time check|Obstruction planet)/.test(x)).map(x => x.replace(/^Extra chart check: /, "")),
-          do: a.do_first || [],
+          do: a.do_first || [], practice: a.practice || [],
           care: careTxt ? careTxt.charAt(0).toUpperCase() + careTxt.slice(1) + "." : null } });
       }
       // 4. one plan
