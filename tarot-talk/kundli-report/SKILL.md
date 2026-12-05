@@ -36,7 +36,7 @@ Ask only if it comes up naturally, or use what the person already said. Never pr
 
 If the person names problems ("money is not staying", "shaadi mein deri", "sehat"), pass them as `--problems "money, marriage, health"` with `--gender male|female` if known. Simple words in English or Hinglish work (money, savings, debt, kharcha, job, business, izzat, love, shaadi, married life, children, health, stress, family, property, padhai, abroad, court, divorce, sasural, grief, nasha, neend, burnout, scam, insurance, tax, rent, visa, startup, instagram, upsc, purpose, seva ...). 65 areas in all; each reading shows how sure it is (high, medium, low). Grief, addiction and accidents are care-only, abuse at home is safety-only: no verdict, helplines first.
 
-Each problem gets its own reading from the life-area model in `scripts/astro-engine` (34 areas, each with its own houses, signifying planets and divisional chart): a tone, the period now, why (the two planets pressing on it and the one helping), then a ranked plan in a fixed order: **Important** safety lines that always show (Tele-MANAS 14416 / 112 for mind, doctor first for health, abuse safety for relationships, money limits on offerings), **Start with these** (one step per problem, up to 5 habits, up to 2 practices), and per problem **Do first** (tested in research or professional standard), **Live by** (practical conduct the chart points to, one per life part), **Practice** (at most two stotras) and **Optional** (colours, metals, planet-day offerings, beej mantra only with a teacher). Then a whole-life reference across 24 parts of life and the list of studies. Research supports the practice, never its link to a planet. Gems are never suggested; the part lists only the gems to stay away from. The order is research first, classical text next, folk tradition last (see `references/DOMAIN_MODEL.md`).
+Each problem gets its own reading from the life-area model in the repo's `tarot-talk/astro-engine` (34 areas, each with its own houses, signifying planets and divisional chart): a tone, the period now, why (the two planets pressing on it and the one helping), then a ranked plan in a fixed order: **Important** safety lines that always show (Tele-MANAS 14416 / 112 for mind, doctor first for health, abuse safety for relationships, money limits on offerings), **Start with these** (one step per problem, up to 5 habits, up to 2 practices), and per problem **Do first** (tested in research or professional standard), **Live by** (practical conduct the chart points to, one per life part), **Practice** (at most two stotras) and **Optional** (colours, metals, planet-day offerings, beej mantra only with a teacher). Then a whole-life reference across 24 parts of life and the list of studies. Research supports the practice, never its link to a planet. Gems are never suggested; the part lists only the gems to stay away from. The order is research first, classical text next, folk tradition last (see `references/DOMAIN_MODEL.md`).
 
 Needs date, time and place, and Python with `pyswisseph` (`pip install pyswisseph`). Without them the part is left out and the rest of the report is unchanged. The web page does not make this part (no Python there); make it here.
 
@@ -56,14 +56,21 @@ Extra scopes for the skill only: `overall` (chart), `life`, `periods`, `general`
 Reading order in the complete report (what the reader cares about comes first):
 1. Your snapshot 2. Where you are now (period, month, year) 3. Your life areas 4. Simple remedies 5. Who you are 6. Your chart in detail 7. Your life timeline 8. About this report.
 
-Full template and theme rules: `references/TEMPLATE.md`.
+Full template and theme rules: `tarot-talk/kundli-report/TEMPLATE.md` in the repo.
+
+## 0. Where the report comes from (rule)
+
+- This skill holds **no copy** of the engine, the remedies or any report text. Only this file and `scripts/kundli.sh`.
+- Every run, `scripts/kundli.sh` takes the live AI repo (the session's copy, or a fresh clone of github.com/ashish91aggarwal-alt/AI), builds the engine from `src/` and the **remedy rulebook** (`tarot-talk/astro-engine/rules/remedy_rulebook.json`, rebuilt from its Python sources each time), runs `test_model.js` and `content_gate.js`, and only then makes the report.
+- If the repo cannot be reached, or a gate fails, there is **no report**. Say so; never write a report by hand or from an old file.
+- The rulebook is the only place remedy text lives: planet persona and fault remedies, daan, seva, worship, Lal Kitab, Vastu, family ties, classical practice per life area (Rin Mochan for debt ...), transit advice. Change remedies only in its Python sources in the repo.
 
 ## 3. Run it
 
 Needs Node 18 or newer. PDF also needs Python with Playwright (Chromium).
 
 ```
-node scripts/make_report.js --name "Full Name" --date 1995-02-14 --time 10:20 --place Jaipur \
+bash scripts/kundli.sh --name "Full Name" --date 1995-02-14 --time 10:20 --place Jaipur \
   --scope complete --out "Kundli report Full Name.pdf"
 ```
 
@@ -111,13 +118,13 @@ node scripts/make_report.js --name "Full Name" --date 1995-02-14 --time 10:20 --
 
 - Dark text on a light ivory ground. Reading studies favour dark-on-light for normal vision.
 - Body text 17px, line height 1.6, lines near 65 characters. Never shrink body text below 16px.
-- Every text colour must reach 4.5:1 contrast on its background. The check list is in `references/TEMPLATE.md`.
+- Every text colour must reach 4.5:1 contrast on its background. The check list is in the repo's `tarot-talk/kundli-report/TEMPLATE.md`.
 - Kumkum maroon for the header, titles and the one main button. Haldi gold for rules. Green, amber and terracotta only for the three tones, always with the word next to the colour.
 - Fonts: Mukta for body (Hindi and English in one family), Rozha One only for the big titles.
 
 ## 7. The web page and the engine
 
-- Web page: the "Kundli Report" artifact. Its source is `assets/site/index.html`. It loads the same `kundli_engine.js` and `cities.json`.
-- Engine source, build and tests live in the AI repo at `tarot-talk/kundli-report/`. Change text or rules only in `src/`, run `node build.js`, then `node test_model.js` (must show 0 sign, house, nakshatra and dasha-lord mismatches against the Python model), then `node content_gate.js` (must print PASS; it fails if any section, remedy such as daan or Rin Mochan, safety line or card step disappears; an intended removal needs `--accept` and a reason in the commit) before copying the new `kundli_engine.js` into this skill and republishing the page.
-- The page makes its PDF in the browser (html2canvas and jsPDF) and cuts pages only between cards, rows and blocks. The skill makes its PDF with `scripts/to_pdf.py`.
-- Never edit `kundli_engine.js` directly. The page and the skill must ship the same file.
+- Web page: the "Kundli Report" artifact. Its source is the repo's `tarot-talk/kundli-report/site/index.html`; publish it with `dist/kundli_engine.js` and `dist/cities.json` from a fresh build.
+- Engine source, build and tests live in the AI repo at `tarot-talk/kundli-report/`. Change report wording or layout only in `src/`, and remedies only in the rulebook's Python sources in `tarot-talk/astro-engine/rules/`. Then run `node build.js`, `node test_model.js` (0 sign, house, nakshatra and dasha-lord mismatches) and `node content_gate.js` (must print PASS; an intended removal needs `--accept` and a reason in the commit). Republish the page from the fresh `dist/` build.
+- The page makes its PDF in the browser (html2canvas and jsPDF) and cuts pages only between cards, rows and blocks. The skill makes its PDF with the repo's `dist/to_pdf.py`.
+- Never edit `dist/kundli_engine.js` by hand and never keep a copy of it anywhere; it is rebuilt on every run.

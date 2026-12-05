@@ -1,5 +1,10 @@
 // ================= data.js : tables (tradition text, written for this engine) =================
-const VERSION = "1.2.0";
+const VERSION = "1.3.0";
+// --- every remedy table comes from the rulebook (astro-engine/rules/remedy_rulebook.json); none is written here
+const RB = RULEBOOK.planets, byP = k => Object.fromEntries(Object.entries(RB).map(([p, v]) => [p, v[k]]));
+const PERSONA = byP("persona"), DIRECTION = byP("direction"), VASTU_TIP = byP("vastu_tip"), LK_PAKKA = byP("lk_pakka_ghar"),
+  LK_REL = byP("lk_relatives"), PL_DAY = byP("day"), PL_COLOUR = byP("colour"), FREE_REMEDY = byP("free_remedy");
+const T_CARE = RULEBOOK.transit.care, T_USE = RULEBOOK.transit.use, T_LEAVE = RULEBOOK.transit.leave;
 const SIGNS = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"];
 const SIGNS_HI = ["मेष","वृषभ","मिथुन","कर्क","सिंह","कन्या","तुला","वृश्चिक","धनु","मकर","कुंभ","मीन"];
 const SIGN_LORD = ["Mars","Venus","Mercury","Moon","Sun","Mercury","Venus","Mars","Jupiter","Saturn","Saturn","Jupiter"];
@@ -105,22 +110,6 @@ const PYEAR_TXT = {1:"new starts and fresh plans",2:"patience and partnerships",
  6:"home, family and responsibility",7:"study, rest and inner work",8:"money, authority and results of past effort",9:"completion and letting go"};
 const CHALDEAN = {A:1,I:1,J:1,Q:1,Y:1,B:2,K:2,R:2,C:3,G:3,L:3,S:3,D:4,M:4,T:4,E:5,H:5,N:5,X:5,U:6,V:6,W:6,O:7,Z:7,F:8,P:8};
 // --- links layer from the model (rules/links.py): Vastu, Lal Kitab, basics ---
-const DIRECTION = {Sun:"East",Venus:"South-East",Mars:"South",Rahu:"South-West",Saturn:"West",Moon:"North-West",Mercury:"North",Jupiter:"North-East",Ketu:"South-West (schools differ)"};
-const VASTU_TIP = {Sun:"Keep the East side open and bright. Let morning light into the home.",Moon:"Keep the North-West tidy. Clean water pots and fix leaking taps.",
- Mars:"Keep the South wall solid and the kitchen fire area clean.",Mercury:"Keep the North clutter-free, with plants and a tidy cash place.",
- Jupiter:"Keep the North-East clean and light. No heavy items or dustbin there.",Venus:"Keep the South-East kitchen clean. Fragrance and a tidy bedroom help.",
- Saturn:"Fix leaks and broken things. Keep the West clean and store no junk.",Rahu:"Keep the toilet clean, dry and its door closed. Clear junk from the South-West.",
- Ketu:"Clean corners and drains. Keep a small, calm prayer corner."};
-const LK_PAKKA = {Sun:[1],Jupiter:[2,5,9,11,12],Mars:[3,8],Moon:[4],Ketu:[6],Mercury:[6,7],Venus:[7],Saturn:[8,10],Rahu:[12]};
-const LK_REL = {Sun:"father, government, authority",Moon:"mother and the maternal side",Mars:"brothers",Mercury:"sister, daughter, bua",Jupiter:"father, grandfather, guru",
- Venus:"spouse and the women of the house",Saturn:"uncles, workers, helpers",Rahu:"in-laws and maternal grandparents",Ketu:"son, nephew, mama"};
-const PL_DAY = {Sun:"Sunday",Moon:"Monday",Mars:"Tuesday",Mercury:"Wednesday",Jupiter:"Thursday",Venus:"Friday",Saturn:"Saturday",Rahu:"Saturday",Ketu:"Tuesday"};
-const PL_COLOUR = {Sun:"orange, copper",Moon:"white, silver",Mars:"red",Mercury:"green",Jupiter:"yellow",Venus:"white, pink",Saturn:"black, navy",Rahu:"grey, smoky",Ketu:"brown, mixed colours"};
-const FREE_REMEDY = {Sun:"Offer water to the Sun at sunrise. Respect your father and seniors.",Moon:"Respect your mother. Keep drinking water clean. Om Namah Shivaya on Monday.",
- Mars:"Hanuman Chalisa on Tuesday. Count to ten when angry.",Mercury:"Green grass to a cow on Wednesday. Help a child study.",
- Jupiter:"Respect teachers and elders. A small yellow daan on Thursday.",Venus:"Keep the home clean and fragrant. Respect women. Lakshmi aarti on Friday.",
- Saturn:"Help workers and the needy on Saturday. Fix what is broken. Be punctual.",Rahu:"Keep the toilet and corners clean. Join a clean-up of a public place once a month.",
- Ketu:"Feed a stray dog. Ganesh puja. A few minutes of silence daily."};
 // --- gochar (transit from Moon) table from the model: Phaladeepika good houses + weights ---
 const GOOD = {Sun:[3,6,10,11],Moon:[1,3,6,7,10,11],Mars:[3,6,11],Mercury:[2,4,6,8,10,11],Jupiter:[2,5,7,9,11],Venus:[1,2,3,4,5,8,9,11,12],Saturn:[3,6,11],Rahu:[3,6,10,11],Ketu:[3,6,11]};
 const GW = {Jupiter:3,Saturn:3,Rahu:2,Ketu:1,Mars:1.5,Venus:1.5,Mercury:1.5,Sun:1,Moon:0.5};
@@ -183,7 +172,4 @@ const AREA_DEF = [
  {id:"growth",short:"Self",label:{_:"Personal growth"},planets:{_:["Jupiter","Ketu","Saturn","Mercury"]},
   lines:{_:["Thinking is clear. Good for learning, decisions and new commitments.","Take advice before big decisions. Keep learning one thing.","Delay big commitments if you can. Use the time for prayer, reading and reflection."]}}];
 const FOCUS_HOUSE = {love:7,work:10,money:2,health:6,family:4,growth:9};
-const T_CARE = {Jupiter:"Over-confidence and over-spending around",Saturn:"Shortcuts, delay and heaviness around",Rahu:"Over-ambition, risky bets and confusion around",Ketu:"Losing interest and giving up early in"};
-const T_USE = {Jupiter:"Say yes to learning, advice and growth in",Saturn:"Steady, patient work pays in",Rahu:"Bold, well-planned steps work in",Ketu:"Simplify and clear out what is not needed in"};
-const T_LEAVE = {Jupiter:"Over-promising and loose spending around",Saturn:"Pending duties and the heaviness around",Rahu:"Restless chasing and comparison around",Ketu:"Half-finished efforts and neglect of"};
 const PROFILE_WORD = {single:"Single",committed:"In a relationship",married:"Married",student:"Student",job:"Job",business:"Business",homemaker:"Homemaker",notworking:"Looking for work"};

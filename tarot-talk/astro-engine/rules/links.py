@@ -61,16 +61,16 @@ ROOM_PLANET = {   # room -> (planet, tier, note)
     "guest room": ("Moon", "C", "North-West: movement, air"),
     "study": ("Mercury", "C", "North/East for focus"),
 }
-VASTU_TIP = {  # simple, free, safe home practice per planet
-    "Sun": "Keep the East side open and bright; morning light in the home.",
-    "Moon": "Keep the North-West tidy; clean water pots; no leaking taps.",
+VASTU_TIP = {  # report wording; the one source for the report, reels and remedy answers
+    "Sun": "Keep the East side open and bright. Let morning light into the home.",
+    "Moon": "Keep the North-West tidy. Clean water pots and fix leaking taps.",
     "Mars": "Keep the South wall solid and the kitchen fire area clean.",
-    "Mercury": "Keep the North clutter-free; plants and a tidy cash place.",
-    "Jupiter": "Keep the North-East clean and light; no heavy items or dustbin there.",
-    "Venus": "Keep the South-East kitchen clean; fragrance and a tidy bedroom.",
-    "Saturn": "Fix leaks and broken things; keep the West clean; no junk stored.",
-    "Rahu": "Keep the toilet clean, dry and its door closed; clear the South-West of junk.",
-    "Ketu": "Clean corners and drains; a small, calm prayer corner.",
+    "Mercury": "Keep the North clutter-free, with plants and a tidy cash place.",
+    "Jupiter": "Keep the North-East clean and light. No heavy items or dustbin there.",
+    "Venus": "Keep the South-East kitchen clean. Fragrance and a tidy bedroom help.",
+    "Saturn": "Fix leaks and broken things. Keep the West clean and store no junk.",
+    "Rahu": "Keep the toilet clean, dry and its door closed. Clear junk from the South-West.",
+    "Ketu": "Clean corners and drains. Keep a small, calm prayer corner.",
 }
 
 # ---------------- Lal Kitab ----------------
@@ -88,11 +88,16 @@ LK_FRIENDS = {
     "Jupiter": (["Sun", "Moon", "Mars"], ["Mercury", "Venus"]),
     "Ketu": (["Venus", "Rahu"], ["Moon", "Mars"]),
 }
-LK_RELATIVES = {
-    "Sun": "father, government, authority", "Moon": "mother, maternal side", "Mars": "brothers",
-    "Mercury": "sister, daughter, father's sister (bua), maternal aunt", "Jupiter": "father, grandfather, guru",
-    "Venus": "wife / spouse, women of the house", "Saturn": "uncles, servants, workers",
-    "Rahu": "in-laws (sasural), maternal grandparents", "Ketu": "son, nephew, maternal uncle (mama)",
+LK_RELATIVES = {  # report wording; the one source for the report, reels and remedy answers
+    "Sun": "father, government, authority",
+    "Moon": "mother and the maternal side",
+    "Mars": "brothers",
+    "Mercury": "sister, daughter, bua",
+    "Jupiter": "father, grandfather, guru",
+    "Venus": "spouse and the women of the house",
+    "Saturn": "uncles, workers, helpers",
+    "Rahu": "in-laws and maternal grandparents",
+    "Ketu": "son, nephew, mama",
 }
 LK_ANIMAL = {"Ketu": "dog", "Saturn": "crow, buffalo", "Venus": "cow", "Mercury": "goat, parrot", "Sun": "horse?",
              "Moon": "horse (white)", "Jupiter": "lion?", "Mars": "deer?", "Rahu": "elephant"}
@@ -101,18 +106,27 @@ LK_ANIMAL_TIER = ("C", "Animal links vary by commentator; '?' marks weak ones - 
 # ---------------- planet basics shared by all systems ----------------
 DAY = {"Sun": "Sunday", "Moon": "Monday", "Mars": "Tuesday", "Mercury": "Wednesday", "Jupiter": "Thursday",
        "Venus": "Friday", "Saturn": "Saturday", "Rahu": "Saturday", "Ketu": "Tuesday"}
-COLOUR = {"Sun": "orange/copper", "Moon": "white/silver", "Mars": "red", "Mercury": "green", "Jupiter": "yellow",
-          "Venus": "white/pink", "Saturn": "black/navy", "Rahu": "grey/smoky", "Ketu": "multi-colour/brown"}
-FREE_REMEDY = {   # safe, free/cheap, widely given
-    "Sun": "Offer water to the Sun at sunrise; respect father and seniors.",
-    "Moon": "Respect mother; keep water clean; Om Namah Shivaya on Monday.",
-    "Mars": "Hanuman Chalisa on Tuesday; control anger.",
-    "Mercury": "Green grass to a cow on Wednesday; help a child study.",
-    "Jupiter": "Respect teachers/elders; small yellow daan on Thursday.",
-    "Venus": "Keep home clean and fragrant; respect women; Lakshmi aarti on Friday.",
-    "Saturn": "Help workers and the needy on Saturday; fix what is broken; be punctual.",
-    "Rahu": "Keep toilet and corners clean; join a clean-up of a public place once a month; Om Raam Rahave Namah.",
-    "Ketu": "Feed a stray dog; Ganesh puja; a few minutes of silence daily.",
+COLOUR = {  # report wording; the one source for the report, reels and remedy answers
+    "Sun": "orange, copper",
+    "Moon": "white, silver",
+    "Mars": "red",
+    "Mercury": "green",
+    "Jupiter": "yellow",
+    "Venus": "white, pink",
+    "Saturn": "black, navy",
+    "Rahu": "grey, smoky",
+    "Ketu": "brown, mixed colours",
+}
+FREE_REMEDY = {  # safe, free or cheap, widely given; report wording
+    "Sun": "Offer water to the Sun at sunrise. Respect your father and seniors.",
+    "Moon": "Respect your mother. Keep drinking water clean. Om Namah Shivaya on Monday.",
+    "Mars": "Hanuman Chalisa on Tuesday. Count to ten when angry.",
+    "Mercury": "Green grass to a cow on Wednesday. Help a child study.",
+    "Jupiter": "Respect teachers and elders. A small yellow daan on Thursday.",
+    "Venus": "Keep the home clean and fragrant. Respect women. Lakshmi aarti on Friday.",
+    "Saturn": "Help workers and the needy on Saturday. Fix what is broken. Be punctual.",
+    "Rahu": "Keep the toilet and corners clean. Join a clean-up of a public place once a month. Om Raam Rahave Namah.",
+    "Ketu": "Feed a stray dog. Ganesh puja. A few minutes of silence daily.",
 }
 
 

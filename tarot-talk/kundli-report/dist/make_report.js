@@ -2,6 +2,12 @@
 // Kundli report CLI. Same engine as the web page, so the report is identical.
 // node make_report.js --name "Meera" --date 1995-02-14 --time 10:20 --place Jaipur --scope complete --out report.pdf
 const fs = require("fs"), path = require("path");
+// every run builds the engine fresh from src/ and the remedy rulebook in this repo: nothing is reused or copied
+const ROOT = path.join(__dirname, ".."), ENGINE_DIR = path.join(ROOT, "..", "astro-engine");
+if (!fs.existsSync(path.join(ROOT, "src", "report.js")) || !fs.existsSync(path.join(ENGINE_DIR, "rules", "remedy_rulebook.py"))) {
+  console.error("This CLI must run inside the AI repo (tarot-talk/kundli-report next to tarot-talk/astro-engine). No report from copies."); process.exit(3); }
+try { require("child_process").execFileSync("node", [path.join(ROOT, "build.js")], { stdio: ["ignore", "ignore", "pipe"] }); }
+catch (e) { console.error("Engine build failed, so no report: " + (e.stderr || e.message)); process.exit(3); }
 const K = require("./kundli_engine.js");
 const a = {}; const argv = process.argv.slice(2);
 for (let i = 0; i < argv.length; i++) if (argv[i].startsWith("--")) { const k = argv[i].slice(2); a[k] = argv[i + 1] && !argv[i + 1].startsWith("--") ? argv[++i] : true; }
@@ -21,8 +27,7 @@ const profile = { relation: a.relation, work: a.work, kids: a.kids, debt: a.debt
 // --problems "money, health": per-problem readings from the Python life-area model (needs date, time and place)
 let problems = null;
 if (a.problems && a.problems !== true) {
-  const eng = [process.env.ASTRO_ENGINE, path.join(__dirname, "astro-engine"), path.join(__dirname, "..", "..", "astro-engine")]
-    .filter(Boolean).map(p => path.join(p, "engine", "problem_reading.py")).find(p => fs.existsSync(p));
+  const eng = [path.join(ENGINE_DIR, "engine", "problem_reading.py")].find(p => fs.existsSync(p));
   if (!eng) console.error("Note: the astro-engine folder was not found, so the 'Your questions' part is left out.");
   else if (!(a.date && a.time && place)) console.error("Note: 'Your questions' needs date, time and place of birth.");
   else {
