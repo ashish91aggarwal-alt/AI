@@ -117,7 +117,7 @@ LK = {
   2: ["Apply a curd or milk tilak; visit a temple regularly"],
   3: ["Feed dogs through a shelter", "Keep a dark store-room in the house", "Avoid alcohol and meat"],
   4: ["Feed crows; give milk or rice to animals in a gaushala", "Avoid alcohol; avoid laying foundations at night; avoid milk at night"],
-  5: ["Give salty snacks on your son's birthday", "Give almonds at a temple and keep half at home"],
+  5: ["Share salty snacks with others on your child's birthday", "Give almonds at a temple and keep half at home"],
   6: ["Feed a black dog through a shelter", "Do not bring home new leather or iron goods when Saturn troubles you"],
   7: ["Serve a black cow through a gaushala", "Avoid alcohol and adultery"],
   8: ["Keep a square piece of silver", "Sit on a stone or wooden seat while bathing"],

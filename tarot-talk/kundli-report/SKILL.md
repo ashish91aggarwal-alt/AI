@@ -61,6 +61,7 @@ Full template and theme rules: `tarot-talk/kundli-report/TEMPLATE.md` in the rep
 ## 0. Where the report comes from (rule)
 
 - With date, time and place, every chart chapter reads the **deep model** (`astro-engine/engine/report_pack.py`): six-fold strength with each planet's role for the lagna, classical yogas weighed by their weakest planet, house lords (BPHS 24), work direction (Phaladeepika 5), the 7th-house chapter, the Tajika year chart and Yogini dasha, transits with vedha and Ashtakavarga points, a birth-time check, good days to begin remedies, and a "For your astrologer" appendix. The web page (no Python) shows the simple view and says so.
+- Consultant tools in the same repo (run with python3 from `tarot-talk/astro-engine/engine`): `prashna.prashna(question, when, lat, lon)` for a question chart, `readings_extra.rectify(...)` to test a doubtful birth time against the client's life events, `matching.match(...)` / `synastry(...)` for two charts, `festivals.year_calendar(year, lat, lon)` for festival and vrat dates, `lal_kitab_rules.analyse_teva(...)` for the Lal Kitab teva. Use them when asked; their results are guidance, never a verdict.
 - `rules/factors.py` records, for every built factor, whether it reaches the report or is kept out on purpose (with the reason); a test fails if any has no decision.
 
 - This skill holds **no copy** of the engine, the remedies or any report text. Only this file and `scripts/kundli.sh`.
