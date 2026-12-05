@@ -14,8 +14,9 @@ const CHARTS = [   // synthetic test people, not clients
 const PROBLEMS = "money, debt, career, health, family, marriage, stress";
 const run = (c, more = []) => execFileSync("node", [path.join(__dirname, "dist/make_report.js"), "--name", c.name, "--date", c.date, "--time", c.time,
   "--place", c.place, "--scope", "complete", "--problems", PROBLEMS, "--gender", c.gender, "--today", "2026-12-05", "--format", "text",
-  "--out", "/tmp/gate_" + c.name.replace(/ /g, "_") + ".txt", ...c.extra, ...more], { env: { ...process.env, ASTRO_ENGINE: ENGINE } }) &&
-  fs.readFileSync("/tmp/gate_" + c.name.replace(/ /g, "_") + ".txt", "utf8");
+  "--out", out_(c, more), ...c.extra, ...more], { env: { ...process.env, ASTRO_ENGINE: ENGINE } }) &&
+  fs.readFileSync(out_(c, more), "utf8");
+function out_(c, more) { return "/tmp/gate_" + c.name.replace(/ /g, "_") + (more.length ? "_secular" : "") + ".txt"; }
 
 // item -> regex; counted in every report
 const TRACK = {

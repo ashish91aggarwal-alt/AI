@@ -90,7 +90,7 @@ def varshaphal(b: BirthData, year: int, lat=None, lon=None, tz=None) -> dict:
             "year_lord_candidates": cands, "year_lord": lord,
             "planets": {p["name"]: {"sign": p["sign"], "house": p["house"]} for p in vc["planets"]},
             "_chart": vc, "_birth": rb, "_day": day,
-            "source": "Tajika Neelakanthi", "status": "built: year lord from five candidates incl. tri-rashi pati; Tajika aspects with deeptamsa orbs"}
+            "source": "Tajika Neelakanthi", "status": "built: year lord from five candidates incl. tri-rashi pati, chosen by Parashari shadbala as a stand-in for pancha-vargiya bala; Tajika aspects with deeptamsa orbs"}
 
 
 def mudda_dasha(b: BirthData, year: int, start_local: datetime) -> list:
