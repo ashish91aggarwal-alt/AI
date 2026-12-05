@@ -93,6 +93,9 @@ def _nb(p):
     return ""          # filled per chart in diagnose()
 
 
+DIG = {"exalted": "its strongest sign (exalted)", "own": "its own sign", "moolatrikona": "its best sign", "moolatrikona_sign": "its best sign"}   # chart.py says moolatrikona_sign
+
+
 def _state(P, ch, p):
     """plain weaknesses of a planet, and whether they are softened"""
     x = P[p]; cp = next((c for c in ch["planets"] if c["name"] == p), {})
@@ -105,8 +108,9 @@ def _state(P, ch, p):
         bad.append("sits too close to the Sun, so its results come quietly")
     if (x.get("shadbala_ratio") or 1) < 0.9:
         bad.append("has low strength")
-    if x.get("dignity") in ("exalted", "own", "moolatrikona"):
-        soft.append(f"is strong in its {x['dignity']} sign")
+    dig = DIG.get(x.get("dignity") or "")
+    if dig:
+        soft.append(f"is strong in {dig}")
     return bad, soft
 
 
@@ -187,6 +191,14 @@ def diagnose(r: dict, area_key: str, gender: str | None = None) -> dict | None:
         if s11 is not None and s12 is not None and s12 > s11:
             lord12 = H[12]["lord"]
             add(lord12, "LEAK", 0.65, f"in your Ashtakavarga the 12th house (outgo) has {s12} points against {s11} for the 11th (income): tradition reads this as spending that outruns earning", 12, "your chart gives outgo more points than income")
+    lord6 = H[6]["lord"]; h6 = P[lord6].get("house")
+    if g == "debt" and DIG.get(P[lord6].get("dignity") or "") and h6 not in (6, 8, 12) and 1 not in P[lord6].get("owns", []):
+        # BPHS ch. 24: a strong 6th lord gives the 6th house's own results (loans, dues, disputes) force; in 6/8/12 it is Harsha (viparita) instead
+        add(lord6, "OBSTRUCT", 0.75, f"{lord6}, the ruler of your 6th house ({HOUSE_WORD[6]}), is strong in {DIG[P[lord6]['dignity']]} and sits in your {_ord(h6)} house ({HOUSE_WORD[h6]}): "
+            "tradition reads a strong debt-house ruler as loans and dues that stay active, while also giving the strength to carry and clear them", 6,
+            f"{lord6}, the ruler of your house of debts, is strong in your chart, so loans tend to stay active, though you have the strength to clear them")
+        if lord6 in lines:
+            lines[lord6].update(calm=True, label="Keeps loans active", about="debts and loans", verb="keeps % active")
     for k in kar:
         bad, soft = _state(P, ch, k)
         if bad and (P[k].get("E", 0) < 0 or not soft):
@@ -210,6 +222,16 @@ def diagnose(r: dict, area_key: str, gender: str | None = None) -> dict | None:
     if good_y:
         y = good_y[0]
         side = (side + ". You also have " if side else "Your chart has ") + f"a {y['yoga'].split(' (')[0]} ({y['why'].replace('_', ' ').replace(' (kendra lord)', '').replace(' (kona lord)', '')}), which tradition counts as support"
+    jb, js = _state(P, ch, "Jupiter")
+    jo = set(P["Jupiter"].get("owns", []))
+    jfm = jo <= {3, 6, 8, 11}                                                  # Jupiter rules only troubled houses (Taurus, Libra lagna)
+    jkd = ch["lagna"]["sign"] in ("Gemini", "Virgo")                            # kendradhipati dosha: Jupiter in a kendra is not a shield here
+    jin = [h for h in L["build"] if "Jupiter" in occ[h] and not (jkd and h in (1, 4, 7, 10))]
+    jh = [h for h in L["build"] if h in asp["Jupiter"] and h not in jin and "Jupiter" not in occ[h]]
+    if (jh or jin) and not jb and not jfm and "Jupiter" not in [e["planet"] for e in out]:
+        bits = ([f"sitting in your {' and '.join(_ord(h) for h in jin)} house ({'; '.join(HOUSE_WORD[h] for h in jin)})"] if jin else []) + \
+               ([f"casting its glance on your {' and '.join(_ord(h) for h in jh)} house ({'; '.join(HOUSE_WORD[h] for h in jh)})"] if jh else [])
+        side = (side + ". You also have " if side else "Your chart has ") + "Jupiter (wisdom, children and blessings) " + " and ".join(bits) + "; tradition reads this as a protective eye over it"
     global build_lords_g, kar_g
     build_lords_g, kar_g = build_lords, set(kar)
     if g == "marriage" and dnow and H[7]["lord"] in (dnow["md"], dnow["ad"]):
@@ -229,7 +251,13 @@ def _remedies(lines, g, P, r):
         support = 1 in owns or rules_worry or (e["lens"] not in ("BURN", "OBSTRUCT") and (x.get("role") in ("benefic", "yogakaraka") or x.get("F", 0) > 0) and not (set(owns) & {6, 8, 12}))
         verb = LENS_WORD[e["lens"]]
         fact = e.get("short") or e["fact"]
-        if 1 in owns or support:
+        if e.get("calm"):
+            support = False
+        if e.get("calm") and DIG.get(x.get("dignity") or ""):
+            what = f"Calm {p}: {DEITY[p]}."
+            why = f"{fact}. {p} is strong in its sign, so tradition calms it through prayer only and does not give its things away, which would weaken what else it stands for."
+            kind = "calm"
+        elif (1 in owns or support) and not e.get("calm"):
             hon = next((x.strip() for x in b["free_remedy"].split(".") if x.strip() and not any(w in x.lower() for w in ("chalisa", "namah", "aarti", "puja", "mantra", "stotra", "water to the sun", "daan", "angry", "anger"))), b["seva"])
             what = f"Support {p}: {DEITY[p]}; and {hon[0].lower() + hon[1:]}."
             why = (f"{fact}. " + ("It is your ruling planet (lagna lord), so tradition supports it rather than calming it." if 1 in owns else
@@ -251,9 +279,9 @@ def _remedies(lines, g, P, r):
                         "why": f"Lal Kitab's own remedy for {p} placed in your {_ord(P[p]['house'])} house, the placement behind this line."})
         dims = LENS_DIMS[e["lens"]]
         c = next((x for d in dims for x in CAT if x["planet"] == p and x["dim"] == d and x.get("cost", 0) == 0 and x["text"] not in [k["text"] for k in conduct]), None)
-        if c and len(conduct) < 2:
+        if c and len(conduct) < 3:
             conduct.append({"text": c["text"], "planet": p, "answers": i,
-                            "why": f"{p}'s own virtue ({BOOK['planets'][p]['persona'].get('gift', '') if isinstance(BOOK['planets'][p].get('persona'), dict) else ''}), aimed at the line where it {LENS_WORD[e['lens']]} this area."})
+                            "why": f"{p}'s own virtue ({BOOK['planets'][p]['persona'].get('gift', '') if isinstance(BOOK['planets'][p].get('persona'), dict) else ''}), aimed at the line where it {(e.get('verb') or LENS_WORD[e['lens']] + ' %').replace('%', 'this area')}."})
     st = WORRY_STOTRA.get(g)
     lord6 = next((h["lord"] for h in r["houses"] if h["house"] == 6), None)
     if g == "debt" and not any(e["planet"] in ("Mars", lord6) for e in lines):
@@ -264,7 +292,8 @@ def _remedies(lines, g, P, r):
                     "why": {"debt": "Devotional tradition calls Mangal the remover of debt (rina-harta); this stotra is said for loans.", "money": "Lakshmi's stotras are the traditional prayer for wealth that stays.",
                      "business": "Ganesha clears obstacles and Lakshmi brings trade; tradition pairs them at the workplace.", "career": "The Sun gives standing at work; Aditya Hridayam is its classical hymn.",
                      "marriage": "The traditional prayer for a good match and a settled married life.", "family": "Shiva and the Moon calm the home and the mind.", "in_laws": "Said for peace in a joint family."}.get(g, "The classical prayer for this worry.")})
-    order = rem[:1] + stx + lkrem + rem[1:]
+    calm = [x for x in rem[1:] if lines[x["answers"]].get("calm")]
+    order = rem[:1] + stx + calm + lkrem + [x for x in rem[1:] if x not in calm]
     return order[:5], conduct
 
 

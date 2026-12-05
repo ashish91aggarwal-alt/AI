@@ -52,7 +52,8 @@ Read this first in a new session. Then CLIENT_COPY.md (decisions and reviews) an
 - Hope line: should the client copy say "tradition reads the next period as lighter" for money and work? The owner's own blind test found timing no better than chance, so currently it does not.
 - Sign-off needed: two new in-law steps in remedy_catalog.py, and "a prayer can be said silently".
 - Silver chain and silver-glass Lal Kitab items in Sakshi's copy: the reviewer wants them removed; owner to decide.
-- Not yet read by the engine: the strength of the debt lord (e.g. an exalted 6th lord), Harsha yoga, Jupiter's aspect on the 4th house.
+- Done 5 Dec night (reviewed twice by an independent Jyotish reviewer, PASS): strong debt lord read (6th lord exalted/own/best sign outside 6/8/12 = "keeps loans active", calmed by prayer only, no daan of a strong planet; never for the lagna lord); Harsha already picked; Jupiter's glance on, or seat in, a worry house added to "on your side" (not when Jupiter rules only 3/6/8/11, not in a kendra for Gemini/Virgo lagna). Bug fixed: "moolatrikona_sign" was never counted as strong. Remedies, conduct lines and Vastu items cut by the client caps are now logged in Sakshi's copy (two earlier silent drops found and fixed).
+- Owner to note: the conduct pool is now 3 per worry (client still shows 2; the 3rd is logged).
 - Remedy bank: add a column for which remedies can actually reach a report, and which are only reference.
 - Before launch: two real people read a client copy on a phone. Mock-client scores so far: "my chart" 7, trust in remedies 6-7, worth ₹499 about 6.
 
