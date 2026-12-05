@@ -94,10 +94,14 @@ def resolve(problems: str, relation: str | None = None) -> list:
             for k, d in DOMAINS.items():
                 if k.startswith("_"):
                     continue
-                best = max((len(w) for w in d.get("keywords", []) if w and (w in part or part in w)), default=0)
+                # whole words only ('car' must not match 'career'); Devanagari keywords match as plain text
+                best = max((len(w) for w in d.get("keywords", []) if w and (re.search(r"(?<!\w)" + re.escape(w) + r"(?!\w)", part) if w.isascii() else w in part)), default=0)
                 if best:
                     hits.append((best, k))
             keys = [k for _, k in sorted(hits, key=lambda x: -x[0])][:2]
+        # 'business loss' or 'money loss' is about money, not bereavement: grief only with words about a death
+        if "grief_loss" in (keys or []) and not re.search(r"grief|death|died|passed away|loved one|bereave|shok|मृत्यु|शोक", part):
+            keys = [k for k in keys if k != "grief_loss"]
         if relation == "married":
             keys = ["marital_harmony" if k == "marriage_timing" else k for k in (keys or [])]
         for k in keys or []:

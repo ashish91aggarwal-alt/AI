@@ -1,4 +1,5 @@
-// CONTENT GATE: a report may never silently lose content.
+// CONTENT GATE: a report may never silently lose content. It checks Sakshi's full copy (the client copy is a
+// short reading made from it; client_gate.js checks that one).
 // 1. Must-have checks on test charts (sections, remedies, safety lines, every planet card complete).
 // 2. Inventory diff against content_baseline.json: any tracked item that drops to zero fails the gate.
 //    If a removal is intended, run with --accept and say why in the commit message.
@@ -14,7 +15,7 @@ const CHARTS = [   // synthetic test people, not clients
 const PROBLEMS = "money, debt, career, health, family, marriage, stress";
 const run = (c, more = []) => execFileSync("node", [path.join(__dirname, "dist/make_report.js"), "--name", c.name, "--date", c.date, "--time", c.time,
   "--place", c.place, "--scope", "complete", "--problems", PROBLEMS, "--gender", c.gender, "--today", "2026-12-05", "--format", "text",
-  "--out", out_(c, more), ...c.extra, ...more], { env: { ...process.env, ASTRO_ENGINE: ENGINE } }) &&
+  "--out", out_(c, more), "--copy", "sakshi", ...c.extra, ...more], { env: { ...process.env, ASTRO_ENGINE: ENGINE } }) &&
   fs.readFileSync(out_(c, more), "utf8");
 function out_(c, more) { return "/tmp/gate_" + c.name.replace(/ /g, "_") + (more.length ? "_secular" : "") + ".txt"; }
 

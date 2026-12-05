@@ -65,7 +65,7 @@ Full template and theme rules: `tarot-talk/kundli-report/TEMPLATE.md` in the rep
 - `rules/factors.py` records, for every built factor, whether it reaches the report or is kept out on purpose (with the reason); a test fails if any has no decision.
 
 - This skill holds **no copy** of the engine, the remedies or any report text. Only this file and `scripts/kundli.sh`.
-- Every run, `scripts/kundli.sh` takes the live AI repo (the session's copy, or a fresh clone of github.com/ashish91aggarwal-alt/AI), builds the engine from `src/` and the **remedy rulebook** (`tarot-talk/astro-engine/rules/remedy_rulebook.json`, rebuilt from its Python sources each time), runs `test_model.js` and `content_gate.js`, and only then makes the report.
+- Every run, `scripts/kundli.sh` takes the live AI repo (the session's copy, or a fresh clone of github.com/ashish91aggarwal-alt/AI), builds the engine from `src/` and the **remedy rulebook** (`tarot-talk/astro-engine/rules/remedy_rulebook.json`, rebuilt from its Python sources each time), runs `test_model.js`, `content_gate.js` (nothing lost from the full copy) and `client_gate.js` (client copy: length, no jargon or fear words, no repeated lines, safety and honesty lines), and only then makes the report.
 - If the repo cannot be reached, or a gate fails, there is **no report**. Say so; never write a report by hand or from an old file.
 - The rulebook is the only place remedy text lives: planet persona and fault remedies, daan, seva, worship, Lal Kitab, Vastu, family ties, classical practice per life area (Rin Mochan for debt ...), transit advice. Change remedies only in its Python sources in the repo.
 
@@ -94,9 +94,14 @@ bash scripts/kundli.sh --name "Full Name" --date 1995-02-14 --time 10:20 --place
 
 ## 4. Deliver
 
-1. Send the PDF. Give a short summary in chat: depth, strongest support planet, planet that needs care, current mahadasha, and the one remedy. If there were questions, add one line per question: its tone and the first thing to do.
-2. If the report shows a "Please check" note (planet on a sign edge, lagna near a boundary, Moon changed sign that day), tell the person plainly and ask them to confirm the birth time.
-3. For a consultation, follow the report order: snapshot, where you are now, life areas, remedies. Open the chart chapters only when asked.
+When the person asked questions (`--problems`), the run writes **two copies** (`--copy both`, the default):
+- `Name.pdf`: the **client copy**, about 6-8 pages: a letter that names their questions, one answer card per question, "when does it ease" (traditional phase reading with the honesty line), a short plan, planets in two lines, small remedies, chart at a glance, talk to Sakshi. This is what the client gets.
+- `Name (Sakshi copy).pdf`: the **full report** for Sakshi's consultation, opening with what the client copy said and everything the relevance filter left out (and why). Send this to the owner, not to the client.
+`--copy client` or `--copy sakshi` makes just one. Without questions there is one copy (the full report).
+
+1. Send the client copy. Give a short summary in chat: one line per question (its tone and the first step), the current phase, and the one remedy.
+2. If the client copy shows the birth-time check, tell the person plainly and ask them to confirm the birth time.
+3. For a consultation, use Sakshi's copy: its first page lists what the client was told and the likely WhatsApp questions.
 
 ## 5. Rules that do not bend
 
@@ -129,6 +134,6 @@ bash scripts/kundli.sh --name "Full Name" --date 1995-02-14 --time 10:20 --place
 ## 7. The web page and the engine
 
 - Web page: the "Kundli Report" artifact. Its source is the repo's `tarot-talk/kundli-report/site/index.html`; publish it with `dist/kundli_engine.js` and `dist/cities.json` from a fresh build.
-- Engine source, build and tests live in the AI repo at `tarot-talk/kundli-report/`. Change report wording or layout only in `src/`, and remedies only in the rulebook's Python sources in `tarot-talk/astro-engine/rules/`. Then run `node build.js`, `node test_model.js` (0 sign, house, nakshatra and dasha-lord mismatches) and `node content_gate.js` (must print PASS; an intended removal needs `--accept` and a reason in the commit). Republish the page from the fresh `dist/` build.
+- Engine source, build and tests live in the AI repo at `tarot-talk/kundli-report/`. Change report wording or layout only in `src/`, and remedies only in the rulebook's Python sources in `tarot-talk/astro-engine/rules/`. Then run `node build.js`, `node test_model.js` (0 sign, house, nakshatra and dasha-lord mismatches) `node content_gate.js` (must print PASS; an intended removal needs `--accept` and a reason in the commit) and `node client_gate.js` (must print PASS). Republish the page from the fresh `dist/` build.
 - The page makes its PDF in the browser (html2canvas and jsPDF) and cuts pages only between cards, rows and blocks. The skill makes its PDF with the repo's `dist/to_pdf.py`.
 - Never edit `dist/kundli_engine.js` by hand and never keep a copy of it anywhere; it is rebuilt on every run.

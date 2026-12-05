@@ -9,12 +9,12 @@ const book=JSON.parse(fs.readFileSync(path.join(RULES,'remedy_rulebook.json'),'u
 const h=crypto.createHash('sha256');book._meta.sources.forEach(f=>h.update(fs.readFileSync(path.join(RULES,f))));
 if(h.digest('hex').slice(0,16)!==book._meta.source_hash){console.error('remedy rulebook is stale against its sources');process.exit(1);}
 for(const p of Object.keys(book.planets)) delete book.planets[p].catalog;   // the catalog stays in Python (Python engine reads it)
-const parts=['const RULEBOOK = '+JSON.stringify(book)+';'].concat(['data.js','astro.js','faults.js','report.js','render.js'].map(f=>fs.readFileSync(path.join(__dirname,'src',f),'utf8')));
+const parts=['const RULEBOOK = '+JSON.stringify(book)+';'].concat(['data.js','astro.js','faults.js','report.js','render.js','client.js'].map(f=>fs.readFileSync(path.join(__dirname,'src',f),'utf8')));
 const out=`/* Tarot Talk By Sakshi - Kundli report engine (rulebook ${book._meta.source_hash}). One engine for the web page and the skill. */
 (function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory(require('./astronomy.js'));else root.KundliEngine=factory(root.Astronomy);})(typeof self!=='undefined'?self:this,function(A){
 "use strict";
 ${parts.join('\n')}
-return {VERSION,RULEBOOK_HASH:RULEBOOK._meta.source_hash,SCOPES,DEPTH_INFO,depthOf,computeChart,buildReport:typeof buildReport==='function'?buildReport:null,renderHTML:typeof renderHTML==='function'?renderHTML:null,renderText:typeof renderText==='function'?renderText:null,REPORT_CSS,renderDocument,FONT_LINK,findCity:typeof findCity==='function'?findCity:null,
+return {VERSION,RULEBOOK_HASH:RULEBOOK._meta.source_hash,SCOPES,DEPTH_INFO,depthOf,computeChart,buildReport:typeof buildReport==='function'?buildReport:null,buildClientReport:typeof buildClientReport==='function'?buildClientReport:null,renderHTML:typeof renderHTML==='function'?renderHTML:null,renderText:typeof renderText==='function'?renderText:null,REPORT_CSS,renderDocument,FONT_LINK,findCity:typeof findCity==='function'?findCity:null,
  _t:{sidLon,ascendant,vimshottari,subPeriods,localToUTC,tzOffsetMin,nakOf,saturnWindows,skyEvents,moonPhases,eclipses,nameNumber,reduce9,fmtDate}};
 });
 `;

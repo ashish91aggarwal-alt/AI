@@ -175,6 +175,27 @@ def strength_word(s):
     return "strong" if s >= 1.2 else "good" if s >= 1.0 else "average" if s >= 0.85 else "weak"
 
 
+
+def _phases(b, today):
+    """Per life area: the sub-period now, the next one, and the next one the timeline model reads as good.
+    Traditional reading only: the owner's blind test found dasha timing no better than chance."""
+    try:
+        from timeline import timeline
+        t = timeline(b, today, years_after=25)
+    except Exception:
+        return {}
+    out = {}
+    for area, d in t.items():
+        rows = d["periods"]; now = d["now"][0] if d["now"] else None
+        if not now:
+            continue
+        i = rows.index(now)
+        nxt = rows[i + 1] if i + 1 < len(rows) else None
+        good = next((r for r in rows[i + 1:] if r["reading"] == "strong good period"), None)
+        f = lambda r: r and {"md": r["md"], "ad": r["ad"], "start": r["start"][:10], "end": r["end"][:10], "reading": r["reading"], "direction": r["direction"]}
+        out[area] = {"name": d["name"], "now": f(now), "next": f(nxt), "next_good": f(good)}
+    return out
+
 def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str | None = None) -> dict:
     on = today.date().isoformat()
     r = analyse(b, on)
@@ -376,6 +397,7 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
                           "no_vedha": [sorted(x) for x in NO_VEDHA_PAIRS], "bav": r["ashtakavarga"]["bav"]},
         "birth_time": {"lagna_stable": bts["lagna_stable"], "unstable_vargas": bts["unstable_vargas"], "minutes": bts["minutes"]},
         "remedy_start": start,
+        "phases": _phases(b, today),
         "care": {"body_areas": C.body_areas(v, r["houses"], P)["look_after"],
                  "next_maturity": C.maturity(today.year - b.year)["next"]},
         "lal_kitab_rin": NL.lk_rin(P),
