@@ -51,7 +51,17 @@ if (!lifeTones && a.date && a.time && place && a.date !== true && a.time !== tru
   try { lifeTones = JSON.parse(require("child_process").execFileSync("python3", args, { encoding: "utf8" })); }
   catch (e) { console.error("Note: the deep model could not read the life areas (" + String(e.message).split("\n")[0] + "); the simple house reading is used."); }
 }
-const R = K.buildReport({ problems, lifeTones, profile, name: a.name === true ? "" : a.name, date: a.date === true ? null : a.date, time: a.time === true ? null : a.time, place, scope: a.scope, year: a.year, month: a.month, past: !!a.past, today: a.today === true ? null : a.today });
+// chart chapters (strength, yogas, house lords, year chart, transits, birth-time check, remedy start) from the same deep model
+let pack = null;
+if (a.date && a.time && place && a.date !== true && a.time !== true) {
+  const tz = typeof place.tz === "number" ? place.tz : K._t.tzOffsetMin(place.tz, Date.parse(a.date + "T" + a.time + ":00Z")) / 60;
+  const args = [path.join(ENGINE_DIR, "engine", "report_pack.py"), "--date", a.date, "--time", a.time, "--lat", String(place.lat), "--lon", String(place.lon), "--tz", String(tz)];
+  if (a.relation && a.relation !== true) args.push("--relation", a.relation);
+  if (a.today && a.today !== true) args.push("--today", a.today);
+  try { pack = JSON.parse(require("child_process").execFileSync("python3", args, { encoding: "utf8", maxBuffer: 64 << 20 })); }
+  catch (e) { console.error("Note: the deep chart pack failed (" + String(e.message).split("\n")[0] + "); the simple chart chapters are used."); }
+}
+const R = K.buildReport({ problems, lifeTones, pack, profile, name: a.name === true ? "" : a.name, date: a.date === true ? null : a.date, time: a.time === true ? null : a.time, place, scope: a.scope, year: a.year, month: a.month, past: !!a.past, today: a.today === true ? null : a.today });
 const fmt = a.format || (a.out && /\.pdf$/.test(a.out) ? "pdf" : a.out && /\.html?$/.test(a.out) ? "html" : "text");
 if (fmt === "pdf") {
   const outPdf = a.out && a.out !== true ? a.out : "Kundli report.pdf", tmp = outPdf.replace(/\.pdf$/i, "") + ".html";

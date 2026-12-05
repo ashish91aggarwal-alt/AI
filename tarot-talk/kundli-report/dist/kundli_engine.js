@@ -144,7 +144,7 @@ const SCOPES = {complete:"Full report",month:"One month",year:"One year",transit
 const TIER_LABEL = {calc:"Calculated",A:"Classical text",B:"Established practice",C:"Popular belief"};
 // --- reading order: what matters to the reader comes first ---
 const PLAN = {snapshot:[10,"a"],questions:[15,"q"],nowperiod:[20,"b"],closing:[21,"b"],month:[22,"b"],year:[24,"b"],year2:[25,"b"],life:[30,"c"],remedies:[40,"d"],signature:[50,"e"],identity:[51,"e"],numbers:[52,"e"],basics:[54,"e"],
- chart:[61,"f"],placements:[62,"f"],strength:[63,"f"],yogas:[64,"f"],elements:[65,"f"],panchang:[66,"f"],dasha:[70,"g"],sadesati:[72,"g"],about:[90,"h"]};
+ chart:[61,"f"],placements:[62,"f"],lords:[62.5,"f"],strength:[63,"f"],yogas:[64,"f"],elements:[65,"f"],panchang:[66,"f"],dasha:[70,"g"],sadesati:[72,"g"],astro:[89,"h"],about:[90,"h"]};
 // one-line summary under each chapter title (summary first: NN/g long-form formatting guidance)
 const CHAPTER_LEAD = {a:"The whole report in one look.",q:"Your questions, what in your chart is behind them, and one plan to act on.",
  b:"The period you are in now and the months ahead.",c:"Each part of life and how your chart supports it.",d:"Small, free steps for the planets that matter most right now.",
@@ -492,6 +492,9 @@ function buildReport(input) {
   // the Python engine's fault list (with neecha bhanga, functional nature, viparita) is used for every planet when given
   const given = {}; const cf = input.problems && input.problems.chart_faults;
   if (cf) for (const p in cf) given[p] = cf[p]; else for (const f of Qf) given[f.planet] = f.types.map((t, i) => [t, f.facts[i]]);
+  const K = c.ref === "lagna" && input.pack ? input.pack : null;   // the deep model's chart pack (skill); null on the web page
+  if (K) { c.support = K.strength.helper; c.care = K.strength.pressure; }
+  const kStr = p => K && K.strength.planets[p];
   const RP = makePicker(c, given);
   for (const f of Qf) { for (const r of f.remedies || []) RP.once(r.text); RP.once(f.worship); }
   const carded = new Set(Qf.map(f => f.planet));
@@ -522,6 +525,7 @@ function buildReport(input) {
     }
     if (told.length) rows.push(["You told us", told.join(" · ")]);
     if (nmC) rows.push(["Name number", nmC.number + " (Chaldean)" + (nmP && nmP.number !== nmC.number ? ", " + nmP.number + " (Pythagorean)" : "")]);
+    if (K) rows.push(["Birth-time check", K.birth_time.lagna_stable ? "Lagna stays the same within ±" + K.birth_time.minutes + " minutes" + (K.birth_time.unstable_vargas.length ? "; these finer charts change and are not used: " + K.birth_time.unstable_vargas.join(", ") : "") : "Lagna changes within ±" + K.birth_time.minutes + " minutes: please confirm the birth time"]);
     sec("identity", "general", "Birth details", "जन्म परिचय", "calc", basisTxt, [{ t: "kv", rows },
       depth >= 2 ? { t: "note", kind: "info", x: "Vedic astrology uses the sidereal zodiac, so your Vedic Sun sign is often one sign behind the Western one." } : null]);
 
@@ -573,18 +577,38 @@ function buildReport(input) {
 
     if (depth === 4) sec("placements", "overall", "Planets in your houses", "भाव फल", "A", basisTxt, [{ t: "cards", items: PL.map(p => ({ h: pn(p) + " in the " + ord(P[p].house) + " house", tag: "", x: PIH[p][P[p].house - 1].charAt(0).toUpperCase() + PIH[p][P[p].house - 1].slice(1) + "." })) }]);
 
+    if (K) sec("lords", "overall", "Where your house lords sit", "भावेश फल", "A", basisTxt, [
+      { t: "p", x: "Each house is a part of life, and its **lord** carries that part of life to wherever the lord sits (BPHS 24). Read your career, money and marriage houses first." },
+      { t: "list", items: K.house_lords.map(h => "**" + ord(h.house) + " house** (" + h.sign + ", lord " + h.lord + "): " + h.text.replace(/^The lord of your \d+\w+ house \([^)]*\) /, "its lord ") ) }]);
     const sc = PL.filter(p => p !== "Rahu" && p !== "Ketu");
-    sec("strength", "overall", "Planet strength", "ग्रह बल", "B", basisTxt, [
+    if (K) {
+      const ks = K.strength.planets, roleT = p => ks[p].role, rs = p => (ks[p].why.length ? ks[p].why.join("; ") : "no special factor");
+      sec("strength", "overall", "Planet strength", "ग्रह बल", "B", basisTxt, [
+        { t: "p", x: "Two things are measured for each planet: **how strong** it is (six-fold strength, shadbala) and **whether it works for you** (its role for your lagna). The bar shows both together: right is help, left is pressure." },
+        { t: "bars", min: -2.5, max: 2.5, items: PL.map(p => ({ label: p, value: ks[p].E, note: ks[p].word + ", " + roleT(p) + "; " + rs(p) })) },
+        { t: "cards", items: [
+          { h: "Your strongest helper: " + pn(K.strength.helper), tag: "", tone: "good", x: "Lean on " + PL_KEY[K.strength.helper] + ". It is " + ks[K.strength.helper].word + " and " + roleT(K.strength.helper) + "." },
+          { h: "Your strongest pressure: " + pn(K.strength.pressure), tag: "", tone: "care", x: "Matters of " + PL_KEY[K.strength.pressure] + " can overdo or push you. It is " + ks[K.strength.pressure].word + " but " + roleT(K.strength.pressure) + ". Its steps are on its card in Your questions or in the remedies." },
+          { h: "Your weakest planet: " + pn(K.strength.weakest), tag: "", tone: "mixed", x: "Matters of " + PL_KEY[K.strength.weakest] + " need more conscious effort. Reasons: " + rs(K.strength.weakest) + "." }] }]);
+    } else sec("strength", "overall", "Planet strength", "ग्रह बल", "B", basisTxt, [
       { t: "bars", min: -3, max: 4, items: sc.map(p => ({ label: p, value: c.strength[p].score, note: c.strength[p].why.join("; ") || "no special factor" })) },
       { t: "cards", items: [
         { h: "Your strongest support: " + pn(c.support), tag: "", tone: "good", x: "Lean on " + PL_KEY[c.support] + ". Reasons: " + (c.strength[c.support].why.join("; ") || "no weakening factor") + "." },
         { h: "Needs care: " + pn(c.care), tag: "", tone: "care", x: "Matters of " + PL_KEY[c.care] + " ask for more conscious effort. Reasons: " + (c.strength[c.care].why.join("; ") || "no strengthening factor") + ". See the remedies section." }] },
+      { t: "note", kind: "info", x: "Simple view (sign placement only). The consultation report measures six-fold strength and each planet's role for your lagna." },
       depth < 4 ? { t: "note", kind: "info", x: "With the birth place added, house positions are also counted." } : null]);
 
+    if (K) {
+      const lv = { strong: "strong", moderate: "moderate", mild: "mild", cancelled: "cancelled", pattern: "shape pattern", popular: "popular belief" };
+      const items = K.yogas.map(y => ({ h: y.name + (y.hi ? " (" + y.hi + ")" : "") + " · " + lv[y.level], tag: "", tone: y.kind === "good" ? (y.level === "mild" ? "mixed" : "good") : y.kind === "hard" ? "care" : "mixed",
+        x: cap1(y.meaning || "a classical pattern") + "." + (y.members.length ? " Formed by " + y.members.join(" and ") + "." : "") + (y.level === "cancelled" ? " It does not work in your chart." : y.level === "mild" ? " It is weak here, so expect a small effect." : y.level === "pattern" ? " A shape pattern of the whole chart, read as a general tendency." : "") }));
+      sec("yogas", "overall", "Yogas and patterns", "योग", "A", basisTxt, [{ t: "cards", items },
+        { t: "note", kind: "info", x: "Each yoga is weighed by the strength of its planets, so a weak yoga is marked mild. Popular rules (Mangal dosha, Kaal Sarp) are named as popular, not classical." }]);
+    } else {
     const yg = findYogas(c);
     sec("yogas", "overall", "Yogas and patterns", "योग", "A", basisTxt, [yg.length ? { t: "cards", items: yg } : { t: "p", x: "None of the checked patterns is present in this chart. That is normal and is not a weakness." },
-      { t: "note", kind: "info", x: "Checked: Budhaditya, Gajakesari, Chandra-Mangal" + (depth === 4 ? ", the five Mahapurusha yogas, Yogakaraka, Manglik" : "") + (depth >= 3 ? ", Kaal Sarp" : "") + "." }]);
-
+      { t: "note", kind: "info", x: "Simple view. Checked: Budhaditya, Gajakesari, Chandra-Mangal" + (depth === 4 ? ", the five Mahapurusha yogas, Yogakaraka, Manglik" : "") + (depth >= 3 ? ", Kaal Sarp" : "") + ". The consultation report checks the full classical list with strength." }]);
+    }
     const ec = [0, 0, 0, 0]; for (const p of PL) if (!(p === "Moon" && moonS === null)) ec[P[p].sign % 4]++; if (depth === 4) ec[c.asc.sign % 4]++;
     const top = ec.indexOf(Math.max(...ec)), ELT = ["action and confidence", "practical, steady work", "ideas and communication", "feeling and intuition"];
     sec("elements", "overall", "Element balance", "तत्व संतुलन", "calc", basisTxt, [{ t: "bars", min: 0, max: Math.max(...ec), items: ELEMENT.map((e, i) => ({ label: e, value: ec[i], note: ec[i] + (ec[i] === 1 ? " point" : " points") })) },
@@ -617,6 +641,9 @@ function buildReport(input) {
       if (prof.focus) items.sort((a, b) => (b.house === FOCUS_HOUSE[prof.focus]) - (a.house === FOCUS_HOUSE[prof.focus]));
       sec("life", "life", "Your life areas", "जीवन के क्षेत्र", "A", c.ref === "lagna" ? basisTxt : "Moon sign (birth place missing)", [{ t: "tones", items },
         c.ref === "moon" ? lock("place of birth", "the same reading from your lagna, which is the main classical view") : null,
+        K ? { t: "cards", items: [
+          { h: "Work direction (आजीविका)", tag: "", x: "Classical method (Phaladeepika 5): your 10th lord's navamsa points to " + K.work.direction + " (via " + K.work.via + "). Fields of study that suit you: " + K.work.study + ". Use this as a direction, not a rule." },
+          { h: "Marriage and partnership (7th house)", tag: "", x: "Your 7th house is " + K.marriage.seventh_sign + ", ruled by " + K.marriage.seventh_lord + ". " + K.marriage.lord_text + " Venus, the significator of marriage, is " + K.marriage.venus.word + "; Jupiter is " + K.marriage.jupiter.word + ". " + (K.marriage.planets_in_7th.length ? K.marriage.planets_in_7th.join(", ") + " sit in the 7th. " : "") + (K.marriage.manglik ? K.marriage.manglik_note : "") }] } : null,
         { t: "note", kind: "info", x: "The wellbeing line is about routine only. It is not medical advice." }]);
     }
   }
@@ -632,12 +659,14 @@ function buildReport(input) {
     if (md) {
       let x = MD_TXT[md.lord]; RP.once(x);
       if (depth === 4) { const ruled = c.houses.filter(h => h.lord === md.lord).map(h => h.n); x += " In your chart " + md.lord + " sits in the " + ord(P[md.lord].house) + " house" + (ruled.length ? " and rules the " + ruled.map(ord).join(" and ") + (ruled.length > 1 ? " houses" : " house") : "") + ", so this period switches on: " + [P[md.lord].house].concat(ruled).filter((v, i, a) => a.indexOf(v) === i).map(h => HOUSE_KEY[h - 1]).join("; ") + "."; }
-      if (md.lord !== "Rahu" && md.lord !== "Ketu") x += " " + md.lord + " is " + strengthWord(c.strength[md.lord].score) + " in your chart.";
+      if (kStr(md.lord)) x += " " + md.lord + " is " + kStr(md.lord).word + " in your chart and " + kStr(md.lord).role + ".";
+      else if (md.lord !== "Rahu" && md.lord !== "Ketu") x += " " + md.lord + " is " + strengthWord(c.strength[md.lord].score) + " in your chart.";
       nb.push({ t: "cards", items: [{ h: "You are in " + pn(md.lord) + " mahadasha, " + fmtMonth(md.start) + " to " + fmtMonth(md.end), x },
         ad ? { h: "Sub-period now: " + md.lord + " – " + ad.lord + ", until " + fmtDate(ad.end), x: "The sub-period adds the flavour of " + ad.lord + ": " + PL_KEY[ad.lord] + "." } : null].filter(Boolean) });
       const nxt = c.dashas[c.dashas.indexOf(md) + 1]; if (nxt) nb.push({ t: "p", x: "Next mahadasha: " + pn(nxt.lord) + " from " + fmtMonth(nxt.start) + ". " + MD_TXT[nxt.lord] });
     } else if (depth === 2) nb.push(lock("time of birth", "the period of life you are in now and your full dasha timeline"));
     if (sadeLine) nb.push({ t: "p", x: sadeLine });
+    if (K && K.yogini) nb.push({ t: "p", x: "A second dasha system agrees or adds colour: in **Yogini dasha** you are in " + K.yogini.yogini + " (" + K.yogini.yogini_hi + "), ruled by " + K.yogini.lord + ", until " + K.yogini.end + ". When both systems point to the same planet, its themes are louder." });
     sec("nowperiod", "periods", "The period you are in", "वर्तमान दशा", "A", basisTxt, nb);
     if (depth >= 3) {
       const tl = c.dashas.filter(x => x.end > (inp.past ? c.birthMs : now) && age(x.start) < 100).map(x => ({ lord: x.lord, start: Math.max(x.start, c.birthMs), end: x.end, now: md === x, label: fmtMonth(Math.max(x.start, c.birthMs)) + " to " + fmtMonth(x.end), age: age(Math.max(x.start, c.birthMs)) + " to " + age(x.end) }));
@@ -689,6 +718,15 @@ function buildReport(input) {
         { h: "Jupiter: where growth comes from", tone: jr.good ? "good" : "mixed", x: "Jupiter spends most of the year in " + SIGNS[jr.sign] + ", in " + place(jr.sign).txt + "." + (jr.good ? " Tradition counts this as a helpful Jupiter position. Growth comes easily here." : " Tradition counts this as a quieter Jupiter position, so growth here needs your own push.") },
         { h: "Saturn: where discipline is asked", tone: sr.good ? "good" : "care", x: "Saturn spends most of the year in " + SIGNS[sr.sign] + ", in " + place(sr.sign).txt + "." + (sr.good ? " Tradition counts this as a rewarding Saturn position. Effort pays." : " Tradition asks for patience, routine and no shortcuts here.") },
         { h: "Rahu and Ketu: what pulls and what to release", tone: "mixed", x: "Rahu is in " + place(rr.sign).txt + " for most of the year, so ambition and restlessness gather there. Ketu is in " + place(kr.sign).txt + ", where tradition asks you to simplify and hold things lightly." }] });
+      if (K) {
+        const yrs = K.years.filter(v => +v.from.slice(0, 4) === Y || (+v.from.slice(0, 4) === Y - 1));
+        for (const v of yrs) bl.push({ t: "cards", items: [{ h: "Your year chart (Tajika varshaphal) from " + fmtDate(Date.parse(v.from + ":00+05:30")), tone: /caution|effort/.test(v.muntha_reading) ? "care" : /growth/.test(v.muntha_reading) ? "good" : "mixed",
+          x: "Each birthday starts a new year chart. This one rises in " + v.varsha_lagna + ". The year lord is **" + v.year_lord + "**, so " + PL_KEY[v.year_lord] + " lead the year. The muntha (the year's focus point) falls in your " + ord(v.muntha_house) + " house (" + v.muntha_area + "). Tradition reads it as " + ({ "effort/caution year": "a year that asks effort and care", "growth year": "a year of growth", "mixed year": "a mixed year" }[v.muntha_reading] || v.muntha_reading) + " in that area." +
+          (v.tajika.length ? " Tajika yogas: " + [...new Set(v.tajika.map(t => t.yoga + " between " + t.between.join(" and ") + " for your " + ord(t.house) + " house (" + HOUSE_KEY[t.house - 1] + "): " + (t.meaning.startsWith("matter of this house") ? t.meaning.replace("matter of this house ", "") : t.meaning)))].join("; ") + "." : "") }] });
+        const T = K.transits, dts = T.double_transit.map(d => ord(d.house) + " house (" + d.area + ")");
+        if (dts.length && Y === inp.nowY + (inp.nowM >= 10 ? 1 : 0)) bl.push({ t: "p", x: "**Jupiter and Saturn together** touch your " + dts.join(" and ") + " now. Tradition reads this double transit as the strongest switch for events in that area, if the birth chart promises them." });
+        if (T.eclipses.length) bl.push({ t: "p", x: "Eclipses that touch your birth planets: " + T.eclipses.map(e => e.date + " (" + e.kind + ", on " + e.touches_natal.join(", ") + ")").join("; ") + ". Keep big decisions a few days away from these dates." });
+      }
       // area by area, month by month
       const grid = [], sums = AREAS.map(() => 0), tones = AREAS.map(() => []);
       const MS = MONTHS.slice(m0 - 1);
@@ -805,6 +843,7 @@ function buildReport(input) {
     if (carded.size) bl.push({ t: "p", x: "The planets behind your questions (" + [...carded].join(", ") + ") have their daily steps, daan and worship on their cards in Your questions. Here are their home and family remedies:" });
     if (home.length) bl.push({ t: "list", items: home });
     if (items.length) { if (carded.size) bl.push({ t: "p", x: "Other planets that matter now:" }); bl.push({ t: "cards", items }); }
+    if (K && K.lal_kitab_rin && K.lal_kitab_rin.length && !secularPlan) bl.push({ t: "p", x: "Lal Kitab family debt (rin): " + K.lal_kitab_rin.map(r => r.rin + ", shown by " + r.planets.join(" and ") + ". Remedy: " + r.remedy).join(" ") + " (folk tradition, optional)." });
     if (depth === 4) { const pk = PL.filter(p => LK_PAKKA[p].includes(P[p].house)); bl.push({ t: "p", x: pk.length ? "Lal Kitab note: " + pk.join(", ") + (pk.length > 1 ? " sit" : " sits") + " in a pakka ghar (permanent house), which Lal Kitab reads as a settled, dependable planet." : "Lal Kitab note: no planet sits in its pakka ghar (permanent house) in your chart. Lal Kitab then relies more on keeping the related family bonds good." }); }
     bl.push({ t: "list", items: ["Every remedy here is free or costs very little. Never borrow money for a remedy.", "No gemstone, costly puja or yantra is suggested from a report. Those need a personal reading, and are never compulsory.", "A remedy is a support for faith and habit. For health, legal or money problems, also see a doctor, lawyer or CA."] });
     sec("remedies", "all", carded.size ? "Home and family remedies" : "Simple remedies", "सरल उपाय", "B", basisTxt, bl);
@@ -866,6 +905,8 @@ function buildReport(input) {
           { h: "Every day", sub: "about " + s.daily_minutes + " minutes", items: s.daily || [] },
           { h: "Every week or month", items: s.weekly || [] },
           { h: "Add later", sub: "once the first steps are easy", items: (s.later || []).map(x => x.text) }] });
+        if (K && K.remedy_start) { const st = Q.faults.slice(0, 3).map(f => K.remedy_start[f.planet] ? "**" + f.planet + " card:** " + K.remedy_start[f.planet].vara + " " + K.remedy_start[f.planet].date + ", " + K.remedy_start[f.planet].time : null).filter(Boolean);
+          if (st.length) bl.push({ t: "callout", x: "**Good days to begin** (the planet's weekday and hour, waxing Moon, a good star for you): " + st.join("; ") + ". Starting on another day is fine; steady practice matters more than the date." }); }
         if (s.dropped && s.dropped.length) bl.push({ t: "note", kind: "info", x: "**Left out for you:** " + s.dropped.slice(0, 6).map(x => x.text + " (" + x.why + ")").join("; ") + "." });
         if (s.stop_rules) bl.push({ t: "callout", x: "**Rules for every practice.** " + s.stop_rules.join(" ") });
         if (s.fallback) {
@@ -900,8 +941,8 @@ function buildReport(input) {
     if (depth === 4) g.push({ k: "Lagna", v: sg(c.asc.sign) });
     g.push({ k: "Moon sign", v: moonS !== null ? sg(moonS) : "Needs birth time" });
     if (c.nakCertain) g.push({ k: "Birth star", v: NAK[P.Moon.nak][0] + " (" + NAK[P.Moon.nak][1] + ")" });
-    g.push({ k: "Strongest planet", v: pn(c.support), x: PL_KEY[c.support], tone: "good" });
-    g.push({ k: "Needs care", v: pn(c.care), x: PL_KEY[c.care], tone: "care" });
+    g.push({ k: K ? "Strongest helper" : "Strongest planet", v: pn(c.support), x: PL_KEY[c.support], tone: "good" });
+    g.push({ k: K ? "Strongest pressure" : "Needs care", v: pn(c.care), x: PL_KEY[c.care], tone: "care" });
     if (md) g.push({ k: "Period now", v: md.lord + (ad ? " – " + ad.lord : ""), x: ad ? "until " + fmtDate(ad.end) : "" });
     if (refs) {
       const yY = !inp.past && inp.scope === "complete" && inp.year === inp.nowY && inp.nowM >= 10 ? inp.year + 1 : inp.year;
@@ -914,6 +955,24 @@ function buildReport(input) {
       { t: "p", x: (depth === 4 ? LAGNA_TXT[c.asc.sign] + " " : "") + (moonS !== null ? MOON_TXT[moonS] : "Your core drive works through " + SUN_KEY[P.Sun.sign] + ".") }]);
   }
   // ---------- 9. about ----------
+  if (K && inp.scope === "complete") { const A_ = K.astrologer, ks = K.strength.planets;
+    sec("astro", "all", "For your astrologer", "ज्योतिषी के लिए", "calc", basisTxt, [
+      { t: "p", x: "Technical details for a consultation. They support the readings above; nothing here is a separate prediction." },
+      { t: "kv", rows: [
+        ["Shadbala (rupas)", Object.entries(A_.shadbala_rupas).map(([p, v]) => p + " " + v).join(", ")],
+        ["Vimshopaka (of 20)", PL.filter(p => ks[p].vimshopaka !== null).map(p => p + " " + ks[p].vimshopaka).join(", ")],
+        ["Ishta minus kashta", PL.filter(p => ks[p].ishta_kashta !== null).map(p => p + " " + (ks[p].ishta_kashta > 0 ? "+" : "") + Math.round(ks[p].ishta_kashta)).join(", ")],
+        ["Jaimini", "Atmakaraka " + A_.jaimini.atmakaraka + "; karakamsa " + A_.jaimini.karakamsa + "; arudha lagna " + A_.jaimini.AL + "; upapada " + A_.jaimini.UL + (A_.jaimini.chara_dasha_now ? "; chara dasha " + A_.jaimini.chara_dasha_now.sign + " to " + A_.jaimini.chara_dasha_now.end : "")],
+        ["KP event promises", Object.entries(A_.kp_events).map(([e, v]) => e.replace(/_/g, " ") + ": " + v).join("; ")],
+        ["Badhaka lord", A_.badhaka],
+        ["Special lagnas", Object.entries(A_.special_lagnas).map(([k, v]) => k.replace(/_/g, " ") + " " + v).join(", ")],
+        K.ashtottari ? ["Ashtottari dasha", K.ashtottari.lord + " until " + K.ashtottari.end] : null,
+        ["SAV, houses 9-12", Object.entries(K.transits.sav_flow.values).map(([h, v]) => h + ": " + v).join(", ")],
+        ["Good solar months to start", "Sun in " + K.transits.good_months.best_sun_signs.join(", ")],
+        A_.inauspicious_birth.length ? ["Birth conditions", A_.inauspicious_birth.join("; ") + " (describe gently, never as fear)"] : null,
+        K.care.next_maturity ? ["Next planet to mature (popular)", K.care.next_maturity.planet + " at " + K.care.next_maturity.age] : null,
+        ["Check-up areas (care only)", K.care.body_areas.map(b => b.area).join("; ") + ". Never a diagnosis."]].filter(Boolean) }]);
+  }
   sec("about", "all", "About this report", "रिपोर्ट के बारे में", "calc", "", [
     { t: "depth", level: depth, labels: ["Name", "Date", "Time", "Place"], gives: DEPTH_INFO[depth].gives, next: missing },
     { t: "list", items: [

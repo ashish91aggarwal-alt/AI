@@ -38,6 +38,10 @@ const TRACK = {
   "safety: doctor first": /doctor/i, "safety: Tele-MANAS": /14416/, "safety: lawyer or CA": /lawyer or CA/,
   "transits: next-year transits": /Transits of \d{4}/, "calendar: Moon days": /Your Moon days/,
   "cta: WhatsApp": /70429 07118/, "cta: price": /₹99/,
+  "deep: house lords": /## Where your house lords sit/, "deep: strength helper": /Your strongest helper/, "deep: strength pressure": /Your strongest pressure/,
+  "deep: yogas weighed": /· (strong|moderate|mild|shape pattern)/, "deep: Tajika year chart": /Tajika varshaphal/, "deep: Yogini dasha": /Yogini dasha/,
+  "deep: work direction": /Work direction/, "deep: marriage chapter": /Marriage and partnership \(7th house\)/, "deep: birth-time check": /Birth-time check/,
+  "deep: start dates": /Good days to begin/, "deep: astrologer appendix": /## For your astrologer/,
 };
 const count = t => Object.fromEntries(Object.entries(TRACK).map(([k, rx]) => [k, (t.match(new RegExp(rx.source, rx.flags.includes("g") ? rx.flags : rx.flags + "g")) || []).length]));
 

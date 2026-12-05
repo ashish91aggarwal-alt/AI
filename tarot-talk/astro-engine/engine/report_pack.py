@@ -1,0 +1,270 @@
+"""
+REPORT PACK: everything the deep model knows about a chart, in one JSON, for the report's chart chapters.
+
+Why: the client report used to compute its chart chapters (strength, yogas, year, transits) with a simpler JS
+model, so they could disagree with the questions. With this pack every chapter reads one model.
+Client text is plain and safe; anything for the consultant only sits under "astrologer".
+
+python3 engine/report_pack.py --date 1990-10-22 --time 06:50 --lat 28.79 --lon 76.14 --tz 5.5 [--relation married] [--today ...]
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import sys
+from datetime import datetime
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+sys.path.insert(0, os.path.join(os.path.dirname(HERE), "rules"))
+
+from chart import BirthData, SIGNS                     # noqa: E402
+from analysis import analyse                           # noqa: E402
+import classical as C                                  # noqa: E402
+import classical_links as CL                           # noqa: E402
+import notes_layer as NL                               # noqa: E402
+from jaimini import jaimini                            # noqa: E402
+from annual import year_view, yogini_dasha, ashtottari  # noqa: E402
+from vargas import vimshopaka                          # noqa: E402
+from strength import shadbala, SEVEN                   # noqa: E402
+from transits import over_natal, double_transit, eclipses_on_natal  # noqa: E402
+from muhurta import remedy_timing                      # noqa: E402
+from kp import judge_all                               # noqa: E402
+from domain_model import _context                      # noqa: E402
+
+PL = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
+HOUSE_KEY = ["self, body and personality", "family, savings and speech", "courage, siblings and skills",
+             "home, mother, property and peace", "children, learning and creativity", "daily work, debts, health habits and rivals",
+             "marriage, partners and clients", "sudden change, joint money and research", "luck, father, teachers and faith",
+             "career, status and authority", "gains, friends and wishes", "expenses, foreign lands, sleep and letting go"]
+SHORT = [h.split(",")[0].split(" and ")[0] for h in HOUSE_KEY]
+KIND = {1: "angle", 4: "angle", 7: "angle", 10: "angle", 5: "trine", 9: "trine", 6: "hard", 8: "hard", 12: "hard",
+        2: "neutral", 3: "growth", 11: "growth"}
+
+
+YOGA_MEANING = {   # plain meaning a client can use; the name match is by prefix
+    "Raja yoga": "a combination for rise in status and responsibility; it shows mostly in the periods of its planets",
+    "Viparita raja yoga": "trouble turning into gain: you tend to recover well and rise after setbacks",
+    "Sarala": "a resilient streak: trouble turns into gain after struggle",
+    "Harsha": "rivals and setbacks tend to lose their hold over time",
+    "Vimala": "careful spending and clean living bring steady comfort",
+    "Dhana yoga": "a money-making combination; it delivers in proportion to the strength of its planets and your effort",
+    "Lakshmi yoga": "a classical wealth and fortune combination",
+    "Gajakesari": "wisdom and good name; people tend to trust your judgement",
+    "Budhaditya": "sharp intelligence and clear communication",
+    "Chandra-Mangal": "drive to earn; mind and action work together",
+    "Shasha": "Saturn-type leadership: discipline, organisation and authority over people and systems",
+    "Ruchaka": "Mars-type leadership: courage, energy and command",
+    "Bhadra": "Mercury-type gifts: intelligence, speech and business sense",
+    "Hamsa": "Jupiter-type gifts: wisdom, ethics and respect",
+    "Malavya": "Venus-type gifts: charm, comfort and artistic taste",
+    "Neecha bhanga": "a weakness that is repaired: results come after effort and often grow stronger with age",
+    "Parivartana": "two planets exchange signs, so their two life areas support each other",
+    "Sunapha": "self-earned resources and a capable mind",
+    "Anapha": "good conduct and a steady, self-contained mind",
+    "Durudhara": "support around the mind: resources and good people around you",
+    "Adhi yoga": "helpful planets around the Moon: support and steady progress",
+    "Vesi": "a planet before the Sun: steady, truthful effort",
+    "Vasi": "a planet after the Sun: generosity and good skill",
+    "Ubhayachari": "planets on both sides of the Sun: capable and well supported in action",
+    "Paasha": "many ties and responsibilities; skilled at building networks",
+    "Mala": "a pleasant, well-supported life pattern",
+    "Sarpa": "life asks for patience and fair means; effort beats shortcuts",
+    "Kemadruma": "the mind can feel alone at times; staying connected with people helps",
+    "Daridra tendency": "money needs careful planning; a tendency, not a fate",
+    "Pravrajya": "a pull towards spiritual life and simplicity",
+    "Mangal dosha": "a popular rule, not in BPHS; it is not a reason to fear or delay marriage",
+    "Kaal Sarp": "a modern popular idea, not in the classical texts; no costly puja is needed",
+}
+
+
+def yoga_meaning(name: str) -> str:
+    for k, m in YOGA_MEANING.items():
+        if name.startswith(k) or k in name:
+            return m
+    return ""
+
+
+def ordn(n):
+    return f"{n}{'st' if n == 1 else 'nd' if n == 2 else 'rd' if n == 3 else 'th'}"
+
+
+def lord_text(h: int, k: int) -> str:
+    """BPHS 24 principle: the lord of house h carries h's matters into house k (rule-based, plain words)."""
+    a, b = HOUSE_KEY[h - 1], HOUSE_KEY[k - 1]
+    if h == k:
+        return f"The {ordn(h)} lord sits in its own house: {SHORT[h-1]} matters are self-supporting and steady."
+    tail = {"angle": "they show up openly and carry weight", "trine": "they are blessed and grow with effort",
+            "hard": "they come with effort, costs or hidden turns; viparita-style gains are possible when the lord is weak",
+            "growth": "they grow slowly with steady effort", "neutral": "they tie to family resources and speech"}[KIND[k]]
+    if KIND[h] == "hard" and KIND[k] == "hard":
+        tail = "two hard houses meet: tradition reads this as trouble cancelling trouble (viparita), gains after struggle"
+    return f"The lord of your {ordn(h)} house ({a}) sits in your {ordn(k)} ({b}): {SHORT[h-1]} matters work through {SHORT[k-1]}; {tail}."
+
+
+def strength_word(s):
+    return "strong" if s >= 1.2 else "good" if s >= 1.0 else "average" if s >= 0.85 else "weak"
+
+
+def pack(b: BirthData, today: datetime, relation: str | None = None) -> dict:
+    on = today.date().isoformat()
+    r = analyse(b, on)
+    v = r["chart"]
+    P = r["planets"]
+    lons = {p["name"]: p["longitude"] for p in v["planets"]}
+    asc_i = SIGNS.index(v["lagna"]["sign"])
+    sign_of = {p["name"]: int(p["longitude"] // 30) for p in v["planets"]}
+    sb = shadbala(b)
+    vs = vimshopaka({p: lons[p] for p in SEVEN})
+    ik = C.ishta_kashta(sb)
+
+    # ---------- strength: one model (S = shadbala-based, F = good or bad for this lagna, E = net effect)
+    st = {}
+    for p in PL:
+        d = P[p]
+        fn = "works for you" if d["F"] > 0.25 else "works against you" if d["F"] < -0.25 else "neutral for you"
+        PLAIN = {"papa kartari": "hemmed in by hard planets", "shubha kartari": "helped by good planets on both sides",
+                 "pushkara": "in a lucky degree (pushkara)", "own": "in its own sign", "vargottama": "same sign in navamsa (vargottama)",
+                 "exalted": "exalted", "debilitated": "in a sign where it feels uncomfortable", "combust": "too close to the Sun"}
+        raw = [d.get("dignity") if d.get("dignity") not in (None, "", "neutral", "friend", "enemy") else None,
+               "retrograde" if d.get("retrograde") else None, *(d.get("strength_notes") or [])]
+        why = [PLAIN.get(x, x) for x in raw if x and not str(x).startswith("neecha bhanga")]
+        if d.get("neecha_bhanga"):
+            why.append("but the weakness is repaired (neecha bhanga)")
+        why = list(dict.fromkeys(why))
+        st[p] = {"S": round(d["S"], 2), "word": strength_word(d["S"]), "F": d["F"], "role": fn, "E": round(d["E"], 2),
+                 "house": d["house"], "sign": d["sign"], "owns": d["owns"], "why": why,
+                 "vimshopaka": vs[p]["score_of_20"] if p in vs else None,
+                 "ishta_kashta": ik[p]["net"] if p in ik else None}
+    nonnode = [p for p in PL if p not in ("Rahu", "Ketu")]
+    helper = max(PL, key=lambda p: st[p]["E"])
+    pressure = min(PL, key=lambda p: st[p]["E"])
+    weakest = min(nonnode, key=lambda p: st[p]["S"])
+
+    # ---------- yogas: classical, with their effective (strength-adjusted) weight; popular ones labelled
+    ys, seen = [], set()
+    def add(name, hi, members, why, w, src, kind, status=""):
+        key = (name.split(" (")[0], tuple(sorted(members)))
+        if key in seen:
+            return
+        seen.add(key)
+        level = "popular" if kind == "popular" else "cancelled" if w is None else "strong" if abs(w) >= 0.45 else "moderate" if abs(w) >= 0.2 else "mild"
+        ys.append({"name": name, "hi": hi, "members": members, "why": why, "level": level, "kind": kind,
+                   "meaning": yoga_meaning(name), "source": src, "status": status})
+    for y in r["yogas"]:
+        k = "popular" if "popular" in (y.get("source_status") or "") else "good" if y["base_weight"] > 0 else "hard"
+        add(y["yoga"], y.get("yoga_hi", ""), y["members"], y["why"] + (f"; cancelled: {y['cancelled_because']}" if y.get("cancelled_because") else ""),
+            None if y.get("cancelled_because") else y["effective_weight"], y["source"], k, y.get("source_status", ""))
+    ctx = _context(b, on)
+    for p in CL.patterns(ctx):
+        if p["name"].startswith("Badhaka"):
+            continue
+        add(p["name"], "", p["members"], p["why"], p.get("weight", 0.2) * (1 if p.get("kind", 1) > 0 else -1), p.get("src", ""),
+            "good" if p.get("kind", 1) > 0 else "hard")
+    for y in C.nabhasa_yogas(v) + C.moon_sun_yogas(v) + C.wealth_ascetic_yogas(v, P):
+        add(y["yoga"], y.get("yoga_hi", ""), y.get("members", []), y["why"], 0.2, y.get("source", ""),
+            "hard" if y["yoga"].split()[0] in ("Sarpa", "Kemadruma", "Daridra") else "good", y.get("status", ""))
+        if y.get("type") in ("dala", "sankhya", "akriti", "ashraya"):
+            ys[-1]["level"] = "pattern"            # shape patterns have no strength weighting
+
+    if sign_of["Sun"] == sign_of["Mercury"]:
+        gap = abs((lons["Sun"] - lons["Mercury"] + 180) % 360 - 180)
+        add("Budhaditya", "बुधादित्य", ["Sun", "Mercury"], f"Sun and Mercury together, {gap:.0f}° apart",
+            None if gap < 4 else 0.25 * min(P["Sun"]["S"], P["Mercury"]["S"]), "popular, Phaladeepika", "good")
+    if sign_of["Moon"] == sign_of["Mars"]:
+        add("Chandra-Mangal", "चंद्र-मंगल", ["Moon", "Mars"], "Moon and Mars together",
+            0.3 * min(P["Moon"]["S"], P["Mars"]["S"]), "classical", "good")
+
+    # ---------- house lords (BPHS 24 principle)
+    lords = [{"house": h["house"], "sign": h["sign"], "lord": h["lord"], "in": h["lord_in_house"],
+              "text": lord_text(h["house"], h["lord_in_house"]), "verdict": h["verdict"]} for h in r["houses"]]
+
+    # ---------- work, study, marriage
+    lv = C.livelihood(v, P)
+    ss = NL.study_subject(P, asc_i)
+    j = jaimini(v, b.utc(), on)
+    l7 = r["houses"][6]
+    manglik = next((y for y in r["yogas"] if y["yoga"].startswith("Mangal dosha")), None)
+    marriage = {"seventh_sign": l7["sign"], "seventh_lord": l7["lord"], "lord_in": l7["lord_in_house"],
+                "lord_text": lord_text(7, l7["lord_in_house"]), "venus": st["Venus"], "jupiter": st["Jupiter"],
+                "upapada": j["upapada"]["sign"], "upapada_house": j["upapada"]["house_from_lagna"],
+                "planets_in_7th": [p for p in PL if P[p]["house"] == 7],
+                "manglik": bool(manglik), "manglik_note": "Mangal dosha is a popular rule, not in BPHS; it is not a reason to fear or delay marriage."
+                if manglik else ""}
+
+    # ---------- year: Tajika varshaphal for the running solar year and the next, Yogini dasha
+    yr = today.year if (today.month, today.day) >= (b.month, b.day) else today.year - 1
+    years = []
+    for y in (yr, yr + 1):
+        yv = year_view(b, y)
+        md = next((m for m in yv["mudda_dasha"] if m["start"] <= on < m["end"]), None) if y == yr else None
+        years.append({"from": yv["return_moment_local"], "year": y, "varsha_lagna": yv["varsha_lagna"],
+                      "muntha_house": yv["muntha_house"], "muntha_area": HOUSE_KEY[yv["muntha_house"] - 1],
+                      "muntha_reading": yv["muntha_reading"], "year_lord": yv["year_lord"], "mudda_now": md,
+                      "tajika": [{"yoga": t["yoga"], "between": t["between"], "house": t["house_matter"], "meaning": t["meaning"]}
+                                 for t in yv["tajika_yogas"]]})
+    yd = yogini_dasha(lons["Moon"], b.utc(), on)
+    at = ashtottari(v, b.utc(), on)
+
+    # ---------- transits that matter now (deep layer)
+    dt = double_transit(v, today)
+    trans = {"double_transit": [{"house": h, "area": HOUSE_KEY[h - 1]} for h in dt],
+             "double_events": NL.double_transit_events(dt),
+             "over_natal": over_natal(v, today),
+             "eclipses": [e for e in eclipses_on_natal(v, today, 12) if e["touches_natal"]],
+             "sav": r["ashtakavarga"]["sav"], "sav_flow": NL.sav_flow(r["ashtakavarga"]["sav"], asc_i),
+             "good_months": NL.good_months(r["ashtakavarga"]["bav"])}
+
+    # ---------- birth-time check and remedy start dates
+    bts = CL.birth_time_stability(b)
+    start = {}
+    for p in PL:
+        try:
+            rt = remedy_timing(b, p, today, 30, b.lat, b.lon, b.tz_hours)
+            start[p] = {k: rt.get(k) for k in ("date", "vara", "time", "why")}
+        except Exception:
+            pass
+
+    kp = judge_all(b, on)
+    return {
+        "_meta": {"model": "astro-engine report_pack", "on": on},
+        "strength": {"planets": st, "helper": helper, "pressure": pressure, "weakest": weakest},
+        "yogas": ys,
+        "house_lords": lords,
+        "work": {"direction": lv["main_indication"], "via": lv["navamsa_dispositor_of_10th_lord"], "study": ss["fields"], "study_via": ss["stronger"]},
+        "marriage": marriage,
+        "years": years,
+        "yogini": yd["now"], "ashtottari": at["now"] if at.get("applies_to_this_chart") else None,
+        "transits": trans,
+        "birth_time": {"lagna_stable": bts["lagna_stable"], "unstable_vargas": bts["unstable_vargas"], "minutes": bts["minutes"]},
+        "remedy_start": start,
+        "care": {"body_areas": C.body_areas(v, r["houses"], P)["look_after"],
+                 "next_maturity": C.maturity(today.year - b.year)["next"]},
+        "lal_kitab_rin": NL.lk_rin(P),
+        "astrologer": {
+            "kp_events": {e: x["verdict"] for e, x in kp["events"].items()},
+            "jaimini": {"atmakaraka": j["atmakaraka"], "karakamsa": j["karakamsa"], "AL": j["arudha_padas"]["AL"]["sign"],
+                        "UL": j["upapada"]["sign"], "chara_dasha_now": j.get("chara_dasha_now")},
+            "shadbala_rupas": {p: round(P[p].get("shadbala_rupas") or 0, 2) for p in SEVEN},
+            "badhaka": NL.badhaka_lord(asc_i)[1],
+            "special_lagnas": {k: x["sign"] for k, x in C.special_lagnas(b).items() if isinstance(x, dict) and "sign" in x},
+            "inauspicious_birth": [x["condition"] for x in C.inauspicious_birth(b, v)],
+        },
+    }
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--date", required=True); ap.add_argument("--time", required=True)
+    ap.add_argument("--lat", type=float, required=True); ap.add_argument("--lon", type=float, required=True)
+    ap.add_argument("--tz", type=float, default=5.5); ap.add_argument("--today"); ap.add_argument("--relation")
+    a = ap.parse_args(argv)
+    y, m, d = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
+    b = BirthData(y, m, d, hh, mm, a.tz, a.lat, a.lon)
+    today = (datetime.fromisoformat(a.today) if a.today else datetime.now()).replace(hour=12)
+    print(json.dumps(pack(b, today, a.relation), ensure_ascii=False, default=str))
+
+
+if __name__ == "__main__":
+    main()
