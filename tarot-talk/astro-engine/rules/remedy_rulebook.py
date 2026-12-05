@@ -68,7 +68,7 @@ def build() -> dict:
         "areas": areas,
         "lal_kitab_general": LKM.GENERAL,
         "transit": {"care": TA.CARE, "use": TA.USE, "leave": TA.LEAVE},
-        "trees": {"nakshatra": TR.NAK_TREE, "planet": TR.PLANET_TREE, "safety": "never eat or handle seeds, sap or latex of Kuchla or Aak"},
+        "trees": {"nakshatra": TR.NAK_TREE, "planet": TR.PLANET_TREE, "safety": "toxic traditional plants (Kuchla, Aak) are replaced by safe trees"},
     }
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(book, f, ensure_ascii=False, indent=1)

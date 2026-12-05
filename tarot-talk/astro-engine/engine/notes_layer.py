@@ -303,7 +303,7 @@ def karaka_alerts(karakas: list, sign_of: dict) -> list:
     out = []
     for name, p in k.items():
         if name != "Gnatikaraka" and sign_of[p] == sign_of[gk]:
-            out.append(f"Gnatikaraka {gk} joins {name} {p}: obstacles in {', '.join('H'+str(h) for h in KARAKA_HOUSES[name])} matters")
+            out.append(f"{gk} (the obstacle indicator, gnatikaraka) sits with {p} ({name}): matters of house {', '.join(str(h) for h in KARAKA_HOUSES[name])} need patience")
     return out
 
 

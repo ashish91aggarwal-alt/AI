@@ -1,9 +1,9 @@
 # Coverage map: everything that can affect a person
 
-Total factors: 142. built: 131, partial: 2, next: 0, later: 0, needs_book: 0, not_computable: 3, outside_astrology: 6
+Total factors: 142. built: 132, partial: 1, next: 0, later: 0, needs_book: 0, not_computable: 3, outside_astrology: 6
 
 By time scale:
-- life: built 92, partial 1, not_computable 2
+- life: built 93, not_computable 2
 - year: built 31, partial 1, outside_astrology 1
 - month: built 12, partial 1, outside_astrology 2
 - day: built 25, outside_astrology 3
@@ -113,6 +113,7 @@ By time scale:
 - Sleeping planets and houses (soya grah/ghar) / सोया ग्रह [life] (Lal Kitab; needs book) — from free secondary sources (AstroSage): sleeping planets and houses with waking planets
 - Andha teva, nabalig teva, dharmi teva / अंधा, नाबालिग टेवा [life] (Lal Kitab; needs book) — nabalig and dharmi rules; andha only in the documented form (Sun 4, Saturn 7)
 - Rin (karmic/ancestral debts) / ऋण (पितृ ऋण आदि) [life] (Lal Kitab; needs book) — from secondary sources agreed by 2+ sites; check against the 1952 edition
+- Planet-in-house effects and remedies / ग्रह-भाव फल, उपाय [life] (Lal Kitab farmans; remedies via AstroSage e-book pages (rules/lal_kitab.py); needs book) — 108 planet-in-house effects in our own words (AstroSage pages) plus safety-filtered remedies
 - Lal Kitab 35-year planet cycle / लाल किताब दशा [life] (Lal Kitab; needs book) — 35-year cycle as published by astromitra
 - Lal Kitab aspects and friendship tables / लाल किताब दृष्टि, मैत्री [life] (Lal Kitab; needs book) — LK drishti (100/50/25 percent) and friendship table (links.py)
 - Marriage matching (36 gunas) / अष्टकूट मिलान [life] (Muhurta Chintamani 6; needs partner_birth)
@@ -144,7 +145,6 @@ By time scale:
 - Problem -> weighted diagnosis -> remedy plan with impact % / समस्या समाधान [life, year, day] (this system; needs birth+problem)
 
 ## partial
-- Planet-in-house effects and remedies / ग्रह-भाव फल, उपाय [life] (Lal Kitab farmans; remedies via AstroSage e-book pages (rules/lal_kitab.py); needs book)
 - Lal Kitab varshphal (120-year table) / लाल किताब वर्षफल [year, month] (Lal Kitab; needs book) — rows 1-4 of the 120-year table from a free source; the rest needs the book
 
 ## next
@@ -168,7 +168,7 @@ By time scale:
 
 ## Reaches the client kundli report
 
-99 of 131 built factors reach the report; 32 are kept out on purpose; 0 have no decision.
+100 of 132 built factors reach the report; 32 are kept out on purpose; 0 have no decision.
 
 - kept out: Shashtiamsa (past karma) (needs birth time within a minute)
 - kept out: Sudarshana chakra (lagna, Moon, Sun together) (used by the consultant; overlaps the Tajika year chart)
