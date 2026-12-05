@@ -21,7 +21,7 @@ function normalizeInput(inp) {
   o.past = !!o.past || o.scope === "transition" || o.scope === "year" || o.year < o.nowY;   // a year asked for by name is shown whole
   const pr = o.profile || {}, pick = (v, list) => (list.includes(v) ? v : null);
   o.profile = { relation: pick(pr.relation, ["single", "committed", "married"]), work: pick(pr.work, ["student", "job", "business", "homemaker", "notworking"]), kids: pick(pr.kids, ["yes", "no", "planning"]),
-    debt: pr.debt === true || pr.debt === "yes" ? true : pr.debt === false || pr.debt === "no" ? false : null, focus: pick(pr.focus, ["love", "work", "money", "health", "family", "growth"]) };
+    debt: pr.debt === true || pr.debt === "yes" ? true : pr.debt === false || pr.debt === "no" ? false : null, focus: pick(pr.focus, ["love", "work", "money", "health", "family", "growth"]), preference: pick(pr.preference, ["both", "secular", "devotional"]) };
   return o;
 }
 function findCity(cities, q) {
@@ -175,7 +175,8 @@ function buildReport(input) {
         const H = c.houses[house - 1], lord = H.lord, lp = P[lord]; let score = c.strength[lord].score; const bits = [];
         bits.push("The " + ord(house) + " house" + (c.ref === "moon" ? " from the Moon" : "") + " is " + SIGNS[H.sign] + ", ruled by " + lord + ". " + lord + " sits in the " + ord(lp.house) + " house (" + HOUSE_KEY[lp.house - 1] + ")" + ({ exalted: ", exalted", debilitated: ", debilitated", "own sign": ", in its own sign", "friend's sign": ", in a friend's sign", "enemy's sign": ", in an enemy's sign" }[lp.dignity] || "") + ".");
         for (const p of H.planets) { const up = [3, 6, 10, 11].includes(house); score += MALEFIC.has(p) ? (up ? 0.5 : -0.5) : 0.5; bits.push(c.ref === "lagna" ? p + " sits here: " + PIH[p][house - 1] + "." : p + " sits here."); }
-        const k = kar[0]; score += 0.5 * c.strength[k].score; bits.push(k + ", the natural significator, is " + strengthWord(c.strength[k].score) + ".");
+        const k = kar[0]; score += 0.5 * c.strength[k].score;
+        if (!(c.ref === "lagna" && input.lifeTones && input.lifeTones[String(house)])) bits.push(k + ", the natural significator, is " + strengthWord(c.strength[k].score) + ".");
         let tone = score >= 1.5 ? "good" : score <= -1 ? "care" : "mixed";
         const deep = c.ref === "lagna" && input.lifeTones ? input.lifeTones[String(house)] : null;   // the deep model's verdict wins
         if (deep) tone = deep.mode === "scored" ? deep.tone : "care";
@@ -365,11 +366,14 @@ function buildReport(input) {
     const items = [], seen = new Set();
     const home = [];
     [...carded].forEach(p => { if (VASTU_TIP[p]) home.push("**" + pn(p) + "** · home (Vastu, " + DIRECTION[p] + "): " + VASTU_TIP[p] + " Lal Kitab ties " + p + " to " + LK_REL[p] + ", so keep those bonds warm. Day: " + PL_DAY[p] + "."); });
+    // the client's choices from the arbiter apply here too: a secular plan gets no worship line
+    const pu = input.problems && input.problems.start_with && input.problems.start_with.profile || {};
+    const secularPlan = pu.preference === "secular" || inp.profile.preference === "secular";
     const add = (p, why) => { if (seen.has(p) || carded.has(p)) return; seen.add(p);
       const per = PERSONA[p] || {}, fl = chartFaults(c, p, given), steps = RP.text(p, 2), w = RP.once(per.worship || ""), v = RP.once(VASTU_TIP[p]);
       const fx = fl.length ? "In your chart: " + fl.map(x => x[1]).join("; ") + ". " + per.faults[fl[0][0]].means.charAt(0).toUpperCase() + per.faults[fl[0][0]].means.slice(1) + "; your part: " + per.faults[fl[0][0]].your_part + ". " : "";
       items.push({ h: pn(p) + " · " + why, tag: "B", x: (per.metaphor ? "Think of " + p + " as " + per.metaphor + ". " : "") + fx + (steps ? "Steps: " + steps + " " : "") +
-        (w ? "Worship (optional): " + w + ". " : "") + (v ? "Home (Vastu, " + DIRECTION[p] + "): " + v + " " : "") + "Lal Kitab ties " + p + " to " + LK_REL[p] + ", so keep those bonds warm." }); };
+        (w && !secularPlan ? "Worship (optional): " + w + ". " : "") + (v ? "Home (Vastu, " + DIRECTION[p] + "): " + v + " " : "") + "Lal Kitab ties " + p + " to " + LK_REL[p] + ", so keep those bonds warm." }); };
     add(c.care, "needs care in your chart");
     if (md) add(md.lord, "your current mahadasha lord");
     add(MULANK_PLANET[mul], "your mulank planet");
