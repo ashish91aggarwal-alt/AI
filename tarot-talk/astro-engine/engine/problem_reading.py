@@ -352,7 +352,13 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
         if td and td["dates"]:
             a["task_days"] = td
     chart_faults = {p: [[t, f] for t, f in FF.detect(p, ctx)] for p in ctx["P"]}
-    return {"safety_first": bool(gate["lines"]), "mode": gate["mode"], "faults": faults, "chart_faults": chart_faults,
+    try:                                            # Sakshi's consultation guide (personality, past checks, not-asked areas)
+        from consult_guide import guide_data
+        wp = {l["planet"] for a in areas for l in ((a.get("jyotish") or {}).get("lines") or [])}
+        guide = guide_data(b, ctx["r"], ctx, keys, today, gender, wp)
+    except Exception as e:
+        guide = {"error": f"{type(e).__name__}: {e}"}
+    return {"guide": guide, "safety_first": bool(gate["lines"]), "mode": gate["mode"], "faults": faults, "chart_faults": chart_faults,
             "live_place": ((profile or {}).get("live") or (None,) * 4)[3],
             "period": f"Your period now: {md0} major period, {ad0} sub-period.", "areas": areas, "must": must, "start_with": start, "life_plan": life, "research": research,
             "note": "A traditional reading to guide reflection and steady effort, not a forecast."}

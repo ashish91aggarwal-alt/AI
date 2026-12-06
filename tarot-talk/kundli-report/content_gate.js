@@ -17,7 +17,7 @@ const run = (c, more = []) => execFileSync("node", [path.join(__dirname, "dist/m
   "--place", c.place, "--scope", "complete", "--problems", PROBLEMS, "--gender", c.gender, "--today", "2026-12-05", "--format", "text",
   "--out", out_(c, more), ...c.extra, ...more], { env: { ...process.env, ASTRO_ENGINE: ENGINE } }) &&
   // one report for the client plus Sakshi's private note: nothing may be lost from the two together
-  fs.readFileSync(out_(c, more), "utf8") + "\n" + (fs.existsSync(out_(c, more).replace(/\.txt$/, " (Sakshi note).txt")) ? fs.readFileSync(out_(c, more).replace(/\.txt$/, " (Sakshi note).txt"), "utf8") : "");
+  fs.readFileSync(out_(c, more), "utf8") + "\n" + (fs.existsSync(out_(c, more).replace(/\.txt$/, " (Sakshi guide).txt")) ? fs.readFileSync(out_(c, more).replace(/\.txt$/, " (Sakshi guide).txt"), "utf8") : "");
 function out_(c, more) { return "/tmp/gate_" + c.name.replace(/ /g, "_") + (more.length ? "_secular" : "") + ".txt"; }
 
 // item -> regex; counted in every report
@@ -66,7 +66,7 @@ for (const c of CHARTS) {
   if (!Object.keys(lifeT).length) fails.push(c.name + ": life areas not read by the deep model");
   // secular plan hides ritual and nothing else
   const s = run(c, ["--preference", "secular"]);
-  if (/Daan: |Rin Mochan Mangal/.test(s.replace(/Left out for you:[^\n]*/g, "").replace(/# What the client copy says[\s\S]*?(?=\n# )/, ""))) fails.push(c.name + ": secular plan still shows ritual");
+  if (/Daan: |Rin Mochan Mangal/.test(s.replace(/Left out for you:[^\n]*/g, "").replace(/# Reference: what the report told the client[\s\S]*?(?=\n# )/, ""))) fails.push(c.name + ": secular plan still shows ritual");
   if (!/Never borrow money for a remedy/.test(s) || !/Your whole life, part by part/.test(s)) fails.push(c.name + ": secular plan lost non-ritual content");
 }
 const basePath = path.join(__dirname, "content_baseline.json");

@@ -17,7 +17,7 @@ for (const p of PEOPLE) {
   const out = "/tmp/cgate_" + p.name.replace(/ /g, "_") + ".txt";
   execFileSync("node", [path.join(__dirname, "dist/make_report.js"), "--name", p.name, "--date", p.date, "--time", p.time, "--place", p.place, "--gender", p.gender,
     "--problems", p.problems, "--today", "2026-12-05", "--format", "text", "--out", out, ...p.extra], { stdio: ["ignore", "ignore", "pipe"] });
-  const full = fs.readFileSync(out, "utf8"), sk = fs.readFileSync(out.replace(/\.txt$/, " (Sakshi note).txt"), "utf8");
+  const full = fs.readFileSync(out, "utf8"), sk = fs.readFileSync(out.replace(/\.txt$/, " (Sakshi guide).txt"), "utf8");
   // one report: Part 1 (reading and remedies) is held to the phone-reading rules; Part 2 is the chart and calculations
   const cut = full.indexOf("\n# Part 2: Your chart and calculations"), t = cut > 0 ? full.slice(0, cut) : full, p2 = cut > 0 ? full.slice(cut) : "";
   if (!p2) bad(p.name + ": the report has no Part 2 (chart and calculations)");
@@ -27,6 +27,29 @@ for (const p of PEOPLE) {
   { const m = p2.match(/(comfortable|good support|popular belief|works quietly|counted as|favours|lucky|auspicious|tradition reads|remedy|you should)/i); if (m) bad(p.name + ": opinion or advice in Part 2 (data only): '" + m[0] + "'"); }
   { const hl = (p2.split("# House lords")[1] || "").split("\n# ")[0].split("\n").filter(l => /^\d+ \|/.test(l)).length; if (p2 && hl !== 12) bad(p.name + ": House lords table has " + hl + " rows, not 12"); }
   { const pv = (p2.split("# Dasha periods")[1] || "").split("\n# ")[0]; if (p2 && !/\| past|Vimshottari/.test(pv)) bad(p.name + ": Part 2 dasha table does not start from birth"); }
+  // GUIDE GATE: Sakshi's consultation guide (the live part, before the reference)
+  { const g = sk.split("\n# Reference")[0];
+    for (const h of ["Read first: safety", "1. Opener", "2. A look back", "3. Who they are", "4. Where they are now", "5. Their worries", "6. What the chart shows that they did not ask", "7. Remedies walk-through", "8. Closing"])
+      if (!g.includes("## " + h)) bad(p.name + ": guide lacks '" + h + "'");
+    if (!/Tele-MANAS 14416/.test(g) || !/stop the reading/.test(g)) bad(p.name + ": guide lacks the crisis rule");
+    if (!/70429 07118/.test(g)) bad(p.name + ": guide closing lacks the CTA");
+    const who = (g.split("## 3. Who they are")[1] || "").split("\n## ")[0];
+    if ((who.match(/Strength, /g) || []).length < 2) bad(p.name + ": guide has fewer than 2 strengths");
+    if ((who.match(/Habit to watch, /g) || []).length < 1) bad(p.name + ": guide has no habit to watch");
+    const wo = (g.split("## 5. Their worries")[1] || "").split("\n## ")[0].split(/\n(?=[^\n-][^\n]*\(their tone: )/).slice(1);
+    if (!wo.length) bad(p.name + ": guide has no worry sections");
+    for (const w of wo) { const nm = w.split(" (their tone")[0];
+      if (!/Say: /.test(w) || !/Ask: /.test(w) || !/Avoid: /.test(w)) bad(p.name + ": worry '" + nm + "' lacks Say, Ask or Avoid");
+    }
+    if (!/Questions almost every client asks/.test(g) || ((g.split("Questions almost every client asks")[1] || "").split("(their tone")[0].match(/If they ask /g) || []).length < 3) bad(p.name + ": guide lacks the common client questions");
+    const na = (g.split("## 6. What the chart shows")[1] || "").split("\n## ")[0].split("(Note)")[0];
+    if ((na.match(/^- /gm) || []).length > 2) bad(p.name + ": more than 2 not-asked items");
+    if (/^- [^:]*(divorce|separation|accident|death|safety|addiction|grief|children|fertility|intimacy|legal|inheritance|mental)/im.test(na)) bad(p.name + ": a never-raise area in not-asked");
+    for (const sline of g.match(/Say: [^\n]*?(?= Ask: | Chart basis: | Avoid: |$)/gm) || [])
+      if (/\byou will\b|\bdeath\b|\bdie\b|\bdivorce\b|\bdisease\b|\baccident\b|\bcurse\b|\bdosha will\b|\bguarantee/i.test(sline)) bad(p.name + ": banned wording in a Say line: " + sline.slice(0, 80));
+    const gw = g.split(/\s+/).length; console.log(p.name + ": guide live part " + gw + " words");
+    // cap 3,600 (about 6 A4 pages): raised from 3,200 on 6 Dec because the safety scripts added after mock-call safety failures are fixed text on every chart
+    if (gw > 3600) bad(p.name + ": guide live part too long (" + gw + " words; cap 3,600, about 6 A4 pages)"); }
   const words = t.split(/\s+/).length;
   if (words > 2600) bad(p.name + ": client copy too long (" + words + " words; cap 2600, about 10 phone pages)");
   if (words < 700) bad(p.name + ": client copy too thin (" + words + " words)");
@@ -46,7 +69,7 @@ for (const p of PEOPLE) {
   // remedy kinds in Sakshi's copy must also reach the client copy
   for (const [k, reA, reB] of [["Vastu", /Vastu/, /# \d. Your home and Vastu/], ["tree remedy", /Tree remedy/, /Tree remedy/], ["Lal Kitab rin", /Lal Kitab family debt \(rin\)/, /Family debt \(Lal Kitab rin\)/], ["good days to begin", /Good days to begin/, /Good days to begin/], ["Lal Kitab remedy", /Lal Kitab/, /Lal Kitab/]])
     if (reA.test(sk) && !reB.test(t)) bad(p.name + ": " + k + " is in Sakshi's copy but missing from the client copy");
-  if (!/What the client copy says/.test(sk) || !/Left out of the client copy/.test(sk)) bad(p.name + ": Sakshi copy lacks the client summary or the filter log");
+  if (!/Reference: what the report told the client/.test(sk) || !/Left out of the client copy/.test(sk)) bad(p.name + ": Sakshi copy guide lacks the reference summary or the left-out log");
   console.log(p.name + ": " + words + " words, " + cards.length + " answer cards");
 }
 console.log(fail ? "CLIENT GATE: FAIL (" + fail + ")" : "CLIENT GATE: PASS"); process.exit(fail ? 1 : 0);

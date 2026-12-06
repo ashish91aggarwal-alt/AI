@@ -307,7 +307,7 @@ function renderText(R) {
   for (const w of R.warnings) o += "\n(Please check) " + w + "\n";
   for (const g of chapterGroups(R)) {
     o += "\n# " + g.title[0] + " (" + g.title[1] + ")\n";
-    for (const s of g.items) o += (g.items.length > 1 ? "\n## " + s.title + " (" + s.hi + ")\n" : "") + s.blocks.map(blockText).join("\n\n") + "\n";
+    for (const s of g.items) o += (g.items.length > 1 ? "\n## " + s.title + (s.hi ? " (" + s.hi + ")" : "") + "\n" : "") + s.blocks.map(blockText).join("\n\n") + "\n";
   }
   return o + "\n" + m.cta.line + " WhatsApp " + m.cta.phone + " (" + m.cta.url + ")\nTraditional guidance for reflection, not a prediction.\n";
 }

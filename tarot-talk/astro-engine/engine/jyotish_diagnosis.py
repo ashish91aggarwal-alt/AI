@@ -217,7 +217,7 @@ def diagnose(r: dict, area_key: str, gender: str | None = None) -> dict | None:
         ruled = [HOUSE_WORD[h] for h in L["build"] if H[h]["lord"] == best]
         side = f"{best} ({PLAIN[best]})" + (f", the ruler of your {' and '.join(ruled)}," if ruled else "") + " is strong in your chart; tradition reads it as the part that keeps working for you"
     PRI = {"marriage": ("Gaja", "Lakshmi", "Raja"), "family": ("Harsha", "Gaja", "Raja"), "in_laws": ("Harsha", "Gaja", "Raja"),
-           "money": ("Dhana", "Lakshmi", "Gaja", "Raja"), "debt": ("Harsha", "Dhana", "Lakshmi", "Raja"), "business": ("Dhana", "Raja", "Gaja"), "career": ("Raja", "Gaja", "Dhana")}.get(g, ("Raja",))
+           "money": ("Dhana", "Lakshmi", "Gaja", "Raja"), "debt": ("Harsha", "Dhana", "Lakshmi"), "business": ("Dhana", "Raja", "Gaja"), "career": ("Raja", "Gaja", "Dhana")}.get(g, ("Raja",))
     good_y = sorted([y for y in r["yogas"] if not y.get("cancelled_because") and any(w in y["yoga"] for w in PRI)], key=lambda y: next(i for i, w in enumerate(PRI) if w in y["yoga"]))
     if good_y:
         y = good_y[0]

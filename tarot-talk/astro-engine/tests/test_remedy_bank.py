@@ -19,7 +19,7 @@ COVERED = {  # in the bank through remedy_rulebook.json / remedy_catalog.json / 
     "life_plan.CAT", "fault_funnel.PERSONA", "domain_model.DOMAINS", "domain_model.PLANETS", "analysis.PLANET_REMEDIES",
     "analysis.LAL_KITAB_RULES", "solver.REMEDIES", "ontology_domains.DOMAINS"}
 IGNORED = {  # not remedies: descriptions, effects, evidence notes, safety patterns, copies made at run time
-    "bphs34.TABLE": "yoga descriptions", "analysis.BPHS34": "yoga descriptions", "factors.FACTORS": "factor registry",
+    "consult_guide.PERSONA": "import of rules/planet_persona.json (already in the bank via fault_funnel)", "bphs34.TABLE": "yoga descriptions", "analysis.BPHS34": "yoga descriptions", "factors.FACTORS": "factor registry",
     "factors.IN_REPORT": "factor ids", "lal_kitab.EFFECT": "effects of a placement, not remedies", "analysis.LK_EFFECT": "effects",
     "remedies.LK_EFFECT": "effects", "lal_kitab.EXCLUDED_REASONS": "why unsafe items were removed", "links.DIRECTION_TIER": "source note",
     "ontology_domains.SAFETY_FIRST": "safety wording", "ontology_domains.SIDES": "area wording", "remedy_catalog.DIMENSIONS": "labels",
