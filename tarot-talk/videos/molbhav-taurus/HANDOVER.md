@@ -11,7 +11,8 @@ Start here in a new chat. Read this file, then `SCRIPT_v13_owner.md`, then `taro
   - Earlier diagonal split-screen mock (`live_tools/diagonal_split_mock.py`) superseded by the top/bottom layout.
 - **Vishnu ji expressions (5 Dec, owner asked "totally different expression, only face framing"):** six presets made via the `VFACE` env override: fed-up, smirk, shocked, side-eye, laughing, stern (`live_tools/vishnu_expressions.sh` has the exact values). Suggested mapping: fed-up "Teri kismat…", smirk "Kama le… Sade Sati", side-eye "Kuber bhi resignation", shocked "purana wala—", stern "NAYI!", laughing "baaki main dekh lunga".
 - **Vishnu ji's voice: OPEN.** Owner wanted Akshay Kumar's voice: refused (no copying a real actor's voice; Bombay HC Oct 2025 order protects his voice). ElevenLabs voice design round 1 (3 original voices, description only, no actor name) → owner: "none good". Offered: a real person records the lines (recommended, free), or round 2 of voice design (needs owner OK; cap was 1,000 credits; ElevenLabs had about 6,394 credits left on 3 Dec, resets 9 Dec 14:13 IST; all 10 voice slots full; never delete the voices used for Sakshi, Vishnu ji or Shani ji in any content).
-- **Old cartoon reel** `out/molbhav-taurus_v4.mp4` (88.7 s, ElevenLabs) stays as the fallback.
+- **Old cartoon reel** (88.7 s, ElevenLabs) stays as the fallback: `final/molbhav-taurus_v4_cartoon_fallback.mp4`. Its paid ElevenLabs takes are in `voices/takes/` (v4_vishnu.mp3, v4_sakshi.mp3).
+- **Previews kept:** `live_tools/previews/` has the six Vishnu ji expression renders + contact sheet and the 2x close-up still. Layout mock-ups with Sakshi's face were not kept (her personal footage stays out of the repo); re-run `home_layout_mock.py` to regenerate.
 
 ## Next steps, in order
 1. Owner confirms: room (A/B/C or her real home), voice route (real person or ElevenLabs round 2 with cap).
