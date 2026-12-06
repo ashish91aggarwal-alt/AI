@@ -7,6 +7,16 @@ description: Use when asked for a kundli, janam patrika or astrology report for 
 
 Makes a planned, sectioned kundli report from a person's details. One engine does the maths and writes every section, so the report is the same here and on the Kundli Report web page. You run the engine. You do not write the report by hand.
 
+## 0. Intake form (preferred way to take the details)
+
+Clients fill the Google Form "Tarot Talk By Sakshi: your kundli details" (made by `intake/create_intake_form.gs`, run once from the owner's Google account). Answers land in the private Google Sheet "TT Kundli intake responses (private)"; its Sheet ID is in the project doc `claude/kundli-intake-form.md`.
+
+To make a report from a form:
+1. Read the Sheet with the Google Sheets connector (`get_values`, range `Form Responses 1!A1:BZ`), find the client's row, and save it as JSON `{header: value}` in /tmp (never in the repo, project docs or memory).
+2. `python3 <repo>/tarot-talk/kundli-report/intake/intake_to_args.py /tmp/row.json --out-json /tmp/intake_<name>.json` prints the report arguments (birth, live place, relation, work, kids, debt, worries, preferences, safety flags) and writes the full life profile with tags.
+3. Run `bash scripts/kundli.sh <those arguments> --out "Kundli report <Name>.pdf"`. The guide opens with the client's form facts and tags; every question must fit them.
+4. If the row has no consent, stop. If "going through something very hard" is Yes, the guide starts with safety.
+
 ## 1. Take the details
 
 Ask once for whatever is missing, then go with what you have. Never block on missing details. The report adjusts its depth by itself.

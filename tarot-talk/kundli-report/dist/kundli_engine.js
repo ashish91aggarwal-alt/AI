@@ -1741,7 +1741,19 @@ function buildClientReport(input) {
     { t: "kv", rows: [["Notes: rejected or corrected points", "................................................................"], ["Notes: their own words that matter", "................................................................"]] },
     { t: "kv", rows: [["30-minute plan", "Opener 2 · Look back 3 · Who they are 5 · Now 2 · Their worries 12 · Not asked 2 · Remedies 3 · Close 1"]] }]);
   const profW = [input.relation, input.work, input.kids && input.kids !== "no" ? "children: " + input.kids : null, input.debt === "yes" ? "has loans" : null].filter(Boolean);
+  const IN = input.intake;
+  const formFacts = IN ? [["Lives in", IN.lives_in], ["Relationship", IN.relationship + (IN.married_since ? " (since " + IN.married_since + ")" : "")], ["Lives with", (IN.lives_with || []).join(", ")],
+    ["Children", IN.children + (IN.children_ages ? " (" + IN.children_ages + ")" : "")], ["Parents", "mother " + (IN.mother || "?").toLowerCase() + ", father " + (IN.father || "?").toLowerCase()],
+    ["Siblings", (IN.siblings || []).join(", ")], ["Work", IN.work + (IN.business && IN.business.kind ? ": " + IN.business.kind + (IN.business.since ? " since " + IN.business.since : "") + (IN.business.partners ? ", " + IN.business.partners.toLowerCase() : "") + (IN.business.closed ? ", closed " + IN.business.closed : "") : IN.job && IN.job.field ? ": " + IN.job.field : "")],
+    ["Money", "income from " + (IN.income_from || []).join(", ").toLowerCase() + "; loans: " + (IN.loans || []).join(", ").toLowerCase() + "; main worry: " + (IN.money_worry || "").toLowerCase()],
+    ["Home", IN.home + ((IN.home_plans || []).length && IN.home_plans[0] !== "None" ? "; plans: " + IN.home_plans.join(", ").toLowerCase() : "")],
+    ["Open matters", (IN.open_matters || []).join(", ")], ["Health", (IN.health || []).join(", ")], ["Birth time from", IN.birth_time_source],
+    ["Life events", (IN.life_events || []).join("; ")], ["Good outcome they want", (IN.worries || []).map(w => w.good_outcome).filter(Boolean).join(" | ")],
+    ["Anything else", IN.anything_else]].filter(r => r[1] && !/^(None|none)?$/.test(String(r[1]).trim())) : null;
+  if (IN && IN.crisis_now) GG[0].blocks.unshift({ t: "note", kind: "warn", x: "On the form, the client ticked that they are going through something very hard right now. Start with how they are, before any reading." });
   gsec("opener", "1. Opener (2 min)", [
+    formFacts ? { t: "p", x: "**From their form** (frame every question to this life; tags: " + (IN.tags || []).join(", ") + "):" } : null, formFacts ? { t: "kv", rows: formFacts } : null,
+    !IN ? { t: "note", kind: "info", x: "No intake form for this client: ask their work, relationship, who they live with and whether their parents are living before reading any life area." } : null,
     { t: "list", items: [say("Namaste " + (first || "") + ". Before I read anything, tell me in your own words what brought you to me today."),
       "**Their words when they booked:** " + andList(words, ", ") + (profW.length ? " · Profile: " + profW.join(", ") : ""),
       say("Your birth details: " + (R.meta.born || "as given") + ". Is the birth time from a hospital record or from family memory?"),
