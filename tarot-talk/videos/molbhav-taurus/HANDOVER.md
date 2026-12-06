@@ -14,6 +14,11 @@ Start here in a new chat. Read this file, then `SCRIPT_v13_owner.md`, then `taro
 - **Old cartoon reel** (88.7 s, ElevenLabs) stays as the fallback: `final/molbhav-taurus_v4_cartoon_fallback.mp4`. Its paid ElevenLabs takes are in `voices/takes/` (v4_vishnu.mp3, v4_sakshi.mp3).
 - **Previews kept:** `live_tools/previews/` has the six Vishnu ji expression renders + contact sheet and the 2x close-up still. Layout mock-ups with Sakshi's face were not kept (her personal footage stays out of the repo); re-run `home_layout_mock.py` to regenerate.
 
+## Owner decisions, 6 Dec 2026 ~17:05 IST
+- Room: Sakshi shoots in her real home (top third plain wall/ceiling; heaven fades in there).
+- Vishnu ji voice: ElevenLabs as before, but spend NOTHING until the owner says so.
+- Script: "We will make new scripts" — v13 (reviewed 8.6/10) is on hold; wait for the new script before voice or shoot sheet.
+
 ## Next steps, in order
 1. Owner confirms: room (A/B/C or her real home), voice route (real person or ElevenLabs round 2 with cap).
 2. ~~Independent script review~~ DONE 6 Dec (8.6/10 PASS). Script still needs the owner's OK on the 3 changed team lines (hook text, pitch, share line).
