@@ -17,12 +17,21 @@ for (const p of PEOPLE) {
   const out = "/tmp/cgate_" + p.name.replace(/ /g, "_") + ".txt";
   execFileSync("node", [path.join(__dirname, "dist/make_report.js"), "--name", p.name, "--date", p.date, "--time", p.time, "--place", p.place, "--gender", p.gender,
     "--problems", p.problems, "--today", "2026-12-05", "--format", "text", "--out", out, ...p.extra], { stdio: ["ignore", "ignore", "pipe"] });
-  const t = fs.readFileSync(out, "utf8"), sk = fs.readFileSync(out.replace(/\.txt$/, " (Sakshi copy).txt"), "utf8");
+  const full = fs.readFileSync(out, "utf8"), sk = fs.readFileSync(out.replace(/\.txt$/, " (Sakshi note).txt"), "utf8");
+  // one report: Part 1 (reading and remedies) is held to the phone-reading rules; Part 2 is the chart and calculations
+  const cut = full.indexOf("\n# Part 2: Your chart and calculations"), t = cut > 0 ? full.slice(0, cut) : full, p2 = cut > 0 ? full.slice(cut) : "";
+  if (!p2) bad(p.name + ": the report has no Part 2 (chart and calculations)");
+  for (const h of ["Birth details", "Avakahada chakra", "Birth panchang", "Your kundli", "Moon chart", "Bhava Chalit", "Navamsa chart", "House lords", "Divisional charts", "Ashtakavarga", "KP cusps", "Dasha periods", "Sade Sati dates"])
+    if (p2 && !p2.includes("# " + h)) bad(p.name + ": Part 2 lacks " + h);
+  if (/\b(will|surely|definitely)\b[^.\n]*\b(happen|get|lose|win)\b/i.test(p2)) bad(p.name + ": a prediction line in Part 2 (data only)");
+  { const m = p2.match(/(comfortable|good support|popular belief|works quietly|counted as|favours|lucky|auspicious|tradition reads|remedy|you should)/i); if (m) bad(p.name + ": opinion or advice in Part 2 (data only): '" + m[0] + "'"); }
+  { const hl = (p2.split("# House lords")[1] || "").split("\n# ")[0].split("\n").filter(l => /^\d+ \|/.test(l)).length; if (p2 && hl !== 12) bad(p.name + ": House lords table has " + hl + " rows, not 12"); }
+  { const pv = (p2.split("# Dasha periods")[1] || "").split("\n# ")[0]; if (p2 && !/\| past|Vimshottari/.test(pv)) bad(p.name + ": Part 2 dasha table does not start from birth"); }
   const words = t.split(/\s+/).length;
   if (words > 2600) bad(p.name + ": client copy too long (" + words + " words; cap 2600, about 10 phone pages)");
   if (words < 700) bad(p.name + ": client copy too thin (" + words + " words)");
   for (const re of BANNED) { const m = t.match(re); if (m) bad(p.name + ": banned wording '" + m[0] + "'"); }
-  for (const re of MUST) if (!re.test(t)) bad(p.name + ": missing " + re);
+  for (const re of MUST) if (!re.test(full)) bad(p.name + ": missing " + re);
   const cards = (t.split("# What your chart shows, worry by worry")[1] || "").split(/\n# /)[0].split(/\n## /).slice(1);
   if (!cards.length) bad(p.name + ": no answer cards");
   for (const c of cards) { const ss = c.split(/(?<=[.!?])\s+|\n/).map(x => x.replace(/^\s*\[ \]\s*|^\(Care\)\s*/, "").trim()).filter(x => x.length > 25); if (new Set(ss.map(x => x.slice(0, 30))).size < ss.length) bad(p.name + ": a sentence repeats inside one card: " + c.split("\n")[0]); }

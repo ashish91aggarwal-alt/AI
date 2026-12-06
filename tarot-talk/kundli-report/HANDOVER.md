@@ -1,4 +1,4 @@
-# Kundli report: handover (5 Dec 2026, 21:30 IST)
+# Kundli report: handover (6 Dec 2026, IST)
 
 Read this first in a new session. Then CLIENT_COPY.md (decisions and reviews) and SKILL.md (how to run).
 
@@ -15,10 +15,10 @@ Read this first in a new session. Then CLIENT_COPY.md (decisions and reviews) an
 
 `node kundli-report/dist/make_report.js --name --date --time --place --problems "..." [--relation --work --kids --debt --gender]`
 - It rebuilds the engine (`node build.js`: src/data.js, astro.js, faults.js, report.js, render.js, client.js plus the remedy rulebook) and calls Python: `problem_reading.py` (each question gets `areas[].jyotish` from `engine/jyotish_diagnosis.py`) and `engine/report_pack.py` (deep pack).
-- With questions it writes two copies:
-  - **Client copy**: phone-shaped PDF, 108 x 192 mm, body 19 px.
-  - **Sakshi copy**: A4, the full report. It opens with what the client was told and a log of everything the client copy left out.
-- Client copy order:
+- With questions it writes ONE report for the client plus Sakshi's private note (owner's decision 6 Dec, after an AstroSage study; reviewed, PASS):
+  - **Report** (`Name.pdf`): phone-shaped, 108 x 192 mm. Part 1 "Your reading and remedies" (order below); Part 2 "Your chart and calculations": data only, from birth, no verdicts (glossary, birth details with ayanamsa and sunrise, Avakahada, panchang, D1 with planet tables, Moon chart, Bhava Chalit, D9, house lords, Shodashvarga, yogas, Ashtakavarga, KP cusps/planets/significators, technical numbers, elements, Vimshottari + Yogini + Sade Sati dates, numbers). Built by `chartPart()` in src/client.js from `K.calc` (report_pack.calc_tables) and `R.calcData`.
+  - **Sakshi note** (`Name (Sakshi note).pdf`): A4, private. What the client was told, the left-out log, the dasha forecast, WhatsApp questions, then the interpretive chapters (pure chart tables are not repeated).
+- Part 1 order:
   1. letter
   2. worry cards: leaking / burning / blocked / not building, on your side, Jyotish remedies with why, conduct from the chart, debt safety line
   3. remedy week by day
@@ -26,14 +26,13 @@ Read this first in a new session. Then CLIENT_COPY.md (decisions and reviews) an
   5. planets in two lines
   6. months ahead (only when useful, never health or love)
   7. care (only when stress was asked)
-  8. chart at a glance (with a birth-time check near a sign edge)
-  9. talk to Sakshi, with Tele-MANAS 14416
+  8. talk to Sakshi, with Tele-MANAS 14416 (the chart and the birth-time check are now in Part 2)
 
 ## Checks that must pass before any commit, republish or skill rebuild
 
 - `node test_model.js`: 0 mismatches against the Python model.
-- `node content_gate.js`: nothing lost from the full copy (66 tracked items). Use `--accept` only for an intended removal, with a reason.
-- `node client_gate.js`: client copy length, banned jargon and fear words, no repeated lines, the step count matches page 1, no timing for health, marriage, children or the mind, the "not a date" line, and every remedy kind in Sakshi's copy also in the client copy.
+- `node content_gate.js`: nothing lost from the report and Sakshi's note together (67 tracked items). Use `--accept` only for an intended removal, with a reason.
+- `node client_gate.js`: Part 1 length (cap 2,600 words), banned jargon and fear words, no repeated lines, the step count matches page 1, no timing for health, marriage, children or the mind, the "not a date" line, and every remedy kind in Sakshi's note also in the report; Part 2 has all 13 calculation sections, 12 house-lord rows, dasha from birth, and no opinion or advice words.
 - `python3 astro-engine/tests/test_remedy_bank.py`: every remedy table in rules/ and engine/ is in the bank (now 1,536 rows). A new table must be added to SOURCES, COVERED or IGNORED.
 - The Python tests in astro-engine/tests: test_domain_model, test_content, test_links, test_validate, test_extras. test_remedy_eval fails, and it failed before this work too.
 - The launcher (`skill/kundli.sh`) runs test_model, content_gate, client_gate and the remedy-bank test, and stops the report on any failure.

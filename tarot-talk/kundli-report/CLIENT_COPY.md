@@ -45,3 +45,10 @@ Debt-lord strength, Jupiter's protective glance and the moolatrikona fix were ad
 ## Vastu and home remedies restored (5 Dec 2026)
 - The Jyotish rebuild dropped the Vastu, rin, tree and good-days lines from the client copy (they stayed only in Sakshi's copy). Restored as "Home, Vastu and family remedies", tied to the same fault planets with reasons.
 - client_gate now fails if any remedy kind in Sakshi's copy (Vastu, tree, rin, good days, Lal Kitab) is missing from the client copy.
+
+## One report (owner, 6 Dec 2026)
+
+Owner: "Keep one report only. Separate charts and calculations from inference and remedies." Research: AstroSage keeps the calculation block (basic details, Avakahada, charts, Shodashvarga, Shadbala, Ashtakavarga, Yogini and Char dasha, KP, Lal Kitab teva) apart from the predictions (ascendant, life, dasha, transit, doshas, Lal Kitab predictions, remedies). Owner chose: reading first, calculations second (our mock clients stopped by page 5-11 when tables came first); a private note for Sakshi; phone pages.
+- The client gets one PDF: Part 1 reading and remedies (the former client copy), Part 2 chart and calculations (data only, from birth).
+- Sakshi gets a private note: summary page, left-out log, dasha forecast, then the interpretive chapters. Nothing from the old full copy is lost (content_gate checks report + note together; a sentence diff showed only reformatted table rows).
+- Reviewed by an independent Jyotish editor in two rounds: D9, all divisional spot checks, BAV totals, SAV 337, Avakahada, Chalit, Yogini and KP significators verified. PASS.

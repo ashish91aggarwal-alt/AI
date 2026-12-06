@@ -35,6 +35,73 @@ function relevanceRules(prof, keys) {
     { re: /pregnan|conceiv|fertility/i, ok: prof.kids === "planning" || has(/child|conception/), why: "pregnancy lines only when planning a child" }];
 }
 
+const CALC_ONLY = new Set(["identity", "panchang", "chart", "elements", "astro"]);   // wholly in the report's Part 2, so not repeated in Sakshi's note
+
+// Part 2 of the client report: every calculation, as data, no verdicts (AstroSage-style calculation block, shown from birth).
+// Readings of these numbers live in Part 1 and in Sakshi's note. Built from the deep pack (K.calc) and the full report.
+const OPINION_ROWS = /^(Good solar months to start|Next planet to mature)/;          // advice, not calculation: Sakshi's note keeps them
+const unOpinion = x => String(x).replace(/\s*\((comfortable|uncomfortable|strong|weak|good|bad)\)/gi, "");
+const HOUSE_PART = ["", "self and body", "family money and speech", "courage and siblings", "home and mother", "children and learning", "debts, disputes and daily work",
+  "marriage and partners", "sudden changes and joint money", "luck, teachers and faith", "career and status", "gains and friends", "expenses and foreign links"];
+const GLOSSARY = [["Lagna", "the sign rising in the east at your birth; it fixes your 12 houses"], ["Rashi", "your Moon sign"], ["Nakshatra", "the Moon's star, one of 27, each in 4 padas"],
+  ["House", "one of 12 parts of life"], ["Lord", "the planet that rules the sign on a house"], ["Exalted / debilitated", "a planet in its highest / lowest sign"],
+  ["Combust", "within a few degrees of the Sun"], ["Vargottama", "in the same sign in the birth chart and the Navamsa"], ["R", "retrograde (moving backwards as seen from Earth)"],
+  ["D-charts", "each sign divided into finer parts: D9 Navamsa, D10 career and so on"], ["Bhava Chalit", "houses measured from the lagna degree instead of whole signs"],
+  ["Yoga", "a classical combination of planets"], ["Ashtakavarga", "benefic points per planet (0-8) and per sign (total SAV)"], ["Dasha", "planet periods: Vimshottari (120 years), Yogini (36 years)"],
+  ["Shadbala", "six-fold planet strength, in rupas"], ["Sade Sati", "Saturn's 7.5-year pass over the signs around your Moon"], ["KP", "Krishnamurti system: house cusps with star and sub lords"]];
+
+function chartPart(R, glanceRows, timeCheck, K) {
+  const get = id => R.sections.find(s => s.id === id), of = (id, t) => (get(id) ? get(id).blocks.filter(b => b && b.t === t) : []);
+  const out = [], add = (id, title, hi, blocks) => { blocks = blocks.filter(Boolean); if (blocks.length) out.push({ id, title, hi, ch: id, eyebrow: "Part 2 · Your chart and calculations", blocks }); };
+  const C = (K && K.calc) || {}, CD = R.calcData || {};
+  const AB = { Aries: "Ari", Taurus: "Tau", Gemini: "Gem", Cancer: "Can", Leo: "Leo", Virgo: "Vir", Libra: "Lib", Scorpio: "Sco", Sagittarius: "Sag", Capricorn: "Cap", Aquarius: "Aqu", Pisces: "Pis" };
+  const fd = iso => { const d = new Date(iso + "T12:00:00Z"); return d.getUTCDate() + " " + MONTHS_FULL[d.getUTCMonth()].slice(0, 3) + " " + d.getUTCFullYear(); };
+  add("part2", "Part 2: Your chart and calculations", "भाग 2: कुंडली और गणना", [
+    { t: "p", x: "These are the calculations your reading is built from, set out the way an astrologer sees them: from your birth onwards, numbers only. You do not need them to follow your remedies; any astrologer can use them for a second opinion." },
+    { t: "kv", rows: GLOSSARY }]);
+  add("identity", "Birth details", "जन्म परिचय", [of("identity", "kv")[0], C.birth ? { t: "kv", rows: C.birth } : null, timeCheck]);
+  if (C.avakahada) add("avak", "Avakahada chakra", "अवकहड़ा चक्र", [{ t: "kv", rows: C.avakahada }]);
+  add("panchang", "Birth panchang", "जन्म पंचांग", of("panchang", "kv"));
+  add("kundli", "Your kundli", "जन्म कुंडली", [...(get("chart") ? get("chart").blocks.filter(b => b && b.t === "kundli") : []),
+    C.planets ? { t: "table", head: ["Planet", "Sign", "Degree", "House", "R"], rows: C.planets.map(x => [x[0] + " (" + PL_HI[x[0]] + ")", x[1], x[2], x[3], x[4]]) } : of("chart", "table")[0],
+    C.planets ? { t: "table", head: ["Planet", "Nakshatra", "Pada", "Star lord", "State"], rows: C.planets.map(x => [x[0], x[5], x[6], x[7], x[8]]) } : null]);
+  if (C.moon_houses) add("moonchart", "Moon chart (Chandra kundli)", "चंद्र कुंडली", [{ t: "kundli", title: "Moon chart: your Moon sign as the 1st house", houses: C.moon_houses }]);
+  if (C.chalit_houses) add("chalit", "Bhava Chalit chart", "भाव चलित", [{ t: "kundli", title: "Bhava Chalit (equal houses from the lagna degree)", houses: C.chalit_houses },
+    { t: "p", x: C.chalit_moved && C.chalit_moved.length ? "Planets that change house in the Chalit: " + C.chalit_moved.map(m => m[0] + " (" + m[1] + " to " + m[2] + ")").join(", ") + "." : "No planet changes house in the Chalit chart." }]);
+  if (C.d9_houses) add("d9", "Navamsa chart (D9)", "नवांश", [{ t: "kundli", title: "Navamsa (D9), North Indian style", houses: C.d9_houses }]);
+  if (C.house_lords) add("lordsT", "House lords", "भावेश", [{ t: "table", head: ["House", "Part of life", "Sign", "Lord", "Lord in"], rows: C.house_lords.map(h => [h[0], HOUSE_PART[h[0]], h[1], h[2], h[3]]) }]);
+  if (C.vargas) {
+    const pl = Object.keys(C.vargas), un = new Set(C.unstable || []), hd = d => d + (un.has(d) ? "*" : "");
+    const tb = ds => ({ t: "table", head: ["Planet"].concat(ds.map(hd)), rows: pl.map(p => [p === "Lagna" ? "Asc" : p.slice(0, 2)].concat(ds.map(d => AB[C.vargas[p][d]] || ""))) });
+    add("vargaT", "Divisional charts (Shodashvarga)", "षोडशवर्ग", [tb(["D1", "D2", "D3", "D4"]), tb(["D7", "D9", "D10", "D12"]), tb(["D16", "D20", "D24", "D27"]), tb(["D30", "D40", "D45", "D60"]),
+      un.size ? { t: "note", kind: "info", x: "* These charts change if the birth time is a few minutes off." } : null]);
+  }
+  const yg = of("yogas", "cards").flatMap(b => b.items).map(c => String(c.h).split(" · "));
+  const cancelled = (of("astro", "kv").flatMap(b => b.rows).find(r => r && /^Yogas formed but cancelled/.test(r[0])) || [])[1];
+  if (yg.length || cancelled) add("yogasT", "Yogas in your chart", "योग", [{ t: "table", head: ["Yoga", "Weight"], rows: yg.map(y => [y[0], (y[1] || "").replace("popular belief", "popular rule")])
+    .concat(cancelled ? String(cancelled).split("; ").map(y => [y, "formed but cancelled"]) : []) }]);
+  if (C.bav && C.sav) {
+    const P7 = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"], SG = Object.keys(AB);
+    add("avT", "Ashtakavarga", "अष्टकवर्ग", [{ t: "table", head: ["Sign"].concat(P7.map(p => p.slice(0, 2)), ["SAV"]), rows: SG.map((g, i) => [AB[g]].concat(P7.map(p => C.bav[p][i]), [C.sav[i]])) },
+      { t: "p", x: "Planet totals: " + P7.map(p => p.slice(0, 2) + " " + C.bav[p].reduce((a, b) => a + b, 0)).join(", ") + ". SAV total " + C.sav.reduce((a, b) => a + b, 0) + " (average 28 per sign)." }]);
+  }
+  if (C.kp_cusps) add("kpT", "KP cusps, planets and significators", "केपी", [{ t: "table", head: ["Cusp", "Sign", "Degree", "Star lord", "Sub lord"], rows: C.kp_cusps },
+    { t: "table", head: ["Planet", "Sign", "Star lord", "Sub lord"], rows: C.kp_planets },
+    C.kp_significators ? { t: "table", head: ["House", "L1", "L2", "L3", "L4"], rows: C.kp_significators } : null,
+    C.kp_significators ? { t: "note", kind: "info", x: "L1 planets in the star of the occupants, L2 occupants, L3 planets in the star of the owner, L4 owner." } : null]);
+  const ast = of("astro", "kv").flatMap(b => b.rows).filter(r => r && !OPINION_ROWS.test(r[0]) && !/^Yogas formed but cancelled/.test(r[0])).map(r => [r[0], unOpinion(r[1])]);
+  if (ast.length) add("astroT", "For your astrologer: technical numbers", "ज्योतिषी के लिए", [{ t: "kv", rows: ast }]);
+  const el = of("elements", "bars")[0];
+  if (el) add("elementsT", "Element balance", "तत्व", [{ t: "table", head: ["Element", "Points"], rows: el.items.map(x => [x.label, x.value]) }]);
+  add("dashaT", "Dasha periods (dates)", "दशा", [CD.dashas && CD.dashas.length ? { t: "table", head: ["Vimshottari", "From", "To", "Age"], rows: CD.dashas.map(d => [(d[4] === "now" ? "Now: " : "") + d[0], d[1], d[2], d[3]]) } : of("dasha", "dasha")[0],
+    ...of("dasha", "table"),
+    C.yogini && C.yogini.length ? { t: "table", head: ["Yogini", "Lord", "From", "To"], rows: C.yogini.map((y, i) => { const nowIso = new Date().toISOString().slice(0, 10); return [(y[2] <= nowIso && nowIso < y[3] ? "Now: " : "") + y[0] + (i === 0 ? " (balance at birth)" : ""), y[1], i === 0 ? "birth" : fd(y[2]), fd(y[3])]; }) } : null, ...of("dasha", "note")]);
+  add("sadeT", "Sade Sati dates", "साढ़े साती", [CD.sade && CD.sade.length ? { t: "table", head: ["Sade Sati", "Your age"], rows: CD.sade.map(x => [(x[2] === "now" ? "Now: " : "") + x[0], x[1]]) } : of("sadesati", "table")[0]]);
+  const nums = of("numbers", "cards").flatMap(b => b.items).map(c => String(c.h).match(/^(\w+) (\d+) · (.+)$/)).filter(Boolean);
+  if (nums.length) add("numbersT", "Your numbers", "अंक", [{ t: "table", head: ["Number", "Value", "Planet"], rows: nums.map(m => [m[1], m[2], m[3]]) }]);
+  return out;
+}
+
 function buildClientReport(input) {
   const R = buildReport(input);                       // the full report, kept whole as Sakshi's copy
   const Q = input.problems;
@@ -203,6 +270,10 @@ function buildClientReport(input) {
       { t: "note", kind: "info", x: "These months come from the planets' movement over your Moon sign, so everyone with your Moon sign shares them. Use them for pacing only, not for money or health decisions." }]);
   }
 
+  { const bk = R.sections.find(x => x.id === "basics"), kvb = bk && bk.blocks.find(b => b && b.t === "kv"), pls = S.find(x => x.id === "planets");
+    if (kvb && pls) pls.blocks.push({ t: "kv", rows: kvb.rows.map(r => { if (!/Colour/.test(r[0]) || !/\b(silver|gold)\b/i.test(r[1])) return r;
+      hidden.push(["planets", r[0] + ": " + r[1], "metal names (silver, gold) are kept out of the client's reading; the colour row shows the rest"]);
+      return [r[0], r[1].split(/,\s*/).filter(c => !/\b(silver|gold)\b/i.test(c)).join(", ")]; }).filter(r => r[1]) }); }
   // 6b. good days to act: elective timing for the step each worry asks for (Muhurta tradition), never for health, marriage, children or the mind
   const dayStr = d => { const x = new Date(d.date + "T12:00:00Z"); return d.vara.slice(0, 3) + " " + x.getUTCDate() + " " + MONTHS_FULL[x.getUTCMonth()].slice(0, 3) + (d.window ? ", " + d.window.replace(/\s*\(?(Labh|Amrit|Shubh|Char|Mars hour)\)?$/, "").trim() : ""); };
   const tasks = [], seenT = new Set();
@@ -223,16 +294,18 @@ function buildClientReport(input) {
   const idB = R.sections.find(s => s.id === "identity"), kv = idB && idB.blocks.find(b => b.t === "kv"), kd = R.sections.flatMap(s => s.blocks).find(b => b.t === "kundli");
   const rows = kv ? kv.rows.filter(r => /Lagna|Moon sign|Birth star/.test(r[0])) : [];
   if (md) rows.push(["Phase now", md + (anyPh ? ", until " + fmtD(anyPh.now.end) : "")]);
-  sec("chart", "Your chart at a glance", "आपकी कुंडली", [{ t: "kv", rows }, kd || null,
-    (K.birth_time && !K.birth_time.lagna_stable) || rows.some(r => /Lagna/.test(r[0]) && (m => m && (+m[1] < 3 || +m[1] > 27))(String(r[1]).match(/([\d.]+)°/))) ? { t: "p", x: "**One small check:** your rising sign sits close to a boundary, so a few minutes' difference in birth time can change some details. If your hospital record shows a different time, message us and Sakshi will re-check it free." } : null]);
+  const timeCheck = (K.birth_time && !K.birth_time.lagna_stable) || rows.some(r => /Lagna/.test(r[0]) && (m => m && (+m[1] < 3 || +m[1] > 27))(String(r[1]).match(/([\d.]+)°/))) ? { t: "p", x: "**One small check:** your rising sign sits close to a boundary, so a few minutes' difference in birth time can change some details. If your hospital record shows a different time, message us and Sakshi will re-check it free." } : null;
   sec("talk", "Talk to Sakshi", "साक्षी से बात करें", [{ t: "p", x: "Message Sakshi if you want to go deeper on timing, if your birth time differs, or if nothing eases by day 30. You can write: \"Hi Sakshi, I am " + (first || "…") + ", I got my report about " + words[0] + ". Can we talk?\"" },
     { t: "note", kind: "info", x: "Feeling very low or unsafe at any time? Tele-MANAS 14416 (free, day and night). Emergency: 112." }]);
 
+  for (const x of S) x.eyebrow = "Part 1 · Your reading and remedies";
+  // PART 2: the chart and its calculations, data only (AstroSage-style calculation block). Readings of these stay in Part 1 and Sakshi's note.
+  S.push(...chartPart(R, rows, timeCheck, K));
   R.warnings = R.warnings.filter(w => !/lagna|boundary|birth time/i.test(w));   // the soft check above replaces the page-1 warning
   const client = { version: R.version, meta: Object.assign({}, R.meta, { scopeLabel: "Your personal reading", copy: "client" }), warnings: R.warnings, sections: S, chapters: {} };
 
   // Sakshi's copy: everything, plus what the client was told and what was hidden
-  const sk = Object.assign({}, R, { meta: Object.assign({}, R.meta, { scopeLabel: "Sakshi's consultation copy (full detail)", copy: "sakshi" }) });
+  const sk = Object.assign({}, R, { meta: Object.assign({}, R.meta, { scopeLabel: "Sakshi's consultation note (private; the client has the report)", copy: "sakshi" }) });
   const tl = Object.entries(phases).map(([k, p]) => [p.name, p.now.md + "-" + p.now.ad + " till " + p.now.end + " (" + p.now.reading + ", " + p.now.direction + ")" + (p.next ? "; next " + p.next.ad + " " + p.next.start + " (" + p.next.reading + ")" : "") + (p.next_good ? "; next strong good " + p.next_good.md + "-" + p.next_good.ad + " " + p.next_good.start : "")]);
   sk.sections = [{ id: "for_sakshi", ch: "s0", title: "What the client copy says", hi: "क्लाइंट को क्या बताया", blocks: [
     { t: "list", items: groups.map((G, i) => letterLine(G, cards[i]) + " [" + CTONE[cards[i].tone] + "]") },
@@ -242,7 +315,9 @@ function buildClientReport(input) {
     tasks.length ? { t: "p", x: "**Good days to act (in the client copy, next 90 days" + (tasks[0].place ? ", times for " + tasks[0].place : "") + "):** " + tasks.map(t => t.label + ": " + t.dates.map(d => d.date + " " + (d.window || "") + " [" + d.why + "]").join("; ")).join(" | ") } : null,
     { t: "p", x: "**Timeline model by area (not shown to the client; timing is a traditional reading only):**" },
     { t: "kv", rows: tl },
-    { t: "p", x: "**Likely WhatsApp questions:** when will it ease (see the timeline rows); is my birth time right (see Birth details); which 3 things daily (see Your plan); what about " + words.join(", ") + " specifically." }].filter(Boolean) }].concat(R.sections);
+    { t: "p", x: "**Likely WhatsApp questions:** when will it ease (see the timeline rows); is my birth time right (see Birth details in the report, Part 2); which 3 things daily (see Your plan); what about " + words.join(", ") + " specifically." },
+    { t: "p", x: "**Below:** the readings behind the report, for the consultation. The chart tables and calculations are in the client's report, Part 2." }].filter(Boolean) }].concat(R.sections.map(x => !CALC_ONLY.has(x.id) ? x : Object.assign({}, x, { blocks: x.blocks.filter(b => b && !["kv", "table", "kundli", "bars", "dasha"].includes(b.t))
+    .concat(x.id === "astro" ? x.blocks.filter(b => b && b.t === "kv").map(b => ({ t: "kv", rows: b.rows.filter(r => r && OPINION_ROWS.test(r[0])) })).filter(b => b.rows.length) : []) })).filter(x => x.blocks.length));
   sk.chapters = Object.assign({ s0: ["For Sakshi", "साक्षी के लिए"] }, R.chapters);
   return { client, sakshi: sk, hidden };
 }

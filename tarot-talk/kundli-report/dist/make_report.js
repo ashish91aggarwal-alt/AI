@@ -85,11 +85,11 @@ if (fmt === "pdf") {
   const outPdf = a.out && a.out !== true ? a.out : "Kundli report.pdf", tmp = outPdf.replace(/\.pdf$/i, "") + ".html";
   fs.writeFileSync(tmp, K.renderDocument(R, { phone: a.page ? a.page === "phone" : R.meta.copy === "client" }));   // client copy: phone page; --page a4|phone overrides
   try { require("child_process").execFileSync("python3", [path.join(__dirname, "to_pdf.py"), tmp, outPdf], { stdio: ["ignore", "ignore", "pipe"] }); fs.unlinkSync(tmp); console.error("Wrote " + outPdf + " (depth " + R.meta.depth + " of 4, scope " + R.meta.scope + (C2 ? ", " + R.meta.copy + " copy" : "") + ")");
-    if (SAK) { const sp = outPdf.replace(/\.pdf$/i, "") + " (Sakshi copy).pdf", st = sp.replace(/\.pdf$/i, ".html"); fs.writeFileSync(st, K.renderDocument(SAK));
-      require("child_process").execFileSync("python3", [path.join(__dirname, "to_pdf.py"), st, sp], { stdio: ["ignore", "ignore", "pipe"] }); fs.unlinkSync(st); console.error("Wrote " + sp + " (Sakshi's consultation copy, full detail)"); } }
+    if (SAK) { const sp = outPdf.replace(/\.pdf$/i, "") + " (Sakshi note).pdf", st = sp.replace(/\.pdf$/i, ".html"); fs.writeFileSync(st, K.renderDocument(SAK));
+      require("child_process").execFileSync("python3", [path.join(__dirname, "to_pdf.py"), st, sp], { stdio: ["ignore", "ignore", "pipe"] }); fs.unlinkSync(st); console.error("Wrote " + sp + " (Sakshi's private consultation note)"); } }
   catch (e) { console.error("Could not make the PDF (Playwright is needed). The HTML report is at " + tmp + ". Open it in a browser and print to PDF."); process.exit(3); }
   process.exit(0);
 }
 const out = fmt === "json" ? JSON.stringify(R, null, 1) : fmt === "html" ? K.renderDocument(R) : K.renderText(R);
-if (SAK && a.out && a.out !== true) { const so = a.out.replace(/(\.\w+)?$/, " (Sakshi copy)$1"); fs.writeFileSync(so, fmt === "json" ? JSON.stringify(SAK, null, 1) : fmt === "html" ? K.renderDocument(SAK) : K.renderText(SAK)); console.error("Wrote " + so); }
+if (SAK && a.out && a.out !== true) { const so = a.out.replace(/(\.\w+)?$/, " (Sakshi note)$1"); fs.writeFileSync(so, fmt === "json" ? JSON.stringify(SAK, null, 1) : fmt === "html" ? K.renderDocument(SAK) : K.renderText(SAK)); console.error("Wrote " + so); }
 if (a.out && a.out !== true) { fs.writeFileSync(a.out, out); console.error("Wrote " + a.out + " (depth " + R.meta.depth + " of 4, scope " + R.meta.scope + ")"); } else process.stdout.write(out + "\n");

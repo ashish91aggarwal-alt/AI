@@ -89,21 +89,23 @@ bash scripts/kundli.sh --name "Full Name" --date 1995-02-14 --time 10:20 --place
 - `--problems "money, health"` adds "Your questions" right after the snapshot (scopes `complete` and `life`). `--gender` sharpens marriage readings.
 - Place not found: pass `--lat 28.79 --lon 76.14 --tz Asia/Kolkata` (or `--tz 5.5`).
 - Where the person lives now: `--live-place Mumbai` (or `--live-lat --live-lon --live-tz`). All good-day times (remedy start, loan repayment, job, business, home, travel, study) are local to it; default is the birth place. Ask for it when the person lives in another city or abroad.
-- "Good days to act" (client copy): the next three clean days in 90 days for the step each worry asks for (repay a loan: Tuesday, Sankranti or Vriddhi yoga in the Mars hour; job, business, home, vehicle, travel, study: the Muhurta star lists), checked for Rikta tithi, bad yoga, Bhadra, eclipse, Kharmas and the person's own star and Moon. Elective timing only: never for marriage, children, health or the mind, and it never promises the result. The long-range dasha "good period" model stays in Sakshi's copy (it did not beat chance).
+- "Good days to act" (report, Part 1): the next three clean days in 90 days for the step each worry asks for (repay a loan: Tuesday, Sankranti or Vriddhi yoga in the Mars hour; job, business, home, vehicle, travel, study: the Muhurta star lists), checked for Rikta tithi, bad yoga, Bhadra, eclipse, Kharmas and the person's own star and Moon. Elective timing only: never for marriage, children, health or the mind, and it never promises the result. The long-range dasha "good period" model stays in Sakshi's copy (it did not beat chance).
 - `--format text` gives a chat or WhatsApp version.
 - Reports look forward from today: the current year starts from this month (in December the month part covers it), and the dasha timeline, sub-periods, Sade Sati and sky events leave out what is already over. Add `--past` to include them; `--scope year` for a named year and `--scope transition` show the whole year as asked.
 - `--year 2027 --month 3` choose the period for the year and month parts. `--today YYYY-MM-DD` fixes "now" for a repeatable run.
 
 ## 4. Deliver
 
-When the person asked questions (`--problems`), the run writes **two copies** (`--copy both`, the default):
-- `Name.pdf`: the **client copy**, about 7-9 pages. Each worry is answered by the chart itself (`astro-engine/engine/jyotish_diagnosis.py`): where it is **leaking, burning, blocked or not building** (house lords, dignity, malefics, karakas, Ashtakavarga, the running dasha), what is **on your side**, then **Jyotish remedies aimed at those exact planets** (support a planet that rules the worry, calm one that troubles it, the worry's classical stotra, one Lal Kitab remedy) and **conduct from the chart**, each with its reason. Then the remedy week by day, **home, Vastu and family remedies** for the same planets (Vastu direction and tip with its reason, Lal Kitab rin, tree remedy, good days to begin), planets in two lines, chart at a glance, talk to Sakshi. Practical steps are not the answer in the client copy; only a short safety line stays (e.g. keep loan minimums current, never borrow for a remedy).
-- `Name (Sakshi copy).pdf`: the **full report** for Sakshi's consultation, opening with what the client copy said and everything the relevance filter left out (and why). Send this to the owner, not to the client.
-`--copy client` or `--copy sakshi` makes just one. Without questions there is one copy (the full report).
+When the person asked questions (`--problems`), the run writes **one report** for the client plus a private note for Sakshi (owner's decision, 6 Dec 2026, after studying AstroSage's layout):
+- `Name.pdf`: the **report**, phone-shaped, in two parts.
+  - **Part 1, Your reading and remedies** (about 23 pages, held to the phone-reading rules by `client_gate.js`): each worry answered by the chart itself (`astro-engine/engine/jyotish_diagnosis.py`): where it is **leaking, burning, blocked or not building**, what is **on your side**, **Jyotish remedies aimed at those planets** and **conduct from the chart**, each with its reason; the remedy week; home, Vastu and family remedies; good days to act; planets in two lines with favourable basics; months ahead; care; talk to Sakshi.
+  - **Part 2, Your chart and calculations** (data only, from birth, no verdicts; AstroSage-style calculation block): glossary, birth details (place, ayanamsa, sunrise), Avakahada chakra, birth panchang, kundli with planet tables (R, star lord, state), Moon chart, Bhava Chalit, Navamsa, house lords, 16 divisional charts, yogas, Ashtakavarga (BAV, SAV), KP cusps, planets and significators, technical numbers, elements, Vimshottari and Yogini dates, Sade Sati dates, numbers.
+- `Name (Sakshi note).pdf`: **private**, for Sakshi only. Page 1: what the client was told, everything left out of the report (and why), the dasha forecast per area (not for the client: it did not beat chance), likely WhatsApp questions. Then the interpretive chapters behind the report for the consultation. The chart tables are not repeated; they are in the report's Part 2.
+`--copy client` or `--copy sakshi` makes just one. Without questions there is one report (the full report).
 
-1. Send the client copy. Give a short summary in chat: one line per question (its tone and the first step), the current phase, and the one remedy.
-2. If the client copy shows the birth-time check, tell the person plainly and ask them to confirm the birth time.
-3. For a consultation, use Sakshi's copy: its first page lists what the client was told and the likely WhatsApp questions.
+1. Send the report. Give a short summary in chat: one line per question (its tone and the first step), the current phase, and the one remedy.
+2. If the report shows the birth-time check (Part 2, Birth details), tell the person plainly and ask them to confirm the birth time.
+3. For a consultation, use Sakshi's note: its first page lists what the client was told and the likely WhatsApp questions.
 
 ## 5. Rules that do not bend
 
@@ -129,7 +131,7 @@ When the person asked questions (`--problems`), the run writes **two copies** (`
 
 - Dark text on a light ivory ground. Reading studies favour dark-on-light for normal vision.
 - Body text 17px, line height 1.6, lines near 65 characters. Never shrink body text below 16px.
-- The client copy PDF uses a **phone-shaped page** (108 x 192 mm, about 400 px wide) so a phone shows it at full size with no pinching: body 19px, notes 17px, nothing below 15.5px. Sakshi's copy stays A4. `--page phone|a4` overrides.
+- The report PDF uses a **phone-shaped page** (108 x 192 mm, about 400 px wide) so a phone shows it at full size with no pinching: body 19px, notes 17px, nothing below 15.5px. Sakshi's copy stays A4. `--page phone|a4` overrides.
 - Every text colour must reach 4.5:1 contrast on its background. The check list is in the repo's `tarot-talk/kundli-report/TEMPLATE.md`.
 - Kumkum maroon for the header, titles and the one main button. Haldi gold for rules. Green, amber and terracotta only for the three tones, always with the word next to the colour.
 - Fonts: Mukta for body (Hindi and English in one family), Rozha One only for the big titles.

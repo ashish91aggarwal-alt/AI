@@ -1,5 +1,5 @@
-// CONTENT GATE: a report may never silently lose content. It checks Sakshi's full copy (the client copy is a
-// short reading made from it; client_gate.js checks that one).
+// CONTENT GATE: a report may never silently lose content. It checks the client's report (Part 1 reading, Part 2 chart and
+// calculations) together with Sakshi's private note (client_gate.js checks the report's reading part on its own).
 // 1. Must-have checks on test charts (sections, remedies, safety lines, every planet card complete).
 // 2. Inventory diff against content_baseline.json: any tracked item that drops to zero fails the gate.
 //    If a removal is intended, run with --accept and say why in the commit message.
@@ -15,8 +15,9 @@ const CHARTS = [   // synthetic test people, not clients
 const PROBLEMS = "money, debt, career, health, family, marriage, stress";
 const run = (c, more = []) => execFileSync("node", [path.join(__dirname, "dist/make_report.js"), "--name", c.name, "--date", c.date, "--time", c.time,
   "--place", c.place, "--scope", "complete", "--problems", PROBLEMS, "--gender", c.gender, "--today", "2026-12-05", "--format", "text",
-  "--out", out_(c, more), "--copy", "sakshi", ...c.extra, ...more], { env: { ...process.env, ASTRO_ENGINE: ENGINE } }) &&
-  fs.readFileSync(out_(c, more), "utf8");
+  "--out", out_(c, more), ...c.extra, ...more], { env: { ...process.env, ASTRO_ENGINE: ENGINE } }) &&
+  // one report for the client plus Sakshi's private note: nothing may be lost from the two together
+  fs.readFileSync(out_(c, more), "utf8") + "\n" + (fs.existsSync(out_(c, more).replace(/\.txt$/, " (Sakshi note).txt")) ? fs.readFileSync(out_(c, more).replace(/\.txt$/, " (Sakshi note).txt"), "utf8") : "");
 function out_(c, more) { return "/tmp/gate_" + c.name.replace(/ /g, "_") + (more.length ? "_secular" : "") + ".txt"; }
 
 // item -> regex; counted in every report
@@ -24,8 +25,8 @@ const TRACK = {
   "section: snapshot": /# Your snapshot/, "section: questions": /# Your questions/, "section: period": /## The period you are in/,
   "section: month": /## This month/, "section: next year": /## Next year/, "section: life areas": /# Your life areas/,
   "section: remedies": /# (Simple|Home and family) remedies/, "section: who you are": /# Who you are/, "section: numbers": /## Your numbers/,
-  "section: kundli": /## Your kundli/, "section: houses": /## Planets in your houses/, "section: strength": /## Planet strength/,
-  "section: yogas": /## Yogas and patterns/, "section: panchang": /## Birth panchang/, "section: mahadasha": /## Mahadasha timeline/,
+  "section: kundli": /#+ Your kundli/, "section: houses": /## Planets in your houses/, "section: strength": /## Planet strength/,
+  "section: yogas": /## Yogas and patterns/, "section: panchang": /#+ Birth panchang/, "section: mahadasha": /## Mahadasha timeline/,
   "section: sade sati": /## Sade Sati/, "section: about": /# About this report/,
   "questions: at a glance": /at a glance/, "questions: planet cards": /\[F1\]/, "questions: plan daily": /Every day/,
   "questions: fallback plan": /If things do not improve/, "questions: whole-life reference": /Your whole life, part by part/,
@@ -43,7 +44,7 @@ const TRACK = {
   "deep: house lords": /## Where your house lords sit/, "deep: strength helper": /Your strongest helper/, "deep: strength pressure": /Your strongest pressure/,
   "deep: yogas weighed": /· (strong|moderate|mild|general pattern)/, "deep: Tajika year chart": /Tajika varshaphal/, "deep: Yogini dasha": /Yogini dasha/,
   "deep: work direction": /Work direction/, "deep: marriage chapter": /Marriage and partnership \(7th house\)/, "deep: birth-time check": /Birth-time check/,
-  "deep: start dates": /Good days to begin/, "deep: astrologer appendix": /## For your astrologer/,
+  "deep: start dates": /Good days to begin/, "deep: astrologer appendix": /#+ For your astrologer/, "deep: cancelled yogas": /formed but cancelled/,
   "deep: children chapter": /Children \(5th house\)/, "deep: festivals": /Festivals and vrat days/, "deep: tree remedy": /Tree remedy/,
   "deep: Lal Kitab notes": /Lal Kitab (notes|cycle)|sleeping houses/, "deep: conditional dashas": /Kalachakra dasha/, "deep: house strength": /House strength \(bhava bala\)/,
 };

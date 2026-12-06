@@ -196,6 +196,59 @@ def _phases(b, today):
         out[area] = {"name": d["name"], "now": f(now), "next": f(nxt), "next_good": f(good)}
     return out
 
+def calc_tables(b: BirthData, v: dict, lons: dict, r: dict, unstable: list) -> dict:
+    """Pure calculations for the report's Part 2 (AstroSage-style calculation block): Shodashvarga signs,
+    the Navamsa chart, Ashtakavarga (BAV per planet, SAV), and KP cusps and planets. No readings."""
+    from vargas import VARGA_FN
+    from chart import kp_chart
+    ab = {"Sun": "Su", "Moon": "Mo", "Mars": "Ma", "Mercury": "Me", "Jupiter": "Ju", "Venus": "Ve", "Saturn": "Sa", "Rahu": "Ra", "Ketu": "Ke"}
+    L = dict(lons); L["Lagna"] = v["lagna"]["longitude"]
+    order = ["Lagna", "Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
+    varga = {p: {d: SIGNS[f(L[p])] for d, f in VARGA_FN.items()} for p in order if p in L}
+    d9l = SIGNS.index(varga["Lagna"]["D9"])
+    houses = [{"sign": (d9l + i) % 12 + 1, "planets": [ab[p] for p in order[1:] if p in varga and SIGNS.index(varga[p]["D9"]) == (d9l + i) % 12]} for i in range(12)]
+    av = r.get("ashtakavarga") or {}
+    k = kp_chart(b)
+    import swisseph as swe
+    from chart import SIGN_LORD, NAK_SPAN
+    from matching import VARNA, YONI, GANA, NADI, vashya_group
+    from daily import panchang as _pg
+    from annual import yogini_dasha
+    asc = v["lagna"]["longitude"]; asc_i = int(asc // 30); moon = L["Moon"]; mi = int(moon // 30); nk = int(moon // NAK_SPAN)
+    pl = {x["name"]: x for x in v["planets"]}
+    # planet details (two phone-width tables)
+    planets = [[n, pl[n]["sign"], pl[n]["degree_in_sign"], pl[n]["house"], "R" if pl[n].get("retrograde") else "", pl[n]["nakshatra"], pl[n]["pada"], pl[n]["nak_lord"],
+                ", ".join(x for x in [(pl[n].get("dignity") or "").replace("moolatrikona_sign", "moolatrikona"), "combust" if pl[n].get("combust") else ""] if x)]
+               for n in order[1:] if n in pl]
+    # house lords: sign on each house, its lord, the house the lord sits in
+    hl = [[h, SIGNS[(asc_i + h - 1) % 12], SIGN_LORD[(asc_i + h - 1) % 12], pl[SIGN_LORD[(asc_i + h - 1) % 12]]["house"]] for h in range(1, 13)]
+    # Moon chart and Bhava Chalit (Parashara equal bhava: each bhava 15 deg either side of its middle, the 1st middle at the lagna degree)
+    moon_houses = [{"sign": (mi + i) % 12 + 1, "planets": [ab[n] for n in order[1:] if n in pl and int(L[n] // 30) == (mi + i) % 12]} for i in range(12)]
+    chalit_of = {n: int(((L[n] - asc + 15) % 360) // 30) + 1 for n in order[1:] if n in L}
+    chalit = [{"sign": (asc_i + i) % 12 + 1, "planets": [ab[n] for n in order[1:] if chalit_of.get(n) == i + 1]} for i in range(12)]
+    moved = [[n, pl[n]["house"], chalit_of[n]] for n in order[1:] if n in pl and pl[n]["house"] != chalit_of[n]]
+    # Avakahada chakra (from the Moon)
+    VN = {4: "Brahmin", 3: "Kshatriya", 2: "Vaishya", 1: "Shudra"}
+    avak = [["Varna", VN[VARNA[mi]]], ["Vashya", vashya_group(moon)], ["Yoni", YONI[nk]], ["Gana", GANA[nk]], ["Nadi", NADI[nk]],
+            ["Sign lord (Moon sign)", SIGN_LORD[mi]], ["Nakshatra lord", pl["Moon"]["nak_lord"]], ["Nakshatra and pada", f"{pl['Moon']['nakshatra']} {pl['Moon']['pada']}"]]
+    # birth place, ayanamsa, sunrise, sunset, karana
+    swe.set_sid_mode(swe.SIDM_LAHIRI); ay = swe.get_ayanamsa_ut(b.jd_ut())
+    pg = _pg(datetime(b.year, b.month, b.day), b.lat, b.lon, b.tz_hours)
+    birth = [["Latitude, longitude", f"{b.lat:.2f}, {b.lon:.2f}"], ["Time zone", f"UTC{'+' if b.tz_hours >= 0 else ''}{b.tz_hours:g}"],
+             ["Ayanamsa (Lahiri)", f"{int(ay)}°{int(ay % 1 * 60):02d}'{int(ay * 3600 % 60):02d}\""],
+             ["Sunrise, sunset (birth day)", f"{pg['sunrise']:%H:%M}, {pg['sunset']:%H:%M}"], ["Karana", pg["karana"]]]
+    yd = yogini_dasha(moon, b.utc(), b.utc().date().isoformat())["periods"]
+    sig = [[c, ", ".join(x["L1_planets_in_star_of_occupants"]) or "-", ", ".join(x["L2_occupants"]) or "-", ", ".join(x["L3_planets_in_star_of_owner"]) or "-", x["L4_owner"]]
+           for c, x in sorted(k["significators"].items(), key=lambda t: int(t[0]))]
+    return {"vargas": varga, "unstable": unstable, "d9_houses": houses, "planets": planets, "house_lords": hl,
+            "moon_houses": moon_houses, "chalit_houses": chalit, "chalit_moved": moved, "avakahada": avak, "birth": birth,
+            "yogini": [[y["yogini"], y["lord"], y["start"], y["end"]] for y in yd if y["end"] > b.utc().date().isoformat() and int(y["start"][:4]) < b.year + 100],
+            "kp_significators": sig,
+            "bav": av.get("bav"), "sav": av.get("sav"),
+            "kp_cusps": [[c["cusp"], c["sign"], c["degree"], c["star_lord"], c["sub_lord"]] for c in k["cusps"]],
+            "kp_planets": [[x["planet"], x["sign"], x["star_lord"], x["sub_lord"]] for x in k["planets"]]}
+
+
 def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str | None = None, live=None) -> dict:
     on = today.date().isoformat()
     r = analyse(b, on)
@@ -396,6 +449,7 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
         "transit_rules": {"vedha": {g: {str(h): v for h, v in t.items()} for g, t in VEDHA.items()},
                           "no_vedha": [sorted(x) for x in NO_VEDHA_PAIRS], "bav": r["ashtakavarga"]["bav"]},
         "birth_time": {"lagna_stable": bts["lagna_stable"], "unstable_vargas": bts["unstable_vargas"], "minutes": bts["minutes"]},
+        "calc": calc_tables(b, v, lons, r, bts["unstable_vargas"]),
         "remedy_start": start,
         "phases": _phases(b, today),
         "care": {"body_areas": C.body_areas(v, r["houses"], P)["look_after"],

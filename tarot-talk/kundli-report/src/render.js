@@ -258,7 +258,7 @@ function renderHTML(R) {
   if (G.length > 3) h += '<nav class="kr-toc"><b>In this report</b>' + G.map(g => '<a href="#krc-' + g.ch + '">' + esc(g.title[0]) + "</a>").join("") + "</nav>";
   G.forEach((g, gi) => {
     const lead = (typeof CHAPTER_LEAD !== "undefined" && CHAPTER_LEAD[g.ch]) || "";
-    h += '<section class="kr-chap" id="krc-' + g.ch + '"><header class="kr-chhead"><div class="kr-eyebrow">Part ' + (gi + 1) + "</div><h2>" + esc(g.title[0]) + "<span>" + esc(g.title[1]) + "</span></h2>" + (lead ? '<p class="kr-lead">' + esc(lead) + "</p>" : "") + "</header>";
+    h += '<section class="kr-chap' + (/^Part 2/.test(g.items[0].eyebrow || "") ? " kr-calc" : "") + '" id="krc-' + g.ch + '"><header class="kr-chhead"><div class="kr-eyebrow">' + esc(g.items[0].eyebrow || "Part " + (gi + 1)) + "</div><h2>" + esc(g.title[0]) + "<span>" + esc(g.title[1]) + "</span></h2>" + (lead ? '<p class="kr-lead">' + esc(lead) + "</p>" : "") + "</header>";
     g.items.forEach((s, si) => { h += '<div class="kr-sec" id="kr-' + s.id + '">' + (g.items.length > 1 ? '<h3><i class="kr-num">' + (gi + 1) + "." + (si + 1) + "</i>" + esc(s.title) + "<span>" + esc(s.hi) + "</span></h3>" : "") + s.blocks.map(blockHTML).join("") + "</div>"; });
     h += "</section>";
   });
@@ -318,6 +318,7 @@ const PHONE_CSS = "@page{size:108mm 192mm;margin:5mm 4mm}" +
   ".kr p,.kr li,.kr td,.kr dd,.kr-kv div,.kr-ans-s,.kr-callout,.kr-card p,.kr-tone p{font-size:19px!important;line-height:1.55!important}" +
   ".kr-note,.kr-note b,.kr-ans-c{font-size:17px!important;line-height:1.5!important}.kr small,.kr-cap,.kr-why,.kr-tag,.kr-pill,.kr-sub,.kr-sub2,.kr-eyebrow,.kr-brand,.kr-small,.kr-ans h3 span,.kr-tile span,.kr-tile small{font-size:15.5px!important}" +
   ".kr-ans h3,.kr-sec>h3{font-size:21px!important}.kr-chap>header h2,.kr-chhead h2{font-size:27px!important}.kr-head h1{font-size:30px!important}" +
+  ".kr-chhead,.kr-sec>h3{break-after:avoid;page-break-after:avoid}.kr-calc .kr-tw{overflow:visible!important}.kr-calc table{table-layout:auto}.kr-calc td,.kr-calc th{font-size:15.5px!important;line-height:1.35!important;padding:5px 4px!important;word-break:normal}" +
   ".kr-ans-h{font-size:18px!important}.kr-chap{padding:18px 10px 2px!important}.kr-head,.kr-foot,.kr-top{padding-left:12px!important;padding-right:12px!important}.kr-ans{padding:12px 12px!important}";
 function renderDocument(R, opts) {
   const phone = opts && opts.phone;
