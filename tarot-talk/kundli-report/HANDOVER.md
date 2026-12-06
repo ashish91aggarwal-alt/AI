@@ -18,15 +18,15 @@ Read this first in a new session. Then CLIENT_COPY.md (decisions and reviews) an
 - With questions it writes ONE report for the client plus Sakshi's private note (owner's decision 6 Dec, after an AstroSage study; reviewed, PASS):
   - **Report** (`Name.pdf`): phone-shaped, 108 x 192 mm. Part 1 "Your reading and remedies" (order below); Part 2 "Your chart and calculations": data only, from birth, no verdicts (glossary, birth details with ayanamsa and sunrise, Avakahada, panchang, D1 with planet tables, Moon chart, Bhava Chalit, D9, house lords, Shodashvarga, yogas, Ashtakavarga, KP cusps/planets/significators, technical numbers, elements, Vimshottari + Yogini + Sade Sati dates, numbers). Built by `chartPart()` in src/client.js from `K.calc` (report_pack.calc_tables) and `R.calcData`.
   - **Sakshi note** (`Name (Sakshi note).pdf`): A4, private. What the client was told, the left-out log, the dasha forecast, WhatsApp questions, then the interpretive chapters (pure chart tables are not repeated).
-- Part 1 order:
+- Part 1 order (sorted by ORD in client.js; remedy chapters numbered after the sort):
   1. letter
   2. worry cards: leaking / burning / blocked / not building, on your side, Jyotish remedies with why, conduct from the chart, debt safety line
-  3. remedy week by day
-  4. home, Vastu and family remedies (Vastu, rin, tree, good days to begin)
-  5. planets in two lines
-  6. months ahead (only when useful, never health or love)
-  7. care (only when stress was asked)
-  8. talk to Sakshi, with Tele-MANAS 14416 (the chart and the birth-time check are now in Part 2)
+  3. Remedy chapter "Part 1 · Your remedies" (owner 6 Dec, reviewed PASS): 1 remedy week (prayer and giving by day; opens with the 0-10 score and never-borrow), 2 living it every day, 3 home and Vastu (fresh page, all fault planets up to 6 plus the ruling planet), 4 family, ancestors and nature (Lal Kitab ties, 43-day Lal Kitab remedy, rin merged by remedy, tree; secular: left out and logged), 5 good days to begin and to act, 6 rules and day-43 check
+  4. planets in two lines (with favourable basics)
+  5. months ahead (only when useful, never health or love)
+  6. care (only when stress was asked)
+  7. talk to Sakshi, with Tele-MANAS 14416 (the chart and the birth-time check are in Part 2)
+- Word cap: Om (7 worries) is at 2,599 of 2,600. Any new Part 1 text needs an equal cut.
 
 ## Checks that must pass before any commit, republish or skill rebuild
 

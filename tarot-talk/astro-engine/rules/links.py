@@ -64,7 +64,7 @@ ROOM_PLANET = {   # room -> (planet, tier, note)
 VASTU_TIP = {  # report wording; the one source for the report, reels and remedy answers
     "Sun": "Keep the East side open and bright. Let morning light into the home.",
     "Moon": "Keep the North-West tidy. Clean water pots and fix leaking taps.",
-    "Mars": "Keep the South wall solid and the kitchen fire area clean.",
+    "Mars": "Keep the South wall solid and the stove clean.",
     "Mercury": "Keep the North clutter-free, with plants and a tidy cash place.",
     "Jupiter": "Keep the North-East clean and light. No heavy items or dustbin there.",
     "Venus": "Keep the South-East kitchen clean. Fragrance and a tidy bedroom help.",

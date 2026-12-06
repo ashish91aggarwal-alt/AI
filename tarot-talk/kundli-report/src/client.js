@@ -229,26 +229,46 @@ function buildClientReport(input) {
   const PRAYERS = ["Om Namah Shivaya", "Aditya Hridayam", "Hanuman Chalisa", "Sri Suktam", "Vishnu Sahasranama", "Durga Chalisa", "Rin Mochan"];
   const byDay = {}; for (const r of weekRem) { const d = DAYS.find(x => (r.day || "").startsWith(x)) || DAYS.find(x => (r.text || "").includes(x)), L = (byDay[d || "Any day"] = byDay[d || "Any day"] || []);
     const pr = PRAYERS.filter(w => r.text.includes(w)); if (pr.length && pr.every(w => L.some(x => x.includes(w)))) continue; L.push(r.text.replace(/\.$/, "")); }
+  const lkRows = (byDay["Any day"] || []).filter(x => /^Lal Kitab/.test(x));     // Lal Kitab house remedies: shown with family, ancestors and nature
+  if (byDay["Any day"]) { byDay["Any day"] = byDay["Any day"].filter(x => !/^Lal Kitab/.test(x)); if (!byDay["Any day"].length) delete byDay["Any day"]; }
+  if (secular) for (const x of lkRows) hidden.push(["remedies", x, "secular mode: Lal Kitab folk remedies are left out of the reading"]);
   const condAll = cards.flatMap(c => (c.cond || []).map(x => x.x));
-  sec("plan", "Your remedy week", "उपाय का सप्ताह", [
+  const REM = "Part 1 · Your remedies";
+  // Remedy chapter order (owner, 6 Dec): 1 prayer and giving by day, 2 living it every day, 3 home and Vastu (fresh page, every planet behind the worries),
+  // 4 family, ancestors and nature (Lal Kitab), 5 good days to begin and act, 6 rules and the 43-day check. Each kind appears once.
+  sec("plan", "Your remedy week: prayer and giving", "उपाय का सप्ताह", [
+    { t: "p", x: "Each planet has its own day: say its prayer then, and give a little of its things where shown." },
+    { t: "p", x: "**Before you start:** give each worry a score from 0 to 10 and note it down. Never borrow, or pay big money, for any remedy; small giving within your means is what tradition asks." },
     { t: "list", items: DAYS.concat(["Any day"]).filter(d => byDay[d]).map(d => "**" + d + ":** " + byDay[d].join("; ")) },
-    condAll.length ? { t: "p", x: "**Every day, from your chart:** " + condAll.join("; ") + "." } : null,
-    { t: "p", x: "Do the remedies with a calm mind; a prayer can also be said silently. Keep one Lal Kitab remedy at a time, for 43 days." },
-    { t: "p", x: "**Day 43 check:** give each worry a score from 0 to 10 today and again after 43 days, and message Sakshi with both numbers." },
-    { t: "list", items: ["Never borrow, or pay big money, for any remedy. Small giving within your means is what tradition asks."].concat((Q.must || []).filter((x, i, A) => A.indexOf(x) === i).filter(x => !/Tele-MANAS|112|borrow|rituals/i.test(x))) }]);
+    { t: "p", x: "Do the remedies with a calm mind; a prayer can also be said silently." }]);
+  if (condAll.length) sec("daily", "Living it every day", "रोज़ का आचरण", [
+    { t: "p", x: "Tradition counts living a planet's virtue as the steadiest remedy. From your chart:" },
+    { t: "list", items: condAll }]);
+  S.filter(x => ["plan", "daily"].includes(x.id)).forEach(x => x.eyebrow = REM);
 
   // 3b. home, Vastu and family remedies for the same planets (nothing from the full report's remedy chapter is dropped)
   const fp = []; for (const c of groups) for (const l of (c.j ? c.j.lines : [])) if (!fp.includes(l.planet)) fp.push(l.planet);
-  const homeAll = fp.filter(p => VASTU_TIP[p]), homeP = homeAll.slice(0, 3);
-  for (const p of homeAll.slice(3)) hidden.push(["home (Vastu)", "Vastu for " + p + " (" + DIRECTION[p] + "): " + VASTU_TIP[p], "past the 3-planet cap; the three planets most behind the worries are shown"]);
+  const homeAll = fp.filter(p => VASTU_TIP[p]), homeP = homeAll.slice(0, 6);
+  for (const p of homeAll.slice(6)) hidden.push(["home (Vastu)", "Vastu for " + p + " (" + DIRECTION[p] + "): " + VASTU_TIP[p], "past the 6-planet cap; the six planets most behind the worries are shown"]);
   const LENSV = { LEAK: "drains", BURN: "burns", OBSTRUCT: "blocks", "NOT BUILDING": "holds back" };
   const lineOfP = p => { for (const c of groups) for (const l of (c.j ? c.j.lines : [])) if (l.planet === p) return { l, w: l.about || c.areas[0].title.toLowerCase() }; return null; };
-  const home = homeP.map(p => { const x = lineOfP(p); return "**Vastu for " + p + " (" + DIRECTION[p] + " of your home):** " + VASTU_TIP[p] +
-    " Why: " + p + " " + (x ? (x.l.verb ? x.l.verb.replace("%", "your " + x.w) : LENSV[x.l.lens] + " your " + x.w) : "is behind your questions") + ", and tradition gives each planet a direction of the house." +
-    (LK_REL[p] && !secular ? " Lal Kitab ties " + p + " to " + LK_REL[p] + "; keep those bonds warm." : ""); });
-  if (!secular && K.lal_kitab_rin && K.lal_kitab_rin.length) home.push("**Family debt (Lal Kitab rin):** " + K.lal_kitab_rin.map(r => r.rin + ", shown by " + r.planets.join(" and ") + ". Remedy: " + r.remedy.replace(/\s*\(Lal Kitab practice\)/, "")).join("; ") + ". This is folk tradition, done once, small and shared.");
+  const vastu = homeP.map(p => { const x = lineOfP(p); return "**" + DIRECTION[p] + ", for " + p + ":** " + VASTU_TIP[p] +
+    " (" + p + " " + (x ? (x.l.verb ? x.l.verb.replace("%", "your " + x.w) : LENSV[x.l.lens] + " your " + x.w) : "is behind your questions") + ".)"; });
+  const ruler = K.ruling_planet || ((R.sections.find(x => x.id === "basics") || { blocks: [] }).blocks.flatMap(b => (b && b.rows) || []).map(r => /ruling planet/i.test(r[0]) && String(r[1]).split(" ")[0]).find(Boolean));
+  if (ruler && VASTU_TIP[ruler] && !homeP.includes(ruler)) vastu.push("**" + DIRECTION[ruler] + ", for " + ruler + " (your ruling planet):** " + VASTU_TIP[ruler]);
+  if (vastu.length) sec("vastu", "Your home and Vastu", "घर और वास्तु", [
+    { t: "p", x: "Tradition gives each planet a direction of the home. Set right the directions of the planets behind your worries, one corner at a time:" },
+    { t: "list", items: vastu }, { t: "note", kind: "info", x: "No breaking walls and no costly changes: cleaning, light, order and repair are the remedy." }]);
+  const home = [];
+  const rel = homeP.filter(p => LK_REL[p]);
+  if (!secular && rel.length) home.push("**Family ties (Lal Kitab):** " + rel.map(p => p + " is tied to " + LK_REL[p]).join("; ") + ". Keep those bonds warm; a kind word or visit is the remedy.");
+  if (!secular && lkRows.length) home.push("**Lal Kitab remedy (43 days):** " + lkRows.map(x => x.replace(/^Lal Kitab, /, "")).join("; ") + ". Do this 43-day remedy alone, without another Lal Kitab house remedy alongside.");
+  if (!secular && K.lal_kitab_rin && K.lal_kitab_rin.length) { const byRem = {}; for (const r of K.lal_kitab_rin) { const k = r.remedy.replace(/\s*\(Lal Kitab practice\)/, "").replace(/^family remedy:\s*/i, ""); (byRem[k] = byRem[k] || []).push(r.rin + " (" + r.planets.join(" and ") + ")"); }
+    home.push("**Family debt (Lal Kitab rin):** " + Object.entries(byRem).map(([k, v]) => v.join(" and ") + ": " + k).join("; ") + ". This is folk tradition, done once, small and shared."); }
   if (!secular && K.trees) home.push("**Tree remedy:** your birth-star tree is " + K.trees.birth_star_tree + (homeP.length ? "; the trees for the planets above are " + homeP.map(p => p + ": " + String(K.trees.planet_trees[p] || "").split(" (")[0]).filter(x => !/: $/.test(x)).join(", ") : "") + ". Plant or adopt one and water it regularly.");
-  if (home.length) sec("home", "Home, Vastu and family remedies", "घर, वास्तु और परिवार", [{ t: "list", items: home }]);   // remedy start days moved to "Good days to act"
+  if (home.length) sec("home", "Family, ancestors and nature", "परिवार, पितर और प्रकृति", [{ t: "list", items: home }]);
+  S.filter(x => ["vastu", "home"].includes(x.id)).forEach(x => x.eyebrow = REM);
+  { const v = S.find(x => x.id === "vastu"); if (v) v.newPage = true; }
 
   // 4. planets in two lines (max three) + the support planet
   const pf = (Q.faults || []).slice(0, 3);
@@ -282,8 +302,8 @@ function buildClientReport(input) {
   const WDAY = { Sun: "Sunday", Moon: "Monday", Mars: "Tuesday", Mercury: "Wednesday", Jupiter: "Thursday", Venus: "Friday", Saturn: "Saturday", Rahu: "Saturday", Ketu: "Tuesday" };
   const noDay = K.remedy_start ? fp.slice(0, 3).filter(p => K.remedy_start[p] && !K.remedy_start[p].date) : [];
   for (const p of noDay) hidden.push(["good days", p + " remedies", "no " + WDAY[p] + " in the next 60 days passed every check (waxing Moon, good star for the person, no Rikta tithi, bad yoga, Bhadra or eclipse); the client copy says any " + WDAY[p] + " at sunrise"]);
-  const startRow = K.remedy_start ? fp.slice(0, 3).filter(p => K.remedy_start[p] && K.remedy_start[p].date && !taskDates.has(K.remedy_start[p].date)).map(p => p + ": " + dayStr({ date: K.remedy_start[p].date, vara: K.remedy_start[p].vara, window: (K.remedy_start[p].time || "").replace(/\s*\(.*\)$/, "") })) : [];
-  if (tasks.length || startRow.length || noDay.length) sec("days", "Good days to act", "शुभ दिन", [
+  const startRow = K.remedy_start ? fp.slice(0, 3).filter(p => K.remedy_start[p] && K.remedy_start[p].date).map(p => p + ": " + dayStr({ date: K.remedy_start[p].date, vara: K.remedy_start[p].vara, window: (K.remedy_start[p].time || "").replace(/\s*\(.*\)$/, "") })) : [];
+  if (tasks.length || startRow.length || noDay.length) sec("days", "Good days to begin and to act", "शुभ दिन", [
     { t: "list", items: (startRow.length || noDay.length ? ["**Good days to begin your remedies** (each planet's own day and hour): " + startRow.concat(noDay.map(p => p + ": any " + WDAY[p] + " at sunrise")).join("; ") + "."] : []).concat(tasks.map(t => "**" + t.label + ":** " + t.dates.map(dayStr).join("; ") + ". Why: " + t.rule + "." + (t.avoid ? " " + t.avoid : ""))) },
     { t: "note", kind: "info", x: "Good days help the start; they do not decide the result. Your steady effort does." + (Q.live_place ? " Times for " + Q.live_place + "." : "") }]);
 
@@ -298,7 +318,14 @@ function buildClientReport(input) {
   sec("talk", "Talk to Sakshi", "साक्षी से बात करें", [{ t: "p", x: "Message Sakshi if you want to go deeper on timing, if your birth time differs, or if nothing eases by day 30. You can write: \"Hi Sakshi, I am " + (first || "…") + ", I got my report about " + words[0] + ". Can we talk?\"" },
     { t: "note", kind: "info", x: "Feeling very low or unsafe at any time? Tele-MANAS 14416 (free, day and night). Emergency: 112." }]);
 
-  for (const x of S) x.eyebrow = "Part 1 · Your reading and remedies";
+  sec("rules", "Rules and your 43-day check", "नियम और 43 दिन", [
+    { t: "list", items: ["Never borrow for a remedy (see the start of your remedy week)."].concat((Q.must || []).filter((x, i, A) => A.indexOf(x) === i).filter(x => !/Tele-MANAS|112|borrow|rituals/i.test(x))) },
+    { t: "p", x: "**Day 43 check:** score each worry from 0 to 10 again after 43 days, and message Sakshi with both numbers." }]);
+  S.filter(x => ["days", "rules"].includes(x.id)).forEach(x => x.eyebrow = REM);
+  { const ORD = ["letter", "answers", "plan", "daily", "vastu", "home", "days", "rules", "planets", "months", "care", "talk"];
+    S.sort((a, b) => (ORD.indexOf(a.id) + 1 || 99) - (ORD.indexOf(b.id) + 1 || 99)); }
+  { let n = 0; for (const x of S) if (x.eyebrow === REM) x.title = (++n) + ". " + x.title; }
+  for (const x of S) x.eyebrow = x.eyebrow || "Part 1 · Your reading";
   // PART 2: the chart and its calculations, data only (AstroSage-style calculation block). Readings of these stay in Part 1 and Sakshi's note.
   S.push(...chartPart(R, rows, timeCheck, K));
   R.warnings = R.warnings.filter(w => !/lagna|boundary|birth time/i.test(w));   // the soft check above replaces the page-1 warning
