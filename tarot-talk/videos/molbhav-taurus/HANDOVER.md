@@ -4,7 +4,7 @@ Start here in a new chat. Read this file, then `SCRIPT_v13_owner.md`, then `taro
 
 ## Where things stand
 - **Format (owner, 3 Dec):** real Sakshi footage instead of cartoon Sakshi. Vishnu ji stays the code-drawn cartoon. Sakshi plays the Taurus person.
-- **Script: LOCKED = `SCRIPT_v13_owner.md`** (the owner's own script, Sakshi likes it). Taurus lines switched to the female form. Added by us: hook, Sakshi's pitch to camera right after the Sade Sati beat (link CTA), share line, follow card, per-line delivery notes (Hera Pheri-style comic energy: Taurus quick/scheming/panicky, Bhagwan fed-up straight man). Facts checked (Taurus Moon, Lahiri). Not yet independently reviewed in its final form: do that before voice.
+- **Script: LOCKED = `SCRIPT_v13_owner.md`** (the owner's own script, Sakshi likes it). Taurus lines switched to the female form. Added by us: hook, Sakshi's pitch to camera right after the Sade Sati beat (link CTA), share line, follow card, per-line delivery notes (Hera Pheri-style comic energy: Taurus quick/scheming/panicky, Bhagwan fed-up straight man). Facts checked (Taurus Moon, Lahiri). Independent review PASSED 8.6/10 on 6 Dec 16:50 IST (pitch now "bio ke link", gender-neutral share line, new hook text; see Review log in the script).
 - v5 to v12 scripts are earlier rejected or superseded attempts; keep for reference only.
 - **Layout: owner's direction (4 Dec)** = heaven on top, home below, soft fade between (from a reference reel the owner sent; that reel is another creator's and is NOT stored anywhere). Vishnu ji big, head to waist, sitting in clouds, face readable on a phone (owner, 5 Dec: "make god bigger"). Red "VRISHABH 2027" label at the seam. Mock: `live_tools/home_layout_mock.py`.
   - Room: three drawn rooms offered (A living room, B puja/reading room, C study). **Recommended and still to confirm:** Sakshi shoots in her real home with the top third of the frame plain wall/ceiling; heaven + Vishnu ji fade into that top part. No cut-out needed.
@@ -16,7 +16,7 @@ Start here in a new chat. Read this file, then `SCRIPT_v13_owner.md`, then `taro
 
 ## Next steps, in order
 1. Owner confirms: room (A/B/C or her real home), voice route (real person or ElevenLabs round 2 with cap).
-2. Independent review of `SCRIPT_v13_owner.md` (8/10 to pass) before any paid voice.
+2. ~~Independent script review~~ DONE 6 Dec (8.6/10 PASS). Script still needs the owner's OK on the 3 changed team lines (hook text, pitch, share line).
 3. Make Vishnu ji's voice track first (fast, fed-up straight man, punch beats), so Sakshi can shoot with it playing on set.
 4. Update `SHOOT_SHEET.md` for v13 (her lines, reactions, framing: head in the lower half, top third plain).
 5. Build the cut: top heaven layer (render Vishnu ji with `LAYER=vonly RENDER_W=2160 VFACE=…`, expressions keyed per line), her footage below, fade, label, captions, link sticker from the pitch, follow card. Gate 3 independent review, then owner.
