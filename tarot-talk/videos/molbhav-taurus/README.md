@@ -9,3 +9,6 @@
 
 ## 3 Dec 2026, 16:45 IST: format change to real Sakshi (v5, planning)
 Owner: real Sakshi footage replaces cartoon Sakshi; Vishnu ji stays cartoon. Plan: `LIVE_SAKSHI_PLAN.md`. Shoot sheet for Sakshi: `SHOOT_SHEET.md`. Next: look test (A natural / B printed / C her room) on an existing clip of Sakshi, owner picks, then shoot. v4 cartoon reel stays as the fallback.
+
+## 6 Dec 2026, 16:20 IST: HANDOVER
+New chats start at `HANDOVER.md` in this folder (state, locked script v13, layout, voice status, next steps).

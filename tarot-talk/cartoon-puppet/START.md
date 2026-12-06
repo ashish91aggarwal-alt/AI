@@ -58,3 +58,5 @@ Check pictures any time without spending tokens on frames: `VIDEO=<slug> node re
 - Send the mp4, plus short clips of anything that changed.
 - Commit code, `videos/<slug>/` and any new clips in `assets/audio/memes/` (with their `catalog.json` rows), with a message starting `[tt:production]`.
 - Run `python3 tarot-talk/team/team.py status ...` and then `sync`.
+
+- **Taurus mol-bhaav, real-Sakshi format (Dec 2026):** start at `tarot-talk/videos/molbhav-taurus/HANDOVER.md`.
