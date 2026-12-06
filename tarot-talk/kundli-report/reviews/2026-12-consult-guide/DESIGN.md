@@ -38,3 +38,6 @@ Research (consultation practice): verify lagna, Moon sign and nakshatra first; r
 - Independent design review (this document).
 - Build; then mock consultations: one agent plays Sakshi using only the guide, one plays the client (3 mock clients: Om/Ravi/Meera charts with their worries). Client scores: felt understood, trust, worth ₹499, would book again (0-10). Bar: average 8+, no item below 7; fixes and re-run until met.
 - Independent Jyotish review of the finished guide for the three charts.
+
+## Mock-call transcripts
+The round 1-3 mock-call transcripts are not kept in this public repo (one used the owner's own chart and life details). Scores and findings are in HANDOVER.md.
