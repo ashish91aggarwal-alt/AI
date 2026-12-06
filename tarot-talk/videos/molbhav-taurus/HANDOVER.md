@@ -19,6 +19,10 @@ Start here in a new chat. Read this file, then `SCRIPT_v13_owner.md`, then `taro
 - Vishnu ji voice: ElevenLabs as before, but spend NOTHING until the owner says so.
 - Script: "We will make new scripts" — v13 (reviewed 8.6/10) is on hold; wait for the new script before voice or shoot sheet.
 
+## v14 "Haan sir" (6 Dec ~18:10 IST)
+- Owner idea: scene 1 = Sakshi full screen doing what Taurus did all 2026, then poof, Bhagwan on top, talk about 2027.
+- `SCRIPT_v14_haansir.md`: 2026 judgement from the chart (work hustle, money in, home ignored), scene 1 options A/B/C (A recommended), full script on A. Review PASS 8.6/10. Waiting for owner OK.
+
 ## Next steps, in order
 1. Owner confirms: room (A/B/C or her real home), voice route (real person or ElevenLabs round 2 with cap).
 2. ~~Independent script review~~ DONE 6 Dec (8.6/10 PASS). Script still needs the owner's OK on the 3 changed team lines (hook text, pitch, share line).
