@@ -98,6 +98,9 @@ R=[
  "Aapki kamai pe kis 'naag-nagin' ki nazar hai, Meen walon bio ke link se poochiye, DM mein batayenge.",
  "Ju 5th→6th→7th; Sa 1st→2nd (3 Jun–20 Oct)→1st; Ra 11th, Ke 5th"],
 ]
+import json
+C=json.load(open("cta_v2.json",encoding="utf-8"))
+for r in R: r[7]=C[r[0]]
 with open("rashi_2027_table.csv","w",newline="",encoding="utf-8") as f:
     w=csv.writer(f); w.writerow(H); w.writerows(R)
 print(len(R))
