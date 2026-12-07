@@ -97,6 +97,7 @@ SOURCES = {   # module.CONST -> category label, who sees it
     "notes_layer.GEM_WEAR": ("Gem wearing rule (never advised; listed to warn)", "never"),
     "ontology_planets.P": ("Planet ontology (worship and remedy words)", "Sakshi copy"),
     "safety_gate.LINES": ("Safety helpline lines", "always"),
+    "fault_funnel.PRESSURE_CONDUCT": ("Pressure-planet conduct (no-fault card)", "yes"),
 }
 
 

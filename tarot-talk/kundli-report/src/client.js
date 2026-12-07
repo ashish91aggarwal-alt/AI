@@ -112,7 +112,7 @@ function buildClientReport(input) {
   const rules = relevanceRules(prof, keys), hidden = [];
   const secular = prof.preference === "secular";
   const keep = (t, where) => { for (const r of rules) if (r.re.test(t) && !r.ok) { hidden.push([where, t, r.why]); return false; }
-    if (secular && /prayer|chalisa|mantra|stotra|puja|temple|worship|aarti/i.test(t)) { hidden.push([where, t, "secular preference"]); return false; } return true; };
+    if (secular && /prayer|chalisa|mantra|stotra|puja|temple|worship|aarti|arghya|rising sun|hridayam|namah|japa|suktam|sahasranama|shivling/i.test(t)) { hidden.push([where, t, "secular preference"]); return false; } return true; };
   const first = (input.name || "").trim().split(/\s+/)[0] || "";
   const words = input.problemsText ? String(input.problemsText).split(/\s*,\s*/).filter(Boolean) : Q.areas.map(a => a.title.toLowerCase());
   const FQ = {}; for (const f of Q.faults || []) FQ[f.id] = f;
@@ -175,9 +175,16 @@ function buildClientReport(input) {
       .map(l => "**" + (l.label || LENS[l.lens]) + ":** " + cap1(l.short || l.fact) + "." + (l.active_now && !shownActive.has(l.planet) && shownActive.add(l.planet) ? " " + l.planet + " runs your current period, so tradition reads this line as active now." : ""));
     const side = (jd.side || "").split(/\. You also have |^Your chart has /).filter(Boolean).filter(x => !shownLine.has(x) && shownLine.add(x)).map((x, i, A) => i || !/^a |^Jupiter \(wisdom, children and blessings\) (casting|sitting)/.test(x) ? x : "your chart has " + x).join(". You also have ") || null;
     const rkey = r => r.lk ? "LK" : (r.text.split(/ on |:/)[0].replace(/ with the family/, "")).trim();
-    const remAll = jd.remedies.filter(r => !shownRem.has(rkey(r)) && keep(r.text, title)), rem = remAll.slice(0, 3);
+    // Batch A1: a planet pressing hardest on these questions (or running the period) without a classical fault line still
+    // gets its remedy in the client copy: prayer on its day when it is calmed or built up, never daan; conduct otherwise
+    const pc = (Q.faults || []).filter(f => f.kind === "pressure" && (f.touches || []).some(t => G.areas.some(a => a.key === t.area)));
+    const runsTxt = f => (f.facts || []).find(x => /runs your current/.test(x));
+    const pRem = pc.filter(f => f.worship).map(f => ({ text: f.worship.replace(/\.$/, "") + ".", day: f.day ? f.day + "s" : "", planet: f.planet, answers: null,
+      why: f.planet + " presses most here" + (runsTxt(f) ? " and runs your period" : "") + (f.action === "calm" ? "; calmed by prayer only, no daan, so nothing it gives you is given away." : "; a short prayer builds it gently.") }));
+    const pCond = pc.map(f => ({ text: f.remedies[0].text, why: "The steadiest remedy for " + f.planet + "." }));
+    const remAll = pRem.concat(jd.remedies).filter(r => !shownRem.has(rkey(r)) && keep(r.text, title)), rem = remAll.slice(0, 3);
     for (const r of remAll.slice(3)) hidden.push([title, r.text, "past the 3-remedy cap of the card"]); rem.forEach(r => { shownRem.add(rkey(r)); weekRem.push(Object.assign({ worry: ({ money: jd.group === "debt" ? "money and loans" : "money", business: "business", career: "work", marriage: "marriage", family: "family peace", in_laws: "sasural" })[GK(jd.group)] || G.areas[0].title }, r)); });
-    const condAll = jd.conduct.filter(c => !shownRem.has(c.text) && keep(c.text, title)), cond = condAll.slice(0, 2);
+    const condAll = pCond.concat(jd.conduct).filter(c => !shownRem.has(c.text) && keep(c.text, title)), cond = condAll.slice(0, 2);
     for (const c of condAll.slice(2)) hidden.push([title, c.text, "past the 2-line cap for living it from the chart"]); cond.forEach(c => shownRem.add(c.text));
     return { t: "answer", h: title, hi: G.areas.map(a => a.hi).join(" · "), tone: toneOfG(G), diag: lines, side,
       rem: rem.map(r => ({ x: r.text, why: r.why })), cond: cond.map(c => ({ x: cap1(c.text), why: c.why })),
@@ -194,7 +201,7 @@ function buildClientReport(input) {
   for (const a of Q.areas) { const ta = TL_AREA(a.key), ph = ta && phases[ta]; if (!ph || !ph.now || wSeen.has(ta)) continue; wSeen.add(ta);
     if (/health|marriage|children|mental/.test(ta)) { hidden.push(["where you are now", ph.name + " phase reading", "no timing for health, marriage, children or the mind in the client copy"]); continue; }
     const d = ph.now.direction;
-    if (whenLines.length < 3) whenLines.push("**" + cap1(ph.name.replace("/", " and ")) + ":** tradition reads the phase till " + fmtD(ph.now.end) + " as " + (d < -0.3 ? "asking more effort" : d > 0.3 ? "supportive" : "fairly steady") + " here."); }
+    if (whenLines.length < 3) whenLines.push("**" + cap1((prof.debt === "no" && !keys.includes("debt_loans") ? ph.name.replace(/\/debt$/, "") : ph.name).replace("/", " and ")) + ":** tradition reads the phase till " + fmtD(ph.now.end) + " as " + (d < -0.3 ? "asking more effort" : d > 0.3 ? "supportive" : "fairly steady") + " here."); }
   const WARM = [[/marriage_timing/, "Waiting is hard, and it says nothing about your worth."], [/marital|love/, "Every close relationship goes through tired phases."],
     [/in_laws/, "Sasural tension is one of the most common worries we hear."], [/debt/, "Loans feel heavy, and your chart shows where the pressure comes from."],
     [/business/, "Many businesses go through a loss phase."], [/saving|expens|money/, "When money does not stay, the chart usually shows where it slips away."],
@@ -381,6 +388,7 @@ function buildClientReport(input) {
     ["Open matters", (IN.open_matters || []).join(", ")], ["Health", (IN.health || []).join(", ")], ["Birth time from", IN.birth_time_source],
     ["Life events", (IN.life_events || []).join("; ")], ["Good outcome they want", (IN.worries || []).map(w => w.good_outcome).filter(Boolean).join(" | ")],
     ["Anything else", IN.anything_else]].filter(r => r[1] && !/^(None|none)?$/.test(String(r[1]).trim())) : null;
+  if (IN && (IN.ask_first || []).length) GG[0].blocks.unshift({ t: "note", kind: "warn", x: "Ask first: " + IN.ask_first.join(" ") });
   if (IN && IN.crisis_now) GG[0].blocks.unshift({ t: "note", kind: "warn", x: "On the form, the client ticked that they are going through something very hard right now. Start with how they are, before any reading." });
   gsec("opener", "1. Opener (2 min)", [
     formFacts ? { t: "p", x: "**From their form** (frame every question to this life; tags: " + (IN.tags || []).join(", ") + "):" } : null, formFacts ? { t: "kv", rows: formFacts } : null,

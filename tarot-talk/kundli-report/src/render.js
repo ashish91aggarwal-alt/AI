@@ -7,7 +7,7 @@ const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");      
 // one planet, told as a story in four steps: who it is, how it behaves in this chart, strategy, what to do
 const FAULT_NAME = { debilitated: "Uncomfortable sign", combust: "Too close to the Sun", afflicted: "Pressed by another planet",
   hard_lord: "Manages a hard area", hidden_house: "Placed in a hidden area", retrograde: "Moving backward (retrograde)",
-  weak: "Low strength", overbright: "Too strong for its own good" };
+  weak: "Low strength", overbright: "Too strong for its own good", pressure: "The main pressure on your questions now" };
 const TAG_NAME = { daily: "daily", weekly: "weekly", once: "once", monthly: "monthly", "add-later": "add later", fallback: "plan 2" };
 const cap1 = t => t ? t.charAt(0).toUpperCase() + t.slice(1) : t;
 const noParen = t => (t || "").replace(/\s*\([^)]*\)/g, "").trim();
@@ -53,6 +53,7 @@ function planetStory(f) {
   const near = (a, b) => { const A = words(a), B = words(b); let n = 0; A.forEach(w => B.has(w) && n++); return n >= 3; };
   const doList = f.remedies.map(r => ({ x: cap1(r.text), tag: /doctor/i.test(r.text) ? "x:yearly" : r.in_plan || "x:" + FREQ(r.text) }));
   if (f.worship) doList.push({ x: "Worship: " + f.worship, tag: f.worship_in_plan || "x:" + FREQ(f.worship) });
+  if (!f.daan && f.no_daan) doList.push({ x: f.no_daan, tag: "x:always" });
   if (f.daan) doList.push({ x: (f.is_lagna_lord ? "Seva (instead of daan, since this is your main planet): " : "Daan: ") + f.daan.replace(/^Give /, "give "), tag: "x:" + FREQ(f.daan) });
   (f.lal_kitab || []).map(t => t.replace(/^[A-Za-z]+ in house \d+: /, "")).filter(t => !f.remedies.some(r => near(r.text, t)))
     .forEach(t => doList.push({ x: "Lal Kitab (folk tradition): " + t.toLowerCase(), tag: "x:" + FREQ(t) }));

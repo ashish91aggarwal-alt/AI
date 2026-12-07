@@ -1,7 +1,7 @@
 {
  "_meta": {
   "name": "Tarot Talk remedy rulebook",
-  "source_hash": "0543071a30b14c89",
+  "source_hash": "2667e8512b88cb55",
   "sources": [
    "planet_persona.py",
    "remedy_catalog.py",
@@ -81,7 +81,7 @@
       "remedies": {
        "work": "send a short weekly note of what you finished",
        "digital": "keep your CV or profile updated every quarter",
-       "body": "the eye and heart check-ups your doctor advises"
+       "people": "thank one helper by name each week"
       }
      },
      "hard_lord": {
@@ -306,20 +306,18 @@
      "planet": "Sun",
      "dim": "body",
      "direction": "both",
-     "text": "Age-appropriate check-ups as your doctor advises; a daily walk",
+     "text": "A daily walk in daylight",
      "how": "",
      "evidence": [
-      "medical_care"
+      "practical_advice"
      ],
      "cost": 0,
      "safety": "",
-     "research": [
-      "medical_care"
-     ],
+     "research": [],
      "basis": [],
-     "mechanism_only": false,
+     "mechanism_only": true,
      "kind": "practical",
-     "id": "Sun_body_b50e84"
+     "id": "Sun_body_d752e7"
     },
     {
      "planet": "Sun",
@@ -850,7 +848,7 @@
      "planet": "Sun",
      "dim": "caregiving",
      "direction": "both",
-     "text": "Take responsibility for parents' papers and health checks",
+     "text": "Take responsibility for parents' papers and appointments",
      "how": "",
      "evidence": [
       "bphs_karaka"
@@ -863,7 +861,7 @@
      ],
      "mechanism_only": true,
      "kind": "practical",
-     "id": "Sun_caregiving_78d795"
+     "id": "Sun_caregiving_d230f0"
     },
     {
      "planet": "Sun",
@@ -999,7 +997,7 @@
       "remedies": {
        "people": "one meal a week with family or friends",
        "home": "clean water and a tidy bedroom",
-       "body": "see a doctor if sleep is poor for weeks"
+       "time": "screens off half an hour before bed"
       }
      },
      "hard_lord": {
@@ -1906,7 +1904,7 @@
       "remedies": {
        "money": "keep every loan and dispute in writing",
        "work": "document decisions and agreements",
-       "body": "donate blood if your doctor agrees"
+       "mind": "count to ten before replying in any dispute"
       }
      },
      "hard_lord": {
@@ -2138,20 +2136,18 @@
      "planet": "Mars",
      "dim": "body",
      "direction": "both",
-     "text": "Exercise adapted to your fitness; donate blood only if the blood bank finds you eligible",
+     "text": "Exercise adapted to your fitness",
      "how": "",
      "evidence": [
-      "medical_care"
+      "practical_advice"
      ],
      "cost": 0,
      "safety": "",
-     "research": [
-      "medical_care"
-     ],
+     "research": [],
      "basis": [],
-     "mechanism_only": false,
+     "mechanism_only": true,
      "kind": "practical",
-     "id": "Mars_body_d4e8df"
+     "id": "Mars_body_123d5d"
     },
     {
      "planet": "Mars",
@@ -3712,7 +3708,7 @@
       "remedies": {
        "morning": "10 minutes of reading or prayer on waking",
        "giving": "support a school or a student's fees, small and affordable",
-       "body": "liver and weight check-ups as your doctor advises"
+       "people": "teach one thing you know to someone each week"
       }
      },
      "hard_lord": {
@@ -3951,20 +3947,18 @@
      "planet": "Jupiter",
      "dim": "body",
      "direction": "both",
-     "text": "Age-appropriate check-ups as your doctor advises; walk daily",
+     "text": "Walk daily, at an easy pace",
      "how": "",
      "evidence": [
-      "medical_care"
+      "practical_advice"
      ],
      "cost": 0,
      "safety": "",
-     "research": [
-      "medical_care"
-     ],
+     "research": [],
      "basis": [],
-     "mechanism_only": false,
+     "mechanism_only": true,
      "kind": "practical",
-     "id": "Jupiter_body_2bb11d"
+     "id": "Jupiter_body_c19891"
     },
     {
      "planet": "Jupiter",
@@ -4645,7 +4639,7 @@
       "your_part": "keep comforts honest and moderate",
       "remedies": {
        "money": "write down every comfort or luxury expense",
-       "body": "health check of kidneys and hormones as your doctor advises",
+       "time": "no shopping or browsing after 10 pm",
        "home": "a tidy, fragrant bedroom"
       }
      },
@@ -4878,20 +4872,18 @@
      "planet": "Venus",
      "dim": "body",
      "direction": "both",
-     "text": "Enough water; regular check-ups as your doctor advises",
+     "text": "Enough water; regular meal times",
      "how": "",
      "evidence": [
-      "medical_care"
+      "practical_advice"
      ],
      "cost": 0,
      "safety": "",
-     "research": [
-      "medical_care"
-     ],
+     "research": [],
      "basis": [],
-     "mechanism_only": false,
+     "mechanism_only": true,
      "kind": "practical",
-     "id": "Venus_body_dd0bc1"
+     "id": "Venus_body_3bf7c9"
     },
     {
      "planet": "Venus",
@@ -5551,7 +5543,7 @@
       "remedies": {
        "money": "pay one old due each month",
        "home": "clear junk and old unused items",
-       "body": "joint, bone and teeth check-ups as your doctor advises"
+       "work": "finish one pending task before starting a new one"
       }
      },
      "hard_lord": {
@@ -5786,20 +5778,18 @@
      "planet": "Saturn",
      "dim": "body",
      "direction": "both",
-     "text": "Stretching and walking; regular dental check-ups",
+     "text": "Stretching and walking",
      "how": "",
      "evidence": [
-      "medical_care"
+      "practical_advice"
      ],
      "cost": 0,
      "safety": "",
-     "research": [
-      "medical_care"
-     ],
+     "research": [],
      "basis": [],
-     "mechanism_only": false,
+     "mechanism_only": true,
      "kind": "practical",
-     "id": "Saturn_body_220eb1"
+     "id": "Saturn_body_5a0cb7"
     },
     {
      "planet": "Saturn",
@@ -6457,7 +6447,7 @@
       ],
       "your_part": "bring hidden habits into the light",
       "remedies": {
-       "body": "cut alcohol and tobacco; see a doctor if you cannot",
+       "body": "cut alcohol and tobacco; if you cannot stop, get medical help",
        "money": "an emergency buffer before any risk",
        "time": "no late nights out"
       }
@@ -7311,7 +7301,7 @@
       "remedies": {
        "people": "one regular group activity",
        "home": "a small, calm prayer or quiet corner",
-       "body": "see a doctor for any unexplained symptom"
+       "mind": "write down one worry and one small step for it"
       }
      },
      "weak": {

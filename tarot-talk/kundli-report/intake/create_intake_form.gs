@@ -68,7 +68,9 @@ function createIntakeForm() {
     work.createChoice("Retired", pMoney)]);
   form.addCheckboxItem().setTitle("Income comes from").setChoiceValues(["Salary", "Business", "Family support", "Rent or other", "No income now"]).setRequired(true);
   form.addCheckboxItem().setTitle("Loans").setChoiceValues(["None", "Home loan", "Personal loan", "Business loan", "Credit card", "Informal (from people)"]).setRequired(true);
-  form.addMultipleChoiceItem().setTitle("Main money worry").setChoiceValues(["Income", "Saving", "Debt", "Spending", "None"]).setRequired(true);
+  form.addMultipleChoiceItem().setTitle("Main money worry")
+    .setHelpText("Income = earning is low or stuck. Saving = money does not stay, the salary finishes by month end. Spending = too much goes on shopping or comforts. Debt = only if you ticked a loan above.")
+    .setChoiceValues(["Income", "Saving", "Debt", "Spending", "None"]).setRequired(true);
   form.addMultipleChoiceItem().setTitle("Home").setChoiceValues(["Own", "Rented", "Family home"]).setRequired(true);
   form.addCheckboxItem().setTitle("Home plans").setChoiceValues(["Buy", "Build or renovate", "Move city", "Move abroad", "None"]);
   form.addCheckboxItem().setTitle("Open matters (optional)").setChoiceValues(["Court case", "Government or tax matter", "Family property dispute", "None"]);

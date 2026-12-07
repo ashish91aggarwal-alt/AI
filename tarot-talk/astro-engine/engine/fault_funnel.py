@@ -124,6 +124,18 @@ def cards(ctx, readings: dict, max_cards=6, sensitive=False, relation=None, debt
                 press.setdefault(p, []).append((k, r, row))
     if lagna_lord and lagna_lord not in press and detect(lagna_lord, ctx):
         press[lagna_lord] = []
+    # planets that must get a remedy even without a classical fault (case T1: Jupiter was the main pressure and the
+    # running period lord, but had no card, so no Jupiter remedy reached the client): the top pressure planet of
+    # each asked area, and the running major and sub-period lords when they press on an asked area
+    need = set()
+    for k, r in readings.items():
+        if r.get("score_mode") != "scored":
+            continue
+        if r["drivers"]:
+            need.add(r["drivers"][0]["planet"])
+        for p in (r.get("running_dasha") or [])[:2]:
+            if p in r["planets"] and r["planets"][p]["c"] < -0.15:
+                need.add(p)
     spouse_ok = relation == "married" and "separation_divorce" not in readings
     out, seen_txt, seen_theme = [], set(), set()
     top = {}
@@ -138,6 +150,13 @@ def cards(ctx, readings: dict, max_cards=6, sensitive=False, relation=None, debt
     for p in sorted(press, key=rank):
         fl = detect(p, ctx)
         if not fl:
+            if p in need:
+                c = _pressure_card(p, ctx, readings, press[p], seen_txt, sensitive, spouse_ok, debt, lagna_lord)
+                if c:
+                    c["id"] = f"F{len(out) + 1}"
+                    out.append(c)
+                    if len(out) >= max_cards:
+                        break
             continue
         per = PERSONA[p]
         rem, axes = [], set()
@@ -159,6 +178,13 @@ def cards(ctx, readings: dict, max_cards=6, sensitive=False, relation=None, debt
                 axes.add(ax); seen_txt.add(key); seen_theme |= th
                 rem.append({"axis": ax, "text": txt, "fault": t})
         if not rem:
+            if p in need:                                       # a must-remedy planet still gets its conduct card
+                c = _pressure_card(p, ctx, readings, press[p], seen_txt, sensitive, spouse_ok, debt, lagna_lord)
+                if c:
+                    c["id"] = f"F{len(out) + 1}"
+                    out.append(c)
+                    if len(out) >= max_cards:
+                        break
             continue                                            # nothing safe and new to say: no card
         # the questions this fault presses on most (top two), so 'touches' says something specific
         tops = sorted(press[p], key=lambda x: x[2]["c"])[:2]
@@ -192,3 +218,93 @@ def cards(ctx, readings: dict, max_cards=6, sensitive=False, relation=None, debt
         if len(out) >= max_cards:
             break
     return out
+
+# conduct for a pressure card, by planet and action: plain, positive, no spouse/mother/debt assumption in the first line
+# (a second line is the fallback when the first is filtered or already said). Calm = what settles the planet's themes;
+# channel = an outlet for its energy; strengthen / protect = living its virtue.
+PRESSURE_CONDUCT = {
+    "Sun": {"calm": ["Keep your word on small things; let others take credit sometimes", "Own one mistake each week without excuses"],
+            "channel": ["Take charge of one task and finish it fully", "Lead one small thing at home or work"],
+            "strengthen": ["Wake at a fixed time and start the day with your most important task", "Take charge of one task and finish it fully"],
+            "protect": ["Keep a fixed wake-up time and honest dealings", "Keep your word on small things"]},
+    "Moon": {"calm": ["Pause before reacting when upset; sleep and wake at fixed times", "Talk worries through with one trusted person"],
+             "channel": ["Put feelings into care: cook or check on someone who is alone", "Keep a short evening note of how the day felt"],
+             "strengthen": ["Keep fixed sleep and meal times", "Spend calm time near water or with family, phones away"],
+             "protect": ["Keep fixed sleep and meal times", "Keep a calm evening routine"]},
+    "Mars": {"calm": ["Wait ten breaths before replying when angry; no money decision in a hurry", "Settle one dispute in writing, calmly"],
+             "channel": ["Put this energy into exercise or one hard task, not arguments", "Finish one hard task before noon"],
+             "strengthen": ["Exercise three times a week, adapted to your fitness", "Take one small brave step on a task you avoid"],
+             "protect": ["Keep regular exercise and calm speech", "Finish what you start"]},
+    "Mercury": {"calm": ["Check figures and messages once before sending; no gossip", "Keep promises in writing"],
+                "channel": ["Use your mind for one useful skill each week", "Keep simple accounts of money in and out"],
+                "strengthen": ["Keep simple accounts of money in and out", "Learn one useful skill in short daily practice"],
+                "protect": ["Keep simple accounts and honest words", "Re-check facts before you decide"]},
+    "Jupiter": {"calm": ["Keep big plans and spending modest and written; promise only what you can keep", "Give advice only when asked"],
+                "channel": ["Teach or guide someone in what you know", "Keep a weekly hour for learning"],
+                "strengthen": ["Keep a weekly hour for learning or teaching", "Respect teachers and elders; keep your promises"],
+                "protect": ["Keep your promises and a weekly hour for learning", "Guide others without preaching"]},
+    "Venus": {"calm": ["Keep comforts modest: one no-shopping day a week", "Enjoy free pleasures: music, art, cooking at home"],
+              "channel": ["Put your taste into a free, creative hobby", "Keep the home clean and pleasant without buying more"],
+              "strengthen": ["Keep the home clean and pleasant; make time for art or music", "Speak kindly and dress neatly"],
+              "protect": ["Keep comforts modest and the home pleasant", "Make time for art or music"]},
+    "Saturn": {"calm": ["Be punctual; finish one pending task each week", "Pay helpers fully and on time"],
+               "channel": ["Put patience into one long, steady task", "Clear one old backlog each week"],
+               "strengthen": ["Keep a fixed routine and finish one pending task each week", "Pay helpers fully and on time"],
+               "protect": ["Keep a fixed routine and honest work", "Be punctual"]},
+    "Rahu": {"calm": ["No shortcuts that need hiding; sleep before midnight", "Wait a day before any big or tempting decision"],
+             "channel": ["Learn one new tool or skill properly, step by step", "Put ambition into one honest project"],
+             "strengthen": ["Learn one new tool or skill properly", "Put ambition into one honest project"],
+             "protect": ["Keep ambition honest; no shortcuts", "Wait a day before any tempting decision"]},
+    "Ketu": {"calm": ["Keep one door open to people: reply to one friend each day", "Ten quiet minutes a day, then back to work"],
+             "channel": ["Go deep in one narrow skill", "Ten quiet minutes a day, then back to work"],
+             "strengthen": ["Ten quiet minutes of prayer or silence a day", "Go deep in one narrow skill"],
+             "protect": ["Keep a short quiet practice", "Go deep in one narrow skill"]},
+}
+
+def _pressure_card(p, ctx, readings, pressed, seen_txt, sensitive, spouse_ok, debt, lagna_lord):
+    """a card for a planet that presses hard on the questions (or runs the period) but has no classical fault.
+    The action follows domain_model.action_for: calm -> conduct + prayer; strengthen -> conduct + prayer;
+    protect / neutral -> conduct only. Never a gem, never daan (giving away a planet's items can weaken what it
+    also gives; the remedy rule book decides daan, not this card)."""
+    import domain_model as DM
+    per = PERSONA[p]
+    k, r, row = min(pressed, key=lambda x: x[2]["c"]) if pressed else next(
+        ((k, r, r["planets"][p]) for k, r in readings.items() if r.get("score_mode") == "scored" and p in r["planets"]), (None, None, None))
+    if r is None:
+        return None
+    act = DM.action_for(p, r["planets"], ctx)[0]
+    verb = "calm" if act.startswith("calm") else "strengthen" if act.startswith("strengthen") else "channel" if act.startswith("neutral") else "protect"
+    # hand-written, positive conduct per planet and action (review: lines built from the karma lists read as accusations)
+    cands = list(PRESSURE_CONDUCT[p][verb])
+    ok = lambda t: not (re.sub(r"\W+", " ", t.lower()).strip() in seen_txt or (sensitive and re.search(SENSITIVE_DROP, t.lower()))
+                        or (not spouse_ok and re.search(SPOUSE, t.lower())) or (not debt and re.search(DEBT, t.lower())))
+    txt = next((t for t in cands if ok(t)), None)
+    if not txt:
+        return None
+    key = re.sub(r"\W+", " ", txt.lower()).strip()
+    seen_txt.add(key)
+    md, ad = (r.get("running_dasha") or [None, None])[:2]
+    runs = ["major period"] * (p == md) + ["sub-period"] * (p == ad)
+    facts = [f"{p} presses most on these questions now"]
+    if runs:
+        facts.append(f"{p} runs your current " + " and ".join(runs))
+    part = {"calm": "steady it with this conduct and a short prayer, not with gems or big rituals",
+            "strengthen": "build it gently with this conduct and a short prayer",
+            "channel": "use its energy well; this conduct gives it a good outlet",
+            "protect": "keep up this conduct; it already has enough strength"}[verb]
+    tops = sorted(pressed, key=lambda x: x[2]["c"])[:2]
+    return {
+        "id": "", "planet": p, "hi": ctx["P"][p].get("name_hi", ""), "kind": "pressure", "action": verb,
+        "facts": facts, "types": [],
+        "role": per["role"], "metaphor": per["metaphor"], "images": per["images"][:2],
+        "drive": per["drive"], "gift": per["gift"], "shadow": per["shadow"], "in_charge_of": per["in_charge_of"],
+        "means": [{"fault": "pressure", "means": "the planet pressing hardest on your questions now" + (" and running your period" if runs else ""),
+                   "effects": [x.strip() for x in per["shadow"].split(",")][:2], "your_part": part, "cancelled": False}],
+        "is_lagna_lord": p == lagna_lord,
+        "sign": ctx["P"][p].get("sign"), "house": ctx["P"][p].get("house"), "owns": ctx["P"][p].get("owns", []),
+        "with": [q for q in ctx["P"] if q != p and ctx["P"][q].get("house") == ctx["P"][p].get("house") and ctx["P"][q].get("house")],
+        "touches": [{"area": k2, "title": r2["en"], "how": "; ".join(row2["why_relevant"][:2])} for k2, r2, row2 in tops],
+        "remedies": [{"axis": "mind", "text": txt, "fault": "pressure"}],
+        "worship": per["worship"] if verb in ("calm", "strengthen") else None, "day": per["day"],
+        "lal_kitab": [],
+    }

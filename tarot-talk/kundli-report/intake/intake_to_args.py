@@ -47,6 +47,9 @@ REL = {"Single": "single", "In a relationship": "committed", "Engaged": "committ
 KIDS = {"None": "no", "Yes": "yes", "Planning": "planning", "Trying for a long time": "planning"}
 
 
+MONEY_WORRY = {"Income": "income", "Saving": "savings", "Spending": "kharcha", "Debt": "debt", "None": None}
+
+
 def convert(row: dict, today: date | None = None) -> tuple[list, dict]:
     g = lambda k: str(row.get(k, "") or "").strip()
     today = today or date.today()
@@ -75,9 +78,15 @@ def convert(row: dict, today: date | None = None) -> tuple[list, dict]:
         args += ["--work", WORK[g("Work")]]
     if KIDS.get(g("Children")):
         args += ["--kids", KIDS[g("Children")]]
-    args += ["--debt", "yes" if loans and loans != ["None"] else "no"]
-    if worries:
-        args += ["--problems", ", ".join(worries)]
+    debt = "yes" if loans and loans != ["None"] else "no"
+    args += ["--debt", debt]                       # debt=no also drops the Debt area in the engine (Batch A2)
+    # the main money worry becomes an area word the engine reads (Batch A2: 'Saving' must reach Savings)
+    mw = MONEY_WORRY.get(g("Main money worry"))
+    if mw == "debt" and debt == "no":
+        mw = None                                  # 'Debt' picked but no loan ticked: trust the loans answer, Sakshi asks
+    probs = worries + ([mw] if mw and mw not in [w.lower() for w in worries] else [])
+    if probs:
+        args += ["--problems", ", ".join(probs)]
     notes = " ".join(worries) + (" I am going through something very hard right now." if crisis else "")
     if notes.strip():
         args += ["--notes", notes]
@@ -115,6 +124,8 @@ def convert(row: dict, today: date | None = None) -> tuple[list, dict]:
     if "None" in profile["siblings"]: tags.add("siblings:none")
     if loans and loans != ["None"]: tags.add("loans:yes")
     profile["tags"] = sorted(tags)
+    if g("Main money worry") == "Debt" and debt == "no":
+        profile["ask_first"] = ["Main money worry is Debt but no loan was ticked: ask what the debt is before the reading."]
     return args, profile
 
 
@@ -126,3 +137,5 @@ if __name__ == "__main__":
         json.dump(profile, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         args += ["--intake", out]
     print(" ".join(shlex.quote(a) for a in args))
+    for q in profile.get("ask_first", []):
+        print("ASK FIRST:", q, file=sys.stderr)

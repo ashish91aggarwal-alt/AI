@@ -58,7 +58,7 @@ for (const c of CHARTS) {
   const cards = t.split(/\n(?=\[F\d\])/).filter(x => /^\[F\d\]/.test(x)).map(x => x.split(/\n#/)[0]);
   cards.forEach(x => { const id = x.slice(0, 4);
     ["1. Who ", "2. In your chart", "3. Strategy", "4. What to do"].forEach(s => { if (!x.includes(s)) fails.push(c.name + " " + id + ": missing '" + s + "'"); });
-    if (!/Daan: |Seva \(instead of daan/.test(x)) fails.push(c.name + " " + id + ": no daan or seva"); });
+    if (!/Daan: |Seva \(instead of daan|No daan for this planet/.test(x)) fails.push(c.name + " " + id + ": no daan or seva"); });
   if (!/Traditional practice/.test(t)) fails.push(c.name + ": no traditional practice on any question");
   // one engine, one verdict: a life area and the same question may never show different tones
   const lifeT = {}; for (const m of t.matchAll(/^- [^\[\n]+\[([^\]]+)\][^\n]*All factors together \(([^)]+)\)/gm)) lifeT[m[2]] = m[1];

@@ -83,22 +83,52 @@ ALIASES = {
 }
 
 
-def resolve(problems: str, relation: str | None = None) -> list:
+# money phrases a client types (case T1: 'money not saving' missed Savings). They refine the keyword result only for a
+# money question: when the keywords find a non-money area ('save my marriage', 'income tax notice'), the keywords win.
+MONEY_AREAS = {"money_income", "savings_retention", "expenses_losses", "debt_loans"}
+PHRASES = [
+    (r"(money|paisa|paise|salary|income)\b.*\b(not sav|no sav|nahi bach|not stay|nahi tik)|\b(can'?t|cannot|unable to|not able to) save\b"
+     r"|\bno savings?\b|\bsavings?\b|\bbachat\b|paisa nahi bacht", ["savings_retention"]),
+    (r"salary (finishes|ends|is gone|khatam)|salary.*month end|mahine ke ant", ["savings_retention", "expenses_losses"]),
+    (r"overspend|spend(ing)? (too much|on (shopping|comfort))|\bkharch", ["expenses_losses"]),
+    (r"\b(income|kamai|earning|salary)\b.*\b(stuck|low|less|not (growing|increasing)|ruki|kam)\b", ["money_income"]),
+    (r"\b(debt|loan|karz|karza|emi|udhaar|credit card dues?)\b", ["debt_loans"]),
+]
+
+
+def _keywords(part: str) -> list:
+    """the longest matching keyword wins ('mental health' over 'health'); top two areas"""
+    hits = []
+    for k, d in DOMAINS.items():
+        if k.startswith("_"):
+            continue
+        # whole words only ('car' must not match 'career'); Devanagari keywords match as plain text
+        best = max((len(w) for w in d.get("keywords", []) if w and (re.search(r"(?<!\w)" + re.escape(w) + r"(?!\w)", part) if w.isascii() else w in part)), default=0)
+        if best:
+            hits.append((best, k))
+    return [k for _, k in sorted(hits, key=lambda x: -x[0])][:2]
+
+
+def resolve(problems: str, relation: str | None = None, debt: str | None = None) -> list:
     """free text ('money, shaadi, sehat') -> ordered unique area keys.
-    'marriage' means married-life harmony for someone already married, not marriage timing."""
+    'marriage' means married-life harmony for someone already married, not marriage timing.
+    debt='no' (the client said there is no debt) drops the Debt area, whatever the words matched."""
     out = []
+    no_debt = str(debt or "").lower() == "no"
     for part in [p.strip().lower() for p in re.split(r"[,;/\n]+", problems) if p.strip()]:
         keys = [part] if part in DOMAINS else ALIASES.get(part)
-        if not keys:                               # the longest matching keyword wins ('mental health' over 'health')
-            hits = []
-            for k, d in DOMAINS.items():
-                if k.startswith("_"):
-                    continue
-                # whole words only ('car' must not match 'career'); Devanagari keywords match as plain text
-                best = max((len(w) for w in d.get("keywords", []) if w and (re.search(r"(?<!\w)" + re.escape(w) + r"(?!\w)", part) if w.isascii() else w in part)), default=0)
-                if best:
-                    hits.append((best, k))
-            keys = [k for _, k in sorted(hits, key=lambda x: -x[0])][:2]
+        if not keys:
+            kw = _keywords(part)
+            ph = []
+            for rx, ks in PHRASES:
+                if re.search(rx, part):
+                    ph += [k for k in ks if k not in ph]
+            if ph and (not kw or set(kw) & MONEY_AREAS):        # a money question: phrases first, other keyword areas kept
+                keys = (ph + [k for k in kw if k not in ph and not (no_debt and k == "debt_loans")])[:2]
+            else:
+                keys = kw
+            if no_debt and keys and all(k == "debt_loans" for k in keys):
+                keys = [k for k in kw if k != "debt_loans"] or keys   # 'loan for house' with no debt: keep the house
         # 'business loss' or 'money loss' is about money, not bereavement: grief only with words about a death
         if "grief_loss" in (keys or []) and not re.search(r"grief|death|died|passed away|loved one|bereave|shok|मृत्यु|शोक", part):
             keys = [k for k in keys if k != "grief_loss"]
@@ -107,6 +137,8 @@ def resolve(problems: str, relation: str | None = None) -> list:
         for k in keys or []:
             if k not in out:
                 out.append(k)
+    if no_debt:
+        out = [k for k in out if k != "debt_loans"]
     return out
 
 
@@ -155,7 +187,7 @@ def _condition(row, karaka_why):
     return ", ".join(bits), role
 
 
-def cause_line(planet, row, helps: bool):
+def cause_line(planet, row, helps: bool, main: bool = True):
     links = _links(row["why_relevant"])
     if planet in ("Rahu", "Ketu"):          # node co-lordship is a school-specific convention
         links = [l.replace("rules your", "co-rules your", 1) for l in links]
@@ -163,7 +195,7 @@ def cause_line(planet, row, helps: bool):
     s = planet + " " + (" and ".join(links) if links else "is linked to this area")
     s += f". It is {role}" if role else ""
     s += f", {cond}" if cond else ""
-    s += ". So it " + ("supports this area." if helps else "is the main pressure here.")
+    s += ". So it " + ("supports this area." if helps else "is the main pressure here now." if main else "also presses on this area.")
     return s
 
 
@@ -213,8 +245,8 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
         causes = []
         if pr:
             causes.append("Pressed by " + ", ".join(f"{p} ({fid[p]})" for p in pr) + ".")
-        causes += [once(("p", x["planet"]), cause_line(x["planet"], x, False), f"Also pressed by {x['planet']} (explained above).")
-                   for x in r["drivers"][:2] if x["planet"] not in fid]
+        causes += [once(("p", x["planet"]), cause_line(x["planet"], x, False, i == 0), f"Also pressed by {x['planet']} (explained above).")
+                   for i, x in enumerate(r["drivers"][:2]) if x["planet"] not in fid]
         causes += [once(("s", x["planet"]), cause_line(x["planet"], x, True), f"Helped by {x['planet']} (explained above).")
                    for x in r["supports"][:1]]
         for pt in r.get("patterns", [])[:3]:
@@ -284,6 +316,16 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
                  for c in faults[:2]]
     lp0["start_with"] = dict(lp0["start_with"], habits=habits[:6], practices=practices)
     lp = AR.arbitrate(lp0, profile, faults)
+    if "debt_loans" not in keys and (profile or {}).get("debt") != "yes":   # no debt: no debt wording in any step (review, Batch A)
+        def _nd(o):
+            if isinstance(o, str):
+                return re.sub(r";\s*Rin Mochan Mangal Stotra when in debt", "", o)
+            if isinstance(o, list):
+                return [_nd(v) for v in o]
+            if isinstance(o, dict):
+                return {k: _nd(v) for k, v in o.items()}
+            return o
+        lp = _nd(lp)
     # traditional layer kept visible (owner: Rin Mochan, daan etc. must not vanish): each planet card gets its daan
     # (giving away its items calms a pressing planet; the lagna lord is never weakened, so it gets service instead),
     # each question gets its classical stotra. Skipped when the client chose a secular plan.
@@ -291,6 +333,11 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
     import remedy_catalog as RC                 # the catalog source itself, never a compiled copy
     _cat = RC.R
     for c in faults:
+        if c.get("kind") == "pressure":             # no-fault pressure card: conduct and prayer only, never daan
+            c["daan"] = None
+            c["no_daan"] = ("No daan for this planet: it is calmed by prayer and conduct only, so nothing it also gives you is given away."
+                            if c.get("action") == "calm" else "No daan for this planet: it needs steady, good use, not giving away.")
+            continue
         want = "both" if c.get("is_lagna_lord") else "calm"
         g = [e for e in _cat if e["planet"] == c["planet"] and e["dim"] == "giving" and e["direction"] == want]
         c["daan"] = None if secular or not g else g[0]["text"]
@@ -405,7 +452,7 @@ def main(argv=None):
     if a.life_tones:
         print(json.dumps(life_tones(b, today.replace(hour=12), a.gender, a.relation), ensure_ascii=False))
         return 0
-    keys = resolve(a.problems, a.relation)
+    keys = resolve(a.problems, a.relation, a.debt)
     text = a.problems + " " + a.notes
     profile = {"minutes_per_day": a.minutes, "budget": a.budget, "preference": a.preference, "faith": a.faith, "relation": a.relation, "debt": a.debt,
                **{f.strip(): True for f in a.flags.split(",") if f.strip()}}

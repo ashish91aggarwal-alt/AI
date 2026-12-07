@@ -45,6 +45,9 @@ WORSHIP = {"devotional", "tradition", "teacher"}
 DAILY = r"daily|every day|each day|most days|each morning|every morning|at night|before bed|at sunrise|each evening|a day\b"
 WEEKLY = r"weekly|each week|every week|once a week|on (mon|tues|wednes|thurs|fri|satur|sun)days?|(mon|tues|wednes|thurs|fri|satur|sun)days"
 MONTHLY = r"monthly|each month|every month|once a month"
+# one-time tasks: done once and reviewed later, never a daily or weekly habit (case T1: 'keep a will' went daily)
+ONCE = (r"\b(a will|your will|will up to date|nominee|nomination|health check|check-?ups?|screening|"
+        r"insurance cover|term cover|term insurance|open (a|an) |set up (a|an) |register (a|an|your) |book (a|an) )")
 RITUAL = (r"stotra|stotram|mantra|chalisa|\bpuja|worship|sahasranama|gayatri|arghya|\btemple|peepal|\bdiya|\blamp|"
           r"\bjapa|\bpaath\b|saptashati|havan|homa|\bvrat\b|\bfast(ing)?\b(?! decision)|\bgive .* on (mon|tues|wednes|thurs|fri|satur|sun)day|"
           r"\bwear |gemstone|rudraksha|yantra|tilak|\bdaan\b|offering|offer (water|flowers|food|prayers?|milk|sweets|arghya)")
@@ -52,7 +55,7 @@ RITUAL = (r"stotra|stotram|mantra|chalisa|\bpuja|worship|sahasranama|gayatri|arg
 
 def _freq(x):
     h = ((x.get("how") or "") + " " + x.get("text", "")).lower()
-    if "worth exploring" in h:
+    if "worth exploring" in h or re.search(ONCE, h):
         return "once"                                   # a career idea, not a habit
     if re.search(DAILY, h):
         return "daily"
@@ -65,9 +68,19 @@ def _freq(x):
             return "once"
         habit = r"\b(regular|regularly|keep|routine|habit|limit|avoid|each|every|always|stay|track)\b"
         return "daily" if re.search(habit, re.split(r"[;(]", x.get("text", "").lower())[0]) else "once"
-    if re.match(r"(set|write|make a|choose|list|draw up|plan|donate|book|get|mend|settle|reconnect|repay|re-read) ", x.get("text", "").lower()):
+    t = x.get("text", "").lower()
+    log = re.search(r"\b(write down|note|track|log|record) (every|each|all)\b", t)          # an ongoing log, not a setup
+    if not log and re.match(r"(set|write|make a|choose|list|draw up|plan|donate|book|get|mend|settle|reconnect|repay|"
+                            r"separate|fix|close old|a single (file|folder)|a written plan|an emergency buffer|open) ", t):
         return "once"                                   # a one-time setup step, then reviewed on day 30
-    return "daily"
+    if x.get("dim") in ("speech", "conduct", "thoughts", "emotions", "values", "desires", "persona", "habits", "food", "clothing"):
+        return "daily"                                  # a way of living, kept every day (it costs no extra time)
+    if log or re.search(r"\b(every|each|no|not|never|avoid|drop|don't|always|when|whenever|pause|cut|limit|mornings?|meals?|food|"
+                        r"portions|clothes|sleep|water|walk|walking|refuse|let go|on waking|before (the )?phone|before sending|"
+                        r"end to the|count to|re-check|credit in front|\d+ ?(am|pm))\b", t) or \
+            re.match(r"(keep|one|be|speak|stay|respect|build|eat|sleep|drink|walk|treat|honour|honor|listen|work|live|decide) ", t):
+        return "daily"                                  # an ongoing rule, conduct or log ('write down every comfort expense')
+    return "weekly"                                     # default: weekly, not daily (handover A3; a weekly step is lighter)
 
 
 def minutes(x):
