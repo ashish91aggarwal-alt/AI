@@ -22,6 +22,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from chart import BirthData                                  # noqa: E402
 import safety_gate as SG                                     # noqa: E402
 import arbiter as AR                                         # noqa: E402
+import balance as BAL                                        # noqa: E402
 import fault_funnel as FF                                    # noqa: E402
 from domain_model import DOMAINS, PLANETS, domain_reading, _context   # noqa: E402
 import life_plan as LP                                                                # noqa: E402
@@ -231,6 +232,31 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
     sensitive = bool(gate["lines"]) or any(k in ("mental_health", "grief_loss", "addiction_recovery", "domestic_safety") for k in keys)
     faults = FF.cards(ctx, R, sensitive=sensitive, relation=(profile or {}).get("relation"),
                       debt=("debt_loans" in keys or (profile or {}).get("debt") == "yes"))   # chart fault -> remedy funnel
+    # Batch B: one balance decision per planet (excess, enough line, dose, own lord, cross-area, friend/enemy, cap)
+    dec = BAL.decide(ctx, R, text, today, gender, b)
+    for c in faults:
+        d = dec.get(c["planet"])
+        if not d:
+            continue
+        c["balance"] = d
+        if not d["prayer_ok"]:
+            if c.get("worship"):
+                c["held_worship"] = c["worship"]
+            c["worship"] = None                    # no prayer that would add more of this planet, or more than the need
+            ws = [w for w in d["why"] if not w.startswith("it also rules")]
+            c["no_worship"] = ("No prayer for " + c["planet"] + " now: " + ("; ".join(ws) if ws else
+                               "its pull here is small, so good conduct is enough") + ".")
+        if d["excess"] and c["planet"] in BAL.FEEDS:   # B1: nothing that adds more of it (fragrance and decor for Venus ...)
+            c["remedies"] = [x for x in c["remedies"] if not re.search(BAL.FEEDS[c["planet"]], x["text"].lower())] or c["remedies"][:1]
+        adds = []
+        if d["excess"]:                            # B1: restraint first, then an outlet for the same energy
+            adds = [FF.PRESSURE_CONDUCT[c["planet"]]["calm"][0], FF.PRESSURE_CONDUCT[c["planet"]]["channel"][0]]
+        elif d["action"] == "channel":
+            adds = [FF.PRESSURE_CONDUCT[c["planet"]]["channel"][0]]
+        norm = lambda t: FF.re.sub(r"\W+", " ", t.lower()).strip()
+        for pos, ch in zip((0, 2), adds):            # restraint first, the card's own first step second, the outlet third
+            if all(norm(ch) != norm(x["text"]) for x in c["remedies"]):
+                c["remedies"].insert(min(pos, len(c["remedies"])), {"axis": "mind", "text": ch, "fault": "balance"})
     fid = {c["planet"]: c["id"] for c in faults}
     said = set()                                   # every explanation is given once across all questions
     def once(key, full, short=None):
@@ -307,13 +333,52 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
     # the worship line of the two most important faults; real-world steps still come from each problem
     habits = []
     for c in faults:
-        for i, x in enumerate(c["remedies"][:2]):
+        for i, x in enumerate(c["remedies"][:3 if (c.get("balance") or {}).get("excess") else 2]):
             habits.append(dict(id=f"{c['id']}_{i}", text=x["text"][0].upper() + x["text"][1:], how="", tier="P", kind="practical",
                                planet=c["planet"], direction="both", dim=x["axis"], role="fault", fault=c["id"],
                                cost=1 if "affordable" in x["text"] else 0, evidence=["practical_advice"]))
-    practices = [dict(id=f"{c['id']}_w", text=c["worship"], how="", tier="D", kind="devotional", planet=c["planet"],
+    keep_w = BAL.practice_order(faults, dec)          # B3/B6/B7: prayers only at full need, larger need first, at most 2
+    practices = [dict(id=f"{c['id']}_w", text=c["worship"], tier="D", kind="devotional", planet=c["planet"],
+                      how="" if re.search(r"days?\b", c["worship"].lower()) or not c.get("day") else f"on {c['day']}s",   # its own day: weekly, light
                       direction="both", dim="worship", role="fault", fault=c["id"], cost=0, evidence=["tradition"])
-                 for c in faults[:2] if c.get("worship")]      # a protect / channel pressure card has no prayer
+                 for c in faults if c["id"] in keep_w]
+    # the life plan's own planet items follow the same decision: no prayer or daan the balance rules out
+    ex_feed = [BAL.FEEDS[p] for p, d in dec.items() if d["excess"] and p in BAL.FEEDS]
+    def _bal_ok(x):
+        if any(re.search(f, x["text"].lower()) for f in ex_feed):
+            return False                                  # B1: a line that feeds a planet in excess, whatever its tag
+        d = dec.get(x.get("planet"))
+        if not d:
+            return True
+        if x.get("dim") == "worship" or x.get("kind") == "devotional":
+            return d["prayer_ok"]
+        if x.get("dim") == "giving":
+            return d["daan_ok"] or (d["action"] in ("strengthen", "protect") and x.get("direction") != "calm")
+        if x.get("direction") == "strengthen":
+            return d["action"] == "strengthen"
+        return True
+    for ap in lp0["areas"]:
+        for slot in ("live_by", "optional", "lal_kitab", "practice"):
+            held = [x for x in ap.get(slot, []) if not _bal_ok(x)]
+            ap[slot] = [x for x in ap.get(slot, []) if _bal_ok(x)]
+            if slot == "practice":                       # a prayer at low need is kept as optional, never pushed
+                ap["optional"] = ap.get("optional", []) + [x for x in held if not dec.get(x.get("planet"), {}).get("excess")
+                                                           and not any(re.search(f, x["text"].lower()) for f in ex_feed)]
+    for dd in lp0["by_dimension"]:
+        dd["items"] = [x for x in dd["items"] if _bal_ok(x)]
+    # a client comes for remedies: when no planet needs a prayer (all needs small), the question's own classical
+    # practice is offered instead (Rin Mochan for debt, Sri Suktam for savings ...), one only, never one that feeds
+    # a planet the client already has too much of
+    if not practices:
+        for ap in lp0["areas"]:
+            cand = ap.get("practice", []) + [y for y in ap.get("optional", []) if y.get("dim") == "worship" or y.get("kind") == "devotional"]
+            cand = sorted(cand, key=lambda y: not re.search(r"days?\b", (y["text"] + " " + (y.get("how") or "")).lower()))  # a weekly day first: light
+            x = next((x for x in cand
+                      if dec.get(x.get("planet"), {"prayer_ok": True})["prayer_ok"] or x.get("planet") is None
+                      and not (x.get("planet") is None and dec.get("Venus", {}).get("excess") and re.search(r"lakshmi|suktam|kanakadhara", x["text"].lower()))), None)
+            if x:
+                practices = [dict(x, id=x.get("id") or f"area_{ap['area']}_w", role="area_practice", kind="devotional", dim="worship")]
+                break
     lp0["start_with"] = dict(lp0["start_with"], habits=habits[:6], practices=practices)
     lp = AR.arbitrate(lp0, profile, faults)
     if "debt_loans" not in keys and (profile or {}).get("debt") != "yes":   # no debt: no debt wording in any step (review, Batch A)
@@ -333,12 +398,19 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
     import remedy_catalog as RC                 # the catalog source itself, never a compiled copy
     _cat = RC.R
     for c in faults:
+        d = c.get("balance") or {}
+        if d and c.get("kind") != "pressure" and not d["daan_ok"] and not (c.get("is_lagna_lord") and d["action"] in ("strengthen", "protect")):
+            c["daan"] = None                        # Batch B: daan only for a calmed planet at full dose that is not the area's own lord
+            c["no_daan"] = ("No daan for this planet: " + ("its pull here is small, so good conduct is enough." if d["action"] == "calm" and d["dose"] == "conduct"
+                            else "it also rules or signifies what you asked about, so it is calmed by prayer only." if d["own_lord"]
+                            else "it needs good use, not giving away."))
+            continue
         if c.get("kind") == "pressure":             # no-fault pressure card: conduct and prayer only, never daan
             c["daan"] = None
             c["no_daan"] = ("No daan for this planet: it is calmed by prayer and conduct only, so nothing it also gives you is given away."
                             if c.get("action") == "calm" else "No daan for this planet: it needs steady, good use, not giving away.")
             continue
-        want = "both" if c.get("is_lagna_lord") else "calm"
+        want = "both" if c.get("is_lagna_lord") or d.get("action") == "strengthen" else "calm"
         g = [e for e in _cat if e["planet"] == c["planet"] and e["dim"] == "giving" and e["direction"] == want]
         c["daan"] = None if secular or not g else g[0]["text"]
 
@@ -356,7 +428,8 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
         # planet remedies live once, on the fault cards; per problem only real-world steps are listed
         a["live_by"], a["practice"], a["optional"], a["lal_kitab"] = [], [], [], []
         if not secular and a["tone"] not in ("safety_only",):
-            a["practice"] = [f"{r['name']} ({r['how']})" if r.get("how") else r["name"] for r in (DOMAINS[a["key"]].get("remedies") or [])][:2]
+            a["practice"] = [x for x in (f"{r['name']} ({r['how']})" if r.get("how") else r["name"] for r in (DOMAINS[a["key"]].get("remedies") or []))
+                             if not any(re.search(f, x.lower()) for f in ex_feed)][:2]          # B1: not a line that feeds an excess planet
     life = [{"dim": d["en"], "hi": d["hi"], "layer": d["layer_en"], "items": [fmt(x) for x in d["items"]]} for d in lp["by_dimension"]]
     start = {"once": [fmt(x) for x in lp["once"]], "daily": [fmt(x) for x in lp["daily"]],
              "weekly": [fmt(x) for x in lp["weekly"]], "daily_minutes": lp["daily_minutes"],
@@ -405,7 +478,7 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
         guide = guide_data(b, ctx["r"], ctx, keys, today, gender, wp)
     except Exception as e:
         guide = {"error": f"{type(e).__name__}: {e}"}
-    return {"guide": guide, "safety_first": bool(gate["lines"]), "mode": gate["mode"], "faults": faults, "chart_faults": chart_faults,
+    return {"guide": guide, "safety_first": bool(gate["lines"]), "mode": gate["mode"], "faults": faults, "balance": dec, "chart_faults": chart_faults,
             "live_place": ((profile or {}).get("live") or (None,) * 4)[3],
             "period": f"Your period now: {md0} major period, {ad0} sub-period.", "areas": areas, "must": must, "start_with": start, "life_plan": life, "research": research,
             "note": "A traditional reading to guide reflection and steady effort, not a forecast."}

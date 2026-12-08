@@ -1,7 +1,7 @@
 """60-random-chart sweep for the remedy plan (handover gate). Prints counts; exits 1 on a hard fail.
 Hard (must be 0): gem suggested; planet-based medical line; one-time task in Daily; Debt area when debt=no;
                   a top pressure or pressing period lord with no card (when under the card cap); pressure card with daan.
-Report only (later batches): plans with more than 2 practices (B7), plans with dated triggers (C3).
+Hard since Batch B: plans with more than 2 prayers (B7). Report only (later batch): plans with dated triggers (C3).
 Run: python3 tests/sweep_remedies.py [n]"""
 import os
 import random
@@ -69,6 +69,10 @@ def main(n=60, seed=2026):
             if need - carded:
                 hard["pressure planet without card"] += 1; examples.append((i, "uncarded", k, need - carded))
         for c in out["faults"]:
+            d = c.get("balance") or {}
+            if d.get("action") == "calm" and d.get("dose") == "practice+weekly" and not d.get("own_lord"):
+                info["full-dose calmed cards"] += 1
+                info["  ... with daan"] += bool(c.get("daan"))
             if c.get("kind") == "pressure":
                 info["pressure cards added"] += 1
                 if c.get("daan"):
@@ -76,9 +80,11 @@ def main(n=60, seed=2026):
         prac = [x for x in sw["weekly"] + sw["daily"] if re.search(r"prayer|stotra|mantra|aarti|chalisa|suktam|sahasranama|worship", x.lower())]
         info["plans"] += 1
         if len(prac) > 2:
-            info["plans with >2 practices (B7)"] += 1
+            hard["plan with more than 2 prayers (B7)"] += 1; examples.append((i, "prayers", prac))
         if re.search(r"\b20\d\d-\d\d-\d\d\b|\b\d{1,2} (jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\w* 20\d\d", str(sw.get("fallback")).lower()):
             info["plans with dated triggers (C3)"] += 1
+    if info["full-dose calmed cards"] >= 5 and info["  ... with daan"] == 0 and not any("secular" in str(k) for k in info):
+        hard["daan has vanished (full-dose calmed cards with no daan)"] += 1      # review round 1: guard the traditional layer
     print("HARD:", dict(hard) or "none")
     print("INFO:", dict(info))
     for e in examples[:8]:

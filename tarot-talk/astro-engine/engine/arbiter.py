@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import re
 
+MAX_PRACTICES = 2                                       # owner rule P2: never more than 2 remedies (prayers) at a time
 DEFAULT = {"minutes_per_day": 20, "budget": "small", "preference": "both", "faith": "hindu"}
 COST_OK = {"free": 0, "small": 1, "any": 2}
 MIN = {"practical": 10, "devotional": 10, "tradition": 5, "teacher": 15}
@@ -43,7 +44,7 @@ WORSHIP = {"devotional", "tradition", "teacher"}
 
 
 DAILY = r"daily|every day|each day|most days|each morning|every morning|at night|before bed|at sunrise|each evening|a day\b"
-WEEKLY = r"weekly|each week|every week|once a week|on (mon|tues|wednes|thurs|fri|satur|sun)days?|(mon|tues|wednes|thurs|fri|satur|sun)days"
+WEEKLY = r"weekly|each week|every week|once a week|\bday a week|on (mon|tues|wednes|thurs|fri|satur|sun)days?|(mon|tues|wednes|thurs|fri|satur|sun)days"
 MONTHLY = r"monthly|each month|every month|once a month"
 # one-time tasks: done once and reviewed later, never a daily or weekly habit (case T1: 'keep a will' went daily)
 ONCE = (r"\b(a will|your will|will up to date|nominee|nomination|health check|check-?ups?|screening|"
@@ -195,9 +196,17 @@ def arbitrate(lp: dict, profile: dict | None = None, faults: list | None = None)
                 continue
             have.add(x.get("id"))
             kept.append(dict(x, slot="habit", freq=_freq(x), minutes=minutes(x)))
-    # daily time budget, best tiers first; one-time and weekly steps do not use the daily budget
+    # B7 (owner rule P2): at most 2 prayers or rituals in the plan at once, across all areas; the cards' prayers
+    # (chosen by need in the balance layer) come first, the rest wait for day 30
     order = "ASBCPD"
     daily, later, used = [], [], 0
+    PRAY = r"\bprayer\b|stotra|chalisa|sahasranama|suktam|aarti|hridayam|japa|mantra|\bpuja\b|namah"
+    pr = [x for x in kept if x.get("kind") in WORSHIP or x.get("dim") == "worship" or is_ritual(x) or re.search(PRAY, x.get("text", "").lower())]
+    pr.sort(key=lambda x: (x.get("role") != "fault", order.index(x.get("tier", "P")) if x.get("tier", "P") in order else 9))
+    for x in pr[MAX_PRACTICES:]:
+        kept.remove(x)
+        later.append({"text": x["text"], "id": x.get("id"), "role": x.get("role"), "fault": x.get("fault"),
+                      "why": f"at most {MAX_PRACTICES} prayers at a time; swap one in only if a first one stops fitting"})
     dev_first = pf["preference"] == "devotional"
     for x in sorted([k for k in kept if k["freq"] == "daily"],
                     key=lambda k: (not (dev_first and k.get("slot") == "practice"), order.index(k.get("tier", "P")))):

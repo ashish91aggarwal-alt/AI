@@ -418,7 +418,9 @@ function buildReport(input) {
   if (depth >= 2) {
     const items = [], seen = new Set();
     const home = [];
-    [...carded].forEach(p => { if (VASTU_TIP[p]) home.push("**" + pn(p) + "** · home (Vastu, " + DIRECTION[p] + "): " + VASTU_TIP[p] + " Lal Kitab ties " + p + " to " + LK_REL[p] + ", so keep those bonds warm. Day: " + PL_DAY[p] + "."); });
+    const XB = (input.problems && input.problems.balance) || {};   // Batch B1: no home tip that adds more of a planet in excess
+    const VT = p => XB[p] && XB[p].excess && XB[p].excess.length ? "Keep this corner clean and uncluttered; add nothing new to it for now." : VASTU_TIP[p];
+    [...carded].forEach(p => { if (VASTU_TIP[p]) home.push("**" + pn(p) + "** · home (Vastu, " + DIRECTION[p] + "): " + VT(p) + " Lal Kitab ties " + p + " to " + LK_REL[p] + ", so keep those bonds warm. Day: " + PL_DAY[p] + "."); });
     // the client's choices from the arbiter apply here too: a secular plan gets no worship line
     const pu = input.problems && input.problems.start_with && input.problems.start_with.profile || {};
     const secularPlan = pu.preference === "secular" || inp.profile.preference === "secular";

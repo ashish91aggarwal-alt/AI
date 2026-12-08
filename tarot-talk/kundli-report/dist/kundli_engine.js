@@ -862,7 +862,9 @@ function buildReport(input) {
   if (depth >= 2) {
     const items = [], seen = new Set();
     const home = [];
-    [...carded].forEach(p => { if (VASTU_TIP[p]) home.push("**" + pn(p) + "** · home (Vastu, " + DIRECTION[p] + "): " + VASTU_TIP[p] + " Lal Kitab ties " + p + " to " + LK_REL[p] + ", so keep those bonds warm. Day: " + PL_DAY[p] + "."); });
+    const XB = (input.problems && input.problems.balance) || {};   // Batch B1: no home tip that adds more of a planet in excess
+    const VT = p => XB[p] && XB[p].excess && XB[p].excess.length ? "Keep this corner clean and uncluttered; add nothing new to it for now." : VASTU_TIP[p];
+    [...carded].forEach(p => { if (VASTU_TIP[p]) home.push("**" + pn(p) + "** · home (Vastu, " + DIRECTION[p] + "): " + VT(p) + " Lal Kitab ties " + p + " to " + LK_REL[p] + ", so keep those bonds warm. Day: " + PL_DAY[p] + "."); });
     // the client's choices from the arbiter apply here too: a secular plan gets no worship line
     const pu = input.problems && input.problems.start_with && input.problems.start_with.profile || {};
     const secularPlan = pu.preference === "secular" || inp.profile.preference === "secular";
@@ -1095,6 +1097,7 @@ function planetStory(f) {
   const near = (a, b) => { const A = words(a), B = words(b); let n = 0; A.forEach(w => B.has(w) && n++); return n >= 3; };
   const doList = f.remedies.map(r => ({ x: cap1(r.text), tag: /doctor/i.test(r.text) ? "x:yearly" : r.in_plan || "x:" + FREQ(r.text) }));
   if (f.worship) doList.push({ x: "Worship: " + f.worship, tag: f.worship_in_plan || "x:" + FREQ(f.worship) });
+  if (!f.worship && f.no_worship) doList.push({ x: f.no_worship, tag: "x:always" });
   if (!f.daan && f.no_daan) doList.push({ x: f.no_daan, tag: "x:always" });
   if (f.daan) doList.push({ x: (f.is_lagna_lord ? "Seva (instead of daan, since this is your main planet): " : "Daan: ") + f.daan.replace(/^Give /, "give "), tag: "x:" + FREQ(f.daan) });
   (f.lal_kitab || []).map(t => t.replace(/^[A-Za-z]+ in house \d+: /, "")).filter(t => !f.remedies.some(r => near(r.text, t)))
@@ -1244,9 +1247,10 @@ function blockHTML(b) {
     case "p": return '<p class="kr-b kr-p">' + rich(b.x) + "</p>";
     case "answers": return b.items.map(a => '<div class="kr-b kr-ans ' + a.tone + '"><h3>' + esc(a.h) + (a.hi ? "<span>" + esc(a.hi) + "</span>" : "") + '</h3><b class="kr-pill ' + a.tone + '">' + CTONE[a.tone] + '</b>' + (a.short ? '<p class="kr-ans-s">' + rich(a.short) + "</p>" : "") + (a.why ? '<p class="kr-ans-w">' + rich(a.why) + "</p>" : "") +
       (a.diag && a.diag.length ? '<p class="kr-ans-h">What your chart shows</p><ul class="kr-list">' + a.diag.map(x => "<li>" + rich(x) + "</li>").join("") + "</ul>" : "") + (a.side ? '<p class="kr-ans-p"><b>On your side:</b> ' + rich(a.side) + ".</p>" : "") +
+      (a.steps && a.steps.length ? '<p class="kr-ans-h">' + (a.rem && a.rem.length ? "Do first" : "What to do") + '</p><ul class="kr-check">' + a.steps.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul>" : "") +
       (a.rem && a.rem.length ? '<p class="kr-ans-h">Jyotish remedies for this</p><ul class="kr-check">' + a.rem.map(r => "<li>" + rich(r.x) + '<small class="kr-why">Why: ' + esc(r.why) + "</small></li>").join("") + "</ul>" : "") +
       (a.cond && a.cond.length ? '<p class="kr-ans-h">Live it from your chart</p><ul class="kr-check">' + a.cond.map(r => "<li>" + rich(r.x) + '<small class="kr-why">Why: ' + esc(r.why) + "</small></li>").join("") + "</ul>" : "") +
-      (a.steps && a.steps.length ? '<p class="kr-ans-h">What to do</p><ul class="kr-check">' + a.steps.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul>" : "") + (a.safe ? '<p class="kr-ans-c">' + rich(a.safe) + "</p>" : "") + (a.phase ? '<p class="kr-ans-p">' + rich(a.phase) + "</p>" : "") + (a.care ? '<p class="kr-ans-c">' + rich(a.care) + "</p>" : "") + "</div>").join("");
+      (a.safe ? '<p class="kr-ans-c">' + rich(a.safe) + "</p>" : "") + (a.phase ? '<p class="kr-ans-p">' + rich(a.phase) + "</p>" : "") + (a.care ? '<p class="kr-ans-c">' + rich(a.care) + "</p>" : "") + "</div>").join("");
     case "h4": return '<h4 class="kr-h4">' + (b.n ? "<i>" + esc(b.n) + "</i>" : "") + esc(b.x) + (b.sub ? "<small>" + esc(b.sub) + "</small>" : "") + "</h4>";
     case "callout": return '<div class="kr-b kr-callout">' + rich(b.x) + "</div>";
     case "fault": { const f = b.f, S = planetStory(f), tg = t => t ? '<span class="kr-tag' + (/^x:/.test(t) ? " off" : "") + '">' + esc(TAG_NAME[t] || t.replace(/^x:/, "")) + "</span>" : "";
@@ -1311,7 +1315,7 @@ function renderHTML(R) {
 function blockText(b) {
   switch (b.t) {
     case "p": return plain(b.x);
-    case "answers": return b.items.map(a => "## " + a.h + " [" + CTONE[a.tone] + "]" + (a.short ? "\n" + plain(a.short) : "") + (a.why ? "\n" + plain(a.why) : "") + (a.diag && a.diag.length ? "\nWhat your chart shows:\n" + a.diag.map(x => "  - " + plain(x)).join("\n") : "") + (a.side ? "\nOn your side: " + plain(a.side) + "." : "") + (a.rem && a.rem.length ? "\nJyotish remedies for this:\n" + a.rem.map(r => "  [ ] " + plain(r.x) + "\n      Why: " + r.why).join("\n") : "") + (a.cond && a.cond.length ? "\nLive it from your chart:\n" + a.cond.map(r => "  [ ] " + plain(r.x) + "\n      Why: " + r.why).join("\n") : "") + (a.steps && a.steps.length ? "\nWhat to do:\n" + a.steps.map(x => "  [ ] " + x).join("\n") : "") + (a.safe ? "\n(Practical) " + plain(a.safe) : "") + (a.phase ? "\n" + plain(a.phase) : "") + (a.care ? "\n(Care) " + plain(a.care) : "")).join("\n\n");
+    case "answers": return b.items.map(a => "## " + a.h + " [" + CTONE[a.tone] + "]" + (a.short ? "\n" + plain(a.short) : "") + (a.why ? "\n" + plain(a.why) : "") + (a.diag && a.diag.length ? "\nWhat your chart shows:\n" + a.diag.map(x => "  - " + plain(x)).join("\n") : "") + (a.side ? "\nOn your side: " + plain(a.side) + "." : "") + (a.steps && a.steps.length ? "\n" + (a.rem && a.rem.length ? "Do first:" : "What to do:") + "\n" + a.steps.map(x => "  [ ] " + x).join("\n") : "") + (a.rem && a.rem.length ? "\nJyotish remedies for this:\n" + a.rem.map(r => "  [ ] " + plain(r.x) + "\n      Why: " + r.why).join("\n") : "") + (a.cond && a.cond.length ? "\nLive it from your chart:\n" + a.cond.map(r => "  [ ] " + plain(r.x) + "\n      Why: " + r.why).join("\n") : "") + (a.safe ? "\n(Practical) " + plain(a.safe) : "") + (a.phase ? "\n" + plain(a.phase) : "") + (a.care ? "\n(Care) " + plain(a.care) : "")).join("\n\n");
     case "h4": return "### " + (b.n ? b.n + ". " : "") + b.x + (b.sub ? " (" + b.sub + ")" : "");
     case "callout": return "> " + plain(b.x);
     case "fault": { const f = b.f, S = planetStory(f);
@@ -1530,17 +1534,27 @@ function buildClientReport(input) {
   const LENS = { LEAK: "Leaking", BURN: "Burning", OBSTRUCT: "Blocked", "NOT BUILDING": "Not building" };
   const shownRem = new Set(), weekRem = [], shownLine = new Set(), shownActive = new Set();
   const toneOfG = G => G.areas.some(a => a.tone === "care") ? "care" : G.areas.every(a => a.tone === "good") ? "good" : CTONE[G.areas[0].tone] ? "mixed" : "careonly";
+  const MAXPR = 2, shownPl = new Set(); let prayN = 0;   // B7: at most 2 prayers in the whole client copy, counted here for every card
+  const BAL = Q.balance || {}, prayOk = p => !p || !BAL[p] || BAL[p].prayer_ok;
+  // P2: the practical step comes first. The plan's own real-world steps (not tied to a planet card) lead the first card.
+  const SW = Q.start_with || {}, planSteps = [].concat(SW.weekly || [], SW.once || []).filter(x => !/ card\)$/.test(x) && !/prayer|stotra|chalisa|puja|mantra/i.test(x))
+    .sort((a, b) => /emergency|salary|income arrives|budget|cap/i.test(b) - /emergency|salary|income arrives|budget|cap/i.test(a)).map(x => x.replace(/ \((monthly|weekly)\)$/, ""));
   const gCard = G => { const jd = G.j, a0 = G.areas[0], title = G.areas.map(a => a.title).join(" · ");
-    for (const a of G.areas) if (jd) for (const t of (a.do_first || []).concat(a.helps || [])) hidden.push([a.title, noParen(t), "practical step: in Sakshi's copy; the client copy answers with the chart"]);
+    for (const a of G.areas) if (jd) for (const t of (a.do_first || []).concat(a.helps || [])) hidden.push([a.title, noParen(t), "practical step: the client copy shows the first one or two under Do first; the rest are in Sakshi's copy"]);
     if (!jd) { const mind = /mental|stress|mind|sleep|grief/.test(a0.key), pl = mind ? "Moon" : "Sun", F = (Q.faults || []).find(f => f.planet === pl), ch = Q.chart_faults && Q.chart_faults[pl];
       const TP = { debilitated: "is in its weakest sign", combust: "sits too close to the Sun", afflicted: "is pressed by a harsh planet", hidden_house: "sits in a hidden house", weak: "has low strength", retrograde: "moves backward" };
       const state = ch && ch.length && TP[ch[0][0]] ? "In your chart the " + pl + " " + TP[ch[0][0]] + ", so it needs this support." : "";
       const sup = mind ? { x: "Support the Moon: water to a Shivling or Om Namah Shivaya on Mondays; time with your mother; keep drinking water clean.", why: "Tradition links the mind to the Moon. " + state }
                        : { x: "Support the Sun: offer water to the rising Sun on Sundays (Aditya Hridayam if you like); keep a fixed wake-up time.", why: "Tradition links the body's vitality to the Sun. " + state };
       const st = steps(a0).filter(x => !/social media/i.test(x)).slice(0, 1);
-      const fresh = !shownRem.has(sup.x.split(":")[0]);
-      if (fresh) { shownRem.add(sup.x.split(":")[0]); weekRem.push({ text: sup.x, day: mind ? "Monday" : "Sunday", worry: a0.title }); }
-      return { t: "answer", h: title, hi: a0.hi, tone: "careonly", short: short(a0), rem: fresh ? [sup] : [], steps: st, care: careTxt(a0.care) }; }
+      const fresh = !shownRem.has(sup.x.split(":")[0]) && prayOk(pl) && prayN < MAXPR;
+      if (fresh) { prayN += 1; shownRem.add(sup.x.split(":")[0]); weekRem.push({ text: sup.x, day: mind ? "Monday" : "Sunday", worry: a0.title }); }
+      // no prayer allowed here (balance or the 2-prayer cap): the planet still gets its remedy, as steady conduct (review B, round 2)
+      const conductSup = mind ? { x: "Steady the Moon: fixed sleep and meal times; a calm talk with someone you trust; time with your mother.", why: "Tradition links the mind to the Moon; a steady routine is its gentlest remedy." }
+                              : { x: "Steady the Sun: a fixed wake-up time and a short walk in morning light.", why: "Tradition links the body's vitality to the Sun; a steady morning is its gentlest remedy." };
+      const useC = !fresh && !shownRem.has(conductSup.x.split(":")[0]);
+      if (useC) shownRem.add(conductSup.x.split(":")[0]);
+      return { t: "answer", h: title, hi: a0.hi, tone: "careonly", short: short(a0), rem: fresh ? [sup] : useC ? [conductSup] : [], steps: st, care: careTxt(a0.care) }; }
     const lines = jd.lines.filter(l => { const k = l.short || l.fact; if (shownLine.has(k)) return false; shownLine.add(k); return true; })
       .map(l => "**" + (l.label || LENS[l.lens]) + ":** " + cap1(l.short || l.fact) + "." + (l.active_now && !shownActive.has(l.planet) && shownActive.add(l.planet) ? " " + l.planet + " runs your current period, so tradition reads this line as active now." : ""));
     const side = (jd.side || "").split(/\. You also have |^Your chart has /).filter(Boolean).filter(x => !shownLine.has(x) && shownLine.add(x)).map((x, i, A) => i || !/^a |^Jupiter \(wisdom, children and blessings\) (casting|sitting)/.test(x) ? x : "your chart has " + x).join(". You also have ") || null;
@@ -1551,17 +1565,27 @@ function buildClientReport(input) {
     const runsTxt = f => (f.facts || []).find(x => /runs your current/.test(x));
     const pRem = pc.filter(f => f.worship).map(f => ({ text: f.worship.replace(/\.$/, "") + ".", day: f.day ? f.day + "s" : "", planet: f.planet, answers: null,
       why: f.planet + " presses most here" + (runsTxt(f) ? " and runs your period" : "") + (f.action === "calm" ? "; calmed by prayer only, no daan, so nothing it gives you is given away." : "; a short prayer builds it gently.") }));
+    // Batch B: the balance decision per planet. Too much of a planet in the client's own words, a planet at the enough
+    // line or a small need: no prayer for it; a restraint line instead. At most 2 prayers in the whole copy (B7).
+    const xc = (Q.faults || []).filter(f => BAL[f.planet] && BAL[f.planet].excess && BAL[f.planet].excess.length && (f.touches || []).some(t => G.areas.some(a => a.key === t.area)));
+    const xCond = xc.map(f => ({ text: f.remedies[0].text + ((f.remedies.find(r => r.fault === "balance" && r !== f.remedies[0]) || {}).text ? "; " + f.remedies.find(r => r.fault === "balance" && r !== f.remedies[0]).text.replace(/^./, m => m.toLowerCase()) : ""), why: "Your own words show too much " + f.planet + " (" + BAL[f.planet].excess.join(", ") + "), so it gets restraint and a free outlet, not a prayer that would add more." }));
     const pCond = pc.map(f => ({ text: f.remedies[0].text, why: "The steadiest remedy for " + f.planet + "." }));
-    const remAll = pRem.concat(jd.remedies).filter(r => !shownRem.has(rkey(r)) && keep(r.text, title)), rem = remAll.slice(0, 3);
-    for (const r of remAll.slice(3)) hidden.push([title, r.text, "past the 3-remedy cap of the card"]); rem.forEach(r => { shownRem.add(rkey(r)); weekRem.push(Object.assign({ worry: ({ money: jd.group === "debt" ? "money and loans" : "money", business: "business", career: "work", marriage: "marriage", family: "family peace", in_laws: "sasural" })[GK(jd.group)] || G.areas[0].title }, r)); });
-    const condAll = pCond.concat(jd.conduct).filter(c => !shownRem.has(c.text) && keep(c.text, title)), cond = condAll.slice(0, 2);
+    const pSeen = new Set();   // one prayer per planet: the balance-led pressure prayer wins over a classical line for the same planet
+    const remAll = pRem.concat(jd.remedies).filter(r => !shownRem.has(rkey(r)) && keep(r.text, title) && prayOk(r.planet))
+      .filter(r => !r.planet || (!pSeen.has(r.planet) && !shownPl.has(r.planet) && pSeen.add(r.planet))), rem = remAll.slice(0, Math.max(0, MAXPR - prayN));
+    prayN += rem.length; rem.forEach(r => r.planet && shownPl.add(r.planet));
+    for (const r of jd.remedies.filter(r => !prayOk(r.planet))) hidden.push([title, r.text, "balance: no prayer for " + r.planet + " now"]);
+    for (const r of remAll.slice(rem.length)) hidden.push([title, r.text, "past the cap of " + MAXPR + " prayers at a time"]); rem.forEach(r => { shownRem.add(rkey(r)); weekRem.push(Object.assign({ worry: ({ money: jd.group === "debt" ? "money and loans" : "money", business: "business", career: "work", marriage: "marriage", family: "family peace", in_laws: "sasural" })[GK(jd.group)] || G.areas[0].title }, r)); });
+    const condAll = xCond.concat(pCond, jd.conduct).filter(c => !shownRem.has(c.text) && keep(c.text, title)), cond = condAll.slice(0, 2);
     for (const c of condAll.slice(2)) hidden.push([title, c.text, "past the 2-line cap for living it from the chart"]); cond.forEach(c => shownRem.add(c.text));
     return { t: "answer", h: title, hi: G.areas.map(a => a.hi).join(" · "), tone: toneOfG(G), diag: lines, side,
       rem: rem.map(r => ({ x: r.text, why: r.why })), cond: cond.map(c => ({ x: cap1(c.text), why: c.why })),
+      steps: (G === groups[0] ? planSteps.slice(0, 1) : []).concat(xc.map(f => (f.remedies.find(r => /write down|track|note every/i.test(r.text)) || {}).text).filter(Boolean),
+        G === groups[0] ? planSteps.slice(1) : [], G.areas.map(a => (a.do_first || [])[0]).filter(Boolean)).map(cap1).filter((x, i, A) => A.indexOf(x) === i).slice(0, 2),
       safe: G.areas.some(a => /debt/.test(a.key)) ? "Saturn rewards order: list every loan with its rate, keep every minimum payment current, put spare money on the costliest loan first and speak to your lender early; free credit counselling is there if it feels like too much. Never skip a payment or borrow for a remedy." : null,
       care: G.areas.map(a => careTxt(a.care)).filter(Boolean)[0] || null };
   };
-  const cards = groups.map(gCard);
+  const cards = groups.map(gCard);   // gCard counts prayers in prayN (B7)
   for (const c of cards) if (c.care && (c.steps || []).some(x => /doctor/i.test(x)) && /doctor/i.test(c.care)) c.care = null;   // said once per card
 
   // 1. letter: the chart's answer per worry
@@ -1582,14 +1606,14 @@ function buildClientReport(input) {
     const l = G.j.lines;
     return "**" + c.h + ":** " + (w ? w + " " : "") + (l.length ? "Your chart shows: " + l.slice(0, 1).map(x => "**" + (x.label || LENS[x.lens]).toLowerCase() + "**, " + (x.short || x.fact)).join("; ") + "." : "No strong fault line shows here.") +
       (c.side ? " On your side: " + (/^(Your|A |The )/.test(c.side) ? c.side.charAt(0).toLowerCase() + c.side.slice(1) : c.side) + "." : ""); };
-  const week = [];
+  const week = [], firstStep = ((cards.find(c => c.steps && c.steps.length && c.rem && c.rem.length) || {}).steps || [])[0];
   for (const r of weekRem) { if (week.length >= 3) break; if (!week.some(x => x.planet === r.planet)) week.push(r); }
   sec("letter", "Your reading", "आपकी रीडिंग", [
     { t: "p", x: "Dear " + (first || "friend") + "," },
     { t: "p", x: "You asked about **" + andList(words, ", ") + "**. I have read your chart for exactly these. Here is what it shows for each: where things leak, burn, get blocked or do not build, and what is on your side." },
     { t: "list", items: groups.map((G, i) => letterLine(G, cards[i])) },
-    week.length ? { t: "p", x: "**Start this week with " + ["", "one remedy", "two remedies", "three remedies"][week.length] + ":**" } : null,
-    week.length ? { t: "list", items: week.map(r => (r.worry ? "For " + r.worry.toLowerCase() + ": " : "") + r.text.replace(/\.$/, "")) } : null,
+    (week.length || firstStep) ? { t: "p", x: "**Start this week with " + (firstStep ? "one practical step" + (week.length ? " and " : "") : "") + ["", "one remedy", "two remedies", "three remedies"][week.length] + ":**" } : null,
+    (week.length || firstStep) ? { t: "list", items: (firstStep ? ["First: " + firstStep.replace(/\.$/, "")] : []).concat(week.map(r => (r.worry ? "For " + r.worry.toLowerCase() + ": " : "") + r.text.replace(/\.$/, ""))) } : null,
     { t: "p", x: "**Where you are now:** your chart is in its " + md + " phase" + (anyPh ? " until " + fmtD(anyPh.now.end) : "") + "." + (whenLines.length ? " How tradition reads it for your questions:" : "") },
     whenLines.length ? { t: "list", items: whenLines } : null,
     { t: "p", x: "This is a reading, not a date when things improve, and I cannot tell you when a problem will clear. Our own tests found that astrological timing does not beat chance. Sakshi can talk timing through with you." },
@@ -1629,10 +1653,11 @@ function buildClientReport(input) {
   for (const p of homeAll.slice(6)) hidden.push(["home (Vastu)", "Vastu for " + p + " (" + DIRECTION[p] + "): " + VASTU_TIP[p], "past the 6-planet cap; the six planets most behind the worries are shown"]);
   const LENSV = { LEAK: "drains", BURN: "burns", OBSTRUCT: "blocks", "NOT BUILDING": "holds back" };
   const lineOfP = p => { for (const c of groups) for (const l of (c.j ? c.j.lines : [])) if (l.planet === p) return { l, w: l.about || c.areas[0].title.toLowerCase() }; return null; };
-  const vastu = homeP.map(p => { const x = lineOfP(p); return "**" + DIRECTION[p] + ", for " + p + ":** " + VASTU_TIP[p] +
+  const VT = p => BAL[p] && BAL[p].excess && BAL[p].excess.length ? "keep this corner clean and uncluttered; add nothing new to it for now." : VASTU_TIP[p];   // B1
+  const vastu = homeP.map(p => { const x = lineOfP(p); return "**" + DIRECTION[p] + ", for " + p + ":** " + VT(p) +
     " (" + p + " " + (x ? (x.l.verb ? x.l.verb.replace("%", "your " + x.w) : LENSV[x.l.lens] + " your " + x.w) : "is behind your questions") + ".)"; });
   const ruler = K.ruling_planet || ((R.sections.find(x => x.id === "basics") || { blocks: [] }).blocks.flatMap(b => (b && b.rows) || []).map(r => /ruling planet/i.test(r[0]) && String(r[1]).split(" ")[0]).find(Boolean));
-  if (ruler && VASTU_TIP[ruler] && !homeP.includes(ruler)) vastu.push("**" + DIRECTION[ruler] + ", for " + ruler + " (your ruling planet):** " + VASTU_TIP[ruler]);
+  if (ruler && VASTU_TIP[ruler] && !homeP.includes(ruler)) vastu.push("**" + DIRECTION[ruler] + ", for " + ruler + " (your ruling planet):** " + VT(ruler));
   if (vastu.length) sec("vastu", "Your home and Vastu", "घर और वास्तु", [
     { t: "p", x: "Tradition gives each planet a direction of the home. Set right the directions of the planets behind your worries, one corner at a time:" },
     { t: "list", items: vastu }, { t: "note", kind: "info", x: "No breaking walls and no costly changes: cleaning, light, order and repair are the remedy." }]);
@@ -1779,6 +1804,8 @@ function buildClientReport(input) {
   gsec("back", "2. A look back: check the birth time (3 min)", [
     pastQ0.length ? { t: "list", items: pastQ0 } : { t: "p", x: "No past periods to check yet." },
     { t: "note", kind: "info", x: "These test the birth time; they are not proof that astrology predicts. Count only clear yeses. If two miss: Say \u201cYour birth time may be a little off, and that changes the houses. I'd like to re-check it before reading the details; it costs you nothing.\u201d Then skip: the rising-sign line and every **Say** line in section 5 that names a house; keep the Moon sign, current period, remedy week and daily habits (still valid unless the Moon changed sign that day). Promise a second short call, free, after the re-check. Re-check: ask for 3 life events with dates, run the rectification tool within 2 days, send the corrected report on WhatsApp. No \u20b999 offer in that call." }]);
+  { const bt = Object.entries(BAL).filter(([p, d]) => (d.flags || []).includes("birth_time_check")).map(([p, d]) => p + " (strength " + d.S + ")");
+    if (bt.length) GG[GG.length - 1].blocks.push({ t: "note", kind: "warn", x: "Birth-time check for the remedies: " + bt.join(", ") + " sits right at the enough line, so the plan gives it conduct only, no prayer to build it. Confirm the birth time; a few minutes could flip it." }); }
   if (who.length) gsec("who", "3. Who they are (5 min)", [{ t: "list", items: who.map(askFirst) }]);
   const pastQ = [];
   const sadeNow = (R.calcData && R.calcData.sade || []).find(x => x[2] === "now");
@@ -1803,7 +1830,7 @@ function buildClientReport(input) {
     const prac = G.areas.some(a => /debt/.test(a.key)) ? ["write down every loan with its rate and EMI", "keep every minimum payment current; put spare money on the costliest loan first", "speak to the lender early about restructuring; free credit counselling is available if it feels like too much"] : [];
     for (const a of G.areas) for (const t of (a.do_first || []).concat(a.live_by || [])) { const x = noParen(t); if (prac.length < 3 && !prac.includes(x) && keep(t, a.title)) prac.push(x); }
     if (key === "in_laws") prac.splice(0, prac.length, "agree one calm boundary with your spouse first, then speak together", "keep one daily space or time that is yours", "note taunts privately; if it is daily humiliation or any threat, see the safety box");
-    if (prac.length) items.push("**Practical steps you can mention** (not in the report): " + prac.join("; ") + ".");
+    if (prac.length) items.push("**Practical steps you can mention** (the first one or two are under Do first in the report): " + prac.join("; ") + ".");
     for (const [q, a] of qa) items.push("**If they ask** \u201c" + q + "\u201d: " + a);
     items.push(avoid(AV[key] ? AV[key] + " (plus the rules for every worry)." : "the rules for every worry: " + AV.all + "."));
     wor.push({ t: "p", x: title }, { t: "list", items }); });
