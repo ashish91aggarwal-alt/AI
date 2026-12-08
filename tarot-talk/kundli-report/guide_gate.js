@@ -79,10 +79,19 @@ function checkFullReading(full) {
   if (!/^[\s\S]{0,900}Traditional astrological reading for guidance\. Not a guarantee/.test(full.split("\n# ").slice(0, 2).join("\n# "))) bad("the disclaimer is not on page 1");
   if (!fr) { bad("the report has no Part 2 (full reading)"); return { fails, words: 0 }; }
   if (!/Traditional astrological reading for guidance\. Not a guarantee/.test(fr.split("\n# ").slice(0, 2).join(""))) bad("Part 2 does not open with the disclaimer");
-  for (const h of ["Your life areas", "The period you are in", "Mahadasha timeline", "Planets in your houses", "Your signature"]) if (!fr.includes("# " + h)) bad("Part 2 lacks " + h);
-  for (const h of ["The period you are in", "Mahadasha timeline", "Sade Sati windows", "Your money", "Your year ahead"]) { const ch = fr.split("# " + h)[1]; if (ch !== undefined && !/not a guarantee/i.test(ch.split("\n# ")[0])) bad("prediction chapter '" + h + "' lacks its footer"); }
+  for (const h of ["Who you are", "Your nine planets", "Your twelve houses", "Your life, area by area", "Your periods (dasha)", "Doshas, checked one by one", "Every remedy, planet by planet"]) if (!fr.includes("# " + h)) bad("Part 2 lacks " + h);
+  for (const h of ["Your money", "Your year ahead", "Your periods (dasha)", "Doshas, checked one by one"]) { const ch = fr.split("# " + h)[1]; if (ch !== undefined && !/not a guarantee/i.test(ch.split("\n# ")[0])) bad("prediction chapter '" + h + "' lacks its footer"); }
   { const m = fr.match(/\b(death|die|dies|divorce|accidents?|(?<!not a )guarantee(d|s)?|100 ?%|overflow\w*|windfall|surely|definitely|certainly)\b|funds will come/i); if (m) bad("banned in Part 2: '" + m[0] + "'"); }
-  { const m = fr.match(/\b(gems?|gemstones?|sapphire|coral|pearl|ruby|emerald|diamond|opal|hessonite|pukhraj|neelam|gomed|moonga|panna)\b/i); if (m) bad("gem word in Part 2: '" + m[0] + "'"); }
+  // gem names only as "LEFT OUT · Gem (...)" lines in the remedy catalogue (owner 8 Dec 2026), never anywhere else
+  { const frNoCat = fr.split("\n").filter(l => !/^- (\*\*)?LEFT OUT(\*\*)? · Gem \(/.test(l)).join("\n"), m = frNoCat.match(/\b(gems?|gemstones?|sapphire|coral|pearl|ruby|emerald|diamond|opal|hessonite|pukhraj|neelam|gomed|moonga|panna)\b/i);
+    if (m) bad("gem word in Part 2 outside a 'LEFT OUT · Gem' line: '" + m[0] + "'"); }
+  { const m = fr.match(/works against you|hard struggles|large gains|pleasures fulfilled|say yes/i); if (m) bad("fear or debt-unsafe wording in Part 2: '" + m[0] + "'"); }
+  { const m = fr.match(/\b(disease|illness|surgery|operation|pregnan\w*|conceiv\w*|miscarr\w*|hospital)\b/i); if (m) bad("health or fertility wording in Part 2: '" + m[0] + "'"); }
+  { const m = fr.split("\n").filter(l => !/^- (\*\*)?LEFT OUT(\*\*)? · Gem \(/.test(l)).join("\n").match(/\b(manik|moti|lehsunia|cat's eye|ratna)\b|हीरा|पुखराज|नीलम|मोती|पन्ना|गोमेद|मूंगा|माणिक्य|रत्न/i); if (m) bad("gem word in Part 2: '" + m[0] + "'"); }
+  // debt guard: a client with loans gets the guard note in every chapter that reads money positively
+  if (/clear the costliest loan first/.test(fr)) for (const ch of fr.split("\n# ").slice(1)) if (/\b(gains?|wealth|prosperit\w*|livelihood|money-making|riches)\b/i.test(ch) && !/With your loans:/.test(ch) && !/^Part 2/.test(ch)) bad("chapter '" + ch.split("\n")[0] + "' reads money positively without the loan guard");
+  // one verdict: a planet with a remedy in Part 1 is never called a plain support in Part 2
+  { const rm = (fr.match(/Your remedies: ([^\n]*?) \(Part 1\)/) || [])[1] || ""; for (const p of rm.split(/,\s*|\s+and\s+/).filter(Boolean)) if (new RegExp("^- \\*{0,2}" + p + "\\*{0,2} in [^\\n]*(is one of your supports|is your strongest support)", "m").test(fr)) bad("Part 2 calls " + p + " a support though its remedy is in Part 1"); }
   if (/\n(Month|Area)[^\n]*\|[^\n]*Health/i.test(fr)) bad("a month table with a health column (health timing is banned)");
   const words = fr.split(/\s+/).length; if (words > 12000) bad("Part 2 too long (" + words + " words; cap 12,000)");
   for (const ch of fr.split("\n# ").slice(1)) { const n = ch.split(/\s+/).length; if (n > 2000) bad("Part 2 chapter '" + ch.split("\n")[0] + "' too long (" + n + " words; cap 2,000)"); }

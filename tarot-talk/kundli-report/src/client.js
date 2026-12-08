@@ -32,6 +32,7 @@ function relevanceRules(prof, keys, input_intake_tags) {
     { re: /pre-marriage|once a match/i, ok: has(/marri|shaadi/) && prof.relation !== "single", why: "pre-marriage course only once a match is near" },
     { re: /helmet|seat belt|safety gear/i, ok: has(/accident|travel|vehicle|driv/), why: "road-safety lines only when travel or accidents were asked" },
     { re: /\b(workers|employees|staff|government dues)\b/i, ok: prof.work === "job" || prof.work === "business", why: "workplace lines only for someone who works or runs a business" },
+    { re: /locked or separate account|fixed share to|the day income arrives/i, ok: !(input_intake_tags && input_intake_tags.includes("money_control:no")), why: "someone else decides this client's money: no account or transfer step (Sakshi gets a private note)" },
     { re: /job search|job applications?|applications (a|per) week/i, ok: prof.work !== "business", why: "job-search lines not for a business owner" },
     { re: /partner terms|business partners?/i, ok: !(input_intake_tags && !input_intake_tags.includes("business:partners")), why: "partner lines only when the form does not rule out business partners" },
     { re: /pregnan|conceiv|fertility/i, ok: prof.kids === "planning" || has(/child|conception/), why: "pregnancy lines only when planning a child" }];
@@ -175,7 +176,8 @@ function buildClientReport(input) {
   const mmText = mmAreas.length ? "Your chart reads " + andList(mmAreas, ", ") + " as supportive, but you say " + (mmAreas.length > 1 ? "they are" : "it is") + " hard right now; the plan goes by what you live." : null;   // B7: at most 2 prayers in the whole client copy, counted here for every card
   const BAL = Q.balance || {}, prayOk = p => !p || !BAL[p] || BAL[p].prayer_ok;
   // P2: the practical step comes first. The plan's own real-world steps (not tied to a planet card) lead the first card.
-  const SW = Q.start_with || {}, planSteps = [].concat(SW.weekly || [], SW.once || []).filter(x => !/ card\)$/.test(x) && !/prayer|stotra|chalisa|puja|mantra/i.test(x) && keep(x, "Do first"))
+  const MC = !!(Q.start_with && Q.start_with.money_control_note) || !!(input.intake && (input.intake.tags || []).includes("money_control:no"));
+  const SW = Q.start_with || {}, planSteps = [].concat(SW.weekly || [], SW.once || []).filter(x => !/ card\)$/.test(x) && !/prayer|stotra|chalisa|puja|mantra/i.test(x) && !(MC && /account|transfer|income arrives|salary|fixed share|emergency fund/i.test(x)) && keep(x, "Do first"))
     .sort((a, b) => /emergency|salary|income arrives|budget|cap/i.test(b) - /emergency|salary|income arrives|budget|cap/i.test(a)).map(x => x.replace(/ \((monthly|weekly)\)$/, ""));
   const gCard = G => { const jd = G.j, a0 = G.areas[0], title = G.areas.map(a => a.title).join(" · ");
     for (const a of G.areas) if (jd) for (const t of (a.do_first || []).concat(a.helps || [])) hidden.push([a.title, noParen(t), "practical step: the client copy shows the first one or two under Do first; the rest are in Sakshi's copy"]);
@@ -219,7 +221,8 @@ function buildClientReport(input) {
     return { t: "answer", h: title, hi: G.areas.map(a => a.hi).join(" · "), tone: toneOfG(G), diag: lines, side, why: G.areas.some(a => a.mismatch) && !mmSaid++ ? mmText : null,
       rem: rem.map(r => ({ x: r.text, why: r.why })), cond: cond.map(c => ({ x: cap1(c.text), why: c.why })),
       steps: (G === groups[0] ? planSteps.slice(0, 1) : []).concat(xc.map(f => (f.remedies.find(r => /write down|track|note every/i.test(r.text)) || {}).text).filter(Boolean),
-        G === groups[0] ? planSteps.slice(1) : [], G.areas.map(a => (a.do_first || [])[0]).filter(Boolean)).filter(x => keep(x, title)).map(cap1).filter((x, i, A) => A.indexOf(x) === i).slice(0, 2),
+        G === groups[0] ? planSteps.slice(1) : [], G.areas.map(a => (a.do_first || [])[0]).filter(Boolean)).filter(x => keep(x, title))
+          .filter(x => !(/job search|growth plan|job applications/i.test(x) && !G.areas.some(a => /career|job|business|earning/.test(a.key)) && hidden.push([title, x, "a work step filed under a non-work worry (judges 8 Dec 2026)"]))).map(cap1).filter((x, i, A) => A.indexOf(x) === i).slice(0, 2),
       safe: G.areas.some(a => /debt/.test(a.key)) ? "Saturn rewards order: list every loan with its rate, keep every minimum payment current, put spare money on the costliest loan first and speak to your lender early; free credit counselling is there if it feels like too much. Never skip a payment or borrow for a remedy." : null,
       care: G.areas.map(a => careTxt(a.care)).filter(Boolean)[0] || null };
   };
@@ -255,7 +258,7 @@ function buildClientReport(input) {
     (week.length || firstStep) ? { t: "list", items: (firstStep ? ["First: " + firstStep.replace(/\.$/, "")] : []).concat(week.map(r => (r.worry ? "For " + r.worry.toLowerCase() + ": " : "") + r.text.replace(/\.$/, ""))) } : null,
     { t: "p", x: "**Where you are now:** your chart is in its " + md + " phase" + (anyPh ? " until " + fmtD(anyPh.now.end) : "") + "." + (whenLines.length ? " How tradition reads it for your questions:" : "") },
     whenLines.length ? { t: "list", items: whenLines } : null,
-    { t: "p", x: "This is a reading, not a date when things improve; our own tests found that astrological timing does not beat chance." },
+    { t: "p", x: "This is a reading for guidance, not a guarantee; your own steps decide the result." },
     { t: "p", x: "Read this as guidance, not a verdict. — Sakshi" },
     // the end note moved to the page-1 disclaimer (owner 8 Dec 2026)
   ]);
@@ -263,7 +266,7 @@ function buildClientReport(input) {
   // 2. answer cards
   sec("answers", "What your chart shows, worry by worry", "आपके सवाल", [{ t: "answers", items: cards },
     // "How the remedies work" moved into the "why these remedies" section (owner 8 Dec 2026)
-    { t: "note", kind: "info", x: "These readings and remedies follow classical Jyotish and Lal Kitab tradition. Our own tests found that astrological timing does not beat chance, so read them as guidance for where to put your effort." }]);
+    { t: "note", kind: "info", x: "These readings and remedies follow classical Jyotish and Lal Kitab tradition. Read them as guidance for where to put your effort." }]);
 
   // 3. remedy week: every remedy shown, by its day, plus the chart conduct for every day
   const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -280,7 +283,8 @@ function buildClientReport(input) {
   sec("plan", "Your remedy week: prayer and giving", "उपाय का सप्ताह", [
     { t: "p", x: "Each planet has its own day: say its prayer then, and give a little of its things where shown." },
     { t: "p", x: "**Before you start:** give each worry a score from 0 to 10 and note it down. Never borrow, or pay big money, for any remedy; small giving within your means is what tradition asks." },
-    { t: "list", items: DAYS.concat(["Any day"]).filter(d => byDay[d]).map(d => "**" + d + ":** " + byDay[d].join("; ")) },
+    DAYS.concat(["Any day"]).some(d => byDay[d]) ? { t: "list", items: DAYS.concat(["Any day"]).filter(d => byDay[d]).map(d => "**" + d + ":** " + byDay[d].join("; ")) }
+      : { t: "p", x: "**No prayer is needed this month.** The planets behind your questions sit right at the enough line, so building them could tip them over. Your remedies now are the everyday steps below and your first practical step; Sakshi re-checks this at day 43." },
     { t: "p", x: "Stay calm; a prayer can also be said silently." }]);
   if (condAll.length) sec("daily", "Living it every day", "रोज़ का आचरण", [
     { t: "p", x: "Tradition counts living a planet's virtue as the steadiest remedy. From your chart:" },
@@ -310,7 +314,7 @@ function buildClientReport(input) {
   if (!secular && rel.length) home.push("**Family ties (Lal Kitab):** " + rel.map(p => p + " is tied to " + relOf(p)).join("; ") + ". Keep those bonds warm; a kind word or visit is the remedy.");
   if (!secular && lkRows.length) home.push("**Lal Kitab remedy (43 days):** " + lkRows.map(x => x.replace(/^Lal Kitab, /, "")).join("; ") + ". Do this 43-day remedy alone, without another Lal Kitab house remedy alongside.");
   if (!secular && K.lal_kitab_rin && K.lal_kitab_rin.length) { const byRem = {}; for (const r of K.lal_kitab_rin) { const k = r.remedy.replace(/\s*\(Lal Kitab practice\)/, "").replace(/^family remedy:\s*/i, ""); (byRem[k] = byRem[k] || []).push(r.rin.replace(/\s*\(daughter\/sister\)/i, " (the girls of the family)") + " (" + r.planets.join(" and ") + ")"); }
-    home.push("**Family debt (Lal Kitab rin):** " + Object.entries(byRem).map(([k, v]) => v.join(" and ") + ": " + k).join("; ") + ". This is folk tradition, done once, small and shared."); }
+    home.push("**Family debt (Lal Kitab rin):** " + Object.entries(byRem).map(([k, v]) => v.join(" and ") + ": " + k).join("; ") + ". This is folk tradition, done once, small and shared, only if family members wish to join; never ask anyone for money."); }
   if (!secular && K.trees) home.push("**Tree remedy:** your birth-star tree is " + K.trees.birth_star_tree + (homeP.length ? "; the trees for the planets above are " + homeP.map(p => p + ": " + String(K.trees.planet_trees[p] || "").split(" (")[0]).filter(x => !/: $/.test(x)).join(", ") : "") + ". Plant or adopt one and water it regularly.");
   if (home.length) sec("home", "Family, ancestors and nature", "परिवार, पितर और प्रकृति", [{ t: "list", items: home }]);
   S.filter(x => ["vastu", "home"].includes(x.id)).forEach(x => x.eyebrow = REM);
@@ -346,12 +350,14 @@ function buildClientReport(input) {
   for (const a of Q.areas) { const t = a.task_days; if (t && t.dates.length && !seenT.has(t.task)) { seenT.add(t.task); tasks.push(t); } }
   const taskDates = new Set(tasks.flatMap(t => t.dates.map(d => d.date)));
   const WDAY = { Sun: "Sunday", Moon: "Monday", Mars: "Tuesday", Mercury: "Wednesday", Jupiter: "Thursday", Venus: "Friday", Saturn: "Saturday", Rahu: "Saturday", Ketu: "Tuesday" };
-  const noDay = K.remedy_start ? fp.slice(0, 3).filter(p => K.remedy_start[p] && !K.remedy_start[p].date) : [];
+  const remPl = new Set([...week.map(r => r.planet), ...shownPl].filter(Boolean)); for (const cd of cards) for (const r of (cd.rem || [])) { const m = String(r.x || r.text || "").match(/^(?:Support|Calm|Strengthen)(?: the)? (Sun|Moon|Mars|Mercury|Jupiter|Venus|Saturn|Rahu|Ketu)\b/); if (m) remPl.add(m[1]); }
+  const fpR = fp.filter(p => remPl.has(p));
+  const noDay = K.remedy_start ? fpR.slice(0, 3).filter(p => K.remedy_start[p] && !K.remedy_start[p].date) : [];
   for (const p of noDay) hidden.push(["good days", p + " remedies", "no " + WDAY[p] + " in the next 60 days passed every check (waxing Moon, good star for the person, no Rikta tithi, bad yoga, Bhadra or eclipse); the client copy says any " + WDAY[p] + " at sunrise"]);
-  const startRow = K.remedy_start ? fp.slice(0, 3).filter(p => K.remedy_start[p] && K.remedy_start[p].date).map(p => p + ": " + dayStr({ date: K.remedy_start[p].date, vara: K.remedy_start[p].vara, window: (K.remedy_start[p].time || "").replace(/\s*\(.*\)$/, "") })) : [];
+  const startRow = K.remedy_start ? fpR.slice(0, 3).filter(p => K.remedy_start[p] && K.remedy_start[p].date).map(p => p + ": " + dayStr({ date: K.remedy_start[p].date, vara: K.remedy_start[p].vara, window: (K.remedy_start[p].time || "").replace(/\s*\(.*\)$/, "") })) : [];
   if (tasks.length || startRow.length || noDay.length) sec("days", "Good days to begin and to act", "शुभ दिन", [
     { t: "list", items: (startRow.length || noDay.length ? ["**Good days to begin your remedies** (each planet's own day and hour): " + startRow.concat(noDay.map(p => p + ": any " + WDAY[p] + " at sunrise")).join("; ") + "."] : []).concat(tasks.map(t => "**" + t.label + ":** " + t.dates.map(dayStr).join("; ") + ". Why: " + t.rule + "." + (t.avoid ? " " + t.avoid : ""))) },
-    { t: "note", kind: "info", x: "Good days help the start; they do not decide the result. Your steady effort does." + (Q.live_place ? " Times for " + Q.live_place + "." : "") }]);
+    { t: "note", kind: "info", x: "Good days help the start; they do not decide the result. Your steady effort does. Never delay a payment that is due to wait for one of these dates." + (Q.live_place ? " Times are for " + Q.live_place + ", where you live." : "") }]);
 
   // 7. care box (gentle, after the answers)
   if (mindAsked) sec("care", "Looking after yourself", "अपना ध्यान", [{ t: "p", x: "Stress shows up in the body and the mind, and it is common. Talking to someone you trust helps. If it ever feels too heavy, you do not have to carry it alone: Tele-MANAS **14416** is free and open day and night." }]);
@@ -386,8 +392,9 @@ function buildClientReport(input) {
     { t: "list", items: ["Never borrow for a remedy."].concat((Q.must || []).filter((x, i, A) => A.indexOf(x) === i).filter(x => !/Tele-MANAS|112|borrow|rituals/i.test(x))) },
     { t: "p", x: "**Day 43 check:** score each worry from 0 to 10 again after 43 days, and message Sakshi with both numbers." },
     // Batch C: the money measure and the dates when the plan is re-checked (a swap, never an addition); not a forecast
-    (FB.measure && FB.measure.main !== "a 0-10 rating for each worry") ? { t: "p", x: "**What to measure:** " + FB.measure.main + "; it is working when " + FB.measure.working + "." } : null,
-    (FB.triggers || []).length ? { t: "p", x: "**Stop and get free help first** if any of these happens: " + FB.triggers.map(t => t.replace(/^Worse: /, "").replace(/\. Then stop new steps and get free financial counselling first \(.*\)\.$/, " (then see free financial counselling at your bank).").replace(/\. Then stop new steps and get free help first: .*$/, ". Then stop new steps; your district's Financial Literacy Centre (run by the lead bank) counsels on debt free.").replace(/^Too much (\w+) again: if /, "if your ").replace(/drop anything \w+-flavoured from the plan and tighten the limit you set\./, "drop anything that feeds it and tighten your limit.")).join(" Also: ") } : null,
+    (FB.measure && FB.measure.main !== "a 0-10 rating for each worry" && !(MC && /income|saved|salary/i.test(FB.measure.main))) ? { t: "p", x: "**What to measure:** " + FB.measure.main + "; it is working when " + FB.measure.working + "." } : null,
+    MC ? { t: "p", x: "**If you feel unsafe or controlled about money:** free, confidential help: 181 (women's helpline), 112 in an emergency. Sakshi can talk this through privately." } : null,
+    (FB.triggers || []).length ? { t: "p", x: "**Stop and get free help first** if any of these happens: " + FB.triggers.map(t => MC ? t.replace(/, a credit-card balance carried over/, "") : t).map(t => t.replace(/^Worse: /, "").replace(/\. Then stop new steps and get free financial counselling first \(.*\)\.$/, " (then see free financial counselling at your bank).").replace(/\. Then stop new steps and get free help first: .*$/, ". Then stop new steps; your district's Financial Literacy Centre (run by the lead bank) counsels on debt free.").replace(/^Too much (\w+) again: if /, "if your ").replace(/drop anything \w+-flavoured from the plan and tighten the limit you set\./, "drop anything that feeds it and tighten your limit.")).join(" Also: ") } : null,
     datesC.length ? { t: "p", x: "**Dates to re-check your plan** (a change of phase, not a prediction):" } : null,
     datesC.length ? { t: "list", items: datesC } : null,
     // Batch D: the plan code (only with consent) for the day-30 check-in, and the report version
@@ -398,18 +405,12 @@ function buildClientReport(input) {
   { let n = 0; for (const x of S) if (x.eyebrow === REM) x.title = (++n) + ". " + x.title; }
   for (const x of S) x.eyebrow = x.eyebrow || "Part 1 · Your reading";
   // PART 2: the full reading (owner 8 Dec 2026: one long report, like AstroSage). Engine chapters, in reading order.
-  // Batch A sits behind a switch until the judges pass it (5.5/10 on 8 Dec: contradictions with Part 1, thin chapters): KR_FULL=1 or input.full
-  if (input.full || (typeof process !== "undefined" && process.env && process.env.KR_FULL === "1")) { const FR = FULL_READING.map(id => R.sections.filter(x => x.id === id)).flat().map(x => Object.assign({}, x, { ch: "fr_" + x.id, eyebrow: "Part 2 · Your full reading",
-      blocks: x.blocks.filter(b => b && !(b.t === "note" && /Gems to avoid|For your astrologer/i.test(b.x || "")) && b.kind !== "lock")
-        .map(b => x.id === "life" && b.t === "tones" ? b : b)
-        .concat(x.id === "life" ? [{ t: "note", kind: "info", x: "These are what your chart promises over a lifetime. What to do now is in Part 1; the year ahead is in its own chapter." }] : [])
-        .concat(PRED_CHAPTERS.has(x.id) ? [{ t: "note", kind: "info", x: PRED_FOOT }] : []) })).filter(x => x.blocks.length);
-    if (FR.length) S.push({ id: "part2read", ch: "part2read", title: "Part 2: Your full reading", hi: "भाग 2: आपकी पूरी रीडिंग", eyebrow: "Part 2 · Your full reading", newPage: true, blocks: [
-      { t: "p", x: "**Bottom line:** your chart, read area by area and period by period. Start with Part 1 for what to do now; read this part to understand why." },
-      { t: "note", kind: "info", x: DISCLAIMER },
-      { t: "p", x: "**In this part:**" }, { t: "list", items: FR.map(x => x.title) }] }, ...FR); }
+  // PART 2: the full reading (owner 8 Dec 2026: one long report, like AstroSage): src/fullread.js; behind KR_FULL until judged
+  if (input.full !== false && !(typeof process !== "undefined" && process.env && process.env.KR_FULL === "0"))
+    S.push(...fullReading({ R, Q, K, prof, cards, groups, week, BAL, hidden, IN: input.intake || null, helper, planPl: new Set([...week.map(r => r.planet), ...shownPl].filter(Boolean)), secular }));
   // PART 3: the chart and its calculations, data only (AstroSage-style calculation block).
   S.push(...chartPart(R, rows, timeCheck, K));
+  for (let i = 0; i < S.length; i++) if (/Daridra/.test(JSON.stringify(S[i]))) S[i] = JSON.parse(JSON.stringify(S[i]).replace(/Daridra tendency/g, "Money-planning pattern"));   // judges: the name frightens; same meaning
   R.warnings = R.warnings.filter(w => !/lagna|boundary|birth time/i.test(w));   // the soft check above replaces the page-1 warning
   const client = { version: R.version, meta: Object.assign({}, R.meta, { scopeLabel: "Your personal reading", copy: "client" }), warnings: R.warnings, sections: S, chapters: {} };
 

@@ -109,7 +109,8 @@ def explain(dec: dict, plan_planets=None, focus=None, faults=None) -> dict:
             nots.append(["calming rituals (oil, daan, shanti)", "calming a helper weakens the support it gives you", "it is your helper"])
         doing = ("its prayer" if p in plan_planets else
                  {"strong": "nothing to add (it is strong for you)", "line": "conduct only (at the enough line)", "channel": "put to use (see your daily steps)"}.get(st, "conduct only (left as it is)" if st.startswith("block") or st == "leave" else "conduct only for now"))
-        out.append({"planet": p, "state": st, "doing": doing, "not": nots, "S": S, "action": d.get("action"), "daan_items": daan, "gem": gem})
+        out.append({"planet": p, "state": st, "doing": doing, "not": nots, "S": S, "action": d.get("action"), "daan_items": daan, "gem": gem,
+                    "sheet": {k: sheet.get(k) for k in ("mantra", "japa", "day", "daan", "fast", "behaviour", "lalkitab")}})
     return {"general": [list(x) for x in GENERAL], "planets": out}
 
 

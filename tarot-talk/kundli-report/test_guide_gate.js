@@ -57,12 +57,16 @@ ok(checkWhyNot("# 5. Rules\n- wear a ruby\n").fails.length >= 2, "why-not gate m
 
 // full-reading gate (owner 8 Dec 2026)
 const D = "Traditional astrological reading for guidance. Not a guarantee, and not medical, legal or financial advice.";
-const FULL = "KUNDLI REPORT\n\n# Your reading\n" + D + "\nDear X,\n# Part 2: Your full reading\n" + D + "\n# Your signature\nx\n# Planets in your houses\nx\n# Your life areas\nx\n# The period you are in\nx\nTraditional reading for guidance; not a guarantee.\n# Mahadasha timeline\nx\nnot a guarantee.\n# Part 3: Your chart and calculations\nx\n";
+const FULL = "KUNDLI REPORT\n\n# Your reading\n" + D + "\nDear X,\n# Part 2: Your full reading\n" + D + "\n# Who you are\nx\n# Your nine planets\nx\n# Your twelve houses\nx\n# Your life, area by area\nx\n# Your periods (dasha)\nx\nTraditional reading for guidance; not a guarantee.\n# Doshas, checked one by one\nx\nnot a guarantee.\n# Every remedy, planet by planet\n- LEFT OUT · Gem (Ruby): adds pressure.\n# Part 3: Your chart and calculations\nx\n";
 ok(checkFullReading(FULL).fails.length === 0, "full reading: a clean report fails: " + checkFullReading(FULL).fails);
 for (const [mut, name] of [[f => f.replace(D + "\nDear", "Dear"), "no disclaimer on page 1"], [f => f.replace("# Part 2: Your full reading", "# Something"), "no Part 2"],
-  [f => f.replace("# Your life areas\nx", "# Your life areas\nFunds will overflow in 2027."), "overflow promise"], [f => f.replace("# Your life areas\nx", "# Your life areas\nWear a yellow sapphire."), "gem in Part 2"],
-  [f => f.replace("# Your life areas\nx", "# Your life areas\nMonth | Money | Health\nJan | Good | Slow"), "health month column"], [f => f.replace("Traditional reading for guidance; not a guarantee.", ""), "prediction chapter without footer"],
-  [f => f.replace("# Your life areas\nx", "# Your life areas\nProfit is guaranteed."), "guaranteed"]])
+  [f => f.replace("# Your life, area by area\nx", "# Your life, area by area\nFunds will overflow in 2027."), "overflow promise"], [f => f.replace("# Your life, area by area\nx", "# Your life, area by area\nWear a yellow sapphire."), "gem in Part 2"],
+  [f => f.replace("# Your life, area by area\nx", "# Your life, area by area\nMonth | Money | Health\nJan | Good | Slow"), "health month column"], [f => f.replace("Traditional reading for guidance; not a guarantee.", ""), "prediction chapter without footer"],
+  [f => f.replace("# Your life, area by area\nx", "# Your life, area by area\nProfit is guaranteed."), "guaranteed"],
+  [f => f.replace("# Your life, area by area\nx", "# Your life, area by area\nGood time to conceive in May."), "fertility timing"],
+  [f => f.replace("# Part 2: Your full reading\n", "# Part 2: Your full reading\n- Money: clear the costliest loan first.\n").replace("# Your twelve houses\nx", "# Your twelve houses\nLarge wealth through trade."), "money chapter without the loan guard"],
+  [f => f.replace("# Part 2: Your full reading\n", "# Part 2: Your full reading\n- Your remedies: Venus (Part 1).\n").replace("# Your nine planets\nx", "# Your nine planets\n- Venus in Taurus, own sign. It is one of your supports."), "Part 2 calls a remedied planet a support"],
+  [f => f.replace("# Your life, area by area\nx", "# Your life, area by area\nWear a moti."), "Hindi gem name"]])
   ok(checkFullReading(mut(FULL)).fails.length > 0, "full-reading gate missed: " + name);
 
 // 2. positive matrix from the generator's own bank

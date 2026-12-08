@@ -91,3 +91,11 @@ accident/divorce/conception timing, practical step first, citations, content_gat
   jargon and a raw code leak ("moolatrikona_sign"); bare scores; book references; fear words ("hard struggles", "works
   against you" x5); irrelevant lines (study fields, pregnancy, marriage-delay note for a married man); debt-unsafe lines
   ("large gains", money-making combinations, "Money [Supportive]", "pleasures fulfilled") need the debt guard.
+
+## Final round (9 Dec 2026)
+- Judge panel (fresh agents, 3 fictional people): 5.7–6.0 → 6.3–6.5 → 7.0–7.3.
+- Round 3: Kiran and Pooja fit to send; Neeti's one blocker (a job-search step under a marriage worry) fixed — work steps now hide when no work area was asked.
+- Code reviewer round 2: approve.
+- Part 2 ("Your full reading") is now on by default; KR_FULL=0 or input.full=false turns it off.
+- Gates on the final build: client_gate, content_gate, test_guide_gate, test_model (retro 1 pre-existing), batch a–d, remedy_why, intake, sweep 60 (no HARD), plan_snapshot identical.
+- Left (non-blocking): "low strength but exalted" wording in Part 1; optional prayer when the remedy week is empty; the "With your loans:" note repeats up to 8 times.

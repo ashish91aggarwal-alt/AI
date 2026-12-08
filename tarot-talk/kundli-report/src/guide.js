@@ -158,7 +158,7 @@ function guideHouse(h, c) {
 
 // life areas the "not asked" section may raise only when the facts fit
 const G_NA_NEEDS = { career_job: c => c.work === "job", business: c => c.work === "business", entrepreneurship: c => c.work === "business", leadership: c => ["job", "business"].includes(c.work),
-  sales_negotiation: c => ["job", "business"].includes(c.work), competitive_exams: c => c.work === "student", public_image_online: c => ["job", "business"].includes(c.work), education_school: c => c.work === "student",
+  sales_negotiation: c => c.work === "business", competitive_exams: c => c.work === "student", public_image_online: c => ["job", "business"].includes(c.work), education_school: c => c.work === "student",
   higher_education: c => c.work === "student", siblings: c => c.siblings === "some", debt_loans: c => c.loans === "yes", in_laws: c => c.relation === "married",
   marriage_timing: c => c.relation === "single", rental_tenancy: () => false };
 

@@ -5,6 +5,8 @@
 const { execFileSync } = require("child_process"), fs = require("fs"), path = require("path"), { checkGuide, checkWhyNot, checkFullReading } = require("./guide_gate.js");
 const PEOPLE = [
   { name: "Gate Asha", date: "1985-12-14", time: "19:01", place: "Lucknow", gender: "female", problems: "shaadi mein deri, career growth", extra: ["--relation", "single", "--work", "job"] },
+  // full report review 8 Dec 2026: a secular client (no prayers anywhere, no Lal Kitab chapter)
+  { name: "Gate Secular", date: "1990-03-22", time: "16:40", place: "Chennai", gender: "male", problems: "money not saving, career growth", extra: ["--relation", "single", "--work", "job", "--preference", "secular"] },
   { name: "Gate Meera", date: "1990-02-17", time: "17:41", place: "Pune", gender: "female", problems: "family peace, sasural, health, stress", extra: ["--relation", "married", "--work", "homemaker"] },
   { name: "Gate Ravi", date: "1985-11-27", time: "12:28", place: "Ludhiana", gender: "male", problems: "money not staying, business loss, debt", extra: ["--relation", "married", "--work", "business", "--kids", "yes", "--debt", "yes"] },
   { name: "Gate Om", date: "1990-10-22", time: "06:50", place: "Rohtak", gender: "male", problems: "money, debt, career, health, family, marriage, stress", extra: ["--relation", "married", "--debt", "yes", "--kids", "yes"] },
@@ -16,7 +18,7 @@ const PEOPLE = [
 const BANNED = [/(?<!\()lagna lord/i, /avastha/i, /argala/i, /tajika/i, /muntha/i, /vedha/i, /bindu/i, /antardasha/i, /debilitat/i, /\bcombust/i, /\bis weak\b|\bweak (planet|sign|in)\b/i, /heavier/i,
   /go steady/i, /\[F\d\]/, /gem(stone)?s?\b/i, /sudden loss/i, /hidden enem/i, /\bdeath\b|\bdie\b/i, /divorce/i, /accident/i, /\bundefined\b|\bnull\b|NaN/, /you will\b/i,
   /presses on this area/i, /Ashraf|JAMA|BMJ|QJE/, /servant crushed/i, /\bsilver\b|\bgold\b/i, /For your astrologer/i, /\bdaughter\b/i];
-const MUST = [/Dear \w+/, /Traditional astrological reading for guidance\. Not a guarantee/, /14416/, /70429 07118/, /Never borrow/, /does not beat chance/];
+const MUST = [/Dear \w+/, /Traditional astrological reading for guidance\. Not a guarantee/, /14416/, /70429 07118/, /Never borrow/];
 let fail = 0; const bad = m => { console.log("FAIL " + m); fail++; };
 for (const p of PEOPLE) {
   const out = "/tmp/cgate_" + p.name.replace(/ /g, "_") + ".txt";
@@ -28,6 +30,7 @@ for (const p of PEOPLE) {
   const t = c2 > 0 ? full.slice(0, c2) : c3 > 0 ? full.slice(0, c3) : full, fr = c2 > 0 ? full.slice(c2, c3 > 0 ? c3 : undefined) : "", p2 = c3 > 0 ? full.slice(c3) : "";
   if (!p2) bad(p.name + ": the report has no Part 3 (chart and calculations)");
   // FULL-READING GATE (Batch 0 of the full-report design, reviewed 8 Dec 2026): guide_gate.checkFullReading
+  if (/--preference","secular|"secular"/.test(JSON.stringify(p.extra))) { const fr2 = full.split("# Part 2: Your full reading")[1] || ""; const m = fr2.split("# Part 3")[0].replace(/^.*LEFT OUT.*$/gm, "").replace(/no costly puja\w*/gi, "").match(/\b(prayer|chalisa|mantra|stotra|puja|temple|worship|Shivling|Amavasya|Lal Kitab)\b/i); if (m) bad(p.name + ": secular client gets '" + m[0] + "' in Part 2"); }
   { const r = checkFullReading(full); for (const m of r.fails) bad(p.name + ": " + m); if (r.words) console.log(p.name + ": Part 2 " + r.words + " words"); }
   for (const h of ["Birth details", "Avakahada chakra", "Birth panchang", "Your kundli", "Moon chart", "Bhava Chalit", "Navamsa chart", "House lords", "Divisional charts", "Ashtakavarga", "KP cusps", "Dasha periods", "Sade Sati dates"])
     if (p2 && !p2.includes("# " + h)) bad(p.name + ": Part 3 lacks " + h);
@@ -70,7 +73,7 @@ for (const p of PEOPLE) {
   const letter = t.split("# What your chart shows, worry by worry")[0], nw = (letter.match(/Start this week with (one|two|three) (?:steps?|remed(?:y|ies)):\n\n((?:- .*\n?)+)/) || []);
   if (nw[1] && (nw[2].match(/^- /gm) || []).length !== { one: 1, two: 2, three: 3 }[nw[1]]) bad(p.name + ": page 1 promises " + nw[1] + " steps but lists " + (nw[2].match(/^- /gm) || []).length);
   if (/(Health|Marriage|Children|Mind)[^\n]*tradition reads the phase/i.test(letter)) bad(p.name + ": timing line for health, marriage, children or mind on page 1");
-  if (!/not a date when things improve/.test(letter)) bad(p.name + ": page 1 lacks the 'not a date' line");
+  if (!/not a date when things improve|a reading for guidance, not a guarantee/.test(letter)) bad(p.name + ": page 1 lacks the 'guidance, not a guarantee' line");
   // remedy kinds in Sakshi's copy must also reach the client copy
   for (const [k, reA, reB] of [["Vastu", /Vastu/, /# \d. Your home and Vastu/], ["tree remedy", /Tree remedy/, /Tree remedy/], ["Lal Kitab rin", /Lal Kitab family debt \(rin\)/, /Family debt \(Lal Kitab rin\)/], ["good days to begin", /Good days to begin/, /Good days to begin/], ["Lal Kitab remedy", /Lal Kitab/, /Lal Kitab/]])
     if (reA.test(sk) && !reB.test(t)) bad(p.name + ": " + k + " is in Sakshi's copy but missing from the client copy");
