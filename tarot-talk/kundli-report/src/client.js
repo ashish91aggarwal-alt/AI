@@ -118,6 +118,7 @@ function buildClientReport(input) {
   const FQ = {}; for (const f of Q.faults || []) FQ[f.id] = f;
   const phases = K.phases || {}, seenPhase = new Set(), shownSteps = new Set();
   const S = [], sec = (id, title, hi, blocks) => S.push({ id, title, hi, ch: id, blocks: blocks.filter(Boolean) });
+  const fmtDay = iso => { const d = new Date(iso + "T12:00:00Z"); return d.getUTCDate() + " " + MONTHS_FULL[d.getUTCMonth()] + " " + d.getUTCFullYear(); };
   const fmtD = iso => { const d = new Date(iso + "T12:00:00Z"); return MONTHS_FULL[d.getUTCMonth()] + " " + d.getUTCFullYear(); };
   const PLAIN = { Sun: "confidence and authority", Moon: "mind and feelings", Mars: "energy and drive", Mercury: "communication and skill", Jupiter: "wisdom and good fortune",
     Venus: "love and comfort", Saturn: "duty and slow results", Rahu: "ambition and restlessness", Ketu: "detachment and letting go" };
@@ -159,8 +160,11 @@ function buildClientReport(input) {
     if (!G) groups.push(G = { k, areas: [], j: null }); G.areas.push(a); if (jd && (!G.j || jd.group === "debt")) G.j = jd; }
   const LENS = { LEAK: "Leaking", BURN: "Burning", OBSTRUCT: "Blocked", "NOT BUILDING": "Not building" };
   const shownRem = new Set(), weekRem = [], shownLine = new Set(), shownActive = new Set();
-  const toneOfG = G => G.areas.some(a => a.tone === "care") ? "care" : G.areas.every(a => a.tone === "good") ? "good" : CTONE[G.areas[0].tone] ? "mixed" : "careonly";
-  const MAXPR = 2, shownPl = new Set(); let prayN = 0;   // B7: at most 2 prayers in the whole client copy, counted here for every card
+  const toneOfG = G => G.areas.some(a => a.tone === "care") ? "care" : G.areas.some(a => a.mismatch) ? "split" : G.areas.every(a => a.tone === "good") ? "good" : CTONE[G.areas[0].tone] ? "mixed" : "careonly";
+  const MAXPR = 2, shownPl = new Set(); let prayN = 0, mmSaid = 0;
+  // C5: said once, naming every area where the chart reads supportive but the client says it is hard
+  const mmAreas = Q.areas.filter(a => a.mismatch).map(a => a.title.toLowerCase());
+  const mmText = mmAreas.length ? "Your chart reads " + andList(mmAreas, ", ") + " as supportive, but you say " + (mmAreas.length > 1 ? "they are" : "it is") + " hard right now; the plan goes by what you live." : null;   // B7: at most 2 prayers in the whole client copy, counted here for every card
   const BAL = Q.balance || {}, prayOk = p => !p || !BAL[p] || BAL[p].prayer_ok;
   // P2: the practical step comes first. The plan's own real-world steps (not tied to a planet card) lead the first card.
   const SW = Q.start_with || {}, planSteps = [].concat(SW.weekly || [], SW.once || []).filter(x => !/ card\)$/.test(x) && !/prayer|stotra|chalisa|puja|mantra/i.test(x))
@@ -204,7 +208,7 @@ function buildClientReport(input) {
     for (const r of remAll.slice(rem.length)) hidden.push([title, r.text, "past the cap of " + MAXPR + " prayers at a time"]); rem.forEach(r => { shownRem.add(rkey(r)); weekRem.push(Object.assign({ worry: ({ money: jd.group === "debt" ? "money and loans" : "money", business: "business", career: "work", marriage: "marriage", family: "family peace", in_laws: "sasural" })[GK(jd.group)] || G.areas[0].title }, r)); });
     const condAll = xCond.concat(pCond, jd.conduct).filter(c => !shownRem.has(c.text) && keep(c.text, title)), cond = condAll.slice(0, 2);
     for (const c of condAll.slice(2)) hidden.push([title, c.text, "past the 2-line cap for living it from the chart"]); cond.forEach(c => shownRem.add(c.text));
-    return { t: "answer", h: title, hi: G.areas.map(a => a.hi).join(" · "), tone: toneOfG(G), diag: lines, side,
+    return { t: "answer", h: title, hi: G.areas.map(a => a.hi).join(" · "), tone: toneOfG(G), diag: lines, side, why: G.areas.some(a => a.mismatch) && !mmSaid++ ? mmText : null,
       rem: rem.map(r => ({ x: r.text, why: r.why })), cond: cond.map(c => ({ x: cap1(c.text), why: c.why })),
       steps: (G === groups[0] ? planSteps.slice(0, 1) : []).concat(xc.map(f => (f.remedies.find(r => /write down|track|note every/i.test(r.text)) || {}).text).filter(Boolean),
         G === groups[0] ? planSteps.slice(1) : [], G.areas.map(a => (a.do_first || [])[0]).filter(Boolean)).map(cap1).filter((x, i, A) => A.indexOf(x) === i).slice(0, 2),
@@ -346,9 +350,16 @@ function buildClientReport(input) {
   sec("talk", "Talk to Sakshi", "साक्षी से बात करें", [{ t: "p", x: "Message Sakshi if you want to go deeper on timing, if your birth time differs, or if nothing eases by day 30. You can write: \"Hi Sakshi, I am " + (first || "…") + ", I got my report about " + words[0] + ". Can we talk?\"" },
     { t: "note", kind: "info", x: "Feeling very low or unsafe at any time? Tele-MANAS 14416 (free, day and night). Emergency: 112." }]);
 
+  const FB = (Q.start_with && Q.start_with.fallback) || {};
+  const datesC = (FB.dated || []).filter(e => e.plain).map(e => "**" + fmtDay(e.date) + ":** " + e.plain).filter((x, i, A) => A.indexOf(x) === i).slice(0, 5);
   sec("rules", "Rules and your 43-day check", "नियम और 43 दिन", [
     { t: "list", items: ["Never borrow for a remedy (see the start of your remedy week)."].concat((Q.must || []).filter((x, i, A) => A.indexOf(x) === i).filter(x => !/Tele-MANAS|112|borrow|rituals/i.test(x))) },
-    { t: "p", x: "**Day 43 check:** score each worry from 0 to 10 again after 43 days, and message Sakshi with both numbers." }]);
+    { t: "p", x: "**Day 43 check:** score each worry from 0 to 10 again after 43 days, and message Sakshi with both numbers." },
+    // Batch C: the money measure and the dates when the plan is re-checked (a swap, never an addition); not a forecast
+    (FB.measure && FB.measure.main !== "a 0-10 rating for each worry") ? { t: "p", x: "**What to measure:** " + FB.measure.main + "; it is working when " + FB.measure.working + "." } : null,
+    (FB.triggers || []).length ? { t: "p", x: "**Stop and get free help first** if any of these happens: " + FB.triggers.map(t => t.replace(/^Worse: /, "").replace(/\. Then stop new steps and get free financial counselling first \(.*\)\.$/, " (then see free financial counselling at your bank).").replace(/^Too much (\w+) again: if /, "if your ").replace(/drop anything \w+-flavoured from the plan and tighten the limit you set\./, "drop anything that feeds it and tighten your limit.")).join(" Also: ") } : null,
+    datesC.length ? { t: "p", x: "**Dates to re-check your plan** (a change of phase, not a prediction; nothing is added on these dates):" } : null,
+    datesC.length ? { t: "list", items: datesC } : null]);
   S.filter(x => ["days", "rules"].includes(x.id)).forEach(x => x.eyebrow = REM);
   { const ORD = ["letter", "answers", "plan", "daily", "vastu", "home", "days", "rules", "planets", "months", "care", "talk"];
     S.sort((a, b) => (ORD.indexOf(a.id) + 1 || 99) - (ORD.indexOf(b.id) + 1 || 99)); }

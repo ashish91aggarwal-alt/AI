@@ -295,7 +295,8 @@ def fallback(plan, areas, pf, faults=()):
     return {
         "how_to_judge": "On day 1 and day 30, rate each problem from 0 (worst) to 10 (best) and tick how many days you did the daily steps.",
         "stages": [
-            {"when": "Day 30, if a problem improved by 2 points or more", "do": ["Keep the same plan for another 30 days; add one step from 'Add later'."]},
+            {"when": "Day 30, if a problem improved by 2 points or more", "do": ["Keep the same plan; do not add anything (owner rule: no excess).",
+                                                                        "After two steady months, make it lighter: keep one step and one prayer as maintenance."]},
             {"when": "Day 30, if you did the steps on fewer than 2 days in 3", "do": [
                 "Do not change the plan yet: a plan not done cannot be judged.",
                 "Keep only the top 2 steps, tie each to a fixed time (if-then plan), and try 30 more days."]},

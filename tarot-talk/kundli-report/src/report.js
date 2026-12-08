@@ -514,7 +514,14 @@ function buildReport(input) {
           const fb = s.fallback;
           bl.push({ t: "h4", n: "5", x: "If things do not improve", sub: "your fallback plan" });
           bl.push({ t: "p", x: fb.how_to_judge });
-          bl.push({ t: "ladder", items: fb.stages });
+          bl.push({ t: "ladder", items: fb.stages.map(x => x.later_options && x.later_options.length ? Object.assign({}, x, { do: x.do.concat(["Only at the review after that, if still no change: " + x.later_options.join(" ")]) }) : x) });
+          (fb.triggers || []).forEach(n => bl.push({ t: "note", kind: "warn", x: n }));
+          // Batch C: fixed dates (sub-period and slow-transit changes) restart the review count; each is a swap, never an addition
+          if ((fb.dated || []).length) {
+            bl.push({ t: "p", x: "**Dates to re-plan** (a change of phase, not a forecast)" + (fb.now_phase && fb.now_phase.length ? "; running now: " + fb.now_phase.join(", ") : "") + ":" });
+            bl.push({ t: "list", items: fb.dated.map(e => "**" + e.date + ":** " + e.what + ". " + e.do.join(" ")) });
+          }
+          if ((fb.reviews || []).length) bl.push({ t: "p", x: "**Review dates:** " + fb.reviews.join(", ") + " (each fixed date above restarts the 30-day count)." });
           fb.never.forEach(n => bl.push({ t: "note", kind: "safety", x: n }));
         }
       }

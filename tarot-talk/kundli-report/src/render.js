@@ -123,7 +123,7 @@ const REPORT_CSS = `
 .kr-tones{display:grid;gap:10px}.kr-tone{display:grid;grid-template-columns:1fr auto;gap:5px 10px;padding:13px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px}
 .kr-tone h3{font-size:18px;font-weight:700}.kr-tone p{grid-column:1/-1;font-size:16.5px}.kr-tone p.tip{color:var(--goldtx);font-weight:600;font-size:16px}
 .kr-pill{font-size:13.5px;border-radius:999px;padding:2px 12px;align-self:start;white-space:nowrap;font-weight:700}
-.kr-pill.good{background:var(--goodbg);color:var(--good)}.kr-pill.care{background:var(--carebg);color:var(--care)}.kr-pill.mixed{background:var(--midbg);color:var(--mid)}.kr-pill.careonly{background:#e9eff5;color:#2f4357}
+.kr-pill.good{background:var(--goodbg);color:var(--good)}.kr-pill.care{background:var(--carebg);color:var(--care)}.kr-pill.mixed,.kr-pill.split{background:var(--midbg);color:var(--mid)}.kr-pill.careonly{background:#e9eff5;color:#2f4357}
 .kr-list{margin:0;padding-left:22px;display:grid;gap:7px;max-width:65ch}
 .kr-foot{padding:26px 20px 32px;display:grid;gap:12px}
 .kr-cta{border-radius:14px;padding:18px 20px;background:linear-gradient(150deg,#7a1626,#9b1c2e);color:#fff8ea;border-bottom:4px solid var(--gold)}
@@ -252,7 +252,7 @@ function blockHTML(b) {
   return "";
 }
 function chapterGroups(R) { const g = []; for (const s of R.sections) { const l = g[g.length - 1]; if (l && l.ch === s.ch) l.items.push(s); else g.push({ ch: s.ch, items: [s] }); } for (const x of g) x.title = x.items.length === 1 ? [x.items[0].title, x.items[0].hi] : R.chapters[x.ch]; return g; }
-const CTONE = { good: "Supported", mixed: "Some help, some effort", care: "Needs more effort", careonly: "Care steps" };
+const CTONE = { good: "Supported", mixed: "Some help, some effort", care: "Needs more effort", careonly: "Care steps", split: "Chart: supportive · You: hard" };
 function renderHTML(R) {
   if (R.error) return '<article class="kr"><div class="kr-top"><div class="kr-note warn"><b>Please check</b>' + esc(R.error) + "</div></div></article>";
   const m = R.meta, G = chapterGroups(R);

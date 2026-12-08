@@ -23,6 +23,7 @@ from chart import BirthData                                  # noqa: E402
 import safety_gate as SG                                     # noqa: E402
 import arbiter as AR                                         # noqa: E402
 import balance as BAL                                        # noqa: E402
+import plan_dates as PD                                      # noqa: E402
 import fault_funnel as FF                                    # noqa: E402
 from domain_model import DOMAINS, PLANETS, domain_reading, _context   # noqa: E402
 import life_plan as LP                                                                # noqa: E402
@@ -141,6 +142,11 @@ def resolve(problems: str, relation: str | None = None, debt: str | None = None)
     if no_debt:
         out = [k for k in out if k != "debt_loans"]
     return out
+
+
+# C5: words that say the client finds the area hard now ('when will I marry' alone does not)
+HARD_WORDS = re.compile(r"\b(not|no|nahi|stuck|hard|problem|problems|issue|issues|loss|losses|delay|delayed|fight|fights|worry|worried|"
+                        r"struggl\w*|trouble|kam|less|low|unable|can't|cannot|finish(es)?|debt|tension|stress)\b", re.I)
 
 
 def _tone(score):
@@ -322,7 +328,10 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
                       "now": now, "causes": causes, "helps": helps[:1], "faults": [c["id"] for c in faults if any(t["area"] == k for t in c["touches"])][:3],
                       "avoid": [a.replace("no ", "Do not wear ", 1) for a in r["plan"]["avoid"]
                                 if "harmful planet" in a or "nodes never" in a or "safety gate" in a][:4],
-                      "care": d.get("sensitive")})
+                      "care": d.get("sensitive"),
+                      # C5: the client asked because it is hard; if the chart reads it as supportive, say so and go by her life
+                      "mismatch": ("Your chart reads this area as supportive, but you say it is hard right now; the plan goes by what you live."
+                                   if tone == "good" and HARD_WORDS.search(text or "") else None)})
     lp0 = LP.life_plan(b, keys, today, gender)
     # a real-world step for a question wins over a card step on the same theme (e.g. exercise), so it is said once
     step_themes = set().union(*[FF._theme(x["text"]) for ap in lp0["areas"] for x in ap["do_first"]]) if lp0["areas"] else set()
@@ -448,6 +457,9 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
                 x["in_plan"] = planned[f"{c['id']}_{i}"]
         if f"{c['id']}_w" in planned:
             c["worship_in_plan"] = planned[f"{c['id']}_w"]
+    # Batch C: fallback with real dates (sub-period and slow-transit changes), money measured in money, one swap at a time
+    if start.get("fallback"):
+        start["fallback"] = PD.shape_fallback(start["fallback"], PD.triggers(ctx, today, dec, keys, R, faults), dec, faults, keys, start)
     # one more pass: a real-world step is listed once: in the plan, or under one question
     seen_steps = {re.sub(r"\W+", " ", t.lower()).strip() for t in start["once"] + start["daily"] + start["weekly"]}
     for a in areas:

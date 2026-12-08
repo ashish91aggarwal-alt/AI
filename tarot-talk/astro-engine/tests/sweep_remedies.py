@@ -1,7 +1,7 @@
 """60-random-chart sweep for the remedy plan (handover gate). Prints counts; exits 1 on a hard fail.
 Hard (must be 0): gem suggested; planet-based medical line; one-time task in Daily; Debt area when debt=no;
                   a top pressure or pressing period lord with no card (when under the card cap); pressure card with daan.
-Hard since Batch B: plans with more than 2 prayers (B7). Report only (later batch): plans with dated triggers (C3).
+Hard since Batch B: plans with more than 2 prayers (B7). Hard since Batch C: every plan has dated reviews (C3).
 Run: python3 tests/sweep_remedies.py [n]"""
 import os
 import random
@@ -81,8 +81,10 @@ def main(n=60, seed=2026):
         info["plans"] += 1
         if len(prac) > 2:
             hard["plan with more than 2 prayers (B7)"] += 1; examples.append((i, "prayers", prac))
-        if re.search(r"\b20\d\d-\d\d-\d\d\b|\b\d{1,2} (jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\w* 20\d\d", str(sw.get("fallback")).lower()):
-            info["plans with dated triggers (C3)"] += 1
+        f = sw.get("fallback") or {}
+        if not (f.get("reviews") and all(re.match(r"\d{4}-\d\d-\d\d$", d) for d in f["reviews"])):
+            hard["plan without dated reviews (C3)"] += 1
+        info["dated phase triggers"] += len(f.get("dated") or [])
     if info["full-dose calmed cards"] >= 5 and info["  ... with daan"] == 0 and not any("secular" in str(k) for k in info):
         hard["daan has vanished (full-dose calmed cards with no daan)"] += 1      # review round 1: guard the traditional layer
     print("HARD:", dict(hard) or "none")
