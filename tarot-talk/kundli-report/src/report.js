@@ -234,7 +234,7 @@ function buildReport(input) {
   let sade = null, sadeNow = null, dhaiyaNow = null;
   if (moonS !== null) { sade = saturnWindows(moonS, c.birthMs, c.birthMs + 95 * YEAR_MS); sadeNow = sade.sade.find(x => now >= x.start && now <= x.end); dhaiyaNow = sade.dhaiya.find(x => now >= x.start && now <= x.end); }
   // whole-life dates for the report's Part 2 (calculations are shown from birth, as AstroSage does; the readings look forward)
-  R.chart = c; R.nowMs = now;   // for the full reading (client.js fullReading)
+  R.chart = c; R.nowMs = now; R.inp = inp;   // for the full reading (client.js fullReading)
   R.calcData = { sade: sade ? sade.sade.map(x => [fmtMonth(x.start) + " to " + fmtMonth(x.end), age(x.start) + " to " + age(x.end), x === sadeNow ? "now" : x.end < now ? "past" : ""]) : [],
     dashas: (c.dashas || []).filter(x => age(x.start) < 100).map(x => [x.lord, fmtMonth(Math.max(x.start, c.birthMs)), fmtMonth(x.end), age(Math.max(x.start, c.birthMs)) + " to " + age(x.end), now >= x.start && now < x.end ? "now" : x.end < now ? "past" : ""]) };
   const sadeLine = moonS === null ? null : sadeNow ? "You are in Sade Sati now (" + fmtMonth(sadeNow.start) + " to " + fmtMonth(sadeNow.end) + "). Tradition treats it as a time for discipline and steady work, not for fear." : dhaiyaNow ? "You are in a Saturn dhaiya now (" + fmtMonth(dhaiyaNow.start) + " to " + fmtMonth(dhaiyaNow.end) + "), a shorter two-and-a-half-year Saturn phase that asks for routine and patience." : "You are not in Sade Sati or dhaiya right now.";

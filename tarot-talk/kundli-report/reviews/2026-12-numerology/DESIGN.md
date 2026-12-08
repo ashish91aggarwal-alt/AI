@@ -51,3 +51,11 @@ Must-fix, now part of the build:
 6. Personal year runs Jan–Dec; one line says the varshphal year runs birthday to birthday.
 7. checkNumerology maps digits and number words to planets before the one-verdict check.
 Should-fix, also taken: Lo Shu labelled "the Indian way adds mulank and bhagyank", zeros ignored; phone strips +91/0 and needs 10 digits; vehicle digits only; no name check for minors; married women: the name she uses daily, no surname push; no 6+ digit runs other than the date anywhere in output/logs (gate); ban "lucky number seller", "number plate change", "paid numerology", "₹" in the chapter; Pythagorean only as a "treat lightly" note; seven negative fixtures listed by the reviewer.
+
+## Build and judges (9 Dec 2026)
+- Built: src/numero.js (chapter), fullread.js hook, intake fields (daily name, mobile, vehicle; form + intake_to_args.py), CLI --daily-name/--phone/--vehicle, guide_gate.checkNumerology (+ in client_gate), 17 negative gate cases and maths tests in test_guide_gate.js.
+- Judges round 1: 4–5/10, not fit (number groups ignored jyotish verdicts; two names unexplained; totals vs 4 shown digits; boilerplate "jyotish year asks patience").
+- Fix: every number 1–9 in one group, jyotish verdict first (remedy / conduct / too much / left as it is / support), numerology friendship only for neutral planets; Lo Shu 3+ repeats = already strong enough; both name numbers shown; "all 10 digits (only last 4 shown)"; year softened only when the jyotish reading calls that year demanding and no year chart reads growth; months with Part 1 dates say those come first.
+- Round 2: Neeti 8/10 fit; Kiran 7/10 (Moon "left as it is" vs "sits well"). Fixed with a "left as it is" group and a gate rule. Round 3: Kiran 9/10, fit; no contradictions.
+- Left (polish): mulank text is the same for everyone with that number; could tie it to the planet's house.
+- Gates: client_gate, content_gate, test_guide_gate, test_model (retro 1 pre-existing), batch a–d, domain model, remedy bank, remedy_why, intake, sweep 60 (no HARD), plan_snapshot identical.

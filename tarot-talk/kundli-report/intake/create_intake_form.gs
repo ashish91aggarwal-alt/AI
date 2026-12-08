@@ -25,6 +25,9 @@ function createIntakeForm() {
     .setChoiceValues(["Hospital record or birth certificate", "Horoscope made at birth", "Family memory", "Not sure", "I do not know my birth time"]).setRequired(true);
   form.addTextItem().setTitle("Place of birth (city, state, country)").setRequired(true);
   form.addTextItem().setTitle("Where do you live now (city, country)").setRequired(true);
+  form.addTextItem().setTitle("Name you use every day (exact spelling, optional)").setHelpText("For the numbers chapter. Leave empty to use your full name.");
+  form.addTextItem().setTitle("Mobile number (optional)").setHelpText("For the numbers chapter only. The report shows only the last 4 digits.");
+  form.addTextItem().setTitle("Vehicle number (optional)").setHelpText("For the numbers chapter only. The report shows only the last 4 digits.");
 
   // Page 2: life now
   form.addPageBreakItem().setTitle("Your life now");

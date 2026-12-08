@@ -170,7 +170,8 @@ def convert(row: dict, today: date | None = None) -> tuple[list, dict]:
         "life_events": [g(f"Life event {i}") for i in (1, 2, 3) if g(f"Life event {i}")],
         "remedy_style": g("Remedy style"), "faith": g("Faith"), "minutes": g("Minutes a day for remedies"), "budget": g("Budget for remedies"),
         "anything_else": g("Anything else Sakshi should know"),
-        "money_control": g("Do you decide how your own money is spent?")}
+        "money_control": g("Do you decide how your own money is spent?"),
+        "daily_name": g("Name you use every day (exact spelling, optional)"), "phone": g("Mobile number (optional)"), "vehicle": g("Vehicle number (optional)")}
     # life-context tags: what the chart questions may assume (the guide gate checks questions against these)
     tags = {f"work:{WORK.get(profile['work'], 'unknown')}", f"relation:{REL.get(profile['relationship'], REL_OTHER.get(profile['relationship'], 'unknown'))}"}
     if profile["work"] in ("Business with partners",) or ("partner" in profile["business"]["partners"].lower() and not profile["business"]["partners"].lower().startswith("no")): tags.add("business:partners")

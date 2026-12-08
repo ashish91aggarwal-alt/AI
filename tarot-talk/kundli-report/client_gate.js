@@ -2,7 +2,7 @@
 // Checks on synthetic people (not clients): length, no jargon or fear words, no repeated sentences across
 // answer cards, safety and honesty lines present, every hidden item logged in Sakshi's copy.
 // Run: node client_gate.js   (must print PASS before any commit, republish or skill rebuild)
-const { execFileSync } = require("child_process"), fs = require("fs"), path = require("path"), { checkGuide, checkWhyNot, checkFullReading } = require("./guide_gate.js");
+const { execFileSync } = require("child_process"), fs = require("fs"), path = require("path"), { checkGuide, checkWhyNot, checkFullReading, checkNumerology } = require("./guide_gate.js");
 const PEOPLE = [
   { name: "Gate Asha", date: "1985-12-14", time: "19:01", place: "Lucknow", gender: "female", problems: "shaadi mein deri, career growth", extra: ["--relation", "single", "--work", "job"] },
   // full report review 8 Dec 2026: a secular client (no prayers anywhere, no Lal Kitab chapter)
@@ -32,6 +32,7 @@ for (const p of PEOPLE) {
   // FULL-READING GATE (Batch 0 of the full-report design, reviewed 8 Dec 2026): guide_gate.checkFullReading
   if (/--preference","secular|"secular"/.test(JSON.stringify(p.extra))) { const fr2 = full.split("# Part 2: Your full reading")[1] || ""; const m = fr2.split("# Part 3")[0].replace(/^.*LEFT OUT.*$/gm, "").replace(/no costly puja\w*/gi, "").match(/\b(prayer|chalisa|mantra|stotra|puja|temple|worship|Shivling|Amavasya|Lal Kitab)\b/i); if (m) bad(p.name + ": secular client gets '" + m[0] + "' in Part 2"); }
   { const r = checkFullReading(full); for (const m of r.fails) bad(p.name + ": " + m); if (r.words) console.log(p.name + ": Part 2 " + r.words + " words"); }
+  { const r = checkNumerology(full, { required: true }); for (const m of r.fails) bad(p.name + ": numerology: " + m); }
   for (const h of ["Birth details", "Avakahada chakra", "Birth panchang", "Your kundli", "Moon chart", "Bhava Chalit", "Navamsa chart", "House lords", "Divisional charts", "Ashtakavarga", "KP cusps", "Dasha periods", "Sade Sati dates"])
     if (p2 && !p2.includes("# " + h)) bad(p.name + ": Part 3 lacks " + h);
   if (/\b(will|surely|definitely)\b[^.\n]*\b(happen|get|lose|win)\b/i.test(p2)) bad(p.name + ": a prediction line in Part 2 (data only)");

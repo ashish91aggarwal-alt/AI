@@ -12,13 +12,13 @@ for(const p of Object.keys(book.planets)) delete book.planets[p].catalog;   // t
 // Batch D3: every report carries the engine version and the commit it was built from (+local = uncommitted changes)
 const EV=(fs.readFileSync(path.join(__dirname,'../astro-engine/engine/plan_safety.py'),'utf8').match(/ENGINE_VERSION = "([^"]+)"/)||[])[1]||'?';
 let GIT='unknown';try{GIT=execFileSync('git',['-C',__dirname,'rev-parse','--short','HEAD']).toString().trim();if(execFileSync('git',['-C',__dirname,'status','--porcelain','--','..']).toString().trim())GIT+='+local';}catch(e){}
-const parts=['const RULEBOOK = '+JSON.stringify(book)+';','const BUILD_INFO = '+JSON.stringify({engine:EV,git:GIT})+';'].concat(['data.js','astro.js','faults.js','report.js','render.js','guide.js','fullread.js','client.js'].map(f=>fs.readFileSync(path.join(__dirname,'src',f),'utf8')));
+const parts=['const RULEBOOK = '+JSON.stringify(book)+';','const BUILD_INFO = '+JSON.stringify({engine:EV,git:GIT})+';'].concat(['data.js','astro.js','faults.js','report.js','render.js','guide.js','numero.js','fullread.js','client.js'].map(f=>fs.readFileSync(path.join(__dirname,'src',f),'utf8')));
 const out=`/* Tarot Talk By Sakshi - Kundli report engine (rulebook ${book._meta.source_hash}). One engine for the web page and the skill. */
 (function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory(require('./astronomy.js'));else root.KundliEngine=factory(root.Astronomy);})(typeof self!=='undefined'?self:this,function(A){
 "use strict";
 ${parts.join('\n')}
 return {VERSION,RULEBOOK_HASH:RULEBOOK._meta.source_hash,SCOPES,DEPTH_INFO,depthOf,computeChart,buildReport:typeof buildReport==='function'?buildReport:null,buildClientReport:typeof buildClientReport==='function'?buildClientReport:null,renderHTML:typeof renderHTML==='function'?renderHTML:null,renderText:typeof renderText==='function'?renderText:null,REPORT_CSS,renderDocument,FONT_LINK,findCity:typeof findCity==='function'?findCity:null,
- _t:{sidLon,ascendant,vimshottari,subPeriods,localToUTC,tzOffsetMin,nakOf,saturnWindows,skyEvents,moonPhases,eclipses,nameNumber,reduce9,fmtDate}};
+ _t:{sidLon,ascendant,vimshottari,subPeriods,localToUTC,tzOffsetMin,nakOf,saturnWindows,skyEvents,moonPhases,eclipses,nameNumber,reduce9,fmtDate,loShu,personalYear,personalMonth,cleanPhone,cleanPlate,chaldean,numRel,spellings,red9,NUM_REL,numbersChapter}};
 });
 `;
 fs.mkdirSync(path.join(__dirname,'dist'),{recursive:true});fs.writeFileSync(path.join(__dirname,'dist/kundli_engine.js'),out);

@@ -3,7 +3,7 @@
 // 2. Positive matrix: every question in the generator's bank, and every persona effect it rewords, for every life
 //    profile, must pass the gate, and every worry bank must keep a question for every planet (no emptied worry).
 const fs = require("fs"), path = require("path"), vm = require("vm");
-const { checkGuide, checkWhyNot, checkFullReading } = require("./guide_gate.js");
+const { checkGuide, checkWhyNot, checkFullReading, checkNumerology } = require("./guide_gate.js");
 let fail = 0; const ok = (c, m) => { if (!c) { console.log("FAIL " + m); fail++; } };
 
 const facts = f => "Life facts the questions use: " + ["work: " + (f.work || "unknown"), "business: " + (f.work === "business" ? "yes" : "unknown"), "relationship: " + (f.relation || "unknown"), "children: " + (f.kids || "unknown"),
@@ -68,6 +68,49 @@ for (const [mut, name] of [[f => f.replace(D + "\nDear", "Dear"), "no disclaimer
   [f => f.replace("# Part 2: Your full reading\n", "# Part 2: Your full reading\n- Your remedies: Venus (Part 1).\n").replace("# Your nine planets\nx", "# Your nine planets\n- Venus in Taurus, own sign. It is one of your supports."), "Part 2 calls a remedied planet a support"],
   [f => f.replace("# Your life, area by area\nx", "# Your life, area by area\nWear a moti."), "Hindi gem name"]])
   ok(checkFullReading(mut(FULL)).fails.length > 0, "full-reading gate missed: " + name);
+
+// numerology gate (owner 9 Dec 2026; reviewer's seven negative fixtures plus the sync rules)
+const NUMF = FULL.replace("# Part 2: Your full reading\n", "# Part 2: Your full reading\n- Your remedies: Venus and Saturn (Part 1).\n").replace("# Your periods (dasha)", "# Your year ahead\nOverall energy of 2027: demanding\n# Your periods (dasha)")
+  .replace("# Every remedy, planet by planet", "# Your numbers (numerology)\n- Birth number (mulank) 3 · Jupiter: a teacher.\n- Destiny number (bhagyank) 8 · Saturn: patient. Its planet, Saturn, has its remedy in your plan, so read this as your nature.\n- Numbers that sit well with you: 1 (Sun), 3 (Jupiter).\n- Numbers that sit less well: 5 (Mercury).\n\n- 2027: personal year 1, a year of new starts. Your jyotish year asks for patience, so use it to prepare in small steps.\nName check (\"Ravi\"): it fits you; no change needed. Do not change legal documents for numerology.\n- Mobile number ending 2345: all its digits add up to 1 (Sun): fits you well.\n- Vehicle number ending 4321: all its digits add up to 5 (Mercury): pulls a little against your main numbers. No need to change it. If you change it anyway one day, totals of 1, 3 suit you.\n- LEFT OUT · Crystals, feng-shui items: not advised.\n# Every remedy, planet by planet")
+  .replace("# Part 3: Your chart and calculations\nx", "# Part 3: Your chart and calculations\n# Favourable basics\n- Your ruling planet: Moon\n");
+ok(checkNumerology(NUMF, { required: true }).fails.length === 0, "numerology: a clean report fails: " + checkNumerology(NUMF, { required: true }).fails);
+for (const [mut, name] of [[f => f.replace("sit well with you: 1 (Sun)", "sit well with you: 6 (Venus), 1 (Sun)"), "remedy planet's number called good"],
+  [f => f.replace("sit less well: 5 (Mercury)", "sit less well: 5 (Mercury), 2 (Moon)"), "ruling planet's number called hard"], [f => f.replace("sit less well: 5 (Mercury)", "sit less well: 5 (Mercury), 8 (Saturn)"), "remedy planet's number called hard"],
+  [f => f.replace("add up to 1 (Sun): fits you well", "add up to 6 (Venus): fits you well"), "phone total of a remedy planet called a fit"], [f => f.replace("totals of 1, 3 suit you", "totals of 1, 8 suit you"), "suggests a remedy planet's total"],
+  [f => f.replace(" Its planet, Saturn, has its remedy in your plan, so read this as your nature.", ""), "remedied bhagyank planet without the looked-after line"],
+  [f => f.replace("# Your nine planets\nx", "# Your nine planets\n- **Mercury** in Virgo. It is your strongest support."), "support planet's number called less well"],
+  [f => f.replace("# Your nine planets\nx", "# Your nine planets\n- **Sun** in Leo. It shows a little too much in your life."), "too-much planet's number called well"],
+  [f => f.replace("# Your nine planets\nx", "# Your nine planets\n- **Jupiter** in Pisces. It is steady; best left as it is."), "left-as-it-is planet's number judged"],
+  [f => f.replace(" Your jyotish year asks for patience, so use it to prepare in small steps.", ""), "personal year 1 in a demanding year"],
+  [f => f.replace("- LEFT OUT · Crystals, feng-shui items: not advised.", "Keep a crystal for missing 5."), "crystal advised"],
+  [f => f.replace(" Do not change legal documents for numerology.", ""), "name check without the legal line"],
+  [f => f.replace("ending 2345", "9000012345"), "full phone number shown"], [f => f.replace("ending 2345", "90000 12345"), "spaced phone number shown"],
+  [f => f.replace("- Numbers that sit well", "Lucky colours: white.\n- Numbers that sit well"), "second colour list"], [f => f.replace("a teacher.", "a teacher. 6 is lucky for you."), "'lucky' for a remedy planet"],
+  [f => f.replace("a teacher.", "a teacher. Chant the Jupiter mantra on Thursdays."), "new prayer added"], [f => f.replace("# Your numbers (numerology)", "# Your numbers"), "chapter missing"]])
+  ok(checkNumerology(mut(NUMF), { required: true }).fails.length > 0, "numerology gate missed: " + name);
+
+// numerology maths (worked examples from the sources and by hand)
+{ const E = require("./dist/kundli_engine.js")._t;
+  ok(E.personalYear(15, 3, 2025) === 9, "personal year 15 Mar 2025 = 9 (astrotalk example)"); ok(E.personalYear(23, 7, 2026) === 4, "personal year 23 Jul 2026 = 4 (astromedha example)");
+  ok(E.personalYear(1, 1, 2025) === 2, "personal year 1 Jan 2025 = 2"); ok(E.personalMonth(5, 12) === 8, "personal month 5 + Dec = 8");
+  ok(E.cleanPhone("+91 98765-43210") === "9876543210" && E.cleanPhone("09876543210") === "9876543210" && E.cleanPhone("12345") === null, "phone cleaning");
+  ok(E.cleanPlate("MP09 AB 4321") === "094321", "plate digits only");
+  ok(E.chaldean("Simran Mehta") === 35, "Chaldean Simran Mehta = 35 (astrotalk example)");
+  const L = E.loShu(12, 6, 1984, 3, 4); ok(L.count[4] === 2 && L.count[1] === 2 && L.missing.join() === "5,7", "Lo Shu 12-06-1984 + 3 + 4");
+  ok(E.numRel(1, 4) === "friend" && E.numRel(2, 7) === "friend", "Cheiro links 1-4 and 2-7"); ok(E.numRel(1, 8) === "enemy" && E.numRel(8, 1) === "enemy", "Sun-Saturn hostile both ways");
+  ok(E.numRel(4, 9) === "enemy" && E.numRel(7, 5) === "neutral", "Rahu and Ketu rows");
+  for (let a = 1; a <= 9; a++) for (let b = 1; b <= 9; b++) ok(E.numRel(a, b) === E.numRel(b, a), "friendship symmetric " + a + "," + b);
+  const nc = (extra = {}) => JSON.stringify(E.numbersChapter(Object.assign({ inp: { date: [1995, 9, 21], nowY: 2026, nowM: 12, name: "X" }, mul: 3, bhag: 9, jy: () => ({ cls: "neutral" }), basicsP: "Moon", debt: false, minor: false, IN: { daily_name: "Jyoti" } }, extra)));
+  ok(/try a spelling that sounds the same[^"]*(Jyooti|Jyothi)/.test(nc()), "name check suggests a same-sounding spelling when the name pulls against both numbers");
+  ok(!/Jyooti/.test(nc({ jy: p => ({ cls: p === "Jupiter" ? "plan" : "neutral" }) })), "name check never suggests a spelling whose planet Part 1 looks after");
+  ok(!/Name check/.test(nc({ minor: true })), "no name check for a minor");
+  { const t = nc(), placed = [1, 2, 3, 4, 5, 6, 7, 8, 9].map(n => (t.match(new RegExp("\\b" + n + " \\((Sun|Moon|Jupiter|Rahu|Mercury|Venus|Ketu|Saturn|Mars)\\)(, |\\.)", "g")) || []).length);
+    ok(placed.every(k => k >= 1), "every number 1-9 is placed in a group: " + placed); ok(/already strong enough in you[^"]*9 \(Mars\)/.test(t), "a number repeated 3+ times in the Lo Shu grid (9999) is 'already strong enough'"); }
+  ok(/Do not change legal documents/.test(nc()), "name check carries the legal line");
+  ok(!/\d{6,}/.test(nc({ IN: { phone: "+91 98765 43210", vehicle: "DL 3C AB 1234" } })) && /ending 3210/.test(nc({ IN: { phone: "+91 98765 43210" } })), "phone shown by last 4 digits only");
+  ok(/2027: personal year 5[^"]*small steps/.test(nc({ careYears: { 2027: "In your jyotish reading the slow planets make 2027 a demanding year" } })) && !/2027: personal year 5[^"]*small steps/.test(nc()), "personal year 5 softened only in a care year");
+  ok(/any extra money goes to the costliest loan/.test(nc({ debt: true })) || !/money matters/.test(nc()), "personal month 8 carries the loan line for a client with loans");
+  ok(E.spellings("Ravi").every(x => /^R/.test(x)) && E.spellings("Ravi").length > 0, "spelling variants keep the name"); }
 
 // 2. positive matrix from the generator's own bank
 const ctx = {}; vm.createContext(ctx); vm.runInContext(fs.readFileSync(path.join(__dirname, "src/guide.js"), "utf8") + ";this.GQ=GQ;this.guideFit=guideFit;this.guideHouse=guideHouse;this.guideQuestion=guideQuestion;this.guideBank=guideBank;this.guideWords=guideWords;this.guideContext=guideContext;this.guideFactsLine=guideFactsLine;", ctx);

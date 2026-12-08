@@ -106,7 +106,7 @@ function chartPart(R, glanceRows, timeCheck, K) {
     ...of("dasha", "table"),
     C.yogini && C.yogini.length ? { t: "table", head: ["Yogini", "Lord", "From", "To"], rows: C.yogini.map((y, i) => { const nowIso = new Date().toISOString().slice(0, 10); return [(y[2] <= nowIso && nowIso < y[3] ? "Now: " : "") + y[0] + (i === 0 ? " (balance at birth)" : ""), y[1], i === 0 ? "birth" : fd(y[2]), fd(y[3])]; }) } : null, ...of("dasha", "note")]);
   add("sadeT", "Sade Sati dates", "साढ़े साती", [CD.sade && CD.sade.length ? { t: "table", head: ["Sade Sati", "Your age"], rows: CD.sade.map(x => [(x[2] === "now" ? "Now: " : "") + x[0], x[1]]) } : of("sadesati", "table")[0]]);
-  const nums = of("numbers", "cards").flatMap(b => b.items).map(c => String(c.h).match(/^(\w+) (\d+) · (.+)$/)).filter(Boolean);
+  const nums = of("numbers", "cards").flatMap(b => b.items).map(c => String(c.h).match(/^([\w ]+?) (\d+) · (.+)$/)).filter(Boolean);
   if (nums.length) add("numbersT", "Your numbers", "अंक", [{ t: "table", head: ["Number", "Value", "Planet"], rows: nums.map(m => [m[1], m[2], m[3]]) }]);
   return out;
 }
@@ -407,7 +407,7 @@ function buildClientReport(input) {
   // PART 2: the full reading (owner 8 Dec 2026: one long report, like AstroSage). Engine chapters, in reading order.
   // PART 2: the full reading (owner 8 Dec 2026: one long report, like AstroSage): src/fullread.js; behind KR_FULL until judged
   if (input.full !== false && !(typeof process !== "undefined" && process.env && process.env.KR_FULL === "0"))
-    S.push(...fullReading({ R, Q, K, prof, cards, groups, week, BAL, hidden, IN: input.intake || null, helper, planPl: new Set([...week.map(r => r.planet), ...shownPl].filter(Boolean)), secular }));
+    S.push(...fullReading({ R, Q, K, prof, cards, groups, week, BAL, hidden, IN: input.intake || null, helper, planPl: new Set([...week.map(r => r.planet), ...shownPl].filter(Boolean)), secular, numbersIn: input.numbers || null, planDates: (typeof tasks !== "undefined" ? tasks : []).flatMap(t => (t.dates || []).map(d => d.date)) }));
   // PART 3: the chart and its calculations, data only (AstroSage-style calculation block).
   S.push(...chartPart(R, rows, timeCheck, K));
   for (let i = 0; i < S.length; i++) if (/Daridra/.test(JSON.stringify(S[i]))) S[i] = JSON.parse(JSON.stringify(S[i]).replace(/Daridra tendency/g, "Money-planning pattern"));   // judges: the name frightens; same meaning

@@ -98,4 +98,38 @@ function checkFullReading(full) {
   return { fails, words };
 }
 
-module.exports = { checkGuide, checkWhyNot, checkFullReading, parseFacts, spoken, RULES };
+
+// NUMEROLOGY GATE (owner 9 Dec 2026; reviews/2026-12-numerology/DESIGN.md): the numbers chapter never contradicts the plan
+const NUM_PL = { 1: "Sun", 2: "Moon", 3: "Jupiter", 4: "Rahu", 5: "Mercury", 6: "Venus", 7: "Ketu", 8: "Saturn", 9: "Mars" };
+function checkNumerology(full, opts = {}) {
+  const fails = [], bad = m => fails.push(m);
+  // privacy: no phone-like run anywhere in the report (6+ digits, or 5+5 with a space)
+  { const m = full.replace(/70429 07118|917042907118/g, "").match(/\d{6,}|\d{5}[\s-]\d{5}/); if (m) bad("a long digit run in the report (phone or vehicle number shown in full?): '" + m[0].slice(0, 3) + "…'"); }
+  const c2 = full.indexOf("\n# Part 2: Your full reading"), c3 = full.indexOf("\n# Part 3:"), fr = c2 > 0 ? full.slice(c2, c3 > 0 ? c3 : undefined) : "";
+  const i = fr.indexOf("\n# Your numbers (numerology)");
+  if (i < 0) { if (opts.required) bad("Part 2 has no numbers chapter"); return { fails }; }
+  const ch = fr.slice(i + 1).split("\n# ")[0], body = ch.split("\n").filter(l => !/^- (\*\*)?LEFT OUT(\*\*)? · /.test(l)).join("\n");
+  const rem = ((fr.match(/Your remedies: ([^\n]*?) \(Part 1\)/) || [])[1] || "").split(/,\s*|\s+and\s+/).filter(Boolean);
+  const ruler = ((full.match(/Your ruling planet:\*{0,2} ([A-Z][a-z]+)/) || [])[1]) || null;
+  const nums = t => (String(t || "").match(/\b\d\b/g) || []).map(Number);
+  const well = nums((ch.match(/Numbers that sit well with you:\*{0,2} ([^\n.]+)/) || [])[1]), less = nums((ch.match(/Numbers that sit less well:\*{0,2} ([^\n.]+)/) || [])[1]);
+  for (const n of well) if (rem.includes(NUM_PL[n])) bad("numbers chapter calls " + n + " (" + NUM_PL[n] + ") good though " + NUM_PL[n] + " has a remedy in Part 1");
+  for (const n of less) { if (rem.includes(NUM_PL[n])) bad("numbers chapter calls " + n + " (" + NUM_PL[n] + ") hard though " + NUM_PL[n] + " has a remedy in Part 1"); if (NUM_PL[n] === ruler) bad("numbers chapter calls " + n + " hard though " + ruler + " is the ruling planet in Favourable basics"); }
+  for (const l of body.split("\n")) { const m = l.match(/add up to (\d) \(([A-Z][a-z]+)\): fits you well/); if (m && rem.includes(m[2])) bad("a phone or vehicle total of " + m[1] + " is called a good fit though " + m[2] + " has a remedy in Part 1");
+    const s = l.match(/totals of ([\d, ]+) suit you/); if (s) for (const n of nums(s[1])) if (rem.includes(NUM_PL[n])) bad("suggests total " + n + " though " + NUM_PL[n] + " has a remedy in Part 1");
+    if (/\blucky\b/i.test(l)) { for (const p of rem) if (new RegExp("\\b" + p + "\\b").test(l) || Object.keys(NUM_PL).some(n => NUM_PL[n] === p && new RegExp("\\b" + n + "\\b").test(l))) bad("'lucky' used for " + p + ", a Part 1 remedy planet"); } }
+  for (const [lab] of [["Birth number"], ["Destiny number"]]) { const m = body.match(new RegExp(lab + " \\((?:mulank|bhagyank)\\) (\\d) · ([A-Z][a-z]+)[^\\n]*")); if (m && rem.includes(m[2]) && !/has its remedy in your plan|handled by everyday conduct|already strong enough/.test(m[0]) && !(lab === "Destiny number" && new RegExp("Birth number \\(mulank\\) " + m[1] + " ").test(body))) bad(lab + " planet " + m[2] + " has a Part 1 remedy but the line does not say it is already looked after"); }
+  { const m = body.match(/\b(mantras?|chant\w*|fast(s|ing)?|daan|donat\w+|puja|prayers?|temple|wear\w*|crystals?|feng[- ]?shui|₹|buy\w*|sellers?|paid numerology|number plate change|lucky (days?|colou?rs?)|favourable (days?|colou?rs?))\b|₹/i); if (m) bad("numbers chapter adds an action, purchase or second day/colour list: '" + m[0] + "'"); }
+  if (/Name check/.test(ch) && !/Do not change legal documents/.test(ch)) bad("name check without the legal-documents line");
+  { const yd = (fr.match(/Overall energy of (\d{4}): demanding/) || [])[1]; if (yd && !new RegExp("Your year chart [^\\n]*" + yd + "[^\\n]*(a year of growth)").test(fr)) { const m = body.match(new RegExp(yd + ": personal year ([158])\\*{0,2}[^\\n]*")); if (m && !/small steps/.test(m[0])) bad("personal year " + m[1] + " in a demanding jyotish year is not softened"); } }
+  // jyotish verdicts from "Your nine planets" decide first: a support is never "less well", a planet with too much or a remedy is never "well"
+  { const nine = (fr.split("\n# Your nine planets")[1] || "").split("\n# ")[0];
+    for (const l of nine.split("\n")) { const m = l.match(/^- \*{0,2}(Sun|Moon|Mars|Mercury|Jupiter|Venus|Saturn|Rahu|Ketu)\*{0,2} in /); if (!m) continue; const n = +Object.keys(NUM_PL).find(k => NUM_PL[k] === m[1]);
+      if (/is your strongest support|is one of your supports/.test(l) && less.includes(n)) bad("numbers chapter puts " + n + " in 'sit less well' though Part 2 calls " + m[1] + " a support");
+      if (/best left as it is|is left as it is/.test(l) && (well.includes(n) || less.includes(n))) bad("numbers chapter judges " + n + " though Part 2 leaves " + m[1] + " as it is");
+      if (/shows a little too much|presses on your questions|right at the enough line|bears on your questions/.test(l) && well.includes(n)) bad("numbers chapter puts " + n + " in 'sit well' though Part 2 says " + m[1] + " needs no more"); } }
+  const words = ch.split(/\s+/).length; if (words > 1500) bad("numbers chapter too long (" + words + " words; cap 1,500)");
+  return { fails, words };
+}
+
+module.exports = { checkGuide, checkWhyNot, checkFullReading, checkNumerology, parseFacts, spoken, RULES };

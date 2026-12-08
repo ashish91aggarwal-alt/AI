@@ -169,10 +169,27 @@ function fullReading(ctx) {
     (K.lal_kitab_rin || []).length ? { t: "p", x: "**Family debts (rin):** " + K.lal_kitab_rin.map(r => r.rin.replace(/\s*\(daughter\/sister\)/i, " (the girls of the family)") + " (" + r.planets.join(" and ") + ")").join("; ") + ". The small shared family remedy is in Part 1." } : { t: "p", x: "**Family debts (rin):** none found in your chart." },
     LK.dasha_now ? { t: "p", x: "**Lal Kitab's 35-year cycle:** " + LK.dasha_now.lord + " leads now, until " + fmtMonth(Date.parse(LK.dasha_now.end)) + "." } : null]);
 
-  // 11. numerology (numbers already computed for Part 3; read here)
-  const numS = R.sections.find(x => x.id === "numbers");
-  if (numS) sec("numbers", "Your numbers", "अंक ज्योतिष", "your birth number, destiny number and name number, and what each means.", numS.blocks.filter(b => b && b.kind !== "lock").map(b => { const f = t => String(t || "").replace(/sees sudden ups and downs|sudden ups and downs/i, "a changeful path that rewards adaptability");
-    return b.t === "cards" ? Object.assign({}, b, { items: b.items.map(it => Object.assign({}, it, { x: f(it.x) })) }) : b.t === "p" || b.t === "note" ? Object.assign({}, b, { x: f(b.x) }) : b; }).concat([{ t: "note", kind: "info", x: "Numerology is a popular system, separate from classical Jyotish." }]));
+  // 11. numerology: the full numbers chapter (src/numero.js; owner 9 Dec 2026), synced with the plan
+  { const inp = R.inp || {}, dt = inp.date;
+    if (dt) { const mul = red9(digitSum(dt[2])), bhag = red9(digitSum(String(dt[0]) + dt[1] + dt[2]));
+      const bas0 = R.sections.find(x => x.id === "basics"), basRow = bas0 && (bas0.blocks.find(b => b && b.t === "kv") || { rows: [] }).rows.find(r => /ruling planet/i.test(r[0]));
+      const basicsP = basRow ? String(basRow[1]).replace(/[^A-Za-z].*$/, "") : null;
+      const yrS = R.sections.find(s => s.blocks.some(b => b.t === "grid")), g = yrS && yrS.blocks.find(b => b.t === "grid"), allI = g ? g.cols.indexOf("All") : -1;
+      const yrY = yrS ? +((String(yrS.title).match(/(\d{4})/) || [])[1] || inp.nowY) : inp.nowY;
+      const yearRows = g ? g.rows.map(r => ({ Y: yrY, m: MONTHS.indexOf(r.label) + 1, overall: allI >= 0 ? r.cells[allI] : null })) : [];
+      // a numerology year is softened only when the jyotish reading itself calls that year demanding and no year chart of it reads as growth
+      const careYears = {}, growthY = new Set();
+      for (const S0 of R.sections) for (const b of S0.blocks || []) if (b && b.t === "cards") for (const it of b.items) {
+        const m = String(it.h || "").match(/^Overall energy of (\d{4}): demanding/); if (m) careYears[+m[1]] = "In your jyotish reading the slow planets make " + m[1] + " a demanding year";
+        const v = String(it.h || "").match(/^Your year chart .* from .*?(\d{4})/); if (v && it.tone === "good") growthY.add(+v[1]); }
+      if ((R.calcData && R.calcData.sade || []).some(x => x[2] === "now")) careYears[inp.nowY] = "Sade Sati is running in your jyotish reading";
+      for (const Y of growthY) if (careYears[Y] && !/Sade Sati/.test(careYears[Y])) delete careYears[Y];
+      const jy = p => weekP.has(p) ? { cls: "plan" } : faultP.has(p) || stateOf(p) === "calm" ? { cls: "conduct" } : ["channel", "line"].includes(stateOf(p)) ? { cls: "enough" }
+        : p !== helper && ["leave", "block_cross", "block_dusthana"].includes(stateOf(p)) ? { cls: "leave" } : p === helper || stateOf(p) === "strong" || (KS[p] || {}).role === "works for you" ? { cls: "support" } : { cls: "neutral" };
+      const age = IN && IN.age ? +IN.age : Math.floor((R.nowMs - c.birthMs) / (365.25 * 864e5));
+      const NIN = {}; for (const k of ["daily_name", "phone", "vehicle"]) NIN[k] = (IN && IN[k]) || (ctx.numbersIn && ctx.numbersIn[k]) || null;
+      const nc = numbersChapter({ inp, R, mul, bhag, jy, careYears, planDates: ctx.planDates || [], basicsP, debt, minor: age < 18, IN: NIN, yearRows });
+      if (nc) sec("numbers", "Your numbers (numerology)", "अंक ज्योतिष", nc.bottom, nc.blocks); } }
 
   // 12. remedy catalogue (Batch C)
   const cat = fullCatalogue({ Q, week: [...weekP].map(p => ({ planet: p })), BAL, P, secular, verdict, facts: { partnered: prof.relation === "married" || prof.relation === "committed", fatherPassed: TAGS.has("father:passed"), motherPassed: TAGS.has("mother:passed"), noSiblings: TAGS.has("siblings:none") } });

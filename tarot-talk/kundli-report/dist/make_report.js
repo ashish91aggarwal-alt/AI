@@ -12,7 +12,7 @@ const K = require("./kundli_engine.js");
 const a = {}; const argv = process.argv.slice(2);
 for (let i = 0; i < argv.length; i++) if (argv[i].startsWith("--")) { const k = argv[i].slice(2); a[k] = argv[i + 1] && !argv[i + 1].startsWith("--") ? argv[++i] : true; }
 if (a.help || (!a.name && !a.date)) {
-  console.log("Usage: node make_report.js [--name N] [--date YYYY-MM-DD] [--time HH:MM] [--place City | --lat N --lon N --tz Area/City|hours] [--live-place City | --live-lat --live-lon --live-tz] [--intake form.json]\n" +
+  console.log("Usage: node make_report.js [--name N] [--date YYYY-MM-DD] [--time HH:MM] [--place City | --lat N --lon N --tz Area/City|hours] [--live-place City | --live-lat --live-lon --live-tz] [--intake form.json] [--daily-name N --phone N --vehicle N]\n" +
     "  [--scope complete|month|year|transition|overall|life|periods|general]\n  [--relation single|committed|married] [--work student|job|business|homemaker|notworking] [--kids yes|no|planning] [--debt yes|no] [--focus love|work|money|health|family|growth] [--year YYYY] [--month 1-12] [--today YYYY-MM-DD] [--past (include periods already over)]\n  [--problems \"money, health, marriage\"] [--gender male|female] [--notes \"client's own words\"]\n  [--minutes 20] [--budget free|small|any] [--preference both|secular|devotional] [--faith hindu|other] [--flags pregnant,medical,minor,breastfeeding,eating]\n  [--copy both|client|sakshi] [--page phone|a4] [--format pdf|html|text|json] [--out file]\nScopes: " + Object.keys(K.SCOPES).join(", ")); process.exit(a.help ? 0 : 1);
 }
 let place = null;
@@ -76,7 +76,8 @@ if (a.date && a.time && place && a.date !== true && a.time !== true) {
 }
 // --intake: the client's form answers (from intake/intake_to_args.py; kept in /tmp, never in the repo)
 const intake = a.intake && a.intake !== true && fs.existsSync(a.intake) ? JSON.parse(fs.readFileSync(a.intake, "utf8")) : null;
-const INPUT = { intake, problems, problemsText: a.problems && a.problems !== true ? a.problems : null, lifeTones, pack, profile, name: a.name === true ? "" : a.name, date: a.date === true ? null : a.date, time: a.time === true ? null : a.time, place, scope: a.scope, year: a.year, month: a.month, past: !!a.past, today: a.today === true ? null : a.today };
+const str = v => v && v !== true ? String(v) : null;
+const INPUT = { numbers: { daily_name: str(a["daily-name"]), phone: str(a.phone), vehicle: str(a.vehicle) }, intake, problems, problemsText: a.problems && a.problems !== true ? a.problems : null, lifeTones, pack, profile, name: a.name === true ? "" : a.name, date: a.date === true ? null : a.date, time: a.time === true ? null : a.time, place, scope: a.scope, year: a.year, month: a.month, past: !!a.past, today: a.today === true ? null : a.today };
 // two copies when the person asked questions: a short client copy and Sakshi's full consultation copy (--copy client|sakshi|both)
 const copy = a.copy || "both", two = problems && (!a.scope || a.scope === "complete") && K.buildClientReport;
 const C2 = two ? K.buildClientReport(INPUT) : null;
