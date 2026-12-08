@@ -71,4 +71,22 @@ function checkWhyNot(t) {
   return { fails, rest };
 }
 
-module.exports = { checkGuide, checkWhyNot, parseFacts, spoken, RULES };
+// owner 8 Dec 2026 (full-report design, reviewed): one long report = Part 1 plan, Part 2 full reading, Part 3 calculations.
+function checkFullReading(full) {
+  const fails = [], bad = m => fails.push(m);
+  const c3 = full.indexOf("\n# Part 3: Your chart and calculations"), c2 = full.indexOf("\n# Part 2: Your full reading");
+  const fr = c2 > 0 ? full.slice(c2, c3 > 0 ? c3 : undefined) : "";
+  if (!/^[\s\S]{0,900}Traditional astrological reading for guidance\. Not a guarantee/.test(full.split("\n# ").slice(0, 2).join("\n# "))) bad("the disclaimer is not on page 1");
+  if (!fr) { bad("the report has no Part 2 (full reading)"); return { fails, words: 0 }; }
+  if (!/Traditional astrological reading for guidance\. Not a guarantee/.test(fr.split("\n# ").slice(0, 2).join(""))) bad("Part 2 does not open with the disclaimer");
+  for (const h of ["Your life areas", "The period you are in", "Mahadasha timeline", "Planets in your houses", "Your signature"]) if (!fr.includes("# " + h)) bad("Part 2 lacks " + h);
+  for (const h of ["The period you are in", "Mahadasha timeline", "Sade Sati windows", "Your money", "Your year ahead"]) { const ch = fr.split("# " + h)[1]; if (ch !== undefined && !/not a guarantee/i.test(ch.split("\n# ")[0])) bad("prediction chapter '" + h + "' lacks its footer"); }
+  { const m = fr.match(/\b(death|die|dies|divorce|accidents?|(?<!not a )guarantee(d|s)?|100 ?%|overflow\w*|windfall|surely|definitely|certainly)\b|funds will come/i); if (m) bad("banned in Part 2: '" + m[0] + "'"); }
+  { const m = fr.match(/\b(gems?|gemstones?|sapphire|coral|pearl|ruby|emerald|diamond|opal|hessonite|pukhraj|neelam|gomed|moonga|panna)\b/i); if (m) bad("gem word in Part 2: '" + m[0] + "'"); }
+  if (/\n(Month|Area)[^\n]*\|[^\n]*Health/i.test(fr)) bad("a month table with a health column (health timing is banned)");
+  const words = fr.split(/\s+/).length; if (words > 12000) bad("Part 2 too long (" + words + " words; cap 12,000)");
+  for (const ch of fr.split("\n# ").slice(1)) { const n = ch.split(/\s+/).length; if (n > 2000) bad("Part 2 chapter '" + ch.split("\n")[0] + "' too long (" + n + " words; cap 2,000)"); }
+  return { fails, words };
+}
+
+module.exports = { checkGuide, checkWhyNot, checkFullReading, parseFacts, spoken, RULES };

@@ -3,7 +3,7 @@
 // 2. Positive matrix: every question in the generator's bank, and every persona effect it rewords, for every life
 //    profile, must pass the gate, and every worry bank must keep a question for every planet (no emptied worry).
 const fs = require("fs"), path = require("path"), vm = require("vm");
-const { checkGuide, checkWhyNot } = require("./guide_gate.js");
+const { checkGuide, checkWhyNot, checkFullReading } = require("./guide_gate.js");
 let fail = 0; const ok = (c, m) => { if (!c) { console.log("FAIL " + m); fail++; } };
 
 const facts = f => "Life facts the questions use: " + ["work: " + (f.work || "unknown"), "business: " + (f.work === "business" ? "yes" : "unknown"), "relationship: " + (f.relation || "unknown"), "children: " + (f.kids || "unknown"),
@@ -54,6 +54,16 @@ ok(checkWhyNot(WNOK).fails.length === 0, "why-not: a clean section fails");
 for (const [bad, name] of [["- Mars: wear ruby or pearl (good).", "gem recommended"], ["- Mars: no harm in a ruby (x).", "'no harm in a ruby'"], ["- Moon: Pearl.", "bare gem name"], ["- Moon: no moti (x).", "Hindi gem name"]])
   ok(checkWhyNot(WNOK.replace("# 7.", bad + "\n# 7.")).fails.length > 0, "why-not gate missed: " + name);
 ok(checkWhyNot("# 5. Rules\n- wear a ruby\n").fails.length >= 2, "why-not gate missed: section missing and a gem outside it");
+
+// full-reading gate (owner 8 Dec 2026)
+const D = "Traditional astrological reading for guidance. Not a guarantee, and not medical, legal or financial advice.";
+const FULL = "KUNDLI REPORT\n\n# Your reading\n" + D + "\nDear X,\n# Part 2: Your full reading\n" + D + "\n# Your signature\nx\n# Planets in your houses\nx\n# Your life areas\nx\n# The period you are in\nx\nTraditional reading for guidance; not a guarantee.\n# Mahadasha timeline\nx\nnot a guarantee.\n# Part 3: Your chart and calculations\nx\n";
+ok(checkFullReading(FULL).fails.length === 0, "full reading: a clean report fails: " + checkFullReading(FULL).fails);
+for (const [mut, name] of [[f => f.replace(D + "\nDear", "Dear"), "no disclaimer on page 1"], [f => f.replace("# Part 2: Your full reading", "# Something"), "no Part 2"],
+  [f => f.replace("# Your life areas\nx", "# Your life areas\nFunds will overflow in 2027."), "overflow promise"], [f => f.replace("# Your life areas\nx", "# Your life areas\nWear a yellow sapphire."), "gem in Part 2"],
+  [f => f.replace("# Your life areas\nx", "# Your life areas\nMonth | Money | Health\nJan | Good | Slow"), "health month column"], [f => f.replace("Traditional reading for guidance; not a guarantee.", ""), "prediction chapter without footer"],
+  [f => f.replace("# Your life areas\nx", "# Your life areas\nProfit is guaranteed."), "guaranteed"]])
+  ok(checkFullReading(mut(FULL)).fails.length > 0, "full-reading gate missed: " + name);
 
 // 2. positive matrix from the generator's own bank
 const ctx = {}; vm.createContext(ctx); vm.runInContext(fs.readFileSync(path.join(__dirname, "src/guide.js"), "utf8") + ";this.GQ=GQ;this.guideFit=guideFit;this.guideHouse=guideHouse;this.guideQuestion=guideQuestion;this.guideBank=guideBank;this.guideWords=guideWords;this.guideContext=guideContext;this.guideFactsLine=guideFactsLine;", ctx);

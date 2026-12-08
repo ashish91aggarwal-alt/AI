@@ -77,3 +77,17 @@ line per chapter; per-chapter length cap and a page maximum; Part 2 as an append
 0 gates -> A (who you are, life areas, periods, numbers) -> B (money, year, doshas, Lal Kitab) -> C remedies -> D judges,
 with a 1-client judge check after A. Unchanged gates: crisis box, unknown facts never assumed, no death/disease/
 accident/divorce/conception timing, practical step first, citations, content_gate, Moon-sign note on transit months.
+
+## Batch 0 + A built (8 Dec 2026, ~23:00 IST)
+- Batch 0 (live): page-1 disclaimer on every report (replaces the end note); report now Part 1 plan / Part 2 full reading /
+  Part 3 chart and calculations; Part 1 cap 2,800; guide_gate.checkFullReading (disclaimer, chapters, prediction
+  footers, bans: guarantee/overflow/windfall/surely/death/divorce/accident, gem words, health month column, 12,000-word
+  and 2,000-per-chapter caps) with negative tests in test_guide_gate.js.
+- Batch A (behind KR_FULL=1, not in live reports yet): signature, planets in houses, house lords, strength, yogas,
+  life areas (lifetime note), period now, mahadasha timeline, Sade Sati (with footers), numbers, favourable basics.
+- 1-client judge (fictional shop owner): 5.5/10. Must fix before going live: contradictions with Part 1 (Venus "not
+  building" vs Gains "Supportive"; Mars helper vs 10th "weak"; Saturn "care" vs "strongest pressure"; Moon "works slowly"
+  vs "strong"; Venus "weakest" though in own sign); thin one-line chapters (ascendant, nakshatra, house lords, periods);
+  jargon and a raw code leak ("moolatrikona_sign"); bare scores; book references; fear words ("hard struggles", "works
+  against you" x5); irrelevant lines (study fields, pregnancy, marriage-delay note for a married man); debt-unsafe lines
+  ("large gains", money-making combinations, "Money [Supportive]", "pleasures fulfilled") need the debt guard.

@@ -2,7 +2,7 @@
 // Checks on synthetic people (not clients): length, no jargon or fear words, no repeated sentences across
 // answer cards, safety and honesty lines present, every hidden item logged in Sakshi's copy.
 // Run: node client_gate.js   (must print PASS before any commit, republish or skill rebuild)
-const { execFileSync } = require("child_process"), fs = require("fs"), path = require("path"), { checkGuide, checkWhyNot } = require("./guide_gate.js");
+const { execFileSync } = require("child_process"), fs = require("fs"), path = require("path"), { checkGuide, checkWhyNot, checkFullReading } = require("./guide_gate.js");
 const PEOPLE = [
   { name: "Gate Asha", date: "1985-12-14", time: "19:01", place: "Lucknow", gender: "female", problems: "shaadi mein deri, career growth", extra: ["--relation", "single", "--work", "job"] },
   { name: "Gate Meera", date: "1990-02-17", time: "17:41", place: "Pune", gender: "female", problems: "family peace, sasural, health, stress", extra: ["--relation", "married", "--work", "homemaker"] },
@@ -16,18 +16,21 @@ const PEOPLE = [
 const BANNED = [/(?<!\()lagna lord/i, /avastha/i, /argala/i, /tajika/i, /muntha/i, /vedha/i, /bindu/i, /antardasha/i, /debilitat/i, /\bcombust/i, /\bis weak\b|\bweak (planet|sign|in)\b/i, /heavier/i,
   /go steady/i, /\[F\d\]/, /gem(stone)?s?\b/i, /sudden loss/i, /hidden enem/i, /\bdeath\b|\bdie\b/i, /divorce/i, /accident/i, /\bundefined\b|\bnull\b|NaN/, /you will\b/i,
   /presses on this area/i, /Ashraf|JAMA|BMJ|QJE/, /servant crushed/i, /\bsilver\b|\bgold\b/i, /For your astrologer/i, /\bdaughter\b/i];
-const MUST = [/Dear \w+/, /not a tested forecast/, /14416/, /70429 07118/, /Never borrow/, /does not beat chance/];
+const MUST = [/Dear \w+/, /Traditional astrological reading for guidance\. Not a guarantee/, /14416/, /70429 07118/, /Never borrow/, /does not beat chance/];
 let fail = 0; const bad = m => { console.log("FAIL " + m); fail++; };
 for (const p of PEOPLE) {
   const out = "/tmp/cgate_" + p.name.replace(/ /g, "_") + ".txt";
   execFileSync("node", [path.join(__dirname, "dist/make_report.js"), "--name", p.name, "--date", p.date, "--time", p.time, "--place", p.place, "--gender", p.gender,
-    "--problems", p.problems, "--today", "2026-12-05", "--format", "text", "--out", out, ...p.extra], { stdio: ["ignore", "ignore", "pipe"] });
+    "--problems", p.problems, "--today", "2026-12-05", "--format", "text", "--out", out, ...p.extra], { stdio: ["ignore", "ignore", "pipe"], env: Object.assign({}, process.env, { KR_FULL: "1" }) });   // gates test the full report (Part 2 behind KR_FULL until judged)
   const full = fs.readFileSync(out, "utf8"), sk = fs.readFileSync(out.replace(/\.txt$/, " (Sakshi guide).txt"), "utf8");
-  // one report: Part 1 (reading and remedies) is held to the phone-reading rules; Part 2 is the chart and calculations
-  const cut = full.indexOf("\n# Part 2: Your chart and calculations"), t = cut > 0 ? full.slice(0, cut) : full, p2 = cut > 0 ? full.slice(cut) : "";
-  if (!p2) bad(p.name + ": the report has no Part 2 (chart and calculations)");
+  // one long report (owner 8 Dec 2026): Part 1 plan (phone-reading rules), Part 2 full reading, Part 3 chart and calculations (data only)
+  const c3 = full.indexOf("\n# Part 3: Your chart and calculations"), c2 = full.indexOf("\n# Part 2: Your full reading");
+  const t = c2 > 0 ? full.slice(0, c2) : c3 > 0 ? full.slice(0, c3) : full, fr = c2 > 0 ? full.slice(c2, c3 > 0 ? c3 : undefined) : "", p2 = c3 > 0 ? full.slice(c3) : "";
+  if (!p2) bad(p.name + ": the report has no Part 3 (chart and calculations)");
+  // FULL-READING GATE (Batch 0 of the full-report design, reviewed 8 Dec 2026): guide_gate.checkFullReading
+  { const r = checkFullReading(full); for (const m of r.fails) bad(p.name + ": " + m); if (r.words) console.log(p.name + ": Part 2 " + r.words + " words"); }
   for (const h of ["Birth details", "Avakahada chakra", "Birth panchang", "Your kundli", "Moon chart", "Bhava Chalit", "Navamsa chart", "House lords", "Divisional charts", "Ashtakavarga", "KP cusps", "Dasha periods", "Sade Sati dates"])
-    if (p2 && !p2.includes("# " + h)) bad(p.name + ": Part 2 lacks " + h);
+    if (p2 && !p2.includes("# " + h)) bad(p.name + ": Part 3 lacks " + h);
   if (/\b(will|surely|definitely)\b[^.\n]*\b(happen|get|lose|win)\b/i.test(p2)) bad(p.name + ": a prediction line in Part 2 (data only)");
   { const m = p2.match(/(comfortable|good support|popular belief|works quietly|counted as|favours|lucky|auspicious|tradition reads|remedy|you should)/i); if (m) bad(p.name + ": opinion or advice in Part 2 (data only): '" + m[0] + "'"); }
   { const hl = (p2.split("# House lords")[1] || "").split("\n# ")[0].split("\n").filter(l => /^\d+ \|/.test(l)).length; if (p2 && hl !== 12) bad(p.name + ": House lords table has " + hl + " rows, not 12"); }
@@ -51,7 +54,7 @@ for (const p of PEOPLE) {
     // cap 3,600 (about 6 A4 pages): raised from 3,200 on 6 Dec because the safety scripts added after mock-call safety failures are fixed text on every chart
     if (gw > 3600) bad(p.name + ": guide live part too long (" + gw + " words; cap 3,600, about 6 A4 pages)"); }
   const words = t.split(/\s+/).length;
-  if (words > 2600) bad(p.name + ": client copy too long (" + words + " words; cap 2600, about 10 phone pages)");
+  if (words > 2800) bad(p.name + ": Part 1 (the plan) too long (" + words + " words; cap 2,800; owner 8 Dec 2026 dropped the 2,600 booklet cap, the full reading is Part 2)");
   if (words < 700) bad(p.name + ": client copy too thin (" + words + " words)");
   // owner 8 Dec 2026: gems only in the why-not section and only as "no <gem> (" (guide_gate.checkWhyNot); other banned words stay banned
   { const r = checkWhyNot(t); for (const m of r.fails) bad(p.name + ": " + m);

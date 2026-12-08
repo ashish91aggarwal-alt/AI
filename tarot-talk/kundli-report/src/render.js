@@ -261,7 +261,7 @@ function renderHTML(R) {
   if (G.length > 3) h += '<nav class="kr-toc"><b>In this report</b>' + G.map(g => '<a href="#krc-' + g.ch + '">' + esc(g.title[0]) + "</a>").join("") + "</nav>";
   G.forEach((g, gi) => {
     const lead = (typeof CHAPTER_LEAD !== "undefined" && CHAPTER_LEAD[g.ch]) || "";
-    h += '<section class="kr-chap' + (/^Part 2/.test(g.items[0].eyebrow || "") ? " kr-calc" : "") + '" id="krc-' + g.ch + '"' + (g.items[0].newPage ? ' style="break-before:page;page-break-before:always"' : "") + '><header class="kr-chhead"><div class="kr-eyebrow">' + esc(g.items[0].eyebrow || "Part " + (gi + 1)) + "</div><h2>" + esc(g.title[0]) + "<span>" + esc(g.title[1]) + "</span></h2>" + (lead ? '<p class="kr-lead">' + esc(lead) + "</p>" : "") + "</header>";
+    h += '<section class="kr-chap' + (/^Part 3/.test(g.items[0].eyebrow || "") ? " kr-calc" : "") + '" id="krc-' + g.ch + '"' + (g.items[0].newPage ? ' style="break-before:page;page-break-before:always"' : "") + '><header class="kr-chhead"><div class="kr-eyebrow">' + esc(g.items[0].eyebrow || "Part " + (gi + 1)) + "</div><h2>" + esc(g.title[0]) + "<span>" + esc(g.title[1]) + "</span></h2>" + (lead ? '<p class="kr-lead">' + esc(lead) + "</p>" : "") + "</header>";
     g.items.forEach((s, si) => { h += '<div class="kr-sec" id="kr-' + s.id + '">' + (g.items.length > 1 ? '<h3><i class="kr-num">' + (gi + 1) + "." + (si + 1) + "</i>" + esc(s.title) + "<span>" + esc(s.hi) + "</span></h3>" : "") + s.blocks.map(blockHTML).join("") + "</div>"; });
     h += "</section>";
   });

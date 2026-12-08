@@ -37,6 +37,12 @@ function relevanceRules(prof, keys, input_intake_tags) {
     { re: /pregnan|conceiv|fertility/i, ok: prof.kids === "planning" || has(/child|conception/), why: "pregnancy lines only when planning a child" }];
 }
 
+// owner 8 Dec 2026 (full-report design, reviewed): the disclaimer on page 1, in Part 2's opening and under every prediction chapter
+const DISCLAIMER = "Traditional astrological reading for guidance. Not a guarantee, and not medical, legal or financial advice. Results depend on your own actions. Remedies are optional.";
+const PRED_FOOT = "Traditional reading for guidance; not a guarantee. Results depend on your own actions.";
+// Part 2 "Your full reading": the engine's reading chapters, moved from Sakshi's note into the client report (Batch A)
+const FULL_READING = ["signature", "placements", "lords", "strength", "yogas", "life", "nowperiod", "dasha", "sadesati", "numbers", "basics"];
+const PRED_CHAPTERS = new Set(["nowperiod", "dasha", "sadesati"]);
 const CALC_ONLY = new Set(["identity", "panchang", "chart", "elements", "astro"]);   // wholly in the report's Part 2, so not repeated in Sakshi's note
 
 // Part 2 of the client report: every calculation, as data, no verdicts (AstroSage-style calculation block, shown from birth).
@@ -54,11 +60,11 @@ const GLOSSARY = [["Lagna", "the sign rising in the east at your birth; it fixes
 
 function chartPart(R, glanceRows, timeCheck, K) {
   const get = id => R.sections.find(s => s.id === id), of = (id, t) => (get(id) ? get(id).blocks.filter(b => b && b.t === t) : []);
-  const out = [], add = (id, title, hi, blocks) => { blocks = blocks.filter(Boolean); if (blocks.length) out.push({ id, title, hi, ch: id, eyebrow: "Part 2 · Your chart and calculations", blocks }); };
+  const out = [], add = (id, title, hi, blocks) => { blocks = blocks.filter(Boolean); if (blocks.length) out.push({ id, title, hi, ch: id, eyebrow: "Part 3 · Your chart and calculations", blocks }); };
   const C = (K && K.calc) || {}, CD = R.calcData || {};
   const AB = { Aries: "Ari", Taurus: "Tau", Gemini: "Gem", Cancer: "Can", Leo: "Leo", Virgo: "Vir", Libra: "Lib", Scorpio: "Sco", Sagittarius: "Sag", Capricorn: "Cap", Aquarius: "Aqu", Pisces: "Pis" };
   const fd = iso => { const d = new Date(iso + "T12:00:00Z"); return d.getUTCDate() + " " + MONTHS_FULL[d.getUTCMonth()].slice(0, 3) + " " + d.getUTCFullYear(); };
-  add("part2", "Part 2: Your chart and calculations", "भाग 2: कुंडली और गणना", [
+  add("part2", "Part 3: Your chart and calculations", "भाग 3: कुंडली और गणना", [
     { t: "p", x: "These are the calculations your reading is built from, set out the way an astrologer sees them: from your birth onwards, numbers only. You do not need them to follow your remedies; any astrologer can use them for a second opinion." },
     { t: "kv", rows: GLOSSARY }]);
   add("identity", "Birth details", "जन्म परिचय", [of("identity", "kv")[0], C.birth ? { t: "kv", rows: C.birth } : null, timeCheck]);
@@ -241,6 +247,7 @@ function buildClientReport(input) {
   const week = [], firstStep = ((cards.find(c => c.steps && c.steps.length && c.rem && c.rem.length) || {}).steps || [])[0];
   for (const r of weekRem) { if (week.length >= 3) break; if (!week.some(x => x.planet === r.planet)) week.push(r); }
   sec("letter", "Your reading", "आपकी रीडिंग", [
+    { t: "note", kind: "info", x: DISCLAIMER },
     { t: "p", x: "Dear " + (first || "friend") + "," },
     { t: "p", x: "You asked about **" + andList(words, ", ") + "**. Here is what your chart shows for each, and what is on your side." },
     { t: "list", items: groups.map((G, i) => letterLine(G, cards[i])) },
@@ -250,7 +257,8 @@ function buildClientReport(input) {
     whenLines.length ? { t: "list", items: whenLines } : null,
     { t: "p", x: "This is a reading, not a date when things improve; our own tests found that astrological timing does not beat chance." },
     { t: "p", x: "Read this as guidance, not a verdict. — Sakshi" },
-    { t: "note", kind: "info", x: "Traditional guidance for reflection: not a tested forecast, and not medical, legal or financial advice." }]);
+    // the end note moved to the page-1 disclaimer (owner 8 Dec 2026)
+  ]);
 
   // 2. answer cards
   sec("answers", "What your chart shows, worry by worry", "आपके सवाल", [{ t: "answers", items: cards },
@@ -389,7 +397,18 @@ function buildClientReport(input) {
     S.sort((a, b) => (ORD.indexOf(a.id) + 1 || 99) - (ORD.indexOf(b.id) + 1 || 99)); }
   { let n = 0; for (const x of S) if (x.eyebrow === REM) x.title = (++n) + ". " + x.title; }
   for (const x of S) x.eyebrow = x.eyebrow || "Part 1 · Your reading";
-  // PART 2: the chart and its calculations, data only (AstroSage-style calculation block). Readings of these stay in Part 1 and Sakshi's note.
+  // PART 2: the full reading (owner 8 Dec 2026: one long report, like AstroSage). Engine chapters, in reading order.
+  // Batch A sits behind a switch until the judges pass it (5.5/10 on 8 Dec: contradictions with Part 1, thin chapters): KR_FULL=1 or input.full
+  if (input.full || (typeof process !== "undefined" && process.env && process.env.KR_FULL === "1")) { const FR = FULL_READING.map(id => R.sections.filter(x => x.id === id)).flat().map(x => Object.assign({}, x, { ch: "fr_" + x.id, eyebrow: "Part 2 · Your full reading",
+      blocks: x.blocks.filter(b => b && !(b.t === "note" && /Gems to avoid|For your astrologer/i.test(b.x || "")) && b.kind !== "lock")
+        .map(b => x.id === "life" && b.t === "tones" ? b : b)
+        .concat(x.id === "life" ? [{ t: "note", kind: "info", x: "These are what your chart promises over a lifetime. What to do now is in Part 1; the year ahead is in its own chapter." }] : [])
+        .concat(PRED_CHAPTERS.has(x.id) ? [{ t: "note", kind: "info", x: PRED_FOOT }] : []) })).filter(x => x.blocks.length);
+    if (FR.length) S.push({ id: "part2read", ch: "part2read", title: "Part 2: Your full reading", hi: "भाग 2: आपकी पूरी रीडिंग", eyebrow: "Part 2 · Your full reading", newPage: true, blocks: [
+      { t: "p", x: "**Bottom line:** your chart, read area by area and period by period. Start with Part 1 for what to do now; read this part to understand why." },
+      { t: "note", kind: "info", x: DISCLAIMER },
+      { t: "p", x: "**In this part:**" }, { t: "list", items: FR.map(x => x.title) }] }, ...FR); }
+  // PART 3: the chart and its calculations, data only (AstroSage-style calculation block).
   S.push(...chartPart(R, rows, timeCheck, K));
   R.warnings = R.warnings.filter(w => !/lagna|boundary|birth time/i.test(w));   // the soft check above replaces the page-1 warning
   const client = { version: R.version, meta: Object.assign({}, R.meta, { scopeLabel: "Your personal reading", copy: "client" }), warnings: R.warnings, sections: S, chapters: {} };
@@ -532,8 +551,8 @@ function buildClientReport(input) {
     WN ? { t: "p", x: "**For every planet:** " + WN.general.map(g => g[0] + ": " + g[1]).join(". ") + "." } : null,
     { t: "p", x: "**Timeline model by area (not shown to the client; timing is a traditional reading only):**" },
     { t: "kv", rows: tl },
-    { t: "p", x: "**Likely WhatsApp questions:** when will it ease (see the timeline rows); is my birth time right (see Birth details in the report, Part 2); which 3 things daily (see Your plan); what about " + words.join(", ") + " specifically." },
-    { t: "p", x: "**Below:** the readings behind the report, for the consultation. The chart tables and calculations are in the client's report, Part 2." }].filter(Boolean) }].concat(R.sections.map(x => !CALC_ONLY.has(x.id) ? x : Object.assign({}, x, { blocks: x.blocks.filter(b => b && !["kv", "table", "kundli", "bars", "dasha"].includes(b.t))
+    { t: "p", x: "**Likely WhatsApp questions:** when will it ease (see the timeline rows); is my birth time right (see Birth details in the report, Part 3); which 3 things daily (see Your plan); what about " + words.join(", ") + " specifically." },
+    { t: "p", x: "**Below:** the readings behind the report, for the consultation. The client's report has the full reading (Part 2) and the chart and calculations (Part 3)." }].filter(Boolean) }].concat(R.sections.map(x => !CALC_ONLY.has(x.id) ? x : Object.assign({}, x, { blocks: x.blocks.filter(b => b && !["kv", "table", "kundli", "bars", "dasha"].includes(b.t))
     .concat(x.id === "astro" ? x.blocks.filter(b => b && b.t === "kv").map(b => ({ t: "kv", rows: b.rows.filter(r => r && OPINION_ROWS.test(r[0])) })).filter(b => b.rows.length) : []) })).filter(x => x.blocks.length)));
   sk.chapters = Object.assign({ guide: ["Consultation guide: the live call", "परामर्श गाइड"], s0: ["Reference (behind the live guide)", "संदर्भ"] }, R.chapters);
   return { client, sakshi: sk, hidden };
