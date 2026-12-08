@@ -1,6 +1,17 @@
-# Kundli report: handover (6 Dec 2026, IST)
+# Kundli report: handover (6 Dec 2026, updated 8 Dec 2026 IST)
 
 Read this first in a new session. Then CLIENT_COPY.md (decisions and reviews) and SKILL.md (how to run).
+
+## Latest: remedy model Batches A-D (7-8 Dec 2026), all done, waiting for owner approval
+
+- Plan and records: project doc claude/remedy-model-HANDOVER.md; `astro-engine/reviews/2026-12-batch-{a,b,c,d}.md` (each: independent review, 2 rounds, final pass).
+- A: pressure planets and period lords always get a remedy; money area picking; one-time tasks never daily; no planet-based medical lines.
+- B (`engine/balance.py`): excess from the client's own words, enough line, dose by need, no daan for the area's own lord, cross-area check, friend/enemy, at most 2 prayers; "Do first" steps in the client copy.
+- C (`engine/plan_dates.py`): fallback with real dates (period changes, Saturn and Rahu/Ketu phases), one swap at a time, money measured in money; dates are re-checks, never forecasts.
+- D (`engine/plan_safety.py`, `engine/outcomes.py`): tried remedies weighed, habits overdone, money control (never printed for the client), buffer before transfer, never borrow, free help first, version stamp, consented outcome store outside the repo, 30-day check-in form.
+- Regression client T1 (fictional) is in the project doc claude/client-T1-remedy-case.md.
+- Next task for a new chat: project doc claude/next-chat-HANDOFF-PROMPT.md (start with the consultation-guide rewrite).
+- Open owner decisions: one review rhythm (day 43 vs 30), case file date 23 Feb 2028, git-history clean-up yes/no, re-run the form script and send the Sheet ID.
 
 ## Where things are
 
@@ -26,14 +37,15 @@ Read this first in a new session. Then CLIENT_COPY.md (decisions and reviews) an
   5. months ahead (only when useful, never health or love)
   6. care (only when stress was asked)
   7. talk to Sakshi, with Tele-MANAS 14416 (the chart and the birth-time check are in Part 2)
-- Word cap: Om (7 worries) is at 2,599 of 2,600. Any new Part 1 text needs an equal cut.
+- Word cap: Om (7 worries) is at 2,584 of 2,600 (8 Dec). Any new Part 1 text needs an equal cut.
 
 ## Checks that must pass before any commit, republish or skill rebuild
 
 - `node test_model.js`: 0 mismatches against the Python model.
 - `node content_gate.js`: nothing lost from the report and Sakshi's note together (67 tracked items). Use `--accept` only for an intended removal, with a reason.
 - `node client_gate.js`: Part 1 length (cap 2,600 words), banned jargon and fear words, no repeated lines, the step count matches page 1, no timing for health, marriage, children or the mind, the "not a date" line, and every remedy kind in Sakshi's note also in the report; Part 2 has all 13 calculation sections, 12 house-lord rows, dasha from birth, and no opinion or advice words.
-- `python3 astro-engine/tests/test_remedy_bank.py`: every remedy table in rules/ and engine/ is in the bank (now 1,536 rows). A new table must be added to SOURCES, COVERED or IGNORED.
+- `python3 astro-engine/tests/test_remedy_bank.py`: every remedy table in rules/ and engine/ is in the bank (now 1,576 rows). A new table must be added to SOURCES, COVERED or IGNORED.
+- Since 8 Dec: `astro-engine/tests/test_batch_a.py`, `test_batch_b.py`, `test_batch_c.py`, `test_batch_d.py`, `tests/sweep_remedies.py 60` (HARD none), `kundli-report/intake/test_intake.py`; before/after with `tests/plan_snapshot.py` on the old and new checkout.
 - The Python tests in astro-engine/tests: test_domain_model, test_content, test_links, test_validate, test_extras. test_remedy_eval fails, and it failed before this work too.
 - The launcher (`skill/kundli.sh`) runs test_model, content_gate, client_gate and the remedy-bank test, and stops the report on any failure.
 
