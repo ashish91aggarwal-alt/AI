@@ -359,7 +359,9 @@ function buildClientReport(input) {
     (FB.measure && FB.measure.main !== "a 0-10 rating for each worry") ? { t: "p", x: "**What to measure:** " + FB.measure.main + "; it is working when " + FB.measure.working + "." } : null,
     (FB.triggers || []).length ? { t: "p", x: "**Stop and get free help first** if any of these happens: " + FB.triggers.map(t => t.replace(/^Worse: /, "").replace(/\. Then stop new steps and get free financial counselling first \(.*\)\.$/, " (then see free financial counselling at your bank).").replace(/^Too much (\w+) again: if /, "if your ").replace(/drop anything \w+-flavoured from the plan and tighten the limit you set\./, "drop anything that feeds it and tighten your limit.")).join(" Also: ") } : null,
     datesC.length ? { t: "p", x: "**Dates to re-check your plan** (a change of phase, not a prediction; nothing is added on these dates):" } : null,
-    datesC.length ? { t: "list", items: datesC } : null]);
+    datesC.length ? { t: "list", items: datesC } : null,
+    // Batch D: the plan code (only with consent) for the day-30 check-in, and the report version
+    { t: "p", x: (Q.plan_code ? "**Your plan code:** " + Q.plan_code + " (use it on the day-30 check-in form). " : "") + "Report version " + (Q.version || BUILD_INFO).engine + " (" + (Q.version || BUILD_INFO).git + ")." }]);
   S.filter(x => ["days", "rules"].includes(x.id)).forEach(x => x.eyebrow = REM);
   { const ORD = ["letter", "answers", "plan", "daily", "vastu", "home", "days", "rules", "planets", "months", "care", "talk"];
     S.sort((a, b) => (ORD.indexOf(a.id) + 1 || 99) - (ORD.indexOf(b.id) + 1 || 99)); }
@@ -387,7 +389,7 @@ function buildClientReport(input) {
       ["Then whose fault is it?", "No one has to be guilty for this to be hard. We look at what can ease it."],
       ["I can't read Sanskrit prayers.", "Then say the deity's name with folded hands, or light a diya and sit quietly for five minutes on that day. The intention is the remedy."],
       ["Will the remedy surely work?", "Remedies support your own effort; they are not a guarantee. We check honestly at day 43 and change the plan if it is not helping."]],
-    money: [["Should I take another loan to clear this one?", "That is a money decision for a qualified adviser. From the chart side: never borrow for a remedy, and tradition keeps Tuesdays for repaying, not borrowing."]],
+    money: [["Should I take another loan to clear this one?", "That is a money decision: free help first at your district's Financial Literacy Centre, a paid adviser only if needed. From the chart side: never borrow for a remedy, and tradition keeps Tuesdays for repaying, not borrowing."]],
     business: [["Should I close or change the business?", "That decision is yours, with your accountant's numbers. The chart shows where it leaks and what supports it, so you decide with clearer eyes."]],
     career: [["Should I change my job now?", "The report gives good days to start; the decision itself stays yours, weighed with the facts of the offer."],
       ["I'm looking for a job. When will I get one?", "I can't promise a date. Your report gives good days to send applications; send them on those days and keep going between them."]],
@@ -400,6 +402,8 @@ function buildClientReport(input) {
   const FT = { debilitated: "in its weakest sign", combust: "too close to the Sun", afflicted: "pressed by a harsh planet", hidden_house: "in a hidden house (6, 8 or 12)", hard_lord: "rules a hard house", retrograde: "retrograde", weak: "low strength", overbright: "very strong, can overdo" };
   const GG = []; const gsec = (id, title, blocks) => GG.push({ id: "g_" + id, ch: "guide", title, hi: "", blocks: blocks.filter(Boolean) });
   gsec("rules", "Read first: safety and how to use this guide", [
+    (Q.start_with && Q.start_with.money_control_note) ? { t: "note", kind: "warn", x: "They said someone else decides their money. Ask privately whether they are safe at home before any money step; the plan holds back steps that move money. " + (String(Q.gender || "").toLowerCase().startsWith("m") ? "Share 112 if they are in danger." : "Share 181 (Women Helpline, free, 24x7) and 112 privately, never in a printed report.") } : null,
+    { t: "p", x: "Report version " + (Q.version || BUILD_INFO).engine + " (" + (Q.version || BUILD_INFO).git + ")" + (Q.plan_code ? ", plan code " + Q.plan_code : "") + "." },
     { t: "note", kind: "warn", x: "If the client mentions self-harm, abuse or danger at any point: stop the reading. Say: \u201cThank you for telling me. I'm glad you did. Are you safe right now? Are you having thoughts of hurting yourself?\u201d If yes or unsure: give Tele-MANAS 14416 (free, 24x7) or 112, ask who can be with them now, and stay on the line until they have someone. If they say \u201cI didn't mean it\u201d: still share 14416 and 112 gently, and ask: \u201cWho is with you right now? Who can be with you tonight?\u201d Agree one named person they will call or sit with, and check in again the same day (a message within a few hours), not tomorrow. If they are alone and very low, or sleeping only a few hours, stay on the call until that person is reached or call 112 with them. Then offer to finish the reading another day at no cost. After a crisis: no not-asked areas, no fees, no offers. Never answer 'is it my fault?' with karma." },
     { t: "list", items: ["**Abuse at home:** if they describe being hit, threatened, locked in, their money or phone taken, or daily humiliation they cannot escape, ask privately: \u201cAre you safe at home?\u201d Share 181 (women's helpline) and 112, and offer to send the numbers in a private message.",
       "**If they want to carry on after a disclosure:** continue gently, but skip not-asked areas and any fees; end with the helpline again.",
@@ -481,7 +485,10 @@ function buildClientReport(input) {
     { t: "list", items: [say("Start with " + week.length + " remedies this week: " + week.map(r => r.text.replace(/\.$/, "")).join("; ") + "."),
       say("Before you start, score each worry from 0 to 10, and again at day 43. Then we look at the numbers together."),
       say("Your report has the full remedy chapter: the week, daily habits, your home and Vastu, family and nature, good days, and the rules."),
-      say("Never borrow or spend big money for a remedy. Small giving within your means is what tradition asks.")] }]);
+      say("Never borrow or spend big money for a remedy. Small giving within your means is what tradition asks.")] },
+    // Batch D1: what they already tried, weighed for this chart and this question
+    (Q.tried || []).length ? { t: "p", x: "**Remedies they already tried** (weighed for this chart and their first question):" } : null,
+    (Q.tried || []).length ? { t: "list", items: Q.tried.map(t => "**" + t.text + "**" + (t.result ? " (they said: " + t.result + ")" : "") + ": " + t.verdict + ".") } : null]);
   const top = (GP.strengths || [])[0];
   gsec("close", "8. Closing (1 min)", [
     { t: "list", items: [top ? say(top.planet + " is your strongest support: " + top.gift + ". Lean on it while the rest settles.") : null,

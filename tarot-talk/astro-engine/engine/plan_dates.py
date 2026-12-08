@@ -202,7 +202,7 @@ def shape_fallback(fb, dated, dec, faults, keys, plan_steps):
         fb["how_to_judge"] = ("Main measure: " + mm[0][0] + ". Working means " + mm[0][1] + ". Also rate each worry 0-10 on day 1 and at each review, "
                               "and tick how many days you did each step. Trust the money number over the feeling.")
         trig = ["Worse: any new borrowing, a credit-card balance carried over, or savings taken out for wants. Then stop new steps and "
-                "get free financial counselling first (many banks run free Financial Literacy and Credit Counselling Centres)."]
+                "get free help first: your district's Financial Literacy Centre (run by the lead bank) or a Centre for Financial Literacy gives free counselling, including on debt."]
     else:
         fb["measure"] = {"main": "a 0-10 rating for each worry", "working": "up by 2 points or more", "also": "how many days you did each step"}
         trig = []

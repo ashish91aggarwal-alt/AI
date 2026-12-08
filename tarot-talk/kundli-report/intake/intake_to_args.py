@@ -47,6 +47,51 @@ REL = {"Single": "single", "In a relationship": "committed", "Engaged": "committ
 KIDS = {"None": "no", "Yes": "yes", "Planning": "planning", "Trying for a long time": "planning"}
 
 
+OVERDO = {"Shopping or comfort spending": "shopping", "Anger or fights": "anger", "Overthinking": "overthinking", "Overeating": "overeating",
+          "Overworking": "overworking", "Too much phone or social media": "phone", "Gambling or betting": "gambling", "Ego clashes": "ego"}
+MONEY_CONTROL = {"Yes": "yes", "Shared with family": "shared", "No, someone else decides": "no"}
+
+
+def _tried(v: str) -> list:
+    """'Hanuman Chalisa on Tuesdays - helped' per line -> [(text, helped|no change|worse|None)]"""
+    out = []
+    for line in re.split(r"[\n;]+|,\s+(?=[A-Z])", v or ""):
+        line = line.strip(" -•\t")
+        if not line:
+            continue
+        low = line.lower()
+        out.append(_one(line))
+    return out[:5]
+
+
+NO_CHANGE = r"\bno change\b|\bnothing\b|\bdid ?n[o']?t\b|\bnot (much |really )?(help|good|work)|\bkoi (fark|farak|fayda) nahi\b|\bfark nahi\b|\bकोई (फर्क|फायदा) नहीं\b"
+WORSE = r"\bworse\b|\bharm(ed)?\b|\bbad(ly)?\b|\bnuksan\b|\bनुकसान\b|\bखराब\b|\bbura\b"
+HELPED = r"\bhelp(ed|s)?\b|\bbetter\b|\bgood\b|\bworked\b|\bfayda hua\b|\bfaayda\b|\bफायदा हुआ\b|\bलाभ\b|\baccha\b"
+
+
+def _one(line: str) -> tuple:
+    """one tried remedy -> (text, result); negations first, whole words only (review D)"""
+    m = re.split(r"\s+[-–]\s+|\s*:\s+|\s*\(|,\s+(?=(?:helped|no change|worse|felt|fayda|koi|nahi)\b)", line, maxsplit=1)
+    text, rest = m[0].strip(), (line[len(m[0]):] if len(m) > 1 else "").lower()
+    low = rest or line.lower()
+    res = "no change" if re.search(NO_CHANGE, low) else "worse" if re.search(WORSE, low) else "helped" if re.search(HELPED, low) else None
+    return (text.replace("|", "/").replace(";", ","), res)
+
+
+def checkin(row: dict) -> dict | None:
+    """a 30-day check-in row -> outcome record args (only with the anonymous-numbers consent)"""
+    g = lambda k: str(row.get(k) or "").strip()
+    if not g("Anonymous numbers"):
+        return None                                    # no consent: nothing is stored (the worse-signal is still shown by the CLI)
+    nums = lambda s: [float(x) for x in re.findall(r"\d+(?:\.\d+)?", s)]
+    done = nums(g("Days you did your steps (since you started)"))
+    meas = nums(g("Money measure (optional)"))
+    return {"code": g("Plan code").upper(), "day": int((nums(g("Day of check-in")) or [30])[0]),
+            "before": nums(g("Scores on day 1 (0-10, one per worry)")), "after": nums(g("Scores now (0-10, one per worry)")),
+            "done": round(min(1.0, done[0] / max(1, int((nums(g("Day of check-in")) or [30])[0]))), 2) if done else None, "measure": meas[0] if meas else None,
+            "worse": g("Did anything get worse?")}
+
+
 MONEY_WORRY = {"Income": "income", "Saving": "savings", "Spending": "kharcha", "Debt": "debt", "None": None}
 
 
@@ -96,6 +141,18 @@ def convert(row: dict, today: date | None = None) -> tuple[list, dict]:
              "--budget", "free" if g("Budget for remedies") == "Free only" else "small"]
     if flags:
         args += ["--flags", ",".join(flags)]
+    # Batch D1: remedies already tried, habits overdone (her own words for the balance layer), money control
+    tried = _tried(g("Remedies you have already tried"))
+    if tried:
+        args += ["--tried", "; ".join(f"{t}|{r}" if r else t for t, r in tried)]
+    over = [OVERDO[x] for x in _many(g("Habits you feel you overdo (optional)")) if x in OVERDO]
+    if over:
+        args += ["--overdo", ",".join(over)]
+    mc = MONEY_CONTROL.get(g("Do you decide how your own money is spent?"))
+    if mc:
+        args += ["--money-control", mc]
+    if g("Anonymous numbers (optional)"):
+        args += ["--consent-outcomes", "yes"]
     profile = {
         "name": g("Full name"), "age": age, "gender": g("Gender"), "birth_time_source": tsrc, "time_known": bool(t),
         "lives_in": g("Where do you live now (city, country)"), "crisis_now": crisis,
@@ -111,7 +168,8 @@ def convert(row: dict, today: date | None = None) -> tuple[list, dict]:
         "worries": [{"text": g(f"Worry {i}"), "good_outcome": g(f"Worry {i}: what would a good outcome look like")} for i in (1, 2, 3) if g(f"Worry {i}")],
         "life_events": [g(f"Life event {i}") for i in (1, 2, 3) if g(f"Life event {i}")],
         "remedy_style": g("Remedy style"), "faith": g("Faith"), "minutes": g("Minutes a day for remedies"), "budget": g("Budget for remedies"),
-        "anything_else": g("Anything else Sakshi should know")}
+        "anything_else": g("Anything else Sakshi should know"),
+        "money_control": g("Do you decide how your own money is spent?")}
     # life-context tags: what the chart questions may assume (the guide gate checks questions against these)
     tags = {f"work:{WORK.get(profile['work'], 'unknown')}", f"relation:{REL.get(profile['relationship'], profile['relationship'].lower() or 'unknown')}"}
     if profile["work"] in ("Business with partners",) or "partner" in profile["business"]["partners"]: tags.add("business:partners")
@@ -124,13 +182,28 @@ def convert(row: dict, today: date | None = None) -> tuple[list, dict]:
     if "None" in profile["siblings"]: tags.add("siblings:none")
     if loans and loans != ["None"]: tags.add("loans:yes")
     profile["tags"] = sorted(tags)
+    if g("Do you decide how your own money is spent?") == "No, someone else decides":
+        profile.setdefault("ask_first", []).append("They said someone else decides their money: ask privately whether they are safe at home before any money step.")
     if g("Main money worry") == "Debt" and debt == "no":
-        profile["ask_first"] = ["Main money worry is Debt but no loan was ticked: ask what the debt is before the reading."]
+        profile.setdefault("ask_first", []).append("Main money worry is Debt but no loan was ticked: ask what the debt is before the reading.")
     return args, profile
 
 
 if __name__ == "__main__":
     row = json.load(open(sys.argv[1], encoding="utf-8"))
+    if "--checkin" in sys.argv:                     # a 30-day check-in row -> the private outcome store (D4)
+        import os
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "astro-engine", "engine"))
+        import outcomes as OC
+        c = checkin(row) or {}
+        worse = str(row.get("Did anything get worse?") or "").strip()
+        if worse and not re.match(r"^(no|nahi|none|nothing|-)\W*$", worse, re.I):     # a safety signal: never silent
+            print("!!! ACT NOW: the client says something got worse: " + worse + " -> Sakshi messages them today; stop new steps.", file=sys.stderr)
+        if not c:
+            print("no anonymous-numbers consent: nothing stored"); sys.exit(0)
+        OC.record_checkin(c["code"], c["day"], c["before"], c["after"], c["done"], c["measure"], consent=True)
+        print("stored check-in for", c["code"])
+        sys.exit(0)
     out = sys.argv[sys.argv.index("--out-json") + 1] if "--out-json" in sys.argv else None
     args, profile = convert(row)
     if out:

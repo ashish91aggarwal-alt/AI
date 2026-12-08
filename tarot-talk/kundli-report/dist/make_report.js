@@ -45,7 +45,7 @@ if (a.problems && a.problems !== true) {
     const args = [eng, "--date", a.date, "--time", a.time, "--lat", String(place.lat), "--lon", String(place.lon), "--tz", String(tz), "--problems", a.problems, "--json"];
     if (a.gender && a.gender !== true) args.push("--gender", a.gender);
     args.push("--live", liveArg);
-    for (const k of ["notes", "minutes", "budget", "preference", "faith", "flags", "relation", "debt"]) if (a[k] && a[k] !== true) args.push("--" + k, String(a[k]));
+    for (const k of ["notes", "minutes", "budget", "preference", "faith", "flags", "relation", "debt", "tried", "overdo", "money-control", "consent-outcomes"]) if (a[k] && a[k] !== true) args.push("--" + k, String(a[k]));
     if (a.today && a.today !== true) args.push("--today", a.today);
     try { problems = JSON.parse(require("child_process").execFileSync("python3", args, { encoding: "utf8" })); }
     catch (e) { console.error("Note: the life-area model failed (" + String(e.message).split("\n")[0] + "); 'Your questions' left out."); }

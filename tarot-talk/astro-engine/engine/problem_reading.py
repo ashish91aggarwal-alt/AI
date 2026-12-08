@@ -24,6 +24,7 @@ import safety_gate as SG                                     # noqa: E402
 import arbiter as AR                                         # noqa: E402
 import balance as BAL                                        # noqa: E402
 import plan_dates as PD                                      # noqa: E402
+import plan_safety as PS                                     # noqa: E402
 import fault_funnel as FF                                    # noqa: E402
 from domain_model import DOMAINS, PLANETS, domain_reading, _context   # noqa: E402
 import life_plan as LP                                                                # noqa: E402
@@ -460,6 +461,8 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
     # Batch C: fallback with real dates (sub-period and slow-transit changes), money measured in money, one swap at a time
     if start.get("fallback"):
         start["fallback"] = PD.shape_fallback(start["fallback"], PD.triggers(ctx, today, dec, keys, R, faults), dec, faults, keys, start)
+    # Batch D2: buffer before a transfer, never borrow for a step, free help first; money she does not control waits
+    start = PS.money_safety(start, keys, profile or {})
     # one more pass: a real-world step is listed once: in the plan, or under one question
     seen_steps = {re.sub(r"\W+", " ", t.lower()).strip() for t in start["once"] + start["daily"] + start["weekly"]}
     for a in areas:
@@ -491,6 +494,8 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
     except Exception as e:
         guide = {"error": f"{type(e).__name__}: {e}"}
     return {"guide": guide, "safety_first": bool(gate["lines"]), "mode": gate["mode"], "faults": faults, "balance": dec, "chart_faults": chart_faults,
+            "tried": PS.weigh_tried(b, (profile or {}).get("tried") or [], keys, today, dec),
+            "version": PS.version(), "period_lords": [md0, ad0], "gender": gender,
             "live_place": ((profile or {}).get("live") or (None,) * 4)[3],
             "period": f"Your period now: {md0} major period, {ad0} sub-period.", "areas": areas, "must": must, "start_with": start, "life_plan": life, "research": research,
             "note": "A traditional reading to guide reflection and steady effort, not a forecast."}
@@ -530,6 +535,10 @@ def main(argv=None):
     ap.add_argument("--relation", default=None, help="single, committed or married (spouse steps only for married)")
     ap.add_argument("--debt", default=None, help="yes or no (debt steps only when yes or a debt question)")
     ap.add_argument("--live", default=None, help="lat,lon,tz,name of where the person lives now (times for good days); default birth place")
+    ap.add_argument("--tried", default="", help="remedies already tried: 'text|helped; text|no change; text|worse'")
+    ap.add_argument("--overdo", default="", help="comma list from the intake: shopping, anger, overthinking, overeating, overworking, phone, gambling, ego")
+    ap.add_argument("--money-control", default=None, choices=["yes", "shared", "no"], help="does the client decide how her own money is spent")
+    ap.add_argument("--consent-outcomes", default="no", choices=["yes", "no"], help="store anonymised day-1/day-30 numbers (D4)")
     a = ap.parse_args(argv)
     y, m, d = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
     b = BirthData(y, m, d, hh, mm, a.tz, a.lat, a.lon)
@@ -538,9 +547,12 @@ def main(argv=None):
         print(json.dumps(life_tones(b, today.replace(hour=12), a.gender, a.relation), ensure_ascii=False))
         return 0
     keys = resolve(a.problems, a.relation, a.debt)
-    text = a.problems + " " + a.notes
+    overdo = [PS.OVERDO[w.strip().lower()] for w in a.overdo.split(",") if w.strip().lower() in PS.OVERDO]
+    text = a.problems + " " + a.notes + "".join(". " + o for o in overdo)
     profile = {"minutes_per_day": a.minutes, "budget": a.budget, "preference": a.preference, "faith": a.faith, "relation": a.relation, "debt": a.debt,
-               **{f.strip(): True for f in a.flags.split(",") if f.strip()}}
+               **{f.strip(): True for f in a.flags.split(",") if f.strip()}, "money_control": a.money_control,
+               "tried": [{"text": t.split("|")[0].strip(), "result": (t.split("|") + [""])[1].strip().lower() or None}
+                         for t in a.tried.split(";") if t.split("|")[0].strip()]}
     if a.live:
         la, lo, tzl, nm = (a.live.split(",", 3) + [""])[:4]
         profile["live"] = (float(la), float(lo), float(tzl), nm.strip() or None)
@@ -550,6 +562,14 @@ def main(argv=None):
         print(json.dumps({"error": f"no life area matched '{a.problems}'", "areas_available": [k for k in DOMAINS if not k.startswith('_')]}))
         return 2
     out = reading(b, keys, today.replace(hour=12), a.gender, text, profile)
+    if out.get("mode") != "stop" and a.consent_outcomes == "yes":                  # D4: consented, anonymised, outside the repo
+        import outcomes as OC
+        try:
+            code = OC.new_code()
+            if OC.record_plan(code, OC.pattern(out, _context(b, today.date().isoformat())), out["version"], True):
+                out["plan_code"] = code
+        except Exception as e:
+            out["plan_code_error"] = f"{type(e).__name__}: {e}"[:160]
     if out.get("mode") != "stop":
         out["life_tones"] = life_tones(b, today.replace(hour=12), a.gender, a.relation)
     if a.json:

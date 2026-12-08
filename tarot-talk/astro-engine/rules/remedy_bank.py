@@ -98,6 +98,10 @@ SOURCES = {   # module.CONST -> category label, who sees it
     "ontology_planets.P": ("Planet ontology (worship and remedy words)", "Sakshi copy"),
     "safety_gate.LINES": ("Safety helpline lines", "always"),
     "fault_funnel.PRESSURE_CONDUCT": ("Pressure-planet conduct (no-fault card)", "yes"),
+    "plan_safety.FREE_HELP": ("Free money help first (Financial Literacy Centres)", "always"),
+    "plan_safety.NEVER_BORROW": ("Never borrow to keep a step going", "always"),
+    "plan_safety.MONEY_CONTROL_LINE": ("Money-control safety line", "always"),
+    "plan_safety.BUFFER_STEP": ("Emergency buffer before a transfer", "yes"),
 }
 
 

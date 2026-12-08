@@ -39,6 +39,20 @@ def test_debt_with_loan():
     assert "debt_loans" in PR.resolve(arg(args, "--problems"), "married", "yes")
 
 
+def test_batch_d_fields():
+    row = dict(BASE, **{"Remedies you have already tried": "Hanuman Chalisa on Tuesdays - helped\nwore a pukhraj (no change)",
+                        "Habits you feel you overdo (optional)": "Shopping or comfort spending, Anger or fights",
+                        "Do you decide how your own money is spent?": "No, someone else decides",
+                        "Anonymous numbers (optional)": "You may use my 0-10 scores"})
+    args, prof = IA.convert(row, date(2026, 12, 8))
+    assert arg(args, "--tried") == "Hanuman Chalisa on Tuesdays|helped; wore a pukhraj|no change"
+    assert arg(args, "--overdo") == "shopping,anger"
+    assert arg(args, "--money-control") == "no" and any("safe at home" in q for q in prof["ask_first"])
+    assert arg(args, "--consent-outcomes") == "yes"
+    args, _ = IA.convert(dict(BASE), date(2026, 12, 8))
+    assert "--consent-outcomes" not in args and "--money-control" not in args
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"):

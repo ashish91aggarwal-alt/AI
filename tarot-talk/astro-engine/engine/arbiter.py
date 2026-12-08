@@ -253,7 +253,7 @@ def arbitrate(lp: dict, profile: dict | None = None, faults: list | None = None)
 
 
 PRO = {  # professional escalation per group of problems (stage 2), standard practice in India
-    "money": "Book a session with a qualified financial planner; if you have debts, a debt counsellor (many banks run free Financial Literacy and Credit Counselling Centres)",
+    "money": "Free help first: your district's Financial Literacy Centre (run by the lead bank) or a Centre for Financial Literacy gives free counselling, including on debt; a paid adviser only if still needed",
     "work": "Ask a mentor or career counsellor to review your plan; get one skill certified",
     "relations": "Try counselling (individual or couple); many hospitals and NGOs offer low-cost sessions",
     "health": "See a doctor again and say plainly that the problem has not improved; ask about the next step or a specialist",

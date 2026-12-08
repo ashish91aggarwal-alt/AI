@@ -71,6 +71,8 @@ function createIntakeForm() {
   form.addMultipleChoiceItem().setTitle("Main money worry")
     .setHelpText("Income = earning is low or stuck. Saving = money does not stay, the salary finishes by month end. Spending = too much goes on shopping or comforts. Debt = only if you ticked a loan above.")
     .setChoiceValues(["Income", "Saving", "Debt", "Spending", "None"]).setRequired(true);
+  form.addMultipleChoiceItem().setTitle("Do you decide how your own money is spent?").setHelpText("Private. It only changes which money steps we suggest.")
+    .setChoiceValues(["Yes", "Shared with family", "No, someone else decides", "Prefer not to say"]);
   form.addMultipleChoiceItem().setTitle("Home").setChoiceValues(["Own", "Rented", "Family home"]).setRequired(true);
   form.addCheckboxItem().setTitle("Home plans").setChoiceValues(["Buy", "Build or renovate", "Move city", "Move abroad", "None"]);
   form.addCheckboxItem().setTitle("Open matters (optional)").setChoiceValues(["Court case", "Government or tax matter", "Family property dispute", "None"]);
@@ -97,6 +99,13 @@ function createIntakeForm() {
   form.addMultipleChoiceItem().setTitle("Faith").setChoiceValues(["Hindu", "Sikh", "Jain", "Muslim", "Christian", "Other", "Prefer not to say"]).setRequired(true);
   form.addMultipleChoiceItem().setTitle("Minutes a day for remedies").setChoiceValues(["5", "15", "30"]).setRequired(true);
   form.addMultipleChoiceItem().setTitle("Budget for remedies").setChoiceValues(["Free only", "Small amounts are fine"]).setRequired(true);
+  // Batch D1 (Dec 2026): what was already tried, habits overdone (balance), and an anonymous-numbers consent
+  form.addParagraphTextItem().setTitle("Remedies you have already tried")
+    .setHelpText("One per line: what you did, then helped / no change / felt worse. Example: Hanuman Chalisa on Tuesdays - helped");
+  form.addCheckboxItem().setTitle("Habits you feel you overdo (optional)")
+    .setChoiceValues(["Shopping or comfort spending", "Anger or fights", "Overthinking", "Overeating", "Overworking", "Too much phone or social media", "Gambling or betting", "Ego clashes", "None"]);
+  form.addCheckboxItem().setTitle("Anonymous numbers (optional)")
+    .setChoiceValues(["You may use my 0-10 scores, without my name or birth details, to improve remedies for others"]);
   form.addParagraphTextItem().setTitle("Anything else Sakshi should know");
 
   var ss = SpreadsheetApp.create("TT Kundli intake responses (private)");
@@ -106,4 +115,30 @@ function createIntakeForm() {
   Logger.log("Form edit link: " + form.getEditUrl());
   Logger.log("Responses Sheet: " + ss.getUrl());
   Logger.log("Sheet ID (give this to Claude): " + ss.getId());
+}
+
+
+/**
+ * Batch D4 (Dec 2026): the 30-day check-in. Run ONCE after createIntakeForm, with the Sheet ID it logged.
+ * Answers go to a new tab of the same private Sheet. No name or birth details are asked: only the plan code.
+ */
+var SHEET_ID = "";   // paste the Sheet ID that createIntakeForm logged, then Run createCheckinForm
+
+function createCheckinForm() {
+  var sheetId = SHEET_ID;
+  if (!sheetId) throw new Error("Paste the Sheet ID into SHEET_ID at the top of createCheckinForm first.");
+  var form = FormApp.create("Tarot Talk By Sakshi: your 30-day check-in");
+  form.setDescription("Two minutes. Use the plan code printed in your report. If anything got worse, please also message Sakshi on WhatsApp (70429 07118).");
+  form.setCollectEmail(false);
+  form.addTextItem().setTitle("Plan code").setHelpText("Example: TT-AB12CD").setRequired(true);
+  form.addTextItem().setTitle("Day of check-in").setHelpText("30, 60 ...").setRequired(true);
+  form.addTextItem().setTitle("Scores on day 1 (0-10, one per worry)").setHelpText("Example: 7, 5").setRequired(true);
+  form.addTextItem().setTitle("Scores now (0-10, one per worry)").setHelpText("Example: 5, 4").setRequired(true);
+  form.addTextItem().setTitle("Days you did your steps (since you started)");
+  form.addTextItem().setTitle("Money measure (optional)").setHelpText("For money questions: % of income saved this month, or total debt now");
+  form.addParagraphTextItem().setTitle("Did anything get worse?");
+  form.addCheckboxItem().setTitle("Anonymous numbers")
+    .setChoiceValues(["You may use these scores, without my name or birth details, to improve remedies for others"]);
+  form.setDestination(FormApp.DestinationType.SPREADSHEET, sheetId);
+  Logger.log("Check-in form link: " + form.getPublishedUrl());
 }

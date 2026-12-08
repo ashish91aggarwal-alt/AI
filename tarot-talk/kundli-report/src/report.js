@@ -593,7 +593,7 @@ function buildReport(input) {
   }
   sec("about", "all", "About this report", "रिपोर्ट के बारे में", "calc", "", [
     { t: "depth", level: depth, labels: ["Name", "Date", "Time", "Place"], gives: DEPTH_INFO[depth].gives, next: missing },
-    { t: "list", items: [
+    { t: "list", items: ["Report version " + ((inp.problems && inp.problems.version) || BUILD_INFO).engine + " (" + ((inp.problems && inp.problems.version) || BUILD_INFO).git + "), made " + fmtDate(now) + ".",
     "Planet positions, lagna and dasha dates are calculated. They were checked against the Swiss Ephemeris (Lahiri ayanamsa) on 400 full test charts: every sign, house and nakshatra matched, and dasha dates agreed to within about a day.",
     "Yogas, dasha and transit readings follow the classical texts. Numerology, name numbers, favourable colours and the Kaal Sarp pattern are popular beliefs.",
     "The readings are traditional interpretations for reflection and planning. They are not guaranteed predictions, and not medical, legal or financial advice."] }]);
