@@ -119,4 +119,4 @@ def not_asked(b: BirthData, asked: set, today: datetime, gender=None, k=2) -> li
 
 def guide_data(b: BirthData, r: dict, ctx: dict, asked: list, today: datetime, gender=None, worry_planets=frozenset()) -> dict:
     return {"personality": personality(r, ctx, frozenset(worry_planets)), "past": past_checks(b, r, today),
-            "not_asked": not_asked(b, set(asked), today, gender), "cutoff": NOT_ASKED_CUTOFF}
+            "not_asked": not_asked(b, set(asked), today, gender, k=4), "cutoff": NOT_ASKED_CUTOFF}

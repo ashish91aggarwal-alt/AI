@@ -53,8 +53,22 @@ def test_batch_d_fields():
     assert "--consent-outcomes" not in args and "--money-control" not in args
 
 
+def test_guide_v2_tags():
+    """guide v2 (8 Dec): tags the consultation questions rely on; 'No partners' is not partners (bug found 8 Dec)."""
+    row = dict(BASE, **{"Work": "Own business", "Business: partners": "No partners", "Mother": "Living", "Father": "Passed away",
+                        "Brothers and sisters": "Sister(s)", "Relationship": "Separated", "Children": "Trying for a long time",
+                        "Do you decide how your own money is spent?": "No, someone else decides"})
+    _, prof = IA.convert(row, date(2026, 12, 8))
+    t = set(prof["tags"])
+    assert "business:partners" not in t, t
+    assert {"mother:living", "father:passed", "siblings:some", "relation:separated", "kids:planning", "money_control:no", "loans:no"} <= t, t
+    _, prof = IA.convert(dict(row, **{"Business: partners": "With partners"}), date(2026, 12, 8))
+    assert "business:partners" in prof["tags"]
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"):
             f()
             print("ok", n)
+

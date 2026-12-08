@@ -2,12 +2,17 @@
 // Checks on synthetic people (not clients): length, no jargon or fear words, no repeated sentences across
 // answer cards, safety and honesty lines present, every hidden item logged in Sakshi's copy.
 // Run: node client_gate.js   (must print PASS before any commit, republish or skill rebuild)
-const { execFileSync } = require("child_process"), fs = require("fs"), path = require("path");
+const { execFileSync } = require("child_process"), fs = require("fs"), path = require("path"), { checkGuide } = require("./guide_gate.js");
 const PEOPLE = [
   { name: "Gate Asha", date: "1985-12-14", time: "19:01", place: "Lucknow", gender: "female", problems: "shaadi mein deri, career growth", extra: ["--relation", "single", "--work", "job"] },
   { name: "Gate Meera", date: "1990-02-17", time: "17:41", place: "Pune", gender: "female", problems: "family peace, sasural, health, stress", extra: ["--relation", "married", "--work", "homemaker"] },
   { name: "Gate Ravi", date: "1985-11-27", time: "12:28", place: "Ludhiana", gender: "male", problems: "money not staying, business loss, debt", extra: ["--relation", "married", "--work", "business", "--kids", "yes", "--debt", "yes"] },
-  { name: "Gate Om", date: "1990-10-22", time: "06:50", place: "Rohtak", gender: "male", problems: "money, debt, career, health, family, marriage, stress", extra: ["--relation", "married", "--debt", "yes", "--kids", "yes"] }];
+  { name: "Gate Om", date: "1990-10-22", time: "06:50", place: "Rohtak", gender: "male", problems: "money, debt, career, health, family, marriage, stress", extra: ["--relation", "married", "--debt", "yes", "--kids", "yes"] },
+  // guide v2 (8 Dec): fictional clients with intake forms (intake/fixtures/*.row.json -> intake_to_args.py -> *.profile.json)
+  {"name": "Gate Kiran", "date": "1984-06-12", "time": "09:15", "place": "Indore", "gender": "male", "problems": "business loss, loan pressure, career growth, debt", "extra": ["--relation", "married", "--work", "business", "--kids", "yes", "--debt", "yes", "--notes", "business loss loan pressure career growth", "--preference", "both", "--faith", "hindu", "--minutes", "15", "--budget", "small", "--money-control", "yes", "--intake", path.join(__dirname, "intake/fixtures/kiran.profile.json")]},
+  {"name": "Gate Pooja", "date": "1993-02-03", "time": "07:40", "place": "Kanpur", "gender": "female", "problems": "sasural tension, money not saving, savings", "extra": ["--relation", "married", "--work", "homemaker", "--kids", "yes", "--debt", "no", "--notes", "sasural tension money not saving", "--preference", "both", "--faith", "hindu", "--minutes", "15", "--budget", "small", "--money-control", "no", "--intake", path.join(__dirname, "intake/fixtures/pooja.profile.json")]},
+  {"name": "Gate Neeti", "date": "1995-09-21", "time": "22:10", "place": "Pune", "gender": "female", "problems": "shaadi mein deri, career growth", "extra": ["--relation", "single", "--work", "job", "--kids", "no", "--debt", "no", "--notes", "shaadi mein deri career growth", "--preference", "both", "--faith", "hindu", "--minutes", "15", "--budget", "small", "--money-control", "yes", "--intake", path.join(__dirname, "intake/fixtures/neeti.profile.json")]},
+  {"name": "Gate Ritu", "date": "1987-11-30", "time": "14:20", "place": "Delhi", "gender": "female", "problems": "money, peace of mind, debt", "extra": ["--work", "job", "--kids", "yes", "--debt", "yes", "--notes", "money peace of mind", "--preference", "both", "--faith", "hindu", "--minutes", "15", "--budget", "small", "--money-control", "yes", "--intake", path.join(__dirname, "intake/fixtures/ritu.profile.json")]}];
 const BANNED = [/(?<!\()lagna lord/i, /avastha/i, /argala/i, /tajika/i, /muntha/i, /vedha/i, /bindu/i, /antardasha/i, /debilitat/i, /\bcombust/i, /\bis weak\b|\bweak (planet|sign|in)\b/i, /heavier/i,
   /go steady/i, /\[F\d\]/, /gem(stone)?s?\b/i, /sudden loss/i, /hidden enem/i, /\bdeath\b|\bdie\b/i, /divorce/i, /accident/i, /\bundefined\b|\bnull\b|NaN/, /you will\b/i,
   /presses on this area/i, /Ashraf|JAMA|BMJ|QJE/, /servant crushed/i, /\bsilver\b|\bgold\b/i, /For your astrologer/i, /\bdaughter\b/i];
@@ -34,19 +39,14 @@ for (const p of PEOPLE) {
     if (!/Tele-MANAS 14416/.test(g) || !/stop the reading/.test(g)) bad(p.name + ": guide lacks the crisis rule");
     if (!/70429 07118/.test(g)) bad(p.name + ": guide closing lacks the CTA");
     const who = (g.split("## 3. Who they are")[1] || "").split("\n## ")[0];
-    if ((who.match(/Strength, /g) || []).length < 2) bad(p.name + ": guide has fewer than 2 strengths");
-    if ((who.match(/Habit to watch, /g) || []).length < 1) bad(p.name + ": guide has no habit to watch");
-    const wo = (g.split("## 5. Their worries")[1] || "").split("\n## ")[0].split(/\n(?=[^\n-][^\n]*\(their tone: )/).slice(1);
-    if (!wo.length) bad(p.name + ": guide has no worry sections");
-    for (const w of wo) { const nm = w.split(" (their tone")[0];
-      if (!/Say: /.test(w) || !/Ask: /.test(w) || !/Avoid: /.test(w)) bad(p.name + ": worry '" + nm + "' lacks Say, Ask or Avoid");
-    }
-    if (!/Questions almost every client asks/.test(g) || ((g.split("Questions almost every client asks")[1] || "").split("(their tone")[0].match(/If they ask /g) || []).length < 3) bad(p.name + ": guide lacks the common client questions");
+    if ((who.match(/, strength\)/g) || []).length < 2) bad(p.name + ": guide has fewer than 2 strengths");
+    if ((who.match(/, habit to watch\)/g) || []).length < 1) bad(p.name + ": guide has no habit to watch");
+    // guide v2 (8 Dec): questions fit the client's life facts; no scripted lines outside the safety box
+    for (const m of checkGuide(sk)) bad(p.name + ": guide: " + m);
     const na = (g.split("## 6. What the chart shows")[1] || "").split("\n## ")[0].split("(Note)")[0];
     if ((na.match(/^- /gm) || []).length > 2) bad(p.name + ": more than 2 not-asked items");
     if (/^- [^:]*(divorce|separation|accident|death|safety|addiction|grief|children|fertility|intimacy|legal|inheritance|mental)/im.test(na)) bad(p.name + ": a never-raise area in not-asked");
-    for (const sline of g.match(/Say: [^\n]*?(?= Ask: | Chart basis: | Avoid: |$)/gm) || [])
-      if (/\byou will\b|\bdeath\b|\bdie\b|\bdivorce\b|\bdisease\b|\baccident\b|\bcurse\b|\bdosha will\b|\bguarantee/i.test(sline)) bad(p.name + ": banned wording in a Say line: " + sline.slice(0, 80));
+    if (!/What clients often ask/.test(g) || ((g.split("What clients often ask")[1] || "").split("(their tone")[0].match(/^- /gm) || []).length < 5) bad(p.name + ": guide lacks the common client questions");
     const gw = g.split(/\s+/).length; console.log(p.name + ": guide live part " + gw + " words");
     // cap 3,600 (about 6 A4 pages): raised from 3,200 on 6 Dec because the safety scripts added after mock-call safety failures are fixed text on every chart
     if (gw > 3600) bad(p.name + ": guide live part too long (" + gw + " words; cap 3,600, about 6 A4 pages)"); }

@@ -1,0 +1,61 @@
+// GUIDE GATE v2 (owner 8 Dec 2026): Sakshi's consultation guide asks questions that fit the client's real life.
+// Independent of the generator (src/guide.js): it reads the printed "Life facts" line and checks every question
+// (Ask), every "Listen for" and every "If yes" against its own word table. Unknown facts count as "not given".
+// Used by client_gate.js; negative and positive tests in test_guide_gate.js.
+
+function parseFacts(g) {
+  const m = g.match(/Life facts the questions use: ([^\n]*?)\. Questions never/);
+  if (!m) return null;
+  const f = {};
+  for (const part of m[1].split(/;\s*/)) { const k = part.split(":")[0].trim(), v = (part.split(":")[1] || "").trim().split(" ")[0]; f[k] = v; }
+  return f;
+}
+
+// [needs, pattern, why]: the pattern may appear in what Sakshi asks only when needs(facts) is true
+const RULES = [
+  [f => f.work === "job", /\b(boss|bosses|seniors?|office|colleagues?|appraisal|promotion|salary|employer|naukri)\b/i, "job words, but work is not a job"],
+  [f => f.work === "business" || f.business === "yes", /\b(customers?|your business|the business|your shop|stock|suppliers?|staff|sales|licen[cs]es?|dukaan|dhandha)\b/i, "business words, but work is not a business"],
+  [f => f.work === "student", /\b(exams?|studies|classmates|college|school|teachers?)\b/i, "study words, but not a student"],
+  [f => f.relationship === "married", /\b(husband|wife|spouse|in-laws?|sasural|saas|sasur|mother-in-law|father-in-law|married life|your marriage|pati|patni)\b/i, "spouse or in-law words, but not married"],
+  [f => f.relationship === "committed", /\byour partner\b/i, "'your partner', but no partner on record"],
+  [f => f["business partners"] === "yes", /\b(business )?partners\b/i, "'partners', but no business partners on record"],
+  [f => f.children === "yes", /\b(your (children|kids|sons?|daughters?)|children's|bachche)\b/i, "children words, but no children on record"],
+  [f => f.loans === "yes", /\b(loans?|EMIs?|lenders?|debts?|borrow(ing|ed)?|karz|karza|udhaar)\b/i, "loan words, but no loans on record"],
+  [f => f["in-laws at home"] === "yes", /\b(at home with (your )?in-laws|living with (your )?in-laws)\b/i, "assumes living with in-laws"],
+  [f => f.mother === "living", /\b(your mother|your mum|mummy|maa)\b/i, "mother words, but mother not known to be living"],
+  [f => f.father === "living", /\b(your father|your dad|papa|pita)\b/i, "father words, but father not known to be living"],
+  [f => f.siblings === "some", /\b(siblings?|brothers?|sisters?)\b/i, "sibling words, but no siblings on record"],
+  [() => false, /\b(divorce|separation|separated|affair|accident|death|die|miscarriage|infertil\w*|conceiv\w*|pregnan\w*|abuse|suicide)\b/i, "a never-raise topic in a question"]];
+
+// the parts of a line that Sakshi says or acts on: Ask, Listen for, If yes, Count a hit
+function spoken(line) {
+  const out = [], re = /(Ask|Listen for|If yes(?: \([^)]*\))?|Count a hit only if they name it unprompted):\s*(.*?)(?=\s(?:Ask|Listen for|If yes|If partly|If it|If hard|If not|If money|If they|Chart basis|Count a hit|Their words|Their good|Then|Only if|Cover|Avoid)\b[^:]{0,40}:|$)/g;
+  let m; while ((m = re.exec(line))) out.push(m[2]);
+  return out;
+}
+
+function checkGuide(sk) {
+  const fails = [], bad = m => fails.push(m);
+  const g = sk.split("\n# Reference")[0];
+  const facts = parseFacts(g);
+  if (!facts) { bad("guide lacks the 'Life facts the questions use' line"); return fails; }
+  const live = g.split("## 1. Opener")[1] || "";
+  if (!live) bad("guide lacks the opener");
+  const booked = ((live.match(/Their words when they booked: ([^\n]*)/) || [])[1] || "").toLowerCase();
+  if (/\bSay: /.test(live)) bad("a scripted Say line outside the safety box");
+  { const m = live.match(/\(\s*\)|\bthe 0 \w+|\bundefined\b|\bnull\b|NaN/); if (m) bad("broken text in the guide: '" + m[0] + "'"); }
+  for (const q of live.match(/“[^”]{25,}”/g) || []) bad("a quoted line for Sakshi to say outside the safety box: " + q.slice(0, 60));
+  for (const line of live.split("\n").filter(l => /^- /.test(l))) {
+    if (/Chart point \(/.test(line) && (!/If yes/.test(line) || !/(Ask|Listen for):/.test(line))) bad("a chart point without a question or without 'If yes': " + line.slice(0, 80));
+    for (const part of spoken(line))
+      for (const [needs, re, why] of RULES) { const m = part.match(re); if (m && !needs(facts) && !booked.includes(m[0].toLowerCase())) bad(why + ": '" + m[0] + "' in: " + part.slice(0, 90)); }
+  }
+  const wor = (live.split("## 5. Their worries")[1] || "").split("\n## ")[0].split(/\n(?=[^\n-][^\n]*\(their tone: )/).slice(1);
+  if (!wor.length) bad("guide has no worry sections");
+  for (const w of wor) { const nm = w.split(" (their tone")[0];
+    if (!/Ask: /.test(w)) bad("worry '" + nm + "' has no question");
+    if (!/their tone: Care steps/.test(w) && !/Chart point \(/.test(w)) bad("worry '" + nm + "' has no chart question"); }
+  return fails;
+}
+
+module.exports = { checkGuide, parseFacts, spoken, RULES };

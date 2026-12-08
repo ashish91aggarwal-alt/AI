@@ -13,6 +13,15 @@ Read this first in a new session. Then CLIENT_COPY.md (decisions and reviews) an
 - Next task for a new chat: project doc claude/next-chat-HANDOFF-PROMPT.md (start with the consultation-guide rewrite).
 - Open owner decisions: one review rhythm (day 43 vs 30), case file date 23 Feb 2028, git-history clean-up yes/no, re-run the form script and send the Sheet ID.
 
+## Latest: consultation guide v2 (8 Dec 2026): questions, not scripts (NOT yet at 8/10)
+
+- Record: `reviews/2026-12-consult-guide/REVIEW_v2.md` (design review, bugs fixed, judge panel, open fixes). Design: `DESIGN_v2_questions.md`.
+- Code: `src/guide.js` (life facts from intake tags or CLI, question bank per planet x area, wording per life), guide builder in `src/client.js`, independent gate `guide_gate.js` (run by client_gate.js) with `test_guide_gate.js` (also in skill/kundli.sh).
+- No Say lines except the safety box. Each chart point: Ask, If yes (their answer shows ...), Chart basis; one yes/partly/no rule.
+- Gate fails any question that clashes with the printed life facts (job/business/student words, spouse/in-law, children, loans, parents, siblings, partners, never-raise topics, Hinglish), any Say line, broken text, a worry with no chart question.
+- Fixtures: 4 fictional clients with forms in `intake/fixtures/` (also gate people).
+- Judges (3, independent), round 2: overall 6.5-7/10 (was ~5); fit lowest (5.4-5.8). Next fixes listed in REVIEW_v2.md.
+
 ## Where things are
 
 - Repo: github ashish91aggarwal-alt/AI (public), branch main. Work in `tarot-talk/kundli-report` (JS report) and `tarot-talk/astro-engine` (Python engine).

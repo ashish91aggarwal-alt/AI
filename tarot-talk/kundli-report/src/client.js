@@ -14,7 +14,7 @@ const GRID_COL = k => /debt|loan|money|saving|income|business|wealth/.test(k) ? 
 const MIND_KEYS = /stress|mind|mental|anxiety|grief|depress|sleep|loneli|burnout|addiction|nasha|safety|abuse/;
 
 // relevance filter: an item shows only when the person's profile or questions make it relevant
-function relevanceRules(prof, keys) {
+function relevanceRules(prof, keys, input_intake_tags) {
   const has = re => keys.some(k => re.test(k));
   const money = has(/money|debt|loan|saving|income|business|wealth|scam/), debt = prof.debt === "yes" || prof.debt === true || has(/debt|loan/);
   const married = prof.relation === "married" || prof.relation === "committed", love = has(/marri|love|spouse|romance|partner|intimacy/);
@@ -32,6 +32,8 @@ function relevanceRules(prof, keys) {
     { re: /pre-marriage|once a match/i, ok: has(/marri|shaadi/) && prof.relation !== "single", why: "pre-marriage course only once a match is near" },
     { re: /helmet|seat belt|safety gear/i, ok: has(/accident|travel|vehicle|driv/), why: "road-safety lines only when travel or accidents were asked" },
     { re: /\b(workers|employees|staff|government dues)\b/i, ok: prof.work === "job" || prof.work === "business", why: "workplace lines only for someone who works or runs a business" },
+    { re: /job search|job applications?|applications (a|per) week/i, ok: prof.work !== "business", why: "job-search lines not for a business owner" },
+    { re: /partner terms|business partners?/i, ok: !(input_intake_tags && !input_intake_tags.includes("business:partners")), why: "partner lines only when the form does not rule out business partners" },
     { re: /pregnan|conceiv|fertility/i, ok: prof.kids === "planning" || has(/child|conception/), why: "pregnancy lines only when planning a child" }];
 }
 
@@ -109,7 +111,7 @@ function buildClientReport(input) {
     return { client: R, sakshi: R, note: !Q ? "no questions given: the client copy is the full report" : Q.mode === "stop" ? "safety stop" : "" };
   }
   const K = input.pack || {}, prof = Object.assign({}, input.profile || {}), keys = Q.areas.map(a => a.key);
-  const rules = relevanceRules(prof, keys), hidden = [];
+  const rules = relevanceRules(prof, keys, input.intake ? input.intake.tags || [] : null), hidden = [];
   const secular = prof.preference === "secular";
   const keep = (t, where) => { for (const r of rules) if (r.re.test(t) && !r.ok) { hidden.push([where, t, r.why]); return false; }
     if (secular && /prayer|chalisa|mantra|stotra|puja|temple|worship|aarti|arghya|rising sun|hridayam|namah|japa|suktam|sahasranama|shivling/i.test(t)) { hidden.push([where, t, "secular preference"]); return false; } return true; };
@@ -167,7 +169,7 @@ function buildClientReport(input) {
   const mmText = mmAreas.length ? "Your chart reads " + andList(mmAreas, ", ") + " as supportive, but you say " + (mmAreas.length > 1 ? "they are" : "it is") + " hard right now; the plan goes by what you live." : null;   // B7: at most 2 prayers in the whole client copy, counted here for every card
   const BAL = Q.balance || {}, prayOk = p => !p || !BAL[p] || BAL[p].prayer_ok;
   // P2: the practical step comes first. The plan's own real-world steps (not tied to a planet card) lead the first card.
-  const SW = Q.start_with || {}, planSteps = [].concat(SW.weekly || [], SW.once || []).filter(x => !/ card\)$/.test(x) && !/prayer|stotra|chalisa|puja|mantra/i.test(x))
+  const SW = Q.start_with || {}, planSteps = [].concat(SW.weekly || [], SW.once || []).filter(x => !/ card\)$/.test(x) && !/prayer|stotra|chalisa|puja|mantra/i.test(x) && keep(x, "Do first"))
     .sort((a, b) => /emergency|salary|income arrives|budget|cap/i.test(b) - /emergency|salary|income arrives|budget|cap/i.test(a)).map(x => x.replace(/ \((monthly|weekly)\)$/, ""));
   const gCard = G => { const jd = G.j, a0 = G.areas[0], title = G.areas.map(a => a.title).join(" · ");
     for (const a of G.areas) if (jd) for (const t of (a.do_first || []).concat(a.helps || [])) hidden.push([a.title, noParen(t), "practical step: the client copy shows the first one or two under Do first; the rest are in Sakshi's copy"]);
@@ -211,7 +213,7 @@ function buildClientReport(input) {
     return { t: "answer", h: title, hi: G.areas.map(a => a.hi).join(" · "), tone: toneOfG(G), diag: lines, side, why: G.areas.some(a => a.mismatch) && !mmSaid++ ? mmText : null,
       rem: rem.map(r => ({ x: r.text, why: r.why })), cond: cond.map(c => ({ x: cap1(c.text), why: c.why })),
       steps: (G === groups[0] ? planSteps.slice(0, 1) : []).concat(xc.map(f => (f.remedies.find(r => /write down|track|note every/i.test(r.text)) || {}).text).filter(Boolean),
-        G === groups[0] ? planSteps.slice(1) : [], G.areas.map(a => (a.do_first || [])[0]).filter(Boolean)).map(cap1).filter((x, i, A) => A.indexOf(x) === i).slice(0, 2),
+        G === groups[0] ? planSteps.slice(1) : [], G.areas.map(a => (a.do_first || [])[0]).filter(Boolean)).filter(x => keep(x, title)).map(cap1).filter((x, i, A) => A.indexOf(x) === i).slice(0, 2),
       safe: G.areas.some(a => /debt/.test(a.key)) ? "Saturn rewards order: list every loan with its rate, keep every minimum payment current, put spare money on the costliest loan first and speak to your lender early; free credit counselling is there if it feels like too much. Never skip a payment or borrow for a remedy." : null,
       care: G.areas.map(a => careTxt(a.care)).filter(Boolean)[0] || null };
   };
@@ -292,10 +294,14 @@ function buildClientReport(input) {
     { t: "p", x: "Tradition gives each planet a direction of the home. Set right the directions of the planets behind your worries, one corner at a time:" },
     { t: "list", items: vastu }, { t: "note", kind: "info", x: "No breaking walls and no costly changes: cleaning, light, order and repair are the remedy." }]);
   const home = [];
-  const rel = homeP.filter(p => LK_REL[p]);
-  if (!secular && rel.length) home.push("**Family ties (Lal Kitab):** " + rel.map(p => p + " is tied to " + LK_REL[p]).join("; ") + ". Keep those bonds warm; a kind word or visit is the remedy.");
+  // relatives named by tradition are shown only when they can exist in this life (daughter, sister, aunt never; spouse only if married)
+  const relOf = p => { const all = String(LK_REL[p] || "").split(/,\s*|\s+and\s+/), ok = all.filter(x => x && !/daughter|sister|\bbua\b|aunt/i.test(x) && !(/spouse|wife|husband/i.test(x) && prof.relation !== "married"));
+    return ok.length === all.length ? String(LK_REL[p] || "") : ok.length > 1 ? ok.slice(0, -1).join(", ") + " and " + ok[ok.length - 1] : ok.join(""); };
+  for (const p of homeP.filter(p => LK_REL[p] && relOf(p) !== LK_REL[p])) hidden.push(["Family ties (Lal Kitab)", p + " is tied to " + LK_REL[p], "relatives named by tradition shown only when they can exist in this person's life"]);
+  const rel = homeP.filter(p => relOf(p));
+  if (!secular && rel.length) home.push("**Family ties (Lal Kitab):** " + rel.map(p => p + " is tied to " + relOf(p)).join("; ") + ". Keep those bonds warm; a kind word or visit is the remedy.");
   if (!secular && lkRows.length) home.push("**Lal Kitab remedy (43 days):** " + lkRows.map(x => x.replace(/^Lal Kitab, /, "")).join("; ") + ". Do this 43-day remedy alone, without another Lal Kitab house remedy alongside.");
-  if (!secular && K.lal_kitab_rin && K.lal_kitab_rin.length) { const byRem = {}; for (const r of K.lal_kitab_rin) { const k = r.remedy.replace(/\s*\(Lal Kitab practice\)/, "").replace(/^family remedy:\s*/i, ""); (byRem[k] = byRem[k] || []).push(r.rin + " (" + r.planets.join(" and ") + ")"); }
+  if (!secular && K.lal_kitab_rin && K.lal_kitab_rin.length) { const byRem = {}; for (const r of K.lal_kitab_rin) { const k = r.remedy.replace(/\s*\(Lal Kitab practice\)/, "").replace(/^family remedy:\s*/i, ""); (byRem[k] = byRem[k] || []).push(r.rin.replace(/\s*\(daughter\/sister\)/i, " (the girls of the family)") + " (" + r.planets.join(" and ") + ")"); }
     home.push("**Family debt (Lal Kitab rin):** " + Object.entries(byRem).map(([k, v]) => v.join(" and ") + ": " + k).join("; ") + ". This is folk tradition, done once, small and shared."); }
   if (!secular && K.trees) home.push("**Tree remedy:** your birth-star tree is " + K.trees.birth_star_tree + (homeP.length ? "; the trees for the planets above are " + homeP.map(p => p + ": " + String(K.trees.planet_trees[p] || "").split(" (")[0]).filter(x => !/: $/.test(x)).join(", ") : "") + ". Plant or adopt one and water it regularly.");
   if (home.length) sec("home", "Family, ancestors and nature", "परिवार, पितर और प्रकृति", [{ t: "list", items: home }]);
@@ -378,44 +384,50 @@ function buildClientReport(input) {
   const persona = typeof PERSONA !== "undefined" ? PERSONA : null;
   const giftOf = p => ({ Sun: "clarity, dignity, integrity", Moon: "empathy, memory, nurture", Mars: "courage, energy, skill with hands", Mercury: "wit, speech, numbers, adaptability",
     Jupiter: "wisdom, faith, generosity", Venus: "charm, taste, love, diplomacy", Saturn: "patience, discipline, justice", Rahu: "ambition, innovation, foreign links", Ketu: "intuition, focus, freedom from greed" })[p];
-  const QA = { all: [["When will it get better?", "I won't give you a date I can't stand behind. Your chart shows where the strain comes from; that is where we work. Score it now and again at day 43, and we adjust."],
-      ["(asked again) But when?", "Waiting is the hardest part. Let's look at what you can move this month: the good days in your report and your first score."],
-      ["(a third time) You must know something.", "Honestly: our own tests found that period dates do not beat chance, so I won't hand you one. A period change is a change of phase, not a promise. What to watch: your 0-10 score and one concrete sign (a payment cleared, a call returned). We review together at day 43."],
-      ["Will it happen at all?", "Nothing in your chart closes this door. I can't promise when; I can show you what supports it and what to work on, and we review the signs together."],
-      ["Why 43 days?", "Tradition gives a remedy about 40 days to settle (43 in Lal Kitab): long enough to feel a change, short enough to change course."],
-      ["I already do this prayer.", "Then keep it; it counts. Add only the one for the planet you are not doing yet."],
-      ["That's generic. Prove it.", "Fair. Don't trust me on the future; test me on the past. (If the look-back in section 2 is done, ask them to name one big year in their life and read that period's planets from the reference; say plainly if it misses.)"],
-      ["Is this my fault, or my karma?", "No. The chart shows pressures, not blame. What you do from here is what counts."],
-      ["Then whose fault is it?", "No one has to be guilty for this to be hard. We look at what can ease it."],
-      ["I can't read Sanskrit prayers.", "Then say the deity's name with folded hands, or light a diya and sit quietly for five minutes on that day. The intention is the remedy."],
-      ["Will the remedy surely work?", "Remedies support your own effort; they are not a guarantee. We check honestly at day 43 and change the plan if it is not helping."]],
-    money: [["Should I take another loan to clear this one?", "That is a money decision: free help first at your district's Financial Literacy Centre, a paid adviser only if needed. From the chart side: never borrow for a remedy, and tradition keeps Tuesdays for repaying, not borrowing."]],
-    business: [["Should I close or change the business?", "That decision is yours, with your accountant's numbers. The chart shows where it leaks and what supports it, so you decide with clearer eyes."]],
-    career: [["Should I change my job now?", "The report gives good days to start; the decision itself stays yours, weighed with the facts of the offer."],
-      ["I'm looking for a job. When will I get one?", "I can't promise a date. Your report gives good days to send applications; send them on those days and keep going between them."]],
-    marriage: [["Is my husband/wife the problem?", "The chart shows the relationship area, not a guilty person. We work on what you can change from your side."], ["Will my marriage break?", "I never predict separation. The chart shows where the strain comes from and what helps. If there is any danger at home, safety and help come first."]],
-    family: [["Why is there no peace at home?", "Your chart shows which planets press on home life; the remedies and the Vastu page work on exactly those."]],
-    in_laws: [["Will the sasural ever accept me?", "I won't predict people's hearts. The chart shows the strain and the steps that ease it; small consistent steps change the air at home."]],
-    care: [["Is something wrong with my health?", "I never read illness from a chart; please see a doctor for anything that worries you. The chart only offers support for your routine."]] };
-  const AV = { all: "no dates as promises, no 'bad time', no fear, no 'karma'", money: "no loan, investment or tax advice", business: "no closing or investing advice", marriage: "never predict divorce, affairs or delay as fate; never blame the spouse ('the marriage area', not 'your husband')",
-    in_laws: "never blame a person; say 'the relationship area', not 'your mother-in-law'", family: "never blame a family member", care: "no diagnosis, no 'you will fall ill', doctor or counsellor first" };
-  const FT = { debilitated: "in its weakest sign", combust: "too close to the Sun", afflicted: "pressed by a harsh planet", hidden_house: "in a hidden house (6, 8 or 12)", hard_lord: "rules a hard house", retrograde: "retrograde", weak: "low strength", overbright: "very strong, can overdo" };
+  // v2 (owner 8 Dec 2026): questions, not scripts. Design: reviews/2026-12-consult-guide/DESIGN_v2_questions.md
+  const CX = guideContext(input, keys), GW = guideWords(CX), IN = input.intake;
+  const QA = [["When will it get better?", "no date; the plan, the 0-10 score and the check-in date are what you track together"],
+    ["(again) You must know something.", "our own tests found period dates do not beat chance; a period change is a change of phase, not a promise"],
+    ["Will it happen at all?", "nothing in the chart closes the door; show what supports it and what to work on"],
+    ["Is this my fault, or karma?", "no; the chart shows pressures, not blame"], ["Will the remedy surely work?", "it supports their own effort, no guarantee; you check and change course"],
+    ["That's generic. Prove it.", "test it on the past (section 2), not the future; say so plainly if it misses"],
+    ["Should I take a loan, close the business or quit the job?", "their decision, with free help first (district Financial Literacy Centre) or their accountant; never borrow for a remedy"],
+    ["Should I split from my partner or my family business?", "their decision, with written numbers and free help first; the chart shows the area, not a verdict or a date"],
+    ["Is something wrong with my health? Is my spouse the problem?", "no health or person verdicts; a doctor for health; the chart shows an area, not a guilty person"]];
   const GG = []; const gsec = (id, title, blocks) => GG.push({ id: "g_" + id, ch: "guide", title, hi: "", blocks: blocks.filter(Boolean) });
   gsec("rules", "Read first: safety and how to use this guide", [
     (Q.start_with && Q.start_with.money_control_note) ? { t: "note", kind: "warn", x: "They said someone else decides their money. Ask privately whether they are safe at home before any money step; the plan holds back steps that move money. " + (String(Q.gender || "").toLowerCase().startsWith("m") ? "Share 112 if they are in danger." : "Share 181 (Women Helpline, free, 24x7) and 112 privately, never in a printed report.") } : null,
     { t: "p", x: "Report version " + (Q.version || BUILD_INFO).engine + " (" + (Q.version || BUILD_INFO).git + ")" + (Q.plan_code ? ", plan code " + Q.plan_code : "") + "." },
     { t: "note", kind: "warn", x: "If the client mentions self-harm, abuse or danger at any point: stop the reading. Say: \u201cThank you for telling me. I'm glad you did. Are you safe right now? Are you having thoughts of hurting yourself?\u201d If yes or unsure: give Tele-MANAS 14416 (free, 24x7) or 112, ask who can be with them now, and stay on the line until they have someone. If they say \u201cI didn't mean it\u201d: still share 14416 and 112 gently, and ask: \u201cWho is with you right now? Who can be with you tonight?\u201d Agree one named person they will call or sit with, and check in again the same day (a message within a few hours), not tomorrow. If they are alone and very low, or sleeping only a few hours, stay on the call until that person is reached or call 112 with them. Then offer to finish the reading another day at no cost. After a crisis: no not-asked areas, no fees, no offers. Never answer 'is it my fault?' with karma." },
-    { t: "list", items: ["**Abuse at home:** if they describe being hit, threatened, locked in, their money or phone taken, or daily humiliation they cannot escape, ask privately: \u201cAre you safe at home?\u201d Share 181 (women's helpline) and 112, and offer to send the numbers in a private message.",
+    { t: "list", items: ["**Abuse at home:** if they describe being hit, threatened, locked in, their money or phone taken, or daily humiliation they cannot escape, ask privately: \u201cAre you safe at home?\u201d Share 181 (women's helpline) and 112, and offer to send the numbers in a private message. **If their phone may be checked** (someone else controls money, or they say so): send nothing; say the numbers aloud once (181, 112, 14416) and agree a neutral check-in word instead of a written message.",
       "**If they want to carry on after a disclosure:** continue gently, but skip not-asked areas and any fees; end with the helpline again.",
-      "**A distress score of 8 or more out of 10, or low mood:** name it kindly, share Tele-MANAS 14416, and agree a check-in message the same day. No \u20b999 offer in this call.",
+      "**They rate how they feel (not a worry score) 8 or more out of 10 for distress, or low mood:** name it kindly, share Tele-MANAS 14416, and agree a check-in message the same day. No \u20b999 offer in this call.",
       "**\u201cI'm not mental\u201d:** \u201cOf course not. Strong people use these lines too; it is like a doctor for the mind.\u201d",
       "**Privacy:** keep what they share private. If there is a risk to life, gently encourage them to tell one person close to them."] },
     { t: "p", x: "**If they sound low but not in danger:** slow down. Ask how they are sleeping and eating, and who they talk to. Mention Tele-MANAS 14416 as a free option, without pressure. Keep remedies light." },
-    { t: "p", x: "Each topic opens with **Ask** (let them speak first), then **Say** (a short line, only after they answer), **Chart basis** (for you, never read aloud) and **Avoid**. If they say 'that's not me': thank them, ask what is true, write it in the notes box, and do not use that point again later in the call (in the closing, use their own words from the notes box instead). Never defend the chart." },
+    { t: "p", x: "No lines are written for you to say, except in the safety box above. Every chart point is a question: **Ask** first and listen. **If yes:** do what the point says. **If partly:** follow their version and use the nearest step in their report. **If no or unsure:** drop it, write it in the notes box, never defend the chart; two misses in one worry = check the birth time (section 2). A yes is never proof the chart was right. After a yes, one follow-up makes it concrete: which one, how much, which day. **Chart basis** is for you, never read aloud." },
     { t: "kv", rows: [["Notes: rejected or corrected points", "................................................................"], ["Notes: their own words that matter", "................................................................"]] },
     { t: "kv", rows: [["30-minute plan", "Opener 2 · Look back 3 · Who they are 5 · Now 2 · Their worries 12 · Not asked 2 · Remedies 3 · Close 1"]] }]);
-  const profW = [input.relation, input.work, input.kids && input.kids !== "no" ? "children: " + input.kids : null, input.debt === "yes" ? "has loans" : null].filter(Boolean);
-  const IN = input.intake;
+  const FT = { debilitated: "in its weakest sign", combust: "too close to the Sun", afflicted: "pressed by a harsh planet", hidden_house: "in a hidden house (6, 8 or 12)", hard_lord: "rules a hard house", retrograde: "retrograde", weak: "low strength", overbright: "very strong, can overdo" };
+  const LENSW = { LEAK: "leaking", BURN: "burning", OBSTRUCT: "blocked", "NOT BUILDING": "not building" };
+  GG[0].blocks.splice(1, 0, { t: "p", x: "**" + guideFactsLine(CX) + "** Questions never assume a fact marked unknown." });
+  { const af = IN ? (IN.ask_first || []).filter(x => !(Q.start_with && Q.start_with.money_control_note && /someone else decides/.test(x))) : [];
+    if (af.length) GG[0].blocks.unshift({ t: "note", kind: "warn", x: "Ask first: " + af.join(" ") }); }
+  if (IN && IN.crisis_now) GG[0].blocks.unshift({ t: "note", kind: "warn", x: "On the form, the client ticked that they are going through something very hard right now. Start with how they are, before any reading." });
+  // steps the "If yes" may point to: the plan's own steps, never one that clashes with the life or moves money when someone else decides it
+  const stepPool = planSteps.slice(0, 2).concat(cards.flatMap(c => c.steps || [])).map(noParen).filter((x, i, A) => x && A.indexOf(x) === i)
+    .filter(x => !(CX.work !== "job" && /salary|boss|office|colleague/i.test(x)) && !(CX.work !== "business" && /customer|stock|business/i.test(x)) && !(CX.loans !== "yes" && /\bloan|EMI|lender|debt/i.test(x)) && !(CX.partners !== "yes" && /partner/i.test(x))
+      && !(CX.moneyControl === "no" && /transfer|salary day|put .* aside|save \d|savings account/i.test(x)) && keep(x, "guide"));
+  const ifYes = (p, key, fb) => { const r = week.find(w => w.planet === p), parts = [];
+    if (r) parts.push("their " + (r.day ? r.day.replace(/s\b/g, "") + " " : "") + "remedy is for " + p + "; check it fits (section 7)");
+    else if (BAL[p] && (BAL[p].excess || []).length) parts.push("their own words already show too much " + p + ", so the report gives restraint, not a prayer");
+    const st = (key && stepPool.find(x => key.test(x))) || (fb && stepPool.includes(fb) ? fb : null); if (st) parts.push("point to the step in their report: " + st.replace(/\.$/, ""));
+    parts.push("what they can work on: " + G_PART[p]);
+    return cap1(parts.join("; ")) + "."; };
+  const CONF = { leaking: "money or effort slipping away here", blocked: "things stuck or delayed here", burning: "friction or pressure here", "not building": "slow results after real effort", strength: "a real example from their life" };
+  const chartPoint = (p, label, q, yes, basisTxt) => "**Chart point (" + p + ", " + label + "):** " + ask(q) + " **If yes** (their answer shows " + (CONF[label] || "strain here") + "): " + yes + " " + basis(basisTxt);
+  // 1. Opener
+  const outcomeOf = G => IN && (IN.worries || []).find(w => w.good_outcome && G.areas.some(a => a.title.toLowerCase().split(/[ ,]+/).some(t => t.length > 3 && String(w.text).toLowerCase().includes(t))));
   const formFacts = IN ? [["Lives in", IN.lives_in], ["Relationship", IN.relationship + (IN.married_since ? " (since " + IN.married_since + ")" : "")], ["Lives with", (IN.lives_with || []).join(", ")],
     ["Children", IN.children + (IN.children_ages ? " (" + IN.children_ages + ")" : "")], ["Parents", "mother " + (IN.mother || "?").toLowerCase() + ", father " + (IN.father || "?").toLowerCase()],
     ["Siblings", (IN.siblings || []).join(", ")], ["Work", IN.work + (IN.business && IN.business.kind ? ": " + IN.business.kind + (IN.business.since ? " since " + IN.business.since : "") + (IN.business.partners ? ", " + IN.business.partners.toLowerCase() : "") + (IN.business.closed ? ", closed " + IN.business.closed : "") : IN.job && IN.job.field ? ": " + IN.job.field : "")],
@@ -423,77 +435,70 @@ function buildClientReport(input) {
     ["Home", IN.home + ((IN.home_plans || []).length && IN.home_plans[0] !== "None" ? "; plans: " + IN.home_plans.join(", ").toLowerCase() : "")],
     ["Open matters", (IN.open_matters || []).join(", ")], ["Health", (IN.health || []).join(", ")], ["Birth time from", IN.birth_time_source],
     ["Life events", (IN.life_events || []).join("; ")], ["Good outcome they want", (IN.worries || []).map(w => w.good_outcome).filter(Boolean).join(" | ")],
-    ["Anything else", IN.anything_else]].filter(r => r[1] && !/^(None|none)?$/.test(String(r[1]).trim())) : null;
-  if (IN && (IN.ask_first || []).length) GG[0].blocks.unshift({ t: "note", kind: "warn", x: "Ask first: " + IN.ask_first.join(" ") });
-  if (IN && IN.crisis_now) GG[0].blocks.unshift({ t: "note", kind: "warn", x: "On the form, the client ticked that they are going through something very hard right now. Start with how they are, before any reading." });
+    ["Remedy fit", [IN.remedy_style, IN.faith, IN.minutes ? IN.minutes + " min a day" : "", IN.budget].filter(Boolean).join(", ")], ["Anything else", IN.anything_else]].filter(r => r[1] && !/^(None|none)?$/.test(String(r[1]).trim())) : null;
   gsec("opener", "1. Opener (2 min)", [
-    formFacts ? { t: "p", x: "**From their form** (frame every question to this life; tags: " + (IN.tags || []).join(", ") + "):" } : null, formFacts ? { t: "kv", rows: formFacts } : null,
-    !IN ? { t: "note", kind: "info", x: "No intake form for this client: ask their work, relationship, who they live with and whether their parents are living before reading any life area." } : null,
-    { t: "list", items: [say("Namaste " + (first || "") + ". Before I read anything, tell me in your own words what brought you to me today."),
-      "**Their words when they booked:** " + andList(words, ", ") + (profW.length ? " · Profile: " + profW.join(", ") : ""),
-      say("Your birth details: " + (R.meta.born || "as given") + ". Is the birth time from a hospital record or from family memory?"),
-      say("What I share is traditional guidance, not a fixed fate. You stay in charge of your choices.")] }]);
-  const who = [];
-  if (GP.lagna) { who.push(say("Your rising sign is " + GP.lagna + ", ruled by " + GP.lagna_lord + ". " + GP.lagna_lord + "'s gifts are " + giftOf(GP.lagna_lord) + "; that is how many people first experience you.") + " " +
-      ask("Do people often see you this way? Does it feel like you?") + " " + basis(GP.lagna_lord + " sits in your " + ord(GP.lagna_lord_house) + " house (" + HW[GP.lagna_lord_house] + ")" + (GP.lagna_lord_faults.length ? "; " + GP.lagna_lord_faults.map(f => FT[f] || f).join(", ") : "") + "."));
-    who.push(say("Your Moon, your mind, is in " + GP.moon_sign + ([5, 7, 8, 6].includes(GP.moon_house) ? "." : ", in your " + ord(GP.moon_house) + " house, the house of " + HW[GP.moon_house] + ". Your feelings tend to gather around this part of life.")) + " " +
-      ask([5, 7, 8, 6].includes(GP.moon_house) ? "What do you find yourself worrying about most often?" : "When you worry, is it usually about " + HW[GP.moon_house] + "?") + " " + basis("Moon in house " + GP.moon_house + (GP.moon_faults.length ? "; " + GP.moon_faults.map(f => FT[f] || f).join(", ") : "") + ".")); }
-  for (const x of GP.strengths || []) who.push("**Strength, " + x.planet + "** (" + x.role + "): " + say(x.gift + "; it looks after " + andList(x.in_charge_of, ", ") + ". This is something you can lean on.") + " " + ask("Where has your " + x.gift.split(",")[0] + " carried you through?") + " " + basis(x.planet + " in your " + ord(x.house) + " house, " + x.sign + ", no fault."));
-  for (const x of GP.watch || []) who.push("**Habit to watch, " + x.planet + "** (" + x.means + "): " + say("When life is under pressure, this can show as " + andList(x.effects, " or ") + ". That is a pattern, not a fault. The work for you: " + x.your_part + ".") + " " + ask("Does " + (x.effects[0] || "this") + " sound familiar?") + " " + basis(x.fact + ".") + " " + avoid("calling it bad; it is a habit to work on (shadow: " + x.shadow + ")."));
-  const askFirst = x => { const m = x.match(/^(\*\*[^*]+\*\*[^:]*: )?(\*\*Say:\*\* .*?) (\*\*Ask:\*\* .*?)( \*\*Chart basis:.*)$/); return m ? (m[1] || "") + m[3] + " " + m[2] + m[4] : x; };
-  const pastQ0 = (GD.past || []).map(x => ask(x.question) + " " + basis(x.md + " major, " + x.ad + " sub-period; " + x.kind + " by the sub-lord's role (house " + x.houses.join(", ") + ")."));
+    formFacts ? { t: "kv", rows: formFacts } : null,
+    CX.privacy ? { t: "note", kind: "warn", x: "Before anything personal, ask whether they can talk freely where they are now. If not, keep to the remedies and offer another time." } : null,
+    { t: "list", items: [ask("What brought you to me today, in your own words?") + " **Their words when they booked:** " + andList(words, ", ") + ".",
+      !IN ? ask("Tell me a little about your life now: your work, who you live with.") + " **Then:** the questions below are worded for " + (CX.work === "unknown" ? "an unknown work life" : CX.work) + "; if they say otherwise, swap the words (boss for a job, customers for a business, elders at home for a homemaker) and never assume parents, children, loans or a spouse they did not mention." : null,
+      ask("Where does your birth time come from: a hospital record or family memory?") + (IN && IN.birth_time_source ? " (Form: " + IN.birth_time_source + "; only confirm.)" : ""),
+      "**Cover once:** this is traditional guidance, not a fixed fate; they stay in charge of their choices."].filter(Boolean) }]);
+  // 2. Look back: open questions about past periods (never "did it feel heavy"), plus their own events from the form
+  const SENS_EV = ["separated", "widowed"].includes(CX.relation) ? /separat|divorce|died|death|passed|miscarr|accident|loss|abuse|hospital|court|case|jail|fired|marri|wedding/i : /separat|divorce|died|death|passed|miscarr|accident|loss|abuse|hospital|court|case|jail|fired/i, sensYears = IN ? (IN.life_events || []).filter(e => SENS_EV.test(e)).map(e => +((String(e).match(/\b(19|20)\d\d\b/) || [])[0])).filter(Boolean) : [];
+  const pastQ = (GD.past || []).filter(x => !sensYears.some(y => y >= +x.from.slice(0, 4) && y <= +x.to.slice(0, 4))).map(x => { const th = guideHouse(x.houses[0], CX);
+    return ask("What was happening in your life between " + x.from.slice(0, 4) + " and " + x.to.slice(0, 4) + "?") + " **Count a hit only if they name it unprompted:** " + (x.kind === "hard" ? "strain" : "a good run") + (th ? " around " + th : "") + ". " + basis(x.md + " major, " + x.ad + " sub-period; " + x.kind + " by the sub-lord's role (house " + x.houses.join(", ") + ")."); });
   gsec("back", "2. A look back: check the birth time (3 min)", [
-    pastQ0.length ? { t: "list", items: pastQ0 } : { t: "p", x: "No past periods to check yet." },
-    { t: "note", kind: "info", x: "These test the birth time; they are not proof that astrology predicts. Count only clear yeses. If two miss: Say \u201cYour birth time may be a little off, and that changes the houses. I'd like to re-check it before reading the details; it costs you nothing.\u201d Then skip: the rising-sign line and every **Say** line in section 5 that names a house; keep the Moon sign, current period, remedy week and daily habits (still valid unless the Moon changed sign that day). Promise a second short call, free, after the re-check. Re-check: ask for 3 life events with dates, run the rectification tool within 2 days, send the corrected report on WhatsApp. No \u20b999 offer in that call." }]);
+    pastQ.length ? { t: "list", items: pastQ } : { t: "p", x: "No past periods to check yet." },
+    IN && (IN.life_events || []).length ? { t: "p", x: "**Also:** check the life events on their form against the period table in the reference, silently." + ((IN.life_events || []).some(e => SENS_EV.test(e)) ? " **Never ask about:** " + IN.life_events.filter(e => SENS_EV.test(e)).join("; ") + " (a never-raise topic); if a look-back year falls on it, skip that question." : "") } : null,
+    { t: "note", kind: "info", x: "These test the birth time; they are not proof that astrology predicts. A miss is only a clear opposite (a good run where the chart reads strain, or the reverse); “nothing special” is neutral, not a miss. If two miss: tell them the birth time may be a little off, which changes the houses, and offer a free re-check (3 life events with dates, rectification within 2 days, corrected report on WhatsApp or, if their phone may be checked, the private way you agreed; a second short call). Until then keep every question below (they ask about life, not houses) but do not explain any house in Chart basis, and keep the remedy week and daily habits. A question that does not fit their life (they have no partner, no boss) is not a miss for the birth time. No ₹99 offer in that call." }]);
   { const bt = Object.entries(BAL).filter(([p, d]) => (d.flags || []).includes("birth_time_check")).map(([p, d]) => p + " (strength " + d.S + ")");
     if (bt.length) GG[GG.length - 1].blocks.push({ t: "note", kind: "warn", x: "Birth-time check for the remedies: " + bt.join(", ") + " sits right at the enough line, so the plan gives it conduct only, no prayer to build it. Confirm the birth time; a few minutes could flip it." }); }
-  if (who.length) gsec("who", "3. Who they are (5 min)", [{ t: "list", items: who.map(askFirst) }]);
-  const pastQ = [];
-  const sadeNow = (R.calcData && R.calcData.sade || []).find(x => x[2] === "now");
+  // 3. Who they are: questions only; persona effects worded for this life, dropped if they need a fact we do not have
+  const who = [];
+  if (GP.lagna) { who.push(ask("How would the people closest to you describe you, in a few words?") + " **If it matches** " + giftOf(GP.lagna_lord) + ": use it as their strength in the close. " + basis("rising " + GP.lagna + ", ruled by " + GP.lagna_lord + " in the " + ord(GP.lagna_lord_house) + " house (" + HW[GP.lagna_lord_house] + ")" + (GP.lagna_lord_faults.length ? "; " + GP.lagna_lord_faults.map(f => FT[f] || f).join(", ") : "") + "."));
+    who.push(ask("When you worry, what is it usually about?") + ([5, 7, 8, 6].includes(GP.moon_house) ? "" : " **If it is " + HW[GP.moon_house] + ":** link it to the worry it touches; the Moon remedy or routine in their report is for this.") + " " + basis("Moon in " + GP.moon_sign + ", house " + GP.moon_house + (GP.moon_faults.length ? "; " + GP.moon_faults.map(f => FT[f] || f).join(", ") : "") + ".")); }
+  for (const x of GP.strengths || []) who.push(chartPoint(x.planet, "strength", "Where has your " + x.gift.split(",")[0].trim() + " carried you through" + (CX.work === "homemaker" || CX.work === "unknown" ? "" : ", " + GW.atwork + " or at home") + "?", "use their own example in the close; the plan leans on it.", x.planet + " in the " + ord(x.house) + " house, " + x.sign + ", no fault; looks after " + andList(x.in_charge_of.filter(t => guideFit(t, CX) === t && !(/father/i.test(t) && CX.father !== "living") && !(/mother/i.test(t) && CX.mother !== "living") && !(/marriage|spouse/i.test(t) && CX.relation !== "married")), ", ") + "."));
+  const watchL = (GP.watch || []).map(x => [x, (x.effects || []).map(e => guideFit(e, CX)).filter(Boolean)[0]]).filter(x => x[1]);
+  if (watchL.length) { who.push(ask("When life gets hard, what do you notice in yourself: how you think, feel or act?") + " Listen, then check their answer against the points below; never read the list out.");
+    for (const [x, eff] of watchL) who.push("**Chart point (" + x.planet + ", habit to watch):** **Listen for:** " + eff + ". **If yes** (they name it themselves): " + ifYes(x.planet) + " " + basis(x.fact + " (" + x.means + "); a pattern, not a fault.")); }
+  if (who.length) gsec("who", "3. Who they are (5 min)", [{ t: "list", items: who }]);
+  // 4. Now
+  const sadeNow = (R.calcData && R.calcData.sade || []).find(x => x[2] === "now"), mdLord = (md.match(/^(\w+)/) || [])[1];
   gsec("now", "4. Where they are now (2 min)", [
-    { t: "list", items: [say("You are in your " + md.replace(/ period$/, "") + (anyPh ? ", until " + fmtD(anyPh.now.end) : "") + ". Tradition reads each period as bringing its planet's themes forward.") + " " + ask("How has this year felt for you, honestly?") + " " + avoid("dates as promises; our own tests found timing does not beat chance."),
-      sadeNow ? say("Saturn's Sade Sati is running for you (" + sadeNow[0] + "). It asks for patience and structure; it is not a punishment.") : null].filter(Boolean).concat(pastQ) },
-    null]);
-  const wor = [];
-  wor.push({ t: "p", x: "**Questions almost every client asks** (answer the same way for every worry):" }, { t: "list", items: QA.all.map(([q, a]) => "**If they ask** \u201c" + q + "\u201d: " + a).concat(["**If they ask \u201cmeaning what?\u201d:** explain that worry's Chart basis in your own words, one planet at a time, with one example from their life."]) });
-  groups.forEach((G, i) => { const c = cards[i], key = G.j ? GK(G.j.group) : "care", qa = QA[key] || [];
-    const title = "**" + c.h + "** (their tone: " + (CTONE[c.tone] || "care only") + ")";
-    const items = [];
-    const warm = (WARM.find(x => G.areas.some(a => x[0].test(a.key))) || [])[1];
-    items.push(ask("When you think about " + c.h.toLowerCase().replace(/ · /g, " and ") + ", what is hardest for you right now?"));
-    if (G.j) { const l = G.j.lines, PH = { LEAK: "what comes in tends to flow out", OBSTRUCT: "effort gets tied up before it pays", BURN: "there is pressure and heat around it", "NOT BUILDING": "it builds slowly, after effort" };
-      const DAY = { LEAK: "so money or effort here tends to slip away", OBSTRUCT: "so things here get stuck or delayed", BURN: "so there is stress and friction here", "NOT BUILDING": "so results here come slowly and need steady effort" };
-      const plainLine = x => { const h = (x.houses || []).filter(h => HW[h] && ![5, 7, 8].includes(h))[0]; return x.planet + (h ? ", which looks after your " + HW[h] + "," : " (" + (PLAIN[x.planet] || "") + ")") + " is under strain, " + (x.calm ? "so loans and dues stay busy until you clear them step by step" : DAY[x.lens] || "so it needs care"); };
-      items.push(say((warm ? warm + " " : "") + (l.length ? l.slice(0, 2).map(plainLine).join(". And ") + "." : "No strong fault line shows here; steady habits decide it.")));
-      if (c.side) items.push(say("And there is real support for you here: " + c.side.replace(/\s*\((?=[^)]*(lord|house|BPHS))[^)]*\)/g, "").replace(/\s*\(neecha bhanga\)/g, "") + "."));
-      items.push(basis(l.slice(0, 3).map(x => x.planet + " " + (x.label || LENS[x.lens]).toLowerCase() + ": " + (x.short || x.fact)).join("; ") + "."));
-    } else { items.push(say((warm && !/health|mental|stress|mind|sleep/.test(G.areas[0].key) ? warm + " I won't read a verdict on this; let's talk about what helps day to day." : c.short))); if (c.care) items.push("**Care line:** " + c.care); items.push(ask("How are you managing day to day? Who is helping you?")); }
-    const prac = G.areas.some(a => /debt/.test(a.key)) ? ["write down every loan with its rate and EMI", "keep every minimum payment current; put spare money on the costliest loan first", "speak to the lender early about restructuring; free credit counselling is available if it feels like too much"] : [];
-    for (const a of G.areas) for (const t of (a.do_first || []).concat(a.live_by || [])) { const x = noParen(t); if (prac.length < 3 && !prac.includes(x) && keep(t, a.title)) prac.push(x); }
-    if (key === "in_laws") prac.splice(0, prac.length, "agree one calm boundary with your spouse first, then speak together", "keep one daily space or time that is yours", "note taunts privately; if it is daily humiliation or any threat, see the safety box");
-    if (prac.length) items.push("**Practical steps you can mention** (the first one or two are under Do first in the report): " + prac.join("; ") + ".");
-    for (const [q, a] of qa) items.push("**If they ask** \u201c" + q + "\u201d: " + a);
-    items.push(avoid(AV[key] ? AV[key] + " (plus the rules for every worry)." : "the rules for every worry: " + AV.all + "."));
+    { t: "list", items: [ask("How has this past year felt for you, honestly?") + " **If hard:** link it to the worry where " + (mdLord || "the period lord") + " presses; still no date. " + basis(md + (anyPh ? ", until " + fmtD(anyPh.now.end) : "") + "; our own tests found timing does not beat chance."),
+      sadeNow ? ask("Where has life asked more patience and duty from you lately?") + " **If yes:** the Saturn conduct in their plan (steady routine, duty without bitterness) is the answer, not fear. " + basis("Sade Sati running (" + sadeNow[0] + ").") : null].filter(Boolean) }]);
+  // 5. Worries: an open question, then up to 2 chart points worded for the life, then support, then what they may ask
+  const wor = [{ t: "p", x: "**What clients often ask (points to cover in your own words):**" }, { t: "list", items: QA.map(([q, a]) => "**" + q + "** " + cap1(a) + ".") }];
+  groups.forEach((G, i) => { const c = cards[i], title = "**" + c.h + "** (their tone: " + (CTONE[c.tone] || "care only") + ")", items = [], oc = outcomeOf(G);
+    items.push(ask("When you think about " + c.h.toLowerCase().replace(/ · /g, " and ") + ", what is hardest for you right now?") + (oc ? " **Their good outcome (form):** " + oc.good_outcome + "; aim every step at it." : ""));
+    if (G.j) { const bank = guideBank(G.areas, G.j.group, CX), seenP = new Set();
+      for (const l of G.j.lines) { if (seenP.has(l.planet) || seenP.size >= 2) continue; const gq = guideQuestion(bank, l.planet, CX); if (!gq) continue; seenP.add(l.planet);
+        const fb = ["family", "in_laws", "marriage"].includes(G.j.group) ? G.areas.map(a => noParen((a.do_first || [])[0] || "")).find(x => stepPool.includes(x)) : null;
+        items.push(chartPoint(l.planet, LENSW[l.lens] || "pressure", gq.q, ifYes(l.planet, gq.key, fb), (l.label || LENS[l.lens]) + ": " + (l.short || l.fact) + ".")); }
+      if (c.side) items.push(ask("What has been working for you here, even a little?") + " **If it matches the chart's support** (" + c.side.replace(/\s*\((?=[^)]*(lord|house|BPHS))[^)]*\)/g, "") + "): build the plan on it and say so in the close.");
+    } else { if (c.care) items.push("**Care line (cover it):** " + c.care); items.push(ask("How are you managing day to day? Who is helping you?") + " **No verdict here:** care steps and the doctor or counsellor line only."); }
+    items.push("**Avoid:** dates as promises, fear, karma, blaming a person" + (G.j && GK(G.j.group) === "money" ? "; loan, investment or tax advice" : "") + (G.j && G.j.group === "business" ? "; closing or investing advice" : "") + (!G.j ? "; any diagnosis" : "") + ".");
     wor.push({ t: "p", x: title }, { t: "list", items }); });
-  if (wor.length) GG.push({ id: "g_worries", ch: "guide", title: "5. Their worries, one by one (12 min)", hi: "", blocks: wor });
-  const na = (GD.not_asked || []).map(x => "**" + x.title + "**" + (x.gentle ? " (gentle check-in only)" : "") + ": " + ask(x.gentle ? "How have your sleep and energy been lately?" : "How are things with " + x.title.toLowerCase() + " at the moment?") + " " +
-    "**Say only if they confirm:** your chart shows some pressure here too; small steady care helps, and we can look at it next time. " + basis("life-area model score " + x.score + " (" + x.confidence + " confidence); " + (x.why[0] || "") + ".") + " " + avoid("raising it as a warning or a prediction."));
+  GG.push({ id: "g_worries", ch: "guide", title: "5. Their worries, one by one (12 min)", hi: "", blocks: wor });
+  // 6. Not asked: only areas whose facts fit this life, max 2
+  const na = (GD.not_asked || []).filter(x => !G_NA_NEEDS[x.domain] || G_NA_NEEDS[x.domain](CX)).slice(0, 2).map(x => "**" + x.title + "**" + (x.gentle ? " (gentle check-in only)" : "") + ": " + ask(x.gentle ? "How have your sleep and energy been lately?" : "How are things with " + x.title.toLowerCase() + " at the moment?") + " **If they raise a problem:** note it, offer to look at it next time; no new remedy now (2 at a time). " + basis("life-area model score " + x.score + " (" + x.confidence + " confidence); " + (x.why[0] || "") + "."));
   gsec("notasked", "6. What the chart shows that they did not ask (2 min)", [
-    na.length ? { t: "list", items: na } : { t: "p", x: "Nothing unasked passes the bar for raising (score -0.2 or lower with medium or high confidence). Do not go looking." },
-    { t: "note", kind: "info", x: "Never raise these yourself (answer only if they bring them up): separation or divorce, accidents, death, safety at home, addiction, grief, children and fertility, intimacy, legal cases, inheritance, family members' health, mental health." }]);
+    na.length ? { t: "list", items: na } : { t: "p", x: "Nothing unasked passes the bar for raising (score -0.2 or lower with medium or high confidence, and fitting their life). Do not go looking." },
+    { t: "note", kind: "info", x: "Never raise these yourself (answer only if they bring them up; the private safety question in Read first is the one exception): separation or divorce, accidents, death, safety at home, addiction, grief, children and fertility, intimacy, legal cases, inheritance, family members' health, mental health." }]);
+  // 7. Remedies: what to cover, then fit questions (the form's answers are only confirmed, not asked again)
+  const secularC = prof.preference === "secular", fitForm = IN ? [IN.minutes ? IN.minutes + " min a day" : "", IN.remedy_style, IN.faith, IN.budget].filter(Boolean).join(", ") : "";
   gsec("remedies", "7. Remedies walk-through (3 min)", [
-    { t: "list", items: [say("Start with " + week.length + " remedies this week: " + week.map(r => r.text.replace(/\.$/, "")).join("; ") + "."),
-      say("Before you start, score each worry from 0 to 10, and again at day 43. Then we look at the numbers together."),
-      say("Your report has the full remedy chapter: the week, daily habits, your home and Vastu, family and nature, good days, and the rules."),
-      say("Never borrow or spend big money for a remedy. Small giving within your means is what tradition asks.")] },
-    // Batch D1: what they already tried, weighed for this chart and this question
+    { t: "list", items: ["**Cover:** " + (week.length ? "the " + (week.length === 1 ? "one remedy" : week.length + " remedies") + " to start this week (" + week.map(r => r.text.replace(/\.$/, "")).join("; ") + "), " : "no prayer this week (the plan gives conduct only), ") + "the practical step that comes first, and the 0-10 score now and at day 43. Never borrow or spend big for a remedy.",
+      (week.length ? ask("Which day and time can you really keep for " + (week.length > 1 ? "each one" : "it") + "?") : ask("Which day can you keep for the first step?")) + " **If it does not fit:** keep the weekday, any time that day, five minutes is enough; if a whole remedy does not fit, keep the practical step and one remedy only.",
+      secularC || !week.length ? null : ask("How would you like to say the prayer: the full text, the deity's name, or silently?") + " **If not the full text:** the name with folded hands, or said silently, counts the same.",
+      fitForm ? "**Confirm from the form, do not ask again:** " + fitForm + "." : ask("How many minutes a day can you give, and is a small weekly giving within your means?") + " **If money is tight:** service instead of giving; never borrow."].filter(Boolean) },
     (Q.tried || []).length ? { t: "p", x: "**Remedies they already tried** (weighed for this chart and their first question):" } : null,
     (Q.tried || []).length ? { t: "list", items: Q.tried.map(t => "**" + t.text + "**" + (t.result ? " (they said: " + t.result + ")" : "") + ": " + t.verdict + ".") } : null]);
-  const top = (GP.strengths || [])[0];
+  const top = (GP.strengths || [])[0], outs = IN ? (IN.worries || []).map(w => w.good_outcome).filter(Boolean) : [];
   gsec("close", "8. Closing (1 min)", [
-    { t: "list", items: [top ? say(top.planet + " is your strongest support: " + top.gift + ". Lean on it while the rest settles.") : null,
-      say("Message me your two scores at day 43 on WhatsApp 70429 07118."), "**Only if there was no low mood, crisis or score of 8+ in this call:** " + say("For any question in between, guidance starts at \u20b999."),
-      avoid("pressure to buy anything, or fear to make them come back.")].filter(Boolean) }]);
+    { t: "list", items: ["**Cover:** " + (top ? "their strongest support (" + top.planet + ": " + top.gift + "), in their own words from section 3; " : "") + (outs.length ? "the good outcome they want (" + outs.join(" | ") + ") and the one step aimed at it; " : "") + (CX.moneyControl === "no" ? "the check-in at day 43 by the private way you agreed (WhatsApp 70429 07118 only if they say it is safe)." : "the check-in: their two scores on WhatsApp 70429 07118 at day 43."),
+      "**Only if there was no low mood, crisis or score of 8+ in this call:** mention that guidance for questions in between starts at ₹99.",
+      "**Avoid:** pressure to buy anything, or fear to make them come back."] }]);
   GG.forEach(x => x.eyebrow = "Consultation guide");
 
   // Reference: everything Sakshi had before (what the client was told, logs, forecast, the interpretive chapters)

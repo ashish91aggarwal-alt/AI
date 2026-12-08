@@ -44,6 +44,7 @@ WORK = {"Job": "job", "Own business": "business", "Business with partners": "bus
         "Rebuilding after a business closed": "business", "Student": "student", "Homemaker": "homemaker", "Not working": "notworking",
         "Retired": "notworking"}
 REL = {"Single": "single", "In a relationship": "committed", "Engaged": "committed", "Married": "married"}
+REL_OTHER = {"Separated": "separated", "Divorced": "separated", "Widowed": "widowed"}   # no spouse now; sensitive: never raised
 KIDS = {"None": "no", "Yes": "yes", "Planning": "planning", "Trying for a long time": "planning"}
 
 
@@ -171,15 +172,27 @@ def convert(row: dict, today: date | None = None) -> tuple[list, dict]:
         "anything_else": g("Anything else Sakshi should know"),
         "money_control": g("Do you decide how your own money is spent?")}
     # life-context tags: what the chart questions may assume (the guide gate checks questions against these)
-    tags = {f"work:{WORK.get(profile['work'], 'unknown')}", f"relation:{REL.get(profile['relationship'], profile['relationship'].lower() or 'unknown')}"}
-    if profile["work"] in ("Business with partners",) or "partner" in profile["business"]["partners"]: tags.add("business:partners")
+    tags = {f"work:{WORK.get(profile['work'], 'unknown')}", f"relation:{REL.get(profile['relationship'], REL_OTHER.get(profile['relationship'], 'unknown'))}"}
+    if profile["work"] in ("Business with partners",) or ("partner" in profile["business"]["partners"].lower() and not profile["business"]["partners"].lower().startswith("no")): tags.add("business:partners")
     if profile["work"] == "Rebuilding after a business closed" or profile["business"]["closed"]: tags.add("business:closed")
     if "In-laws" in profile["lives_with"]: tags.add("lives_with:in_laws")
     if "My parents" in profile["lives_with"]: tags.add("lives_with:parents")
     if profile["children"] in ("Yes",): tags.add("kids:yes")
     if profile["mother"] == "Passed away": tags.add("mother:passed")
     if profile["father"] == "Passed away": tags.add("father:passed")
+    if profile["mother"] == "Living": tags.add("mother:living")
+    if profile["father"] == "Living": tags.add("father:living")
     if "None" in profile["siblings"]: tags.add("siblings:none")
+    elif profile["siblings"]: tags.add("siblings:some")
+    # guide v2 (8 Dec): facts the consultation questions may or may not assume (review of DESIGN_v2_questions.md)
+    if profile["children"] in ("Planning", "Trying for a long time"): tags.add("kids:planning")   # never raised by Sakshi unless the client does
+    if profile["children"] == "None": tags.add("kids:no")
+    if profile["job"]["manages"] == "Yes": tags.add("job:manages")
+    if profile["business"]["staff"] == "Yes": tags.add("business:staff")
+    if profile["work"] == "Retired": tags.add("work:retired")
+    if "Pregnant" in health: tags.add("health:pregnant")
+    if g("Do you decide how your own money is spent?") == "No, someone else decides": tags.add("money_control:no")
+    if not loans or loans == ["None"]: tags.add("loans:no")
     if loans and loans != ["None"]: tags.add("loans:yes")
     profile["tags"] = sorted(tags)
     if g("Do you decide how your own money is spent?") == "No, someone else decides":
