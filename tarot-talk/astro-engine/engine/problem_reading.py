@@ -313,7 +313,7 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
                                cost=1 if "affordable" in x["text"] else 0, evidence=["practical_advice"]))
     practices = [dict(id=f"{c['id']}_w", text=c["worship"], how="", tier="D", kind="devotional", planet=c["planet"],
                       direction="both", dim="worship", role="fault", fault=c["id"], cost=0, evidence=["tradition"])
-                 for c in faults[:2]]
+                 for c in faults[:2] if c.get("worship")]      # a protect / channel pressure card has no prayer
     lp0["start_with"] = dict(lp0["start_with"], habits=habits[:6], practices=practices)
     lp = AR.arbitrate(lp0, profile, faults)
     if "debt_loans" not in keys and (profile or {}).get("debt") != "yes":   # no debt: no debt wording in any step (review, Batch A)

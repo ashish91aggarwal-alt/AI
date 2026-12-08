@@ -20,7 +20,8 @@ MEDICAL = r"check-?ups?|health check|screening|\b(kidneys?|liver|hormones?|denta
 ONCE_WORDS = r"\b(a will|your will|nominee|nomination|health check|check-?ups?|insurance cover|term insurance)\b"
 GEM = r"\b(wear|gemstone|ruby|pearl|coral|emerald|yellow sapphire|diamond|blue sapphire|hessonite|cat's eye)\b"
 PROBLEMS = ["money not saving, income stuck", "debt, money", "job, promotion", "shaadi", "married life, in-laws", "health, stress",
-            "business loss", "children", "court case", "abroad, visa", "sleep, overthinking", "property", "salary finishes by month end"]
+            "business loss", "children", "court case", "abroad, visa", "sleep, overthinking", "property", "salary finishes by month end",
+            "money", "savings", "debt", "health, stress", "career"]   # wider mix after a crash found on 8 Dec (pressure card with no prayer)
 
 
 def main(n=60, seed=2026):

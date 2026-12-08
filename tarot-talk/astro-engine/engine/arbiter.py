@@ -80,7 +80,10 @@ def _freq(x):
                         r"end to the|count to|re-check|credit in front|\d+ ?(am|pm))\b", t) or \
             re.match(r"(keep|one|be|speak|stay|respect|build|eat|sleep|drink|walk|treat|honour|honor|listen|work|live|decide) ", t):
         return "daily"                                  # an ongoing rule, conduct or log ('write down every comfort expense')
-    return "weekly"                                     # default: weekly, not daily (handover A3; a weekly step is lighter)
+    if x.get("kind") == "devotional" or x.get("dim") == "worship" or re.search(r"stotra|chalisa|sahasranama|japa|mantra|prayer", t):
+        return "daily"                                  # a practice with no day named stays daily, inside the daily minutes
+                                                        # (so a weekly default cannot slip extra prayers past the time budget)
+    return "weekly"                                     # default, not daily (handover A3; a weekly step is lighter)
 
 
 def minutes(x):
@@ -93,7 +96,7 @@ def minutes(x):
         return 30
     if re.search(r"stotra|chalisa|sahasranama|saptashati|path\b|japa|mantra", t):
         return 15
-    if re.search(r"^(avoid|no |never|keep|be |say|speak|appreciate|accept|refuse|treat|protect|respect|question|notice|decide|ask|let |give credit|pause|count to)", t):
+    if re.search(r"^(avoid|no |never|keep|be |say|speak|appreciate|accept|refuse|treat|protect|respect|question|notice|decide|ask|let |give credit|pause|count to|write down every|re-read every|note every|track every)", t):
         return 2
     return MIN.get(x.get("kind", "practical"), 10)
 
