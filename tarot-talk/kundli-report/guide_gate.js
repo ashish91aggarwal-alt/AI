@@ -58,4 +58,17 @@ function checkGuide(sk) {
   return fails;
 }
 
-module.exports = { checkGuide, parseFacts, spoken, RULES };
+// owner 8 Dec 2026: the client copy may name a gem only inside "Why these remedies, and not the usual ones", and only
+// as "no <gem> (" or the "For every planet: no gems," line. Returns { fails, rest } (rest = client copy without that section).
+const GEMW = /\b(gems?|gemstones?|sapphire|coral|pearl|ruby|emerald|diamond|opal|hessonite|cat's eye|moti|panna|pukhraj|neelam|gomed|moonga|manik|ratna)\b|हीरा|पुखराज|नीलम|मोती|पन्ना|गोमेद|मूंगा|माणिक्य|रत्न/i;
+function checkWhyNot(t) {
+  const fails = [], wn = (t.match(/# \d+\. Why these remedies, and not the usual ones[\s\S]*?(?=\n# |$)/) || [""])[0], rest = t.replace(wn, "");
+  if (!wn) fails.push("the why-not section is missing");
+  const left = wn.replace(/\bno (red coral|pearl|ruby|emerald|yellow sapphire|diamond, opal or white sapphire|blue sapphire|hessonite|cat's eye) \(/gi, "(").replace(/For every planet:\*{0,2} no gems,/, "").replace(/^#.*$/m, "");
+  if (GEMW.test(left)) fails.push("gem named outside a 'no <gem> (' clause: " + left.match(GEMW)[0]);
+  if (GEMW.test(rest)) fails.push("gem word outside the why-not section: " + rest.match(GEMW)[0]);
+  if (wn && !/For every planet:\*{0,2} no gems/.test(wn)) fails.push("why-not section lacks the no-gems line");
+  return { fails, rest };
+}
+
+module.exports = { checkGuide, checkWhyNot, parseFacts, spoken, RULES };

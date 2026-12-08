@@ -2,7 +2,7 @@
 // Checks on synthetic people (not clients): length, no jargon or fear words, no repeated sentences across
 // answer cards, safety and honesty lines present, every hidden item logged in Sakshi's copy.
 // Run: node client_gate.js   (must print PASS before any commit, republish or skill rebuild)
-const { execFileSync } = require("child_process"), fs = require("fs"), path = require("path"), { checkGuide } = require("./guide_gate.js");
+const { execFileSync } = require("child_process"), fs = require("fs"), path = require("path"), { checkGuide, checkWhyNot } = require("./guide_gate.js");
 const PEOPLE = [
   { name: "Gate Asha", date: "1985-12-14", time: "19:01", place: "Lucknow", gender: "female", problems: "shaadi mein deri, career growth", extra: ["--relation", "single", "--work", "job"] },
   { name: "Gate Meera", date: "1990-02-17", time: "17:41", place: "Pune", gender: "female", problems: "family peace, sasural, health, stress", extra: ["--relation", "married", "--work", "homemaker"] },
@@ -53,7 +53,9 @@ for (const p of PEOPLE) {
   const words = t.split(/\s+/).length;
   if (words > 2600) bad(p.name + ": client copy too long (" + words + " words; cap 2600, about 10 phone pages)");
   if (words < 700) bad(p.name + ": client copy too thin (" + words + " words)");
-  for (const re of BANNED) { const m = t.match(re); if (m) bad(p.name + ": banned wording '" + m[0] + "'"); }
+  // owner 8 Dec 2026: gems only in the why-not section and only as "no <gem> (" (guide_gate.checkWhyNot); other banned words stay banned
+  { const r = checkWhyNot(t); for (const m of r.fails) bad(p.name + ": " + m);
+    for (const re of BANNED) { const m = (re.source.includes("gem") ? r.rest : t).match(re); if (m) bad(p.name + ": banned wording '" + m[0] + "'"); } }
   for (const re of MUST) if (!re.test(full)) bad(p.name + ": missing " + re);
   const cards = (t.split("# What your chart shows, worry by worry")[1] || "").split(/\n# /)[0].split(/\n## /).slice(1);
   if (!cards.length) bad(p.name + ": no answer cards");

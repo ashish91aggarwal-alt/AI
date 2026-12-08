@@ -3,7 +3,7 @@
 // 2. Positive matrix: every question in the generator's bank, and every persona effect it rewords, for every life
 //    profile, must pass the gate, and every worry bank must keep a question for every planet (no emptied worry).
 const fs = require("fs"), path = require("path"), vm = require("vm");
-const { checkGuide } = require("./guide_gate.js");
+const { checkGuide, checkWhyNot } = require("./guide_gate.js");
 let fail = 0; const ok = (c, m) => { if (!c) { console.log("FAIL " + m); fail++; } };
 
 const facts = f => "Life facts the questions use: " + ["work: " + (f.work || "unknown"), "business: " + (f.work === "business" ? "yes" : "unknown"), "relationship: " + (f.relation || "unknown"), "children: " + (f.kids || "unknown"),
@@ -47,6 +47,13 @@ ok(checkGuide("## 1. Opener\n- Ask: hi\n").length > 0, "gate missed: no facts li
 ok(checkGuide(doc({ relation: "single" }, ["Ask: What is hardest?", cp("Who is guiding the search for your marriage?")], "shaadi, your marriage")).length === 0, "allow-list: the client's own words");
 // a clean guide passes
 ok(checkGuide(doc({ work: "business", loans: "yes" }, ["Ask: What is hardest?", cp("How late do customers pay?"), cp("Which loans keep rolling over?")])).length === 0, "clean business guide fails");
+
+// why-not section (owner 8 Dec 2026): gems only as "no <gem> ("
+const WNOK = "# 6. Why these remedies, and not the usual ones\n- **Venus**, conduct only: no diamond, opal or white sapphire (it would push it past enough), no daan of curd or ghee (x).\n**For every planet:** no gems, costly pujas.\n# 7. Rules\n";
+ok(checkWhyNot(WNOK).fails.length === 0, "why-not: a clean section fails");
+for (const [bad, name] of [["- Mars: wear ruby or pearl (good).", "gem recommended"], ["- Mars: no harm in a ruby (x).", "'no harm in a ruby'"], ["- Moon: Pearl.", "bare gem name"], ["- Moon: no moti (x).", "Hindi gem name"]])
+  ok(checkWhyNot(WNOK.replace("# 7.", bad + "\n# 7.")).fails.length > 0, "why-not gate missed: " + name);
+ok(checkWhyNot("# 5. Rules\n- wear a ruby\n").fails.length >= 2, "why-not gate missed: section missing and a gem outside it");
 
 // 2. positive matrix from the generator's own bank
 const ctx = {}; vm.createContext(ctx); vm.runInContext(fs.readFileSync(path.join(__dirname, "src/guide.js"), "utf8") + ";this.GQ=GQ;this.guideFit=guideFit;this.guideHouse=guideHouse;this.guideQuestion=guideQuestion;this.guideBank=guideBank;this.guideWords=guideWords;this.guideContext=guideContext;this.guideFactsLine=guideFactsLine;", ctx);

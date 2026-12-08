@@ -493,7 +493,14 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
         guide = guide_data(b, ctx["r"], ctx, keys, today, gender, wp)
     except Exception as e:
         guide = {"error": f"{type(e).__name__}: {e}"}
-    return {"guide": guide, "safety_first": bool(gate["lines"]), "mode": gate["mode"], "faults": faults, "balance": dec, "chart_faults": chart_faults,
+    try:                                            # why this remedy, why not the usual ones (owner 8 Dec 2026)
+        import remedy_why as RW
+        wpl = [l["planet"] for a in areas for l in ((a.get("jyotish") or {}).get("lines") or [])]
+        ll = ctx["r"]["houses"][1]["lord"] if "houses" in ctx["r"] else None
+        why_not = RW.explain(dec, None, list(dict.fromkeys(wpl + ([ll] if ll else []))), {p: [[t, f] for t, f in FF.detect(p, ctx)] for p in ctx["P"]})
+    except Exception as e:
+        why_not = {"error": f"{type(e).__name__}: {e}"}
+    return {"guide": guide, "safety_first": bool(gate["lines"]), "mode": gate["mode"], "faults": faults, "balance": dec, "why_not": why_not, "chart_faults": chart_faults,
             "tried": PS.weigh_tried(b, (profile or {}).get("tried") or [], keys, today, dec),
             "version": PS.version(), "period_lords": [md0, ad0], "gender": gender,
             "live_place": ((profile or {}).get("live") or (None,) * 4)[3],

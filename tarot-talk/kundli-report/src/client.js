@@ -242,19 +242,19 @@ function buildClientReport(input) {
   for (const r of weekRem) { if (week.length >= 3) break; if (!week.some(x => x.planet === r.planet)) week.push(r); }
   sec("letter", "Your reading", "आपकी रीडिंग", [
     { t: "p", x: "Dear " + (first || "friend") + "," },
-    { t: "p", x: "You asked about **" + andList(words, ", ") + "**. I have read your chart for exactly these. Here is what it shows for each: where things leak, burn, get blocked or do not build, and what is on your side." },
+    { t: "p", x: "You asked about **" + andList(words, ", ") + "**. Here is what your chart shows for each, and what is on your side." },
     { t: "list", items: groups.map((G, i) => letterLine(G, cards[i])) },
     (week.length || firstStep) ? { t: "p", x: "**Start this week with " + (firstStep ? "one practical step" + (week.length ? " and " : "") : "") + ["", "one remedy", "two remedies", "three remedies"][week.length] + ":**" } : null,
     (week.length || firstStep) ? { t: "list", items: (firstStep ? ["First: " + firstStep.replace(/\.$/, "")] : []).concat(week.map(r => (r.worry ? "For " + r.worry.toLowerCase() + ": " : "") + r.text.replace(/\.$/, ""))) } : null,
     { t: "p", x: "**Where you are now:** your chart is in its " + md + " phase" + (anyPh ? " until " + fmtD(anyPh.now.end) : "") + "." + (whenLines.length ? " How tradition reads it for your questions:" : "") },
     whenLines.length ? { t: "list", items: whenLines } : null,
-    { t: "p", x: "This is a reading, not a date when things improve, and I cannot tell you when a problem will clear. Our own tests found that astrological timing does not beat chance. Sakshi can talk timing through with you." },
-    { t: "p", x: "Please read this as guidance, not a verdict. — Sakshi" },
-    { t: "note", kind: "info", x: "This is traditional guidance for reflection. It is not a tested forecast, and not medical, legal or financial advice." }]);
+    { t: "p", x: "This is a reading, not a date when things improve; our own tests found that astrological timing does not beat chance." },
+    { t: "p", x: "Read this as guidance, not a verdict. — Sakshi" },
+    { t: "note", kind: "info", x: "Traditional guidance for reflection: not a tested forecast, and not medical, legal or financial advice." }]);
 
   // 2. answer cards
   sec("answers", "What your chart shows, worry by worry", "आपके सवाल", [{ t: "answers", items: cards },
-    { t: "p", x: "**How the remedies work:** tradition supports a planet that works for your chart (its prayer on its own day, and honouring what it stands for) and calms a planet that troubles it (its prayer, and small giving of its things). Lal Kitab adds a remedy for a planet in a particular house. Living a planet's virtue is counted as the steadiest remedy of all." },
+    // "How the remedies work" moved into the "why these remedies" section (owner 8 Dec 2026)
     { t: "note", kind: "info", x: "These readings and remedies follow classical Jyotish and Lal Kitab tradition. Our own tests found that astrological timing does not beat chance, so read them as guidance for where to put your effort." }]);
 
   // 3. remedy week: every remedy shown, by its day, plus the chart conduct for every day
@@ -312,7 +312,7 @@ function buildClientReport(input) {
   const pf = (Q.faults || []).slice(0, 3);
   sec("planets", "Your planets in two lines", "आपके ग्रह", [{ t: "list", items: pf.map(f => {
     const m = (f.means || [])[0], part = m && m.your_part;
-    return "**" + cap1(PNAME(f.planet)) + "** stands for " + PL_KEY[f.planet] + ". Tradition reads that in your chart it " + (f.types.includes("combust") ? "sits right next to the Sun, so its results come quietly and need patience" : f.types.includes("debilitated") ? "is in a sign where it works slowly; results come after effort" : f.types.includes("hidden_house") ? "sits in a hidden part of the chart, so its gifts show late" : "asks a little care") + (part ? ". What it asks of you: " + part + "." : ".");
+    return "**" + cap1(PNAME(f.planet)) + "** stands for " + PL_KEY[f.planet] + ". In your chart it " + (f.types.includes("combust") ? "sits right next to the Sun, so its results come quietly and need patience" : f.types.includes("debilitated") ? "is in a sign where it works slowly; results come after effort" : f.types.includes("hidden_house") ? "sits in a hidden part of the chart, so its gifts show late" : "asks a little care") + (part ? ". What it asks of you: " + part + "." : ".");
   }).concat(helper && !pf.some(f => f.planet === helper) ? ["**" + cap1(PNAME(helper)) + "** is your strongest support. It stands for " + PL_KEY[helper] + "; time given to these recharges you when other things feel slow."] : []) }]);
 
   // 6. months ahead, labelled honestly (shared by everyone with the same Moon sign)
@@ -356,20 +356,36 @@ function buildClientReport(input) {
   sec("talk", "Talk to Sakshi", "साक्षी से बात करें", [{ t: "p", x: "Message Sakshi if you want to go deeper on timing, if your birth time differs, or if nothing eases by day 30. You can write: \"Hi Sakshi, I am " + (first || "…") + ", I got my report about " + words[0] + ". Can we talk?\"" },
     { t: "note", kind: "info", x: "Feeling very low or unsafe at any time? Tele-MANAS 14416 (free, day and night). Emergency: 112." }]);
 
+  // Why these remedies, and not the usual ones (owner 8 Dec 2026): engine/remedy_why.py + the balance layer + the plan itself
+  const WN0 = Q.why_not && !Q.why_not.error ? Q.why_not : null, weekP = new Set(week.map(r => r.planet));
+  const OWN_DAY = { Sun: "Sundays", Moon: "Mondays", Mars: "Tuesdays", Mercury: "Wednesdays", Jupiter: "Thursdays", Venus: "Fridays", Saturn: "Saturdays", Rahu: "Saturdays", Ketu: "Tuesdays" };
+  // the plan decides: a planet whose prayer is in the remedy week is never told "build it later" or "do not calm it"
+  const WN = WN0 ? Object.assign({}, WN0, { planets: WN0.planets.map(x => !weekP.has(x.planet) ? x : Object.assign({}, x, { doing: "its prayer on " + OWN_DAY[x.planet],
+    not: x.not.filter(n => !/^prayer to build|^calming rituals/.test(n[0])).map((n, k) => k === 0 ? [n[0], "the prayer in your plan does this gently; a gem cannot be dosed or stopped like a prayer, and could overshoot", "the prayer is gentler"] : n) })) }) : null;
+  const LLW = ((Q.guide || {}).personality || {}).lagna_lord, wnTop = WN ? WN.planets.filter(y => y.state === "strong" && !weekP.has(y.planet)).sort((a, b) => (b.S || 0) - (a.S || 0))[0] : null;
+  const wnPl = WN ? WN.planets.filter(x => weekP.has(x.planet)).concat(WN.planets.filter(x => !weekP.has(x.planet) && x.planet === LLW), wnTop ? [wnTop] : []).filter((x, i, A) => A.indexOf(x) === i).slice(0, 4) : [];
+  const wnName = t => t.replace(/ \([^)]*\)/g, "").replace(/^daan of ([^,]+), ([^,]+),.*$/, "daan of $1 or $2").replace(/^daan of ([^,]+), ([^,]+)$/, "daan of $1 or $2").toLowerCase();
+  const wnShort = x => x.not.filter(n => !/^prayer to build|^calming rituals|^Lal Kitab giving/.test(n[0])).map(n => "no " + wnName(n[0]) + " (" + n[2] + ")").join(", ");
+  if (WN && wnPl.length) sec("whynot", "Why these remedies, and not the usual ones", "ये उपाय क्यों, और बाक़ी क्यों नहीं", [
+    { t: "p", x: "We give each planet only what it needs, so these common remedies are left out:" },
+    { t: "list", items: wnPl.map(x => "**" + x.planet + "**, " + x.doing + ": " + wnShort(x) + ".") },
+    { t: "p", x: "**For every planet:** no gems, costly pujas, paid jaap, yantras or rudraksha (no added benefit over your steady prayer). Feeding animals, oil to Shani or offerings in flowing water count as daan." }]);
+  // the strongest helper is already explained here, so its line in "Your planets" is not repeated
+  if (wnTop && wnPl.includes(wnTop)) { const ps = S.find(x => x.id === "planets"), lst = ps && ps.blocks.find(b => b.t === "list"); if (lst) lst.items = lst.items.filter(it => !it.startsWith("**" + cap1(PNAME(wnTop.planet)) + "** is your strongest support")); }
   const FB = (Q.start_with && Q.start_with.fallback) || {};
   const datesC = (FB.dated || []).filter(e => e.plain).map(e => "**" + fmtDay(e.date) + ":** " + e.plain).filter((x, i, A) => A.indexOf(x) === i).slice(0, 5);
   sec("rules", "Rules and your 43-day check", "नियम और 43 दिन", [
-    { t: "list", items: ["Never borrow for a remedy (see the start of your remedy week)."].concat((Q.must || []).filter((x, i, A) => A.indexOf(x) === i).filter(x => !/Tele-MANAS|112|borrow|rituals/i.test(x))) },
+    { t: "list", items: ["Never borrow for a remedy."].concat((Q.must || []).filter((x, i, A) => A.indexOf(x) === i).filter(x => !/Tele-MANAS|112|borrow|rituals/i.test(x))) },
     { t: "p", x: "**Day 43 check:** score each worry from 0 to 10 again after 43 days, and message Sakshi with both numbers." },
     // Batch C: the money measure and the dates when the plan is re-checked (a swap, never an addition); not a forecast
     (FB.measure && FB.measure.main !== "a 0-10 rating for each worry") ? { t: "p", x: "**What to measure:** " + FB.measure.main + "; it is working when " + FB.measure.working + "." } : null,
-    (FB.triggers || []).length ? { t: "p", x: "**Stop and get free help first** if any of these happens: " + FB.triggers.map(t => t.replace(/^Worse: /, "").replace(/\. Then stop new steps and get free financial counselling first \(.*\)\.$/, " (then see free financial counselling at your bank).").replace(/^Too much (\w+) again: if /, "if your ").replace(/drop anything \w+-flavoured from the plan and tighten the limit you set\./, "drop anything that feeds it and tighten your limit.")).join(" Also: ") } : null,
-    datesC.length ? { t: "p", x: "**Dates to re-check your plan** (a change of phase, not a prediction; nothing is added on these dates):" } : null,
+    (FB.triggers || []).length ? { t: "p", x: "**Stop and get free help first** if any of these happens: " + FB.triggers.map(t => t.replace(/^Worse: /, "").replace(/\. Then stop new steps and get free financial counselling first \(.*\)\.$/, " (then see free financial counselling at your bank).").replace(/\. Then stop new steps and get free help first: .*$/, ". Then stop new steps; your district's Financial Literacy Centre (run by the lead bank) counsels on debt free.").replace(/^Too much (\w+) again: if /, "if your ").replace(/drop anything \w+-flavoured from the plan and tighten the limit you set\./, "drop anything that feeds it and tighten your limit.")).join(" Also: ") } : null,
+    datesC.length ? { t: "p", x: "**Dates to re-check your plan** (a change of phase, not a prediction):" } : null,
     datesC.length ? { t: "list", items: datesC } : null,
     // Batch D: the plan code (only with consent) for the day-30 check-in, and the report version
     { t: "p", x: (Q.plan_code ? "**Your plan code:** " + Q.plan_code + " (use it on the day-30 check-in form). " : "") + "Report version " + (Q.version || BUILD_INFO).engine + " (" + (Q.version || BUILD_INFO).git + ")." }]);
-  S.filter(x => ["days", "rules"].includes(x.id)).forEach(x => x.eyebrow = REM);
-  { const ORD = ["letter", "answers", "plan", "daily", "vastu", "home", "days", "rules", "planets", "months", "care", "talk"];
+  S.filter(x => ["days", "whynot", "rules"].includes(x.id)).forEach(x => x.eyebrow = REM);
+  { const ORD = ["letter", "answers", "plan", "daily", "vastu", "home", "days", "whynot", "rules", "planets", "months", "care", "talk"];
     S.sort((a, b) => (ORD.indexOf(a.id) + 1 || 99) - (ORD.indexOf(b.id) + 1 || 99)); }
   { let n = 0; for (const x of S) if (x.eyebrow === REM) x.title = (++n) + ". " + x.title; }
   for (const x of S) x.eyebrow = x.eyebrow || "Part 1 · Your reading";
@@ -510,6 +526,10 @@ function buildClientReport(input) {
     hidden.length ? { t: "table", head: ["Where", "Item", "Why hidden"], rows: hidden } : { t: "p", x: "Nothing was hidden." },
     Q.areas.some(a => a.task_days_error) ? { t: "p", x: "**Good days to act could not be worked out for:** " + Q.areas.filter(a => a.task_days_error).map(a => a.title + " (" + a.task_days_error + ")").join("; ") } : null,
     tasks.length ? { t: "p", x: "**Good days to act (in the client copy, next 90 days" + (tasks[0].place ? ", times for " + tasks[0].place : "") + "):** " + tasks.map(t => t.label + ": " + t.dates.map(d => d.date + " " + (d.window || "") + " [" + d.why + "]").join("; ")).join(" | ") } : null,
+    WN ? { t: "p", x: "**Why not the usual remedies (full reasons, for when the client quotes another astrologer):**" } : null,
+    WN ? { t: "table", head: ["Planet", "Strength", "Left out", "Why, for this chart"], rows: WN.planets.filter(x => weekP.has(x.planet) || x.planet === LLW || groups.some(G => G.j && G.j.lines.some(l => l.planet === x.planet))).flatMap(x => x.not.map(n => [x.planet + " — " + x.doing, String(x.S), n[0], n[1]])) } : null,
+    WN ? { t: "p", x: "**Other planets:** " + WN.planets.filter(x => !(weekP.has(x.planet) || x.planet === LLW || groups.some(G => G.j && G.j.lines.some(l => l.planet === x.planet)))).map(x => x.planet + " — " + x.doing + "; gem: " + x.not[0][2]).join("; ") + "." } : null,
+    WN ? { t: "p", x: "**For every planet:** " + WN.general.map(g => g[0] + ": " + g[1]).join(". ") + "." } : null,
     { t: "p", x: "**Timeline model by area (not shown to the client; timing is a traditional reading only):**" },
     { t: "kv", rows: tl },
     { t: "p", x: "**Likely WhatsApp questions:** when will it ease (see the timeline rows); is my birth time right (see Birth details in the report, Part 2); which 3 things daily (see Your plan); what about " + words.join(", ") + " specifically." },
