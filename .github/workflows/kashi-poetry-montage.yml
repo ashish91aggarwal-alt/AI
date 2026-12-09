@@ -110,7 +110,7 @@ jobs:
             # vertical sources remain vertical. Grade conservatively.
             vf=f'setpts=PTS/{speed:.8f},scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,setsar=1,fps=24,eq=contrast=1.035:saturation={0.83 if i<7 else 0.94}:gamma=1.025,format=yuv420p'
             if i==1:vf+=',fade=t=in:st=0:d=0.25'
-            if i==8:vf+=f',fade=t=out:st={dur-.7}:d=.7'
+            if i==8:vf+=f',fade=t=out:st={dur-.7}:d=0.7'
             part=P/f'cut-{i:02}.mp4'
             subprocess.run(['ffmpeg','-v','error','-y','-ss',str(start),'-i',str(path),'-an','-vf',vf,'-t',str(dur),'-c:v','libx264','-preset','fast','-crf','22','-threads','2',str(part)],check=True)
             actual=probe(part)[0]
