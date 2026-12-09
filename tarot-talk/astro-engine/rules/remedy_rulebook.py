@@ -33,6 +33,13 @@ def source_hash() -> str:
     return h.hexdigest()[:16]
 
 
+def _jsonl(name):
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "scouting", "remedy-scout", name)
+    if not os.path.exists(p):
+        return []
+    return [json.loads(l) for l in open(p, encoding="utf-8") if l.strip()]
+
+
 def build() -> dict:
     import planet_persona as PP
     import remedy_catalog as RC
@@ -69,6 +76,9 @@ def build() -> dict:
         "planets": planets,
         "areas": areas,
         "lal_kitab_general": LKM.GENERAL,
+        # remedy scout (tarot-talk/scouting/remedy-scout): accepted after the weekly independent review, and the
+        # automatic never-advise list (gems, costly products, water dumping, harm to animals, fear, guarantees, cures)
+        "scouted": _jsonl("accepted.jsonl"), "never_advise": _jsonl("negative.jsonl"),
         "transit": {"care": TA.CARE, "use": TA.USE, "leave": TA.LEAVE},
         "trees": {"nakshatra": TR.NAK_TREE, "planet": TR.PLANET_TREE, "safety": "toxic traditional plants (Kuchla, Aak) are replaced by safe trees"},
     }
