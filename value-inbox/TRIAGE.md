@@ -33,3 +33,11 @@ B. Per new link write an `entries` doc (id = shortcode): url, thumb (frame from 
 C. Trial when Ashish's note asks for a project, or the fit is clear: `trial` {project, plan, example}. Example = a real worked reel: beats with seconds, on-screen text, audio, caption, cost; no invented dates or numbers.
 C2. Mirror every open trial (plan + worked example) into `skillset/trials.md`; remove it when handled, so project sessions see trials without the board.
 D. Notification lists each trial: "Review on board: <title> for <project>".
+
+## Profiles (added 2026-12-10)
+A shared link that is a profile (instagram.com/<handle>/), or a note asking to scout a page:
+1. Read it with `vidiq_ig_profile` + `vidiq_ig_profile_reels` (bio, followers, last ~30 reels with views; page median).
+2. Decide whose competitor it is (tarot-talk, ambient, …). Not our niche → `new-niche` report instead.
+3. Tarot Talk: add a request to `tarot-talk/scouting/input/requests.json` (`kind: "profile"`, `by: "inbox"`, `scoutProfile: true`, `state: "new"`) and run the scouting skill (`tarot-talk/scouting/SKILL.md`). Its page-specific data (numbers, posting pattern, top reels vs median) stays in `tarot-talk/scouting/output/`; that is competitor intel, not a skill.
+4. Split the findings: anything reusable by any project (a hook, edit, format, SFX use, CTA) goes to `skillset/` as `candidate` with the profile as Source; a clear fit for us becomes a trial.
+5. Board: one tile in the Competitors tab (kind `Competitor`, tabs `["competitor"]`, projects = whose competitor), thumb = their top reel's frame; `why` = their top reel's views vs page median; summary = what works for them; prompt = a ready prompt to use their best format for us.
