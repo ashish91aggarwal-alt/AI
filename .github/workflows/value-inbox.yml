@@ -1,0 +1,41 @@
+name: Value inbox capture
+# iPhone share sheet -> Shortcut -> repository_dispatch -> one line in value-inbox/links.jsonl
+on:
+  repository_dispatch:
+    types: [inbox-link]
+permissions:
+  contents: write
+concurrency:
+  group: value-inbox
+  cancel-in-progress: false
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Append link
+        env:
+          URL: ${{ github.event.client_payload.url }}
+          NOTE: ${{ github.event.client_payload.note }}
+        run: |
+          python3 - <<'PY'
+          import json, os, datetime, re
+          url = (os.environ.get("URL") or "").strip()
+          if not re.match(r"^https?://", url): raise SystemExit("no valid url")
+          url = url.split("?")[0]
+          ist = datetime.datetime.utcnow() + datetime.timedelta(hours=5, minutes=30)
+          p = "value-inbox/links.jsonl"
+          seen = open(p).read() if os.path.exists(p) else ""
+          if f'"{url}"' in seen: raise SystemExit(0)
+          row = {"url": url, "note": (os.environ.get("NOTE") or "")[:500],
+                 "added": ist.strftime("%Y-%m-%d %H:%M IST"), "state": "new"}
+          open(p, "a").write(json.dumps(row, ensure_ascii=False) + "\n")
+          PY
+      - name: Commit
+        run: |
+          git config user.name inbox-bot
+          git config user.email inbox-bot@users.noreply.github.com
+          git add value-inbox/links.jsonl
+          git diff --cached --quiet && exit 0
+          git commit -m "[inbox] new link"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
