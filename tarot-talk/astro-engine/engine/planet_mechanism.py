@@ -152,7 +152,8 @@ def period_plan(b: BirthData, today: datetime, per: Person | None = None) -> dic
                      "running": s <= now < e, "areas": areas})
 
     row("mahadasha", md["lord"], md["start"], md["end"], [md["lord"]])
-    for m, a in flat[k:k + 3]:
+    # every sub-period to the end of the running mahadasha (owner 9 Dec 2026: the table must reach as far as the text)
+    for m, a in [x for x in flat[k:] if x[0] is md] or flat[k:k + 3]:
         row("antardasha", a["lord"], a["start"], a["end"], [m["lord"], a["lord"]])
         if (m, a) in flat[k:k + 2]:
             for x in a["sub"]:

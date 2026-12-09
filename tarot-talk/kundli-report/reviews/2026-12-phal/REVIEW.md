@@ -22,3 +22,6 @@ Independent review (separate helper): round 1 APPROVE WITH FIXES (Lal Kitab line
 secular leak in period bullets, donation lists not matching the catalogue, repetition across chapters, several disclaimers,
 wrong "first planet", Hindi oblique forms and agreement). Round 2: APPROVE; three small wording leftovers fixed after.
 Gates: phal_gate, client_gate, content_gate, test_guide_gate, test_planet_mechanism all PASS.
+
+## Batch 1 depth review (2026-12-09)
+Independent reviewer: FAIL with 15 points. Fixed: 43-day rule everywhere; "How long" and a "Do" line on every planet card; "in balance" wording replaced so it no longer contradicts weak-sign cards; per sub-period "During it" line; period legend only shows words the table uses; glossed 1st-house ruler, career/marriage house ruler, Lal Kitab 35-year cycle, personal year, popular-rule doshas, Sade Sati, neech; plain "parts of life in focus" sentences; Hasta neutral line; English and Hindi agreement; Moon aspect example. Kept on purpose: the honesty line about timing tests (skill rule, section 5). Gates: phal, client, content, guide all PASS.

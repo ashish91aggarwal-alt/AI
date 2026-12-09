@@ -48,7 +48,7 @@ def test_mechanism_and_periods():
         rows = pp["rows"]
         assert rows[0]["level"] == "mahadasha" and rows[0]["running"]
         ads = [r for r in rows if r["level"] == "antardasha"]
-        assert 2 <= len(ads) <= 3 and ads[0]["running"]
+        assert ads[0]["running"] and ads[-1]["end"] == rows[0]["end"], "the table must reach the end of the mahadasha"
         for a, z in zip(ads, ads[1:]):
             assert a["end"] == z["start"]
         for r in rows:
