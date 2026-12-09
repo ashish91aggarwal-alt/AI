@@ -15,19 +15,22 @@ jobs:
       - uses: actions/checkout@v4
       - name: Append link
         env:
-          URL: ${{ github.event.client_payload.url }}
-          NOTE: ${{ github.event.client_payload.note }}
+          PAYLOAD: ${{ toJSON(github.event.client_payload) }}
         run: |
           python3 - <<'PY'
           import json, os, datetime, re
-          url = (os.environ.get("URL") or "").strip()
-          if not re.match(r"^https?://", url): raise SystemExit("no valid url")
+          pl = json.loads(os.environ.get("PAYLOAD") or "{}")
+          note = pl.get("note") if isinstance(pl.get("note"), str) else ""
+          urls = re.findall(r"https?://[^\s\"'<>\\]+", json.dumps(pl, ensure_ascii=False).replace("\\/", "/"))
+          urls = [u for u in urls if "api.github.com" not in u]
+          if not urls: raise SystemExit("no valid url in payload: " + json.dumps(pl)[:300])
+          url = sorted(urls, key=lambda u: "instagram.com" not in u)[0]
           url = url.split("?")[0]
           ist = datetime.datetime.utcnow() + datetime.timedelta(hours=5, minutes=30)
           p = "value-inbox/links.jsonl"
           seen = open(p).read() if os.path.exists(p) else ""
           if f'"{url}"' in seen: raise SystemExit(0)
-          row = {"url": url, "note": (os.environ.get("NOTE") or "")[:500],
+          row = {"url": url, "note": (note or "")[:500],
                  "added": ist.strftime("%Y-%m-%d %H:%M IST"), "state": "new"}
           open(p, "a").write(json.dumps(row, ensure_ascii=False) + "\n")
           PY
