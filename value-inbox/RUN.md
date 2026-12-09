@@ -2,7 +2,9 @@
 
 Paste this prompt into any Claude session that can reach this repo:
 
-> Clone github.com/ashish91aggarwal-alt/AI. Read value-inbox/RUN.md, then follow value-inbox/TRIAGE.md for every row in value-inbox/links.jsonl with state "new". No paid calls. Commit and push, then give me a short bullet summary in IST.
+> Clone github.com/ashish91aggarwal-alt/AI. Read value-inbox/RUN.md and follow value-inbox/TRIAGE.md completely: first act on every unhandled review on the board, then triage every row in value-inbox/links.jsonl with state "new" (reels and profiles). vidIQ watch/profile credits are allowed; no other paid calls (no AI image/video generation, no top-ups). Commit and push, then give me a short bullet summary in IST.
+
+Short form in any session: just say **"triage inbox"** (CLAUDE.md points here).
 
 ## What a session needs
 - Push access to this repo (GitHub connected in Claude).
