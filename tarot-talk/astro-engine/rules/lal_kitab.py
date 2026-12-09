@@ -54,7 +54,7 @@ LK = {
   9: ["Keep a small square piece of silver in your cupboard", "Give milk to workers"],
   10: ["Visit a place of worship", "Avoid milk at night; avoid alcohol and meat"],
   11: ["Give milk at a Bhairav temple or to the needy"],
-  12: ["Visit places of worship"],
+  12: ["Visit places of worship", "Never offer milk or food to wandering sadhus"],
  },
  "Mars": {
   1: ["Avoid taking things free when you can pay; keep away from lies and wrong deeds"],

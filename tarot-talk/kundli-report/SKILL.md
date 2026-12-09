@@ -63,6 +63,8 @@ The four the web page offers:
 
 Extra scopes for the skill only: `overall` (chart), `life`, `periods`, `general`, and `remedy`.
 
+`--scope phal --lang en|hi` (needs `--problems` and date, time, place) is the **Kundli Phal**: the direct, organised client report the owner asked for on 9 Dec 2026, AstroSage-style. Make both languages (two PDFs). Chapters, each fact said once: at a glance (chart picture, lagna, rashi, nakshatra, running dasha, strongest planet, planet that needs care), your nature, your nine planets (what each gives, houses it rules and looks at, its periods, do, avoid, do not donate, do not wear), life areas (money, work, marriage, home, children or learning, health as care only), periods (sub-periods and pratyantars with what will happen, next mahadashas), remedies in one place (weekly, daily, donate, do not donate with reasons, gems not to wear, Vastu, the 30-day check), Lal Kitab (all planets, do and don't), doshas, numbers, one disclaimer. Text: `src/phal.js` (Hindi written in Hindi; Lal Kitab Hindi in `astro-engine/rules/lal_kitab_hi.py`). Gate: `node phal_gate.js`.
+
 `--scope remedy` (needs `--problems` and date, time, place) is the short remedy plan: Part 1's plan (letter, questions, remedy week, daily conduct, Vastu, family, rules), then **Your periods and what they do** (mahadasha, sub-periods and every pratyantar from now to the end of the next sub-period, each with the timeline model's reading for money, work and the asked areas, and how the plan treats that period's planet) and **Each planet: how it works and how we treat it** (sign, house, strength, role for the lagna, houses it rules, planets with it, its drishti cast and received, the periods it runs, DO steps with the system each comes from, optional Vastu, don'ts, how many usual remedies are left out, expected result with a day-30 check, and the channel), then doshas, Lal Kitab and numbers. The complete report carries the same two chapters in Part 2. Data: `astro-engine/engine/planet_mechanism.py` via `report_pack.py`.
 
 Reading order in the complete report (what the reader cares about comes first):
@@ -123,7 +125,7 @@ When the person asked questions (`--problems`), the run writes **one report** fo
 ## 5. Rules that do not bend
 
 - Never change numbers, dates, signs or tones by hand. If something looks wrong, rerun or report the bug.
-- Never add a prediction the engine did not write. No death, illness, accident, divorce or "you will" lines. Say "tradition reads this as" or "maana jaata hai".
+- Never add a prediction the engine did not write. No death, illness, accident, divorce or pregnancy predictions. The Kundli Phal (owner 9 Dec 2026) speaks directly ("you are", "money will be under pressure in this period") under one clear disclaimer; other scopes keep "tradition reads this as".
 - No fear, no secrecy, no guaranteed results. No medical, legal or investment advice.
 - Health, mind, children, parents and safety questions keep their care line as printed (doctor or counsellor first, no disease, death or accident predictions).
 - No gemstone, costly puja or yantra from a report. Remedies are the free ones the engine prints.

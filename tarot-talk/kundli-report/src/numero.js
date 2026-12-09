@@ -143,5 +143,7 @@ function numbersChapter(ctx) {
   if (pv.length) bl.push({ t: "p", x: "**Your phone and vehicle numbers**" }, { t: "list", items: pv });
   bl.push({ t: "list", items: ["**LEFT OUT · Crystals, feng-shui items, paid number changes:** not advised. They cost money and add nothing your free habits do not; in our practice the plan and the habits above are enough."] },
     { t: "note", kind: "info", x: "Numerology is a popular system, separate from classical Jyotish. Where they seem to differ, your jyotish plan in Part 1 comes first." });
-  return { bottom: "your numbers describe your nature and the themes of each year; they never change your plan, and they never ask you to spend money.", blocks: bl };
+  const fact = d => { if (!d) return null; const n = red9(digitSum(d)); return { n, tail: d.slice(-4), v: inPlan(n) ? "plan" : well.includes(n) ? "well" : less.includes(n) ? "less" : "neutral" }; };
+  return { bottom: "your numbers describe your nature and the themes of each year; they never change your plan, and they never ask you to spend money.", blocks: bl,
+    facts: { mul, bhag, py, py2, nowY, missing: L.missing, phone: fact(ph), vehicle: fact(pl), name: nmN && !minor ? { n: nmN, v: inPlan(nmN) ? "plan" : less.includes(nmN) && enemyBoth(nmN) ? "change" : "fits" } : null } };
 }

@@ -104,7 +104,7 @@ const NUM_PL = { 1: "Sun", 2: "Moon", 3: "Jupiter", 4: "Rahu", 5: "Mercury", 6: 
 function checkNumerology(full, opts = {}) {
   const fails = [], bad = m => fails.push(m);
   // privacy: no phone-like run anywhere in the report (6+ digits, or 5+5 with a space)
-  { const m = full.replace(/70429 07118|917042907118/g, "").match(/\d{6,}|\d{5}[\s-]\d{5}/); if (m) bad("a long digit run in the report (phone or vehicle number shown in full?): '" + m[0].slice(0, 3) + "…'"); }
+  { const m = full.replace(/70429 07118|917042907118/g, "").replace(/Report version [^\n]*\([0-9a-f]{7}(\+local)?\)/g, "").match(/\d{6,}|\d{5}[\s-]\d{5}/); if (m) bad("a long digit run in the report (phone or vehicle number shown in full?): '" + m[0].slice(0, 3) + "…'"); }
   const c2 = full.indexOf("\n# Part 2: Your full reading"), c3 = full.indexOf("\n# Part 3:"), fr = c2 > 0 ? full.slice(c2, c3 > 0 ? c3 : undefined) : "";
   const i = fr.indexOf("\n# Your numbers (numerology)");
   if (i < 0) { if (opts.required) bad("Part 2 has no numbers chapter"); return { fails }; }

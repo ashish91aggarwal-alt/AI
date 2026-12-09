@@ -114,6 +114,14 @@ function chartPart(R, glanceRows, timeCheck, K) {
 const REMEDY_KEEP = new Set(["letter", "answers", "plan", "daily", "vastu", "home", "rules", "fr_periodplan", "fr_mechanism", "fr_doshas", "fr_lalkitab", "fr_numbers", "fr_catalogue"]);
 function buildClientReport(input) {
   // scope "remedy" (owner 9 Dec 2026): the full engine runs, then only the plan, the periods and each planet's working are kept
+  // scope "phal" (owner 9 Dec 2026): the direct Kundli Phal report, English or Hindi (input.lang)
+  if (input.scope === "phal") { const X = buildClientReport(Object.assign({}, input, { scope: "complete" })), ph = X.phal;
+    const L = input.lang === "hi" ? "hi" : "en";
+    if (!ph || ph.error || !ph[L]) return Object.assign({}, X, { client: Object.assign({}, X.client, { error: "Kundli Phal could not be built" + (ph && ph.error ? ": " + ph.error.split("\n")[0] : "") }) });
+    const U = PH_UI[L], hm = t => L === "hi" && t ? String(t).replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/g, x => HI_MONTH[MONTHS.indexOf(x)]) : t;
+    const m = Object.assign({}, X.client.meta, { scope: "phal", copy: "client", lang: L, scopeLabel: L === "hi" ? "कुंडली फल" : "Kundli Phal", born: hm(X.client.meta.born), generated: hm(X.client.meta.generated),
+      ui: { born: U.born, made: U.made, toc: U.toc, ctaHead: U.ctaHead, foot: U.foot, cta: L === "hi" ? "साक्षी के साथ यह रिपोर्ट पढ़ना चाहते हैं? व्यक्तिगत मार्गदर्शन ₹99 से, व्हाट्सऐप पर।" : null } });
+    return Object.assign({}, X, { client: Object.assign({}, X.client, { meta: m, sections: ph[L], chapters: {}, warnings: L === "hi" && (X.client.warnings || []).length ? ["आपकी कुंडली में कुछ बातें जन्म समय पर बहुत निर्भर हैं; कृपया अपना जन्म समय पक्का कर लें।"] : (X.client.warnings || []) }) }); }
   if (input.scope === "remedy") { const X = buildClientReport(Object.assign({}, input, { scope: "complete" }));
     if (X.client && X.client.meta && X.client.meta.copy === "client") X.client = Object.assign({}, X.client, { meta: Object.assign({}, X.client.meta, { scope: "remedy", scopeLabel: "Your remedy plan" }), sections: X.client.sections.filter(x => REMEDY_KEEP.has(x.id)) });
     { let n = 0; if (X.client.meta.scope === "remedy") X.client.sections = X.client.sections.map(x => /^\d+\. /.test(x.title) ? Object.assign({}, x, { title: (++n) + ". " + x.title.replace(/^\d+\. /, "") }) : x); }
@@ -562,5 +570,5 @@ function buildClientReport(input) {
     { t: "p", x: "**Below:** the readings behind the report, for the consultation. The client's report has the full reading (Part 2) and the chart and calculations (Part 3)." }].filter(Boolean) }].concat(R.sections.map(x => !CALC_ONLY.has(x.id) ? x : Object.assign({}, x, { blocks: x.blocks.filter(b => b && !["kv", "table", "kundli", "bars", "dasha"].includes(b.t))
     .concat(x.id === "astro" ? x.blocks.filter(b => b && b.t === "kv").map(b => ({ t: "kv", rows: b.rows.filter(r => r && OPINION_ROWS.test(r[0])) })).filter(b => b.rows.length) : []) })).filter(x => x.blocks.length)));
   sk.chapters = Object.assign({ guide: ["Consultation guide: the live call", "परामर्श गाइड"], s0: ["Reference (behind the live guide)", "संदर्भ"] }, R.chapters);
-  return { client, sakshi: sk, hidden };
+  return { client, sakshi: sk, hidden, phal: R._phal || null };
 }

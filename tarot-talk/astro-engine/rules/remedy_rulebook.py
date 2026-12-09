@@ -22,7 +22,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 OUT = os.path.join(HERE, "remedy_rulebook.json")
-SOURCES = ["planet_persona.py", "remedy_catalog.py", "lal_kitab.py", "links.py", "ontology_domains.py", "transit_advice.py", "trees.py"]
+SOURCES = ["planet_persona.py", "remedy_catalog.py", "lal_kitab.py", "lal_kitab_hi.py", "links.py", "ontology_domains.py", "transit_advice.py", "trees.py"]
 
 
 def source_hash() -> str:
@@ -37,6 +37,7 @@ def build() -> dict:
     import planet_persona as PP
     import remedy_catalog as RC
     import lal_kitab as LKM
+    import lal_kitab_hi as LKH
     import links as L
     import transit_advice as TA
     import trees as TR
@@ -56,6 +57,7 @@ def build() -> dict:
             "seva": pick("giving", "both"),          # service: for a planet that must not be weakened (lagna lord)
             "worship": pick("worship", "both"),
             "lal_kitab": {str(h): LKM.LK[p].get(h, []) for h in range(1, 13)} if p in LKM.LK else {},
+            "lal_kitab_hi": {str(h): LKH.LK_HI[p].get(h, []) for h in range(1, 13)} if p in LKH.LK_HI else {},
             "lal_kitab_effect": {str(h): LKM.EFFECT[p][h] for h in range(1, 13)} if p in LKM.EFFECT else {},
             "catalog": [e for e in entries if e["planet"] == p],
         }

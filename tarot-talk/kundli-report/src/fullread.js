@@ -174,6 +174,7 @@ function fullReading(ctx) {
     LK.dasha_now ? { t: "p", x: "**Lal Kitab's 35-year cycle:** " + LK.dasha_now.lord + " leads now, until " + fmtMonth(Date.parse(LK.dasha_now.end)) + "." } : null]);
 
   // 11. numerology: the full numbers chapter (src/numero.js; owner 9 Dec 2026), synced with the plan
+  let NUMF = null;
   { const inp = R.inp || {}, dt = inp.date;
     if (dt) { const mul = red9(digitSum(dt[2])), bhag = red9(digitSum(String(dt[0]) + dt[1] + dt[2]));
       const bas0 = R.sections.find(x => x.id === "basics"), basRow = bas0 && (bas0.blocks.find(b => b && b.t === "kv") || { rows: [] }).rows.find(r => /ruling planet/i.test(r[0]));
@@ -193,7 +194,7 @@ function fullReading(ctx) {
       const age = IN && IN.age ? +IN.age : Math.floor((R.nowMs - c.birthMs) / (365.25 * 864e5));
       const NIN = {}; for (const k of ["daily_name", "phone", "vehicle"]) NIN[k] = (IN && IN[k]) || (ctx.numbersIn && ctx.numbersIn[k]) || null;
       const nc = numbersChapter({ inp, R, mul, bhag, jy, careYears, planDates: ctx.planDates || [], basicsP, debt, minor: age < 18, IN: NIN, yearRows });
-      if (nc) sec("numbers", "Your numbers (numerology)", "अंक ज्योतिष", nc.bottom, nc.blocks); } }
+      if (nc) { NUMF = nc.facts || null; sec("numbers", "Your numbers (numerology)", "अंक ज्योतिष", nc.bottom, nc.blocks); } } }
 
   // 12. remedy catalogue (Batch C)
   if (cat) sec("catalogue", "Every remedy, planet by planet", "हर ग्रह के सभी उपाय", "for each planet, every remedy you may hear about, and whether it is for you: DO, OPTIONAL or LEFT OUT, with the reason.", cat.blocks);
@@ -203,6 +204,9 @@ function fullReading(ctx) {
   sec("basics", "Favourable basics and words used", "शुभ संकेत और शब्द", "your colours, days and directions, and the few astrology words this report uses.", (bas ? bas.blocks.filter(b => b && b.kind !== "lock" && !(b.t === "note" && /gem/i.test(b.x || ""))) : []).concat([
     { t: "p", x: "**Words used:**" }, { t: "list", items: FR_GLOSS.map(g => "**" + g[0] + ":** " + g[1] + ".") }]));
 
+  // Kundli Phal (src/phal.js; owner 9 Dec 2026): the direct, organised report in English and Hindi, from the same decisions
+  try { const pctx = { R, K, P, c, KS, verdict, weekP, faultP, prof, debt, cat, helper, NUMF, secular };
+    R._phal = { en: phalReport(pctx, "en"), hi: phalReport(pctx, "hi") }; } catch (e) { R._phal = { error: String(e && e.stack || e) }; }
   // the strongest helper and the period now, for the at-a-glance box
   out.unshift({ id: "fr_glance", ch: "fr_glance", title: "Part 2: Your full reading", hi: "भाग 2: आपकी पूरी रीडिंग", eyebrow: "Part 2 · Your full reading", newPage: true, blocks: [
     { t: "note", kind: "info", x: DISCLAIMER },

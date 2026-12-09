@@ -186,7 +186,7 @@ const REPORT_CSS = `
 `;
 const HPOS = [[150, 78], [75, 34], [34, 78], [75, 152], [34, 228], [75, 272], [150, 228], [225, 272], [266, 228], [225, 152], [266, 78], [225, 34]];
 const NPOS = [[150, 132], [75, 64], [60, 78], [132, 154], [60, 228], [75, 244], [150, 176], [225, 244], [240, 228], [168, 154], [240, 78], [225, 64]];
-function kundliSVG(houses) {
+function kundliSVG(houses, top) {
   // colours are written on each element so the chart survives being drawn into a PDF
   const F = ' font-family="Mukta, sans-serif" text-anchor="middle"';
   let s = '<svg viewBox="0 0 300 300" role="img" aria-label="Kundli chart" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="296" height="296" fill="#fffdf8" stroke="#c98a1b" stroke-width="2"/><path d="M2 2L298 298M298 2L2 298M150 2L2 150L150 298L298 150Z" fill="none" stroke="#c98a1b" stroke-width="1.5"/>';
@@ -196,7 +196,7 @@ function kundliSVG(houses) {
     for (let k = 0; k < pl.length; k += per) rows.push(pl.slice(k, k + per));
     rows.forEach((r, k) => { s += "<text" + F + ' fill="#2a1a14" font-weight="700" font-size="' + (side ? 12 : 13.5) + '" x="' + (side ? (HPOS[i][0] < 150 ? 38 : 262) : HPOS[i][0]) + '" y="' + (HPOS[i][1] + k * 14 - (rows.length - 1) * 7) + '">' + esc(r.join(" ")) + "</text>"; });
   });
-  return s + "<text" + F + ' fill="#9b1c2e" font-size="10" font-weight="600" x="150" y="18">1st house</text></svg>';
+  return s + "<text" + F + ' fill="#9b1c2e" font-size="10" font-weight="600" x="150" y="18">' + esc(top || "1st house") + "</text></svg>";
 }
 function blockHTML(b) {
   switch (b.t) {
@@ -236,10 +236,10 @@ function blockHTML(b) {
     case "kv": return '<div class="kr-b kr-kv">' + b.rows.map(r => '<div class="k">' + esc(r[0]) + "</div><div>" + esc(r[1]) + "</div>").join("") + "</div>";
     case "table": return '<div class="kr-b kr-tw"><table><thead><tr>' + b.head.map(h => "<th>" + esc(h) + "</th>").join("") + "</tr></thead><tbody>" + b.rows.map(r => "<tr>" + r.map(x => "<td>" + esc(x) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
     case "cards": return '<div class="kr-b kr-cards">' + b.items.map(c => '<div class="kr-card ' + (c.tone || "") + '"><h3>' + esc(c.h) + "</h3><p>" + esc(c.x) + "</p></div>").join("") + "</div>";
-    case "note": return '<div class="kr-b kr-note ' + b.kind + '"><b>' + ({ lock: "Locked", warn: "Please check", info: "Note", safety: "Important" }[b.kind]) + "</b>" + rich(b.x) + "</div>";
+    case "note": return '<div class="kr-b kr-note ' + b.kind + '"><b>' + esc(b.label || { lock: "Locked", warn: "Please check", info: "Note", safety: "Important" }[b.kind]) + "</b>" + rich(b.x) + "</div>";
     case "list": return '<ul class="kr-b kr-list">' + b.items.map(x => "<li>" + rich(x) + "</li>").join("") + "</ul>";
     case "depth": return '<div class="kr-b kr-depth"><p class="kr-cap" style="text-align:left;margin-bottom:6px">Details you gave (filled = given)</p><div class="kr-steps">' + b.labels.map((l, i) => '<div class="kr-step' + (i < b.level ? " on" : "") + '">' + l + "</div>").join("") + "</div><p><b>Depth " + b.level + " of 4.</b> This report covers: " + esc(b.gives) + ".</p>" + (b.next ? '<p class="next">' + esc(b.next) + "</p>" : "") + "</div>";
-    case "kundli": return '<figure class="kr-b kr-kundli" style="margin-left:0;margin-right:0">' + kundliSVG(b.houses) + '<figcaption class="kr-cap">' + esc(b.title) + ". Small numbers are signs (1 Aries to 12 Pisces).</figcaption></figure>";
+    case "kundli": return '<figure class="kr-b kr-kundli" style="margin-left:0;margin-right:0">' + kundliSVG(b.houses, b.top) + '<figcaption class="kr-cap">' + esc(b.title) + esc(b.cap !== undefined ? b.cap : ". Small numbers are signs (1 Aries to 12 Pisces).") + "</figcaption></figure>";
     case "bars": return '<div class="kr-b kr-bars">' + b.items.map(it => { const span = b.max - b.min, z = (0 - b.min) / span * 100, v = (Math.max(b.min, Math.min(b.max, it.value)) - b.min) / span * 100, l = Math.min(z, v), w = Math.max(Math.abs(v - z), 1.5);
       return '<div class="kr-bar"><span>' + esc(it.label) + '</span><div class="kr-track"><div class="kr-fill' + (it.value < 0 ? " neg" : "") + '" style="left:' + l.toFixed(1) + "%;width:" + w.toFixed(1) + '%"></div><i class="kr-zero" style="left:' + z.toFixed(1) + '%"></i></div><small>' + esc(it.note) + "</small></div>"; }).join("") + "</div>";
     case "dasha": { const t0 = b.items[0].start, t1 = b.items[b.items.length - 1].end;
@@ -256,16 +256,16 @@ const CTONE = { good: "Supported", mixed: "Some help, some effort", care: "Needs
 function renderHTML(R) {
   if (R.error) return '<article class="kr"><div class="kr-top"><div class="kr-note warn"><b>Please check</b>' + esc(R.error) + "</div></div></article>";
   const m = R.meta, G = chapterGroups(R);
-  let h = '<article class="kr"><div class="kr-head"><div class="kr-brand">' + esc(m.cta.name) + "</div><h1>" + esc(m.name || "Your kundli report") + '</h1><p class="kr-sub">' + esc(m.scopeLabel) + (m.born ? " · Born " + esc(m.born) : "") + '</p><p class="kr-sub2">Kundli report, made on ' + esc(m.generated) + "</p></div>";
+  let h = '<article class="kr"><div class="kr-head"><div class="kr-brand">' + esc(m.cta.name) + "</div><h1>" + esc(m.name || "Your kundli report") + '</h1><p class="kr-sub">' + esc(m.scopeLabel) + (m.born ? " · " + esc((m.ui && m.ui.born) || "Born") + " " + esc(m.born) : "") + '</p><p class="kr-sub2">' + esc(m.ui && m.ui.made ? m.ui.made + ": " : "Kundli report, made on ") + esc(m.generated) + "</p></div>";
   if (R.warnings.length) h += '<div class="kr-top">' + R.warnings.map(w => blockHTML({ t: "note", kind: "warn", x: w })).join("") + "</div>";
-  if (G.length > 3) h += '<nav class="kr-toc"><b>In this report</b>' + G.map(g => '<a href="#krc-' + g.ch + '">' + esc(g.title[0]) + "</a>").join("") + "</nav>";
+  if (G.length > 3) h += '<nav class="kr-toc"><b>' + esc((m.ui && m.ui.toc) || "In this report") + '</b>' + G.map(g => '<a href="#krc-' + g.ch + '">' + esc(g.title[0]) + "</a>").join("") + "</nav>";
   G.forEach((g, gi) => {
     const lead = (typeof CHAPTER_LEAD !== "undefined" && CHAPTER_LEAD[g.ch]) || "";
     h += '<section class="kr-chap' + (/^Part 3/.test(g.items[0].eyebrow || "") ? " kr-calc" : "") + '" id="krc-' + g.ch + '"' + (g.items[0].newPage ? ' style="break-before:page;page-break-before:always"' : "") + '><header class="kr-chhead"><div class="kr-eyebrow">' + esc(g.items[0].eyebrow || "Part " + (gi + 1)) + "</div><h2>" + esc(g.title[0]) + "<span>" + esc(g.title[1]) + "</span></h2>" + (lead ? '<p class="kr-lead">' + esc(lead) + "</p>" : "") + "</header>";
     g.items.forEach((s, si) => { h += '<div class="kr-sec" id="kr-' + s.id + '">' + (g.items.length > 1 ? '<h3><i class="kr-num">' + (gi + 1) + "." + (si + 1) + "</i>" + esc(s.title) + "<span>" + esc(s.hi) + "</span></h3>" : "") + s.blocks.map(blockHTML).join("") + "</div>"; });
     h += "</section>";
   });
-  h += '<div class="kr-foot"><div class="kr-cta"><strong>Talk it through with Sakshi</strong>' + esc(m.cta.line) + ' WhatsApp <a href="' + m.cta.url + '" target="_blank" rel="noopener">' + m.cta.phone + '</a>.</div><p class="kr-small">Traditional guidance for reflection, not a prediction. Report engine v' + R.version + ".</p></div></article>";
+  h += '<div class="kr-foot"><div class="kr-cta"><strong>' + esc((m.ui && m.ui.ctaHead) || "Talk it through with Sakshi") + '</strong>' + esc((m.ui && m.ui.cta) || m.cta.line) + ' WhatsApp <a href="' + m.cta.url + '" target="_blank" rel="noopener">' + m.cta.phone + '</a>.</div><p class="kr-small">' + esc((m.ui && m.ui.foot) || "Traditional guidance for reflection, not a prediction.") + ' Report engine v' + R.version + ".</p></div></article>";
   return h;
 }
 function blockText(b) {
@@ -291,10 +291,10 @@ function blockText(b) {
     case "kv": return b.rows.map(r => "- " + r[0] + ": " + r[1]).join("\n");
     case "table": return b.head.join(" | ") + "\n" + b.rows.map(r => r.join(" | ")).join("\n");
     case "cards": return b.items.map(c => "- " + c.h + "\n  " + c.x).join("\n");
-    case "note": return "(" + ({ lock: "Locked", warn: "Please check", info: "Note", safety: "Important" }[b.kind]) + ") " + plain(b.x);
+    case "note": return "(" + (b.label || { lock: "Locked", warn: "Please check", info: "Note", safety: "Important" }[b.kind]) + ") " + plain(b.x);
     case "list": return b.items.map(x => "- " + plain(x)).join("\n");
     case "depth": return "Depth " + b.level + " of 4. Covers: " + b.gives + "." + (b.next ? "\n" + b.next : "");
-    case "kundli": return b.title + ":\n" + b.houses.map((h, i) => "  House " + (i + 1) + " (" + SIGNS[h.sign - 1] + "): " + (h.planets.join(" ") || "-")).join("\n");
+    case "kundli": return b.title + ":\n" + b.houses.map((h, i) => (b.hi ? "  भाव " + (i + 1) + " (" + SIGNS_HI[h.sign - 1] + "): " : "  House " + (i + 1) + " (" + SIGNS[h.sign - 1] + "): ") + (h.planets.join(" ") || "-")).join("\n");
     case "bars": return b.items.map(i => "- " + i.label + ": " + (Math.round(i.value * 10) / 10) + " (" + i.note + ")").join("\n");
     case "dasha": return b.items.map(d => (d.now ? "> " : "- ") + d.lord + ": " + d.label + " (age " + d.age + ")").join("\n");
     case "months": return b.items.map(m => m.label + ": " + TONE_WORD[m.tone]).join(", ");
@@ -306,13 +306,13 @@ function blockText(b) {
 }
 function renderText(R) {
   if (R.error) return R.error;
-  const m = R.meta; let o = "KUNDLI REPORT: " + (m.name || "") + "\n" + m.scopeLabel + (m.born ? " · Born " + m.born : "") + " · made on " + m.generated + "\n";
+  const m = R.meta; let o = "KUNDLI REPORT: " + (m.name || "") + "\n" + m.scopeLabel + (m.born ? " · " + ((m.ui && m.ui.born) || "Born") + " " + m.born : "") + " · " + ((m.ui && m.ui.made) || "made on") + " " + m.generated + "\n";
   for (const w of R.warnings) o += "\n(Please check) " + w + "\n";
   for (const g of chapterGroups(R)) {
-    o += "\n# " + g.title[0] + " (" + g.title[1] + ")\n";
+    o += "\n# " + g.title[0] + (g.title[1] ? " (" + g.title[1] + ")" : "") + "\n";
     for (const s of g.items) o += (g.items.length > 1 ? "\n## " + s.title + (s.hi ? " (" + s.hi + ")" : "") + "\n" : "") + s.blocks.map(blockText).join("\n\n") + "\n";
   }
-  return o + "\n" + m.cta.line + " WhatsApp " + m.cta.phone + " (" + m.cta.url + ")\nTraditional guidance for reflection, not a prediction.\n";
+  return o + "\n" + ((m.ui && m.ui.cta) || m.cta.line) + " WhatsApp " + m.cta.phone + " (" + m.cta.url + ")\n" + ((m.ui && m.ui.foot) || "Traditional guidance for reflection, not a prediction.") + "\n";
 }
 const FONT_LINK = '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Rozha+One&display=swap" rel="stylesheet">';
 // Phone page (client copy): the PDF page is phone-shaped (108 x 192 mm, about 400 CSS px wide), so a phone shows it
