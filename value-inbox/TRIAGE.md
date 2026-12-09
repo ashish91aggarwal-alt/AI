@@ -24,7 +24,7 @@ Rules: research before claiming; numbers with sources; no paid calls; no skill/f
 ## Skillset, board and trials (updated 2026-12-10)
 All learnings go to the repo-root `skillset/` (README explains statuses). One file per technique in `skillset/editing/`; hooks → `hooks.md`; SFX → `sfx.md`; footage sources → `sources.md`; content formats → `formats.md`; tools → `tools.md`. Each entry starts with `Status: candidate|trial|approved · For: <projects> · Source: <url> (date)`. Rebuild `skillset/INDEX.md` after changes. This replaces step 4's `learned/*.md` for editing/tool/other.
 Board: https://claude.ai/artifact/TDWb4SqQgSuP4gbjUiU88e (db `entries`, `reviews`; ArtifactData tool).
-A. Every run, even with no new links: read `reviews`. For each one whose entry has no matching `handled`:
+A. (Replaced 2026-12-10 by value-inbox/PREVIEW.md: no accept/reject; every trial is built as a preview.) Old review handling, kept only for history: read `reviews`. For each one whose entry has no matching `handled`:
    - `accepted` → set the skillset entry `Status: approved`, add the worked example under it.
    - `edit` → redraft the trial from Ashish's note, update the entry's `trial`, delete the review doc.
    - `rejected` → `Status: rejected` (keep file, so it isn't re-learned).
@@ -32,6 +32,7 @@ A. Every run, even with no new links: read `reviews`. For each one whose entry h
 B. Per new link write an `entries` doc (id = shortcode): url, thumb (frame from vidiq_watch_shortform_content, uploaded as an asset), demo (optional mp4 asset: a code-made 6–10 s mock of the technique so the tile proves it), added (IST), kind, tabs (content|template|editing|tool|competitor|niche|other), projects, title, why (one line: why it works / proof, views if known), summary, how, prompt (READY to paste, filled for the best-fit project; no <placeholders> except facts to look up), skill (skillset path).
 C. Trial when Ashish's note asks for a project, or the fit is clear: `trial` {project, plan, example}. Example = a real worked reel: beats with seconds, on-screen text, audio, caption, cost; no invented dates or numbers.
 C2. Mirror every open trial (plan + worked example) into `skillset/trials.md`; remove it when handled, so project sessions see trials without the board.
+E. After triage, build previews per value-inbox/PREVIEW.md.
 D. Notification lists each trial: "Review on board: <title> for <project>".
 
 ## Profiles (added 2026-12-10)

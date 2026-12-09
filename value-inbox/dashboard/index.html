@@ -65,45 +65,46 @@ textarea{width:100%;font:16px Inter,sans-serif;border:1px solid var(--line);bord
   <div class="tabs" role="tablist" id="tabs"></div>
   <div class="chips" id="chips"></div>
   <div class="grid" id="grid"><div class="empty">Loading entries…</div></div>
-  <p class="note">Instagram blocks playing reels inside other pages, so tiles show a frame from the reel, or a short demo we made of the technique where there is one; “Play reel” opens the original. Trials: Accept → the next daily run adds it to that project's playbook; Keep editing → your note goes back for another draft; Reject → archived.</p>
+  <p class="note">Instagram blocks playing reels inside other pages, so tiles show a frame from the reel, or a short demo we made of the technique where there is one; “Play reel” opens the original. Each trial is built as a short preview by a Claude session (scheduled nightly, or when you say “triage inbox”); the tile names the session that made it. Nothing costs money until you tap Approve spend.</p>
 </div>
 
 <script>
 {
-const TABS=[["trials","Trials to review"],["all","All"],["content","Content ideas"],["template","Templates"],["editing","Editing"],["tool","Tools"],["competitor","Competitors"],["niche","New niches"],["other","Other"]];
+const TABS=[["trials","Previews"],["all","All"],["content","Content ideas"],["template","Templates"],["editing","Editing"],["tool","Tools"],["competitor","Competitors"],["niche","New niches"],["other","Other"]];
 const PROJ={"tarot-talk":"Tarot Talk","ambient":"Ambient","kids":"Kids stories","hindi-romance":"Hindi romance","ai-influencer":"AI influencer","finance":"Finance/news"};
 let entries=[],reviews={},tab="trials",proj="all",openId=null,db=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safe=u=>/^https:\/\//.test(u||"")||/^\/_blob\//.test(u||"")?u:"";
-const status=e=>e.trial?(reviews[e.id]?.decision||"pending"):null;
+const status=e=>{if(!e.trial)return null;const p=e.preview||{};if(p.state==="needs-spend"&&reviews[e.id]?.decision==="spend-approved")return "spend-approved";return p.state||"queued"};
+const LABEL={queued:"Preview queued for the next run",building:"A session is building the preview",ready:"Preview ready","needs-spend":"Needs your ok to spend","spend-approved":"Spend approved, building next run"};
 function inTab(e,t){if(t==="all")return true;if(t==="trials")return !!e.trial;return (e.tabs||[]).includes(t)}
 function list(){return entries.filter(e=>inTab(e,tab)&&(proj==="all"||(e.projects||[]).includes(proj)))}
 function render(){
-  const pend=entries.filter(e=>status(e)==="pending").length;
-  $("#stats").innerHTML=[[entries.length,"lessons"],[pend,"trials waiting for you"],[entries.filter(e=>status(e)==="accepted").length,"accepted"]].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join("");
+  const n=s=>entries.filter(e=>status(e)===s).length;
+  $("#stats").innerHTML=[[entries.length,"lessons"],[n("ready"),"previews ready"],[n("queued")+n("building")+n("spend-approved"),"in progress"],[n("needs-spend"),"need your ok to spend"]].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join("");
   $("#tabs").innerHTML=TABS.map(([k,l])=>`<button role="tab" data-t="${k}" aria-selected="${k===tab}">${l}<i>${entries.filter(e=>inTab(e,k)).length}</i></button>`).join("");
   $("#chips").innerHTML=[["all","All projects"],...Object.entries(PROJ)].map(([k,l])=>`<button class="chip" data-p="${k}" aria-pressed="${k===proj}">${l}</button>`).join("");
   const L=list();
   $("#grid").innerHTML=L.length?L.map(tile).join(""):`<div class="empty">Nothing here yet. The daily triage adds tiles as you share reels.</div>`;
 }
 function tile(e){
-  const st=status(e),r=reviews[e.id]||{},o=openId===e.id,img=safe(e.thumb),url=safe(e.url);
+  const st=status(e),o=openId===e.id,img=safe(e.thumb),url=safe(e.url),pv=e.preview||{},vid=safe(pv.video)||safe(e.demo),ses=safe(pv.session);
   const fits=(e.projects||[]).map(p=>`<span>${esc(PROJ[p]||p)}</span>`).join("");
   const tr=e.trial;
   return `<article class="tile${o?" open":""}" data-id="${esc(e.id)}">
-   <div class="shot">${safe(e.demo)?`<video src="${esc(e.demo)}" ${img?`poster="${esc(img)}"`:""} autoplay muted loop playsinline></video>`:img?`<img src="${esc(img)}" alt="">`:`<div class="nof">no frame</div>`}<span class="kind">${esc(e.kind||"")}</span>${url?`<a class="play" href="${esc(url)}" target="_blank" rel="noopener">▶ Play reel</a>`:""}</div>
-   <div class="body"><h3>${esc(e.title)}</h3>${st?`<span class="status s-${esc(st)}">${{pending:"Waiting for your review",accepted:"Accepted",rejected:"Rejected",edit:"Sent back for edits"}[st]||esc(st)}</span>`:""}
+   <div class="shot">${vid?`<video src="${esc(vid)}" ${img?`poster="${esc(img)}"`:""} autoplay muted loop playsinline></video>`:img?`<img src="${esc(img)}" alt="">`:`<div class="nof">no frame</div>`}<span class="kind">${esc(e.kind||"")}</span>${url?`<a class="play" href="${esc(url)}" target="_blank" rel="noopener">▶ Play reel</a>`:""}</div>
+   <div class="body"><h3>${esc(e.title)}</h3>${st?`<span class="status s-${esc(st)}">${esc(LABEL[st]||st)}</span>`:""}${ses?`<a class="skill" href="${esc(ses)}" target="_blank" rel="noopener">Made by ${esc(pv.sessionName||"Claude session")}${pv.at?" · "+esc(pv.at):""}</a>`:""}
    ${e.why?`<p class="why">${esc(e.why)}</p>`:""}<div class="fits">${fits}</div><p>${esc(e.summary)}</p>
    <div class="more">
     ${tr?`<h4>Trial for ${esc(PROJ[tr.project]||tr.project)}</h4><p>${esc(tr.plan)}</p><h4>Worked example</h4><pre>${esc(tr.example)}</pre>`:""}
     ${e.how?`<h4>How we make it</h4><p>${esc(e.how)}</p>`:""}
     ${e.skill?`<h4>Skillset file</h4><span class="skill">${esc(e.skill)}</span>`:""}
     <h4>Prompt for a work session</h4><pre>${esc(e.prompt)}</pre>
-    ${tr?`<h4>Your note</h4><textarea id="note-${esc(e.id)}" placeholder="What to change, or why not">${esc(r.note||"")}</textarea>`:""}
+    ${pv.research?`<h4>Research</h4><p>${esc(pv.research)}</p>`:""}${pv.plan?`<h4>Plan</h4><pre>${esc(pv.plan)}</pre>`:""}${pv.review?`<h4>Independent review</h4><p>${esc(pv.review)}</p>`:""}${pv.spend?`<h4>Spend asked</h4><p>${esc(pv.spend)}</p>`:""}
    </div>
    <div class="row"><button class="btn" data-a="open">${o?"Close":"Details"}</button><button class="btn" data-a="copy">Copy prompt</button>
-    ${tr&&o?`<button class="btn ok" data-a="accepted">Accept</button><button class="btn ed" data-a="edit">Keep editing</button><button class="btn no" data-a="rejected">Reject</button>`:""}</div>
+    ${st==="needs-spend"?`<button class="btn ok" data-a="spend-approved">Approve spend</button>`:""}</div>
    </div></article>`;
 }
 document.addEventListener("click",async ev=>{
@@ -114,9 +115,9 @@ document.addEventListener("click",async ev=>{
   if(a==="open"){openId=openId===id?null:id;render();return}
   if(a==="copy"){try{await navigator.clipboard.writeText(e.prompt||"");b.textContent="Copied"}catch{b.textContent="Select it in Details"}return}
   if(!db){b.textContent="Can't save here";return}
-  const note=(document.getElementById("note-"+id)?.value||"").trim();
+  if(a!=="spend-approved")return;
   b.textContent="Saving…";
-  try{await db.doc("reviews/"+id).set({decision:a,note,at:Date.now()});}catch{b.textContent="Not saved";}
+  try{await db.doc("reviews/"+id).set({decision:a,spend:e.preview?.spend||"",at:Date.now()});}catch{b.textContent="Not saved";}
 });
 (async()=>{
   const timer=setTimeout(()=>{if(!entries.length)$("#grid").innerHTML=`<div class="empty">Couldn't load entries. Open this page while signed in to Claude.</div>`},10000);
