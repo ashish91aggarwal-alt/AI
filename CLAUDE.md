@@ -1,0 +1,4 @@
+# AI repo: start here
+- Each project lives in its own folder; read that folder's AGENTS.md / README first (see README.md).
+- Value inbox (Instagram links shared from Ashish's iPhone): read `value-inbox/RUN.md`.
+- Reply to Ashish in short simple bullets, times in IST.
