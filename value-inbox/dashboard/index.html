@@ -1,0 +1,127 @@
+<title>Value Inbox Board</title>
+<meta name="claude:search" content="A board of lessons taken from shared Instagram reels, shown as portrait tiles sorted into tabs for content, templates, editing, tools, competitors and trials. Each tile shows a frame from the reel, which projects it fits, and a ready prompt to copy into a work session. Trial tiles carry accept, keep editing and reject buttons for review.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work
+   IDEA a contact sheet of reels: portrait 4:5 prints pinned in rows, each with its caption card
+   PICTURE the grid of reel tiles itself, frame on top, lesson below
+   COLOUR white ground, ink, Instagram-ish magenta accent for actions, quiet greys
+   TYPE Inter Tight 700 + Inter
+   LAYOUT title + counts row, tabs, project chips, then auto-fill grid; phone: 1-2 columns */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111214);--ink:light-dark(#15161a,#eceef2);--mut:light-dark(#62656e,#9da1ab);--line:light-dark(#e3e4e8,#2a2c31);--card:light-dark(#f6f6f8,#1a1b1f);--acc:light-dark(#c1246b,#ff6fa8);--ok:light-dark(#11804a,#4fd18b);--no:light-dark(#b3261e,#ff7b72);--warn:light-dark(#9a6200,#f0b84a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:28px 48px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1400px;margin:0 auto}
+h1{font:700 clamp(30px,4vw,44px)/1.05 "Inter Tight",sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+.sub{color:var(--mut);margin:0 0 18px}
+.stats{display:flex;flex-wrap:wrap;gap:22px;margin-bottom:18px}
+.stats b{font:700 26px "Inter Tight",sans-serif;display:block}
+.stats span{color:var(--mut);font-size:13px}
+.tabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--line);margin-bottom:12px}
+.tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:10px 12px;font:600 14px Inter,sans-serif;color:var(--mut);cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--acc)}
+.tabs i{font-style:normal;font-weight:400;margin-left:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
+.chip{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:6px 12px;font:13px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.tile{aspect-ratio:4/5;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.tile.open{aspect-ratio:auto}
+.shot{position:relative;flex:0 0 44%;background:#000;display:block;overflow:hidden}
+.open .shot{height:220px;flex:none}
+.shot img{width:100%;height:100%;object-fit:cover;opacity:.92}
+.shot .nof{position:absolute;inset:0;display:grid;place-items:center;color:#aaa;font-size:13px}
+.play{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.65);color:#fff;border-radius:99px;padding:5px 11px;font-size:12px;text-decoration:none}
+.kind{position:absolute;right:10px;top:10px;background:var(--acc);color:#fff;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:600}
+.body{padding:12px 14px;display:flex;flex-direction:column;gap:6px;flex:1;overflow:hidden}
+.body h3{font:700 16px/1.25 "Inter Tight",sans-serif;margin:0}
+.body p{margin:0;font-size:13.5px;color:var(--mut);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.open .body p{display:block}
+.fits{display:flex;flex-wrap:wrap;gap:4px}
+.fits span{font-size:12px;border:1px solid var(--line);border-radius:5px;padding:1px 6px}
+.row{display:flex;gap:6px;margin-top:auto;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:7px 10px;font:600 13px Inter,sans-serif;cursor:pointer;min-height:36px}
+.btn.ok{color:var(--ok)}.btn.no{color:var(--no)}.btn.ed{color:var(--warn)}
+.more{display:none;font-size:13.5px}
+.open .more{display:block}
+.more h4{font:600 13px Inter,sans-serif;margin:10px 0 4px}
+pre{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px;white-space:pre-wrap;overflow-wrap:anywhere;font:12.5px/1.45 ui-monospace,monospace;margin:0}
+.status{font-size:12.5px;font-weight:600}
+.s-accepted{color:var(--ok)}.s-rejected{color:var(--no)}.s-edit{color:var(--warn)}.s-pending{color:var(--acc)}
+textarea{width:100%;font:16px Inter,sans-serif;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink);min-height:70px}
+.empty{border:1px dashed var(--line);border-radius:14px;padding:40px;text-align:center;color:var(--mut)}
+.note{color:var(--mut);font-size:13px;margin-top:22px}
+</style>
+
+<div class="band">
+  <h1>Value inbox board</h1>
+  <p class="sub">Lessons from reels you shared, sorted by what they teach and which project can use them.</p>
+  <div class="stats" id="stats"></div>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"><div class="empty">Loading entries…</div></div>
+  <p class="note">Reels can't play inside this page (Instagram blocks embedding); “Play reel” opens it on Instagram. Trials: Accept → the next daily run adds it to that project's playbook; Keep editing → your note goes back for another draft; Reject → archived.</p>
+</div>
+
+<script>
+{
+const TABS=[["trials","Trials to review"],["all","All"],["content","Content ideas"],["template","Templates"],["editing","Editing"],["tool","Tools"],["competitor","Competitors"],["niche","New niches"],["other","Other"]];
+const PROJ={"tarot-talk":"Tarot Talk","ambient":"Ambient","kids":"Kids stories","hindi-romance":"Hindi romance","ai-influencer":"AI influencer","finance":"Finance/news"};
+let entries=[],reviews={},tab="trials",proj="all",openId=null,db=null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safe=u=>/^https:\/\//.test(u||"")||/^\/_blob\//.test(u||"")?u:"";
+const status=e=>e.trial?(reviews[e.id]?.decision||"pending"):null;
+function inTab(e,t){if(t==="all")return true;if(t==="trials")return !!e.trial;return (e.tabs||[]).includes(t)}
+function list(){return entries.filter(e=>inTab(e,tab)&&(proj==="all"||(e.projects||[]).includes(proj)))}
+function render(){
+  const pend=entries.filter(e=>status(e)==="pending").length;
+  $("#stats").innerHTML=[[entries.length,"lessons"],[pend,"trials waiting for you"],[entries.filter(e=>status(e)==="accepted").length,"accepted"]].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join("");
+  $("#tabs").innerHTML=TABS.map(([k,l])=>`<button role="tab" data-t="${k}" aria-selected="${k===tab}">${l}<i>${entries.filter(e=>inTab(e,k)).length}</i></button>`).join("");
+  $("#chips").innerHTML=[["all","All projects"],...Object.entries(PROJ)].map(([k,l])=>`<button class="chip" data-p="${k}" aria-pressed="${k===proj}">${l}</button>`).join("");
+  const L=list();
+  $("#grid").innerHTML=L.length?L.map(tile).join(""):`<div class="empty">Nothing here yet. The daily triage adds tiles as you share reels.</div>`;
+}
+function tile(e){
+  const st=status(e),r=reviews[e.id]||{},o=openId===e.id,img=safe(e.thumb),url=safe(e.url);
+  const fits=(e.projects||[]).map(p=>`<span>${esc(PROJ[p]||p)}</span>`).join("");
+  const tr=e.trial;
+  return `<article class="tile${o?" open":""}" data-id="${esc(e.id)}">
+   <div class="shot">${img?`<img src="${esc(img)}" alt="">`:`<div class="nof">no frame</div>`}<span class="kind">${esc(e.kind||"")}</span>${url?`<a class="play" href="${esc(url)}" target="_blank" rel="noopener">▶ Play reel</a>`:""}</div>
+   <div class="body"><h3>${esc(e.title)}</h3>${st?`<span class="status s-${esc(st)}">${{pending:"Waiting for your review",accepted:"Accepted",rejected:"Rejected",edit:"Sent back for edits"}[st]||esc(st)}</span>`:""}
+   <div class="fits">${fits}</div><p>${esc(e.summary)}</p>
+   <div class="more">
+    ${tr?`<h4>Trial for ${esc(PROJ[tr.project]||tr.project)}</h4><p>${esc(tr.plan)}</p><h4>Worked example</h4><pre>${esc(tr.example)}</pre>`:""}
+    ${e.how?`<h4>How we make it</h4><p>${esc(e.how)}</p>`:""}
+    <h4>Prompt for a work session</h4><pre>${esc(e.prompt)}</pre>
+    ${tr?`<h4>Your note</h4><textarea id="note-${esc(e.id)}" placeholder="What to change, or why not">${esc(r.note||"")}</textarea>`:""}
+   </div>
+   <div class="row"><button class="btn" data-a="open">${o?"Close":"Details"}</button><button class="btn" data-a="copy">Copy prompt</button>
+    ${tr&&o?`<button class="btn ok" data-a="accepted">Accept</button><button class="btn ed" data-a="edit">Keep editing</button><button class="btn no" data-a="rejected">Reject</button>`:""}</div>
+   </div></article>`;
+}
+document.addEventListener("click",async ev=>{
+  const t=ev.target.closest("[data-t]");if(t){tab=t.dataset.t;openId=null;render();return}
+  const p=ev.target.closest("[data-p]");if(p){proj=p.dataset.p;render();return}
+  const b=ev.target.closest("[data-a]");if(!b)return;
+  const id=b.closest(".tile").dataset.id,e=entries.find(x=>x.id===id),a=b.dataset.a;
+  if(a==="open"){openId=openId===id?null:id;render();return}
+  if(a==="copy"){try{await navigator.clipboard.writeText(e.prompt||"");b.textContent="Copied"}catch{b.textContent="Select it in Details"}return}
+  if(!db){b.textContent="Can't save here";return}
+  const note=(document.getElementById("note-"+id)?.value||"").trim();
+  b.textContent="Saving…";
+  try{await db.doc("reviews/"+id).set({decision:a,note,at:Date.now()});}catch{b.textContent="Not saved";}
+});
+(async()=>{
+  const timer=setTimeout(()=>{if(!entries.length)$("#grid").innerHTML=`<div class="empty">Couldn't load entries. Open this page while signed in to Claude.</div>`},10000);
+  try{db=await window.claude?.use?.("db")}catch{db=null}
+  if(!db){clearTimeout(timer);$("#grid").innerHTML=`<div class="empty">Sign in to Claude to see the board.</div>`;render();return}
+  db.collection("entries").onSnapshot(s=>{clearTimeout(timer);entries=s.docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>(b.added||"").localeCompare(a.added||""));render()},()=>{});
+  db.collection("reviews").onSnapshot(s=>{reviews={};s.docs.forEach(d=>reviews[d.id]=d.data());render()},()=>{});
+})();
+render();
+}
+</script>

@@ -25,6 +25,8 @@ Roles live in `team/roles.json`. Pick the one that matches your job:
 **New kind of work?** Start with a new role name and say what it does: `start --role <name> --about "what this role does"`.
 It is added to `team/roles.json` and every other session sees it at its next start. If you were not told a role and none fits, ask the owner.
 
+**Learned from the value inbox.** Before planning a reel or script, read entries in `value-inbox/learned/*.md` and `value-inbox/playbook/tarot-talk.md` whose `For:` line names `tarot-talk`. Accepted templates in the playbook are approved to use; others are ideas only. Board: https://claude.ai/artifact/TDWb4SqQgSuP4gbjUiU88e
+
 ## While working
 
 - **Tell the others what you are doing:** `team.py status --doing ".." --next ".." [--blocked ".."]`

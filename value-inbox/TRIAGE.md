@@ -20,3 +20,14 @@
 7. Send Ashish ONE short bullet summary (IST times): per link — type, one line of value, where it went; plus links to any new report.
 
 Rules: research before claiming; numbers with sources; no paid calls; no skill/framework change without independent review; anything unsure → `other-value` with a note.
+
+## Board + trials (added 2026-12-09)
+Board: https://claude.ai/artifact/TDWb4SqQgSuP4gbjUiU88e (db collections `entries`, `reviews`; write with the ArtifactData tool).
+A. Start of every run, even with no new links: read `reviews`. For each decision not yet handled (no `handled` flag in the matching `entries` doc):
+   - `accepted` → append the template (prompt + worked example) to `value-inbox/playbook/<project>.md`; set the learned entry's `Status: adopted`.
+   - `edit` → redraft the trial using Ashish's note, update the entry's `trial`, delete the review doc so it shows "waiting" again.
+   - `rejected` → set `Status: rejected` in the learned entry.
+   Mark the entry `handled: <decision>`. If nothing new and no new links, stop quietly.
+B. For each new link, also write an `entries` doc (id = reel shortcode): url, thumb (upload the frame with Artifact asset upload, use the `/_blob/` url), added (IST), kind, tabs (content|template|editing|tool|competitor|niche|other), projects, title, summary (with views if known), how, prompt (a fill-in prompt a work session can use).
+C. Trial: if it fits a project, add `trial` {project, plan, example}. The example is a real worked reel for that project: beats with seconds, on-screen text, audio, caption, cost; no invented dates or numbers. Add `For:` and `Status:` lines to the learned entry.
+D. The notification lists each trial: "Review on board: <title> for <project>".

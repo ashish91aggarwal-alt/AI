@@ -33,6 +33,8 @@ python3 scripts/agent.py start --role $AGENT_ROLE
 `start` prints your briefing: your last status, the cards you own, free cards in your
 lane, blocked gates, and the latest tracking numbers. Then read your role file.
 
+**Learned from the value inbox.** Before planning a reel or script, read entries in `value-inbox/learned/*.md` and `value-inbox/playbook/ambient.md` whose `For:` line names `ambient`. Accepted templates in the playbook are approved to use; others are ideas only. Board: https://claude.ai/artifact/TDWb4SqQgSuP4gbjUiU88e
+
 ## While working
 
 - **Claim before you touch a card:** `python3 scripts/agent.py claim <card-id>`.
