@@ -111,7 +111,13 @@ function chartPart(R, glanceRows, timeCheck, K) {
   return out;
 }
 
+const REMEDY_KEEP = new Set(["letter", "answers", "plan", "daily", "vastu", "home", "rules", "fr_periodplan", "fr_mechanism", "fr_doshas", "fr_lalkitab", "fr_numbers", "fr_catalogue"]);
 function buildClientReport(input) {
+  // scope "remedy" (owner 9 Dec 2026): the full engine runs, then only the plan, the periods and each planet's working are kept
+  if (input.scope === "remedy") { const X = buildClientReport(Object.assign({}, input, { scope: "complete" }));
+    if (X.client && X.client.meta && X.client.meta.copy === "client") X.client = Object.assign({}, X.client, { meta: Object.assign({}, X.client.meta, { scope: "remedy", scopeLabel: "Your remedy plan" }), sections: X.client.sections.filter(x => REMEDY_KEEP.has(x.id)) });
+    { let n = 0; if (X.client.meta.scope === "remedy") X.client.sections = X.client.sections.map(x => /^\d+\. /.test(x.title) ? Object.assign({}, x, { title: (++n) + ". " + x.title.replace(/^\d+\. /, "") }) : x); }
+    return X; }
   const R = buildReport(input);                       // the full report, kept whole as Sakshi's copy
   const Q = input.problems;
   if (R.error || !Q || !Q.areas || !Q.areas.length || Q.mode === "stop" || R.meta.depth < 4) {

@@ -158,6 +158,10 @@ function fullReading(ctx) {
       debt ? { t: "p", x: "**With loans:** a stronger period is the time to clear debt faster, not to take new loans." } : null], true);
   }
 
+  // 8b. periods at three levels and each planet's full working (src/mechanism.js; owner 9 Dec 2026)
+  const cat = fullCatalogue({ Q, week: [...weekP].map(p => ({ planet: p })), BAL, P, secular, verdict, facts: { partnered: prof.relation === "married" || prof.relation === "committed", fatherPassed: TAGS.has("father:passed"), motherPassed: TAGS.has("mother:passed"), noSiblings: TAGS.has("siblings:none") } });
+  out.push(...mechanismChapters({ K, P, R, verdict, weekP, faultP, KS, prof, debt, Q, cat, FR_HOUSE, secular, cards }));
+
   // 9. doshas, checked one by one (popular rules named as popular; never fear)
   sec("doshas", "Doshas, checked one by one", "दोष जाँच", "the doshas people ask about, a clear yes or no for each, and what to do.", [{ t: "list", items: fullDoshas({ R, P, c, K, secular }) }], true);
 
@@ -192,7 +196,6 @@ function fullReading(ctx) {
       if (nc) sec("numbers", "Your numbers (numerology)", "अंक ज्योतिष", nc.bottom, nc.blocks); } }
 
   // 12. remedy catalogue (Batch C)
-  const cat = fullCatalogue({ Q, week: [...weekP].map(p => ({ planet: p })), BAL, P, secular, verdict, facts: { partnered: prof.relation === "married" || prof.relation === "committed", fatherPassed: TAGS.has("father:passed"), motherPassed: TAGS.has("mother:passed"), noSiblings: TAGS.has("siblings:none") } });
   if (cat) sec("catalogue", "Every remedy, planet by planet", "हर ग्रह के सभी उपाय", "for each planet, every remedy you may hear about, and whether it is for you: DO, OPTIONAL or LEFT OUT, with the reason.", cat.blocks);
 
   // 13. favourable basics + glossary
@@ -320,5 +323,5 @@ function fullCatalogue({ Q, week, BAL, P, secular, verdict, facts }) {
     L.push(["Colour and day: " + FR_COLOUR[p] + ", " + (sh.day || "").split(" / ")[0], "OPTIONAL", "harmless if you like it; not needed"]);
     L.push(["Costly puja, shanti or yantra", "LEFT OUT", "costs money; never borrow for a remedy"]);
     rows.push({ p, L, label: inPlan ? (secular ? "its step is in your plan" : "its prayer is in your plan") : verdict ? verdict(p) : x.doing }); }
-  return { blocks: [{ t: "p", x: "Fasting is never needed in this plan; if you choose to fast, skip it with any medical condition or medicine." }].concat(rows.flatMap(r => [{ t: "p", x: "**" + r.p + "** (" + r.label + "):" }, { t: "list", items: r.L.map(l => "**" + l[1] + "** · " + l[0] + ": " + l[2] + ".") }])) };
+  return { rows, blocks: [{ t: "p", x: "Fasting is never needed in this plan; if you choose to fast, skip it with any medical condition or medicine." + (secular ? "" : " Systems: prayer, mantra, daan, fasting and conduct come from Jyotish; Lal Kitab lines from Lal Kitab; rudraksha and colours are folk tradition.") }].concat(rows.flatMap(r => [{ t: "p", x: "**" + r.p + "** (" + r.label + "):" }, { t: "list", items: r.L.map(l => "**" + l[1] + "** · " + l[0] + ": " + l[2] + ".") }])) };
 }

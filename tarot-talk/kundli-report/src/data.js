@@ -136,7 +136,7 @@ const DEPTH_INFO = [null,
  {label:"Date of birth",gives:"Numbers, planets in signs, Moon sign (if it did not change that day), yearly and monthly themes"},
  {label:"Date and time",gives:"Exact Moon sign and nakshatra, birth panchang, dasha periods, Moon chart"},
  {label:"Date, time and place",gives:"Lagna, full kundli with houses, yogas, life areas from lagna, Lal Kitab and Vastu notes"}];
-const SCOPES = {complete:"Full report",month:"One month",year:"One year",transition:"Year change",general:"Basics",overall:"My chart",life:"Life areas",periods:"Major periods"};
+const SCOPES = {complete:"Full report",month:"One month",year:"One year",transition:"Year change",general:"Basics",overall:"My chart",life:"Life areas",periods:"Major periods",remedy:"Remedy plan"};
 const TIER_LABEL = {calc:"Calculated",A:"Classical text",B:"Established practice",C:"Popular belief"};
 // --- reading order: what matters to the reader comes first ---
 const PLAN = {snapshot:[10,"a"],questions:[15,"q"],nowperiod:[20,"b"],closing:[21,"b"],month:[22,"b"],year:[24,"b"],year2:[25,"b"],life:[30,"c"],remedies:[40,"d"],signature:[50,"e"],identity:[51,"e"],numbers:[52,"e"],basics:[54,"e"],

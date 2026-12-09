@@ -78,8 +78,9 @@ if (a.date && a.time && place && a.date !== true && a.time !== true) {
 const intake = a.intake && a.intake !== true && fs.existsSync(a.intake) ? JSON.parse(fs.readFileSync(a.intake, "utf8")) : null;
 const str = v => v && v !== true ? String(v) : null;
 const INPUT = { numbers: { daily_name: str(a["daily-name"]), phone: str(a.phone), vehicle: str(a.vehicle) }, intake, problems, problemsText: a.problems && a.problems !== true ? a.problems : null, lifeTones, pack, profile, name: a.name === true ? "" : a.name, date: a.date === true ? null : a.date, time: a.time === true ? null : a.time, place, scope: a.scope, year: a.year, month: a.month, past: !!a.past, today: a.today === true ? null : a.today };
+if (a.scope === "remedy" && !problems) { console.error("The remedy plan needs --problems and date, time and place of birth (it is built on the person's questions). No report."); process.exit(2); }
 // two copies when the person asked questions: a short client copy and Sakshi's full consultation copy (--copy client|sakshi|both)
-const copy = a.copy || "both", two = problems && (!a.scope || a.scope === "complete") && K.buildClientReport;
+const copy = a.copy || "both", two = problems && (!a.scope || a.scope === "complete" || a.scope === "remedy") && K.buildClientReport;
 const C2 = two ? K.buildClientReport(INPUT) : null;
 const R = C2 ? (copy === "sakshi" ? C2.sakshi : C2.client) : K.buildReport(INPUT);
 const SAK = C2 && copy === "both" && C2.sakshi !== C2.client ? C2.sakshi : null;

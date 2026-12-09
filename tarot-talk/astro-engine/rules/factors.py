@@ -211,10 +211,10 @@ IN_REPORT = {"lagna", "planet_sign_house", "nakshatra_pada", "dignity", "combust
              "gochara_moon", "double_transit", "eclipses", "arudha_padas", "upapada", "chara_karakas", "karakamsa", "chara_dasha",
              "special_lagnas", "badhaka", "pushkara", "neecha_bhanga_full", "named_viparita", "sav_flow", "solar_months",
              "study_subject", "lk_pakka_ghar" if False else "lk_teva", "lk_rin", "lk_house_effects", "remedy_ranking", "remedy_timing",
-             "d9", "vargas_16", "argala", "kp_judgement", "relations_graph", "tithi", "vara", "day_nakshatra", "nitya_yoga", "karana",
+             "d9", "vargas_16", "argala", "graha_drishti", "kp_judgement", "relations_graph", "tithi", "vara", "day_nakshatra", "nitya_yoga", "karana",
              "life_sleep", "life_medical", "life_mental", "life_money", "life_relationships", "life_skills_work", "avasthas",
              # used inside the scores or the timing, not printed as their own section
-             "ashtakavarga", "av_transit", "vedha", "graha_drishti", "rashi_drishti", "d10", "d4_d7_d12_d24", "maraka",
+             "ashtakavarga", "av_transit", "vedha", "rashi_drishti", "d10", "d4_d7_d12_d24", "maraka",
              "dasha_association", "gem_wearing", "tarabala", "hora", "elements_gunas", "karaka_bindus", "dt_event_map",
              "conjunction_results", "dasha_effects_text", "amala_parvata_chamara", "panchang_special_yogas", "transit_over_natal",
              "ingress_stations", "upagrahas", "jaimini_karaka_houses", "age_progression",

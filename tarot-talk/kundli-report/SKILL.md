@@ -1,6 +1,6 @@
 ---
 name: tt-kundli-report
-description: Use when asked for a kundli, janam patrika or astrology report for a person from their birth details (name, date, time, place) for Tarot Talk By Sakshi, in any scope (complete, general, overall, life, periods, year, month), or when the owner names this skill.
+description: Use when asked for a kundli, janam patrika or astrology report for a person from their birth details (name, date, time, place) for Tarot Talk By Sakshi, in any scope (complete, remedy, general, overall, life, periods, year, month), or when the owner names this skill.
 ---
 
 # Kundli report (Tarot Talk By Sakshi)
@@ -61,7 +61,9 @@ The four the web page offers:
 | `year` | One year: overall energy, six areas with lighter and go-steady months, month-by-area grid, every slow transit with what it touches and its remedy for those months, cautions, dasha, sky events. Takes `--year` |
 | `transition` | Year change: closing the year (what it was about, what to leave behind, what changes), December, then the full next year. `--year` is the year being closed |
 
-Extra scopes for the skill only: `overall` (chart), `life`, `periods`, `general`.
+Extra scopes for the skill only: `overall` (chart), `life`, `periods`, `general`, and `remedy`.
+
+`--scope remedy` (needs `--problems` and date, time, place) is the short remedy plan: Part 1's plan (letter, questions, remedy week, daily conduct, Vastu, family, rules), then **Your periods and what they do** (mahadasha, sub-periods and every pratyantar from now to the end of the next sub-period, each with the timeline model's reading for money, work and the asked areas, and how the plan treats that period's planet) and **Each planet: how it works and how we treat it** (sign, house, strength, role for the lagna, houses it rules, planets with it, its drishti cast and received, the periods it runs, DO steps with the system each comes from, optional Vastu, don'ts, how many usual remedies are left out, expected result with a day-30 check, and the channel), then doshas, Lal Kitab and numbers. The complete report carries the same two chapters in Part 2. Data: `astro-engine/engine/planet_mechanism.py` via `report_pack.py`.
 
 Reading order in the complete report (what the reader cares about comes first):
 1. Your snapshot 2. Where you are now (period, month, year) 3. Your life areas 4. Simple remedies 5. Who you are 6. Your chart in detail 7. Your life timeline 8. About this report.
@@ -70,6 +72,7 @@ Full template and theme rules: `tarot-talk/kundli-report/TEMPLATE.md` in the rep
 
 ## 0. Where the report comes from (rule)
 
+- Drishti is whole-sign (BPHS 26): all planets the 7th, Mars 4/8, Jupiter 5/9, Saturn 3/10; Rahu and Ketu 5/9 is common practice and is labelled so. Period readings never cover health, mind or children (care only).
 - With date, time and place, every chart chapter reads the **deep model** (`astro-engine/engine/report_pack.py`): six-fold strength with each planet's role for the lagna, classical yogas weighed by their weakest planet, house lords (BPHS 24), work direction (Phaladeepika 5), the 7th-house chapter, the Tajika year chart and Yogini dasha, transits with vedha and Ashtakavarga points, a birth-time check, good days to begin remedies, and a "For your astrologer" appendix. The web page (no Python) shows the simple view and says so.
 - Consultant tools in the same repo (run with python3 from `tarot-talk/astro-engine/engine`): `prashna.prashna(question, when, lat, lon)` for a question chart, `readings_extra.rectify(...)` to test a doubtful birth time against the client's life events, `matching.match(...)` / `synastry(...)` for two charts, `festivals.year_calendar(year, lat, lon)` for festival and vrat dates, `lal_kitab_rules.analyse_teva(...)` for the Lal Kitab teva. Use them when asked; their results are guidance, never a verdict.
 - `rules/factors.py` records, for every built factor, whether it reaches the report or is kept out on purpose (with the reason); a test fails if any has no decision.

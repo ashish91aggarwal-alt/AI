@@ -196,6 +196,18 @@ def _phases(b, today):
         out[area] = {"name": d["name"], "now": f(now), "next": f(nxt), "next_good": f(good)}
     return out
 
+def _mechanism(b, today):
+    """Each planet's full working (drishti, lordship, conjunctions, dashas) and the period plan (MD/AD/PD with
+    per-area readings), from planet_mechanism.py. Empty on any failure so the rest of the report still builds."""
+    try:
+        from planet_mechanism import mechanism, period_plan
+        from timeline import Person
+        per = Person(b, today.date().isoformat())
+        return {"mechanism": mechanism(b, today, per), "period_plan": period_plan(b, today, per)}
+    except Exception as e:  # noqa: BLE001
+        return {"mechanism": None, "period_plan": None, "mechanism_error": str(e)}
+
+
 def calc_tables(b: BirthData, v: dict, lons: dict, r: dict, unstable: list) -> dict:
     """Pure calculations for the report's Part 2 (AstroSage-style calculation block): Shodashvarga signs,
     the Navamsa chart, Ashtakavarga (BAV per planet, SAV), and KP cusps and planets. No readings."""
@@ -452,6 +464,7 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
         "calc": calc_tables(b, v, lons, r, bts["unstable_vargas"]),
         "remedy_start": start,
         "phases": _phases(b, today),
+        **_mechanism(b, today),
         "care": {"body_areas": C.body_areas(v, r["houses"], P)["look_after"],
                  "next_maturity": C.maturity(today.year - b.year)["next"]},
         "lal_kitab_rin": NL.lk_rin(P),
