@@ -1,0 +1,71 @@
+name: Shani cinematic drone sources
+on:
+  push:
+    branches: ['video/kashi-poetry-montage']
+    paths: ['.github/workflows/shani-drone-sources.yml']
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Retrieve licensed candidate footage
+        run: |
+          set -eu
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; fi
+          mkdir -p work output
+          cat > work/fetch.py <<'PY'
+          import urllib.request, pathlib, subprocess, concurrent.futures, json
+          candidates = [
+            (3903719,'Himachal fog drone'),(26524715,'Ladakh snowy mountain aerial'),
+            (35579831,'Uttarakhand misty Himalayan landscape'),(19956329,'Uttarakhand aerial bridge'),
+            (11760272,'hands incense sunlight'),(1793318,'slow motion smoke'),
+            (37147005,'Mussoorie flags'),(18227144,'Ladakh flags'),
+            (36926115,'temple visitors and smoke'),(35853610,'incense detail')]
+          O=pathlib.Path('output'); W=pathlib.Path('work')
+          def process(item):
+            n,title=item; src=W/f'{n}.mp4'; dst=O/f'{n}.mp4'
+            try:
+              req=urllib.request.Request(f'https://www.pexels.com/download/video/{n}/',headers={'User-Agent':'ShaniEditorialReview/1.0'})
+              with urllib.request.urlopen(req,timeout=35) as r,src.open('wb') as f:
+                total=0
+                while True:
+                  b=r.read(1048576)
+                  if not b: break
+                  total+=len(b)
+                  if total>120*1024*1024: raise ValueError('source too large')
+                  f.write(b)
+              p=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration:stream=width,height,codec_type','-of','json',str(src)]))
+              duration=float(p['format']['duration'])
+              subprocess.run(['ffmpeg','-v','error','-y','-i',str(src),'-t',str(min(12,duration)),'-vf','scale=1920:1920:force_original_aspect_ratio=decrease:force_divisible_by=2,setsar=1,fps=24','-c:v','libx264','-crf','22','-preset','veryfast','-threads','2','-c:a','aac','-b:a','96k','-movflags','+faststart',str(dst)],check=True)
+              return dict(id=n,title=title,duration=duration,source=f'https://www.pexels.com/video/{n}/',license='Pexels License',license_url='https://www.pexels.com/license/')
+            except Exception as e:
+              print(n,title,str(e),flush=True);dst.unlink(missing_ok=True);return None
+            finally:src.unlink(missing_ok=True)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex: results=list(ex.map(process,candidates))
+          (O/'sources.json').write_text(json.dumps([x for x in results if x],indent=2))
+          # YouTube-origin film released under CC BY 3.0; retrieve authorized Commons copy.
+          try:
+            import urllib.parse
+            title='Pangong Tso and Tso Moriri Lake Drone Video.webm'
+            api='https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode(dict(action='query',titles='File:'+title,prop='imageinfo',iiprop='url',format='json'))
+            req=urllib.request.Request(api,headers={'User-Agent':'ShaniEditorialReview/1.0'})
+            data=json.load(urllib.request.urlopen(req,timeout=20))
+            url=next(iter(data['query']['pages'].values()))['imageinfo'][0]['url']
+            p=W/'ladakh.webm'
+            urllib.request.urlretrieve(url,p)
+            for j,t in enumerate([15,65,115,165,220,260]):
+              subprocess.run(['ffmpeg','-v','error','-y','-ss',str(t),'-i',str(p),'-t','7','-an','-vf','scale=1280:-2,setsar=1,fps=24','-c:v','libx264','-preset','veryfast','-crf','22',str(O/f'ladakh_cc_{j}.mp4')],check=True)
+            (O/'youtube_credit.txt').write_text('Knowledge Of India — Pangong Tso and Tso Moriri Lake Drone Video; https://www.youtube.com/watch?v=vIT-ASAAt1I ; https://creativecommons.org/licenses/by/3.0/ ; clips trimmed and colour graded. Source: https://commons.wikimedia.org/wiki/File:Pangong_Tso_and_Tso_Moriri_Lake_Drone_Video.webm')
+          except Exception as e: print('Commons film unavailable',e,flush=True)
+          print('SUCCESS',sum(x is not None for x in results),'of',len(candidates),flush=True)
+          if not any(results):raise SystemExit(1)
+          PY
+          python work/fetch.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Shani-drone-sources
+          path: output/
+          retention-days: 1
+          if-no-files-found: error
