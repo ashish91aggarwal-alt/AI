@@ -7,7 +7,7 @@
 | [Beat-synced letter-strip reveal](editing/letter-strip-reveal.md) | trial (tarot-talk) | tarot-talk, ambient, kids |
 | [12 lighting moods (what each one makes the viewer feel)](editing/lighting-moods.md) | candidate | all |
 | ["What is this place? This is ___" montage](editing/place-reveal.md) | trial (tarot-talk) | tarot-talk, ambient |
-| [Beat-synced sky swap behind a still figure](editing/sky-swap.md) | trial (tarot-talk) | tarot-talk, hindi-romance, ambient |
+| [Beat-synced sky swap behind a still figure](editing/sky-swap.md) | approved (Ashish, 2026-12-10) | tarot-talk, hindi-romance, ambient |
 | [Text scrolling across sunglasses](editing/sunglasses-text.md) | candidate | tarot-talk, ai-influencer |
 | [Teleport entrance (hook)](editing/teleport.md) | trial (tarot-talk) | tarot-talk, kids |
 | [Content formats](formats.md) | trial (tarot-talk). For: tarot-talk, hindi-romance. | tarot-talk, hindi-romance. |
