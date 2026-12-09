@@ -8,14 +8,15 @@ permissions:
   contents: read
 jobs:
   montage:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
       - name: Download and edit licensed footage
         shell: bash
         run: |
           set -euo pipefail
-          ffmpeg -version | head -1
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; fi
+          ffmpeg -version
           mkdir -p work output
           cat > work/render.py <<'PY'
           import concurrent.futures, html, json, pathlib, re, subprocess, urllib.request, urllib.parse, os
