@@ -101,7 +101,7 @@ function tile(e){
     ${e.how?`<h4>How we make it</h4><p>${esc(e.how)}</p>`:""}
     ${e.skill?`<h4>Skillset file</h4><span class="skill">${esc(e.skill)}</span>`:""}
     <h4>Prompt for a work session</h4><pre>${esc(e.prompt)}</pre>
-    ${pv.research?`<h4>Research</h4><p>${esc(pv.research)}</p>`:""}${pv.plan?`<h4>Plan</h4><pre>${esc(pv.plan)}</pre>`:""}${pv.review?`<h4>Independent review</h4><p>${esc(pv.review)}</p>`:""}${pv.spend?`<h4>Spend asked</h4><p>${esc(pv.spend)}</p>`:""}
+    ${pv.research?`<h4>Research</h4><p>${esc(pv.research)}</p>`:""}${pv.plan?`<h4>Plan</h4><pre>${esc(pv.plan)}</pre>`:""}${pv.review?`<h4>Independent review</h4><p>${esc(pv.review)}</p>`:""}${pv.score?`<h4>Match to the reference reel (1–5)</h4><p>${esc(typeof pv.score==="object"?Object.entries(pv.score).map(([k,v])=>k+" "+v).join(" · "):pv.score)}</p>`:""}${pv.gap?`<h4>Still short of the reference</h4><p>${esc(pv.gap)}</p>`:""}${pv.spend?`<h4>Spend asked</h4><p>${esc(pv.spend)}</p>`:""}
    </div>
    <div class="row"><button class="btn" data-a="open">${o?"Close":"Details"}</button><button class="btn" data-a="copy">Copy prompt</button>
     ${st==="needs-spend"?`<button class="btn ok" data-a="spend-approved">Approve spend</button>`:""}</div>
