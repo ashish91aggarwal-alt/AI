@@ -21,7 +21,7 @@ h1{font:700 clamp(30px,4vw,44px)/1.05 "Inter Tight",sans-serif;letter-spacing:-.
 .stats b{font:700 26px "Inter Tight",sans-serif;display:block}
 .stats span{color:var(--mut);font-size:13px}
 .tabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--line);margin-bottom:12px}
-.tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:10px 12px;font:600 14px Inter,sans-serif;color:var(--mut);cursor:pointer;white-space:nowrap}
+.tabs button{flex:none;background:none;border:0;border-bottom:2px solid transparent;padding:10px 12px;font:600 14px Inter,sans-serif;color:var(--mut);cursor:pointer;white-space:nowrap}
 .tabs button[aria-selected=true]{color:var(--ink);border-color:var(--acc)}
 .tabs i{font-style:normal;font-weight:400;margin-left:4px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
@@ -32,7 +32,9 @@ h1{font:700 clamp(30px,4vw,44px)/1.05 "Inter Tight",sans-serif;letter-spacing:-.
 .tile.open{aspect-ratio:auto}
 .shot{position:relative;flex:0 0 44%;background:#000;display:block;overflow:hidden}
 .open .shot{height:220px;flex:none}
-.shot img{width:100%;height:100%;object-fit:cover;opacity:.92}
+.shot img,.shot video{width:100%;height:100%;object-fit:cover}
+.why{font-size:13px;font-weight:600;color:var(--ink);margin:0}
+.skill{font:12px ui-monospace,monospace;color:var(--mut)}
 .shot .nof{position:absolute;inset:0;display:grid;place-items:center;color:#aaa;font-size:13px}
 .play{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.65);color:#fff;border-radius:99px;padding:5px 11px;font-size:12px;text-decoration:none}
 .kind{position:absolute;right:10px;top:10px;background:var(--acc);color:#fff;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:600}
@@ -63,7 +65,7 @@ textarea{width:100%;font:16px Inter,sans-serif;border:1px solid var(--line);bord
   <div class="tabs" role="tablist" id="tabs"></div>
   <div class="chips" id="chips"></div>
   <div class="grid" id="grid"><div class="empty">Loading entries…</div></div>
-  <p class="note">Reels can't play inside this page (Instagram blocks embedding); “Play reel” opens it on Instagram. Trials: Accept → the next daily run adds it to that project's playbook; Keep editing → your note goes back for another draft; Reject → archived.</p>
+  <p class="note">Instagram blocks playing reels inside other pages, so tiles show a frame from the reel, or a short demo we made of the technique where there is one; “Play reel” opens the original. Trials: Accept → the next daily run adds it to that project's playbook; Keep editing → your note goes back for another draft; Reject → archived.</p>
 </div>
 
 <script>
@@ -90,12 +92,13 @@ function tile(e){
   const fits=(e.projects||[]).map(p=>`<span>${esc(PROJ[p]||p)}</span>`).join("");
   const tr=e.trial;
   return `<article class="tile${o?" open":""}" data-id="${esc(e.id)}">
-   <div class="shot">${img?`<img src="${esc(img)}" alt="">`:`<div class="nof">no frame</div>`}<span class="kind">${esc(e.kind||"")}</span>${url?`<a class="play" href="${esc(url)}" target="_blank" rel="noopener">▶ Play reel</a>`:""}</div>
+   <div class="shot">${safe(e.demo)?`<video src="${esc(e.demo)}" ${img?`poster="${esc(img)}"`:""} autoplay muted loop playsinline></video>`:img?`<img src="${esc(img)}" alt="">`:`<div class="nof">no frame</div>`}<span class="kind">${esc(e.kind||"")}</span>${url?`<a class="play" href="${esc(url)}" target="_blank" rel="noopener">▶ Play reel</a>`:""}</div>
    <div class="body"><h3>${esc(e.title)}</h3>${st?`<span class="status s-${esc(st)}">${{pending:"Waiting for your review",accepted:"Accepted",rejected:"Rejected",edit:"Sent back for edits"}[st]||esc(st)}</span>`:""}
-   <div class="fits">${fits}</div><p>${esc(e.summary)}</p>
+   ${e.why?`<p class="why">${esc(e.why)}</p>`:""}<div class="fits">${fits}</div><p>${esc(e.summary)}</p>
    <div class="more">
     ${tr?`<h4>Trial for ${esc(PROJ[tr.project]||tr.project)}</h4><p>${esc(tr.plan)}</p><h4>Worked example</h4><pre>${esc(tr.example)}</pre>`:""}
     ${e.how?`<h4>How we make it</h4><p>${esc(e.how)}</p>`:""}
+    ${e.skill?`<h4>Skillset file</h4><span class="skill">${esc(e.skill)}</span>`:""}
     <h4>Prompt for a work session</h4><pre>${esc(e.prompt)}</pre>
     ${tr?`<h4>Your note</h4><textarea id="note-${esc(e.id)}" placeholder="What to change, or why not">${esc(r.note||"")}</textarea>`:""}
    </div>
