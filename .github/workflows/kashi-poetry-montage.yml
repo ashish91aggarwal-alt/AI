@@ -1,0 +1,136 @@
+name: Kashi poetry montage
+on:
+  push:
+    branches: ['video/kashi-poetry-montage']
+    paths: ['.github/workflows/kashi-poetry-montage.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  montage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Download and edit licensed footage
+        shell: bash
+        run: |
+          set -euo pipefail
+          ffmpeg -version | head -1
+          mkdir -p work output
+          cat > work/render.py <<'PY'
+          import concurrent.futures, html, json, pathlib, re, subprocess, urllib.request, urllib.parse, os
+          from html.parser import HTMLParser
+          P=pathlib.Path('work'); O=pathlib.Path('output')
+          # Slots are editorial cues, not claims about exact source frame content.
+          # Each slot offers alternative Pexels clips and a Commons search.
+          shots=[
+            (3.8,'Shani jab hisaab karte hain,',[(37350296,'aerial-view-of-varanasi-ghats-at-sunrise'),(36954407,'serene-morning-at-varanasi-ghats')],'Varanasi ghats sunrise'),
+            (4.0,'Toh har baar kuch chheen lete hain.',[(19314302,'boating-in-varanasi'),(36603820,'boats-on-the-ganges-river-at-varanasi-ghats')],'Varanasi boat rowing'),
+            (3.8,'Kabhi woh tumhari zid chheen lete hain,',[(18883020,'cow-in-narrow-lanes-of-banaras-or-varanasi-in-uttar-pradesh-india'),(31199547,'spiritual-ritual-at-banaras-ghat-on-ganges')],'Varanasi street'),
+            (3.5,'Kabhi tumhara guroor,',[(30721559,'cultural-ritual-on-riverbank-during-sunset'),(36954504,'serene-morning-on-the-ganges-river')],'Varanasi ritual'),
+            (4.7,'Kabhi kisi se rakhi hui beintehaa ummeed.',[(35572992,'serene-morning-scene-at-varanasi-ghats'),(36954759,'serene-morning-at-varanasi-riverfront-ghats')],'Varanasi Ghat'),
+            (5.0,'Aur tum samajhte ho ki waqt bura chal raha hai.',[(30721566,'bustling-varanasi-ghats-along-the-ganges-river'),(36119998,'bustling-varanasi-ghat-with-boats-on-ganges-river')],'Varanasi daily life'),
+            (3.0,'Kya pata...',[(37298725,'serene-boats-on-the-ganges-in-varanasi'),(4685712,'moored-boats-on-the-ganges-river')],'Ganges Varanasi boats'),
+            (5.2,'Bas bhoj kum ho rha h.',[(36603822,'serene-ganges-river-scene-with-seagulls'),(36603823,'serene-sunrise-over-varanasi-s-foggy-waters')],'Varanasi birds Ganges')]
+          agent='KashiPoetryEditor/1.0 (one-time licensed stock footage editorial project)'
+          def get(url, timeout=15):
+            return urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':agent,'Accept':'*/*'}),timeout=timeout)
+          def probe(p):
+            x=json.loads(subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=width,height:format=duration','-of','json',str(p)]))
+            return float(x['format']['duration']), x['streams'][0]['width'],x['streams'][0]['height']
+          def download(url,dst):
+            try:
+              with get(url,20) as r, dst.open('wb') as f:
+                size=0
+                while True:
+                  b=r.read(1024*1024)
+                  if not b: break
+                  size+=len(b)
+                  if size>100*1024*1024: raise ValueError('source over 100 MB limit')
+                  f.write(b)
+              assert probe(dst)[0]>=2
+              return True
+            except Exception as e:
+              dst.unlink(missing_ok=True); print('Download failed',url,str(e)[:160],flush=True); return False
+          def pexels(i,clip):
+            ident,slug=clip; page=f'https://www.pexels.com/video/{slug}-{ident}/'
+            dst=P/f'{i:02}-{ident}.mp4'
+            # Official free-download endpoint; no authentication or bypass.
+            if download(f'https://www.pexels.com/download/video/{ident}/',dst):
+              return dst,{'source':page,'license':'Pexels License','license_url':'https://www.pexels.com/license/'}
+            # Public media URLs actually present on the source page, if available.
+            try:
+              with get(page) as r: data=html.unescape(r.read(8*1024*1024).decode('utf8','ignore')).replace('\\/','/').replace('\\u0026','&')
+              urls=list(dict.fromkeys(re.findall(r'https://(?:videos|images)\\.pexels\\.com/[^"\s<>\\]+?\\.mp4(?:\\?[^"\s<>\\]*)?',data)))
+              urls=[u for u in urls if str(ident) in u]
+              for u in sorted(urls,key=lambda u:('1280' not in u and '720' not in u,'1920' not in u))[:3]:
+                if download(u,dst): return dst,{'source':page,'license':'Pexels License','license_url':'https://www.pexels.com/license/'}
+            except Exception as e: print('Page unavailable',ident,str(e)[:120],flush=True)
+          def strip(s): return html.unescape(re.sub('<[^>]+>',' ',s or '')).strip()
+          def commons(query):
+            params={'action':'query','generator':'search','gsrsearch':query+' filetype:video','gsrnamespace':'6','gsrlimit':'15','prop':'imageinfo','iiprop':'url|mime|extmetadata|size','format':'json','formatversion':'2'}
+            with get('https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode(params)) as r:
+              result=json.load(r)
+            for x in sorted(result.get('query',{}).get('pages',[]),key=lambda x:x.get('index',99)):
+              if not x.get('imageinfo'): continue
+              a=x['imageinfo'][0]; m=a.get('extmetadata',{})
+              def field(k): return strip(m.get(k,{}).get('value',''))
+              lic=field('LicenseShortName')
+              # Avoid share-alike and unclear licenses; record attribution for all selections.
+              if not re.match(r'^(CC BY [234]\\.0|CC0|Public domain)$',lic,re.I): continue
+              if not a.get('mime','').startswith('video/') or a.get('size',0)>100*1024*1024: continue
+              yield a['url'],{'source':a.get('descriptionurl',''),'license':lic,'license_url':field('LicenseUrl'),'creator':field('Artist'),'title':x['title']}
+          def fetch_slot(i,s):
+            for c in s[2]:
+              result=pexels(i,c)
+              if result:return result
+            return None
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+            fetched=list(pool.map(lambda t:fetch_slot(*t),enumerate(shots,1)))
+          used={x[1]['source'] for x in fetched if x}
+          for i,s in enumerate(shots,1):
+            if fetched[i-1]:continue
+            try:
+              for u,meta in commons(s[3]):
+                if meta['source'] in used:continue
+                dst=P/f'{i:02}-commons.webm'
+                if download(u,dst):
+                  fetched[i-1]=(dst,meta); used.add(meta['source']);break
+            except Exception as e: print('Commons failed',s[3],e,flush=True)
+          if any(x is None for x in fetched):
+            raise SystemExit('Missing footage slots: '+str([i+1 for i,x in enumerate(fetched) if x is None])+'. No artificial footage or repeated shots inserted.')
+          credits=[]; parts=[]; cues=[]; t=0
+          def ts(v):
+            n=round(v*1000); return f'{n//3600000:02}:{n//60000%60:02}:{n//1000%60:02},{n%1000:03}'
+          for i,(s,result) in enumerate(zip(shots,fetched),1):
+            dur,words,_,_=s; path,meta=result; total,w,h=probe(path)
+            avail=min(total-.08,dur); start=min(1.0,max(0,(total-avail)*.35)); speed=avail/dur
+            # For landscape footage preserve the full height using a center crop;
+            # vertical sources remain vertical. Grade conservatively.
+            vf=f'setpts=PTS/{speed:.8f},scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,setsar=1,fps=24,eq=contrast=1.035:saturation={0.83 if i<7 else 0.94}:gamma=1.025,format=yuv420p'
+            if i==1:vf+=',fade=t=in:st=0:d=0.25'
+            if i==8:vf+=f',fade=t=out:st={dur-.7}:d=.7'
+            part=P/f'cut-{i:02}.mp4'
+            subprocess.run(['ffmpeg','-v','error','-y','-ss',str(start),'-i',str(path),'-an','-vf',vf,'-t',str(dur),'-c:v','libx264','-preset','fast','-crf','22','-threads','2',str(part)],check=True)
+            actual=probe(part)[0]
+            cues.append(f'{i}\n{ts(t)} --> {ts(t+actual)}\n{words}\n'); t+=actual
+            credits.append(dict(meta,slot=i,source_start=start,edited_seconds=actual,source_dimensions=[w,h]))
+            parts.append(part)
+          (P/'concat.txt').write_text('\n'.join(f"file '{p.resolve()}'" for p in parts))
+          subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',str(P/'concat.txt'),'-c','copy','-movflags','+faststart',str(O/'Kashi_Shani_Montage.mp4')],check=True)
+          (O/'Kashi_Shani_Montage.srt').write_text('\n'.join(cues))
+          (O/'source_credits.json').write_text(json.dumps(credits,ensure_ascii=False,indent=2))
+          # A review sheet made from actual rendered clips, not stock photos.
+          for i,p in enumerate(parts,1):
+            subprocess.run(['ffmpeg','-v','error','-y','-ss','1','-i',str(p),'-frames:v','1','-vf','scale=180:320',str(P/f'review-{i:02}.jpg')],check=True)
+          subprocess.run(['ffmpeg','-v','error','-y','-framerate','1','-i',str(P/'review-%02d.jpg'),'-vf','tile=4x2','-frames:v','1',str(O/'review.jpg')],check=True)
+          print('FINAL',probe(O/'Kashi_Shani_Montage.mp4'),flush=True)
+          PY
+          python work/render.py
+      - name: Deliver final montage
+        uses: actions/upload-artifact@v4
+        with:
+          name: Kashi-Shani-Montage
+          path: output/
+          retention-days: 1
+          if-no-files-found: error
