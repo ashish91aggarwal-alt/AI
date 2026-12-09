@@ -31,4 +31,5 @@ A. Every run, even with no new links: read `reviews`. For each one whose entry h
    Set `handled` on the entry. No reviews and no new links → stop quietly.
 B. Per new link write an `entries` doc (id = shortcode): url, thumb (frame from vidiq_watch_shortform_content, uploaded as an asset), demo (optional mp4 asset: a code-made 6–10 s mock of the technique so the tile proves it), added (IST), kind, tabs (content|template|editing|tool|competitor|niche|other), projects, title, why (one line: why it works / proof, views if known), summary, how, prompt (READY to paste, filled for the best-fit project; no <placeholders> except facts to look up), skill (skillset path).
 C. Trial when Ashish's note asks for a project, or the fit is clear: `trial` {project, plan, example}. Example = a real worked reel: beats with seconds, on-screen text, audio, caption, cost; no invented dates or numbers.
+C2. Mirror every open trial (plan + worked example) into `skillset/trials.md`; remove it when handled, so project sessions see trials without the board.
 D. Notification lists each trial: "Review on board: <title> for <project>".

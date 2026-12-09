@@ -25,7 +25,7 @@ Roles live in `team/roles.json`. Pick the one that matches your job:
 **New kind of work?** Start with a new role name and say what it does: `start --role <name> --about "what this role does"`.
 It is added to `team/roles.json` and every other session sees it at its next start. If you were not told a role and none fits, ask the owner.
 
-**Shared skillset.** Before planning a reel or script: `git pull`, read `skillset/INDEX.md` and the entries tagged for this project. `approved` = use freely; `trial` = waiting for Ashish's review, don't publish with it; `candidate` = propose only. This project does no scouting of its own for editing/hooks/SFX/sources; the skillset is the one source. Board: https://claude.ai/artifact/TDWb4SqQgSuP4gbjUiU88e
+**Shared skillset.** Before planning a reel or script: `git pull`, read `skillset/INDEX.md`, the entries tagged for this project, and `skillset/trials.md` (worked examples waiting for review). `approved` = use freely; `trial` = waiting for Ashish's review, don't publish with it; `candidate` = propose only. This project does no scouting of its own for editing/hooks/SFX/sources; the skillset is the one source. Board: https://claude.ai/artifact/TDWb4SqQgSuP4gbjUiU88e
 
 ## While working
 

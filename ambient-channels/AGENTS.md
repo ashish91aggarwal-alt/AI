@@ -33,7 +33,7 @@ python3 scripts/agent.py start --role $AGENT_ROLE
 `start` prints your briefing: your last status, the cards you own, free cards in your
 lane, blocked gates, and the latest tracking numbers. Then read your role file.
 
-**Shared skillset.** Before planning a reel or script: `git pull`, read `skillset/INDEX.md` and the entries tagged for this project. `approved` = use freely; `trial` = waiting for Ashish's review, don't publish with it; `candidate` = propose only. This project does no scouting of its own for editing/hooks/SFX/sources; the skillset is the one source. Board: https://claude.ai/artifact/TDWb4SqQgSuP4gbjUiU88e
+**Shared skillset.** Before planning a reel or script: `git pull`, read `skillset/INDEX.md`, the entries tagged for this project, and `skillset/trials.md` (worked examples waiting for review). `approved` = use freely; `trial` = waiting for Ashish's review, don't publish with it; `candidate` = propose only. This project does no scouting of its own for editing/hooks/SFX/sources; the skillset is the one source. Board: https://claude.ai/artifact/TDWb4SqQgSuP4gbjUiU88e
 
 ## While working
 
