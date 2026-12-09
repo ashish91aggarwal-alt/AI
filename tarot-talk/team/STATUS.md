@@ -7,7 +7,7 @@ _Built by `team/team.py build`. Do not edit by hand._
 | Role | Updated | Doing | Next | Blocked |
 |---|---|---|---|---|
 | `abroad` | 22 Nov 20:20 IST | Abroad plan: lane choice, reach path from India, where the audience lives | Waiting for the owner's answers on the abroad plan | - |
-| `astro` | 08 Dec 16:47 IST | guide v2 built and judged (6.5-7/10) | owner review; round 3 fixes in kundli-report/reviews/2026-12-consult-guide/REVIEW_v2.md | - |
+| `astro` | 09 Dec 08:44 IST | guide v2 built and judged (6.5-7/10) | owner review; round 3 fixes in kundli-report/reviews/2026-12-consult-guide/REVIEW_v2.md | - |
 | `lead` | 09 Dec 08:44 IST | Moved all Tarot Talk work into one folder and set up the team system | Owner: git pull, reinstall the desktop app, and update the scheduled task's text | - |
 | `production` | 07 Dec 12:43 IST | Taurus v14 'Haan sir' script (owner's 2026-then-2027 idea), in review | owner picks scene 1 option + approves script; voice only on owner's go (ElevenLabs, no spend yet) | - |
 | `research` | 22 Nov 20:20 IST | Four research helpers and the outside-pages scout ran on 21 Nov; results reviewed and on the dashboard | Daily 9:04 pm run: study the 15 queued transcripts, India checks, more pages abroad | - |
