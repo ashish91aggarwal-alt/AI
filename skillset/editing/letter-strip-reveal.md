@@ -19,3 +19,10 @@ Worked example: `tarot-talk/videos/mahadev-letter-strip/` (render2.py, photo fet
 ## Mistakes made on the first try (don't repeat)
 - Built without opening the reference: added gold divider lines, slide-in strips, big glowing letters, made-up sound. Always watch the source first.
 - The reference is listed in `value-inbox/log.jsonl` and `skillset/trials.md`. Look there before saying there is no reference.
+
+## Somvar (Monday Shiv blessings) version, 10 Dec 2026
+- Length 18.6 s: song 5.5 → 24.1 s, so it ends where the vocal phrase ends (gap at 24.0 s).
+- After the cuts, the last cut (Kedarnath) is held with a slow push-in while the vocal goes on.
+- Overlays: a "SOMVAR · SHIV ASHIRWAD" tag on a dark pill at the top, the subject name on each cut, and a dark bottom gradient behind all text.
+- CTA is link-based (owner rule, no comment keywords): "Om Namah Shivaya" → "Is hafte Mahadev ka sandesh aapki rashi ke liye" → a pulsing "Bio link par click karein" button that beats in time with the song → "Apni kundli ka Shiv upay paayein".
+- Don't use watermarked photos in full screen (the b/w aarti photo was dropped).
