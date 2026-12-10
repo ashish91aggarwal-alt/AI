@@ -26,3 +26,5 @@ Worked example: `tarot-talk/videos/mahadev-letter-strip/` (render2.py, photo fet
 - Overlays: a "SOMVAR · SHIV ASHIRWAD" tag on a dark pill at the top, the subject name on each cut, and a dark bottom gradient behind all text.
 - CTA is link-based (owner rule, no comment keywords): "Om Namah Shivaya" → "Is hafte Mahadev ka sandesh aapki rashi ke liye" → a pulsing "Bio link par click karein" button that beats in time with the song → "Apni kundli ka Shiv upay paayein".
 - Don't use watermarked photos in full screen (the b/w aarti photo was dropped).
+- v5 (owner: "the first slide show is perfect", keep it as it is): the full-screen part now uses the other editing skills: warm grade (aalap montage), alternating slow zoom plus a punch-in on each hit, big place-reveal name cards (place-reveal), rising diya embers, and soft gold light rays on the held frame (lighting-moods: projector = enlightenment).
+- CTA (owner's words): "Is hafte Mahadev ka sandesh jaanne ke liye / Consultation book kijiye (link bio mein) / aur unka ashirwaad sabko bhejiye".

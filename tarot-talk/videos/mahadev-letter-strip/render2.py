@@ -21,9 +21,12 @@ def frame(t):
     b=(t-PH)/B+1
     if b>=16: return endcard(t-(PH+15*B))
     if b>=8 and b<16 and int(b)>=9 or (b>=8.0 and int(b)>8):
-        k=int(b)-9;idx=CUTS[k%7];im=FULL[idx];z=1+0.06*(b-int(b))
-        fr=im.resize((int(W*z),int(H*z))).crop((int(W*(z-1)/2),int(H*(z-1)/2),int(W*(z-1)/2)+W,int(H*(z-1)/2)+H))
-        return np.asarray(overlay(fr,LAB[idx],b-int(b)))
+        k=int(b)-9;idx=CUTS[k%7];f=b-int(b)
+        z=1.10-0.05*f if k%2 else 1.04+0.05*f
+        z+=0.05*max(0,1-f/0.12)  # punch-in on the hit
+        fr=kb(WARM[idx],z,(-1)**k*0.02*f)
+        fr=embers(fr,t)
+        return np.asarray(overlay(fr,LAB[idx],f))
     can=Image.new("RGB",(W,H),(0,0,0))
     for i in range(N):
         if b>=i+1: can.paste(STR[i],(int(i*SW),0))
@@ -35,8 +38,31 @@ def frame(t):
     f=b-int(b)
     if 1<=b<9 and f<0.08: can=Image.blend(can,Image.new("RGB",(W,H),(255,255,255)),0.25*(1-f/0.08))
     return np.asarray(can)
+def warm(im):
+    a=np.asarray(im).astype(np.float32)/255;a=a**0.95
+    a=a*np.array([1.06,1.0,0.88]);a=(a-0.5)*1.08+0.5
+    return Image.fromarray((np.clip(a,0,1)*255).astype(np.uint8))
+WARM=[warm(f) for f in FULL]
+def kb(im,z,dx=0):
+    w,h=int(W*z),int(H*z);r=im.resize((w,h));x=int((w-W)/2+dx*W);y=(h-H)//2
+    return r.crop((x,y,x+W,y+H))
+rng=np.random.default_rng(3);EMB=rng.random((40,4))
+def embers(fr,t):
+    lay=Image.new("RGBA",(W,H));d=ImageDraw.Draw(lay)
+    for x0,sp,sz,ph in EMB:
+        y=H-((t*(60+90*sp)+ph*H)%(H*0.9));x=x0*W+25*np.sin(t*1.3+ph*6)
+        r=2+4*sz;a=int(160*min(1,(H-y)/300)*(0.6+0.4*np.sin(t*5+ph*9)))
+        d.ellipse((x-r,y-r,x+r,y+r),fill=(255,170,60,max(a,0)))
+    g=lay.filter(ImageFilter.GaussianBlur(3));return Image.alpha_composite(Image.alpha_composite(fr.convert("RGBA"),g),lay).convert("RGB")
+def rays(fr,s):
+    lay=Image.new("L",(W//4,H//4));d=ImageDraw.Draw(lay);cx,cy=W//8,-20
+    for i in range(9):
+        a=np.radians(60+i*7.5+3*np.sin(s*0.6+i));L=H//2
+        d.polygon([(cx,cy),(cx+L*np.cos(a-0.035),cy+L*np.sin(a-0.035)),(cx+L*np.cos(a+0.035),cy+L*np.sin(a+0.035))],fill=int(60+30*np.sin(s*1.2+i*2)))
+    m=lay.filter(ImageFilter.GaussianBlur(6)).resize((W,H))
+    gold=Image.new("RGB",(W,H),(255,214,140));return Image.composite(gold,fr,m.point(lambda v:int(v*0.55)))
 LAB=["Kedarnath","Trishul","Damru","Nandi","Rudraksh","Ganga Aarti","Chandra","Ganga Aarti"]
-TOPF=ImageFont.truetype(FONT,44);LABF=ImageFont.truetype(FB,58)
+TOPF=ImageFont.truetype(FONT,44);LABF=ImageFont.truetype(FB,96)
 def shade(fr,top=True):
     a=np.asarray(fr).astype(np.float32);g=np.ones((H,1),np.float32)
     g[:420,0]=np.linspace(0.35,1,420)
@@ -45,25 +71,28 @@ def shade(fr,top=True):
 def overlay(fr,lab,f):
     fr=shade(fr);d=ImageDraw.Draw(fr)
     d.rounded_rectangle((W//2-330,190,W//2+330,270),radius=40,fill=(20,10,4));d.text((W//2,230),"SOMVAR  ·  SHIV ASHIRWAD",font=TOPF,anchor="mm",fill=(246,206,120))
-    a=int(255*min(1,f/0.25));d.text((W//2,H-330),lab,font=LABF,anchor="mm",fill=(a,a,a))
+    a=int(255*min(1,f/0.2));sc=1.15-0.15*min(1,f/0.2)
+    F2=ImageFont.truetype(FB,int(96*sc));d.text((W//2,H-360),lab.upper(),font=F2,anchor="mm",fill=(a,a,a),stroke_width=2,stroke_fill=(30,12,0))
     return fr
 def endcard(s):
-    # hold the last cut's frame and keep pushing in slowly while the vocal continues
-    z=1.06+0.05*min(s/8,1);im=FULL[CUTS[6]]
-    fr=im.resize((int(W*z),int(H*z))).crop((int(W*(z-1)/2),int(H*(z-1)/2),int(W*(z-1)/2)+W,int(H*(z-1)/2)+H))
-    fr=shade(fr);d=ImageDraw.Draw(fr)
+    z=1.06+0.06*min(s/8,1);fr=kb(WARM[CUTS[6]],z)
+    fr=rays(fr,s);fr=embers(fr,s+20);fr=shade(fr);d=ImageDraw.Draw(fr)
     def fade(t0,d0=0.35): return int(255*min(1,max(0,(s-t0)/d0)))
     d.rounded_rectangle((W//2-330,190,W//2+330,270),radius=40,fill=(20,10,4));d.text((W//2,230),"SOMVAR  ·  SHIV ASHIRWAD",font=TOPF,anchor="mm",fill=(246,206,120))
-    A=fade(0.3);d.text((W//2,H-760),"Om Namah Shivaya",font=ImageFont.truetype(FB,78),anchor="mm",fill=(A,A,A))
-    A=fade(B*2);d.text((W//2,H-650),"Is hafte Mahadev ka sandesh",font=ImageFont.truetype(FONT,52),anchor="mm",fill=(A,A,A))
-    A=fade(B*3);d.text((W//2,H-575),"aapki rashi ke liye",font=ImageFont.truetype(FONT,52),anchor="mm",fill=(A,A,A))
-    e=min(1,max(0,(s-B*5)/0.3))
+    A=fade(0.2);d.text((W//2,H-820),"Om Namah Shivaya",font=ImageFont.truetype(FB,84),anchor="mm",fill=(255,int(222*A/255),int(150*A/255)) if A else (0,0,0,0),stroke_width=2,stroke_fill=(30,12,0))
+    A=fade(B*2);T=ImageFont.truetype(FONT,50)
+    d.text((W//2,H-705),"Is hafte Mahadev ka sandesh",font=T,anchor="mm",fill=(A,A,A))
+    d.text((W//2,H-640),"jaanne ke liye",font=T,anchor="mm",fill=(A,A,A))
+    e=min(1,max(0,(s-B*4)/0.3))
     if e>0:
-        p=1+0.035*np.sin((s-B*5)/B*np.pi)  # pulses on the beat
-        bw,bh=int(700*p),int(140*p);cy=H-410
-        d.rounded_rectangle((W//2-bw//2,cy-bh//2,W//2+bw//2,cy+bh//2),radius=bh//2,fill=(int(200*e),int(125*e),int(30*e)))
-        d.text((W//2,cy),"Bio link par click karein",font=ImageFont.truetype(FB,52),anchor="mm",fill=(int(255*e),)*3)
-        A=fade(B*6);d.text((W//2,H-300),"Apni kundli ka Shiv upay paayein",font=ImageFont.truetype(FONT,44),anchor="mm",fill=(A,A,A))
+        p=1+0.035*np.sin((s-B*4)/B*np.pi);bw,bh=int(780*p),int(140*p);cy=H-500
+        d.rounded_rectangle((W//2-bw//2,cy-bh//2,W//2+bw//2,cy+bh//2),radius=bh//2,fill=(int(200*e),int(125*e),int(30*e)),outline=(int(246*e),int(206*e),int(120*e)),width=4)
+        d.text((W//2,cy),"Consultation book kijiye",font=ImageFont.truetype(FB,56),anchor="mm",fill=(int(255*e),)*3)
+        A=fade(B*5);d.text((W//2,H-395),"link bio mein",font=ImageFont.truetype(FONT,44),anchor="mm",fill=(A,A,A))
+    A=fade(B*8)
+    if A:
+        d.text((W//2,H-290),"aur unka ashirwaad",font=ImageFont.truetype(FB,52),anchor="mm",fill=(int(246*A/255),int(206*A/255),int(120*A/255)))
+        d.text((W//2,H-225),"sabko bhejiye  ➤",font=ImageFont.truetype(FB,52),anchor="mm",fill=(int(246*A/255),int(206*A/255),int(120*A/255)))
     return np.asarray(fr)
 def _old_endcard(s):
     can=Image.fromarray(np.asarray(FULL[5].filter(ImageFilter.GaussianBlur(18)))).point(lambda v:v*0.35)
