@@ -28,3 +28,10 @@ Worked example: `tarot-talk/videos/mahadev-letter-strip/` (render2.py, photo fet
 - Don't use watermarked photos in full screen (the b/w aarti photo was dropped).
 - v5 (owner: "the first slide show is perfect", keep it as it is): the full-screen part now uses the other editing skills: warm grade (aalap montage), alternating slow zoom plus a punch-in on each hit, big place-reveal name cards (place-reveal), rising diya embers, and soft gold light rays on the held frame (lighting-moods: projector = enlightenment).
 - CTA (owner's words): "Is hafte Mahadev ka sandesh jaanne ke liye / Consultation book kijiye (link bio mein) / aur unka ashirwaad sabko bhejiye".
+- v6 (owner: v5 too weak; use our skills, e.g. the saas-bahu reel). Effects taken from tt-selfie-studio-reel:
+  - Held end frame: the Murudeshwar Shiva (Commons 3840 px), cut out with rembg isnet-general-use, background dusk-graded.
+  - Letter dive: a big gold DM Serif "MAHADEV" behind the statue.
+  - Orbit ring: "OM NAMAH SHIVAYA" circling his head, with the back half passing behind him.
+  - Two-tier CTA: a small Poppins phrase, then a big yellow keyword "CONSULTATION", then a red "Book karein: Link in Bio" button pulsing on the beat.
+  - Share sticker: "Mahadev ka ashirwaad sabko bhejiye", held 4 s, above y 1620.
+  - Real SFX from the skill's library under the song: boom when the vocals start, a short whoosh on each cut, a long whoosh into the Shiva frame, a whoosh on the keyword, a ding on the button.

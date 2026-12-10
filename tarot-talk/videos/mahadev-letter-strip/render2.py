@@ -62,7 +62,7 @@ def rays(fr,s):
     m=lay.filter(ImageFilter.GaussianBlur(6)).resize((W,H))
     gold=Image.new("RGB",(W,H),(255,214,140));return Image.composite(gold,fr,m.point(lambda v:int(v*0.55)))
 LAB=["Kedarnath","Trishul","Damru","Nandi","Rudraksh","Ganga Aarti","Chandra","Ganga Aarti"]
-TOPF=ImageFont.truetype(FONT,44);LABF=ImageFont.truetype(FB,96)
+TOPF=ImageFont.truetype(FONT,44);LABF=ImageFont.truetype("fonts/Poppins-Black.ttf",96)
 def shade(fr,top=True):
     a=np.asarray(fr).astype(np.float32);g=np.ones((H,1),np.float32)
     g[:420,0]=np.linspace(0.35,1,420)
@@ -72,27 +72,54 @@ def overlay(fr,lab,f):
     fr=shade(fr);d=ImageDraw.Draw(fr)
     d.rounded_rectangle((W//2-330,190,W//2+330,270),radius=40,fill=(20,10,4));d.text((W//2,230),"SOMVAR  ·  SHIV ASHIRWAD",font=TOPF,anchor="mm",fill=(246,206,120))
     a=int(255*min(1,f/0.2));sc=1.15-0.15*min(1,f/0.2)
-    F2=ImageFont.truetype(FB,int(96*sc));d.text((W//2,H-360),lab.upper(),font=F2,anchor="mm",fill=(a,a,a),stroke_width=2,stroke_fill=(30,12,0))
+    F2=ImageFont.truetype("fonts/Poppins-Black.ttf",int(92*sc));d.text((W//2,H-360),lab.upper(),font=F2,anchor="mm",fill=(255,int(214*a/255),0) if a else (0,0,0),stroke_width=3,stroke_fill=(30,12,0))
     return fr
+# ---- held Shiva frame: letter dive + orbit ring (tt-selfie-studio-reel effects) ----
+SP=Image.open("shiva_portrait.jpg").convert("RGB");SM=Image.open("shiva_mask.png").convert("L")
+_bg=np.asarray(warm(SP)).astype(np.float32);_m=(np.asarray(SM).astype(np.float32)/255)[...,None]
+_dusk=_bg*np.array([0.55,0.45,0.42])  # sky/background to dusk, statue keeps its light
+SBG=Image.fromarray((_bg*_m+_dusk*(1-_m)).astype(np.uint8))
+SFG=Image.merge("RGBA",(*warm(SP).split(),SM))
+PB="fonts/Poppins-Black.ttf";PS="fonts/Poppins-SemiBold.ttf";DM="fonts/DMSerifDisplay-Regular.ttf"
+RING="OM NAMAH SHIVAYA  ·  OM NAMAH SHIVAYA  ·  "
+RF=ImageFont.truetype(PS,34)
+def ring_layer(s,front):
+    lay=Image.new("RGBA",(W,H));cx,cy,rx,ry=545,290,340,95;n=len(RING);rot=s*0.5
+    for k,ch in enumerate(RING):
+        a=rot-2*np.pi*k/n;x=cx+rx*np.cos(a);y=cy+ry*np.sin(a)
+        if (np.sin(a)>0)!=front: continue
+        g=Image.new("RGBA",(50,50));ImageDraw.Draw(g).text((25,25),ch,font=RF,anchor="mm",fill=(246,206,120,235 if front else 150))
+        lay.alpha_composite(g,(int(x-25),int(y-25)))
+    return lay
 def endcard(s):
-    z=1.06+0.06*min(s/8,1);fr=kb(WARM[CUTS[6]],z)
-    fr=rays(fr,s);fr=embers(fr,s+20);fr=shade(fr);d=ImageDraw.Draw(fr)
-    def fade(t0,d0=0.35): return int(255*min(1,max(0,(s-t0)/d0)))
-    d.rounded_rectangle((W//2-330,190,W//2+330,270),radius=40,fill=(20,10,4));d.text((W//2,230),"SOMVAR  ·  SHIV ASHIRWAD",font=TOPF,anchor="mm",fill=(246,206,120))
-    A=fade(0.2);d.text((W//2,H-820),"Om Namah Shivaya",font=ImageFont.truetype(FB,84),anchor="mm",fill=(255,int(222*A/255),int(150*A/255)) if A else (0,0,0,0),stroke_width=2,stroke_fill=(30,12,0))
-    A=fade(B*2);T=ImageFont.truetype(FONT,50)
-    d.text((W//2,H-705),"Is hafte Mahadev ka sandesh",font=T,anchor="mm",fill=(A,A,A))
-    d.text((W//2,H-640),"jaanne ke liye",font=T,anchor="mm",fill=(A,A,A))
-    e=min(1,max(0,(s-B*4)/0.3))
+    z=1.0+0.05*min(s/8,1)
+    def zz(im): return im.resize((int(W*z),int(H*z))).crop((int(W*(z-1)/2),int(H*(z-1)/2),int(W*(z-1)/2)+W,int(H*(z-1)/2)+H))
+    fr=rays(zz(SBG),s).convert("RGBA")
+    # letter dive: MAHADEV behind the statue, rising in
+    e=min(1,s/0.5);d0=ImageDraw.Draw(fr)
+    F=ImageFont.truetype(DM,int(250-40*e));d0.text((W//2,int(560+60*(1-e))),"MAHADEV",font=F,anchor="mm",fill=(246,206,120,int(255*e)))
+    if s>B*2: fr.alpha_composite(ring_layer(s,False))
+    fr.alpha_composite(zz(SFG))
+    if s>B*2: fr.alpha_composite(ring_layer(s,True))
+    fr=embers(fr.convert("RGB"),s+20);fr=shade(fr)
+    a=np.asarray(fr).astype(np.float32);g=np.ones((H,1),np.float32);y=np.arange(H)
+    g[:,0]=1-0.55*np.clip(1-np.abs(y-1320)/420,0,1)**0.6;fr=Image.fromarray((a*g[...,None]).astype(np.uint8));d=ImageDraw.Draw(fr)
+    def fade(t0,d0=0.3): return int(255*min(1,max(0,(s-t0)/d0)))
+    d.rounded_rectangle((W//2-330,110,W//2+330,190),radius=40,fill=(20,10,4));d.text((W//2,150),"SOMVAR  ·  SHIV ASHIRWAD",font=TOPF,anchor="mm",fill=(246,206,120))
+    # two-tier CTA: small white phrase, big keyword
+    A=fade(B*2);d.text((W//2,1080),"Is hafte Mahadev ka sandesh jaanne ke liye",font=ImageFont.truetype(PS,42),anchor="mm",fill=(A,A,A))
+    e=min(1,max(0,(s-B*3)/0.2))
     if e>0:
-        p=1+0.035*np.sin((s-B*4)/B*np.pi);bw,bh=int(780*p),int(140*p);cy=H-500
-        d.rounded_rectangle((W//2-bw//2,cy-bh//2,W//2+bw//2,cy+bh//2),radius=bh//2,fill=(int(200*e),int(125*e),int(30*e)),outline=(int(246*e),int(206*e),int(120*e)),width=4)
-        d.text((W//2,cy),"Consultation book kijiye",font=ImageFont.truetype(FB,56),anchor="mm",fill=(int(255*e),)*3)
-        A=fade(B*5);d.text((W//2,H-395),"link bio mein",font=ImageFont.truetype(FONT,44),anchor="mm",fill=(A,A,A))
-    A=fade(B*8)
-    if A:
-        d.text((W//2,H-290),"aur unka ashirwaad",font=ImageFont.truetype(FB,52),anchor="mm",fill=(int(246*A/255),int(206*A/255),int(120*A/255)))
-        d.text((W//2,H-225),"sabko bhejiye  ➤",font=ImageFont.truetype(FB,52),anchor="mm",fill=(int(246*A/255),int(206*A/255),int(120*A/255)))
+        sc=1.25-0.25*e;d.text((W//2,1190),"CONSULTATION",font=ImageFont.truetype(PB,int(104*sc)),anchor="mm",fill=(255,int(214*e),0),stroke_width=4,stroke_fill=(30,12,0))
+    e=min(1,max(0,(s-B*4.5)/0.3))
+    if e>0:
+        p=1+0.035*np.sin((s-B*4.5)/B*np.pi);bw,bh=int(700*p),int(130*p);cy=1340
+        d.rounded_rectangle((W//2-bw//2,cy-bh//2,W//2+bw//2,cy+bh//2),radius=bh//2,fill=(int(205*e),int(30*e),int(35*e)),outline=(int(255*e),)*3,width=5)
+        d.text((W//2,cy),"Book karein: Link in Bio",font=ImageFont.truetype(PB,50),anchor="mm",fill=(int(255*e),)*3)
+    e=min(1,max(0,(s-B*6)/0.3))
+    if e>0:  # share sticker (sends), held >3 s, above the safe-zone line
+        d.rounded_rectangle((W//2-400,1500,W//2+400,1600),radius=24,fill=(int(250*e),int(245*e),int(235*e)))
+        d.text((W//2,1550),"Mahadev ka ashirwaad sabko bhejiye",font=ImageFont.truetype(PB,40),anchor="mm",fill=(int(120*e),int(30*e),0))
     return np.asarray(fr)
 def _old_endcard(s):
     can=Image.fromarray(np.asarray(FULL[5].filter(ImageFilter.GaussianBlur(18)))).point(lambda v:v*0.35)
