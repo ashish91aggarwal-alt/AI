@@ -69,8 +69,7 @@ def shade(fr,top=True):
     g[H-1000:,0]=np.minimum(g[H-1000:,0],np.linspace(1,0.12,1000)**0.7)
     return Image.fromarray((a*g[...,None]).astype(np.uint8))
 def overlay(fr,lab,f):
-    fr=shade(fr);d=ImageDraw.Draw(fr)
-    d.rounded_rectangle((W//2-330,190,W//2+330,270),radius=40,fill=(20,10,4));d.text((W//2,230),"SOMVAR  ·  SHIV ASHIRWAD",font=TOPF,anchor="mm",fill=(246,206,120))
+    fr=shade(fr).convert("RGBA");d=ImageDraw.Draw(fr);share_banner(d,fr);fr=fr.convert("RGB");d=ImageDraw.Draw(fr)
     a=int(255*min(1,f/0.2));sc=1.15-0.15*min(1,f/0.2)
     F2=ImageFont.truetype("fonts/Poppins-Black.ttf",int(92*sc));d.text((W//2,H-360),lab.upper(),font=F2,anchor="mm",fill=(255,int(214*a/255),0) if a else (0,0,0),stroke_width=3,stroke_fill=(30,12,0))
     return fr
@@ -91,36 +90,56 @@ def ring_layer(s,front):
         g=Image.new("RGBA",(50,50));ImageDraw.Draw(g).text((25,25),ch,font=RF,anchor="mm",fill=(246,206,120,235 if front else 150))
         lay.alpha_composite(g,(int(x-25),int(y-25)))
     return lay
+PLATE=Image.open("sh_plate.jpg").convert("RGB");SHV=Image.open("sh_shiva.png");FRONT=Image.open("sh_front.png")
+_p=np.asarray(warm(PLATE)).astype(np.float32);PLATE_D=Image.fromarray((_p*np.array([0.55,0.45,0.42])).astype(np.uint8))
+SHV_W=Image.merge("RGBA",(*warm(SHV.convert("RGB")).split(),SHV.split()[3]))
+_f=np.asarray(warm(FRONT.convert("RGB"))).astype(np.float32)*0.8;FRONT_W=Image.merge("RGBA",(*Image.fromarray(_f.astype(np.uint8)).split(),FRONT.split()[3]))
+ROOF=942
+def eo(x): x=min(max(x,0),1);return 1-(1-x)**3
+def halo(s):  # ring text fully behind Shiva, like a halo
+    lay=Image.new("RGBA",(W,H));cx,cy,rx,ry=545,330,420,150;n=len(RING);rot=s*0.4
+    for k,ch in enumerate(RING):
+        a=rot-2*np.pi*k/n;x=cx+rx*np.cos(a);y=cy+ry*np.sin(a)
+        g=Image.new("RGBA",(50,50));ImageDraw.Draw(g).text((25,25),ch,font=RF,anchor="mm",fill=(246,206,120,220))
+        lay.alpha_composite(g,(int(x-25),int(y-25)))
+    return lay
+def share_banner(d,img):
+    w,h,y=880,96,150
+    gl=Image.new("RGBA",(W,H));gd=ImageDraw.Draw(gl);gd.rounded_rectangle((W//2-w//2-10,y-h//2-10,W//2+w//2+10,y+h//2+10),radius=58,fill=(255,170,60,120))
+    img.alpha_composite(gl.filter(ImageFilter.GaussianBlur(14)))
+    d=ImageDraw.Draw(img)
+    d.rounded_rectangle((W//2-w//2,y-h//2,W//2+w//2,y+h//2),radius=48,fill=(60,16,6,235),outline=(246,206,120),width=4)
+    d.text((W//2,y),"Mahadev ka ashirwaad sabko bhejiye",font=ImageFont.truetype(PB,40),anchor="mm",fill=(255,226,150))
 def endcard(s):
-    z=1.0+0.05*min(s/8,1)
+    z=1.0+0.04*min(s/8,1)
     def zz(im): return im.resize((int(W*z),int(H*z))).crop((int(W*(z-1)/2),int(H*(z-1)/2),int(W*(z-1)/2)+W,int(H*(z-1)/2)+H))
-    fr=rays(zz(SBG),s).convert("RGBA")
-    # letter dive: MAHADEV behind the statue, rising in
-    e=min(1,s/0.5);d0=ImageDraw.Draw(fr)
-    F=ImageFont.truetype(DM,int(250-40*e));d0.text((W//2,int(560+60*(1-e))),"MAHADEV",font=F,anchor="mm",fill=(246,206,120,int(255*e)))
-    if s>B*2: fr.alpha_composite(ring_layer(s,False))
-    fr.alpha_composite(zz(SFG))
-    if s>B*2: fr.alpha_composite(ring_layer(s,True))
-    fr=embers(fr.convert("RGB"),s+20);fr=shade(fr)
+    bg=rays(zz(PLATE_D),s).convert("RGBA")
+    # MAHADEV rises from behind the roof (clipped above the roof line), behind Shiva
+    e=eo((s-0.3)/1.2);txt=Image.new("RGBA",(W,H));ImageDraw.Draw(txt).text((W//2,int(560+420*(1-e))),"MAHADEV",font=ImageFont.truetype(DM,215),anchor="mm",fill=(246,206,120,255))
+    clip=Image.new("L",(W,H),0);ImageDraw.Draw(clip).rectangle((0,0,W,ROOF),fill=255)
+    txt.putalpha(Image.fromarray(np.minimum(np.asarray(txt.split()[3]),np.asarray(clip))));bg.alpha_composite(txt)
+    if s>B*2: bg.alpha_composite(halo(s))
+    # Shiva rises from behind the roof; Nandi and the roof stay still in front (depth)
+    off=int(320*(1-eo(s/1.8)));sh=zz(SHV_W);lay=Image.new("RGBA",(W,H));lay.alpha_composite(sh,(0,off))
+    la=np.asarray(lay).copy();la[ROOF:,:,3]=0;bg.alpha_composite(Image.fromarray(la))
+    bg.alpha_composite(FRONT_W)
+    fr=embers(bg.convert("RGB"),s+20);fr=shade(fr)
     a=np.asarray(fr).astype(np.float32);g=np.ones((H,1),np.float32);y=np.arange(H)
-    g[:,0]=1-0.55*np.clip(1-np.abs(y-1320)/420,0,1)**0.6;fr=Image.fromarray((a*g[...,None]).astype(np.uint8));d=ImageDraw.Draw(fr)
+    g[:,0]=1-0.55*np.clip(1-np.abs(y-1320)/420,0,1)**0.6;fr=Image.fromarray((a*g[...,None]).astype(np.uint8)).convert("RGBA")
+    d=ImageDraw.Draw(fr);share_banner(d,fr);d=ImageDraw.Draw(fr)
     def fade(t0,d0=0.3): return int(255*min(1,max(0,(s-t0)/d0)))
-    d.rounded_rectangle((W//2-330,110,W//2+330,190),radius=40,fill=(20,10,4));d.text((W//2,150),"SOMVAR  ·  SHIV ASHIRWAD",font=TOPF,anchor="mm",fill=(246,206,120))
-    # two-tier CTA: small white phrase, big keyword
-    A=fade(B*2);d.text((W//2,1080),"Is hafte Mahadev ka sandesh jaanne ke liye",font=ImageFont.truetype(PS,42),anchor="mm",fill=(A,A,A))
-    e=min(1,max(0,(s-B*3)/0.2))
+    A=fade(B*3)
+    if A:
+        L=Image.new("RGBA",(W,H));ImageDraw.Draw(L).text((W//2,1080),"Is hafte Mahadev ka sandesh jaanne ke liye",font=ImageFont.truetype(PS,42),anchor="mm",fill=(255,255,255,A));fr.alpha_composite(L);d=ImageDraw.Draw(fr)
+    e=min(1,max(0,(s-B*4)/0.2))
     if e>0:
-        sc=1.25-0.25*e;d.text((W//2,1190),"CONSULTATION",font=ImageFont.truetype(PB,int(104*sc)),anchor="mm",fill=(255,int(214*e),0),stroke_width=4,stroke_fill=(30,12,0))
-    e=min(1,max(0,(s-B*4.5)/0.3))
+        sc=1.25-0.25*e;d.text((W//2,1190),"CONSULTATION",font=ImageFont.truetype(PB,int(104*sc)),anchor="mm",fill=(255,int(214*e),0,255),stroke_width=4,stroke_fill=(30,12,0))
+    e=min(1,max(0,(s-B*5.5)/0.3))
     if e>0:
-        p=1+0.035*np.sin((s-B*4.5)/B*np.pi);bw,bh=int(700*p),int(130*p);cy=1340
-        d.rounded_rectangle((W//2-bw//2,cy-bh//2,W//2+bw//2,cy+bh//2),radius=bh//2,fill=(int(205*e),int(30*e),int(35*e)),outline=(int(255*e),)*3,width=5)
+        p=1+0.035*np.sin((s-B*5.5)/B*np.pi);bw,bh=int(700*p),int(130*p);cy=1340
+        d.rounded_rectangle((W//2-bw//2,cy-bh//2,W//2+bw//2,cy+bh//2),radius=bh//2,fill=(int(205*e),int(30*e),int(35*e),255),outline=(int(255*e),)*3,width=5)
         d.text((W//2,cy),"Book karein: Link in Bio",font=ImageFont.truetype(PB,50),anchor="mm",fill=(int(255*e),)*3)
-    e=min(1,max(0,(s-B*6)/0.3))
-    if e>0:  # share sticker (sends), held >3 s, above the safe-zone line
-        d.rounded_rectangle((W//2-400,1500,W//2+400,1600),radius=24,fill=(int(250*e),int(245*e),int(235*e)))
-        d.text((W//2,1550),"Mahadev ka ashirwaad sabko bhejiye",font=ImageFont.truetype(PB,40),anchor="mm",fill=(int(120*e),int(30*e),0))
-    return np.asarray(fr)
+    return np.asarray(fr.convert("RGB"))
 def _old_endcard(s):
     can=Image.fromarray(np.asarray(FULL[5].filter(ImageFilter.GaussianBlur(18)))).point(lambda v:v*0.35)
     d=ImageDraw.Draw(can);e=min(1,s/0.4);A=int(255*e)

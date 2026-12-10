@@ -35,3 +35,8 @@ Worked example: `tarot-talk/videos/mahadev-letter-strip/` (render2.py, photo fet
   - Two-tier CTA: a small Poppins phrase, then a big yellow keyword "CONSULTATION", then a red "Book karein: Link in Bio" button pulsing on the beat.
   - Share sticker: "Mahadev ka ashirwaad sabko bhejiye", held 4 s, above y 1620.
   - Real SFX from the skill's library under the song: boom when the vocals start, a short whoosh on each cut, a long whoosh into the Shiva frame, a whoosh on the keyword, a ding on the button.
+- v7 (owner notes):
+  - The orbit ring must never cross the deity's face. It is now a halo drawn fully behind Shiva.
+  - The top chip now says "Mahadev ka ashirwaad sabko bhejiye", in a glowing maroon/gold banner on every full-screen shot and the end frame. The bottom sticker was removed.
+  - MAHADEV rises from behind the temple roof, clipped at the roof line.
+  - Depth: the photo is split into layers: a sky plate (statue removed by row interpolation), Shiva (rembg mask above the roof line), and the roof plus Nandi. Shiva rises 320 px from behind the roof while Nandi stays still in front. A long whoosh plays under the rise.
