@@ -506,3 +506,140 @@ Caption (shortest): 'Kuch aansu aag bujhane ke liye hote hain.'
 Audio: ambient hum, fades out
 Cost 0, code-drawn
 ```
+
+## Same loving reaction, flipping captions → tarot-talk
+Source: https://www.instagram.com/reel/Dd_wQsMvgz2/
+
+Your note: Sakshi and me, this reel.
+
+```
+0–9 s same loop
+Captions flip every 1.5 s (6 lines)
+End card 'Pyaar grah nahi dekhta ❤️'
+Shoot: 1 take, 5 min. Cost 0
+```
+
+## 2D 'karma never forgets' bird & ants → tarot-talk
+Source: https://www.instagram.com/reel/DdjrU0FTKS6/
+
+Your note CTA: let's fix karma today so you don't suffer extreme; book on WhatsApp.
+
+```
+0–3 s bird eats ants
+3–9 s skeleton + ants, text
+9–10 s 'KARMA KABHI NAHI BHOOLTA'
+10–12 s CTA WhatsApp 70429 07118
+Audio: chant (in-app), ends on phrase
+Cost 0
+```
+
+## One-line motivational hook to camera → tarot-talk
+Source: https://www.instagram.com/reel/De7cbWcxJ8P/
+
+Your note: hook dialogues.
+
+```
+0–9 s Sakshi at a window at night, one line with word captions
+9–12 s beat drops, cut to the reading
+10 lines added to hooks.md
+Cost 0
+```
+
+## 'Do this to ruin your planets' explainer → tarot-talk
+Source: https://www.instagram.com/reel/DeRhk43jy9o/
+
+Your note: banao bhai ye sab. Our own visuals, not film clips (copyright).
+
+```
+0–3 s Sakshi: 'Apne grah kharab karne hain? Ye karo 😏'
+3–36 s 9 planets × 3.5 s: planet art + habit text
+36–40 s 'Ulta karo — grah theek.' + WhatsApp 70429 07118
+Cost 0
+```
+
+## Calm nature clip + cynical one-line truth → tarot-talk
+Source: https://www.instagram.com/reel/DemTDbUILgs/
+
+Your note: plan how. Keep the line, swap the crude punchline for a clean one.
+
+```
+0–5 s calm pond, text 1
+5–9 s text 2 'Machli bholi thi. 🐟'
+Audio: retro Bollywood (in-app), ends on phrase (audio-rules)
+Caption: one-sided love + WhatsApp CTA
+Cost 0
+```
+
+## Watercolour doodle + one-line quote → tarot-talk
+Source: https://www.instagram.com/reel/Df05_I6g36_/
+
+Your note: doodles like this, plan + CTA. CTA = comment for today's tarot message.
+
+```
+0–8 s spinning doodle girl; arc text types in
+End: 'Comment HAPPY for today's message'
+Audio: soft piano, reverb tail ending
+Cost 0, code-drawn
+```
+
+## Shiv bhajan-poem over a Himalayan montage → tarot-talk
+Source: https://www.instagram.com/reel/DfPjHtyS4QH/
+
+Your note: for Monday 21/12, Shiv ashirwaad video, no Sakshi; drone + slo-mo cinematic Mahadev visuals from the skillset.
+
+```
+Mon 21 Dec 2026 post
+0–40 s 10 cinematic clips (drone Himalaya, Kedarnath, aarti, abhishek, smoke) 3–4 s each
+Original 6-line Shiv poem on screen (2 lines per shot)
+End 'Har Har Mahadev 🔱'
+Audio: devotional track, reverb-tail ending
+Needs: free stock video download (blocked sites may delay)
+```
+
+## 'Obvious' observation with a hidden second meaning → tarot-talk
+Source: https://www.instagram.com/reel/DgPYy1OAxeO/
+
+Your note: so thoughtful.
+
+```
+0–10 s close-up buttering toast
+Text: 'Jo log makhan lagate hain, unke haath mein hamesha chhuri hoti hai 😂💭'
+Cost 0
+```
+
+## Plastic cup vs glass: raise your value → tarot-talk
+Source: https://www.instagram.com/reel/Dgd6xkLPwT_/
+
+Your note: create value.
+
+```
+0–5 s drops plastic cup
+5–9 s refuses to drop the lota
+9–15 s line to camera
+Cost 0
+```
+
+## Claymation metaphor: filling someone's wounds → tarot-talk
+Source: https://www.instagram.com/reel/DgepjRsz_-B/
+
+Your note: clay motion of a person filling the wounded space of her partner; CTA protect bond with our Bond Book.
+
+```
+0–3 s couple photo, text 'Woh itna kyun karti hai uske liye?'
+3–20 s clay: she takes pieces of her heart, fills his cracks, cracks glow
+20–25 s room blooms; CTA 'Protect your bond — Bond Book'
+Needs: 4–5 clay-style AI clips (spend approval)
+```
+
+## Sung Hindi poem over one golden-hour shot → tarot-talk
+Source: https://www.instagram.com/reel/DgiLVFZyUUf/
+
+Your note: learn this poetry style; daily poetry reel with 1 male + 1 female ElevenLabs voice. ElevenLabs costs credits, so it needs your spend ok; daily job set up after that.
+
+```
+0–30 s golden-hour ghat shot
+4 couplets, 2 lines per ~4 s (Hindi, original)
+Voices: male couplets 1,3 / female 2,4 (ElevenLabs)
+Audio: soft drone, reverb-tail end
+Needs: ElevenLabs voice credits (spend approval)
+```

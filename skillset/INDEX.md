@@ -6,6 +6,7 @@ Open trials with worked examples: [trials.md](trials.md)
 |---|---|---|
 | [Audio rules for every video (all projects)](audio-rules.md) | approved (Ashish, 2026-12-10) | all |
 | [Portrait + place montage on a classical aalap](editing/aalap-portrait-montage.md) | trial (tarot-talk) | tarot-talk, hindi-romance, ambient |
+| [Turning a voiceover into visuals (conceptualization)](editing/conceptualization.md) | candidate | all |
 | [Ghost / soul-leaving-body effect](editing/ghost-effect.md) | candidate | tarot-talk, hindi-romance |
 | [Beat-synced letter-strip reveal](editing/letter-strip-reveal.md) | trial (tarot-talk) | tarot-talk, ambient, kids |
 | [12 lighting moods (what each one makes the viewer feel)](editing/lighting-moods.md) | candidate | all |
@@ -13,7 +14,9 @@ Open trials with worked examples: [trials.md](trials.md)
 | [Beat-synced sky swap behind a still figure](editing/sky-swap.md) | approved (Ashish, 2026-12-10) | tarot-talk, hindi-romance, ambient |
 | [Text scrolling across sunglasses](editing/sunglasses-text.md) | candidate | tarot-talk, ai-influencer |
 | [Teleport entrance (hook)](editing/teleport.md) | trial (tarot-talk) | tarot-talk, kids |
+| [Five cinematic transitions](editing/transitions.md) | candidate | all |
 | [Content formats](formats.md) | trial (tarot-talk). For: tarot-talk, hindi-romance. | tarot-talk, hindi-romance. |
 | [Hooks that recur in shared reels](hooks.md) | mixed | all |
+| [Saved profiles for weekly scouting (new videos only)](scout-profiles.md) | mixed | all |
 | [SFX system: where each sound goes](sfx.md) | approved by request (Ashish 2026-12-09: "add to sfx library and sfx skill") | all |
 | [Footage and clip sources](sources.md) | candidate. | all |
