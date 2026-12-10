@@ -5,7 +5,14 @@ No accept/reject step. Every trial on the board gets built as a SHORT preview (6
 Board: https://claude.ai/artifact/TDWb4SqQgSuP4gbjUiU88e (db `entries`; each trial entry has `preview`).
 Session identity: link = `https://claude.ai/code/session_${CLAUDE_CODE_REMOTE_SESSION_ID#cse_}`; name = "<run kind> <YYYY-MM-DD HH:mm IST>" (e.g. "Nightly triage 2026-12-10 22:47 IST", "Manual triage …").
 
-For each trial entry whose `preview.state` is missing, `queued` or `spend-approved` (max 4 per run, oldest first):
+## Speed rules (added 2026-12-10 after a stalled run)
+- Triage first, commit and push, THEN previews. Never hold triage results for previews.
+- Max 2 previews per run, built one after another (not in parallel); hard limit 15 min each. Over time → publish what exists with state `ready` + gap, or leave `queued` with the blocker.
+- Images: one fetcher at a time. On HTTP 429 wait once (60 s) then switch source (Openverse → Flickr CC via Openverse → skip). Never retry-loop. Reuse `skillset/stock/` (cached free-licence photos + credits) before downloading.
+- The skillset file is the authority. A builder's brief quotes it; if the brief and the file disagree, the file wins.
+- Placeholder-only previews (no real images) are never marked `ready`.
+
+For each trial entry whose `preview.state` is missing, `queued` or `spend-approved` (max 2 per run, oldest first):
 1. Claim: update `preview` = {state:"building", session, sessionName, at}.
 2. Research properly: read the skillset file, the source reel's analysis, and the web (WebSearch/WebFetch) for facts the reel needs (dates from tarot-talk/astro-engine, festival facts, free-licence images on Pexels/Unsplash/Pixabay/Wikimedia with their licence). Note sources.
 3. Plan: shot list with seconds, assets and where each comes from, text, audio, tools, cost (credits or money, or 0).

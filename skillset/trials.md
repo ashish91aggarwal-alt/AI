@@ -119,3 +119,197 @@ Caption: 'Apne Mesh/Tula dost ko tag karo 😭'
 Series: other opposite pairs (Vrishabh–Vrishchik, Kark–Makar…)
 Shoot: 20 min, two outfits. Cost: none
 ```
+
+## 'My man has only 2 moods' film-clip meme → tarot-talk
+Source: https://www.instagram.com/reel/DXtVEqfiQKR/
+
+Your note: share-type CTA post. Film clips carry copyright risk, so use our own shots + our meme sound library.
+
+```
+0–2 s Sakshi + partner at a view, text 'Har Vrishchik partner ke sirf 2 moods 😂'
+2–5 s mood 1: romantic (slow-mo, heart text)
+5–9 s mood 2: suspicious stare + 'arey-baap-re' meme sound
+Caption: 'Tag your partner'
+Cost 0
+```
+
+## Wedding-ritual dialogue text meme → tarot-talk
+Source: https://www.instagram.com/reel/Dc8aycwJzJU/
+
+Your note: CTA post. Twist the reply into a kundli-milan CTA.
+
+```
+0–6 s couple at ritual; text near bride 'Tum serious hi nahi ho mere liye'
+6–12 s text near groom 'Haan, tabhi toh kundli milwa ke baitha hoon 😌'
+Caption CTA: kundli milan on WhatsApp
+Needs: couple footage (own or free-licence). Cost 0
+```
+
+## 'What is your life without my drama' text reel → tarot-talk
+Source: https://www.instagram.com/reel/DdEijkPp3eN/
+
+Your note: CTA post. Tie it to fire rashis.
+
+```
+0–10 s walk, sit, hair flip on the song's switch
+Text: 'Fire rashi ki line: meri drama ke bina tumhari life kya hai? 💅'
+Caption: 'Mesh, Simha, Dhanu ko tag karo 🔥'
+Cost 0
+```
+
+## Deity cartoon with names appearing → tarot-talk
+Source: https://www.instagram.com/reel/DdJXISIBBPa/
+
+Your note: create for Vishnu/Mahadev. Our code-drawn cartoon style keeps it free.
+
+```
+0–1 s Mahadev (flat cartoon) seated, Nandi + damru
+1–6 s names fade in one per beat: Shankar, Bholenath, Neelkanth, Mahakal, Rudra
+6–7 s 'Mahadev' big
+Audio: devotional song (in-app)
+Caption: 'Aap unhe kis naam se bulate ho? Comment karo 🔱'
+Cost 0 (code-drawn)
+```
+
+## Cash-stuffing cut-out over a dream background → tarot-talk
+Source: https://www.instagram.com/reel/Ddcwr1pzxro/
+
+Your note: same girl-style video with right cut-out and background change for 2027 money rashis; also reusable for manifesting posts. Money rashis must come from our 2027 transit data, not guessed.
+
+```
+0–10 s Sakshi (cut-out) stuffs ₹500 bundles into a tiny potli, laughing; background: aurora / gold sunrise
+Text: '2027 mein in rashiyon ko yeh stress milega 💸'
+Caption: 3 money rashis from tarot-talk/astro-engine (2027 Jupiter/Venus transits) + 'Comment MONEY'
+Audio: trending in-app beat
+Needs: one 10 s clip of Sakshi + video matting. Cost 0
+```
+
+## Cheeky prayer text over a bow at the mandir → tarot-talk
+Source: https://www.instagram.com/reel/DeW6BR6JZqI/
+
+Your note: shareable CTA post. Clean the wording for our page.
+
+```
+0–11 s Sakshi bows, folds hands, looks up
+Text: 'Bhagwan ji, saari pareshaaniyan mujhe hi? Mere dost toh mujhse bhi zyada shaitan hain 😇'
+Caption: 'Us dost ko tag karo 😂'
+Cost 0
+```
+
+## Going silent on the 'no wealth' bhajan line → tarot-talk
+Source: https://www.instagram.com/reel/Dej2MM5yKv1/
+
+Your note: we'll definitely make this. Near-copy is fine since it's a trend format; our twist: Sakshi + caption CTA.
+
+```
+0–14 s Sakshi at mandir with thali, sings along, lips shut on the wealth line, resumes happily
+Text: 'Ye waali line aate hi chup ho jaati hu 😔'
+Caption: 'Mata Rani sab jaanti hain 😄 Comment JAI MATA DI'
+Audio: the same aarti (in-app)
+Shoot: 1 take. Cost 0
+```
+
+## 'Mata Rani, sher chhod dena' aarti text → tarot-talk
+Source: https://www.instagram.com/reel/Dej_GhPKrkm/
+
+Your note: use for any mulank/rashi for 2027. Tie to rashis facing hard 2027 transits.
+
+```
+0–10 s aarti footage (own)
+Text 1: 'Mata Rani, 2027 mein jo meri lanka lagaye…'
+Text 2: '…uske peeche apna SHER chhod dena 🦁'
+Caption: rashis from astro-engine + 'Jai Mata Di likho'
+Cost 0
+```
+
+## 'Bhagwan ji, data refresh karke dekho' prayer joke → tarot-talk
+Source: https://www.instagram.com/reel/Df7TNJHpG_u/
+
+Your note: which mulank/rashi fits. Best fit: rashis under Shani saade saati in 2027 (from our transit data), with the famous bhajan.
+
+```
+0–10 s Sakshi from behind, fanning the idols
+Text: 'Bhagwan ji, saade saati kisi aur ki thi… galti se mujhe de di 🙏 (ek baar data refresh kar lo)'
+Audio: O Paalanhaare (in-app)
+Caption: '2027 mein saade saati: <rashis from astro-engine>. Tag karo 🙏 Remedy chahiye? Comment SHANI'
+Cost 0
+```
+
+## Crying monkey 'strongest soldiers 2027' meme → tarot-talk
+Source: https://www.instagram.com/reel/DfUuxJfxLOn/
+
+Your note: same monkey cut-out, new 2027 background, same hook caption. Use a free-licence monkey photo (the original image may be someone else's).
+
+```
+0–8 s monkey cut-out on phone, crying; background gold dawn with '2027'
+Text (same hook)
+Audio: phone ring loop
+Caption CTA: 'Comment 2027 for your year report'
+Cost 0 if a free monkey photo is found
+```
+
+## 'Hey Bhagwan ek Thar de do' wish-list lip-sync → tarot-talk
+Source: https://www.instagram.com/reel/DgciaBZIpLH/
+
+Your note: weekly job to find trendy post styles via trending music (set up). This one = background-swap per line.
+
+```
+Alternate living room ↔ wish plate on each line (1 s each)
+End text: 'Bhagwan: pehle karma theek karo 😄'
+Caption: 'Aap 2027 mein kya maangoge? Comment karo'
+Needs: one 11 s lip-sync take + matting. Cost 0
+```
+
+## 'When someone hurts me / when I hurt someone' contrast → tarot-talk
+Source: https://www.instagram.com/reel/DghwM7JuY2F/
+
+Your note: use this realisation for some rashis. Best fit: water rashis (Kark, Vrishchik, Meen) known for guilt/overthinking.
+
+```
+0–4 s Sakshi dancing carefree, text 'Kark/Meen jab koi unhe hurt kare'
+4–17 s sitting, overthinking, text 'Jab woh kisi ko hurt kar dein 🥺'
+Audio: upbeat → emotional switch
+Caption: water-rashi tag CTA
+Cost 0
+```
+
+## Body 'slot machine' picks a pain → tarot-talk
+Source: https://www.instagram.com/reel/DgkVOX_xy7d/
+
+Your note: use it in another context so it isn't a copy. Swap pain → rashi mood slot machine.
+
+```
+0–2 s wakes up, text 'Subah uthte hi meri rashi decide karti hai aaj ka mood:'
+2–3 s pulls lever (whoosh + click)
+3–8 s slot overlay spins rashi glyphs (glitch-typing SFX)
+8–10 s lands: ♏ 'Overthinking' (ding)
+10–15 s Sakshi reacts, gets up
+Cost 0
+```
+
+## 'Vitamin C for 2027' wish montage → tarot-talk
+Source: https://www.instagram.com/reel/DgqLu3CoT38/
+
+Your note: much needed. Also asked: a weekly job to find trending songs (set up).
+
+```
+0–3 s Sakshi with diya thali, text '2027 ke liye dher saara Vitamin C:'
+3–11 s 8 one-second photos with one word each (Cash, Career, Confidence, Clarity, Calm, Celebration, Connection, Cosmic blessings)
+Audio: trending Hindi song (weekly trend list)
+Caption: share CTA
+Cost 0
+```
+
+## 'How's your December going?' card-tap meme → tarot-talk
+Source: https://www.instagram.com/reel/DgugglBBB1s/
+
+Note: check how TT can use it. Year-end money pain + rashi tag; ends with a CTA to the 2027 money forecast.
+
+```
+0–1 s text 'December kaisa ja raha hai?'
+1–7 s Sakshi taps her card on a POS overlay (₹0.00), crying, face-palm
+7–8 s text 'Kharche wali rashiyan 😭'
+Audio: arcade tune + tap SFX (skillset sfx: pop/click)
+Caption: 'Vrishabh, Tula, Meen — tag karo 😂 2027 mein paisa kab aayega? Comment 2027'
+Shoot: 1 take. Cost 0
+```

@@ -8,3 +8,5 @@ Never place SFX randomly; each cue has a job:
 - **Bass / sub-drop**: power or scale: fire in hand, deity appears, huge reveal.
 - **Foley**: real-world sounds we record (cards shuffling, diya lighting, bells).
 Library: their folder is DM-gated (follow + comment), so we can't fetch it. Use free, licence-clear sources: Pixabay sound effects, freesound.org (CC0 filter), YouTube Audio Library. Save files as `sfx/<category>/<name>.wav` in the project that renders; log the source URL beside each file.
+
+Our own library already exists: tarot-talk/assets/audio/sfx-library/ (whoosh, boom/impact, pop, ding, glitch, foley, stings) and tarot-talk/assets/audio/memes/ (catalog.json). Use these first.
