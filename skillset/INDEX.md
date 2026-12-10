@@ -1,7 +1,10 @@
 # Skillset index
 
+Open trials with worked examples: [trials.md](trials.md)
+
 | Entry | Status | For |
 |---|---|---|
+| [Audio rules for every video (all projects)](audio-rules.md) | approved (Ashish, 2026-12-10) | all |
 | [Portrait + place montage on a classical aalap](editing/aalap-portrait-montage.md) | trial (tarot-talk) | tarot-talk, hindi-romance, ambient |
 | [Ghost / soul-leaving-body effect](editing/ghost-effect.md) | candidate | tarot-talk, hindi-romance |
 | [Beat-synced letter-strip reveal](editing/letter-strip-reveal.md) | trial (tarot-talk) | tarot-talk, ambient, kids |

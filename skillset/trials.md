@@ -313,3 +313,196 @@ Audio: arcade tune + tap SFX (skillset sfx: pop/click)
 Caption: 'Vrishabh, Tula, Meen — tag karo 😂 2027 mein paisa kab aayega? Comment 2027'
 Shoot: 1 take. Cost 0
 ```
+
+## Rotating cosmic vortex + universe quote → tarot-talk
+Source: https://www.instagram.com/reel/DQPhRwCjCUA/
+
+Your note: same post for TT.
+
+```
+0–10 s slowly rotating galaxy (NASA public domain)
+Centred quote in Hindi (serif, white)
+Sign-off: '— Brahmand ✨'
+Audio: ambient (free-licence), 1.5 s fade-out
+Cost 0, code only
+```
+
+## 'Take a screenshot' deity message cards → tarot-talk
+Source: https://www.instagram.com/reel/DRq-OMpkh9r/
+
+Your note: same for TT, maybe Mahadev.
+
+```
+0–4 s title 'Screenshot lo — Mahadev aapse kya keh rahe hain 🔱'
+4–11 s 8 cards × 0.8 s, each one short message on a dark blue/ash texture with a trishul mark
+Caption: 'Comment what you got 🙏'
+Cost 0
+```
+
+## Floating chat bubble: ex's message twist → tarot-talk
+Source: https://www.instagram.com/reel/Ddi2s5XuiQ4/
+
+Your note: then Sakshi says 'Abbe ab toh saal badal raha hai, ab toh chhod de'.
+
+```
+0–2 s floating chat 'Ex ❤️ — Come please 🥹'
+2–5 s Sakshi excited, covers mouth
+5–7 s card opens: wedding invite
+7–10 s fake crying
+10–13 s Sakshi straight to camera: 'Abbe, ab toh saal badal raha hai… ab toh chhod de 😤'
+Audio: lo-fi piano (in-app); music fades out (audio-rules)
+Cost 0
+```
+
+## 'Graho ko meri hi kundli mein ghoomna hai' overlay → tarot-talk
+Source: https://www.instagram.com/reel/DfGvIzBpB1o/
+
+Your note: so funny overlay for TT. Use nearly as is with our shot.
+
+```
+0–8 s dusk shot, moon in sky
+Text (same line, Hindi-English mix)
+Audio: retro Bollywood song (in-app), fades out
+Caption CTA: 'Comment your grah'
+Cost 0
+```
+
+## Split screen: same words, sad vs free → tarot-talk
+Source: https://www.instagram.com/reel/DfZ8hMRIewm/
+
+Your note: see how we can make it.
+
+```
+4 lines × 4.5 s, each top (sad) + bottom (happy) with the same text in the middle
+18 s end card 'Wahi shabd. Alag nazariya.'
+Shoot: 8 short takes of Sakshi (4 sad, 4 happy), 30 min
+Cost 0
+```
+
+## 'Kaun hai tere saath?' divine-hand reveal → tarot-talk
+Source: https://www.instagram.com/reel/Df_wCX1TiKc/
+
+Your note: 'Hume lagta hai humne pakad rakha hai. Sab bhram hai.'
+
+```
+0–4 s Sakshi gripping a rope, strain; text 'Humein lagta hai humne pakad rakha hai…'
+4–6 s whoosh + light flare
+6–14 s background becomes golden clouds, a giant divine hand holds hers; text 'Sab bhram hai. Pakda toh Unhone hai 🙏'
+14–16 s 'Om Namah Shivaya'
+Needs: 1 deity painting (spend approval) + matting
+```
+
+## Diya blessings with wishes floating in → tarot-talk
+Source: https://www.instagram.com/reel/DffW69lxWHa/
+
+Your note: Sakshi spreading abundance.
+
+```
+0–7 s Sakshi waves diya toward camera
+Words fade in around her (1/s): zyada pyaar, zyada paisa, zyada sukoon, zyada safar, zyada hansi, sapne poore
+Caption: 'Type HAAN to receive 🪔'
+Shoot: 1 take. Cost 0
+```
+
+## 'Lakshmi Mata, ladkiyon ko rich kariye' aarti text → tarot-talk
+Source: https://www.instagram.com/reel/Dfh1UYWyXDl/
+
+Your note: share-type post.
+
+```
+0–11 s close-up aarti plate
+Text: 'Lakshmi Mata ji, please ladkiyon ko rich kar dijiye, hum toh aapki biradari ke hain!! 🪔'
+Audio: Lakshmi aarti (in-app), fades out
+Caption: tag + Comment LAKSHMI
+Cost 0
+```
+
+## Planets giving conflicting advice text card → tarot-talk
+Source: https://www.instagram.com/reel/DfrDdYSBWn7/
+
+Your note: same kind of post for TT.
+
+```
+0–12 s one line per beat on a deep maroon card (our font)
+Last line with laugh SFX
+Audio: upbeat loop, fades out
+Caption CTA
+Cost 0, code only
+```
+
+## 'Rahu, Ketu, Shani badnaam hain… asli khel Chandra ka' → tarot-talk
+Source: https://www.instagram.com/reel/DfropG9tGy-/
+
+Your note: hook = moon is the hidden gangster; plan different visual and song.
+
+```
+0–4 s hook: 'Rahu, Ketu, Shani toh yun hi badnaam hain…'
+4–6 s 'Asli gangster toh ye hai 🌙' (impact SFX)
+6–15 s moon photos on beats with words: mood · neend · mann · rishte · faisle
+Audio: different trending track (weekly trends list), fades out
+Cost 0 (cached moon photos)
+```
+
+## Deadpan 3-line money joke to camera → tarot-talk
+Source: https://www.instagram.com/reel/DgH3cbqx2r9/
+
+Your note: 'Kya aapko bhi lagta hai kuch pa lene se zindagi badal jaayegi? Aaiye milke sach ka saamna karte hain. WhatsApp me.'
+
+```
+0–3 s 'Kya aapko bhi lagta hai kuch pa lene se zindagi badal jaayegi?'
+3–6 s 'Naukri mili, phone naya liya, shaadi bhi ho gayi…'
+6–8 s 'Phir bhi wahi sawaal 😅' (mock sigh)
+8–11 s 'Aaiye milke sach ka saamna karte hain' + WhatsApp 70429 07118
+Shoot: 1 selfie take. Cost 0
+```
+
+## Water on an upside-down glass: 'your effort / wrong person' → tarot-talk
+Source: https://www.instagram.com/reel/DgXaTojRIMt/
+
+Your note: people wasting time on wrong people; CTA book a consultation.
+
+```
+0–6 s water over upside-down glass, labels 'Aapki mehnat' → 'Galat insaan'
+6–7 s tap off, shrug
+7–8 s end card: consultation CTA WhatsApp 70429 07118
+Cost 0
+```
+
+## Slide-in thumbs-up 'be with someone who makes you happy' → tarot-talk
+Source: https://www.instagram.com/reel/Dge3bNVpbVm/
+
+Your note: share CTA post.
+
+```
+0–2 s empty frame
+2–5 s Sakshi slides in with a card
+5–8 s thumbs-up on the brass hit
+Text: 'Us insaan ke saath raho jo aapko khush rakhe 💛'
+Caption: 'Tag them'
+Cost 0
+```
+
+## 'He ended up changing you' countdown list → tarot-talk
+Source: https://www.instagram.com/reel/DglTF87SunY/
+
+Your note: CTA 'book a session with us and let's see what 2027 will give you'.
+
+```
+0–2 s title text
+2–9 s list items, one per second, countdown voice (free TTS)
+9–11 s CTA card: 'Book a session — WhatsApp 70429 07118'
+Audio: bells + ambient, fades out
+Cost 0
+```
+
+## Line-art mind: tears put out the inner fire → tarot-talk
+Source: https://www.instagram.com/reel/DglW10XP0pg/
+
+Your note: similar post with the shortest caption story line.
+
+```
+0–12 s line-art profile; tiny figure: tear → bucket → fire → smoke
+Caption (shortest): 'Kuch aansu aag bujhane ke liye hote hain.'
+Audio: ambient hum, fades out
+Cost 0, code-drawn
+```

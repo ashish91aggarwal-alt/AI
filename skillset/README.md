@@ -9,4 +9,6 @@ Any project uses it; no project needs its own scouting for these.
 - `candidate`: learned, not tested. Ok to propose, not to use unasked.
 
 **Who updates it:** only the daily value-inbox triage (see `value-inbox/TRIAGE.md`) and accepted board reviews.
+Audio: every video follows `skillset/audio-rules.md` (music never ends abruptly).
+
 Board: https://claude.ai/artifact/TDWb4SqQgSuP4gbjUiU88e
