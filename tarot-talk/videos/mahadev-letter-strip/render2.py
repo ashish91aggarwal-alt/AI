@@ -4,7 +4,7 @@
 import sys,subprocess,numpy as np,glob
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 W,H,FPS,B=1080,1920,30,0.667
-PH=0.56
+PH=0.396  # song cut starts at 5.5 s; beats at 5.896+k*0.667; vocals at 11.23 = beat 9 (first full-screen cut)
 OUT=sys.argv[1];DUR=12;N=7;SW=W/N
 src=sorted(glob.glob("src/*.jpg"));FX=[.3,.5,.55,.5,.45,.57,.49]
 FONT="/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf";FB="/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
@@ -19,8 +19,8 @@ CUTS=[5,7,1,2,6,3,0]
 letF=ImageFont.truetype(FONT,64)
 def frame(t):
     b=(t-PH)/B+1
-    if b>=15: return endcard(t-15*B)
-    if b>=8 and b<15 and int(b)>=9 or (b>=8.0 and int(b)>8):
+    if b>=16: return endcard(t-(PH+15*B))
+    if b>=8 and b<16 and int(b)>=9 or (b>=8.0 and int(b)>8):
         k=int(b)-9;im=FULL[CUTS[k%7]];z=1+0.06*(b-int(b));return np.asarray(cover(im,W,H)) if z==1 else np.asarray(im.resize((int(W*z),int(H*z))).crop((int(W*(z-1)/2),int(H*(z-1)/2),int(W*(z-1)/2)+W,int(H*(z-1)/2)+H)))
     can=Image.new("RGB",(W,H),(0,0,0))
     for i in range(N):
