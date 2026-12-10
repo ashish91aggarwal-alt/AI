@@ -40,3 +40,8 @@ Worked example: `tarot-talk/videos/mahadev-letter-strip/` (render2.py, photo fet
   - The top chip now says "Mahadev ka ashirwaad sabko bhejiye", in a glowing maroon/gold banner on every full-screen shot and the end frame. The bottom sticker was removed.
   - MAHADEV rises from behind the temple roof, clipped at the roof line.
   - Depth: the photo is split into layers: a sky plate (statue removed by row interpolation), Shiva (rembg mask above the roof line), and the roof plus Nandi. Shiva rises 320 px from behind the roof while Nandi stays still in front. A long whoosh plays under the rise.
+
+## Quality notes
+- Strip width = ceil(W/N)+2 px, pasted at round(i*W/N). Otherwise 1 px black seams show.
+- Letters: fade in over 0.12 s with a thin black stroke, so they read on bright strips.
+- When resizing a pre-enlarged plate for zoom, resize straight to (W*z, H*z). A double scale leaves black borders.

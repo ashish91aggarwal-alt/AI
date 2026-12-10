@@ -53,6 +53,7 @@ Cost: 1 generated image
 
 ## Teleport entrance hook → tarot-talk
 Skill: `skillset/editing/teleport.md` · Source: https://www.instagram.com/reel/DgML3ZAMLRG/
+Preview: blocked, needs Sakshi's 2 tripod clips.
 
 Ashish asked to try this hook. Empty reading table, then Sakshi appears with a whoosh already holding a card for the viewer.
 
@@ -69,6 +70,7 @@ Cost: none
 
 ## Beat-synced letter-strip reveal → tarot-talk
 Skill: `skillset/editing/letter-strip-reveal.md` · Source: https://www.instagram.com/reel/DgREMTgIzmA/
+Preview: ready 2026-12-10 23:05 IST (rebuild to the house rule), `tarot-talk/previews/DgREMTgIzmA/`, score 4/3/4/3/4/4/3.
 
 Ashish asked for a Tarot Talk reel on the same music. Spell the week's festival or a rashi, one deity/temple still per letter, on the same devotional drum audio (pick it in-app when posting).
 
