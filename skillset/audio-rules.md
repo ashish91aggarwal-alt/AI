@@ -14,3 +14,6 @@ Plain fade-out is the fallback when none of these fit.
 
 ## Music start (riser + whoosh stack)
 Source: https://www.instagram.com/reel/Df2W13mMTFC/ (2026-12-10). Before the music drops in: a riser ending exactly where the music starts, with a deep whoosh and a mid whoosh stacked under it (sfx-library whoosh-long-low + whoosh-long-mid). Never just start the track cold.
+
+## Film-score layering for big moments
+Source: https://www.instagram.com/reel/DcyZwUmBO56/ (2026-12-10). Build up to a drop in layers: tonal hit → story loop → 2 drones → cello melody → 2 transition hits (piano ping, whoosh pound) → the song's vocal stem → 3 stacked risers → drop. Use for reveals and trailer-style intros; keep each layer quiet so the stack stays clean.

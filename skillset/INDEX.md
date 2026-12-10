@@ -1,16 +1,19 @@
 # Skillset index
 
-Open trials with worked examples: [trials.md](trials.md)
+Open trials with worked examples: [trials.md](trials.md) · Profiles for weekly scouting: [scout-profiles.md](scout-profiles.md)
 
 | Entry | Status | For |
 |---|---|---|
 | [Audio rules for every video (all projects)](audio-rules.md) | approved (Ashish, 2026-12-10) | all |
 | [Portrait + place montage on a classical aalap](editing/aalap-portrait-montage.md) | trial (tarot-talk) | tarot-talk, hindi-romance, ambient |
+| [Placing cut-out people in a scene (perspective)](editing/compositing-perspective.md) | candidate | all |
 | [Turning a voiceover into visuals (conceptualization)](editing/conceptualization.md) | candidate | all |
+| [Making a flat graphic/thumbnail pop](editing/design-tips.md) | candidate | all |
 | [Ghost / soul-leaving-body effect](editing/ghost-effect.md) | candidate | tarot-talk, hindi-romance |
 | [Beat-synced letter-strip reveal](editing/letter-strip-reveal.md) | trial (tarot-talk) | tarot-talk, ambient, kids |
 | [12 lighting moods (what each one makes the viewer feel)](editing/lighting-moods.md) | candidate | all |
 | ["What is this place? This is ___" montage](editing/place-reveal.md) | trial (tarot-talk) | tarot-talk, ambient |
+| [Poetry reels (sung/recited Hindi poem with lines on screen)](editing/poetry-reels.md) | trial (tarot-talk) | tarot-talk, ambient |
 | [Beat-synced sky swap behind a still figure](editing/sky-swap.md) | approved (Ashish, 2026-12-10) | tarot-talk, hindi-romance, ambient |
 | [Text scrolling across sunglasses](editing/sunglasses-text.md) | candidate | tarot-talk, ai-influencer |
 | [Teleport entrance (hook)](editing/teleport.md) | trial (tarot-talk) | tarot-talk, kids |

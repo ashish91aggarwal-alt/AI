@@ -643,3 +643,5 @@ Voices: male couplets 1,3 / female 2,4 (ElevenLabs)
 Audio: soft drone, reverb-tail end
 Needs: ElevenLabs voice credits (spend approval)
 ```
+
+## 21 Dec Shiv ashirwaad (updated): use the trending sung poem 'Dhool maathe lagayi…' in-app; one line per shot; see skillset/editing/poetry-reels.md
