@@ -3,7 +3,7 @@
 # beats 8-14 full-frame cuts | beat 15 end card. Song cue: Pralayam 0:09.6 (Instagram audio).
 import sys,subprocess,numpy as np,glob
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
-W,H,FPS,B=1080,1920,30,0.6725;OUT=sys.argv[1];DUR=12;N=7;SW=W/N
+W,H,FPS,B=1080,1920,30,0.602;OUT=sys.argv[1];DUR=12;N=7;SW=W/N
 src=sorted(glob.glob("src/*.jpg"));FX=[.3,.5,.55,.5,.45,.57,.49]
 FONT="/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf";FB="/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 def cover(im,w,h,fx=.5):

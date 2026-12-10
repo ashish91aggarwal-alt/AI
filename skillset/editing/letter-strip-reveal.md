@@ -11,7 +11,7 @@ Worked example: `tarot-talk/videos/mahadev-letter-strip/` (render2.py, photo fet
 
 ## How we build it (no tokens per frame, no paid calls)
 1. Photos: Wikimedia Commons only, CC0/CC BY-SA, via the API with a User-Agent and 15–20 s gaps (it rate-limits with 429). Pick by title words (pick.py) so the subject is right (e.g. rudraksha beads, not leaves). Check a contact sheet before rendering. Credits go in the reel caption.
-2. Music beat grid: play the track on YouTube in the built-in browser, capture the audio in-page (hear-video-sound skill) and detect low-band onsets. Pralayam: drums from ~7–8 s; beat 0.6725 s (~89 BPM), each beat a double hit.
+2. Music beat grid: play the track on YouTube in the built-in browser, capture the audio in-page (hear-video-sound skill) and detect low-band onsets. Beat differs by version: YouTube cut 0.6725 s; owner's file (Shobhit Agarwal, 67.9 s) 0.602 s (~100 BPM), song start 17.598 s. Always re-measure on the file actually used (fit period+phase to low-band onsets).
 3. Timing (render2.py): black → strip i on beat i+1 → letters on the beat after the last strip → one full-frame cut per beat (slow 6% push-in) → end card. Small white flash on each hit.
 4. Export the video **silent**. Never download or mix the film song. Add it in the Instagram app at upload, starting at the measured cue (Pralayam: 0:09.6).
 5. Never synthesise drums or clicks for this format (owner rejected that). Only the real track goes on top.
