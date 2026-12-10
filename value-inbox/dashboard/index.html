@@ -56,6 +56,15 @@ pre{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:
 textarea{width:100%;font:16px Inter,sans-serif;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink);min-height:70px}
 .empty{border:1px dashed var(--line);border-radius:14px;padding:40px;text-align:center;color:var(--mut)}
 .note{color:var(--mut);font-size:13px;margin-top:22px}
+.sched{grid-column:1/-1;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.srow{display:grid;grid-template-columns:2fr 1fr 1.3fr;gap:14px;padding:14px 16px;border-top:1px solid var(--line);background:var(--card)}
+.srow:first-child{border-top:0}
+.srow h3{font:700 16px "Inter Tight",sans-serif;margin:0 0 2px}
+.srow p{margin:0;color:var(--mut);font-size:13.5px}
+.srow span{display:block;font-size:13px;color:var(--mut)}
+.srow b{font-size:14px}
+.st-failed{color:var(--no)!important;font-weight:600}
+@media(max-width:700px){.srow{grid-template-columns:1fr}}
 </style>
 
 <div class="band">
@@ -70,20 +79,22 @@ textarea{width:100%;font:16px Inter,sans-serif;border:1px solid var(--line);bord
 
 <script>
 {
-const TABS=[["trials","Previews"],["all","All"],["content","Content ideas"],["template","Templates"],["editing","Editing"],["tool","Tools"],["competitor","Competitors"],["niche","New niches"],["other","Other"]];
+const TABS=[["trials","Previews"],["all","All"],["content","Content ideas"],["template","Templates"],["editing","Editing"],["tool","Tools"],["competitor","Competitors"],["niche","New niches"],["other","Other"],["schedules","Schedules"]];
 const PROJ={"tarot-talk":"Tarot Talk","ambient":"Ambient","kids":"Kids stories","hindi-romance":"Hindi romance","ai-influencer":"AI influencer","finance":"Finance/news"};
-let entries=[],reviews={},tab="trials",proj="all",openId=null,db=null;
+let schedules=[],entries=[],reviews={},tab="trials",proj="all",openId=null,db=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safe=u=>/^https:\/\//.test(u||"")||/^\/_blob\//.test(u||"")?u:"";
 const status=e=>{if(!e.trial)return null;const p=e.preview||{};if(p.state==="needs-spend"&&reviews[e.id]?.decision==="spend-approved")return "spend-approved";return p.state||"queued"};
 const LABEL={queued:"Preview queued for the next run",building:"A session is building the preview",ready:"Preview ready","needs-spend":"Needs your ok to spend","spend-approved":"Spend approved, building next run"};
-function inTab(e,t){if(t==="all")return true;if(t==="trials")return !!e.trial;return (e.tabs||[]).includes(t)}
+function inTab(e,t){if(t==="schedules")return false;if(t==="all")return true;if(t==="trials")return !!e.trial;return (e.tabs||[]).includes(t)}
 function list(){return entries.filter(e=>inTab(e,tab)&&(proj==="all"||(e.projects||[]).includes(proj)))}
 function render(){
   const n=s=>entries.filter(e=>status(e)===s).length;
   $("#stats").innerHTML=[[entries.length,"lessons"],[n("ready"),"previews ready"],[n("queued")+n("building")+n("spend-approved"),"in progress"],[n("needs-spend"),"need your ok to spend"]].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join("");
-  $("#tabs").innerHTML=TABS.map(([k,l])=>`<button role="tab" data-t="${k}" aria-selected="${k===tab}">${l}<i>${entries.filter(e=>inTab(e,k)).length}</i></button>`).join("");
+  $("#tabs").innerHTML=TABS.map(([k,l])=>`<button role="tab" data-t="${k}" aria-selected="${k===tab}">${l}<i>${k==="schedules"?schedules.length:entries.filter(e=>inTab(e,k)).length}</i></button>`).join("");
+  $("#chips").hidden=tab==="schedules";
+  if(tab==="schedules"){$("#grid").innerHTML=schedules.length?`<div class="sched">${schedules.map(s=>`<div class="srow"><div><h3>${esc(s.name)}</h3><p>${esc(s.does)}</p></div><div><b>${esc(s.when)}</b><span>${esc(s.project)}</span></div><div><span>Next: ${esc(s.next)}</span><span class="st-${esc(s.status)}">Last: ${esc(s.last)}</span></div></div>`).join("")}</div><p class="note">Updated by each inbox triage run.</p>`:`<div class="empty">No schedules listed yet.</div>`;return}
   $("#chips").innerHTML=[["all","All projects"],...Object.entries(PROJ)].map(([k,l])=>`<button class="chip" data-p="${k}" aria-pressed="${k===proj}">${l}</button>`).join("");
   const L=list();
   $("#grid").innerHTML=L.length?L.map(tile).join(""):`<div class="empty">Nothing here yet. The daily triage adds tiles as you share reels.</div>`;
@@ -124,6 +135,7 @@ document.addEventListener("click",async ev=>{
   try{db=await window.claude?.use?.("db")}catch{db=null}
   if(!db){clearTimeout(timer);$("#grid").innerHTML=`<div class="empty">Sign in to Claude to see the board.</div>`;render();return}
   db.collection("entries").onSnapshot(s=>{clearTimeout(timer);entries=s.docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>(b.added||"").localeCompare(a.added||""));render()},()=>{});
+  db.collection("schedules").onSnapshot(s=>{schedules=s.docs.map(d=>d.data()).sort((a,b)=>(a.order||0)-(b.order||0));render()},()=>{});
   db.collection("reviews").onSnapshot(s=>{reviews={};s.docs.forEach(d=>reviews[d.id]=d.data());render()},()=>{});
 })();
 render();

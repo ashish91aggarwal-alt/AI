@@ -42,3 +42,6 @@ A shared link that is a profile (instagram.com/<handle>/), or a note asking to s
 3. Tarot Talk: add a request to `tarot-talk/scouting/input/requests.json` (`kind: "profile"`, `by: "inbox"`, `scoutProfile: true`, `state: "new"`) and run the scouting skill (`tarot-talk/scouting/SKILL.md`). Its page-specific data (numbers, posting pattern, top reels vs median) stays in `tarot-talk/scouting/output/`; that is competitor intel, not a skill.
 4. Split the findings: anything reusable by any project (a hook, edit, format, SFX use, CTA) goes to `skillset/` as `candidate` with the profile as Source; a clear fit for us becomes a trial.
 5. Board: one tile in the Competitors tab (kind `Competitor`, tabs `["competitor"]`, projects = whose competitor), thumb = their top reel's frame; `why` = their top reel's views vs page median; summary = what works for them; prompt = a ready prompt to use their best format for us.
+
+## Schedules tab (added 2026-12-10)
+Every run: call list_triggers and rewrite the board's `schedules` collection (one doc per scheduled task: order, name, project, when (IST), next (IST), last (IST · ok/failed + reason), status ok|failed|new, does). Flag any failed last run in the notification.
