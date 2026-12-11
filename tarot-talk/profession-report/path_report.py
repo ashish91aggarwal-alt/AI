@@ -169,6 +169,7 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
     birth = b.utc().replace(tzinfo=None)
     t0 = datetime.fromisoformat(today); Y0 = t0.year + (1 if t0.month >= 12 else 0); Y1 = Y0 + 49
     by = b.year
+    def age(t): return t.year - by - (1 if (t.month, t.day) < (b.month, b.day) else 0)
     # ---- monthly scores against the person's own 50 years
     per = Person(b, today)
     months = [(y, m) for y in range(Y0, Y1 + 1) for m in range(1, 13)]
@@ -190,7 +191,10 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
         for i, v_ in zip(ii_, pr): rel[i] = v_
     def span_idx(a, z): return [idx[(y, m)] for (y, m) in months if datetime(y, m, 15) >= a and datetime(y, m, 1) < z]
     def avg(arr, ii): return sum(arr[i] for i in ii) / len(ii) if ii else 50
-    yp = {r["year"]: r for r in pack["year_plan"]}
+    yp = {r["year"]: dict(r) for r in pack["year_plan"]}
+    def _careful(y): return any(any(k in x for k in ("Sade Sati", "8th from Moon", "4th from Moon", "Sankata")) for x in (yp.get(y) or {}).get("flags", []))
+    for y_, r_ in yp.items():
+        if r_.get("property_months") and (_careful(y_) or y_ - by >= 75): r_["property_months"] = []
     stages = plan["stages"]
     def stage_at(t):
         k = f"{t.year}-{t.month:02d}"
@@ -243,7 +247,7 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
     for md, ad, a, z in ads:
         ii = span_idx(a, z); bd = band(avg(work, ii)); rb = band(avg(rel, ii)); st = stage_at(a + (z - a) / 2)
         ad_info.append((md, ad, a, z, ii, bd, st))
-        ad_rows.append([f"<b>{fmt(a)}</b> to {fmt(z)}", f"{a.year - by}", f"{md} / {ad}", (RD.get(f"{md}/{ad}") or {}).get("why") or active(ad, md),
+        ad_rows.append([f"<b>{fmt(a)}</b> to {fmt(z)}", f"{age(a)}", f"{md} / {ad}", (RD.get(f"{md}/{ad}") or {}).get("why") or active(ad, md),
                         f"<b>{WORD[bd]}</b> for your 50 years; {REL[rb]} in the {md} period" + (f"<br>Best months: {best_months(ii)}" if len(ii) >= 3 else ""), do_text(st, rb, a, z, f"{md}/{ad}")])
     pd_rows = []
     for md, ad, pdl, a, z in pds:
@@ -253,7 +257,7 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
     for l, a, z in mds:
         ii = span_idx(a, z); bd = band(avg(work, ii))
         rd = RD.get(l) or {}
-        md_rows.append([f"<b>{fmt(a)}</b> to {fmt(z)}", f"{a.year - by} to {z.year - by}", f"<b>{l}</b>", (rd.get("why", "") + " " + rd.get(path, "")).strip() or active(l), f"<b>{score5(avg(work, ii))} out of 5</b>"])
+        md_rows.append([f"<b>{fmt(a)}</b> to {fmt(z)}", f"{age(a)} to {age(z)}", f"<b>{l}</b>", (rd.get("why", "") + " " + rd.get(path, "")).strip() or active(l), f"<b>{score5(avg(work, ii))} out of 5</b>"])
     # ---- transits
     TR, WIN = [], []
     evs = ingresses(Y0, Y1)
@@ -360,14 +364,14 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
         return f"{pl} {'goes back to' if back else 'moves to'} the part of your chart for {SHORT[hl]}: {first.lower() if first[:2] not in ('A ', 'An') else first[0].lower() + first[1:]}"
     cards, done_old = [], False
     for md, ad, a, z, ii, bd, st in ad_info:
-        if a.year - by >= 80:
+        if age(a) >= 80:
             if done_old: continue
             done_old = True
             z = T1; ii = span_idx(a, z); bd = band(avg(work, ii)); key = md
-            head = f"{fmt(a)} to {fmt(z - timedelta(days=1))} · {md} main period · age {a.year - by} and after"
+            head = f"{fmt(a)} to {fmt(z - timedelta(days=1))} · {md} main period · age {age(a)} and after"
         else:
             key = f"{md}/{ad}"
-            head = f"{fmt(a)} to {fmt(z)} · {md} / {ad} · age {a.year - by}"
+            head = f"{fmt(a)} to {fmt(z)} · {md} / {ad} · age {age(a)}"
         rb = band(avg(rel, ii))
         rd = RD.get(key) or {}
         mdspan = next((f"{a_.year} to {z_.year}" for l_, a_, z_ in mds if l_ == md), "")
@@ -439,7 +443,7 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
     pages.append({"kick": "Milestones", "title": "When to make each move",
                   "blocks": [{"type": "table", "head": ["Stage dates", "Move", "What it needs", "First good month", "Best months"], "widths": [110, 100, None, 80, 140], "font": 8.8, "rows": mil}]})
     from money_map import money_pages
-    pages += money_pages(P=P, house=house, rules=rules, SHORT=SHORT, ad_info=ad_info, P_money=P_["money_debt"], score5=score5,
+    pages += money_pages(work=work, P=P, house=house, rules=rules, SHORT=SHORT, ad_info=ad_info, P_money=P_["money_debt"], score5=score5,
                          fmt=fmt, stages=stages, RD=RD, plan=plan, join=joinand)
     pages.append({"kick": "Health", "title": "The body areas to watch, each once",
                   "lead": "Tradition links some periods to parts of the body. This is not a forecast of illness: it tells you which test to keep up to date, and when.",

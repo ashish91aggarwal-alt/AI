@@ -60,12 +60,7 @@ Role: `astro`. Owner: Ashish. Reply in short, plain Hindi/Hinglish bullets, time
    - Buy from MLBD (mlbd.com, mlbd.in) or Flipkart with seller MLBD.
    - The 10 `waiting` catalogue names also wait for the book or for a named source. Adhana lagna can never be built: it needs the conception time.
 2. **Outside attack:** ChatGPT/Gemini attack and a blind independent review of the two path reports have not been done.
-3. **Privacy decision (owner):** the repo is **public**. The owner's birth details still sit in:
-   - `astro-engine/tests/test_domain_model.py` (7 fixtures)
-   - `kundli-report/client_gate.js` and `kundli-report/content_gate.js`
-   - git history
-
-   Swapping them in means new baselines. Ask before changing; the owner has said fictional samples are fine.
+3. **Privacy: done 11 Dec 2026 (owner said yes).** Fixtures now use a fictional Libra-lagna chart (22 Oct 1990, 06:50, Rohtak). Git history on every branch was rewritten with git filter-repo and force-pushed. **Every other session must re-clone; never rebase or push from an old clone.** Old commits may stay reachable on GitHub by hash until GitHub garbage-collects them.
 4. **Skill update:** the tt-profession-report skill updates were proposed on cards; whether they were saved is unknown. This README and HANDOFF are the source of truth.
 5. **Verification (11 Dec, partly done):**
    - KP: `loan_repay` now uses 12 with 5, 8 (KP house-group table; 5 = 12th from 6th). `loan_get` (6 with 2, 11) matched already.
@@ -74,3 +69,8 @@ Role: `astro`. Owner: Ashish. Reply in short, plain Hindi/Hinglish bullets, time
    - Dagdha rashi and nakshatra tables checked against the common table: they match.
    - Both dashas still `uncertain`: the only source is P.V.R. Narasimha Rao's reading of BPHS 46. Still open: Brahma, Padanadhamsa, Panchaswara, Ashtakavarga Dasha, Vighati lagna.
 6. **Optional:** a Hindi version of the path reports.
+
+## 11 Dec 2026 (evening): money map + blind review
+- `money_map.py`: inflow channels, leak channels with how to block each, money per sub-period (score blends money and work so the two never point opposite ways), build-up order. Buying months are now dropped in careful-transit years and after age 75. Ages now count the birthday.
+- Blind attack review (two critics) found 15 must-fix items; the review is in the claude.ai project doc `claude/profession-report-review-2026-12-11.md`. Fixed: buy-in-careful-time, money vs work clash, ages off by one, keyword money labels, debt line after the debt year, lending rule, reserve 3 then 6 months, insurance first.
+- Still open from the review: the repeated "Careful time" line on many rows; "best part" given to two periods; the next-five-years table repeating the do-text; jargon (lagna, badhaka, Sankata, "8th from Moon", "goes back"); stage dates vs period dates; 2-month stub at the end listed as a hardest period; RERA escrow note for buyers' advances; health "tests" that are not tests.
