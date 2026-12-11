@@ -1,0 +1,100 @@
+"""Coverage matrix: the full list of chart facts a reading must look at, so nothing is skipped.
+
+Why: readings drifted toward the planets discussed in the chat (anchoring). The fix is mechanical:
+the engine lists EVERY fact for the question's domain from the chart itself, the report declares which
+fact ids it used (or checked and found no effect, with a reason), and the gate fails on any fact left out.
+
+Usage:
+  items = coverage(b, domain="career", start=2027, end=2076)
+  missing = check(items, used_ids)          # ids the reading never touched
+"""
+from __future__ import annotations
+import sys, os
+sys.path.insert(0, os.path.dirname(__file__))
+from chart import BirthData, vedic_chart, kp_chart, SIGNS, SIGN_LORD
+from analysis import analyse
+from vargas import all_vargas
+from jaimini import jaimini
+
+PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
+# houses each domain must read (BPHS / Phaladeepika practice); every planet is always read for every domain
+DOMAIN_HOUSES = {"career": [1, 2, 3, 6, 7, 10, 11, 12], "money": [1, 2, 5, 8, 9, 11, 12], "marriage": [1, 2, 5, 7, 8, 11, 12],
+                 "property": [1, 2, 4, 11, 12], "health": [1, 6, 8, 12], "children": [1, 5, 9, 11]}
+KP_CUSPS = {"career": [2, 6, 7, 10, 11], "money": [2, 6, 11], "marriage": [2, 7, 11], "property": [4, 11, 12],
+            "health": [1, 6, 8, 12], "children": [2, 5, 11]}
+
+
+def coverage(b: BirthData, domain: str = "career", start: int = 2027, end: int = 2076) -> list[dict]:
+    on = f"{start}-01-01"
+    r = analyse(b, on)
+    v = vedic_chart(b)
+    P = {p["name"]: p for p in v["planets"]}
+    asc = SIGNS.index(v["lagna"]["sign"])
+    lons = {n: P[n]["longitude"] for n in P}; lons["Asc"] = v["lagna"]["longitude"]
+    va = all_vargas(lons)
+    items = []
+    add = lambda i, what, layer: items.append({"id": i, "what": what, "layer": layer})
+    for p in PLANETS:
+        a = r["planets"][p]
+        add(f"{p}.sign", f"{p} in {P[p]['sign']} ({a.get('dignity') or 'no special dignity'})", "planet")
+        add(f"{p}.house", f"{p} in house {P[p]['house']}", "planet")
+        if a.get("owns"):
+            add(f"{p}.owns", f"{p} rules houses {a['owns']}", "planet")
+        add(f"{p}.nakshatra", f"{p} in {P[p]['nakshatra']} (lord {P[p]['nak_lord']}): gives results of {P[p]['nak_lord']}", "planet")
+        add(f"{p}.strength", f"{p} six-fold strength {a.get('S', 0):.2f}" + (" (combust)" if "combust" in a.get("strength_notes", []) else ""), "planet")
+        add(f"{p}.role", f"{p} functional role for this lagna: {a['role']}", "planet")
+        add(f"{p}.d9", f"{p} in navamsa {P[p]['navamsa']}", "varga")
+        add(f"{p}.d10", f"{p} in D10 {va[p]['D10']}", "varga")
+        conj = [q for q in PLANETS if q != p and P[q]["house"] == P[p]["house"]]
+        if conj:
+            add(f"{p}.conj", f"{p} sits with {', '.join(conj)}", "planet")
+        if a.get("retrograde"):
+            add(f"{p}.retro", f"{p} retrograde", "planet")
+    for h in DOMAIN_HOUSES.get(domain, range(1, 13)):
+        s = (asc + h - 1) % 12
+        lord = SIGN_LORD[s]
+        occ = [q for q in PLANETS if P[q]["house"] == h]
+        add(f"H{h}.lord", f"House {h} ({SIGNS[s]}): lord {lord} in house {P[lord]['house']}", "house")
+        add(f"H{h}.occupants", f"House {h} occupants: {', '.join(occ) or 'none'}", "house")
+        add(f"H{h}.aspects", f"Aspects received by house {h}", "house")
+        add(f"H{h}.sav", f"Ashtakavarga points of house {h}: {r['ashtakavarga']['sav'][s]}", "house")
+    for y in r["yogas"]:
+        add(f"yoga.{y.get('yoga') or y.get('name')}", f"Yoga: {y.get('yoga') or y.get('name')}", "yoga")
+    j = jaimini(v, b.utc(), on)
+    add("jaimini.amk", "Jaimini career indicator (Amatyakaraka)", "jaimini")
+    add("jaimini.karakamsa", f"Karakamsa {j['karakamsa']}", "jaimini")
+    add("jaimini.A10", f"Arudha of the 10th: {j['arudha_padas']['A10']['sign']}", "jaimini")
+    add("jaimini.AL", f"Arudha lagna: {j['arudha_padas']['AL']['sign']}", "jaimini")
+    add("jaimini.chara", "Chara dasha over the window", "timing")
+    add("moon.10th", "10th house counted from the Moon", "house")
+    add("d10.lagna_lord", "D10 lagna and its lord", "varga")
+    kp = kp_chart(b)
+    for c in kp["cusps"]:
+        if c["cusp"] in KP_CUSPS.get(domain, []):
+            add(f"kp.cusp{c['cusp']}", f"KP cusp {c['cusp']} sub-lord {c['sub_lord']}", "kp")
+    add("kp.placidus_houses", "KP house positions (Placidus), not whole-sign", "kp")
+    for t in ("vimshottari.md", "vimshottari.ad", "vimshottari.pd", "yogini", "transit.saturn", "transit.jupiter", "transit.rahu_ketu",
+              "sade_sati", "saturn_return", "varshaphal"):
+        add(t, t.replace(".", " ").replace("_", " "), "timing")
+    for t in ("lal_kitab.placements", "lal_kitab.35yr_cycle", "numerology.mulank", "numerology.bhagyank", "numerology.personal_year"):
+        add(t, t.replace(".", " ").replace("_", " "), "other_system")
+    for t in ("practical.age", "practical.capital_debt", "practical.time_to_income", "practical.existing_skills", "practical.market_facts"):
+        add(t, t.replace(".", " ").replace("_", " "), "real_life")
+    return items
+
+
+def check(items: list[dict], used: dict[str, str]) -> list[dict]:
+    """used: id -> 'used' or 'no effect: <reason>'. Returns items left out (the gate fails if any)."""
+    miss = []
+    for it in items:
+        k = it["id"]
+        hit = used.get(k) or next((v for u, v in used.items() if u.endswith(".*") and k.startswith(u[:-1])), None)
+        if not hit or (hit.startswith("no effect") and ":" not in hit):
+            miss.append(it)
+    return miss
+
+
+if __name__ == "__main__":
+    import json
+    b = BirthData(*map(int, sys.argv[1].split("-")), *map(int, sys.argv[2].split(":")), float(sys.argv[3]), float(sys.argv[4]), float(sys.argv[5]))
+    print(json.dumps(coverage(b, sys.argv[6] if len(sys.argv) > 6 else "career"), indent=1))
