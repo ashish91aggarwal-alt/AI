@@ -5,3 +5,10 @@
   - Carry: song 0.0-7.56 s untouched, -14 LUFS (measured -14.2, peak -1.5 dBFS).
   - End: stem cut (demucs htdemucs --two-stems=drums): drums stop at video 6.40 s, melody/vocal stem gets an echo tail and fades 1.5 s (6.46-7.96). Last 2 s measured: -16 -> -18 -> -22 -> -27 -> -36 dB (falls away).
 - In-app song on Instagram: start at song 0.0 s so the phrase lands with the reel.
+
+## v3 (owner feedback: line was cut; whoosh not for every reel; edit to the mood)
+- Mood = soft, nostalgic: no whoosh/riser. Song starts on its first word with a 30 ms fade only.
+- Full couplet kept: vocal stem shows line 1 at 0-2.8 s, line 2 at 3.3-7.5 s (song time).
+- Video stretched to 9.25 s by slowing the last 1.55 s (motion-interpolated, natural motion, no freeze).
+- End: drums rest at 7.5 s; melody cut before the next line (7.65 s) and rings out on an echo tail to 9.25 s. Last 2 s: -17 -> -22 -> -28 -> -35 -> -42 -> -52 dB. -13.9 LUFS.
+- Rule learned: pick start/end treatments from the reel's mood; never cut a sung line mid-way (check the vocal stem).
