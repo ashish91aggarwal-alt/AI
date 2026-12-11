@@ -33,3 +33,9 @@ Skills used: editing/ghost-effect.md, editing/sky-swap.md (approved), editing/li
 - Owner images from ChatGPT looked washed out: graded locally (contrast 1.12, saturation 1.35, gamma 0.95, S-curve) to match the earlier rich look.
 - MiniMax H3 10 s from the graded couple frame (60 credits). Model left his head floating ~0.7 s: fixed locally by blending his area toward a clean end plate (ghost 12% from frame 1 -> 30% -> gone by 7.2 s), warm glow + rising gold dust.
 - Slowed 1.656x (motion interpolation) to 16.75 s; audio = v4 mix (both lines, echo tail).
+
+## v6 (35 s, owner audio with 2 paras)
+- "Something is wrong" from frame 1: boy grey/cold, 38-50% see-through, flickers fully away on a few frames; she stays in full colour. Hook text 0-3.5 s: "Dhyan se dekho... kuch toh galat hai".
+- Memory (v5 clip, 16.75 s) -> 0.75 s white flash -> present night girl crying (girl3 clip slowed 2.39x, 19.1 s).
+- Lyrics on screen at 70% height, timed by whisper on the vocal stem: L1 0-5.8 / 17-23.2, L2 8.5-16.4 / 25-32.9.
+- Audio: full 34.5 s owner clip, drums rest at 32.95, melody echo tail to 35.0; louder per owner: -11.8 LUFS, TP -1.
