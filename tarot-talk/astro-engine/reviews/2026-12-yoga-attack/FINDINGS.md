@@ -32,3 +32,13 @@
   - some Raman family yogas whose definitions we have not confirmed
   - Tajika balas
   - Sarvatobhadra
+
+## 4. Second check from public sources (2026-12-11, evening)
+- **Book not used:** Raman's *Three Hundred Important Combinations* is in print and under copyright, so no pirated PDF was used. Only free public pages were read.
+- **Confirmed as coded:** BVR 29, 58, 59, 103, 104, 108-110, 112-113, 129 and 241.
+- **Corrected:**
+  - Rogagrastha (BVR 111): lagna lord in lagna with the 6th/8th/12th lord, or a weak lagna lord in a kendra or trine.
+  - Bhagya (BVR 241): a strong benefic in the 1st, 3rd or 5th aspecting the 9th **house**.
+  - Daridra (BVR 104): 11th lord in the 6th, 8th or 12th. Raman himself calls it common.
+- **Variants added:** Kusuma (Jataka form), Bheri (second form).
+- **Still to check:** 71 rules tagged `bvr` against the book itself.

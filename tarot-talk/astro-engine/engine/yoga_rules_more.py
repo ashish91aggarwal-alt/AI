@@ -834,6 +834,9 @@ CONFLICTS = [("Sheeghra Vivaha (early marriage)", "Vilambita Vivaha (late marria
              ("Shubha", "Ashubha"), ("Shubhamala", "Ashubhamala"), ("Dehasthaulya (heavy build)", "Krishanga (thin build)")]
 
 
+VERIFIED = {'Jaya': 'BVR 58 (checked)', 'Vidyut': 'BVR 59 (checked)', 'Bharati': 'BVR 29 (checked)', 'Bahudravyarjana': 'BVR 129 / Wikipedia Dhana yoga (checked)', 'Duryoga': 'BVR 103 (checked)', 'Sharira Saukhya (good health)': 'BVR 108 (checked)', 'Dehapushti (well-built body)': 'BVR 109 (checked)', 'Dehakashta (bodily trouble)': 'BVR 110 (checked)', 'Krishanga (thin build)': 'BVR 112-113 (checked)'}
+
+
 def run(b: BirthData, on: str = "2026-12-11") -> list[dict]:
     c = C(b, on); out = []
     last = {}
@@ -844,8 +847,9 @@ def run(b: BirthData, on: str = "2026-12-11") -> list[dict]:
             ok, mem, why = R["fn"](c)
         except Exception as e:
             ok, mem, why = False, [], f"error: {e}"
+        conf, src = (("verified", VERIFIED[R["name"]]) if R["name"] in VERIFIED else (R["conf"], R["src"]))
         out.append({"name": R["name"], "group": R["group"], "present": bool(ok), "members": mem, "why": why,
-                    "conf": R["conf"], "sensitive": R["sensitive"], "source": R["src"]})
+                    "conf": conf, "sensitive": R["sensitive"], "source": src})
     by = {r["name"]: r for r in out}
     for a, b_ in CONFLICTS:                                     # textbook yogas can contradict: never show one side alone as fact
         if by.get(a, {}).get("present") and by.get(b_, {}).get("present"):
