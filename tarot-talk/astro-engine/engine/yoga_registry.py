@@ -249,8 +249,9 @@ def money_property_yogas(b: BirthData, on: str) -> list[dict]:
     if good(L[4]) and h[L[4]] in kk and any(asp(x, L[4]) or s[x] == s[L[4]] for x in ("Jupiter", "Venus", "Mercury")): add("Uttama Griha", [L[4]], "strong 4th lord in kendra/trine with a benefic link", "Phaladeepika 6 (simplified)")
     if link(L[4], "Mars") and not weak("Mars"): add("Bhoomi Labha (land)", [L[4], "Mars"], "4th lord linked with Mars (land karaka)", "classical (simplified)")
     if link(L[4], "Venus") and not weak("Venus") and not weak(L[4]): add("Vahana", [L[4], "Venus"], "4th lord linked with Venus (vehicles)", "classical (simplified)")
-    if link(L[4], L[9]) or link(L[4], "Sun"): add("Paitrika Sampatti (family property)", [L[4], L[9]], "4th lord linked with the 9th lord or the Sun", "classical (simplified)")
-    if r.get("yogas") and any(y["yoga"].startswith("Daridra") for y in r["yogas"]) and (good("Jupiter") or good(L[1])): add("Daridra Bhanga", ["Jupiter", L[1]], "a Daridra pattern eased by a strong Jupiter or lagna lord", "classical (simplified)")
+    if L[4] != L[9] and link(L[4], L[9]) and not weak(L[4]) and not weak("Sun"): add("Paitrika Sampatti (family property)", [L[4], L[9], "Sun"], "4th lord linked with the 9th lord, 4th lord and Sun not weak", "classical (simplified)")
+    from classical import wealth_ascetic_yogas
+    if any(y["yoga"].startswith("Daridra") for y in wealth_ascetic_yogas(v, P)) and (good("Jupiter") or good(L[1])): add("Daridra Bhanga", ["Jupiter", L[1]], "a Daridra pattern eased by a strong Jupiter or lagna lord", "classical (simplified)")
     if h["Rahu"] == 6 and h["Jupiter"] in KENDRA: add("Ashtalakshmi (popular)", ["Rahu", "Jupiter"], "Rahu in the 6th, Jupiter in a kendra", "popular", "popular")
     return out
 
@@ -266,7 +267,14 @@ def points(b: BirthData) -> dict:
     f = lambda x: {"sign": SIGNS[int(x // 30)], "deg": round(x % 30, 2), "nak_lord": NAK_LORD[int(x // NAK)]}
     return {"Bhrigu Bindu": f(bb), "Yogi point": {**f(yogi), "yogi_planet": NAK_LORD[int(yogi // NAK)]},
             "Avayogi": {**f(avayogi), "avayogi_planet": NAK_LORD[int(avayogi // NAK)]},
-            "Duplicate Yogi": {"planet": SIGN_LORD[int(yogi // 30)]}}
+            "Duplicate Yogi": {"planet": SIGN_LORD[int(yogi // 30)]}, **_more_points(b)}
+
+
+def _more_points(b):
+    from points_more import special
+    sp = special(b)
+    return {"Sri Lagna": sp["Sri Lagna"], "Pranapada": sp["Pranapada"], "Varnada Lagna": sp["Varnada Lagna"],
+            "Sensitive degrees": sp["sensitive_degrees"], "Shayanadi states": sp["shayanadi"]}
 
 
 @functools.lru_cache(maxsize=16)
@@ -280,11 +288,17 @@ def register(b: BirthData, on: str, male: bool = True) -> dict:
     key = (b.year, b.month, b.day, b.hour, b.minute, b.tz_hours, b.lat, b.lon)
     eng = [{"name": n, "members": list(m), "why": w, "level": lv, "source": "engine"} for n, m, w, lv in _engine_yogas(key)]
     ext = extra_yogas(b, on, male) + family_yogas(b, on) + money_property_yogas(b, on)
+    import yoga_rules_more as YM
+    more = YM.run(b, on)
+    ext += [{"name": m["name"], "members": m["members"], "why": m["why"], "source": m["source"], "weight": 0.1,
+             "kind": "pattern" if m["group"] in ("bhava", "mind", "body", "family", "info") else "good", "sensitive": m["sensitive"], "conf": m["conf"]}
+            for m in more if m["present"]]
     present = eng + [{**y, "level": "popular" if y["kind"] == "popular" else "pattern" if y["kind"] == "pattern" else "rule"} for y in ext if not any(e["name"].startswith(y["name"].split(" (")[0]) for e in eng)]
-    names = [n for g in ENGINE_CHECKED.values() for n in g] + EXTRA
+    names = [n for g in ENGINE_CHECKED.values() for n in g] + EXTRA + [m["name"] for m in more]
     pn = [p["name"] for p in present]
     hit = lambda n: any(x == n or x.startswith(n + " ") or x.startswith(n + "(") or n.startswith(x.split(" (")[0] + " (") and x.split(" (")[0] == n.split(" (")[0] for x in pn)
     absent = [n for n in names if not hit(n)]
+    for p in present: p.setdefault("sensitive", False); p.setdefault("conf", "classical" if p.get("source") == "engine" else "simplified")
     return {"present": present, "absent": absent, "not_built": NOT_BUILT, "points": points(b),
             "checked": len(names), "source_note": "engine (analysis, classical, notes_layer, classical_links) + yoga_registry rules"}
 

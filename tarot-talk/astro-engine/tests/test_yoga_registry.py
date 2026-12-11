@@ -12,12 +12,12 @@ for i in range(6):
     r = register(b, "2026-12-11")
     assert r["checked"] == len(names), (r["checked"], len(names))
     assert len(r["absent"]) <= len(names)
-    assert set(r["points"]) == {"Bhrigu Bindu", "Yogi point", "Avayogi", "Duplicate Yogi"}
+    assert {"Bhrigu Bindu", "Yogi point", "Avayogi", "Duplicate Yogi", "Sri Lagna"} <= set(r["points"])
     for y in r["present"]:
         assert y["name"] and "why" in y
 print("PASS yoga registry:", len(names), "names checked on 6 random charts")
 
 from yoga_catalogue import catalogue
 c = catalogue()
-assert all(r["status"] in ("built", "family", "kept_out", "not_built") for r in c["rows"])
+assert all(r["status"] in ("built", "built_sensitive", "family", "kept_out", "not_built") for r in c["rows"])
 print("PASS catalogue:", len(c["rows"]), c["counts"])
