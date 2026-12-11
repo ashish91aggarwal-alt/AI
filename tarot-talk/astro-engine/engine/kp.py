@@ -20,9 +20,9 @@ EVENTS = {  # main cusp, houses that give, houses that deny
     "recovery_from_illness": (1, {1, 5, 11}, {6, 8, 12}),
     "win_dispute": (6, {6, 11}, {5, 12}),
     "business_gain": (7, {2, 7, 10, 11}, {5, 8, 12}),
-    # common KP reading (verify against a KP reader): 6 brings the loan, 8 and 12 close it
+    # KP house groups (loan promise 6 with 2, 11; repayment 12 with 5, 8; 5 = 12th from 6th). Still worth a KP reader's check.
     "loan_get": (6, {2, 6, 11}, {5, 8, 12}),
-    "loan_repay": (12, {8, 12}, {2, 6, 11}),
+    "loan_repay": (12, {5, 8, 12}, {2, 6, 11}),
 }
 EVENTS_HI = {"marriage": "विवाह", "job_career": "नौकरी/करियर", "children": "संतान",
              "property_home": "संपत्ति/घर", "foreign_travel_settle": "विदेश",

@@ -67,5 +67,10 @@ Role: `astro`. Owner: Ashish. Reply in short, plain Hindi/Hinglish bullets, time
 
    Swapping them in means new baselines. Ask before changing; the owner has said fictional samples are fine.
 4. **Skill update:** the tt-profession-report skill updates were proposed on cards; whether they were saved is unknown. This README and HANDOFF are the source of truth.
-5. **Verification:** the KP loan events and the rare_more items tagged `uncertain` need checking.
+5. **Verification (11 Dec, partly done):**
+   - KP: `loan_repay` now uses 12 with 5, 8 (KP house-group table; 5 = 12th from 6th). `loan_get` (6 with 2, 11) matched already.
+   - Kala Dasha rewritten: four day-parts (dawn, day, dusk, night = sixths around sunrise and sunset); first cycle = 120 x share gone; planet k gets k/45 of its cycle. Sums to 120.
+   - Chakra Dasha fixed: day birth from the lagna lord's sign, night from lagna, dawn/dusk from the 2nd (was lagna/Moon).
+   - Dagdha rashi and nakshatra tables checked against the common table: they match.
+   - Both dashas still `uncertain`: the only source is P.V.R. Narasimha Rao's reading of BPHS 46. Still open: Brahma, Padanadhamsa, Panchaswara, Ashtakavarga Dasha, Vighati lagna.
 6. **Optional:** a Hindi version of the path reports.

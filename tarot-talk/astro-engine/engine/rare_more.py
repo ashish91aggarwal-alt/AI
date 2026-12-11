@@ -86,6 +86,18 @@ def _run_planets(order, years_fn, birth, on, cycles=2):
     return {"periods": out, "now": next((p for p in out if p["start"] <= d < p["end"]), None)}
 
 
+def _day_part(b: BirthData):
+    """Four parts of the day (BPHS as read by P.V.R. Narasimha Rao): each daytime and night is cut in six;
+    the sixths next to sunrise are dawn, those next to sunset are dusk. Returns (part, share already gone)."""
+    rise, sset, rise2 = _sun_events(b); jd = b.jd_ut()
+    D, N = sset - rise, rise2 - sset
+    for part, a, z in (("dawn", rise - N / 6, rise + D / 6), ("day", rise + D / 6, sset - D / 6),
+                       ("dusk", sset - D / 6, sset + N / 6), ("night", sset + N / 6, rise2 - N / 6),
+                       ("dawn", rise2 - N / 6, rise2 + D / 6)):
+        if a <= jd < z: return part, (jd - a) / (z - a)
+    return "day", 0.5
+
+
 # ---------------------------------------------------------------- sign dashas
 def sign_dashas(b: BirthData, on: datetime) -> dict:
     B = _base(b); so, asc, birth = B["so"], B["asc"], B["birth"]
@@ -137,10 +149,11 @@ def sign_dashas(b: BirthData, on: datetime) -> dict:
     out["Niryana Shoola Dasha"] = {**_run_signs([(ns + (k if ns % 2 == 0 else -k)) % 12 for k in range(12)], lambda s: 9, birth, on, 1),
                                    "start": SIGNS[ns], "conf": "simplified", "sensitive": True,
                                    "note": "from the stronger of 2nd and 8th, 9 years each; timing of ends: astrologer view only"}
-    rise, sset, _ = _sun_events(b); day = rise <= b.jd_ut() < sset
-    cs = asc if day else so["Moon"]
+    part, _ = _day_part(b)
+    cs = {"day": so[SIGN_LORD[asc]], "night": asc}.get(part, (asc + 1) % 12)
     out["Chakra Dasha"] = {**_run_signs([(cs + k) % 12 for k in range(12)], lambda s: 10, birth, on, 1), "start": SIGNS[cs],
-                           "conf": "uncertain", "note": "day birth from lagna, night birth from the Moon sign; 10 years each"}
+                           "birth_part": part, "conf": "uncertain",
+                           "note": "BPHS 46 as read by PVR Narasimha Rao: day birth from the lagna lord's sign, night from lagna, dawn or dusk from the 2nd; 10 years each"}
     return out
 
 
@@ -159,11 +172,16 @@ def planet_dashas(b: BirthData, on: datetime, name: str | None = None) -> dict:
     st = _stronger(asc, (asc + 6) % 12, so)
     out["Moola Dasha"] = {**_run_planets(grouped(st), lambda p: DASHA_YEARS[p], birth, on, 1), "conf": "simplified",
                           "note": "planets in kendradi order from the stronger of lagna/7th; Vimshottari years, no remainder correction"}
-    rise, sset, rise2 = _sun_events(b); jd = b.jd_ut(); day = rise <= jd < sset
-    frac = ((jd - rise) / (sset - rise)) if day else (jd - sset) / (rise2 - sset)
-    seq = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
-    out["Kala Dasha"] = {**_run_planets(seq, lambda p: max(0.1, (seq.index(p) + 1) * 2 * min(1, frac)), birth, on, 6),
-                         "conf": "uncertain", "note": "years = serial number x 2 x share of the day (or night) gone at birth; check BPHS 46"}
+    part, frac = _day_part(b)
+    F = 120 * frac; seq = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
+    kp = [(p, (i + 1) * F / 45) for i, p in enumerate(seq)] + [(p, (i + 1) * (120 - F) / 45) for i, p in enumerate(seq)]
+    t, per = birth, []
+    for p, y in kp:
+        e = t + timedelta(days=y * YEAR); per.append({"lord": p, "start": t.date().isoformat(), "end": e.date().isoformat(), "years": round(y, 2)}); t = e
+    d = on.date().isoformat()
+    out["Kala Dasha"] = {"periods": per, "now": next((x for x in per if x["start"] <= d < x["end"]), None), "birth_part": part,
+                         "first_cycle_years": round(F, 2), "conf": "uncertain",
+                         "note": "BPHS 46 as read by PVR Narasimha Rao: first cycle = 120 x share of the birth's day-part gone; planet k gets k/45 of its cycle"}
     if name:
         v = next((ch for ch in name.lower() if ch in "aeiou"), "a")
         order = list("aeiou"); i = order.index(v)
