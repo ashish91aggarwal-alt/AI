@@ -20,11 +20,15 @@ EVENTS = {  # main cusp, houses that give, houses that deny
     "recovery_from_illness": (1, {1, 5, 11}, {6, 8, 12}),
     "win_dispute": (6, {6, 11}, {5, 12}),
     "business_gain": (7, {2, 7, 10, 11}, {5, 8, 12}),
+    # common KP reading (verify against a KP reader): 6 brings the loan, 8 and 12 close it
+    "loan_get": (6, {2, 6, 11}, {5, 8, 12}),
+    "loan_repay": (12, {8, 12}, {2, 6, 11}),
 }
 EVENTS_HI = {"marriage": "विवाह", "job_career": "नौकरी/करियर", "children": "संतान",
              "property_home": "संपत्ति/घर", "foreign_travel_settle": "विदेश",
              "education": "शिक्षा", "recovery_from_illness": "रोग से सुधार",
-             "win_dispute": "विवाद में जीत", "business_gain": "व्यापार लाभ"}
+             "win_dispute": "विवाद में जीत", "business_gain": "व्यापार लाभ",
+             "loan_get": "कर्ज़ मिलना", "loan_repay": "कर्ज़ चुकाना"}
 
 
 def significations(kp: dict) -> dict:

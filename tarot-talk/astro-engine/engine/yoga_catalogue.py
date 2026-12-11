@@ -90,6 +90,20 @@ ALIAS = {"chhatrabhava": "chhatra", "rajachakra": "chakra", "dwadashottari": "x"
          "vivahabhanga": "kalatranasha", "dampatyaviyoga": "kalatranasha", "dampatyasukha": "kalatrasukha", "aputra": "anapatya", "vamsacheda": "anapatya",
          "satputra": "putrasukha", "nishturabhashi": "durmukha", "jada": "buddhijada", "dvivivaha": "dvivivaha", "punarvivaha": "dvivivaha",
          "dwadashasahodara": "dwadasha", "saptasankhyasahodara": "dwadasha", "bhoominasha": "bhoominasha", "kalanirdeshatputranasha": "kalanirdeshatputranasha"}
+# rare_more.py (Dec 2026): sign and planet dashas, longevity spans (sensitive), Sarvatobhadra, Dagdha, Vighati, Tajika balas, Prastara AV
+RARE = set("""drigdasha mooladasha taradasha sudasha mandookadasha trikonadasha brahmadasha varnadadasha kaladasha yogardhadasha chakradasha
+padanadhamsadasha kendradidasha panchaswaradasha pindayudasha amsayudasha ashtakavargadasha niryanashooladasha sarvatobhadrachakra vighatilagna
+dagdharashi dagdhanakshatra harshabala panchavargeeyabala dwadashavargeeyabala prastaraashtakavarga""".split())
+# names whose rule could not be checked against a source we may use; they wait for the owner's purchased book (BVR 300 Combinations)
+# or for data we do not have. Never guessed.
+WAITING = {"mudrika": "definition not in any free source we may use: waits for the BVR book",
+           "vahanalabha": "BVR wording needed (differs from Vahana yoga): waits for the book",
+           "matrugami": "BVR wording needed: waits for the book", "sahodareesangama": "BVR wording needed: waits for the book",
+           "satkathadishravana": "BVR wording needed: waits for the book", "jananatpurvampitrumarana": "BVR wording needed: waits for the book",
+           "upapadacancellation": "school-specific rule set: waits for a named source",
+           "drekkananavamsalagnaraja": "source not identified: waits for a named source",
+           "sahayogi": "term not defined the same way in two sources: waits for a named source",
+           "adhanalagna": "needs the conception time, which nobody has"}
 COND_DASHA = {"dwadashottari", "panchottari", "shatabdika", "chaturashitisama", "shashtihayani", "shattrimshasama"}
 
 
@@ -97,7 +111,8 @@ def status(name: str) -> str:
     global MORE
     if MORE is None: MORE = _more_names()
     n = norm(name)
-    if n in COND_DASHA: return "built"
+    if n in COND_DASHA or n in RARE: return "built_sensitive" if n in ("pindayudasha", "amsayudasha", "ashtakavargadasha", "niryanashooladasha") else "built"
+    if n in WAITING: return "waiting"
     a = ALIAS.get(n, n)
     if n in BUILT or a in BUILT or n in MORE or a in MORE:
         return "built_sensitive" if KEPT_OUT.search(name) else "built"
@@ -110,10 +125,12 @@ def catalogue() -> dict:
     rows = [{"section": s, "name": n, "status": status(n)} for s, n in load()]
     cnt = {}
     for r in rows: cnt[r["status"]] = cnt.get(r["status"], 0) + 1
-    return {"rows": rows, "counts": cnt, "not_built": [r["name"] for r in rows if r["status"] == "not_built"]}
+    return {"rows": rows, "counts": cnt, "not_built": [r["name"] for r in rows if r["status"] == "not_built"],
+            "waiting": {r["name"]: WAITING[norm(r["name"])] for r in rows if r["status"] == "waiting"}}
 
 
 if __name__ == "__main__":
     c = catalogue()
     print("total", len(c["rows"]), c["counts"])
     print("NOT BUILT:", ", ".join(c["not_built"]))
+    print("WAITING:", c["waiting"])

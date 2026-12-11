@@ -67,7 +67,7 @@ def coverage(b: BirthData, domain: str = "career", start: int = 2027, end: int =
     from yoga_catalogue import catalogue
     cat = catalogue()
     add("yoga.catalogue", f"Outside checklist of {len(cat['rows'])} named yogas and factors: {cat['counts']}. Not built (say so if asked): "
-        + ", ".join(cat["not_built"][:40]) + (" ..." if len(cat["not_built"]) > 40 else ""), "yoga")
+        + (", ".join(cat["not_built"][:40]) or "none") + ". Waiting for a source: " + ", ".join(cat.get("waiting", {})), "yoga")
     for k, x in reg["points"].items():
         add(f"point.{k}", f"{k}: {x}", "planet")
     for k, what in (("avasthas", "planet states (baladi, jagradadi, deeptadi)"), ("upagrahas", "Gulika / Mandi and other sub-planets"),
@@ -75,7 +75,11 @@ def coverage(b: BirthData, domain: str = "career", start: int = 2027, end: int =
                     ("ishta_kashta", "good vs hard result share of each planet"), ("pushkara", "pushkara navamsa / degree"),
                     ("inauspicious_birth", "gandanta, amavasya and other birth notes"), ("sudarshana", "Sudarshana chakra (lagna, Moon, Sun together)"),
                     ("other_dashas", "Ashtottari, Kalachakra, Narayana, Dwisaptati, Shodashottari (applicability first)"),
-                    ("argala", "argala (intervention) on the key houses"), ("panchang_birth", "birth tithi, vara, nakshatra, yoga, karana")):
+                    ("argala", "argala (intervention) on the key houses"), ("panchang_birth", "birth tithi, vara, nakshatra, yoga, karana"),
+                    ("rare_sign_dashas", "Kendradi, Yogardha, Mandooka, Trikona, Drig, Sudasha, Varnada, Padanadhamsa, Brahma, Chakra dashas (running sign)"),
+                    ("rare_planet_dashas", "Tara, Moola, Kala dashas (running planet)"),
+                    ("sarvatobhadra", "Sarvatobhadra chakra: vedha on the birth star"), ("dagdha", "Dagdha signs and nakshatra of the birth tithi/day"),
+                    ("tajika_balas", "Harsha, Pancha-vargeeya, Dwadasha-vargeeya bala"), ("prastara_av", "Prastara Ashtakavarga (who gave each bindu)")):
         add(f"factor.{k}", what, "classical")
     j = jaimini(v, b.utc(), on)
     add("jaimini.amk", "Jaimini career indicator (Amatyakaraka)", "jaimini")

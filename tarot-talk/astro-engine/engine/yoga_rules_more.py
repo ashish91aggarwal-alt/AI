@@ -837,6 +837,49 @@ CONFLICTS = [("Sheeghra Vivaha (early marriage)", "Vilambita Vivaha (late marria
 VERIFIED = {'Jaya': 'BVR 58 (checked)', 'Vidyut': 'BVR 59 (checked)', 'Bharati': 'BVR 29 (checked)', 'Bahudravyarjana': 'BVR 129 / Wikipedia Dhana yoga (checked)', 'Duryoga': 'BVR 103 (checked)', 'Sharira Saukhya (good health)': 'BVR 108 (checked)', 'Dehapushti (well-built body)': 'BVR 109 (checked)', 'Dehakashta (bodily trouble)': 'BVR 110 (checked)', 'Krishanga (thin build)': 'BVR 112-113 (checked)'}
 
 
+
+# ---- BPHS 83 curse branches checked against the verse page (enjoylearningsanskrit, ch. 83). Sensitive: childlessness readings, astrologer view only.
+def _withmal(c, p): return any(q != p and c.s[q] == c.s[p] for q in c.mal)
+def _afflicted(c, k): return bool(c.mal_on(k))
+def _branches(c, items):
+    hit = [v for v, ok in items if ok]
+    return bool(hit), hit
+@rule("Brahmana Shapa", "curse", "bphs", True, "BPHS 83.72-78")
+def _(c):
+    L = c.L; h = c.h
+    ok, hit = _branches(c, [
+        ("83.72", c.s["Rahu"] in (8, 11) and all(h[p] == 5 for p in ("Jupiter", "Mars", "Saturn")) and h[L[9]] in DUS),
+        ("83.73", h[L[9]] == 5 and h[L[5]] == 12 and all(c.s[p] == c.s[L[5]] for p in ("Jupiter", "Mars", "Rahu") if p != L[5])),
+        ("83.74", c.dig(L[9]) == "debilitated" and h[L[12]] == 5 and (c.s["Rahu"] == c.s[L[12]] or c.sees("Rahu", L[12]))),
+        ("83.75", c.dig("Jupiter") == "debilitated" and h["Rahu"] in (1, 5) and h[L[5]] in DUS),
+        ("83.76", (L[5] == "Jupiter" and h["Jupiter"] == 8 and _withmal(c, "Jupiter")) or (c.s[L[5]] == c.s["Sun"] == c.s["Moon"] and L[5] not in ("Sun", "Moon"))),
+        ("83.77", c.nav["Jupiter"] in (9, 10) and c.s["Jupiter"] == c.s["Saturn"] == c.s["Mars"] and h[L[5]] == 12),
+        ("83.78", (h["Saturn"] == h["Jupiter"] == 1) or (h["Saturn"] == h["Rahu"] == 9) or (h["Saturn"] == h["Jupiter"] == 12))])
+    return ok, ["Jupiter", L[5], L[9]], "BPHS " + ", ".join(hit) if hit else "no branch"
+@rule("Matula Shapa", "curse", "bphs", True, "BPHS 83.65-66")
+def _(c):
+    h, L = c.h, c.L
+    ok, hit = _branches(c, [
+        ("83.65", all(h[p] == 5 for p in ("Mercury", "Jupiter", "Mars", "Rahu")) and h["Saturn"] == 1),
+        ("83.66", h[L[1]] == 5 and h[L[5]] == 5 and all(h[p] == 5 for p in ("Mercury", "Mars", "Saturn")))])
+    return ok, ["Mercury", L[5]], "BPHS " + ", ".join(hit) if hit else "no branch"
+@rule("Patni Shapa", "curse", "bphs", True, "BPHS 83.82-92")
+def _(c):
+    h, L = c.h, c.L
+    ok, hit = _branches(c, [
+        ("83.82", h[L[7]] == 5 and SIGN_LORD[c.nav["Saturn"]] == L[7] and h[L[5]] == 12),
+        ("83.83", h[L[7]] == 12 and h[L[5]] == 12 and _withmal(c, "Jupiter")),
+        ("83.84", h["Venus"] == 5 and h[L[7]] == 8 and _withmal(c, "Jupiter")),
+        ("83.85", any(h[p] == 2 for p in c.mal) and h[L[7]] == 12 and any(h[p] == 5 for p in c.mal)),
+        ("83.86", h["Venus"] == 9 and h[L[7]] == 12 and _afflicted(c, 1) and _afflicted(c, 5)),
+        ("83.88", c.sign_of_house(5) in (1, 6) and h["Rahu"] == 5 and h["Moon"] == 5 and all(any(h[p] == k for p in c.mal) for k in (12, 1, 2))),
+        ("83.89", h["Saturn"] == h["Venus"] == 7 and h[L[8]] == 5 and h["Sun"] == 5 and h["Rahu"] == 1),
+        ("83.90", h["Mars"] == 2 and h["Jupiter"] == 12 and h["Venus"] == 5 and ((h["Saturn"] == h["Rahu"] == 5) or any(c.sees(p, "Venus") for p in c.mal))),
+        ("83.91", h[L[2]] == 12 and h[L[7]] == 12 and h["Mars"] == 5 and h["Saturn"] == 1 and _withmal(c, "Jupiter")),
+        ("83.92", h["Rahu"] == 1 and h["Saturn"] == 5 and h["Mars"] == 9 and h[L[5]] == 8 and h[L[7]] == 8)])
+    return ok, ["Venus", L[7], L[5]], "BPHS " + ", ".join(hit) if hit else "no branch"
+
+
 def run(b: BirthData, on: str = "2026-12-11") -> list[dict]:
     c = C(b, on); out = []
     last = {}

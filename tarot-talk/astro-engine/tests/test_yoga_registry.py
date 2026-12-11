@@ -19,5 +19,5 @@ print("PASS yoga registry:", r["checked"], "names checked on 6 random charts")
 
 from yoga_catalogue import catalogue
 c = catalogue()
-assert all(r["status"] in ("built", "built_sensitive", "family", "not_built") for r in c["rows"])
+assert all(r["status"] in ("built", "built_sensitive", "family", "not_built", "waiting") for r in c["rows"])
 print("PASS catalogue:", len(c["rows"]), c["counts"])

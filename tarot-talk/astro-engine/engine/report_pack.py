@@ -501,6 +501,7 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
             "lk_sleeping_planets": lk["sleeping_planets"],
             "more_yogas": [{k: y[k] for k in ("name", "group", "why", "conf", "sensitive")} for y in __import__("yoga_rules_more").run(b, on) if y["present"]],
             "more_points": __import__("points_more").special(b),
+            "rare": __import__("rare_more").all_rare(b, datetime.fromisoformat(on) if isinstance(on, str) else on),
             "consultant_only": {"shapa": RX.shapa(r),"inauspicious_birth": [x["condition"] for x in C.inauspicious_birth(b, v)],
                                 "kp_events": {e: x["verdict"] for e, x in kp["events"].items()}},
         },

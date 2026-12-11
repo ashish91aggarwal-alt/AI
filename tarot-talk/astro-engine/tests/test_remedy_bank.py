@@ -19,7 +19,7 @@ COVERED = {  # in the bank through remedy_rulebook.json / remedy_catalog.json / 
     "life_plan.CAT", "fault_funnel.PERSONA", "domain_model.DOMAINS", "domain_model.PLANETS", "analysis.PLANET_REMEDIES",
     "analysis.LAL_KITAB_RULES", "solver.REMEDIES", "ontology_domains.DOMAINS"}
 IGNORED = {  # not remedies: descriptions, effects, evidence notes, safety patterns, copies made at run time
-    "coverage.SITUATION": "report checklist of real-life facts (debt, law, tax), not remedies", "life_path.GATES": "job-to-business money gates, not remedies", "life_path.PROF": "kinds of work", "life_path.NUM_PLANET": "numerology map",
+    "yoga_rules_more.RULES": "yoga definitions (words like 'feeds others' describe a trait, not a remedy)", "coverage.SITUATION": "report checklist of real-life facts (debt, law, tax), not remedies", "life_path.GATES": "job-to-business money gates, not remedies", "life_path.PROF": "kinds of work", "life_path.NUM_PLANET": "numerology map",
     "consult_guide.PERSONA": "import of rules/planet_persona.json (already in the bank via fault_funnel)", "bphs34.TABLE": "yoga descriptions", "analysis.BPHS34": "yoga descriptions", "factors.FACTORS": "factor registry",
     "factors.IN_REPORT": "factor ids", "lal_kitab.EFFECT": "effects of a placement, not remedies", "analysis.LK_EFFECT": "effects",
     "remedies.LK_EFFECT": "effects", "remedy_why.GENERAL": "why gems, pujas and fasts are left out (never advice)", "remedy_why.GEM_NAME": "gem names, only ever listed as left out", "remedy_why.REASON": "reasons why a remedy is left out", "remedy_why.EXCESS_OF": "what too much of a planet looks like", "lal_kitab.EXCLUDED_REASONS": "why unsafe items were removed", "links.DIRECTION_TIER": "source note",

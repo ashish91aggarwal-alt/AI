@@ -123,7 +123,7 @@ def planet_fitness(b: BirthData, on: str) -> tuple[dict, list]:
         for p in (lord[2], lord[11]): adj("yoga.dhana_2_11", p, 0.10, "2nd and 11th lords together")
     # KP
     kp = kp_chart(b)
-    kph = {name: kp["planets"][i]["house"] for i, name in enumerate(["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"])}
+    kph = {r["planet"]: r["house"] for r in kp["planets"]}
     for p, h in kph.items():
         if h == 10: adj("kp.placidus_houses", p, 0.15, f"KP: {p} occupies the 10th")
         if h == 11: adj("kp.placidus_houses", p, 0.10, f"KP: {p} occupies the 11th")

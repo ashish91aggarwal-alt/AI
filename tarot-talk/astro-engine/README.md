@@ -14,6 +14,7 @@ Use it for what it does well, framed as tradition, never as a forecast:
 - Also: panchang, muhurta, vrat days, ingresses and stations (`engine/daily.py`, `muhurta.py`, `transits.py`).
 
 Setup: `pip install --break-system-packages pyswisseph` (plus `scikit-learn geonamescache` only for research).
+The accuracy test `tests/test_engine.py` (positions checked against NASA JPL DE421) also needs `pip install --break-system-packages astropy de421 jplephem`.
 Tests: run each `tests/test_*.py`.
 
 ---

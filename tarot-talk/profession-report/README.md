@@ -53,3 +53,14 @@ python3 planner.py --pack /tmp/work/pack.json --plan /tmp/work/plan.json \
 - Astrology only tilts yearly income (default +-8%) and gives timing; rupees come from
   the person's own figures. Money ranges are shown, never one exact number.
 - Output is a client file: keep it outside the repo; publish it as a private artifact.
+
+## Gating a hand-built report
+
+A report written by hand (not from TEMPLATE.md) still goes through every gate:
+
+```
+python3 html2content.py /tmp/work/report.html /tmp/work/report.content.json
+python3 checks.py /tmp/work/report.content.json /tmp/work/pack.json /tmp/work/decl.json
+```
+`decl.json` must declare every coverage item as `used` or `no effect: <reason>`.
+The best-vs-careful gate looks for "best / strongest / good for work" within 70 characters of a year that has a careful flag.
