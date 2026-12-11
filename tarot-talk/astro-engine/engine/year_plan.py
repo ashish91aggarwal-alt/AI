@@ -161,5 +161,5 @@ def year_plan(b: BirthData, start: int, end: int, profile: dict) -> list[dict]:
 
 if __name__ == "__main__":
     import json
-    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.79, 76.14)
+    b = BirthData(1990, 3, 15, 10, 20, 5.5, 26.91, 75.79)  # fictional sample
     print(json.dumps(year_plan(b, 2027, 2076, {"children_birth_years": [2024], "debt_until": 2031})[:3], indent=1))
