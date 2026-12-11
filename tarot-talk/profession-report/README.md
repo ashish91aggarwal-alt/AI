@@ -32,28 +32,6 @@ Lens lists:
 - Skill keys are the ones in `life_path.PROF`. A score of 0 means no skill; 1 means expert.
 - `gates` marks which of the money gates are already met.
 
-## Path planner (simple graphical version)
-
-One interactive page: pick a way of work and see net worth, income, home costs,
-saving, debt-free year, home-buy years and 50 colour strips (work, money, career,
-health care, mind, family, careful periods, good buying months, child events).
-Every page of the full written report is folded in below, so nothing is lost.
-
-```
-python3 run.py ... --out /tmp/work/pack.json            # as above
-python3 planner.py --pack /tmp/work/pack.json --plan /tmp/work/plan.json \
-  --full /tmp/work/report.html --out /tmp/work/planner.html
-```
-
-- `plan.json`: money figures (the page lets the person edit them) and 2-4 ways of work,
-  each as phases (`mult` = x take-home, `rel` = x last year, `growth_add` over the pay rise).
-  See `example/plan.sample.json` (fictional).
-- Gates (the build fails if any fails): every line of the full report must appear in the
-  page (preservation), plain words, no prediction words.
-- Astrology only tilts yearly income (default +-8%) and gives timing; rupees come from
-  the person's own figures. Money ranges are shown, never one exact number.
-- Output is a client file: keep it outside the repo; publish it as a private artifact.
-
 ## Gating a hand-built report
 
 A report written by hand (not from TEMPLATE.md) still goes through every gate:
@@ -64,3 +42,18 @@ python3 checks.py /tmp/work/report.content.json /tmp/work/pack.json /tmp/work/de
 ```
 `decl.json` must declare every coverage item as `used` or `no effect: <reason>`.
 The best-vs-careful gate looks for "best / strongest / good for work" within 70 characters of a year that has a careful flag.
+
+## One-way 50-year plans (path reports)
+
+Owner's rule (2026-12-11): one report per way of work (for example Operations, Property), everything by date,
+no rupee forecasts, no planet-by-planet page, health as body area + test (never an illness forecast).
+
+```
+python3 path_report.py --date .. --time .. --lat .. --lon .. --pack /tmp/work/pack.json --plan /tmp/work/plan_ops.json --today YYYY-MM-DD --out /tmp/work/ops.content.json
+python3 checks.py --profile path /tmp/work/ops.content.json /tmp/work/pack.json /tmp/work/decl.json
+python3 design.py /tmp/work/ops.content.json /tmp/work/pack.json "/tmp/work/Operations 50-Year Plan <Name>.pdf"
+```
+Pages: the answer (stages, best and hardest periods), main periods, every sub-period with what is running, chance for this
+work (vs the person's 50 years and vs its own main period) and what to do; small periods for the first five years; every
+sign change of Saturn, Jupiter and Rahu; milestones and property buying months; money and debt periods; health body areas
+and tests; family dates; year by year; how it was checked. The `path` gate profile adds: no rupee forecasts, no planet page.

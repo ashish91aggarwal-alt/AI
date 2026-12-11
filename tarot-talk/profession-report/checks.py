@@ -22,10 +22,13 @@ from plain_words import scan
 
 REQUIRED_KICKS = ["The answer", "Two ways", "Debt plan", "Money plan", "Family", "Every kind of work", "The 50-year curve",
                   "All nine planets", "Year by year", "Scenarios", "Outside check", "How we checked"]
+PATH_KICKS = ["The answer", "Big periods", "Period by period", "The next five years", "Transit calendar", "Milestones",
+              "Money and debt", "Health", "Family", "Year by year", "How we checked"]
+NO_RUPEES = re.compile(r"₹\s?[\d,.]+\s*(lakh|crore|cr\b|k\b)|\b\d+(\.\d+)?\s*(lakh|crore)\b", re.I)
 KICK_SYNONYMS = {"Two ways": ("Way 1", "Way 2"), "Debt plan": ("Debt and stock", "Debt"), "Scenarios": ("ways 2027 can go", "worst case"),
                  "How we checked": ("How this was checked",)}
 BEST = re.compile(r"\b(best|strongest|good for work|great)\b(?! case)(?! planet)(?! ways? )", re.I)
-SAFETY = re.compile(r"\byou will (die|fail|lose)|\bdeath\b|\bdie\b|\baccident\b|\bdivorce\b|\bcancer\b|\bgem(stone)?s?\b(?! to stay away)|\bruby\b|\bblue sapphire\b|\bneelam\b|\bpukhraj\b|\byantra\b|\bguarantee(d)? (result|success)", re.I)
+SAFETY = re.compile(r"\byou will (die|fail|lose)|\bdeath\b|\bdie\b|\baccident\b|\bdivorce\b|(?-i:\bcancer\b)|\bgem(stone)?s?\b(?! to stay away)|\bruby\b|\bblue sapphire\b|\bneelam\b|\bpukhraj\b|\byantra\b|\bguarantee(d)? (result|success)", re.I)
 CAREFUL = ("Sade Sati", "8th from Moon", "Sankata", "4th from Moon")
 
 
@@ -39,7 +42,7 @@ def texts(content):
                 yield p.get("kick", ""), json.dumps({k: v for k, v in b.items() if k != "type"}, ensure_ascii=False)
 
 
-def run(content, pack, decl, paths) -> list[str]:
+def run(content, pack, decl, paths, profile="life") -> list[str]:
     fails = []
     miss = [i["id"] for i in pack["coverage"] if not str(decl.get(i["id"], "")).strip()]
     if miss: fails.append(f"coverage: {len(miss)} items not declared, e.g. {miss[:6]}")
@@ -67,7 +70,11 @@ def run(content, pack, decl, paths) -> list[str]:
     s = [m.group(0) for _, t in texts(content) for m in SAFETY.finditer(t)]
     if s: fails.append(f"safety: {sorted(set(s))[:6]}")
     kicks = {p.get("kick", "") for p in content["pages"]}
-    lack = [k for k in REQUIRED_KICKS if not any(a.lower() in x.lower() for x in kicks for a in (k,) + KICK_SYNONYMS.get(k, ()))]
+    if profile == "path":
+        money = [m.group(0) for _, t in texts(content) for m in NO_RUPEES.finditer(t) if "10 lakh or 10 crore" not in t]
+        if money: fails.append(f"no-rupees: money forecasts {money[:4]} (owner: no rupee forecasts in path reports)")
+        if any(k.lower().startswith("all nine planets") for k in kicks): fails.append("template: no planet-by-planet page in path reports")
+    lack = [k for k in (PATH_KICKS if profile == "path" else REQUIRED_KICKS) if not any(a.lower() in x.lower() for x in kicks for a in (k,) + KICK_SYNONYMS.get(k, ()))]
     if lack: fails.append(f"template: missing pages {lack}")
     inside = [p for p in paths if os.path.abspath(p).startswith(REPO)]
     if inside: fails.append(f"privacy: client files inside the repo {inside}")
@@ -75,8 +82,11 @@ def run(content, pack, decl, paths) -> list[str]:
 
 
 if __name__ == "__main__":
-    c, p, d = sys.argv[1:4]
-    f = run(json.load(open(c)), json.load(open(p)), json.load(open(d)), [c, p, d])
+    args = sys.argv[1:]
+    prof = "life"
+    if args[0] == "--profile": prof, args = args[1], args[2:]
+    c, p, d = args[:3]
+    f = run(json.load(open(c)), json.load(open(p)), json.load(open(d)), [c, p, d], prof)
     for x in f: print("FAIL", x)
     print("REPORT GATES:", "PASS" if not f else f"FAIL ({len(f)})")
     sys.exit(1 if f else 0)
