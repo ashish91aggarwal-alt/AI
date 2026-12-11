@@ -28,3 +28,8 @@ Skills used: editing/ghost-effect.md, editing/sky-swap.md (approved), editing/li
 - 15-16.8 s: echo tail (v4 audio), hold on her face.
 - Build: paid image-to-video from the full-size couple frame (one clip, model does the dissolve and her turn = natural joint motion), then local: ghost opacity ramp, sky swap, gold particles, grade (warm -> cool). Audio = v4 mix.
 - Needs: full-size couple image (941x1672) from ChatGPT chat "Create sunset anime image" (owner uploads).
+
+## v5 built (2026-12-12 00:2x IST)
+- Owner images from ChatGPT looked washed out: graded locally (contrast 1.12, saturation 1.35, gamma 0.95, S-curve) to match the earlier rich look.
+- MiniMax H3 10 s from the graded couple frame (60 credits). Model left his head floating ~0.7 s: fixed locally by blending his area toward a clean end plate (ghost 12% from frame 1 -> 30% -> gone by 7.2 s), warm glow + rising gold dust.
+- Slowed 1.656x (motion interpolation) to 16.75 s; audio = v4 mix (both lines, echo tail).
