@@ -73,8 +73,12 @@ def coverage(b: BirthData, domain: str = "career", start: int = 2027, end: int =
         if c["cusp"] in KP_CUSPS.get(domain, []):
             add(f"kp.cusp{c['cusp']}", f"KP cusp {c['cusp']} sub-lord {c['sub_lord']}", "kp")
     add("kp.placidus_houses", "KP house positions (Placidus), not whole-sign", "kp")
-    for t in ("vimshottari.md", "vimshottari.ad", "vimshottari.pd", "yogini", "transit.saturn", "transit.jupiter", "transit.rahu_ketu",
-              "sade_sati", "saturn_return", "varshaphal"):
+    for k in ("A6", "A7", "A8", "A12"):
+        add(f"jaimini.{k}", f"Arudha {k}: {j['arudha_padas'][k]['sign']} (and which chara dasha period activates it)", "jaimini")
+    add("jaimini.UL", f"Upapada: {j['upapada']['sign']}", "jaimini")
+    for t in ("vimshottari.md", "vimshottari.ad", "vimshottari.pd", "yogini", "yogini.named_period", "transit.saturn", "transit.jupiter", "transit.rahu_ketu",
+              "transit.saturn_from_moon_4_8 (kantaka, ashtama)", "transit.jupiter_from_moon", "transit.nodes_over_natal_planets",
+              "transit.exact_dates (sign changes in the window)", "sade_sati.full_span", "saturn_return", "varshaphal"):
         add(t, t.replace(".", " ").replace("_", " "), "timing")
     for t in ("lal_kitab.placements", "lal_kitab.35yr_cycle", "numerology.mulank", "numerology.bhagyank", "numerology.personal_year"):
         add(t, t.replace(".", " ").replace("_", " "), "other_system")
@@ -85,12 +89,12 @@ def coverage(b: BirthData, domain: str = "career", start: int = 2027, end: int =
 
 # ---- situation layer: intake facts switch on fixed report sections, whatever was said in chat
 SITUATION = {
- "debt": ["debt.list (each lender, amount, rate, EMI, overdue?)", "debt.order (costliest / most dangerous first)", "debt.settlement (OTS, restructuring, informal lenders)",
+ "debt": ["debt.cheques_given (Sec 138 risk)", "debt.days_overdue (drives OTS %)", "debt.credit_report (CIBIL settled vs closed)", "debt.app_lenders (RBI directory)", "debt.recovery_rules", "debt.supplier_credit (MSME 45-day rule)", "debt.clearance_horizon (full payoff year)", "debt.list (each lender, amount, rate, EMI, overdue?)", "debt.order (costliest / most dangerous first)", "debt.settlement (OTS, restructuring, informal lenders)",
           "debt.timing (months to open lender talks, from chart + muhurta)", "debt.no_new_borrowing", "debt.family_money (spouse savings plan)", "debt.legal_rights (RBI rules, recovery agent conduct)", "debt.free_help (bank FLC)"],
- "stock": ["stock.count (what, how much, cost, age)", "stock.clearance (buyers, bundles, stock-lot)", "stock.cash_timeline", "stock.stop_buying"],
- "business_failing": ["business.wind_down_or_fix", "business.returns_and_credit", "business.gst_and_dues"],
- "partner_history": ["partners.rule", "partners.relatives"],
- "family": ["family.spouse_income_and_risk", "family.child_costs", "family.household_budget"],
+ "stock": ["stock.gst_itc_on_closing", "stock.recovery_rate (realistic %)", "stock.count (what, how much, cost, age)", "stock.clearance (buyers, bundles, stock-lot)", "stock.cash_timeline", "stock.stop_buying"],
+ "business_failing": ["business.wind_down_or_fix", "business.returns_and_credit", "business.gst_and_dues", "business.tax_loss_carry_forward"],
+ "partner_history": ["partners.rule", "partners.relatives", "partners.dissolution_deed_and_notice"],
+ "family": ["family.spouse_income_and_risk", "family.child_costs", "family.household_budget", "family.insurance_and_emergency_fund", "family.no_guarantees"],
  "career_change": ["career.options_ranked", "career.first_90_days", "career.job_vs_business_by_period", "career.skills_to_learn"],
  "age": ["life.phases_by_age", "life.health_care_note (care only, no prediction)"],
  "location": ["local.market_facts (city rules, registrations, prices)"],
