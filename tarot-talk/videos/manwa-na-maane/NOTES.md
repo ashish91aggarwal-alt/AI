@@ -39,3 +39,5 @@ Skills used: editing/ghost-effect.md, editing/sky-swap.md (approved), editing/li
 - Memory (v5 clip, 16.75 s) -> 0.75 s white flash -> present night girl crying (girl3 clip slowed 2.39x, 19.1 s).
 - Lyrics on screen at 70% height, timed by whisper on the vocal stem: L1 0-5.8 / 17-23.2, L2 8.5-16.4 / 25-32.9.
 - Audio: full 34.5 s owner clip, drums rest at 32.95, melody echo tail to 35.0; louder per owner: -11.8 LUFS, TP -1.
+
+## v8 (owner): no flicker/glitch, boy only faded grey; one solid caption whole reel: "Wo aaj bhi yaad aate hain..." (Lora italic, top 13%).
