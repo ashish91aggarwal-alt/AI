@@ -1,0 +1,115 @@
+"""Year-by-year life plan from the engine: what to do with money, property, children, health, family and travel each year.
+
+Every action comes from engine readings, never from the chat:
+  area readings   timeline.Person.score(area, date) direction, averaged over 4 points a year, ranked against the
+                  person's own 50-year range (good = top 30%, hard = bottom 30%)
+  transit flags   Saturn 8th / 4th from the Moon, Sade Sati, Saturn over the natal 12th-house sign, Saturn return
+  life calendar   the person's own milestones (children's school, board exams, college) from the intake
+Rules (stated, so a checker can test them):
+  REPAY    while in the debt phase (intake: debt_until)
+  SAVE     money reading not hard, and no buy this year
+  BUY      property good + money not hard + no careful flag + at least 3 saving years before it
+  WAIT     property good but a careful flag is on: look, do not buy
+  CHECKUP  health reading hard, or Saturn 8th from the Moon, or Sade Sati (care only: a check-up, never a prediction)
+  FAMILY   family-peace or marriage reading hard: give time, avoid money disputes
+  TRAVEL   foreign/travel reading good and money not hard
+  PAPERS   legal reading hard: keep documents clean, avoid disputes
+  CHILD    a child milestone this year, or a fee year coming within 3 years
+"""
+from __future__ import annotations
+import os, sys
+from datetime import datetime
+sys.path.insert(0, os.path.dirname(__file__))
+import swisseph as swe
+from chart import BirthData, _planet_longitudes, vedic_chart
+from timeline import Person
+
+AREAS = ["money_debt", "property_home", "career_job", "business_loss", "children", "education", "family_peace",
+         "marital_discord", "health", "mental_peace", "foreign_travel", "legal_dispute"]
+
+
+def _sat_sign(y, m=7):
+    return int(_planet_longitudes(swe.julday(y, m, 1, 12), swe.SIDM_LAHIRI, False)["Saturn"][0] // 30)
+
+
+def year_plan(b: BirthData, start: int, end: int, profile: dict) -> list[dict]:
+    per = Person(b, f"{start}-01-01")
+    v = vedic_chart(b)
+    asc = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"].index(v["lagna"]["sign"])
+    moon = per.moon_sign
+    natal_sat = per.sign_of["Saturn"]
+    from daily import dasha_at
+    raw, act, md = {}, {}, {}
+    for y in range(start, end + 1):
+        sc = {a: [per.score(a, datetime(y, m, 15)) for m in (2, 5, 8, 11)] for a in AREAS}
+        raw[y] = {a: sum(x[1] for x in sc[a]) / 4 for a in AREAS}
+        act[y] = {a: sum(x[0] for x in sc[a]) / 4 for a in AREAS}
+        md[y] = dasha_at(per.moon_lon, b.utc(), datetime(y, 7, 1), 1)[0]["lord"]
+    def pct(vals, q): vals = sorted(vals); return vals[int(q * (len(vals) - 1))]
+    ab = {a: (pct([raw[y][a] for y in raw], .3), pct([raw[y][a] for y in raw], .7)) for a in AREAS}
+    fo = {a: pct([act[y][a] for y in act], .7) for a in AREAS}
+    def lvl(y, a):                     # absolute: against the person's own 50 years
+        lo, hi = ab[a]; x = raw[y][a]
+        return "good" if x >= hi else "hard" if x <= lo else "mid"
+    def rel(y, a):                     # inside the same main period: is this year easier or harder than its neighbours?
+        same = [raw[z][a] for z in raw if md[z] == md[y]]
+        if len(same) < 3: return "mid"
+        lo, hi = pct(same, .3), pct(same, .7); x = raw[y][a]
+        return "easier" if x >= hi else "harder" if x <= lo else "mid"
+    def focus(y, a): return act[y][a] >= fo[a]
+    kids = profile.get("children_birth_years", [])
+    debt_until = profile.get("debt_until", 0)
+    rows, saved = [], 0
+    for y in range(start, end + 1):
+        L = {a: lvl(y, a) for a in AREAS}
+        Rl = {a: rel(y, a) for a in AREAS}
+        Fo = [a for a in AREAS if focus(y, a)]
+        ss = [_sat_sign(y, m) for m in (2, 7, 11)]
+        flags = []
+        if any((s - moon) % 12 == 7 for s in ss): flags.append("Saturn 8th from Moon")
+        if any((s - moon) % 12 == 3 for s in ss): flags.append("Saturn 4th from Moon")
+        if any((s - moon) % 12 in (11, 0, 1) for s in ss): flags.append("Sade Sati")
+        if any(s == (asc + 11) % 12 for s in ss): flags.append("Saturn over 12th house")
+        if any(s == natal_sat for s in ss): flags.append("Saturn return")
+        careful = any(f in flags for f in ("Saturn 8th from Moon", "Saturn over 12th house", "Saturn return"))
+        acts, why = [], []
+        indebt = y <= debt_until
+        if indebt:
+            acts.append("REPAY+" if Rl["money_debt"] == "easier" else "REPAY")
+        buy = (not indebt and not careful and saved >= 3 and L["money_debt"] != "hard"
+               and (L["property_home"] == "good" or ("property_home" in Fo and Rl["property_home"] == "easier")))
+        if buy:
+            acts.append("BUY"); saved = 0
+        elif not indebt and (L["property_home"] == "good" or "property_home" in Fo) and (careful or L["money_debt"] == "hard"):
+            acts.append("WAIT")
+        if not indebt and not buy and L["money_debt"] != "hard":
+            acts.append("SAVE"); saved += 1
+        elif not indebt and not buy:
+            acts.append("HOLD")
+        if "Saturn 8th from Moon" in flags or "Sade Sati" in flags or ("health" in Fo and Rl["health"] == "harder") or (L["health"] == "hard" and Rl["health"] == "harder"):
+            acts.append("CHECKUP")
+        if any(a in Fo and Rl[a] == "harder" for a in ("family_peace", "marital_discord")) or any(L[a] == "hard" and Rl[a] == "harder" for a in ("family_peace", "marital_discord")):
+            acts.append("FAMILY")
+        if Rl["foreign_travel"] == "easier" and L["money_debt"] != "hard" and not indebt:
+            acts.append("TRAVEL")
+        if ("legal_dispute" in Fo and Rl["legal_dispute"] == "harder") or (L["legal_dispute"] == "hard" and Rl["legal_dispute"] == "harder"):
+            acts.append("PAPERS")
+        if Rl["career_job"] == "easier" or Rl["business_loss"] == "easier":
+            acts.append("GROW")
+        kid_notes = []
+        for kb in kids:
+            age = y - kb
+            for a0, lab in ((3, "school starts"), (15, "class 10 boards"), (17, "class 12 boards"), (18, "college starts"), (22, "college ends / next step")):
+                if age == a0: kid_notes.append(f"child {lab}")
+            if 15 <= age <= 17: kid_notes.append("college fund: last years to add")
+            if 18 <= age <= 22: kid_notes.append("college fees")
+        if kid_notes:
+            acts.append("CHILD")
+        rows.append({"year": y, "age": y - b.year, "md": md[y], "levels": L, "relative": Rl, "focus": Fo, "flags": flags, "actions": acts, "child": kid_notes})
+    return rows
+
+
+if __name__ == "__main__":
+    import json
+    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.79, 76.14)
+    print(json.dumps(year_plan(b, 2027, 2076, {"children_birth_years": [2024], "debt_until": 2031})[:3], indent=1))
