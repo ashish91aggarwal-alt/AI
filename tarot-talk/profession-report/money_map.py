@@ -20,7 +20,7 @@ IN_VIA = {1: "your own name and the work you do with your own hands",
           12: "foreign clients, far places, hospitals, ashrams and back-office work"}
 # where money leaks when a loss planet works through it, and how to shut that tap
 LEAK_VIA = {1: ("spending on yourself: looks, gadgets, sudden plans", "Wait 7 days before any personal buy above your monthly limit."),
-            2: ("family needs, food, and money given away in words", "Keep a fixed family budget; say no to any promise of money made by phone or in a hurry."),
+            2: ("family spending that grows a little at a time, and money promised casually", "Fix the family budget at the start of each month; promise no money by phone or in a hurry."),
             3: ("travel, phones, siblings and small daily outflows", "Check daily spends once a week; cancel subscriptions you did not use in 30 days."),
             4: ("house repairs, vehicles, EMIs and comfort upgrades", "Repair, do not upgrade; buy a vehicle or house only in the buying months of this report."),
             5: ("speculation, trading tips, children's wants and hobbies", "No trading or tips at all; children's costs come from a separate saving fixed each year."),
@@ -70,7 +70,7 @@ def money_pages(*, work=None, P, house, rules, SHORT, ad_info, P_money, score5, 
         if h in seen_out: return
         seen_out.add(h)
         where, stop = LEAK_VIA[h]
-        leaks.append([f"<b>{where[0].upper() + where[1:]}</b>", why + f" So money tends to slip out through {where}.", stop])
+        leaks.append([f"<b>{where[0].upper() + where[1:]}</b>", why + f" This does not mean costs will beat income: it names the one place where extra spending usually goes, so you can watch that spot first.", stop])
     for p in _lords(rules, 12): add_out(p, f"{p} looks after your spending and sits with {SHORT[house[p]]}.")
     for p in _lords(rules, 8): add_out(p, f"{p} looks after sudden events and sits with {SHORT[house[p]]}.")
     for p in _lords(rules, 6): add_out(p, f"{p} looks after loans and disputes and sits with {SHORT[house[p]]}.")
