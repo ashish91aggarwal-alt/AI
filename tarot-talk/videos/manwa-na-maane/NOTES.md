@@ -12,3 +12,8 @@
 - Video stretched to 9.25 s by slowing the last 1.55 s (motion-interpolated, natural motion, no freeze).
 - End: drums rest at 7.5 s; melody cut before the next line (7.65 s) and rings out on an echo tail to 9.25 s. Last 2 s: -17 -> -22 -> -28 -> -35 -> -42 -> -52 dB. -13.9 LUFS.
 - Rule learned: pick start/end treatments from the reel's mood; never cut a sung line mid-way (check the vocal stem).
+
+## v4 (owner: add "Dori ye kaanchi jod ke, sahi na jaaye dooriyan")
+- Whisper on vocal stem: "Manwa na maane / batiyan sataye re bada" 0-6.96 s; "Dori ye kaanchi jod ke / sahi na jaaye dooriyan" 8.44-15.0 s.
+- Whole clip slowed 2.1x with motion interpolation -> 16.8 s (frames checked clean). Free; 9 s extension via vidIQ would cost 54 credits.
+- Audio: song 0-15.0 s whole; drums rest at 15.0; melody rings on echo tail to 16.8 s. -14.2 LUFS; last 2 s -17 -> -24 -> -30 -> -37 -> -45 -> -55 dB.
