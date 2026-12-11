@@ -1,5 +1,11 @@
 # Profession & 50-year life-path report
 
+Two skills share this folder (owner's order, 11 Dec 2026):
+- `tt-profession-report`: the detailed profession analysis (which work fits, why, job vs own business, the 8 money gates). It also leaves a **base** in the client's work folder (outside the repo): `intake.json`, `pack.json`, `decl.json`, `base.json` (chosen ways of work and their stages).
+- `tt-life-path-50yr`: the 50-year plan, one report per chosen way, built only from that base (`path_report.py` + `money_map.py`). It never re-runs the profession analysis or picks the ways itself.
+
+`base.json`: `{"name": "..", "details": "Born .., .., ..", "ways": ["ops", "property"], "debt_until": 2031, "plans": {"ops": "plan_ops.json", "property": "plan_property.json"}, "readings_file": "readings.json"}`
+
 Any session can make this report from birth details plus a short intake. Code only lives here. Client data never goes in the repo.
 
 | File | What it does |
