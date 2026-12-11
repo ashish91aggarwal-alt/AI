@@ -70,6 +70,8 @@ def run(content, pack, decl, paths, profile="life") -> list[str]:
     s = [m.group(0) for _, t in texts(content) for m in SAFETY.finditer(t)]
     if s: fails.append(f"safety: {sorted(set(s))[:6]}")
     kicks = {p.get("kick", "") for p in content["pages"]}
+    kw = [m.group(0) for _, t in texts(content) for m in re.finditer(r"\b\d{1,2}(?:st|nd|rd|th) \([a-z ,]+\)|\brules (?:your )?\d{1,2}(?:st|nd|rd|th)\b(?! house)", t)]
+    if kw: fails.append(f"keywords: label lists instead of plain sentences {kw[:4]} (owner: describe it or leave it out)")
     if profile == "path":
         money = [m.group(0) for _, t in texts(content) for m in NO_RUPEES.finditer(t) if "10 lakh or 10 crore" not in t]
         if money: fails.append(f"no-rupees: money forecasts {money[:4]} (owner: no rupee forecasts in path reports)")

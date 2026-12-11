@@ -69,6 +69,54 @@ BODY = {"Sun": ("heart, eyes and blood pressure", ["blood pressure", "eye test"]
 SIGN_BODY = ["head", "face and throat", "shoulders, arms and lungs", "chest and stomach", "heart and spine", "intestines and digestion",
              "kidneys and lower back", "bladder and private parts", "hips, thighs and liver", "knees and bones", "calves and circulation", "feet and sleep"]
 
+# Plain sentences (owner, 2026-12-11: no keyword labels like "10th (career and position)"; describe what the person will see)
+YOUR = {1: "you yourself: your health, energy and name", 2: "your earnings, savings and family money", 3: "your own effort, selling and short trips",
+        4: "your home, property, land and vehicles", 5: "your plans, deals and children", 6: "debts, service jobs and competitors",
+        7: "clients, partners and contracts", 8: "sudden changes and other people's money (loans, insurance, inheritance)",
+        9: "luck, bosses, mentors and long trips", 10: "your career and position at work", 11: "your income, gains and network of contacts",
+        12: "your spending, foreign links and rest"}
+SAT = {1: "Work feels heavy and slow, and you carry more responsibility. Steady effort pays off later; rest well and do not rush decisions.",
+       2: "Money comes slowly and family costs rise. Save every month and lend to nobody.",
+       3: "Hard work and selling start to pay. A good time to build a fixed routine and a small team.",
+       4: "Home and property matters move slowly: repairs, moves or parents' needs take time. Buy nothing in a hurry.",
+       5: "Plans move slowly. Stay away from speculation and quick-money schemes.",
+       6: "A good time to clear debts and beat competitors through discipline.",
+       7: "Deals and contracts take longer and partners ask for more. Put everything in writing.",
+       8: "Delays and surprises with loans, insurance or family money. Keep cash aside.",
+       9: "Support from seniors comes slowly. Win trust through steady work.",
+       10: "Work gets heavier. Position is built the hard way: more responsibility first, reward later.",
+       11: "Slow but steady gains. One of the better Saturn times for income.",
+       12: "Costs rise, and work may pull you to travel or far places. Cut waste."}
+JUP = {1: "Confidence and goodwill grow. A good time to start something important.", 2: "Earnings and savings get support.",
+       3: "Lots of work for smaller rewards. Keep going.", 4: "Good for home, property papers and peace in the family.",
+       5: "Good ideas come; good for children's matters and learning.", 6: "Loans are easy to get: do not take them. Good for service jobs.",
+       7: "Good clients and fair agreements come.", 8: "Money goes on family needs; be careful with money matters.",
+       9: "Help comes from seniors and mentors; good for learning and long trips.", 10: "Chances of a new job, a promotion or a bigger role.",
+       11: "Income and help from contacts grow. A good time to ask for more.", 12: "Money goes out on family, travel or good causes. Keep a budget."}
+RAH = {1: "Restless energy and big ambitions. Check facts before big moves.", 2: "Tempting money offers: check them twice. Watch your words at home.",
+       3: "One of Rahu's best places: boldness, selling and online work pay.", 4: "An unsettled feeling at home. Check property papers carefully.",
+       5: "Avoid shortcuts, betting and speculation.", 6: "You beat rivals and clear problems. Good for jobs.",
+       7: "Unusual clients come. Avoid unclear partnerships.", 8: "Unexpected events. Keep insurance and papers in order.",
+       9: "Doubts about mentors and old beliefs. Trust proven advice.", 10: "A strong push for status and change at work. Go after it, with care.",
+       11: "Gains from large networks, technology and new fields.", 12: "Hidden costs and foreign links. Watch spending and sleep."}
+SLOW = {"Saturn": SAT, "Jupiter": JUP, "Rahu": RAH}
+FROM_MOON = {"Saturn": {12: "This is also the first part of Sade Sati: a slow, testing time; no big buys or loans.",
+                        1: "This is also the middle part of Sade Sati, the heaviest part: protect health, cash and sleep.",
+                        2: "This is also the last part of Sade Sati: pressure eases, but keep spending tight.",
+                        8: "Saturn is also 8th from your Moon: payments and plans get delayed; keep a buffer.",
+                        4: "Saturn is also 4th from your Moon: home and mind feel pressure; keep life simple."},
+             "Jupiter": {2: "Jupiter is also in a good place from your Moon, which helps money.", 5: "Jupiter is also in a good place from your Moon, which helps plans.",
+                         7: "Jupiter is also in a good place from your Moon, which helps with clients.", 9: "Jupiter is also in a good place from your Moon, which brings luck.",
+                         11: "Jupiter is also in a good place from your Moon, which helps gains."},
+             "Rahu": {3: "Rahu is also in a good place from your Moon.", 6: "Rahu is also in a good place from your Moon.", 11: "Rahu is also in a good place from your Moon."}}
+SHORT = {1: "your health and name", 2: "your earnings and savings", 3: "your effort and selling", 4: "your home and property",
+         5: "your plans and children", 6: "debts and competitors", 7: "clients and partners", 8: "sudden changes and loans",
+         9: "luck and bosses", 10: "your career", 11: "your income and contacts", 12: "your spending and foreign links"}
+PATHWORD = {"ops": "operations work", "property": "property work", "accounts": "accounts work"}
+
+
+def joinand(xs): return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
+
 
 def d(s): return datetime.fromisoformat(s[:10])
 def fmt(t): return f"{t.day} {MON[t.month - 1]} {t.year}"
@@ -132,22 +180,23 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
     def stage_at(t):
         k = f"{t.year}-{t.month:02d}"
         return next((s for s in stages if s["from"] <= k <= s["to"]), stages[-1])
-    def active(lord):
+    from analysis import aspects_of
+    def active(lord, md=None):
         r = rules.get(lord) or []
+        head = (f"{md}'s main period, {lord}'s sub-period. " if md else f"{lord}'s main period. ")
         if not r:
             disp = SIGN_LORD[int(P[lord]["longitude"] // 30)]
-            r = rules.get(disp, [])
-            rs = f"no sign; acts for {disp}, its sign lord, who rules " + " and ".join(f"{o(h)} ({HOUSE[h]})" for h in r)
+            look = f"{lord} has no house of its own and works through {disp}, which looks after {joinand([SHORT[h] for h in rules.get(disp, [])])}."
         else:
-            rs = " and ".join(f"{o(h)} ({HOUSE[h]})" for h in r)
+            look = f"In your chart {lord} looks after {joinand([SHORT[h] for h in r])}."
         dig = P[lord].get("dignity") or ""
-        dg = {"debilitated": ", weak sign", "exalted": ", strongest sign", "own": ", own sign"}.get(dig, "")
-        from analysis import aspects_of
-        seen = sorted({(sg - asc) % 12 + 1 for sg in aspects_of(lord, int(P[lord]["longitude"] // 30))} - {house[lord]})
-        key = sorted((set(r) | {house[lord]}) & KEY_HOUSES[path]); look = [h for h in seen if h in KEY_HOUSES[path] and h not in key]
-        tie = (f"; touches this work through the {', '.join(o(h) for h in key)} house" if key else "") + (f"; looks at your {', '.join(o(h) for h in look)} ({', '.join(HOUSE[h] for h in look)})" if look else "")
-        tie = tie or "; little direct link to this work"
-        return f"{lord}: rules {rs}; sits in the {o(house[lord])} ({HOUSE[house[lord]]}{dg}){tie}"
+        st = {"debilitated": "It is weak and sits", "exalted": "It is at its strongest and sits", "own": "It is strong and sits"}.get(dig, "It sits")
+        sit = f" {st} with {SHORT[house[lord]]}."
+        seen = {(sg - asc) % 12 + 1 for sg in aspects_of(lord, int(P[lord]["longitude"] // 30))} - {house[lord]}
+        link = sorted((set(r) | {house[lord]} | seen) & KEY_HOUSES[path], key=lambda h: (h not in (set(r) | {house[lord]}), h))
+        tie = (f" For your {PATHWORD.get(path, 'work')} this period works on {joinand([SHORT[h] for h in link[:2]])}." if link
+               else f" It has little direct link to your {PATHWORD.get(path, 'work')}.")
+        return head + look + sit + tie
     def flags_in(a, z):
         f = set()
         for y in range(a.year, z.year + 1):
@@ -179,7 +228,7 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
     for md, ad, a, z in ads:
         ii = span_idx(a, z); bd = band(avg(work, ii)); rb = band(avg(rel, ii)); st = stage_at(a + (z - a) / 2)
         ad_info.append((md, ad, a, z, ii, bd, st))
-        ad_rows.append([f"<b>{fmt(a)}</b> to {fmt(z)}", f"{a.year - by}", f"{md} / {ad}", active(ad),
+        ad_rows.append([f"<b>{fmt(a)}</b> to {fmt(z)}", f"{a.year - by}", f"{md} / {ad}", active(ad, md),
                         f"<b>{WORD[bd]}</b> for your 50 years; {REL[rb]} in the {md} period" + (f"<br>Best months: {best_months(ii)}" if len(ii) >= 3 else ""), do_text(st, rb, a, z)])
     pd_rows = []
     for md, ad, pdl, a, z in pds:
@@ -190,15 +239,23 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
         ii = span_idx(a, z); bd = band(avg(work, ii))
         md_rows.append([f"<b>{fmt(a)}</b> to {fmt(z)}", f"{a.year - by} to {z.year - by}", f"<b>{l}</b>", active(l), f"<b>{WORD[bd]}</b>"])
     # ---- transits
-    TR = []
-    for e in ingresses(Y0, Y1):
-        hl = (e["sign"] - asc) % 12 + 1; hm = (e["sign"] - moon_s) % 12 + 1
-        note = {"Saturn": {12: "Sade Sati phase 1 begins", 1: "Sade Sati phase 2 (over the Moon)", 2: "Sade Sati phase 3", 8: "Saturn 8th from the Moon: delays", 4: "Saturn 4th from the Moon: home pressure"}.get(hm, ""),
-                "Jupiter": {2: "Jupiter 2nd from the Moon: money support", 5: "Jupiter 5th from the Moon: good for plans", 7: "Jupiter 7th from the Moon: clients and partners",
-                            9: "Jupiter 9th from the Moon: luck", 11: "Jupiter 11th from the Moon: gains"}.get(hm, ""),
-                "Rahu": {3: "Rahu 3rd from the Moon: push and selling", 6: "Rahu 6th from the Moon: beats competition", 11: "Rahu 11th from the Moon: gains"}.get(hm, "")}[e["planet"]]
-        work_note = "directly on this work's houses" if hl in KEY_HOUSES[path] else ""
-        TR.append([f"<b>{fmt(e['date'])}</b>", e["planet"], SIGNS[e["sign"]] + (" (goes back, retrograde)" if e["back"] else ""), f"{o(hl)} ({HOUSE[hl]})", "; ".join(x for x in (note, work_note) if x) or "-"])
+    TR, WIN = [], []
+    evs = ingresses(Y0, Y1)
+    for pl in ("Saturn", "Jupiter", "Rahu"):
+        es = [e for e in evs if e["planet"] == pl]
+        L0 = _planet_longitudes(swe.julday(Y0, 1, 1, 6.5), swe.SIDM_LAHIRI, False)
+        es = [{"date": T0, "planet": pl, "sign": int(L0[pl][0] // 30), "back": False}] + es
+        for k, e in enumerate(es):
+            end = es[k + 1]["date"] if k + 1 < len(es) else T1
+            hl = (e["sign"] - asc) % 12 + 1; hm = (e["sign"] - moon_s) % 12 + 1
+            txt = (f"{pl} goes back for a while into the part of your chart for {YOUR[hl]}. " if e["back"] else f"{pl} is in the part of your chart for {YOUR[hl]}. ") + SLOW[pl][hl]
+            extra = FROM_MOON[pl].get(hm, "")
+            if extra: txt += " " + extra
+            if hl in KEY_HOUSES[path]: txt += f" This touches your {PATHWORD.get(path, 'work')} directly."
+            WIN.append((e["date"], end, pl, txt))
+            if e["date"] > T0: TR.append([f"<b>{fmt(e['date'])}</b>", pl, f"moves into the part of your chart for {YOUR[hl]}" + (" (going back for a while)" if e["back"] else "")])
+    WIN.sort(key=lambda w: w[0])
+    WR = [[f"<b>{fmt(a_)}</b> to {fmt(z_)}", pl, t_] for a_, z_, pl, t_ in WIN]
     # ---- health
     def health_planets(ad):
         l = ad
@@ -211,12 +268,14 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
         bits, tests = [], []
         for l in hp or [md]:
             why = []
-            if set(rules.get(l, [])) & {1, 6, 8}: why.append("rules your " + ", ".join(o(h) for h in sorted(set(rules[l]) & {1, 6, 8})))
-            if P[l].get("dignity") == "debilitated": why.append("weak sign")
-            if house[l] in (6, 8, 12): why.append(f"sits in the {o(house[l])}")
-            area = BODY[l][0] + (f"; {SIGN_BODY[int(P[l]['longitude'] // 30)]}" if l not in ("Rahu", "Ketu") else "")
-            for h in sorted(set(rules.get(l, [])) & {6, 8}): area += f"; {SIGN_BODY[(asc + h - 1) % 12]}"
-            bits.append(f"<b>{l}</b> ({', '.join(why) or 'running period'}): {area}"); tests += BODY[l][1]
+            if set(rules.get(l, [])) & {1, 6, 8}: why.append("looks after " + joinand([{1: "your own body", 6: "illness and recovery", 8: "long-term health"}[h] for h in sorted(set(rules[l]) & {1, 6, 8})]))
+            if P[l].get("dignity") == "debilitated": why.append("is weak")
+            if house[l] in (6, 8, 12): why.append({6: "sits where illness and recovery are read", 8: "sits where long-term health is read", 12: "sits where rest, sleep and hospital costs are read"}[house[l]])
+            ar = [BODY[l][0]] + ([SIGN_BODY[int(P[l]['longitude'] // 30)]] if l not in ("Rahu", "Ketu") else [])
+            ar += [SIGN_BODY[(asc + h - 1) % 12] for h in sorted(set(rules.get(l, [])) & {6, 8})]
+            area = joinand(list(dict.fromkeys(ar)))
+            reason = (f"In your chart {l} " + joinand(why) + ". ") if why else ""
+            bits.append(f"{l} runs this time. {reason}Tradition links it to {area}."); tests += BODY[l][1]
         h_rows.append([f"{fmt(a)} to {fmt(z)}", f"{md} / {ad}", {"good": "<b>More care</b>", "mixed": "Usual", "hard": "Lighter"}[hb], "; ".join(bits), ", ".join(list(dict.fromkeys(tests))[:4])])
     screen = [["From 30", "Blood pressure and sugar (HbA1c) every year. India's national screening for these starts at 30."],
               ["From 40", "Cholesterol (lipid profile) every year; eye test with eye pressure every 2 years."],
@@ -258,13 +317,13 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
         bd = band(avg(work, ii)); rb = band(avg(rel, ii)); mid = datetime(y, 7, 1)
         run = next((f"{m_} / {a_}" for m_, a_, a, z in ads if a <= mid < z), "")
         trs = [e for e in TR if e[0].replace("<b>", "").replace("</b>", "").endswith(str(y))]
-        tx = lambda e: f"{e[1]} enters {e[2].split(' (')[0]} {e[0].replace('<b>', '').replace('</b>', '')}"
-        ev = [f"{ad} sub-period from {fmt(a)}" for md, ad, a, z in ads if a.year == y and a > T0]
-        ev += [tx(e) for e in trs if e[1] in ("Saturn", "Rahu") and "retrograde" not in e[2]]
+        tx = lambda e: f"{e[0].replace('<b>', '').replace('</b>', '')}: {e[1]} {e[2]}"
+        ev = [f"{fmt(a)}: {ad}'s sub-period starts" for md, ad, a, z in ads if a.year == y and a > T0]
+        ev += [tx(e) for e in trs if e[1] in ("Saturn", "Rahu") and "going back" not in e[2]]
         r = yp.get(y) or {}
         ev += r.get("child", [])
         if r.get("property_months"): ev.append("buying months: " + ", ".join(MON[m - 1] for m in r["property_months"]))
-        ev += [tx(e) for e in trs if e[1] == "Jupiter" and "retrograde" not in e[2]]
+        ev += [tx(e) for e in trs if e[1] == "Jupiter" and "going back" not in e[2]]
         st = stage_at(mid)
         yr.append([f"<b>{y}</b>", str(y - by), run, f"<b>{WORD[bd]}</b>; {REL[rb]}", "; ".join(ev[:4]) or "-", do_text(st, rb, datetime(y, 1, 1), datetime(y, 12, 31))])
     goods = sorted([x for x in ad_info if x[5] == "good"], key=lambda x: -avg(work, x[4]))[:3]
@@ -281,18 +340,19 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
                         {"h": "Hardest periods for this work", "color": "bad", "body": "<br>".join(f"<b>{fmt(a)} to {fmt(z)}</b> ({md} / {ad})" for md, ad, a, z, *_ in hards) or "-"}]},
                     {"type": "note", "text": "Good chance, Mixed and Hard compare your own 50 years with each other: the top third, the middle and the bottom third. 'Better than the rest' compares a sub-period with the rest of its own main period, and decides what to do in it. No rupee amounts: nobody can say from a chart whether you will make 10 lakh or 10 crore. Astrological timing is traditional guidance and is not proven to beat chance."}]},
         {"kick": "Big periods", "title": "The main periods (mahadasha) and what each brings to this work",
-         "blocks": [{"type": "table", "head": ["Dates", "Age", "Period", "What is running", "Chance"], "widths": [120, 50, 60, None, 80], "rows": md_rows}]}]
+         "blocks": [{"type": "table", "head": ["Dates", "Age", "Period", "What this period means for you", "Chance"], "widths": [120, 50, 60, None, 80], "rows": md_rows}]}]
     for k in range(0, len(ad_rows), 6):
         pages.append({"kick": "Period by period", "title": f"Sub-periods {ad_rows[k][0].split('</b>')[0][3:][-4:]} to {ad_rows[min(k + 5, len(ad_rows) - 1)][0][-4:]}",
-                      "blocks": [{"type": "table", "head": ["Dates", "Age", "Period", "What is running", "Chance for this work", "What to do"],
+                      "blocks": [{"type": "table", "head": ["Dates", "Age", "Period", "What this period means for you", "Chance for this work", "What to do"],
                                   "widths": [92, 30, 70, None, 100, 150], "font": 8.6, "rows": ad_rows[k:k + 6]}]})
     for k in range(0, len(pd_rows), 10):
         pages.append({"kick": "The next five years", "title": f"Small periods, {Y0} to {Y0 + 4}" + (" (cont.)" if k else ""),
                       "lead": "" if k else "The first five years decide the debt and the base. Each small period (pratyantar) lasts weeks to months.",
                       "blocks": [{"type": "table", "head": ["Dates", "Period", "Chance", "What to do"], "widths": [150, 110, 90, None], "font": 8.8, "rows": pd_rows[k:k + 10]}]})
-    for k in range(0, len(TR), 20):
-        pages.append({"kick": "Transit calendar", "title": "When the slow planets change sign" + (" (cont.)" if k else ""),
-                      "blocks": [{"type": "table", "head": ["Date", "Planet", "Enters", "House from your lagna", "For you"], "widths": [90, 60, 80, 190, None], "font": 8.6, "rows": TR[k:k + 20]}]})
+    for k in range(0, len(WR), 12):
+        pages.append({"kick": "Transit calendar", "title": "What Saturn, Jupiter and Rahu bring, window by window" + (" (cont.)" if k else ""),
+                      "lead": "" if k else "Each row is a stretch of time while one slow planet stays in one place, and what you will notice in it.",
+                      "blocks": [{"type": "table", "head": ["From and to", "Planet", "What you will see"], "widths": [140, 55, None], "font": 8.8, "rows": WR[k:k + 12]}]})
     pages.append({"kick": "Milestones", "title": "When to make each move",
                   "blocks": [{"type": "table", "head": ["Stage dates", "Move", "What it needs", "First good month", "Best months"], "widths": [110, 100, None, 80, 140], "font": 8.8, "rows": mil},
                              {"type": "table", "head": ["Year", "Good months to buy property", "Year type", "Careful flags"], "widths": [50, 170, 110, None], "font": 8.8, "rows": buy}]})
@@ -301,18 +361,18 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
     if len(money_rows) > 18:
         pages.append({"kick": "Money and debt", "title": "Money periods (cont.)",
                       "blocks": [{"type": "table", "head": ["Dates", "Period", "Money", "What to do"], "widths": [150, 80, 90, None], "font": 8.6, "rows": money_rows[18:]}]})
-    pages.append({"kick": "Health", "title": "Which body area to watch in which period, and the test for it",
-                  "lead": "Tradition links each period to parts of the body. This is not a forecast of illness: it tells you which test to keep up to date in that period.",
-                  "blocks": [{"type": "table", "head": ["Dates", "Period", "Care", "Body area (tradition)", "Test to keep up to date"], "widths": [130, 70, 60, None, 160], "font": 8.4, "rows": h_rows[:16]}]})
-    pages.append({"kick": "Health", "title": "Health (cont.) and the checks every adult needs",
-                  "blocks": ([{"type": "table", "head": ["Dates", "Period", "Care", "Body area (tradition)", "Test to keep up to date"], "widths": [130, 70, 60, None, 160], "font": 8.4, "rows": h_rows[16:]}] if len(h_rows) > 16 else [])
-                  + [{"type": "table", "head": ["Age", "Standard checks (ask your doctor)"], "widths": [90, None], "rows": screen},
-                     {"type": "note", "text": "See a doctor for any symptom, whatever the period says."}]})
+    for k in range(0, len(h_rows), 10):
+        pages.append({"kick": "Health", "title": "Which body area to watch in which period, and the test for it" + (" (cont.)" if k else ""),
+                      "lead": "" if k else "Tradition links each period to parts of the body. This is not a forecast of illness: it tells you which test to keep up to date in that period.",
+                      "blocks": [{"type": "table", "head": ["Dates", "Period", "Care", "What tradition says", "Tests to keep up to date"], "widths": [120, 70, 55, None, 150], "font": 8.4, "rows": h_rows[k:k + 10]}]})
+    pages.append({"kick": "Health", "title": "The checks every adult needs, by age",
+                  "blocks": [{"type": "table", "head": ["Age", "Standard checks (ask your doctor)"], "widths": [90, None], "rows": screen},
+                             {"type": "note", "text": "See a doctor for any symptom, whatever the period says."}]})
     pages.append({"kick": "Family", "title": "Family dates",
                   "blocks": [{"type": "table", "head": ["When", "Who", "What"], "widths": [150, 80, None], "font": 9, "rows": fam[:26]}]})
-    for k in range(0, len(yr), 10):
-        pages.append({"kick": "Year by year", "title": f"{yr[k][0][3:7]} to {yr[min(k + 9, len(yr) - 1)][0][3:7]}",
-                      "blocks": [{"type": "table", "head": ["Year", "Age", "Running", "Chance", "Dates that year", "What to do"], "widths": [36, 28, 80, 90, None, 150], "font": 8.2, "rows": yr[k:k + 10]}]})
+    for k in range(0, len(yr), 8):
+        pages.append({"kick": "Year by year", "title": f"{yr[k][0][3:7]} to {yr[min(k + 7, len(yr) - 1)][0][3:7]}",
+                      "blocks": [{"type": "table", "head": ["Year", "Age", "Running", "Chance", "Dates that year", "What to do"], "widths": [36, 28, 70, 85, None, 140], "font": 8.2, "rows": yr[k:k + 8]}]})
     pages.append({"kick": "How we checked", "title": "How this report was made and checked",
                   "blocks": [{"type": "list", "items": [
                       "Every date comes from the engine: Vimshottari periods to three levels and the exact day each slow planet changes sign (Lahiri, IST).",
