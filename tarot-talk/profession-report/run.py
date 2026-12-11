@@ -1,0 +1,78 @@
+"""Profession & 50-year life-path pack: birth details + intake -> one JSON every report page is written from.
+
+  python3 run.py --name "A B" --date 1990-03-15 --time 10:20 --lat 26.91 --lon 75.79 --tz 5.5 \
+                 --intake intake.json --out /tmp/work/pack.json
+
+The pack holds: chart summary, career_fit (every kind of work, verdict and why), life_path (15 kinds of work scored
+for 50 years, money index, robustness), bands (top / near-equal / close behind / clearly behind, never decimals), year_plan
+(year-by-year actions and flags), coverage (every chart and situation fact the report must use or rule out),
+gates (job -> own work) and the birth-time check. Client data never goes into the repo: write --out outside it.
+"""
+from __future__ import annotations
+import argparse, json, os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "astro-engine", "engine"))
+from chart import BirthData, vedic_chart
+from career_fit import career_fit
+from life_path import run as life_run, job_business_gates
+from year_plan import year_plan
+from coverage import coverage, situation_items
+from daily import dasha_at
+from timeline import Person
+from datetime import datetime
+
+
+def band(gap: float) -> str:
+    return "top" if gap == 0 else "near-equal" if gap < 3 else "close behind" if gap < 8 else "clearly behind"
+
+
+def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
+    start = int(today[:4]) + 1
+    v = vedic_chart(b)
+    cf = career_fit(b, today, debt=bool(intake.get("debt")))
+    lp = life_run(b, intake, start=start, years=years, runs=intake.get("runs", 300))
+    yp = year_plan(b, start, start + years - 1, intake)
+    order = sorted(lp["life"], key=lambda k: -lp["life"][k]["avg"])
+    top = lp["life"][order[0]]["avg"]
+    bands = [{"key": k, "name": lp["life"][k]["name"], "vs_top": band(top - lp["life"][k]["avg"]),
+              "money_rank": sorted(lp["life"], key=lambda x: -lp["life"][x]["money_index"]).index(k) + 1,
+              "wins_pct": round(100 * lp["robust"]["wins"].get(k, 0) / lp["robust"]["runs"]),
+              "top3_pct": round(100 * lp["robust"]["top3"].get(k, 0) / lp["robust"]["runs"])} for k in order]
+    domains = ("career", "money", "property", "family")
+    cov = {d: coverage(b, d, start, start + years - 1) for d in domains}
+    seen, items = set(), []
+    for d in domains:
+        for it in cov[d]:
+            if it["id"] not in seen: seen.add(it["id"]); items.append(it)
+    items += situation_items(intake)
+    per = Person(b, today)
+    now = [{"level": i, "lord": c["lord"], "start": c["start"], "end": c["end"]} for i, c in
+           enumerate(dasha_at(per.moon_lon, b.utc(), datetime.fromisoformat(today), 3))]
+    return {"name": intake.get("name", ""), "today": today, "lagna": v["lagna"]["sign"],
+            "planets": [{k: p[k] for k in ("name", "sign", "house", "nakshatra", "dignity") if k in p} for p in v["planets"]],
+            "dasha_now": now, "career_fit": cf, "life_path": lp, "bands": bands, "year_plan": yp,
+            "gates": job_business_gates(intake.get("gates")), "coverage": items,
+            "rules": ["Show bands, never decimals, when comparing paths.",
+                      "Legal deadlines before astro dates.", "A weak planet rules out a way of working, not an industry.",
+                      "Job -> own work only when every gate is met.", "No fear, no fate, no gems, no illness or death lines."]}
+
+
+if __name__ == "__main__":
+    a = argparse.ArgumentParser()
+    a.add_argument("--name", default=""); a.add_argument("--date", required=True); a.add_argument("--time", required=True)
+    a.add_argument("--lat", type=float, required=True); a.add_argument("--lon", type=float, required=True)
+    a.add_argument("--tz", type=float, default=5.5); a.add_argument("--intake", default="")
+    a.add_argument("--today", default=datetime.now().date().isoformat()); a.add_argument("--out", required=True)
+    x = a.parse_args()
+    if os.path.abspath(x.out).startswith(os.path.abspath(os.path.join(HERE, "..", ".."))):
+        sys.exit("refused: --out is inside the repo; client data stays outside it")
+    y, m, d = map(int, x.date.split("-")); hh, mm = map(int, x.time.split(":"))
+    intake = json.load(open(x.intake)) if x.intake else {}
+    intake.setdefault("name", x.name)
+    out = pack(BirthData(y, m, d, hh, mm, x.tz, x.lat, x.lon), intake, x.today)
+    os.makedirs(os.path.dirname(os.path.abspath(x.out)), exist_ok=True)
+    json.dump(out, open(x.out, "w"), indent=1, default=str)
+    print("pack:", x.out)
+    for r in out["bands"][:6]:
+        print(f"  {r['name']}: {r['vs_top']}, money rank {r['money_rank']}, wins {r['wins_pct']}%, top-3 {r['top3_pct']}%")
+    print("coverage items:", len(out["coverage"]), "| gates met:", out["gates"]["met"], "of", out["gates"]["of"])

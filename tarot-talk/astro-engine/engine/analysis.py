@@ -396,8 +396,21 @@ def find_yogas(planets, sign_of, asc_sign, chain, sb):
             add("Viparita raja yoga", "विपरीत राज योग", [l], 0.5,
                 "classical (Phaladeepika)", "verse_to_verify",
                 f"{h}th lord {l} in house {planets[l]['house']}")
-    # Kemadruma (negative) with common cancellation
+    # Chandra yogas: Sunapha / Anapha / Durudhara (planets other than Sun and nodes in 2nd / 12th from Moon)
     m = sign_of["Moon"]
+    five = ("Mars", "Mercury", "Jupiter", "Venus", "Saturn")
+    s2 = [q for q in five if sign_of[q] == (m + 1) % 12]
+    s12 = [q for q in five if sign_of[q] == (m - 1) % 12]
+    if s2 and s12:
+        add("Durudhara", "दुरुधरा", ["Moon"] + s2 + s12, 0.5, "BPHS 37 (Chandra yogas)", "verse_to_verify",
+            f"{', '.join(s2)} 2nd and {', '.join(s12)} 12th from the Moon")
+    elif s2:
+        add("Sunapha", "सुनफा", ["Moon"] + s2, 0.4, "BPHS 37 (Chandra yogas)", "verse_to_verify",
+            f"{', '.join(s2)} 2nd from the Moon")
+    elif s12:
+        add("Anapha", "अनफा", ["Moon"] + s12, 0.4, "BPHS 37 (Chandra yogas)", "verse_to_verify",
+            f"{', '.join(s12)} 12th from the Moon")
+    # Kemadruma (negative) with common cancellation
     neighbours = [q for q in ("Mars", "Mercury", "Jupiter", "Venus", "Saturn")
                   if sign_of[q] in ((m + 1) % 12, (m - 1) % 12, m)]
     if not neighbours:

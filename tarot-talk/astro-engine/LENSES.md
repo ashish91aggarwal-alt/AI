@@ -30,3 +30,26 @@ Worst case, best case, the most likely case, one-off shocks (job loss, illness, 
 - No gems, costly pujas or illness predictions.
 - What the client can do this week.
 - The thing a top human consultant would say first, which the report left out.
+
+## I. Outside-AI attack (ChatGPT and Gemini, 2026-12-11): extra lenses
+Run these too. Every external claim is checked against the engine before it is accepted. Of 30 claims, ChatGPT got 1 wrong (the Yogini balance) and Gemini got 5 wrong.
+- **Lordship both ways.** A dasha lord that rules a good house and a hard house (Jupiter rules the 3rd and 6th for Libra) never decides job or business alone.
+- **Model, not industry.** A weak planet rules out a way of working (stock, credit, borrowing), not a whole industry. Check the planet in D10 first.
+- **No expiry.** A planet's work does not end when its mahadasha ends. It still works through the natal chart, sub-periods, transits and D10.
+- **Now, not later.** If the right skill's sub-period is running now, say so. Don't push the skill to a mahadasha decades away.
+- **Dispositor loops.** Planets that sit in each other's signs work as one system, so read them together.
+- **Both birth times.** If a D4, D9 or D10 lagna flips within ±5 minutes, read both versions. Keep only the conclusions that hold in both.
+- **Lunar yogas.** Check Sunapha, Anapha and Durudhara, the Moon's phase, and the badhaka house.
+- **Other arudhas.** Check A2 and A11 as well as AL and A10, and what sits in each.
+- **Name each phase.** Sade Sati phases are 12th, 1st and 2nd from the Moon. Say "first, second, third Saturn return". If one transit has two names, say it once.
+- **Best vs careful.** A year marked "best" can't fall inside a careful transit unless the report says why both are true.
+- **Date checks.** Re-check every window boundary at day level: retrograde re-entries, and a planet leaving a sign mid-window.
+- **Law before astrology.** A legal or contract deadline (Sec 138, a settlement expiry, an RBI rule) always comes before an astro date. Astro dates only choose between otherwise equal days.
+- **Debt maths.** Show a debt-free year only from a lender list and cash numbers; otherwise label it an estimate. Say "settled" vs "closed" on the credit report, and the cooling period.
+- **Licences and contracts.** RERA registration for property agents. GST practitioner rules (Rule 83). Work that only a CA may do. The employer's side-work clause. Tax route (salary vs presumptive 44ADA/44AD).
+- **Investing is not trading.** "No share trading" never means "no long-term diversified investing".
+- **No blame on family.** A spouse or family indicator is never a reason for blame. Get her own view and consent.
+- **No false precision.** Show bands ("near-equal", "clearly ahead"), not 88.1 vs 87.6. Show how often each path wins under re-tests.
+- **Gates, not a year.** The move from job to own work is decided by cash gates (life_path.GATES). The chart only says easier or harder.
+- **Checker independence.** Reviewers who share the same assumptions repeat the same error. At least one outside model or person checks the work.
+- **Validation honesty.** Say plainly that astrological timing is not proven to beat chance. The report is guidance for reflection.

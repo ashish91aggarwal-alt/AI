@@ -111,6 +111,12 @@ def year_plan(b: BirthData, start: int, end: int, profile: dict) -> list[dict]:
         if any((s - moon) % 12 in (11, 0, 1) for s in ss): flags.append("Sade Sati")
         if any(s == (asc + 11) % 12 for s in ss): flags.append("Saturn over 12th house")
         if any(s == natal_sat for s in ss): flags.append("Saturn return")
+        # plain notes: Sade Sati phase from the Moon, which Saturn return, what the 12th-house transit also is
+        notes = []
+        PH = {11: "Sade Sati phase 1 (Saturn 12th from Moon)", 0: "Sade Sati phase 2 (Saturn over the Moon)", 1: "Sade Sati phase 3 (Saturn 2nd from Moon)"}
+        for k in sorted({(s - moon) % 12 for s in ss} & set(PH)): notes.append(PH[k])
+        if "Saturn over 12th house" in flags and (asc + 11) % 12 == moon: notes.append("the 12th-house sign is also the Moon sign: same transit as Sade Sati phase 2")
+        if "Saturn return" in flags: notes.append(("first" if y - b.year < 40 else "second" if y - b.year < 70 else "third") + " Saturn return")
         yg = yog(y)
         if yg["yogini"] == "Sankata": flags.append("Yogini Sankata (crisis cycle)")
         sat_yk = per.P["Saturn"]["role"] == "yogakaraka"
@@ -149,7 +155,7 @@ def year_plan(b: BirthData, start: int, end: int, profile: dict) -> list[dict]:
         if kid_notes:
             acts.append("CHILD")
         acts = list(dict.fromkeys(acts))
-        rows.append({"year": y, "age": y - b.year, "md": md[y], "levels": L, "relative": Rl, "focus": Fo, "flags": flags, "actions": acts, "child": kid_notes, "yogini": yg["yogini"], "property_months": pm})
+        rows.append({"year": y, "age": y - b.year, "md": md[y], "levels": L, "relative": Rl, "focus": Fo, "flags": flags, "actions": acts, "child": kid_notes, "yogini": yg["yogini"], "property_months": pm, "notes": notes})
     return rows
 
 
