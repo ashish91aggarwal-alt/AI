@@ -1,6 +1,6 @@
 # Tarot Talk trends: songs, music, hooks (run 11 Dec 2026, ~09:30 IST)
 
-(latest = copy of 2026-12-11.md)
+
 
 Asked by Ashish on 11 Dec, 09:07 IST: run the weekly trends task now for songs, music and hooks; no reel.
 Sources: vidIQ Instagram outlier search (India, Hindi, reels posted 20 Nov–10 Dec; ~45 credits), virlo.ai Instagram sounds chart (10 Dec), JioSaavn Replay 2026 (2 Dec), Siasat YouTube India 2026 list (5 Dec).
@@ -88,3 +88,33 @@ Rule kept: no fear, secrecy or guaranteed-result hooks (AGENTS.md). Patterns tha
 
 Seen but not for us: "This is HIDDEN from you!" (@astroonidhiivarmaa 734K, 3 Dec) and "Urgent sandesh" framing: secrecy / fear.
 Already in skillset: comment-a-keyword DM CTA (hooks.md; seen again: "Comment RAM RAM"), poetry reels, static devotional art + romantic song, 2027 wish montage (trials.md).
+
+## 4. Links (example reels, as vidIQ gave them)
+Songs
+1. Dilruba Dilnasheen: https://www.instagram.com/reel/DgQszSETKXx
+2. Achyutam Keshavam: https://www.instagram.com/reel/DggYa9BzBRS · https://www.instagram.com/reel/DgrOgk_u01W
+3. Dil Se Dil Tak: https://www.instagram.com/reel/DggkMdvTnF1 · https://www.instagram.com/reel/DgU-rbAApp_
+4. Kore Naino Mein: https://www.instagram.com/reel/DggIlSJzfhR
+5. Jay Shambhu Jay Shankar: https://www.instagram.com/reel/DghiB2xRRUA
+6. Krishnaya Vasudevaya: https://www.instagram.com/reel/DgMj-Epz8lx
+7. Haal-e-Dil: https://www.instagram.com/reel/DgbnLB_J1Qu
+8. Kaisa Hai Yeh Ishq Hai: https://www.instagram.com/reel/DgZ1-_hShur
+9. Keh Doon Tumhein: https://www.instagram.com/reel/DgVVEZLTvkR
+10. Tu Mera Jo Hua: https://www.instagram.com/reel/DgdLTTpxhfy
+Music styles
+- Soft devotional instrumental: https://www.instagram.com/reel/DgoU_f9v2DG · https://www.instagram.com/reel/DgjUnRFTtYH
+- Sung bhajan + lyrics: https://www.instagram.com/reel/Dgk2DueBFoI
+- Kashi aarti + shayari: https://www.instagram.com/reel/DgW0t8NNnL2 · https://www.instagram.com/reel/DgpahpGg2Af
+- Fusion under rashi poster: https://www.instagram.com/reel/DgfdH5WJpPH · https://www.instagram.com/reel/DgrmpRWzSOG
+- Mystical synth + talking head: https://www.instagram.com/reel/DgX5KqXEbNZ · https://www.instagram.com/reel/DgU9hE_yGpe
+- Bhajan/piano under tarot shuffle: https://www.instagram.com/reel/DgKUGHkT-2R · https://www.instagram.com/reel/DgaTo2bS7cy
+Hooks
+1. Reel found you: https://www.instagram.com/reel/DghMIDCvnQH · https://www.instagram.com/reel/Dgb7dtRz_E4
+2. Deity sandesh: https://www.instagram.com/reel/DgXsy-4SPSj · https://www.instagram.com/reel/DgaTo2bS7cy
+3. Time window: https://www.instagram.com/reel/DgpRxlRP61N · https://www.instagram.com/reel/DgsWlWlsm7x
+4. 2027 + number: https://www.instagram.com/reel/DgX5KqXEbNZ · https://www.instagram.com/reel/DgOzZSyoE5O
+5. Call-out + pause: https://www.instagram.com/reel/DgnPcfVPmOx · https://www.instagram.com/reel/DgeKs5fR81f
+6. Personality mirror: https://www.instagram.com/reel/DgnSA57TnTQ · https://www.instagram.com/reel/DgKUGHkT-2R
+7. Comment-war question: https://www.instagram.com/reel/DgRQ5CVRgie · https://www.instagram.com/reel/Dgkf5lERxO3
+8. Married-life humour: https://www.instagram.com/reel/DgZgKXRh4lN · https://www.instagram.com/reel/DgO8C-_oUi-
+9. Prayer line first frame: https://www.instagram.com/reel/DgoU_f9v2DG · https://www.instagram.com/reel/Dgchx7CSqfB
