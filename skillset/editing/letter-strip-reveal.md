@@ -45,3 +45,6 @@ Worked example: `tarot-talk/videos/mahadev-letter-strip/` (render2.py, photo fet
 - Strip width = ceil(W/N)+2 px, pasted at round(i*W/N). Otherwise 1 px black seams show.
 - Letters: fade in over 0.12 s with a thin black stroke, so they read on bright strips.
 - When resizing a pre-enlarged plate for zoom, resize straight to (W*z, H*z). A double scale leaves black borders.
+- v8 (owner notes):
+  - The share chip appears only on the last scene.
+  - The music ending follows skillset/audio-rules.md, method 1 (stem cut). demucs htdemucs `--two-stems=drums` splits the song (free, CPU, about 15 s). The drums stop at the start of the last bar (song 21.24 s). The vocal and melody stem plays on to the phrase end (song 23.9 s), then rings out on an echo/reverb tail to 20.4 s. Measured falloff: -22 → -27 → -33 → -58 dB over the last 2 s, with no drop from full level.

@@ -5,7 +5,7 @@ import sys,subprocess,numpy as np,glob
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 W,H,FPS,B=1080,1920,30,0.667
 PH=0.396  # song cut starts at 5.5 s; beats at 5.896+k*0.667; vocals at 11.23 = beat 9 (first full-screen cut)
-OUT=sys.argv[1];DUR=18.6;N=7;SW=W/N
+OUT=sys.argv[1];DUR=20.4;N=7;SW=W/N
 src=sorted(glob.glob("src/*.jpg"));FX=[.3,.5,.55,.5,.45,.57,.49]
 FONT="/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf";FB="/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 def cover(im,w,h,fx=.5):
@@ -69,7 +69,7 @@ def shade(fr,top=True):
     g[H-1000:,0]=np.minimum(g[H-1000:,0],np.linspace(1,0.12,1000)**0.7)
     return Image.fromarray((a*g[...,None]).astype(np.uint8))
 def overlay(fr,lab,f):
-    fr=shade(fr).convert("RGBA");d=ImageDraw.Draw(fr);share_banner(d,fr);fr=fr.convert("RGB");d=ImageDraw.Draw(fr)
+    fr=shade(fr);d=ImageDraw.Draw(fr)  # share chip only on the last scene
     a=int(255*min(1,f/0.2));sc=1.15-0.15*min(1,f/0.2)
     F2=ImageFont.truetype("fonts/Poppins-Black.ttf",int(92*sc));d.text((W//2,H-360),lab.upper(),font=F2,anchor="mm",fill=(255,int(214*a/255),0) if a else (0,0,0),stroke_width=3,stroke_fill=(30,12,0))
     return fr
