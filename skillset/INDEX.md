@@ -17,6 +17,7 @@ Open trials with worked examples: [trials.md](trials.md) · Profiles for weekly 
 | [Beat-synced sky swap behind a still figure](editing/sky-swap.md) | approved (Ashish, 2026-12-10) | tarot-talk, hindi-romance, ambient |
 | [Text scrolling across sunglasses](editing/sunglasses-text.md) | candidate | tarot-talk, ai-influencer |
 | [Teleport entrance (hook)](editing/teleport.md) | trial (tarot-talk) | tarot-talk, kids |
+| [J cut and L cut](editing/jl-cuts.md) | candidate | all |
 | [Five cinematic transitions](editing/transitions.md) | candidate | all |
 | [Content formats](formats.md) | trial (tarot-talk). For: tarot-talk, hindi-romance. | tarot-talk, hindi-romance. |
 | [Hooks that recur in shared reels](hooks.md) | mixed | all |
