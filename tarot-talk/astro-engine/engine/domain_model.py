@@ -499,6 +499,6 @@ def summary_text(res: list) -> str:
 
 
 if __name__ == "__main__":
-    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.79, 76.13)
+    b = BirthData(1990, 3, 15, 10, 20, 5.5, 26.91, 75.79)  # fictional sample
     res = all_domains(b, datetime(2026, 12, 5, 12), gender="male")
     print(summary_text(res))

@@ -5,7 +5,7 @@ Why: the client report used to compute its chart chapters (strength, yogas, year
 model, so they could disagree with the questions. With this pack every chapter reads one model.
 Client text is plain and safe; anything for the consultant only sits under "astrologer".
 
-python3 engine/report_pack.py --date 1990-10-22 --time 06:50 --lat 28.79 --lon 76.14 --tz 5.5 [--relation married] [--today ...]
+python3 engine/report_pack.py --date 1990-03-15 --time 10:20 --lat 26.91 --lon 75.79 --tz 5.5 [--relation married] [--today ...]
 """
 from __future__ import annotations
 

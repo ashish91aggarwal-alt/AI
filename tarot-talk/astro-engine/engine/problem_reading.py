@@ -6,7 +6,7 @@ Feeds the kundli report ("Your questions" part). Gems are never printed in a rep
 the avoid list still says which gems must not be worn.
 
 CLI:
-  python3 problem_reading.py --date 1990-10-22 --time 06:50 --lat 28.79 --lon 76.13 --tz 5.5 \
+  python3 problem_reading.py --date 1990-03-15 --time 10:20 --lat 26.91 --lon 75.79 --tz 5.5 \
       --problems "money, debt, health" [--gender male|female] [--today 2026-12-05] [--json]
 """
 from __future__ import annotations
