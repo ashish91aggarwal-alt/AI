@@ -53,6 +53,11 @@ python3 path_report.py --date .. --time .. --lat .. --lon .. --pack /tmp/work/pa
 python3 checks.py --profile path /tmp/work/ops.content.json /tmp/work/pack.json /tmp/work/decl.json
 python3 design.py /tmp/work/ops.content.json /tmp/work/pack.json "/tmp/work/Operations 50-Year Plan <Name>.pdf"
 ```
+Readings: the session writes `readings.json` (client file) with one entry per main period (`Saturn`) and sub-period
+(`Saturn/Venus`): `why` = cause and effect in this chart (what rises, what falls, and because of what), and one line per way of
+work (`ops`, `property`) on what to do. Put its path in the plan as `readings_file`. Without it the generator falls back to
+template sentences, which the owner has rejected for client reports.
+
 Pages: the answer (stages, best and hardest periods), main periods, every sub-period with what is running, chance for this
 work (vs the person's 50 years and vs its own main period) and what to do; small periods for the first five years; every
 sign change of Saturn, Jupiter and Rahu; milestones and property buying months; money and debt periods; health body areas

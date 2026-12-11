@@ -146,6 +146,7 @@ def ingresses(start: int, end: int, tz=5.5):
 
 def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
     path = plan["path"]
+    RD = json.load(open(plan["readings_file"])) if plan.get("readings_file") else {}   # session-written readings, one per period (client file)
     v = vedic_chart(b)
     P = {p["name"]: p for p in v["planets"]}
     asc = SIGNS.index(v["lagna"]["sign"]); moon_s = int(P["Moon"]["longitude"] // 30)
@@ -219,8 +220,8 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
                 pa, pz = d(pd["start"]), d(pd["end"])
                 if pz > T0 and pa < datetime(Y0 + 5, 1, 1): pds.append((md["lord"], ad["lord"], pd["lord"], max(pa, T0), pz))
     mds = [(m["lord"], max(d(m["start"]), T0), min(d(m["end"]), T1)) for m in vd["mahadashas"] if d(m["end"]) > T0 and d(m["start"]) < T1]
-    def do_text(st, bd, a, z):
-        t = DO[st["kind"]][bd]
+    def do_text(st, bd, a, z, key=None):
+        t = (RD.get(key) or {}).get(path) or DO[st["kind"]][bd]
         fl = flags_in(a, z)
         if fl: t += f" Careful time ({', '.join(fl)}): no big buys, no loans."
         return t
@@ -228,8 +229,8 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
     for md, ad, a, z in ads:
         ii = span_idx(a, z); bd = band(avg(work, ii)); rb = band(avg(rel, ii)); st = stage_at(a + (z - a) / 2)
         ad_info.append((md, ad, a, z, ii, bd, st))
-        ad_rows.append([f"<b>{fmt(a)}</b> to {fmt(z)}", f"{a.year - by}", f"{md} / {ad}", active(ad, md),
-                        f"<b>{WORD[bd]}</b> for your 50 years; {REL[rb]} in the {md} period" + (f"<br>Best months: {best_months(ii)}" if len(ii) >= 3 else ""), do_text(st, rb, a, z)])
+        ad_rows.append([f"<b>{fmt(a)}</b> to {fmt(z)}", f"{a.year - by}", f"{md} / {ad}", (RD.get(f"{md}/{ad}") or {}).get("why") or active(ad, md),
+                        f"<b>{WORD[bd]}</b> for your 50 years; {REL[rb]} in the {md} period" + (f"<br>Best months: {best_months(ii)}" if len(ii) >= 3 else ""), do_text(st, rb, a, z, f"{md}/{ad}")])
     pd_rows = []
     for md, ad, pdl, a, z in pds:
         ii = span_idx(a, z); bd = band(avg(work, ii)) if ii else "mixed"; rb = band(avg(rel, ii)) if ii else "mixed"; st = stage_at(a)
@@ -237,7 +238,8 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
     md_rows = []
     for l, a, z in mds:
         ii = span_idx(a, z); bd = band(avg(work, ii))
-        md_rows.append([f"<b>{fmt(a)}</b> to {fmt(z)}", f"{a.year - by} to {z.year - by}", f"<b>{l}</b>", active(l), f"<b>{WORD[bd]}</b>"])
+        rd = RD.get(l) or {}
+        md_rows.append([f"<b>{fmt(a)}</b> to {fmt(z)}", f"{a.year - by} to {z.year - by}", f"<b>{l}</b>", (rd.get("why", "") + " " + rd.get(path, "")).strip() or active(l), f"<b>{WORD[bd]}</b>"])
     # ---- transits
     TR, WIN = [], []
     evs = ingresses(Y0, Y1)
@@ -316,6 +318,7 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
         ii = [idx[(y, m)] for m in range(1, 13)]
         bd = band(avg(work, ii)); rb = band(avg(rel, ii)); mid = datetime(y, 7, 1)
         run = next((f"{m_} / {a_}" for m_, a_, a, z in ads if a <= mid < z), "")
+        rkey = run.replace(" / ", "/")
         trs = [e for e in TR if e[0].replace("<b>", "").replace("</b>", "").endswith(str(y))]
         tx = lambda e: f"{e[0].replace('<b>', '').replace('</b>', '')}: {e[1]} {e[2]}"
         ev = [f"{fmt(a)}: {ad}'s sub-period starts" for md, ad, a, z in ads if a.year == y and a > T0]
@@ -325,7 +328,7 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
         if r.get("property_months"): ev.append("buying months: " + ", ".join(MON[m - 1] for m in r["property_months"]))
         ev += [tx(e) for e in trs if e[1] == "Jupiter" and "going back" not in e[2]]
         st = stage_at(mid)
-        yr.append([f"<b>{y}</b>", str(y - by), run, f"<b>{WORD[bd]}</b>; {REL[rb]}", "; ".join(ev[:4]) or "-", do_text(st, rb, datetime(y, 1, 1), datetime(y, 12, 31))])
+        yr.append([f"<b>{y}</b>", str(y - by), run, f"<b>{WORD[bd]}</b>; {REL[rb]}", "; ".join(ev[:4]) or "-", do_text(st, rb, datetime(y, 1, 1), datetime(y, 12, 31), rkey)])
     goods = sorted([x for x in ad_info if x[5] == "good"], key=lambda x: -avg(work, x[4]))[:3]
     hards = sorted([x for x in ad_info if x[5] == "hard"], key=lambda x: avg(work, x[4]))[:3]
     band_row = next((x for x in pack["bands"] if x["key"] == path), {})
@@ -341,10 +344,10 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
                     {"type": "note", "text": "Good chance, Mixed and Hard compare your own 50 years with each other: the top third, the middle and the bottom third. 'Better than the rest' compares a sub-period with the rest of its own main period, and decides what to do in it. No rupee amounts: nobody can say from a chart whether you will make 10 lakh or 10 crore. Astrological timing is traditional guidance and is not proven to beat chance."}]},
         {"kick": "Big periods", "title": "The main periods (mahadasha) and what each brings to this work",
          "blocks": [{"type": "table", "head": ["Dates", "Age", "Period", "What this period means for you", "Chance"], "widths": [120, 50, 60, None, 80], "rows": md_rows}]}]
-    for k in range(0, len(ad_rows), 6):
-        pages.append({"kick": "Period by period", "title": f"Sub-periods {ad_rows[k][0].split('</b>')[0][3:][-4:]} to {ad_rows[min(k + 5, len(ad_rows) - 1)][0][-4:]}",
+    for k in range(0, len(ad_rows), 4):
+        pages.append({"kick": "Period by period", "title": f"Sub-periods {ad_rows[k][0].split('</b>')[0][3:][-4:]} to {ad_rows[min(k + 3, len(ad_rows) - 1)][0][-4:]}",
                       "blocks": [{"type": "table", "head": ["Dates", "Age", "Period", "What this period means for you", "Chance for this work", "What to do"],
-                                  "widths": [92, 30, 70, None, 100, 150], "font": 8.6, "rows": ad_rows[k:k + 6]}]})
+                                  "widths": [92, 30, 70, None, 100, 150], "font": 8.6, "rows": ad_rows[k:k + 4]}]})
     for k in range(0, len(pd_rows), 10):
         pages.append({"kick": "The next five years", "title": f"Small periods, {Y0} to {Y0 + 4}" + (" (cont.)" if k else ""),
                       "lead": "" if k else "The first five years decide the debt and the base. Each small period (pratyantar) lasts weeks to months.",
@@ -370,9 +373,9 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
                              {"type": "note", "text": "See a doctor for any symptom, whatever the period says."}]})
     pages.append({"kick": "Family", "title": "Family dates",
                   "blocks": [{"type": "table", "head": ["When", "Who", "What"], "widths": [150, 80, None], "font": 9, "rows": fam[:26]}]})
-    for k in range(0, len(yr), 8):
-        pages.append({"kick": "Year by year", "title": f"{yr[k][0][3:7]} to {yr[min(k + 7, len(yr) - 1)][0][3:7]}",
-                      "blocks": [{"type": "table", "head": ["Year", "Age", "Running", "Chance", "Dates that year", "What to do"], "widths": [36, 28, 70, 85, None, 140], "font": 8.2, "rows": yr[k:k + 8]}]})
+    for k in range(0, len(yr), 6):
+        pages.append({"kick": "Year by year", "title": f"{yr[k][0][3:7]} to {yr[min(k + 5, len(yr) - 1)][0][3:7]}",
+                      "blocks": [{"type": "table", "head": ["Year", "Age", "Running", "Chance", "Dates that year", "What to do"], "widths": [36, 28, 70, 85, None, 140], "font": 8.2, "rows": yr[k:k + 6]}]})
     pages.append({"kick": "How we checked", "title": "How this report was made and checked",
                   "blocks": [{"type": "list", "items": [
                       "Every date comes from the engine: Vimshottari periods to three levels and the exact day each slow planet changes sign (Lahiri, IST).",
