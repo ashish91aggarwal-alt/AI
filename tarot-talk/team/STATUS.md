@@ -7,7 +7,7 @@ _Built by `team/team.py build`. Do not edit by hand._
 | Role | Updated | Doing | Next | Blocked |
 |---|---|---|---|---|
 | `abroad` | 22 Nov 20:20 IST | Abroad plan: lane choice, reach path from India, where the audience lives | Waiting for the owner's answers on the abroad plan | - |
-| `astro` | 11 Dec 15:35 IST | GPT/Gemini attack of life-path report; profession-report skill | owner to read the two Kundli Phal PDFs; then decide if phal replaces the client copy | - |
+| `astro` | 11 Dec 15:44 IST | Done: outside-AI audit fixes, profession-report skill set (tarot-talk/profession-report) | Hindi version / KP Placidus fix if owner asks | - |
 | `lead` | 09 Dec 08:44 IST | Moved all Tarot Talk work into one folder and set up the team system | Owner: git pull, reinstall the desktop app, and update the scheduled task's text | - |
 | `production` | 07 Dec 12:43 IST | Taurus v14 'Haan sir' script (owner's 2026-then-2027 idea), in review | owner picks scene 1 option + approves script; voice only on owner's go (ElevenLabs, no spend yet) | - |
 | `research` | 11 Dec 09:12 IST | Trends run 11 Dec saved: tarot-talk/trends/2026-12-11.md + latest.md | Next weekly trends run (Monday) | - |
