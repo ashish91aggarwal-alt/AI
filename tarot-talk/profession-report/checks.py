@@ -22,8 +22,7 @@ from plain_words import scan
 
 REQUIRED_KICKS = ["The answer", "Two ways", "Debt plan", "Money plan", "Family", "Every kind of work", "The 50-year curve",
                   "All nine planets", "Year by year", "Scenarios", "Outside check", "How we checked"]
-PATH_KICKS = ["The answer", "Big periods", "Period by period", "The next five years", "Transit calendar", "Milestones",
-              "Money and debt", "Health", "Family", "Year by year", "How we checked"]
+PATH_KICKS = ["The answer", "Big periods", "Period by period", "The next five years", "Milestones", "Health", "How we checked"]
 NO_RUPEES = re.compile(r"₹\s?[\d,.]+\s*(lakh|crore|cr\b|k\b)|\b\d+(\.\d+)?\s*(lakh|crore)\b", re.I)
 KICK_SYNONYMS = {"Two ways": ("Way 1", "Way 2"), "Debt plan": ("Debt and stock", "Debt"), "Scenarios": ("ways 2027 can go", "worst case"),
                  "How we checked": ("How this was checked",)}

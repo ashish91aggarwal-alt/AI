@@ -254,10 +254,9 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
             extra = FROM_MOON[pl].get(hm, "")
             if extra: txt += " " + extra
             if hl in KEY_HOUSES[path]: txt += f" This touches your {PATHWORD.get(path, 'work')} directly."
-            WIN.append((e["date"], end, pl, txt))
+            WIN.append((e["date"], end, pl, txt, hl, e["back"]))
             if e["date"] > T0: TR.append([f"<b>{fmt(e['date'])}</b>", pl, f"moves into the part of your chart for {YOUR[hl]}" + (" (going back for a while)" if e["back"] else "")])
     WIN.sort(key=lambda w: w[0])
-    WR = [[f"<b>{fmt(a_)}</b> to {fmt(z_)}", pl, t_] for a_, z_, pl, t_ in WIN]
     # ---- health
     def health_planets(ad):
         l = ad
@@ -333,58 +332,111 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
     hards = sorted([x for x in ad_info if x[5] == "hard"], key=lambda x: avg(work, x[4]))[:3]
     band_row = next((x for x in pack["bands"] if x["key"] == path), {})
     name = {"ops": "Operations", "property": "Property", "accounts": "Accounts"}.get(path, path)
+    # ---------- one card per sub-period: every fact appears once, inside the period it belongs to
+    HB = {}   # health notes by period start, only where the engine says more care
+    for md, ad, a, z, ii, bd, st in ad_info:
+        if band(100 - avg(P_["health"], ii)) != "good": continue
+        hp = health_planets(ad) or [md]
+        l = hp[0]
+        ar = [BODY[l][0]] + ([SIGN_BODY[int(P[l]['longitude'] // 30)]] if l not in ("Rahu", "Ketu") else [])
+        HB[a] = (l, joinand(list(dict.fromkeys(ar))), ", ".join(BODY[l][1][:3]))
+    seen_health = {}
+    def short(pl, hl, back):
+        first = SLOW[pl][hl].split(". ")[0].rstrip(".")
+        return f"{pl} {'goes back to' if back else 'moves to'} the part of your chart for {SHORT[hl]}: {first.lower() if first[:2] not in ('A ', 'An') else first[0].lower() + first[1:]}"
+    cards, done_old = [], False
+    for md, ad, a, z, ii, bd, st in ad_info:
+        if a.year - by >= 80:
+            if done_old: continue
+            done_old = True
+            z = T1; ii = span_idx(a, z); bd = band(avg(work, ii)); key = md
+            head = f"{fmt(a)} to {fmt(z - timedelta(days=1))} · {md} main period · age {a.year - by} and after"
+        else:
+            key = f"{md}/{ad}"
+            head = f"{fmt(a)} to {fmt(z)} · {md} / {ad} · age {a.year - by}"
+        rb = band(avg(rel, ii))
+        rd = RD.get(key) or {}
+        items = [f"<b>Chance for this work:</b> {WORD[bd]} for your 50 years; {REL[rb]} in the {md} period." + (f" Best months: {best_months(ii)}." if len(ii) >= 3 else ""),
+                 f"<b>What to do:</b> {do_text(st, rb, a, z, key)}"]
+        ev = [f"{fmt(w[0])}: {short(w[2], w[4], w[5])}" for w in WIN if a <= w[0] < z and w[0] > T0 and w[2] in ("Saturn", "Rahu")]
+        ev += [f"{fmt(w[0])}: {short(w[2], w[4], w[5])}" for w in WIN if a <= w[0] < z and w[0] > T0 and w[2] == "Jupiter" and not w[5]]
+        if ev: items.append("<b>Dates inside:</b> " + "; ".join(ev[:6]) + ("; and more" if len(ev) > 6 else "") + ".")
+        bm = [f"{MON[m - 1]} {y}" for y in range(a.year, z.year + 1) for m in (yp.get(y) or {}).get("property_months", []) if a <= datetime(y, m, 15) < z]
+        if bm: items.append(f"<b>Good months to buy property</b> (from savings only): {', '.join(bm)}.")
+        kids = [c for y in range(a.year, z.year + 1) for c in (yp.get(y) or {}).get("child", []) if a <= datetime(y, 4, 1) < z and "college fees" not in c and "last years" not in c]
+        if kids: items.append(f"<b>Your child:</b> {'; '.join(kids)}.")
+        if a in HB:
+            l, area, tests = HB[a]
+            if l in seen_health: items.append(f"<b>Health:</b> the same care as in {seen_health[l]}: {area}.")
+            else:
+                items.append(f"<b>Health:</b> more care than usual. {l} runs this time, and tradition links it to {area}. Keep these tests up to date: {tests}.")
+                seen_health[l] = f"the {md} / {ad} period"
+        cards.append({"type": "card", "h": head, "body": rd.get("why") or active(ad, md), "items": items,
+                      "color": {"good": "green", "mixed": "gold", "hard": "bad"}[bd]})
+    # ---------- next five years: only the moments when something changes
+    nx = []
+    prev = None
+    for md, ad, pdl, a, z in pds:
+        if a >= datetime(Y0 + 5, 1, 1): continue
+        ii = span_idx(a, z); b_ = band(avg(rel, ii)) if ii else "mixed"
+        if a > T0 and (pdl == ad or b_ != prev):
+            nx.append((a, f"{ad} / {pdl} period", f"{REL[b_].capitalize()} for this work. " + (RD.get(f"{md}/{ad}", {}).get(path, "") if pdl == ad else DO[stage_at(a)["kind"]][b_])))
+        prev = b_
+    for w in WIN:
+        if T0 < w[0] < datetime(Y0 + 5, 1, 1):
+            nx.append((w[0], f"{w[2]} {'goes back' if w[5] else 'moves'}", SLOW[w[2]][w[4]]))
+    for y in range(Y0, Y0 + 5):
+        r = yp.get(y) or {}
+        for c in r.get("child", []):
+            if "last years" not in c: nx.append((datetime(y, 4, 1), "Your child", c[0].upper() + c[1:] + "."))
+    nx.sort(key=lambda x: x[0])
+    def care(t):
+        f = flags_in(t, t)
+        return f" Careful time ({', '.join(f)}): no big buys, no loans." if f else ""
+    nx_rows = [[f"<b>{fmt(t)}</b>", w, t_ + (care(t) if w != "Your child" else "")] for t, w, t_ in nx]
+    # ---------- health: each body theme once, with its periods
+    themes = {}
+    for a, (l, area, tests) in HB.items():
+        themes.setdefault(l, [area, tests, []])[2].append(f"{MON[a.month - 1]} {a.year}")
+    hrows = [[f"<b>{l}</b>", area, tests, ", ".join(ps)] for l, (area, tests, ps) in themes.items()]
+    band_row = next((x for x in pack["bands"] if x["key"] == path), {})
+    name = {"ops": "Operations", "property": "Property", "accounts": "Accounts"}.get(path, path)
+    goods = sorted([x for x in ad_info if x[5] == "good"], key=lambda x: -avg(work, x[4]))[:3]
+    hards = sorted([x for x in ad_info if x[5] == "hard"], key=lambda x: avg(work, x[4]))[:3]
     pages = [
         {"kick": "The answer", "title": plan.get("headline", f"{name}: your 50 years, date by date"),
          "lead": f"In the chart test this way of work is <b>{band_row.get('vs_top', '')}</b> and ranks <b>#{band_row.get('money_rank', '-')}</b> for money. {plan.get('flow', '')}",
          "blocks": [{"type": "table", "head": ["When", "Stage", "What"], "widths": [150, 150, None],
-                     "rows": [[f"{s['from']} to {s['to']}", f"<b>{s['title']}</b>", s["what"]] for s in stages]},
+                     "rows": [[f"{s_['from']} to {s_['to']}", f"<b>{s_['title']}</b>", s_["what"]] for s_ in stages]},
                     {"type": "cards", "cols": 2, "items": [
                         {"h": "Best periods for this work", "color": "green", "body": "<br>".join(f"<b>{fmt(a)} to {fmt(z)}</b> ({md} / {ad})" + (f": careful inside ({', '.join(flags_in(a, z))})" if flags_in(a, z) else "") for md, ad, a, z, *_ in goods) or "-"},
                         {"h": "Hardest periods for this work", "color": "bad", "body": "<br>".join(f"<b>{fmt(a)} to {fmt(z)}</b> ({md} / {ad})" for md, ad, a, z, *_ in hards) or "-"}]},
-                    {"type": "note", "text": "Good chance, Mixed and Hard compare your own 50 years with each other: the top third, the middle and the bottom third. 'Better than the rest' compares a sub-period with the rest of its own main period, and decides what to do in it. No rupee amounts: nobody can say from a chart whether you will make 10 lakh or 10 crore. Astrological timing is traditional guidance and is not proven to beat chance."}]},
-        {"kick": "Big periods", "title": "The main periods (mahadasha) and what each brings to this work",
-         "blocks": [{"type": "table", "head": ["Dates", "Age", "Period", "What this period means for you", "Chance"], "widths": [120, 50, 60, None, 80], "rows": md_rows}]}]
-    for k in range(0, len(ad_rows), 4):
-        pages.append({"kick": "Period by period", "title": f"Sub-periods {ad_rows[k][0].split('</b>')[0][3:][-4:]} to {ad_rows[min(k + 3, len(ad_rows) - 1)][0][-4:]}",
-                      "blocks": [{"type": "table", "head": ["Dates", "Age", "Period", "What this period means for you", "Chance for this work", "What to do"],
-                                  "widths": [92, 30, 70, None, 100, 150], "font": 8.6, "rows": ad_rows[k:k + 4]}]})
-    for k in range(0, len(pd_rows), 10):
-        pages.append({"kick": "The next five years", "title": f"Small periods, {Y0} to {Y0 + 4}" + (" (cont.)" if k else ""),
-                      "lead": "" if k else "The first five years decide the debt and the base. Each small period (pratyantar) lasts weeks to months.",
-                      "blocks": [{"type": "table", "head": ["Dates", "Period", "Chance", "What to do"], "widths": [150, 110, 90, None], "font": 8.8, "rows": pd_rows[k:k + 10]}]})
-    for k in range(0, len(WR), 12):
-        pages.append({"kick": "Transit calendar", "title": "What Saturn, Jupiter and Rahu bring, window by window" + (" (cont.)" if k else ""),
-                      "lead": "" if k else "Each row is a stretch of time while one slow planet stays in one place, and what you will notice in it.",
-                      "blocks": [{"type": "table", "head": ["From and to", "Planet", "What you will see"], "widths": [140, 55, None], "font": 8.8, "rows": WR[k:k + 12]}]})
+                    {"type": "note", "text": "How to read this report: each period below is written once, with why it works the way it does, what to do, the dates that fall inside it, and the health and family points that belong to it. Good chance, Mixed and Hard compare your own 50 years with each other. No rupee amounts: nobody can say from a chart whether you will make 10 lakh or 10 crore. Astrological timing is traditional guidance and is not proven to beat chance."}]},
+        {"kick": "Big periods", "title": "The four main periods of the next 50 years",
+         "blocks": [{"type": "table", "head": ["Dates", "Age", "Period", "What this period means for you", "Chance"], "widths": [110, 50, 55, None, 70], "rows": md_rows}]}]
+    for k in range(0, len(cards), 2):
+        pages.append({"kick": "Period by period", "title": f"{cards[k]['h'][:cards[k]['h'].index(' to ')].split()[-1]} to {cards[min(k + 1, len(cards) - 1)]['h'].split(' · ')[0].split()[-1]}",
+                      "blocks": cards[k:k + 2]})
+    for k in range(0, len(nx_rows), 16):
+        pages.append({"kick": "The next five years", "title": f"What changes when, {Y0} to {Y0 + 4}" + (" (cont.)" if k else ""),
+                      "lead": "" if k else "Only the dates when something changes: a new period, a slow planet moving, a school milestone.",
+                      "blocks": [{"type": "table", "head": ["Date", "What changes", "What it means for you"], "widths": [90, 120, None], "font": 8.8, "rows": nx_rows[k:k + 16]}]})
     pages.append({"kick": "Milestones", "title": "When to make each move",
-                  "blocks": [{"type": "table", "head": ["Stage dates", "Move", "What it needs", "First good month", "Best months"], "widths": [110, 100, None, 80, 140], "font": 8.8, "rows": mil},
-                             {"type": "table", "head": ["Year", "Good months to buy property", "Year type", "Careful flags"], "widths": [50, 170, 110, None], "font": 8.8, "rows": buy}]})
-    pages.append({"kick": "Money and debt", "title": "Easier and harder money periods, by date",
-                  "blocks": [{"type": "table", "head": ["Dates", "Period", "Money", "What to do"], "widths": [150, 80, 90, None], "font": 8.6, "rows": money_rows[:18]}]})
-    if len(money_rows) > 18:
-        pages.append({"kick": "Money and debt", "title": "Money periods (cont.)",
-                      "blocks": [{"type": "table", "head": ["Dates", "Period", "Money", "What to do"], "widths": [150, 80, 90, None], "font": 8.6, "rows": money_rows[18:]}]})
-    for k in range(0, len(h_rows), 10):
-        pages.append({"kick": "Health", "title": "Which body area to watch in which period, and the test for it" + (" (cont.)" if k else ""),
-                      "lead": "" if k else "Tradition links each period to parts of the body. This is not a forecast of illness: it tells you which test to keep up to date in that period.",
-                      "blocks": [{"type": "table", "head": ["Dates", "Period", "Care", "What tradition says", "Tests to keep up to date"], "widths": [120, 70, 55, None, 150], "font": 8.4, "rows": h_rows[k:k + 10]}]})
-    pages.append({"kick": "Health", "title": "The checks every adult needs, by age",
-                  "blocks": [{"type": "table", "head": ["Age", "Standard checks (ask your doctor)"], "widths": [90, None], "rows": screen},
+                  "blocks": [{"type": "table", "head": ["Stage dates", "Move", "What it needs", "First good month", "Best months"], "widths": [110, 100, None, 80, 140], "font": 8.8, "rows": mil}]})
+    pages.append({"kick": "Health", "title": "The body areas to watch, each once",
+                  "lead": "Tradition links some periods to parts of the body. This is not a forecast of illness: it tells you which test to keep up to date, and when.",
+                  "blocks": [{"type": "table", "head": ["Planet", "Body area (tradition)", "Tests", "Periods that start in"], "widths": [60, None, 170, 150], "font": 9, "rows": hrows},
+                             {"type": "table", "head": ["Age", "Standard checks (ask your doctor)"], "widths": [90, None], "rows": screen},
                              {"type": "note", "text": "See a doctor for any symptom, whatever the period says."}]})
-    pages.append({"kick": "Family", "title": "Family dates",
-                  "blocks": [{"type": "table", "head": ["When", "Who", "What"], "widths": [150, 80, None], "font": 9, "rows": fam[:26]}]})
-    for k in range(0, len(yr), 6):
-        pages.append({"kick": "Year by year", "title": f"{yr[k][0][3:7]} to {yr[min(k + 5, len(yr) - 1)][0][3:7]}",
-                      "blocks": [{"type": "table", "head": ["Year", "Age", "Running", "Chance", "Dates that year", "What to do"], "widths": [36, 28, 70, 85, None, 140], "font": 8.2, "rows": yr[k:k + 6]}]})
     pages.append({"kick": "How we checked", "title": "How this report was made and checked",
                   "blocks": [{"type": "list", "items": [
-                      "Every date comes from the engine: Vimshottari periods to three levels and the exact day each slow planet changes sign (Lahiri, IST).",
+                      "Every date comes from the engine: the main, sub and small periods (Vimshottari) and the exact day each slow planet changes sign (Lahiri, IST).",
                       "Chance for this work = the engine's 50-year work score for this way of work (chart strength, yogas, KP, Jaimini, real life) plus the area scores of each month, ranked against your own 50 years.",
-                      "Gates passed before sending: every chart fact declared used or not, plain words, no decimal scores, no 'best' year inside a careful transit without saying so, no illness or fear forecasts, no rupee forecasts, client data kept out of the public code.",
-                      "Legal deadlines and your real numbers always come before good dates.",
-                      "Astrological timing is traditional guidance. Tests on public birth data have not shown it beats chance."]},
+                      "The reading of each period was written for this chart, from the planets' houses, strength and their positions from each other, and checked against the engine's chance for that period.",
+                      "Gates passed before sending: every chart fact declared used or not, plain words, no keyword labels, no decimal scores, no 'best' time inside a careful transit without saying so, no illness or fear forecasts, no rupee forecasts, client data kept out of the public code.",
+                      "Legal deadlines and your real numbers always come before good dates. Astrological timing is traditional guidance; tests on public birth data have not shown it beats chance."]},
                      {"type": "cta", "h": "Talk to Sakshi", "body": "WhatsApp 70429 07118 · guidance from ₹99"}]})
-    return {"title": f"{name}<br>50-Year Plan", "subtitle": f"{Y0} to {Y1}: every period dated, what it brings to {name.lower()} work, and what to do",
+    return {"title": f"{name}<br>50-Year Plan", "subtitle": f"{Y0} to {Y1}: each period once, with its dates, why it works that way, and what to do",
             "person": plan.get("name", ""), "details": plan.get("details", ""), "footer": f"{name} 50-Year Plan · {plan.get('name', '')}",
             "date": fmt(t0), "pages": pages}
 
