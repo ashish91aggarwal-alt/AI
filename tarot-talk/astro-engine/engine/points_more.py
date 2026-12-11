@@ -62,6 +62,55 @@ def special(b: BirthData) -> dict:
     return out
 
 
+def time_upagrahas(b: BirthData) -> dict:
+    """Kala (Sun's part), Mrityu (Mars), Ardhaprahara (Mercury), Yamaghantaka (Jupiter): like Gulika (Saturn's part), BPHS 25."""
+    import swisseph as swe_
+    from strength import _sun_events as se
+    rise, sset, nrise = se(b); jd = b.jd_ut(); day = rise <= jd < sset
+    wd = int(rise + b.tz_hours / 24 + 1.5) % 7
+    start, length, first = (rise, (sset - rise) / 8, wd) if day else (sset, (nrise - sset) / 8, (wd + 4) % 7)
+    order = [(first + i) % 7 for i in range(8)]
+    def asc_at(j):
+        swe_.set_sid_mode(swe_.SIDM_LAHIRI); return swe_.houses_ex(j, b.lat, b.lon, b"P", swe_.FLG_SIDEREAL)[1][0] % 360
+    out = {}
+    for name, wdn in (("Kala", 0), ("Mrityu", 2), ("Ardhaprahara", 3), ("Yamaghantaka", 4)):
+        out[name] = {**_f(asc_at(start + order.index(wdn) * length)), "conf": "classical", "sensitive": name == "Mrityu"}
+    return out
+
+
+def sphutas(b: BirthData) -> dict:
+    """Prashna Marga sphutas from lagna, Moon, Sun, Rahu and Gulika; Beeja (male) and Kshetra (female) fertility points."""
+    from classical import upagrahas
+    v = vedic_chart(b); lon = {p["name"]: p["longitude"] for p in v["planets"]}; asc = v["lagna"]["longitude"]
+    g = upagrahas(b, v)["Gulika"]["longitude"]
+    tri = (lon["Moon"] + asc + g) % 360; chat = (tri + lon["Sun"]) % 360; panch = (chat + lon["Rahu"]) % 360
+    return {"Prana sphuta": _f(asc * 5 + g), "Deha sphuta": _f(lon["Moon"] * 8 + g), "Mrityu sphuta": {**_f(g * 7 + lon["Sun"]), "sensitive": True},
+            "Tri sphuta": _f(tri), "Chatus sphuta": _f(chat), "Pancha sphuta": _f(panch),
+            "Beeja sphuta": {**_f(lon["Sun"] + lon["Venus"] + lon["Jupiter"]), "sensitive": True},
+            "Kshetra sphuta": {**_f(lon["Moon"] + lon["Mars"] + lon["Jupiter"]), "sensitive": True},
+            "Kunda": _f(asc * 81), "64th navamsa from Moon": {"sign": SIGNS[int(((lon["Moon"] + 63 * (10 / 3)) % 360) // (10 / 3)) % 12]},
+            "conf": "classical (Prashna Marga); Kunda simplified"}
+
+
+NAISARGIKA = [("Moon", 1), ("Mars", 2), ("Mercury", 9), ("Venus", 20), ("Jupiter", 18), ("Sun", 20), ("Saturn", 50)]
+
+
+def naisargika(b: BirthData) -> list:
+    t = b.utc(); out = []
+    for p, y in NAISARGIKA:
+        out.append({"lord": p, "start": t.date().isoformat(), "years": y}); t += timedelta(days=y * 365.2425)
+    return out
+
+
+def natal_sahams(b: BirthData) -> dict:
+    from annual import sahams
+    v = vedic_chart(b)
+    from strength import _sun_events as se
+    rise, sset, _ = se(b)
+    try: return {k: {kk: vv for kk, vv in x.items() if kk != "reading"} for k, x in sahams(v, rise <= b.jd_ut() < sset).items()}
+    except Exception as e: return {"error": str(e)}
+
+
 def _stronger(a, b_, sign_of):
     ca = sum(1 for s in sign_of.values() if s == a); cb = sum(1 for s in sign_of.values() if s == b_)
     return a if ca >= cb else b_

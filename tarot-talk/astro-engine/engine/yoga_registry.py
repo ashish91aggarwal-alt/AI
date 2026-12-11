@@ -273,7 +273,8 @@ def points(b: BirthData) -> dict:
 def _more_points(b):
     from points_more import special
     sp = special(b)
-    return {"Sri Lagna": sp["Sri Lagna"], "Pranapada": sp["Pranapada"], "Varnada Lagna": sp["Varnada Lagna"],
+    from points_more import time_upagrahas, sphutas, natal_sahams
+    return {"Time upagrahas": time_upagrahas(b), "Sphutas": sphutas(b), "Natal sahams": natal_sahams(b), "Sri Lagna": sp["Sri Lagna"], "Pranapada": sp["Pranapada"], "Varnada Lagna": sp["Varnada Lagna"],
             "Sensitive degrees": sp["sensitive_degrees"], "Shayanadi states": sp["shayanadi"]}
 
 
@@ -290,11 +291,14 @@ def register(b: BirthData, on: str, male: bool = True) -> dict:
     ext = extra_yogas(b, on, male) + family_yogas(b, on) + money_property_yogas(b, on)
     import yoga_rules_more as YM
     more = YM.run(b, on)
+    ym_base = {m["name"].split(" (")[0].lower() for m in more}
+    ext = [y for y in ext if y["name"].split(" (")[0].split(" /")[0].lower() not in ym_base]   # the corrected rule set wins
     ext += [{"name": m["name"], "members": m["members"], "why": m["why"], "source": m["source"], "weight": 0.1,
-             "kind": "pattern" if m["group"] in ("bhava", "mind", "body", "family", "info") else "good", "sensitive": m["sensitive"], "conf": m["conf"]}
+             "kind": "pattern" if m["group"] in ("bhava", "mind", "body", "family", "info") else "good", "sensitive": m["sensitive"], "conf": m["conf"],
+             "base_rate": m.get("base_rate"), "conflict": m.get("conflict")}
             for m in more if m["present"]]
     present = eng + [{**y, "level": "popular" if y["kind"] == "popular" else "pattern" if y["kind"] == "pattern" else "rule"} for y in ext if not any(e["name"].startswith(y["name"].split(" (")[0]) for e in eng)]
-    names = [n for g in ENGINE_CHECKED.values() for n in g] + EXTRA + [m["name"] for m in more]
+    names = list(dict.fromkeys([n for g in ENGINE_CHECKED.values() for n in g] + [e for e in EXTRA if e.split(" (")[0].lower() not in ym_base] + [m["name"] for m in more]))
     pn = [p["name"] for p in present]
     hit = lambda n: any(x == n or x.startswith(n + " ") or x.startswith(n + "(") or n.startswith(x.split(" (")[0] + " (") and x.split(" (")[0] == n.split(" (")[0] for x in pn)
     absent = [n for n in names if not hit(n)]

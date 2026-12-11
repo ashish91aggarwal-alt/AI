@@ -15,7 +15,7 @@ import os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "..", "rules", "yoga_catalogue_outside.txt")
 
-KEPT_OUT = re.compile(r"\b(alp|madhy|purn|deergh|amit)ayu\b|arishta|mriti|jara|chumbana|vyabhichara|shanda|vikalang|putranasha|sutakshaya|anapatya|aputra\b|vamsacheda|shapa|"
+KEPT_OUT = re.compile(r"marana|beeja|kshetra sphuta|mrityu|\b(alp|madhy|purn|deergh|amit)ayu\b|arishta|mriti|jara|chumbana|vyabhichara|shanda|vikalang|putranasha|sutakshaya|anapatya|aputra\b|vamsacheda|shapa|"
                       r"matrunasha|sodaranasha|viyoga|vivaha bhanga|kalatra nasha|bandhana|roga|krishanga|dehakashta|mooka|jada|asatyavadi|kapata|"
                       r"matibhramana|apakeerti|dushkriti|pamara|kuhu|asura|bahu stree|dvivivaha|punarvivaha|kalatraheena|deerghayu|matrudeerghayu|"
                       r"vanchana chora|grihanasha|vahana nasha|bhoomi nasha|nishturabhashi|durmukha|parihasaka", re.I)
@@ -42,7 +42,12 @@ simhasana rajalakshana khadga trilochana go gurumangala parakrama bhoomi bhoomip
 paitrikasampatti daridrabhanga ashtalakshmi dhanalakshmi rajayogaactivation dhanayogabhanga dhanakaraka dhanabhava labhabhava
 srilagna varnadalagna pranapada pushkarabhaga mrityubhaga shayanadi sthiradasha shooladasha patyayinidasha kakshya murtinirnaya latta
 griharirmana grihanirmana grihalabha bhratrumooladdhanaprapti arudhadarapadaraja horalagnaraja lagnahoraghatisambandha shubhaargalaraja
-arudhalagnadhana""".split()
+arudhalagnadhana
+shadvargaraja vaiseshikamsarajas labha dhanapada kaalamrita mangalbhanga shanirahu shaniketu shanimangal ikkabala induvara ithasala isarafa nakta yamaya
+manau kamboola gairikamboola khallasara radda duhphalikutha dutthotthadavira tambira kuttha durupha naisargikadasha kunda mrityusphuta pranasphuta
+dehasphuta trisphuta chatussphuta panchasphuta beejasphuta kshetrasphuta kalaupagraha mrityuupagraha ardhaprahara yamaghantaka dhanasaham karmasaham
+vivahasaham putrasaham vidyasaham punyasaham rajyasaham rogasaham 64thnavamsafrommoon kharadrekkana grahaarudha muntha parijatamsa uttamamsa gopuramsa
+simhasanamsa paravatamsa devalokamsa brahmalokamsa airavatamsa trikonashodhana ekadhipatyashodhana shodhyapinda""".split()
 
 
 def norm(n: str) -> str:
@@ -79,7 +84,7 @@ ALIAS = {"chhatrabhava": "chhatra", "rajachakra": "chakra", "dwadashottari": "x"
          "vahanaprapti": "vahana", "rajasambandha": "raja", "dhanaprapti": "dhana", "dhanavriddhi": "dhana", "dhanalakshmi": "lakshmi",
          "chandraadhi": "adhi", "chandradhana": "dhana", "harihara brahma": "hari", "hariharabrahma": "hari", "khadga": "khadga",
          "mahaviparitaraja": "mahaviparitaraja", "shashteshaviparita": "harsha", "ashtameshaviparita": "sarala", "vyayeshaviparita": "vimala",
-         "rajayogacancellation": "rajabhanga", "rajacancellation": "rajabhanga", "vayu": "marut", "rajabhrashta": "rajabhanga", "rajabhanga": "rajabhanga", "viparitarajabhanga": "viparitarajabhanga",
+         "rajayogacancellation": "rajabhanga", "rajacancellation": "rajabhanga", "vaiseshikamsarajayogas": "vaiseshikamsarajas", "vayu": "marut", "rajabhrashta": "rajabhanga", "rajabhanga": "rajabhanga", "viparitarajabhanga": "viparitarajabhanga",
          "musalabhavavariant": "musala", "chapanonnabhasavariant": "chapa", "golanonnabhasavariant": "gola", "kemadrumadosha": "kemadruma",
          "alpayu": "ayu", "madhyayu": "ayu", "purnayu": "ayu", "amitayu": "ayu", "deerghayu": "ayu", "arishta": "balarishta",
          "vivahabhanga": "kalatranasha", "dampatyaviyoga": "kalatranasha", "dampatyasukha": "kalatrasukha", "aputra": "anapatya", "vamsacheda": "anapatya",
@@ -96,7 +101,7 @@ def status(name: str) -> str:
     a = ALIAS.get(n, n)
     if n in BUILT or a in BUILT or n in MORE or a in MORE:
         return "built_sensitive" if KEPT_OUT.search(name) else "built"
-    if KEPT_OUT.search(name): return "kept_out"
+    # nothing is kept out any more (owner, 2026-12-11): an unbuilt sensitive name is simply not built yet
     if FAMILY.search(name) or re.match(r"^\d+-\d+parivartana$", n): return "family"
     return "not_built"
 

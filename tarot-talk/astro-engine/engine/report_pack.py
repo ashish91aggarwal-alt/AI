@@ -499,6 +499,8 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
             "abda_masa": [sb["abda_lord"], sb["masa_lord"]], "planetary_war": sb["war"],
             "conditional_dashas": cond, "kalachakra_now": kc["now"], "narayana_now": nd["now"],
             "lk_sleeping_planets": lk["sleeping_planets"],
+            "more_yogas": [{k: y[k] for k in ("name", "group", "why", "conf", "sensitive")} for y in __import__("yoga_rules_more").run(b, on) if y["present"]],
+            "more_points": __import__("points_more").special(b),
             "consultant_only": {"shapa": RX.shapa(r),"inauspicious_birth": [x["condition"] for x in C.inauspicious_birth(b, v)],
                                 "kp_events": {e: x["verdict"] for e, x in kp["events"].items()}},
         },
