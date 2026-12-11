@@ -58,6 +58,10 @@ Readings: the session writes `readings.json` (client file) with one entry per ma
 work (`ops`, `property`) on what to do. Put its path in the plan as `readings_file`. Without it the generator falls back to
 template sentences, which the owner has rejected for client reports.
 
+Money map (`money_map.py`, owner's ask 11 Dec): inflow channels (2nd/11th lords and planets, Jupiter) with how to grow each;
+leak channels (12th/8th/6th lords, Rahu, planets in 8/12) with how to block each; every sub-period marked Grow / Clear / Build / Guard
+with one money score out of 5; a build-up step per stage. A `money` key in readings.json overrides a period's line.
+
 Pages: the answer (stages, best and hardest periods), main periods, every sub-period with what is running, chance for this
 work (vs the person's 50 years and vs its own main period) and what to do; small periods for the first five years; every
 sign change of Saturn, Jupiter and Rahu; milestones and property buying months; money and debt periods; health body areas

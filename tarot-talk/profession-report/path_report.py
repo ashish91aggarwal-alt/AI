@@ -438,6 +438,9 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
                       "blocks": [{"type": "table", "head": ["Date", "What changes", "What it means for you"], "widths": [90, 120, None], "font": 8.8, "rows": nx_rows[k:k + 16]}]})
     pages.append({"kick": "Milestones", "title": "When to make each move",
                   "blocks": [{"type": "table", "head": ["Stage dates", "Move", "What it needs", "First good month", "Best months"], "widths": [110, 100, None, 80, 140], "font": 8.8, "rows": mil}]})
+    from money_map import money_pages
+    pages += money_pages(P=P, house=house, rules=rules, SHORT=SHORT, ad_info=ad_info, P_money=P_["money_debt"], score5=score5,
+                         fmt=fmt, stages=stages, RD=RD, plan=plan, join=joinand)
     pages.append({"kick": "Health", "title": "The body areas to watch, each once",
                   "lead": "Tradition links some periods to parts of the body. This is not a forecast of illness: it tells you which test to keep up to date, and when.",
                   "blocks": [{"type": "table", "head": ["Planet", "Body area (tradition)", "Tests", "Periods that start in"], "widths": [60, None, 170, 150], "font": 9, "rows": hrows},
