@@ -1,0 +1,71 @@
+# Profession and 50-year reports: handoff (11 Dec 2026, IST)
+
+Role: `astro`. Owner: Ashish. Reply in short, plain Hindi/Hinglish bullets, times in IST.
+
+## What exists (all committed; last commit 26fc090)
+
+**Engine** (`tarot-talk/astro-engine/engine`)
+- `life_path.py`
+  - 50-year score for 15 kinds of work.
+  - 8 money gates and the gates for moving from a job to your own business.
+- `yoga_registry.py` + `yoga_rules_more.py`: about 309 yogas checked on every chart.
+  - Each yoga carries `conf`, `base_rate`, `conflict` and `sensitive`.
+  - BPHS 83 curse branches: Brahmana, Matula, Patni.
+- `yoga_catalogue.py`: outside list of 709 names.
+  - built 447, family 177, built_sensitive 75, waiting 10, **not built 0**.
+- `rare_more.py`
+  - 15 rare dashas, Pindayu/Amsayu/AV longevity (sensitive).
+  - Sarvatobhadra (straight vedha only), Dagdha, Vighati lagna.
+  - Harsha / Pancha-vargeeya / Dwadasha-vargeeya bala, Prastara AV.
+- `kp.py`: Placidus houses. New events `loan_get` and `loan_repay` (common KP reading; a KP reader should verify).
+- `coverage.py`: 318 items for the owner's chart; every report must declare each one.
+
+**Report kit** (`tarot-talk/profession-report`)
+- `run.py`: builds the pack.
+- `checks.py`: gates.
+  - Profiles: `life`, and `path` (adds: no rupee forecasts, no planet page).
+  - Keyword-label gate.
+  - "Best" claimed inside a careful transit (Sade Sati and similar) without saying so.
+  - Plain words, decimals, safety.
+- `design.py`: PDF renderer.
+- `html2content.py`: lets the gates run on hand-built reports.
+- `path_report.py`: one report per way of work, 50 years, written period by period.
+  - One card per sub-period.
+  - Score out of 5 against the person's own 50 years.
+  - Dates inside each period, buying months, child events, health theme (each written once).
+  - Next five years as change moments only.
+  - Milestones, a health page, how it was checked.
+
+**Tests**
+- All 23 engine tests pass. `test_engine` needs `pip install astropy de421 jplephem`.
+- After a test run, restore the generated files: `git checkout -- tarot-talk/astro-engine/rules/remedy_bank.csv tarot-talk/astro-engine/rules/remedy_rulebook.json tarot-talk/kundli-report/dist/kundli_engine.js`.
+
+## Owner's rules for these reports (Dec 2026)
+- No rupee forecasts. The interactive money planner was deleted at the owner's request.
+- No keyword labels: write plain sentences of cause, then effect, then what to do.
+- No repeated lines across tables.
+- No planet-by-planet page.
+- Health: name the body area and the test. Never forecast an illness.
+- Every date comes from the engine.
+- For each client, the session writes `readings.json` (outside the repo) with `why` plus one line per way of work, for each main period and sub-period. Template text is only a fallback and must not be sent.
+- One score out of 5 per period, never two clashing comparisons.
+
+## Delivered to the owner (his own chart; files are in that session only)
+- 50 Year Life Path v7 PDF. Gates pass.
+- Operations 50-Year Plan PDF and Property 50-Year Plan PDF, 22 pages each. Gates pass.
+- The inputs to rebuild them are in the claude.ai project doc `claude/profession-report-HANDOFF.md`: plans, readings, intake. Birth details are in the owner's memory profile, never in this repo.
+
+## Pending
+1. **Book:** 71 `bvr` rules wait for the owner's purchased copy of B.V. Raman's *Three Hundred Important Combinations*.
+   - Buy from MLBD (mlbd.com, mlbd.in) or Flipkart with seller MLBD.
+   - The 10 `waiting` catalogue names also wait for the book or for a named source. Adhana lagna can never be built: it needs the conception time.
+2. **Outside attack:** ChatGPT/Gemini attack and a blind independent review of the two path reports have not been done.
+3. **Privacy decision (owner):** the repo is **public**. The owner's birth details still sit in:
+   - `astro-engine/tests/test_domain_model.py` (7 fixtures)
+   - `kundli-report/client_gate.js` and `kundli-report/content_gate.js`
+   - git history
+
+   Swapping them in means new baselines. Ask before changing; the owner has said fictional samples are fine.
+4. **Skill update:** the tt-profession-report skill updates were proposed on cards; whether they were saved is unknown. This README and HANDOFF are the source of truth.
+5. **Verification:** the KP loan events and the rare_more items tagged `uncertain` need checking.
+6. **Optional:** a Hindi version of the path reports.
