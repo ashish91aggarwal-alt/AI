@@ -31,3 +31,25 @@ Lens lists:
 ```
 - Skill keys are the ones in `life_path.PROF`. A score of 0 means no skill; 1 means expert.
 - `gates` marks which of the money gates are already met.
+
+## Path planner (simple graphical version)
+
+One interactive page: pick a way of work and see net worth, income, home costs,
+saving, debt-free year, home-buy years and 50 colour strips (work, money, career,
+health care, mind, family, careful periods, good buying months, child events).
+Every page of the full written report is folded in below, so nothing is lost.
+
+```
+python3 run.py ... --out /tmp/work/pack.json            # as above
+python3 planner.py --pack /tmp/work/pack.json --plan /tmp/work/plan.json \
+  --full /tmp/work/report.html --out /tmp/work/planner.html
+```
+
+- `plan.json`: money figures (the page lets the person edit them) and 2-4 ways of work,
+  each as phases (`mult` = x take-home, `rel` = x last year, `growth_add` over the pay rise).
+  See `example/plan.sample.json` (fictional).
+- Gates (the build fails if any fails): every line of the full report must appear in the
+  page (preservation), plain words, no prediction words.
+- Astrology only tilts yearly income (default +-8%) and gives timing; rupees come from
+  the person's own figures. Money ranges are shown, never one exact number.
+- Output is a client file: keep it outside the repo; publish it as a private artifact.

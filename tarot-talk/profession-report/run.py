@@ -29,6 +29,7 @@ def band(gap: float) -> str:
 def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
     start = int(today[:4]) + 1
     v = vedic_chart(b)
+    per = Person(b, today)
     cf = career_fit(b, today, debt=bool(intake.get("debt")))
     lp = life_run(b, intake, start=start, years=years, runs=intake.get("runs", 300))
     yp = year_plan(b, start, start + years - 1, intake)
@@ -45,10 +46,17 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
         for it in cov[d]:
             if it["id"] not in seen: seen.add(it["id"]); items.append(it)
     items += situation_items(intake)
-    per = Person(b, today)
     now = [{"level": i, "lord": c["lord"], "start": c["start"], "end": c["end"]} for i, c in
            enumerate(dasha_at(per.moon_lon, b.utc(), datetime.fromisoformat(today), 3))]
-    return {"name": intake.get("name", ""), "today": today, "lagna": v["lagna"]["sign"],
+    # yearly ease per life area (0-100 against this person's own 50 years), for the planner graphs
+    AREAS = ("money_debt", "career_job", "business_loss", "property_home", "health", "mental_peace", "family_peace", "children")
+    raw = {a: [] for a in AREAS}
+    for y in range(start, start + years):
+        for a in AREAS:
+            raw[a].append(sum(per.score(a, datetime(y, m, 15))[1] for m in (2, 5, 8, 11)) / 4)
+    def pct(v, arr): return round(100 * sum(1 for x in arr if x <= v) / len(arr))
+    areas = {a: [pct(v, raw[a]) for v in raw[a]] for a in AREAS}
+    return {"name": intake.get("name", ""), "today": today, "areas": areas, "start": start, "lagna": v["lagna"]["sign"],
             "planets": [{k: p[k] for k in ("name", "sign", "house", "nakshatra", "dignity") if k in p} for p in v["planets"]],
             "dasha_now": now, "career_fit": cf, "life_path": lp, "bands": bands, "year_plan": yp,
             "gates": job_business_gates(intake.get("gates")), "coverage": items,
