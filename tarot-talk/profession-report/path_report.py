@@ -126,6 +126,20 @@ def mfmt(y, m): return f"{MON[m - 1]} {y}"
 def band(p): return "good" if p >= 67 else "mixed" if p >= 34 else "hard"
 WORD = {"good": "Good chance", "mixed": "Mixed", "hard": "Hard"}
 REL = {"good": "better than the rest", "mixed": "average", "hard": "weaker than the rest"}
+STARS = {1: "one of the hardest times of your life for this work", 2: "a slow time for this work", 3: "an average time for this work",
+         4: "a good time for this work", 5: "one of the best times of your life for this work"}
+
+
+def score5(p): return 1 + min(4, int(p // 20))
+
+
+def outlook(p_all, rb, md, span):
+    """One plain line: a score out of 5 against all periods of the next 50 years, plus where it sits inside its main period."""
+    q = score5(p_all)
+    if rb == "good": tail = (", but still the best part of" if q <= 2 else ", and the best part of") + f" the {md} years"
+    elif rb == "hard": tail = (", but the slowest part of" if q >= 4 else ", and the slowest part of") + f" the {md} years"
+    else: tail = ""
+    return f"{q} out of 5: {STARS[q]}{tail}."
 
 
 def ingresses(start: int, end: int, tz=5.5):
@@ -239,7 +253,7 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
     for l, a, z in mds:
         ii = span_idx(a, z); bd = band(avg(work, ii))
         rd = RD.get(l) or {}
-        md_rows.append([f"<b>{fmt(a)}</b> to {fmt(z)}", f"{a.year - by} to {z.year - by}", f"<b>{l}</b>", (rd.get("why", "") + " " + rd.get(path, "")).strip() or active(l), f"<b>{WORD[bd]}</b>"])
+        md_rows.append([f"<b>{fmt(a)}</b> to {fmt(z)}", f"{a.year - by} to {z.year - by}", f"<b>{l}</b>", (rd.get("why", "") + " " + rd.get(path, "")).strip() or active(l), f"<b>{score5(avg(work, ii))} out of 5</b>"])
     # ---- transits
     TR, WIN = [], []
     evs = ingresses(Y0, Y1)
@@ -356,7 +370,8 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
             head = f"{fmt(a)} to {fmt(z)} · {md} / {ad} · age {a.year - by}"
         rb = band(avg(rel, ii))
         rd = RD.get(key) or {}
-        items = [f"<b>Chance for this work:</b> {WORD[bd]} for your 50 years; {REL[rb]} in the {md} period." + (f" Best months: {best_months(ii)}." if len(ii) >= 3 else ""),
+        mdspan = next((f"{a_.year} to {z_.year}" for l_, a_, z_ in mds if l_ == md), "")
+        items = [f"<b>How good for this work:</b> {outlook(avg(work, ii), rb, md, mdspan)}" + (f" Strongest months inside this period: {best_months(ii)}." if len(ii) >= 3 else ""),
                  f"<b>What to do:</b> {do_text(st, rb, a, z, key)}"]
         ev = [f"{fmt(w[0])}: {short(w[2], w[4], w[5])}" for w in WIN if a <= w[0] < z and w[0] > T0 and w[2] in ("Saturn", "Rahu")]
         ev += [f"{fmt(w[0])}: {short(w[2], w[4], w[5])}" for w in WIN if a <= w[0] < z and w[0] > T0 and w[2] == "Jupiter" and not w[5]]
@@ -380,7 +395,7 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
         if a >= datetime(Y0 + 5, 1, 1): continue
         ii = span_idx(a, z); b_ = band(avg(rel, ii)) if ii else "mixed"
         if a > T0 and (pdl == ad or b_ != prev):
-            nx.append((a, f"{ad} / {pdl} period", f"{REL[b_].capitalize()} for this work. " + (RD.get(f"{md}/{ad}", {}).get(path, "") if pdl == ad else DO[stage_at(a)["kind"]][b_])))
+            nx.append((a, f"{ad} / {pdl} period", {"good": "Better for this work than the months around it. ", "mixed": "", "hard": "Slower for this work than the months around it. "}[b_] + (RD.get(f"{md}/{ad}", {}).get(path, "") if pdl == ad else DO[stage_at(a)["kind"]][b_])))
         prev = b_
     for w in WIN:
         if T0 < w[0] < datetime(Y0 + 5, 1, 1):
@@ -409,11 +424,11 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
          "blocks": [{"type": "table", "head": ["When", "Stage", "What"], "widths": [150, 150, None],
                      "rows": [[f"{s_['from']} to {s_['to']}", f"<b>{s_['title']}</b>", s_["what"]] for s_ in stages]},
                     {"type": "cards", "cols": 2, "items": [
-                        {"h": "Best periods for this work", "color": "green", "body": "<br>".join(f"<b>{fmt(a)} to {fmt(z)}</b> ({md} / {ad})" + (f": careful inside ({', '.join(flags_in(a, z))})" if flags_in(a, z) else "") for md, ad, a, z, *_ in goods) or "-"},
-                        {"h": "Hardest periods for this work", "color": "bad", "body": "<br>".join(f"<b>{fmt(a)} to {fmt(z)}</b> ({md} / {ad})" for md, ad, a, z, *_ in hards) or "-"}]},
-                    {"type": "note", "text": "How to read this report: each period below is written once, with why it works the way it does, what to do, the dates that fall inside it, and the health and family points that belong to it. Good chance, Mixed and Hard compare your own 50 years with each other. No rupee amounts: nobody can say from a chart whether you will make 10 lakh or 10 crore. Astrological timing is traditional guidance and is not proven to beat chance."}]},
+                        {"h": "Best periods for this work", "color": "green", "body": "<br>".join(f"<b>{fmt(a)} to {fmt(z)}</b> ({md} / {ad}, {score5(avg(work, ii_))} out of 5)" + (f": careful inside ({', '.join(flags_in(a, z))})" if flags_in(a, z) else "") for md, ad, a, z, ii_, *_ in goods) or "-"},
+                        {"h": "Hardest periods for this work", "color": "bad", "body": "<br>".join(f"<b>{fmt(a)} to {fmt(z)}</b> ({md} / {ad}, {score5(avg(work, ii_))} out of 5)" for md, ad, a, z, ii_, *_ in hards) or "-"}]},
+                    {"type": "note", "text": "How to read this report: each period below is written once, with why it works the way it does, what to do, the dates that fall inside it, and the health and family points that belong to it. Each period gets one score out of 5 for this work: all the periods of your next 50 years are compared with each other, so 5 means one of your best times and 1 one of your hardest. No rupee amounts: nobody can say from a chart whether you will make 10 lakh or 10 crore. Astrological timing is traditional guidance and is not proven to beat chance."}]},
         {"kick": "Big periods", "title": "The four main periods of the next 50 years",
-         "blocks": [{"type": "table", "head": ["Dates", "Age", "Period", "What this period means for you", "Chance"], "widths": [110, 50, 55, None, 70], "rows": md_rows}]}]
+         "blocks": [{"type": "table", "head": ["Dates", "Age", "Period", "What this period means for you", "Score for this work"], "widths": [110, 50, 55, None, 70], "rows": md_rows}]}]
     for k in range(0, len(cards), 2):
         pages.append({"kick": "Period by period", "title": f"{cards[k]['h'][:cards[k]['h'].index(' to ')].split()[-1]} to {cards[min(k + 1, len(cards) - 1)]['h'].split(' · ')[0].split()[-1]}",
                       "blocks": cards[k:k + 2]})
