@@ -10,7 +10,7 @@ _Built by `team/team.py build`. Do not edit by hand._
 | `astro` | 09 Dec 12:23 IST | Kundli Phal (direct EN+HI client report, --scope phal) built, reviewed, merged | owner to read the two Kundli Phal PDFs; then decide if phal replaces the client copy | - |
 | `lead` | 09 Dec 08:44 IST | Moved all Tarot Talk work into one folder and set up the team system | Owner: git pull, reinstall the desktop app, and update the scheduled task's text | - |
 | `production` | 07 Dec 12:43 IST | Taurus v14 'Haan sir' script (owner's 2026-then-2027 idea), in review | owner picks scene 1 option + approves script; voice only on owner's go (ElevenLabs, no spend yet) | - |
-| `research` | 11 Dec 09:09 IST | Weekly trends run now (songs, music, hooks) for Tarot Talk; no reel | Save tarot-talk/trends/2026-12-11.md and latest.md | - |
+| `research` | 11 Dec 09:12 IST | Trends run 11 Dec saved: tarot-talk/trends/2026-12-11.md + latest.md | Next weekly trends run (Monday) | - |
 
 ## Tasks
 
