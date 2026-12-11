@@ -32,11 +32,51 @@ def _sat_sign(y, m=7):
     return int(_planet_longitudes(swe.julday(y, m, 1, 12), swe.SIDM_LAHIRI, False)["Saturn"][0] // 30)
 
 
+def _signs(y, m):
+    L = _planet_longitudes(swe.julday(y, m, 15, 12), swe.SIDM_LAHIRI, False)
+    return int(L["Jupiter"][0] // 30), int(L["Saturn"][0] // 30)
+
+
+def _aspects(planet, s):
+    d = {"Jupiter": (0, 4, 6, 8), "Saturn": (0, 2, 6, 9)}[planet]
+    return {(s + k) % 12 for k in d}
+
+
+def property_months(y, asc, lord4_sign, moon, sat_yk=False):
+    """Months where both Jupiter and Saturn occupy or aspect the 4th house sign or its lord's natal sign (double transit),
+    and Saturn is not 8th/4th from the Moon, in Sade Sati, or over the natal 12th house sign that month."""
+    h4 = (asc + 3) % 12
+    out = []
+    for m in range(1, 13):
+        j, sa = _signs(y, m)
+        tj, ts = _aspects("Jupiter", j), _aspects("Saturn", sa)
+        bad = (sa - moon) % 12 in (7, 3, 11, 0, 1) or sa == (asc + 11) % 12
+        if (h4 in tj or lord4_sign in tj) and (h4 in ts or lord4_sign in ts) and not bad:
+            out.append(m)
+    return out
+
+
+def child_calendar(birth: tuple, y: int) -> list[str]:
+    """Indian school calendar: class 1 at age 6 on 31 March (NEP / Delhi from 2026-27), boards in March, college from July."""
+    by, bm = birth
+    c1 = by + 6 + (1 if bm > 3 else 0)       # first April when the child is 6 by 31 March
+    marks = {c1 - 3: "pre-school starts", c1: "class 1 starts", c1 + 10: "class 10 boards (March)", c1 + 12: "class 12 boards (March), college starts (July)"}
+    out = [marks[y]] if y in marks else []
+    if c1 + 9 <= y <= c1 + 11: out.append("college fund: last years to add, then move it to safe options")
+    if c1 + 12 <= y <= c1 + 16: out.append("college fees")
+    return out
+
+
 def year_plan(b: BirthData, start: int, end: int, profile: dict) -> list[dict]:
     per = Person(b, f"{start}-01-01")
     v = vedic_chart(b)
     asc = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"].index(v["lagna"]["sign"])
     moon = per.moon_sign
+    from chart import SIGN_LORD
+    lord4_sign = per.sign_of[SIGN_LORD[(asc + 3) % 12]]
+    from annual import yogini_dasha
+    YOG = yogini_dasha(per.moon_lon, b.utc(), f"{start}-01-01")["periods"]
+    def yog(y): return next(p for p in YOG if p["start"] <= f"{y}-07-01" < p["end"])
     natal_sat = per.sign_of["Saturn"]
     from daily import dasha_at
     raw, act, md = {}, {}, {}
@@ -71,41 +111,45 @@ def year_plan(b: BirthData, start: int, end: int, profile: dict) -> list[dict]:
         if any((s - moon) % 12 in (11, 0, 1) for s in ss): flags.append("Sade Sati")
         if any(s == (asc + 11) % 12 for s in ss): flags.append("Saturn over 12th house")
         if any(s == natal_sat for s in ss): flags.append("Saturn return")
-        careful = any(f in flags for f in ("Saturn 8th from Moon", "Saturn over 12th house", "Saturn return"))
+        yg = yog(y)
+        if yg["yogini"] == "Sankata": flags.append("Yogini Sankata (crisis cycle)")
+        sat_yk = per.P["Saturn"]["role"] == "yogakaraka"
+        if sat_yk and "Saturn return" in flags:
+            flags[flags.index("Saturn return")] = "Saturn return (own sign, yogakaraka: supportive)"
+        careful = any(f in flags for f in ("Saturn 8th from Moon", "Saturn over 12th house", "Saturn return", "Sade Sati",
+                                            "Saturn 4th from Moon", "Yogini Sankata (crisis cycle)"))
+        pm = property_months(y, asc, lord4_sign, moon) if yg["yogini"] != "Sankata" else []
         acts, why = [], []
         indebt = y <= debt_until
         if indebt:
-            acts.append("REPAY+" if Rl["money_debt"] == "easier" else "REPAY")
-        buy = (not indebt and not careful and saved >= 3 and L["money_debt"] != "hard"
-               and (L["property_home"] == "good" or ("property_home" in Fo and Rl["property_home"] == "easier")))
+            acts.append("REPAY+" if (Rl["money_debt"] == "easier" and not careful and L["money_debt"] != "hard") else "REPAY")
+        buy = (not indebt and y - b.year <= 70 and saved >= 3 and L["money_debt"] != "hard" and bool(pm)
+               and (L["property_home"] in ("good", "mid") or "property_home" in Fo))
         if buy:
-            acts.append("BUY"); saved = 0
+            acts.append("BUY"); acts.append("PAPERS"); saved = 0
         elif not indebt and (L["property_home"] == "good" or "property_home" in Fo) and (careful or L["money_debt"] == "hard"):
             acts.append("WAIT")
         if not indebt and not buy and L["money_debt"] != "hard":
             acts.append("SAVE"); saved += 1
         elif not indebt and not buy:
-            acts.append("HOLD")
-        if "Saturn 8th from Moon" in flags or "Sade Sati" in flags or ("health" in Fo and Rl["health"] == "harder") or (L["health"] == "hard" and Rl["health"] == "harder"):
+            acts.append("SAVE-CAREFUL"); saved += 1
+        if y - b.year >= 45 or "Saturn 8th from Moon" in flags or "Sade Sati" in flags or ("health" in Fo and Rl["health"] == "harder") or (L["health"] == "hard" and Rl["health"] == "harder"):
             acts.append("CHECKUP")
         if any(a in Fo and Rl[a] == "harder" for a in ("family_peace", "marital_discord")) or any(L[a] == "hard" and Rl[a] == "harder" for a in ("family_peace", "marital_discord")):
             acts.append("FAMILY")
-        if Rl["foreign_travel"] == "easier" and L["money_debt"] != "hard" and not indebt:
+        if Rl["foreign_travel"] == "easier" and L["money_debt"] != "hard" and not indebt and not (y - b.year > 70 and "Sade Sati" in flags):
             acts.append("TRAVEL")
         if ("legal_dispute" in Fo and Rl["legal_dispute"] == "harder") or (L["legal_dispute"] == "hard" and Rl["legal_dispute"] == "harder"):
             acts.append("PAPERS")
-        if Rl["career_job"] == "easier" or Rl["business_loss"] == "easier":
+        if (Rl["career_job"] == "easier" or Rl["business_loss"] == "easier") and y - b.year <= 70 and not careful:
             acts.append("GROW")
         kid_notes = []
         for kb in kids:
-            age = y - kb
-            for a0, lab in ((3, "school starts"), (15, "class 10 boards"), (17, "class 12 boards"), (18, "college starts"), (22, "college ends / next step")):
-                if age == a0: kid_notes.append(f"child {lab}")
-            if 15 <= age <= 17: kid_notes.append("college fund: last years to add")
-            if 18 <= age <= 22: kid_notes.append("college fees")
+            kid_notes += child_calendar(kb if isinstance(kb, tuple) else (kb, 7), y)
         if kid_notes:
             acts.append("CHILD")
-        rows.append({"year": y, "age": y - b.year, "md": md[y], "levels": L, "relative": Rl, "focus": Fo, "flags": flags, "actions": acts, "child": kid_notes})
+        acts = list(dict.fromkeys(acts))
+        rows.append({"year": y, "age": y - b.year, "md": md[y], "levels": L, "relative": Rl, "focus": Fo, "flags": flags, "actions": acts, "child": kid_notes, "yogini": yg["yogini"], "property_months": pm})
     return rows
 
 
