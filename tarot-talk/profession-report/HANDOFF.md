@@ -53,7 +53,7 @@ Role: `astro`. Owner: Ashish. Reply in short, plain Hindi/Hinglish bullets, time
 ## Delivered to the owner (his own chart; files are in that session only)
 - 50 Year Life Path v7 PDF. Gates pass.
 - Operations 50-Year Plan PDF and Property 50-Year Plan PDF, 22 pages each. Gates pass.
-- The inputs to rebuild them are in the claude.ai project doc `claude/profession-report-HANDOFF.md`: plans, readings, intake. Birth details are in the owner's memory profile, never in this repo.
+- The inputs to rebuild them are in the claude.ai project doc `claude/profession-report-inputs-owner.md`: plans, readings, intake. Birth details are in the owner's memory profile, never in this repo.
 
 ## Pending
 1. **Book:** 71 `bvr` rules wait for the owner's purchased copy of B.V. Raman's *Three Hundred Important Combinations*.
