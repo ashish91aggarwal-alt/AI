@@ -425,7 +425,7 @@ def wealth_ascetic_yogas(chart: dict, planets: dict) -> list:
 PROFESSION = {
     "Sun": "government, administration, medicine, father's line, gold/copper",
     "Moon": "public dealing, liquids, food, agriculture, travel, caring work",
-    "Mars": "land, engineering, police/army, fire, machinery, surgery, sports",
+    "Mars": "land, engineering, police/army, fire, machinery, work as a surgeon or dentist, sports",
     "Mercury": "writing, accounts, trade, teaching, IT, communication, media",
     "Jupiter": "teaching, law, finance, religion, advice, management",
     "Venus": "arts, design, beauty, fashion, vehicles, hospitality, luxury goods",

@@ -72,7 +72,7 @@ def test_gates_and_ranges(n=60):
 def test_review_regressions():
     """regressions from the Dec 2026 outside review"""
     from domain_model import _context, domain_reading, action_for, relevance, karaka_quality, DOMAINS as DD
-    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.79, 76.13)          # Libra lagna
+    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.90, 76.61)          # Libra lagna
     today = datetime(2026, 12, 5, 12)
     ctx = _context(b, "2026-12-05")
     P = ctx["P"]
@@ -199,7 +199,7 @@ def test_completeness_review():
         assert word in C.MANDATORY[a]
     assert PR.resolve("talaq, nasha, scam, upsc, instagram") == \
         ["separation_divorce", "addiction_recovery", "fraud_cyber", "competitive_exams", "public_image_online"]
-    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.79, 76.13)
+    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.90, 76.61)
     t = datetime(2026, 12, 5, 12)
     r = domain_reading(b, "domestic_safety", t)
     assert r["score_mode"] == "safety_only" and "safety" in r["verdict"]
@@ -233,7 +233,7 @@ def test_efficiency_round():
     assert SG.scan("got scammed, shared otp")["mode"] == "first"
     assert SG.scan("money and career")["mode"] == "normal"
     assert SG.scan("I am pregnant")["profile"] == {"pregnant": True}
-    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.79, 76.13)
+    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.90, 76.61)
     t = datetime(2026, 12, 5, 12)
     r = PR.reading(b, ["debt_loans"], t, text="debt, i want to die")
     assert r["mode"] == "stop" and not r["areas"] and "112" in r["must"][0]
@@ -279,7 +279,7 @@ def test_independent_review_fixes():
               "binge watch", "not pregnant", "fast decisions"]:
         r = SG.scan(t)
         assert r["mode"] == "normal" and not r["profile"], t
-    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.79, 76.13)
+    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.90, 76.61)
     t = datetime(2026, 12, 5, 12)
     r = PR.reading(b, ["marital_harmony"], t, text="I don't want to die but marriage is hard")
     assert r["mode"] == "first" and r["areas"] and "14416" in r["must"][0]       # line shown, reading not withheld
@@ -314,7 +314,7 @@ def test_second_review_safety_phrases():
     for t in ["mere pita hai bahut acche", "dahej ke bina shaadi hui", "rapeseed oil business", "kidney beans", "sab khatam kar diya business ne"]:
         r = SG.scan(t)
         assert r["mode"] == "normal" and not r["profile"], t
-    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.79, 76.13)
+    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.90, 76.61)
     lp = LP.life_plan(b, ["health_physical", "debt_loans"], datetime(2026, 12, 5, 12))
     q = AR.arbitrate(lp, {"faith": "muslim"})
     txt = " ".join(x["text"] for ap in q["areas"] for x in ap["do_first"] + ap["live_by"] + ap["practice"]).lower()
@@ -331,7 +331,7 @@ def test_lal_kitab_and_fallback():
         for h, items in hs.items():
             for t in items:
                 assert not re.search(banned, t.lower()), (p, h, t)
-    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.79, 76.13)
+    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.90, 76.61)
     t = datetime(2026, 12, 5, 12)
     lp = LP.life_plan(b, ["debt_loans", "marital_harmony"], t)
     for ap in lp["areas"]:
@@ -462,7 +462,7 @@ def test_traditional_layer_kept():
     import problem_reading as PR
     from datetime import datetime
     from chart import BirthData
-    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.79, 76.13)
+    b = BirthData(1990, 10, 22, 6, 50, 5.5, 28.90, 76.61)
     r = PR.reading(b, ["debt_loans", "money_income"], datetime(2026, 12, 5), "male")
     debt = [a for a in r["areas"] if a["key"] == "debt_loans"][0]
     assert any("Rin Mochan" in x for x in debt["practice"])
