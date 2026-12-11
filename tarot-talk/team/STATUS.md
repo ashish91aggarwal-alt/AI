@@ -7,7 +7,7 @@ _Built by `team/team.py build`. Do not edit by hand._
 | Role | Updated | Doing | Next | Blocked |
 |---|---|---|---|---|
 | `abroad` | 22 Nov 20:20 IST | Abroad plan: lane choice, reach path from India, where the audience lives | Waiting for the owner's answers on the abroad plan | - |
-| `astro` | 11 Dec 18:04 IST | Yoga register: 670 of 709 names built incl. sensitive; outside attack fixes | remaining 39: rare dashas, Raman family yogas, Tajika balas | - |
+| `astro` | 11 Dec 21:07 IST | Profession + 50-year path reports (Operations, Property) delivered; engine catalogue 0 not built | BVR book check (71 rules); outside attack on path reports; owner privacy decision on test fixtures | Raman book purchase |
 | `lead` | 09 Dec 08:44 IST | Moved all Tarot Talk work into one folder and set up the team system | Owner: git pull, reinstall the desktop app, and update the scheduled task's text | - |
 | `production` | 07 Dec 12:43 IST | Taurus v14 'Haan sir' script (owner's 2026-then-2027 idea), in review | owner picks scene 1 option + approves script; voice only on owner's go (ElevenLabs, no spend yet) | - |
 | `research` | 11 Dec 09:12 IST | Trends run 11 Dec saved: tarot-talk/trends/2026-12-11.md + latest.md | Next weekly trends run (Monday) | - |
