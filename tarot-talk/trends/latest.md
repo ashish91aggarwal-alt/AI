@@ -1,6 +1,6 @@
 # Tarot Talk trends: songs, music, hooks (run 11 Dec 2026, ~09:30 IST)
 
-
+(latest = copy of 2026-12-11.md)
 
 Asked by Ashish on 11 Dec, 09:07 IST: run the weekly trends task now for songs, music and hooks; no reel.
 Sources: vidIQ Instagram outlier search (India, Hindi, reels posted 20 Nov–10 Dec; ~45 credits), virlo.ai Instagram sounds chart (10 Dec), JioSaavn Replay 2026 (2 Dec), Siasat YouTube India 2026 list (5 Dec).
