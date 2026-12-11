@@ -17,3 +17,14 @@
 - Whisper on vocal stem: "Manwa na maane / batiyan sataye re bada" 0-6.96 s; "Dori ye kaanchi jod ke / sahi na jaaye dooriyan" 8.44-15.0 s.
 - Whole clip slowed 2.1x with motion interpolation -> 16.8 s (frames checked clean). Free; 9 s extension via vidIQ would cost 54 credits.
 - Audio: song 0-15.0 s whole; drums rest at 15.0; melody rings on echo tail to 16.8 s. -14.2 LUFS; last 2 s -17 -> -24 -> -30 -> -37 -> -45 -> -55 dB.
+
+## v5 plan: "fading partner" (owner: 2-person frame, partner fades; stop the scroll; caption does the rest)
+Skills used: editing/ghost-effect.md, editing/sky-swap.md (approved), editing/lighting-moods.md (golden hour = nostalgia), audio-rules.md.
+- 0.0 s frame 1: couple laughing with chai, BUT he is already 15% see-through (ghost-effect). Odd detail = scroll stop ("why is he transparent?"). No text.
+- 0-7 s ("Manwa na maane / batiyan sataye re bada"): she laughs, leans on him; steam from both kulhads; he slowly glows warmer and more see-through (15% -> 50%).
+- 7-8.4 s breath gap: sky swap starts, golden sunset slides to dusk (beat-synced per sky-swap.md).
+- 8.4-13.7 s ("Dori ye kaanchi jod ke / sahi na jaaye"): he turns to golden dust drifting up into the sky; her laugh softens; his kulhad's steam stops.
+- 13.7-15 s ("dooriyaan"): he is gone; she turns her head to the empty place; only her kulhad steams. Sky is night, moon.
+- 15-16.8 s: echo tail (v4 audio), hold on her face.
+- Build: paid image-to-video from the full-size couple frame (one clip, model does the dissolve and her turn = natural joint motion), then local: ghost opacity ramp, sky swap, gold particles, grade (warm -> cool). Audio = v4 mix.
+- Needs: full-size couple image (941x1672) from ChatGPT chat "Create sunset anime image" (owner uploads).
