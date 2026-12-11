@@ -1,0 +1,7 @@
+# Manwa Na Maane trend reel (Panchayat 5 audio) - 2026-12-11
+- Picture: Ghibli-style girl #3 (GPT Image 2.6 via vidIQ), animated 8 s with MiniMax H3 (48 credits).
+- Audio per skillset/audio-rules.md:
+  - Start: riser + whoosh-long-low + whoosh-long-mid stack, ending at 0.40 s where the song drops in ("Manwa na maane" from song 0.0 s).
+  - Carry: song 0.0-7.56 s untouched, -14 LUFS (measured -14.2, peak -1.5 dBFS).
+  - End: stem cut (demucs htdemucs --two-stems=drums): drums stop at video 6.40 s, melody/vocal stem gets an echo tail and fades 1.5 s (6.46-7.96). Last 2 s measured: -16 -> -18 -> -22 -> -27 -> -36 dB (falls away).
+- In-app song on Instagram: start at song 0.0 s so the phrase lands with the reel.
