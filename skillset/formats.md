@@ -55,3 +55,9 @@
 - **Animal-feeding → bhav infographic** (Source: https://www.instagram.com/reel/DeZJsD8MK0Z/): 3 slides, round photo insets of animals eating, 'which animal to feed strengthens which house', vertical blur-scroll between slides, flute+tabla instrumental, 12 s. Status: trial (tarot-talk), needs real animal photos. For: tarot-talk.
 - **'Desi parents vs my chart' comeback carousel** (Source: https://www.instagram.com/p/DgvRZ6Ck9Tb/): parent line in white, astro comeback in yellow, warm blurred gradient, '2/8' counter, ends 'Send this to your sibling. DM KARMA'. Turns into a reel: one card per ~2.2 s. Status: trial (tarot-talk). For: tarot-talk.
 - **Fact-check: 'Grahon ko kaun theek karta hai' chain** (Source: https://www.instagram.com/p/Dgee-fzIRNl/): Rahu←Budh←Shani←Mangal←Shukra←Guru←Chandra←Surya←Vishnu. No classical Jyotish text (BPHS, Phaladeepika) gives this chain; it is a viral folk post. Not usable as fact; if used, only as 'kaha jaata hai' with Sakshi's own view. Status: candidate. For: tarot-talk.
+
+## Quality notes (2026-12-11 previews)
+- Devanagari: PIL has no shaping here; render text cards with Chromium (Playwright) using FreeSans, then ffmpeg.
+- Static-still push-in without jitter: `scale=w='trunc(2160*(1+0.045*t/9)/2)*2':h=-2:eval=frame,crop=2160:3840,scale=1080:1920` (not zoompan, crop can't take t in w/h).
+- Tablet must fill the frame (≈95% width/height) with darker earthy stone grade; a floating card on black reads "digital".
+- Text-card reels: fades ≤0.08 s, else two cards' text ghosts over each other.

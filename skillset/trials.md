@@ -647,3 +647,28 @@ Needs: ElevenLabs voice credits (spend approval)
 ```
 
 ## 21 Dec Shiv ashirwaad (updated): use the trending sung poem 'Dhool maathe lagayi…' in-app; one line per shot; see skillset/editing/poetry-reels.md
+
+
+## Stone tablet list "छोटी आदत, ग्रह शुभ" → tarot-talk
+Skill: `skillset/formats.md` · Source: https://www.instagram.com/reel/Df9tY6qy06S/
+Preview: ready (2026-12-11, tarot-talk/previews/Df9tY6qy06S/). Gap: synthetic drone audio, code-drawn tablet not real stone.
+
+```
+0–9 s one tablet still, 4.5% push-in; 9 lines habit→planet, framed 'ऐसा माना जाता है'
+Audio: in-app devotional chant · Cost: 0
+```
+
+
+## "Desi parents vs meri kundli" comeback reel → tarot-talk
+Skill: `skillset/formats.md` · Source: https://www.instagram.com/p/DgvRZ6Ck9Tb/
+Preview: ready (2026-12-11, tarot-talk/previews/DgvRZ6Ck9Tb/). Gap: placeholder beat grid audio.
+
+```
+0–2 s hook card; 2–13 s 5 parent line/astro comeback cards (2.2 s each); 13–15.6 s 'Apne sibling ko bhejo · Comment KUNDLI'
+Audio: in-app comedic track · Cost: 0
+```
+
+
+## Animal-feeding → bhav infographic → tarot-talk
+Skill: `skillset/formats.md` · Source: https://www.instagram.com/reel/DeZJsD8MK0Z/
+Preview: queued, needs ~10 free-licence animal photos (cloud run can't download images).
