@@ -70,6 +70,7 @@ if (a.date && a.time && place && a.date !== true && a.time !== true) {
   if (liveArg) args.push("--live", liveArg);
   if (a.relation && a.relation !== true) args.push("--relation", a.relation);
   if (a.gender && a.gender !== true) args.push("--gender", a.gender);
+  if (a.debt === "yes") args.push("--debt");
   if (a.today && a.today !== true) args.push("--today", a.today);
   try { pack = JSON.parse(require("child_process").execFileSync("python3", args, { encoding: "utf8", maxBuffer: 64 << 20 })); }
   catch (e) { console.error("Note: the deep chart pack failed (" + String(e.message).split("\n")[0] + "); the simple chart chapters are used."); }

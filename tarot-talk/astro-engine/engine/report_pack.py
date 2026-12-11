@@ -208,6 +208,15 @@ def _mechanism(b, today):
         return {"mechanism": None, "period_plan": None, "mechanism_error": str(e)}
 
 
+def _career(b, today, debt):
+    """Which work fits and which to avoid, from career_fit.py. None on failure."""
+    try:
+        from career_fit import career_fit
+        return career_fit(b, today.date().isoformat(), debt=bool(debt))
+    except Exception as e:  # noqa: BLE001
+        return {"error": str(e)}
+
+
 def calc_tables(b: BirthData, v: dict, lons: dict, r: dict, unstable: list) -> dict:
     """Pure calculations for the report's Part 2 (AstroSage-style calculation block): Shodashvarga signs,
     the Navamsa chart, Ashtakavarga (BAV per planet, SAV), and KP cusps and planets. No readings."""
@@ -261,7 +270,7 @@ def calc_tables(b: BirthData, v: dict, lons: dict, r: dict, unstable: list) -> d
             "kp_planets": [[x["planet"], x["sign"], x["star_lord"], x["sub_lord"]] for x in k["planets"]]}
 
 
-def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str | None = None, live=None) -> dict:
+def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str | None = None, live=None, debt: bool = False) -> dict:
     on = today.date().isoformat()
     r = analyse(b, on)
     v = r["chart"]
@@ -465,6 +474,7 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
         "remedy_start": start,
         "phases": _phases(b, today),
         **_mechanism(b, today),
+        "career_fit": _career(b, today, debt),
         "care": {"body_areas": C.body_areas(v, r["houses"], P)["look_after"],
                  "next_maturity": C.maturity(today.year - b.year)["next"]},
         "lal_kitab_rin": NL.lk_rin(P),
@@ -500,6 +510,7 @@ def main(argv=None):
     ap.add_argument("--date", required=True); ap.add_argument("--time", required=True)
     ap.add_argument("--lat", type=float, required=True); ap.add_argument("--lon", type=float, required=True)
     ap.add_argument("--tz", type=float, default=5.5); ap.add_argument("--today"); ap.add_argument("--relation"); ap.add_argument("--gender")
+    ap.add_argument("--debt", action="store_true")
     ap.add_argument("--live", default=None, help="lat,lon,tz,name of where the person lives now (start-day times)")
     a = ap.parse_args(argv)
     y, m, d = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
@@ -508,7 +519,7 @@ def main(argv=None):
     live = None
     if a.live:
         la, lo, tzl = a.live.split(",")[:3]; live = (float(la), float(lo), float(tzl))
-    print(json.dumps(pack(b, today, a.relation, a.gender, live), ensure_ascii=False, default=str))
+    print(json.dumps(pack(b, today, a.relation, a.gender, live, a.debt), ensure_ascii=False, default=str))
 
 
 if __name__ == "__main__":

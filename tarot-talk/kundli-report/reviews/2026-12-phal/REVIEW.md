@@ -25,3 +25,16 @@ Gates: phal_gate, client_gate, content_gate, test_guide_gate, test_planet_mechan
 
 ## Batch 1 depth review (2026-12-09)
 Independent reviewer: FAIL with 15 points. Fixed: 43-day rule everywhere; "How long" and a "Do" line on every planet card; "in balance" wording replaced so it no longer contradicts weak-sign cards; per sub-period "During it" line; period legend only shows words the table uses; glossed 1st-house ruler, career/marriage house ruler, Lal Kitab 35-year cycle, personal year, popular-rule doshas, Sade Sati, neech; plain "parts of life in focus" sentences; Hasta neutral line; English and Hindi agreement; Moon aspect example. Kept on purpose: the honesty line about timing tests (skill rule, section 5). Gates: phal, client, content, guide all PASS.
+
+## Career fit (2026-12-11)
+Owner complaint: the earlier advice said "avoid Venus work" and then suggested an apparel commission agent. The engine had no avoid-list at all. New engine/career_fit.py gives one verdict per line of work, using the same rules for all of them. Independent review round 1 FAILED it on 12 points, all fixed:
+- rule A now covers every planet weighing 0.3 or more, not only the main one
+- maraka status is left out of the work score
+- each chart fact is counted once
+- D10 is at half weight, with no penalty for its 6th house
+- KP reads the work/income houses and names the 10th cusp sub-lord
+- the Phaladeepika livelihood planet and the Jaimini Amatyakaraka were added
+- there is a job-vs-business and partnership note
+- every "avoid" gives a reason
+- tie-breaking is explicit
+tests/test_career_fit.py checks consistency on 15 random charts. All gates pass.
