@@ -48,3 +48,8 @@ Worked example: `tarot-talk/videos/mahadev-letter-strip/` (render2.py, photo fet
 - v8 (owner notes):
   - The share chip appears only on the last scene.
   - The music ending follows skillset/audio-rules.md, method 1 (stem cut). demucs htdemucs `--two-stems=drums` splits the song (free, CPU, about 15 s). The drums stop at the start of the last bar (song 21.24 s). The vocal and melody stem plays on to the phrase end (song 23.9 s), then rings out on an echo/reverb tail to 20.4 s. Measured falloff: -22 → -27 → -33 → -58 dB over the last 2 s, with no drop from full level.
+- v9 ending fix (owner: the last word sounded weak, the lyric was not ending properly):
+  - Lyrics (lyricsraag.com): "Pralayam Pralayam Dushkruta Valayam / Prabhalam Prachalam Durdhama Nilayam / Rana Kumbha!".
+  - Measured vocal gaps on the demucs vocal stem: line 1 runs song 11.15–17.0 and line 2 runs 17.25–23.9. The gap at 23.90–24.15 is the line end.
+  - v8 faded from 23.7, which clipped "Nilayam" and leaked the next phrase. The rule now: keep the full level to the exact gap, a 80 ms fade inside the gap, then a 10-tap echo/reverb tail (about 1.5 s, measured -20 → -26 → -30 → -34 → -38 → -44 dB).
+  - Whisper cannot transcribe this Sanskrit vocal, so find line ends from vocal-stem silences (≥0.2 s below -40 dB).
