@@ -83,6 +83,24 @@ def coverage(b: BirthData, domain: str = "career", start: int = 2027, end: int =
     return items
 
 
+# ---- situation layer: intake facts switch on fixed report sections, whatever was said in chat
+SITUATION = {
+ "debt": ["debt.list (each lender, amount, rate, EMI, overdue?)", "debt.order (costliest / most dangerous first)", "debt.settlement (OTS, restructuring, informal lenders)",
+          "debt.timing (months to open lender talks, from chart + muhurta)", "debt.no_new_borrowing", "debt.family_money (spouse savings plan)", "debt.legal_rights (RBI rules, recovery agent conduct)", "debt.free_help (bank FLC)"],
+ "stock": ["stock.count (what, how much, cost, age)", "stock.clearance (buyers, bundles, stock-lot)", "stock.cash_timeline", "stock.stop_buying"],
+ "business_failing": ["business.wind_down_or_fix", "business.returns_and_credit", "business.gst_and_dues"],
+ "partner_history": ["partners.rule", "partners.relatives"],
+ "family": ["family.spouse_income_and_risk", "family.child_costs", "family.household_budget"],
+ "career_change": ["career.options_ranked", "career.first_90_days", "career.job_vs_business_by_period", "career.skills_to_learn"],
+ "age": ["life.phases_by_age", "life.health_care_note (care only, no prediction)"],
+ "location": ["local.market_facts (city rules, registrations, prices)"],
+}
+
+def situation_items(profile: dict) -> list[dict]:
+    on = [k for k in SITUATION if profile.get(k)]
+    return [{"id": "situation." + x.split(" ")[0], "what": x, "layer": "situation"} for k in on for x in SITUATION[k]]
+
+
 def check(items: list[dict], used: dict[str, str]) -> list[dict]:
     """used: id -> 'used' or 'no effect: <reason>'. Returns items left out (the gate fails if any)."""
     miss = []
