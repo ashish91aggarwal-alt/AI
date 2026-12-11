@@ -58,8 +58,25 @@ def coverage(b: BirthData, domain: str = "career", start: int = 2027, end: int =
         add(f"H{h}.occupants", f"House {h} occupants: {', '.join(occ) or 'none'}", "house")
         add(f"H{h}.aspects", f"Aspects received by house {h}", "house")
         add(f"H{h}.sav", f"Ashtakavarga points of house {h}: {r['ashtakavarga']['sav'][s]}", "house")
-    for y in r["yogas"]:
-        add(f"yoga.{y.get('yoga') or y.get('name')}", f"Yoga: {y.get('yoga') or y.get('name')}", "yoga")
+    from yoga_registry import register
+    reg = register(b, on)
+    for i, y in enumerate(reg["present"]):
+        add(f"yoga.{y['name']}" + (f".{i}" if sum(z["name"] == y["name"] for z in reg["present"]) > 1 else ""),
+            f"Yoga: {y['name']} ({', '.join(y.get('members') or []) or 'chart pattern'}): {y['why'][:90]}", "yoga")
+    add("yoga.checked_absent", f"{len(reg['absent'])} more named yogas checked and not formed (say so if a client asks about one)", "yoga")
+    from yoga_catalogue import catalogue
+    cat = catalogue()
+    add("yoga.catalogue", f"Outside checklist of {len(cat['rows'])} named yogas and factors: {cat['counts']}. Not built (say so if asked): "
+        + ", ".join(cat["not_built"][:40]) + (" ..." if len(cat["not_built"]) > 40 else ""), "yoga")
+    for k, x in reg["points"].items():
+        add(f"point.{k}", f"{k}: {x}", "planet")
+    for k, what in (("avasthas", "planet states (baladi, jagradadi, deeptadi)"), ("upagrahas", "Gulika / Mandi and other sub-planets"),
+                    ("special_lagnas", "Hora, Ghati, Bhava, Indu lagna"), ("bhava_bala", "strength of each house"),
+                    ("ishta_kashta", "good vs hard result share of each planet"), ("pushkara", "pushkara navamsa / degree"),
+                    ("inauspicious_birth", "gandanta, amavasya and other birth notes"), ("sudarshana", "Sudarshana chakra (lagna, Moon, Sun together)"),
+                    ("other_dashas", "Ashtottari, Kalachakra, Narayana, Dwisaptati, Shodashottari (applicability first)"),
+                    ("argala", "argala (intervention) on the key houses"), ("panchang_birth", "birth tithi, vara, nakshatra, yoga, karana")):
+        add(f"factor.{k}", what, "classical")
     j = jaimini(v, b.utc(), on)
     add("jaimini.amk", "Jaimini career indicator (Amatyakaraka)", "jaimini")
     add("jaimini.karakamsa", f"Karakamsa {j['karakamsa']}", "jaimini")

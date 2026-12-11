@@ -60,6 +60,23 @@ def _num(day, month, year):
     return red(day), red(sum(int(c) for c in f"{day}{month}{year}"))
 
 
+HOUSE_YOGA = {"Bhoomi / Griha Prapti": 4, "Uttama Griha": 4, "Bhoomi Labha": 4, "Paitrika Sampatti": 4, "Vahana": 4,
+              "Duryoga": 10, "Rina (debt pattern)": 6, "Rina Mukti": 6, "Dhana Nasha": 2, "Nisswa": 2, "Swaveeryaddhana": 2, "Akasmika Dhana": 8}
+HOUSE_YOGA_PREFIX = tuple(HOUSE_YOGA)
+
+
+def house_yogas(b, on) -> dict:
+    """house -> net bonus from yogas that are about one house (property, career, debt, money)."""
+    from yoga_registry import register
+    out = {}
+    for y in register(b, on)["present"]:
+        for k, hh in HOUSE_YOGA.items():
+            if y["name"].startswith(k):
+                hard = y.get("kind") == "hard" or k in ("Duryoga", "Rina (debt pattern)", "Dhana Nasha", "Nisswa")
+                out[hh] = out.get(hh, 0) + (-0.15 if hard else 0.1)
+    return out
+
+
 def planet_fitness(b: BirthData, on: str) -> tuple[dict, list]:
     """career_fit fitness plus every rule-based layer; returns (fitness, adjustments with fact ids)."""
     cf = career_fit(b, on)
@@ -86,18 +103,21 @@ def planet_fitness(b: BirthData, on: str) -> tuple[dict, list]:
     # vargottama
     for p in PL9:
         if P[p]["sign"] == P[p]["navamsa"]: adj(f"{p}.d9", p, 0.20, f"{p} vargottama")
-    # engine yogas
-    for y in r["yogas"]:
-        nm, why = y.get("yoga") or y.get("name"), y.get("why", "")
-        hits = [p for p in PL9 if p in why]
-        if "Shasha" in nm or "Ruchaka" in nm or "Bhadra" in nm or "Hamsa" in nm or "Malavya" in nm:
-            for p in hits[:1]: adj(f"yoga.{nm}", p, 0.20, nm)
-        elif "Raja" in nm:
-            for p in hits[:2]: adj(f"yoga.{nm}", p, 0.10, f"{nm}: {why}")
-        elif "Sarala" in nm or "Harsha" in nm or "Vimala" in nm:
-            for p in hits[:1]: adj(f"yoga.{nm}", p, 0.20, nm)
-        elif "Neecha bhanga" in nm:
-            for p in hits[:1]: adj(f"yoga.{nm}", p, 0.10, nm)
+    # every yoga in the register (engine + extra rules), weighted by kind; popular doshas and shape patterns carry no weight
+    from yoga_registry import register
+    for y in register(b, on)["present"]:
+        mem = [m for m in (y.get("members") or []) if m in FIT]
+        nm, lv = y["name"], y.get("level", "")
+        if not mem or lv in ("pattern", "popular", "cancelled"): continue
+        if nm.startswith(HOUSE_YOGA_PREFIX): continue     # house-specific yogas score the work that uses that house (house_yogas), not the planet
+        hard = nm.startswith(("Kemadruma", "Daridra", "Papa kartari", "Shakata", "Dainya", "Sarpa", "Duryoga", "Nirbhagya", "Nisswa", "Dhana Nasha", "Rina (debt"))
+        v_ = {"strong": 0.2, "moderate": 0.12, "mild": 0.06, "rule": 0.1}.get(lv, 0.06) * (-1 if hard else 1)
+        for p in mem[:3]: adj(f"yoga.{nm}", p, v_, nm)
+    from yoga_registry import points
+    pt = points(b)
+    adj("point.Yogi point", pt["Yogi point"]["yogi_planet"], 0.15, "yogi planet (wealth helper)")
+    adj("point.Duplicate Yogi", pt["Duplicate Yogi"]["planet"], 0.05, "duplicate yogi")
+    adj("point.Avayogi", pt["Avayogi"]["avayogi_planet"], -0.15, "avayogi planet (spends)")
     lord = {h: SIGN_LORD[(asc + h - 1) % 12] for h in range(1, 13)}
     if P[lord[2]]["house"] == P[lord[11]]["house"] and lord[2] != lord[11]:
         for p in (lord[2], lord[11]): adj("yoga.dhana_2_11", p, 0.10, "2nd and 11th lords together")
@@ -158,6 +178,7 @@ def run(b: BirthData, profile: dict, start=2027, years=50, runs=300, seed=11) ->
     """profile: skills {prof_key: 0..1}, debt_until (year or 0), exclude [prof_keys]."""
     on = f"{start - 1}-12-01"
     FIT, ADJ = planet_fitness(b, on)
+    HY = house_yogas(b, on)
     per = Person(b, on); v = vedic_chart(b)
     asc = SIGNS.index(v["lagna"]["sign"])
     J = jaimini(v, b.utc(), on)
@@ -188,7 +209,8 @@ def run(b: BirthData, profile: dict, start=2027, years=50, runs=300, seed=11) ->
             dphase = 1.0 if y <= debt_until else 0.6 if y <= debt_until + 5 and debt_until else 0.0
             for p, P_ in profs.items():
                 pl = (pl_override or {}).get(p, P_["pl"])
-                nat = sum(FITx[q] * w for q, w in pl.items()) + (sum(SAV[(asc + h - 1) % 12] for h in P_["houses"]) / len(P_["houses"]) - 28) / 14 \
+                nat = sum(FITx[q] * w for q, w in pl.items()) + sum(HY.get(hh, 0) for hh in P_["houses"]) / len(P_["houses"]) \
+                      + (sum(SAV[(asc + h - 1) % 12] for h in P_["houses"]) / len(P_["houses"]) - 28) / 14 \
                       + 0.5 * sum(FITx[lordh[h]] for h in P_["houses"]) / len(P_["houses"])
                 da = sum(lw * (pl.get(l, 0) * 2 + 0.3 * max(-1, min(1, FITx[l]))) for lw, l in zip((.45, .25, .15, .15), CH[y]))
                 ar = sum(A[y][a] for a in P_["areas"]) / len(P_["areas"]) + (mval if (mh in P_["houses"] or mh in (6, 8, 12)) else 0)
