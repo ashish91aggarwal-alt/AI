@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T15:35:45Z",
+ "built": "2026-12-12T18:09:46Z",
  "roles": {
   "lead": {
    "about": "Plans and decides for Tarot Talk: priorities, which ideas get made, strategy funnel, owner questions, and the dashboard and desktop app code.",
@@ -48,6 +48,11 @@
    "about": "Astro engine, kundli and profession/life-path reports",
    "owns": [],
    "created": "2026-12-02T15:38:27Z"
+  },
+  "insta-api": {
+   "about": "Instagram Graph API connection: TT Insta Desk (comment auto-reply rules per post, profile analytics) on Cloudflare Workers",
+   "owns": [],
+   "created": "2026-12-12T18:09:46Z"
   }
  },
  "sessions": [
@@ -73,6 +78,18 @@
    "session": {
     "link": null,
     "started": "2026-12-11T15:42:27Z"
+   }
+  },
+  {
+   "role": "insta-api",
+   "doing": "",
+   "next": "",
+   "blocked": "",
+   "updated_at": "2026-12-12T18:09:46Z",
+   "compactions": 0,
+   "session": {
+    "link": null,
+    "started": "2026-12-12T18:09:46Z"
    }
   },
   {
