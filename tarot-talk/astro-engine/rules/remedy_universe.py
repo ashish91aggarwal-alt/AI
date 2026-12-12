@@ -15,14 +15,14 @@ Tradition, not tested predictors.
 PLANET = {
     "Sun": dict(beej="Om Hraam Hreem Hraum Sah Suryaya Namah (7,000)", stotra="Aditya Hridayam; Surya Gayatri", deity="Surya; Shiva",
                 day="Sunday", colour="red, saffron", metal="copper", daan="wheat, jaggery, copper, red cloth", vrat="Sunday vrat (Ravivar)",
-                yantra="Surya Yantra (picture for prayer)", rudraksha="1 or 12 mukhi", samidha="Arka (Aak)", seva="father, seniors, government work",
+                yantra="Surya Yantra (picture for prayer)", rudraksha="12 mukhi (1 mukhi is costly and often fake: not prescribed)", samidha="Arka (Aak)", seva="father, seniors, government work",
                 animal="cow (Lal Kitab: monkeys also)", gem="Ruby (OUT)", food="wheat, jaggery", direction="East", number=1),
     "Moon": dict(beej="Om Shraam Shreem Shraum Sah Chandraya Namah (11,000)", stotra="Chandra Kavach; Shiva Chalisa; Om Namah Shivaya", deity="Shiva; Parvati",
                  day="Monday", colour="white, silver", metal="silver", daan="rice, milk, white cloth, silver", vrat="Monday vrat; Purnima vrat",
                  yantra="Chandra Yantra (picture)", rudraksha="2 mukhi", samidha="Palasha", seva="mother, older women",
                  animal="(Lal Kitab) cow, horse", gem="Pearl (OUT)", food="rice, milk, kheer", direction="North-West", number=2),
     "Mars": dict(beej="Om Kraam Kreem Kraum Sah Bhaumaya Namah (10,000)", stotra="Hanuman Chalisa; Rin Mochan Mangal Stotra; Mangal Kavach", deity="Hanuman; Kartikeya",
-                 day="Tuesday", colour="red", metal="copper", daan="red lentils (masoor), jaggery, red cloth", vrat="Tuesday vrat",
+                 day="Tuesday", colour="red", metal="copper", daan="toor dal (Navadhanya; masoor in North India), jaggery, red cloth", vrat="Tuesday vrat",
                  yantra="Mangal Yantra (picture)", rudraksha="3 mukhi", samidha="Khadira (Khair)", seva="brothers, soldiers, police",
                  animal="monkeys (Lal Kitab)", gem="Red Coral (OUT)", food="masoor dal, sweets on Tuesday", direction="South", number=9),
     "Mercury": dict(beej="Om Braam Breem Braum Sah Budhaya Namah (9,000)", stotra="Vishnu Sahasranama; Ganesha Atharvashirsha", deity="Vishnu; Ganesha",
@@ -34,26 +34,27 @@ PLANET = {
                     yantra="Guru Yantra (picture)", rudraksha="5 mukhi", samidha="Ashvattha (Peepal)", seva="teachers, priests, elders",
                     animal="(Lal Kitab) feeding at temples", gem="Yellow Sapphire (OUT)", food="chana dal, besan, banana", direction="North-East", number=3),
     "Venus": dict(beej="Om Draam Dreem Draum Sah Shukraya Namah (16,000)", stotra="Sri Suktam; Kanakadhara Stotram; Lakshmi Sahasranama", deity="Lakshmi",
-                  day="Friday", colour="white, cream, pink", metal="silver", daan="white rice, curd, sugar, white cloth, perfume", vrat="Friday vrat (Santoshi/Lakshmi)",
+                  day="Friday", colour="white, cream, pink", metal="silver", daan="white beans (Navadhanya), curd, sugar, white cloth, perfume", vrat="Friday vrat (Santoshi/Lakshmi)",
                   yantra="Shukra Yantra or Sri Yantra (picture)", rudraksha="6 mukhi", samidha="Udumbara (Gular)", seva="wife, women, artists",
                   animal="cow (Lal Kitab)", gem="Diamond / white sapphire (OUT)", food="kheer, white sweets", direction="South-East", number=6),
     "Saturn": dict(beej="Om Praam Preem Praum Sah Shanaye Namah (23,000)", stotra="Shani Stotra (Dashrath krit); Hanuman Chalisa; Shani Chalisa", deity="Shani; Hanuman; Bhairav",
-                   day="Saturday", colour="black, dark blue", metal="iron", daan="black sesame, mustard oil, black cloth, iron, urad", vrat="Saturday vrat",
-                   yantra="Shani Yantra (picture)", rudraksha="7 or 14 mukhi", samidha="Shami", seva="workers, servants, the poor, the old",
-                   animal="crows, black dogs (Lal Kitab)", gem="Blue Sapphire (OUT)", food="urad, sesame", direction="West", number=8),
+                   day="Saturday", colour="black, dark blue", metal="iron", daan="black sesame, mustard oil, black cloth, iron", vrat="Saturday vrat",
+                   yantra="Shani Yantra (picture)", rudraksha="7 mukhi (14 mukhi is costly: not prescribed)", samidha="Shami", seva="workers, servants, the poor, the old",
+                   animal="crows, black dogs (Lal Kitab)", gem="Blue Sapphire (OUT)", food="black sesame", direction="West", number=8),
     "Rahu": dict(beej="Om Bhraam Bhreem Bhraum Sah Rahave Namah (18,000)", stotra="Durga Saptashati (Kavach/Argala); Durga Chalisa", deity="Durga; Bhairav",
-                 day="Saturday", colour="smoky grey, blue", metal="lead/mixed", daan="blankets, coconut, barley, mustard", vrat="Saturday; Durga Ashtami",
+                 day="Saturday", colour="smoky grey, blue", metal="lead/mixed", daan="urad (black gram), blankets, coconut, mustard", vrat="Saturday; Durga Ashtami",
                  yantra="Rahu Yantra (picture)", rudraksha="8 mukhi", samidha="Durva", seva="sweepers, outcasts, the sick",
-                 animal="dogs, birds (Lal Kitab)", gem="Hessonite (OUT)", food="barley", direction="South-West", number=4),
-    "Ketu": dict(beej="Om Sraam Sreem Sraum Sah Ketave Namah (17,000)", stotra="Ganesha Atharvashirsha; Matsya stotra", deity="Ganesha; Chitragupta",
-                 day="Tuesday or Saturday", colour="mixed, grey-brown", metal="mixed", daan="blankets, sesame, mixed grains", vrat="Sankashti Chaturthi",
+                 animal="dogs, birds (Lal Kitab)", gem="Hessonite (OUT)", food="urad", direction="South-West", number=4),
+    "Ketu": dict(beej="Om Sraam Sreem Sraum Sah Ketave Namah (17,000)", stotra="Ganesha Atharvashirsha; Ketu verse of the Vyasa Navagraha Stotra", deity="Ganesha; Chitragupta",
+                 day="Tuesday or Saturday", colour="mixed, grey-brown", metal="mixed", daan="horse gram (kulthi), blankets, sesame", vrat="Sankashti Chaturthi",
                  yantra="Ketu Yantra (picture)", rudraksha="9 mukhi", samidha="Kusha", seva="sadhus, the needy",
-                 animal="dogs (Lal Kitab)", gem="Cat's eye (OUT)", food="mixed grains", direction="South-West (contested)", number=7),
+                 animal="dogs (Lal Kitab)", gem="Cat's eye (OUT)", food="horse gram (kulthi)", direction="North-West in temple layouts; South-West in many Vastu rosters (disputed)", number=7),
 }
-PLANET_SOURCES = {"beej": ("B", "Mantra Maharnava / Navagraha stotra tradition; counts as commonly given"),
-                  "daan": ("A", "BPHS graha shanti; Phaladeepika"), "samidha": ("A", "BPHS navagraha homa list"),
+PLANET_SOURCES = {"metal": ("C", "popular list; BPHS list differs"),
+                  "beej": ("B", "Mantra Maharnava / Navagraha stotra tradition; counts as commonly given"),
+                  "daan": ("B", "Navadhanya grain per planet (temple practice); BPHS graha shanti gives other gifts (cow, conch, gold)"), "samidha": ("A", "BPHS navagraha homa list"),
                   "rudraksha": ("C", "Shiva Purana lists mukhi; planet mapping is popular practice"),
-                  "animal": ("B", "Lal Kitab"), "gem": ("X", "owner rule: no gems"), "yantra": ("C", "temple practice; picture only")}
+                  "animal": ("C", "Lal Kitab; table not yet checked against the 1952 text - do not print until checked"), "gem": ("X", "owner rule: no gems"), "yantra": ("C", "temple practice; picture only")}
 
 # ------------------------------------------------------------------ nakshatra: deity and tree (Nakshatra Vriksha, Ayurvedic/temple lists)
 NAKSHATRA = [
@@ -73,19 +74,20 @@ NAKSHATRA_SOURCE = ("B/C", "Deities: Taittiriya Brahmana / Vedanga Jyotisha (A).
 DOSHA = {
     "Manglik": (["Hanuman Chalisa on Tuesdays", "Match with another Manglik chart or check cancellation rules (BPHS/Muhurta texts)", "Masoor daan on Tuesday"],
                 ["Kumbh vivah / costly Mangal shanti puja (OUT)"], "B"),
-    "Kaal Sarp": (["Om Namah Shivaya daily", "Water and milk on a Shivling on Mondays, Nag Panchami prayer"],
+    "All planets between Rahu and Ketu (popularly Kaal Sarp; not in BPHS)": (["Om Namah Shivaya daily", "Water and milk on a Shivling on Mondays, Nag Panchami prayer"],
                   ["Paid Kaal Sarp puja at Trimbakeshwar sold as must-do (OUT)"], "C (the dosha itself is not in BPHS)"),
     "Pitru": (["Tarpan and feeding in Pitru Paksha", "Feed crows, cows, dogs on Amavasya", "Respect elders; keep family photos clean"],
               ["Narayan Bali sold as must-do (OUT)"], "B"),
     "Sade Sati / Kantaka Shani": (["Hanuman Chalisa / Shani Stotra on Saturdays", "Serve workers and the old", "Mustard oil daan on Saturday"],
                                   ["Blue sapphire (OUT)", "Costly Shani shanti (OUT)"], "B"),
-    "Grahan (Sun/Moon with Rahu/Ketu)": (["Aditya Hridayam (Sun) or Om Namah Shivaya (Moon)", "Daan on eclipse day"], ["Paid grahan puja (OUT)"], "C"),
+    "Sun or Moon with Rahu/Ketu (popularly called Grahan)": (["Aditya Hridayam (Sun) or Om Namah Shivaya (Moon)", "Daan on eclipse day"], ["Paid grahan puja (OUT)"], "C"),
     "Guru Chandal (Jupiter with Rahu)": (["Respect teachers; Vishnu Sahasranama on Thursdays", "Chana dal daan"], [], "C"),
     "Kemadruma (Moon alone)": (["Om Namah Shivaya; Monday vrat", "Keep silver; serve mother"], [], "B"),
-    "Shrapit (Saturn with Rahu)": (["Hanuman Chalisa; Shani Stotra on Saturdays"], ["Paid shrapit puja (OUT)"], "C"),
+    "Saturn with Rahu (popularly called Shrapit; modern label)": (["Hanuman Chalisa; Shani Stotra on Saturdays"], ["Paid shrapit puja (OUT)"], "C"),
 }
 
 # ------------------------------------------------------------------ 16-zone Vastu: per zone keep / avoid / colour (modern 16-zone school, tier C)
+# "Keep" means: fine if it is already there, or place movable items there. Never advice to rebuild or move rooms.
 ZONE_REMEDY = {
     "N": ("green plants, cash box, water pot, mirrors", "red, heavy cupboards, dustbin", "green, blue"),
     "NNE": ("medicines, water, light colours, Amla/Tulsi picture", "toilet, red objects", "light blue, white"),
@@ -120,12 +122,23 @@ OTHER = {
 
 
 def planet_set(p: str) -> dict:
-    """Full sourced remedy set for one planet (gems and costly items flagged OUT)."""
-    d = dict(PLANET[p])
-    return {k: v for k, v in d.items()}
+    """Full sourced remedy set for one planet (gems and costly items flagged OUT), with the safety lines."""
+    d = dict(PLANET[p]); d["safety"] = SAFETY
+    return d
 
 
 def free_line(p: str) -> str:
     """One short free remedy line for reports: prayer + daan + seva."""
     d = PLANET[p]
     return f"{d['stotra'].split(';')[0]} on {d['day']}; give {d['daan'].split(',')[0]}; serve {d['seva'].split(',')[0]}."
+
+
+SAFETY = [
+    "Fasting: not when pregnant, diabetic, on regular medicine, elderly, under 18 or unwell; ask a doctor first.",
+    "Plants: Kuchla seeds and Aak (Arka) sap are poisonous; keep them away from children and pets, or pick another tree.",
+    "Animal feeding: only food that is safe for that animal (no bread soaked in oil for dogs, no sweets for cows in excess).",
+    "Lal Kitab 'flow in river' items: put them in a clean flowing tap drain or give them away; never pollute rivers.",
+    "Remedies are tradition, not medical treatment; see a doctor for any symptom.",
+]
+MISSING_TODO = ["Vyasa Navagraha Stotra (all 9 verses)", "Surya arghya and Surya namaskar", "Nakshatra deity mantras",
+                "Gandmool / Gandanta shanti (free form)", "Angarak, Vish yoga, Nadi/Bhakoot doshas", "Aushadhi snan (herbal bath) per planet"]

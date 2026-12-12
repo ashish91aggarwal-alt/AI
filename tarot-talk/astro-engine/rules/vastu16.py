@@ -58,7 +58,7 @@ PLANET_ZONE = {
     "Venus": ("SE", "Keep the South-East for fire (kitchen, stove); cream or light pink decor and fragrance; no water tank here."),
     "Saturn": ("W", "Keep heavy storage and old files in the West; dark blue or grey; keep it tidy, never broken items."),
     "Rahu": ("SW", "Keep the South-West heavy and dry: no water, no clutter of broken things; the head of the family sits or sleeps here."),
-    "Ketu": ("SW", "Schools disagree (South-West, North-East); keep both clean and clutter-free rather than adding objects."),
+    "Ketu": ("NW", "Schools disagree (North-West in temple layouts, South-West in many rosters); keep both clean and clutter-free rather than adding objects."),
 }
 
 SHOP_RULES = [
@@ -83,7 +83,7 @@ def vastu_plan(weak_planets: list, place: str = "home") -> list:
         if code in seen: continue
         seen.add(code)
         out.append({"planet": p, "zone": MAIN.get(code, code), "degrees": degrees(code), "step": step,
-                    "tier": "B" if DIRECTION_PLANET.get(MAIN.get(code)) == p else "C"})
+                    "tier": "C"})   # the steps are modern 16-zone advice even when the direction is classical
     if place == "shop":
         out += [{"planet": None, "zone": MAIN.get(c, c), "degrees": degrees(c), "step": s, "tier": "C"} for c, s in SHOP_RULES]
     return out

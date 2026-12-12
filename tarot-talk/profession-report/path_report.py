@@ -497,7 +497,7 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
                       "lead": f"For the planets that are weak in your chart. Free or cheap only. Your birth star is {nk[0]}: its deity is {nk[1]} and its tree is {nk[2]}; caring for that tree is a traditional remedy.",
                       "blocks": [{"type": "table", "head": ["Planet", "Mantra, stotra, fast (Parashari)", "Giving, service, plant (BPHS, Lal Kitab)", "Home zone (Vastu, compass)"],
                                   "widths": [70, None, None, 150], "font": 8.2, "rows": ru_rows},
-                                 {"type": "note", "text": "Sources: BPHS graha shanti and navagraha homa lists, Lal Kitab, mantra tradition, nakshatra-tree lists, and the modern 16-zone Vastu school. Anything costly is left out on purpose. Remedies are tradition, not proven to change events."}]})
+                                 {"type": "note", "text": "Safety: no fasting if pregnant, diabetic, on medicine, elderly or unwell; some trees (Aak, Kuchla) have poisonous parts, so keep them from children and pets. Sources: navagraha homa list (BPHS), Navadhanya temple practice, mantra tradition, nakshatra-tree lists, and the modern 16-zone Vastu school. Anything costly is left out on purpose. Remedies are tradition, not proven to change events."}]})
     pages.append({"kick": "Health", "title": "The body areas to watch, each once",
                   "lead": "Tradition links some periods to parts of the body. This is not a forecast of illness: it tells you which test to keep up to date, and when.",
                   "blocks": [{"type": "table", "head": ["Planet", "Body area (tradition)", "Tests", "Periods that start in"], "widths": [60, None, 170, 150], "font": 9, "rows": hrows},

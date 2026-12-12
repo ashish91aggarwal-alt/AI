@@ -43,10 +43,10 @@ def name_number(name: str, system: str = "chaldean") -> dict:
 # Classical 8-direction roster (planets from East in order: Sun, Venus, Mars, Rahu, Saturn, Moon, Mercury, Jupiter)
 DIRECTION_PLANET = {"East": "Sun", "South-East": "Venus", "South": "Mars", "South-West": "Rahu", "West": "Saturn",
                     "North-West": "Moon", "North": "Mercury", "North-East": "Jupiter"}
-DIRECTION_TIER = ("B", "Classical graha-dik roster (Saravali/Brihat Jataka style list from East); repeated across Vastu schools")
+DIRECTION_TIER = ("B", "Classical graha-dik roster (BPHS ch.3; Saravali/Brihat Jataka list from East); repeated across Vastu schools")
 DIRECTION_DEITY = {"East": "Indra", "South-East": "Agni", "South": "Yama", "South-West": "Nirriti", "West": "Varuna",
                    "North-West": "Vayu", "North": "Kubera", "North-East": "Ishana (Shiva)"}
-KETU_DIRECTION = {"value": "South-West (shared with Rahu)", "contested": ["North-East", "South-East"],
+KETU_DIRECTION = {"value": "South-West (shared with Rahu)", "contested": ["North-West (Agamic navagraha temple layout)", "North-East", "South-East"],
                   "tier": "C", "note": "Schools disagree; most rosters put both nodes in the South-West."}
 ROOM_PLANET = {   # room -> (planet, tier, note)
     "toilet": ("Rahu", "C", "Popular Vastu: toilet is Rahu's seat; keep clean, dry, door closed"),

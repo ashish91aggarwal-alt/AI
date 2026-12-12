@@ -9,7 +9,7 @@ the systems marked "in". Nothing here was tested as a predictor; remedies are tr
 SYSTEMS = [
     # name, source, tier, engine file(s), status, allowed
     ("Parashari mantra and deity prayer", "BPHS graha shanti chapters", "A", "rules/remedy_rulebook.py, remedy_bank.csv", "in", "planet mantra, deity prayer on the planet's day"),
-    ("Daan (giving)", "BPHS, Phaladeepika", "A", "remedy_bank.csv", "in", "small giving of the planet's items on its day"),
+    ("Daan (giving)", "Navadhanya temple practice; BPHS graha shanti gifts differ", "B", "remedy_bank.csv", "in", "small giving of the planet's items on its day"),
     ("Vrat (fasting)", "Puranic practice", "B", "remedy_bank.csv", "in", "Purnima for Moon, Ekadashi for Jupiter/Mercury, Pradosh for Saturn; health first, no fast if unwell"),
     ("Stotras", "Puranic and Agamic texts", "B", "rules/remedy_systems.py STOTRAS", "in", "free listening or reading; see STOTRAS"),
     ("Lal Kitab upay", "Lal Kitab (1939-52 editions)", "B", "rules/lal_kitab.py, lal_kitab_rules.py", "in", "safety-filtered house-wise upay"),
@@ -40,7 +40,7 @@ STOTRAS = {  # planet / need -> (stotra, day, tier)
     "Venus": ("Sri Suktam, Kanakadhara Stotram or Lakshmi Sahasranama", "Friday evening", "B"),
     "Saturn": ("Shani Stotra (Dashrath krit) or Hanuman Chalisa", "Saturday", "B"),
     "Rahu": ("Durga Saptashati (Argala/Kavach) or Durga Chalisa", "Saturday", "B"),
-    "Ketu": ("Ganesha Atharvashirsha", "Tuesday", "B"),
+    "Ketu": ("Ganesha Atharvashirsha; Vyasa Navagraha Stotra (Ketu verse)", "Tuesday", "B"),
     "obstacles": ("Kaal Bhairav Ashtakam (Adi Shankara)", "Sunday or Ashtami", "B"),
     "wealth": ("Lakshmi Sahasranama or a Sri Yantra picture during prayer", "Friday evening", "C"),
 }
