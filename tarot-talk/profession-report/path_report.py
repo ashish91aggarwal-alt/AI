@@ -351,6 +351,7 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
     # ---------- timeline: one row per sub-period, every system that runs, expect / do / don't / remedy (owner, 12 Dec 2026)
     sys.path.insert(0, os.path.join(REPO, "tarot-talk", "astro-engine", "rules"))
     from remedy_systems import STOTRAS
+    from remedy_universe import PLANET as RU, NAKSHATRA, ZONE_REMEDY, free_line
     from vastu16 import PLANET_ZONE, MAIN, degrees
     from money_map import LEAK_VIA
     PLAIN = {"Sade Sati": "Sade Sati (Saturn over your Moon)", "Saturn 8th from Moon": "Saturn in a testing spot from your Moon",
@@ -376,8 +377,8 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
         h = house.get(ad, 0)
         if h in LEAK_VIA and (set(rules.get(ad, [])) | {h}) & {6, 8, 12}: dont.append(LEAK_VIA[h][1].split(";")[0].rstrip("."))
         dont = "; ".join(dont) + "." if dont else "Nothing special beyond your usual rules."
-        stt = STOTRAS.get(ad); vz = PLANET_ZONE.get(ad)
-        rem = (f"<b>Prayer:</b> {stt[0]} ({stt[1]}). " if stt else "") + (f"<b>Home:</b> {MAIN[vz[0]]} ({degrees(vz[0])}): {first(vz[1])}" if vz else "")
+        vz = PLANET_ZONE.get(ad)
+        rem = f"<b>Free:</b> {free_line(ad)} " + (f"<b>Home:</b> {MAIN[vz[0]]} ({degrees(vz[0])}): {first(vz[1])}" if vz else "")
         tl.append([f"<b>{fmt(a)}</b> to {fmt(z)}<br>age {age(a)}", "<br>".join(run), expect, do, dont, rem])
     band_row = next((x for x in pack["bands"] if x["key"] == path), {})
     name = {"ops": "Operations", "property": "Property", "accounts": "Accounts"}.get(path, path)
@@ -482,6 +483,21 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
     from money_map import money_pages
     pages += money_pages(work=work, P=P, house=house, rules=rules, SHORT=SHORT, ad_info=ad_info, P_money=P_["money_debt"], score5=score5,
                          fmt=fmt, stages=stages, RD=RD, plan=plan, join=joinand)
+    weak = [l for l in ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn") if P[l].get("dignity") == "debilitated"]
+    weak += [l for l in ("Rahu", "Ketu") if house[l] in (6, 8, 12)]
+    nk = NAKSHATRA[int(P["Moon"]["longitude"] // (360 / 27))]
+    ru_rows = []
+    for l in weak[:4]:
+        r = RU[l]; zc = PLANET_ZONE[l][0]; kp, av, col = ZONE_REMEDY[zc]
+        ru_rows.append([f"<b>{l}</b><br>weak in your chart", f"<b>Mantra:</b> {r['beej']}<br><b>Stotra:</b> {r['stotra']}<br><b>Vrat:</b> {r['vrat']}",
+                        f"<b>Give:</b> {r['daan']} on {r['day']}<br><b>Serve:</b> {r['seva']}<br><b>Plant:</b> {r['samidha']}",
+                        f"<b>{MAIN[zc]}</b> ({degrees(zc)})<br>Keep: {kp}<br>Avoid: {av}<br>Colours: {col}"])
+    if ru_rows:
+        pages.append({"kick": "Remedies", "title": "Your remedy set, from every system",
+                      "lead": f"For the planets that are weak in your chart. Free or cheap only. Your birth star is {nk[0]}: its deity is {nk[1]} and its tree is {nk[2]}; caring for that tree is a traditional remedy.",
+                      "blocks": [{"type": "table", "head": ["Planet", "Mantra, stotra, fast (Parashari)", "Giving, service, plant (BPHS, Lal Kitab)", "Home zone (Vastu, compass)"],
+                                  "widths": [70, None, None, 150], "font": 8.2, "rows": ru_rows},
+                                 {"type": "note", "text": "Sources: BPHS graha shanti and navagraha homa lists, Lal Kitab, mantra tradition, nakshatra-tree lists, and the modern 16-zone Vastu school. Anything costly is left out on purpose. Remedies are tradition, not proven to change events."}]})
     pages.append({"kick": "Health", "title": "The body areas to watch, each once",
                   "lead": "Tradition links some periods to parts of the body. This is not a forecast of illness: it tells you which test to keep up to date, and when.",
                   "blocks": [{"type": "table", "head": ["Planet", "Body area (tradition)", "Tests", "Periods that start in"], "widths": [60, None, 170, 150], "font": 9, "rows": hrows},
