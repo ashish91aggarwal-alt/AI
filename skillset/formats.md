@@ -61,3 +61,8 @@
 - Static-still push-in without jitter: `scale=w='trunc(2160*(1+0.045*t/9)/2)*2':h=-2:eval=frame,crop=2160:3840,scale=1080:1920` (not zoompan, crop can't take t in w/h).
 - Tablet must fill the frame (≈95% width/height) with darker earthy stone grade; a floating card on black reads "digital".
 - Text-card reels: fades ≤0.08 s, else two cards' text ghosts over each other.
+
+## Quality notes: rotating cosmic vortex (2026-12-12)
+- Real galaxy photos have a bright core; darken a radial core (mask ((r-0.08)/0.5)^2.2) to get the source's black "portal" for white text.
+- Shift pink H-alpha regions to amber (+14 on PIL HSV hue for hue>220 or <20), crush blacks ((x-0.08)*1.3)^1.25, 35% blur blend as bloom, ±5 grain.
+- When rotating ~15°, crop at most 2600/(cos15+sin15) ≈ 2100 px of a 2600 px source or corners go black.

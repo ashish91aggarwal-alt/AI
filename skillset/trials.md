@@ -23,6 +23,7 @@ Cost: none if shot
 
 ## 'What is this place? This is ___' montage → tarot-talk
 Skill: `skillset/editing/place-reveal.md` · Source: https://www.instagram.com/reel/DfESSihRwBl/
+Preview: queued, 2026-12-12 run blocked again: Wikimedia/Flickr image downloads HTTP 429/blocked. Next: use Unsplash/Pexels CDN images (reachable) found via web search.
 
 Ashish asked for a TT reel. Swap the place for a rashi: visuals of that sign's traits, answer = rashi name.
 
@@ -318,6 +319,7 @@ Shoot: 1 take. Cost 0
 
 ## Rotating cosmic vortex + universe quote → tarot-talk
 Source: https://www.instagram.com/reel/DQPhRwCjCUA/
+Preview: ready 2026-12-12 (tarot-talk/previews/DQPhRwCjCUA/, score 5/4/4/4/4/4/4).
 
 Your note: same post for TT.
 
