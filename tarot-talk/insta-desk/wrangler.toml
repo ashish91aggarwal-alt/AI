@@ -1,0 +1,24 @@
+name = "tt-insta-desk"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Poll Instagram comments every 2 minutes (Cloudflare free plan allows cron triggers)
+[triggers]
+crons = ["*/2 * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tt-insta-desk"
+database_id = "REPLACE_WITH_D1_ID"
+
+[vars]
+GOOGLE_CLIENT_ID = "REPLACE_WITH_GOOGLE_CLIENT_ID"
+# Comma separated Gmail addresses allowed to log in
+ALLOWED_EMAILS = "REPLACE_WITH_EMAILS"
+GRAPH = "https://graph.instagram.com/v24.0"
+MAX_REPLIES_PER_RUN = "12"
+
+# Secrets (set with `wrangler secret put`, never in git):
+#   IG_TOKEN_BOOTSTRAP  - first long-lived Instagram token (later kept + refreshed in D1)
+#   SESSION_SECRET      - random string for signing login cookies
+#   ADMIN_KEY           - random key so Claude can read analytics/export from scripts
