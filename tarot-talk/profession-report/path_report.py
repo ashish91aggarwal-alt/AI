@@ -348,6 +348,37 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
         yr.append([f"<b>{y}</b>", str(y - by), run, f"<b>{WORD[bd]}</b>; {REL[rb]}", "; ".join(ev[:4]) or "-", do_text(st, rb, datetime(y, 1, 1), datetime(y, 12, 31), rkey)])
     goods = sorted([x for x in ad_info if x[5] == "good"], key=lambda x: -avg(work, x[4]))[:3]
     hards = sorted([x for x in ad_info if x[5] == "hard"], key=lambda x: avg(work, x[4]))[:3]
+    # ---------- timeline: one row per sub-period, every system that runs, expect / do / don't / remedy (owner, 12 Dec 2026)
+    sys.path.insert(0, os.path.join(REPO, "tarot-talk", "astro-engine", "rules"))
+    from remedy_systems import STOTRAS
+    from vastu16 import PLANET_ZONE, MAIN, degrees
+    from money_map import LEAK_VIA
+    PLAIN = {"Sade Sati": "Sade Sati (Saturn over your Moon)", "Saturn 8th from Moon": "Saturn in a testing spot from your Moon",
+             "Saturn 4th from Moon": "Saturn unsettling home and mind", "Yogini Sankata": "a crisis-cycle year (Yogini)"}
+    def first(t): return (t or "").split(". ")[0].rstrip(".") + "." if t else ""
+    def slow_at(t):
+        out = []
+        for pl in ("Saturn", "Jupiter", "Rahu"):
+            w = [x for x in WIN if x[2] == pl and x[0] <= t]
+            if w: out.append(f"{pl}: {SHORT[w[-1][4]]}")
+        return out
+    tl = []
+    for md, ad, a, z, ii, bd, st in ad_info:
+        fl = flags_in(a, z)
+        run = [f"<b>{md} / {ad}</b> period"] + slow_at(a + (z - a) / 3) + [PLAIN.get(f, f) for f in fl]
+        s_w = score5(avg(work, ii)); s_m = score5(sum((P_["money_debt"][i] + work[i]) / 2 for i in ii) / len(ii)) if ii else 3
+        rd = RD.get(f"{md}/{ad}") or {}
+        expect = f"Work {s_w}/5, money {s_m}/5. " + first(rd.get("why") or active(ad, md))
+        do = first(rd.get(path)) or DO[st["kind"]][bd]
+        dont = []
+        if fl: dont.append("No big buys, no new loans")
+        if bd == "hard": dont.append("no job switch or new venture")
+        h = house.get(ad, 0)
+        if h in LEAK_VIA and (set(rules.get(ad, [])) | {h}) & {6, 8, 12}: dont.append(LEAK_VIA[h][1].split(";")[0].rstrip("."))
+        dont = "; ".join(dont) + "." if dont else "Nothing special beyond your usual rules."
+        stt = STOTRAS.get(ad); vz = PLANET_ZONE.get(ad)
+        rem = (f"<b>Prayer:</b> {stt[0]} ({stt[1]}). " if stt else "") + (f"<b>Home:</b> {MAIN[vz[0]]} ({degrees(vz[0])}): {first(vz[1])}" if vz else "")
+        tl.append([f"<b>{fmt(a)}</b> to {fmt(z)}<br>age {age(a)}", "<br>".join(run), expect, do, dont, rem])
     band_row = next((x for x in pack["bands"] if x["key"] == path), {})
     name = {"ops": "Operations", "property": "Property", "accounts": "Accounts"}.get(path, path)
     # ---------- one card per sub-period: every fact appears once, inside the period it belongs to
@@ -433,10 +464,16 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
                     {"type": "note", "text": "How to read this report: each period below is written once, with why it works the way it does, what to do, the dates that fall inside it, and the health and family points that belong to it. Each period gets one score out of 5 for this work: all the periods of your next 50 years are compared with each other, so 5 means one of your best times and 1 one of your hardest. No rupee amounts: nobody can say from a chart whether you will make 10 lakh or 10 crore. Astrological timing is traditional guidance and is not proven to beat chance."}]},
         {"kick": "Big periods", "title": "The four main periods of the next 50 years",
          "blocks": [{"type": "table", "head": ["Dates", "Age", "Period", "What this period means for you", "Score for this work"], "widths": [110, 50, 55, None, 70], "rows": md_rows}]}]
-    for k in range(0, len(cards), 2):
+    TLN = 3
+    for k in range(0, len(tl), TLN):
+        pages.append({"kick": "Timeline", "title": f"{tl[k][0].split('</b>')[0][3:]} onwards" + (" (cont.)" if k else ""),
+                      "lead": "" if k else "Read one row at a time: what is running, what to expect, what to do, what not to do, and the remedy for that time.",
+                      "blocks": [{"type": "table", "head": ["When", "What is running", "What to expect", "Do", "Don't", "Remedy"],
+                                  "widths": [70, 110, None, 120, 100, 130], "font": 7.8, "rows": tl[k:k + TLN]}]})
+    for k in (range(0, len(cards), 2) if plan.get("style") == "detailed" else []):
         pages.append({"kick": "Period by period", "title": f"{cards[k]['h'][:cards[k]['h'].index(' to ')].split()[-1]} to {cards[min(k + 1, len(cards) - 1)]['h'].split(' · ')[0].split()[-1]}",
                       "blocks": cards[k:k + 2]})
-    for k in range(0, len(nx_rows), 16):
+    for k in (range(0, len(nx_rows), 16) if plan.get("style") == "detailed" else []):
         pages.append({"kick": "The next five years", "title": f"What changes when, {Y0} to {Y0 + 4}" + (" (cont.)" if k else ""),
                       "lead": "" if k else "Only the dates when something changes: a new period, a slow planet moving, a school milestone.",
                       "blocks": [{"type": "table", "head": ["Date", "What changes", "What it means for you"], "widths": [90, 120, None], "font": 8.8, "rows": nx_rows[k:k + 16]}]})

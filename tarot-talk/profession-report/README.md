@@ -64,6 +64,10 @@ Readings: the session writes `readings.json` (client file) with one entry per ma
 work (`ops`, `property`) on what to do. Put its path in the plan as `readings_file`. Without it the generator falls back to
 template sentences, which the owner has rejected for client reports.
 
+Timeline (default style, owner 12 Dec 2026): one row per sub-period with what is running (dasha, Saturn/Jupiter/Rahu, careful transits),
+what to expect (work and money out of 5), do, don't, and a remedy (stotra from `rules/remedy_systems.py`, home step from `rules/vastu16.py`).
+Plan key `"style": "detailed"` brings back the long period cards and the five-year table.
+
 Money map (`money_map.py`, owner's ask 11 Dec): inflow channels (2nd/11th lords and planets, Jupiter) with how to grow each;
 leak channels (12th/8th/6th lords, Rahu, planets in 8/12) with how to block each; every sub-period marked Grow / Clear / Build / Guard
 with one money score out of 5; a build-up step per stage. A `money` key in readings.json overrides a period's line.
