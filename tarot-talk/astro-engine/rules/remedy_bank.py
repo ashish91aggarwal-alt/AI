@@ -102,6 +102,13 @@ SOURCES = {   # module.CONST -> category label, who sees it
     "plan_safety.NEVER_BORROW": ("Never borrow to keep a step going", "always"),
     "plan_safety.MONEY_CONTROL_LINE": ("Money-control safety line", "always"),
     "plan_safety.BUFFER_STEP": ("Emergency buffer before a transfer", "yes"),
+    "remedy_universe.DOSHA": ("Dosha remedies (free; costly versions listed as not advised)", "yes"),
+    "remedy_universe.ZONE_REMEDY": ("Vastu 16-zone keep / avoid", "yes"),
+    "remedy_universe.OTHER": ("Other systems (KP, Jaimini, Tajika, Nadi, numerology, seva, plants, fasting)", "Sakshi copy"),
+    "remedy_universe.SAFETY": ("Remedy safety lines", "always"),
+    "vastu16.PLANET_ZONE": ("Vastu 16-zone step per planet", "yes"),
+    "vastu16.SHOP_RULES": ("Vastu shop / office layout", "yes"),
+    "remedy_systems.STOTRAS": ("Stotra per planet or need", "yes"),
 }
 
 

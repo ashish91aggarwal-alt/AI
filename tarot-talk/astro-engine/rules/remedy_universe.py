@@ -50,6 +50,20 @@ PLANET = {
                  yantra="Ketu Yantra (picture)", rudraksha="9 mukhi", samidha="Kusha", seva="sadhus, the needy",
                  animal="dogs (Lal Kitab)", gem="Cat's eye (OUT)", food="horse gram (kulthi)", direction="North-West in temple layouts; South-West in many Vastu rosters (disputed)", number=7),
 }
+# ---- single source of truth: wherever the engine already had a table, use it (no second copy that can drift).
+import remedies as _R, trees as _T, links as _L
+from remedy_systems import STOTRAS as _ST
+for _p, _d in PLANET.items():
+    _pr = _R.PLANET_REMEDIES[_p]
+    _d["beej"] = f"{_pr['mantra']} ({_pr['japa']:,})"
+    _d["daan"] = _pr["daan"].split(" / ")[0]
+    _d["vrat"] = _pr["fast"]
+    _d["day"] = _pr["day"].split(" / ")[0]
+    _d["samidha"] = _T.PLANET_TREE[_p]
+    _d["stotra"] = _ST[_p][0]
+    _d["seva"] = _pr["behaviour"].split(" / ")[0]
+    _d["animal"] = _L.LK_ANIMAL.get(_p, _d["animal"])
+
 PLANET_SOURCES = {"metal": ("C", "popular list; BPHS list differs"),
                   "beej": ("B", "Mantra Maharnava / Navagraha stotra tradition; counts as commonly given"),
                   "daan": ("B", "Navadhanya grain per planet (temple practice); BPHS graha shanti gives other gifts (cow, conch, gold)"), "samidha": ("A", "BPHS navagraha homa list"),
@@ -68,6 +82,7 @@ NAKSHATRA = [
     ("Shravana", "Vishnu", "Aak (Arka)"), ("Dhanishta", "Vasus", "Shami"), ("Shatabhisha", "Varuna", "Kadamba"),
     ("Purva Bhadrapada", "Aja Ekapada", "Mango"), ("Uttara Bhadrapada", "Ahirbudhnya", "Neem"), ("Revati", "Pushan", "Mahua"),
 ]
+NAKSHATRA = [(n, deity, _T.NAK_TREE[i]) for i, (n, deity, _) in enumerate(NAKSHATRA)]
 NAKSHATRA_SOURCE = ("B/C", "Deities: Taittiriya Brahmana / Vedanga Jyotisha (A). Trees: Nakshatra Vriksha lists in Ayurveda and temple practice; lists vary (C).")
 
 # ------------------------------------------------------------------ doshas: free remedies only; costly versions listed OUT

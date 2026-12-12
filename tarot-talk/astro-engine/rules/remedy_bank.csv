@@ -1398,7 +1398,7 @@ Vastu (direction deity),North-West: Vayu,,,,,links.DIRECTION_DEITY,,,Sakshi copy
 Vastu (direction deity),North: Kubera,,,,,links.DIRECTION_DEITY,,,Sakshi copy
 Vastu (direction deity),North-East: Ishana (Shiva),,,,,links.DIRECTION_DEITY,,,Sakshi copy
 Vastu (Ketu direction),value: South-West (shared with Rahu),Rahu,,,,links.KETU_DIRECTION,,,Sakshi copy
-Vastu (Ketu direction),"contested: North-East, South-East",,,,,links.KETU_DIRECTION,,,Sakshi copy
+Vastu (Ketu direction),"contested: North-West (Agamic navagraha temple layout), North-East, South-East",,,,,links.KETU_DIRECTION,,,Sakshi copy
 Vastu (Ketu direction),note: Schools disagree; most rosters put both nodes in the South-West.,,,,,links.KETU_DIRECTION,,,Sakshi copy
 Lal Kitab animal to feed,dog,Ketu,,,,links.LK_ANIMAL,,,Sakshi copy
 Lal Kitab animal to feed,"crow, buffalo",Saturn,,,,links.LK_ANIMAL,,,Sakshi copy
@@ -1572,6 +1572,81 @@ Free money help first (Financial Literacy Centres),"free help first: your distri
 Never borrow to keep a step going,Never borrow or use a credit card to keep a saving step or a remedy going.,,,,,plan_safety.NEVER_BORROW,,,always
 Money-control safety line,"If someone else controls your money, or you feel unsafe, your safety comes first: Women Helpline 181 is free, 24x7; call 112 if you are in danger. The money steps here are only for money you decide on yourself.",,,,,plan_safety.MONEY_CONTROL_LINE,,,always
 Emergency buffer before a transfer,"Keep a small emergency buffer you can reach first (one month's essentials, built slowly).",,,,,plan_safety.BUFFER_STEP,,,yes
+Dosha remedies (free; costly versions listed as not advised),"Manglik: Hanuman Chalisa on Tuesdays, Match with another Manglik chart or check cancellation rules (BPHS/Muhurta texts), Masoor daan on Tuesday",,,,,remedy_universe.DOSHA,,,yes
+Dosha remedies (free; costly versions listed as not advised),Manglik: Kumbh vivah / costly Mangal shanti puja (OUT),,,,,remedy_universe.DOSHA,,,yes
+Dosha remedies (free; costly versions listed as not advised),"All planets between Rahu and Ketu (popularly Kaal Sarp; not in BPHS): Om Namah Shivaya daily, Water and milk on a Shivling on Mondays, Nag Panchami prayer",,,,,remedy_universe.DOSHA,,,yes
+Dosha remedies (free; costly versions listed as not advised),All planets between Rahu and Ketu (popularly Kaal Sarp; not in BPHS): Paid Kaal Sarp puja at Trimbakeshwar sold as must-do (OUT),,,,,remedy_universe.DOSHA,,,yes
+Dosha remedies (free; costly versions listed as not advised),All planets between Rahu and Ketu (popularly Kaal Sarp; not in BPHS): C (the dosha itself is not in BPHS),,,,,remedy_universe.DOSHA,,,yes
+Dosha remedies (free; costly versions listed as not advised),"Pitru: Tarpan and feeding in Pitru Paksha, Feed crows, cows, dogs on Amavasya, Respect elders; keep family photos clean",,,,,remedy_universe.DOSHA,,,yes
+Dosha remedies (free; costly versions listed as not advised),Pitru: Narayan Bali sold as must-do (OUT),,,,,remedy_universe.DOSHA,,,yes
+Dosha remedies (free; costly versions listed as not advised),"Sade Sati / Kantaka Shani: Hanuman Chalisa / Shani Stotra on Saturdays, Serve workers and the old, Mustard oil daan on Saturday",,,,,remedy_universe.DOSHA,,,yes
+Dosha remedies (free; costly versions listed as not advised),"Sade Sati / Kantaka Shani: Blue sapphire (OUT), Costly Shani shanti (OUT)",,,,,remedy_universe.DOSHA,,,yes
+Dosha remedies (free; costly versions listed as not advised),"Sun or Moon with Rahu/Ketu (popularly called Grahan): Aditya Hridayam (Sun) or Om Namah Shivaya (Moon), Daan on eclipse day",,,,,remedy_universe.DOSHA,,,yes
+Dosha remedies (free; costly versions listed as not advised),Sun or Moon with Rahu/Ketu (popularly called Grahan): Paid grahan puja (OUT),,,,,remedy_universe.DOSHA,,,yes
+Dosha remedies (free; costly versions listed as not advised),"Guru Chandal (Jupiter with Rahu): Respect teachers; Vishnu Sahasranama on Thursdays, Chana dal daan",,,,,remedy_universe.DOSHA,,,yes
+Dosha remedies (free; costly versions listed as not advised),"Kemadruma (Moon alone): Om Namah Shivaya; Monday vrat, Keep silver; serve mother",,,,,remedy_universe.DOSHA,,,yes
+Dosha remedies (free; costly versions listed as not advised),Saturn with Rahu (popularly called Shrapit; modern label): Hanuman Chalisa; Shani Stotra on Saturdays,,,,,remedy_universe.DOSHA,,,yes
+Dosha remedies (free; costly versions listed as not advised),Saturn with Rahu (popularly called Shrapit; modern label): Paid shrapit puja (OUT),,,,,remedy_universe.DOSHA,,,yes
+Vastu 16-zone keep / avoid,"N: green plants, cash box, water pot, mirrors — red, heavy cupboards, dustbin — green, blue",,,,,remedy_universe.ZONE_REMEDY,,,yes
+Vastu 16-zone keep / avoid,"NNE: medicines, water, light colours, Amla/Tulsi picture — toilet, red objects — light blue, white",,,,,remedy_universe.ZONE_REMEDY,,,yes
+Vastu 16-zone keep / avoid,"NE: prayer place, water pot, open light space — heavy storage, toilet, dustbin, shoes — white, light yellow",,,,,remedy_universe.ZONE_REMEDY,,,yes
+Vastu 16-zone keep / avoid,"ENE: family photos, sitting area — heavy items, clutter — light green",,,,,remedy_universe.ZONE_REMEDY,,,yes
+Vastu 16-zone keep / avoid,"E: sunrise picture, brass/copper sun, open window — black or dark objects, heavy walls without windows — green, light",,,,,remedy_universe.ZONE_REMEDY,,,yes
+Vastu 16-zone keep / avoid,"ESE: light use only; churning symbols — bedroom, long sitting — light green",,,,,remedy_universe.ZONE_REMEDY,,,yes
+Vastu 16-zone keep / avoid,"SE: kitchen, stove, electricals, red lamp — water tank, blue items — red, orange, pink",,,,,remedy_universe.ZONE_REMEDY,,,yes
+Vastu 16-zone keep / avoid,"SSE: gym, electricals, red items — water — red",,,,,remedy_universe.ZONE_REMEDY,,,yes
+Vastu 16-zone keep / avoid,"S: bedroom, awards, red/orange decor — water body, open space — red, orange",,,,,remedy_universe.ZONE_REMEDY,,,yes
+Vastu 16-zone keep / avoid,"SSW: dustbin, waste, unused items — valuables, prayer place — yellow, light brown",,,,,remedy_universe.ZONE_REMEDY,,,yes
+Vastu 16-zone keep / avoid,"SW: master bed, heavy stock, owner's seat, family pictures — water, toilet, open space — yellow, brown",,,,,remedy_universe.ZONE_REMEDY,,,yes
+Vastu 16-zone keep / avoid,"WSW: study table, savings, books — toilet — white, grey",,,,,remedy_universe.ZONE_REMEDY,,,yes
+Vastu 16-zone keep / avoid,"W: dining, storage, metal items — clutter, broken things — white, grey, silver",,,,,remedy_universe.ZONE_REMEDY,,,yes
+Vastu 16-zone keep / avoid,"WNW: toilet, storage of old things — bedroom of a sad or ill person — white, grey",,,,,remedy_universe.ZONE_REMEDY,,,yes
+Vastu 16-zone keep / avoid,"NW: goods to sell, vehicles, guest room, metal — heavy permanent stock — white, silver",,,,,remedy_universe.ZONE_REMEDY,,,yes
+Vastu 16-zone keep / avoid,"NNW: bedroom of a couple, light decor — toilet, red — white, light pink",,,,,remedy_universe.ZONE_REMEDY,,,yes
+"Other systems (KP, Jaimini, Tajika, Nadi, numerology, seva, plants, fasting)","Numerology remedies: Planet day prayer of the mulank's planet, Lucky colour/day of the number",,,,,remedy_universe.OTHER,,,Sakshi copy
+"Other systems (KP, Jaimini, Tajika, Nadi, numerology, seva, plants, fasting)",Numerology remedies: Paid name-spelling change sold as must-do (OUT),,,,,remedy_universe.OTHER,,,Sakshi copy
+"Other systems (KP, Jaimini, Tajika, Nadi, numerology, seva, plants, fasting)",KP remedies: Prayer to the deity of the significator planet (KP readers' practice),,,,,remedy_universe.OTHER,,,Sakshi copy
+"Other systems (KP, Jaimini, Tajika, Nadi, numerology, seva, plants, fasting)","Jaimini: Prayer to the deity of the Atmakaraka (Jaimini tradition), Arudha lagna house kept clean in Vastu (modern)",,,,,remedy_universe.OTHER,,,Sakshi copy
+"Other systems (KP, Jaimini, Tajika, Nadi, numerology, seva, plants, fasting)",Jaimini: B/C,,,,,remedy_universe.OTHER,,,Sakshi copy
+"Other systems (KP, Jaimini, Tajika, Nadi, numerology, seva, plants, fasting)",Tajika (yearly): Care for the Muntha house's matters that year; prayer to the year lord,,,,,remedy_universe.OTHER,,,Sakshi copy
+"Other systems (KP, Jaimini, Tajika, Nadi, numerology, seva, plants, fasting)",Nadi / Bhrigu: Karma-based seva tied to the planet in the reading,,,,,remedy_universe.OTHER,,,Sakshi copy
+"Other systems (KP, Jaimini, Tajika, Nadi, numerology, seva, plants, fasting)",Nadi / Bhrigu: Paid parihara pujas sold as must-do (OUT),,,,,remedy_universe.OTHER,,,Sakshi copy
+"Other systems (KP, Jaimini, Tajika, Nadi, numerology, seva, plants, fasting)","Lal Kitab: See rules/lal_kitab.py (house-wise upay, safety-filtered)",,,,,remedy_universe.OTHER,,,Sakshi copy
+"Other systems (KP, Jaimini, Tajika, Nadi, numerology, seva, plants, fasting)",Lal Kitab: Upay that harm others or waste food (OUT),,,,,remedy_universe.OTHER,,,Sakshi copy
+"Other systems (KP, Jaimini, Tajika, Nadi, numerology, seva, plants, fasting)","Seva and conduct: Feed animals tied to the planet, Serve the relatives tied to the planet, Keep promises; no lying (Mercury), no ego (Sun)",,,,,remedy_universe.OTHER,,,Sakshi copy
+"Other systems (KP, Jaimini, Tajika, Nadi, numerology, seva, plants, fasting)",Plants: Plant or care for the planet's samidha tree or the birth nakshatra's tree,,,,,remedy_universe.OTHER,,,Sakshi copy
+"Other systems (KP, Jaimini, Tajika, Nadi, numerology, seva, plants, fasting)",Fasting: Weekday vrat of the planet; Ekadashi; Purnima; Pradosh; Sankashti,,,,,remedy_universe.OTHER,,,Sakshi copy
+"Other systems (KP, Jaimini, Tajika, Nadi, numerology, seva, plants, fasting)","Fasting: Fasting when unwell, pregnant or on medicine without a doctor (OUT)",,,,,remedy_universe.OTHER,,,Sakshi copy
+Remedy safety lines,"Fasting: not when pregnant, diabetic, on regular medicine, elderly, under 18 or unwell; ask a doctor first.",,,,,remedy_universe.SAFETY,,,always
+Remedy safety lines,"Plants: Kuchla seeds and Aak (Arka) sap are poisonous; keep them away from children and pets, or pick another tree.",,,,,remedy_universe.SAFETY,,,always
+Remedy safety lines,"Animal feeding: only food that is safe for that animal (no bread soaked in oil for dogs, no sweets for cows in excess).",,,,,remedy_universe.SAFETY,,,always
+Remedy safety lines,Lal Kitab 'flow in river' items: put them in a clean flowing tap drain or give them away; never pollute rivers.,,,,,remedy_universe.SAFETY,,,always
+Remedy safety lines,"Remedies are tradition, not medical treatment; see a doctor for any symptom.",,,,,remedy_universe.SAFETY,,,always
+Vastu 16-zone step per planet,E — Keep the East light and open; move black or very dark things away from the East wall; a sunrise picture or a copper or brass sun on the East wall.,Sun,,,,vastu16.PLANET_ZONE,,,yes
+Vastu 16-zone step per planet,"NW — Keep a silver or steel pot of clean water in the North-West, change it daily and pour it into a plant; white or silver tones there.",Moon,,,,vastu16.PLANET_ZONE,,,yes
+Vastu 16-zone step per planet,S — Keep the South heavy and closed rather than open; red or earthy tones; no water feature in the South.,Mars,,,,vastu16.PLANET_ZONE,,,yes
+Vastu 16-zone step per planet,"N — Keep the North clutter-free with a green plant; the cash box or accounts here, opening to the North.",Mercury,,,,vastu16.PLANET_ZONE,,,yes
+Vastu 16-zone step per planet,"NE — Keep the North-East clean, light and low: prayer place, light yellow, no heavy cupboards, no dustbin.",Jupiter,,,,vastu16.PLANET_ZONE,,,yes
+Vastu 16-zone step per planet,"SE — Keep the South-East for fire (kitchen, stove); cream or light pink decor and fragrance; no water tank here.",Venus,,,,vastu16.PLANET_ZONE,,,yes
+Vastu 16-zone step per planet,"W — Keep heavy storage and old files in the West; dark blue or grey; keep it tidy, never broken items.",Saturn,,,,vastu16.PLANET_ZONE,,,yes
+Vastu 16-zone step per planet,"SW — Keep the South-West heavy and dry: no water, no clutter of broken things; the head of the family sits or sleeps here.",Rahu,,,,vastu16.PLANET_ZONE,,,yes
+Vastu 16-zone step per planet,"NW — Schools disagree (North-West in temple layouts, South-West in many rosters); keep both clean and clutter-free rather than adding objects.",Ketu,,,,vastu16.PLANET_ZONE,,,yes
+Vastu shop / office layout,NW — Keep goods that must sell fast in the North-West zone (the air zone that keeps things moving).,,,,,vastu16.SHOP_RULES,,,yes
+Vastu shop / office layout,"SW — Keep heavy, slow stock and the owner's seat in the South-West; no water there.",,,,,vastu16.SHOP_RULES,,,yes
+Vastu shop / office layout,"N — Cash box in the North, opening towards the North.",,,,,vastu16.SHOP_RULES,,,yes
+Vastu shop / office layout,"NE — Keep the North-East light: a small prayer place, no heavy stock, no dustbin.",,,,,vastu16.SHOP_RULES,,,yes
+Vastu shop / office layout,SSW — Dustbin and waste in the South of South-West.,,,,,vastu16.SHOP_RULES,,,yes
+Stotra per planet or need,Aditya Hridayam — Sunday at sunrise — A,Sun,,,,remedy_systems.STOTRAS,,,yes
+Stotra per planet or need,Shiva Chalisa or Om Namah Shivaya; Purnima vrat — Monday / full moon — B,Moon,,,,remedy_systems.STOTRAS,,,yes
+Stotra per planet or need,Hanuman Chalisa; Rin Mochan Mangal Stotra for debt — Tuesday — B,Mars,,,,remedy_systems.STOTRAS,,,yes
+Stotra per planet or need,Vishnu Sahasranama or Ganesha prayer — Wednesday — B,Mercury,,,,remedy_systems.STOTRAS,,,yes
+Stotra per planet or need,Vishnu Sahasranama or Guru stotra — Thursday — B,Jupiter,,,,remedy_systems.STOTRAS,,,yes
+Stotra per planet or need,"Sri Suktam, Kanakadhara Stotram or Lakshmi Sahasranama — Friday evening — B",Venus,,,,remedy_systems.STOTRAS,,,yes
+Stotra per planet or need,Shani Stotra (Dashrath krit) or Hanuman Chalisa — Saturday — B,Saturn,,,,remedy_systems.STOTRAS,,,yes
+Stotra per planet or need,Durga Saptashati (Argala/Kavach) or Durga Chalisa — Saturday — B,Rahu,,,,remedy_systems.STOTRAS,,,yes
+Stotra per planet or need,Ganesha Atharvashirsha; Vyasa Navagraha Stotra (Ketu verse) — Tuesday — B,Ketu,,,,remedy_systems.STOTRAS,,,yes
+Stotra per planet or need,obstacles: Kaal Bhairav Ashtakam (Adi Shankara) — Sunday or Ashtami — B,,,,,remedy_systems.STOTRAS,,,yes
+Stotra per planet or need,wealth: Lakshmi Sahasranama or a Sri Yantra picture during prayer — Friday evening — C,,,,,remedy_systems.STOTRAS,,,yes
 Care support (client copy),Support the Moon: water to a Shivling or Om Namah Shivaya on Mondays; time with your mother; keep drinking water clean,Moon,,mind and stress,Monday,kundli-report/src/client.js,,free,yes
 Care support (client copy),Support the Sun: offer water to the rising Sun on Sundays (Aditya Hridayam if you like); keep a fixed wake-up time,Sun,,health,Sunday,kundli-report/src/client.js,,free,yes
 Care support (client copy),"Saturn rewards order: list every loan with its rate, keep every minimum payment current, put spare money on the costliest loan first and speak to your lender early; never skip a payment or borrow for a remedy",Saturn,,debt,,kundli-report/src/client.js,,free,yes

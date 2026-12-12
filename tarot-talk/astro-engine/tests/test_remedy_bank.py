@@ -38,7 +38,13 @@ IGNORED = {  # not remedies: descriptions, effects, evidence notes, safety patte
     "notes_layer.NAKSHATRAS": "names", "factors.NOT_IN_REPORT_ON_PURPOSE": "factor decisions",
     "links.LK_ANIMAL_TIER": "source note", "weights.REMEDY": "weights", "weights.REMEDY_EASE": "weights",
     "weights.REMEDY_EFFICACY": "weights", "arbiter.WORSHIP": "kind labels",
-    "ontology_planets.REMEDY_KINDS": "rules for each remedy kind (in bank as notes)"}
+    "ontology_planets.REMEDY_KINDS": "rules for each remedy kind (in bank as notes)",
+    "remedy_universe.PLANET": "a view built from remedies.PLANET_REMEDIES, trees and links (no own data)",
+    "remedy_universe.NAKSHATRA": "deities plus trees.NAK_TREE (in bank)", "remedy_universe.PLANET_SOURCES": "source notes",
+    "remedy_universe.NAKSHATRA_SOURCE": "source note", "remedy_universe.MISSING_TODO": "to-do list",
+    "remedy_systems.SYSTEMS": "registry of systems", "remedy_checklist.CHECKLIST": "reference checklist",
+    "vastu16.ZONES": "zone names and meanings", "vastu16.ZONE_TIER": "source note", "vastu16.AVOID": "what we never advise",
+    "vastu16.HOW_TO_MEASURE": "how to read a compass", "vastu16.ELEMENT": "element map", "vastu16.MAIN": "labels"}
 
 
 def scan():

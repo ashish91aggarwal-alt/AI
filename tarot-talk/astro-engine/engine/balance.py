@@ -127,7 +127,7 @@ def decide(ctx, readings: dict, text: str = "", today=None, gender=None, b=None)
         if own:
             why.append("it also rules or signifies what you asked about, so it is calmed by prayer only, never by giving its things away")
         out[p] = {"action": verb, "dose": dose, "prayer_ok": dose != "conduct" and not (excess and verb != "calm"),
-                  "daan_ok": dose == "practice+weekly" and ((verb == "calm" and not own) or verb == "strengthen"),
+                  "daan_ok": dose == "practice+weekly" and verb == "calm" and not own,   # giving a planet's things away weakens it: only for planets being calmed (owner, 12 Dec 2026)
                   "need": round((1.0 - S) / DOSE_STRENGTHEN[1] if verb == "strengthen" else press / DOSE_CALM[1] if verb == "calm" else 0.0, 2),
                   "excess": ex.get(p, []) if excess else [], "borderline": borderline, "own_lord": own,
                   "pressure": round(press, 2), "S": round(S, 2), "net": round(net.get(p, 0.0), 2),
