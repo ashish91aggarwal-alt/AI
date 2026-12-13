@@ -311,7 +311,7 @@ function buildClientReport(input) {
   for (const p of homeAll.slice(6)) hidden.push(["home (Vastu)", "Vastu for " + p + " (" + DIRECTION[p] + "): " + VASTU_TIP[p], "past the 6-planet cap; the six planets most behind the worries are shown"]);
   const LENSV = { LEAK: "drains", BURN: "burns", OBSTRUCT: "blocks", "NOT BUILDING": "holds back" };
   const lineOfP = p => { for (const c of groups) for (const l of (c.j ? c.j.lines : [])) if (l.planet === p) return { l, w: l.about || c.areas[0].title.toLowerCase() }; return null; };
-  const VT = p => BAL[p] && BAL[p].excess && BAL[p].excess.length ? "keep this corner clean and uncluttered; add nothing new to it for now." : VASTU_TIP[p];   // B1
+  const VT = p => BAL[p] && ((BAL[p].excess && BAL[p].excess.length) || BAL[p].action !== "strengthen") ? "keep this corner clean and uncluttered; add nothing new to it for now." : VASTU_TIP[p];   // B1
   const vastu = homeP.map(p => { const x = lineOfP(p); return "**" + DIRECTION[p] + ", for " + p + ":** " + VT(p) +
     " (" + p + " " + (x ? (x.l.verb ? x.l.verb.replace("%", "your " + x.w) : LENSV[x.l.lens] + " your " + x.w) : "is behind your questions") + ".)"; });
   const ruler = K.ruling_planet || ((R.sections.find(x => x.id === "basics") || { blocks: [] }).blocks.flatMap(b => (b && b.rows) || []).map(r => /ruling planet/i.test(r[0]) && String(r[1]).split(" ")[0]).find(Boolean));

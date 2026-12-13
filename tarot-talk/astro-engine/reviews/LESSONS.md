@@ -23,3 +23,9 @@
 - Rule: every remedy surface must take its action from `balance.decide`; never print a remedy table straight from a reference list. Vastu "keep" objects only for planets being built up; calmed planets get "keep the zone clean, add nothing".
 - Same day, second miss: remedy_universe.py was written as a fresh copy of tables the engine already had (remedies.PLANET_REMEDIES, trees.NAK_TREE/PLANET_TREE with the poisonous-tree swaps, links.LK_ANIMAL). Fixed: it is now a view over those tables. Rule: before adding a remedy table, grep the bank (`rules/remedy_bank.py` SOURCES/COVERED) and extend the existing one.
 - Two conflict gates now run: tests/test_remedy_bank.py (every remedy table registered, bank complete) and tests/test_remedy_conflicts.py (random charts: daan only when calming, domain_model and balance never point opposite ways, report surface goes through balance; completeness score against rules/remedy_checklist.py).
+
+## 2026-12-13: batch F (conflict gates end-to-end)
+- jyotish_diagnosis made its own support/calm call, separate from balance.decide: "Support Jupiter" while balance said calm; "Calm Mars: give masoor" without daan_ok; Lal Kitab "give silver or rice" for a Moon being supported. Fix: remedy_audit.reconcile() runs on every area, so one decision rules every line.
+- Kundli report gave Vastu tips that add to a planet whatever its decision: now only for planets being built up (report.js, client.js).
+- inauspicious-birth remedy said "shanti puja, consult a priest": now a free form, puja only if the family wishes.
+- Gates: tests/test_remedy_conflicts.py (tables + 20 end-to-end readings, rules A1-A6) and tests/test_remedy_conflicts_f.py (30 charts, 10 area sets).

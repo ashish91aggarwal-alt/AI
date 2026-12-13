@@ -493,7 +493,7 @@ def inauspicious_birth(b: BirthData, chart: dict) -> list:
 
     def add(name, hi, ch):
         out.append({"condition": name, "condition_hi": hi, "source": f"BPHS {ch}",
-                    "remedy": "shanti puja for this condition as per the chapter; consult a priest",
+                    "remedy": "free form: prayer to the birth-star deity on the birth-star day and feeding the needy; the chapter's shanti puja only if the family wishes it (not required, never sold as must-do)",
                     "note": "describe gently; never as a curse or fear"})
     if lm["tithi"] == "Amavasya":
         add("Amavasya birth", "अमावस्या जन्म", 86)
@@ -505,6 +505,11 @@ def inauspicious_birth(b: BirthData, chart: dict) -> list:
     for a, z, n in GANDANTA:
         if a <= m < z:
             add(f"Gandanta ({n})", "गंडांत जन्म", 92)
+    lg = chart.get("lagna", {}).get("longitude") if isinstance(chart.get("lagna"), dict) else None
+    if lg is not None:
+        for a, z, n in GANDANTA:
+            if a <= lg < z:
+                add(f"Lagna gandanta ({n})", "लग्न गंडांत", 92)
     nk = int(m // NAK_SPAN)
     if nk in (17, 18) and (NAK_SPAN * 18 - NAK_SPAN * 2 / 60 <= m < NAK_SPAN * 18 + NAK_SPAN * 2 / 60):
         add("Abhukta mula", "अभुक्त मूल", 93)

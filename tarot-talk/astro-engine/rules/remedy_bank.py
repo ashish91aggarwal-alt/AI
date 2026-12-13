@@ -111,6 +111,8 @@ SOURCES = {   # module.CONST -> category label, who sees it
     "remedy_systems.STOTRAS": ("Stotra per planet or need", "yes"),
     "remedy_universe.NAVAGRAHA_STOTRA": ("Vyasa Navagraha Stotra verse per planet", "yes"),
     "remedy_universe.NAK_MANTRA": ("Birth-star deity name-mantra", "yes"),
+    "remedy_universe.ECLIPSE_PRACTICE": ("Eclipse-day practice (free) and what is left out", "yes"),
+    "remedy_universe.EXTRA_PRACTICE": ("Extra free practices (Surya namaskar, Pipal, Sundarkand, Navagraha Kavach)", "yes"),
 }
 
 

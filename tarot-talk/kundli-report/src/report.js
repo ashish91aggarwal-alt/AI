@@ -374,7 +374,7 @@ function buildReport(input) {
       if (Pd) bl.push({ t: "p", x: "This month runs under " + Md.lord + " – " + Ad.lord + " – " + Pd.lord + ". The shortest period, " + Pd.lord + ", colours the weeks with " + PL_KEY[Pd.lord] + "." }); } }
     const evF = ev.filter(e => inp.past || e.ms >= now - DAY);       // from today on
     if (evF.length) bl.push({ t: "table", head: ["Sky events " + (evF.length < ev.length ? "from today" : "this month"), "Exact moment, date (IST)"], rows: evF.map(e => [e.text, fmtDate(e.ms, 1)]) });
-    if (practice) { const t = RP.text(practice), v = RP.once(VASTU_TIP[practice]);
+    if (practice) { const XBm = (input.problems && input.problems.balance) || {}, t = RP.text(practice), v = XBm[practice] && XBm[practice].action !== "strengthen" ? "" : RP.once(VASTU_TIP[practice]);   // Batch F
       if (t || v) bl.push({ t: "cards", items: [{ h: "Practice for the month: " + pn(practice), x: (t || "") + (v ? " Home tip: " + v : "") }] }); }
     if (Y === inp.nowY && M === 12 && inp.scope === "complete" && !inp.past) bl.unshift({ t: "callout", x: "December is the last month of " + Y + ", so this month's reading covers the rest of the year. The full reading for " + (Y + 1) + " follows." });
     if (K && K.festivals && K.festivals.length) {
@@ -420,13 +420,14 @@ function buildReport(input) {
     const items = [], seen = new Set();
     const home = [];
     const XB = (input.problems && input.problems.balance) || {};   // Batch B1: no home tip that adds more of a planet in excess
-    const VT = p => XB[p] && XB[p].excess && XB[p].excess.length ? "Keep this corner clean and uncluttered; add nothing new to it for now." : VASTU_TIP[p];
+    // Batch F: a home tip adds to a planet, so it is given only to a planet being built up; any other planet's corner is kept clean
+    const VT = p => XB[p] && ((XB[p].excess && XB[p].excess.length) || XB[p].action !== "strengthen") ? "Keep this corner clean and uncluttered; add nothing new to it for now." : VASTU_TIP[p];
     [...carded].forEach(p => { if (VASTU_TIP[p]) home.push("**" + pn(p) + "** · home (Vastu, " + DIRECTION[p] + "): " + VT(p) + " Lal Kitab ties " + p + " to " + LK_REL[p] + ", so keep those bonds warm. Day: " + PL_DAY[p] + "."); });
     // the client's choices from the arbiter apply here too: a secular plan gets no worship line
     const pu = input.problems && input.problems.start_with && input.problems.start_with.profile || {};
     const secularPlan = pu.preference === "secular" || inp.profile.preference === "secular";
     const add = (p, why) => { if (seen.has(p) || carded.has(p)) return; seen.add(p);
-      const per = PERSONA[p] || {}, fl = chartFaults(c, p, given), steps = RP.text(p, 2), w = RP.once(per.worship || ""), v = RP.once(VASTU_TIP[p]);
+      const per = PERSONA[p] || {}, fl = chartFaults(c, p, given), steps = RP.text(p, 2), w = XB[p] && !XB[p].prayer_ok ? "" : RP.once(per.worship || ""), v = RP.once(VT(p));
       const fx = fl.length ? "In your chart: " + fl.map(x => x[1]).join("; ") + ". " + per.faults[fl[0][0]].means.charAt(0).toUpperCase() + per.faults[fl[0][0]].means.slice(1) + "; your part: " + per.faults[fl[0][0]].your_part + ". " : "";
       items.push({ h: pn(p) + " · " + why, tag: "B", x: (per.metaphor ? "Think of " + p + " as " + per.metaphor + ". " : "") + fx + (steps ? "Steps: " + steps + " " : "") +
         (w && !secularPlan ? "Worship (optional): " + w + ". " : "") + (v ? "Home (Vastu, " + DIRECTION[p] + "): " + v + " " : "") + "Lal Kitab ties " + p + " to " + LK_REL[p] + ", so keep those bonds warm." }); };

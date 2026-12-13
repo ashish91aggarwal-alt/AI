@@ -473,9 +473,10 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
                 seen_steps.add(n); keep.append(t)
         a["do_first"] = keep
     md0, ad0 = R[keys[0]]["running_dasha"][0], R[keys[0]]["running_dasha"][1]
+    import remedy_audit as RAUD
     import jyotish_diagnosis as JD                 # the chart's own answer per worry: build / leak / obstruct / burn + remedies
     for a in areas:
-        a["jyotish"] = JD.diagnose(ctx["r"], a["key"], gender)
+        a["jyotish"] = RAUD.reconcile(JD.diagnose(ctx["r"], a["key"], gender), dec, JD.DEITY)   # batch F: one decision for all remedy lines
     from muhurta import task_days                  # good days to act on the step a worry asks for (elective, not a forecast)
     live = (profile or {}).get("live")
     for a in areas:

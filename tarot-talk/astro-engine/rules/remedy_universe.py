@@ -197,3 +197,50 @@ DOSHA.update({
 
 JAIMINI_AK = ("B", "Jaimini tradition: pray to the deity of the Atmakaraka planet (same deity table as PLANET[...]['deity'])")
 KP_SIG = ("C", "KP readers: pray to the deity of the main significator planet of the matter")
+
+
+# ---- pickers (batch F): which planet's deity Jaimini and KP point to, computed from the chart
+_SIGN_LORD = ["Mars", "Venus", "Mercury", "Moon", "Sun", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Saturn", "Jupiter"]
+_SIGNS = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"]
+
+
+def jaimini_deities(chart: dict, birth_utc, on_date: str) -> dict:
+    """Atmakaraka deity, and ishta devata from the 12th sign from the Karakamsha in the navamsa
+    (planet there, else that sign's lord) - BPHS / Jaimini tradition, tier B."""
+    import jaimini as J
+    j = J.jaimini(chart, birth_utc, on_date)
+    ak = j["atmakaraka"]
+    km = _SIGNS.index(j["karakamsa"]); s12 = (km + 11) % 12
+    inside = [p["name"] for p in chart["planets"] if p.get("navamsa") == _SIGNS[s12] and p["name"] in PLANET]
+    ishta = inside[0] if inside else _SIGN_LORD[s12]
+    return {"atmakaraka": ak, "ak_deity": PLANET[ak]["deity"], "ishta_planet": ishta, "ishta_deity": PLANET[ishta]["deity"],
+            "how": f"12th from Karakamsha ({_SIGNS[s12]}): " + (f"{ishta} sits there" if inside else f"empty, so its lord {ishta}"),
+            "tier": JAIMINI_AK[0]}
+
+
+def kp_deity(b, event: str) -> dict:
+    """KP: pray to the deity of the cusp sub-lord that decides the matter (KP readers' practice, tier C)."""
+    import kp as K
+    from chart import kp_chart
+    j = K.judge(kp_chart(b), event)
+    p = j["cusp_sub_lord"]
+    return {"event": event, "planet": p, "deity": PLANET[p]["deity"], "tier": KP_SIG[0]}
+
+
+EXTRA_PRACTICE = {   # free practices from the batch E review (tier B unless noted)
+    "Sun": ["Surya namaskar at sunrise, within your fitness (practice, tier C as a remedy)"],
+    "Saturn": ["Water to a Pipal tree on Saturdays (Pipal worship)"],
+    "Mars": ["Sundarkand on Tuesdays or Saturdays"],
+    "all": ["Navagraha Kavach (recited, free)"],
+}
+
+# ---- eclipse days (batch F): what tradition does on a grahan day, free only; dates from muhurta._eclipse_dates
+ECLIPSE_PRACTICE = (["During the eclipse: chant quietly (Om Namah Shivaya, Mahamrityunjaya, or the Sun/Moon verse of the Navagraha Stotra)",
+                     "After it ends: bath, and a small giving of food to the needy if your chart allows giving (balance check)",
+                     "No new start, signing or payment on an eclipse day (muhurta rule)"],
+                    ["Fasting through sutak for the old, ill, pregnant or children (OUT)", "Paid grahan dosh puja (OUT)"], "B")
+
+
+def eclipse_days(start, days=365, tz=5.5):
+    import muhurta as M
+    return sorted(M._eclipse_dates(start, days, tz))
