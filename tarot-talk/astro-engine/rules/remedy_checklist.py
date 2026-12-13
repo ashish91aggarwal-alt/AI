@@ -33,16 +33,17 @@ CHECKLIST = [
     ("Aushadhi snan (herbal bath) per planet", "Classical shanti texts", False),
     ("Muhurta for starting remedies", "Muhurta Chintamani", True),
     ("Tajika Muntha-year care", "Tajika", True),
-    ("Jaimini Atmakaraka deity (remedy_universe.jaimini_deities)", "Jaimini", True),
-    ("KP cusp sub-lord deity prayer (remedy_universe.kp_deity)", "KP readers", True),
+    ("Jaimini Atmakaraka and ishta deity (reading['traditions']['jaimini'])", "Jaimini", True),
+    ("KP cusp sub-lord deity (reading['traditions']['kp'], prayer_ok flag)", "KP readers", True),
     ("Remedy per life problem (debt, marriage delay, job, court, child)", "Rulebook areas", True),
     ("Why common remedies are left out, per planet", "Owner rule", True),
 ]
 CHECKLIST += [(x, "batch F, remedy_audit.py end-to-end", True) for x in [
     "Conflict test: keep/wear/Vastu/colour only for planets being built up (A3)", "Conflict test: prayer only when prayer_ok (A2)",
     "Conflict test: Lal Kitab lines reconciled with balance.decide", "Conflict test: one Lal Kitab upay per planet (A5)",
-    "Conflict test: fasting vs client health profile (A6)", "Conflict test: daan only when daan_ok, end-to-end (A1)"]]
+    "Conflict test: fasting vs client health profile (A6; audit rule only, the engine prescribes no fasting)", "Conflict test: daan only when daan_ok, end-to-end (A1)"]]
 CHECKLIST += [(x, "batch E review, 13 Dec 2026", False) for x in [
     "Lal Kitab Varshphal remedies"]]
 CHECKLIST += [(x, "batch F", True) for x in ["Jaimini ishta devata (12th from Karakamsha)", "Navagraha kavach", "Sundarkand", "Pipal worship (Saturday)", "Lagna gandanta (consultant view)", "Gandanta/inauspicious-birth remedy in free form (no must-do puja)"]]
-CHECKLIST += [(x, "batch F", True) for x in ["Remedy timing: planet weekday, hora, Shukla paksha (muhurta.py); running-period planet first (balance B7)", "Gochar remedies (plan_dates.triggers) and eclipse days (remedy_universe.ECLIPSE_PRACTICE)", "End-to-end audit covers plan_dates lines inside the reading; kundli report Vastu/worship now follow balance (report.js, client.js)"]]
+CHECKLIST += [(x, "batch F", True) for x in ["Remedy timing: planet weekday, hora, Shukla paksha (muhurta.py); running-period planet first (balance B7)", "Gochar re-check dates (plan_dates.triggers); eclipse days and practice in reading['traditions'] (giving only if Sun/Moon daan_ok)", "End-to-end audit reads areas, fault cards (worship, daan), start_with lines tagged (X card); kundli report Vastu/worship/stotra follow balance"]]
+CHECKLIST += [("Jyotish remedies for children, legal and marital harmony areas (new lenses); health and mind stay care-only by design", "batch F review", True)]

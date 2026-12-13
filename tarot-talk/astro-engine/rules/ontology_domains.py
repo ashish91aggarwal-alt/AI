@@ -182,7 +182,7 @@ D("friends_networks", "Friends, networks, gains from people", "मित्र, 
 D("property_home", "Property and home", "संपत्ति, मकान", "assets",
   {4: 1.0}, {11: 0.4, 12: 0.3, 2: 0.3}, {"Mars": 0.5, "Venus": 0.3, "Moon": 0.3, "Saturn": 0.3},
   varga=("D4", [1, 4]), arudha=["A4"],
-  remedies=[("Bhumi / Vastu puja before purchase or move", "on a chosen muhurta", "D")],
+  remedies=[("A simple family prayer (Bhumi / Vastu pujan) before purchase or move, only if the family wishes; no costly ritual needed", "on a chosen muhurta", "D")],
   practical="legal title check; budget within means; compare 3 options; no heavy loans",
   legacy="property_home", kp="property_home", muhurta="griha_pravesh", src="BPHS 14 (4th), 6-7 (D4)")
 D("vehicles_comforts", "Vehicles and comforts", "वाहन, सुख-सुविधा", "assets",
@@ -317,7 +317,7 @@ D("inheritance_disputes", "Inheritance and family property disputes", "पैत
   src="BPHS 19 (8th), 14 (4th), 17 (6th = disputes)", keywords=["inheritance dispute", "jaydad", "partition"])
 D("home_construction", "Building or renovating a home", "घर बनाना, मरम्मत", "assets",
   {4: 1.0}, {11: 0.4, 12: 0.3, 3: 0.3}, {"Mars": 0.6, "Saturn": 0.3, "Venus": 0.3}, varga=("D4", [1, 4]), parent="property_home",
-  remedies=[("Bhumi puja before starting", "on a chosen muhurta", "D")], practical="approved plan, licensed contractor, written contract, 15% buffer",
+  remedies=[("A simple family Bhumi pujan before starting, only if the family wishes; no costly ritual needed", "on a chosen muhurta", "D")], practical="approved plan, licensed contractor, written contract, 15% buffer",
   muhurta="griha_pravesh", src="BPHS 14; Mars = land (BPHS 3)", keywords=["construction", "renovation", "makaan banana"])
 D("rental_tenancy", "Renting and tenancy", "किराया", "assets",
   {4: 0.8}, {7: 0.5, 6: 0.4}, {"Moon": 0.3, "Saturn": 0.3}, parent="property_home",

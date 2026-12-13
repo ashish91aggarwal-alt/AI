@@ -225,10 +225,11 @@ function buildClientReport(input) {
     const xCond = xc.map(f => ({ text: f.remedies[0].text + ((f.remedies.find(r => r.fault === "balance" && r !== f.remedies[0]) || {}).text ? "; " + f.remedies.find(r => r.fault === "balance" && r !== f.remedies[0]).text.replace(/^./, m => m.toLowerCase()) : ""), why: "Your own words show too much " + f.planet + " (" + BAL[f.planet].excess.join(", ") + "), so it gets restraint and a free outlet, not a prayer that would add more." }));
     const pCond = pc.map(f => ({ text: f.remedies[0].text, why: "The steadiest remedy for " + f.planet + "." }));
     const pSeen = new Set();   // one prayer per planet: the balance-led pressure prayer wins over a classical line for the same planet
-    const remAll = pRem.concat(jd.remedies).filter(r => !shownRem.has(rkey(r)) && keep(r.text, title) && prayOk(r.planet))
+    const remAll = pRem.concat(jd.remedies).filter(r => !shownRem.has(rkey(r)) && keep(r.text, title) && (prayOk(r.planet) || r.role === "area_practice"))   // Batch F: the worry's own stotra stays
       .filter(r => !r.planet || (!pSeen.has(r.planet) && !shownPl.has(r.planet) && pSeen.add(r.planet))), rem = remAll.slice(0, Math.max(0, MAXPR - prayN));
     prayN += rem.length; rem.forEach(r => r.planet && shownPl.add(r.planet));
-    for (const r of jd.remedies.filter(r => !prayOk(r.planet))) hidden.push([title, r.text, "balance: no prayer for " + r.planet + " now"]);
+    for (const r of jd.remedies.filter(r => !prayOk(r.planet) && r.role !== "area_practice")) hidden.push([title, r.text, "balance: no prayer for " + r.planet + " now"]);
+    for (const h of (jd.held_back || [])) hidden.push([title, h.text, h.reason || "balance check"]);   // Batch F: what reconcile removed
     for (const r of remAll.slice(rem.length)) hidden.push([title, r.text, "past the cap of " + MAXPR + " prayers at a time"]); rem.forEach(r => { shownRem.add(rkey(r)); weekRem.push(Object.assign({ worry: ({ money: jd.group === "debt" ? "money and loans" : "money", business: "business", career: "work", marriage: "marriage", family: "family peace", in_laws: "sasural" })[GK(jd.group)] || G.areas[0].title }, r)); });
     const condAll = xCond.concat(pCond, jd.conduct).filter(c => !shownRem.has(c.text) && keep(c.text, title)), cond = condAll.slice(0, 2);
     for (const c of condAll.slice(2)) hidden.push([title, c.text, "past the 2-line cap for living it from the chart"]); cond.forEach(c => shownRem.add(c.text));

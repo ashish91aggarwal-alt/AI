@@ -346,7 +346,7 @@ function phalReport(ctx, L) {
   sec("periods", U.periods, pr, true);
 
   // 6. remedies in one place
-  const days = {}; for (const [p, x, d] of prayers) (days[d] = days[d] || []).push(x + " (" + PN(p) + ")");
+  const days = {}; for (const [p, x, d] of prayers) (days[d] = days[d] || []).push(/\)$/.test(x) ? x.replace(/\)$/, ", " + PN(p) + ")") : x + " (" + PN(p) + ")");   // no stacked brackets
   sec("remedies", U.remedies, [
     { t: "h4", x: T("Every week", "हर हफ़्ते") }, { t: "p", x: T("Start this week and keep each one for at least 43 days, then check the change (see the end of this chapter).", "इसी हफ़्ते शुरू करें और हर उपाय कम से कम 43 दिन करें, फिर बदलाव देखें (इस अध्याय के आखिर में देखें)।") }, { t: "list", items: Object.keys(days).length ? Object.entries(days).map(([d, a]) => d + ": " + a.join(", ")) : [T("Nothing weekly is needed for your chart.", "आपकी कुंडली के लिए हर हफ़्ते कुछ खास करने की ज़रूरत नहीं।")] },
     conduct.length ? { t: "p", x: T("Every day: the do and avoid lines under " + andList(conduct.map(x => x[0]), ", ") + " in chapter 3.", "हर दिन: अध्याय 3 में " + conduct.map(x => PN(x[0])).join(", ").replace(/, ([^,]*)$/, " और $1") + " के नीचे लिखी बातें करें और जिनसे बचना है उनसे बचें।") } : null,

@@ -62,14 +62,26 @@ LENSES = {
     "marriage": dict(build=[7, 2, 11], leak=[12], obstruct=[6, 8], karaka=["Venus", "Jupiter"]),
     "family":   dict(build=[4, 2], leak=[12], obstruct=[6, 8], karaka=["Moon", "Venus"]),
     "in_laws":  dict(build=[10, 3, 7], leak=[12], obstruct=[6, 8], karaka=["Moon", "Venus"]),
+    # batch F (13 Dec 2026): areas that had no jyotish lens before
+    "children": dict(build=[5, 9, 11], leak=[12], obstruct=[6, 8], karaka=["Jupiter"]),
+    "health":   dict(build=[1, 11], leak=[12], obstruct=[6, 8], karaka=["Sun", "Moon"]),
+    "mind":     dict(build=[4, 1, 5], leak=[12], obstruct=[6, 8], karaka=["Moon", "Mercury"]),
+    "legal":    dict(build=[6, 11, 9], leak=[12], obstruct=[8], karaka=["Saturn", "Mars", "Jupiter"]),
 }
 AREA_GROUP = [("debt", ("debt", "loan")), ("money", ("money", "saving", "income", "expens", "wealth", "scam")),
               ("business", ("business", "startup")), ("career", ("career", "job", "promotion", "burnout", "status")),
-              ("in_laws", ("in_laws",)), ("marriage", ("marri", "love", "spouse", "romance", "intimacy")), ("family", ("family", "home", "property"))]
+              ("in_laws", ("in_laws",)), ("marriage", ("marri", "marital", "love", "spouse", "romance", "intimacy")), ("family", ("family", "home", "property")),
+              ("children", ("children", "child", "conception")), ("legal", ("legal", "court", "dispute", "enemies"))]
+# health and mind stay care-only on purpose (client copy 'careonly' card: Sun/Moon support + medical care);
+# their lenses in LENSES are kept for Sakshi's use, not routed through AREA_GROUP
 WORRY_STOTRA = {"debt": ("Rin Mochan Mangal Stotra", "Tuesdays", "Mars"), "money": ("Kanakadhara Stotram or Sri Suktam", "Fridays", "Venus"),
                 "business": ("Ganesha and Lakshmi prayer at your workplace", "Wednesdays and Fridays", "Mercury"),
                 "career": ("Aditya Hridayam", "Sundays", "Sun"), "marriage": ("Katyayani mantra (for marriage) or Gauri-Shankar prayer", "Mondays", "Venus"),
-                "family": ("Om Namah Shivaya with the family", "Mondays", "Moon"), "in_laws": ("Om Namah Shivaya", "Mondays", "Moon")}
+                "family": ("Om Namah Shivaya with the family", "Mondays", "Moon"), "in_laws": ("Om Namah Shivaya", "Mondays", "Moon"),
+                "children": ("Santana Gopala mantra (or Vishnu Sahasranama)", "Thursdays", "Jupiter"),
+                "health": ("Mahamrityunjaya mantra, alongside your doctor's care", "Mondays", "Moon"),
+                "mind": ("Om Namah Shivaya, a few quiet minutes", "Mondays", "Moon"),
+                "legal": ("Hanuman Chalisa", "Tuesdays and Saturdays", "Mars")}
 # conduct dimensions that answer each lens
 LENS_DIMS = {"LEAK": ["desires", "values", "money"], "BURN": ["speech", "emotions", "conduct"], "OBSTRUCT": ["conduct", "time", "work"],
              "NOT BUILDING": ["values", "name", "learning"]}
@@ -116,7 +128,11 @@ def _state(P, ch, p):
 
 GROUP_HOUSE = {"in_laws": {10: "marital home", 3: "spouse's family ties", 7: "marriage and spouse"},
                "marriage": {7: "marriage and spouse", 2: "family life after marriage", 11: "wishes fulfilled"},
-               "family": {4: "home and peace of mind", 2: "family and family money"}}
+               "family": {4: "home and peace of mind", 2: "family and family money"},
+               "children": {5: "children and conception", 9: "blessings and the next generation"},
+               "health": {1: "body and vitality", 6: "illness and recovery"},
+               "mind": {4: "peace of mind", 5: "thinking and mood"},
+               "legal": {6: "disputes you can win", 9: "justice and support", 8: "sudden trouble"}}
 
 
 def diagnose(r: dict, area_key: str, gender: str | None = None) -> dict | None:
@@ -291,7 +307,11 @@ def _remedies(lines, g, P, r):
         stx.append({"text": f"{st[0]} on {st[1]}.", "day": st[1], "planet": st[2], "answers": None,
                     "why": {"debt": "Devotional tradition calls Mangal the remover of debt (rina-harta); this stotra is said for loans.", "money": "Lakshmi's stotras are the traditional prayer for wealth that stays.",
                      "business": "Ganesha clears obstacles and Lakshmi brings trade; tradition pairs them at the workplace.", "career": "The Sun gives standing at work; Aditya Hridayam is its classical hymn.",
-                     "marriage": "The traditional prayer for a good match and a settled married life.", "family": "Shiva and the Moon calm the home and the mind.", "in_laws": "Said for peace in a joint family."}.get(g, "The classical prayer for this worry.")})
+                     "marriage": "The traditional prayer for a good match and a settled married life.", "family": "Shiva and the Moon calm the home and the mind.", "in_laws": "Said for peace in a joint family.",
+                     "children": "Santana Gopala is the traditional prayer to Krishna for children; Vishnu Sahasranama is the gentler choice.",
+                     "health": "The traditional prayer for recovery and long life, said alongside medical care, never instead of it.",
+                     "mind": "Shiva's name is the traditional calm for a restless mind; it is no substitute for talking to someone or seeing a doctor.",
+                     "legal": "Hanuman is prayed to for courage and protection in disputes; the real work is a good lawyer and clean papers."}.get(g, "The classical prayer for this worry.")})
     calm = [x for x in rem[1:] if lines[x["answers"]].get("calm")]
     order = rem[:1] + stx + calm + lkrem + [x for x in rem[1:] if x not in calm]
     return order[:5], conduct

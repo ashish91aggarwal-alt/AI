@@ -7,6 +7,8 @@ knows them and can explain why it does not prescribe them (owner rules: no gems,
 Tradition, not tested predictors.
 """
 
+from datetime import datetime
+
 # ------------------------------------------------------------------ per planet
 # keys: beej mantra (Mantra Maharnava tradition), gayatri/stotra, deity, day, colour, metal, daan items (BPHS/Phaladeepika
 # practice), vrat, yantra, rudraksha (Shiva Purana/Padma Purana mukhi lists, popular mapping), samidha plant (BPHS
@@ -204,6 +206,10 @@ _SIGN_LORD = ["Mars", "Venus", "Mercury", "Moon", "Sun", "Mercury", "Venus", "Ma
 _SIGNS = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"]
 
 
+JAIMINI_DEITY = {"Sun": "Shiva (or Rama)", "Moon": "Gauri / Parvati", "Mars": "Skanda (Kartikeya) or Hanuman", "Mercury": "Vishnu",
+                 "Jupiter": "Samba Shiva (or Vishnu)", "Venus": "Lakshmi", "Saturn": "Vishnu", "Rahu": "Durga", "Ketu": "Ganesha"}   # Jaimini ishta list (jagannathhora.com/ishta-devata)
+
+
 def jaimini_deities(chart: dict, birth_utc, on_date: str) -> dict:
     """Atmakaraka deity, and ishta devata from the 12th sign from the Karakamsha in the navamsa
     (planet there, else that sign's lord) - BPHS / Jaimini tradition, tier B."""
@@ -211,9 +217,10 @@ def jaimini_deities(chart: dict, birth_utc, on_date: str) -> dict:
     j = J.jaimini(chart, birth_utc, on_date)
     ak = j["atmakaraka"]
     km = _SIGNS.index(j["karakamsa"]); s12 = (km + 11) % 12
-    inside = [p["name"] for p in chart["planets"] if p.get("navamsa") == _SIGNS[s12] and p["name"] in PLANET]
-    ishta = inside[0] if inside else _SIGN_LORD[s12]
-    return {"atmakaraka": ak, "ak_deity": PLANET[ak]["deity"], "ishta_planet": ishta, "ishta_deity": PLANET[ishta]["deity"],
+    inside = [p for p in chart["planets"] if p.get("navamsa") == _SIGNS[s12] and p["name"] in PLANET]
+    # several planets there: the strongest decides (Jaimini); strength here = highest degree within its sign (karaka order)
+    ishta = max(inside, key=lambda p: p["longitude"] % 30)["name"] if inside else _SIGN_LORD[s12]
+    return {"atmakaraka": ak, "ak_deity": PLANET[ak]["deity"], "ishta_planet": ishta, "ishta_deity": JAIMINI_DEITY[ishta],
             "how": f"12th from Karakamsha ({_SIGNS[s12]}): " + (f"{ishta} sits there" if inside else f"empty, so its lord {ishta}"),
             "tier": JAIMINI_AK[0]}
 
@@ -239,8 +246,39 @@ ECLIPSE_PRACTICE = (["During the eclipse: chant quietly (Om Namah Shivaya, Maham
                      "After it ends: bath, and a small giving of food to the needy if your chart allows giving (balance check)",
                      "No new start, signing or payment on an eclipse day (muhurta rule)"],
                     ["Fasting through sutak for the old, ill, pregnant or children (OUT)", "Paid grahan dosh puja (OUT)"], "B")
+# the giving line after an eclipse is shown only when balance allows giving for the Sun (solar) or Moon (lunar): see traditions_block()
 
 
 def eclipse_days(start, days=365, tz=5.5):
     import muhurta as M
     return sorted(M._eclipse_dates(start, days, tz))
+
+
+def traditions_block(b, chart, dec, keys, today) -> dict:
+    """Sakshi's copy: deity pointers from Jaimini and KP, eclipse days ahead with their practice, and extra free practices,
+    each filtered by the balance decision (no prayer where prayer_ok is False, giving only when daan_ok)."""
+    from datetime import timezone, timedelta
+    out = {}
+    try:
+        bu = datetime(b.year, b.month, b.day, b.hour, b.minute) - timedelta(hours=b.tz_hours)
+        out["jaimini"] = jaimini_deities(chart, bu.replace(tzinfo=timezone.utc), today.date().isoformat())
+    except Exception as e:
+        out["jaimini"] = {"error": str(e)}
+    KPMAP = {"career_job": "job_career", "business": "job_career", "marriage_timing": "marriage", "children_conception": "children",
+             "property_home": "property_home", "travel_foreign": "foreign_travel_settle", "education_school": "education"}
+    out["kp"] = []
+    for k in keys:
+        if k in KPMAP:
+            try:
+                x = kp_deity(b, KPMAP[k]); x["prayer_ok"] = (dec.get(x["planet"]) or {}).get("prayer_ok", True); out["kp"].append(x)
+            except Exception:
+                pass
+    try:
+        days = eclipse_days(today, 365, b.tz_hours)
+    except Exception:
+        days = []
+    give = {"Sun": (dec.get("Sun") or {}).get("daan_ok"), "Moon": (dec.get("Moon") or {}).get("daan_ok")}
+    out["eclipses"] = {"dates": [str(d) for d in days][:6], "practice": [ECLIPSE_PRACTICE[0][0], ECLIPSE_PRACTICE[0][2]]
+                       + ([ECLIPSE_PRACTICE[0][1]] if any(give.values()) else ["After it ends: bath and a quiet prayer (giving is not advised for this chart now)"])}
+    out["extra_practice"] = [t for p, ts in EXTRA_PRACTICE.items() for t in ts if p == "all" or (dec.get(p) or {}).get("prayer_ok")]
+    return out

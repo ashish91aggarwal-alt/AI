@@ -506,7 +506,17 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
             "version": PS.version(), "period_lords": [md0, ad0], "gender": gender,
             "live_place": ((profile or {}).get("live") or (None,) * 4)[3],
             "period": f"Your period now: {md0} major period, {ad0} sub-period.", "areas": areas, "must": must, "start_with": start, "life_plan": life, "research": research,
-            "note": "A traditional reading to guide reflection and steady effort, not a forecast."}
+            "note": "A traditional reading to guide reflection and steady effort, not a forecast.",
+            "traditions": _traditions(b, ctx, dec, keys, today)}
+
+
+def _traditions(b, ctx, dec, keys, today):
+    try:                                            # batch F: Jaimini / KP deities, eclipse days, extra free practices (Sakshi copy)
+        import remedy_universe as RUV
+        from chart import vedic_chart
+        return RUV.traditions_block(b, vedic_chart(b), dec, keys, today)
+    except Exception as e:
+        return {"error": f"{type(e).__name__}: {e}"}
 
 
 LIFE_HOUSE_AREA = {2: "savings_retention", 4: "property_home", 5: "children_wellbeing", 6: "health_physical",

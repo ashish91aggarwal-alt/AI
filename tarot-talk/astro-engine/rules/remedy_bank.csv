@@ -315,7 +315,7 @@ Stotra / practice (per worry),Surya arghya (daily),,,Father and his support,,rul
 Stotra / practice (per worry),Pitru tarpan on Amavasya (for ancestors) (monthly),,,Father and his support,,rulebook (areas),D,free,yes
 Stotra / practice (per worry),Hanuman Chalisa (Tuesdays),,,Brothers and sisters,,rulebook (areas),D,free,yes
 Stotra / practice (per worry),Ganesha worship (Wednesdays),,,"Friends, networks, gains from people",,rulebook (areas),C,free,yes
-Stotra / practice (per worry),Bhumi / Vastu puja before purchase or move (on a chosen muhurta),,,Property and home,,rulebook (areas),D,free,yes
+Stotra / practice (per worry),"A simple family prayer (Bhumi / Vastu pujan) before purchase or move, only if the family wishes; no costly ritual needed (on a chosen muhurta)",,,Property and home,,rulebook (areas),D,free,yes
 Stotra / practice (per worry),Shukra mantra (Fridays),,,Vehicles and comforts,,rulebook (areas),D,free,yes
 Stotra / practice (per worry),Pitru tarpan on Amavasya (monthly),,,Inheritance and sudden events,,rulebook (areas),D,free,yes
 Stotra / practice (per worry),Saraswati vandana before study (daily),,,Studies and exams,,rulebook (areas),D,free,yes
@@ -329,7 +329,7 @@ Stotra / practice (per worry),Hanuman Chalisa (daily),,,Safety and injuries (car
 Stotra / practice (per worry),Durga Saptashati path (Rahu) (Saturdays),,,Foreign travel and settling abroad,,rulebook (areas),D,free,yes
 Stotra / practice (per worry),Gauri-Shankar prayer for peace of mind (Mondays),,,Separation and divorce,,rulebook (areas),D,free,yes
 Stotra / practice (per worry),Gita chapter 2 reading (daily),,,Grief and loss,,rulebook (areas),D,free,yes
-Stotra / practice (per worry),Bhumi puja before starting (on a chosen muhurta),,,Building or renovating a home,,rulebook (areas),D,free,yes
+Stotra / practice (per worry),"A simple family Bhumi pujan before starting, only if the family wishes; no costly ritual needed (on a chosen muhurta)",,,Building or renovating a home,,rulebook (areas),D,free,yes
 Stotra / practice (per worry),Saraswati vandana before practice (daily),,,"Creative work (art, writing, music)",,rulebook (areas),D,free,yes
 Stotra / practice (per worry),Daily prayer of your ishta devata (morning),,,Overall wellbeing,,rulebook (areas),D,free,yes
 "Stotra (diagnosis, per worry)",Rin Mochan Mangal Stotra,Mars,,debt,Tuesdays,jyotish_diagnosis.py,,free,yes
@@ -339,6 +339,10 @@ Stotra / practice (per worry),Daily prayer of your ishta devata (morning),,,Over
 "Stotra (diagnosis, per worry)",Katyayani mantra (for marriage) or Gauri-Shankar prayer,Venus,,marriage,Mondays,jyotish_diagnosis.py,,free,yes
 "Stotra (diagnosis, per worry)",Om Namah Shivaya with the family,Moon,,family,Mondays,jyotish_diagnosis.py,,free,yes
 "Stotra (diagnosis, per worry)",Om Namah Shivaya,Moon,,in_laws,Mondays,jyotish_diagnosis.py,,free,yes
+"Stotra (diagnosis, per worry)",Santana Gopala mantra (or Vishnu Sahasranama),Jupiter,,children,Thursdays,jyotish_diagnosis.py,,free,yes
+"Stotra (diagnosis, per worry)","Mahamrityunjaya mantra, alongside your doctor's care",Moon,,health,Mondays,jyotish_diagnosis.py,,free,yes
+"Stotra (diagnosis, per worry)","Om Namah Shivaya, a few quiet minutes",Moon,,mind,Mondays,jyotish_diagnosis.py,,free,yes
+"Stotra (diagnosis, per worry)",Hanuman Chalisa,Mars,,legal,Tuesdays and Saturdays,jyotish_diagnosis.py,,free,yes
 Tree (birth star),"Amla (Kuchla, the traditional Ashwini tree, is poisonous, so Amla is suggested instead)",,,nakshatra 1,,rulebook (trees),,small,yes
 Tree (birth star),Amla (Indian gooseberry),,,nakshatra 2,,rulebook (trees),,small,yes
 Tree (birth star),Gular (cluster fig),,,nakshatra 3,,rulebook (trees),,small,yes
@@ -1693,6 +1697,11 @@ Birth-star deity name-mantra,Om Varunaya namah,,,,,remedy_universe.NAK_MANTRA,,,
 Birth-star deity name-mantra,Om Ajaikapade namah,,,,,remedy_universe.NAK_MANTRA,,,yes
 Birth-star deity name-mantra,Om Ahirbudhnyaya namah,,,,,remedy_universe.NAK_MANTRA,,,yes
 Birth-star deity name-mantra,Om Pushne namah,,,,,remedy_universe.NAK_MANTRA,,,yes
+Jaimini ishta devata per planet,Shiva (or Rama),Sun,,,,remedy_universe.JAIMINI_DEITY,,,Sakshi copy
+Jaimini ishta devata per planet,Gauri / Parvati,Moon,,,,remedy_universe.JAIMINI_DEITY,,,Sakshi copy
+Jaimini ishta devata per planet,Skanda (Kartikeya) or Hanuman,Mars,,,,remedy_universe.JAIMINI_DEITY,,,Sakshi copy
+Jaimini ishta devata per planet,Samba Shiva (or Vishnu),Jupiter,,,,remedy_universe.JAIMINI_DEITY,,,Sakshi copy
+Jaimini ishta devata per planet,Durga,Rahu,,,,remedy_universe.JAIMINI_DEITY,,,Sakshi copy
 Eclipse-day practice (free) and what is left out,"During the eclipse: chant quietly (Om Namah Shivaya, Mahamrityunjaya, or the Sun/Moon verse of the Navagraha Stotra)",,,,,remedy_universe.ECLIPSE_PRACTICE,,,yes
 Eclipse-day practice (free) and what is left out,"After it ends: bath, and a small giving of food to the needy if your chart allows giving (balance check)",,,,,remedy_universe.ECLIPSE_PRACTICE,,,yes
 Eclipse-day practice (free) and what is left out,"No new start, signing or payment on an eclipse day (muhurta rule)",,,,,remedy_universe.ECLIPSE_PRACTICE,,,yes
