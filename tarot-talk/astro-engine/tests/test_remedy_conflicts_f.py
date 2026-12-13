@@ -12,9 +12,13 @@ import problem_reading as PR
 
 N = int(os.environ.get("N_CHARTS", "30"))
 AREAS = [["money_income", "debt_loans"], ["career_job"], ["marriage_timing"], ["health_physical"], ["children_conception"], ["business"], ["property_home"], ["legal_disputes"], ["mental_health"], ["marital_harmony", "in_laws"]]
-GIVE = re.compile(r"\b(donat\w*|daan|give away|giving away)\b", re.I)
-BUILD_OBJ = re.compile(r"\b(wear\w*|rudraksha|yantra|keep (a|an|the)? ?\w+ (in|on) the (north|south|east|west)|colour|color)\b", re.I)
-FAST = re.compile(r"\b(fast\w*|vrat|upvas)\b", re.I)
+import remedy_audit as _RA
+GIVE = _RA.GIVE  # shared patterns (batch F round 2)
+_OLD_GIVE = re.compile(r"\b(donat\w*|daan|give away|giving away)\b", re.I)
+BUILD_OBJ = _RA.KEEP
+_OLD_BUILD = re.compile(r"\b(wear\w*|rudraksha|yantra|keep (a|an|the)? ?\w+ (in|on) the (north|south|east|west)|colour|color)\b", re.I)
+FAST = _RA.FAST
+_OLD_FAST = re.compile(r"\b(fast\w*|vrat|upvas)\b", re.I)
 fails, checked = [], 0
 
 
@@ -45,7 +49,7 @@ for n in range(N):
     # faults: a planet card's daan only for a calmed planet
     for c in r["faults"]:
         d = c.get("balance") or bal.get(c.get("planet")) or {}
-        if c.get("daan") and d and d.get("action") != "calm" and (GIVE.search(c["daan"]) or re.search(r"\b(sweets|grain|cloth|rice|wheat|oil|sesame|jaggery|milk|curd|sugar|dal)\b", c["daan"], re.I)):
+        if c.get("daan") and d and d.get("action") != "calm" and c["planet"] in _RA._planet_items(c["daan"].lower()):   # service is fine; the planet's own things are not
             fails.append(f"chart {n} {c['planet']}: fault card gives daan while action is {d.get('action')}")
     lk = 0
     for path, x in walk({k: r[k] for k in ("start_with", "areas", "life_plan", "must")}):

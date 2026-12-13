@@ -26,7 +26,7 @@ DOSE_CALM = (0.30, 0.60)                         # pressure -c on an asked area:
 # someone else ('my husband gets angry'), and only for a planet that presses on the asked areas (review round 1).
 EXCESS = {
     "Venus": r"\bshopping\b|\bluxur\w*|comfort (spending|buys?)|spend\w* (\w+ )?on (\w+ )?(shopping|comforts?|luxur\w*|clothes|makeup)|"
-             r"\bbranded\b|overspend\w*|\bindulg\w*|too many sweets|partying",
+             r"\bbranded\b|overspend\w*|\bindulg\w*|too many sweets|partying|over-?shop\w*|shop(ping)? too much|\bperfumes?\b",
     "Jupiter": r"over-?promis\w*|overeat\w*|over-?eating|over-?confiden\w*|too generous|lend(ing)? to everyone|lend money to everyone",
     "Mars": r"\b(get|getting|got|am|feel) (\w+ )?angry\b|\banger\b|\btemper\b|\b(i )?(fight|fights|fighting) with\b|impulsive|\baggressive\b|\bgussa\b",
     "Sun": r"\bmy ego\b|\btoo proud\b|\barrogan\w*|\bbossy\b|\bdominating\b|\bahankar\b",

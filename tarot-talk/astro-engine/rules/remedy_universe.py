@@ -225,7 +225,7 @@ def jaimini_deities(chart: dict, birth_utc, on_date: str) -> dict:
         nav = p.get("navamsa"); own = nav in [_SIGNS[i] for i, l in enumerate(_SIGN_LORD) if l == p["name"]]
         return (2 if EXN.get(p["name"]) == nav else 1 if own else 0, p["longitude"] % 30)
     ishta = max(inside, key=_str)["name"] if inside else _SIGN_LORD[s12]
-    return {"atmakaraka": ak, "ak_deity": PLANET[ak]["deity"], "ishta_planet": ishta, "ishta_deity": JAIMINI_DEITY[ishta],
+    return {"atmakaraka": ak, "ak_deity": PLANET[ak]["deity"], "ishta_planet": ishta, "ishta_deity": JAIMINI_DEITY[ishta], "use": "mention only, as a pointer; prayer follows the balance check",
             "how": f"12th from Karakamsha ({_SIGNS[s12]}): " + (f"{ishta} sits there" if inside else f"empty, so its lord {ishta}"),
             "tier": JAIMINI_AK[0]}
 

@@ -16,13 +16,13 @@ import os, re, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "rules"))
 import remedy_ontology as O
 
-GIVE = re.compile(r"\b(give|giving|gift|donat\w*|daan|offer|feed|pour|float|floating|flow|immerse|distribut\w*|dena|dein|karein daan|daan karein)\b|दान|चढ़ा|खिला", re.I)
+GIVE = re.compile(r"\b(give|giving|gift|donat\w*|daan|offer|feed|charity|bury|pour|float|floating|flow|immerse|distribut\w*|dena|dein|karein daan|daan karein)\b|दान|चढ़ा|खिला", re.I)
 PRAY = re.compile(r"\b(stotra|chalisa|mantra|chant|recite|jaap|japa|sahasranama|hridayam|suktam|ashtakam|kavach|namah|worship|puja|pooja|arghya|"
                   r"pray|prayer|aarti|path\b|paath|lamp|diya|deepak|hanuman|ganesha|lakshmi|shiva|vishnu|durga|surya|bhairav|shani dev)\w*|पाठ|जाप|मंत्र|पूजा", re.I)
 KEEP = re.compile(r"\b((wear|wearing|pehn\w*)\b[^.;:]{0,30}\b(ring|chain|thread|bracelet|colour|color|silver|copper|gold|gem|stone|rudraksha|kada|locket)|rudraksha|yantra|carry (a|an|the)? ?(silver|copper|gold|iron|coin|piece|square|ball|stone)|"
                   r"keep\b[^.;:]{0,40}\b(silver|copper|gold|iron|brass|piece|square|ball|coin|stone|crystal|picture|idol|plant)|"
                   r"(use|wear|add)\b[^.;:]{0,20}\b(colour|color|rang)|wear (red|white|yellow|green|blue|black|saffron|orange)|"
-                  r"(lal|safed|peela|hara|neela|kala) rang|place\b[^.;:]{0,30}\b(north|south|east|west))\b|पहन|रखें", re.I)
+                  r"(lal|safed|peela|hara|neela|kala) rang|place\b[^.;:]{0,30}\b(north|south|east|west))\b|पहन|(चांदी|तांबा|सोना|लोहा|पीतल|सिक्का|टुकड़ा)[^।.]{0,20}रखें", re.I)
 PRAY_STRICT = re.compile(r"\b(stotra|chalisa|mantra|jaap|japa|sahasranama|hridayam|suktam|ashtakam|kavach|namah|puja|pooja|arghya|aarti|paath)\w*", re.I)   # habit lines: only named practices count (a generic 'reading or prayer' habit is conduct)
 FAST = re.compile(r"\b(fast|fasting|vrat|upvas)\b|व्रत|उपवास", re.I)
 NEG = re.compile(r"\b(no|never|not|avoid|instead of|without|don't|do not|nahi|mat|na)\b\s+(\w+\s+){0,3}?(give|giving|donat\w*|daan|wear|keep|feed|offer|pray|chant|recite|fast|use|carry|buy)\b", re.I)
@@ -31,7 +31,7 @@ HINDI_SUBST = {"sarson ka tel": "mustard oil", "सरसों": "mustard oil",
                "नारियल": "coconut", "nariyal": "coconut", "masoor": "masoor", "मसूर": "masoor", "moong": "moong", "मूंग": "moong",
                "chana": "chana", "चना": "chana", "haldi": "haldi", "हल्दी": "haldi", "chandi": "silver", "चांदी": "silver"}
 TAGS = {"black dog": {"Ketu": 0.6, "Saturn": 0.5}, "dog": {"Ketu": 0.6}, "crow": {"Saturn": 1.0}, "crows": {"Saturn": 1.0},
-        "shani temple": {"Saturn": 1.0}, "oil": {"Saturn": 0.6}, "red": {"Mars": 0.6}, "lal": {"Mars": 0.6}, "white sweets": {"Venus": 0.7, "Moon": 0.5}}
+        "shani temple": {"Saturn": 1.0}, "oil": {"Saturn": 0.6}, "red": {"Mars": 0.6}, "lal rang": {"Mars": 0.6}, "cow": {"Venus": 0.6, "Sun": 0.4}, "cows": {"Venus": 0.6, "Sun": 0.4}, "white sweets": {"Venus": 0.7, "Moon": 0.5}}
 SUBST = {w: pl for w, (pl, _t, _n) in O.SUBSTANCE.items()}
 _CARD = re.compile(r"\((Sun|Moon|Mars|Mercury|Jupiter|Venus|Saturn|Rahu|Ketu) card\)")
 
@@ -67,6 +67,11 @@ def _lines(o, path="", planet=None):
                 continue
             if isinstance(v, str) and k in ("text", "worship", "daan", "how") and pl:
                 yield f"{path}.{k}", pl, v, o
+            elif k in ("practice", "items") and isinstance(v, list):
+                for t in v:
+                    if isinstance(t, str):
+                        m = _CARD.search(t)
+                        yield f"{path}.{k}", (m.group(1) if m else pl), t, {"role": "area_practice"} if k == "practice" else {}
             elif k == "lal_kitab" and isinstance(v, list) and pl:
                 for t in v:
                     if isinstance(t, str):
@@ -95,7 +100,7 @@ def audit(r: dict, profile: dict | None = None) -> list:
         d = dec.get(p)
         if not d:
             continue
-        for cl in re.split(r"[.;,]\s*", text or ""):
+        for cl in _clauses(text):
             low = cl.lower().strip()
             if not low or NEG.search(low):
                 continue                       # a clause that says what NOT to do
@@ -122,9 +127,24 @@ def audit(r: dict, profile: dict | None = None) -> list:
     return sorted(set(bad))
 
 
+def _clauses(text):
+    """Split at . and ; always; at a comma only when the next part starts a new action (a comma list after a giving verb stays one clause)."""
+    out = []
+    for part in re.split(r"[.;]\s*", text or ""):
+        cur = ""
+        for bit in re.split(r",\s*", part):
+            if cur and re.match(r"\s*(or|and)?\s*(a|an|the|some|black|white|red|yellow|green)?\s*\w+(\s+\w+)?\s*(or|and|$)", bit) and GIVE.search(cur) and not re.match(r"\s*(no|never|avoid|don't|do not)\b", bit, re.I):
+                cur += ", " + bit
+            else:
+                if cur: out.append(cur)
+                cur = bit
+        if cur: out.append(cur)
+    return out
+
+
 def gate_line(text: str, p: str, d: dict, feeds=()) -> str | None:
     """Reason a remedy line must be held back for planet p under decision d, or None when it may be shown."""
-    for cl in re.split(r"[.;,]\s*", text or ""):
+    for cl in _clauses(text):
         low = cl.lower().strip()
         if not low or NEG.search(low):
             continue
@@ -168,6 +188,32 @@ def gate_cards(faults: list, dec: dict) -> None:
                 c["held_worship"] = c["worship"]; c["no_worship"] = why; c["worship"] = None
 
 
+PRACTICE_NAME = re.compile(r"hanuman chalisa|aditya hridayam|vishnu sahasranama|sri suktam|kanakadhara|om namah shivaya|rin mochan|"
+                           r"mahamrityunjaya|durga saptashati|ganesha atharvashirsha|shani stotra|santana gopala|uma-maheshwara|katyayani")
+
+
+def _pkey(low: str) -> str:
+    """Dedupe key: the named practice if the line has one (two Hanuman Chalisa lines are one practice), else the words."""
+    m = PRACTICE_NAME.search(low)
+    return m.group(0) if m else re.sub(r"\W+", " ", low).strip()
+
+
+def one_lal_kitab(areas: list, faults: list) -> None:
+    """A5 in the engine: one Lal Kitab upay per planet. The planet card's line wins; an area line with a different upay
+    for the same planet is held back."""
+    card = {c["planet"]: [re.sub(r"\W+", " ", t.split(":")[-1].lower()).strip() for t in (c.get("lal_kitab") or [])] for c in faults}
+    for a in areas:
+        jy = a.get("jyotish") or {}
+        keep = []
+        for x in jy.get("remedies", []):
+            if x.get("lk") and card.get(x.get("planet")) and re.sub(r"\W+", " ", x["text"].split(":")[-1].lower()).strip() not in card[x["planet"]]:
+                jy.setdefault("held_back", []).append({"planet": x["planet"], "text": x["text"], "reason": "one Lal Kitab upay per planet at a time (the planet card's line is kept)"})
+                continue
+            keep.append(x)
+        if jy:
+            jy["remedies"] = keep
+
+
 def reconcile(jy: dict, dec: dict, deity: dict) -> dict:
     """Make a jyotish_diagnosis remedy list obey the balance decision (one decision for the whole reading).
     build-up wording only if being built up; giving only if daan_ok; prayer only if prayer_ok; nothing that feeds a planet
@@ -182,7 +228,7 @@ def reconcile(jy: dict, dec: dict, deity: dict) -> dict:
     for x in jy.get("remedies", []):
         p, d = x.get("planet"), dec.get(x.get("planet"))
         low = x["text"].lower()
-        key = re.sub(r"\W+", " ", low).strip()
+        key = _pkey(low)
         if key in seen:
             continue
         if fed(low):
@@ -208,7 +254,7 @@ def reconcile(jy: dict, dec: dict, deity: dict) -> dict:
                      why=f"{p} is {verb} in this chart, by prayer only: giving its things away is ruled out by the balance check.")
         else:
             y = x
-        seen.add(re.sub(r"\W+", " ", y["text"].lower()).strip()); out.append(y)
+        seen.add(_pkey(y["text"].lower())); out.append(y)
     if not out:                                                    # never an empty area: the stotra comes back, else conduct
         st = next((x for x in jy.get("remedies", []) if x.get("answers") is None and not x.get("lk") and not fed(x["text"].lower())), None)
         if st:

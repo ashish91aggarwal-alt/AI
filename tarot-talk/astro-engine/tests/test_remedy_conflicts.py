@@ -75,7 +75,8 @@ random.seed(99); bad2 = []
 for n in range(int(os.environ.get("N_READINGS", "20"))):
     b = BirthData(random.randint(1950, 2008), random.randint(1, 12), random.randint(1, 28), random.randint(0, 23),
                   random.randint(0, 59), 5.5, random.uniform(8, 32), random.uniform(70, 90))
-    r = PR.reading(b, AREAS[n % len(AREAS)], t, random.choice([None, "male", "female"]), "")
+    r = PR.reading(b, AREAS[n % len(AREAS)], t, random.choice([None, "male", "female"]),
+                   ["", "I get angry very fast and I took loans", "I over-shop and love perfume", "I overthink", "I am a workaholic"][n % 5])
     bad2 += [f"reading {n}: {v}" for v in RA.audit(r, {"pregnant": n % 3 == 0})]
 if bad2:
     print("FAIL end-to-end", len(bad2)); [print(" ", v) for v in bad2[:20]]; sys.exit(1)

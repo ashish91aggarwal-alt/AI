@@ -423,7 +423,8 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
                             if c.get("action") == "calm" else "No daan for this planet: it needs steady, good use, not giving away.")
             continue
         want = "both" if c.get("is_lagna_lord") or d.get("action") == "strengthen" else "calm"
-        g = [e for e in _cat if e["planet"] == c["planet"] and e["dim"] == "giving" and e["direction"] == want]
+        g = [e for e in _cat if e["planet"] == c["planet"] and e["dim"] == "giving" and e["direction"] == want
+             and (want == "calm" or c["planet"] not in RAUD._planet_items(e["text"].lower()))]   # a protected planet: service, never its own things
         c["daan"] = None if secular or not g else g[0]["text"]
 
     def fmt(x):
@@ -479,6 +480,7 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
     import jyotish_diagnosis as JD                 # the chart's own answer per worry: build / leak / obstruct / burn + remedies
     for a in areas:
         a["jyotish"] = RAUD.reconcile(JD.diagnose(ctx["r"], a["key"], gender), dec, JD.DEITY)   # batch F: one decision for all remedy lines
+    RAUD.one_lal_kitab(areas, faults)              # A5 in the engine
     from muhurta import task_days                  # good days to act on the step a worry asks for (elective, not a forecast)
     live = (profile or {}).get("live")
     for a in areas:

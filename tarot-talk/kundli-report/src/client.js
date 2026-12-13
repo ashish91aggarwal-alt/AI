@@ -547,7 +547,7 @@ function buildClientReport(input) {
     (Q.tried || []).length ? { t: "list", items: Q.tried.map(t => "**" + t.text + "**" + (t.result ? " (they said: " + t.result + ")" : "") + ": " + t.verdict + ".") } : null]);
   // Batch F: other traditions' pointers (Jaimini, KP, eclipses, extra free practices), for Sakshi only, all already balance-checked
   { const TR = Q.traditions || {}, J = TR.jaimini || {}, it = [];
-    if (J.ishta_planet) it.push("**Jaimini:** soul planet (Atmakaraka) " + J.atmakaraka + " (" + J.ak_deity + "); chosen deity (ishta) " + J.ishta_deity + " via " + J.ishta_planet + " (" + J.how + ").");
+    if (J.ishta_planet) it.push("**Jaimini:** soul planet (Atmakaraka) " + J.atmakaraka + " (" + J.ak_deity + "); chosen deity (ishta) " + J.ishta_deity + " via " + J.ishta_planet + " (" + J.how + ")" + (BAL[J.ishta_planet] && !BAL[J.ishta_planet].prayer_ok ? "; balance: no prayer for " + J.ishta_planet + " now, so mention only" : "") + ".");
     for (const k of TR.kp || []) it.push("**KP (" + k.event.replace(/_/g, " ") + "):** deciding planet " + k.planet + ", deity " + k.deity + (k.prayer_ok ? "" : " (balance: no prayer for this planet now, so mention only)") + "; " + (k.label || "a KP reader's custom") + ".");
     for (const e of TR.eclipses || []) it.push("**" + e.kind[0].toUpperCase() + e.kind.slice(1) + " eclipse " + e.date + ":** " + e.practice.join("; ") + ".");
     if ((TR.extra_practice || []).length && !secularC) it.push("**Extra free practices that fit this chart:** " + TR.extra_practice.join("; ") + ".");
