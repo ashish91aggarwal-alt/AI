@@ -17,7 +17,7 @@ CHECKLIST = [
     ("Rudraksha per planet (cheap ones only)", "Shiva Purana / popular", True),
     ("Yantra as picture only", "Temple practice", True),
     ("Lal Kitab house-wise upay", "Lal Kitab", True),
-    ("Lal Kitab animal table checked against 1952 text", "Lal Kitab 1952", False),
+    ("Lal Kitab animal table checked against 1952 text (needs the book: owner to buy, like B.V. Raman)", "Lal Kitab 1952", False),
     ("Vastu 8 directions", "BPHS ch.3 / Vastu", True),
     ("Vastu 16 zones with compass degrees", "Modern 16-zone school", True),
     ("Shop / office Vastu layout", "Modern 16-zone school", True),
@@ -30,7 +30,7 @@ CHECKLIST = [
     ("Gandmool / Gandanta shanti (free form)", "Muhurta texts", True),
     ("Surya arghya", "Puranic / practice", True),
     ("Surya namaskar", "Practice", True),
-    ("Aushadhi snan (herbal bath) per planet", "Classical shanti texts", False),
+    ("Aushadhi snan: known, not prescribed (lists differ across sources and some use animal products such as ivory; a plain bath before prayer is enough)", "Brihat Samhita-type shanti lists; decision 13 Dec 2026", True),
     ("Muhurta for starting remedies", "Muhurta Chintamani", True),
     ("Tajika Muntha-year care", "Tajika", True),
     ("Jaimini Atmakaraka and ishta deity (reading['traditions']['jaimini'])", "Jaimini", True),
@@ -43,7 +43,8 @@ CHECKLIST += [(x, "batch F, remedy_audit.py end-to-end", True) for x in [
     "Conflict test: Lal Kitab lines reconciled with balance.decide", "Conflict test: one Lal Kitab upay per planet (A5)",
     "Conflict test: fasting vs client health profile (A6; audit rule only, the engine prescribes no fasting)", "Conflict test: daan only when daan_ok, end-to-end (A1)"]]
 CHECKLIST += [(x, "batch E review, 13 Dec 2026", False) for x in [
-    "Lal Kitab Varshphal remedies"]]
+    "Lal Kitab Varshphal remedies (needs the full 120-year table: Umesh Sharma, Varshphal, or the 1952 Lal Kitab)"]]
 CHECKLIST += [(x, "batch F", True) for x in ["Jaimini ishta devata (12th from Karakamsha)", "Navagraha kavach", "Sundarkand", "Pipal worship (Saturday)", "Lagna gandanta (consultant view)", "Gandanta/inauspicious-birth remedy in free form (no must-do puja)"]]
 CHECKLIST += [(x, "batch F", True) for x in ["Remedy timing: planet weekday, hora, Shukla paksha (muhurta.py); running-period planet first (balance B7)", "Gochar re-check dates (plan_dates.triggers); eclipse days and practice in reading['traditions'] (giving only if Sun/Moon daan_ok)", "End-to-end audit reads areas, fault cards (worship, daan), start_with lines tagged (X card); kundli report Vastu/worship/stotra follow balance"]]
 CHECKLIST += [("Jyotish remedies for children, legal and marital harmony areas (new lenses); health and mind stay care-only by design", "batch F review", True)]
+CHECKLIST += [(x, "batch F re-review", True) for x in ["Traditions block shown in Sakshi guide section 7b (Jaimini, KP, eclipses by type, extra practices)", "Card habit, Lal Kitab and worship lines gated by balance (gate_cards)", "Never an empty area (stotra, else conduct fallback)", "Marital harmony gets Uma-Maheshwara prayer, Katyayani only for marriage timing", "Both conflict tests share remedy_audit patterns and include excess-text readings"]]

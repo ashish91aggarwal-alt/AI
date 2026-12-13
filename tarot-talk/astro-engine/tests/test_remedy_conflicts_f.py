@@ -76,3 +76,17 @@ if fails:
     print("FAIL", len(fails)); [print(" ", f) for f in fails[:25]]
     sys.exit(1)
 print("PASS: every remedy line agrees with its planet's balance decision")
+
+
+# batch F re-review: both conflict tests share remedy_audit's patterns, and readings with excess text are included
+import remedy_audit as RA
+random.seed(41); more = []
+TEXTS = ["I get angry very fast and I took loans", "I love shopping, perfume and sweets", "I overthink and gossip", "I am a workaholic and stingy", ""]
+for n in range(int(os.environ.get("N_CHARTS", "30")) // 2):
+    b = BirthData(random.randint(1950, 2008), random.randint(1, 12), random.randint(1, 28), random.randint(0, 23), random.randint(0, 59), 5.5, random.uniform(8, 32), random.uniform(70, 90))
+    r = PR.reading(b, AREAS[n % len(AREAS)], datetime(2026, 12, 13), None, TEXTS[n % len(TEXTS)])
+    more += [f"chart {n}: {v}" for v in RA.audit(r)]
+    more += [f"chart {n}: empty area {a['key']}" for a in r["areas"] if a.get("jyotish") is not None and not a["jyotish"].get("remedies")]
+if more:
+    print("FAIL shared audit", len(more)); [print(" ", v) for v in more[:20]]; sys.exit(1)
+print("PASS shared audit with excess texts; no empty area")

@@ -132,10 +132,20 @@ GROUP_HOUSE = {"in_laws": {10: "marital home", 3: "spouse's family ties", 7: "ma
                "children": {5: "children and conception", 9: "blessings and the next generation"},
                "health": {1: "body and vitality", 6: "illness and recovery"},
                "mind": {4: "peace of mind", 5: "thinking and mood"},
-               "legal": {6: "disputes you can win", 9: "justice and support", 8: "sudden trouble"}}
+               "legal": {6: "disputes you can win", 9: "justice and support", 8: "unexpected turns"}}
 
 
 def diagnose(r: dict, area_key: str, gender: str | None = None) -> dict | None:
+    out = _diagnose(r, area_key, gender)
+    if out and "marital" in area_key:        # married couples: a harmony prayer, not the prayer for finding a match
+        for x in out.get("remedies", []):
+            if x.get("answers") is None and "Katyayani" in x["text"]:
+                x["text"] = "Uma-Maheshwara (Gauri-Shankar) prayer together on Mondays."
+                x["why"] = "Shiva and Parvati together are the traditional prayer for harmony in a marriage."
+    return out
+
+
+def _diagnose(r: dict, area_key: str, gender: str | None = None) -> dict | None:
     g = group_of(area_key)
     if not g:
         return None

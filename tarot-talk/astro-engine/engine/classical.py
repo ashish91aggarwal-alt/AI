@@ -493,7 +493,7 @@ def inauspicious_birth(b: BirthData, chart: dict) -> list:
 
     def add(name, hi, ch):
         out.append({"condition": name, "condition_hi": hi, "source": f"BPHS {ch}",
-                    "remedy": "free form: prayer to the birth-star deity on the birth-star day and feeding the needy; the chapter's shanti puja only if the family wishes it (not required, never sold as must-do)",
+                    "remedy": "free form: prayer to the birth-star deity on the birth-star day, and feeding the needy as general seva (not a planet's daan); the chapter's shanti puja only if the family wishes it (not required, never sold as must-do)",
                     "note": "describe gently; never as a curse or fear"})
     if lm["tithi"] == "Amavasya":
         add("Amavasya birth", "अमावस्या जन्म", 86)

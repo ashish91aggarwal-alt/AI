@@ -545,6 +545,13 @@ function buildClientReport(input) {
       fitForm ? "**Confirm from the form, do not ask again:** " + fitForm + "." : ask("How many minutes a day can you give, and is a small weekly giving within your means?") + " **If money is tight:** service instead of giving; never borrow."].filter(Boolean) },
     (Q.tried || []).length ? { t: "p", x: "**Remedies they already tried** (weighed for this chart and their first question):" } : null,
     (Q.tried || []).length ? { t: "list", items: Q.tried.map(t => "**" + t.text + "**" + (t.result ? " (they said: " + t.result + ")" : "") + ": " + t.verdict + ".") } : null]);
+  // Batch F: other traditions' pointers (Jaimini, KP, eclipses, extra free practices), for Sakshi only, all already balance-checked
+  { const TR = Q.traditions || {}, J = TR.jaimini || {}, it = [];
+    if (J.ishta_planet) it.push("**Jaimini:** soul planet (Atmakaraka) " + J.atmakaraka + " (" + J.ak_deity + "); chosen deity (ishta) " + J.ishta_deity + " via " + J.ishta_planet + " (" + J.how + ").");
+    for (const k of TR.kp || []) it.push("**KP (" + k.event.replace(/_/g, " ") + "):** deciding planet " + k.planet + ", deity " + k.deity + (k.prayer_ok ? "" : " (balance: no prayer for this planet now, so mention only)") + "; " + (k.label || "a KP reader's custom") + ".");
+    for (const e of TR.eclipses || []) it.push("**" + e.kind[0].toUpperCase() + e.kind.slice(1) + " eclipse " + e.date + ":** " + e.practice.join("; ") + ".");
+    if ((TR.extra_practice || []).length && !secularC) it.push("**Extra free practices that fit this chart:** " + TR.extra_practice.join("; ") + ".");
+    if (it.length) gsec("traditions", "7b. Other traditions, if they ask (reference)", [{ t: "list", items: it }]); }
   const top = (GP.strengths || [])[0], outs = IN ? (IN.worries || []).map(w => w.good_outcome).filter(Boolean) : [];
   gsec("close", "8. Closing (1 min)", [
     { t: "list", items: ["**Cover:** " + (top ? "their strongest support (" + top.planet + ": " + top.gift + "), in their own words from section 3; " : "") + (outs.length ? "the good outcome they want (" + outs.join(" | ") + ") and the one step aimed at it; " : "") + (CX.moneyControl === "no" ? "the check-in at day 43 by the private way you agreed (WhatsApp 70429 07118 only if they say it is safe)." : "the check-in: their two scores on WhatsApp 70429 07118 at day 43."),

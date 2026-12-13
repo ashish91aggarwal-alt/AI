@@ -23,6 +23,7 @@ from chart import BirthData                                  # noqa: E402
 import safety_gate as SG                                     # noqa: E402
 import arbiter as AR                                         # noqa: E402
 import balance as BAL                                        # noqa: E402
+import remedy_audit as RAUD                                   # noqa: E402
 import plan_dates as PD                                      # noqa: E402
 import plan_safety as PS                                     # noqa: E402
 import fault_funnel as FF                                    # noqa: E402
@@ -341,6 +342,7 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
         c["remedies"] = keep or c["remedies"][:1]
     # the daily plan draws its habits from the fault cards (each fault its own advice) and its practices from
     # the worship line of the two most important faults; real-world steps still come from each problem
+    RAUD.gate_cards(faults, dec)                    # batch F re-review: card habits, Lal Kitab and worship lines obey the balance decision
     habits = []
     for c in faults:
         for i, x in enumerate(c["remedies"][:3 if (c.get("balance") or {}).get("excess") else 2]):
@@ -473,7 +475,7 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
                 seen_steps.add(n); keep.append(t)
         a["do_first"] = keep
     md0, ad0 = R[keys[0]]["running_dasha"][0], R[keys[0]]["running_dasha"][1]
-    import remedy_audit as RAUD
+
     import jyotish_diagnosis as JD                 # the chart's own answer per worry: build / leak / obstruct / burn + remedies
     for a in areas:
         a["jyotish"] = RAUD.reconcile(JD.diagnose(ctx["r"], a["key"], gender), dec, JD.DEITY)   # batch F: one decision for all remedy lines

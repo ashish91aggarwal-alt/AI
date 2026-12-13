@@ -194,7 +194,7 @@ DOSHA.update({
     "Mars with Rahu (popularly Angarak)": (["Hanuman Chalisa on Tuesdays", "Keep temper and driving in check; no risky stunts"], ["Paid Angarak puja sold as must-do (OUT)"], "C (modern label)"),
     "Saturn with Moon (Saturn-Moon combination)": (["Om Namah Shivaya on Mondays", "Shani Stotra on Saturdays", "Talk to someone you trust when low; see a doctor for low mood"], [], "C (modern label)"),
     "Nadi / Bhakoot (marriage matching)": (["Check the classical cancellations first: Bhakoot is cancelled when sign lords are the same or friends; Nadi when the stars or padas differ in the allowed ways", "Mahamrityunjaya mantra together, free"], ["Paid Nadi dosha nivaran puja (OUT)", "Calling off a marriage on this alone (OUT)"], "B"),
-    "Gandmool / Gandanta birth": (["Prayer to the birth-star deity on the birth-star day each month (see nakshatra_mantra)", "Feed the needy on that day"], ["Costly 27-day Gandmool shanti sold as must-do (OUT)"], "C (monthly prayer is a modern form of the 27th-day shanti)"),
+    "Gandmool / Gandanta birth": (["Prayer to the birth-star deity on the birth-star day each month (see nakshatra_mantra)", "Feed the needy on that day (general seva, not a planet's daan)"], ["Costly 27-day Gandmool shanti sold as must-do (OUT)"], "C (monthly prayer is a modern form of the 27th-day shanti)"),
 })
 
 JAIMINI_AK = ("B", "Jaimini tradition: pray to the deity of the Atmakaraka planet (same deity table as PLANET[...]['deity'])")
@@ -218,8 +218,13 @@ def jaimini_deities(chart: dict, birth_utc, on_date: str) -> dict:
     ak = j["atmakaraka"]
     km = _SIGNS.index(j["karakamsa"]); s12 = (km + 11) % 12
     inside = [p for p in chart["planets"] if p.get("navamsa") == _SIGNS[s12] and p["name"] in PLANET]
-    # several planets there: the strongest decides (Jaimini); strength here = highest degree within its sign (karaka order)
-    ishta = max(inside, key=lambda p: p["longitude"] % 30)["name"] if inside else _SIGN_LORD[s12]
+    # several planets there: the strongest decides (Jaimini). Strength here: navamsa dignity first (exalted > own > other),
+    # then the higher degree within its sign as the tie-break
+    EXN = {"Sun": "Aries", "Moon": "Taurus", "Mars": "Capricorn", "Mercury": "Virgo", "Jupiter": "Cancer", "Venus": "Pisces", "Saturn": "Libra"}
+    def _str(p):
+        nav = p.get("navamsa"); own = nav in [_SIGNS[i] for i, l in enumerate(_SIGN_LORD) if l == p["name"]]
+        return (2 if EXN.get(p["name"]) == nav else 1 if own else 0, p["longitude"] % 30)
+    ishta = max(inside, key=_str)["name"] if inside else _SIGN_LORD[s12]
     return {"atmakaraka": ak, "ak_deity": PLANET[ak]["deity"], "ishta_planet": ishta, "ishta_deity": JAIMINI_DEITY[ishta],
             "how": f"12th from Karakamsha ({_SIGNS[s12]}): " + (f"{ishta} sits there" if inside else f"empty, so its lord {ishta}"),
             "tier": JAIMINI_AK[0]}
@@ -231,7 +236,7 @@ def kp_deity(b, event: str) -> dict:
     from chart import kp_chart
     j = K.judge(kp_chart(b), event)
     p = j["cusp_sub_lord"]
-    return {"event": event, "planet": p, "deity": PLANET[p]["deity"], "tier": KP_SIG[0]}
+    return {"event": event, "planet": p, "deity": PLANET[p]["deity"], "tier": KP_SIG[0], "label": "a KP reader's custom, not a classical rule"}
 
 
 EXTRA_PRACTICE = {   # free practices from the batch E review (tier B unless noted)
@@ -249,9 +254,21 @@ ECLIPSE_PRACTICE = (["During the eclipse: chant quietly (Om Namah Shivaya, Maham
 # the giving line after an eclipse is shown only when balance allows giving for the Sun (solar) or Moon (lunar): see traditions_block()
 
 
-def eclipse_days(start, days=365, tz=5.5):
-    import muhurta as M
-    return sorted(M._eclipse_dates(start, days, tz))
+def eclipse_days(start, days=365, tz=5.5) -> list:
+    """[(date, 'solar'|'lunar')] for solar and partial/total lunar eclipses in the window (same rule as muhurta.py)."""
+    import swisseph as swe
+    j0 = swe.julday(start.year, start.month, start.day, 0); end = j0 + days + 1; out = []
+    for fn, kind in ((swe.sol_eclipse_when_glob, "solar"), (swe.lun_eclipse_when, "lunar")):
+        t = j0
+        while True:
+            r = fn(t, swe.FLG_MOSEPH); jm = r[1][0]
+            if jm > end:
+                break
+            if kind == "solar" or r[0] & (swe.ECL_TOTAL | swe.ECL_PARTIAL):
+                y, m, d, h = swe.revjul(jm + tz / 24)
+                out.append((f"{y:04d}-{m:02d}-{d:02d}", kind))
+            t = jm + 10
+    return sorted(out)
 
 
 def traditions_block(b, chart, dec, keys, today) -> dict:
@@ -277,8 +294,11 @@ def traditions_block(b, chart, dec, keys, today) -> dict:
         days = eclipse_days(today, 365, b.tz_hours)
     except Exception:
         days = []
-    give = {"Sun": (dec.get("Sun") or {}).get("daan_ok"), "Moon": (dec.get("Moon") or {}).get("daan_ok")}
-    out["eclipses"] = {"dates": [str(d) for d in days][:6], "practice": [ECLIPSE_PRACTICE[0][0], ECLIPSE_PRACTICE[0][2]]
-                       + ([ECLIPSE_PRACTICE[0][1]] if any(give.values()) else ["After it ends: bath and a quiet prayer (giving is not advised for this chart now)"])}
+    out["eclipses"] = []
+    for d, kind in days[:6]:
+        pl = "Sun" if kind == "solar" else "Moon"
+        give = (dec.get(pl) or {}).get("daan_ok")
+        out["eclipses"].append({"date": d, "kind": kind, "practice": [ECLIPSE_PRACTICE[0][0], ECLIPSE_PRACTICE[0][2],
+                                ECLIPSE_PRACTICE[0][1] if give else f"After it ends: bath and a quiet prayer (giving {pl}'s things is not advised for this chart now)"]})
     out["extra_practice"] = [t for p, ts in EXTRA_PRACTICE.items() for t in ts if p == "all" or (dec.get(p) or {}).get("prayer_ok")]
     return out
