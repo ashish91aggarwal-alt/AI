@@ -66,3 +66,10 @@
 - Real galaxy photos have a bright core; darken a radial core (mask ((r-0.08)/0.5)^2.2) to get the source's black "portal" for white text.
 - Shift pink H-alpha regions to amber (+14 on PIL HSV hue for hue>220 or <20), crush blacks ((x-0.08)*1.3)^1.25, 35% blur blend as bloom, ±5 grain.
 - When rotating ~15°, crop at most 2600/(cos15+sin15) ≈ 2100 px of a 2600 px source or corners go black.
+
+## Quality notes (2026-12-13 preview DdjrU0FTKS6, code-drawn cartoon)
+- Main character must be big: bird ~55-60% of frame width, low-left on a sloped hill; small figures read as clip-art.
+- Show the action, not just a peck: dip, item visible in beak, swallow bulge, ~1.5 s cycle.
+- Line-art skeleton: black bones with white core, glow = blurred orange copy at ~55% alpha, radius ~28 px; a thick solid glow reads as a sausage.
+- Crowds (ants) move along the drawn line segments, rotated to each segment; scattered blobs hide the subject. Cap ~20.
+- Marker font: Kalam Bold (OFL, raw.githubusercontent.com/google/fonts/main/ofl/kalam/) with ~1 s type-on per line, text drawn at the full line's start x so it grows left to right.

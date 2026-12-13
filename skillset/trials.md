@@ -536,6 +536,7 @@ Your note CTA: let's fix karma today so you don't suffer extreme; book on WhatsA
 Audio: chant (in-app), ends on phrase
 Cost 0
 ```
+Preview: ready 2026-12-13 23:12 IST (tarot-talk/previews/DdjrU0FTKS6/, score 4/3/4/4/4/3/3, part self-check after fixes). Gap: skeleton reads thin; silent until in-app chant added.
 
 ## One-line motivational hook to camera → tarot-talk
 Source: https://www.instagram.com/reel/De7cbWcxJ8P/
