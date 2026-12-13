@@ -23,7 +23,7 @@ Cost: none if shot
 
 ## 'What is this place? This is ___' montage → tarot-talk
 Skill: `skillset/editing/place-reveal.md` · Source: https://www.instagram.com/reel/DfESSihRwBl/
-Preview: queued, 2026-12-12 run blocked again: Wikimedia/Flickr image downloads HTTP 429/blocked. Next: use Unsplash/Pexels CDN images (reachable) found via web search.
+Preview: ready 2026-12-13 (15 s Mesh version, tarot-talk/previews/DfESSihRwBl/). Score 4/4/3/4/3/4/3; gap: motion/grade/feel need real warm B-roll or generated stills.
 
 Ashish asked for a TT reel. Swap the place for a rashi: visuals of that sign's traits, answer = rashi name.
 
