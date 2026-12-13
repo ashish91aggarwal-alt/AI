@@ -94,3 +94,19 @@ for n in range(int(os.environ.get("N_CHARTS", "30")) // 2):
 if more:
     print("FAIL shared audit", len(more)); [print(" ", v) for v in more[:20]]; sys.exit(1)
 print("PASS shared audit with excess texts; no empty area")
+
+# round 3 regression: the reviewer's seeds 313 and 4242 (empty area after A5, Ketu dog line, children-only duplicate)
+REG_AREAS = [["money_income"], ["debt_loans"], ["legal_disputes"], ["marital_harmony"], ["children_conception"], ["career_job"],
+             ["money_income", "debt_loans", "legal_disputes"], ["marital_harmony", "children_conception", "career_job"]]
+REG_TEXTS = ["I over-shop and love perfume", "I get angry very fast and I took loans", ""]
+reg = []
+for seed in (313, 4242):
+    random.seed(seed)
+    for n in range(int(os.environ.get("N_REG", "40"))):
+        b = BirthData(random.randint(1955, 2005), random.randint(1, 12), random.randint(1, 28), random.randint(0, 23), random.randint(0, 59), 5.5, random.uniform(10, 30), random.uniform(72, 88))
+        k = REG_AREAS[n % len(REG_AREAS)]; tx = REG_TEXTS[n % len(REG_TEXTS)]
+        r = PR.reading(b, k, datetime(2026, 12, 13), random.choice(["male", "female", None]), tx)
+        reg += [f"seed {seed} reading {n}: {v}" for v in RA.audit(r)]
+if reg:
+    print("FAIL regression", len(reg)); [print(" ", v) for v in reg[:20]]; sys.exit(1)
+print("PASS regression seeds 313 and 4242")

@@ -480,7 +480,7 @@ def reading(b: BirthData, keys: list, today: datetime, gender=None, text: str = 
     import jyotish_diagnosis as JD                 # the chart's own answer per worry: build / leak / obstruct / burn + remedies
     for a in areas:
         a["jyotish"] = RAUD.reconcile(JD.diagnose(ctx["r"], a["key"], gender), dec, JD.DEITY)   # batch F: one decision for all remedy lines
-    RAUD.one_lal_kitab(areas, faults)              # A5 in the engine
+    RAUD.one_lal_kitab(areas, faults, dec)         # A5 in the engine; never empty afterwards
     from muhurta import task_days                  # good days to act on the step a worry asks for (elective, not a forecast)
     live = (profile or {}).get("live")
     for a in areas:

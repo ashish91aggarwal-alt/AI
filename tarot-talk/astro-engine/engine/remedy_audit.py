@@ -121,6 +121,14 @@ def audit(r: dict, profile: dict | None = None) -> list:
                 bad.append(f"A6 {p}: fasting line for a client whose health profile rules it out -> {cl[:90]}")
         if "lal kitab" in text.lower():
             lk.setdefault(p, set()).add(re.sub(r"\W+", " ", text.split(":")[-1].lower()).strip()[:60])
+    for a in r.get("areas", []):
+        jy = a.get("jyotish") or {}
+        ks = [_pkey(x["text"].lower()) for x in jy.get("remedies", [])] + [_pkey(t.lower()) for t in (a.get("practice") or []) if isinstance(t, str)]
+        dup = {k for k in ks if ks.count(k) > 1}
+        if dup:
+            bad.append(f"A8 {a.get('key')}: same practice twice in one area ({', '.join(sorted(dup))})")
+        if a.get("jyotish") is not None and not jy.get("remedies"):
+            bad.append(f"A9 {a.get('key')}: area left with no remedy")
     for p, s in lk.items():
         if len(s) > 1:
             bad.append(f"A5 {p}: {len(s)} different Lal Kitab upay in one reading (one at a time)")
@@ -148,7 +156,8 @@ def gate_line(text: str, p: str, d: dict, feeds=()) -> str | None:
         low = cl.lower().strip()
         if not low or NEG.search(low):
             continue
-        gives = bool(GIVE.search(low)) and p in _planet_items(low)
+        items = _planet_items(low)
+        gives = bool(GIVE.search(low)) and (p in items or (not items and re.search(r"\b(charity|donat\w*|daan)\b|दान", low)))
         if gives and not d["daan_ok"]:
             return f"balance: giving away {p}'s things is ruled out for this chart"
         if KEEP.search(low) and d["action"] != "strengthen":
@@ -198,10 +207,24 @@ def _pkey(low: str) -> str:
     return m.group(0) if m else re.sub(r"\W+", " ", low).strip()
 
 
-def one_lal_kitab(areas: list, faults: list) -> None:
+def ensure_nonempty(jy: dict) -> dict:
+    if jy is None or jy.get("remedies"):
+        return jy
+    held = jy.get("held_back") or []
+    c = next(iter(jy.get("conduct") or []), None)
+    jy["remedies"] = [dict(text=(c["text"] if c else "Steady conduct: a fixed daily routine and one honest talk a week with someone you trust."),
+                           planet=c.get("planet") if c else None, kind="conduct", role="area_practice", answers=None,
+                           why="No prayer or giving suits this chart for this worry now, so the remedy is steady conduct.")]
+    return jy
+
+
+def one_lal_kitab(areas: list, faults: list, dec: dict | None = None) -> None:
     """A5 in the engine: one Lal Kitab upay per planet. The planet card's line wins; an area line with a different upay
     for the same planet is held back."""
-    card = {c["planet"]: [re.sub(r"\W+", " ", t.split(":")[-1].lower()).strip() for t in (c.get("lal_kitab") or [])] for c in faults}
+    dec = dec or {}
+    # only a card line that is itself shown and passes the gate can win over an area line
+    card = {c["planet"]: [re.sub(r"\W+", " ", t.split(":")[-1].lower()).strip() for t in (c.get("lal_kitab") or [])
+                          if not (dec.get(c["planet"]) and gate_line(t, c["planet"], dec[c["planet"]]))] for c in faults}
     for a in areas:
         jy = a.get("jyotish") or {}
         keep = []
@@ -212,6 +235,11 @@ def one_lal_kitab(areas: list, faults: list) -> None:
             keep.append(x)
         if jy:
             jy["remedies"] = keep
+            ensure_nonempty(jy)
+        # the area's own practice list never repeats a practice already in its remedies
+        have = {_pkey(x["text"].lower()) for x in jy.get("remedies", [])} if jy else set()
+        if a.get("practice"):
+            a["practice"] = [t for t in a["practice"] if not isinstance(t, str) or _pkey(t.lower()) not in have]
 
 
 def reconcile(jy: dict, dec: dict, deity: dict) -> dict:
@@ -220,8 +248,9 @@ def reconcile(jy: dict, dec: dict, deity: dict) -> dict:
     in excess. The worry's own classical stotra stays as the area practice unless it feeds a planet in excess, and an
     area is never left with no remedy."""
     import balance as BAL
-    if not jy or not dec:
+    if not jy:
         return jy
+    dec = dec or {}
     feeds = [BAL.FEEDS[p] for p, d in dec.items() if d.get("excess") and p in BAL.FEEDS]
     fed = lambda t: any(re.search(f, t.lower()) for f in feeds) and not GIVE.search(t.lower())
     out, dropped, seen = [], [], set()
@@ -246,6 +275,8 @@ def reconcile(jy: dict, dec: dict, deity: dict) -> dict:
             dropped.append(dict(x, reason=f"balance: no prayer for {p} now")); continue
         gives = bool(GIVE.search(low)) and p in _planet_items(low)
         if d["action"] == "strengthen":
+            if x.get("kind") == "support" and gate_line(x["text"], p, dict(d, prayer_ok=True), feeds):
+                x = dict(x, text=f"Support {p}: {deity[p]}.")                  # keep the prayer, drop the giving/keeping clause
             y = x if x.get("kind") == "support" else dict(x, text=f"Support {p}: {deity[p]}.", kind="support",
                     why=f"{p} needs building up in this chart, so tradition supports it through prayer and does not give its things away.")
         elif (gives and not d["daan_ok"]) or x.get("kind") == "support":
