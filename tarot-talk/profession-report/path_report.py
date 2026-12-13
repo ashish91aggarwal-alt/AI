@@ -351,7 +351,7 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
     # ---------- timeline: one row per sub-period, every system that runs, expect / do / don't / remedy (owner, 12 Dec 2026)
     sys.path.insert(0, os.path.join(REPO, "tarot-talk", "astro-engine", "rules"))
     from remedy_systems import STOTRAS
-    from remedy_universe import PLANET as RU, NAKSHATRA, ZONE_REMEDY
+    from remedy_universe import PLANET as RU, NAKSHATRA, ZONE_REMEDY, NAVAGRAHA_STOTRA, nakshatra_mantra
     import problem_reading as PRD, balance as BAL
     from domain_model import DOMAINS as _DM
     _ks = [k for k in _DM if any(w in k for w in ("career", "debt", "money", "business", "saving"))]
@@ -506,15 +506,15 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
             what = f"Close to the right level already, so no mantra or giving. Steady conduct: serve {r['seva']}."
             left = "Mantra and giving away its things: not needed, and too much of a planet is also harmful."
         else:
-            what = f"<b>Stotra:</b> {r['stotra']}<br><b>Mantra:</b> {r['beej']}" + (f"<br><b>Give:</b> {r['daan']} on {r['day']}" if dx["daan_ok"] else "")
+            what = f"<b>Stotra:</b> {r['stotra']}<br><b>Mantra:</b> {r['beej']}<br><b>Navagraha verse:</b> <i>{NAVAGRAHA_STOTRA[l]}</i>" + (f"<br><b>Give:</b> {r['daan']} on {r['day']}" if dx["daan_ok"] else "")
             left = ("Giving away its things is left out: " + (dx["why"][0] if dx["why"] else "it would weaken a planet you need.")) if not dx["daan_ok"] else "Costly items are left out."
         zone = (f"<b>{MAIN[zc]}</b> ({degrees(zc)})<br>Keep: {kp}<br>Avoid: {av}" if dx["action"] == "strengthen" and dx["prayer_ok"]
                 else f"<b>{MAIN[zc]}</b> ({degrees(zc)})<br>Keep it clean and tidy; add nothing for this planet" + (", since it is being calmed." if dx["action"] == "calm" else "."))
         ru_rows.append([f"<b>{l}</b><br>{act}", what, left, zone])
-    nk = NAKSHATRA[int(P["Moon"]["longitude"] // (360 / 27))]
+    nki = int(P["Moon"]["longitude"] // (360 / 27)); nk = NAKSHATRA[nki]
     for k_ in range(0, len(ru_rows), 5):
         pages.append({"kick": "Remedies", "title": "Your remedy set, planet by planet" + (" (cont.)" if k_ else ""),
-                      "lead": f"Each planet is first judged: build it up, calm it down, or leave it. A weak planet you need is never weakened further by giving its things away. Free or cheap only. Your birth star is {nk[0]}: its deity is {nk[1]} and its tree is {nk[2]}; caring for that tree is a traditional remedy.",
+                      "lead": f"Each planet is first judged: build it up, calm it down, or leave it. A weak planet you need is never weakened further by giving its things away. Free or cheap only. Your birth star is {nk[0]}: its deity is {nk[1]} and its tree is {nk[2]}; caring for that tree and saying '{nakshatra_mantra(nki)}' on your birth-star day are traditional remedies.",
                       "blocks": [{"type": "table", "head": ["Planet", "What to do", "Left out, and why", "Home zone (Vastu, compass)"],
                                   "widths": [70, None, None, 150], "font": 8.2, "rows": ru_rows[k_:k_ + 5]},
                                  {"type": "note", "text": "Safety: no fasting if pregnant, diabetic, on medicine, elderly or unwell; some trees (Aak, Kuchla) have poisonous parts, so keep them from children and pets. Sources: navagraha homa list (BPHS), Navadhanya temple practice, mantra tradition, nakshatra-tree lists, and the modern 16-zone Vastu school. Anything costly is left out on purpose. Remedies are tradition, not proven to change events."}]})

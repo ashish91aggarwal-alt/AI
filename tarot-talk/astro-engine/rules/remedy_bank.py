@@ -109,6 +109,8 @@ SOURCES = {   # module.CONST -> category label, who sees it
     "vastu16.PLANET_ZONE": ("Vastu 16-zone step per planet", "yes"),
     "vastu16.SHOP_RULES": ("Vastu shop / office layout", "yes"),
     "remedy_systems.STOTRAS": ("Stotra per planet or need", "yes"),
+    "remedy_universe.NAVAGRAHA_STOTRA": ("Vyasa Navagraha Stotra verse per planet", "yes"),
+    "remedy_universe.NAK_MANTRA": ("Birth-star deity name-mantra", "yes"),
 }
 
 

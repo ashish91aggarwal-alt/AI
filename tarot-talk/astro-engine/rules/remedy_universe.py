@@ -157,3 +157,43 @@ SAFETY = [
 ]
 MISSING_TODO = ["Vyasa Navagraha Stotra (all 9 verses)", "Surya arghya and Surya namaskar", "Nakshatra deity mantras",
                 "Gandmool / Gandanta shanti (free form)", "Angarak, Vish yoga, Nadi/Bhakoot doshas", "Aushadhi snan (herbal bath) per planet"]
+
+# ------------------------------------------------------------------ batch E (13 Dec 2026): items from the remedy checklist
+# Vyasa Navagraha Stotra (public domain, attributed to Vedavyasa), one verse per planet, transliterated.
+NAVAGRAHA_STOTRA = {
+    "Sun": "Japa kusuma sankasham kashyapeyam mahadyutim, tamorim sarva papaghnam pranatosmi divakaram",
+    "Moon": "Dadhi shankha tusharabham kshirodarnava sambhavam, namami shashinam somam shambhor mukuta bhushanam",
+    "Mars": "Dharani garbha sambhutam vidyut kanti samaprabham, kumaram shakti hastam tam mangalam pranamamyaham",
+    "Mercury": "Priyangu kalika shyamam rupena apratimam budham, saumyam saumya gunopetam tam budham pranamamyaham",
+    "Jupiter": "Devanam cha rishinam cha gurum kanchana sannibham, buddhi bhutam trilokesham tam namami brihaspatim",
+    "Venus": "Hima kunda mrinalabham daityanam paramam gurum, sarva shastra pravaktaram bhargavam pranamamyaham",
+    "Saturn": "Nilanjana samabhasam ravi putram yamagrajam, chhaya martanda sambhutam tam namami shanaishcharam",
+    "Rahu": "Ardha kayam maha viryam chandraditya vimardanam, simhika garbha sambhutam tam rahum pranamamyaham",
+    "Ketu": "Palasha pushpa sankasham taraka graha mastakam, raudram raudratmakam ghoram tam ketum pranamamyaham",
+}
+NAVAGRAHA_STOTRA_SOURCE = ("B", "Navagraha Stotra attributed to Vedavyasa; recited across India; public domain")
+
+
+NAK_MANTRA = ["Om Ashvibhyam namah", "Om Yamaya namah", "Om Agnaye namah", "Om Prajapataye namah", "Om Somaya namah",
+    "Om Rudraya namah", "Om Adityai namah", "Om Brihaspataye namah", "Om Sarpebhyo namah", "Om Pitribhyo namah",
+    "Om Bhagaya namah", "Om Aryamne namah", "Om Savitre namah", "Om Tvashtre namah", "Om Vayave namah",
+    "Om Indragnibhyam namah", "Om Mitraya namah", "Om Indraya namah", "Om Nirritaye namah", "Om Adbhyo namah",
+    "Om Vishvebhyo Devebhyo namah", "Om Vishnave namah", "Om Vasubhyo namah", "Om Varunaya namah",
+    "Om Ajaikapade namah", "Om Ahirbudhnyaya namah", "Om Pushne namah"]   # dative name-mantras of the Vedic star deities (tier B/C)
+
+
+def nakshatra_mantra(i: int) -> str:
+    """i counts from 0 (Ashwini = 0) to 26."""
+    if not 0 <= i < 27: raise ValueError("nakshatra index must be 0..26 (Ashwini = 0)")
+    return NAK_MANTRA[i]
+
+
+DOSHA.update({
+    "Mars with Rahu (popularly Angarak)": (["Hanuman Chalisa on Tuesdays", "Keep temper and driving in check; no risky stunts"], ["Paid Angarak puja sold as must-do (OUT)"], "C (modern label)"),
+    "Saturn with Moon (Saturn-Moon combination)": (["Om Namah Shivaya on Mondays", "Shani Stotra on Saturdays", "Talk to someone you trust when low; see a doctor for low mood"], [], "C (modern label)"),
+    "Nadi / Bhakoot (marriage matching)": (["Check the classical cancellations first: Bhakoot is cancelled when sign lords are the same or friends; Nadi when the stars or padas differ in the allowed ways", "Mahamrityunjaya mantra together, free"], ["Paid Nadi dosha nivaran puja (OUT)", "Calling off a marriage on this alone (OUT)"], "B"),
+    "Gandmool / Gandanta birth": (["Prayer to the birth-star deity on the birth-star day each month (see nakshatra_mantra)", "Feed the needy on that day"], ["Costly 27-day Gandmool shanti sold as must-do (OUT)"], "C (monthly prayer is a modern form of the 27th-day shanti)"),
+})
+
+JAIMINI_AK = ("B", "Jaimini tradition: pray to the deity of the Atmakaraka planet (same deity table as PLANET[...]['deity'])")
+KP_SIG = ("C", "KP readers: pray to the deity of the main significator planet of the matter")
