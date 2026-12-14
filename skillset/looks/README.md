@@ -24,6 +24,24 @@ python3 -I skillset/looks/relight/relight.py wick-neon --video           # video
 - The source needs a public link (this repo is public: push the file and use its raw.githubusercontent.com link).
 - Save every relit output in the repo (credits rule), e.g. next to the video it belongs to.
 
+## Free relight in code (no credits): `relight/code_relight.py`
+
+Ashish asked (2026-12-14) for relighting without credits. This engine rebuilds the light in code:
+MediaPipe person mask + face mesh give a rough 3D shape; the original soft light is flattened; a virtual key light
+(direction, colour, hardness), window-bar shadows that bend over the face/body, the person's cast shadow on the wall,
+ambient fill, rim, sun beams and dust are added; then the film finish. Presets: `relight/code_presets.json`.
+
+```bash
+pip install mediapipe opencv-python-headless scipy   # + apt-get install libegl1 libgles2 on a bare Linux box
+python3 relight/code_relight.py blackhawk-bleach in.mov out.mp4 --fps 30 --scale 2
+python3 relight/code_relight.py blackhawk-bleach in.mov check.jpg --stills 8,20,40   # quick before/after
+```
+- Tuned on a 63 s selfie talking clip: about 9 min to render on 4 CPUs. Audio kept.
+- Bars are kept off the face (face_clear) so a talking face stays clean; the light still models the face.
+- Limits vs AI relight: shapes are approximate (no true depth of the room), hair/hands get rough normals,
+  can't turn real lamps on/off. Good for bold, simple setups (hard sun, side light, colour gels). Only
+  blackhawk-bleach has a code preset so far; add others to code_presets.json the same way.
+
 Test on our dresser clip frame: `relight/test/` (pi-golden-sunset, wick-neon, azkaban-moonlight, blackhawk-bleach).
 The room, saree, jewellery and pose held; light sources really changed (curtains glow, window-frame shadows, neon rim).
 Weakest: azkaban-moonlight came out evenly dark without the under-glow on the face; add a visible phone/diya in frame for it.
