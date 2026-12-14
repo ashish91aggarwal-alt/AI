@@ -111,13 +111,22 @@ function buildReport(input) {
       const el = norm(P.Moon.lon - P.Sun.lon), ti = Math.floor(el / 12), paksha = ti < 15 ? "Shukla (waxing)" : "Krishna (waning)";
       const tn = ti === 14 ? "Purnima" : ti === 29 ? "Amavasya" : TITHI[ti % 15];
       const yg = YOGA27[Math.floor(norm(P.Sun.lon + P.Moon.lon) / (360 / 27))];
+      const kI = Math.floor(el / 6), BP_K = BIRTH_PANCHANG.karana[kI === 0 ? 10 : kI >= 57 ? kI - 50 : (kI - 1) % 7];   // Kimstughna, Shakuni/Chatushpada/Naga, then the 7 movable
       const local = new Date(c.birthMs + tzOffsetMin(c.tz, c.birthMs) * 60000); let wd = local.getUTCDay(), wnote = "";
       if (depth === 4) { try { const mid = localToUTC(inp.date[0], inp.date[1], inp.date[2], 0, 0, c.tz), sr = A.SearchRiseSet(A.Body.Sun, new A.Observer(inp.place.lat, inp.place.lon, 0), +1, new Date(mid), 1); if (sr && c.birthMs < sr.date.getTime()) { wd = (wd + 6) % 7; wnote = " (born before sunrise, so the Vedic day is the previous one)"; } } catch (e) { } }
       const nk = NAK[P.Moon.nak];
       sec("panchang", "general", "Birth panchang", "जन्म पंचांग", "calc", basisTxt, [{ t: "kv", rows: [
         ["Vaar (day)", WEEKDAY[wd] + ", day of " + VAAR_LORD[wd] + wnote], ["Tithi", tn + ", " + paksha + " paksha"], ["Nakshatra", nk[0] + " pada " + P.Moon.pada + ", star lord " + nakOf(P.Moon.lon).lord],
-        ["Nakshatra deity", nk[2]], ["Yoga", yg]] },
+        ["Nakshatra deity", nk[2]], ["Yoga", yg], ["Karana", BP_K.name]] },
         { t: "p", x: "Your birth star " + nk[0] + " carries the theme of " + nk[3] + "." }]);
+      // what the granth says about a person born in each limb (Mansagari, owner 14 Dec 2026); 'sensitive' items never printed
+      const BPD = BIRTH_PANCHANG, tIdx = ti === 14 ? 14 : ti === 29 ? 15 : ti % 15, grp = BPD.tithi_group[(ti % 15) % 5];
+      const bpRows = [["Tithi: " + BPD.tithi[tIdx].name, BPD.tithi[tIdx]], ["Tithi group: " + grp.name, grp], ["Weekday: " + WEEKDAY[wd], BPD.vara[wd]],
+        ["Nakshatra: " + nk[0], BPD.nakshatra[P.Moon.nak]], ["Yoga: " + yg, BPD.yoga[Math.floor(norm(P.Sun.lon + P.Moon.lon) / (360 / 27))]], ["Karana: " + BP_K.name, BP_K]];
+      const cap = a => a.length ? a.join(", ").replace(/^./, m => m.toUpperCase()) + "." : "-";
+      sec("janmaphal", "general", "Born in: what the granth says", "जन्म फल", "B", "Mansagari", [
+        { t: "table", head: ["You were born in", "Gifts the text names", "Watch-points the text names"], rows: bpRows.map(([l, e]) => [l, cap(e.gifts), cap(e.watch)]) },
+        { t: "note", kind: "info", x: "Source: Mansagari, with Vanshidhar's Hindi commentary (birth results of tithi, weekday, nakshatra, yoga and karana), in plain words. Everyone born in the same hours shares these lines, so they describe tendencies; your lagna, Moon and planets make them personal. A watch-point is a habit to keep an eye on, not a verdict." }]);
     } else if (depth === 2) sec("panchang", "general", "Birth panchang", "जन्म पंचांग", "calc", basisTxt, [lock("time of birth", "tithi, yoga, exact nakshatra pada and the Vedic weekday")]);
 
     const nb = [];

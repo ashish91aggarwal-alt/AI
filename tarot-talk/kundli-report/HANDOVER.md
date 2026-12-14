@@ -90,3 +90,8 @@ Read this first in a new session. Then CLIENT_COPY.md (decisions and reviews) an
 - `src/daylife.js` (added to build.js): GOCHAR_LIFE = Brihat Samhita ch. 104 results of each planet in each house from the Moon, in plain daily-life words (Rahu = Saturn's row, Ketu = Mars's row, "Shanivat Rahu, Kujavat Ketu"); HOUSE_LIFE = BPHS house meanings as they show up in a day.
 - report.js: the mahadasha and sub-period cards get "Day to day: ..." from the houses the lord sits in and rules; each year transit card and the month planet table get the Brihat Samhita line (counted from the Moon sign). Vedha / vipareeta vedha qualify the line; where Brihat Samhita and the Phaladeepika good-house list disagree, the line says the texts differ, so it never contradicts the verdict beside it.
 - Owner's same-day rule applies: no line without a classical rule behind it. test_model, content_gate, client_gate PASS.
+
+## 14 Dec 2026: "Born in: what the granth says" (owner: meanings of each label that defines a person, from the granth, in the engine)
+- Data: `astro-engine/rules/birth_panchang.json` (+ `birth_panchang.py` loader and `janma_phala()`), from Mansagari with Vanshidhar's Hindi tika (archive.org OCR, tier B: not yet checked line by line against the print). 16 tithis + 5 tithi groups, 7 varas, 27 nakshatras, 27 nitya yogas, 11 karanas; each with verse opening, literal translation, gifts, watch, sensitive.
+- build.js embeds it as BIRTH_PANCHANG; report.js adds Karana to the panchang and section `janmaphal` (PLAN 50.5, Part "Who you are"): gifts and watch-points per label. `sensitive` items (harm to mother, short life, illness, poison) are never printed.
+- Gates: content_gate, client_gate, test_model, test_remedy_bank PASS.

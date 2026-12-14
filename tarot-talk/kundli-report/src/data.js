@@ -139,7 +139,7 @@ const DEPTH_INFO = [null,
 const SCOPES = {complete:"Full report",month:"One month",year:"One year",transition:"Year change",general:"Basics",overall:"My chart",life:"Life areas",periods:"Major periods",remedy:"Remedy plan",phal:"Kundli Phal"};
 const TIER_LABEL = {calc:"Calculated",A:"Classical text",B:"Established practice",C:"Popular belief"};
 // --- reading order: what matters to the reader comes first ---
-const PLAN = {snapshot:[10,"a"],questions:[15,"q"],nowperiod:[20,"b"],closing:[21,"b"],month:[22,"b"],year:[24,"b"],year2:[25,"b"],life:[30,"c"],remedies:[40,"d"],signature:[50,"e"],identity:[51,"e"],numbers:[52,"e"],basics:[54,"e"],
+const PLAN = {snapshot:[10,"a"],questions:[15,"q"],nowperiod:[20,"b"],closing:[21,"b"],month:[22,"b"],year:[24,"b"],year2:[25,"b"],life:[30,"c"],remedies:[40,"d"],signature:[50,"e"],janmaphal:[50.5,"e"],identity:[51,"e"],numbers:[52,"e"],basics:[54,"e"],
  chart:[61,"f"],placements:[62,"f"],lords:[62.5,"f"],strength:[63,"f"],yogas:[64,"f"],elements:[65,"f"],panchang:[66,"f"],dasha:[70,"g"],sadesati:[72,"g"],evidence:[88,"h"],astro:[89,"h"],about:[90,"h"]};
 // one-line summary under each chapter title (summary first: NN/g long-form formatting guidance)
 const CHAPTER_LEAD = {a:"The whole report in one look.",q:"Your questions, what in your chart is behind them, and one plan to act on.",
