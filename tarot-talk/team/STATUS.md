@@ -10,7 +10,7 @@ _Built by `team/team.py build`. Do not edit by hand._
 | `astro` | 11 Dec 21:12 IST | Profession + 50-year path reports (Operations, Property) delivered; engine catalogue 0 not built | BVR book check (71 rules); outside attack on path reports; owner privacy decision on test fixtures | Raman book purchase |
 | `insta-api` | 12 Dec 23:54 IST | TT Insta Desk code pushed (tarot-talk/insta-desk); Meta app creation paused at Facebook password popup | Owner enters FB password -> app created -> add TT IG tester + token -> Cloudflare (Google login) -> Google OAuth client -> deploy | Owner: Facebook password re-entry |
 | `lead` | 09 Dec 08:44 IST | Moved all Tarot Talk work into one folder and set up the team system | Owner: git pull, reinstall the desktop app, and update the scheduled task's text | - |
-| `production` | 14 Dec 17:54 IST | Taurus v14 'Haan sir' script (owner's 2026-then-2027 idea), in review | owner picks scene 1 option + approves script; voice only on owner's go (ElevenLabs, no spend yet) | - |
+| `production` | 14 Dec 18:00 IST | Vivah Panchami animated-short prompt pack delivered (PR #3) | Wait for Ashish's ChatGPT plates, inspect, finalize master prompts | - |
 | `research` | 14 Dec 11:15 IST | Trends run 11 Dec saved: tarot-talk/trends/2026-12-11.md + latest.md | Next weekly trends run (Monday) | - |
 
 ## Tasks
