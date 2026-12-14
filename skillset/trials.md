@@ -675,3 +675,4 @@ Audio: in-app comedic track · Cost: 0
 ## Animal-feeding → bhav infographic → tarot-talk
 Skill: `skillset/formats.md` · Source: https://www.instagram.com/reel/DeZJsD8MK0Z/
 Preview: queued, needs ~10 free-licence animal photos (cloud run can't download images).
+- DRq-OMpkh9r 'Screenshot lo — Mahadev' cards: preview ready 2026-12-14 (tarot-talk/previews/DRq-OMpkh9r), score 4/4/4/3/3/3/3.
