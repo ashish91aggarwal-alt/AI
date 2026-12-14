@@ -778,6 +778,8 @@ function buildReport(input) {
     Object.assign(CHAPTER_LEAD, { W: "Everything about you from the chart, in one place.", N: "The period you are in and this month.", P: "The year gone by, to check the chart against your life.", T: "Next year on one page.", Y: "Next year, transit by transit and month by month.", A: "Each part of life: the birth promise, next year and the coming periods.", L: "The big periods of your life from next year on.", R: "Each remedy once, sorted by kind, with the planet and houses it works through.", X: "Data only, no readings.", H: "" });
     R.chapters = { W: ["Who you are", "आपकी पहचान"], N: ["Where you are now", "अभी का समय"], P: ["How " + PY + " went", PY + " कैसा रहा"], T: [nY + " in short", "संक्षेप"], Y: [nY + " in detail", "वार्षिक फल"], A: ["Area by area", "जीवन के क्षेत्र"], L: ["Life beyond " + nY, "आगे का जीवन"], R: ["Remedies", "उपाय"], X: ["Calculations", "गणना"], H: ["About this report", "रिपोर्ट के बारे में"] };
     S.sort((a, b) => a.ord - b.ord);
+    // print: every chapter opens on a new page (owner, 14 Dec 2026); the first one follows the cover
+    S.forEach((s, i) => { if (i > 0 && S[i - 1].ch !== s.ch) s.newPage = true; });
     const said = new Map(); let secNow = ""; const keyOf = t => t.replace(/\*\*/g, "").toLowerCase().replace(/[^a-z ]/g, "").replace(/\s+/g, " ").trim();
     const once = str => { if (typeof str !== "string") return str; const out = []; let cut = false;
       for (const sen of str.split(/(?<=[.;:!?])\s+/)) { const k = keyOf(sen); if (k.split(" ").length >= 7) { if (said.has(k) && said.get(k) !== secNow) { cut = true; continue; } if (!said.has(k)) said.set(k, secNow); } out.push(sen); }
@@ -791,6 +793,8 @@ function buildReport(input) {
       else if (b.t === "tones") b.items.forEach(it => { it.line = once(it.line); if (it.tip) it.tip = once(it.tip); });
       else if (b.t === "table") b.rows = b.rows.map(r => r.map((cell, i) => i === 0 ? cell : (once(cell) || "As above.")));
     }
+    for (const s of S) { const out = []; for (const b of s.blocks) { const words = b.t === "table" ? b.rows.reduce((n, r) => n + r.join(" ").split(" ").length, 0) / Math.max(1, b.rows.length) : 0, per = words > 30 ? 4 : words > 14 ? 6 : 10;
+      if (b.t === "table" && b.rows.length > per) { const n = Math.ceil(b.rows.length / per), sz = Math.ceil(b.rows.length / n); for (let i = 0; i < b.rows.length; i += sz) out.push(Object.assign({}, b, { rows: b.rows.slice(i, i + sz) })); } else out.push(b); } s.blocks = out; }
     return R;
   }
   for (const s of S) { s.ord = s.id === "remedies" && inp.scope !== "complete" ? 85 : PLAN[s.id][0]; s.ch = PLAN[s.id][1]; }
