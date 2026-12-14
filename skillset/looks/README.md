@@ -1,4 +1,36 @@
-# Film looks (one setting = one look, for any video)
+# Film looks
+
+Two layers, from the reference reel Ashish shared on 2026-12-14 (one shot re-lit as 18 films):
+
+1. **Relight templates (the main thing, `relight/`)**: each look is a full lighting setup (time of day, key, fill, rim,
+   practical lamps on/off, ambient, haze, contrast, palette), written as one reusable prompt that rebuilds the
+   scene's light with an image or video model while keeping the person, pose, room and framing.
+2. **Colour presets (`cinema/`, below)**: an ffmpeg grade to match the palette after a relight, or when there are no credits.
+   Ashish said on 2026-12-14 that he wants the relight, not filters, so this layer is only a finishing touch.
+
+## Relight: how to use
+
+```bash
+python3 -I skillset/looks/relight/relight.py --list
+python3 -I skillset/looks/relight/relight.py pi-golden-sunset            # still / first-frame prompt
+python3 -I skillset/looks/relight/relight.py wick-neon --video           # video-to-video prompt
+```
+- **Still or thumbnail**: give the source frame as the reference image to an image model (vidIQ `vidiq_image_generate`
+  with `referenceImages`, or ChatGPT / Nano Banana) with the printed prompt. 12 credits on vidIQ.
+- **Video clip (up to 15 s)**: vidIQ `vidiq_generate_video`, model `minimax-h3`, `videoUrls` = the clip (public link),
+  prompt = the `--video` prompt. About 57 credits for a 5 s clip at 768p. Longer videos: cut into <=14 s pieces,
+  same prompt per piece, then join.
+- **Alternative for a talking shot**: relight the first frame as a still, then use it as `startFrameUrl` for image-to-video.
+- The source needs a public link (this repo is public: push the file and use its raw.githubusercontent.com link).
+- Save every relit output in the repo (credits rule), e.g. next to the video it belongs to.
+
+Test on our dresser clip frame: `relight/test/` (pi-golden-sunset, wick-neon, azkaban-moonlight, blackhawk-bleach).
+The room, saree, jewellery and pose held; light sources really changed (curtains glow, window-frame shadows, neon rim).
+Weakest: azkaban-moonlight came out evenly dark without the under-glow on the face; add a visible phone/diya in frame for it.
+
+---
+
+# Colour presets (one setting = one look, for any video)
 
 Status: **trial** (made 2026-12-14 from a reference reel Ashish shared; waiting for his pick of favourites).
 
