@@ -109,6 +109,6 @@ BS_GOOD.Rahu = BS_GOOD.Saturn; BS_GOOD.Ketu = BS_GOOD.Mars;
 const dayLifeG = (p, h, vedha, relieved) => { const t = dayLife(p, h); if (!t) return "";
   const lc = t.charAt(0).toLowerCase() + t.slice(1);
   if (BS_GOOD[p].includes(h) !== GOOD[p].includes(h)) return "The texts differ here: Brihat Samhita reads it as \"" + lc.replace(/\.$/, "") + "\", while the transit list used for the verdict counts it as " + (GOOD[p].includes(h) ? "supportive" : "a go-steady position") + ".";
-  if (vedha) return "Usually: " + lc + " Now " + vedha + " blocks it, so expect less of this.";
-  if (relieved) return "Usually: " + lc + " Now " + relieved + " eases it, so expect it only lightly.";
+  if (vedha) return "Usually: " + lc.replace(/\.$/, "") + ", but now " + vedha + " blocks it, so expect less of this.";
+  if (relieved) return "Usually: " + lc.replace(/\.$/, "") + ", but now " + relieved + " eases it, so expect it only lightly.";
   return t; };
