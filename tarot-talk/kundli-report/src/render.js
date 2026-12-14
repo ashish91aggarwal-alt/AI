@@ -182,7 +182,7 @@ const REPORT_CSS = `
 .kr-astro{font-size:14px;color:var(--mute);background:var(--sand);border-radius:8px;padding:6px 10px}.kr-astro b{color:var(--goldtx)}
 .kr-zero{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--mute)}
 @media(max-width:480px){.kr-head h1{font-size:31px}.kr-months{grid-template-columns:repeat(4,1fr)}.kr-chap{padding:26px 16px 2px}.kr-head,.kr-foot,.kr-top,.kr-toc{padding-left:16px;padding-right:16px}.kr-chhead>h2{font-size:25px}}
-@media print{.kr{max-width:none}.kr-toc{display:none}.kr-card,.kr-tone,.kr-tile,.kr-kundli,.kr-bar,.kr-note,.kr-depth,tr,.kr-months,.kr-cal,.kr-tw,.kr-tw table{break-inside:avoid;page-break-inside:avoid}.kr-chap>h2,.kr-sec>h3{break-after:avoid}}
+@media print{.kr{max-width:none;zoom:1.2}.kr-toc{display:none}.kr-tw table{table-layout:fixed}.kr td,.kr th{overflow-wrap:break-word;hyphens:auto}.kr th{white-space:normal!important}.kr-cards{grid-template-columns:1fr}.kr-glance{grid-template-columns:1fr 1fr}.kr-bars{break-inside:avoid}.kr-card,.kr-tone,.kr-tile,.kr-kundli,.kr-bar,.kr-note,.kr-depth,tr,.kr-months,.kr-cal,.kr-tw,.kr-tw table{break-inside:avoid;page-break-inside:avoid}.kr-chap>h2,.kr-sec>h3{break-after:avoid}}
 `;
 const HPOS = [[150, 78], [75, 34], [34, 78], [75, 152], [34, 228], [75, 272], [150, 228], [225, 272], [266, 228], [225, 152], [266, 78], [225, 34]];
 const NPOS = [[150, 132], [75, 64], [60, 78], [132, 154], [60, 228], [75, 244], [150, 176], [225, 244], [240, 228], [168, 154], [240, 78], [225, 64]];
