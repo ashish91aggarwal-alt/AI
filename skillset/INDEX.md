@@ -19,6 +19,7 @@ Open trials with worked examples: [trials.md](trials.md) · Profiles for weekly 
 | [Teleport entrance (hook)](editing/teleport.md) | trial (tarot-talk) | tarot-talk, kids |
 | [J cut and L cut](editing/jl-cuts.md) | candidate | all |
 | [Five cinematic transitions](editing/transitions.md) | candidate | all |
+| [Animated short film: one-line idea to painterly story, plate prompts and timed master video prompt](../.claude/skills/animated-short-film/SKILL.md) (worked example: [Vivah Panchami](../tarot-talk/videos/ev-2026-12-14-vivah-panchami/PROMPTS.md)) | trial (tarot-talk) | all |
 | [Content formats](formats.md) (3 new candidates 2026-12-14) | trial + candidate (tarot-talk) | tarot-talk, hindi-romance. |
 | [Hooks that recur in shared reels](hooks.md) | mixed | all |
 | [Saved profiles for weekly scouting (new videos only)](scout-profiles.md) | mixed | all |
