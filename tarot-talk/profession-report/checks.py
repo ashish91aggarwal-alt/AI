@@ -12,6 +12,9 @@ Gates (all must pass):
   6 safety     no fate or fear lines, no gems, costly pujas, death, illness, accident or divorce predictions
   7 template   every required page kick from TEMPLATE.md is present
   8 privacy    content and pack files are outside the repo
+  9 rule-only  (path profile; owner, 14 Dec 2026) every word of every lead, cell, card, list and note was made by a named
+               rule (content["trace"], rules in astro-engine/rules/path_rules.py); only plain facts (dates, ages, scores,
+               planet and period names, column labels) may be left. A hand-written suggestion fails.
 """
 from __future__ import annotations
 import json, os, re, sys
@@ -19,6 +22,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, os.path.join(HERE, "..", "astro-engine", "engine"))
 from plain_words import scan
+sys.path.insert(0, os.path.join(HERE, "..", "astro-engine", "rules"))
+from path_rules import RULES
 
 REQUIRED_KICKS = ["The answer", "Two ways", "Debt plan", "Money plan", "Family", "Every kind of work", "The 50-year curve",
                   "All nine planets", "Year by year", "Scenarios", "Outside check", "How we checked"]
@@ -39,6 +44,42 @@ def texts(content):
                 for r in b["rows"]: yield p.get("kick", ""), " | ".join(map(str, r))
             else:
                 yield p.get("kick", ""), json.dumps({k: v for k, v in b.items() if k != "type"}, ensure_ascii=False)
+
+
+# words that may stand outside a traced sentence: facts and fixed labels only, never advice
+FACT_WORDS = set("""sun moon mars mercury jupiter venus saturn rahu ketu jan feb mar apr may jun jul aug sep oct nov dec
+to and age after period periods main of out none your child family who what when year months note build up calm down leave as it is use well
+money can grow in dues steady outflow rises the""".split())
+
+
+def untraced(content) -> list[str]:
+    """Owner, 14 Dec 2026: strip every traced sentence and every fact; any word left was written by hand."""
+    tr = content.get("trace")
+    if not tr: return ["rule-only: the report carries no trace; build it with path_report.py"]
+    bad_rule = sorted({t["rule"] for t in tr if t["rule"] not in RULES})
+    out = [f"rule-only: unknown rules {bad_rule}"] if bad_rule else []
+    reg = {x for k, r in RULES.items() for x in (k, r["source"], r["says"])}   # the rule list page quotes the registry itself
+    lines = sorted({t["text"] for t in tr} | reg, key=len, reverse=True)
+    def clean(x):
+        x = re.sub(r"<[^>]+>", " ", str(x)); x = re.sub(r"\s+", " ", x).strip()
+        for t in lines:
+            if t in x: x = x.replace(t, " ")
+        return x
+    cells = []
+    for p in content["pages"]:
+        cells.append(p.get("lead", ""))
+        for b in p.get("blocks", []):
+            t = b["type"]
+            if t == "table": cells += [c for r in b["rows"] for c in r]
+            elif t == "cards": cells += [i.get("body", "") for i in b["items"]]
+            elif t == "list": cells += b["items"]
+            elif t in ("note", "card"): cells.append(b.get("text", "") + " " + b.get("body", ""))
+    left = {}
+    for c in cells:
+        for w in re.findall(r"[A-Za-z][A-Za-z'-]+", clean(c)):
+            if w.lower() not in FACT_WORDS and len(w) > 1: left.setdefault(w, clean(c)[:80])
+    if left: out.append(f"rule-only: {len(left)} words not made by any rule, e.g. " + "; ".join(f"'{w}' in '{c}'" for w, c in list(left.items())[:6]))
+    return out
 
 
 def run(content, pack, decl, paths, profile="life") -> list[str]:
@@ -75,6 +116,7 @@ def run(content, pack, decl, paths, profile="life") -> list[str]:
         money = [m.group(0) for _, t in texts(content) for m in NO_RUPEES.finditer(t) if "10 lakh or 10 crore" not in t]
         if money: fails.append(f"no-rupees: money forecasts {money[:4]} (owner: no rupee forecasts in path reports)")
         if any(k.lower().startswith("all nine planets") for k in kicks): fails.append("template: no planet-by-planet page in path reports")
+        fails += untraced(content)
     lack = [k for k in (PATH_KICKS if profile == "path" else REQUIRED_KICKS) if not any(a.lower() in x.lower() for x in kicks for a in (k,) + KICK_SYNONYMS.get(k, ()))]
     if lack: fails.append(f"template: missing pages {lack}")
     inside = [p for p in paths if os.path.abspath(p).startswith(REPO)]

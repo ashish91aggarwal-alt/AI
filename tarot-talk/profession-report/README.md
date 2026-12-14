@@ -59,20 +59,22 @@ python3 path_report.py --date .. --time .. --lat .. --lon .. --pack /tmp/work/pa
 python3 checks.py --profile path /tmp/work/ops.content.json /tmp/work/pack.json /tmp/work/decl.json
 python3 design.py /tmp/work/ops.content.json /tmp/work/pack.json "/tmp/work/Operations 50-Year Plan <Name>.pdf"
 ```
-Readings: the session writes `readings.json` (client file) with one entry per main period (`Saturn`) and sub-period
-(`Saturn/Venus`): `why` = cause and effect in this chart (what rises, what falls, and because of what), and one line per way of
-work (`ops`, `property`) on what to do. Put its path in the plan as `readings_file`. Without it the generator falls back to
-template sentences, which the owner has rejected for client reports.
+**Rule-only (owner, 14 Dec 2026):** "Don't give any suggestions which are not evident from the engine." Every sentence is made by
+`Trace.say(rule_id, text)` from `../astro-engine/rules/path_rules.py` (each rule names its source and what it allows). The plan holds
+only `path`, `name`, `details`; `path_report.py` refuses a plan with `headline`, `flow`, `stages` or `readings_file`, and no
+`readings.json` is written any more. `checks.py --profile path` gate 9 strips every traced sentence and plain facts from every cell
+and FAILS on any word left (a hand-written suggestion). The last pages list each rule used, its source and how many lines it made.
+Removed because no rule made them: plan stages and their "what" lines (sell stock, RERA, learn AI tools, will by 2060), session
+readings, money "how to grow / how to block" tips, the build-up steps (insurance, PPF, reserve), the age screening table, and the
+year-plan "college fund" line. Job vs own work per period now comes from rule `SIG.service_trade` (6th vs 7th house links).
+To add any new kind of line: add a rule with its source to `path_rules.py` first.
 
-Timeline (default style, owner 12 Dec 2026): one row per sub-period with what is running (dasha, Saturn/Jupiter/Rahu, careful transits),
-what to expect (work and money out of 5), do, don't, and a remedy (stotra from `rules/remedy_systems.py`, home step from `rules/vastu16.py`).
-Plan key `"style": "detailed"` brings back the long period cards and the five-year table.
+Timeline (default style): one row per sub-period with what is running (dasha, Saturn/Jupiter/Rahu, careful transits),
+what to expect (work and money out of 5, the period lord's houses), do (engine band; job or own work rule), don't (careful transit,
+loss-house link), and a remedy from the balance engine. The old "detailed" style was removed.
 
-Money map (`money_map.py`, owner's ask 11 Dec): inflow channels (2nd/11th lords and planets, Jupiter) with how to grow each;
-leak channels (12th/8th/6th lords, Rahu, planets in 8/12) with how to block each; every sub-period marked Grow / Clear / Build / Guard
-with one money score out of 5; a build-up step per stage. A `money` key in readings.json overrides a period's line.
+Money map (`money_map.py`): inflow channels (2nd/11th lords and planets) and where extra spending goes (12th/8th/6th lords, Rahu,
+planets in 8/12), each with the periods of that planet; every sub-period marked Grow / Clear / Build / Guard with one money score out of 5.
 
-Pages: the answer (stages, best and hardest periods), main periods, every sub-period with what is running, chance for this
-work (vs the person's 50 years and vs its own main period) and what to do; small periods for the first five years; every
-sign change of Saturn, Jupiter and Rahu; milestones and property buying months; money and debt periods; health body areas
-and tests; family dates; year by year; how it was checked. The `path` gate profile adds: no rupee forecasts, no planet page.
+Pages: the answer (job or own work per main period, best and hardest periods), main periods, timeline, buying months,
+family and child dates, money map, money by period, remedies, health body areas and tests, and where each line comes from. The `path` gate profile adds: no rupee forecasts, no planet page.

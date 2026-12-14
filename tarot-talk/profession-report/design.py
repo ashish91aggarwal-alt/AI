@@ -201,7 +201,7 @@ def to_pdf(html_doc: str, pdf: str) -> list:
     tmp = pdf + ".html"; open(tmp, "w").write(html_doc)
     async def go():
         async with async_playwright() as p:
-            b = await p.chromium.launch(); pg = await b.new_page()
+            b = await p.chromium.launch(executable_path=os.environ.get("CHROME_PATH") or None); pg = await b.new_page()
             await pg.goto("file://" + os.path.abspath(tmp)); await pg.wait_for_timeout(600)
             ov = await pg.evaluate("[...document.querySelectorAll('.page')].map((e,i)=>[i+1,e.scrollHeight-e.clientHeight]).filter(x=>x[1]>2).map(x=>x[0])")
             await pg.pdf(path=pdf, format="A4", print_background=True); await b.close(); return ov
