@@ -6,6 +6,7 @@ Open trials with worked examples: [trials.md](trials.md) · Profiles for weekly 
 |---|---|---|
 | [Audio rules for every video (all projects)](audio-rules.md) | approved (Ashish, 2026-12-10) | all |
 | [Portrait + place montage on a classical aalap](editing/aalap-portrait-montage.md) | trial (tarot-talk) | tarot-talk, hindi-romance, ambient |
+| [Film looks: 18 one-click colour presets (Joker, Life of Pi, John Wick...)](looks/README.md) | trial (tarot-talk) | all |
 | [Placing cut-out people in a scene (perspective)](editing/compositing-perspective.md) | candidate | all |
 | [Turning a voiceover into visuals (conceptualization)](editing/conceptualization.md) | candidate | all |
 | [Making a flat graphic/thumbnail pop](editing/design-tips.md) | candidate | all |
