@@ -4,7 +4,7 @@ import os, sys
 from playwright.sync_api import sync_playwright
 src, out = os.path.abspath(sys.argv[1]), sys.argv[2]
 with sync_playwright() as p:
-    b = p.chromium.launch(); pg = b.new_page()
+    b = p.chromium.launch(executable_path=os.environ.get("CHROME_PATH") or None); pg = b.new_page()
     pg.goto("file://" + src, wait_until="domcontentloaded")
     try: pg.wait_for_function("document.fonts.status === 'loaded'", timeout=8000)
     except Exception: pass

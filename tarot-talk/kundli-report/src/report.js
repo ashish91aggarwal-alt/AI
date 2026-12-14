@@ -243,10 +243,12 @@ function buildReport(input) {
     if (md) {
       let x = MD_TXT[md.lord]; RP.once(x);
       if (depth === 4) { const ruled = c.houses.filter(h => h.lord === md.lord).map(h => h.n); x += " In your chart " + md.lord + " sits in the " + ord(P[md.lord].house) + " house" + (ruled.length ? " and rules the " + ruled.map(ord).join(" and ") + (ruled.length > 1 ? " houses" : " house") : "") + ", so this period switches on: " + [P[md.lord].house].concat(ruled).filter((v, i, a) => a.indexOf(v) === i).map(h => HOUSE_KEY[h - 1]).join("; ") + "."; }
+      const life = l => { const hs = [P[l].house].concat(c.houses.filter(h => h.lord === l).map(h => h.n)); return P[l] && P[l].house ? "Day to day: " + periodLife(hs) + "." : ""; };   // daylife.js, BPHS house meanings
       if (kStr(md.lord)) x += " " + md.lord + " is " + kStr(md.lord).word + " in your chart and " + kStr(md.lord).role + ".";
       else if (md.lord !== "Rahu" && md.lord !== "Ketu") x += " " + md.lord + " is " + sw(md.lord) + " in your chart.";
+      if (depth === 4) x += " " + life(md.lord);
       nb.push({ t: "cards", items: [{ h: "You are in " + pn(md.lord) + " mahadasha, " + fmtMonth(md.start) + " to " + fmtMonth(md.end), x },
-        ad ? { h: "Sub-period now: " + md.lord + " – " + ad.lord + ", until " + fmtDate(ad.end), x: "The sub-period adds the flavour of " + ad.lord + ": " + PL_KEY[ad.lord] + "." } : null].filter(Boolean) });
+        ad ? { h: "Sub-period now: " + md.lord + " – " + ad.lord + ", until " + fmtDate(ad.end), x: "The sub-period adds the flavour of " + ad.lord + ": " + PL_KEY[ad.lord] + "." + (depth === 4 ? " " + life(ad.lord) : "") } : null].filter(Boolean) });
       const nxt = c.dashas[c.dashas.indexOf(md) + 1]; if (nxt) nb.push({ t: "p", x: "Next mahadasha: " + pn(nxt.lord) + " from " + fmtMonth(nxt.start) + ". " + MD_TXT[nxt.lord] });
     } else if (depth === 2) nb.push(lock("time of birth", "the period of life you are in now and your full dasha timeline"));
     if (sadeLine) nb.push({ t: "p", x: sadeLine });
@@ -311,7 +313,7 @@ function buildReport(input) {
         const T = K.transits, dts = T.double_transit.map(d => ord(d.house) + " house (" + d.area + ")");
         if (dts.length && Y === inp.nowY + (inp.nowM >= 10 ? 1 : 0)) bl.push({ t: "p", x: "**Jupiter and Saturn together** touch your " + dts.join(" and ") + " now. A modern rule (double transit) reads this as bringing that area forward, if the birth chart promises it." + (T.double_transit.some(d => [6, 8, 12].includes(d.house)) ? " For a house of work, change or expenses this simply means giving it attention: routine, paperwork, check-ups and planning." : "") });
         if (T.over_natal.length && Y === inp.nowY + (inp.nowM >= 10 ? 1 : 0)) bl.push({ t: "p", x: "Slow planets passing over your birth planets now: " + T.over_natal.map(x => x.transit + " over your " + x.over).join(", ") + ". Tradition reads this as that birth planet's themes being stirred." });
-        bl.push({ t: "note", kind: "info", x: "Transits are read from your Moon sign (Phaladeepika 26), with vedha (obstruction and relief) and your Ashtakavarga points. By our convention a slow planet is obstructed only by another slow planet, since a fast planet passes in days." });
+        bl.push({ t: "note", kind: "info", x: "Transits are read from your Moon sign (Phaladeepika 26), with vedha (obstruction and relief) and your Ashtakavarga points. By our convention a slow planet is obstructed only by another slow planet, since a fast planet passes in days. " + DAYLIFE_SRC });
         if (T.eclipses.length) bl.push({ t: "p", x: "Eclipses that touch your birth planets: " + T.eclipses.map(e => e.date + " (" + e.kind + ", on " + e.touches_natal.join(", ") + ")").join("; ") + ". If you like, pick a quieter day near these dates for big decisions; this is optional." });
       }
       // area by area, month by month
@@ -328,7 +330,7 @@ function buildReport(input) {
       for (const r of segs0) { const g = segs.find(x => x.p === r.p && x.sign === r.sign && x.good === r.good); if (g) { const last = g.spans[g.spans.length - 1]; if (last[1] === r.from) last[1] = r.to; else g.spans.push([r.from, r.to]); } else segs.push(Object.assign({}, r, { spans: [[r.from, r.to]] })); }
       bl.push({ t: "p", x: "Transits of " + Y + " and what they touch in your life:" });
       bl.push({ t: "cards", items: segs.map(r => ({ h: r.p + " in " + SIGNS[r.sign] + " · " + r.spans.map(sp => fmtDate(sp[0], 1) + " to " + fmtDate(sp[1] - DAY, 1)).join(", "), tone: r.good ? "good" : "care",
-        x: "Touches " + place(r.sign).txt + ". " + (r.bindus !== null && r.bindus !== undefined ? "Ashtakavarga gives it " + r.bindus + " of 8 points here" + (r.bindus >= 5 ? " (well supported). " : r.bindus <= 3 ? " (thin support). " : ". ") : "") + (r.vedha ? "Normally helpful, but " + r.vedha + " blocks it (vedha). " : "") + (r.relieved ? "Normally a hard position, but " + r.relieved + " relieves it (vipareeta vedha). " : "") +
+        x: "Touches " + place(r.sign).txt + ". " + (dayLife(r.p, r.h) ? "Day to day (counted from your Moon sign, its " + ord(r.h) + " house): " + dayLifeG(r.p, r.h, r.vedha, r.relieved) + " " : "") + (r.bindus !== null && r.bindus !== undefined ? "Ashtakavarga gives it " + r.bindus + " of 8 points here" + (r.bindus >= 5 ? " (well supported). " : r.bindus <= 3 ? " (thin support). " : ". ") : "") + (r.vedha ? "Normally helpful, but " + r.vedha + " blocks it (vedha). " : "") + (r.relieved ? "Normally a hard position, but " + r.relieved + " relieves it (vipareeta vedha). " : "") +
           (!r.good && r.bindus >= 5 ? "Mixed: a hard position, softened by strong support. " + T_CARE[r.p] + " this area, gently." : r.good && r.bindus !== null && r.bindus !== undefined && r.bindus <= 2 ? "Mixed: a good position with thin support. " + T_USE[r.p] + " this area, step by step." : r.good ? "Supportive. " + T_USE[r.p] + " this area." :
           "Go steady. " + (seenCare.has(r.p) ? "Same watch-points as " + r.p + "'s earlier stretch." : (seenCare.add(r.p), "Watch for: " + T_CARE[r.p].toLowerCase() + " this area.")) +
           (() => { const t = RP.text(r.p); if (t) return " For these months: " + t; const fc = Qf.find(f => f.planet === r.p); return fc ? " For these months: keep the steps on the " + r.p + " card (" + fc.id + ")." : ""; })()) })) });
@@ -361,7 +363,8 @@ function buildReport(input) {
       const ts = midTs(Y, M), all = gochar(ts, moonS, PL.filter(p => p !== "Moon")), base = baseTone(Y), fg = gochar(ts, moonS, FAST), tone = toneOf(fg.score), helping = all.rows.filter(r => r.good).map(r => r.p);
       bl.push({ t: "cards", items: [{ h: MONTHS_FULL[M - 1] + " " + Y + ": a " + { good: "lighter", mixed: "mixed", care: "heavier" }[tone] + " month", tone, x: "The month's movement comes from the faster planets. " + (helping.length ? "In supportive houses from your Moon sign now: " + joinAnd(helping) + "." : "None of the eight planets is in a supportive house right now, so keep the month simple.") + " The year's base tone from the slow planets is " + TONE_WORD[base].toLowerCase() + "." }] });
       bl.push({ t: "tones", items: AREAS.map(a => { const t = toneOf(areaScore(ts, a)); return { label: a.label, tone: t, line: lineOf(a, t) }; }) });
-      bl.push({ t: "table", head: ["Planet", "Sign now", "Touches", "Tradition says"], rows: all.rows.map(r => [r.p, SIGNS[ts[r.p]], ord(place(ts[r.p]).h) + ": " + place(ts[r.p]).key, r.good ? "supportive" : "go steady"]) });
+      bl.push({ t: "table", head: ["Planet", "Sign now", "Touches", "Tradition says", "Day to day (from your Moon sign)"], rows: all.rows.map(r => [r.p, SIGNS[ts[r.p]], ord(place(ts[r.p]).h) + ": " + place(ts[r.p]).key, r.good ? "supportive" : "go steady", dayLifeG(r.p, houseFrom(ts[r.p], moonS), r.vedha, r.relieved)]) });
+      bl.push({ t: "note", kind: "info", x: DAYLIFE_SRC });
       const days = [], nd = Math.round((m1 - m0) / DAY);
       for (let d = 1; d <= nd; d++) { const t = m0 + (d - 1) * DAY + 12 * 3600000, h = houseFrom(signOf(sidLon("Moon", t)), moonS); const p = ph.find(x => new Date(x.ms + IST).getUTCDate() === d);
         days.push({ d, kind: h === 8 ? "rest" : GOOD.Moon.includes(h) ? "good" : "", mark: p ? (p.text[0] === "P" ? "P" : "A") : "" }); }

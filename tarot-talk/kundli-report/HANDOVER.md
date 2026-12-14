@@ -85,3 +85,8 @@ Read this first in a new session. Then CLIENT_COPY.md (decisions and reviews) an
 
 - Each rebuild dropped content: Rin Mochan and daan, then Vastu, then remedy tables missing from the bank. Every one of these is now a gate. When you change a report section, first list what it held and check that each item still appears somewhere.
 - Do not rush. Build, run every gate, have it reviewed by someone who did not build it, then tell the owner.
+
+## 14 Dec 2026: day-to-day lines (owner: "very little on how a client will experience them in day to day life")
+- `src/daylife.js` (added to build.js): GOCHAR_LIFE = Brihat Samhita ch. 104 results of each planet in each house from the Moon, in plain daily-life words (Rahu = Saturn's row, Ketu = Mars's row, "Shanivat Rahu, Kujavat Ketu"); HOUSE_LIFE = BPHS house meanings as they show up in a day.
+- report.js: the mahadasha and sub-period cards get "Day to day: ..." from the houses the lord sits in and rules; each year transit card and the month planet table get the Brihat Samhita line (counted from the Moon sign). Vedha / vipareeta vedha qualify the line; where Brihat Samhita and the Phaladeepika good-house list disagree, the line says the texts differ, so it never contradicts the verdict beside it.
+- Owner's same-day rule applies: no line without a classical rule behind it. test_model, content_gate, client_gate PASS.
