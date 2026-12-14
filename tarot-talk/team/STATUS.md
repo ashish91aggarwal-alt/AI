@@ -7,7 +7,7 @@ _Built by `team/team.py build`. Do not edit by hand._
 | Role | Updated | Doing | Next | Blocked |
 |---|---|---|---|---|
 | `abroad` | 22 Nov 20:20 IST | Abroad plan: lane choice, reach path from India, where the audience lives | Waiting for the owner's answers on the abroad plan | - |
-| `astro` | 11 Dec 21:12 IST | Profession + 50-year path reports (Operations, Property) delivered; engine catalogue 0 not built | BVR book check (71 rules); outside attack on path reports; owner privacy decision on test fixtures | Raman book purchase |
+| `astro` | 14 Dec 19:49 IST | Profession + 50-year path reports (Operations, Property) delivered; engine catalogue 0 not built | BVR book check (71 rules); outside attack on path reports; owner privacy decision on test fixtures | Raman book purchase |
 | `insta-api` | 12 Dec 23:54 IST | TT Insta Desk code pushed (tarot-talk/insta-desk); Meta app creation paused at Facebook password popup | Owner enters FB password -> app created -> add TT IG tester + token -> Cloudflare (Google login) -> Google OAuth client -> deploy | Owner: Facebook password re-entry |
 | `lead` | 09 Dec 08:44 IST | Moved all Tarot Talk work into one folder and set up the team system | Owner: git pull, reinstall the desktop app, and update the scheduled task's text | - |
 | `production` | 14 Dec 18:00 IST | Vivah Panchami animated-short prompt pack delivered (PR #3) | Wait for Ashish's ChatGPT plates, inspect, finalize master prompts | - |
