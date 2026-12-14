@@ -1,0 +1,329 @@
+{
+ "about": "Scene relight templates learned from the 18-film reference reel (2026-12-14). Each is a lighting setup, not a colour filter.",
+ "templates": [
+  {
+   "id": "joker-sodium",
+   "inspired_by": "Joker",
+   "mood": "tense, lonely, unsettled",
+   "setup": {
+    "time": "night, daylight gone",
+    "key": "single hard sodium-amber (2000K) pool from a practical high above-right, falls straight down onto head, shoulders and lap",
+    "fill": "almost none; faces keep a deep shadow side",
+    "rim": "none",
+    "practicals": "the overhead/wall lamp visibly on and glowing amber",
+    "ambient": "weak dirty green-teal spill from the window",
+    "atmosphere": "slight grime, no haze",
+    "contrast": "very high, lower frame falls to near black",
+    "palette": "amber vs sickly teal"
+   },
+   "relight_prompt": "Relight this exact image. Keep the same person (face, identity, age, skin tone, expression), same pose, same clothes and jewellery, same room and every object in it, same camera position, framing and lens. Change ONLY the light: the only real light is a single hard sodium-amber lamp above and slightly to the right, dropping a tight warm pool on the head, shoulders and lap; everything outside the pool falls into deep shadow; the windows go dark with only a weak, dirty green-teal night spill. Shadows must match the light directions and fall off naturally; light sources in the frame look physically on/off as described; realistic skin with texture, no beauty filter, no plain colour wash, no added or removed objects or text. Cinematic photograph.",
+   "video_prompt": "Relight this video. Keep every frame's motion, lip movement, expressions, person, clothes, room and framing identical. Change ONLY the lighting: the only real light is a single hard sodium-amber lamp above and slightly to the right, dropping a tight warm pool on the head, shoulders and lap; everything outside the pool falls into deep shadow; the windows go dark with only a weak, dirty green-teal night spill. The light stays consistent across all frames; no flicker."
+  },
+  {
+   "id": "quiet-place-dusk",
+   "inspired_by": "A Quiet Place",
+   "mood": "quiet suspense, held breath",
+   "setup": {
+    "time": "late dusk",
+    "key": "soft, low-level cool-olive window light from the side",
+    "fill": "very low",
+    "rim": "faint warm edge from the lamp side",
+    "practicals": "warm tungsten lamp on, small and contained",
+    "ambient": "olive-green twilight",
+    "atmosphere": "still, slightly dim",
+    "contrast": "medium-low key",
+    "palette": "muted olive, desaturated skin, small warm accent"
+   },
+   "relight_prompt": "Relight this exact image. Keep the same person (face, identity, age, skin tone, expression), same pose, same clothes and jewellery, same room and every object in it, same camera position, framing and lens. Change ONLY the light: late dusk: a soft, dim, cool-olive daylight from the window is the key, a small warm tungsten lamp is on in the room as a contained accent, the room is low-key and desaturated with gentle shadows. Shadows must match the light directions and fall off naturally; light sources in the frame look physically on/off as described; realistic skin with texture, no beauty filter, no plain colour wash, no added or removed objects or text. Cinematic photograph.",
+   "video_prompt": "Relight this video. Keep every frame's motion, lip movement, expressions, person, clothes, room and framing identical. Change ONLY the lighting: late dusk: a soft, dim, cool-olive daylight from the window is the key, a small warm tungsten lamp is on in the room as a contained accent, the room is low-key and desaturated with gentle shadows. The light stays consistent across all frames; no flicker."
+  },
+  {
+   "id": "alice-cool-fairytale",
+   "inspired_by": "Alice in Wonderland",
+   "mood": "dreamy, eerie, storybook",
+   "setup": {
+    "time": "night",
+    "key": "cool blue moonlight through the window, projecting the window-frame pattern on the wall and the person",
+    "fill": "cool blue bounce",
+    "rim": "warm orange-magenta glow from the practical on the other side",
+    "practicals": "lamp glows orange-red",
+    "ambient": "deep blue",
+    "atmosphere": "soft glow, slight bloom",
+    "contrast": "medium-high",
+    "palette": "cobalt blue with warm magenta-orange pops"
+   },
+   "relight_prompt": "Relight this exact image. Keep the same person (face, identity, age, skin tone, expression), same pose, same clothes and jewellery, same room and every object in it, same camera position, framing and lens. Change ONLY the light: night: cool blue moonlight comes through the window and throws the window-frame pattern across the wall and the person; the lamp on the opposite side glows warm orange-magenta and edges that side of the face; soft bloom, storybook mood. Shadows must match the light directions and fall off naturally; light sources in the frame look physically on/off as described; realistic skin with texture, no beauty filter, no plain colour wash, no added or removed objects or text. Cinematic photograph.",
+   "video_prompt": "Relight this video. Keep every frame's motion, lip movement, expressions, person, clothes, room and framing identical. Change ONLY the lighting: night: cool blue moonlight comes through the window and throws the window-frame pattern across the wall and the person; the lamp on the opposite side glows warm orange-magenta and edges that side of the face; soft bloom, storybook mood. The light stays consistent across all frames; no flicker."
+  },
+  {
+   "id": "gangster-tungsten",
+   "inspired_by": "American Gangster",
+   "mood": "gritty, real, 70s",
+   "setup": {
+    "time": "grey day",
+    "key": "flat soft window light",
+    "fill": "high, almost shadowless",
+    "rim": "none",
+    "practicals": "lamp on but weak",
+    "ambient": "greenish-yellow tungsten/fluorescent tint",
+    "atmosphere": "slightly dusty",
+    "contrast": "low",
+    "palette": "desaturated olive-yellow, creamy whites"
+   },
+   "relight_prompt": "Relight this exact image. Keep the same person (face, identity, age, skin tone, expression), same pose, same clothes and jewellery, same room and every object in it, same camera position, framing and lens. Change ONLY the light: flat, soft, almost shadowless light from a grey sky through the window mixed with old greenish-yellow tungsten room light; low contrast, slightly dusty air, creamy desaturated whites, realistic 1970s look. Shadows must match the light directions and fall off naturally; light sources in the frame look physically on/off as described; realistic skin with texture, no beauty filter, no plain colour wash, no added or removed objects or text. Cinematic photograph.",
+   "video_prompt": "Relight this video. Keep every frame's motion, lip movement, expressions, person, clothes, room and framing identical. Change ONLY the lighting: flat, soft, almost shadowless light from a grey sky through the window mixed with old greenish-yellow tungsten room light; low contrast, slightly dusty air, creamy desaturated whites, realistic 1970s look. The light stays consistent across all frames; no flicker."
+  },
+  {
+   "id": "assassin-backlight",
+   "inspired_by": "Assassin's Creed",
+   "mood": "mystery, hidden identity",
+   "setup": {
+    "time": "day, overexposed window",
+    "key": "none on the face",
+    "fill": "very low",
+    "rim": "strong cold blue-white backlight from the window behind, haloing head and shoulders",
+    "practicals": "lamp off",
+    "ambient": "cold blue-grey",
+    "atmosphere": "light haze so the backlight blooms",
+    "contrast": "high; the person reads almost as a silhouette",
+    "palette": "steel blue, grey"
+   },
+   "relight_prompt": "Relight this exact image. Keep the same person (face, identity, age, skin tone, expression), same pose, same clothes and jewellery, same room and every object in it, same camera position, framing and lens. Change ONLY the light: a strong cold blue-white light pours in from the window behind the person and haloes the head and shoulders through light haze; the face and front of the body fall into shadow, almost a silhouette; the room is cold blue-grey, the lamp is off. Shadows must match the light directions and fall off naturally; light sources in the frame look physically on/off as described; realistic skin with texture, no beauty filter, no plain colour wash, no added or removed objects or text. Cinematic photograph.",
+   "video_prompt": "Relight this video. Keep every frame's motion, lip movement, expressions, person, clothes, room and framing identical. Change ONLY the lighting: a strong cold blue-white light pours in from the window behind the person and haloes the head and shoulders through light haze; the face and front of the body fall into shadow, almost a silhouette; the room is cold blue-grey, the lamp is off. The light stays consistent across all frames; no flicker."
+  },
+  {
+   "id": "avatar-bio-glow",
+   "inspired_by": "Avatar",
+   "mood": "magical, night ritual, wonder",
+   "setup": {
+    "time": "night",
+    "key": "cyan-turquoise glow from the device / object in front, up-lighting face and chest",
+    "fill": "deep blue ambient",
+    "rim": "soft violet-magenta from the window side",
+    "practicals": "lamp off",
+    "ambient": "deep indigo",
+    "atmosphere": "few floating glowing particles",
+    "contrast": "high",
+    "palette": "indigo, cyan, violet"
+   },
+   "relight_prompt": "Relight this exact image. Keep the same person (face, identity, age, skin tone, expression), same pose, same clothes and jewellery, same room and every object in it, same camera position, framing and lens. Change ONLY the light: night: the room is deep indigo; a soft cyan-turquoise bioluminescent glow from the screen or object in front up-lights the face, hands and chest; the curtains catch a violet-magenta light; a few tiny glowing particles float in the air; the lamp is off. Shadows must match the light directions and fall off naturally; light sources in the frame look physically on/off as described; realistic skin with texture, no beauty filter, no plain colour wash, no added or removed objects or text. Cinematic photograph.",
+   "video_prompt": "Relight this video. Keep every frame's motion, lip movement, expressions, person, clothes, room and framing identical. Change ONLY the lighting: night: the room is deep indigo; a soft cyan-turquoise bioluminescent glow from the screen or object in front up-lights the face, hands and chest; the curtains catch a violet-magenta light; a few tiny glowing particles float in the air; the lamp is off. The light stays consistent across all frames; no flicker."
+  },
+  {
+   "id": "blackhawk-bleach",
+   "inspired_by": "Black Hawk Down",
+   "mood": "harsh truth, heat, pressure",
+   "setup": {
+    "time": "midday",
+    "key": "hard direct sun through the window from the side, crisp hard-edged shadows of the window bars across sofa, legs and floor",
+    "fill": "low",
+    "rim": "hot sun edge on the hair and shoulder",
+    "practicals": "lamp on but drowned out",
+    "ambient": "warm grey",
+    "atmosphere": "dust in the sun beams",
+    "contrast": "very high, bleached highlights",
+    "palette": "bleach-bypass, desaturated warm grey"
+   },
+   "relight_prompt": "Relight this exact image. Keep the same person (face, identity, age, skin tone, expression), same pose, same clothes and jewellery, same room and every object in it, same camera position, framing and lens. Change ONLY the light: hard, direct midday sun blasts through the window from the side, casting crisp, hard-edged shadows of the window bars across the sofa, legs and floor; highlights bleached, colours desaturated warm grey, dust visible in the beams, harsh contrast. Shadows must match the light directions and fall off naturally; light sources in the frame look physically on/off as described; realistic skin with texture, no beauty filter, no plain colour wash, no added or removed objects or text. Cinematic photograph.",
+   "video_prompt": "Relight this video. Keep every frame's motion, lip movement, expressions, person, clothes, room and framing identical. Change ONLY the lighting: hard, direct midday sun blasts through the window from the side, casting crisp, hard-edged shadows of the window bars across the sofa, legs and floor; highlights bleached, colours desaturated warm grey, dust visible in the beams, harsh contrast. The light stays consistent across all frames; no flicker."
+  },
+  {
+   "id": "deadpool-teal-gold",
+   "inspired_by": "Deadpool 2",
+   "mood": "punchy, modern, bold",
+   "setup": {
+    "time": "evening",
+    "key": "hard golden-orange key from the lamp side, raking across one side of the face and chest",
+    "fill": "teal-cyan from the window",
+    "rim": "golden",
+    "practicals": "lamp bright",
+    "ambient": "teal",
+    "atmosphere": "clean",
+    "contrast": "high",
+    "palette": "teal and gold complementary split"
+   },
+   "relight_prompt": "Relight this exact image. Keep the same person (face, identity, age, skin tone, expression), same pose, same clothes and jewellery, same room and every object in it, same camera position, framing and lens. Change ONLY the light: evening: a hard golden-orange key light from the lamp side rakes across one side of the face, neck and chest, while the window side and the shadows go saturated teal-cyan; strong teal-and-gold split, high contrast, clean. Shadows must match the light directions and fall off naturally; light sources in the frame look physically on/off as described; realistic skin with texture, no beauty filter, no plain colour wash, no added or removed objects or text. Cinematic photograph.",
+   "video_prompt": "Relight this video. Keep every frame's motion, lip movement, expressions, person, clothes, room and framing identical. Change ONLY the lighting: evening: a hard golden-orange key light from the lamp side rakes across one side of the face, neck and chest, while the window side and the shadows go saturated teal-cyan; strong teal-and-gold split, high contrast, clean. The light stays consistent across all frames; no flicker."
+  },
+  {
+   "id": "dunkirk-overcast",
+   "inspired_by": "Dunkirk",
+   "mood": "calm, serious, honest",
+   "setup": {
+    "time": "overcast day",
+    "key": "large soft window light",
+    "fill": "natural bounce",
+    "rim": "none",
+    "practicals": "lamp off",
+    "ambient": "cool grey-blue",
+    "atmosphere": "clean",
+    "contrast": "medium-low, natural",
+    "palette": "cool grey-teal, low saturation, natural skin"
+   },
+   "relight_prompt": "Relight this exact image. Keep the same person (face, identity, age, skin tone, expression), same pose, same clothes and jewellery, same room and every object in it, same camera position, framing and lens. Change ONLY the light: soft, natural overcast daylight from the window is the only light; gentle wrap on the face, natural bounce, no lamp; cool grey-blue, low saturation, honest and naturalistic. Shadows must match the light directions and fall off naturally; light sources in the frame look physically on/off as described; realistic skin with texture, no beauty filter, no plain colour wash, no added or removed objects or text. Cinematic photograph.",
+   "video_prompt": "Relight this video. Keep every frame's motion, lip movement, expressions, person, clothes, room and framing identical. Change ONLY the lighting: soft, natural overcast daylight from the window is the only light; gentle wrap on the face, natural bounce, no lamp; cool grey-blue, low saturation, honest and naturalistic. The light stays consistent across all frames; no flicker."
+  },
+  {
+   "id": "azkaban-moonlight",
+   "inspired_by": "Harry Potter and the Prisoner of Azkaban",
+   "mood": "secret, spooky, late night",
+   "setup": {
+    "time": "deep night",
+    "key": "cold white-blue screen light from below/front, lighting only the face and hands",
+    "fill": "none",
+    "rim": "faint cold moonlight from the window",
+    "practicals": "lamp off",
+    "ambient": "near-black blue",
+    "atmosphere": "still, cold",
+    "contrast": "very high",
+    "palette": "cold blue-black with one cool white source"
+   },
+   "relight_prompt": "Relight this exact image. Keep the same person (face, identity, age, skin tone, expression), same pose, same clothes and jewellery, same room and every object in it, same camera position, framing and lens. Change ONLY the light: deep night: the room is near-black blue with faint cold moonlight at the window; the only real light is a cold white-blue glow from the screen in front, lighting just the face and hands from below; everything else falls into darkness; the lamp is off. Shadows must match the light directions and fall off naturally; light sources in the frame look physically on/off as described; realistic skin with texture, no beauty filter, no plain colour wash, no added or removed objects or text. Cinematic photograph.",
+   "video_prompt": "Relight this video. Keep every frame's motion, lip movement, expressions, person, clothes, room and framing identical. Change ONLY the lighting: deep night: the room is near-black blue with faint cold moonlight at the window; the only real light is a cold white-blue glow from the screen in front, lighting just the face and hands from below; everything else falls into darkness; the lamp is off. The light stays consistent across all frames; no flicker."
+  },
+  {
+   "id": "wick-neon",
+   "inspired_by": "John Wick",
+   "mood": "drama, power, danger",
+   "setup": {
+    "time": "night, city",
+    "key": "deep saturated blue city light through the window",
+    "fill": "blue",
+    "rim": "hard red-magenta neon edge on one side of the face and arm",
+    "practicals": "lamp off",
+    "ambient": "saturated blue",
+    "atmosphere": "slight haze",
+    "contrast": "high, neon noir",
+    "palette": "electric blue + red neon"
+   },
+   "relight_prompt": "Relight this exact image. Keep the same person (face, identity, age, skin tone, expression), same pose, same clothes and jewellery, same room and every object in it, same camera position, framing and lens. Change ONLY the light: night in the city: deep saturated electric-blue light floods in through the window and fills the room; a hard red-magenta neon light from the side cuts a bright rim along one side of the face, neck and arm; neon-noir contrast, slight haze; the lamp is off. Shadows must match the light directions and fall off naturally; light sources in the frame look physically on/off as described; realistic skin with texture, no beauty filter, no plain colour wash, no added or removed objects or text. Cinematic photograph.",
+   "video_prompt": "Relight this video. Keep every frame's motion, lip movement, expressions, person, clothes, room and framing identical. Change ONLY the lighting: night in the city: deep saturated electric-blue light floods in through the window and fills the room; a hard red-magenta neon light from the side cuts a bright rim along one side of the face, neck and arm; neon-noir contrast, slight haze; the lamp is off. The light stays consistent across all frames; no flicker."
+  },
+  {
+   "id": "jurassic-jungle-haze",
+   "inspired_by": "Jurassic World: Fallen Kingdom",
+   "mood": "adventure, humid, alive",
+   "setup": {
+    "time": "morning/afternoon sun",
+    "key": "warm sun shafts through the window from high on one side, visible god-rays in haze",
+    "fill": "green-gold bounce",
+    "rim": "warm sun edge",
+    "practicals": "lamp warm",
+    "ambient": "earthy green",
+    "atmosphere": "humid haze, visible beams",
+    "contrast": "medium-high",
+    "palette": "gold, moss green, earth"
+   },
+   "relight_prompt": "Relight this exact image. Keep the same person (face, identity, age, skin tone, expression), same pose, same clothes and jewellery, same room and every object in it, same camera position, framing and lens. Change ONLY the light: warm sunlight streams through the window from high on one side as visible volumetric shafts in humid haze, dappling the person and sofa; green-gold bounce in the shadows; warm sun edge on hair and shoulder. Shadows must match the light directions and fall off naturally; light sources in the frame look physically on/off as described; realistic skin with texture, no beauty filter, no plain colour wash, no added or removed objects or text. Cinematic photograph.",
+   "video_prompt": "Relight this video. Keep every frame's motion, lip movement, expressions, person, clothes, room and framing identical. Change ONLY the lighting: warm sunlight streams through the window from high on one side as visible volumetric shafts in humid haze, dappling the person and sofa; green-gold bounce in the shadows; warm sun edge on hair and shoulder. The light stays consistent across all frames; no flicker."
+  },
+  {
+   "id": "pi-golden-sunset",
+   "inspired_by": "Life of Pi",
+   "mood": "hope, divine, wonder",
+   "setup": {
+    "time": "golden hour",
+    "key": "low intense orange sun through the curtains, which glow orange",
+    "fill": "warm, low",
+    "rim": "strong orange rim on the face and hair from the window side",
+    "practicals": "lamp warm",
+    "ambient": "dark warm brown",
+    "atmosphere": "slight glow/bloom",
+    "contrast": "high",
+    "palette": "saturated orange-gold with dark warm shadows"
+   },
+   "relight_prompt": "Relight this exact image. Keep the same person (face, identity, age, skin tone, expression), same pose, same clothes and jewellery, same room and every object in it, same camera position, framing and lens. Change ONLY the light: golden hour: a low, intense orange sun shines through the curtains, which glow bright orange; it lays a strong orange rim on the hair and side of the face; the rest of the room sinks into dark warm brown; slight bloom, magical warmth. Shadows must match the light directions and fall off naturally; light sources in the frame look physically on/off as described; realistic skin with texture, no beauty filter, no plain colour wash, no added or removed objects or text. Cinematic photograph.",
+   "video_prompt": "Relight this video. Keep every frame's motion, lip movement, expressions, person, clothes, room and framing identical. Change ONLY the lighting: golden hour: a low, intense orange sun shines through the curtains, which glow bright orange; it lays a strong orange rim on the hair and side of the face; the rest of the room sinks into dark warm brown; slight bloom, magical warmth. The light stays consistent across all frames; no flicker."
+  },
+  {
+   "id": "lucy-blue-gold",
+   "inspired_by": "Lucy",
+   "mood": "intense focus, awakening",
+   "setup": {
+    "time": "blue hour",
+    "key": "cool blue light from the window onto the face",
+    "fill": "blue",
+    "rim": "none",
+    "practicals": "warm orange lamp creating a warm pool on the wall behind",
+    "ambient": "deep blue",
+    "atmosphere": "clean",
+    "contrast": "medium-high",
+    "palette": "cool blue person, warm orange accent behind"
+   },
+   "relight_prompt": "Relight this exact image. Keep the same person (face, identity, age, skin tone, expression), same pose, same clothes and jewellery, same room and every object in it, same camera position, framing and lens. Change ONLY the light: blue hour: cool blue window light falls on the face and body, the room is deep blue, and a warm orange lamp behind makes a glowing warm pool on the wall: cool person against a warm accent. Shadows must match the light directions and fall off naturally; light sources in the frame look physically on/off as described; realistic skin with texture, no beauty filter, no plain colour wash, no added or removed objects or text. Cinematic photograph.",
+   "video_prompt": "Relight this video. Keep every frame's motion, lip movement, expressions, person, clothes, room and framing identical. Change ONLY the lighting: blue hour: cool blue window light falls on the face and body, the room is deep blue, and a warm orange lamp behind makes a glowing warm pool on the wall: cool person against a warm accent. The light stays consistent across all frames; no flicker."
+  },
+  {
+   "id": "fury-road-desert",
+   "inspired_by": "Mad Max: Fury Road",
+   "mood": "fire, urgency, heat",
+   "setup": {
+    "time": "sunset",
+    "key": "hot amber-orange sun from the window side through haze",
+    "fill": "teal",
+    "rim": "hot orange",
+    "practicals": "lamp warm",
+    "ambient": "warm with teal shadows",
+    "atmosphere": "dusty heat haze",
+    "contrast": "high, saturated",
+    "palette": "burnt orange highlights, teal shadows"
+   },
+   "relight_prompt": "Relight this exact image. Keep the same person (face, identity, age, skin tone, expression), same pose, same clothes and jewellery, same room and every object in it, same camera position, framing and lens. Change ONLY the light: a hot amber-orange sunset sun pours in through the window through dusty heat haze, burning the curtains and one side of the person orange, with the shadows going teal; saturated and high contrast. Shadows must match the light directions and fall off naturally; light sources in the frame look physically on/off as described; realistic skin with texture, no beauty filter, no plain colour wash, no added or removed objects or text. Cinematic photograph.",
+   "video_prompt": "Relight this video. Keep every frame's motion, lip movement, expressions, person, clothes, room and framing identical. Change ONLY the lighting: a hot amber-orange sunset sun pours in through the window through dusty heat haze, burning the curtains and one side of the person orange, with the shadows going teal; saturated and high contrast. The light stays consistent across all frames; no flicker."
+  },
+  {
+   "id": "tenet-steel-teal",
+   "inspired_by": "Tenet",
+   "mood": "cerebral, controlled",
+   "setup": {
+    "time": "day",
+    "key": "soft cool daylight",
+    "fill": "even",
+    "rim": "none",
+    "practicals": "lamp off",
+    "ambient": "steel teal-green",
+    "atmosphere": "clean, sterile",
+    "contrast": "medium",
+    "palette": "teal-green, cold, desaturated"
+   },
+   "relight_prompt": "Relight this exact image. Keep the same person (face, identity, age, skin tone, expression), same pose, same clothes and jewellery, same room and every object in it, same camera position, framing and lens. Change ONLY the light: soft, cool, even daylight with a steel teal-green cast fills the room; the lamp is off; clean, sterile and controlled, muted skin tones. Shadows must match the light directions and fall off naturally; light sources in the frame look physically on/off as described; realistic skin with texture, no beauty filter, no plain colour wash, no added or removed objects or text. Cinematic photograph.",
+   "video_prompt": "Relight this video. Keep every frame's motion, lip movement, expressions, person, clothes, room and framing identical. Change ONLY the lighting: soft, cool, even daylight with a steel teal-green cast fills the room; the lamp is off; clean, sterile and controlled, muted skin tones. The light stays consistent across all frames; no flicker."
+  },
+  {
+   "id": "budapest-pastel",
+   "inspired_by": "The Grand Budapest Hotel",
+   "mood": "sweet, cheerful, storybook",
+   "setup": {
+    "time": "bright day",
+    "key": "big soft frontal light",
+    "fill": "high, shadows lifted",
+    "rim": "none",
+    "practicals": "lamp on, soft",
+    "ambient": "cream-pink",
+    "atmosphere": "clean, airy",
+    "contrast": "low, high-key",
+    "palette": "pastel pink, cream, powder blue"
+   },
+   "relight_prompt": "Relight this exact image. Keep the same person (face, identity, age, skin tone, expression), same pose, same clothes and jewellery, same room and every object in it, same camera position, framing and lens. Change ONLY the light: bright, soft, frontal high-key light with lifted shadows; airy cream and pastel pink tones, everything looks fresh and cheerful like a storybook. Shadows must match the light directions and fall off naturally; light sources in the frame look physically on/off as described; realistic skin with texture, no beauty filter, no plain colour wash, no added or removed objects or text. Cinematic photograph.",
+   "video_prompt": "Relight this video. Keep every frame's motion, lip movement, expressions, person, clothes, room and framing identical. Change ONLY the lighting: bright, soft, frontal high-key light with lifted shadows; airy cream and pastel pink tones, everything looks fresh and cheerful like a storybook. The light stays consistent across all frames; no flicker."
+  },
+  {
+   "id": "martian-dust",
+   "inspired_by": "The Martian",
+   "mood": "warm, grounded, hopeful",
+   "setup": {
+    "time": "afternoon",
+    "key": "warm amber sun from the window side, slightly behind",
+    "fill": "warm bounce",
+    "rim": "soft golden rim on hair",
+    "practicals": "lamp warm",
+    "ambient": "dusty amber",
+    "atmosphere": "fine dust haze with soft bloom",
+    "contrast": "medium",
+    "palette": "amber, terracotta, warm skin"
+   },
+   "relight_prompt": "Relight this exact image. Keep the same person (face, identity, age, skin tone, expression), same pose, same clothes and jewellery, same room and every object in it, same camera position, framing and lens. Change ONLY the light: warm amber afternoon sun from the window side, slightly behind, wraps the person with a soft golden rim on the hair; fine dusty haze and soft bloom; warm terracotta and amber tones. Shadows must match the light directions and fall off naturally; light sources in the frame look physically on/off as described; realistic skin with texture, no beauty filter, no plain colour wash, no added or removed objects or text. Cinematic photograph.",
+   "video_prompt": "Relight this video. Keep every frame's motion, lip movement, expressions, person, clothes, room and framing identical. Change ONLY the lighting: warm amber afternoon sun from the window side, slightly behind, wraps the person with a soft golden rim on the hair; fine dusty haze and soft bloom; warm terracotta and amber tones. The light stays consistent across all frames; no flicker."
+  }
+ ]
+}
