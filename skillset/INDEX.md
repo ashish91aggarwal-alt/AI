@@ -1,6 +1,6 @@
 # Skillset index
 
-Open trials with worked examples: [trials.md](trials.md) · Profiles for weekly scouting: [scout-profiles.md](scout-profiles.md)
+Open trials with worked examples: [trials.md](trials.md) · Profiles for weekly scouting: [scout-profiles.md](scout-profiles.md) · Weekly trends: [../tarot-talk/trends/latest.md](../tarot-talk/trends/latest.md)
 
 | Entry | Status | For |
 |---|---|---|
@@ -19,7 +19,7 @@ Open trials with worked examples: [trials.md](trials.md) · Profiles for weekly 
 | [Teleport entrance (hook)](editing/teleport.md) | trial (tarot-talk) | tarot-talk, kids |
 | [J cut and L cut](editing/jl-cuts.md) | candidate | all |
 | [Five cinematic transitions](editing/transitions.md) | candidate | all |
-| [Content formats](formats.md) | trial (tarot-talk). For: tarot-talk, hindi-romance. | tarot-talk, hindi-romance. |
+| [Content formats](formats.md) (3 new candidates 2026-12-14) | trial + candidate (tarot-talk) | tarot-talk, hindi-romance. |
 | [Hooks that recur in shared reels](hooks.md) | mixed | all |
 | [Saved profiles for weekly scouting (new videos only)](scout-profiles.md) | mixed | all |
 | [SFX system: where each sound goes](sfx.md) | approved by request (Ashish 2026-12-09: "add to sfx library and sfx skill") | all |
