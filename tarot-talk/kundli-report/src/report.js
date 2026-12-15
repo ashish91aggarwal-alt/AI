@@ -642,7 +642,7 @@ function buildReport(input) {
       put("w_books", "W", "What the classical books agree on", "ग्रंथों की सहमति", [
         { t: "p", x: "These lines come from the classical Jyotish books, matched to where your planets sit. A line is shown only when at least two books say it for your chart, after weighing each planet's strength, and only when it is more marked in your chart than in most charts." },
         { t: "table", head: ["Part of life", "What the books say", "Books agreeing"], rows: CL.client.map(l => [TH[l.theme] || l.theme, (l.tone === "-" ? "Watch-point: " : "") + l.en, String(l.books.length) + " (" + l.refs.join(" · ") + ")"]) },
-        { t: "note", kind: "info", x: "Each line is a tendency the texts describe, not a verdict. Health, looks, marriage, children and family lines are not printed here." + (CL.lagna_used ? "" : " Your birth time is not exact enough for the lagna, so only lines that do not need it are used.") }]); }
+        { t: "note", kind: "info", x: "Each line is a tendency the texts describe, not a verdict. Health, looks, marriage, children and family lines are not printed here." + (CL.lagna_used ? "" : " Your birth time is not exact enough for the lagna, so only lines that do not need it are used.") + (CL.nav_used === false ? " Your birth time is not exact enough for the navamsa, so navamsa lines are left out." : "") }]); }
     const kundliB = old.chart ? old.chart.blocks.find(b => b.t === "kundli") : null, posT = old.chart ? old.chart.blocks.find(b => b.t === "table") : null;
     const pcards = PL.map(p => {
       const pl = P[p], m = M && M[p], per = PERSONA[p] || {}, fl = chartFaults(c, p, given), k = ks[p], x = [], notes = [];
@@ -670,7 +670,11 @@ function buildReport(input) {
     put("w_numbers", "W", "Your numbers", "अंक ज्योतिष", nb4);
 
     // ---------- N. WHERE YOU ARE NOW ----------
-    if (old.nowperiod) put("n_period", "N", old.nowperiod.title, old.nowperiod.hi, old.nowperiod.blocks);
+    // what the dasha chapters of the books read for the running period (engine/classical_match.py read_period, batch 3)
+    if (old.nowperiod) { const CP = K.classical && K.classical.period, nb5 = old.nowperiod.blocks.slice();
+      if (CP && CP.client && CP.client.length) nb5.push({ t: "p", x: "**What the books read for this period (" + CP.md + (CP.ad ? " main period, " + CP.ad + " sub-period" : " main period") + ").** These come from the dasha chapters of the classical books, matched to where these planets sit in your chart and weighed by their strength. They describe the period as a whole, not a date." },
+        { t: "list", items: CP.client.map(l => (l.tone === "-" ? "Watch-point: " : "") + l.en + " (" + l.refs.join(" · ") + ")") });
+      put("n_period", "N", old.nowperiod.title, old.nowperiod.hi, nb5); }
     if (old.month) { const mb = old.month.blocks.filter(b => b.t !== "callout"); put("n_month", "N", old.month.title.replace(/^This month: /, "This month, "), old.month.hi, mb); }
 
     // ---------- P. HOW THE YEAR GONE BY WENT ----------

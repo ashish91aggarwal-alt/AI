@@ -8,6 +8,7 @@ import corpus_loader as C
 fails = []
 D = M.data()
 V = D["vocab"]
+PV = D["period_vocab"]
 corpus = {r["id"]: r for r in C.load_all()}
 adv = {r["id"] for r in C.advisable()}
 
@@ -16,7 +17,7 @@ for r in D["rules"]:
     if r["rule"] not in corpus: fails.append(r["id"] + ": no such corpus rule")
     if r["traits"] and r["rule"] not in adv: fails.append(r["id"] + ": traits on a rule that is not advisable")
     for t in r["traits"]:
-        if t["key"] not in V: fails.append(r["id"] + ": unknown key " + t["key"])
+        if t["key"] not in (PV if r.get("period") else V): fails.append(r["id"] + ": unknown key " + t["key"])
     for br in r["cond"].get("any", [r["cond"]]):
         if not 1 <= len(br["all"]) <= 4: fails.append(r["id"] + ": branch with %d atoms" % len(br["all"]))
 if len({r["id"] for r in D["rules"]}) != len(D["rules"]): fails.append("duplicate placement ids")
@@ -30,6 +31,20 @@ for k, v in V.items():
         if not v.get("hi"): fails.append(k + ": no Hindi line")
     for o in v.get("opposes", []):
         if o not in V or k not in V[o].get("opposes", []): fails.append(k + ": opposes not symmetric with " + o)
+
+# 2b. period wording: same bans, no dates or timing words, opposes symmetric, Hindi present
+TIME = re.compile(r"\b(19|20)\d\d\b|\b(month|year)s?\b", re.I)
+for k, v in PV.items():
+    if v["client"]:
+        if BAN.search(v["en"]): fails.append(k + ": banned word in period line")
+        if TIME.search(v["en"]): fails.append(k + ": period line names a date")
+        if not v.get("hi"): fails.append(k + ": no Hindi period line")
+    for o in v.get("opposes", []):
+        if o not in PV or k not in PV[o].get("opposes", []): fails.append(k + ": period opposes not symmetric with " + o)
+# private themes stay private in period lines too
+PRIV = {"health", "looks", "marriage", "children", "family", "mind"}
+for k, v in PV.items():
+    if v["client"] and v["theme"] in PRIV: fails.append(k + ": period line on a private theme " + v["theme"])
 
 # 3. atoms and weights on a hand-made chart
 S = {n: i for i, n in enumerate(M.SIGNS)}
@@ -59,6 +74,7 @@ if g < 0.5: fails.append("exalted Saturn too weak")
 
 # 4. sweep: 60 random charts, client lines safe, agreed and traceable
 rng = random.Random(6060)
+pcounts = []
 counts, themes, tones, lagna_free = [], collections.Counter(), collections.Counter(), 0
 from chart import BirthData
 from analysis import analyse
@@ -86,9 +102,20 @@ for i in range(60):
                 for q in e["rules"]:
                     rr = next(r for r in D["rules"] if r["id"] == q["id"])
                     if M.uses_lagna(rr["cond"]): fails.append("chart %d: lagna rule used with an unsure birth time" % i)
+        if ok:
+            P = M.read_period(ch, lagna_ok=True)
+            pcounts.append(len(P["client"]))
+            for l in P["client"]:
+                if not PV[l["key"]]["client"]: fails.append("chart %d: private period key shown" % i)
+                for rid in l["rules"]:
+                    base = rid.split("#")[0]
+                    if base not in adv or C.gate_hits(corpus[base]): fails.append("chart %d: period line from a held-back rule %s" % (i, rid))
+                for o in PV[l["key"]].get("opposes", []):
+                    if any(x["key"] == o for x in P["client"]): fails.append("chart %d: opposite period lines" % i)
 zero = sum(1 for n in counts if n == 0)
 if zero > 12: fails.append("%d of 60 charts get no line" % zero)
 print("sweep: lines per chart min %d, median %d, max %d; charts with none %d; themes %s; tones %s; lagna-free lines %d"
       % (min(counts), sorted(counts)[30], max(counts), zero, dict(themes.most_common()), dict(tones), lagna_free))
+print("period sweep: lines per chart min %d, median %d, max %d; charts with none %d" % (min(pcounts), sorted(pcounts)[30], max(pcounts), pcounts.count(0)))
 print("FAIL\n" + "\n".join(fails[:40]) if fails else "classical_match: PASS (%d placement rules, %d keys)" % (len(D["rules"]), len(V)))
 sys.exit(1 if fails else 0)

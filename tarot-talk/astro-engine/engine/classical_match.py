@@ -95,8 +95,11 @@ def aspects(p: str, from_sign: int) -> set:
 
 class Chart:
     """Minimal birth-chart facts: sign index per planet, lagna sign index, combust and vargottama sets."""
-    def __init__(self, sign: dict, lagna: int, combust=(), vargottama=(), retro=(), waxing=None):
+    def __init__(self, sign: dict, lagna: int, combust=(), vargottama=(), retro=(), waxing=None,
+                 nav=None, nav_lagna=None, drek=None, md=None, ad=None):
         self.sign, self.lagna = dict(sign), lagna
+        self.nav, self.nav_lagna, self.drek = dict(nav or {}), nav_lagna, dict(drek or {})   # batch 3: D9, D3
+        self.md, self.ad = md, ad                                                          # running Vimshottari lords
         self.combust, self.vargottama, self.retro = set(combust), set(vargottama), set(retro) - {"Rahu", "Ketu"}
         # waxing Moon: Moon 1-7 signs from the Sun (whole sign) when the exact phase is not given
         self.waxing = waxing if waxing is not None else 1 <= (self.sign["Moon"] - self.sign["Sun"]) % 12 <= 6
@@ -132,7 +135,12 @@ class Chart:
         rt = [p for p, d in r["planets"].items() if d.get("retrograde")]
         lon = {p["name"]: p["longitude"] for p in r["chart"]["planets"]}
         wax = ((lon["Moon"] - lon["Sun"]) % 360) < 180 if "Moon" in lon and "Sun" in lon else None
-        return cls(sg, lag, comb, varg, rt, wax)
+        nav = {p["name"]: SIGNS.index(p["navamsa"]) for p in r["chart"]["planets"] if p.get("navamsa") in SIGNS}
+        L = r["chart"]["lagna"]
+        drek = {n: drekkana(x) for n, x in list(lon.items()) + [("Lagna", L["longitude"])]}
+        md = r["dasha"][0]["md"] if r.get("dasha") else None
+        ad = r["dasha"][0]["ad"] if r.get("dasha") else None
+        return cls(sg, lag, comb, varg, rt, wax, nav, SIGNS.index(L["navamsa"]) if L.get("navamsa") in SIGNS else None, drek, md, ad)
 
     def house(self, p):
         return (self.sign[p] - self.lagna) % 12 + 1
@@ -149,8 +157,39 @@ class Chart:
         return d
 
 
+def drekkana(lon: float) -> int:
+    """Parashari drekkana: first third the sign itself, second the 5th from it, third the 9th."""
+    s, d = int(lon // 30) % 12, lon % 30
+    return (s + (0 if d < 10 else 4 if d < 20 else 8)) % 12
+
+
+def _sub(c, v):
+    """'@dasha' / '@bhukti' stand for the running mahadasha / sub-period lord."""
+    sub = {"@dasha": c.md, "@bhukti": c.ad}
+    if isinstance(v, list):
+        return [sub.get(x, x) if isinstance(x, str) else x for x in v]
+    return sub.get(v, v) if isinstance(v, str) else v
+
+
 def atom(c: Chart, a: dict) -> bool:
     (k, v), = a.items()
+    v = _sub(c, v)
+    if v is None or (isinstance(v, list) and None in v):
+        return False
+    # batch 3: divisional charts and the running period
+    if k == "in_navamsa": return v[0] in c.nav and c.nav[v[0]] == SIGNS.index(v[1])
+    if k == "navamsa_lagna": return c.nav_lagna == SIGNS.index(v)
+    if k == "navamsa_dignity":
+        if v[0] not in c.nav: return False
+        d = dignity_of(v[0], c.nav[v[0]])
+        return d == v[1] or (v[1] == "own" and c.nav[v[0]] in OWN.get(v[0], []))
+    if k == "navamsa_lord": return v[0] in c.nav and LORD[c.nav[v[0]]] == v[1]
+    if k == "vargottama": return v in c.nav and c.nav[v] == c.sign[v]
+    if k == "in_drekkana": return v[0] in c.drek and c.drek[v[0]] == SIGNS.index(v[1])
+    if k == "dasha": return c.md == v
+    if k == "bhukti": return c.ad == v
+    if k == "bhukti_from_dasha": return c.md is not None and c.ad is not None and c.rel(c.ad, c.md) == v
+    if k == "dasha_lord_of": return c.md is not None and c.lord(v) == c.md
     if k == "in_house": return c.house(v[0]) == v[1]
     if k == "from_moon": return c.rel(v[0], "Moon") == v[1]
     if k == "from_sun": return c.rel(v[0], "Sun") == v[1]
@@ -212,6 +251,9 @@ def planets_in(cond: dict, c: "Chart" = None) -> list:
         for a in br["all"]:
             (k, v), = a.items()
             if k == "lagna": out.append("@lagna")
+            elif k in ("dasha", "bhukti", "vargottama"): out.append(v)
+            elif k in ("bhukti_from_dasha", "dasha_lord_of", "navamsa_lagna"):
+                if c is not None and c.md: out.append(c.md)
             elif k in ("alone", "strong", "weak", "kendra", "trikona", "dusthana"): out.append(v)
             elif k.startswith("lord") and c is not None:
                 hs = v if isinstance(v, list) else [v]
@@ -222,13 +264,13 @@ def planets_in(cond: dict, c: "Chart" = None) -> list:
                     if k == "lord_with": out.append(hs[1])
             elif k in ("benefic_in", "malefic_in", "no_malefic_in", "no_benefic_in", "house_aspected_by_benefic", "house_aspected_by_malefic"):
                 continue
-            elif isinstance(v, list): out += [x for x in v if x in PLANETS]
+            elif isinstance(v, list): out += [x for x in v if x in PLANETS or x in ("@dasha", "@bhukti")]
     return list(dict.fromkeys(out))
 
 
 def weights(c: Chart, cond: dict):
     """(good, bad) multipliers for a matched rule, from the dignity of the planets it names (steps 1-4)."""
-    ps = planets_in(cond, c)
+    ps = [x for x in (_sub(c, p) for p in planets_in(cond, c)) if x]
     if ps == ["@lagna"] and "any" in cond and all(list(a)[0] == "lagna" for br in cond["any"] for a in br["all"]):
         lags = [SIGNS.index(br["all"][0]["lagna"]) for br in cond["any"]]
         for p in PLANETS - {"Rahu", "Ketu"}:            # "Venus as 11th lord" written as a list of lagnas: weigh Venus
@@ -254,7 +296,8 @@ def weights(c: Chart, cond: dict):
     return sum(gs) / len(gs), sum(bs) / len(bs)
 
 
-HOUSE_ATOMS = {"in_house", "lagna", "aspects_house", "lord_in", "lords_together", "lord_with", "lord_dignity",
+NAV_ATOMS = {"in_navamsa", "navamsa_lagna", "navamsa_dignity", "navamsa_lord", "vargottama", "in_drekkana"}
+HOUSE_ATOMS = {"in_house", "lagna", "aspects_house", "navamsa_lagna", "dasha_lord_of", "lord_in", "lords_together", "lord_with", "lord_dignity",
                "lord_aspected_by", "lords_exchange", "benefic_in", "malefic_in", "no_malefic_in", "no_benefic_in",
                "house_aspected_by_benefic", "house_aspected_by_malefic", "kendra", "trikona", "dusthana",
                "lord_kendra", "lord_trikona", "lord_dusthana"}
@@ -264,12 +307,21 @@ def uses_lagna(cond: dict) -> bool:
     return any(list(a)[0] in HOUSE_ATOMS for br in cond.get("any", [cond]) for a in br["all"])
 
 
-def match(c: Chart, lagna_ok: bool = True):
+def uses_nav(cond: dict) -> bool:
+    return any(list(a)[0] in NAV_ATOMS for br in cond.get("any", [cond]) for a in br["all"])
+
+
+def match(c: Chart, lagna_ok: bool = True, nav_ok: bool = True, period: bool = False):
     """Every rule whose condition holds, with its weights. With an unsure birth time (lagna changes within the
-    checked minutes) rules that need the lagna or houses are skipped."""
+    checked minutes) rules that need the lagna or houses are skipped; with an unsure navamsa, D9/D3 rules too.
+    period=False: birth-chart rules; period=True: results of the running dasha (batch 3)."""
     out = []
     for r in data()["rules"]:
+        if bool(r.get("period")) != period:
+            continue
         if not lagna_ok and uses_lagna(r["cond"]):
+            continue
+        if not nav_ok and uses_nav(r["cond"]):
             continue
         if holds(c, r["cond"]):
             g, b = weights(c, r["cond"])
@@ -315,7 +367,11 @@ def sample_charts(n=400, seed=1515):
         varg = [p["name"] for p in v["planets"] if p.get("navamsa") == p["sign"]]
         rt = [p["name"] for p in v["planets"] if p.get("retrograde")]
         moon = next(p for p in v["planets"] if p["name"] == "Moon")["longitude"]
-        out.append(Chart(sg, SIGNS.index(v["lagna"]["sign"]), comb, varg, rt, ((moon - sun) % 360) < 180))
+        nav = {p["name"]: SIGNS.index(p["navamsa"]) for p in v["planets"] if p.get("navamsa") in SIGNS}
+        drek = {p["name"]: drekkana(p["longitude"]) for p in v["planets"]}
+        drek["Lagna"] = drekkana(v["lagna"]["longitude"])
+        out.append(Chart(sg, SIGNS.index(v["lagna"]["sign"]), comb, varg, rt, ((moon - sun) % 360) < 180,
+                         nav, SIGNS.index(v["lagna"]["navamsa"]), drek))
     return out
 
 
@@ -342,10 +398,10 @@ def base():
     return json.load(open(BASE_FILE))["base"]
 
 
-def read(c: Chart, max_per_theme=2, max_total=12, lagna_ok: bool = True):
+def read(c: Chart, max_per_theme=2, max_total=12, lagna_ok: bool = True, nav_ok: bool = True):
     """The reading: client lines (agreed, not contradicted, above the base rate) and the full log for Sakshi."""
     V = data()["vocab"]
-    m = match(c, lagna_ok)
+    m = match(c, lagna_ok, nav_ok)
     s = scores(m)
     B = base()
     log, shown = [], []
@@ -381,6 +437,44 @@ def read(c: Chart, max_per_theme=2, max_total=12, lagna_ok: bool = True):
     lines = [{"key": e["key"], "theme": e["theme"], "tone": e["tone"], "en": V[e["key"]]["en"], "hi": V[e["key"]]["hi"],
               "books": e["books"], "refs": [r["ref"] for r in e["rules"]], "rules": [r["id"] for r in e["rules"]]} for e in picked]
     return {"client": lines, "all": sorted(s.values(), key=lambda e: -e["score"]), "clashes": log, "matched": len(m), "lagna_used": lagna_ok}
+
+
+def scores_period(matched):
+    PV = data()["period_vocab"]
+    best = {}
+    for r in matched:
+        for t in r["traits"]:
+            w = r["bad"] if t["tone"] == "-" else r["good"]
+            if w <= 0:
+                continue
+            e = best.setdefault(t["key"], {})
+            fam = family(r["book"])
+            if w > e.get(fam, (-1, None))[0]:
+                e[fam] = (w, r)
+    return {k: {"key": k, "score": round(sum(w for w, _ in e.values()), 3), "books": sorted(e),
+                "rules": [{"id": r["id"], "ref": r["ref"], "weight": round(w, 3)} for w, r in e.values()],
+                "tone": PV[k]["tone"], "theme": PV[k]["theme"], "client": PV[k]["client"]} for k, e in best.items()}
+
+
+def read_period(c: Chart, lagna_ok: bool = True, nav_ok: bool = True, max_total=4, min_score=0.25):
+    """What the books read for the running mahadasha / sub-period (batch 3). Dasha results are given mainly by
+    BPHS 47-60, so one book is enough here; a line still needs a planet able to give it (weight above zero),
+    no stronger opposite, and a client theme. These are tradition's reading of the period, not dates."""
+    PV = data()["period_vocab"]
+    m = match(c, lagna_ok, nav_ok, period=True)
+    s = scores_period(m)
+    shown = []
+    for k, e in sorted(s.items(), key=lambda kv: -kv[1]["score"]):
+        opp = [o for o in PV[k].get("opposes", []) if o in s and s[o]["score"] >= e["score"]]
+        why = "private theme" if not e["client"] else "books disagree" if opp else "weak after dignity" if e["score"] < min_score else None
+        e["held"] = why
+        if not why and len(shown) < max_total:
+            shown.append(e)
+        elif not why:
+            e["held"] = "past the cap"
+    lines = [{"key": e["key"], "theme": e["theme"], "tone": e["tone"], "en": PV[e["key"]]["en"], "hi": PV[e["key"]]["hi"],
+              "books": e["books"], "refs": [r["ref"] for r in e["rules"]], "rules": [r["id"] for r in e["rules"]]} for e in shown]
+    return {"md": c.md, "ad": c.ad, "client": lines, "all": sorted(s.values(), key=lambda e: -e["score"]), "matched": len(m)}
 
 
 if __name__ == "__main__":
