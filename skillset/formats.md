@@ -78,3 +78,10 @@
 - **Static deity + lyric captions synced to a sung song** (Source: https://www.instagram.com/reel/Dgo2FXsOI0O/ 16.9M and https://www.instagram.com/reel/DggkMdvTnF1/ 3.5M): one or a few slow close-ups of a deity statue/art; each sung line appears as on-screen text on its beat; music only, loops. Differs from "static devotional art + trending romantic song" by the synced lyric text. Status: candidate. For: tarot-talk.
 - **One-line plea to God over a static deity** (Source: https://www.instagram.com/reel/DgnErBwI5-E/ 995K and https://www.instagram.com/reel/DgsPzFDMKJN/ 788K): same text reused by many pages ("Bhagwaan ji thodi si bhi 'Daya' nahi aati kya mujh par"); static Hanuman/Shivling, soft music. Sincere, not cheeky. Status: candidate. For: tarot-talk.
 - **Date + day greeting opener** (Source: https://www.instagram.com/reel/DgncLJDv0dh/ 3.9M and https://www.instagram.com/reel/DgpU9FiIrHW/ 2.4M): black card "8 December 2026 · shubh Mangalvar" → deity/temple shots on the beat. Makes a daily post feel timely. Status: candidate. For: tarot-talk.
+
+## Quality notes (2026-12-15 previews DffQC5QTHjh, DdJXISIBBPa)
+- Free art that downloads from the cloud run when Commons/Openverse return 429: Wellcome Collection (api.wellcomecollection.org + iiif) and Cleveland Museum open access. Check each item's licence.
+- Old miniatures keep flat light and small faces whatever the grade; for a cinematic love close-up choose a painting with touching faces, or a generated image after Approve spend.
+- Green/teal grade: mask it to dark ground pixels (luma < 0.27), else blue-shaded skin turns sickly.
+- Name-reveal cartoons: first name on frame 1, then every 0.5 s; names in an arc above the crown (they do not fit beside the head); closed smiling eyes from the start.
+- Dings over music: bells at 0.7 with music at 0.4 read clearly; bells at 0.16 over full music were masked. `tarot-talk/previews/mix_calm.sh` does the riser start, dings and fade.

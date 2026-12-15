@@ -1,0 +1,6 @@
+# bash mix_calm.sh <silent.mp4> <out.mp4> <dur> <fade> [ding times...]  riser + whoosh stack ending at 0.5 s, then calm track
+set -e; A=$(cd "$(dirname "$0")/../assets/audio"; pwd); D=$3; F=$4; IN=$1; O=$2; shift 4
+S=$A/sfx-library; n=0; dl=""; mx=""; for t in "$@"; do ms=$(python3 -c "print(int($t*1000))"); dl="$dl;[$((5+n))]aresample=48000,aformat=channel_layouts=stereo,adelay=$ms|$ms,volume=${DING:-0.7}[d$n]"; mx="$mx[d$n]"; n=$((n+1)); done
+args=(); for t in "$@"; do args+=(-i $S/ding-bell-heavy-01.wav); done
+st=$(python3 -c "print($D-$F)")
+ffmpeg -y -loglevel error -i $IN -ss ${SS:-12} -i $A/music/indian-calm-yaman-D-48s.mp3 -i $S/whoosh-long-low-01.wav -i $S/whoosh-long-mid-01.wav -f lavfi -t 0.5 -i "anoisesrc=c=pink:a=0.25:r=48000" "${args[@]}" -filter_complex "[1]aresample=48000,aformat=channel_layouts=stereo,afade=t=in:d=0.06,volume=${MUS:-1},adelay=500|500[m];[2]aresample=48000,aformat=channel_layouts=stereo,atrim=0.4,asetpts=PTS-STARTPTS,volume=0.25[a];[3]aresample=48000,aformat=channel_layouts=stereo,atrim=0.5,asetpts=PTS-STARTPTS,volume=0.18[b];[4]aformat=channel_layouts=stereo,highpass=f=900,afade=t=in:d=0.5:curve=exp[r]$dl;[m][a][b][r]${mx}amix=inputs=$((4+n)):normalize=0,apad,atrim=0:$D,loudnorm=I=-16:TP=-1.5,aresample=48000,afade=t=out:st=$st:d=$F[o]" -map 0:v -map "[o]" -c:v copy -c:a aac -b:a 192k -t $D -movflags +faststart $O
