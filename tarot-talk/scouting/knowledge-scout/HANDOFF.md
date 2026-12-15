@@ -1,4 +1,4 @@
-# Knowledge scout: handoff (state at 15 Dec 2026, 15:30 IST)
+# Knowledge scout: handoff (state at 15 Dec 2026, 16:30 IST, after wave 6)
 
 Read this first to continue the "grow engine knowledge" work in a new chat. Everything needed is in the repo;
 nothing lives only in a chat. Branch `claude/project-thread-b2iz12`, PR 4 (merge before the 05:17 IST daily run).
@@ -25,8 +25,16 @@ nothing lives only in a chat. Branch `claude/project-thread-b2iz12`, PR 4 (merge
 | Daily scheduled run prompt | `scouting/knowledge-scout/daily-prompt.md` (task trig_01XiAXgJtqYNpgCPhFuxKqNz, 05:17 IST) |
 | Teacher rotation and topic queue | `scouting/knowledge-scout/sources.json` |
 
-Coverage now: 454/849 (53%). samhita 100%, remedy 87%, hora 79%, jaimini 50%, kp 33%, tajika 33%,
-numbers 17%, muhurta 13%, prashna 2%, vastu 0% (202 ch), swara 0%, nadi 0%, ayurveda 0%.
+Coverage now: 561/851 (66%), 17,205 rules (8,774 advisable, 8,431 sacred reading). samhita 100%, prashna 100%,
+remedy 99%, hora 89%, jaimini 50%, muhurta 44%, kp 33%, tajika 33%, numbers 17%, vastu 6% (202 ch), swara 0%,
+nadi 0%, ayurveda 0%.
+
+Wave 6 (15 Dec, branch claude/project-thread-7fm83h, stacked on PR 4): Prashna Marga 2-32 (Raman), Hora Sara 1-32
+(Santhanam, `HoraSaraRSanthanamEng`), Shatpanchasika (`ShatpanchashikaVSSastri`), Prashna Tantra (`PrashnaTantra`),
+Muhurta Chintamani ch.3-5, 7-11 (`muhurta-chintamani`, Hindi tika; text has 13 ch, 12 vastu and 13 griha-pravesha
+unread), Vishwakarma Prakash 1-13 (`vishwakarma-prakash`), remedy leftovers (Agni 121, Garuda 79, Wed-Sat vratas,
+Manu 2/3/4/5/11 + Yajnavalkya achara). Checker: ~80 rules verified, 188 flipped to advise false, 2 known->new.
+Wave 6 took ~25 min wall clock for 8 parallel readers + 6 min checker.
 
 ## Method that works (keep it)
 1. Pick chapters from the `coverage.py` queue. Split into readers of ~15-25 chapters each (a 1.3 MB text is too
@@ -59,6 +67,9 @@ numbers 17%, muhurta 13%, prashna 2%, vastu 0% (202 ch), swara 0%, nadi 0%, ayur
 - Text variants: Moon AV from Jupiter (Phaladeepika 23.4), Mandi timing, Kalachakra savya/apasavya labels,
   SAV grading 30/25, Saravali AV rows (Mercury, Venus, Saturn), Venus moolatrikona 0-5 in Saravali,
   Jupiter japa 80,000 (Mantra Mahodadhi) vs engine 19,000, nakshatra-tree table differs (Mantra Mahodadhi 9).
+- Wave 6: Hora Sara gives Jupiter moolatrikona Sag 0-5 (engine 0-10), Venus Libra 0-20 (engine 0-15), aspect
+  fractions 3/4, 1/2, 1/4 (engine continuous); Prashna Marga 32.3-11 AV bindus for Moon, Mercury, Jupiter, Venus,
+  Saturn differ from BPHS tables in engine/strength.py; Prashna Marga badhaka counted from arudha (engine from lagna).
 - Earlier: gandanta windows, tithi gandanta missing, Krishna Chaturdashi 6 parts, Mercury/Ketu japa conflicts.
 
 ## Next steps (in order)
@@ -66,9 +77,10 @@ numbers 17%, muhurta 13%, prashna 2%, vastu 0% (202 ch), swara 0%, nadi 0%, ayur
 2. Still unread or partial: Lal Kitab 1952 farman pp.235+ and 120-yr varshphal table (no free readable copy;
    ask owner for a clean copy); Mantra Maharnava devata khand (archive.org
    kulm-hindi-mantra-maharnava-devata-khand-ram-kumar-rai); vratas for Wed/Thu/Fri/Sat; Agni Purana ch.121.
-3. Biggest gaps by size: vastu (Mayamata 36, Vishwakarma Prakash 13, Manasara 70, Samarangana 83),
-   prashna (Prashna Marga 31, Shatpanchasika 7), Hora Sara 32, swara (Narapati Jayacharya 20), nadi 12,
-   muhurta (Muhurta Chintamani rest, Kalaprakashika 12).
+3. Biggest gaps by size: vastu (Mayamata 36, Manasara 70, Samarangana 83), swara (Narapati Jayacharya 20),
+   nadi 12, muhurta (Muhurta Chintamani 12-13, Kalaprakashika 12), hora (Sarvartha Chintamani 10, Hora Ratnam 10,
+   Jataka Tattva 8, Mansagari, Laghu Parashari), Jaimini Upadesa 3-4, Tajika Neelakanthi 2-3, ayurveda 6.
+   Still not readable: Yajnavalkya prayaschitta (English), Vrataraja / Nirnaya Sindhu.
 4. Wire `advisable()` rules into the remedy engine only via reviewed rules (owner's remedy batches A-D rule:
    tests, T1 re-run, 60-chart check, independent review).
 
