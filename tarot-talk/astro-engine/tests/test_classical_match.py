@@ -72,6 +72,14 @@ chk += [({"lord_in": [10, 7]}, True), ({"lord_dignity": [10, "exalted"]}, True),
 chk += [({"from_planet": ["Jupiter", "Moon", 3]}, True), ({"from_planet": ["Moon", "Jupiter", 11]}, True),
         ({"from_planet": ["Sun", "Mercury", 1]}, True), ({"from_planet": ["Jupiter", "Moon", 4]}, False),
         ({"from_planet": ["Saturn", "Sun", 7]}, True)]
+# batch 5 atoms: meets_first (first occupied sign forward from X holds Y, X's own sign not counted), empty_from, lord_strong / lord_weak
+chk += [({"meets_first": ["Moon", "Jupiter"]}, True), ({"meets_first": ["Moon", "Rahu"]}, False), ({"meets_first": ["Jupiter", "Rahu"]}, True),
+        ({"meets_first": ["Sun", "Moon"]}, True), ({"meets_first": ["Sun", "Mercury"]}, False),
+        ({"empty_from": ["Moon", 2]}, True), ({"empty_from": ["Moon", 3]}, False), ({"empty_from": ["Sun", 1]}, False),
+        ({"lord_strong": 10}, True), ({"lord_weak": 1}, False), ({"lord_strong": 3}, False), ({"lord_weak": 3}, True)]
+if not M.uses_lagna({"all": [{"lord_strong": 10}]}) or not M.uses_lagna({"all": [{"lord_weak": 1}]}): fails.append("lord_strong / lord_weak need the lagna")
+if M.planets_in({"all": [{"lord_strong": 10}]}, c) != ["Saturn"]: fails.append("lord_strong must weigh the house lord")
+if M.planets_in({"all": [{"meets_first": ["Moon", "Jupiter"]}]}, c) != ["Moon", "Jupiter"]: fails.append("meets_first must weigh both planets")
 if M.planets_in({"all": [{"from_planet": ["Jupiter", "Moon", 3]}]}, c) != ["Jupiter", "Moon"]: fails.append("from_planet must weigh both planets")
 if M.atom(M.Chart(c.sign, S["Aries"]), {"from_planet": ["Jupiter", "@dasha", 3]}): fails.append("from_planet with no running dasha must be false")
 # exchange by houses: Taurus lagna, Venus in Capricorn (9th), Saturn in Taurus (1st) = 1-9 exchange, not 1-10

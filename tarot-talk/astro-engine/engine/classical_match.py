@@ -21,6 +21,9 @@ How it weighs, the way a working astrologer reads the books, each step itself fr
   nodes' 5th and 9th; a strong Moon is waxing and not in Scorpio, a weak Moon waning or in Scorpio.
   Batch 4 atom: from_planet [X, Y, n] is true when X sits in the nth sign counted from Y's sign (Y = 1st);
   both planets are named, so both are weighed.
+  Batch 5 atoms: meets_first [X, Y] (Nadi "X meets Y first"): counting forward from X's sign, the first sign that
+  holds any planet holds Y (X's own sign is not counted); empty_from [X, n]: no planet in the nth sign from X;
+  lord_strong h / lord_weak h: the lord of house h is strong / weak as above.
   5. Agreement: a trait is shown to a client only when at least two different books give it for this chart, each
      with a weight above zero (a combust or debilitated planet's book does not count).
   6. Contradictions: when books give opposite traits (vocab "opposes"), the weaker side is dropped and the
@@ -233,6 +236,16 @@ def atom(c: Chart, a: dict) -> bool:
     if k == "weak": return c.weak(v)
     if k in ("kendra", "trikona", "dusthana"): return c.house(v) in KTD[k]
     if k in ("lord_kendra", "lord_trikona", "lord_dusthana"): return c.house(c.lord(v)) in KTD[k[5:]]
+    # batch 5 (Hora Ratnam, Nadi, Jataka Tattva, Sarvartha Chintamani)
+    if k == "lord_strong": return c.strong(c.lord(v))
+    if k == "lord_weak": return c.weak(c.lord(v))
+    if k == "empty_from": return not any(q != v[0] and c.rel(q, v[0]) == v[1] for q in c.sign)
+    if k == "meets_first":                              # Nadi: moving forward from X, the first occupied sign holds Y
+        for n in range(2, 13):
+            here = [q for q in c.sign if q != v[0] and c.rel(q, v[0]) == n]
+            if here:
+                return v[1] in here
+        return False
     raise ValueError("unknown atom " + k)
 
 
@@ -308,7 +321,7 @@ NAV_ATOMS = {"in_navamsa", "navamsa_lagna", "navamsa_dignity", "navamsa_lord", "
 HOUSE_ATOMS = {"in_house", "lagna", "aspects_house", "navamsa_lagna", "dasha_lord_of", "lord_in", "lords_together", "lord_with", "lord_dignity",
                "lord_aspected_by", "lords_exchange", "benefic_in", "malefic_in", "no_malefic_in", "no_benefic_in",
                "house_aspected_by_benefic", "house_aspected_by_malefic", "kendra", "trikona", "dusthana",
-               "lord_kendra", "lord_trikona", "lord_dusthana"}
+               "lord_kendra", "lord_trikona", "lord_dusthana", "lord_strong", "lord_weak"}
 
 
 def uses_lagna(cond: dict) -> bool:

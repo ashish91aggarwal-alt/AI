@@ -58,3 +58,14 @@ Test: `python3 tests/test_classical_match.py`.
 - Book names were added to BOOK_FAMILY.
 - Review: reviews/2026-12-classical-batch4.md. It has the sample check (53/60 exact, 4 fixed, 3 partial by design) and the over-firing numbers.
 
+
+## Batch 5 (16 Dec 2026 IST): Hora Ratnam b, Nadi b/c, leftovers
+- 1,931 entries (1,921 rules) from Hora Ratnam b, Nadi b and c, and the advisable leftovers of Jataka Tattva, Mansagari ch 3-4 and Sarvartha Chintamani. 12 are period entries. There are 5,939 rules in all.
+- Hora Ratnam b chapter 3-4 lines were drafted by a pattern reader on the `for` field and checked; traits by hand. All other books were read and encoded by hand.
+- New atoms:
+  - `meets_first [X, Y]`: the first occupied sign forward from X (X's own sign not counted) holds Y (Nadi "X meets Y").
+  - `empty_from [X, n]`: no planet in the nth sign from X.
+  - `lord_strong h`, `lord_weak h`: the lord of house h is strong or weak. Both need the lagna.
+- Nadi conventions: "next to / after" = 2nd from, "behind" = 12th, "in that order" = a chain of meets_first. Relatives' results carry only private family, marriage or children keys.
+- No new trait keys. No key over 25% of charts (birth) or 40% (period) on 200 charts, so nothing was tightened.
+- Review: reviews/2026-12-classical-batch5.md. Sample check: 54/60 at first, 5 fixed, 60/60 after; one more lagna-list fix (jataka_tattva_G_130).
