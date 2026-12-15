@@ -19,6 +19,8 @@ How it weighs, the way a working astrologer reads the books, each step itself fr
   Batch 2 atoms: house lords count signs from the lagna; benefics are Jupiter, Venus, Mercury (always) and the
   waxing Moon; malefics are Sun, Mars, Saturn, Rahu, Ketu and the waning Moon; aspects on houses include the
   nodes' 5th and 9th; a strong Moon is waxing and not in Scorpio, a weak Moon waning or in Scorpio.
+  Batch 4 atom: from_planet [X, Y, n] is true when X sits in the nth sign counted from Y's sign (Y = 1st);
+  both planets are named, so both are weighed.
   5. Agreement: a trait is shown to a client only when at least two different books give it for this chart, each
      with a weight above zero (a combust or debilitated planet's book does not count).
   6. Contradictions: when books give opposite traits (vocab "opposes"), the weaker side is dropped and the
@@ -56,7 +58,10 @@ MIN_BOOKS = 2
 BOOK_FAMILY = [("saravali", "Saravali"), ("hora_sara", "Hora Sara"), ("jataka_parijata", "Jataka Parijata"),
                ("bphs", "BPHS"), ("brihat_jataka", "Brihat Jataka"), ("phaladeepika", "Phaladeepika"),
                ("bhrigu_sutras", "Bhrigu Sutras"), ("bhavartha_ratnakara", "Bhavartha Ratnakara"),
-               ("uttara_kalamrita", "Uttara Kalamrita")]
+               ("uttara_kalamrita", "Uttara Kalamrita"),
+               ("sarvartha_chintamani", "Sarvartha Chintamani"), ("jataka_tattva", "Jataka Tattva"),
+               ("mansagari", "Mansagari"), ("hora_ratnam", "Hora Ratnam"), ("laghu_parashari", "Laghu Parashari"),
+               ("kalaprakashika", "Kalaprakashika"), ("nadi", "Nadi"), ("jaimini_sutras", "Jaimini Sutras")]
 
 
 def family(book: str) -> str:
@@ -193,6 +198,7 @@ def atom(c: Chart, a: dict) -> bool:
     if k == "in_house": return c.house(v[0]) == v[1]
     if k == "from_moon": return c.rel(v[0], "Moon") == v[1]
     if k == "from_sun": return c.rel(v[0], "Sun") == v[1]
+    if k == "from_planet": return c.rel(v[0], v[1]) == v[2]      # batch 4: X in the nth sign from Y (Nadi, Mansagari)
     if k == "in_sign": return c.sign[v[0]] == SIGNS.index(v[1])
     if k == "not_in_sign": return c.sign[v[0]] != SIGNS.index(v[1])
     if k == "lagna": return c.lagna == SIGNS.index(v)
@@ -460,7 +466,7 @@ def scores_period(matched):
 
 def read_period(c: Chart, lagna_ok: bool = True, nav_ok: bool = True, max_total=4, min_score=0.25):
     """What the books read for the running mahadasha / sub-period (batch 3). Dasha results are given mainly by
-    BPHS 47-60, so one book is enough here; a line still needs a planet able to give it (weight above zero),
+    BPHS 47-60, so BPHS alone is enough here (other books need a second book); a line still needs a planet able to give it (weight above zero),
     no stronger opposite, and a client theme. These are tradition's reading of the period, not dates."""
     PV = data()["period_vocab"]
     m = match(c, lagna_ok, nav_ok, period=True)
@@ -468,7 +474,11 @@ def read_period(c: Chart, lagna_ok: bool = True, nav_ok: bool = True, max_total=
     shown = []
     for k, e in sorted(s.items(), key=lambda kv: -kv[1]["score"]):
         opp = [o for o in PV[k].get("opposes", []) if o in s and s[o]["score"] >= e["score"]]
-        why = "private theme" if not e["client"] else "books disagree" if opp else "weak after dignity" if e["score"] < min_score else None
+        # batch 4 (16 Dec): with 17 book families a single-book period line fired too often (period "wealthy" in 42%
+        # of charts), so one book is enough only when it is BPHS, the main source of dasha results; else two books.
+        thin = len(e["books"]) < 2 and "BPHS" not in e["books"]
+        why = ("private theme" if not e["client"] else "books disagree" if opp else "weak after dignity"
+               if e["score"] < min_score else "one book only" if thin else None)
         e["held"] = why
         if not why and len(shown) < max_total:
             shown.append(e)

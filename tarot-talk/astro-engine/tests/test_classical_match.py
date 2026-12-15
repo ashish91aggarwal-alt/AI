@@ -68,6 +68,12 @@ chk += [({"lord_in": [10, 7]}, True), ({"lord_dignity": [10, "exalted"]}, True),
         ({"benefic_in": 4}, True), ({"malefic_in": 7}, True), ({"no_malefic_in": 4}, True), ({"kendra": "Jupiter"}, True),
         ({"lord_kendra": 10}, True), ({"strong": "Mars"}, True), ({"weak": "Mercury"}, True), ({"lords_exchange": [1, 10]}, False),
         ({"house_aspected_by_benefic": 10}, True), ({"lords_together": [1, 8]}, False)]
+# batch 4 atom: from_planet [X, Y, n] = X in the nth sign from Y (Jupiter Cancer is 3rd from Moon Taurus, Moon 11th from Jupiter)
+chk += [({"from_planet": ["Jupiter", "Moon", 3]}, True), ({"from_planet": ["Moon", "Jupiter", 11]}, True),
+        ({"from_planet": ["Sun", "Mercury", 1]}, True), ({"from_planet": ["Jupiter", "Moon", 4]}, False),
+        ({"from_planet": ["Saturn", "Sun", 7]}, True)]
+if M.planets_in({"all": [{"from_planet": ["Jupiter", "Moon", 3]}]}, c) != ["Jupiter", "Moon"]: fails.append("from_planet must weigh both planets")
+if M.atom(M.Chart(c.sign, S["Aries"]), {"from_planet": ["Jupiter", "@dasha", 3]}): fails.append("from_planet with no running dasha must be false")
 # exchange by houses: Taurus lagna, Venus in Capricorn (9th), Saturn in Taurus (1st) = 1-9 exchange, not 1-10
 cx = M.Chart(dict(c.sign, Venus=S["Capricorn"], Saturn=S["Taurus"]), S["Taurus"])
 if not M.atom(cx, {"lords_exchange": [1, 9]}) or M.atom(cx, {"lords_exchange": [1, 10]}): fails.append("lords_exchange compares planets, not houses")

@@ -44,3 +44,17 @@ Test: `python3 tests/test_classical_match.py`.
 - Period lines: read_period, own vocabulary (period_vocab), one book enough, cap 4, opposites dropped, no dates, no timing for health, marriage, children, family or the mind; slow_start/late_bloomer hidden.
 - Shown in kundli report "Where you are now" and in the Kundli Phal periods chapter (en/hi); book lines also in the Phal nature chapter. Secular clients do not get faith lines.
 - Review: reviews/2026-12-classical-batch3.md.
+
+## Batch 4 (15 Dec 2026): eight more books
+- 1,308 rules added from Sarvartha Chintamani, Jataka Tattva, Mansagari, Hora Ratnam, Laghu Parashari, Kalaprakashika, Nadi and Jaimini Sutras. 144 of them are period rules. There are 4,008 rules in all.
+- All were read and encoded by hand. 5,205 candidates were left out: lifespan, female chart, prashna, transit, other vargas, nakshatra, karaka, degrees, or more than 4 atoms.
+- New atom: `from_planet [X, Y, n]`, meaning X is in the nth sign from Y. It is used mainly by the Nadi rules. Both planets are weighed.
+- Reading conventions:
+  - A "benefic" or "cruel" lord of a house becomes a list of lagnas.
+  - "Sign X on house n" becomes a single lagna.
+  - "Linked" means with or aspected by.
+  - Laghu Parashari combinations mean together or in mutual aspect.
+- New natal keys, all client:false: property_loss, technical_work, career_changes, ambitious.
+- Book names were added to BOOK_FAMILY.
+- Review: reviews/2026-12-classical-batch4.md. It has the sample check (53/60 exact, 4 fixed, 3 partial by design) and the over-firing numbers.
+
