@@ -626,7 +626,7 @@ function buildReport(input) {
     const hk = h => HOUSE_KEY[h - 1].split(",")[0];
     const touchTxt = p => { const pl = P[p], own = c.houses.filter(h => h.lord === p).map(h => h.n).filter(n => n !== pl.house);
       return "sits in your " + ord(pl.house) + " (" + hk(pl.house) + ")" + (own.length ? " and rules your " + joinAnd(own.map(n => ord(n) + " (" + hk(n) + ")")) : ""); };
-    const areasOf = p => [P[p].house].concat(c.houses.filter(h => h.lord === p && h.n !== P[p].house).map(h => h.n)).map(hk).join(", ");
+    const areasOf = p => joinAnd([P[p].house].concat(c.houses.filter(h => h.lord === p && h.n !== P[p].house).map(h => h.n)).map(hk).filter((v, k, x) => x.indexOf(v) === k));
     const old = {}; for (const id of ["snapshot", "identity", "panchang", "janmaphal", "numbers", "basics", "signature", "chart", "placements", "lords", "strength", "yogas", "elements", "life", "nowperiod", "month", "year", "year2", "dasha", "sadesati", "remedies", "astro", "about", "closing"]) old[id] = take(id);
     const NEW = [], put = (id, ch, title, hi, blocks) => NEW.push({ id, scope: "all", title, hi, tier: "A", basis: basisTxt, blocks: blocks.filter(Boolean), ch });
     const blk = (s, t) => s ? s.blocks.filter(b => b.t === t) : [];
@@ -640,7 +640,7 @@ function buildReport(input) {
     let R4rows = null, R4focus = [];
     const pcards = PL.map(p => {
       const pl = P[p], m = M && M[p], per = PERSONA[p] || {}, fl = chartFaults(c, p, given), k = ks[p], x = [], notes = [];
-      if (pl.dignity && pl.dignity !== "neutral sign") notes.push(pl.dignity); if (pl.retro && !NODES.includes(p)) notes.push("retrograde"); if (pl.combust) notes.push("close to the Sun (combust)"); if (pl.vargottama) notes.push("same sign in the navamsa (vargottama)");
+      if (pl.dignity && pl.dignity !== "neutral sign") notes.push(pl.dignity); if (pl.retro && !NODES.includes(p)) notes.push("retrograde"); if (pl.combust) notes.push("close to the Sun (combust)"); if (pl.vargottama) notes.push("vargottama: same sign in the navamsa");
       const flag = p === K.strength.helper ? " · your strongest helper" : p === K.strength.pressure ? " · your strongest pressure" : p === K.strength.weakest ? " · your weakest planet" : "";
       if (per.metaphor) x.push("Think of " + p + " as " + per.metaphor + ".");
       x.push("In " + SIGNS[pl.sign] + " " + pl.deg.toFixed(1) + "°, " + NAK[pl.nak][0] + " pada " + pl.pada + (notes.length ? " (" + notes.join(", ") + ")" : "") + ". In your " + ord(pl.house) + " house: " + PIH[p][pl.house - 1] + ".");
@@ -672,7 +672,7 @@ function buildReport(input) {
       const seg = []; for (const r of rows.slice().sort((a, b) => a.from - b.from)) { const g = seg.find(z => z.p === r.p && z.sign === r.sign); if (g) g.to = Math.max(g.to, r.to); else seg.push(Object.assign({}, r)); }
       const nxtRows = slowRows(y1, yearSpan(nY)[1]);
       bl.push({ t: "list", items: seg.map(r => { const cont = r.to >= y1 - DAY || nxtRows.some(z => z.p === r.p && z.sign === r.sign); return fmtMonth(r.from) + " to " + (cont ? "the end of " + PY : fmtMonth(r.to)) + ": " + r.p + " in " + SIGNS[r.sign] + ", your " + ord(r.hl) + " house (" + hk(r.hl) + "). " +
-        (cont ? r.p + " is also in " + SIGNS[r.sign] + " in " + nY + ", so its effect is read in the " + nY + " chapter." : (dayLife(r.p, r.h) ? "Day to day: " + dayLifeG(r.p, r.h, r.vedha, r.relieved) : "")); }) });
+        (cont ? (r.good ? "A supportive position" : r.bindus >= 5 ? "A hard position, softened by strong support" : "A go-steady position") + " for you. It stays into " + nY + "; its day-to-day effect is described there." : (dayLife(r.p, r.h) ? "Day to day: " + dayLifeG(r.p, r.h, r.vedha, r.relieved) : "")); }) });
       const pds = []; for (const Mx of c.dashas) for (const a of subPeriods(Mx)) if (a.end > y0 && a.start < y1) for (const q of subPeriods(a)) if (q.end > y0 && q.start < y1) pds.push([Mx.lord + " – " + a.lord + " – " + q.lord, fmtDate(Math.max(q.start, y0)), fmtDate(Math.min(q.end, y1) - 1), areasOf(q.lord)]);
       bl.push({ t: "table", head: ["Periods in " + PY, "From", "To", "Areas it switches on"], rows: pds });
       // owner, 15 Dec 2026: 2026 explained area by area
@@ -714,7 +714,7 @@ function buildReport(input) {
         { t: "table", head: ["Area", "Tone", "Lighter months", "Go-steady months"], rows: atab },
         useL.length ? { t: "p", x: "**Do in " + Y + ":**\n" + useL.join("\n") } : null,
         careL.length ? { t: "p", x: "**Avoid in " + Y + ":**\n" + careL.join("\n") } : null,
-        { t: "p", x: "**Key dates:**\n" + ["Your periods: " + ads.join("; then ") + "."].concat(ings, yrs).join("\n") },
+        { t: "p", x: "**Your periods:** " + ads.join("; then ") + ".\nEvery dated change, with what to do, is in the preparation guide under Remedies." },
         { t: "p", x: "**Numbers:** personal year " + py + " (" + PYEAR_TXT[py] + ")." + (yearStrained[Y] ? "\n**Planet that presses most:** " + yearStrained[Y] + "; its steps are in Remedies." : "") }]);
       // the detail chapter without the numerology card (said in short) 
       put("y_detail", "Y", Y + " in detail", Y + " वार्षिक फल", yS.blocks.filter(b => !(b.t === "cards" && b.items.length === 1 && /^Personal year/.test(b.items[0].h)) && !(b.t === "table" && /^Dasha running/.test(b.head[0]))).map(b => b.t === "table" && /^Sky events/.test(b.head[0]) ? Object.assign({}, b, { head: ["Other sky events in " + Y, b.head[1]], rows: b.rows.filter(r => !/ enters /.test(r[0])) }) : b));
@@ -730,7 +730,7 @@ function buildReport(input) {
         const nat = (lifeItems || []).filter(li => H2A[li.house] === a.id), mts = [];
         for (let m = 1; m <= 12; m++) mts.push(toneOf(areaScore(midTs(Y, m), a)));
         const t = toneOf(sums[i]), g = MONTHS.filter((_, k) => mts[k] === "good"), cc = MONTHS.filter((_, k) => mts[k] === "care");
-        const ph = (PH[a.id] || []).map(k => K.phases && K.phases[k]).filter(Boolean).map(z => "For " + z.name + " the period now is " + RD[z.now.reading] + (z.next_good ? ", and the next strong window is " + z.next_good.md + " – " + z.next_good.ad + " (" + fmtMonth(Date.parse(z.next_good.start)) + " to " + fmtMonth(Date.parse(z.next_good.end)) + ")" : ", with no strong peak in the coming periods") + ".");
+        const ph = (PH[a.id] || []).map(k => K.phases && K.phases[k]).filter(Boolean).map(z => "For " + z.name.replace(/^foreign$/, "foreign links") + " matters, the period now is " + RD[z.now.reading] + (z.next_good ? ", and the next strong window is " + z.next_good.md + " – " + z.next_good.ad + " (" + fmtMonth(Date.parse(z.next_good.start)) + " to " + fmtMonth(Date.parse(z.next_good.end)) + ")" : ", with no strong peak in the coming periods") + ".");
         const natTone = nat.length ? (nat.some(n => n.tone === "care") ? "care" : nat.every(n => n.tone === "good") ? "good" : "mixed") : t;
         const natTxt = nat.map(n => { const H = c.houses[n.house - 1], hl = K.house_lords.find(z => z.house === n.house), dp = input.lifeTones && input.lifeTones[String(n.house)];
           return n.label + " (" + ord(n.house) + " house, " + SIGNS[H.sign] + ", its lord " + H.lord + " in your " + ord(P[H.lord].house) + (hl && hl.strength_rank <= 3 ? "; one of your three strongest houses" : hl && hl.strength_rank >= 10 ? "; one of your three weakest houses" : "") + "): " +
@@ -757,7 +757,7 @@ function buildReport(input) {
     { const R2 = makePicker(c, given), XB = (input.problems && input.problems.balance) || {};
       const sw2 = input.problems && input.problems.start_with, pu = sw2 && sw2.profile || {}, secular = pu.preference === "secular" || inp.profile.preference === "secular";
       const ypd = ad ? periodAt(subPeriods(ad), now) : null;
-      const why = {}; [[md && md.lord, "your mahadasha lord"], [ad && ad.lord, "your sub-period lord"], [K.strength.pressure, "your strongest pressure"], [yearStrained[nY], "the main pressure of " + nY], [MULANK_PLANET[mul], "your mulank planet"], [K.strength.weakest, "your weakest planet"], [SIGN_LORD[c.asc.sign], "your lagna lord"]].forEach(([p, w]) => { if (p) (why[p] = why[p] || []).push(w); });
+      const why = {}; [[md && md.lord, "your mahadasha lord"], [ad && ad.lord, "your sub-period lord"], [K.strength.pressure, "the planet that presses hardest on your birth chart"], [yearStrained[nY], "the planet whose transit presses most in " + nY], [MULANK_PLANET[mul], "your mulank planet"], [K.strength.weakest, "your weakest planet"], [SIGN_LORD[c.asc.sign], "your lagna lord"]].forEach(([p, w]) => { if (p) (why[p] = why[p] || []).push(w); });
       const orderAll = [md && md.lord, ad && ad.lord, K.strength.pressure, yearStrained[nY], MULANK_PLANET[mul], K.strength.weakest, SIGN_LORD[c.asc.sign]].filter((p, i, a) => p && a.indexOf(p) === i);
       const order = orderAll.filter(p => chartFaults(c, p, given).length);   // fault-based steps only where the chart has a fault
       const CAT = { giving: "daan", mind: "mindset", home: "home" }, rows = { pooja: [], daan: [], behaviour: [], mindset: [], home: [], family: [] };
@@ -785,7 +785,7 @@ function buildReport(input) {
       put("r_plan", "R", "Your remedy plan: how it is built", "उपाय योजना", plan);
       const kinds = [];
       const sec4 = [["pooja", "Pooja and prayer"], ["daan", "Daan (giving)"], ["behaviour", "Behaviour and daily habits"], ["mindset", "Mindset"], ["home", "Home and Vastu"], ["family", "Family, Lal Kitab and nature"]];
-      for (const [k, t] of sec4) if (rows[k].length) { kinds.push({ t: "h4", x: t, sub: rows[k].length + (rows[k].length === 1 ? " step" : " steps") }); kinds.push({ t: "table", head, rows: rows[k] }); }
+      for (const [k, t] of sec4) if (rows[k].length) { const nk = rows[k].filter(r => r[1] !== "Optional").length; kinds.push({ t: "h4", x: t, sub: nk + (nk === 1 ? " step" : " steps") }); kinds.push({ t: "table", head, rows: rows[k] }); }
       kinds.push({ t: "list", items: ["Every remedy here is free or costs very little. Never borrow money for a remedy.", "No gemstone, costly puja or yantra is suggested from a report. Those need a personal reading, and are never compulsory.", "A remedy is a support for faith and habit. For health, legal or money problems, also see a doctor, lawyer or CA."] });
       put("r_kinds", "R", "Your steps, by kind", "उपाय के प्रकार", kinds);
       R4rows = rows; R4focus = orderAll;
@@ -797,30 +797,29 @@ function buildReport(input) {
       const wcards = orderAll.map(p => { const per = PERSONA[p], fl = chartFaults(c, p, given), k = ks[p] || {}, st = stepsFor(p), L = [];
         L.push("**Why it is in your plan:** it is " + joinAnd(why[p]) + ".");
         if (fl.length) L.push("**What we treat:** " + fl.map(([t]) => { const F = per.faults[t]; return F && TERMS[t] ? TERMS[t].name.split(" (")[0].toLowerCase() + " (" + F.effects.join("; ") + ")" : null; }).filter(Boolean).join("; ") + ".");
-        else L.push("**What we treat:** nothing is broken in " + p + "; it is in the plan for its timing, so it gets only " + joinAnd([...new Set(st.map(x => KN2[x[0]].toLowerCase()))]) + " steps.");
+        else L.push("**What we treat:** nothing is broken in " + p + "; it is in the plan as " + joinAnd(why[p]) + ", so it gets only " + joinAnd([...new Set(st.map(x => KN2[x[0]].replace("Home and Vastu", "Vastu").toLowerCase()))]) + " steps.");
         L.push("**The path:** " + p + " " + touchTxt(p) + ", so its steps reach " + areasOf(p) + ".");
         const short6 = t => { const w = t.replace(/^★ /, "").replace(/^Vastu, [^:]+: /, "").replace(/\.$/, "").split(" "); return "\u201c" + w.slice(0, 6).join(" ").replace(/[,;:]$/, "") + (w.length > 6 ? "\u2026" : "") + "\u201d"; };
         if (st.length) L.push("**Steps we chose** (in full under Your steps, by kind):\n" + Object.entries(st.reduce((m, [kk, t]) => ((m[kk] = m[kk] || []).push(short6(t)), m), {})).map(([kk, ts]) => "\u2022 " + KN2[kk] + ": " + ts.join("; ")).join("\n"));
         const helps = fl.map(([t]) => per.faults[t]).filter(F => F && F.remedies).map(F => "\u2022 Against " + F.effects[0] + ": they work " + joinAnd(Object.keys(F.remedies).map(ax => AXW[ax] || ax).filter((v, i, a) => a.indexOf(v) === i)) + "; your own part is to " + F.your_part + ".");
         const kindsP = [...new Set(st.map(x => KN2[x[0]].toLowerCase()))];
-        L.push("**How they help:**" + (helps.length ? "\n" + helps.join("\n") : " the " + joinAnd(kindsP) + " steps keep " + p + "'s good side (" + per.gift + ") steady while its time runs."));
+        L.push("**How they help:**" + (helps.length ? "\n" + helps.join("\n") : " the " + joinAnd(kindsP.map(x => x.replace("home and vastu", "Vastu"))) + " steps keep " + p + "'s good side (" + per.gift + ") steady while its time runs."));
         L.push("**What to expect:** " + (fl.length ? "less " + per.faults[fl[0][0]].effects[0] + " and more " + per.gift + ", mostly in " + areasOf(p) + "." : "steadier " + areasOf(p) + ".") + "\n**When it counts most:** " + whenOf(p).replace(/^always \(birth chart\)$/, "all life") + ".");
         const weakish = ["debilitated"].includes(P[p].dignity) || /weak|average/.test(k.word || "") || fl.some(([t]) => t === "weak");
         const out = [];
-        out.push("gemstone: a gem strengthens a planet blindly and costs money; it needs a personal reading");
         if (RB[p] && RB[p].daan && !rows.daan.some(r => String(r[1]).startsWith(p + ":"))) out.push("daan of its items (" + RB[p].daan.charAt(0).toLowerCase() + RB[p].daan.slice(1) + "): " + (weakish ? "giving away a weaker planet's own items can weaken it further" : "not needed; the steps above do the same work for free"));
-        out.push("fasting on its day: not needed, and never with a medical condition");
-        out.push("its beeja mantra by count: only with a teacher for pronunciation; the simple prayer is enough");
-        out.push("rudraksha, costly puja, shanti or yantra: they cost money and add nothing over steady steps; never borrow for a remedy");
+        const hasPrayer = rows.pooja.some(r => String(r[1]).startsWith(p + ":"));
+        out.push("its beeja mantra by count: " + (hasPrayer ? "only with a teacher for pronunciation; the simple prayer in your plan is enough" : "not needed now; " + p + " gets no prayer step in this plan"));
         if (RB[p] && RB[p].seva) out.push("seva (" + RB[p].seva.charAt(0).toLowerCase() + RB[p].seva.slice(1) + "): optional, if you have the time; not needed for the plan");
-        L.push("**Left out, and why:**\n" + out.map(o => "\u2022 " + cap1(o) + ".").join("\n"));
+        L.push("**Also left out for " + p + ":**\n" + out.map(o => "\u2022 " + cap1(o) + ".").join("\n"));
         return { h: pn(p) + " · " + why[p][0], tone: fl.length ? "care" : "mixed", x: L.join("\n") }; });
       const rest = PL.filter(p => !orderAll.includes(p));
-      put("r_why", "R", "Why each step: planet by planet", "हर ग्रह का उपाय क्यों", [{ t: "p", x: "For each planet in your plan: why it is there, what we treat, the path its steps take, how they help, what to expect, and which common remedies are left out and why." }, { t: "cards", items: wcards },
+      put("r_why", "R", "Why each step: planet by planet", "हर ग्रह का उपाय क्यों", [{ t: "p", x: "For each planet in your plan: why it is there, what we treat, the path its steps take, how they help, what to expect, and which common remedies are left out and why." },
+        { t: "p", x: "**Left out for every planet, and why:**\n\u2022 Gemstones: a gem strengthens a planet blindly, good and bad sides alike, and costs money; it needs a personal reading.\n\u2022 Fasting on the planet's day: not needed, and never with a medical condition.\n\u2022 Rudraksha, costly puja, shanti or yantra: they cost money and add nothing over steady steps. Never borrow for a remedy." }, { t: "cards", items: wcards },
         rest.length ? { t: "p", x: "**Planets with no steps of their own now:** " + rest.map(p => p + " (" + (chartFaults(c, p, given).length ? "its marks matter only if they show up in your life; see its card" : "steady, so best left as it is") + ")").join("; ") + "." } : null]);
 
       // owner, 15 Dec 2026: preparation guide from now to the end of next year
-      { const endY = localToUTC(nY + 1, 1, 1, 0, 0, 5.5), ev = [], lineP = p => { const st = [...new Set(stepsFor(p).map(x => KN2[x[0]]))]; return st.length ? " Lean on " + p + "'s steps (" + st.join(", ") + ")." : ""; };
+      { const endY = localToUTC(nY + 1, 1, 1, 0, 0, 5.5), ev = [], lineP = p => { const st = [...new Set(stepsFor(p).map(x => KN2[x[0]]))]; return st.length ? " Lean on " + p + "'s steps." : ""; };
         for (const e of skyEvents(now, endY, ["Jupiter", "Saturn", "Rahu"], [])) { const ts2 = transitSigns(e.ms + 5 * DAY), g = gocharOne(e.p, ts2, moonS), hl = houseFrom(e.sign, c.asc.sign);
           ev.push([e.ms, e.p + " into " + SIGNS[e.sign] + ": your " + ord(hl) + " (" + hk(hl) + ")", (g.good ? T_USE[e.p] : "Watch for " + T_CARE[e.p].charAt(0).toLowerCase() + T_CARE[e.p].slice(1)) + " " + hk(hl) + "." + lineP(e.p)]); }
         if (ad) { for (const q of subPeriods(ad)) if (q.start > now && q.start < endY) ev.push([q.start, "Short period of " + q.lord + " begins (inside " + md.lord + " – " + ad.lord + ")", "It switches on " + areasOf(q.lord) + "." + lineP(q.lord)]);
@@ -828,9 +827,8 @@ function buildReport(input) {
         for (const v of K.years) { const ms = Date.parse(v.from + ":00+05:30"); if (ms > now && ms < endY) ev.push([ms, "New year chart begins (your birthday year)", "The year's focus point falls in its " + ord(v.muntha_house) + " house (" + v.muntha_area + "): " + ({ "effort/caution year": "a year of effort and care there", "growth year": "a year of growth there", "mixed year": "a mixed year there" }[v.muntha_reading] || v.muntha_reading) + "."]); }
         ev.sort((x, y) => x[0] - y[0]);
         const mtN = []; for (let m = 1; m <= 12; m++) mtN.push(toneOf(gochar(midTs(nY, m), moonS, FAST).score));
-        const prep = [{ t: "p", x: "**Now, to the end of " + PY + ": close the year.**\n" + (leaveB.length ? "Leave behind: " + leaveB.map(x => x.replace(/\.$/, "").toLowerCase()).join("; ") + ".\n" : "") + "Start the step marked ★ now, so it is a habit before " + nY + " begins." },
-          { t: "table", head: ["Date", "What changes", "What to do"], rows: ev.map(e => [fmtDate(e[0]), e[1], e[2]]) },
-          { t: "p", x: "**Month by month in " + nY + ":**\n" + MONTHS.map((m, i) => m + ": " + { good: "lighter, good for starts, meetings and asking", mixed: "steady, keep the routine", care: "heavier, finish and repay rather than start" }[mtN[i]] + ".").join("\n") }];
+        const prep = [{ t: "p", x: "**Now, to the end of " + PY + ": close the year.**\n" + (leaveB.length ? "Leave behind:\n" + leaveB.map(x => "\u2022 " + x).join("\n") + "\n" : "") + "Start the step marked ★ now, so it is a habit before " + nY + " begins." },
+          { t: "table", head: ["Date", "What changes", "What to do"], rows: ev.map(e => [fmtDate(e[0]), e[1], e[2]]) }];
         put("r_prep", "R", "Your preparation guide: " + PY + " to " + nY, "तैयारी", prep); }
     }
 
@@ -838,7 +836,7 @@ function buildReport(input) {
     if (R4rows) { const KIND = { pooja: "Pooja", daan: "Daan", behaviour: "Behaviour", mindset: "Mindset", home: "Home and Vastu", family: "Family" };
       const ptr = (k, t) => { const w = t.replace(/^★ /, "").replace(/\.$/, "").split(" "); return KIND[k] + " step \u201c" + w.slice(0, 6).join(" ").replace(/[,;:]$/, "") + (w.length > 6 ? "\u2026" : "") + "\u201d"; };
       const findStep = tx => { const key = tx.toLowerCase().replace(/\W+/g, " ").trim().slice(0, 30); for (const k in R4rows) for (const r of R4rows[k]) if (r[0].replace(/^★ /, "").toLowerCase().replace(/\W+/g, " ").trim().startsWith(key)) return ptr(k, r[0]); return null; };
-      const defined = {}, A_ = K.astrologer || {}, sleepP = A_.lk_sleeping_planets || [];
+      const defined = {}, A_ = K.astrologer || {}, sleepP = A_.lk_sleeping_planets || [], stepsOfP0 = p => Object.values(R4rows).flat().filter(r => String(r[1]).startsWith(p + ":"));
       const tm = (key, p) => { const T = TERMS[key]; if (defined[key]) return { term: T.name, means: "as on " + defined[key] + "'s card." }; defined[key] = p; return { term: T.name, means: cap1(T.means) + " (" + T.src + ")." }; };
       const dates = p => { const d = [md && md.lord === p ? "your mahadasha now, to " + fmtMonth(md.end) : null, ad && ad.lord === p ? "your sub-period now, to " + fmtDate(ad.end) : null].filter(Boolean); return d.length ? " Most of all in " + joinAnd(d) + "." : ""; };
       PL.forEach((p, i) => { const card = pcards[i], pl = P[p], per = PERSONA[p] || {}, k = ks[p] || { why: [] }, why = (k.why || []).join("; "), mk = [];
@@ -851,12 +849,12 @@ function buildReport(input) {
         if (LK_PAKKA[p] && LK_PAKKA[p].includes(pl.house)) good("pakka_ghar", p + " sits in its pakka ghar, your " + ord(pl.house) + " house");
         for (const [t, fact] of chartFaults(c, p, given)) { const F = per.faults && per.faults[t]; if (!F || !TERMS[t]) continue;
           const steps = Object.values(F.remedies).concat([F.your_part]).map(findStep).filter((v, j, a) => v && a.indexOf(v) === j);
-          mk.push(Object.assign(tm(t, p), { affects: cap1(fact) + ". Tradition pictures it as " + F.means + ". It can show as " + joinAnd(F.effects) + ".",
+          mk.push(Object.assign(tm(t, p), { affects: cap1(fact) + ". Picture it as " + F.means + ". It can show as " + joinAnd(F.effects) + ".",
             act: steps.length ? "In your Remedies: " + steps.join("; ") + "." : "Only if this shows up in your life (" + p + " is not one of the planets your main plan works on now): " + F.your_part + ".",
             expect: steps.length ? "Kept up, these steps answer this mark: less " + F.effects[0] + ", more " + per.gift + "." + dates(p) : "If you take the step up, tradition reads it as less " + F.effects[0] + " and more " + per.gift + "." }));
           if (t === "debilitated" && /neecha bhanga/i.test(why)) mk.push(Object.assign(tm("neecha_bhanga", p), { affects: p + "'s fall is cancelled in your chart, so the struggle above eases with time and effort.", act: "Nothing extra: the steps for its fall above are enough.", expect: "A slow rise in " + areasOf(p) + " where it first felt weak." })); }
-        if (gd.length) mk.unshift({ term: gd.map(g => g[0].term).join(" · "), means: gd.map(g => g[0].term.replace(/ \(.*\)$/, "") + ": " + g[0].means.replace(/^as on/, "as on")).join(" "), affects: cap1(joinAnd(gd.map((g, j) => j ? g[1].replace(p + " ", "") : g[1]))) + ", so " + per.gift + " come more easily through your " + areasOf(p) + ".", act: "Nothing to repair. Lean on " + p + "'s areas (" + areasOf(p) + ") when you need support.", expect: "Steady support for " + areasOf(p) + "." + dates(p) });
-        if (/hemmed in by hard planets/i.test(why)) mk.push(Object.assign(tm("papa_kartari", p), { affects: p + " is squeezed between hard planets, so its areas (" + areasOf(p) + ") feel pressed from two sides.", act: "No step of its own; " + p + "'s other steps in Remedies cover it.", expect: "The pressure eases as " + p + "'s other marks are worked on." }));
+        if (gd.length) mk.unshift({ term: gd.map(g => g[0].term).join(" · "), means: gd.map(g => g[0].term.replace(/ \(.*\)$/, "") + ": " + g[0].means.replace(/^as on/, "as on")).join(" "), affects: cap1(joinAnd(gd.map((g, j) => j ? g[1].replace(p + " ", "") : g[1]))) + ", so " + per.gift + " come more easily through your " + areasOf(p) + ".", act: "This mark needs no repair. Lean on " + p + "'s areas (" + areasOf(p) + ") when you need support.", expect: "Steady support for " + areasOf(p) + "." + dates(p) });
+        if (/hemmed in by hard planets/i.test(why)) mk.push(Object.assign(tm("papa_kartari", p), { affects: p + " is squeezed between hard planets, so its areas (" + areasOf(p) + ") feel pressed from two sides.", act: (stepsOfP0(p).length ? "No step of its own; " + p + "'s other steps in Remedies cover it." : "No step of its own; just watch " + areasOf(p) + " when " + p + "'s periods run."), expect: (stepsOfP0(p).length ? "The pressure eases as " + p + "'s other marks are worked on." : "The squeeze stays mild if you keep an eye on those areas.") }));
         if (sleepP.includes(p)) { const fr = (FREE_REMEDY[p] || "").split(".")[0], wk = Object.keys(R4rows).find(k2 => R4rows[k2].some(r => r[0].includes("step of " + p) || (fr && r[0].includes(fr)))), w = wk ? R4rows[wk].find(r => r[0].includes("step of " + p) || (fr && r[0].includes(fr))) : null; mk.push(Object.assign(tm("sleeping", p), { affects: p + " gives little on its own until woken.", act: w ? "In your Remedies: " + ptr(wk, w[0]) + "." : fr && firstStep && firstStep.includes(fr) ? "It is your first step, at the start of Remedies." : "Optional, outside your main plan, Lal Kitab's wake-up step: " + (FREE_REMEDY[p] || "").replace(/\.$/, "") + ".", expect: "Lal Kitab reads a woken planet as starting to give its results." })); }
         if (mk.length) card.marks = mk; }); }
 
@@ -896,7 +894,7 @@ function buildReport(input) {
       if (nmN) { const a = numRel(nmN, mul), b = numRel(nmN, bhag), both = a === "enemy" && b === "enemy", fit = ["friend", "same"].includes(a) || ["friend", "same"].includes(b);
         const alt = both ? spellings(inp.name).map(x => [x, chaldean(x)]).filter(([, t]) => !HARD_COMPOUND.has(t) && ["friend", "same"].includes(numRel(red9(t), mul))).slice(0, 2) : [];
         cards.push({ h: "Name number " + nmN + " · " + pn(pm(nmN)), tone: "", x: ["**Means:** the letters of the name \"" + inp.name + "\" add up to " + nmTot + ", which reduces to " + nmN + ". The name you are called by colours how people meet you.",
-          COMPOUND[nmTot] ? "**The full total " + nmTot + "** is popularly read as " + COMPOUND[nmTot] + "." : null, "**How it affects you:** with your birth number it is " + RELW[a] + ", with your destiny number " + RELW[b] + (fit ? ", so the name supports you." : both ? ", so it pulls against both." : ", so it is workable."),
+          COMPOUND[nmTot] ? "**The full total " + nmTot + "** is popularly read as " + COMPOUND[nmTot] + "." : null, "**How it affects you:** numerology reads some number pairs as friendly and some as opposed. With your birth number it is " + RELW[a] + ", with your destiny number " + RELW[b] + (fit ? ", so the name supports you." : both ? ", so it pulls against both." : ", so it is workable."),
           "**What we do:** " + (both ? (alt.length ? "if you like, use a spelling that sounds the same on social media or a visiting card: " + alt.map(([x, t]) + " (" + t + ")").join(" or ") + "." : "no simple same-sounding spelling helps, so keep your name.") : "no change needed.") + " Never change legal documents for numerology.",
           "**What to expect:** " + (both && alt.length ? "an easier first impression over time, if you adopt it." : both ? "the pull shows mostly in first impressions and new dealings, so give new people and deals a little more time." : "nothing to fix here.")].filter(Boolean).join("\n") }); }
       nb.push({ t: "cards", items: cards });
@@ -905,10 +903,10 @@ function buildReport(input) {
         { t: "table", head: ["Left", "Centre", "Right"], rows: LOSHU.map(r => r.map(n => L.count[n] ? String(n).repeat(L.count[n]) : "–")) });
       const lo = [];
       const pres = [1, 2, 3, 4, 5, 6, 7, 8, 9].filter(n => L.count[n]);
-      if (pres.length) lo.push("**Present, so these come naturally:** " + pres.map(n => n + " (" + LOSHU_AREA[n] + ")" + (L.count[n] >= 3 ? ", " + L.count[n] + " times, so keep it from running to excess" : "")).join("; ") + ".");
+      if (pres.length) lo.push("**Present, so these come naturally:** " + pres.map(n => n + " (" + LOSHU_AREA[n] + ")" + (L.count[n] >= 3 ? ", which appears " + L.count[n] + " times, so it is very strong; keep it from running to excess" : "")).join("; ") + ".");
       if (L.full.length) lo.push("**Complete lines (a strength):** " + L.full.map(x => x[1]).join("; ") + ".");
       for (const n of L.missing) { const r = loR.find(z => z[0].includes("missing " + n + ")")); lo.push("**" + n + " missing (" + LOSHU_AREA[n] + "):** this quality does not come on its own, so it needs practice. What we do: " + (r ? "the Behaviour step “" + r[0].split(" ").slice(0, 6).join(" ") + "…” in Remedies." : LOSHU_HABIT[n] + ".") + " What to expect: the quality grows with the habit, usually within a few months."); }
-      if (L.empty.length) lo.push("**Empty lines:** " + L.empty.map(x => x[1]).join("; ") + ". The habits for the missing numbers fill them.");
+      if (L.empty.length) lo.push("**Empty lines** (a full row, column or diagonal of the grid with no number in it): " + L.empty.map(x => x[1]).join("; ") + ". The habits for the missing numbers fill them.");
       nb.push({ t: "list", items: lo });
       const PYm = inp.nowY, pyA = personalYear(D0, M0, PYm), pyB = personalYear(D0, M0, PYm + 1), mts = [];
       for (let m = 1; m <= 12; m++) { const n = personalMonth(pyB, m); mts.push(MONTHS[m - 1] + ": " + PNUM_TXT[n]); }
@@ -968,7 +966,7 @@ function buildReport(input) {
       .replace(/not in BPHS/g, "not in the classical texts").replace(/the BPHS meanings/g, "the classical meanings").replace(/\(kartari\)/g, "")
       .replace(/checked against the Swiss Ephemeris \(Lahiri ayanamsa\)/g, "checked against a standard astronomical reference");
       for (let k = 0; k < 2; k++) t = t.replace(/\s*\(([^()]*)\)/g, (m, inner) => { if (!SRC.test(inner)) return m; const parts = inner.split(/;\s*/).map(x => x.replace(SRCP, "")).filter(x => x.trim() && !SRC.test(x) && !/^\s*[\d.,\s-]+$/.test(x)); return parts.length ? " (" + parts.join("; ") + ")" : ""; });
-      t = t.replace(/Lal Kitab reads \w+ in the \d+\w\w house as: /g, "Tradition also reads this placement as: ").replace(/\(Lal Kitab ties them to (\w+)\)/g, "(tradition ties them to $1)")
+      t = t.replace(/Lal Kitab reads \w+ in the \d+\w\w house as: /g, "Also read as: ").replace(/\(Lal Kitab ties them to (\w+)\)/g, "(tradition ties them to $1)")
         .replace(/Lal Kitab (\w+) rin \(([^)]*)\)/g, "$1 rin ($2)").replace(/\s*\(Lal Kitab practice\)/g, "").replace(/Lal Kitab: your/g, "Your").replace(/ \(Lal Kitab\)/g, "")
         .replace(/Pakka ghar\b(?! \()/g, "Pakka ghar (permanent house)").replace(/Family, Lal Kitab and nature/g, "Family and nature")
         .replace(/Lal Kitab's own cycle is in/g, "A second 35-year life cycle runs in").replace(/Lal Kitab's wake-up step/g, "the traditional wake-up step").replace(/Lal Kitab sleeping planets/g, "Sleeping planets")
