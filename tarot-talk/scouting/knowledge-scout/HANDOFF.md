@@ -78,6 +78,21 @@ rules: `astro-engine/tools/classical_placements.md` (method), `rules/classical_p
 `engine/classical_match.py`, kundli report section "What the classical books agree on" (`w_books`).
 Next batches: house-lord rules, navamsa, yogas with benefic/malefic groups, dasha results, Hindi lines.
 
+## Overnight 15-16 Dec 2026 (PR 6, branch claude/project-thread-7fm83h)
+- Wave 7 corpus: sarvartha_chintamani, jataka_tattva, laghu_parashari, hora_ratnam, mansagari, jaimini_sutras, nadi,
+  muhurta_chintamani_c, kalaprakashika, tajika_neelakanthi, swarodaya, mayamata, ayurveda_links (all advise false: health),
+  numerology (Cheiro, tier C). Coverage 72% (638/881). Checker: 49/50 match, 146 unsafe held back, 19 known-tags fixed.
+- Chart checks batch 4 (reviews/2026-12-classical-batch4.md): 1,308 new, from_planet atom. Period lines need two books unless BPHS.
+- Knowledge map: `python3 engine/knowledge_map.py` -> knowledge-map/engine_map.json + ENGINE_MAP.md.
+- Question engine: engine/ask.py (CLI: `python3 engine/ask.py "question" --date --time --lat --lon`), tests/test_ask.py,
+  reviews/2026-12-ask.md (open items listed there).
+- Reader differences not applied to the engine: Tajika Asha/Mitra saham formulas; Muhurta Chintamani griha pravesh (Krishna
+  paksha to Dashami, no Chaitra, no movable lagna); BPHS 4.4 body map vs classical.py BODY (Cancer/Leo); Cheiro 4=Uranus 7=Neptune;
+  Mayamata Vastu Purusha head east, Soma north; Laghu Parashari maraka exceptions vs bphs34.py; Hora Ratnam vs Saravali 4 values;
+  swarodaya varna swara uses first consonant (engine uses first vowel).
+- Next reads: Hora Ratnam ch.1/3/4 (Book11.HoraRatnam10NoOCR), Kalaprakasika 13+ (kalaprakasika), BNN charts 60+ (bhrigu-nandi-nadi),
+  Deva Keralam II-III (deva-keralam-2/3-chandrakala-nadi_202309), Manasara, Samarangana residential chapters.
+
 ## Next steps (in order)
 1. Owner merges PR 4. Then decide which open issues above to apply to the engine (batch, with tests).
 2. Still unread or partial: Lal Kitab 1952 farman pp.235+ and 120-yr varshphal table (no free readable copy;
