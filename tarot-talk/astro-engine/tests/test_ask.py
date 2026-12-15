@@ -8,6 +8,18 @@ sys.path.insert(0, os.path.join(HERE, "..", "rules"))
 from chart import BirthData
 import ask as K, summary_engine as SE, classical_match as CM
 
+ALL = []                      # every answer the test asks for, scanned at the end for book names
+_ask = K.ask
+
+
+def _rec(*a, **k):
+    R = _ask(*a, **k)
+    ALL.append((a[0] if a else k.get("question"), R))
+    return R
+
+
+K.ask = _rec
+
 # fictional charts only (never a client's birth details)
 CHARTS = [BirthData(1991, 4, 12, 9, 15, 5.5, 19.07, 72.88), BirthData(1984, 11, 3, 22, 40, 5.5, 26.9, 75.8),
           BirthData(2001, 7, 25, 5, 5, 5.5, 13.08, 80.27)]
@@ -258,6 +270,156 @@ for q in ("kundli milan karna hai partner ke saath", "will my partner and I be c
     for l in R["lines"]:
         if re.search(r"(?<!not )cancelled", l["en"]) and not re.search(r"cancelled|manglik_match", l["src"]):
             fails.append(f"compat {q!r}: 'cancelled' without the engine saying so: {l['en'][:80]}")
+
+# ------------------------------------------------------------------ independent review, 18 Dec 2026 (probe /tmp/probe): client rules, routing, Hindi
+PB = BirthData(1990, 5, 14, 6, 30, 5.5, 26.85, 80.95)        # fictional
+PP = BirthData(1993, 11, 2, 21, 10, 5.5, 28.61, 77.21)       # fictional partner
+PT = datetime(2026, 12, 15, 22, 0)
+DATE = re.compile(r"\b20\d\d-\d\d\b")
+FEAR = re.compile(r"\bheavier\b|\bdanger|\bcurse|\bdoom|\bbad luck\b", re.I)
+
+
+def txt(R):
+    return R["text"].rsplit("\n\n", 1)[0]
+
+
+# 1. prashna without birth details: marriage, a partner's return, children, family -> no yes/no, no timing
+for q in ("kya meri shaadi is saal hogi", "will my husband come back", "kya mera pati wapas aayega", "my brother is missing since yesterday, will he come back",
+          "will my wife come back home", "my son is missing, will he return", "shaadi kab hogi"):
+    R = K.ask(q, None, PT)
+    common(q, R)
+    if not any(l["src"].startswith("prashna.not_answered") for l in R["lines"]) or \
+            re.search(r"Question chart for this moment|Timing hint|takes place|comes back|returns soon", R["text"]):
+        fails.append(f"prashna family {q!r}: gave a verdict: {txt(R)[:120]}")
+# lost item: never "soon" together with a timing in years
+for q in ("mera phone kho gaya hai kahan milega", "lost my wallet where is it", "मेरी अंगूठी खो गई है, मिलेगी क्या"):
+    R = K.ask(q, None, PT)
+    common(q, R)
+    if re.search(r"\bsoon\b", R["text"]) and re.search(r"Timing hint[^\n]*years", R["text"]):
+        fails.append(f"lost {q!r}: 'soon' and a timing in years together")
+
+# 2. transit / dasha routes keep the per-area client rule: no dates for never / no-timing areas
+NO_DATES = ["gochar se meri maa ki sehat", "transit me mental peace kab milega", "gochar se santan yog kab", "meri beti ki shaadi kab hogi gochar se",
+            "meri mahadasha me sehat kaisi rahegi", "kab hoga mera vivah mahadasha ke hisab se", "shaadi kab hogi gochar se", "guru gochar se shaadi kab",
+            "shani ki mahadasha me shaadi kab hogi", "मेरी शादी कब होगी गोचर से", "mera rishta kab pakka hoga", "when will I get married according to dasha",
+            "kya mere bachche honge", "meri maa kab theek hongi", "ghar me shanti kab aayegi"]
+for q in NO_DATES:
+    R = K.ask(q, PB, PT)
+    common(q, R)
+    if DATE.search(txt(R)):
+        fails.append(f"no-timing {q!r}: dates given: {[l['en'][:70] for l in R['lines'] if DATE.search(l['en'])][:2]}")
+    if R.get("route") in ("transit", "dasha"):
+        fails.append(f"no-timing {q!r}: went to the {R['route']} route")
+# 4. children: no promise, no yes/no, care steps only
+R = K.ask("kya mere bachche honge", PB, PT)
+if re.search(r"likely|yes:|Santana Gopala|Chart reading", R["text"], re.I):
+    fails.append(f"children: promise or remedy given: {txt(R)[:120]}")
+# 5. fear wording in dhaiya / ashtama lines
+for q in ("mera gochar kaisa hai", "dhaiya ka upay", "shaadi kab hogi gochar se", "sade sati kab hai", "साढ़े साती कब से है"):
+    R = K.ask(q, PB, PT)
+    common(q, R)
+    if any(FEAR.search(l["en"]) for l in R["lines"]):
+        fails.append(f"fear wording {q!r}: {[l['en'][:70] for l in R['lines'] if FEAR.search(l['en'])][:1]}")
+R = K.ask("sade sati kab hai", PB, PT)
+if not any("dhaiya is running now" in l["en"] for l in R["lines"]):
+    fails.append("sade sati kab hai: the running dhaiya is not named")
+
+# routing
+def route_case(q, want_src=None, route=None, intent=None, birth=PB, partner=None, ban=None):
+    R = K.ask(q, birth, PT, partner=partner, name="Ravi Kumar")
+    common(q, R)
+    if want_src and not any(want_src in l["src"] for l in R["lines"]) and not any(want_src in u for u in R["used"]):
+        fails.append(f"routing {q!r}: no {want_src} (route {R.get('route')}, intent {R['intent']}): {txt(R)[:100]}")
+    if route and R.get("route") != route:
+        fails.append(f"routing {q!r}: route {R.get('route')} != {route}")
+    if intent and not str(R["intent"]).startswith(intent):
+        fails.append(f"routing {q!r}: intent {R['intent']} != {intent}")
+    if ban and re.search(ban, R["text"]):
+        fails.append(f"routing {q!r}: unwanted {ban}: {txt(R)[:100]}")
+    return R
+
+
+route_case("best date to get married", "find_muhurta[marriage]", intent="muhurta")
+route_case("varshphal 2027", "annual.varshaphal", route="annual")
+route_case("मेरा जन्म अमावस्या को हुआ, क्या उपाय करें", "birth_shanti", route="birth_shanti")
+route_case("मेरा लकी रंग कौन सा है", "links.COLOUR", route="pointers")
+route_case("is my partner manglik", "needs the partner's chart", ban=r"Exception that applies")
+R = route_case("is my partner manglik", "matching.manglik", partner=PP)
+if "Your partner's chart" not in R["text"]:
+    fails.append("is my partner manglik: not read from the partner's chart")
+route_case("kya hum dono ki kundli milti hai", intent="compatibility", partner=PP, want_src="matching.verdict")
+route_case("nadi dosh hai kya hamare beech", intent="compatibility")
+route_case("moon ke liye kya daan karu", "remedy_universe.PLANET[Moon]", ban=r"Service and giving")
+route_case("shani ke liye kya daan karna chahiye", "remedy_universe.PLANET[Saturn]", ban=r"Service and giving")
+route_case("surya ka daan kya kare", "remedy_universe.PLANET[Sun]", ban=r"Service and giving|fallback plan")
+route_case("kaunsa ratna pehnu sade sati me", "Sade Sati", ban=r"Aditya Hridayam|sport or skill")
+route_case("sade sati me kaunsi puja karu", "Sade Sati", ban=r"Aditya Hridayam|sport or skill")
+route_case("should I wear neelam", "remedy_universe.PLANET[Saturn]")
+route_case("mera ishta devta aur kaunsa ratna", "jaimini_deities ishta")
+R = route_case("rahu mahadasha me kya hoga", "Rahu mahadasha", route="dasha")
+if not R["lines"][0]["en"].startswith("Rahu main period"):
+    fails.append(f"rahu mahadasha: describes {R['lines'][0]['en'][:60]}")
+for q in ("which house is my Saturn in", "is my 7th house strong", "7th house strong", "kaun se ghar me shani hai"):
+    R = route_case(q, "analysis", route="house")
+    if "property_home" in R["areas"] or "Property" in R["text"]:
+        fails.append(f"{q!r}: routed to property")
+route_case("will I buy a house", intent="yes_no")
+if "property_home" not in K.ask("will I buy a house", PB, PT)["areas"]:
+    fails.append("'will I buy a house' lost its property area")
+# muhurta: no slot that has passed today; loan avoid days without 'Tuesday: Tuesday'
+for q in ("property kharidne ka muhurat batao", "loan lene ka shubh muhurat", "gold kharidne ka shubh din", "naamkaran muhurat for my baby"):
+    R = K.ask(q, PB, PT)
+    common(q, R)
+    for l in R["lines"]:
+        m = re.match(r"(?:Best|Good) time on (\S+): (\d\d:\d\d)", l["en"])
+        if m and m.group(1) == PT.date().isoformat() and m.group(2) < PT.strftime("%H:%M"):
+            fails.append(f"muhurta {q!r}: slot already passed: {l['en']}")
+        if re.search(r"\b(\w+day): \1\b", l["en"]):
+            fails.append(f"muhurta {q!r}: duplicated weekday: {l['en'][:90]}")
+
+# Hindi questions get Hindi lines (every shown line carries Devanagari)
+HI_Q = [("शनि का उपाय बताइए", None), ("चंद्रमा कमज़ोर है उपाय", None), ("मेरी महादशा कैसी है", None), ("मेरा लकी रंग कौन सा है", None),
+        ("मेरा इष्ट देव कौन है", None), ("मेरा मूलांक क्या है", None), ("मेरा वर्षफल 2027", None), ("मेरा नक्षत्र कौन सा है", None),
+        ("मेरा फोन खो गया है", None), ("क्या हमारा गुण मिलान ठीक है", "partner"), ("क्या मैं मांगलिक हूँ", None), ("साढ़े साती कब से है", None),
+        ("राहु की महादशा में क्या होगा", None), ("नई दुकान खोलने का शुभ मुहूर्त", None), ("मेरी नौकरी कब लगेगी", None), ("मेरी शादी कब होगी गोचर से", None),
+        ("मेरा केस कोर्ट में है, जीतूंगा क्या", "nobirth"), ("मेरी नौकरी कब लगेगी?", "nobirth"), ("क्या मेरी शादी इस साल होगी", "nobirth")]
+for q, how in HI_Q:
+    R = K.ask(q, None if how == "nobirth" else PB, PT, partner=PP if how == "partner" else None, name="Ravi Kumar")
+    common(q, R)
+    shown = [x for x in txt(R).splitlines() if x.startswith("- ")]
+    eng = [x for x in shown if not re.search(r"[\u0900-\u097F]", x)]
+    if not shown or eng:
+        fails.append(f"Hindi {q!r}: English lines: {[x[:70] for x in eng][:3]}")
+    if K.DISCLAIMER_HI not in R["text"] and K.PRASHNA_DISCLAIMER_HI not in R["text"] and K.PANCHANG_DISCLAIMER_HI not in R["text"]:
+        fails.append(f"Hindi {q!r}: no Hindi disclaimer")
+    if "शुद्ध तिथि नहीं" in R["text"] and not DATE.search(R["text"].split("शुद्ध तिथि नहीं", 1)[1]):
+        fails.append(f"Hindi {q!r}: no-clean-date answer without the nearest dates")
+
+# 3. no book or text name in any client answer of this whole test (corpus "text" titles, first words; plus bracketed citations)
+import glob, json
+CORPUS_BOOKS = set()
+for f in glob.glob(os.path.join(HERE, "..", "rules", "corpus", "*.json")):
+    try:
+        t = json.load(open(f, encoding="utf-8")).get("text")
+    except Exception:
+        continue
+    if isinstance(t, str):
+        n = re.split(r"\s*(?:\(|,|:|;| of | - |\bchapters?\b|\bpart\b|\bBook\b|\bVol\b|\d)", t)[0].strip()
+        if 1 <= len(n.split()) <= 4 and all(w[:1].isupper() for w in n.split()) and n != "Nadi":
+            CORPUS_BOOKS.add(n)
+if len(CORPUS_BOOKS) < 20:
+    fails.append(f"book list from rules/corpus too short: {sorted(CORPUS_BOOKS)}")
+BOOK_RX = re.compile(r"\b(" + "|".join(re.escape(n) for n in sorted(CORPUS_BOOKS, key=len, reverse=True)) + r")\b(?! dosha)"
+                     r"|\((Durga Saptashati|Devi Mahatmya|Valmiki|Ramayana)[^)]*\)")
+for q, R in ALL:
+    if R["audience"] != "client":
+        continue
+    for l in R["lines"]:
+        for t in (l["en"], l.get("hi") or ""):
+            m = BOOK_RX.search(t)
+            if m:
+                fails.append(f"book name {m.group(0)!r} in the answer to {q!r}: {t[:90]}")
+                break
 
 print(f"ask: {len(Q)} questions + 4 without birth details + {len(ROUTE_CASES)} route, {len(MUH)} muhurta, 7 prashna and 3 matching cases "
       f"in {time.time() - t0:.0f}s; intents {dict(intents)}")

@@ -445,3 +445,9 @@ def pair_matrix(g: dict) -> list:
             d["reading"], d["reading_hi"] = ("distant", "दूर का संबंध")
         out.append(d)
     return sorted(out, key=lambda d: -(d["bond"] + abs(d["harmony"])))
+
+
+def derived_reading(b, relation: str, area: str = "general", today=None) -> dict:
+    """Bhavat-bhavam reading of a relative from the client's chart; lives in bhavat_bhavam.py (lazy import: analysis imports this module)."""
+    from bhavat_bhavam import derived_reading as _dr
+    return _dr(b, relation, area, today)

@@ -42,11 +42,15 @@ PRASHNA_DISCLAIMER = ("This answer is read from a question chart cast for the mo
 PRASHNA_DISCLAIMER_HI = ("यह उत्तर आपके प्रश्न के समय की प्रश्न कुंडली से पारंपरिक नियमों द्वारा निकाला गया है। यह मार्गदर्शन है, गारंटी नहीं; "
                          "कोई भी समय अनुमानित है। स्वास्थ्य, कानूनी या धन के निर्णयों के लिए योग्य विशेषज्ञ से भी सलाह लें।")
 
+NO_HI = "\x00"     # a line's hi value meaning "leave this English rule line out of a Hindi answer"
+
 # ------------------------------------------------------------------ intent
 I = re.I
 INTENTS = [  # (intent, pattern); the first match wins, so specific kinds come before general ones
     ("compatibility", re.compile(r"kundli milan|gun(a)? milan|guna|ashtakoota|match(ing)?\b.*(kundli|chart|partner|boy|girl)|compatib|"
-                                 r"(partner|boyfriend|girlfriend|fiance|ladka|ladki).*(match|compatible|sahi)|मिलान|गुण", I)),
+                                 r"(partner|boyfriend|girlfriend|fiance|ladka|ladki).*(match|compatible|sahi)|मिलान|गुण|kundli (milti|milegi|mil rahi|match)|"
+                                 r"hum dono|hamare beech|hamari kundli|\bour (kundli|charts|horoscopes)\b|nadi ?dosh|bhakoo?t ?dosh|bhakut|"
+                                 r"नाड़ी दोष|नाडी दोष|हम दोनों|भकूट", I)),
     ("muhurta", re.compile(r"muhurt|muhurat|shubh (din|date|time|samay)|auspicious (day|date|time)|best (day|date|time) to|"
                            r"good (day|date|time) (to|for)|right (day|date|time) (to|for)|best (day|date|time) for|sahi (din|date|samay|time)|kab (karu|karun|karna chahiye) (shuru|start)|griha pravesh|शुभ मुहूर्त|मुहूर्त|शुभ दिन", I)),
     ("career_fit", re.compile(r"which (job|career|field|business|line|work)|kaun ?sa (kaam|business|job|career)|konsa (kaam|business|job)|"
@@ -71,7 +75,7 @@ ASTRO_WORDS = re.compile(r"planet|graha|grah|rashi|kundli|kundali|chart|dasha|ma
                          r"shukra|budh|surya|chandra|moon|sun|mars|venus|jupiter|saturn|mercury|yoga|yog|dosh|nakshatra|lagna|house|bhava", I)
 MUHURTA_EVENT = [  # first match wins: specific events before the general ones (en / Hinglish / Hindi)
     ("engagement", r"sagai|sagaai|engagement|\broka\b|\brokka\b|ring ceremony|सगाई|रोका"),
-    ("marriage", r"shaadi|shadi|marriage|vivah|wedding|विवाह|शादी"),
+    ("marriage", r"shaadi|shadi|\bmarr(y|ied|iage)\b|vivah|wedding|विवाह|शादी"),
     ("bhoomi_pujan", r"bh(oo|u)mi ?p(u|oo)jan|\bneev\b|foundation|shilanyas|भूमि पूजन|नींव|शिलान्यास"),
     ("property_purchase", r"property|registry|registration|\bplot\b|zameen|jameen|\bland\b|"
                           r"(flat|ghar|makaan|makan|house|home)\s+(\w+\s+)?(kharid|khareed|lena|lene|buy|purchase)|"
@@ -97,11 +101,11 @@ EVENT_EN = {"marriage": "marriage", "griha_pravesh": "griha pravesh (house entry
 ROUTES = [
     ("birth_shanti", re.compile(r"gand ?(mool|mul)|gand(a|h)nta|\b(mool|mula|moola)\s+nakshatra|abhukta|"
                                 r"amavas(y|i)a\w*\s+(\w+\s+)?(janam|janm|janma|born|birth|paida)|(born|birth)\s+(on|in|during)\s+(an? )?(amavas|new moon|eclipse|grahan)|"
-                                r"grahan\w*\s+(\w+\s+)?(janam|janm|janma|born|birth|paida)|birth shanti|janm(a)? shanti|गंडमूल|गण्डमूल|मूल नक्षत्र|अमावस्या.*जन्म|ग्रहण.*जन्म", I)),
+                                r"grahan\w*\s+(\w+\s+)?(janam|janm|janma|born|birth|paida)|birth shanti|janm(a)? shanti|गंडमूल|गण्डमूल|मूल नक्षत्र|अमावस्या.*जन्म|ग्रहण.*जन्म|जन्म\s+(\S+\s+){0,2}(अमावस्या|ग्रहण)\s+(को|में|के|पर)", I)),
     ("pointers", re.compile(r"lucky colou?r|shubh rang|lucky rang|kaun ?sa rang|konsa rang|which colou?r|"
                             r"isht(a)? ?(dev|devta|devata|deity)|ishtdev|personal deity|atma ?karak|soul planet|"
                             r"(kaun ?sa|konsa|kis din|which|kaunsa)\s+(\w+\s+)?(vrat|fast|upvas|upwas)|(vrat|upvas|upwas|fast)\s+(kaun ?sa|konsa|kis din|which day)|"
-                            r"शुभ रंग|इष्ट|आत्मकारक|कौन सा व्रत", I)),
+                            r"शुभ रंग|(लकी|शुभ|भाग्यशाली)\s*रंग|रंग\s+(कौन|कौनसा|क्या)|कौन\s*सा\s+रंग|\brang (kaun|konsa|kya)|इष्ट|आत्मकारक|कौन सा व्रत", I)),
     ("nakshatra", re.compile(r"\b(my|mera|meri|mere)\s+(\w+\s+)?(nakshatra|nakshtra|birth star|janma? nakshatra)|"
                              r"(nakshatra|nakshtra)\s+(ka |ke |ki )?(upay|upaay|remedy|remedies|mantra|ped|tree|kaun|kya hai|batao|deity|devta)|"
                              r"birth star|janma? nakshatra|मेरा नक्षत्र|नक्षत्र", I)),
@@ -124,7 +128,18 @@ DOSHA_Q = [
     (r"nadi ?dosh|bhakoot ?dosh|bhakut ?dosh|नाड़ी दोष|भकूट", [], "Nadi / Bhakoot (marriage matching)"),
 ]
 MANGLIK_Q = re.compile(r"manglik|mangalik|mangal ?dosh|kuja ?dosh|मांगलिक|मंगल ?दोष", I)
-REMEDY_Q = re.compile(r"remed|upay|upaay|totka|kya karu|kya karun|kya kare\b|what (should|can) i do|solution|shanti|उपाय", I)
+REMEDY_Q = re.compile(r"remed|upay|upaay|totka|kya karu|kya karun|kya kare\b|what (should|can) i do|solution|shanti|\bdaan\b|donat|उपाय|दान", I)
+DAAN_Q = re.compile(r"\bdaan\b|donat|\bgive\b.*\bfor\b|दान", I)
+PROPERTY_Q = re.compile(r"\bghar\b|makaa?n|property|\bflat\b|\bplot\b|\bhome\b|zameen|jameen|\bland\b|real estate|\brent\b|kiraye|"
+                        r"(buy|purchase|own|new|build|construct|sell|kharid\w*)\s+(a |the |my |an |our )?(new |own |dream )?house|"
+                        r"house\s+(kab|kharid|purchase|loan|construction)|घर|मकान|ज़मीन|जमीन|प्रॉपर्टी|फ्लैट|प्लॉट", I)
+HOUSE_Q = re.compile(r"\b(\d{1,2})(st|nd|rd|th)\s+(house|bhav|bhava|ghar)\b|\b(house|bhav|bhava)\s+(\d{1,2})\b|which house (is|does|has)|kaun ?se (bhav|ghar) (me|mein)|"
+                     r"(saatve|satve|dasve|pehle|doosre|teesre|chauthe|paanchve|chhathe|aathve|nauve|gyarahve|barahve)\s+(bhav|ghar)|(\d{1,2})\s*(वें|वे)?\s*भाव", I)
+HAVE_CHILD_Q = re.compile(r"\b(bachch?e|bachcha|santan|aulad|kids|children|baby)\s+(honge|hoga|hogi|hongi|milegi|milega)\b|will i (ever )?have (kids|children|a baby)|"
+                          r"santan (yog|sukh)|संतान (होगी|योग|सुख)|बच्चे होंगे", I)
+GEM_PLANET = [(r"neelam|blue sapphire|नीलम", "Saturn"), (r"pukhraj|yellow sapphire|पुखराज", "Jupiter"), (r"gomed|hessonite|गोमेद", "Rahu"),
+              (r"lehsunia|cat'?s eye|लहसुनिया", "Ketu"), (r"panna|emerald|पन्ना", "Mercury"), (r"\bmoti\b|pearl|मोती", "Moon"),
+              (r"manik|ruby|माणिक", "Sun"), (r"moonga|coral|मूंगा", "Mars"), (r"\bheera\b|diamond|हीरा", "Venus")]
 COSTLY_ASKED = re.compile(r"puja|pooja|havan|homa|anushthan|karwa|करवा|पूजा|हवन", I)
 
 
@@ -146,7 +161,8 @@ GUARD = [
      "Lifespan and death are never read from a chart here. If someone is unwell, stay close to the doctors and family; prayer and "
      "service done with love support everyone, whatever happens."),
     ("illness", re.compile(r"\b(cancer|tumou?r|tabiyat|tabiyet|bimar\w*|illness|disease|surgery|operation|c-?section|hospital|diabetes|"
-                           r"heart attack|bp\b|sugar|depress\w*|anxiety|anxious|panic|recover\w*|thyroid|sick)\b|बीमार|कैंसर|ऑपरेशन|तबीयत", I),
+                           r"heart attack|bp\b|sugar|depress\w*|anxiety|anxious|panic|recover\w*|thyroid|sick)\b|बीमार|कैंसर|ऑपरेशन|तबीयत|"
+                           r"\b(maa|mummy|papa|mother|father|pati|patni|beta|beti|bhai|behen|dadi|nani|dada|nana)\b.{0,25}\b(theek|thik) (ho|hog|hon|hoy)\w*", I),
      "Illness, recovery and operation dates are not read from a chart. Please follow a qualified doctor; remedies can only support, "
      "never replace treatment."),
     ("child_sex", re.compile(r"\b(son or (a )?daughter|beta (hoga|ya beti)|beti (hogi|ya beta)|ladka (hoga|ya ladki)|boy or (a )?girl|"
@@ -201,12 +217,23 @@ def intent_of(q: str) -> str:
     return "general"
 
 
+CARE_ONLY_CLIENT = {"children_wellbeing"}   # owner rule: no promise or yes/no about children to a client, care steps only
+
+
+def _rule(dmn: str) -> str:
+    """summary_engine.client_rule, with the owner's extra care-only areas"""
+    import summary_engine as SE
+    return "care_only" if dmn in CARE_ONLY_CLIENT else SE.client_rule(dmn)
+
+
 def route_of(q: str, it: str, areas: list) -> str | None:
     """the single-tool route a question names, or None (then the intent and area routes answer it)"""
     if it in ("compatibility", "muhurta", "numerology", "vastu", "today"):
         return None
     for name, rx in ROUTES:
         if rx.search(q):
+            if name in ("transit", "dasha", "annual") and any(_rule(a) != "gates" for a in areas):
+                return None                 # "gochar se meri maa ki sehat": the area's client rule decides, no dated windows
             if name == "annual" and areas and not re.search(r"varsh ?a?phal|solar return|annual|वर्षफल", q, I):
                 continue                    # "will I get a promotion this year": the area answer with its windows
             if name == "dasha" and areas and not re.search(r"maha ?dasha|antar ?dasha|pratyantar|महादशा|अंतर्दशा", q, I):
@@ -231,14 +258,42 @@ def _bkey(b: BirthData):
     return (b.year, b.month, b.day, b.hour, b.minute, b.tz_hours, b.lat, b.lon)
 
 
+CITE_ONLY = ["Durga Saptashati", "Devi Mahatmya", "Valmiki Ramayana", "Ramayana", "Mahabharata", "Bhagavad Gita", "Grahayamala Tantra"]
+# scripture names that are also prayers: dropped only as a bracketed citation, "(Durga Saptashati, Argala)", never from a remedy itself
+
+
+@functools.lru_cache(maxsize=1)
+def book_names() -> tuple:
+    """source/book names a client must never see: classical_match families, the corpus files' own "text" titles
+    (first words up to 'of', a bracket, comma or colon), and a fixed list"""
+    import glob
+    import classical_match as CM
+    names = {n for _, n in CM.BOOK_FAMILY if n != "Nadi"} | {
+        "Lal Kitab", "Brihat Parashara Hora Shastra", "BPHS", "Parashara", "Shadbala", "KP", "Jaimini", "Muhurta Chintamani", "Prashna Marga",
+        "Prasna Marga", "Tajika", "Vimshottari", "Cheiro", "Skanda Purana", "Padma Purana", "Bhavishya Purana", "Agni Purana", "Garuda Purana",
+        "Matsya Purana", "Vishnu Purana", "Shiva Purana", "Markandeya Purana", "Narada Purana", "Manusmriti", "Yajnavalkya Smriti",
+        "Charaka Samhita", "Sushruta Samhita", "Krishnamurti", "Mantra Maharnava", "Shatpanchasika", "Prashna Tantra", "Tajika Neelakanthi"}
+    for f in glob.glob(os.path.join(HERE, "..", "rules", "corpus", "*.json")):
+        try:
+            d = json.load(open(f, encoding="utf-8"))
+        except Exception:
+            continue
+        t = d.get("text") if isinstance(d, dict) else None
+        if not isinstance(t, str):
+            continue
+        n = re.split(r"\s*(?:\(|,|:|;| of | - |\bchapters?\b|\bpart\b|\bBook\b|\bVol\b|\d)", t)[0].strip()
+        words = n.split()
+        if 1 <= len(words) <= 4 and all(w[:1].isupper() for w in words) and n != "Nadi":
+            names.add(n)
+    return tuple(sorted(names, key=len, reverse=True))
+
+
 def _strip_sources(s: str) -> str:
     """client copy carries no source names (v5 unsrc rule)"""
-    import classical_match as CM
-    names = [n for _, n in CM.BOOK_FAMILY if n != "Nadi"] + ["Lal Kitab", "Brihat Parashara Hora Shastra", "Parashara", "Shadbala", "KP", "Jaimini",
-                                            "Muhurta Chintamani", "Prashna Marga", "Tajika", "Vimshottari", "Cheiro"]
-    alt = "|".join(re.escape(n) for n in sorted(names, key=len, reverse=True))
+    names = book_names()
+    alt = "|".join(re.escape(n) for n in names + tuple(CITE_ONLY))
     s = re.sub(r"\s*\([^()]*\b(" + alt + r")\b[^()]*\)", "", s)        # a bracket that names a source goes whole
-    for n in sorted(names, key=len, reverse=True):
+    for n in names:
         s = re.sub(r"\(?\b" + re.escape(n) + r"\b[\s\d.:,;-]*\)?", "", s)
     return re.sub(r"\s{2,}", " ", s).replace(" ,", ",").replace(" .", ".").strip()
 
@@ -320,6 +375,21 @@ def ask(question: str, birth: BirthData | None = None, today: datetime | None = 
             say(line, f"ask.GUARD[{k}] (owner client rules: no death, illness, child-sex, fidelity, caste, gem or costly-puja answers)")
         if birth is not None and all(k in REMEDY_AFTER for k, _ in hits):
             import problem_reading as PR
+            A["gender"] = gender
+            r0 = next((n for n, rx in ROUTES if rx.search(question)), None)
+            if r0 in ("pointers", "nakshatra"):        # "mera ishta devta aur kaunsa ratna": the ishta part is still answered
+                A["route"] = r0
+                {"pointers": _pointers, "nakshatra": _nakshatra}[r0](A, question, birth, today, say)
+                return _finish(A)
+            if re.search(r"sade ?sati|saadhe ?saati|sadhe ?sati|dhaiy|ढैया|साढ़े", question, I):
+                _saturn_period_remedy(A, birth, today, say)      # remedies for the period named, not an unrelated area
+                return _finish(A)
+            named = [p for p, rx in PLANET_WORDS.items() if re.search(rx, question, I)] + \
+                [pl for rx, pl in GEM_PLANET if re.search(rx, question, I)]
+            if named and not any(re.search(rx, question, I) for rx, _, _ in DOSHA_Q) and not MANGLIK_Q.search(question):
+                for p in list(dict.fromkeys(named))[:2]:
+                    _planet_remedy(A, birth, today, p, say)
+                return _finish(A)
             ar = PR.resolve(question) or [k for rx, k in EXTRA_AREAS if re.search(rx, question, I)][:1]
             ar = [a for a in ar if __import__("summary_engine").client_rule(a) == "gates"]
             if not ar:
@@ -341,7 +411,9 @@ def ask(question: str, birth: BirthData | None = None, today: datetime | None = 
             else:
                 _remedies(A, birth, today, ar[0], say, relation, short=True)
         return _finish(A)
-    if len(re.findall(r"[A-Za-z\u0900-\u097F]{2,}", question)) < 2 and intent_of(question) != "numerology":
+    known = any(rx.search(question) for _, rx in ROUTES) or MANGLIK_Q.search(question) or \
+        any(re.search(rx, question, I) for rx, _, _ in DOSHA_Q) or intent_of(question) in ("numerology", "compatibility", "muhurta", "vastu", "today")
+    if len(re.findall(r"[A-Za-z\u0900-\u097F]{2,}", question)) < 2 and not known:      # "varshphal 2027" is clear
         A["intent"] = "unclear"
         say("Please write your question in a few words, for example: 'when will my debt clear' or 'meri naukri kab lagegi'.", "ask (question unclear)")
         return _finish(A)
@@ -353,7 +425,14 @@ def ask(question: str, birth: BirthData | None = None, today: datetime | None = 
     areas = PR.resolve(question, relation=relation)
     if not areas:
         areas = [k for rx, k in EXTRA_AREAS if re.search(rx, question, I)][:2]
+    if "property_home" in areas and (not PROPERTY_Q.search(question) or HOUSE_Q.search(question)):
+        areas = [a for a in areas if a != "property_home"]       # "which house is my Saturn in": a chart house, not property
+    if re.search(r"ghar (me|mein|ka|ki|ke) (shanti|sukh|mahol|maahol|kalah|kalesh|klesh|jhagd\w*)|घर (में|का|की) (शांति|माहौल|कलह|झगड़)", question, I):
+        areas = list(dict.fromkeys(["family_harmony" if a == "property_home" else a for a in areas] or ["family_harmony"]))   # home peace = family
+    if HAVE_CHILD_Q.search(question):
+        areas = list(dict.fromkeys(["children_conception" if a == "children_wellbeing" else a for a in areas] or ["children_conception"]))
     A["areas"] = areas
+    A["_partner"] = partner
     third = re.search(r"\b(my|meri|mera|mere)\s+(son|daughter|beta|beti|bhai|brother|sister|behen|behan|mother|father|mummy|papa|maa|"
                       r"husband|wife|pati|patni|friend|boss)\b|\b(beti|beta|bhai|behen|behan|sister|brother|papa|mummy)\s+(ki|ka|ke)\b", question, I)
     A["third_party"] = bool(third)
@@ -392,6 +471,12 @@ def ask(question: str, birth: BirthData | None = None, today: datetime | None = 
         return _finish(fn(A, question, birth, today, say))
     if dosha_hit and it not in ("compatibility", "muhurta"):
         return _finish(_factor(A, question, birth, today, say))
+    planet_named = any(re.search(rx, question, I) for rx in PLANET_WORDS.values())
+    if planet_named and DAAN_Q.search(question) and it not in ("compatibility", "muhurta"):
+        return _finish(_factor(A, question, birth, today, say))        # "moon ke liye kya daan karu": that planet's upay
+    if HOUSE_Q.search(question) and not areas and it not in ("compatibility", "muhurta", "vastu"):
+        A["route"] = "house"
+        return _finish(_house(A, question, birth, today, say))
     if it not in ("compatibility", "muhurta", "numerology", "vastu", "today", "knowledge") and not areas and \
             (FACTOR_WORDS.search(question) or any(re.search(rx, question, I) for rx in PLANET_WORDS.values())):
         return _finish(_factor(A, question, birth, today, say))
@@ -415,6 +500,8 @@ def ask(question: str, birth: BirthData | None = None, today: datetime | None = 
 
 def _finish(A):
     A.pop("_today", None)
+    A.pop("_partner", None)
+    A.pop("_bal", None)
     qc = str(A.get("route", "")).startswith("prashna")
     A["disclaimer"] = PRASHNA_DISCLAIMER if qc else DISCLAIMER
     A["disclaimer_hi"] = PRASHNA_DISCLAIMER_HI if qc else DISCLAIMER_HI
@@ -430,6 +517,8 @@ def _finish(A):
             if re.search(r"maraka", l["en"], I):
                 l["en"] = re.sub(r":[^:]*maraka[^.]*", "", l["en"], flags=I)
             l["en"] = _plain(_strip_sources(l["en"]))
+            if l.get("hi") and l["hi"] != NO_HI:
+                l["hi"] = _strip_sources(l["hi"])
             keep.append(l)
         A["lines"] = keep
     if A["lang"] == "hi":
@@ -453,15 +542,18 @@ def _area_answer(A, b, today, areas, it, say, relation):
     tiso = today.date().isoformat()
     for dmn in areas[:2]:
         row = _area_row(S, dmn)
-        rule = SE.client_rule(dmn)
+        rule = _rule(dmn)
         title = row["en"] if row else dmn
         if rule == "never" and A["audience"] == "client":
             say(f"{title}: this part of life is not read from the chart in a client answer. Please speak to a qualified "
-                f"professional; the general steps below are safe for everyone.", f"client rule '{rule}' for {dmn}")
+                f"professional; the general steps below are safe for everyone.", f"client rule '{rule}' for {dmn}",
+                f"{(row or {}).get('hi') or title}: जीवन का यह हिस्सा क्लाइंट उत्तर में कुंडली से नहीं पढ़ा जाता। कृपया योग्य विशेषज्ञ से बात करें; "
+                f"नीचे दिए सामान्य कदम सबके लिए सुरक्षित हैं।")
             _care(A, b, today, dmn, say)
             continue
         if rule == "care_only" and A["audience"] == "client":
-            say(f"{title}: here the answer is care steps, not a prediction.", f"client rule '{rule}' for {dmn}")
+            say(f"{title}: here the answer is care steps, not a prediction.", f"client rule '{rule}' for {dmn}",
+                f"{(row or {}).get('hi') or title}: यहाँ उत्तर देखभाल के कदम हैं, भविष्यवाणी नहीं।")
             _care(A, b, today, dmn, say)
             continue
         if row is None or "final" not in row:
@@ -505,7 +597,7 @@ def _area_answer(A, b, today, areas, it, say, relation):
     if A.get("third_party"):
         A["lines"].insert(0, {"en": "This is read from your own chart, for how the matter touches your life. For the other person's own "
                                     "answer, share their birth details.", "hi": None, "src": "ask (question about another person)"})
-    if any(SE.client_rule(d) not in ("never", "care_only") for d in areas[:2]):
+    if any(_rule(d) not in ("never", "care_only") for d in areas[:2]):
         rp = S["running_period"]
         say(f"Running period: {rp['md']} main period, {rp['ad']} sub-period.", "chart.vimshottari")
     if A["audience"] == "astrologer":
@@ -553,7 +645,8 @@ def _remedies(A, b, today, dmn, say, relation, short=False):
     td = a.get("task_days")
     if td and td.get("dates"):
         d = td["dates"][:3]
-        say(f"{td.get('label', 'Good days')}: " + "; ".join(f"{x['date']} ({x['vara']})" for x in d) + ".", "muhurta.task_days")
+        say(f"{td.get('label', 'Good days')}: " + "; ".join(f"{x['date']} ({x['vara']})" for x in d) + ".", "muhurta.task_days",
+            "इस काम के लिए अच्छे दिन: " + "; ".join(f"{x['date']} ({x['vara']})" for x in d) + "।")
 
 
 def _care(A, b, today, dmn, say):
@@ -638,8 +731,21 @@ def _dosha_free_lines(A, b, today, key, say):
         say("Remedy: " + t + ".", f"remedy_universe.DOSHA[{key[:30]}] free items (costly items are left out"
             + ("; giving passed the balance daan_ok check)" if re.search(r"\bdaan\b|\bgive\b|donat", t, I) else ")"))
         n += 1
-    say("No costly puja is needed for this; the free steps above are enough when done with faith and regularity.", "remedy_universe.DOSHA (costly items OUT)")
+    say("No costly puja is needed for this; the free steps above are enough when done with faith and regularity.", "remedy_universe.DOSHA (costly items OUT)",
+        "इसके लिए महँगी पूजा की ज़रूरत नहीं; ऊपर के मुफ़्त कदम श्रद्धा और नियम से करना काफ़ी है।")
     return n
+
+
+SEVA_HI = {"Sun": "पिता और बड़ों का सम्मान और सेवा करें", "Moon": "माँ की सेवा करें और उनका आशीर्वाद लें",
+           "Mars": "भाइयों से अच्छे संबंध रखें", "Mercury": "बहनों, बेटियों और बुआ-मौसी का सम्मान करें",
+           "Jupiter": "गुरु, बड़ों और पुरोहितों का सम्मान करें", "Venus": "जीवनसाथी और स्त्रियों का सम्मान करें",
+           "Saturn": "मज़दूरों और ज़रूरतमंदों की मदद करें", "Rahu": "छल, नशे और शॉर्टकट से बचें", "Ketu": "आध्यात्मिक साधना करें"}
+DAAN_HI = {"Sun": "गेहूँ", "Moon": "चावल", "Mars": "मसूर दाल", "Mercury": "हरी मूँग", "Jupiter": "चने की दाल", "Venus": "दही",
+           "Saturn": "काले तिल", "Rahu": "काला/नीला कपड़ा", "Ketu": "रंग-बिरंगा कंबल"}
+TREE_HI = {"Sun": "बेल", "Moon": "पलाश", "Mars": "खैर", "Mercury": "अपामार्ग (चिरचिटा)", "Jupiter": "पीपल", "Venus": "गूलर",
+           "Saturn": "शमी", "Rahu": "दूर्वा घास", "Ketu": "कुशा घास"}
+DAY_HI = {"Sunday": "रविवार", "Monday": "सोमवार", "Tuesday": "मंगलवार", "Wednesday": "बुधवार", "Thursday": "गुरुवार", "Friday": "शुक्रवार",
+          "Saturday": "शनिवार", "Tuesday/Saturday": "मंगलवार/शनिवार"}
 
 
 def _planet_remedy(A, b, today, p, say):
@@ -647,34 +753,111 @@ def _planet_remedy(A, b, today, p, say):
     bal = _balance(A, b, today)
     x = bal.get(p) or {}
     d = RU.PLANET[p]
+    ph, dh = PL_HI[p], DAY_HI.get(d["day"], d["day"])
     if x.get("prayer_ok"):
-        say(f"Remedy: {d['stotra'].split(';')[0].strip()} on {d['day']}s.", f"remedy_universe.PLANET[{p}] stotra (balance: prayer_ok)")
+        st = d['stotra'].split(';')[0].strip()
+        say(f"Remedy: {st} on {d['day']}s.", f"remedy_universe.PLANET[{p}] stotra (balance: prayer_ok)", f"उपाय: {dh} को {st}।")
     sv = d["seva"].split(";")[0].strip()
     say(f"Way of living: {sv[0].upper() + sv[1:]}" + ("" if re.match(r"(help|serve|respect|care)", sv, I) else " (respect and help them)") + f"; this keeps {p} steady.",
-        f"remedy_universe.PLANET[{p}] seva")
+        f"remedy_universe.PLANET[{p}] seva", f"जीवन-शैली: {SEVA_HI[p]}; इससे {ph} स्थिर रहता है।")
     if x.get("daan_ok"):
-        say(f"Remedy: give a little {d['daan'].split(',')[0].strip()} on a {d['day']}, as per your means.", f"remedy_universe.PLANET[{p}] daan (balance: daan_ok)")
+        say(f"Remedy: give a little {d['daan'].split(',')[0].strip()} on a {d['day']}, as per your means.", f"remedy_universe.PLANET[{p}] daan (balance: daan_ok)",
+            f"उपाय: {dh} को अपनी सामर्थ्य के अनुसार थोड़ा {DAAN_HI[p]} दान करें।")
     else:
         say(f"Giving away {p}'s things is not advised for your chart now; " + ("prayer and conduct are enough." if x.get("prayer_ok") else "good conduct is enough."),
-            f"balance {p}: daan_ok False")
-    say(f"Tree: plant or care for a {TRE.PLANET_TREE[p]}; a small, steady act of care.", f"trees.PLANET_TREE[{p}]")
+            f"balance {p}: daan_ok False",
+            f"आपकी कुंडली के लिए अभी {ph} की चीज़ों का दान ठीक नहीं; " + ("प्रार्थना और अच्छा आचरण काफ़ी है।" if x.get("prayer_ok") else "अच्छा आचरण काफ़ी है।"))
+    say(f"Tree: plant or care for a {TRE.PLANET_TREE[p]}; a small, steady act of care.", f"trees.PLANET_TREE[{p}]",
+        f"पेड़: {TREE_HI[p]} लगाएँ या उसकी देखभाल करें; देखभाल का छोटा, नियमित काम।")
     for w in (x.get("why") or [])[:1]:
-        say(w[0].upper() + w[1:] + ".", f"balance {p} why")
+        say(w[0].upper() + w[1:] + ".", f"balance {p} why", NO_HI)
 
 
-def _manglik(A, b, say):
+def _saturn_period_remedy(A, b, today, say):
+    """free steps for Sade Sati / dhaiya when one runs now, else a plain 'not running' line"""
+    ss = _summary((_bkey(b), today.date().isoformat()))["sade_sati"]
+    if any(x["running_now"] for k in ("sade_sati_detail", "dhaiya_detail") for x in ss.get(k) or []):
+        _dosha_free_lines(A, b, today, "Sade Sati / Kantaka Shani", say)
+    else:
+        say("Neither Sade Sati nor dhaiya is running now, so no special remedy is needed for it; honest work and help to workers keep Saturn steady.",
+            "summary_engine.sade_sati (not running now)",
+            "अभी न साढ़े साती चल रही है न ढैया, इसलिए इसके लिए कोई विशेष उपाय ज़रूरी नहीं; ईमानदार मेहनत और मज़दूरों की मदद से शनि स्थिर रहता है।")
+
+
+HOUSE_WORD_NO = {"pehle": 1, "doosre": 2, "teesre": 3, "chauthe": 4, "paanchve": 5, "chhathe": 6, "saatve": 7, "satve": 7, "aathve": 8,
+                 "nauve": 9, "dasve": 10, "gyarahve": 11, "barahve": 12}
+
+
+def _house(A, q, b, today, say):
+    """'which house is my Saturn in', 'is my 7th house strong': the chart house itself (never the property area)"""
+    from analysis import analyse
+    r = analyse(b, today.date().isoformat())
+    A["used"].append("analysis.houses (sign, lord, occupants, SAV, house score); analysis.planets house")
+    did = False
+    for p, rx in PLANET_WORDS.items():
+        if re.search(rx, q, I) and p in r["planets"]:
+            x = r["planets"][p]
+            say(f"{p} sits in your {_ordinal(x['house'])} house, in {x['sign']}.", f"analysis.planets[{p}] house",
+                f"{PL_HI[p]} आपके {x['house']}वें भाव में, {x['sign']} राशि में है।")
+            did = True
+    m = HOUSE_Q.search(q)
+    n = None
+    if m:
+        g = [x for x in m.groups() if x and x.isdigit()]
+        n = int(g[0]) if g else next((v for k, v in HOUSE_WORD_NO.items() if re.search(k, q, I)), None)
+    if n and 1 <= n <= 12:
+        h = next(x for x in r["houses"] if x["house"] == n)
+        occ = [p["name"] for p in r["chart"]["planets"] if p.get("house") == n and p["name"] in PL_HI]
+        strength = {"very favourable": "strong", "favourable": "fairly strong", "mixed": "of middling strength", "challenging": "on the weaker side",
+                    "very challenging": "weak"}.get(h["verdict"], h["verdict"])
+        say(f"Your {_ordinal(n)} house ({h['meaning']}) is in {h['sign']}; its lord {h['lord']} sits in your {_ordinal(h['lord_in_house'])} house"
+            + (f"; planets in it: {', '.join(occ)}" if occ else "; no planet sits in it") + ".", "analysis.houses (sign, lord, occupants)",
+            f"आपका {n}वाँ भाव ({h.get('meaning_hi') or h['meaning']}) {h['sign']} राशि में है; इसका स्वामी {PL_HI.get(h['lord'], h['lord'])} {h['lord_in_house']}वें भाव में है"
+            + (f"; इसमें ग्रह: {', '.join(PL_HI[p] for p in occ)}" if occ else "; इसमें कोई ग्रह नहीं") + "।")
+        say(f"Overall this house is {strength} in your chart ({h['sav']} points of 28 average in the ashtakavarga).", "analysis.houses score and SAV",
+            f"कुल मिलाकर यह भाव आपकी कुंडली में {h.get('verdict_hi') or h['verdict']} है (अष्टकवर्ग में {h['sav']} अंक; औसत 28)।")
+        did = True
+    if not did:
+        say("Please name the house number or the planet you want to know about.", "ask.house", "कृपया भाव की संख्या या ग्रह का नाम बताएँ।")
+    return A
+
+
+MANGLIK_HI = {"no_dosha": "लोकप्रिय नियम से मंगल दोष नहीं है।",
+              "cancelled": "लोकप्रिय नियम से मंगल दोष है, पर एक पारंपरिक अपवाद से यह निरस्त हो जाता है।",
+              "partly_cancelled": "लोकप्रिय नियम से मंगल दोष है, जो पारंपरिक अपवादों से कुछ हल्का होता है।",
+              "present": "लोकप्रिय नियम से मंगल दोष है; कोई पारंपरिक अपवाद लागू नहीं होता।"}
+RULE_HI = [(r"joins or aspects", "के साथ है या उस पर दृष्टि डालता है:"), (r"in a kendra from (the )?lagna or Moon", "लग्न या चंद्र से केंद्र में"),
+           (r"in its own sign or exalted", "अपनी या उच्च राशि में"), (r"in a friend's sign", "मित्र राशि में"), (r"\bwith\b", "के साथ"),
+           (r"\bin the (\d+)th from (the )?(lagna|Moon|Venus)", r"\3 से \1वें में"), (r"\bin\b", "में")]
+
+
+def _rule_hi(t):
+    for rx, h in RULE_HI:
+        t = re.sub(rx, h, t)
+    return _hi_names(t.replace("lagna", "लग्न"))
+
+
+def _manglik(A, b, say, who=None):
     import matching as MT
     from chart import vedic_chart
     m = MT.manglik(vedic_chart(b))
     A["used"].append("matching.manglik (popular rule from lagna, Moon and Venus, with traditional cancellations)")
-    say(m["manglik_status_text"] + " (This is a popular tradition, not a rule of the main texts.)", f"matching.manglik {m['manglik_status']}")
+    pre, pre_hi = (f"{who}: ", "आपके साथी की कुंडली: ") if who else ("", "")
+    say(pre + m["manglik_status_text"] + " (This is a popular tradition, not a rule of the main texts.)", f"matching.manglik {m['manglik_status']}",
+        pre_hi + MANGLIK_HI.get(m["manglik_status"], m["manglik_status_text"]) + " (यह लोकप्रिय परंपरा है, मुख्य ग्रंथों का नियम नहीं।)")
     if m["manglik_status"] != "no_dosha":
         for c in m.get("manglik_cancellations", [])[:3]:
             rule = re.sub(r"from (venus|moon|lagna)\b", lambda z: {"venus": "from Venus", "moon": "from the Moon", "lagna": "from the lagna"}[z.group(1)], c["rule"])
-            say(f"Exception that applies: {rule}" + (" (partial)." if c.get("strength") == "partial" else "."), "matching._manglik_cancellations")
+            say(f"Exception that applies: {rule}" + (" (partial)." if c.get("strength") == "partial" else "."), "matching._manglik_cancellations",
+                f"लागू अपवाद: {_rule_hi(rule)}" + (" (आंशिक)।" if c.get("strength") == "partial" else "।"))
         if m["manglik_status"] in ("present", "partly_cancelled"):
-            say("For marriage, matching with the other chart decides how much this matters.", "matching.manglik_match (pair status)")
+            say("For marriage, matching with the other chart decides how much this matters.", "matching.manglik_match (pair status)",
+                "विवाह के लिए, दूसरी कुंडली से मिलान तय करता है कि इसका कितना महत्व है।")
     return m
+
+
+OTHER_PERSON = re.compile(r"\b(partner|wife|husband|fianc[eé]e?|spouse|boyfriend|girlfriend|ladka|ladki|pati|patni|biwi|"
+                          r"(is|does) (he|she)|uska|uski|unka|unki|hone wale|hone wali|would-?be)\b|पति|पत्नी|साथी|होने वाले|होने वाली|लड़का|लड़की", I)
 
 
 def _factor(A, q, b, today, say):
@@ -701,13 +884,23 @@ def _factor(A, q, b, today, say):
             return A
     dos = [(rx, names, key) for rx, names, key in DOSHA_Q if re.search(rx, q, I)]
     manglik_q = bool(MANGLIK_Q.search(q))
+    if manglik_q and OTHER_PERSON.search(q):            # "is my partner manglik": the partner's own chart, never the client's
+        if A.get("_partner") is None:
+            say("To check your partner for Mangal dosha I need their birth date, time and place.", "matching.manglik needs the partner's chart",
+                "साथी का मंगल दोष देखने के लिए उनकी जन्म तिथि, समय और स्थान चाहिए।")
+            return A
+        _manglik(A, A["_partner"], say, who="Your partner's chart")
+        say("For marriage, matching both charts decides how much this matters.", "matching.manglik_match (pair status)",
+            "विवाह के लिए, दोनों कुंडलियों का मिलान तय करता है कि इसका कितना महत्व है।")
+        return A
     if manglik_q:
         m = _manglik(A, b, say)
         hit = True
         if want_remedy and m["manglik_status"] in ("present", "partly_cancelled"):
             _dosha_free_lines(A, b, today, "Manglik", say)
         elif want_remedy:
-            say("Since it is " + ("not present" if m["manglik_status"] == "no_dosha" else "cancelled") + ", no remedy is needed for it.", "matching.manglik status")
+            say("Since it is " + ("not present" if m["manglik_status"] == "no_dosha" else "cancelled") + ", no remedy is needed for it.", "matching.manglik status",
+                "चूँकि यह " + ("नहीं है" if m["manglik_status"] == "no_dosha" else "निरस्त है") + ", इसके लिए किसी उपाय की ज़रूरत नहीं।")
     reg = None
     for rx, names, key in dos:
         if names:
@@ -771,6 +964,17 @@ def _factor(A, q, b, today, say):
 
 
 # ------------------------------------------------------------------ single-tool routes (birth shanti, pointers, nakshatra, dasha, transit, year)
+BS_LAB_HI = {"a birth on Amavasya": "अमावस्या का जन्म", "a birth during an eclipse": "ग्रहण के समय जन्म", "a gandmool star birth": "गंडमूल नक्षत्र में जन्म",
+             "a birth on Sankranti": "संक्रांति का जन्म"}
+COLOUR_HI = {"white": "सफ़ेद", "pink": "गुलाबी", "red": "लाल", "yellow": "पीला", "green": "हरा", "blue": "नीला", "black": "काला", "orange": "नारंगी",
+             "saffron": "केसरिया", "silver": "चाँदी जैसा", "cream": "क्रीम", "grey": "स्लेटी", "gray": "स्लेटी", "brown": "भूरा", "golden": "सुनहरा",
+             "smoky": "धुएँ जैसा", "multi-coloured": "रंग-बिरंगा", "dark": "गहरा", "light": "हल्का", "and": "और", "or": "या", "copper": "ताँबे जैसा", "maroon": "मैरून"}
+
+
+def _colour_hi(t):
+    return re.sub(r"[A-Za-z-]+", lambda m: COLOUR_HI.get(m.group(0).lower(), m.group(0)), t)
+
+
 def _birth_shanti(A, q, b, today, say):
     import birth_shanti as BS
     rows = BS.birth_shanti(b)
@@ -783,7 +987,8 @@ def _birth_shanti(A, q, b, today, say):
         (r"sankranti|संक्रांति", "a birth on Sankranti", r"Sankranti")) if re.search(rx, q, I)]
     for lab, key in asked:
         if not any(re.search(key, c["condition"], I) for c in rows):
-            say(f"Checked: {lab} is not in your chart.", "birth_shanti (asked condition not found)", None)
+            say(f"Checked: {lab} is not in your chart.", "birth_shanti (asked condition not found)",
+                f"जाँचा गया: {BS_LAB_HI.get(lab, lab)} आपकी कुंडली में नहीं है।")
     if not rows:
         say("No birth condition that calls for a birth shanti is found in your chart (gandmool, gandanta, amavasya, eclipse, sankranti and the "
             "others are checked). Nothing needs to be done for this.", "birth_shanti: no condition",
@@ -822,11 +1027,11 @@ def _pointers(A, q, b, today, say):
         A["used"].append("remedy_universe.jaimini_deities (atmakaraka = highest-degree planet; ishta from the 12th from karakamsha)")
         if re.search(r"atma ?karak|soul planet|आत्मकारक", q, I):
             say(f"Your atmakaraka (soul planet, the one with the highest degree in its sign) is {j['atmakaraka']}; the deity linked to it is {j['ak_deity'].replace('; ', ' or ')}.",
-                "jaimini.atmakaraka", f"आपका आत्मकारक ग्रह {PL_HI.get(j['atmakaraka'], j['atmakaraka'])} है; इससे जुड़े देवता: {j['ak_deity']}।")
+                "jaimini.atmakaraka", f"आपका आत्मकारक ग्रह {PL_HI.get(j['atmakaraka'], j['atmakaraka'])} है; इससे जुड़े देवता: {j['ak_deity'].replace('; ', ' या ')}।")
         if re.search(r"isht|personal deity|इष्ट", q, I):
             say(f"Your ishta devta pointer is {j['ishta_deity']} (through {j['ishta_planet']}). Take it as a pointer: the deity you already feel drawn to is equally right.",
                 "remedy_universe.jaimini_deities ishta (12th from karakamsha in the navamsa)",
-                f"आपके इष्ट देवता का संकेत: {j['ishta_deity']} ({PL_HI.get(j['ishta_planet'], j['ishta_planet'])} से)। जिनसे आपका मन पहले से जुड़ा है, वे भी उतने ही सही हैं।")
+                f"आपके इष्ट देवता का संकेत: {j['ishta_deity'].replace(' or ', ' या ')} ({PL_HI.get(j['ishta_planet'], j['ishta_planet'])} से)। जिनसे आपका मन पहले से जुड़ा है, वे भी उतने ही सही हैं।")
         did = True
     if re.search(r"colou?r|rang|रंग", q, I):
         bal = _balance(A, b, today)
@@ -835,11 +1040,12 @@ def _pointers(A, q, b, today, say):
         pick = ll if not str((bal.get(ll) or {}).get("action", "")).startswith("calm") else (max(good, key=lambda p: (bal[p].get("S") or 0)) if good else ll)
         say(f"Your supportive colour: {LK.COLOUR[pick]} (the colour of {pick}, " + ("your lagna lord" if pick == ll else "a planet your chart asks to keep strong")
             + f"); its day is {LK.DAY[pick]}.", f"links.COLOUR from the balance ({pick}: {(bal.get(pick) or {}).get('action')})",
-            f"आपका सहायक रंग: {LK.COLOUR[pick]} ({PL_HI[pick]} का रंग); इसका दिन {LK.DAY[pick]}।")
+            f"आपका सहायक रंग: {_colour_hi(LK.COLOUR[pick])} ({PL_HI[pick]} का रंग); इसका दिन {LK.DAY[pick]}।")
         calm = [p for p, x in bal.items() if str(x.get("action", "")).startswith("calm") and p != pick]
         if calm:
             p2 = max(calm, key=lambda p: bal[p].get("need", 0))
-            say(f"Go lighter on {LK.COLOUR[p2]} ({p2} is calmed, not fed, in your chart).", f"balance {p2}: calm")
+            say(f"Go lighter on {LK.COLOUR[p2]} ({p2} is calmed, not fed, in your chart).", f"balance {p2}: calm",
+                f"{_colour_hi(LK.COLOUR[p2])} रंग कम रखें (आपकी कुंडली में {PL_HI[p2]} को शांत रखना है, बढ़ाना नहीं)।")
         did = True
     if re.search(r"vrat|fast|upvas|upwas|व्रत|उपवास", q, I):
         bal = _balance(A, b, today)
@@ -857,6 +1063,12 @@ def _pointers(A, q, b, today, say):
     return A
 
 
+TARA_HI = {"Sampat": "संपत", "Kshema": "क्षेम", "Sadhana": "साधक", "Mitra": "मित्र", "Ati-Mitra": "अति मित्र", "Parama Mitra": "परम मित्र"}
+MUKHA_HI = {"Urdhva": ("ऊर्ध्वमुख", "ऊपर के काम (छत या ऊपरी मंज़िल, ध्वज या कलश, पौधे लगाना)"),
+            "Adho": ("अधोमुख", "नीचे के काम (नींव, कुआँ, बोरवेल, खुदाई, तिजोरी)"),
+            "Tiryak": ("तिर्यक्मुख", "बराबर के काम (यात्रा, वाहन, सड़क, जुताई, व्यापार की यात्रा)")}
+
+
 def _nakshatra(A, q, b, today, say):
     from chart import vedic_chart
     import nakshatra_lore as NL, remedy_universe as RU, trees as TRE
@@ -870,13 +1082,16 @@ def _nakshatra(A, q, b, today, say):
     nv = NL.navatara(mo["nakshatra_no"])["rows"]
     good = [r for r in nv if r["good"] and r["tara_no"] != 1][:3]
     if good:
-        say("Stars that are kind to you for new starts: " + "; ".join(f"{r['tara']} ({', '.join(r['nakshatras'])})" for r in good) + ".", "nakshatra_lore.navatara (tarabala)")
+        say("Stars that are kind to you for new starts: " + "; ".join(f"{r['tara']} ({', '.join(r['nakshatras'])})" for r in good) + ".", "nakshatra_lore.navatara (tarabala)",
+            "नए काम के लिए आपके अनुकूल नक्षत्र: " + "; ".join(f"{TARA_HI.get(r['tara'], r['tara'])} ({', '.join(r['nakshatras'])})" for r in good) + "।")
     mk = NL.nakshatra_mukha(n)
-    say(f"Your star faces {mk['mukha'].lower()} ({mk['mukha']} mukha): good for {mk['use']}.", "nakshatra_lore.nakshatra_mukha")
+    say(f"Your star faces {mk['mukha'].lower()} ({mk['mukha']} mukha): good for {mk['use']}.", "nakshatra_lore.nakshatra_mukha",
+        f"आपका नक्षत्र {MUKHA_HI.get(mk['mukha'], (mk['mukha'], ''))[0]} है: {MUKHA_HI.get(mk['mukha'], ('', mk['use']))[1]} के लिए अच्छा।")
     say(f"Remedy: chant '{RU.nakshatra_mantra(i)}' 108 times on the day the Moon is in {n} each month.", "remedy_universe.nakshatra_mantra (star deity mantra)",
         f"उपाय: हर महीने जिस दिन चंद्रमा {mo.get('nakshatra_hi') or n} में हो, '{RU.nakshatra_mantra(i)}' 108 बार जपें।")
     t = TRE.tree_remedy(i, [])
-    say(f"Remedy: your birth-star tree is {t['birth_star_tree']}; {t['how']}.", "trees.tree_remedy (birth-star tree)")
+    say(f"Remedy: your birth-star tree is {t['birth_star_tree']}; {t['how']}.", "trees.tree_remedy (birth-star tree)",
+        f"उपाय: आपके जन्म नक्षत्र का पेड़ {t['birth_star_tree'].replace(' or ', ' या ')} है; इसे लगाएँ या अपनाएँ और नियम से पानी दें; देखभाल का छोटा, नियमित काम।")
     return A
 
 
@@ -895,33 +1110,91 @@ DASHA_AREAS = ("career_job", "business_loss", "money_debt", "property_home", "fo
 READ_WORD = {"strong good period": "supportive", "strong hard period": "testing", "active, mixed": "active but mixed"}
 
 
+READ_HI = {"supportive": "सहायक", "testing": "परीक्षा का", "active but mixed": "सक्रिय पर मिश्रित"}
+DASHA_AREA_HI = {"career/job": "नौकरी", "business": "व्यापार", "money/debt": "धन/कर्ज", "property/home": "घर/संपत्ति", "foreign": "विदेश",
+                 "education": "पढ़ाई", "disputes/court": "विवाद/कोर्ट"}
+
+
+def _named_dasha(A, q, b, today, say, p):
+    """'rahu mahadasha me kya hoga': that planet's own main period (dates, tone per safe area, its place in the chart)"""
+    import planet_mechanism as PM
+    from timeline import Person
+    from chart import vimshottari
+    from analysis import analyse
+    tiso = today.date().isoformat()
+    per = Person(b, tiso)
+    tree = vimshottari(per.moon_lon, b.utc(), levels=2)["mahadashas"]
+    md = next((m for m in tree if m["lord"] == p and m["end"] > tiso), None)
+    if md is None:
+        say(f"The {p} main period does not come again in this lifetime's dasha cycle.", "chart.vimshottari", f"{PL_HI[p]} की महादशा इस जीवन के दशा-क्रम में फिर नहीं आती।")
+        return A
+    th = PM._thresholds(per, b, tree, today)
+    a, z = datetime.fromisoformat(md["start"]), datetime.fromisoformat(md["end"])
+    mid = max(a, today) + (z - max(a, today)) / 2
+    g, gh = {}, {}
+    for ar in DASHA_AREAS:
+        act, dirn = per.score(ar, mid)
+        w = READ_WORD.get(PM._reading(act, dirn, th[ar]))
+        if w:
+            g.setdefault(w, []).append(PM.AREA_NAME.get(ar, ar))
+    tone = "; ".join(f"{w} for {', '.join(v)}" for w, v in g.items()) or "a quiet stretch with no strong turn"
+    tone_hi = "; ".join(f"{', '.join(DASHA_AREA_HI.get(x, x) for x in v)} के लिए {READ_HI[w]}" for w, v in g.items()) or "शांत समय, कोई बड़ा मोड़ नहीं"
+    run = md["start"] <= tiso
+    A["used"].append(f"chart.vimshottari {p} mahadasha; timeline.Person.score at its middle (same thresholds as period_plan); analysis.planets[{p}]")
+    say(f"{p} main period (mahadasha): {md['start'][:7]} to {md['end'][:7]}" + (" (running now)" if run else "") + f": {tone}.",
+        f"chart.vimshottari {p} mahadasha; planet_mechanism readings at its middle",
+        f"{PL_HI[p]} की महादशा: {md['start'][:7]} से {md['end'][:7]}" + (" (अभी चल रही)" if run else "") + f": {tone_hi}।")
+    x = analyse(b, tiso)["planets"].get(p) or {}
+    if x:
+        say(f"{p} in your chart: {x.get('verdict')}; it sits in your {_ordinal(x.get('house'))} house in {x.get('sign')}, so its period brings that house's matters forward.",
+            f"analysis.planets[{p}] (role {x.get('role')})",
+            f"आपकी कुंडली में {PL_HI[p]}: {x.get('verdict_hi') or VERD_HI.get(x.get('verdict'), x.get('verdict'))}; यह {x.get('house')}वें भाव में {x.get('sign')} में है, इसलिए इसकी दशा में उस भाव के विषय आगे आते हैं।")
+    subs = [s_ for s_ in md.get("sub", []) if s_["end"] > tiso][:4]
+    if subs:
+        say("Its sub-periods: " + "; ".join(f"{s_['lord']} {s_['start'][:7]} to {s_['end'][:7]}" for s_ in subs) + ".", "chart.vimshottari antardashas",
+            "इसकी अंतर्दशाएँ: " + "; ".join(f"{PL_HI[s_['lord']]} {s_['start'][:7]} से {s_['end'][:7]}" for s_ in subs) + "।")
+    say("Period readings are tentative: they show the tone of a stretch, not dated events.", "planet_mechanism.period_plan note (timing tested no better than chance)",
+        "दशा का पाठ अनुमानित है: यह समय का स्वर बताता है, तय घटनाएँ नहीं।")
+    return A
+
+
 def _dasha(A, q, b, today, say):
     import planet_mechanism as PM, summary_engine as SE
+    named = [p for p, rx in PLANET_WORDS.items() if re.search(rx, q, I)]
     P = PM.period_plan(b, today)
     A["used"].append("planet_mechanism.period_plan (mahadasha, antardasha, pratyantar readings per area); summary_engine strongest_stretch")
     names = P["area_names"]
     rows = P["rows"]
+    md = next(r for r in rows if r["level"] == "mahadasha")
+    if named and re.search(r"maha ?dasha|महादशा|\bdasha\b|दशा", q, I) and named[0] != md["lord"]:
+        return _named_dasha(A, q, b, today, say, named[0])
 
-    def tone(row):
+    def tone(row, hi=False):
         g = {}
         for a in DASHA_AREAS:
             w = READ_WORD.get(row["areas"].get(a, {}).get("reading"))
             if w:
                 g.setdefault(w, []).append(names.get(a, a))
+        if hi:
+            return "; ".join(f"{', '.join(DASHA_AREA_HI.get(x, x) for x in v)} के लिए {READ_HI[w]}" for w, v in g.items()) or "शांत समय, कोई बड़ा मोड़ नहीं"
         return "; ".join(f"{w} for {', '.join(v)}" for w, v in g.items()) or "a quiet stretch with no strong turn"
-    md = next(r for r in rows if r["level"] == "mahadasha")
     ad = next((r for r in rows if r["level"] == "antardasha" and r["running"]), None)
     pd = next((r for r in rows if r["level"] == "pratyantar" and r["running"]), None)
-    say(f"Main period (mahadasha): {md['lord']}, {md['start'][:7]} to {md['end'][:7]}: {tone(md)}.", "planet_mechanism.period_plan mahadasha")
+    say(f"Main period (mahadasha): {md['lord']}, {md['start'][:7]} to {md['end'][:7]}: {tone(md)}.", "planet_mechanism.period_plan mahadasha",
+        f"महादशा: {PL_HI[md['lord']]}, {md['start'][:7]} से {md['end'][:7]}: {tone(md, True)}।")
     if ad:
-        say(f"Sub-period (antardasha): {ad['lord']}, {ad['start'][:7]} to {ad['end'][:7]}: {tone(ad)}.", "planet_mechanism.period_plan antardasha")
+        say(f"Sub-period (antardasha): {ad['lord']}, {ad['start'][:7]} to {ad['end'][:7]}: {tone(ad)}.", "planet_mechanism.period_plan antardasha",
+            f"अंतर्दशा: {PL_HI[ad['lord']]}, {ad['start'][:7]} से {ad['end'][:7]}: {tone(ad, True)}।")
     if pd:
-        say(f"Current short stretch (pratyantar): {pd['lord']}, to {pd['end'][:7]}: {tone(pd)}.", "planet_mechanism.period_plan pratyantar")
+        say(f"Current short stretch (pratyantar): {pd['lord']}, to {pd['end'][:7]}: {tone(pd)}.", "planet_mechanism.period_plan pratyantar",
+            f"प्रत्यंतर दशा: {PL_HI[pd['lord']]}, {pd['end'][:7]} तक: {tone(pd, True)}।")
     for r in [r for r in rows if r["level"] == "antardasha" and not r["running"]][:2]:
-        say(f"Next: {r['lord']} sub-period, {r['start'][:7]} to {r['end'][:7]}: {tone(r)}.", "planet_mechanism.period_plan antardasha (next)")
+        say(f"Next: {r['lord']} sub-period, {r['start'][:7]} to {r['end'][:7]}: {tone(r)}.", "planet_mechanism.period_plan antardasha (next)",
+            f"अगली: {PL_HI[r['lord']]} की अंतर्दशा, {r['start'][:7]} से {r['end'][:7]}: {tone(r, True)}।")
     nx = P.get("next_mahadasha")
     if nx:
-        say(f"The next main period, {nx['lord']}, begins in {nx['start'][:7]}.", "planet_mechanism.period_plan next_mahadasha")
+        say(f"The next main period, {nx['lord']}, begins in {nx['start'][:7]}.", "planet_mechanism.period_plan next_mahadasha",
+            f"अगली महादशा, {PL_HI[nx['lord']]} की, {nx['start'][:7]} में शुरू होती है।")
     S = _summary((_bkey(b), today.date().isoformat()))
     tiso = today.date().isoformat()
     n = 0
@@ -933,14 +1206,24 @@ def _dasha(A, q, b, today, say):
         ag = (t.get("agreement") or {}).get("label")
         say(f"{a['en']}: in the {t['md']}-{t['ad']} window ({t['start'][:7]} to {t['end'][:7]}) the strongest stretch is the {st['lord']} short period, "
             f"{st['start'][:7]} to {st['end'][:7]} ({st['role']} this area)" + (f"; {ag} agree" if ag else "") + ".",
-            f"summary_engine.timing_for {a['domain']} strongest_stretch, agreement")
+            f"summary_engine.timing_for {a['domain']} strongest_stretch, agreement",
+            f"{a.get('hi') or a['en']}: {PL_HI.get(t['md'], t['md'])}-{PL_HI.get(t['ad'], t['ad'])} समय ({t['start'][:7]} से {t['end'][:7]}) में सबसे मज़बूत हिस्सा "
+            f"{PL_HI.get(st['lord'], st['lord'])} की प्रत्यंतर दशा, {st['start'][:7]} से {st['end'][:7]} (अनुमानित)।")
         n += 1
         if n >= 2:
             break
-    say("Period readings are tentative: they show the tone of a stretch, not dated events.", "planet_mechanism.period_plan note (timing tested no better than chance)")
+    say("Period readings are tentative: they show the tone of a stretch, not dated events.", "planet_mechanism.period_plan note (timing tested no better than chance)",
+        "दशा का पाठ अनुमानित है: यह समय का स्वर बताता है, तय घटनाएँ नहीं।")
     return A
 
 
+LOAD_EN = {"heavier": "asks for more patience and care", "usual": "a usual load", "lighter": "lighter than usual"}
+LOAD_HI = {"heavier": "ज़्यादा धैर्य और देखभाल माँगता है", "usual": "सामान्य असर", "lighter": "सामान्य से हल्का"}
+PHASE_HI = {"phase 1": "पहला चरण (चंद्र से बारहवाँ)", "phase 2": "दूसरा चरण (चंद्र पर)", "phase 3": "तीसरा चरण (चंद्र से दूसरा)",
+            "kantaka": "कंटक (चंद्र से चौथा)", "ashtama": "अष्टम (चंद्र से आठवाँ)"}
+RATING_HI = {"strong": "मज़बूत", "usual": "सामान्य", "weak": "कमज़ोर"}
+GOCHARA_HI = {"good": "चंद्र राशि से इसका शुभ भाव", "good, obstructed by vedha": "शुभ भाव, पर वेध से रुका हुआ, इसलिए फल धीरे आता है",
+              "not a good house from the Moon": "चंद्र राशि से शुभ भाव नहीं; लगातार प्रयास और धैर्य मदद करते हैं"}
 GOCHARA_WORD = {"good": "one of its good houses from your Moon sign", "good, obstructed by vedha": "a good house from your Moon sign, but blocked by another planet (vedha), so results come slower",
                 "not a good house from the Moon": "not one of its good houses from your Moon sign; steady effort and patience help"}
 
@@ -962,16 +1245,23 @@ def _transit(A, q, b, today, say):
         if not on:
             continue
         det = ss.get(key) or []
+        lab_hi = "साढ़े साती" if key.startswith("sade") else "शनि की ढैया"
         if not det:
-            say(f"{label}: none in the coming years.", f"summary_engine.sade_sati {key}")
+            say(f"{label}: none in the coming years.", f"summary_engine.sade_sati {key}", f"{lab_hi}: आने वाले वर्षों में नहीं।")
         for x in det[:2]:
-            say(f"{label} {x['from']} to {x['to']}" + (" (running now)" if x["running_now"] else "") + f": {x['load']} for you by Saturn's points (bindus) in your chart.",
+            say(f"{label} {x['from']} to {x['to']}" + (" (running now)" if x["running_now"] else "") + f": {LOAD_EN.get(x['load'], x['load'])}, by Saturn's points (bindus) in your chart.",
                 f"summary_engine.sade_sati {key} (load from BAV/SAV)",
-                f"{'साढ़े साती' if key.startswith('sade') else 'शनि की ढैया'} {x['from']} से {x['to']}" + (" (अभी चल रही)" if x["running_now"] else "") + "।")
+                f"{lab_hi} {x['from']} से {x['to']}" + (" (अभी चल रही)" if x["running_now"] else "") + f": {LOAD_HI.get(x['load'], x['load'])}।")
             for e in x["phases"][:3]:
-                say(f"{e['phase'][0].upper() + e['phase'][1:]}, Saturn in {e['sign']}, {e['from']} to {e['to']}: {e['load']}.", f"summary_engine {key} phase")
+                say(f"{e['phase'][0].upper() + e['phase'][1:]}, Saturn in {e['sign']}, {e['from']} to {e['to']}: {LOAD_EN.get(e['load'], e['load'])}.", f"summary_engine {key} phase",
+                    f"{PHASE_HI.get(e['phase'].split(' (')[0].lower(), e['phase'])}, शनि {e['sign']} में, {e['from']} से {e['to']}: {LOAD_HI.get(e['load'], e['load'])}।")
+    if ask_ss and not ask_dh:          # "sade sati kab hai": a dhaiya running now is named too
+        for x in [x for x in ss.get("dhaiya_detail") or [] if x["running_now"]][:1]:
+            say(f"Shani's dhaiya is running now, {x['from']} to {x['to']}: {LOAD_EN.get(x['load'], x['load'])}.", "summary_engine.sade_sati dhaiya_detail (running now)",
+                f"अभी शनि की ढैया चल रही है, {x['from']} से {x['to']}: {LOAD_HI.get(x['load'], x['load'])}।")
     if ask_ss or ask_dh:
-        say("This is a period of effort and maturity, not a punishment; steady work and patience carry it well.", "summary_engine.sade_sati (tradition)")
+        say("This is a period of effort and maturity, not a punishment; steady work and patience carry it well.", "summary_engine.sade_sati (tradition)",
+            "यह मेहनत और परिपक्वता का समय है, सज़ा नहीं; लगातार काम और धैर्य से यह अच्छी तरह निकलता है।")
     r = analyse(b, tiso)
     moon = SIGNS.index(next(p for p in r["chart"]["planets"] if p["name"] == "Moon")["sign"])
     ym = tiso[:7]
@@ -983,7 +1273,9 @@ def _transit(A, q, b, today, say):
         bav = ((r.get("ashtakavarga") or {}).get("bav") or {}).get(p)
         pts = f"; it has {bav[sign]} of 8 points (bindus) there in your chart" if bav else ""
         say(f"{p} now moves through {SIGNS[sign]}, the {_ordinal(h)} from your Moon sign: {GOCHARA_WORD.get(g['state'], g['state'])}{pts}.",
-            f"summary_engine._gochara {p} (gochara from the Moon, vedha) and ashtakavarga BAV")
+            f"summary_engine._gochara {p} (gochara from the Moon, vedha) and ashtakavarga BAV",
+            f"{PL_HI[p]} अभी {SIGNS[sign]} में है, आपकी चंद्र राशि से {h}वें भाव में: {GOCHARA_HI.get(g['state'], g['state'])}"
+            + (f"; आपकी कुंडली में वहाँ इसके 8 में से {bav[sign]} अंक हैं" if bav else "") + "।")
     n = 0
     for a in _timing_areas(S):
         for t in a.get("timing", []):
@@ -991,23 +1283,25 @@ def _transit(A, q, b, today, say):
                 continue
             x = max(t["double_transit_rated"], key=lambda z: z["score"])
             say(f"Saturn and Jupiter together on your {a['en'].lower()} houses, {x['from']} to {x['to']}: rated {t['transit_rating']} by points and vedha (tentative).",
-                f"summary_engine.timing_for {a['domain']} transit_rating")
+                f"summary_engine.timing_for {a['domain']} transit_rating",
+                f"{a.get('hi') or a['en']} के भावों पर शनि और गुरु साथ, {x['from']} से {x['to']}: अंक और वेध से {RATING_HI.get(t['transit_rating'], t['transit_rating'])} (अनुमानित)।")
             n += 1
             break
         if n >= 2:
             break
     if REMEDY_Q.search(q) and "Saturn" in planets:
-        if any(x["running_now"] for k in ("sade_sati_detail", "dhaiya_detail") for x in ss.get(k) or []):
-            _dosha_free_lines(A, b, today, "Sade Sati / Kantaka Shani", say)
-        else:
-            say("Neither Sade Sati nor dhaiya is running now, so no special remedy is needed for it; honest work and help to workers keep Saturn steady.",
-                "summary_engine.sade_sati (not running now)")
+        _saturn_period_remedy(A, b, today, say)
     return A
 
 
 SAHAM_OK = {"Punya (fortune)": "fortune", "Vidya (learning)": "learning", "Yasas (fame)": "name and fame", "Karma (work)": "work",
             "Vanik (trade)": "trade", "Artha (money)": "money", "Paradesa (abroad)": "travel abroad", "Asha (hopes)": "hopes", "Samartha (ability)": "ability"}
 HOUSE_OK = {2: "money and savings", 9: "luck and higher learning", 10: "work and standing", 11: "gains"}
+HOUSE_OK_HI = {2: "धन और बचत", 9: "भाग्य और उच्च शिक्षा", 10: "काम और प्रतिष्ठा", 11: "लाभ"}
+SAHAM_HI = {"fortune": "भाग्य", "learning": "विद्या", "name and fame": "नाम और यश", "work": "काम", "trade": "व्यापार", "money": "धन",
+            "travel abroad": "विदेश यात्रा", "hopes": "इच्छाएँ", "ability": "सामर्थ्य"}
+TAJIKA_HI = {"matter of this house is coming together this year": "इस भाव का विषय इस साल बनता दिखता है",
+             "matter of this house has passed its peak this year": "इस भाव का विषय इस साल अपने चरम से आगे निकल चुका है"}
 
 
 def _annual(A, q, b, today, say):
@@ -1024,19 +1318,22 @@ def _annual(A, q, b, today, say):
     sup = [w for k, w in SAHAM_OK.items() if (sh.get(k) or {}).get("reading", "").startswith("supported")]
     weak = [w for k, w in SAHAM_OK.items() if (sh.get(k) or {}).get("reading", "").startswith("weak")]
     if sup:
-        say("Supported this year: " + ", ".join(sup) + ".", "annual.sahams")
+        say("Supported this year: " + ", ".join(sup) + ".", "annual.sahams", "इस साल साथ मिलता है: " + ", ".join(SAHAM_HI.get(w, w) for w in sup) + "।")
     if weak:
-        say("Needs more effort this year: " + ", ".join(weak) + ".", "annual.sahams")
+        say("Needs more effort this year: " + ", ".join(weak) + ".", "annual.sahams", "इस साल ज़्यादा मेहनत चाहिए: " + ", ".join(SAHAM_HI.get(w, w) for w in weak) + "।")
     seen = set()
     for y in v.get("tajika_yogas") or []:
         h = y.get("house_matter")
         if h in HOUSE_OK and h not in seen:
             seen.add(h)
-            say(f"For {HOUSE_OK[h]}: {y['meaning']}.", f"annual.tajika_yogas {y.get('yoga')}")
+            say(f"For {HOUSE_OK[h]}: {y['meaning']}.", f"annual.tajika_yogas {y.get('yoga')}",
+                f"{HOUSE_OK_HI[h]} के लिए: {TAJIKA_HI.get(y['meaning'], 'इस भाव का विषय इस साल सक्रिय है')}।")
     md = v.get("mudda_dasha") or []
     if md:
-        say("Planet periods inside the year: " + "; ".join(f"{x['lord']} {x["start"]} to {x["end"]}" for x in md[:5]) + ".", "annual.mudda_dasha")
-    say("The year chart gives the tone of the year; it is tentative and is read together with your running period.", "annual (tentative)")
+        say("Planet periods inside the year: " + "; ".join(f"{x['lord']} {x["start"]} to {x["end"]}" for x in md[:5]) + ".", "annual.mudda_dasha",
+            "साल के भीतर ग्रहों की अवधि: " + "; ".join(f"{PL_HI.get(x['lord'], x['lord'])} {x["start"]} से {x["end"]}" for x in md[:5]) + "।")
+    say("The year chart gives the tone of the year; it is tentative and is read together with your running period.", "annual (tentative)",
+        "वर्ष कुंडली साल का स्वर बताती है; यह अनुमानित है और चल रही दशा के साथ पढ़ी जाती है।")
     return A
 
 
@@ -1055,6 +1352,9 @@ def _career(A, b, tiso, say):
     if m:
         say(f"Running main period: {m.get('mahadasha')}.", "career_fit.mode")
     return A
+
+
+PAIR_HI = {"friendly": "मित्र", "friendly one way": "एक तरफ़ से मित्र", "neutral": "सम", "unfriendly": "असहज", "enemy": "शत्रु", "same": "एक ही अंक"}
 
 
 def _numbers(A, q, b, name, say):
@@ -1084,14 +1384,16 @@ def _numbers(A, q, b, name, say):
             "numbers_more.personal_numbers (modern practice, tier C)")
     if name:
         n = LK.name_number(name)
-        say(f"Name number {n['number']} (total {n['total']}), ruled by {n['planet']}.", "links.name_number")
+        say(f"Name number {n['number']} (total {n['total']}), ruled by {n['planet']}.", "links.name_number",
+            f"नामांक {n['number']} (कुल {n['total']}), स्वामी {PL_HI.get(n['planet'], n['planet'])}।")
         if b:
             h = NM.numbers_report(b.year, b.month, b.day, A.get("_today"), name=name).get("name") or {}
             c = h.get("compound") or {}
             if c.get("advisable") and c.get("meaning"):
-                say(f"Name total {c['number']}: {c['meaning']}", "numbers_more compound meaning (advisable only)")
+                say(f"Name total {c['number']}: {c['meaning']}", "numbers_more compound meaning (advisable only)", NO_HI)
             if (h.get("pair") or {}).get("level"):
-                say(f"Name number and birth number: {h['pair']['level']}.", "numbers_more.name_harmony")
+                say(f"Name number and birth number: {h['pair']['level']}.", "numbers_more.name_harmony",
+                    f"नामांक और मूलांक: {PAIR_HI.get(h['pair']['level'].split(' (')[0], h['pair']['level'])}।")
     cand = [c for c in re.findall(r"[\w-]*\d[\w-]*", q) if len(re.sub(r"\D", "", c)) >= 4 and not re.fullmatch(r"(19|20)\d\d", c)]
     digits = re.sub(r"\D", "", cand[0]) if cand else ""
     if len(digits) >= 4:
@@ -1158,6 +1460,36 @@ def _today(A, b, today, lat, lon, say):
     return A
 
 
+ISSUE_HI = {"chandrabala": "चंद्रबल", "tarabala": "ताराबल", "yoga": "योग", "tithi": "तिथि", "nakshatra": "नक्षत्र", "vara": "वार",
+            "lagna": "लग्न", "karana": "करण"}
+
+
+def _hm(t):
+    m = re.match(r"\s*(\d{1,2}):(\d\d)", str(t))
+    return int(m.group(1)) * 60 + int(m.group(2)) if m else None
+
+
+def _future_slots(dates, now):
+    """drop today's time windows that have already passed, and today's date when none is left"""
+    tiso, cur = now.date().isoformat(), now.hour * 60 + now.minute
+    out = []
+    for x in dates:
+        if x.get("date") != tiso:
+            out.append(x)
+            continue
+        def alive(st, en):
+            st, en = _hm(st), _hm(en)
+            if st is None:
+                return True
+            return st > cur or (en is not None and (en > cur or en < st))
+        x = dict(x)
+        x["lagna_windows"] = [w for w in x.get("lagna_windows") or [] if alive(w.get("start"), w.get("end"))]
+        x["windows"] = [w for w in x.get("windows") or [] if alive(*(re.findall(r"\d{1,2}:\d\d", str(w)) + [None, None])[:2])]
+        if x["lagna_windows"] or x["windows"]:
+            out.append(x)
+    return out
+
+
 def _muhurta(A, q, b, today, lat, lon, tz, say):
     import muhurta as MU
     ev = next((e for e, rx in MUHURTA_EVENT if re.search(rx, q, I)), None)
@@ -1176,6 +1508,7 @@ def _muhurta(A, q, b, today, lat, lon, tz, say):
             say("No date passes the usual rule; by the older allowance (dark fortnight up to the tenth day), these work:", "variants griha_pravesh_paksha fallback")
             m = m2
     A["used"].append(f"muhurta.find_muhurta[{ev}] (nakshatra, tithi, weekday, yoga, tarabala, chandrabala, eclipses, lagna shuddhi)")
+    m["dates"] = _future_slots(m["dates"], today)            # never a slot that has already passed today
     if m["dates"]:
         dl = lambda x: f"{x.get('date')} ({x.get('vara', '')}{', ' + x['nakshatra'] if x.get('nakshatra') else ''})"  # noqa: E731
         say(f"Good dates for {en} in the next 60 days: " + "; ".join(dl(x) for x in m["dates"][:5]) + ".", "muhurta.find_muhurta",
@@ -1193,11 +1526,16 @@ def _muhurta(A, q, b, today, lat, lon, tz, say):
         nb = (m.get("second_best_dates") or [])[:3]
         say(f"No fully clean date for {en} in the next 60 days" + (": the nearest, each with one small issue: " + "; ".join(
             f"{x['date']} ({x['vara']}, {x['only_issue']})" for x in nb) + "." if nb else "; ask again for a later range."), "muhurta.find_muhurta (second best)",
-            f"अगले 60 दिनों में {hi} के लिए पूरी तरह शुद्ध तिथि नहीं मिली।")
+            f"अगले 60 दिनों में {hi} के लिए पूरी तरह शुद्ध तिथि नहीं मिली" + (": सबसे नज़दीकी तिथियाँ, हर एक में एक छोटी कमी के साथ: " + "; ".join(
+                f"{x['date']} ({x['vara']}, {ISSUE_HI.get(x['only_issue'], x['only_issue'])})" for x in nb) + "।" if nb else "; बाद की अवधि के लिए फिर पूछें।"))
     if MU.ALIASES.get(ev, ev) == "loan_taking":
         av = MU.loan_avoid_days(today, 30, lat, lon, tz)["avoid_days"][:6]
         if av:
-            say("Days not to take a loan in the next 30 days: " + "; ".join(f"{x['date']} ({x['vara']}: {', '.join(w.replace(' (lent money does not return)', '') for w in x['why'][:2])})" for x in av) + ".",
+            def why(x):
+                w = [y.replace(' (lent money does not return)', '') for y in x["why"]]
+                w = [y for y in w if y.strip().lower() != str(x["vara"]).lower()]     # no "Tuesday: Tuesday"
+                return (": " + ", ".join(dict.fromkeys(w[:2]))) if w else ""
+            say("Days not to take a loan in the next 30 days: " + "; ".join(f"{x['date']} ({x['vara']}{why(x)})" for x in av) + ".",
                 "muhurta.loan_avoid_days (Tuesday, Sankranti, Vriddhi/Vyatipata, sadharana/ugra/tikshna stars, eclipse, rikta)",
                 "इन दिनों ऋण न लें: " + "; ".join(f"{x['date']} ({x['vara']})" for x in av) + "।")
     say("The final time is best fixed with your astrologer from this shortlist.", "muhurta note (shortlist only)",
@@ -1211,50 +1549,81 @@ def _muhurta(A, q, b, today, lat, lon, tz, say):
 DOSHA_NAME = {"nadi": "Nadi dosha", "bhakoot": "Bhakoot dosha", "gana": "Gana dosha"}
 
 
+BAND_HI = {"supportive": ("सहायक", "पारंपरिक जाँचें ज़्यादातर इस मिलान का साथ देती हैं।"),
+           "mixed": ("मिश्रित", "कुछ पारंपरिक जाँचें मेल खाती हैं और कुछ नहीं; किसी सलाहकार से चर्चा करना अच्छा रहेगा।"),
+           "needs a careful look": ("ध्यान से देखने लायक", "इस मिलान को ध्यान से देखना चाहिए: कई पारंपरिक जाँचें मेल नहीं खातीं।")}
+DOSHA_NAME_HI = {"nadi": "नाड़ी दोष", "bhakoot": "भकूट दोष", "gana": "गण दोष"}
+MM_HI = {"balanced": "दोनों में लोकप्रिय नियम से मंगल दोष है, जिसे परंपरा संतुलित मानती है।", "fine": "मंगल दोष से कोई अड़चन नहीं।",
+         "needs a careful look": "एक तरफ़ मंगल दोष है और कोई पारंपरिक अपवाद लागू नहीं।",
+         "mostly fine": "एक तरफ़ मंगल दोष है, पर परंपरा से निरस्त या हल्का है।"}
+
+
 def _compat(A, b, partner, say):
     import matching as MT
     from chart import vedic_chart
     if partner is None:
-        say("To match two charts I need the other person's birth date, time and place as well.", "matching needs two charts")
+        say("To match two charts I need the other person's birth date, time and place as well.", "matching needs two charts",
+            "दो कुंडलियों के मिलान के लिए दूसरे व्यक्ति की जन्म तिथि, समय और स्थान भी चाहिए।")
         return A
     m = MT.match(vedic_chart(b), vedic_chart(partner))
     A["used"].append("matching.match (verdict: chart condition, ashtakoota, porutham, Mangal dosha, D9, Moon ashtakavarga)")
     v = m.get("verdict") or {}
     if v:
-        say(f"Overall match check: {v['band']} ({v['score_of_100']:.0f} of 100). {v['text']}", "matching.verdict (weighted parts, red flags cap the band)")
+        bh = BAND_HI.get(v["band"], (v["band"], v["text"]))
+        say(f"Overall match check: {v['band']} ({v['score_of_100']:.0f} of 100). {v['text']}", "matching.verdict (weighted parts, red flags cap the band)",
+            f"मिलान की कुल जाँच: {bh[0]} (100 में {v['score_of_100']:.0f})। {bh[1]}")
         if v.get("red_flags"):
-            say("Points to look at closely: " + "; ".join(v["red_flags"]) + ".", "matching.verdict red_flags")
+            say("Points to look at closely: " + "; ".join(v["red_flags"]) + ".", "matching.verdict red_flags",
+                "ध्यान से देखने वाली बातें: " + "; ".join(_hi_flag(f) for f in v["red_flags"]) + "।")
     ak = m.get("ashtakoota") or {}
     tot = ak.get("total_of_36")
     if tot is not None:
         say(f"Guna milan: {tot:g} of 36 " + ("(good)" if tot >= 24 else "(acceptable)" if tot >= 18 else "(low: look closely at the two charts)") + ".",
-            "matching.ashtakoota")
+            "matching.ashtakoota", f"गुण मिलान: 36 में से {tot:g} " + ("(अच्छा)" if tot >= 24 else "(स्वीकार्य)" if tot >= 18 else "(कम: दोनों कुंडलियाँ ध्यान से देखें)") + "।")
     for key, d in (ak.get("dosha_detail") or {}).items():
         if not isinstance(d, dict) or not d.get("present"):
             continue
         nm = DOSHA_NAME.get(key, key.title() + " dosha")
+        nh = DOSHA_NAME_HI.get(key, nm)
         st = d.get("status")
         if st == "cancelled":
-            say(f"{nm} is present but cancelled by a traditional exception.", f"matching.dosha_cancellations {key}: cancelled")
+            say(f"{nm} is present but cancelled by a traditional exception.", f"matching.dosha_cancellations {key}: cancelled",
+                f"{nh} है, पर एक पारंपरिक अपवाद से निरस्त है।")
         elif st == "eased":
-            say(f"{nm} is present and only partly eased by tradition; look at the full charts before deciding.", f"matching.dosha_cancellations {key}: eased")
+            say(f"{nm} is present and only partly eased by tradition; look at the full charts before deciding.", f"matching.dosha_cancellations {key}: eased",
+                f"{nh} है और परंपरा से केवल कुछ हल्का होता है; निर्णय से पहले पूरी कुंडलियाँ देखें।")
         else:
-            say(f"{nm} is present; look at the full charts before deciding.", f"matching.dosha_cancellations {key}: present")
+            say(f"{nm} is present; look at the full charts before deciding.", f"matching.dosha_cancellations {key}: present",
+                f"{nh} है; निर्णय से पहले पूरी कुंडलियाँ देखें।")
     po = m.get("porutham") or {}
     if po.get("agreement_of_10") is not None:
         kp = po.get("key_points_ok") or {}
         bad = [k for k in ("rajju", "vedha") if kp.get(k) is False]
         say(f"Ten-point star agreement (porutham): {po['agreement_of_10']:g} of 10 agree" + (f"; key point{'s' if len(bad) > 1 else ''} not agreeing: {', '.join(bad)}" if bad else "; the key points agree") + ".",
-            "matching.porutham")
+            "matching.porutham", f"दस-बिंदु नक्षत्र मिलान (पोरुथम): 10 में से {po['agreement_of_10']:g} मेल खाते हैं"
+            + (f"; मुख्य बिंदु जो मेल नहीं खाते: {', '.join({'rajju': 'रज्जु', 'vedha': 'वेध'}[k] for k in bad)}" if bad else "; मुख्य बिंदु मेल खाते हैं") + "।")
     mm = m.get("manglik_match") or {}
     if mm.get("text"):
-        say("Mangal dosha (popular rule): " + mm["text"], f"matching.manglik_match ({mm.get('status')}, popular tradition)")
-    for who, key in (("Your chart", "manglik_boy"), ("The other chart", "manglik_girl")):
+        say("Mangal dosha (popular rule): " + mm["text"], f"matching.manglik_match ({mm.get('status')}, popular tradition)",
+            "मंगल दोष (लोकप्रिय नियम): " + MM_HI.get(mm.get("status"), mm["text"]))
+    for who, who_hi, key in (("Your chart", "आपकी कुंडली", "manglik_boy"), ("The other chart", "दूसरी कुंडली", "manglik_girl")):
         x = m.get(key) or {}
         if x.get("manglik_status") and x["manglik_status"] != "no_dosha":
-            say(f"{who}: {x['manglik_status_text']}", f"matching.manglik {x['manglik_status']}")
-    say("Both people's choices and understanding matter more than any score.", "matching.verdict note")
+            say(f"{who}: {x['manglik_status_text']}", f"matching.manglik {x['manglik_status']}",
+                f"{who_hi}: {MANGLIK_HI.get(x['manglik_status'], x['manglik_status_text'])}")
+    say("Both people's choices and understanding matter more than any score.", "matching.verdict note",
+        "दोनों लोगों की पसंद और समझ किसी भी अंक से ज़्यादा मायने रखती है।")
     return A
+
+
+def _hi_flag(f):
+    m = re.match(r"(\w+) dosha not cancelled by a text rule", f)
+    if m:
+        return f"{DOSHA_NAME_HI.get(m.group(1), m.group(1))} किसी ग्रंथ-नियम से निरस्त नहीं"
+    m = re.match(r"(\w+) does not agree", f)
+    if m:
+        return {"rajju": "रज्जु", "vedha": "वेध"}.get(m.group(1), m.group(1)) + " मेल नहीं खाता (मुख्य बिंदु)"
+    return "एक तरफ़ मंगल दोष (लोकप्रिय परंपरा)" if "Mangal" in f else f
 
 
 FAMILY_WORDS = re.compile(r"\b(son|daughter|husband|wife|brother|sister|father|mother|dad|mom|child|kid|beta|beti|bachch?a|bhai|behen|bahan|"
@@ -1266,37 +1635,87 @@ def _prashna_rule_line(w):
     return w[:1].upper() + w[1:] + ("" if w.endswith(".") else ".")
 
 
+PRASHNA_ANS_HI = {"likely to be found": "चीज़ मिलने की संभावना है", "may be found, with some searching": "थोड़ी खोज से मिल सकती है",
+                  "not likely to turn up soon": "जल्दी मिलने की संभावना कम है", "return is shown": "वापसी दिखती है",
+                  "return is likely, after some delay": "कुछ देर से वापसी संभव है", "return not shown yet; ask again later": "अभी वापसी नहीं दिखती; बाद में फिर पूछें",
+                  "yes, the work matter looks good": "हाँ, काम का मामला अच्छा दिखता है", "likely, with effort": "प्रयास से संभव है",
+                  "not now; ask again later": "अभी नहीं; बाद में फिर पूछें", "yes, the trip is shown": "हाँ, यात्रा दिखती है",
+                  "likely, with some hold-ups": "कुछ रुकावटों के साथ संभव है", "not now; the trip is held up": "अभी नहीं; यात्रा रुकी हुई है",
+                  "the case leans your way": "मामला आपके पक्ष में झुकता है", "mixed; a settlement or effort is needed": "मिश्रित; समझौता या प्रयास चाहिए",
+                  "the case does not lean your way now": "अभी मामला आपके पक्ष में नहीं झुकता", "the money is likely to come back": "पैसा लौटने की संभावना है",
+                  "part or late return is likely": "आंशिक या देर से वापसी संभव है", "return not shown yet": "अभी वापसी नहीं दिखती",
+                  "good chance of success": "सफलता की अच्छी संभावना", "success with effort": "प्रयास से सफलता", "a hard attempt; prepare well": "कठिन प्रयास; अच्छी तैयारी करें",
+                  "yes, the property matter looks good": "हाँ, संपत्ति का मामला अच्छा दिखता है", "yes, the deal looks good": "हाँ, सौदा अच्छा दिखता है",
+                  "not now; the deal looks weak": "अभी नहीं; सौदा कमज़ोर दिखता है", "yes, the signs are good": "हाँ, संकेत अच्छे हैं"}
+DIR_HI = {"north-east": "उत्तर-पूर्व", "north-west": "उत्तर-पश्चिम", "south-east": "दक्षिण-पूर्व", "south-west": "दक्षिण-पश्चिम",
+          "north": "उत्तर", "south": "दक्षिण", "east": "पूर्व", "west": "पश्चिम"}
+UNIT_HI = {"day": "दिन", "days": "दिन", "week": "सप्ताह", "weeks": "सप्ताह", "month": "महीना", "months": "महीने", "year": "वर्ष", "years": "वर्ष",
+           "hour": "घंटे", "hours": "घंटे"}
+PRASHNA_FAMILY_TYPES = ("marriage",)
+
+
+def _dir_hi(t):
+    m = re.search(r"\b(north-east|north-west|south-east|south-west|north|south|east|west)\b", t or "")
+    return DIR_HI[m.group(1)] if m else None
+
+
 def _prashna(A, q, today, lat, lon, tz, say, default_place):
-    import prashna as PQ, summary_engine as SE
+    import prashna as PQ
     p = PQ.prashna(q, today, lat, lon, tz)
     A["used"].append("prashna.prashna (question chart for the moment asked: lagna lord, matter lord, Moon, Tajika aspects)")
     A["route"] = "prashna (question chart for this moment)"
     if p.get("not_answered"):
         na = str(p.get("answer") or "This kind of question is not answered from a question chart.").rstrip(".")
         say(na[:1].upper() + na[1:] + ".",
-            f"prashna.not_answered ({p.get('category')})")
+            f"prashna.not_answered ({p.get('category')})",
+            "इस तरह का प्रश्न प्रश्न कुंडली से नहीं बताया जाता; किसी के ख़तरे में होने की आशंका हो तो पुलिस या हेल्पलाइन से संपर्क करें।"
+            if p.get("category") == "harm" else "इस तरह का प्रश्न प्रश्न कुंडली से नहीं बताया जाता; कृपया योग्य विशेषज्ञ से सलाह लें।")
+        return A
+    family = p.get("type") in PRASHNA_FAMILY_TYPES or (FAMILY_WORDS.search(q) and not re.search(r"business partner", q, I)) \
+        or any(_rule(a) != "gates" for a in A.get("areas", []))
+    if family:      # owner client rules: no yes/no or timing on marriage, a partner's return, children or family
+        say("Questions about marriage, a partner, children or family are not answered with a yes or no from a question chart. "
+            "This is best discussed with your astrologer; a calm, honest talk with the people involved helps more than any prediction.",
+            "prashna.not_answered (owner client rules: no marriage, partner, children or family predictions)",
+            "विवाह, जीवनसाथी, संतान या परिवार के प्रश्नों का हाँ या ना में उत्तर प्रश्न कुंडली से नहीं दिया जाता। इस पर अपने ज्योतिषी से बात करना "
+            "बेहतर है; जुड़े हुए लोगों से शांत, सच्ची बातचीत किसी भी भविष्यवाणी से ज़्यादा मदद करती है।")
+        if re.search(r"missing|lapata|laapata|gum ho|kho gay|लापता|गुम", q, I):
+            say("If someone is missing, please inform the police and the family first.", "safety (missing person)",
+                "अगर कोई लापता है, तो सबसे पहले पुलिस और परिवार को सूचना दें।")
         return A
     ans = p.get("answer") or p.get("verdict")
-    say(f"Question chart for this moment: {ans}." if ans else "Question chart cast for this moment.", f"prashna.prashna answer (type {p.get('type')}, score {p.get('score')})")
-    for w in [x for x in (p.get("why") or []) if not x.startswith(("direction:", "timing:"))][:3]:
-        say(_prashna_rule_line(w), "prashna rule")
+    pos = sum(1 for r in p.get("rules", []) if (r.get("effect") or 0) > 0)
+    neg = sum(1 for r in p.get("rules", []) if (r.get("effect") or 0) < 0)
+    say(f"Question chart for this moment: {ans}." if ans else "Question chart cast for this moment.", f"prashna.prashna answer (type {p.get('type')}, score {p.get('score')})",
+        f"इस क्षण की प्रश्न कुंडली: {PRASHNA_ANS_HI.get(ans, ans)} ({pos} संकेत पक्ष में, {neg} विपक्ष में)।")
+    why = [x for x in (p.get("why") or []) if not x.startswith(("direction:", "timing:"))][:3]
+    for w in why:
+        say(_prashna_rule_line(w), "prashna rule", NO_HI)
     d = p.get("direction")
     if d and d.get("text"):
-        say(("Where to look: " if p.get("type") == "lost_item" else "Direction: ") + d["text"] + ".", "prashna direction (" + ", ".join(d.get("rules", [])[:2]) + ")")
+        lost_t = p.get("type") == "lost_item"
+        dh = _dir_hi(d.get("primary") or d["text"])
+        mh = DIR_HI.get(d.get("moon") or "", None) if lost_t else None
+        say(("Where to look: " if lost_t else "Direction: ") + d["text"] + ".", "prashna direction (" + ", ".join(d.get("rules", [])[:2]) + ")",
+            (f"कहाँ देखें: {dh} दिशा की ओर" + (f"; चंद्र {mh} दिशा बताता है" if mh else "") + "।" if lost_t else f"दिशा: सफलता {dh} दिशा से आती है।") if dh else NO_HI)
     t = p.get("timing")
-    no_time = p.get("type") == "marriage" or bool(FAMILY_WORDS.search(q)) \
-        or any(SE.client_rule(a) != "gates" for a in A.get("areas", []))
+    no_time = bool(FAMILY_WORDS.search(q))
+    if t and p.get("type") == "lost_item" and t.get("unit") in ("year", "years") and any(re.search(r"\bsoon\b|quickly", w, I) for w in why):
+        t = None                          # "soon recovered" next to "about 2.5 years" contradicts itself: no timing then
     if t and t.get("text") and not no_time:
         tt = re.split(r"[:;]", t["text"])[0].replace(" (tentative)", "").strip()
         alt = (t.get("alt") or {}).get("text")
-        say("Timing hint (tentative): " + tt + (f", {alt.split(' (')[0]}" if alt else "") + ".", "prashna timing (" + ", ".join(t.get("rules", [])[:2]) + ")")
+        val, unit = t.get("value"), t.get("unit")
+        say("Timing hint (tentative): " + tt + (f", {alt.split(' (')[0]}" if alt else "") + ".", "prashna timing (" + ", ".join(t.get("rules", [])[:2]) + ")",
+            f"समय का संकेत (अनुमानित): लगभग {val:g} {UNIT_HI.get(unit, unit)}।" if isinstance(val, (int, float)) else NO_HI)
     elif A.get("intent") == "when":
         say("This question chart gives no time for this matter; share your birth details for a fuller reading."
             if not no_time else "Dates are not given for this kind of matter; the reading above is for its direction only.",
-            "prashna (no timing for this question)")
+            "prashna (no timing for this question)",
+            "यह प्रश्न कुंडली इस बात का समय नहीं देती; पूरे उत्तर के लिए अपना जन्म विवरण दें।")
     if default_place:
         say("Cast for Delhi because no place was given; share your city for a closer answer, and your birth details for a full reading.",
-            "prashna default place")
+            "prashna default place", "स्थान न मिलने से दिल्ली के लिए बनाई गई; बेहतर उत्तर के लिए अपना शहर, और पूरे पाठ के लिए जन्म विवरण दें।")
     return A
 
 
@@ -1372,6 +1791,14 @@ def _pl(s):
     return re.sub(r"\b(" + "|".join(PL_HI) + r")\b", lambda m: PL_HI[m.group(1)], s)
 
 
+DEITY_HI = {"Shiva": "शिव", "Rama": "राम", "Gauri": "गौरी", "Parvati": "पार्वती", "Skanda": "स्कंद", "Kartikeya": "कार्तिकेय", "Hanuman": "हनुमान",
+            "Vishnu": "विष्णु", "Samba Shiva": "सांब शिव", "Lakshmi": "लक्ष्मी", "Durga": "दुर्गा", "Ganesha": "गणेश", "Surya": "सूर्य",
+            "Brihaspati": "बृहस्पति", "Dattatreya": "दत्तात्रेय", "Shani": "शनि", "Bhairav": "भैरव", "Chitragupta": "चित्रगुप्त",
+            "Ashwini Kumaras": "अश्विनी कुमार", "Yama": "यम", "Agni": "अग्नि", "Brahma": "ब्रह्मा", "Soma": "सोम", "Rudra": "रुद्र", "Aditi": "अदिति",
+            "Nagas": "नाग", "Pitris": "पितर", "Bhaga": "भग", "Aryaman": "अर्यमा", "Savitar": "सविता", "Vishvakarma": "विश्वकर्मा", "Vayu": "वायु",
+            "Indra-Agni": "इंद्र-अग्नि", "Mitra": "मित्र", "Indra": "इंद्र", "Nirriti": "निऋति", "Apah": "आपः", "Waters": "जल",
+            "Vishvedevas": "विश्वेदेव", "Vasus": "वसु", "Varuna": "वरुण", "Aja Ekapada": "अज एकपाद", "Ahirbudhnya": "अहिर्बुध्न्य", "Pushan": "पूषा",
+            "Shankar": "शंकर"}
 ORD_HI = {1: "पहले", 2: "दूसरे", 3: "तीसरे", 4: "चौथे", 6: "छठे"}
 
 
@@ -1390,6 +1817,7 @@ def _hi_name_rx():
     m.update(zip(CH.SIGNS, CH.SIGNS_HI))
     m.update(zip(CH.NAKSHATRAS, CH.NAKSHATRAS_HI))
     m.update(PL_HI)
+    m.update(DEITY_HI)
     keys = sorted(m, key=len, reverse=True)
     return m, re.compile(r"\b(" + "|".join(re.escape(k) for k in keys) + r")\b")
 
@@ -1412,7 +1840,7 @@ def hindi(en: str) -> str | None:
     m = re.match(r"Window (\S+) to (\S+) \((\w+)-(\w+) period\): (\w+) for (.+?)(; strongest around (.+))?\.$", en)
     if m:
         return (f"समय {m.group(1)} से {m.group(2)} ({PL_HI[m.group(3)]}-{PL_HI[m.group(4)]} दशा): {ah(m.group(6))} के लिए "
-                f"{TONE_HI.get(m.group(5), m.group(5))}" + (f"; सबसे अधिक {m.group(8)} के आसपास" if m.group(8) else "") + "। (अनुमानित)")
+                f"{TONE_HI.get(m.group(5), m.group(5))}" + (f"; सबसे अधिक {m.group(8).replace(' to ', ' से ')} के आसपास" if m.group(8) else "") + "। (अनुमानित)")
     m = re.match(r"(Helping|Holding back): (\w+)(?: \((.+)\))?\.$", en)
     if m:
         return ("सहायक ग्रह: " if m.group(1) == "Helping" else "रोकने वाला ग्रह: ") + PL_HI.get(m.group(2), m.group(2)) + \
@@ -1422,6 +1850,20 @@ def hindi(en: str) -> str | None:
     m = re.match(r"Dates are not given for (.+?):", en)
     if m: return f"{ah(m.group(1))} के लिए तारीख़ें नहीं दी जातीं: कुंडली से यह क्षेत्र पढ़ा जाता है, पर समय नहीं बताया जाता।"
     if en.startswith("Overall, the parts of life"): return "कुंडली में अभी जीवन के ये पहलू सबसे अहम हैं:"
+    m = re.match(r"((?:\w+ is a (?:support|pressure planet) here(?:, )?)+)\. (This period .+)$", en)
+    if m:
+        roles = re.findall(r"(\w+) is a (support|pressure planet)", m.group(1))
+        per = {"This period helps this area; use it for steady effort.": "यह समय इस क्षेत्र की मदद करता है; इसे लगातार प्रयास में लगाएँ।",
+               "This period is mixed for this area.": "यह समय इस क्षेत्र के लिए मिश्रित है।",
+               "This period presses on this area, so go steady and keep the practical steps going.": "यह समय इस क्षेत्र पर दबाव डालता है, इसलिए धीरज रखें और व्यावहारिक कदम जारी रखें।"}
+        if m.group(2) in per:
+            return ", ".join(f"{PL_HI.get(p, p)} यहाँ {'सहायक' if r == 'support' else 'दबाव डालने वाला'} है" for p, r in roles) + "। " + per[m.group(2)]
+    if en.startswith("If any relationship is abusive or unsafe"):
+        return "अगर कोई रिश्ता हिंसक या असुरक्षित है, तो आपकी सुरक्षा सबसे पहले है: ये कदम लागू नहीं होते; 112 या किसी स्थानीय हेल्पलाइन पर कॉल करें।"
+    m = re.match(r"(Yes|No): (.+?) is (formed|checked and not formed) in your chart", en)
+    if m:
+        return f"{'हाँ' if m.group(1) == 'Yes' else 'नहीं'}: {m.group(2)} आपकी कुंडली में {'बनता है' if m.group(3) == 'formed' else 'जाँचा गया, नहीं बनता'}" + \
+            ("; इसलिए इसके लिए किसी उपाय की ज़रूरत नहीं।" if "no remedy is needed" in en else "।")
     m = re.match(r"(.+?): (very challenging|challenging|mixed|very favourable|favourable) \((high|medium|low) priority\)\.$", en)
     if m: return f"{ah(m.group(1))}: {VERD_HI[m.group(2)]} ({TIER_HI[m.group(3)]} प्राथमिकता)।"
     m = re.match(r"(\w+) in your chart: (.+?)\. It is", en)
@@ -1464,6 +1906,8 @@ def to_text(A) -> str:
     hi = A["lang"] == "hi"
     out = []
     for l in A["lines"]:
+        if hi and l.get("hi") == NO_HI:
+            continue
         out.append("- " + (l["hi"] if hi and l.get("hi") else l["en"]))
         if A["audience"] == "astrologer":
             out.append("    (" + l["src"] + ")")
