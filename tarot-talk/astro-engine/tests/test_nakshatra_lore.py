@@ -64,5 +64,13 @@ for r in ADOPTED:
     check(f"no guarantee {r[0]}", not any(w in r[2].lower() for w in ("100%", "guarantee", "definitely")), r)
 check("rejected listed", len(REJECTED) >= 5)
 
+import graha_shanti_texts as G
+check("naivedya 9 planets", set(G.NAIVEDYA) == set(G.MANDALA_SEAT) == set(G.VEDIC_MANTRA_OPENING))
+check("no meat offering", G.NAIVEDYA["Rahu"] is None and "Rahu" in G.NAIVEDYA_REJECTED)
+import json
+C = json.load(open(os.path.join(ROOT, "knowledge-map", "corpus.json")))
+for t in C["texts"]:
+    check("corpus read in range " + t["text"], all(t.get("first", 1) <= c < t.get("first", 1) + t["chapters"] for c in t["read"] + t.get("order", [])), t["read"])
+
 print("FAIL\n" + "\n".join(fails) if fails else f"nakshatra lore: all checks passed")
 sys.exit(1 if fails else 0)
