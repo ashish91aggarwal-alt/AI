@@ -1,5 +1,7 @@
 # Knowledge scout (owner 15 Dec 2026)
 
+> New chat continuing this work? Read [HANDOFF.md](HANDOFF.md) first.
+
 Ashish: scout astrology teachers' posts and reels in batches, make the engine learn their topics,
 validate each topic, include what passes, and keep doing it every day, from this profile and from any
 good source.

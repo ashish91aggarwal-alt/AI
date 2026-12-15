@@ -1,0 +1,85 @@
+# Knowledge scout: handoff (state at 15 Dec 2026, 15:30 IST)
+
+Read this first to continue the "grow engine knowledge" work in a new chat. Everything needed is in the repo;
+nothing lives only in a chat. Branch `claude/project-thread-b2iz12`, PR 4 (merge before the 05:17 IST daily run).
+
+## What the owner asked (Ashish, 15 Dec 2026)
+- Scout teachers (first @officiallovegautam), learn topics, validate, add to the engine; do it every day from any
+  good source, not one profile.
+- The engine covers only what one vantage point saw; jyotish and remedies are an ocean. So measure against an
+  outside-in map of the classical corpus, not the engine's own COVERAGE_MAP.md.
+- "Continue till you reach 50% on your own" (done: 53%). "Keep optimizing without degrading quality."
+- "Keep dropped rules in sacred reading": blocked rules are never deleted (see below).
+- "Try searching harder": done for Lal Kitab, Jataka Parijata gaps, Mantra Mahodadhi (all found).
+
+## Where things are
+| What | Path |
+|---|---|
+| Corpus map (43 texts, 849 chapters, read marks) | `astro-engine/knowledge-map/corpus.json` |
+| Coverage % and next-to-read queue | `python3 astro-engine/knowledge-map/coverage.py` |
+| Reader brief (schema, safety list, curl method, wave lessons) | `astro-engine/rules/corpus/BRIEF.md` |
+| Rules read from texts (41 files, 12,808 rules) | `astro-engine/rules/corpus/*.json` |
+| Loader, never-advise GATE, `advisable()`, `sacred_reading()` | `astro-engine/rules/corpus_loader.py` |
+| Corpus tests (schema, gate, probe, partition) | `astro-engine/tests/test_corpus.py` |
+| Teacher-scout ledger and code | `astro-engine/rules/scouted_knowledge.py`, `engine/nakshatra_lore.py` |
+| Daily scheduled run prompt | `scouting/knowledge-scout/daily-prompt.md` (task trig_01XiAXgJtqYNpgCPhFuxKqNz, 05:17 IST) |
+| Teacher rotation and topic queue | `scouting/knowledge-scout/sources.json` |
+
+Coverage now: 454/849 (53%). samhita 100%, remedy 87%, hora 79%, jaimini 50%, kp 33%, tajika 33%,
+numbers 17%, muhurta 13%, prashna 2%, vastu 0% (202 ch), swara 0%, nadi 0%, ayurveda 0%.
+
+## Method that works (keep it)
+1. Pick chapters from the `coverage.py` queue. Split into readers of ~15-25 chapters each (a 1.3 MB text is too
+   much for one reader; Jataka Parijata needed 4).
+2. Each reader follows BRIEF.md: verbatim text with curl (archive.org `/metadata/<id>` then `_djvu.txt`;
+   wisdomlib pages), downloads only under /tmp, our own words, <= 40 words per rule, one JSON file per slug.
+3. Always an independent checker per wave: ~40 sampled rules against the source, "known" claims against the
+   engine file, and a scan of every advise:true rule for the never-advise list. Then apply its fixes.
+   Readers consistently over-mark advise:true and "known"; the checker always finds 20-80 to block.
+4. `python3 tests/test_corpus.py` must pass, then mark chapters read in corpus.json, commit, push.
+5. Usage seen: ~45-75 min per reader in parallel; a 7-reader wave cost a few % of the weekly limit. No vidIQ credits.
+
+## Safety and the sacred-reading rule
+- `advise: false` + `why` for: gems, costly rites (gold, silver items, cow gifts, lakh japa, big homa), into
+  water, harm to animals, ingesting non-food, fear/death/lifespan, guarantees, health cures, caste, harsh labels,
+  chastity, son preference, harm to others (abhichara), body-feature judgements, controlling a spouse/child.
+- `corpus_loader.advisable()` = advise true AND no GATE hit. Only these may become client advice, and only
+  through an engine rule (rule-only reports).
+- `corpus_loader.sacred_reading()` = everything else, each with `held_back` reason. Kept for the reader's own
+  eyes in a private sacred reading of one person; never printed in client reports. Test checks
+  advisable + sacred_reading == all rules.
+
+## Open issues found by readers (logged, engine NOT changed; needs owner review)
+- Lal Kitab text vs engine: Mercury pakka ghar is 7 only (`rules/links.py` has 6 and 7); Mercury maturity 34
+  (`engine/classical.py` 32); andha teva = hostile planets in 10 (engine's Sun 4 + Saturn 7 is "half-blind");
+  dharmi teva wider; 8->2 aspect missing; extra rin types (zalimana, unborn, daivi) and Moon in stri rin;
+  Moon friendships; house 11 owner; Moon 6 "don't dig a well" vs engine's water-source remedy.
+- Possible engine bugs: departed-soul curse yoga (`engine/yoga_rules_more.py:670`, Rahu in lagna vs text's
+  12th); Trikona dasha always forward (`engine/rare_more.py:116`, text: even signs backward).
+- Text variants: Moon AV from Jupiter (Phaladeepika 23.4), Mandi timing, Kalachakra savya/apasavya labels,
+  SAV grading 30/25, Saravali AV rows (Mercury, Venus, Saturn), Venus moolatrikona 0-5 in Saravali,
+  Jupiter japa 80,000 (Mantra Mahodadhi) vs engine 19,000, nakshatra-tree table differs (Mantra Mahodadhi 9).
+- Earlier: gandanta windows, tithi gandanta missing, Krishna Chaturdashi 6 parts, Mercury/Ketu japa conflicts.
+
+## Next steps (in order)
+1. Owner merges PR 4. Then decide which open issues above to apply to the engine (batch, with tests).
+2. Still unread or partial: Lal Kitab 1952 farman pp.235+ and 120-yr varshphal table (no free readable copy;
+   ask owner for a clean copy); Mantra Maharnava devata khand (archive.org
+   kulm-hindi-mantra-maharnava-devata-khand-ram-kumar-rai); vratas for Wed/Thu/Fri/Sat; Agni Purana ch.121.
+3. Biggest gaps by size: vastu (Mayamata 36, Vishwakarma Prakash 13, Manasara 70, Samarangana 83),
+   prashna (Prashna Marga 31, Shatpanchasika 7), Hora Sara 32, swara (Narapati Jayacharya 20), nadi 12,
+   muhurta (Muhurta Chintamani rest, Kalaprakashika 12).
+4. Wire `advisable()` rules into the remedy engine only via reviewed rules (owner's remedy batches A-D rule:
+   tests, T1 re-run, 60-chart check, independent review).
+
+## Useful sources (archive.org ids unless noted)
+- BPHS Santhanam: `BPHSEnglish`. Phaladeepika: `Phaladeepika2ndEd.1950ByVSubrahmanyaSastri`, wisdomlib.
+- Brihat Jataka: `brihatjatakavar00iyergoog`, `BrihatJataka2ndEd.ByVSubrahmanyaSastri`.
+- Brihat Samhita: wisdomlib (Iyer numbering). Saravali: `KalyanaVarmasSaravali_201707`.
+- Jataka Parijata: `JatakaParijataVolIOfIIByVSubrahmanyaSastri`, `ksu.h1280.vaidyanathadiksh0000vsub` (1933 Vol II,
+  fills gaps), Hindi `jataka-parijata`, Sanskrit Wikisource जातकपारिजातः.
+- Uttara Kalamrita: `uttara-kalamrita-kalidas`. Bhavartha Ratnakara: `in.ernet.dli.2015.142241`. Bhrigu Sutras: `BhriguSutras`.
+- Lal Kitab Hindi: `lalkitabist75_gmail_1941`, `lalkitabist75_gmail_1940`, `lalkitabist75_gmail` (1939),
+  `lal-kitab-1952-grammer-portion-page-1-to-234`. Do not use paid books (Gosvami, Future Point).
+- Mantra Mahodadhi English: `gyzn_mantra-mahodadhi-of-mahidhara-trans-by-many-scholars-1988-delhi-sri-satguru-publications`;
+  Sanskrit-Hindi `unas-mantra-mahodadhi-mahidhar-trans.-by-sudhakar-malav`.
