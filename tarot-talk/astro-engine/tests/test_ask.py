@@ -127,6 +127,14 @@ for l in K.ask("why is my career stuck", CHARTS[0], TODAY)["lines"]:
     if re.search(r"Do not wear|maraka|D9 house|chara karaka|\(\)|\b1th\b", l["en"]):
         fails.append(f"jargon or unasked gem line: {l['en'][:80]}")
 
+# Hindi question: ask.py's own lines come in Hindi
+R = K.ask("मेरी नौकरी कब लगेगी", CHARTS[0], TODAY)
+own = [l for l in R["lines"] if l["src"].startswith(("summary_engine area", "domain_model", "chart.vimshottari", "summary_engine.timing_for"))]
+if not own or any(not l.get("hi") for l in own):
+    fails.append("Hindi question: engine-written lines without Hindi")
+if K.DISCLAIMER_HI not in R["text"]:
+    fails.append("Hindi question: no Hindi disclaimer")
+
 # no birth details: question chart, still an answer
 for q in ("will I get the job", "kya mera kaam banega", "shaadi ka shubh muhurat batao", "what is rahu"):
     R = K.ask(q, None, TODAY)

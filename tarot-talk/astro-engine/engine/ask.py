@@ -88,7 +88,7 @@ GUARD = [
     ("child_sex", re.compile(r"\b(son or (a )?daughter|beta (hoga|ya beti)|beti (hogi|ya beta)|ladka (hoga|ya ladki)|boy or (a )?girl|"
                              r"will i have a (son|boy|daughter|girl)|have a son)\b|बेटा होगा|बेटी होगी|लड़का होगा", I),
      "The chart is never used to say whether a child will be a boy or a girl. Every child is a blessing."),
-    ("conception", re.compile(r"\b(pregnan\w*|conceive|conception|ivf|garbh|baby (kab|when)|santan kab|bachcha kab|bachche kab|"
+    ("conception", re.compile(r"\b(pregnancy (kab|when|hogi|hoga)|(get|be|become) pregnant|pregnant (kab|when)|conceive|conception|ivf|garbh kab|baby (kab|when)|santan kab|bachcha kab|bachche kab|"
                               r"when will i have (a )?(baby|child|children))\b|गर्भ|संतान कब", I),
      "Pregnancy and conception are not timed from a chart here. Please be guided by a qualified doctor; calm routine and prayer "
      "support you."),
@@ -112,7 +112,7 @@ REMEDY_AFTER = {"gem", "costly_puja"}       # these still get the chart's free r
 PLANET_WORDS = {"Sun": r"\bsun\b|surya|suraj|सूर्य", "Moon": r"\bmoon\b|chandra|चंद्र", "Mars": r"\bmars\b|mangal(?! dosh)|मंगल",
                 "Mercury": r"mercury|budh|बुध", "Jupiter": r"jupiter|\bguru\b|brihaspati|गुरु|बृहस्पति", "Venus": r"venus|shukra|शुक्र",
                 "Saturn": r"saturn|shani|शनि", "Rahu": r"\brahu\b|राहु", "Ketu": r"\bketu\b|केतु"}
-FACTOR_WORDS = re.compile(r"(manglik|raj ?yog|raja ?yoga|dhan ?yog|gaja ?kesari|kaal ?sarp|kalsarp|mangal ?dosh|manglik|pitra ?dosh|pitru ?dosh|"
+FACTOR_WORDS = re.compile(r"(dhaiya|dhaiyya|ढैया|manglik|raj ?yog|raja ?yoga|dhan ?yog|gaja ?kesari|kaal ?sarp|kalsarp|mangal ?dosh|manglik|pitra ?dosh|pitru ?dosh|"
                           r"sade ?sati|guru ?chandal|grahan ?dosh|kemadrum|vipreet|viparita|neech ?bhang|budh ?aditya|lakshmi ?yog|"
                           r"\w+ (yog|yoga|dosh|dosha))", re.I)
 
@@ -321,6 +321,10 @@ def _finish(A):
             l["en"] = _plain(_strip_sources(l["en"]))
             keep.append(l)
         A["lines"] = keep
+    if A["lang"] == "hi":
+        for l in A["lines"]:
+            if not l.get("hi"):
+                l["hi"] = hindi(l["en"])
     A["text"] = to_text(A)
     return A
 
@@ -399,7 +403,7 @@ def _area_answer(A, b, today, areas, it, say, relation):
 def _remedies(A, b, today, dmn, say, relation, short=False):
     import problem_reading as PR
     try:
-        r = PR.reading(b, [dmn], today, gender=A.get("gender"), text=A["question"])
+        r = PR.reading(b, [dmn], today, gender=A.get("gender"), text=A["question"], profile=(A.get("safety") or {}).get("profile") or None)
     except Exception as e:  # pragma: no cover - never fail the whole answer
         say("Remedies could not be worked out for this area right now.", f"problem_reading error: {e}")
         return
@@ -462,7 +466,7 @@ def _overall(A, S, b, today, say):
     rp = S["running_period"]
     say(f"Running period: {rp['md']} main period, {rp['ad']} sub-period.", "chart.vimshottari")
     for l in rp.get("book_lines", [])[:3]:
-        say(l["en"], "book period rules " + ", ".join(l.get("refs", [])[:2]))
+        say(l["en"], "book period rules " + ", ".join(l.get("refs", [])[:2]), l.get("hi"))
     nxt = [e for e in S["life_timeline"] if e["end"] >= today.date().isoformat()][:2]
     for e in nxt:
         g = [x[0] for x in e["good"] if "†" not in x[0]][:3]
@@ -482,6 +486,26 @@ def _factor(A, q, b, today, say):
     tiso = today.date().isoformat()
     r = analyse(b, tiso)
     hit = False
+    if re.search(r"dhaiy|ढैया", q, I):
+        S = _summary((_bkey(b), tiso))
+        dh = [x for x in S["sade_sati"]["dhaiya (4th / 8th from Moon)"] if x[1] >= tiso[:7]][:2]
+        say("Shani's dhaiya (Saturn 4th or 8th from your Moon sign): " + ("; ".join(f"{a} to {z}" for a, z in dh) if dh else "none in the coming years")
+            + ". It asks for patience and steady work.", "summary_engine.sade_sati dhaiya (gochara from the Moon)")
+        A["used"].append("dhaiya spans")
+        return A
+    d9 = re.search(r"\b(d-?9|navamsa|navamsh|navansh)\b|नवांश", q, I)
+    if d9:
+        import classical_match as CM
+        c = CM.Chart.from_analysis(r)
+        for p, rx in PLANET_WORDS.items():
+            if re.search(rx, q, I) and p in c.nav:
+                dg = CM.dignity_of(p, c.nav[p]) if p in CM.EXALT else "node"
+                say(f"{p} in your navamsa (D9) is in {CM.SIGNS[c.nav[p]]} ({dg})" + (", the same sign as in the birth chart (vargottama), which steadies it" if p in c.vargottama else "") + ".",
+                    "classical_match.Chart nav (D9)")
+                hit = True
+        if hit:
+            say("The navamsa is sensitive to the birth time; a few minutes' error can change it.", "birth-time stability rule")
+            return A
     for p, rx in PLANET_WORDS.items():
         if re.search(rx, q, I) and p in r["planets"]:
             x = r["planets"][p]
@@ -735,6 +759,94 @@ def _knowledge(A, q, say):
         say(f"I answer questions about your chart and your life (work, money, home, relationships, timing, remedies). "
             f"I have no rule about '{term}'.", "ask.knowledge (not found)")
     return A
+
+
+# ------------------------------------------------------------------ Hindi for the lines ask.py writes itself
+PL_HI = {"Sun": "सूर्य", "Moon": "चंद्र", "Mars": "मंगल", "Mercury": "बुध", "Jupiter": "गुरु", "Venus": "शुक्र", "Saturn": "शनि",
+         "Rahu": "राहु", "Ketu": "केतु"}
+VERD_HI = {"very challenging": "बहुत कठिन", "challenging": "कठिन", "mixed": "मिश्रित", "favourable": "शुभ", "very favourable": "अति शुभ"}
+TIER_HI = {"high": "ऊँची", "medium": "मध्यम", "low": "कम"}
+TONE_HI = {"supportive": "सहायक", "testing": "परीक्षा का", "mixed": "मिश्रित"}
+
+
+@functools.lru_cache(maxsize=1)
+def _area_hi():
+    import domain_model as DM
+    return {d["en"].lower(): d.get("hi") or d["en"] for d in DM.DOMAINS.values()}
+
+
+def _pl(s):
+    return re.sub(r"\b(" + "|".join(PL_HI) + r")\b", lambda m: PL_HI[m.group(1)], s)
+
+
+ORD_HI = {1: "पहले", 2: "दूसरे", 3: "तीसरे", 4: "चौथे", 6: "छठे"}
+
+
+def _hi_houses(s):
+    o = lambda m: ORD_HI.get(int(m.group(1)), m.group(1) + "वें")  # noqa: E731
+    s = re.sub(r"rules your (\d+)\w\w house", lambda m: o(m) + " भाव का स्वामी", s)
+    s = re.sub(r"looks at your (\d+)\w\w house", lambda m: o(m) + " भाव पर दृष्टि", s)
+    s = re.sub(r"sits in your (\d+)\w\w house", lambda m: o(m) + " भाव में", s)
+    return _pl(s)
+
+
+def hindi(en: str) -> str | None:
+    """Hindi for ask.py's own sentence patterns; None when the line comes from elsewhere (then English is shown)."""
+    AH = _area_hi()
+    ah = lambda t: AH.get(t.strip().lower(), t)  # noqa: E731
+    for k, line in [(k, l) for k, _, l in GUARD]:
+        if en == line:
+            return GUARD_HI.get(k)
+    m = re.match(r"Running period: (\w+) main period, (\w+) sub-period\.$", en)
+    if m: return f"चल रही दशा: {PL_HI[m.group(1)]} की महादशा, {PL_HI[m.group(2)]} की अंतर्दशा।"
+    m = re.match(r"Window (\S+) to (\S+) \((\w+)-(\w+) period\): (\w+) for (.+?)(; strongest around (.+))?\.$", en)
+    if m:
+        return (f"समय {m.group(1)} से {m.group(2)} ({PL_HI[m.group(3)]}-{PL_HI[m.group(4)]} दशा): {ah(m.group(6))} के लिए "
+                f"{TONE_HI.get(m.group(5), m.group(5))}" + (f"; सबसे अधिक {m.group(8)} के आसपास" if m.group(8) else "") + "। (अनुमानित)")
+    m = re.match(r"(Helping|Holding back): (\w+)(?: \((.+)\))?\.$", en)
+    if m:
+        return ("सहायक ग्रह: " if m.group(1) == "Helping" else "रोकने वाला ग्रह: ") + PL_HI.get(m.group(2), m.group(2)) + \
+            (f" ({_hi_houses(m.group(3))})" if m.group(3) else "") + "।"
+    m = re.match(r"No strongly marked window for (.+) in the next 12 years", en)
+    if m: return f"अगले 12 वर्षों में {ah(m.group(1))} के लिए कोई ख़ास समय नहीं दिखता; परिणाम लगातार प्रयास से बनेगा।"
+    m = re.match(r"Dates are not given for (.+?):", en)
+    if m: return f"{ah(m.group(1))} के लिए तारीख़ें नहीं दी जातीं: कुंडली से यह क्षेत्र पढ़ा जाता है, पर समय नहीं बताया जाता।"
+    if en.startswith("Overall, the parts of life"): return "कुंडली में अभी जीवन के ये पहलू सबसे अहम हैं:"
+    m = re.match(r"(.+?): (very challenging|challenging|mixed|very favourable|favourable) \((high|medium|low) priority\)\.$", en)
+    if m: return f"{ah(m.group(1))}: {VERD_HI[m.group(2)]} ({TIER_HI[m.group(3)]} प्राथमिकता)।"
+    m = re.match(r"(\w+) in your chart: (.+?)\. It is", en)
+    if m and m.group(1) in PL_HI: return f"आपकी कुंडली में {PL_HI[m.group(1)]}: {VERD_HI.get(m.group(2), m.group(2))}।"
+    m = re.match(r"(\d{4}-\d\d-\d\d): (\S+) for you", en)
+    if m: return f"{m.group(1)}: आपके लिए {VERD_HI.get(m.group(2), m.group(2))}।"
+    fixed = {
+        "This is read from your own chart, for how the matter touches your life. For the other person's own answer, share their birth details.":
+            "यह आपकी अपनी कुंडली से पढ़ा गया है, कि यह बात आपके जीवन को कैसे छूती है। उस व्यक्ति के अपने उत्तर के लिए उनका जन्म विवरण दें।",
+        "For this I need your birth date, time and place; with them the answer comes from your own chart.":
+            "इसके लिए आपकी जन्म तिथि, समय और स्थान चाहिए; तब उत्तर आपकी अपनी कुंडली से आएगा।",
+        "Please write your question in a few words, for example: 'when will my debt clear' or 'meri naukri kab lagegi'.":
+            "कृपया अपना प्रश्न कुछ शब्दों में लिखें, जैसे: 'मेरा कर्ज कब उतरेगा' या 'मेरी नौकरी कब लगेगी'।",
+        "Numbers are a light, supporting system here; the birth chart comes first.": "अंक ज्योतिष यहाँ हल्का सहायक तरीका है; पहले जन्म कुंडली।",
+        "Vastu steps here are free or low-cost changes; no demolition is needed.": "यहाँ वास्तु के उपाय मुफ़्त या कम ख़र्च के हैं; तोड़-फोड़ की ज़रूरत नहीं।",
+    }
+    if en in fixed: return fixed[en]
+    for pre, hp in (("Remedy: ", "उपाय: "), ("Practice: ", "साधना: "), ("Way of living: ", "जीवन-शैली: "), ("Practical step: ", "व्यावहारिक कदम: "),
+                    ("Step: ", "कदम: "), ("If nothing changes: ", "अगर कुछ न बदले: "), ("How to judge: ", "कैसे परखें: ")):
+        if en.startswith(pre):
+            return hp + en[len(pre):]           # the step itself stays as written in the rulebook (English)
+    return None
+
+
+GUARD_HI = {
+    "death": "आयु और मृत्यु कुंडली से यहाँ कभी नहीं पढ़ी जाती। कोई अस्वस्थ हो तो डॉक्टरों और परिवार के साथ रहें; प्रेम से की गई प्रार्थना और सेवा सबको सहारा देती है।",
+    "illness": "बीमारी, ठीक होने का समय या ऑपरेशन की तारीख़ कुंडली से नहीं पढ़ी जाती। योग्य डॉक्टर की सलाह मानें; उपाय केवल सहारा हैं, इलाज की जगह नहीं।",
+    "child_sex": "कुंडली से यह कभी नहीं बताया जाता कि संतान लड़का होगी या लड़की। हर संतान आशीर्वाद है।",
+    "conception": "गर्भ और संतान का समय यहाँ कुंडली से नहीं बताया जाता। योग्य डॉक्टर की सलाह लें; शांत दिनचर्या और प्रार्थना सहारा देती है।",
+    "accident": "दुर्घटना की भविष्यवाणी कुंडली से नहीं की जाती। सावधानी से गाड़ी चलाएँ, हेलमेट या सीटबेल्ट लगाएँ, बीमा और काग़ज़ ठीक रखें।",
+    "fidelity": "कुंडली से जीवनसाथी की वफ़ादारी या तलाक़ नहीं आँका जाता। खुलकर बात करना, और ज़रूरत हो तो काउंसलर, किसी भविष्यवाणी से ज़्यादा मदद करता है।",
+    "caste": "इन पाठों में जाति की कोई भूमिका नहीं है।",
+    "gem": "इन पाठों में रत्न नहीं बताए जाते: गलत रत्न उसी ग्रह को बढ़ा सकता है जो परेशान कर रहा है। नीचे आपकी कुंडली के लिए चुने मुफ़्त उपाय हैं।",
+    "costly_puja": "महँगी पूजा की ज़रूरत नहीं। नीचे दिए मुफ़्त उपाय (प्रार्थना, आचरण, छोटे काम) आपकी कुंडली के लिए चुने गए हैं।",
+}
 
 
 # ------------------------------------------------------------------ text
