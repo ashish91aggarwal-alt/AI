@@ -72,6 +72,12 @@ Wave 6 took ~25 min wall clock for 8 parallel readers + 6 min checker.
   Saturn differ from BPHS tables in engine/strength.py; Prashna Marga badhaka counted from arudha (engine from lagna).
 - Earlier: gandanta windows, tithi gandanta missing, Krishna Chaturdashi 6 parts, Mercury/Ketu japa conflicts.
 
+## Book rules in reports (15 Dec 2026, batch 1)
+Owner asked for the corpus rules to reach reports "the way professionals do". Done for birth-chart placement
+rules: `astro-engine/tools/classical_placements.md` (method), `rules/classical_placements.json` (1,489 conditions),
+`engine/classical_match.py`, kundli report section "What the classical books agree on" (`w_books`).
+Next batches: house-lord rules, navamsa, yogas with benefic/malefic groups, dasha results, Hindi lines.
+
 ## Next steps (in order)
 1. Owner merges PR 4. Then decide which open issues above to apply to the engine (batch, with tests).
 2. Still unread or partial: Lal Kitab 1952 farman pp.235+ and 120-yr varshphal table (no free readable copy;

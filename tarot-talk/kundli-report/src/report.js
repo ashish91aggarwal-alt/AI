@@ -636,6 +636,13 @@ function buildReport(input) {
     if (sigCards[0]) sigCards[0].items.forEach(it => { if (/^Lagna in/.test(it.h)) it.h += ", " + c.asc.deg.toFixed(1) + "°"; if (/^Birth star/.test(it.h)) { it.h += ", pada " + P.Moon.pada; it.x += " Its star lord is " + nakOf(P.Moon.lon).lord + "."; } if (/^Sun in/.test(it.h)) it.x += " Vedic astrology uses the sidereal zodiac, so your Vedic Sun sign is often one sign behind the Western one."; });
     put("w_nature", "W", "Your nature", "स्वभाव", sigCards.concat(old.elements ? old.elements.blocks : []));
     if (old.janmaphal) put("w_granth", "W", old.janmaphal.title, old.janmaphal.hi, old.janmaphal.blocks);
+    // what two or more classical books agree on for this chart (engine/classical_match.py, batch 1, 15 Dec 2026)
+    if (K.classical && K.classical.client && !K.classical.client.length) put("w_books", "W", "What the classical books agree on", "ग्रंथों की सहमति", [{ t: "p", x: "For your chart no trait is given by two or more classical books strongly enough, after weighing each planet's strength, to print here. Your planet cards below carry the readings." }]);
+    if (K.classical && K.classical.client && K.classical.client.length) { const CL = K.classical, TH = { nature: "Nature", mind: "Mind", speech: "Speech", money: "Money", work: "Work", status: "Standing", learning: "Learning", home: "Home", travel: "Travel", spirit: "Faith", friends: "People" };
+      put("w_books", "W", "What the classical books agree on", "ग्रंथों की सहमति", [
+        { t: "p", x: "These lines come from the classical Jyotish books, matched to where your planets sit. A line is shown only when at least two books say it for your chart, after weighing each planet's strength, and only when it is more marked in your chart than in most charts." },
+        { t: "table", head: ["Part of life", "What the books say", "Books agreeing"], rows: CL.client.map(l => [TH[l.theme] || l.theme, (l.tone === "-" ? "Watch-point: " : "") + l.en, String(l.books.length) + " (" + l.refs.join(" · ") + ")"]) },
+        { t: "note", kind: "info", x: "Each line is a tendency the texts describe, not a verdict. Health, looks, marriage, children and family lines are not printed here." + (CL.lagna_used ? "" : " Your birth time is not exact enough for the lagna, so only lines that do not need it are used.") }]); }
     const kundliB = old.chart ? old.chart.blocks.find(b => b.t === "kundli") : null, posT = old.chart ? old.chart.blocks.find(b => b.t === "table") : null;
     const pcards = PL.map(p => {
       const pl = P[p], m = M && M[p], per = PERSONA[p] || {}, fl = chartFaults(c, p, given), k = ks[p], x = [], notes = [];

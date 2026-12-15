@@ -1,0 +1,85 @@
+"""Book rules on a chart (engine/classical_match.py): data integrity, safety, weighing and a 60-chart sweep."""
+import os, sys, re, random, collections
+ROOT = os.path.join(os.path.dirname(__file__), "..")
+sys.path.insert(0, os.path.join(ROOT, "engine")); sys.path.insert(0, os.path.join(ROOT, "rules"))
+import classical_match as M
+import corpus_loader as C
+
+fails = []
+D = M.data()
+V = D["vocab"]
+corpus = {r["id"]: r for r in C.load_all()}
+adv = {r["id"] for r in C.advisable()}
+
+# 1. every placement rule points at a real corpus rule; traits only on advisable rules; keys in the vocabulary
+for r in D["rules"]:
+    if r["rule"] not in corpus: fails.append(r["id"] + ": no such corpus rule")
+    if r["traits"] and r["rule"] not in adv: fails.append(r["id"] + ": traits on a rule that is not advisable")
+    for t in r["traits"]:
+        if t["key"] not in V: fails.append(r["id"] + ": unknown key " + t["key"])
+    for br in r["cond"].get("any", [r["cond"]]):
+        if not 1 <= len(br["all"]) <= 3: fails.append(r["id"] + ": branch with %d atoms" % len(br["all"]))
+if len({r["id"] for r in D["rules"]}) != len(D["rules"]): fails.append("duplicate placement ids")
+
+# 2. client wording: short, no gate words, opposes symmetric
+BAN = re.compile(r"\b(death|die|disease|illness|cure|enemy|enemies|curse|surely|certainly|always|never|definitely|guarantee|caste|widow|chastity|brahmin|king|thief|cruel|wicked|sinful|ugly)\b", re.I)
+for k, v in V.items():
+    if v["client"]:
+        if len(v["en"].split()) > 12: fails.append(k + ": client line over 12 words")
+        if BAN.search(v["en"]): fails.append(k + ": banned word in client line")
+        if not v.get("hi"): fails.append(k + ": no Hindi line")
+    for o in v.get("opposes", []):
+        if o not in V or k not in V[o].get("opposes", []): fails.append(k + ": opposes not symmetric with " + o)
+
+# 3. atoms and weights on a hand-made chart
+S = {n: i for i, n in enumerate(M.SIGNS)}
+c = M.Chart({"Sun": S["Aries"], "Moon": S["Taurus"], "Mars": S["Capricorn"], "Mercury": S["Aries"], "Jupiter": S["Cancer"],
+             "Venus": S["Pisces"], "Saturn": S["Libra"], "Rahu": S["Leo"], "Ketu": S["Aquarius"]}, S["Aries"], combust={"Mercury"})
+chk = [({"in_house": ["Jupiter", 4]}, True), ({"from_moon": ["Jupiter", 3]}, True), ({"from_sun": ["Mercury", 1]}, True),
+       ({"lagna": "Aries"}, True), ({"dignity": ["Mars", "exalted"]}, True), ({"with": ["Sun", "Mercury"]}, True),
+       ({"aspected_by": ["Mars", "Jupiter"]}, True), ({"aspected_by": ["Sun", "Saturn"]}, True), ({"aspects_house": ["Saturn", 1]}, True),
+       ({"alone": "Jupiter"}, True), ({"alone": "Sun"}, False), ({"not_in_sign": ["Venus", "Pisces"]}, False)]
+for a, want in chk:
+    if M.atom(c, a) != want: fails.append("atom %s gave %s" % (a, not want))
+g, b = M.weights(c, {"all": [{"in_house": ["Sun", 1]}]})
+if g < 0.75 or b != 0.0: fails.append("exalted Sun weights wrong (%s, %s)" % (g, b))   # Saravali 5.25-26, lord Mars exalted
+g, _ = M.weights(c, {"all": [{"in_house": ["Mercury", 1]}]})
+if g != 0.0: fails.append("combust Mercury still gives good results")                  # Hora Sara 3.36
+g, _ = M.weights(c, {"all": [{"in_house": ["Saturn", 7]}]})
+if g < 0.5: fails.append("exalted Saturn too weak")
+
+# 4. sweep: 60 random charts, client lines safe, agreed and traceable
+rng = random.Random(6060)
+counts, themes, tones, lagna_free = [], collections.Counter(), collections.Counter(), 0
+from chart import BirthData
+from analysis import analyse
+for i in range(60):
+    bd = BirthData(rng.randint(1955, 2008), rng.randint(1, 12), rng.randint(1, 28), rng.randint(0, 23), rng.randint(0, 59),
+                   5.5, rng.uniform(8, 32), rng.uniform(70, 92))
+    ch = M.Chart.from_analysis(analyse(bd, "2026-12-15"))
+    for ok in (True, False):
+        R = M.read(ch, lagna_ok=ok)
+        for l in R["client"]:
+            if len(set(l["books"])) < M.MIN_BOOKS: fails.append("chart %d: line with one book" % i)
+            if not V[l["key"]]["client"]: fails.append("chart %d: private key shown" % i)
+            e = next(x for x in R["all"] if x["key"] == l["key"])
+            if any(q["weight"] <= 0 for q in e["rules"]): fails.append("chart %d: a zero-weight book counted" % i)
+            for rid in l["rules"]:
+                base = rid.split("#")[0]
+                if base not in adv or C.gate_hits(corpus[base]): fails.append("chart %d: line from a held-back rule %s" % (i, rid))
+            for o in V[l["key"]].get("opposes", []):
+                if any(x["key"] == o for x in R["client"]): fails.append("chart %d: opposite lines %s / %s" % (i, l["key"], o))
+        if ok:
+            counts.append(len(R["client"])); themes.update(l["theme"] for l in R["client"]); tones.update(l["tone"] for l in R["client"])
+        else:
+            lagna_free += len(R["client"])
+            for e in R["all"]:
+                for q in e["rules"]:
+                    rr = next(r for r in D["rules"] if r["id"] == q["id"])
+                    if M.uses_lagna(rr["cond"]): fails.append("chart %d: lagna rule used with an unsure birth time" % i)
+zero = sum(1 for n in counts if n == 0)
+if zero > 12: fails.append("%d of 60 charts get no line" % zero)
+print("sweep: lines per chart min %d, median %d, max %d; charts with none %d; themes %s; tones %s; lagna-free lines %d"
+      % (min(counts), sorted(counts)[30], max(counts), zero, dict(themes.most_common()), dict(tones), lagna_free))
+print("FAIL\n" + "\n".join(fails[:40]) if fails else "classical_match: PASS (%d placement rules, %d keys)" % (len(D["rules"]), len(V)))
+sys.exit(1 if fails else 0)

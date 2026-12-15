@@ -217,6 +217,14 @@ def _career(b, today, debt):
         return {"error": str(e)}
 
 
+def _classical(r, lagna_ok):
+    """Book rules that agree on this chart (engine/classical_match.py): client lines plus the log for Sakshi."""
+    import classical_match as CM
+    x = CM.read(CM.Chart.from_analysis(r), lagna_ok=lagna_ok)
+    held = [{"key": e["key"], "held": e["held"], "books": e["books"], "refs": [q["ref"] for q in e["rules"]]} for e in x["all"] if e.get("held")]
+    return {"client": x["client"], "held": held, "clashes": x["clashes"], "matched": x["matched"], "lagna_used": x["lagna_used"]}
+
+
 def calc_tables(b: BirthData, v: dict, lons: dict, r: dict, unstable: list) -> dict:
     """Pure calculations for the report's Part 2 (AstroSage-style calculation block): Shodashvarga signs,
     the Navamsa chart, Ashtakavarga (BAV per planet, SAV), and KP cusps and planets. No readings."""
@@ -480,6 +488,7 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
         "lal_kitab_rin": NL.lk_rin(P),
         "children": RX.children(r, j, r["ashtakavarga"]["sav"], gender, "D7" in bts["unstable_vargas"]),
         "trees": tree_remedy(birth_nak, PL),
+        "classical": _classical(r, bts["lagna_stable"]),
         "festivals": fest,
         "lal_kitab": {"effects": {p_: __import__("lal_kitab").EFFECT[p_][P[p_]["house"]] for p_ in PL},
                       "sleeping_houses": lk["sleeping_houses"], "nabalig": lk["nabalig"], "dharmi": lk["dharmi"], "andha": lk["andha"],

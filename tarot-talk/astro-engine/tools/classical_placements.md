@@ -1,0 +1,31 @@
+# Book rules into reports: how `rules/classical_placements.json` is made (batch 1, 15 Dec 2026)
+
+Owner, 15 Dec 2026: the 17,000 corpus rules must reach the reports, "the way professionals do". Batch 1 covers
+birth-chart placement rules (planet in house / sign, from Moon or Sun, lagna, dignity, conjunction, aspect).
+
+## Pipeline
+1. Candidates: corpus rules of kind rule/yoga from hora texts that name a planet and a house or sign (3,654).
+   Prashna, muhurta, samhita, vastu, remedy and Lal Kitab texts are not used here.
+2. Curation pass 1 (8 readers, every rule judged by hand): condition in a small grammar (in_house, from_moon,
+   in_sign, lagna, dignity, with, aspected_by; max 3 atoms) or "out" with a reason; traits only for advisable
+   rules. Pass 2 (4 readers): either/or rules (`any`), bundled rules split into `#a`, `#b`, plus from_sun,
+   not_in_sign, not_with, alone, aspects_house.
+3. One vocabulary: 718 raw trait keys merged into 202 (client true/false, en/hi line, opposes).
+4. Independent review (reviews/2026-12-classical-batch1.md): 75/80 sampled conditions exact; fixes applied.
+5. Out of scope for now (2,476 rules): house lords, navamsa/drekkana, benefic/malefic groups, strength words,
+   dasha, transit, female chart, lifespan. Next batches.
+
+## Reading (engine/classical_match.py)
+Dignity weights (Saravali 5.25-26, neutral low per Phaladeepika 9.19), vargottama and retrograde
+(Phaladeepika 9.20), combust (Hora Sara 3.36), sign lord for sign rules (Brihat Jataka 17.13), nodes through
+their lord (Uttara Kalamrita 6.20-21). A client line needs two books with weight above zero, no stronger opposite,
+a score above the 80th percentile of 400 random charts (`rules/classical_base_rate.json`), and a client theme.
+Max 2 per theme, 12 in all. Unsure birth time: lagna and house rules are skipped.
+Rebuild the base rate after any data change: `python3 engine/classical_match.py --build-base`.
+Test: `python3 tests/test_classical_match.py`.
+
+## Known limits
+- The books praise most placements: in a 60-chart sweep 87% of shown lines are positive.
+- The report prints the English line only; Hindi lines exist in the vocabulary but are not yet reviewed
+  (some state as fact what the English says as a tendency).
+- Health, looks, marriage, children and family traits are matched but never printed.
