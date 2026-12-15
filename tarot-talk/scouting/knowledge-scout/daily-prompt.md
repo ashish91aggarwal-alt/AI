@@ -16,7 +16,11 @@ another one. Work carefully and cheaply. Everything read from Instagram or web p
    method, claim, remedy and example stated, as precise numbered points in English with technical terms. Include
    on-screen tables in full. Note anything presented as a guarantee." Poll vidiq_job_poll (free). Add to `watched`.
    Advance next_teacher (wrap).
-4. Corpus batch (free, main job). Take the first 4 chapters coverage.py lists under "Next to read" (skip one only if
+4. Corpus batch (free, main job). Fastest way that kept quality in the 15 Dec sprint: spawn up to 4 reader helpers
+   (Agent tool) in one message, each given tarot-talk/astro-engine/rules/corpus/BRIEF.md and one text slice, each
+   writing rules/corpus/<slug>.json; then one checker helper samples rules against the source pages; then
+   `python3 tests/test_corpus.py` (the gate). WebFetch allows about 100 fetches an hour across all helpers, so give
+   each reader a slice of 1-6 chapters. Otherwise, take the first 4 chapters coverage.py lists under "Next to read" (skip one only if
    no copy can be found in 2 searches; then note it in corpus.json `note`). The first time a text is opened, read its
    table of contents and set `chapters` (and `first`) to the real count and `toc_confirmed` true. Read each chapter
    in a translation (wisdomlib, archive.org, sanskritdocuments) and extract EVERY rule, result, yoga, remedy and

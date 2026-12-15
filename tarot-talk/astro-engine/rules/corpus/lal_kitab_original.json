@@ -1,0 +1,37 @@
+{
+ "text": "Lal Kitab (Pt. Roop Chand Joshi, 1939-1952 editions): planet-in-house sections (farman) with upay",
+ "translation_used": "https://archive.org/details/lal-kitab-1952-grammer-portion-page-1-to-234 (Hindi transliteration of the Urdu 1952 edition, pages 1-234 of 1173 only; OCR badly garbled; WebFetch gave summaries, not close text). Urdu scans checked and unusable (OCR garbage): LalKitabEdition1952Part1Of3/2Of3/3Of3, lal-kitab-1939_202006, Pt.RoopChandLalKitab.11952 (Hindi vol 1, legacy-font garbage).",
+ "chapters_done": [],
+ "chapters_not_found": [
+  "Saturn in houses 1-12 (original farman + upay)",
+  "Rahu in houses 1-12",
+  "Ketu in houses 1-12",
+  "Jupiter in houses 1-12",
+  "Sun in houses 1-12",
+  "Moon in houses 1-12",
+  "Mars in houses 1-12",
+  "Mercury in houses 1-12",
+  "Venus in houses 1-12",
+  "Rin (pitri rin etc.) section"
+ ],
+ "rules": [
+  {"id": "lal_kitab_original_g_1", "ref": "Lal Kitab 1952, Farman 9 (Madadgar upay), approx. p. 50", "tier": "A (LK)",
+   "url": "https://archive.org/details/lal-kitab-1952-grammer-portion-page-1-to-234",
+   "kind": "rule", "planet": null, "for": "choice of remedies in general",
+   "content": "The book says its helping remedies are meant to be very cheap and low-cost, simple steps rather than expensive rites.",
+   "when": null, "claimed_result": null, "advise": true, "why": null,
+   "engine": "known:rules/lal_kitab.py", "doubt": "read from a summary of garbled OCR; wording not verified"},
+  {"id": "lal_kitab_original_g_2", "ref": "Lal Kitab 1952, grammar portion, section on sleeping planets (soye hue grah)", "tier": "A (LK)",
+   "url": "https://archive.org/details/lal-kitab-1952-grammer-portion-page-1-to-234",
+   "kind": "definition", "planet": null, "for": "sleeping house / sleeping planet (soya ghar, soya grah)",
+   "content": "A house is asleep when no planet sits in it and none aspects it; a sleeping planet is woken by aspect from another planet; the book gives an age table for when each planet wakes.",
+   "when": "age table (numbers unreadable in OCR)", "claimed_result": null, "advise": true, "why": null,
+   "engine": "known:engine/lal_kitab_rules.py", "doubt": "the summary also phrased the sleeping-planet test as 'no other planet aspects it', while the engine uses 'it aspects no planet'; OCR too garbled to settle; age table not recovered"},
+  {"id": "lal_kitab_original_g_3", "ref": "Lal Kitab 1952, grammar portion, pakka ghar", "tier": "A (LK)",
+   "url": "https://archive.org/details/lal-kitab-1952-grammer-portion-page-1-to-234",
+   "kind": "table", "planet": null, "for": "pakka ghar (fixed houses)",
+   "content": "Houses are numbered 1-12 as fixed houses whatever the rising sign; readable fragments give Mars house 3 and Mercury/Venus house 7 as pakka ghar.",
+   "when": null, "claimed_result": null, "advise": true, "why": null,
+   "engine": "known:rules/links.py", "doubt": "only these fragments readable; full list not recovered"}
+ ]
+}

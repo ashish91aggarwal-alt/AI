@@ -6,35 +6,45 @@
    "branch": "remedy",
    "tier": "A",
    "chapters": 1,
-   "read": [],
+   "read": [
+    1
+   ],
    "priority": 1,
    "where": "wisdomlib",
-   "note": "Garuda 101 gives the same lists; read the verses themselves (wisdomlib Mitakshara) to confirm",
-   "toc_confirmed": false
+   "note": "rules/corpus/yajnavalkya_grahashanti.json (Dutt 1.293-308)",
+   "toc_confirmed": true
   },
   {
    "text": "Matsya Purana ch.93-94 (Navagraha shanti, graha forms)",
    "branch": "remedy",
    "tier": "A",
    "chapters": 2,
-   "read": [],
+   "read": [
+    1,
+    2
+   ],
    "priority": 1,
    "where": "wisdomlib",
-   "note": "",
-   "toc_confirmed": false
+   "note": "rules/corpus/matsya_93_94.json",
+   "toc_confirmed": true
   },
   {
    "text": "Agni Purana, graha-shanti and ratna chapters",
    "branch": "remedy",
    "tier": "A",
-   "chapters": 4,
+   "chapters": 7,
    "read": [
-    1
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
    ],
    "priority": 1,
    "where": "wisdomlib",
-   "note": "ch.167 grahayajna read 15 Dec (mandala seats, general homa rules)",
-   "toc_confirmed": false
+   "note": "units = ch.51,121,164,167,246,300,301; 121 (jyotisha) partial",
+   "toc_confirmed": true
   },
   {
    "text": "Garuda Purana ch.101 (graha-yajna)",
@@ -55,12 +65,25 @@
    "tier": "A",
    "chapters": 14,
    "read": [
-    84
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97
    ],
    "priority": 1,
    "where": "archive.org Santhanam vol.2",
-   "note": "",
-   "toc_confirmed": false,
+   "note": "rules/corpus/bphs_85_90.json, bphs_91_97.json (enjoylearningsanskrit, starlore/Sharma numbering)",
+   "toc_confirmed": true,
    "first": 84,
    "order": [
     85,
@@ -83,11 +106,25 @@
    "branch": "remedy",
    "tier": "A",
    "chapters": 13,
-   "read": [],
+   "read": [
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    80
+   ],
    "priority": 2,
    "where": "wisdomlib",
-   "note": "",
-   "toc_confirmed": false
+   "note": "rules/corpus/garuda_ratnapariksha.json; ch.79 only opening on wisdomlib",
+   "toc_confirmed": true,
+   "first": 68
   },
   {
    "text": "Lal Kitab 1939/1952 (Pt. Roop Chand Joshi)",
@@ -97,7 +134,7 @@
    "read": [],
    "priority": 1,
    "where": "archive.org (Urdu/Hindi editions)",
-   "note": "engine has secondary-source tables only",
+   "note": "15 Dec: only Urdu scans and garbled Hindi OCR online; needs a clean Hindi 1952 copy from Ashish (planet-in-house farman from p.235)",
    "toc_confirmed": false
   },
   {
@@ -105,36 +142,58 @@
    "branch": "remedy",
    "tier": "B",
    "chapters": 25,
-   "read": [],
+   "read": [
+    1,
+    2,
+    3,
+    4
+   ],
    "priority": 2,
    "where": "archive.org",
-   "note": "",
+   "note": "Mantra Mahodadhi/Maharnava themselves not readable online; 4 sanskritdocuments japa prayogas read instead (mantra_texts_graha.json)",
    "toc_confirmed": false
   },
   {
    "text": "Navagraha stotras and kavachas (Vyasa Navagraha stotra, Aditya Hridaya etc.)",
    "branch": "remedy",
    "tier": "A",
-   "chapters": 12,
+   "chapters": 13,
    "read": [
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
    ],
    "priority": 2,
    "where": "wisdomlib / sanskritdocuments",
-   "note": "",
-   "toc_confirmed": false
+   "note": "rules/corpus/navagraha_stotras.json; Chandra kavacha not read",
+   "toc_confirmed": true
   },
   {
    "text": "Vrata texts: Vrataraja / Nirnaya Sindhu (vrat for each planet and tithi)",
    "branch": "remedy",
    "tier": "B",
    "chapters": 10,
-   "read": [],
+   "read": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
    "priority": 2,
    "where": "archive.org",
-   "note": "",
+   "note": "vrata_texts_graha.json: Agni 195, Skanda Prabhasa 25, Padma Srishti 21/22/24, Matsya 72; Wed/Thu/Fri/Sat vratas still due (Bhavishya Uttara 17, Skanda Prabhasa 49)",
    "toc_confirmed": false
   },
   {
@@ -480,21 +539,20 @@
    "tier": "A",
    "chapters": 106,
    "read": [
-    104
-   ],
-   "priority": 1,
-   "where": "wisdomlib",
-   "note": "remedy chapters first: snana 47, vastu 53, vrikshayurveda 55, ratnapariksha 80-83; ch.104 transits already in",
-   "toc_confirmed": false,
-   "order": [
     47,
     53,
     55,
     80,
     81,
     82,
-    83
-   ]
+    83,
+    104
+   ],
+   "priority": 1,
+   "where": "wisdomlib",
+   "note": "remedy chapters done 15 Dec (Iyer/Kern numbering; Pushya-snana is Iyer 48). Next: rest in order",
+   "toc_confirmed": false,
+   "order": []
   },
   {
    "text": "Narapati Jayacharya Swarodaya (Sarvatobhadra, swara)",
