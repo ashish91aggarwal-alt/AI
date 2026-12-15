@@ -1,0 +1,216 @@
+"""Nakshatra lore and Ashtakavarga readings adopted through the knowledge scout (15 Dec 2026).
+
+First batch came from scouting @officiallovegautam (20 reels watched). Nothing here is copied from the
+reels: each item was checked against a higher source and is stored with a tier (A 1.0 classical text,
+B 0.7 several modern authorities agree, C 0.4 single teacher or lists disagree) and its source.
+Where the reel and the source differed, the source won (see rules/scouted_knowledge.py for the
+full ledger, including what was rejected and why).
+
+Every function returns plain data with `rule`, `tier` and `source`, so the rule-only report gate can
+cite it. None of this is a dated prediction (see README: timing methods did not beat chance).
+"""
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from chart import NAKSHATRAS, SIGNS
+from daily import TARA, TARA_HI, TARA_SCORE
+
+N = 27
+
+
+def _nak(n):
+    """1-based nakshatra number, wrapping."""
+    return (n - 1) % N + 1
+
+
+def count_from(janma_no, target_no):
+    """Inclusive count from janma (janma = 1) to target, 1..27."""
+    return (target_no - janma_no) % N + 1
+
+
+# ------------------------------------------------------------------ Navatara (Tara chakra), tier A
+def navatara(janma_no):
+    """All 27 nakshatras grouped into the 9 taras for one birth star.
+    Muhurta Chintamani / Muhurta tradition (tarabala); same cycle the engine already uses in daily.py."""
+    rows = []
+    for i in range(9):
+        naks = [_nak(janma_no + i + 9 * k) for k in range(3)]
+        rows.append({"tara_no": i + 1, "tara": TARA[i], "tara_hi": TARA_HI[i],
+                     "good": TARA_SCORE[i] > 0, "neutral": TARA_SCORE[i] == 0,
+                     "counts": [i + 1, i + 10, i + 19],
+                     "nakshatras": [NAKSHATRAS[n - 1] for n in naks]})
+    return {"rule": "navatara", "tier": "A", "source": "Muhurta tradition (tarabala); Muhurta Chintamani",
+            "rows": rows}
+
+
+def tara_of(janma_no, target_no):
+    i = (target_no - janma_no) % 9
+    return {"tara_no": i + 1, "tara": TARA[i], "good": TARA_SCORE[i] > 0}
+
+
+def dasha_lord_tara(janma_no, lord_nak_no):
+    """Tara of the nakshatra the dasha lord sits in, counted from the birth star.
+    Tier C: taught by modern schools (SJC, the scouted teacher) to colour a dasha; not in BPHS."""
+    t = tara_of(janma_no, lord_nak_no)
+    return {**t, "rule": "dasha_lord_tara", "tier": "C",
+            "source": "modern practice (Navatara for dasha); no classical verse found"}
+
+
+# ------------------------------------------------------------------ special nakshatras, tier A
+# Phaladeepika 26: v.28 names Janma 1, Karma 10, Adhana 19, Vainashika 23 (tier A); the Sarvatobhadra passage
+# (wisdomlib OCR ~vv.49-50) adds Sanghatika, Samudayika, Jati, Desha, Abhisheka without clear counts, so
+# Sanghatika 16 / Samudayika 18 are B (modern lists agree) and Jati 26 / Desha 27 are C (lists disagree:
+# some give Jati 4, Desha 12). Malefic vedha harms the matter named; benefic vedha helps.
+# Counts are inclusive from the janma star in the 27-star scheme (Vainashika is 22nd if Abhijit is counted).
+SPECIAL = [
+    (1, "Janma", "जन्म", "body and life", "A"),
+    (10, "Karma", "कर्म", "work; distress when afflicted", "A"),
+    (16, "Sanghatika", "सांघातिक", "loss when afflicted", "B"),
+    (18, "Samudayika", "सामुदायिक", "untoward events when afflicted", "B"),
+    (19, "Adhana", "आधान", "travel away from home when afflicted", "A"),
+    (23, "Vainashika", "वैनाशिक", "quarrels with own people when afflicted", "A"),
+    (26, "Jati", "जाति", "family line when afflicted", "C"),
+    (27, "Desha", "देश", "one's place or country when afflicted", "C"),
+    (25, "Manasa", "मानस", "the mind; worry when afflicted", "C"),
+]
+SPECIAL_SOURCE = {"A": "Phaladeepika 26.28",
+                  "B": "Phaladeepika 26 Sarvatobhadra passage names it; count from modern lists (several agree)",
+                  "C": "Jati/Desha: counts differ between sources. Manasa: modern SJC teaching (25th, some count 11th); the scouted teacher counts it "
+                       "25th in the 28-star scheme with Abhijit, which lands one star earlier"}
+
+
+def special_nakshatras(janma_no):
+    out = []
+    for cnt, name, hi, matter, tier in SPECIAL:
+        n = _nak(janma_no + cnt - 1)
+        out.append({"count": cnt, "name": name, "name_hi": hi, "nakshatra": NAKSHATRAS[n - 1],
+                    "nakshatra_no": n, "matter": matter, "tier": tier, "source": SPECIAL_SOURCE[tier]})
+    return {"rule": "special_nakshatras", "rows": out}
+
+
+MALEFICS = {"Sun", "Mars", "Saturn", "Rahu", "Ketu"}
+
+
+def transit_on_special(janma_no, transit_naks):
+    """transit_naks: {planet: nakshatra_no} now. Reports planets sitting ON a special star.
+    Tier B as a simplification: the full Sarvatobhadra vedha lines are not built yet (queued)."""
+    hits = []
+    sp = special_nakshatras(janma_no)["rows"]
+    for p, nk in transit_naks.items():
+        for r in sp:
+            if r["nakshatra_no"] == nk:
+                hits.append({"planet": p, "malefic": p in MALEFICS, "special": r["name"],
+                             "matter": r["matter"], "tier": "B" if r["tier"] in ("A", "B") else "C"})
+    return {"rule": "transit_on_special", "source": "Phaladeepika 26 (occupation only, no vedha lines)",
+            "hits": hits, "note": "tradition, not a forecast"}
+
+
+# ------------------------------------------------------------------ nakshatra mukha, tier A
+URDHVA = {"Rohini", "Ardra", "Pushya", "Uttara Phalguni", "Uttara Ashadha", "Shravana", "Dhanishta",
+          "Shatabhisha", "Uttara Bhadrapada"}
+ADHO = {"Bharani", "Krittika", "Ashlesha", "Magha", "Purva Phalguni", "Vishakha", "Mula",
+        "Purva Ashadha", "Purva Bhadrapada"}
+MUKHA_USE = {
+    "Urdhva": "upward work: raising a roof or upper floor, crowning ceremonies, flag or kalash on a temple, planting",
+    "Adho": "downward work: foundations, wells, borewells, mining, digging, treasuries",
+    "Tiryak": "level work: travel, vehicles, roads, ploughing, trade journeys",
+}
+
+
+def _check(name, allow_abhijit=False):
+    if name not in NAKSHATRAS and not (allow_abhijit and name == "Abhijit"):
+        raise ValueError("unknown nakshatra: %r" % name)
+
+
+def nakshatra_mukha(name):
+    _check(name)
+    m = "Urdhva" if name in URDHVA else "Adho" if name in ADHO else "Tiryak"
+    return {"rule": "nakshatra_mukha", "tier": "A", "mukha": m, "use": MUKHA_USE[m],
+            "source": "Muhurta Chintamani / Narada Samhita (urdhva, adho, tiryak mukha)"}
+
+
+# ------------------------------------------------------------------ nakshatra lochana, tier B
+# Cycle of 4 over the 28 stars with Abhijit, starting from Rohini: Andha, Manda, Madhya, Sulochana.
+# Classical use is prashna for a lost or stolen object (andha: found soon nearby east; sulochana: not found).
+_STARS28 = NAKSHATRAS[:21] + ["Abhijit"] + NAKSHATRAS[21:]
+LOCHANA = ["Andha", "Manda", "Madhya", "Sulochana"]
+LOCHANA_USE = {"Andha": "lost object likely found soon (east)", "Manda": "found with effort (south)",
+               "Madhya": "news of it but hard to get back (west)", "Sulochana": "unlikely to be found (north)"}
+
+
+def nakshatra_lochana(name):
+    _check(name, allow_abhijit=True)
+    i = (_STARS28.index(name) - _STARS28.index("Rohini")) % 28
+    l = LOCHANA[i % 4]
+    return {"rule": "nakshatra_lochana", "tier": "B", "lochana": l, "use": LOCHANA_USE[l],
+            "source": "Muhurta/prashna tradition for lost articles (several texts agree on the 4-cycle with Abhijit)",
+            "note": "the teacher's use for business launches is not traditional and is not adopted"}
+
+
+# ------------------------------------------------------------------ janma paya, tier C
+PAYA = {1: "Swarna", 6: "Swarna", 11: "Swarna", 2: "Rajat", 5: "Rajat", 9: "Rajat",
+        3: "Tamra", 7: "Tamra", 10: "Tamra", 4: "Loha", 8: "Loha", 12: "Loha"}
+PAYA_HI = {"Swarna": "सोना", "Rajat": "चांदी", "Tamra": "तांबा", "Loha": "लोहा"}
+PAYA_READ = {"Rajat": "favoured in panchang practice", "Tamra": "favoured; effort-made gains",
+             "Swarna": "mixed: name more than ease", "Loha": "hard: delays and expenses, gains after effort"}
+
+
+def janma_paya(moon_house):
+    p = PAYA[moon_house]
+    return {"rule": "janma_paya", "tier": "C", "paya": p, "paya_hi": PAYA_HI[p], "reading": PAYA_READ[p],
+            "source": "panchang practice (Moon's house from lagna); no classical verse traced; "
+                      "some traditions count from the birth nakshatra instead"}
+
+
+# ------------------------------------------------------------------ Ashtakavarga readings, tier C
+def _sav_by_house(chart):
+    from strength import ashtakavarga
+    so = {p["name"]: SIGNS.index(p["sign"]) for p in chart["planets"] if p["name"] not in ("Rahu", "Ketu")}
+    asc = SIGNS.index(chart["lagna"]["sign"])
+    so["Lagna"] = asc
+    sav = ashtakavarga(so)["sav"]
+    return [sav[(asc + h) % 12] for h in range(12)]          # index 0 = house 1
+
+
+TRIKONA = {"Dharma": (1, 5, 9), "Artha": (2, 6, 10), "Kama": (3, 7, 11), "Moksha": (4, 8, 12)}
+
+
+def sav_trikona(chart):
+    """Purushartha weight: SAV totals of the four trikonas. Tier C (modern teaching)."""
+    h = _sav_by_house(chart)
+    tot = {k: sum(h[i - 1] for i in v) for k, v in TRIKONA.items()}
+    return {"rule": "sav_trikona", "tier": "C", "totals": tot, "lead": max(tot, key=tot.get),
+            "source": "modern Ashtakavarga teaching; groups are the classical purushartha trikonas (A)"}
+
+
+def sav_wealth_balance(chart):
+    """(2nd + 11th) - 12th SAV. Tier C. Extends the engine's sav_flow rule (B)."""
+    h = _sav_by_house(chart)
+    return {"rule": "sav_wealth_balance", "tier": "C", "value": h[1] + h[10] - h[11],
+            "parts": {"2": h[1], "11": h[10], "12": h[11]},
+            "source": "modern teaching; no fixed thresholds adopted (the reel's 25-40 bands are untested)"}
+
+
+def sav_income_house(chart):
+    """House that has the highest-SAV house as its 11th. Tier C (single modern teacher)."""
+    h = _sav_by_house(chart)
+    top = max(range(12), key=lambda i: h[i]) + 1
+    src = (top - 11) % 12 + 1
+    return {"rule": "sav_income_house", "tier": "C", "highest_sav_house": top, "income_house": src,
+            "source": "single modern teacher (scouted); logic = 11th as gains from a house (bhavat bhavam, B)"}
+
+
+def lore_for_chart(chart):
+    moon = next(p for p in chart["planets"] if p["name"] == "Moon")
+    j = moon["nakshatra_no"]
+    return {"navatara": navatara(j), "special": special_nakshatras(j),
+            "paya": janma_paya(moon["house"]),
+            "mukha_of_birth_star": nakshatra_mukha(moon["nakshatra"]),
+            "sav_trikona": sav_trikona(chart), "sav_wealth_balance": sav_wealth_balance(chart),
+            "sav_income_house": sav_income_house(chart)}
+
+
+if __name__ == "__main__":
+    import json
+    from chart import BirthData, vedic_chart
+    c = vedic_chart(BirthData(1990, 1, 1, 10, 0, 5.5, 28.6, 77.2))
+    print(json.dumps(lore_for_chart(c), ensure_ascii=False, indent=1)[:3000])

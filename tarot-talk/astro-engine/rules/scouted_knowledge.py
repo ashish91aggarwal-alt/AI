@@ -1,0 +1,62 @@
+"""Knowledge adopted (and rejected) by the knowledge scout. Owner's ask, 15 Dec 2026: scout teachers, learn
+their topics, validate each against better sources, include what passes, and keep doing it daily.
+
+Same tiers as teacher_notes.py: A 1.0 classical text, B 0.7 several independent modern authorities,
+C 0.4 single teacher or lists that disagree. Teacher claims are restated in our words. Guarantees
+("100%", "definitely") are never adopted; where a teacher and a text differ, the text wins.
+The daily run appends here (see tarot-talk/scouting/knowledge-scout/). Code lives in the module named.
+"""
+
+WEIGHT = {"A": 1.0, "B": 0.7, "C": 0.4}
+
+# (id, tier, what the engine now knows, source, scouted from, engine module)
+ADOPTED = [
+ ("navatara_full", "A", "Nine taras from the birth star in three rounds (1/10/19 Janma ... 7/16/25 Naidhana, 8/17/26 Mitra, 9/18/27 Parama Mitra); full table per person",
+  "Muhurta Chintamani tarabala", "@officiallovegautam DgKnZqwzBX0, DgcM4boTiXo, DanU87CzlFx, DZxdESIzm1p", "engine/nakshatra_lore.py navatara"),
+ ("tara_days_conduct", "B", "On Naidhana-tara days avoid starting big purchases, loans or lending; Mitra/Parama Mitra days suit starts",
+  "tarabala in muhurta practice (Muhurta Chintamani); conduct wording ours", "@officiallovegautam DgKnZqwzBX0", "engine/daily.py tarabala (already); nakshatra_lore.navatara"),
+ ("dasha_lord_tara", "C", "Tara of the dasha lord's nakshatra from the birth star colours the dasha (Mitra good, Naidhana hard)",
+  "modern schools (SJC); no classical verse found", "@officiallovegautam DZxdESIzm1p", "engine/nakshatra_lore.py dasha_lord_tara"),
+ ("special_nakshatras", "A", "Special stars from janma: Karma 10, Adhana 19, Vainashika 23 (A); Sanghatika 16, Samudayika 18 (B); Jati 26, Desha 27 (C, counts differ); malefic vedha harms the matter, benefic helps",
+  "Phaladeepika 26.28 (Janma, Karma, Adhana, Vainashika); Sarvatobhadra passage of ch.26 and modern lists for the rest", "@officiallovegautam DewqWRYTkxs (called it 'Labh nakshatra'), DePWLUET0q0", "engine/nakshatra_lore.py special_nakshatras"),
+ ("manasa_nakshatra", "C", "Manasa (mind) star, 25th from janma; malefic transit there disturbs the mind",
+  "modern SJC teaching (25th; some 11th); teacher counts 25th with Abhijit", "@officiallovegautam DeMyFGjzH9c, DePWLUET0q0", "engine/nakshatra_lore.py special_nakshatras"),
+ ("transit_on_special", "B", "Malefic transiting a special star is flagged for that matter (occupation only; full Sarvatobhadra vedha queued)",
+  "Phaladeepika 26 Sarvatobhadra passage, simplified", "@officiallovegautam DePWLUET0q0", "engine/nakshatra_lore.py transit_on_special"),
+ ("nakshatra_mukha", "A", "Urdhva / Adho / Tiryak mukha stars (9 each) and the kind of work each suits",
+  "Muhurta Chintamani / Narada Samhita", "@officiallovegautam De_VVVET4jH", "engine/nakshatra_lore.py nakshatra_mukha"),
+ ("nakshatra_lochana", "B", "Andha / Manda / Madhya / Sulochana stars (4-cycle with Abhijit from Rohini) for lost-object questions",
+  "prashna and muhurta tradition, several texts agree", "@officiallovegautam DeG23wIzp0y (his list had two slips; corrected)", "engine/nakshatra_lore.py nakshatra_lochana"),
+ ("janma_paya", "C", "Paya from Moon's house: 1/6/11 gold, 2/5/9 silver, 3/7/10 copper, 4/8/12 iron",
+  "panchang practice; no verse traced; readings of each paya differ between sources", "@officiallovegautam Dbk0VN-TbB1", "engine/nakshatra_lore.py janma_paya"),
+ ("sav_trikona", "C", "SAV totals of Dharma(1,5,9) Artha(2,6,10) Kama(3,7,11) Moksha(4,8,12) trikonas show where life effort leans",
+  "modern Ashtakavarga teaching; trikona groups are classical", "@officiallovegautam DYZC427TklJ", "engine/nakshatra_lore.py sav_trikona"),
+ ("sav_wealth_balance", "C", "SAV(2nd)+SAV(11th)-SAV(12th) as a wealth balance number; no bands adopted",
+  "modern teaching; extends sav_flow (B)", "@officiallovegautam DcYGDoVzQnO", "engine/nakshatra_lore.py sav_wealth_balance"),
+ ("sav_income_house", "C", "The house that has the highest-SAV house as its 11th points to the field of best income",
+  "single modern teacher; logic from bhavat bhavam (B)", "@officiallovegautam DgkcjVPvkMv", "engine/nakshatra_lore.py sav_income_house"),
+]
+
+# Already in the engine before scouting (counted, nothing to add)
+KNOWN = [
+ ("nakshatra_devata", "Deity of each nakshatra", "rules/remedy_universe.py NAKSHATRA (Taittiriya Brahmana)"),
+ ("nakshatra_tree", "Tree of each nakshatra", "rules/remedy_universe.py (C, lists disagree)"),
+ ("navagraha_beej", "Navagraha beej mantras", "rules/remedy_universe.py"),
+ ("viparita_named", "Harsha / Sarala / Vimala", "rules/teacher_notes.py (A)"),
+ ("starlord_theory", "A planet gives results through its nakshatra lord", "engine/kp.py, relations.py"),
+ ("speculation_5_8_11", "5th speculation, 8th sudden gain, 11th gains", "engine/career_fit.py, classical.py"),
+ ("panch_mahapurusha", "Ruchaka, Bhadra, Hamsa, Malavya, Shasha", "engine/yoga_registry.py"),
+ ("vargottama", "Vargottama strength", "engine/vargas.py"),
+]
+
+# Not adopted, with the reason (so the daily run does not pick them up again)
+REJECTED = [
+ ("labh_nakshatra_19th", "The 19th star is Adhana in Phaladeepika 26.28, not a 'labh' star; the '100% income' claim is a guarantee"),
+ ("ati_mitra_only_27th", "Parama Mitra is the 9th, 18th and 27th star, not the 27th alone"),
+ ("lochana_for_business", "Lochana groups are used for lost objects, not for business launches or fame"),
+ ("sarala_sudden_wealth", "Classical Sarala yoga gives long life, courage, learning and prosperity, not 'sudden massive wealth'"),
+ ("vedha_100_percent", "'Three malefics on the janma star = 100% physical issue': guarantee and a health forecast"),
+ ("loyal_partner_100", "'Mars or Rahu aspect on the 7th will surely trouble the marriage': fear framing; 7th-house factors already scored"),
+ ("ati_mitra_gems", "Gem by nakshatra lord: gems are on the never-advise list"),
+ ("medical_case_reading", "Disease reading from D1/D30 nakshatra loops: health diagnosis is outside what we give"),
+]

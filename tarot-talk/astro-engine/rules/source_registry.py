@@ -19,4 +19,5 @@ SOURCES = [
  ("K.N. Rao school", "B", "double transit, chara dasha method"),
  ("KP readers (K.S. Krishnamurti)", "B", "method only (copyright to 2033)"),
  ("Teacher notes (Heer Chhabriaa)", "A-C by rule", "27 rules adopted after checks"),
+ ("Knowledge scout (Instagram teachers, checked against texts)", "A-C by rule", "rules/scouted_knowledge.py; batch 1 from @officiallovegautam 15 Dec 2026: 12 adopted, 8 rejected; daily run adds more"),
 ]

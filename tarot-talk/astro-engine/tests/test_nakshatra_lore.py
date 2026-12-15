@@ -1,0 +1,68 @@
+"""Tests for engine/nakshatra_lore.py (knowledge scout batch 1, 15 Dec 2026)."""
+import os, sys
+ROOT = os.path.join(os.path.dirname(__file__), "..")
+sys.path.insert(0, os.path.join(ROOT, "engine")); sys.path.insert(0, os.path.join(ROOT, "rules"))
+from chart import BirthData, vedic_chart, NAKSHATRAS
+import nakshatra_lore as L
+from scouted_knowledge import ADOPTED, REJECTED, WEIGHT
+
+fails = []
+def check(n, ok, info=""):
+    if not ok: fails.append(f"{n}: {info}")
+
+nk = lambda name: NAKSHATRAS.index(name) + 1
+
+# Navatara: Ashwini's Naidhana (vadha) = Punarvasu, Vishakha, Purva Bhadrapada; Param Mitra = Ashlesha, Jyeshtha, Revati
+rows = {r["tara"]: r["nakshatras"] for r in L.navatara(1)["rows"]}
+check("ashwini vadha", rows["Naidhana"] == ["Punarvasu", "Vishakha", "Purva Bhadrapada"], rows["Naidhana"])
+check("ashwini param mitra", rows["Parama Mitra"] == ["Ashlesha", "Jyeshtha", "Revati"], rows["Parama Mitra"])
+# Chitra: Mitra = Uttara Ashadha, Krittika, Uttara Phalguni; Param Mitra includes Hasta (27th)
+rows = {r["tara"]: set(r["nakshatras"]) for r in L.navatara(nk("Chitra"))["rows"]}
+check("chitra mitra", rows["Mitra"] == {"Uttara Ashadha", "Krittika", "Uttara Phalguni"}, rows["Mitra"])
+check("chitra param mitra", rows["Parama Mitra"] == {"Shravana", "Rohini", "Hasta"}, rows["Parama Mitra"])
+check("count inclusive", L.count_from(nk("Chitra"), nk("Uttara Ashadha")) == 8)
+check("dasha tara", L.dasha_lord_tara(nk("Chitra"), nk("Purva Ashadha"))["tara"] == "Naidhana")
+
+# Special nakshatras for Magha (published worked example): Karma Mula, Sanghatika P.Bhadrapada,
+# Samudayika Revati, Adhana Ashwini, Vainashika Mrigashira, Jati Pushya, Desha Ashlesha
+sp = {r["name"]: r["nakshatra"] for r in L.special_nakshatras(nk("Magha"))["rows"]}
+exp = {"Janma": "Magha", "Karma": "Mula", "Sanghatika": "Purva Bhadrapada", "Samudayika": "Revati",
+       "Adhana": "Ashwini", "Vainashika": "Mrigashira", "Jati": "Pushya", "Desha": "Ashlesha"}
+for k, v in exp.items():
+    check(f"magha {k}", sp[k] == v, sp[k])
+hit = L.transit_on_special(nk("Magha"), {"Saturn": nk("Mula"), "Jupiter": nk("Hasta")})["hits"]
+check("transit on karma star", len(hit) == 1 and hit[0]["special"] == "Karma" and hit[0]["malefic"], hit)
+
+# Mukha: 9 each
+cnt = {}
+for n in NAKSHATRAS:
+    m = L.nakshatra_mukha(n)["mukha"]; cnt[m] = cnt.get(m, 0) + 1
+check("mukha 9/9/9", cnt == {"Urdhva": 9, "Adho": 9, "Tiryak": 9}, cnt)
+check("pushya urdhva", L.nakshatra_mukha("Pushya")["mukha"] == "Urdhva")
+check("ashwini tiryak", L.nakshatra_mukha("Ashwini")["mukha"] == "Tiryak")
+
+# Lochana: standard groups
+for n, l in [("Rohini", "Andha"), ("Revati", "Andha"), ("Purva Ashadha", "Andha"), ("Uttara Ashadha", "Manda"),
+             ("Ashwini", "Manda"), ("Bharani", "Madhya"), ("Purva Bhadrapada", "Madhya"), ("Krittika", "Sulochana"),
+             ("Uttara Bhadrapada", "Sulochana"), ("Mula", "Sulochana")]:
+    check(f"lochana {n}", L.nakshatra_lochana(n)["lochana"] == l, L.nakshatra_lochana(n)["lochana"])
+
+# Paya
+check("paya", [L.janma_paya(h)["paya"] for h in (1, 2, 3, 4)] == ["Swarna", "Rajat", "Tamra", "Loha"])
+
+# SAV readings on a real chart: trikonas sum to the chart's SAV total (337)
+c = vedic_chart(BirthData(1990, 1, 1, 10, 0, 5.5, 28.6, 77.2))
+t = L.sav_trikona(c)["totals"]
+check("sav total 337", sum(t.values()) == 337, t)
+inc = L.sav_income_house(c)
+check("income house is 11-back", (inc["income_house"] + 10 - 1) % 12 + 1 == inc["highest_sav_house"], inc)
+
+# Ledger: every adopted item has a tier and a source; nothing adopted carries a guarantee word
+for r in ADOPTED:
+    check(f"tier {r[0]}", r[1] in WEIGHT, r)
+    check(f"source {r[0]}", len(r[3]) > 5, r)
+    check(f"no guarantee {r[0]}", not any(w in r[2].lower() for w in ("100%", "guarantee", "definitely")), r)
+check("rejected listed", len(REJECTED) >= 5)
+
+print("FAIL\n" + "\n".join(fails) if fails else f"nakshatra lore: all checks passed")
+sys.exit(1 if fails else 0)
