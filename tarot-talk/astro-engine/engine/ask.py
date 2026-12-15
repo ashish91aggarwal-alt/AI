@@ -423,6 +423,16 @@ def _remedies(A, b, today, dmn, say, relation, short=False):
         say(x + ".", f"problem_reading.avoid {dmn}")
     for m in a.get("must", [])[:1]:
         say(m, "remedy safety rule")
+    if not short:
+        fb = (r.get("start_with") or {}).get("fallback") or {}
+        st = [x for x in (fb.get("stages", []) if isinstance(fb, dict) else []) if "fallback" in str(x.get("when", ""))]
+        if isinstance(fb, dict) and fb.get("how_to_judge") and st:
+            say("How to judge: " + fb["how_to_judge"].split(". ")[0] + ".", "arbiter.fallback how_to_judge")
+        for x in st[:2]:
+            if isinstance(x, dict) and x.get("when"):
+                do = x.get("do")
+                do = "; ".join(map(str, do[:3])) if isinstance(do, list) else str(do or "")
+                say(f"If nothing changes: {x['when']}: {do}".rstrip(": "), "arbiter.fallback (plan 2/3)")
     td = a.get("task_days")
     if td and td.get("dates"):
         d = td["dates"][:3]
@@ -565,6 +575,10 @@ def _numbers(A, q, b, name, say):
             same = n == mu
             say("It matches your birth number." if same else f"It does not match your birth number {mu}; numbers are a light factor, "
                 f"so do not change a working number only for this.", "links (numerology is tier C)")
+    if b and LK.mulank(b.day) in (4, 7):
+        say("Your birth number is " + str(LK.mulank(b.day)) + ". It is read through " + ("Rahu" if LK.mulank(b.day) == 4 else "Ketu")
+            + "; if that reading does not fit you, the other school reads it as " + ("sudden change and originality." if LK.mulank(b.day) == 4 else "intuition and dreams."),
+            "variants number_4_7_planets (primary Rahu/Ketu, fallback Cheiro)")
     say("Numbers are a light, supporting system here; the birth chart comes first.", "weights.TIER C for numerology")
     return A
 
@@ -578,6 +592,13 @@ def _vastu(A, b, today, areas, say):
     A["used"].append("vastu16.vastu_plan from the planets the chart asks to support (problem_reading balance)")
     for s in plan[:5]:
         say(f"{s['zone']} ({s['degrees']}): {s['step']}" + (f" (for {s['planet']})" if s.get("planet") else ""), f"vastu16 zone {s['zone']}")
+    import variants as VR
+    q = A["question"]
+    for v in VR.client_variants("vastu"):
+        key = {"vastu_kitchen": r"kitchen|rasoi|रसोई", "vastu_bedroom": r"bed|sleep|bedroom|शयन", "vastu_well": r"well|bore|tank|water|paani|पानी"}.get(v["id"])
+        if key and re.search(key, q, I):
+            alt = "; then ".join(f"{f['rule'].lower()}" for f in v["fallbacks"])
+            say(f"{v['primary']['rule']}. If that is not possible: {alt}.", f"variants {v['id']} (primary, then fallbacks)")
     say("Vastu steps here are free or low-cost changes; no demolition is needed.", "vastu16 (free/cheap rule)")
     return A
 
@@ -605,6 +626,11 @@ def _muhurta(A, q, b, today, lat, lon, tz, say):
         say("Tell me the event: marriage, griha pravesh, vehicle purchase, new job, study, travel or business opening.", "muhurta (events the engine times)")
         return A
     m = MU.find_muhurta(ev, [b] if b else [], today, 60, lat, lon, tz, limit=5)
+    if not m["dates"] and ev in MU.LASTING_START:          # fallback text (rules/variants.py griha_pravesh_paksha)
+        m2 = MU.find_muhurta(ev, [b] if b else [], today, 60, lat, lon, tz, limit=5, variant="krishna_to_dashami")
+        if m2["dates"]:
+            say("No date passes the usual rule; by the older allowance (dark fortnight up to the tenth day), these work:", "variants griha_pravesh_paksha fallback")
+            m = m2
     A["used"].append(f"muhurta.find_muhurta[{ev}] (nakshatra, tithi, weekday, yoga, tarabala, chandrabala, eclipses)")
     if m["dates"]:
         say(f"Good dates for {ev.replace('_', ' ')} in the next 60 days: " + "; ".join(

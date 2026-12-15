@@ -99,7 +99,10 @@ def _personal(b: BirthData, p: dict):
 
 
 def find_muhurta(event: str, people: list, start: datetime, days=60,
-                 lat=28.6139, lon=77.2090, tz=5.5, limit=8) -> dict:
+                 lat=28.6139, lon=77.2090, tz=5.5, limit=8, variant: str = "engine") -> dict:
+    """variant (rules/variants.py): 'krishna_to_dashami' allows Krishna paksha up to Dashami (Muhurta Chintamani 13, the
+    fallback when the engine's Panchami rule leaves no date); 'mc_strict' also bars the Chaitra month and a movable
+    lagna at sunrise for house entry (Muhurta Chintamani 13)."""
     out, rejected, near = [], {}, []
     MINOR = {"yoga", "chandrabala", "weekday"}
     d = start
@@ -124,8 +127,17 @@ def find_muhurta(event: str, people: list, start: datetime, days=60,
             from daily import _sun_moon as _sm
             if int(_sm(p["_rise_jd"])[0] // 30) in (8, 11):          # Sun in Sagittarius or Pisces: Kharmas
                 why.append("kharmas")
-            if p["paksha"] == "Krishna" and p["tithi_no"] > 20:     # Krishna past Panchami
+            if p["paksha"] == "Krishna" and p["tithi_no"] > (25 if variant == "krishna_to_dashami" else 20):   # Krishna past Panchami
                 why.append("paksha")
+        if variant == "mc_strict" and event == "griha_pravesh":
+            from daily import _sun_moon as _sm2
+            sun_s = int(_sm2(p["_rise_jd"])[0] // 30)
+            if sun_s == 11:
+                why.append("chaitra")                                   # lunar Chaitra (amanta) runs while the Sun is in Pisces
+            from chart import BirthData as _BD, vedic_chart as _vc
+            lg = _vc(_BD(d.year, d.month, d.day, 9, 0, tz, lat, lon))["lagna"]["sign"]
+            if lg in ("Aries", "Cancer", "Libra", "Capricorn"):
+                why.append("movable lagna")
         if p["date"] in _eclipse_dates(start, days, tz):
             why.append("eclipse")
         if p["panchaka"] and event in ("griha_pravesh", "travel"):

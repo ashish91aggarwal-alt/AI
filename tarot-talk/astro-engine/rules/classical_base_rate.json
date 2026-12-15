@@ -4,7 +4,7 @@
 "note": "Base rate of each trait's score over random charts (classical_match.build_base).",
 "base": {
 "wealthy": {
-"p50": 5.392,
+"p50": 5.375,
 "p80": 7.1,
 "p90": 7.75,
 "share_any": 1.0
@@ -35,9 +35,9 @@
 },
 "high_expenses": {
 "p50": 0.5,
-"p80": 0.875,
+"p80": 0.75,
 "p90": 1.0,
-"share_any": 0.84
+"share_any": 0.812
 },
 "steady_income": {
 "p50": 0.12,
@@ -61,7 +61,7 @@
 "p50": 0.25,
 "p80": 1.0,
 "p90": 1.5,
-"share_any": 0.623
+"share_any": 0.6
 },
 "money_making_skill": {
 "p50": 0.0,
@@ -130,10 +130,10 @@
 "share_any": 0.26
 },
 "family_fortune": {
-"p50": 0.4,
+"p50": 0.36,
 "p80": 1.0,
-"p90": 1.315,
-"share_any": 0.787
+"p90": 1.25,
+"share_any": 0.765
 },
 "inheritance": {
 "p50": 0.167,
@@ -226,9 +226,9 @@
 "share_any": 0.662
 },
 "famous": {
-"p50": 2.99,
-"p80": 4.658,
-"p90": 5.4,
+"p50": 2.92,
+"p80": 4.65,
+"p90": 5.37,
 "share_any": 1.0
 },
 "respected": {
@@ -275,8 +275,8 @@
 },
 "influential": {
 "p50": 0.81,
-"p80": 1.71,
-"p90": 2.15,
+"p80": 1.67,
+"p90": 2.075,
 "share_any": 0.833
 },
 "has_support": {
@@ -340,10 +340,10 @@
 "share_any": 0.625
 },
 "skilful": {
-"p50": 0.685,
-"p80": 1.32,
+"p50": 0.625,
+"p80": 1.255,
 "p90": 1.75,
-"share_any": 0.887
+"share_any": 0.853
 },
 "craft_skills": {
 "p50": 0.375,
@@ -478,16 +478,16 @@
 "share_any": 0.95
 },
 "writing_skill": {
-"p50": 0.975,
-"p80": 1.7,
+"p50": 0.875,
+"p80": 1.695,
 "p90": 2.02,
-"share_any": 0.9
+"share_any": 0.89
 },
 "musical": {
-"p50": 0.635,
+"p50": 0.575,
 "p80": 1.2,
 "p90": 1.575,
-"share_any": 0.895
+"share_any": 0.885
 },
 "interest_in_astrology": {
 "p50": 0.0,
@@ -547,7 +547,7 @@
 "p50": 0.0,
 "p80": 0.5,
 "p90": 1.0,
-"share_any": 0.492
+"share_any": 0.46
 },
 "restless": {
 "p50": 0.183,
@@ -610,13 +610,13 @@
 "share_any": 0.333
 },
 "virtuous": {
-"p50": 2.6,
+"p50": 2.575,
 "p80": 4.0,
 "p90": 4.825,
 "share_any": 1.0
 },
 "courageous": {
-"p50": 2.555,
+"p50": 2.55,
 "p80": 3.95,
 "p90": 4.4,
 "share_any": 1.0
@@ -630,7 +630,7 @@
 "generous": {
 "p50": 2.0,
 "p80": 3.0,
-"p90": 3.625,
+"p90": 3.6,
 "share_any": 0.998
 },
 "modest": {
@@ -648,8 +648,8 @@
 "gentle": {
 "p50": 0.0,
 "p80": 0.5,
-"p90": 0.612,
-"share_any": 0.425
+"p90": 0.56,
+"share_any": 0.4
 },
 "polite": {
 "p50": 0.0,
@@ -666,8 +666,8 @@
 "trustworthy": {
 "p50": 0.0,
 "p80": 0.5,
-"p90": 0.812,
-"share_any": 0.463
+"p90": 0.75,
+"share_any": 0.425
 },
 "short_tempered": {
 "p50": 0.25,
@@ -736,10 +736,10 @@
 "share_any": 0.072
 },
 "helpful": {
-"p50": 1.0,
+"p50": 0.935,
 "p80": 1.5,
 "p90": 2.0,
-"share_any": 0.885
+"share_any": 0.875
 },
 "determined": {
 "p50": 0.575,
@@ -754,10 +754,10 @@
 "share_any": 0.475
 },
 "steady": {
-"p50": 0.25,
-"p80": 0.95,
+"p50": 0.125,
+"p80": 0.875,
 "p90": 1.0,
-"share_any": 0.583
+"share_any": 0.557
 },
 "protective": {
 "p50": 0.0,
@@ -796,10 +796,10 @@
 "share_any": 0.295
 },
 "enthusiastic": {
-"p50": 0.12,
+"p50": 0.0,
 "p80": 0.5,
-"p90": 0.875,
-"share_any": 0.502
+"p90": 0.75,
+"share_any": 0.487
 },
 "independent": {
 "p50": 0.0,
@@ -911,9 +911,9 @@
 },
 "eloquent": {
 "p50": 0.75,
-"p80": 1.435,
+"p80": 1.42,
 "p90": 2.0,
-"share_any": 0.917
+"share_any": 0.912
 },
 "sweet_speech": {
 "p50": 1.05,
@@ -952,16 +952,16 @@
 "share_any": 0.233
 },
 "religious": {
-"p50": 1.56,
-"p80": 2.75,
+"p50": 1.5,
+"p80": 2.65,
 "p90": 3.5,
-"share_any": 0.99
+"share_any": 0.98
 },
 "pilgrimage": {
-"p50": 0.7,
+"p50": 0.65,
 "p80": 1.5,
 "p90": 2.0,
-"share_any": 0.858
+"share_any": 0.853
 },
 "spiritual_guide": {
 "p50": 0.0,
@@ -1060,9 +1060,9 @@
 "share_any": 0.128
 },
 "children_blessed": {
-"p50": 1.945,
+"p50": 1.94,
 "p80": 3.0,
-"p90": 4.15,
+"p90": 4.083,
 "share_any": 0.998
 },
 "many_children": {
@@ -1090,9 +1090,9 @@
 "share_any": 0.273
 },
 "close_to_family": {
-"p50": 0.75,
+"p50": 0.725,
 "p80": 1.5,
-"p90": 1.825,
+"p90": 1.75,
 "share_any": 0.892
 },
 "happy_family": {
@@ -1150,9 +1150,9 @@
 "share_any": 0.522
 },
 "good_spouse": {
-"p50": 1.06,
-"p80": 1.71,
-"p90": 2.37,
+"p50": 1.0,
+"p80": 1.685,
+"p90": 2.325,
 "share_any": 0.963
 },
 "happy_marriage": {
@@ -1296,8 +1296,8 @@
 "gains_from_religious_work": {
 "p50": 0.0,
 "p80": 0.0,
-"p90": 0.25,
-"share_any": 0.14
+"p90": 0.0,
+"share_any": 0.087
 },
 "mother_wellbeing": {
 "p50": 0.0,
