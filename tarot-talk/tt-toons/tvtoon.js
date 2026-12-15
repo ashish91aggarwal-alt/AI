@@ -5,8 +5,8 @@ const path = require('path');
 const { Resvg } = require(path.join(__dirname, '../cartoon-puppet/node_modules/@resvg/resvg-js'));
 
 const W = 1080, H = 1920, FPS = 24, DUR = 4.2;
-const INK = '#3a1f14';
-const OL = 7; // outline width
+const INK = '#17100d';
+const OL = 4.5; // outline width (smooth 2D: thin, even)
 
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 const lerp = (a, b, t) => a + (b - a) * t;
@@ -116,7 +116,7 @@ function eyes(cx, cy, sc, o) { // o: {open 0..1, look [x,y], pop}
   let s = '';
   for (const dx of [-30, 30]) {
     const ex = cx + dx * sc;
-    s += ell(ex, cy, rx, ry, '#ffffff', 6);
+    s += ell(ex, cy, rx, ry, '#ffffff', 5);
     if (o.open > 0.25) { const pr = (o.pupil || 9) * sc; s += `<circle cx="${ex + o.look[0] * 12 * sc}" cy="${cy + o.look[1] * 14 * sc}" r="${pr}" fill="${INK}"/>`; }
     if (o.lid) s += `<path d="M${ex - rx},${cy - ry * 0.2} Q${ex},${cy - ry * 1.4} ${ex + rx},${cy - ry * 0.2} L${ex + rx},${cy - ry - 8} L${ex - rx},${cy - ry - 8}Z" fill="${o.lid}" stroke="${INK}" stroke-width="5"/>`;
   }
@@ -134,19 +134,19 @@ function brows(cx, cy, sc, lift, angry) {
 // mouth: shape 'grin' | 'shout' | 'o' | 'flat' | 'yawn'
 function mouth(cx, cy, sc, kind, amt = 1) {
   if (kind === 'flat') return line([[cx - 22 * sc, cy], [cx, cy + 4 * sc], [cx + 22 * sc, cy - 2 * sc]], 6 * sc);
-  if (kind === 'o') return ell(cx, cy, 16 * sc, 22 * sc * amt, '#5b1a1c', 6) + ell(cx, cy + 10 * sc * amt, 9 * sc, 6 * sc * amt, '#e2626a', 0);
-  if (kind === 'grin') return `<path d="M${cx - 44 * sc},${cy - 6 * sc} Q${cx},${cy + 60 * sc * amt} ${cx + 44 * sc},${cy - 6 * sc} Z" fill="#5b1a1c" stroke="${INK}" stroke-width="6"/>` +
+  if (kind === 'o') return ell(cx, cy, 16 * sc, 22 * sc * amt, '#4a0f17', 6) + ell(cx, cy + 10 * sc * amt, 9 * sc, 6 * sc * amt, '#c2186b', 0);
+  if (kind === 'grin') return `<path d="M${cx - 44 * sc},${cy - 6 * sc} Q${cx},${cy + 60 * sc * amt} ${cx + 44 * sc},${cy - 6 * sc} Z" fill="#4a0f17" stroke="${INK}" stroke-width="6"/>` +
     `<path d="M${cx - 38 * sc},${cy - 2 * sc} Q${cx},${cy + 8 * sc} ${cx + 38 * sc},${cy - 2 * sc} L${cx + 34 * sc},${cy + 8 * sc} Q${cx},${cy + 18 * sc} ${cx - 34 * sc},${cy + 8 * sc}Z" fill="#fff"/>` +
-    `<path d="M${cx - 18 * sc},${cy + 34 * sc * amt} Q${cx},${cy + 22 * sc * amt} ${cx + 18 * sc},${cy + 34 * sc * amt} Q${cx},${cy + 44 * sc * amt} ${cx - 18 * sc},${cy + 34 * sc * amt}Z" fill="#e2626a"/>`;
+    `<path d="M${cx - 18 * sc},${cy + 34 * sc * amt} Q${cx},${cy + 22 * sc * amt} ${cx + 18 * sc},${cy + 34 * sc * amt} Q${cx},${cy + 44 * sc * amt} ${cx - 18 * sc},${cy + 34 * sc * amt}Z" fill="#c2186b"/>`;
   // shout / yawn: tall open mouth
   const w = (kind === 'yawn' ? 30 : 44) * sc, h = (kind === 'yawn' ? 70 : 78) * sc * amt;
-  return `<path d="M${cx - w},${cy} C${cx - w},${cy + h} ${cx + w},${cy + h} ${cx + w},${cy} Q${cx},${cy - 14 * sc} ${cx - w},${cy}Z" fill="#5b1a1c" stroke="${INK}" stroke-width="6"/>` +
+  return `<path d="M${cx - w},${cy} C${cx - w},${cy + h} ${cx + w},${cy + h} ${cx + w},${cy} Q${cx},${cy - 14 * sc} ${cx - w},${cy}Z" fill="#4a0f17" stroke="${INK}" stroke-width="6"/>` +
     `<path d="M${cx - w * 0.8},${cy + 2 * sc} Q${cx},${cy - 6 * sc} ${cx + w * 0.8},${cy + 2 * sc} L${cx + w * 0.7},${cy + 12 * sc} Q${cx},${cy + 6 * sc} ${cx - w * 0.7},${cy + 12 * sc}Z" fill="#fff"/>` +
-    `<ellipse cx="${cx}" cy="${cy + h * 0.62}" rx="${w * 0.55}" ry="${h * 0.2}" fill="#e2626a"/>`;
+    `<ellipse cx="${cx}" cy="${cy + h * 0.62}" rx="${w * 0.55}" ry="${h * 0.2}" fill="#c2186b"/>`;
 }
 
 // ---------------- Kallu: short, chubby, saffron kurta, dark-blue turban ----------------
-const KAL = { skin: '#c98b5b', skinSh: '#a86c43', kurta: '#f08a24', kurtaSh: '#c9661a', sash: '#7a1f2a', dhoti: '#fbf4e6', dhotiSh: '#dccfb8', turban: '#23457a', turbanSh: '#162f58', gold: '#f2c14e' };
+const KAL = { skin: '#c98b5b', skinSh: '#a86c43', kurta: '#f08a24', kurtaSh: '#de7a20', sash: '#7a1f2a', dhoti: '#fbf4e6', dhotiSh: '#dccfb8', turban: '#23457a', turbanSh: '#1c3b6b', gold: '#f2c14e' };
 function kallu(x, y, P) {
   // P: lean, bob, legL/legR [thigh angle], armL/armR [[elbow],[hand]] rel to shoulder, face {...}, squash, flip
   const c = KAL, sq = P.squash || 1;
@@ -154,7 +154,7 @@ function kallu(x, y, P) {
   const hipY = -230 + (P.bob || 0);
   // legs (behind body): thigh+shin as one tube to foot
   const leg = (hx, a, knee) => { const k = [hx + Math.sin(rad(a)) * 90, hipY + Math.cos(rad(a)) * 90]; const f = [k[0] + Math.sin(rad(a - knee)) * 100, k[1] + Math.cos(rad(a - knee)) * 100];
-    return { k, f, svg: tube([[hx, hipY], k, f], 46, c.dhoti) + shape(ovalPts(f[0] + 22, f[1] + 8, 40, 18), c.skin, 6) }; };
+    return { k, f, svg: tube([[hx, hipY], k, f], 36, c.dhoti) + shape(ovalPts(f[0] + 22, f[1] + 8, 40, 18), c.skin, 4.5) }; };
   const L = leg(-34, P.legL[0], P.legL[1]), R = leg(34, P.legR[0], P.legR[1]);
   s += L.svg + R.svg;
   // body group with lean
@@ -163,33 +163,34 @@ function kallu(x, y, P) {
   // back arm
   const shL = [-78, by - 150], shR = [78, by - 150];
   const armSvg = (sh, ar, side) => { const e = [sh[0] + ar[0][0], sh[1] + ar[0][1]], h = [e[0] + ar[1][0], e[1] + ar[1][1]];
-    return tube([sh, e, h], 38, c.kurta) + shape(circ(h[0], h[1], 24), c.skin, 6) + line([[h[0] - 10 * side, h[1] - 4], [h[0] + 4 * side, h[1] + 10]], 4); };
+    return armHand(sh, e, h, 17, c.kurta, c.skin, 0.32); };
   s += armSvg(shL, P.armL, -1);
   // torso: pear shape kurta
-  const torso = [[-70, by - 170], [-92, by - 90], [-112, by - 10], [-96, by + 40], [0, by + 52], [96, by + 40], [112, by - 10], [92, by - 90], [70, by - 170], [0, by - 186]];
+  const torso = [[-66, by - 172], [-90, by - 100], [-108, by - 10], [-126, by + 62], [-60, by + 70], [0, by + 74], [60, by + 70], [126, by + 62], [108, by - 10], [90, by - 100], [66, by - 172], [0, by - 184]];
   s += shaded(torso, c.kurta, c.kurtaSh, [[30, by - 200], [130, by - 120], [130, by + 70], [40, by + 70], [70, by - 40]]);
   // belly sash
-  s += shape([[-104, by - 40], [0, by - 22], [104, by - 40], [108, by - 8], [0, by + 8], [-108, by - 8]], c.sash, 6);
+  s += shape([[-104, by - 40], [0, by - 22], [104, by - 40], [108, by - 8], [0, by + 8], [-108, by - 8]], c.sash, 4.5);
   s += line([[0, by - 150], [0, by - 60]], 4); // placket
   for (const yy of [by - 135, by - 105, by - 75]) s += `<circle cx="0" cy="${yy}" r="5" fill="${c.gold}" stroke="${INK}" stroke-width="2"/>`;
   // head
   const hx = 0, hy = by - 290 + (P.headBob || 0), f = P.face;
   s += `<g transform="rotate(${P.headTilt || 0} ${hx} ${hy + 90})">`;
-  s += shape(ovalPts(-118, hy + 40, 26, 34), c.skin, 6) + shape(ovalPts(118, hy + 40, 26, 34), c.skin, 6); // ears
+  s += shape(ovalPts(-118, hy + 40, 26, 34), c.skin, 4.5) + shape(ovalPts(118, hy + 40, 26, 34), c.skin, 4.5); // ears
   s += `<circle cx="-118" cy="${hy + 82}" r="9" fill="none" stroke="${c.gold}" stroke-width="6"/>`;
-  s += shaded([[-112, hy - 40], [-122, hy + 50], [-90, hy + 130], [0, hy + 160], [90, hy + 130], [122, hy + 50], [112, hy - 40], [0, hy - 70]], c.skin, c.skinSh, [[60, hy - 80], [140, hy - 20], [140, hy + 180], [40, hy + 180], [96, hy + 60]]);
+  s += shape([[-104, hy - 40], [-112, hy + 50], [-84, hy + 136], [0, hy + 168], [84, hy + 136], [112, hy + 50], [104, hy - 40], [0, hy - 70]], c.skin);
+  s += shape([[-112, hy - 20], [-118, hy + 40], [-104, hy + 60], [-96, hy + 10]], '#241510') + shape([[112, hy - 20], [118, hy + 40], [104, hy + 60], [96, hy + 10]], '#241510');
   // turban: wrapped bands + top knot
   s += shaded([[-128, hy - 10], [-120, hy - 90], [-60, hy - 140], [0, hy - 150], [60, hy - 140], [120, hy - 90], [128, hy - 10], [0, hy - 36]], c.turban, c.turbanSh, [[40, hy - 170], [150, hy - 100], [150, hy], [60, hy - 30]]);
   s += line([[-122, hy - 40], [-40, hy - 96], [60, hy - 118], [118, hy - 92]], 4) + line([[-120, hy - 70], [-20, hy - 128], [80, hy - 136]], 4);
-  s += shape(ovalPts(0, hy - 162, 22, 26), c.turban, 6);
+  s += shape(ovalPts(0, hy - 162, 22, 26), c.turban, 4.5);
   // eyes, brows, nose, moustache, mouth
   s += eyes(hx, hy + 22, 1.05, f);
   s += brows(hx, hy - 16, 1.0, f.browLift || 0, f.angry);
-  s += shaded([[-4, hy + 30], [-30, hy + 70], [-26, hy + 92], [0, hy + 98], [26, hy + 92], [30, hy + 70], [4, hy + 30]], c.skin, c.skinSh, [[0, hy + 20], [50, hy + 60], [40, hy + 110], [8, hy + 100]], 6);
+  s += line([[-6, hy + 44], [-24, hy + 82], [-8, hy + 96], [12, hy + 92]], 4.5);
   s += mouth(hx, hy + 118, 1.0, f.mouth, f.mAmt || 1);
   // curled handlebar moustache
   const m = f.mUp || 0;
-  for (const k of [-1, 1]) s += `<path d="M${0},${hy + 100} C${k * 40},${hy + 84} ${k * 86},${hy + 100 - m} ${k * 112},${hy + 74 - m} C${k * 130},${hy + 54 - m} ${k * 112},${hy + 36 - m} ${k * 98},${hy + 52 - m} C${k * 108},${hy + 62 - m} ${k * 96},${hy + 80 - m} ${k * 66},${hy + 84 - m} C${k * 36},${hy + 90} ${k * 14},${hy + 90} ${0},${hy + 92}Z" fill="#241510" stroke="${INK}" stroke-width="4"/>`;
+  for (const k of [-1, 1]) s += `<path d="M${k * 4},${hy + 96} C${k * 26},${hy + 82} ${k * 52},${hy + 92 - m * 0.5} ${k * 68},${hy + 84 - m} C${k * 80},${hy + 76 - m} ${k * 78},${hy + 62 - m} ${k * 68},${hy + 64 - m} C${k * 72},${hy + 72 - m} ${k * 62},${hy + 80 - m} ${k * 50},${hy + 106 - m * 0.5} C${k * 34},${hy + 112} ${k * 14},${hy + 110} ${k * 4},${hy + 106}Z" fill="#1d120e" stroke="${INK}" stroke-width="3"/>`;
   s += `</g>`;
   // front arm
   s += armSvg(shR, P.armR, 1);
@@ -198,19 +199,19 @@ function kallu(x, y, P) {
 }
 
 // ---------------- Lallu: tall, thin, maroon kurta, mustard cap ----------------
-const LAL = { skin: '#e0a979', skinSh: '#c08658', kurta: '#8e2433', kurtaSh: '#6a1726', sash: '#2a1a14', dhoti: '#fbf4e6', cap: '#e2b23a', capSh: '#b98a1f', broom: '#c9a15a', broomSh: '#9d7a3a' };
+const LAL = { skin: '#e0a979', skinSh: '#c08658', kurta: '#8e2433', kurtaSh: '#7d1e2d', sash: '#2a1a14', dhoti: '#fbf4e6', cap: '#e2b23a', capSh: '#cf9f2c', broom: '#c9a15a', broomSh: '#9d7a3a' };
 function lallu(x, y, P) {
   const c = LAL;
   let s = `<g transform="translate(${x} ${y}) scale(${P.flip ? -1 : 1} 1)">`;
   const hipY = -300 + (P.bob || 0);
   const leg = (hx, a, knee) => { const k = [hx + Math.sin(rad(a)) * 130, hipY + Math.cos(rad(a)) * 130]; const f = [k[0] + Math.sin(rad(a - knee)) * 140, k[1] + Math.cos(rad(a - knee)) * 140];
-    return tube([[hx, hipY], k, f], 34, c.dhoti) + shape(ovalPts(f[0] + 20, f[1] + 6, 38, 15), c.skin, 6); };
+    return tube([[hx, hipY], k, f], 26, c.dhoti) + shape(ovalPts(f[0] + 20, f[1] + 6, 38, 15), c.skin, 4.5); };
   s += leg(-22, P.legL[0], P.legL[1]) + leg(22, P.legR[0], P.legR[1]);
   s += `<g transform="rotate(${P.lean || 0} 0 ${hipY})">`;
   const by = hipY;
   const shL = [-52, by - 230], shR = [52, by - 230];
   const handAt = (sh, ar) => { const e = [sh[0] + ar[0][0], sh[1] + ar[0][1]]; return [e, [e[0] + ar[1][0], e[1] + ar[1][1]]]; };
-  const armSvg = (sh, ar) => { const [e, h] = handAt(sh, ar); return tube([sh, e, h], 26, c.kurta) + shape(circ(h[0], h[1], 20), c.skin, 6); };
+  const armSvg = (sh, ar) => { const [e, h] = handAt(sh, ar); return armHand(sh, e, h, 13, c.kurta, c.skin, 0.3); };
   // broom (held by both hands, drawn behind front arm)
   const [, hL] = handAt(shL, P.armL);
   let broom = '';
@@ -225,23 +226,23 @@ function lallu(x, y, P) {
   }
   if (P.broom && !P.broom.free) s += broom;
   s += armSvg(shL, P.armL);
-  const torso = [[-50, by - 250], [-62, by - 150], [-66, by - 20], [-60, by + 40], [0, by + 50], [60, by + 40], [66, by - 20], [62, by - 150], [50, by - 250], [0, by - 262]];
+  const torso = [[-48, by - 252], [-60, by - 150], [-68, by - 20], [-84, by + 64], [0, by + 72], [84, by + 64], [68, by - 20], [60, by - 150], [48, by - 252], [0, by - 262]];
   s += shaded(torso, c.kurta, c.kurtaSh, [[18, by - 280], [90, by - 200], [90, by + 70], [20, by + 70], [40, by - 80]]);
-  s += shape([[-64, by - 60], [0, by - 48], [64, by - 60], [66, by - 34], [0, by - 22], [-66, by - 34]], c.sash, 6);
+  s += shape([[-64, by - 60], [0, by - 48], [64, by - 60], [66, by - 34], [0, by - 22], [-66, by - 34]], c.sash, 4.5);
   s += line([[0, by - 230], [0, by - 140]], 4);
   // long neck + head (long face, droopy eyes)
   const hy = by - 370 + (P.headBob || 0), f = P.face;
   s += `<g transform="rotate(${P.headTilt || 0} 0 ${hy + 120})">`;
   s += tube([[0, by - 250], [0, hy + 110]], 34, c.skin, 'butt');
-  s += shape(ovalPts(-82, hy + 30, 20, 30), c.skin, 6) + shape(ovalPts(82, hy + 30, 20, 30), c.skin, 6);
-  s += shaded([[-76, hy - 50], [-84, hy + 40], [-64, hy + 120], [0, hy + 150], [64, hy + 120], [84, hy + 40], [76, hy - 50], [0, hy - 70]], c.skin, c.skinSh, [[40, hy - 80], [110, hy - 20], [110, hy + 170], [30, hy + 170], [70, hy + 40]]);
+  s += shape(ovalPts(-82, hy + 30, 20, 30), c.skin, 4.5) + shape(ovalPts(82, hy + 30, 20, 30), c.skin, 4.5);
+  s += shape([[-76, hy - 50], [-84, hy + 40], [-64, hy + 120], [0, hy + 152], [64, hy + 120], [84, hy + 40], [76, hy - 50], [0, hy - 70]], c.skin);
   // cap (rounded pillbox with band)
   s += shaded([[-80, hy - 30], [-74, hy - 92], [0, hy - 112], [74, hy - 92], [80, hy - 30], [0, hy - 42]], c.cap, c.capSh, [[30, hy - 130], [110, hy - 100], [110, hy - 10], [40, hy - 40]]);
   s += line([[-78, hy - 52], [0, hy - 64], [78, hy - 52]], 5);
   s += eyes(0, hy + 12, 0.85, f);
   s += brows(0, hy - 22, 0.8, f.browLift || 0, f.angry);
   // long droopy nose
-  s += shaded([[-4, hy + 14], [-14, hy + 70], [-24, hy + 92], [0, hy + 100], [22, hy + 90], [14, hy + 66], [4, hy + 14]], c.skin, c.skinSh, [[2, hy + 10], [40, hy + 60], [30, hy + 110], [6, hy + 100]], 6);
+  s += line([[-2, hy + 30], [-18, hy + 84], [-10, hy + 100], [14, hy + 96]], 4.5);
   // pencil moustache
   s += line([[-30, hy + 108], [0, hy + 104], [30, hy + 108]], 6, '#241510');
   s += mouth(0, hy + 122, 0.8, f.mouth, f.mAmt || 1);
@@ -251,6 +252,29 @@ function lallu(x, y, P) {
   if (P.broom && P.broom.free) s += broom;
   s += `</g>`;
   return s;
+}
+
+// slim arm + cartoon hand (4 fingers), drawn as ink pass then colour pass so it reads as one smooth shape
+function armHand(sh, e, h, w, sleeveCol, skin, sleeveLen = 0.45, open = 1, fwd = [0, 1]) {
+  const ang = Math.atan2(h[1] - e[1], h[0] - e[0]);
+  const dir = [Math.cos(ang), Math.sin(ang)], nrm = [-dir[1], dir[0]];
+  const pc = [h[0] + dir[0] * 16, h[1] + dir[1] * 16];
+  const fingers = [];
+  for (let i = 0; i < 4; i++) { const spread = (i - 1.5) * (0.22 + 0.18 * open); const fa = ang + spread; const L = 24 - Math.abs(i - 1.5) * 3;
+    const b = [pc[0] + nrm[0] * (i - 1.5) * 6, pc[1] + nrm[1] * (i - 1.5) * 6];
+    fingers.push([b, [b[0] + Math.cos(fa) * L, b[1] + Math.sin(fa) * L]]); }
+  const thumbA = ang - 1.1; const tb = [h[0] + nrm[0] * -8, h[1] + nrm[1] * -8];
+  const thumb = [tb, [tb[0] + Math.cos(thumbA) * 18, tb[1] + Math.sin(thumbA) * 18]];
+  const sl = [lerp(sh[0], e[0], 1), lerp(sh[1], e[1], 1)];
+  const skinArm = smooth([sh, e, h], false);
+  const sleeve = smooth([sh, [lerp(sh[0], e[0], sleeveLen * 2), lerp(sh[1], e[1], sleeveLen * 2)]], false);
+  const st = (d, wd, col, cap = 'round') => `<path d="${d}" fill="none" stroke="${col}" stroke-width="${wd}" stroke-linecap="${cap}" stroke-linejoin="round"/>`;
+  const fp = fingers.map(f => smooth(f, false)); const tp = smooth(thumb, false);
+  let out = '';
+  out += st(skinArm, w + OL * 2, INK) + fp.map(d => st(d, 9 + OL * 2, INK)).join('') + st(tp, 9 + OL * 2, INK) + ell(pc[0], pc[1], 15 + OL, 13 + OL, INK, 0, ang * 57.3);
+  out += st(skinArm, w, skin) + fp.map(d => st(d, 9, skin)).join('') + st(tp, 9, skin) + ell(pc[0], pc[1], 15, 13, skin, 0, ang * 57.3);
+  if (sleeveCol) out += st(sleeve, w + 14 + OL * 2, INK, 'butt') + st(sleeve, w + 14, sleeveCol, 'butt');
+  return out;
 }
 
 // motion lines and dust
