@@ -1,0 +1,108 @@
+# Summary engine: the complete guideline
+
+Code: `engine/summary_engine.py`. Test: `tests/test_summary_engine.py`.
+
+```
+python3 engine/summary_engine.py --date YYYY-MM-DD --time HH:MM --lat .. --lon .. [--tz 5.5] [--today YYYY-MM-DD] \
+        [--name ..] [--gender ..] [--json out.json] [--md out.md]
+```
+
+The engine reads one chart in about 16 seconds. For every life area in `rules/domains.json` (65 areas), it gives:
+
+- the final effect;
+- the weight of each rule layer behind it;
+- the area's priority;
+- every inference with its source;
+- tentative timing windows.
+
+It also gives the running period, Sade Sati and Dhaiya spans, and a life timeline, period by period. This is the
+astrologer's view. It keeps everything, sensitive areas too, and labels each area with what a client copy may show.
+
+## 1. Order of judgement
+
+The layers are applied in a fixed order. A weaker layer can never overturn a stronger one.
+
+| Step | Layer | What it holds | How it counts |
+|---|---|---|---|
+| 0 | Gates | Birth-time stability (lagna and the divisional charts that shift within the checked minutes); safety-only areas | If the lagna shifts, lagna and house book rules are skipped. If D9 shifts, navamsa and drekkana rules are skipped. Safety-only areas are not read. |
+| 1 | Promise | `domain_model.domain_reading`, which covers: planets (lordship, occupation, aspect, karaka, Jaimini chara karaka, varga, arudha, node dispositor); houses (SAV, multi-step chains); `classical_links` patterns (dhana, raja, parivartana, badhaka...); capacity (baladi avastha) | The base score B, from -1 to +1. |
+| 2 | Books | `classical_match.read`: corpus placement rules that hold for the chart. Each is weighed by dignity, needs 2 or more books agreeing, and must beat the base rate of 400 charts. | Signal = sum of (tone x score, capped at 2). Adjustment = 0.15 x tanh(signal / 2). |
+| 3 | Yogas | Rule-yogas from `yoga_registry`, good or hard. Cancelled, popular and conflicting yogas are not scored. | Each yoga = weight x rarity (1 - base rate) x sign. Adjustment = 0.10 x tanh(3 x signal). |
+| 4 | Votes | The sign of each layer, plus the KP cusp sub-lord promise | Changes only the agreement label ("k of n layers agree"), never the score. |
+| 5 | Notes | Jaimini rules (AK-AmK, karakamsha, AL, UL), argala, the KP cross-check, the double transit now | Shown, never scored. |
+
+The final effect is F = clip(B + books + yogas, -1, 1). Labels come from `weights.label` (favourable, mixed,
+challenging...). Care-only areas (health, mind, conception, safety, grief, addiction, divorce) keep their numbers,
+but they get no verdict.
+
+Why this order:
+
+- A period gives only what the birth chart promises (the BPHS dasha principle). So the promise is the base.
+- Agreed book lines and rare yogas confirm or temper that base, but they cannot replace it.
+- Engine yogas and lord-link patterns are already inside the promise. They are listed, not scored twice.
+
+## 2. Priority
+
+Priority P = 0.6 x |F| + 0.4 x |pull of the running period on the area|.
+
+- The tiers are high (0.40 or more), medium (0.22 or more) and low.
+- Care-only areas use the period pull alone, because they carry no verdict.
+- The areas are listed in priority order, so the reading starts where the chart is both marked and active now.
+
+## 3. Timing (tentative)
+
+These steps run for every sub-period from today up to 30 years ahead:
+
+1. **Pull.** The area's pull = 0.6 x c(main-period lord) + 0.4 x c(sub-period lord), divided by the largest |c| in the
+   area. Here c is the planet's contribution in the promise layer.
+2. **Switched on.** A period is switched on when its activation (the same sum taken in absolute values) is in the top
+   quarter of the person's whole life.
+3. **Good or hard.** A pull above +0.2 reads good, below -0.2 reads hard, and anything in between reads mixed.
+4. **Narrowing.** Saturn and Jupiter are checked month by month. If both touch a main house of the area (by sign or
+   by aspect), that double transit narrows the window. Months when only Jupiter touches it are listed as support.
+5. **Tradition's reading.** The book period rules for that main and sub-period (`classical_match.read_period`) are
+   attached to each window.
+6. **Saturn from the Moon.** Sade Sati and Dhaiya spans come from the same monthly positions of Saturn.
+
+**Honesty rule.** The engine's blind tests on about 10,000 public life events found no timing method that beat chance
+(`data/public/README.md`). So the windows are for preparation and attention, never dated predictions. Every output
+carries this caveat.
+
+## 4. What a client copy may show
+
+These owner rules apply to every client copy:
+
+- Each area is marked either "never in a client copy" (health, mind, conception, divorce, intimacy, safety...), "client
+  copy without timing" (marriage, family, parents, children, mood-related areas), or "client copy allowed through the
+  report gates".
+- Client reports still go through their own gates: rule-only reports, no source names, no fear, gem or guarantee wording.
+
+## 5. Coverage, stated plainly
+
+The corpus holds 17,205 rules. 2,700 of them are encoded as chart conditions and can be checked by code. The rest are
+definitions, tables, remedies, conduct or rules not yet encoded. They are counted in the output under
+`rules_used`, so the summary never claims to have checked what it has not.
+
+Other parts of the engine are not inside this summary:
+
+- remedies (fault funnel, balance, arbiter);
+- annual charts (varshphal);
+- KP timing;
+- Lal Kitab house readings.
+
+Those modules feed the client reports directly. Adding them here is the next step.
+
+## 6. Weights at a glance
+
+All weights are engineering priors written down here. None of them are fitted to outcomes.
+
+| Name | Value | Meaning |
+|---|---|---|
+| W_BOOKS | 0.15 | The largest move that agreed book lines can make on an area |
+| W_YOGAS | 0.10 | The largest move that rule-yogas can make |
+| PRIORITY | 0.6 / 0.4 | Share of the effect size and of the running-period pull |
+| TIER | 0.40 / 0.22 | Cut-offs for high and medium priority |
+| LEVELS | 0.6 / 0.4 | Share of the main period and the sub-period in a period's pull |
+| Switched on | top 25% | Of the person's own lifetime activation for that area |
+| HORIZON_YEARS | 30 | How far ahead windows are listed |
+| Promise inner weights | see `domain_model.py` | planet part 0.6, house part 0.4, patterns 0.5, capacity 0.85-1.10 |
