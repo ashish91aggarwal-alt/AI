@@ -26,8 +26,14 @@ Timing (tentative; the engine's blind tests on ~10,000 public life events found 
 chance, see data/public/README.md): for every antardasha, the area's pull = 0.6 x c(MD lord) + 0.4 x c(AD lord)
 over the largest |c| in the area (c = the planet's contribution in layer 1). A period is "switched on" when
 its pull is in the top quarter of the person's life; its sign gives good / hard. Saturn and Jupiter are then
-checked month by month: both touching a main house of the area (double transit) narrows the window. Book
+checked month by month: both touching a main house of the area (double transit) narrows the window. Each transit
+span is rated by the planets' own ashtakavarga bindus in the transit sign (and the sign's SAV) and by gochara vedha
+from the Moon (a good transit obstructed by vedha is weakened). Inside the window the pratyantar whose lord most
+supports (good) or presses (hard) the area is marked as the strongest stretch. Yogini dasha and every BPHS
+conditional dasha whose condition holds give each window an agreement count; they never create windows. Book
 period rules (classical_match.read_period) for that main and sub-period are attached as tradition's reading.
+Sade Sati and dhaiya spans run on Saturn positions from 10 years before today to 10 years past the horizon, with
+retrograde gaps of up to 12 months merged, so no span is cut; each phase shows Saturn's bindus and a load label.
 
 All weights are engineering priors written down here, not fitted to outcomes.
 """
@@ -209,11 +215,12 @@ def kp_layer(b, on):
 
 
 # ---------------------------------------------------------------- timing
-def _transit_months(today, years):
-    """Saturn and Jupiter signs month by month (sidereal, Lahiri as the rest of the engine)."""
+def _transit_months(today, years, back_years=0):
+    """Saturn and Jupiter signs month by month (sidereal, Lahiri as the rest of the engine), from back_years
+    before today's month to `years` after it."""
     import transits as TR
-    rows, d = [], datetime(today.year, today.month, 1)
-    for _ in range(years * 12):
+    rows, d = [], datetime(today.year - back_years, today.month, 1)
+    for _ in range((years + back_years) * 12):
         T = TR.L(TR._jd(d))
         rows.append((d, int(T["Saturn"][0] // 30), int(T["Jupiter"][0] // 30)))
         d = (d + timedelta(days=32)).replace(day=1)
@@ -232,11 +239,150 @@ def _spans(months, pred):
     return [(a.strftime("%Y-%m"), b.strftime("%Y-%m")) for a, b in out]
 
 
-def sade_sati(moon_sign, months):
-    ph = {11: "phase 1 (12th from Moon)", 0: "phase 2 (over the Moon)", 1: "phase 3 (2nd from Moon)"}
-    spans = _spans(months, lambda s, j: (s - moon_sign) % 12 in ph)
-    dhaiya = _spans(months, lambda s, j: (s - moon_sign) % 12 in (3, 7))
-    return {"sade_sati": spans, "dhaiya (4th / 8th from Moon)": dhaiya, "source": "tradition (gochara from the Moon)"}
+def _mi(ym):
+    return int(ym[:4]) * 12 + int(ym[5:7]) - 1
+
+
+def _merge_spans(spans, gap=None):
+    """join spans whose gap (months strictly between them) is at most `gap` months: a retrograde step back
+    out of a sign belongs to the same Sade Sati or dhaiya."""
+    gap = SPAN_GAP if gap is None else gap
+    out = []
+    for a, z in sorted(spans):
+        if out and _mi(a) - _mi(out[-1][1]) - 1 <= gap:
+            out[-1] = (out[-1][0], max(z, out[-1][1]))
+        else:
+            out.append((a, z))
+    return out
+
+
+# ---- ashtakavarga bindus (engine/strength.py ashtakavarga, BAV per planet and SAV per sign)
+AV_BAV = (5, 4)          # a planet's own BAV bindus in the transit sign: 5+ eases (Saturn) / strengthens (Jupiter), 4 usual, 3- weighs
+AV_SAV = (30, 24)        # the sign's SAV: 30+ one step better, 24 or less one step worse
+SPAN_GAP = 12            # retrograde gaps of up to 12 months are merged into one Sade Sati / dhaiya span
+SS_EXTRA_YEARS = 10      # Saturn positions are run this far before today and past the horizon, so no span is cut
+
+
+def av_step(bav, sav):
+    """-1 (worse), 0 (usual), +1 (better) for a transit through a sign with these bindus (engineering prior on
+    the classical rule: more than 4 own bindus gives good results, fewer gives trouble; SAV 28 is the mean)."""
+    k = (1 if bav >= AV_BAV[0] else 0 if bav >= AV_BAV[1] else -1) + (1 if sav >= AV_SAV[0] else -1 if sav <= AV_SAV[1] else 0)
+    return max(-1, min(1, k))
+
+
+SS_PHASE = {11: "phase 1 (12th from Moon)", 0: "phase 2 (over the Moon)", 1: "phase 3 (2nd from Moon)"}
+DH_PHASE = {3: "kantaka (4th from Moon)", 7: "ashtama (8th from Moon)"}
+
+
+def _ss_detail(spans, months, moon_sign, phases, av, today):
+    """each merged span with its phases: sign, months spent, Saturn's own BAV bindus and the SAV there, and a
+    load label (lighter / usual / heavier)."""
+    out = []
+    now = today.strftime("%Y-%m")
+    for a, z in spans:
+        ph = {}
+        for d, s, _ in months:
+            m = d.strftime("%Y-%m")
+            k = (s - moon_sign) % 12
+            if a <= m <= z and k in phases:
+                e = ph.setdefault(k, {"phase": phases[k], "sign": SIGNS[s], "from": m, "to": m, "months": 0,
+                                      "saturn_bindus": av["bav"]["Saturn"][s], "sav": av["sav"][s]})
+                e["to"], e["months"] = m, e["months"] + 1
+        rows = sorted(ph.values(), key=lambda e: e["from"])
+        for e in rows:
+            e["load"] = {1: "lighter", 0: "usual", -1: "heavier"}[av_step(e["saturn_bindus"], e["sav"])]
+        tot = sum(e["months"] for e in rows) or 1
+        mean = sum(av_step(e["saturn_bindus"], e["sav"]) * e["months"] for e in rows) / tot
+        out.append({"from": a, "to": z, "running_now": a <= now <= z, "phases": rows,
+                    "load": "lighter" if mean >= 0.34 else "heavier" if mean <= -0.34 else "usual",
+                    "note": "Saturn's own bindus 5+ (and SAV 30+) make the stretch lighter, 3 or fewer (SAV 24-) heavier; tentative"})
+    return out
+
+
+def sade_sati(moon_sign, months, av=None, today=None, horizon_end=None):
+    """months should start SS_EXTRA_YEARS before today and run SS_EXTRA_YEARS past the horizon, so a span that
+    starts inside the horizon is shown whole. Spans that end before today or start after the horizon are dropped."""
+    today = today or months[0][0]
+    now = today.strftime("%Y-%m")
+    hz = horizon_end or months[-1][0].strftime("%Y-%m")
+    keep = lambda sp: [x for x in _merge_spans(sp) if x[1] >= now and x[0] <= hz]
+    spans = keep(_spans(months, lambda s, j: (s - moon_sign) % 12 in SS_PHASE))
+    dhaiya = keep(_spans(months, lambda s, j: (s - moon_sign) % 12 in (3, 7)))
+    out = {"sade_sati": spans, "dhaiya (4th / 8th from Moon)": dhaiya, "source": "tradition (gochara from the Moon)",
+           "horizon": {"listed_from": now, "starting_up_to": hz, "retrograde_gap_merged_months": SPAN_GAP}}
+    if av is not None:
+        out["sade_sati_detail"] = _ss_detail(spans, months, moon_sign, SS_PHASE, av, today)
+        out["dhaiya_detail"] = _ss_detail(dhaiya, months, moon_sign, DH_PHASE, av, today)
+        out["ashtakavarga_source"] = "BAV / SAV (engine/strength.py ashtakavarga); bindu rule: BPHS Ashtakavarga chapters"
+    return out
+
+
+# ---- gochara vedha (engine/daily.py tables, Phaladeepika 26) on Jupiter and Saturn, sampled weekly
+_SKY = {}
+VEDHA_SAMPLE_DAYS = (1, 8, 15, 22)
+
+
+def _sky_month(ym):
+    """signs of every planet on the sample days of a month (no chart in it, so cached across charts)."""
+    if ym not in _SKY:
+        import transits as TR
+        rows = []
+        for dd in VEDHA_SAMPLE_DAYS:
+            T = TR.L(TR._jd(datetime(int(ym[:4]), int(ym[5:7]), dd, 12)))
+            rows.append({p: int(v[0] // 30) for p, v in T.items()})
+        _SKY[ym] = rows
+    return _SKY[ym]
+
+
+def _gochara(planet, ym_from, ym_to, moon_sign):
+    """Jupiter or Saturn counted from the natal Moon over a span: share of samples in a good house, and share of
+    those good samples obstructed by vedha (the Moon is left out: it crosses a sign in 2.5 days)."""
+    import daily as DY
+    good = blocked = n = 0
+    by, houses = {}, set()
+    for k in range(_mi(ym_from), _mi(ym_to) + 1):
+        for sky in _sky_month(f"{k // 12:04d}-{k % 12 + 1:02d}"):
+            n += 1
+            h = (sky[planet] - moon_sign) % 12 + 1
+            houses.add(h)
+            if h not in DY.GOCHARA_GOOD[planet]:
+                continue
+            good += 1
+            vh = DY.VEDHA[planet].get(h)
+            if vh is None:
+                continue
+            obs = [o for o, s in sky.items() if o not in (planet, "Moon") and {o, planet} not in DY.NO_VEDHA_PAIRS
+                   and (s - moon_sign) % 12 + 1 == vh]
+            if obs:
+                blocked += 1
+                for o in obs:
+                    by[o] = by.get(o, 0) + 1
+    n = n or 1
+    return {"houses_from_moon": sorted(houses), "good_share": round(good / n, 2),
+            "obstructed_share": round(blocked / good, 2) if good else 0.0, "vedha_by": sorted(by, key=lambda o: -by[o]),
+            "state": "good" if good / n >= 0.5 and (not good or blocked / good < 0.5) else
+                     "good, obstructed by vedha" if good / n >= 0.5 else "not a good house from the Moon"}
+
+
+def _rate_span(a, z, months, av, moon_sign, planets=("Saturn", "Jupiter")):
+    """ashtakavarga bindus and gochara vedha for one transit span. Score: each planet's av_step (-1..+1) plus,
+    from the Moon, +1 for a good unobstructed transit and -1 for a good one obstructed by vedha.
+    strong >= 2, weakened <= -1 (or any good transit obstructed without bindu support), else usual."""
+    ins = [(s, j) for d, s, j in months if a <= d.strftime("%Y-%m") <= z]
+    if not ins:
+        return None
+    s, j = max(set(ins), key=ins.count)
+    sign = {"Saturn": s, "Jupiter": j}
+    out, score, obstructed = {"from": a, "to": z}, 0, False
+    for p in planets:
+        g = _gochara(p, a, z, moon_sign)
+        step = av_step(av["bav"][p][sign[p]], av["sav"][sign[p]])
+        score += step + (1 if g["state"] == "good" else -1 if g["state"].startswith("good, obstructed") else 0)
+        obstructed |= g["state"].startswith("good, obstructed")
+        out[p] = {"sign": SIGNS[sign[p]], "bindus": av["bav"][p][sign[p]], "sav": av["sav"][sign[p]], "bindu_step": step, "gochara": g}
+    out["score"] = score
+    out["rating"] = "strong" if score >= 2 and not obstructed else "weakened" if score <= -1 or (obstructed and score <= 0) else "usual"
+    return out
 
 
 AD_CUT = 0.25          # the sub-period lord's own |c| / max |c| must reach this for its period to switch on
@@ -289,11 +435,85 @@ def _period_read(cchart, md, ad, lagna_ok, nav_ok):
     return _PERIOD_CACHE[k]
 
 
-def timing_for(dmn, rows, r, today, months, cchart, years, birth_iso, lagna_ok=True, nav_ok=True, care=False):
+# ---- third level (pratyantar) and the cross-check by other dasha systems
+def pratyantars(ad_lord, start, end):
+    """the nine pratyantars of a sub-period: same order and shares as chart.vimshottari (years / 120)."""
+    from chart import DASHA_ORDER, DASHA_YEARS
+    t0, t1 = datetime.fromisoformat(start), datetime.fromisoformat(end)
+    i0, t, out = DASHA_ORDER.index(ad_lord), t0, []
+    for k in range(9):
+        l = DASHA_ORDER[(i0 + k) % 9]
+        e = t1 if k == 8 else t + (t1 - t0) * DASHA_YEARS[l] / 120
+        out.append({"lord": l, "start": t.date().isoformat(), "end": e.date().isoformat()})
+        t = e
+    return out
+
+
+def _strongest_stretch(p, rows, cmax, reading, now):
+    """the pratyantar whose lord most supports (good window) or most presses (hard window) the area; for mixed
+    and care windows the one with the largest |c|. Only pratyantars not yet over are considered."""
+    pds = [x for x in pratyantars(p["ad"], p["start"], p["end"]) if x["end"] >= now]
+    if not pds:
+        return None
+    c = lambda x: rows[x["lord"]]["c"] / cmax if x["lord"] in rows else 0.0
+    key = {"good": c, "hard": lambda x: -c(x)}.get(reading, lambda x: abs(c(x)))
+    best = max(pds, key=key)                            # max keeps the earliest on a tie
+    v = c(best)
+    return {**best, "level": "pratyantar (third level)", "c_share": round(v, 3),
+            "role": "supports" if v > 0.05 else "presses" if v < -0.05 else "neutral",
+            "matches_window": (reading == "good" and v > 0) or (reading == "hard" and v < 0) or reading not in ("good", "hard"),
+            "note": "strongest stretch, tentative"}
+
+
+def other_dashas(b, r, today):
+    """Yogini (always) and every BPHS conditional dasha whose condition holds for the chart, as period lists."""
+    from annual import yogini_dasha
+    from strength import shadbala
+    import extra_dashas as XD
+    on = today.date().isoformat()
+    lons = {p["name"]: p["longitude"] for p in r["chart"]["planets"]}
+    out = [("Yogini", yogini_dasha(lons["Moon"], b.utc(), on)["periods"])]
+    cctx = {"lagna_lon": r["chart"]["lagna"]["longitude"], "lons": lons,
+            "lord_house": {p: r["planets"][p]["house"] for p in r["planets"]},
+            "day_birth": shadbala(b)["is_day_birth"], "shukla": ((lons["Moon"] - lons["Sun"]) % 360) < 180}
+    bu = b.utc().replace(tzinfo=None)
+    for n, ok in XD.conditions(cctx).items():
+        if ok:
+            out.append((n + " (conditional)", XD.conditional_dasha(n, lons["Moon"], bu, today)["periods"]))
+    return out
+
+
+def _agreement(p, rows, cmax, reading, systems, now):
+    """how many timing systems support the same stretch. Vimshottari made the window, so it counts; another system
+    agrees when its period lord with the most overlap is itself active for the area (|c| / max |c| >= AD_CUT) in
+    the window's direction (any direction for mixed and care windows). Other systems never create windows."""
+    a0, z0 = max(p["start"], now), p["end"]
+    res = [{"system": "Vimshottari", "lord": f"{p['md']}-{p['ad']}", "agrees": True}]
+    span = lambda x: (datetime.fromisoformat(min(x["end"], z0)) - datetime.fromisoformat(max(x["start"], a0))).days
+    for name, periods in systems:
+        ov = [x for x in periods if x["start"] < z0 and x["end"] > a0]
+        if not ov:
+            continue
+        x = max(ov, key=span)
+        v = rows[x["lord"]]["c"] / cmax if x["lord"] in rows else 0.0
+        ok = v >= AD_CUT if reading == "good" else v <= -AD_CUT if reading == "hard" else abs(v) >= AD_CUT
+        res.append({"system": name, "lord": x["lord"], "from": x["start"], "to": x["end"], "c_share": round(v, 3), "agrees": ok})
+    k = sum(1 for e in res if e["agrees"])
+    return {"count": k, "of": len(res), "label": f"{k} of {len(res)} timing systems", "systems": res,
+            "note": "rates the window only; tentative like every window"}
+
+
+def timing_for(dmn, rows, r, today, months, cchart, years, birth_iso, lagna_ok=True, nav_ok=True, care=False, extra=None):
+    """extra (from summarise): {"systems": other_dashas(...)}; ashtakavarga and the Moon sign are read from r."""
     d = DM.DOMAINS[dmn]
     lagna = SIGNS.index(r["chart"]["lagna"]["sign"])
+    moon = SIGNS.index(next(x for x in r["chart"]["planets"] if x["name"] == "Moon")["sign"])
+    av = r["ashtakavarga"]
+    systems = (extra or {}).get("systems", [])
     prim = {int(h) for h, w in d["houses"]["primary"].items() if w > 0}
     periods = period_pulls(r, rows, today, years, birth_iso)
+    cmax = max(abs(v["c"]) for v in rows.values()) or 1
+    now = today.date().isoformat()
     out = []
     for p in periods:
         if not p["switched_on"]:
@@ -303,6 +523,8 @@ def timing_for(dmn, rows, r, today, months, cchart, years, birth_iso, lagna_ok=T
         # double transit: Saturn and Jupiter both on the SAME main house (as transits.double_transit)
         dt = _spans(inside, lambda s, j: bool(_touched(s, "Saturn", lagna) & _touched(j, "Jupiter", lagna) & prim))
         jup = _spans(inside, lambda s, j: _touches(j, "Jupiter", lagna, prim))
+        dt_rated = [x for x in (_rate_span(a, z, inside, av, moon) for a, z in dt) if x]
+        jup_rated = [x for x in (_rate_span(a, z, inside, av, moon, ("Jupiter",)) for a, z in jup[:3]) if x]
         pr = _period_read(cchart, p["md"], p["ad"], lagna_ok, nav_ok)
         PV = CM.data()["period_vocab"]
         lines = [{"line": PV[e["key"]]["en"], "tone": e["tone"], "refs": [q["ref"] for q in e["rules"]], "score": e["score"],
@@ -310,8 +532,13 @@ def timing_for(dmn, rows, r, today, months, cchart, years, birth_iso, lagna_ok=T
                  for e in pr["all"] if e.get("held") in (None, "private theme", "past the cap") and dmn in _book_domains(e["key"], e["theme"])]
         if care:
             p = {**p, "reading": "care period"}             # care-only areas: no good / hard reading
+        best = max(dt_rated, key=lambda x: x["score"]) if dt_rated else None
         out.append({**p, "double_transit": dt, "jupiter_support": jup[:3], "book_period_lines": lines,
-                    "strength": "narrowed by double transit" if dt else "period only"})
+                    "strength": "narrowed by double transit" if dt else "period only",
+                    "double_transit_rated": dt_rated, "jupiter_support_rated": jup_rated,
+                    "transit_rating": best["rating"] if best else None,
+                    "strongest_stretch": _strongest_stretch(p, rows, cmax, p["reading"], now),
+                    "agreement": _agreement(p, rows, cmax, p["reading"], systems, now)})
     return out
 
 
@@ -327,6 +554,8 @@ def summarise(b: BirthData, today: datetime | None = None, gender=None, years=HO
     yogas, inside, reg = yoga_layer(b, on, ctx)
     kp = kp_layer(b, on)
     months = _transit_months(today, years)
+    ss_months = _transit_months(today, years + SS_EXTRA_YEARS, SS_EXTRA_YEARS)   # Saturn spans are never cut by the horizon
+    extra = {"systems": other_dashas(b, r, today)}
     birth_iso = f"{b.year:04d}-{b.month:02d}-{b.day:02d}"
     cchart = CM.Chart.from_analysis(r)
     md_now, ad_now = cchart.md, cchart.ad
@@ -370,7 +599,7 @@ def summarise(b: BirthData, today: datetime | None = None, gender=None, years=HO
             "patterns": [{"name": p.get("name"), "effect": p.get("effect")} for p in dr["patterns"]],
             "books": sorted(bk, key=lambda x: -abs(x["signal"])), "yogas": sorted(ys, key=lambda x: -abs(x["signal"])), "kp": kv,
             "notes": [n["why"] for n in dr["corroboration"]["notes"]], "ledger_size": len(dr["ledger"]),
-            "timing": timing_for(dmn, dr["planets"], r, today, months, cchart, years, birth_iso, lagna_ok, nav_ok, care=mode != "scored"),
+            "timing": timing_for(dmn, dr["planets"], r, today, months, cchart, years, birth_iso, lagna_ok, nav_ok, care=mode != "scored", extra=extra),
             "client": CLIENT_TEXT[client_rule(dmn)], "client_rule": client_rule(dmn),
             "care": d.get("sensitive")})
     # life timeline: for each coming sub-period, the scored areas it switches on, good and hard
@@ -396,7 +625,10 @@ def summarise(b: BirthData, today: datetime | None = None, gender=None, years=HO
                 "yogas_present": len(reg["present"]), "yogas_counted_in_promise": len(inside),
                 "not_machine_checked": "corpus rules that are definitions, tables, remedies, conduct or not yet encoded as conditions"},
             "running_period": {"md": md_now, "ad": ad_now, "book_lines": pr_now["client"]},
-            "sade_sati": sade_sati(moon, months),
+            "sade_sati": sade_sati(moon, ss_months, r["ashtakavarga"], today, f"{today.year + years}-12"),
+            "timing_systems": {"main": "Vimshottari (main, sub-period; pratyantar marks the strongest stretch)",
+                               "cross_check": [n for n, _ in extra["systems"]],
+                               "rule": "other systems only rate the Vimshottari windows (agreement), they never add windows"},
             "life_timeline": sorted(life.values(), key=lambda e: e["start"]),
             "areas": sorted(areas, key=lambda a: -a.get("priority", -1)),
             "caveat": "Structured reading from expert-prior weights. Timing windows are tentative: blind tests on about 10,000 "
@@ -417,15 +649,21 @@ def to_markdown(S: dict, name: str = "Chart") -> str:
           f"- Yogas: {ru['yogas_present']} present; {ru['yogas_counted_in_promise']} are life-area patterns already scored in the promise; "
           "the rest are listed under their areas, scored only when their tone is clear (good or hard) and they do not conflict.", ""]
     L += ["## Not included in this summary", "- Remedies (fault funnel, balance, arbiter), the annual chart (varshphal), other dasha systems "
-          "(Yogini, Chara, Narayana, conditional), KP significator timing, Lal Kitab house readings, nakshatra lore and birth-panchang lines. "
-          "They are in the engine and feed the client reports; they are not weighed here yet.",
+          "(Chara, Narayana, Kalachakra), KP significator timing, Lal Kitab house readings, nakshatra lore and birth-panchang lines. "
+          "They are in the engine and feed the client reports; they are not weighed here yet. Yogini and the conditional dashas "
+          f"that hold for this chart ({', '.join(S.get('timing_systems', {}).get('cross_check', [])) or 'none'}) only rate the windows (agreement).",
           "- Corpus rules that are not encoded as chart conditions (see Gates).", ""]
     rp = S["running_period"]
     L += ["## Running period", f"{rp['md']} main period, {rp['ad']} sub-period."]
     L += [f"- {l['en']} ({' · '.join(l['refs'])})" for l in rp["book_lines"]] or ["- No book period line passes the gates."]
     ss = S["sade_sati"]
     L += ["", "## Saturn from the Moon (next years)", "- Sade sati: " + ("; ".join(f"{a} to {b}" for a, b in ss["sade_sati"]) or "none in the horizon"),
-          "- Dhaiya: " + ("; ".join(f"{a} to {b}" for a, b in ss["dhaiya (4th / 8th from Moon)"]) or "none"), ""]
+          "- Dhaiya: " + ("; ".join(f"{a} to {b}" for a, b in ss["dhaiya (4th / 8th from Moon)"]) or "none")]
+    for lab, key in (("Sade sati", "sade_sati_detail"), ("Dhaiya", "dhaiya_detail")):
+        for x in ss.get(key, []):
+            L.append(f"  - {lab} {x['from']} to {x['to']}{' (running now)' if x['running_now'] else ''}: {x['load']} by bindus; "
+                     + "; ".join(f"{e['phase']} in {e['sign']} {e['from']} to {e['to']}, Saturn {e['saturn_bindus']} bindus, SAV {e['sav']} ({e['load']})" for e in x["phases"]))
+    L += ["- Spans are merged across retrograde gaps of up to 12 months and run to their real end, even past the horizon.", ""]
     L += ["## Life timeline (tentative)", "Each coming sub-period with the areas it switches on (scored areas only; * = Saturn and Jupiter both on the same main house of the area inside the period; † = astrologer only or no timing in a client copy).", "",
           "| Period | Dates | Good | Hard | Mixed |", "|---|---|---|---|---|"]
     fmt = lambda xs: ", ".join(f"{n}{'*' if dt else ''}" for n, _, dt in xs[:6]) + (f" +{len(xs) - 6}" if len(xs) > 6 else "") or "-"
@@ -471,6 +709,9 @@ def to_markdown(S: dict, name: str = "Chart") -> str:
             for t in a["timing"]:
                 L.append(f"- {t['md']}-{t['ad']} {t['start']} to {t['end']}: {t['reading']} (pull {t['pull']:+.2f}); "
                          + (f"double transit {', '.join(f'{x}–{y}' for x, y in t['double_transit'])}" if t["double_transit"] else "no double transit")
+                         + (f" ({t['transit_rating']}: " + ", ".join(f"{p} {x[p]['bindus']} bindus, {x[p]['gochara']['state']}" for x in t["double_transit_rated"][:1] for p in ("Saturn", "Jupiter")) + ")" if t.get("transit_rating") else "")
+                         + (f"; strongest stretch {t['strongest_stretch']['lord']} pratyantar {t['strongest_stretch']['start']} to {t['strongest_stretch']['end']} ({t['strongest_stretch']['role']})" if t.get("strongest_stretch") else "")
+                         + (f"; agreement {t['agreement']['label']}" if t.get("agreement") else "")
                          + "".join(f"; books: {l['line']}" for l in t["book_period_lines"][:2]))
         L.append("")
     return "\n".join(L)

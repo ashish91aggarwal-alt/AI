@@ -15,7 +15,8 @@ The engine reads one chart in about 16 seconds. For every life area in `rules/do
 - every inference with its source;
 - tentative timing windows.
 
-It also gives the running period, Sade Sati and Dhaiya spans, and a life timeline, period by period. This is the
+It also gives the running period, Sade Sati and Dhaiya spans (with bindus), and a life timeline, period by period.
+Each window carries its bindu and vedha rating, its strongest pratyantar stretch and how many timing systems agree. This is the
 astrologer's view. It keeps everything, sensitive areas too, and labels each area with what a client copy may show.
 
 ## 1. Order of judgement
@@ -65,9 +66,37 @@ These steps run for every sub-period from today up to 30 years ahead:
    Care-only areas read "care period" only.
 4. **Narrowing.** Saturn and Jupiter are checked month by month. If both touch the same main house of the area (by
    sign or by aspect), that double transit narrows the window. Months when only Jupiter touches it are listed as support.
-5. **Tradition's reading.** The book period rules for that main and sub-period (`classical_match.read_period`) are
+5. **Bindus.** Each double-transit span (`double_transit_rated`) and each Jupiter-support span (`jupiter_support_rated`)
+   shows the planet's own BAV bindus in the transit sign and that sign's SAV (`strength.ashtakavarga`). Step per
+   planet: 5 or more own bindus +1, 4 usual 0, 3 or fewer -1; SAV 30 or more one step better, 24 or less one step
+   worse; the step is kept within -1..+1.
+6. **Vedha.** Jupiter and Saturn are also counted from the natal Moon (gochara, `daily.GOCHARA_GOOD`), on four
+   sample days a month. When the house is a good one and another planet stands in its vedha house (`daily.VEDHA`,
+   with the `NO_VEDHA_PAIRS` exceptions; the Moon is left out because it crosses a sign in 2.5 days), the good
+   transit is obstructed. A span is "good" when at least half its samples are in a good house and fewer than half
+   of those are obstructed; "good, obstructed by vedha" when half or more are obstructed.
+   Span score = bindu steps + (+1 good, -1 good but obstructed, 0 not a good house). Rating: strong (2 or more, nothing
+   obstructed), weakened (-1 or less, or obstructed with no bindu help), else usual. The window's `transit_rating` is
+   the best double-transit span's rating (None without a double transit). The old `strength` label is kept.
+7. **Strongest stretch (pratyantar).** Each switched-on sub-period is split into its nine pratyantars (same order and
+   shares as `chart.vimshottari`, years / 120). Of those not yet over, the one whose lord most supports the area
+   (good window), most presses it (hard window), or has the largest |c| (mixed and care windows) is
+   `strongest_stretch`, with its c share, role and whether it matches the window. Tentative.
+8. **Agreement.** Yogini dasha (`annual.yogini_dasha`) always, and each BPHS conditional dasha whose condition holds
+   (`extra_dashas.conditions`, `conditional_dasha`), are checked against every window. Vimshottari made the window,
+   so it counts. Another system agrees when its period lord with the most overlap is itself active for the area
+   (|c| / max |c| of at least 0.25, AD_CUT) in the window's direction (any direction for mixed and care windows).
+   `agreement` = {count, of, label "k of n timing systems", systems}. These systems only rate existing windows;
+   they never make new ones. The summary lists them under `timing_systems`.
+9. **Tradition's reading.** The book period rules for that main and sub-period (`classical_match.read_period`) are
    attached to each window.
-6. **Saturn from the Moon.** Sade Sati and Dhaiya spans come from the same monthly positions of Saturn.
+10. **Saturn from the Moon.** Sade Sati and Dhaiya spans come from monthly Saturn positions that start 10 years before
+   today and run 10 years past the horizon (`SS_EXTRA_YEARS`), so a span that starts inside the horizon is shown to
+   its real end and a running one from its real start. Retrograde gaps of up to 12 months (`SPAN_GAP`) are merged
+   into one span (no more one-month spans). Spans that ended before today or start after the horizon are dropped.
+   `sade_sati_detail` and `dhaiya_detail` give each span's phases (sign, months, Saturn's own bindus, SAV) and a load
+   label: lighter, usual or heavier by the bindu step above (Saturn over a sign with many bindus is lighter), and
+   for the whole span by the month-weighted mean (+-0.34). `horizon` states what was listed.
 
 **Honesty rule.** The engine's blind tests on about 10,000 public life events found no timing method that beat chance
 (`data/public/README.md`). So the windows are for preparation and attention, never dated predictions. Every output
@@ -93,6 +122,7 @@ Other parts of the engine are not inside this summary:
 
 - remedies (fault funnel, balance, arbiter);
 - annual charts (varshphal);
+- Chara, Narayana and Kalachakra dashas (Yogini and the conditional dashas that hold only rate windows, see 3.8);
 - KP timing;
 - Lal Kitab house readings.
 
@@ -112,4 +142,9 @@ All weights are engineering priors written down here. None of them are fitted to
 | LEVELS | 0.6 / 0.4 | Share of the main period and the sub-period in a period's pull |
 | Switched on | top 25% | Of the person's own lifetime activation for that area |
 | HORIZON_YEARS | 30 | How far ahead windows are listed |
+| SS_EXTRA_YEARS | 10 | Saturn positions run this far before today and past the horizon for Sade Sati / dhaiya |
+| SPAN_GAP | 12 months | Retrograde gaps merged into one Sade Sati / dhaiya span |
+| AV_BAV | 5 / 4 | Own bindus for a +1 / 0 step (below 4: -1) |
+| AV_SAV | 30 / 24 | SAV for one step better / worse |
+| VEDHA_SAMPLE_DAYS | 1, 8, 15, 22 | Days of each month checked for vedha |
 | Promise inner weights | see `domain_model.py` | planet part 0.6, house part 0.4, patterns 0.5, capacity 0.85-1.10 |
