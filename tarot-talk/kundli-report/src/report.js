@@ -324,12 +324,12 @@ function buildReport(input) {
       if (K) {
         const yrs = K.years.filter(v => +v.from.slice(0, 4) === Y || (+v.from.slice(0, 4) === Y - 1));
         for (const v of yrs) bl.push({ t: "cards", items: [{ h: "Your year chart (Tajika varshaphal) from " + fmtDate(Date.parse(v.from + ":00+05:30")), tone: /caution|effort/.test(v.muntha_reading) ? "care" : /growth/.test(v.muntha_reading) ? "good" : "mixed",
-          x: "Each birthday starts a new year chart. This one rises in " + v.varsha_lagna + ". The year lord is **" + v.year_lord + "**, so " + PL_KEY[v.year_lord] + " lead the year. The muntha (the year's focus point) falls in the " + ord(v.muntha_house) + " house of this year chart (" + v.muntha_area + "). Tradition reads it as " + ({ "effort/caution year": "a year that asks effort and care", "growth year": "a year of growth", "mixed year": "a mixed year" }[v.muntha_reading] || v.muntha_reading) + " in that area." +
-          (v.sahams_supported && v.sahams_supported.length ? " Year points (sahams) that look supported: " + v.sahams_supported.join(", ") + "." : "") + (v.tajika.length ? " Tajika yogas: " + v.tajika.map(t => t.yoga + " between " + t.between.join(" and ") + ", for " + t.houses.map(h => HOUSE_KEY[h - 1].split(",")[0]).join(" and ") + ": " + t.meaning).join("; ") + "." : "") }] });
+          x: "Each birthday starts a new year chart. This one rises in " + v.varsha_lagna + ". The year lord is **" + v.year_lord + "**, so " + PL_KEY[v.year_lord] + " lead the year. The muntha (the year's focus point, which moves one sign a year from your lagna; Tajika Neelakanthi) falls in the " + ord(v.muntha_house) + " house of this year chart (" + v.muntha_area + "). Tradition reads it as " + ({ "effort/caution year": "a year that asks effort and care", "growth year": "a year of growth", "mixed year": "a mixed year" }[v.muntha_reading] || v.muntha_reading) + " in that area." +
+          (v.sahams_supported && v.sahams_supported.length ? " Year points (sahams: sensitive points worked out from the year chart, Tajika Neelakanthi) that look supported: " + v.sahams_supported.join(", ") + "." : "") + (v.tajika.length ? " Tajika yogas (links between planets in the year chart, Tajika Neelakanthi): " + v.tajika.map(t => t.yoga + (TAJ_DEF[t.yoga] ? " (" + TAJ_DEF[t.yoga] + ")" : "") + " between " + t.between.join(" and ") + ", for " + t.houses.map(h => HOUSE_KEY[h - 1].split(",")[0]).join(" and ") + ": " + t.meaning).join("; ") + "." : "") }] });
         const T = K.transits, dts = T.double_transit.map(d => ord(d.house) + " house (" + d.area + ")");
         if (dts.length && Y === inp.nowY + (inp.nowM >= 10 ? 1 : 0)) bl.push({ t: "p", x: "**Jupiter and Saturn together** touch your " + dts.join(" and ") + " now. A modern rule (double transit) reads this as bringing that area forward, if the birth chart promises it." + (T.double_transit.some(d => [6, 8, 12].includes(d.house)) ? " For a house of work, change or expenses this simply means giving it attention: routine, paperwork, check-ups and planning." : "") });
         if (T.over_natal.length && Y === inp.nowY + (inp.nowM >= 10 ? 1 : 0)) bl.push({ t: "p", x: "Slow planets passing over your birth planets now: " + T.over_natal.map(x => x.transit + " over your " + x.over).join(", ") + ". Tradition reads this as that birth planet's themes being stirred." });
-        bl.push({ t: "note", kind: "info", x: "Transits are read from your Moon sign (Phaladeepika 26), with vedha (obstruction and relief) and your Ashtakavarga points. By our convention a slow planet is obstructed only by another slow planet, since a fast planet passes in days. " + DAYLIFE_SRC });
+        bl.push({ t: "note", kind: "info", x: "Transits are read from your Moon sign (Phaladeepika 26), with vedha (obstruction and relief) and your Ashtakavarga points (BPHS 66: from eight reference points each sign gets 0 to 8 points for each planet; 4 or more means the planet passes there with support, 3 or fewer with thin support). By our convention a slow planet is obstructed only by another slow planet, since a fast planet passes in days. " + DAYLIFE_SRC });
         if (T.eclipses.length) bl.push({ t: "p", x: "Eclipses that touch your birth planets: " + T.eclipses.map(e => e.date + " (" + e.kind + ", on " + e.touches_natal.join(", ") + ")").join("; ") + ". If you like, pick a quieter day near these dates for big decisions; this is optional." });
       }
       // area by area, month by month
@@ -637,6 +637,7 @@ function buildReport(input) {
     put("w_nature", "W", "Your nature", "स्वभाव", sigCards.concat(old.elements ? old.elements.blocks : []));
     if (old.janmaphal) put("w_granth", "W", old.janmaphal.title, old.janmaphal.hi, old.janmaphal.blocks);
     const kundliB = old.chart ? old.chart.blocks.find(b => b.t === "kundli") : null, posT = old.chart ? old.chart.blocks.find(b => b.t === "table") : null;
+    let R4rows = null, R4focus = [];
     const pcards = PL.map(p => {
       const pl = P[p], m = M && M[p], per = PERSONA[p] || {}, fl = chartFaults(c, p, given), k = ks[p], x = [], notes = [];
       if (pl.dignity && pl.dignity !== "neutral sign") notes.push(pl.dignity); if (pl.retro && !NODES.includes(p)) notes.push("retrograde"); if (pl.combust) notes.push("close to the Sun (combust)"); if (pl.vargottama) notes.push("same sign in the navamsa (vargottama)");
@@ -648,8 +649,6 @@ function buildReport(input) {
         if (m.received.length) x.push(p + " itself receives the sight of " + joinAnd(m.received.map(r => r.from)) + "."); }
       K.conjunctions.filter(cj => cj.pair[0] === p).forEach(cj => x.push("Together with " + cj.pair[1] + ": " + cj.gist + " (" + cj.verse + ")."));
       if (k) { const why = (k.why || []).filter(w => !/feels uncomfortable|own sign|exalted|navamsa|too close to the Sun|retrograde/.test(w)); x.push("Strength: " + k.word + "; it " + (/^works/.test(k.role) ? "" : "is ") + k.role + "." + (why.length ? " Also: " + why.join("; ") + "." : "")); }
-      if (LK_PAKKA[p] && LK_PAKKA[p].includes(pl.house)) x.push("Lal Kitab: " + p + " sits in its pakka ghar (a house that belongs to it), read as a settled, dependable planet.");
-      if (fl.length && per.faults && per.faults[fl[0][0]]) x.push("Where it struggles: " + fl.map(f => f[1]).join("; ") + ". Tradition pictures it as " + per.faults[fl[0][0]].means + ".");
       if (K.lal_kitab && K.lal_kitab.effects && K.lal_kitab.effects[p]) x.push("Lal Kitab reads " + p + " in the " + ord(pl.house) + " house as: " + K.lal_kitab.effects[p] + ".");
       return { h: pn(p) + " · " + ord(pl.house) + " house" + flag, tag: "", tone: k ? (k.E >= 0.5 ? "good" : k.E <= -0.5 ? "care" : "mixed") : "", x: x.join(" ") }; });
     put("w_planets", "W", "Your nine planets", "नवग्रह", [kundliB, { t: "p", x: "One card per planet holds everything about it: where it sits, which houses it rules, where its sight falls, its strength and what it asks of you. Later chapters only point back here." }, { t: "cards", items: pcards }]);
@@ -767,11 +766,56 @@ function buildReport(input) {
       const sec4 = [["pooja", "Pooja and prayer"], ["daan", "Daan (giving)"], ["behaviour", "Behaviour and daily habits"], ["mindset", "Mindset"], ["home", "Home and Vastu"], ["family", "Family, Lal Kitab and nature"]];
       for (const [k, t] of sec4) if (rows[k].length) { bl.push({ t: "h4", x: t, sub: rows[k].length + (rows[k].length === 1 ? " step" : " steps") }); bl.push({ t: "table", head, rows: rows[k] }); }
       bl.push({ t: "list", items: ["Every remedy here is free or costs very little. Never borrow money for a remedy.", "No gemstone, costly puja or yantra is suggested from a report. Those need a personal reading, and are never compulsory.", "A remedy is a support for faith and habit. For health, legal or money problems, also see a doctor, lawyer or CA."] });
+      R4rows = rows; R4focus = orderAll;
       put("r_remedies", "R", "Remedies by kind", "उपाय", bl); }
+
+    // ---------- marks on each planet card: meaning, how it affects you, what we do, what to expect (owner, 15 Dec 2026) ----------
+    if (R4rows) { const KIND = { pooja: "Pooja", daan: "Daan", behaviour: "Behaviour", mindset: "Mindset", home: "Home and Vastu", family: "Family" };
+      const ptr = (k, t) => { const w = t.replace(/^★ /, "").replace(/\.$/, "").split(" "); return KIND[k] + " step \u201c" + w.slice(0, 6).join(" ").replace(/[,;:]$/, "") + (w.length > 6 ? "\u2026" : "") + "\u201d"; };
+      const findStep = tx => { const key = tx.toLowerCase().replace(/\W+/g, " ").trim().slice(0, 30); for (const k in R4rows) for (const r of R4rows[k]) if (r[0].replace(/^★ /, "").toLowerCase().replace(/\W+/g, " ").trim().startsWith(key)) return ptr(k, r[0]); return null; };
+      const defined = {}, A_ = K.astrologer || {}, sleepP = A_.lk_sleeping_planets || [];
+      const tm = (key, p) => { const T = TERMS[key]; if (defined[key]) return { term: T.name, means: "as on " + defined[key] + "'s card." }; defined[key] = p; return { term: T.name, means: cap1(T.means) + " (" + T.src + ")." }; };
+      const dates = p => { const d = [md && md.lord === p ? "your mahadasha now, to " + fmtMonth(md.end) : null, ad && ad.lord === p ? "your sub-period now, to " + fmtDate(ad.end) : null].filter(Boolean); return d.length ? " Most of all in " + joinAnd(d) + "." : ""; };
+      PL.forEach((p, i) => { const card = pcards[i], pl = P[p], per = PERSONA[p] || {}, k = ks[p] || { why: [] }, why = (k.why || []).join("; "), mk = [];
+        const gd = [], good = (key, fact) => gd.push([tm(key, p), fact]);
+        if (["exalted"].includes(pl.dignity)) good("exalted", p + " is exalted in " + SIGNS[pl.sign]);
+        if (["own", "moolatrikona"].includes(pl.dignity)) good("own", p + " is in its own sign, " + SIGNS[pl.sign]);
+        if (pl.vargottama) good("vargottama", p + " is in " + SIGNS[pl.sign] + " in both charts");
+        if (/pushkara/i.test(why)) good("pushkara", p + " sits on a pushkara degree");
+        if (/good planets on both sides/i.test(why)) good("shubha_kartari", p + " has good planets on both sides");
+        if (LK_PAKKA[p] && LK_PAKKA[p].includes(pl.house)) good("pakka_ghar", p + " sits in its pakka ghar, your " + ord(pl.house) + " house");
+        for (const [t, fact] of chartFaults(c, p, given)) { const F = per.faults && per.faults[t]; if (!F || !TERMS[t]) continue;
+          const steps = Object.values(F.remedies).concat([F.your_part]).map(findStep).filter((v, j, a) => v && a.indexOf(v) === j);
+          mk.push(Object.assign(tm(t, p), { affects: cap1(fact) + ". Tradition pictures it as " + F.means + ". It can show as " + joinAnd(F.effects) + ".",
+            act: steps.length ? "In your Remedies: " + steps.join("; ") + "." : "Only if this shows up in your life (" + p + " is not one of the planets your main plan works on now): " + F.your_part + ".",
+            expect: steps.length ? "Kept up, these steps are the rulebook's answer to this mark: less " + F.effects[0] + ", more " + per.gift + "." + dates(p) : "If you take the step up, the rulebook reads it as less " + F.effects[0] + " and more " + per.gift + "." }));
+          if (t === "debilitated" && /neecha bhanga/i.test(why)) mk.push(Object.assign(tm("neecha_bhanga", p), { affects: p + "'s fall is cancelled in your chart, so the struggle above eases with time and effort.", act: "Nothing extra: the steps for its fall above are enough.", expect: "A slow rise in " + areasOf(p) + " where it first felt weak." })); }
+        if (gd.length) mk.unshift({ term: gd.map(g => g[0].term).join(" · "), means: gd.map(g => g[0].term.replace(/ \(.*\)$/, "") + ": " + g[0].means.replace(/^as on/, "as on")).join(" "), affects: cap1(joinAnd(gd.map((g, j) => j ? g[1].replace(p + " ", "") : g[1]))) + ", so " + per.gift + " come more easily through your " + areasOf(p) + ".", act: "Nothing to repair. Lean on " + p + "'s areas (" + areasOf(p) + ") when you need support.", expect: "Steady support for " + areasOf(p) + "." + dates(p) });
+        if (/hemmed in by hard planets/i.test(why)) mk.push(Object.assign(tm("papa_kartari", p), { affects: p + " is squeezed between hard planets, so its areas (" + areasOf(p) + ") feel pressed from two sides.", act: "No step of its own in the rulebook; " + p + "'s other steps in Remedies cover it.", expect: "The pressure eases as " + p + "'s other marks are worked on." }));
+        if (sleepP.includes(p)) { const fr = (FREE_REMEDY[p] || "").split(".")[0], wk = Object.keys(R4rows).find(k2 => R4rows[k2].some(r => r[0].includes("step of " + p) || (fr && r[0].includes(fr)))), w = wk ? R4rows[wk].find(r => r[0].includes("step of " + p) || (fr && r[0].includes(fr))) : null; mk.push(Object.assign(tm("sleeping", p), { affects: p + " gives little on its own until woken.", act: w ? "In your Remedies: " + ptr(wk, w[0]) + "." : fr && firstStep && firstStep.includes(fr) ? "It is your first step, at the start of Remedies." : "Optional, outside your main plan, Lal Kitab's wake-up step: " + (FREE_REMEDY[p] || "").replace(/\.$/, "") + ".", expect: "Lal Kitab reads a woken planet as starting to give its results." })); }
+        if (mk.length) card.marks = mk; }); }
 
     // ---------- X. CALCULATIONS ----------
     if (old.identity) put("x_birth", "X", "Birth details", "जन्म परिचय", old.identity.blocks.filter(b => b.t === "kv").map(b => ({ t: "kv", rows: b.rows.filter(r => /^(Birth-time|You told)/.test(r[0])) })));
-    if (old.astro) put("x_astro", "X", old.astro.title, old.astro.hi, old.astro.blocks);
+    if (old.astro) { const SB_MIN = { Sun: 6.5, Moon: 6, Mars: 5, Mercury: 7, Jupiter: 6.5, Venus: 5.5, Saturn: 5 }, sr = (K.astrologer || {}).shadbala_rupas || {};
+      const above = Object.keys(SB_MIN).filter(p => sr[p] >= SB_MIN[p]), below = Object.keys(SB_MIN).filter(p => sr[p] !== undefined && sr[p] < SB_MIN[p]);
+      const CALC_DEF = { "Shadbala (rupas)": "Six-fold strength from position, direction, time, motion, nature and sight (BPHS 27). Each planet has its own minimum: Sun 6.5, Moon 6, Mars 5, Mercury 7, Jupiter 6.5, Venus 5.5, Saturn 5. In your chart " + (above.length ? joinAnd(above) + " reach their minimum" : "no planet reaches its minimum") + (below.length ? "; " + joinAnd(below) + " fall short, so they give less on their own." : "."),
+        "Vimshopaka (of 20)": "Strength out of 20 across the divisional charts (BPHS 7); the higher, the more reliably a planet gives its results.",
+        "Ishta minus kashta": "The share of good results (ishta) against hard results (kashta) a planet gives (BPHS 30). A plus figure leans to good results, a minus figure to hard ones.",
+        "Jaimini": "Jaimini's system: the atmakaraka (planet with the highest degree) is the soul's main lesson; the karakamsa is its navamsa sign; the arudha lagna is how the world sees you; the upapada is the point read for marriage; chara dasha is Jaimini's sign-based period (Jaimini Sutras).",
+        "Badhaka lord": "The planet of obstruction for your lagna (BPHS); matters it rules can meet blocks, most in its periods.",
+        "House strength (bhava bala)": "The strength of each house (BPHS 27); a strong house gives its matters more easily, a weak one needs effort.",
+        "Deeptadi states": "The nine moods of a planet from its sign and condition (Phaladeepika 4): Deepta bright, Swastha comfortable, Mudita happy, Shanta calm, Shakta capable, Peedita pressed, Deena low, Vikala crippled, Khala troubled. The mood colours how the planet gives its results.",
+        "Rays (rashmi)": "The total rays of the planets (BPHS 'rashmi'); more rays read as more comfort and standing in life.",
+        "Abda and masa lords": "The lords of your birth year and birth month, part of a planet's time strength (BPHS 27).",
+        "Conditional dashas that apply": "Other period systems that apply only to charts meeting their entry rule (BPHS 46); read alongside the main Vimshottari dasha.",
+        "Kalachakra dasha": "A sign-based period system counted from the birth star's quarter (BPHS 46).", "Narayana dasha": "Jaimini's sign-based period system, read for events (Jaimini Sutras).",
+        "Lal Kitab sleeping planets": "Planets whose sight falls on an empty house; Lal Kitab says they give little until woken (their wake-up steps are on the planet cards).",
+        "Gulika": "A sensitive point ruled by Saturn (BPHS 3); its house is a place of hidden delay.", "Birth panchang yogas": "Special combinations of weekday, tithi and nakshatra on your birth day (Muhurta texts).",
+        "Special lagnas": "Extra rising points: the bhava lagna for self, the hora lagna for wealth and the ghati lagna for power (BPHS 5).", "Ashtottari dasha": "A 108-year period system used for some charts (BPHS 46).",
+        "SAV, houses 9-12": "Sarvashtakavarga: the total Ashtakavarga points of a house (BPHS 66); 28 or more is strong, under 25 is thin.", "Good solar months to start": "Months when the Sun moves through these signs are better for new starts in your chart (transit rule from your Moon sign).",
+        "Next planet to mature (popular)": "The popular age at which a planet is said to give its full results; a popular belief, not a classical rule.", "Yogas formed but cancelled": "Combinations that form but are undone by another rule, so they do not work.", "Jaimini karaka notes": "Notes on Jaimini's significators (Jaimini Sutras)." };
+      put("x_astro", "X", old.astro.title, old.astro.hi, old.astro.blocks.map(b => b.t === "kv" ? Object.assign({}, b, { rows: b.rows.map(r => CALC_DEF[r[0]] ? [r[0], r[1] + ". " + CALC_DEF[r[0]]] : r) }) : b)); }
     if (old.about) put("x_about", "H", old.about.title, old.about.hi, old.about.blocks);
     const ORDV4 = ["W", "N", "P", "T", "Y", "A", "L", "R", "X", "H"];
     NEW.forEach((s, i) => { s.ord = ORDV4.indexOf(s.ch) * 100 + i; S.push(s); });
@@ -779,7 +823,7 @@ function buildReport(input) {
     R.chapters = { W: ["Who you are", "आपकी पहचान"], N: ["Where you are now", "अभी का समय"], P: ["How " + PY + " went", PY + " कैसा रहा"], T: [nY + " in short", "संक्षेप"], Y: [nY + " in detail", "वार्षिक फल"], A: ["Area by area", "जीवन के क्षेत्र"], L: ["Life beyond " + nY, "आगे का जीवन"], R: ["Remedies", "उपाय"], X: ["Calculations", "गणना"], H: ["About this report", "रिपोर्ट के बारे में"] };
     S.sort((a, b) => a.ord - b.ord);
     // print: every chapter opens on a new page (owner, 14 Dec 2026); the first one follows the cover
-    S.forEach((s, i) => { if (i > 0 && S[i - 1].ch !== s.ch) s.newPage = true; });
+    S.forEach((s, i) => { if (i > 0) s.newPage = true; });   // owner, 15 Dec 2026: every sub-section (1.1, 1.2...) on a new page too
     const said = new Map(); let secNow = ""; const keyOf = t => t.replace(/\*\*/g, "").toLowerCase().replace(/[^a-z ]/g, "").replace(/\s+/g, " ").trim();
     const once = str => { if (typeof str !== "string") return str; const out = []; let cut = false;
       for (const sen of str.split(/(?<=[.;:!?])\s+/)) { const k = keyOf(sen); if (k.split(" ").length >= 7) { if (said.has(k) && said.get(k) !== secNow) { cut = true; continue; } if (!said.has(k)) said.set(k, secNow); } out.push(sen); }
