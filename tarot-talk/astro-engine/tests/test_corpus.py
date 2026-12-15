@@ -14,6 +14,9 @@ for r in rs:
         fails.append(f"{r['id']}: advise false without a reason")
 for r in C.advisable():
     if C.gate_hits(r): fails.append(f"{r['id']}: advisable but gate hit")
+# every rule is either advisable or kept for sacred reading, never lost
+if len(C.advisable()) + len(C.sacred_reading()) != len(C.load_all()): fails.append("advisable + sacred_reading != all rules")
+if any(not r["held_back"] for r in C.sacred_reading()): fails.append("sacred_reading rule without a held_back reason")
 # a planted unsafe rule must be caught
 probe = {"content": "Donate a cow and wear a ruby; this surely cures disease", "advise": True}
 if set(C.gate_hits(probe)) < {"costly", "gem", "guarantee", "health treatment"}: fails.append("gate misses probe")

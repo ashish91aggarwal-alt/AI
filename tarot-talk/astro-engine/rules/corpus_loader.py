@@ -46,10 +46,26 @@ def advisable(planet=None, kind=None):
             and (planet is None or r.get("planet") == planet) and (kind is None or r.get("kind") == kind)]
 
 
+def sacred_reading(planet=None, kind=None):
+    """Rules kept OUT of client advice (advise false or a gate hit) but never deleted (Ashish, 15 Dec 2026:
+    "keep dropped rules in sacred reading"). They are for the reader's own eyes during a private sacred reading
+    of one person, to judge later if any is of use. Each carries why it is held back. Never print these in a
+    client report or as advice; the rule-only gate still applies to anything said aloud."""
+    out = []
+    for r in load_all():
+        hits = gate_hits(r)
+        if r.get("advise") and not hits:
+            continue
+        if (planet is None or r.get("planet") == planet) and (kind is None or r.get("kind") == kind):
+            r["held_back"] = r.get("why") or r.get("advise_reason") or ("gate: " + ", ".join(hits))
+            out.append(r)
+    return out
+
+
 def stats():
     rs = load_all()
     return {"rules": len(rs), "new": sum(r.get("engine") == "new" for r in rs),
-            "advisable": len(advisable()), "files": len({r["_file"] for r in rs})}
+            "advisable": len(advisable()), "sacred_reading": len(sacred_reading()), "files": len({r["_file"] for r in rs})}
 
 
 if __name__ == "__main__":
