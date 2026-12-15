@@ -89320,10 +89320,6 @@
 "advisable": true,
 "traits": [
 {
-"key": "successful",
-"tone": "+"
-},
-{
 "key": "wealthy",
 "tone": "+"
 }
@@ -91127,10 +91123,6 @@
 {
 "key": "friction_with_authority",
 "tone": "-"
-},
-{
-"key": "long_journeys",
-"tone": "+"
 }
 ],
 "batch": 3,
@@ -99367,13 +99359,9 @@
 ]
 },
 "advisable": true,
-"traits": [
-{
-"key": "high_position",
-"tone": "+"
-}
-],
-"batch": 3
+"traits": [],
+"batch": 3,
+"note": "verse gives no result; review batch 3"
 },
 {
 "id": "jataka_parijata_c_9_203",
@@ -100127,13 +100115,9 @@
 ]
 },
 "advisable": true,
-"traits": [
-{
-"key": "craft_skills",
-"tone": "+"
-}
-],
-"batch": 3
+"traits": [],
+"batch": 3,
+"note": "verse is about a fall in status; craft trait dropped (review batch 3)"
 },
 {
 "id": "saravali_b_35_60#a",
@@ -113782,14 +113766,10 @@
 ]
 },
 "advisable": true,
-"traits": [
-{
-"key": "fortunate",
-"tone": "+"
-}
-],
+"traits": [],
 "batch": 3,
-"period": true
+"period": true,
+"note": "no trait: holds in most charts (dasha lord's place from the Moon); review batch 3 #3"
 },
 {
 "id": "brihat_jataka_a_8_10#b",
@@ -113841,14 +113821,10 @@
 ]
 },
 "advisable": true,
-"traits": [
-{
-"key": "fortunate",
-"tone": "+"
-}
-],
+"traits": [],
 "batch": 3,
-"period": true
+"period": true,
+"note": "no trait: holds in most charts (dasha lord's place from the Moon); review batch 3 #3"
 },
 {
 "id": "brihat_jataka_a_8_10#c",
@@ -113890,14 +113866,10 @@
 ]
 },
 "advisable": true,
-"traits": [
-{
-"key": "fortunate",
-"tone": "+"
-}
-],
+"traits": [],
 "batch": 3,
-"period": true
+"period": true,
+"note": "no trait: holds in most charts (dasha lord's place from the Moon); review batch 3 #3"
 },
 {
 "id": "brihat_jataka_b_21_13",
@@ -115399,14 +115371,10 @@
 ]
 },
 "advisable": true,
-"traits": [
-{
-"key": "fortunate",
-"tone": "+"
-}
-],
+"traits": [],
 "batch": 3,
-"period": true
+"period": true,
+"note": "no trait: holds in most charts (dasha lord's place from the Moon); review batch 3 #3"
 },
 {
 "id": "jataka_parijata_e_18_7#b",
@@ -115448,14 +115416,10 @@
 ]
 },
 "advisable": true,
-"traits": [
-{
-"key": "fortunate",
-"tone": "+"
-}
-],
+"traits": [],
 "batch": 3,
-"period": true
+"period": true,
+"note": "no trait: holds in most charts (dasha lord's place from the Moon); review batch 3 #3"
 },
 {
 "id": "jataka_parijata_e_18_47",
@@ -116018,7 +115982,7 @@
 "advisable": true,
 "traits": [
 {
-"key": "spiritual_study",
+"key": "learned",
 "tone": "+"
 },
 {
@@ -118896,7 +118860,12 @@
 "en": "Money tends to come in more easily in this period.",
 "hi": "इस दौर में पैसा आना आम तौर पर आसान रहता है।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"money_losses",
+"limited_wealth",
+"fluctuating_wealth",
+"high_expenses"
+]
 },
 "favoured_by_authority": {
 "theme": "status",
@@ -118905,7 +118874,10 @@
 "en": "People in authority tend to favour you in this period.",
 "hi": "इस दौर में बड़े अधिकारी अक्सर आपका साथ देते हैं।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"authority_friction",
+"friction_with_authority"
+]
 },
 "high_position": {
 "theme": "status",
@@ -118914,7 +118886,9 @@
 "en": "This period tends to support a rise in position.",
 "hi": "इस दौर में पद और ओहदा बढ़ने के योग बनते हैं।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"low_status"
+]
 },
 "happy_family": {
 "theme": "family",
@@ -118948,7 +118922,7 @@
 "tone": "+",
 "client": true,
 "en": "Devotion and spiritual practice tend to grow in this period.",
-"hi": "इस दौर में पूजा-पाठ और भक्ति में मन लगता है।",
+"hi": "इस दौर में पूजा-पाठ और भक्ति में अक्सर मन लगता है।",
 "why_hidden": "",
 "opposes": []
 },
@@ -118959,7 +118933,9 @@
 "en": "This period tends to favour gaining land or property.",
 "hi": "इस दौर में ज़मीन या मकान मिलने के योग बनते हैं।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"property_loss"
+]
 },
 "fortunate": {
 "theme": "status",
@@ -118975,9 +118951,11 @@
 "tone": "+",
 "client": true,
 "en": "You tend to earn more respect in this period.",
-"hi": "इस दौर में आपको ज़्यादा इज़्ज़त और मान मिलता है।",
+"hi": "इस दौर में आपको अक्सर ज़्यादा इज़्ज़त और मान मिल सकता है।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"low_status"
+]
 },
 "famous": {
 "theme": "status",
@@ -118993,7 +118971,7 @@
 "tone": "+",
 "client": true,
 "en": "Fine clothes and nice things tend to come your way now.",
-"hi": "इस दौर में अच्छे कपड़े और सुंदर चीज़ें मिलने के योग हैं।",
+"hi": "इस दौर में अच्छे कपड़े और सुंदर चीज़ें मिल सकती हैं।",
 "why_hidden": "",
 "opposes": []
 },
@@ -119002,7 +118980,7 @@
 "tone": "+",
 "client": true,
 "en": "You tend to give more freely in this period.",
-"hi": "इस दौर में आप खुले दिल से दान और मदद करते हैं।",
+"hi": "इस दौर में आप अक्सर खुले दिल से मदद करते हैं।",
 "why_hidden": "",
 "opposes": []
 },
@@ -119011,7 +118989,7 @@
 "tone": "+",
 "client": true,
 "en": "Good food and hospitality tend to come your way now.",
-"hi": "इस दौर में अच्छा खाना और मेहमाननवाज़ी मिलती रहती है।",
+"hi": "इस दौर में अच्छा खाना और मेहमाननवाज़ी अक्सर मिलती है।",
 "why_hidden": "",
 "opposes": []
 },
@@ -119022,7 +119000,9 @@
 "en": "Work and business tend to do well in this period.",
 "hi": "इस दौर में काम और कारोबार अक्सर अच्छा चलता है।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"obstacles"
+]
 },
 "enjoys_comforts": {
 "theme": "home",
@@ -119031,7 +119011,9 @@
 "en": "This period tends to bring comforts and ease at home.",
 "hi": "इस दौर में घर में सुख-सुविधाएँ बढ़ने के योग हैं।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"modest_comforts"
+]
 },
 "leadership": {
 "theme": "status",
@@ -119045,10 +119027,10 @@
 "enthusiastic": {
 "theme": "nature",
 "tone": "+",
-"client": true,
+"client": false,
 "en": "You tend to feel keen and energetic in this period.",
 "hi": "इस दौर में आप जोश और उत्साह से भरे रहते हैं।",
-"why_hidden": "",
+"why_hidden": "no timing for the mind (owner rule)",
 "opposes": []
 },
 "pilgrimage": {
@@ -119067,14 +119049,16 @@
 "en": "Things may need more patience and effort in this period.",
 "hi": "इस दौर में कामों में थोड़ा ज़्यादा धीरज और मेहनत लगती है।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"successful"
+]
 },
 "many_friends": {
 "theme": "friends",
 "tone": "+",
 "client": true,
 "en": "Friends tend to gather around you in this period.",
-"hi": "इस दौर में आपके आस-पास दोस्तों का अच्छा साथ रहता है।",
+"hi": "इस दौर में आपके आस-पास अक्सर दोस्तों का अच्छा साथ रहता है।",
 "why_hidden": "",
 "opposes": []
 },
@@ -119103,7 +119087,9 @@
 "en": "Money may come and go faster; plan with care.",
 "hi": "इस दौर में पैसा आता-जाता रहता है, सोच-समझकर चलें।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"wealthy"
+]
 },
 "happy": {
 "theme": "mind",
@@ -119119,7 +119105,7 @@
 "tone": "+",
 "client": true,
 "en": "Spiritual reading and study tend to deepen in this period.",
-"hi": "इस दौर में आध्यात्मिक पढ़ाई और समझ गहरी होती है।",
+"hi": "इस दौर में आध्यात्मिक पढ़ाई और समझ अक्सर गहरी होती है।",
 "why_hidden": "",
 "opposes": []
 },
@@ -119137,7 +119123,7 @@
 "tone": "0",
 "client": true,
 "en": "This period tends to bring enjoyment and leisure.",
-"hi": "इस दौर में मौज-मस्ती और आराम के मौके मिलते हैं।",
+"hi": "इस दौर में मौज-मस्ती और आराम के मौके मिल सकते हैं।",
 "why_hidden": "",
 "opposes": []
 },
@@ -119157,14 +119143,16 @@
 "en": "Money matters need extra care in this period.",
 "hi": "इस दौर में पैसों के मामलों में थोड़ा ज़्यादा ध्यान रखें।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"wealthy"
+]
 },
 "business_minded": {
 "theme": "work",
 "tone": "+",
 "client": true,
 "en": "Trade and business tend to bring profit in this period.",
-"hi": "इस दौर में व्यापार और कारोबार से मुनाफ़ा मिलता है।",
+"hi": "इस दौर में व्यापार और कारोबार से अक्सर मुनाफ़ा मिल सकता है।",
 "why_hidden": "",
 "opposes": []
 },
@@ -119200,7 +119188,7 @@
 "tone": "0",
 "client": true,
 "en": "Work may bring you in touch with people in authority.",
-"hi": "इस दौर में काम के सिलसिले में बड़े लोगों से मिलना होता है।",
+"hi": "इस दौर में काम के सिलसिले में बड़े लोगों से मिलना हो सकता है।",
 "why_hidden": "",
 "opposes": []
 },
@@ -119209,7 +119197,7 @@
 "tone": "+",
 "client": true,
 "en": "You tend to be popular and well liked in this period.",
-"hi": "इस दौर में लोग आपको पसंद करते हैं और साथ चाहते हैं।",
+"hi": "इस दौर में लोग अक्सर आपको पसंद करते हैं और साथ चाहते हैं।",
 "why_hidden": "",
 "opposes": []
 },
@@ -119229,23 +119217,28 @@
 "en": "Tradition reads a dip in standing for this period.",
 "hi": "परंपरा इस दौर में मान-सम्मान में कमी बताती है।",
 "why_hidden": "hurtful/fatalistic",
-"opposes": []
+"opposes": [
+"high_position",
+"respected"
+]
 },
 "gains_from_travel": {
 "theme": "travel",
 "tone": "+",
 "client": true,
 "en": "Journeys tend to go well and bring gains now.",
-"hi": "इस दौर में यात्राएँ अच्छी रहती हैं और फ़ायदा देती हैं।",
+"hi": "इस दौर में यात्राएँ अक्सर अच्छी रहती हैं और फ़ायदा दे सकती हैं।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"tiring_travel"
+]
 },
 "public_service": {
 "theme": "work",
 "tone": "+",
 "client": true,
 "en": "You tend to work for the common good in this period.",
-"hi": "इस दौर में आप लोगों की भलाई के काम करते हैं।",
+"hi": "इस दौर में आप अक्सर लोगों की भलाई के काम करते हैं।",
 "why_hidden": "",
 "opposes": []
 },
@@ -119299,7 +119292,7 @@
 "tone": "+",
 "client": true,
 "en": "Music and the arts tend to bring joy in this period.",
-"hi": "इस दौर में संगीत और कला से मन खुश रहता है।",
+"hi": "इस दौर में संगीत और कला से अक्सर मन खुश रहता है।",
 "why_hidden": "",
 "opposes": []
 },
@@ -119317,9 +119310,11 @@
 "tone": "+",
 "client": true,
 "en": "You tend to feel bold and strong in this period.",
-"hi": "इस दौर में आप हिम्मत और ताक़त महसूस करते हैं।",
+"hi": "इस दौर में आप अक्सर हिम्मत और ताक़त महसूस करते हैं।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"timid"
+]
 },
 "wishes_fulfilled": {
 "theme": "mind",
@@ -119335,7 +119330,7 @@
 "tone": "+",
 "client": true,
 "en": "You tend to get the better of rivals in this period.",
-"hi": "इस दौर में आप विरोधियों पर भारी पड़ते हैं।",
+"hi": "इस दौर में आप अक्सर मुकाबले में आगे रह सकते हैं।",
 "why_hidden": "",
 "opposes": []
 },
@@ -119344,7 +119339,7 @@
 "tone": "+",
 "client": true,
 "en": "This period may keep you on the move.",
-"hi": "इस दौर में घूमना-फिरना और सफ़र ज़्यादा होता है।",
+"hi": "इस दौर में घूमना-फिरना और सफ़र ज़्यादा हो सकता है।",
 "why_hidden": "",
 "opposes": []
 },
@@ -119391,7 +119386,9 @@
 "en": "Money may feel tighter; spend with care in this period.",
 "hi": "इस दौर में हाथ थोड़ा तंग रह सकता है, संभलकर खर्च करें।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"wealthy"
+]
 },
 "intelligent": {
 "theme": "mind",
@@ -119407,7 +119404,7 @@
 "tone": "+",
 "client": true,
 "en": "This period rewards steady, patient effort.",
-"hi": "इस दौर में लगातार मेहनत का अच्छा फल मिलता है।",
+"hi": "इस दौर में लगातार मेहनत का अक्सर अच्छा फल मिलता है।",
 "why_hidden": "",
 "opposes": []
 },
@@ -119432,10 +119429,10 @@
 "slow_start": {
 "theme": "status",
 "tone": "-",
-"client": true,
+"client": false,
 "en": "Things may take time to pick up early in this period.",
 "hi": "इस दौर की शुरुआत में काम धीरे-धीरे रफ़्तार पकड़ते हैं।",
-"why_hidden": "",
+"why_hidden": "implies timing inside the period",
 "opposes": []
 },
 "authority_friction": {
@@ -119445,14 +119442,16 @@
 "en": "Dealings with people in charge need extra care now.",
 "hi": "इस दौर में बड़े अधिकारियों से बात संभलकर करें।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"favoured_by_authority"
+]
 },
 "helpful": {
 "theme": "nature",
 "tone": "+",
 "client": true,
 "en": "You tend to help your relatives in this period.",
-"hi": "इस दौर में आप रिश्तेदारों की मदद करते हैं।",
+"hi": "इस दौर में आप अक्सर रिश्तेदारों की मदद करते हैं।",
 "why_hidden": "",
 "opposes": []
 },
@@ -119486,10 +119485,10 @@
 "short_tempered": {
 "theme": "nature",
 "tone": "-",
-"client": true,
+"client": false,
 "en": "Patience may run short now; pause before reacting.",
 "hi": "इस दौर में ग़ुस्सा जल्दी आ सकता है, थोड़ा रुककर बोलें।",
-"why_hidden": "",
+"why_hidden": "no timing for the mind (owner rule)",
 "opposes": []
 },
 "liked_by_women": {
@@ -119542,7 +119541,7 @@
 "tone": "+",
 "client": true,
 "en": "Friends tend to bring you joy in this period.",
-"hi": "इस दौर में दोस्तों से खुशी मिलती है।",
+"hi": "इस दौर में दोस्तों से अक्सर खुशी मिलती है।",
 "why_hidden": "",
 "opposes": []
 },
@@ -119562,7 +119561,10 @@
 "en": "Property matters need extra care in this period.",
 "hi": "इस दौर में ज़मीन-जायदाद के मामलों में ज़्यादा ध्यान रखें।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"owns_property",
+"gains_from_property"
+]
 },
 "patient": {
 "theme": "nature",
@@ -119589,7 +119591,9 @@
 "en": "Spending may run high; keep a budget in this period.",
 "hi": "इस दौर में खर्चे बढ़ सकते हैं, हिसाब रखकर चलें।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"wealthy"
+]
 },
 "impressive_presence": {
 "theme": "status",
@@ -119623,7 +119627,7 @@
 "tone": "+",
 "client": true,
 "en": "Helpers tend to be around you in this period.",
-"hi": "इस दौर में मदद करने वाले लोग साथ रहते हैं।",
+"hi": "इस दौर में मदद करने वाले लोग अक्सर साथ रहते हैं।",
 "why_hidden": "",
 "opposes": []
 },
@@ -119632,7 +119636,7 @@
 "tone": "+",
 "client": true,
 "en": "Friends may help your wishes come true now.",
-"hi": "इस दौर में दोस्तों की मदद से काम बनते हैं।",
+"hi": "इस दौर में दोस्तों की मदद से काम बन सकते हैं।",
 "why_hidden": "",
 "opposes": []
 },
@@ -119643,7 +119647,9 @@
 "en": "Dealings with officials may need extra care now.",
 "hi": "इस दौर में सरकारी या दफ़्तरी मामलों में ध्यान रखें।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"favoured_by_authority"
+]
 },
 "little_inheritance": {
 "theme": "money",
@@ -119659,18 +119665,20 @@
 "tone": "+",
 "client": true,
 "en": "Money tends to come through your own hard work now.",
-"hi": "इस दौर में अपनी मेहनत से पैसा आता है।",
+"hi": "इस दौर में अपनी मेहनत से अक्सर पैसा आता है।",
 "why_hidden": "",
 "opposes": []
 },
 "timid": {
 "theme": "nature",
 "tone": "-",
-"client": true,
+"client": false,
 "en": "You may feel a little less bold than usual now.",
 "hi": "इस दौर में हिम्मत थोड़ी कम महसूस हो सकती है।",
-"why_hidden": "",
-"opposes": []
+"why_hidden": "no timing for the mind (owner rule)",
+"opposes": [
+"courageous"
+]
 },
 "children_concerns": {
 "theme": "children",
@@ -119684,10 +119692,10 @@
 "late_bloomer": {
 "theme": "status",
 "tone": "+",
-"client": true,
+"client": false,
 "en": "Gains and recognition tend to come later in this period.",
 "hi": "इस दौर में फ़ायदा और पहचान कुछ देर से मिलते हैं।",
-"why_hidden": "",
+"why_hidden": "implies timing inside the period",
 "opposes": []
 },
 "many_children": {
@@ -119722,7 +119730,7 @@
 "tone": "0",
 "client": true,
 "en": "You may talk and share more than usual now.",
-"hi": "इस दौर में आप आम दिनों से ज़्यादा बातें करते हैं।",
+"hi": "इस दौर में आप आम दिनों से ज़्यादा बातें कर सकते हैं।",
 "why_hidden": "",
 "opposes": []
 },
@@ -119738,10 +119746,10 @@
 "spiritual_seeker": {
 "theme": "spirit",
 "tone": "+",
-"client": true,
+"client": false,
 "en": "You may feel drawn to inner freedom and calm.",
 "hi": "इस दौर में मन अंदर की शांति की ओर खिंचता है।",
-"why_hidden": "",
+"why_hidden": "no timing for the mind (owner rule)",
 "opposes": []
 },
 "ordinary_period": {
@@ -119778,7 +119786,9 @@
 "en": "Comforts may feel simpler in this period.",
 "hi": "इस दौर में सुख-सुविधाएँ थोड़ी सादी रह सकती हैं।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"enjoys_comforts"
+]
 },
 "wise": {
 "theme": "mind",
@@ -119805,7 +119815,9 @@
 "en": "Travel may feel tiring; plan journeys with care.",
 "hi": "इस दौर में सफ़र थकाऊ हो सकता है, सोच-समझकर योजना बनाएँ।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"gains_from_travel"
+]
 },
 "gains_from_property": {
 "theme": "money",
@@ -119814,7 +119826,9 @@
 "en": "Land and property may bring gains in this period.",
 "hi": "इस दौर में ज़मीन-जायदाद से फ़ायदा हो सकता है।",
 "why_hidden": "",
-"opposes": []
+"opposes": [
+"property_loss"
+]
 },
 "sibling_friction": {
 "theme": "family",

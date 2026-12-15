@@ -672,8 +672,9 @@ function buildReport(input) {
     // ---------- N. WHERE YOU ARE NOW ----------
     // what the dasha chapters of the books read for the running period (engine/classical_match.py read_period, batch 3)
     if (old.nowperiod) { const CP = K.classical && K.classical.period, nb5 = old.nowperiod.blocks.slice();
-      if (CP && CP.client && CP.client.length) nb5.push({ t: "p", x: "**What the books read for this period (" + CP.md + (CP.ad ? " main period, " + CP.ad + " sub-period" : " main period") + ").** These come from the dasha chapters of the classical books, matched to where these planets sit in your chart and weighed by their strength. They describe the period as a whole, not a date." },
-        { t: "list", items: CP.client.map(l => (l.tone === "-" ? "Watch-point: " : "") + l.en + " (" + l.refs.join(" · ") + ")") });
+      const CPL = CP && CP.client ? CP.client.filter(l => !(((inp.profile || {}).preference === "secular") && l.theme === "spirit")) : [];
+      if (CPL.length && md && CP.md === md.lord) nb5.push({ t: "p", x: "**What the books read for this period (" + pn(CP.md) + (CP.ad && ad && CP.ad === ad.lord ? " main period, " + pn(CP.ad) + " sub-period" : " main period") + ").** These come from the dasha chapters of the classical books, matched to where these planets sit in your chart and weighed by their strength. They describe the period as a whole, not a date." },
+        { t: "list", items: CPL.map(l => (l.tone === "-" ? "Watch-point: " : "") + l.en + " (" + l.refs.join(" · ") + ")") });
       put("n_period", "N", old.nowperiod.title, old.nowperiod.hi, nb5); }
     if (old.month) { const mb = old.month.blocks.filter(b => b.t !== "callout"); put("n_month", "N", old.month.title.replace(/^This month: /, "This month, "), old.month.hi, mb); }
 

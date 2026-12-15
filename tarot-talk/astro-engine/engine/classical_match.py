@@ -252,8 +252,10 @@ def planets_in(cond: dict, c: "Chart" = None) -> list:
             (k, v), = a.items()
             if k == "lagna": out.append("@lagna")
             elif k in ("dasha", "bhukti", "vargottama"): out.append(v)
-            elif k in ("bhukti_from_dasha", "dasha_lord_of", "navamsa_lagna"):
+            elif k in ("bhukti_from_dasha", "dasha_lord_of"):
                 if c is not None and c.md: out.append(c.md)
+            elif k == "navamsa_lagna":                       # weighed by the navamsa-lagna lord, never the running dasha
+                if c is not None and c.nav_lagna is not None: out.append(LORD[c.nav_lagna])
             elif k in ("alone", "strong", "weak", "kendra", "trikona", "dusthana"): out.append(v)
             elif k.startswith("lord") and c is not None:
                 hs = v if isinstance(v, list) else [v]

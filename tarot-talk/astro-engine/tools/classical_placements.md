@@ -36,3 +36,11 @@ Test: `python3 tests/test_classical_match.py`.
 - The report prints the English line only; Hindi lines exist in the vocabulary but are not yet reviewed
   (some state as fact what the English says as a tendency).
 - Health, looks, marriage, children and family traits are matched but never printed.
+
+## Batch 3 (15 Dec 2026): navamsa, drekkana and dasha results
+- 595 rules added (472 period rules from the BPHS dasha chapters and others), 2,700 in all.
+- New atoms: in_navamsa, navamsa_dignity, navamsa_lagna (weighed by its lord), in_drekkana, dasha/bhukti, @dasha/@bhukti stand-ins.
+- nav_ok: when D9 shifts within the birth-time margin, D9/D3 rules are skipped (report_pack passes it).
+- Period lines: read_period, own vocabulary (period_vocab), one book enough, cap 4, opposites dropped, no dates, no timing for health, marriage, children, family or the mind; slow_start/late_bloomer hidden.
+- Shown in kundli report "Where you are now" and in the Kundli Phal periods chapter (en/hi); book lines also in the Phal nature chapter. Secular clients do not get faith lines.
+- Review: reviews/2026-12-classical-batch3.md.

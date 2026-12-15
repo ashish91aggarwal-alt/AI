@@ -41,6 +41,15 @@ for k, v in PV.items():
         if not v.get("hi"): fails.append(k + ": no Hindi period line")
     for o in v.get("opposes", []):
         if o not in PV or k not in PV[o].get("opposes", []): fails.append(k + ": period opposes not symmetric with " + o)
+# Hindi: no death/disease/enemy/certainty words, no dates (owner rules apply to both languages)
+BAN_HI = re.compile(r"(मृत्यु|मौत|मरण|रोग|बीमारी|शत्रु|दुश्मन|श्राप|निश्चित|ज़रूर(?!त|ी)|जरूर(?!त|ी)|हमेशा|कभी नहीं|गारंटी|जाति|विधवा)")
+for VV in (V, PV):
+    for k, v in VV.items():
+        if v["client"]:
+            if BAN_HI.search(v.get("hi", "")): fails.append(k + ": banned word in Hindi line")
+            if re.search(r"(19|20)\d\d", v.get("hi", "")): fails.append(k + ": Hindi line names a year")
+for k in ("slow_start", "late_bloomer"):
+    if PV[k]["client"]: fails.append(k + ": timing inside a period shown")
 # private themes stay private in period lines too
 PRIV = {"health", "looks", "marriage", "children", "family", "mind"}
 for k, v in PV.items():
