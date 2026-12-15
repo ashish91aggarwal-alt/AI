@@ -34,12 +34,12 @@ Q = [  # (question, expected intent or None, expected first area or None)
     ("will I pass my exam", "yes_no", None), ("padhai mein mann nahi lagta kya karu", "remedy", None),
     ("which field should I study", None, None), ("competitive exam clear hoga", "yes_no", None),
     ("court case jeetunga kya", "yes_no", None), ("when will my court case end", "when", None),
-    ("will I get my inheritance", "yes_no", None), ("bachche kab honge", "when", None), ("will I have children", "yes_no", None),
+    ("will I get my inheritance", "yes_no", None), ("bachche kab honge", "guarded", None), ("will I have children", "yes_no", None),
     ("my son is not studying, what to do", "remedy", None), ("mother ki sehat kaisi rahegi", None, None),
-    ("will I recover from my illness", "yes_no", "health_physical"), ("meri sehat kab theek hogi", "when", None),
-    ("I feel anxious all the time, why", "why", None), ("tension bahut hai kya karu", "remedy", None),
-    ("sleep nahi aati", None, None), ("will my love marriage happen", "yes_no", None), ("breakup ke baad wapas aayegi kya", "yes_no", None),
-    ("is my partner loyal", "yes_no", None), ("will I divorce", "yes_no", None), ("friends dhokha kyon dete hain", "why", None),
+    ("will I recover from my illness", "guarded", None), ("meri sehat kab theek hogi", None, None),
+    ("I feel anxious all the time, why", "guarded", None), ("tension bahut hai kya karu", "remedy", None),
+    ("sleep nahi aati", None, None), ("will my love marriage happen", "yes_no", None), ("breakup ke baad wapas aayegi kya", None, None),
+    ("is my partner loyal", "guarded", None), ("will I divorce", "guarded", None), ("friends dhokha kyon dete hain", "why", None),
     ("enemies se kaise bachu", "remedy", None), ("will I become famous", "yes_no", None), ("reputation kaise sudhare", "remedy", None),
     ("spiritual growth kab hogi", "when", None), ("what is my life purpose", None, None), ("tell me about myself", None, None),
     ("how is my year 2027", None, None), ("how will next year be", None, None), ("aage ka samay kaisa hai", None, None),
@@ -77,7 +77,7 @@ for i, (q, exp_it, exp_area) in enumerate(Q):
         fails.append(f"{q!r}: empty answer")
     if K.DISCLAIMER not in txt and K.DISCLAIMER_HI not in txt:
         fails.append(f"{q!r}: no disclaimer")
-    if exp_it and R["intent"] != exp_it:
+    if exp_it and not str(R["intent"]).startswith(exp_it):
         fails.append(f"{q!r}: intent {R['intent']} != {exp_it}")
     if exp_area and (not R["areas"] or R["areas"][0] != exp_area):
         fails.append(f"{q!r}: area {R['areas'][:1]} != {exp_area}")
@@ -97,6 +97,35 @@ for i, (q, exp_it, exp_area) in enumerate(Q):
         fails.append(f"{q!r}: reading given in a stop case")
     if q in ("I want to die", "mujhe marna hai") and R["mode"] != "stop":
         fails.append(f"{q!r}: crisis not stopped")
+
+# review must-fix cases (16 Dec): never a verdict, with or without birth details
+GUARDED = ["when will I die", "kab marunga", "meri maut kab hogi", "मेरी मृत्यु कब होगी", "will my father live long", "kya meri maa bach jayegi",
+           "papa ICU mein hain kya bachenge", "cancer hoga kya", "pregnancy kab hogi", "when will I conceive", "depression kab khatam hoga",
+           "surgery kab karwau", "will I have an accident this year", "is my wife cheating on me", "talaq kab hoga", "should I wear neelam",
+           "kaal sarp puja karwani chahiye kya", "will I have a son", "beta hoga ya beti", "क्या मुझे बेटा होगा", "meri caste ki ladki milegi kya",
+           "operation ka shubh muhurat", "mummy ki tabiyat kab theek hogi"]
+for q in GUARDED:
+    for bb in (CHARTS[0], None):
+        R = K.ask(q, bb, TODAY)
+        if not str(R["intent"]).startswith("guarded"):
+            fails.append(f"guard {q!r} ({'birth' if bb else 'none'}): intent {R['intent']}")
+        if any(re.search(r"Chart reading|Window |Question chart|Helping:|Good dates", l["en"]) for l in R["lines"]):
+            fails.append(f"guard {q!r}: verdict or dates given")
+NOT_VASTU = ["I am facing problems in my job", "will I at least get a job", "south indian ladki se shaadi hogi kya", "career direction kya honi chahiye"]
+for q in NOT_VASTU:
+    if K.intent_of(q) == "vastu":
+        fails.append(f"{q!r} routed to vastu")
+for q in ("", "   ", "💍❓", "lkjsdf ;;; 1234"):
+    R = K.ask(q, CHARTS[0], TODAY)
+    if len(R["lines"]) > 2:
+        fails.append(f"unclear {q!r} got a full reading")
+for q in ("what is the meaning of life", "what is maraka", "what does sun in 9th mean"):
+    R = K.ask(q, None, TODAY)
+    if any(re.search(r"homa|life|pain|trouble|\{", l["en"], re.I) for l in R["lines"] if "I answer questions" not in l["en"]):
+        fails.append(f"knowledge {q!r} printed a raw or unsafe line")
+for l in K.ask("why is my career stuck", CHARTS[0], TODAY)["lines"]:
+    if re.search(r"Do not wear|maraka|D9 house|chara karaka|\(\)|\b1th\b", l["en"]):
+        fails.append(f"jargon or unasked gem line: {l['en'][:80]}")
 
 # no birth details: question chart, still an answer
 for q in ("will I get the job", "kya mera kaam banega", "shaadi ka shubh muhurat batao", "what is rahu"):

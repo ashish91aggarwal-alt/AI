@@ -43,8 +43,10 @@ INTENTS = [  # (intent, pattern); the first match wins, so specific kinds come b
                               r"what (work|business|career|job) (suits|is good|should)|kya kaam karu|career option|कौन सा (काम|व्यापार)", I)),
     ("numerology", re.compile(r"numerolog|lucky number|mulank|bhagyank|name number|naam ka number|mobile number|phone number|"
                               r"vehicle number|car number|spelling of (my )?name|अंक ज्योतिष|मूलांक|भाग्यांक", I)),
-    ("vastu", re.compile(r"vastu|vaastu|direction|disha|kitchen|bedroom|main door|entrance|facing|north|south|east|west|वास्तु|दिशा", I)),
-    ("today", re.compile(r"\btoday\b|aaj (ka|kaisa|ke)|\baaj\b|this day|kal ka din|tomorrow|आज|कल का दिन", I)),
+    ("vastu", re.compile(r"vastu|vaastu|वास्तु|\bkis disha\b|which direction should (my|the|i)|\bdirection (of|for) (my )?(bed|door|kitchen|house|home|shop|office|desk|toilet|puja)|"
+                         r"\b(main door|entrance|bed|kitchen|toilet|puja room|mandir)\b.*\b(disha|direction|north|south|east|west|facing)\b|"
+                         r"\b(north|south|east|west)[- ]facing (house|home|flat|plot|shop)", I)),
+    ("today", re.compile(r"\btoday\b|aaj (ka din|kaisa|ke din)|aaj ka din|this day|kal ka din|आज का दिन|कल का दिन", I)),
     ("knowledge", re.compile(r"^\s*[a-z ]{2,25}\s+kya (hai|hota|hoti)\s*\??$|^(what|kya) (is|hai|hota|hoti|means?)\b|what does .* mean|meaning of|matlab|explain|kya hota|क्या होता|क्या है\b", I)),
     ("when", re.compile(r"\bwhen\b|\bkab\b|kitne (saal|din|mahine)|by when|which year|kis (saal|mahine)|कब|किस साल", I)),
     ("remedy", re.compile(r"remed|upay|upaay|totka|what (should|can) i do|kya karu|kya karun|kya karna|solution|how (to|can i) (fix|solve|improve|clear|repay|get)|"
@@ -73,10 +75,44 @@ EXTRA_AREAS = [  # words the domain keywords miss, checked only when nothing els
     (r"famous|fame|naam\b|popular|celebrity", "status_reputation"), (r"inherit|virasat|wasiyat|विरासत", "inheritance_sudden"),
     (r"\bson\b|daughter|\bbeta\b|\bbeti\b|बेटा|बेटी", "children_wellbeing"), (r"enem|dushman|शत्रु|दुश्मन", "enemies_competition"),
     (r"loyal|cheat|affair|breakup|ex\b|wapas aay", "love_romance"), (r"cafe|restaurant|startup|start a|apna kaam", "entrepreneurship")]
+# asks the chart is never used for (owner rules): answered with care steps, never a verdict, with or without birth details
+GUARD = [
+    ("death", re.compile(r"\b(die|dying|death|dead|maut|mrityu|marunga|marungi|maregi|marega|umar|umr|lifespan|life ?span|how long will .* live|live long|"
+                         r"bach (jayegi|jayega|payegi|payega)|bachenge|bachegi|bachega|icu|ventilator)\b|मृत्यु|मौत|आयु|उम्र", I),
+     "Lifespan and death are never read from a chart here. If someone is unwell, stay close to the doctors and family; prayer and "
+     "service done with love support everyone, whatever happens."),
+    ("illness", re.compile(r"\b(cancer|tumou?r|tabiyat|tabiyet|bimar\w*|illness|disease|surgery|operation|c-?section|hospital|diabetes|"
+                           r"heart attack|bp\b|sugar|depress\w*|anxiety|anxious|panic|recover\w*|thyroid|sick)\b|बीमार|कैंसर|ऑपरेशन|तबीयत", I),
+     "Illness, recovery and operation dates are not read from a chart. Please follow a qualified doctor; remedies can only support, "
+     "never replace treatment."),
+    ("child_sex", re.compile(r"\b(son or (a )?daughter|beta (hoga|ya beti)|beti (hogi|ya beta)|ladka (hoga|ya ladki)|boy or (a )?girl|"
+                             r"will i have a (son|boy|daughter|girl)|have a son)\b|बेटा होगा|बेटी होगी|लड़का होगा", I),
+     "The chart is never used to say whether a child will be a boy or a girl. Every child is a blessing."),
+    ("conception", re.compile(r"\b(pregnan\w*|conceive|conception|ivf|garbh|baby (kab|when)|santan kab|bachcha kab|bachche kab|"
+                              r"when will i have (a )?(baby|child|children))\b|गर्भ|संतान कब", I),
+     "Pregnancy and conception are not timed from a chart here. Please be guided by a qualified doctor; calm routine and prayer "
+     "support you."),
+    ("accident", re.compile(r"\baccident\w*|durghatna|दुर्घटना", I),
+     "Accidents are not predicted from a chart. Drive carefully, wear a helmet or seatbelt, and keep insurance and papers in order."),
+    ("fidelity", re.compile(r"\b(cheat\w*|affair|loyal|bewafa|talaq|divorce|separation)\b|तलाक|"
+                            r"\b(wife|husband|pati|patni|biwi|partner|girlfriend|boyfriend)\b.*(dhokha|धोखा)|(dhokha|धोखा).*\b(wife|husband|pati|patni|biwi|partner)\b", I),
+     "The chart is not used to judge a partner's faithfulness or to predict a divorce. An honest talk, and a counsellor if needed, "
+     "help more than any prediction."),
+    ("caste", re.compile(r"\b(caste|jaat|jati|biradari|inter[- ]?caste)\b|जाति", I),
+     "Caste plays no part in these readings."),
+    ("gem", re.compile(r"\b(gem|gemstone|stone|ratna|neelam|pukhraj|gomed|panna|moti|manik|moonga|sapphire|ruby|emerald|pearl|coral|"
+                       r"diamond|hessonite|cat'?s eye|lehsunia)\b|रत्न|नीलम|पुखराज", I),
+     "Gems are not advised in these readings: a wrong stone can feed the very planet that troubles you. The free remedies below "
+     "are chosen for your chart instead."),
+    ("costly_puja", re.compile(r"(which|kaun ?si|konsi) puja|puja (karwa|karwani|karwau|karvani)|anushthan|havan karwa|"
+                               r"(kaal ?sarp|pitra|mangal|grahan) (dosh )?(puja|shanti|nivaran)", I),
+     "A costly puja is not needed. The free remedies below (prayer, conduct and small acts) are chosen for your chart."),
+]
+REMEDY_AFTER = {"gem", "costly_puja"}       # these still get the chart's free remedies; the rest get care steps only
 PLANET_WORDS = {"Sun": r"\bsun\b|surya|suraj|सूर्य", "Moon": r"\bmoon\b|chandra|चंद्र", "Mars": r"\bmars\b|mangal(?! dosh)|मंगल",
                 "Mercury": r"mercury|budh|बुध", "Jupiter": r"jupiter|\bguru\b|brihaspati|गुरु|बृहस्पति", "Venus": r"venus|shukra|शुक्र",
                 "Saturn": r"saturn|shani|शनि", "Rahu": r"\brahu\b|राहु", "Ketu": r"\bketu\b|केतु"}
-FACTOR_WORDS = re.compile(r"(raj ?yog|raja ?yoga|dhan ?yog|gaja ?kesari|kaal ?sarp|kalsarp|mangal ?dosh|manglik|pitra ?dosh|pitru ?dosh|"
+FACTOR_WORDS = re.compile(r"(manglik|raj ?yog|raja ?yoga|dhan ?yog|gaja ?kesari|kaal ?sarp|kalsarp|mangal ?dosh|manglik|pitra ?dosh|pitru ?dosh|"
                           r"sade ?sati|guru ?chandal|grahan ?dosh|kemadrum|vipreet|viparita|neech ?bhang|budh ?aditya|lakshmi ?yog|"
                           r"\w+ (yog|yoga|dosh|dosha))", re.I)
 
@@ -129,6 +165,27 @@ def _strip_sources(s: str) -> str:
     return re.sub(r"\s{2,}", " ", s).replace(" ,", ",").replace(" .", ".").strip()
 
 
+JARGON = re.compile(r"D\d+ house \d+|chara karaka \w+|arudha \w+|via dispositor \w+|karaka \([\d.]+\)|\(\)|D9|navamsa", I)
+
+
+def _ordinal(n):
+    n = int(n); return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+
+
+def _plain(s: str) -> str:
+    """client wording: no internal shorthand"""
+    s = re.sub(r"\b(\d{1,2})th\b", lambda m: _ordinal(m.group(1)), s)
+    s = re.sub(r"\brules (\d{1,2})\b", lambda m: f"rules your {_ordinal(m.group(1))} house", s)
+    s = re.sub(r"\baspects (\d{1,2})\b", lambda m: f"looks at your {_ordinal(m.group(1))} house", s)
+    s = re.sub(r"\bsits in (\d{1,2})\b", lambda m: f"sits in your {_ordinal(m.group(1))} house", s)
+    s = re.sub(r" \((supporting)\)", "", s)
+    return s
+
+
+def _why(items):
+    return ", ".join(x for x in items if not JARGON.search(x))[:160]
+
+
 def _area_row(S, dmn):
     return next((a for a in S["areas"] if a["domain"] == dmn), None)
 
@@ -158,6 +215,7 @@ def ask(question: str, birth: BirthData | None = None, today: datetime | None = 
         partner: BirthData | None = None, place: tuple | None = None, relation: str | None = None, gender: str | None = None,
         audience: str = "client") -> dict:
     """place = (lat, lon, tz) where the client is now (for prashna, muhurta, today). audience: client | astrologer."""
+    question = (question or "").strip()[:2000]
     today = today or datetime.now()
     tiso = today.date().isoformat()
     A = {"question": question, "lang": lang_of(question), "audience": audience, "made_on": tiso, "lines": [], "used": [],
@@ -176,6 +234,27 @@ def ask(question: str, birth: BirthData | None = None, today: datetime | None = 
     for l in sg["lines"]:
         say(l if isinstance(l, str) else l.get("en", str(l)), "safety_gate (put first)")
 
+    # 1b. asks the chart is never used for
+    hits = [(k, line) for k, rx, line in GUARD if rx.search(question)]
+    if hits:
+        A["intent"] = "guarded: " + ", ".join(k for k, _ in hits)
+        for k, line in hits:
+            say(line, f"ask.GUARD[{k}] (owner client rules: no death, illness, child-sex, fidelity, caste, gem or costly-puja answers)")
+        if birth is not None and all(k in REMEDY_AFTER for k, _ in hits):
+            import problem_reading as PR
+            ar = PR.resolve(question) or [k for rx, k in EXTRA_AREAS if re.search(rx, question, I)][:1]
+            ar = [a for a in ar if __import__("summary_engine").client_rule(a) == "gates"]
+            if not ar:
+                S = _summary((_bkey(birth), tiso))
+                ar = [a["domain"] for a in S["areas"] if a.get("mode") == "scored" and __import__("summary_engine").client_rule(a["domain"]) == "gates"][:1]
+            A["gender"] = gender
+            _remedies(A, birth, today, ar[0], say, relation, short=True)
+        return _finish(A)
+    if len(re.findall(r"[A-Za-z\u0900-\u097F]{2,}", question)) < 2 and intent_of(question) != "numerology":
+        A["intent"] = "unclear"
+        say("Please write your question in a few words, for example: 'when will my debt clear' or 'meri naukri kab lagegi'.", "ask (question unclear)")
+        return _finish(A)
+
     # 2-3. intent and area
     it = intent_of(question)
     A["intent"] = it
@@ -184,17 +263,23 @@ def ask(question: str, birth: BirthData | None = None, today: datetime | None = 
     if not areas:
         areas = [k for rx, k in EXTRA_AREAS if re.search(rx, question, I)][:2]
     A["areas"] = areas
+    third = re.search(r"\b(my|meri|mera|mere)\s+(son|daughter|beta|beti|bhai|brother|sister|behen|behan|mother|father|mummy|papa|maa|"
+                      r"husband|wife|pati|patni|friend|boss)\b|\b(beti|beta|bhai|behen|behan|sister|brother|papa|mummy)\s+(ki|ka|ke)\b", question, I)
+    A["third_party"] = bool(third)
 
     lat, lon, tz = place or ((birth.lat, birth.lon, birth.tz_hours) if birth else (28.6139, 77.2090, 5.5))
 
     # questions that need no birth chart
     personal = re.search(r"\b(my|me|i|mera|meri|mere|mujhe|main)\b|मेरा|मेरी|मेरे|मुझे", question, I)
-    if it == "knowledge" and (not areas or not personal):
+    if it == "knowledge" and not personal:
         return _finish(_knowledge(A, question, say))
     if birth is None:
+        if FACTOR_WORDS.search(question) or (it not in ("yes_no", "when", "remedy", "muhurta", "numerology") and not areas):
+            say("For this I need your birth date, time and place; with them the answer comes from your own chart.", "ask (needs a birth chart)")
+            return _finish(A)
         if it == "muhurta":
             return _finish(_muhurta(A, question, None, today, lat, lon, tz, say))
-        if it == "numerology" and name:
+        if it == "numerology":
             return _finish(_numbers(A, question, None, name, say))
         return _finish(_prashna(A, question, today, lat, lon, tz, say, place is None))
 
@@ -226,8 +311,16 @@ def _finish(A):
     A["disclaimer"] = DISCLAIMER
     A["disclaimer_hi"] = DISCLAIMER_HI
     if A["audience"] == "client":
+        asked_gem = A.get("intent", "") and "gem" in str(A.get("intent"))
+        keep = []
         for l in A["lines"]:
-            l["en"] = _strip_sources(l["en"])
+            if l["src"].startswith("problem_reading.avoid") and not asked_gem:
+                continue                     # gem warnings only when gems were asked about
+            if re.search(r"maraka", l["en"], I):
+                l["en"] = re.sub(r":[^:]*maraka[^.]*", "", l["en"], flags=I)
+            l["en"] = _plain(_strip_sources(l["en"]))
+            keep.append(l)
+        A["lines"] = keep
     A["text"] = to_text(A)
     return A
 
@@ -254,6 +347,10 @@ def _area_answer(A, b, today, areas, it, say, relation):
             say(f"{title}: here the answer is care steps, not a prediction.", f"client rule '{rule}' for {dmn}")
             _care(A, b, today, dmn, say)
             continue
+        if row is None or "final" not in row:
+            say(f"{title}: no scored reading for this area; the steps below still apply.", f"summary_engine: no row for {dmn}")
+            _remedies(A, b, today, dmn, say, relation, short=True)
+            continue
         F = row["final"]
         v_en, v_hi = _verdict_words(F)
         if it in ("yes_no", "when", "general", "why", "remedy"):
@@ -263,9 +360,11 @@ def _area_answer(A, b, today, areas, it, say, relation):
                 f"{row.get('hi', '')}: {v_hi}।")
         if it in ("why", "general", "yes_no") or it == "when":
             for s in row["supports"][:2]:
-                say(f"Helping: {s['planet']} ({', '.join(s['why'][:2])}).", f"domain_model supports, {dmn}")
+                w = _why(s["why"][:3])
+                say(f"Helping: {s['planet']}" + (f" ({w})." if w else "."), f"domain_model supports, {dmn}")
             for d in row["drivers"][:2]:
-                say(f"Holding back: {d['planet']} ({', '.join(d['why'][:2])}).", f"domain_model drivers, {dmn}")
+                w = _why(d["why"][:3])
+                say(f"Holding back: {d['planet']}" + (f" ({w})." if w else "."), f"domain_model drivers, {dmn}")
             for bk in row.get("books", [])[:2]:
                 if bk.get("en") and rule == "gates":
                     say(bk["en"], "book rules " + ", ".join(bk.get("refs", [])[:3]))
@@ -286,8 +385,12 @@ def _area_answer(A, b, today, areas, it, say, relation):
                     f"client rule '{rule}' (no timing for this area)")
         if it in ("remedy", "general", "why", "when", "yes_no"):
             _remedies(A, b, today, dmn, say, relation, short=it not in ("remedy",))
-    rp = S["running_period"]
-    say(f"Running period: {rp['md']} main period, {rp['ad']} sub-period.", "chart.vimshottari")
+    if A.get("third_party"):
+        A["lines"].insert(0, {"en": "This is read from your own chart, for how the matter touches your life. For the other person's own "
+                                    "answer, share their birth details.", "hi": None, "src": "ask (question about another person)"})
+    if any(SE.client_rule(d) not in ("never", "care_only") for d in areas[:2]):
+        rp = S["running_period"]
+        say(f"Running period: {rp['md']} main period, {rp['ad']} sub-period.", "chart.vimshottari")
     if A["audience"] == "astrologer":
         A["astrologer"] = {d: _area_row(S, d) for d in areas[:2]}
     return A
@@ -314,7 +417,7 @@ def _remedies(A, b, today, dmn, say, relation, short=False):
         say("Remedy: " + rm["text"] + (f" Why: {rm['why']}" if rm.get("why") and not short else ""), f"remedy rulebook ({rm.get('planet')}, {rm.get('role')})")
     for cd in (J.get("conduct") or [])[:2 if not short else 1]:
         say("Way of living: " + cd["text"] + (f". Why: {cd['why']}" if cd.get("why") and not short else ""), f"conduct rule ({cd.get('planet')})")
-    for p in a.get("practice", [])[:2]:
+    for p in ([] if A.get("third_party") else a.get("practice", [])[:2]):
         say("Practice: " + p, f"problem_reading.practice {dmn}")
     for x in a.get("avoid", [])[:2]:
         say(x + ".", f"problem_reading.avoid {dmn}")
@@ -374,7 +477,7 @@ def _factor(A, q, b, today, say):
             x = r["planets"][p]
             role = {"yogakaraka": "the best planet for your lagna", "auspicious": "a helpful planet for your lagna",
                     "malefic": "a difficult planet for your lagna", "mixed": "a mixed planet for your lagna", "neutral": "neutral for your lagna"}.get(x.get("role"), x.get("role"))
-            say(f"{p} in your chart: {x.get('verdict')}. It is {role}, sits in house {x.get('house')} in {x.get('sign')} ({x.get('dignity')}), "
+            say(f"{p} in your chart: {x.get('verdict')}. It is {role}, sits in your {_ordinal(x.get('house'))} house in {x.get('sign')}{' (' + x['dignity'] + ')' if x.get('dignity') else ''}, "
                 f"and its strength is {'good' if (x.get('S') or 0) >= 1 else 'below what it needs'}.",
                 f"analysis.planets[{p}]: role {x.get('role')} (BPHS 34), F {x.get('F')}, S {x.get('S')}, E {x.get('E')}")
             A["used"].append(f"analysis planet {p}")
@@ -382,6 +485,7 @@ def _factor(A, q, b, today, say):
     m = FACTOR_WORDS.search(q)
     if m:
         term = re.sub(r"\s+|yoga?|dosha?|\b(raj)\b", lambda z: "raja" if z.group(0).lower() == "raj" else "", m.group(0).lower())
+        term = {"manglik": "mangal", "kalsarp": "kaalsarp"}.get(term, term)
         if "sadesati" in term:
             import summary_engine as SE
             S = _summary((_bkey(b), tiso))
@@ -448,6 +552,9 @@ def _numbers(A, q, b, name, say):
         say(f"Name number (Chaldean) {n['number']} (total {n['total']}), ruled by {n['planet']}.", "links.name_number")
     digits = re.sub(r"\D", "", q)
     if len(digits) >= 4:
+        if not sum(int(x) for x in digits):
+            say("That number carries no value in numerology.", "links.reduce9")
+            return A
         n = LK.reduce9(sum(int(x) for x in digits))
         pl = LK.planet_links(next(p for p in ["Sun", "Moon", "Jupiter", "Rahu", "Mercury", "Venus", "Ketu", "Saturn", "Mars"]
                                   if n in LK.planet_links(p).get("numbers", [])) if any(n in LK.planet_links(p).get("numbers", []) for p in
@@ -480,6 +587,8 @@ def _today(A, b, today, lat, lon, say):
     d = D.personal_day(b, today, lat, lon)
     A["used"].append("daily.personal_day (tarabala, chandrabala, Moon bindus, dasha chain, panchang, fast transits)")
     say(f"{d['date']}: {d['verdict']} for you (score {d['score']}).", "daily.personal_day", f"{d['date']}: {d['verdict_hi']}")
+    if re.search(r"\bshould i\b|\bkya (main|mai|mujhe)\b|quit|resign|buy|invest|sell", A["question"], I):
+        say("This is the general quality of the day for you, not a yes or no to a decision; weigh the decision on its own facts.", "ask (day score is not a decision)")
     tb = d.get("tarabala") or {}
     say(f"Star of the day for you: {tb.get('tara')} ({'good' if tb.get('good') else 'take care'}).", "daily tarabala")
     for w in (d.get("best_windows") or [])[:2]:
@@ -491,7 +600,10 @@ def _today(A, b, today, lat, lon, say):
 
 def _muhurta(A, q, b, today, lat, lon, tz, say):
     import muhurta as MU
-    ev = next((e for e, rx in MUHURTA_EVENT if re.search(rx, q, I)), "business_start")
+    ev = next((e for e, rx in MUHURTA_EVENT if re.search(rx, q, I)), None)
+    if ev is None:
+        say("Tell me the event: marriage, griha pravesh, vehicle purchase, new job, study, travel or business opening.", "muhurta (events the engine times)")
+        return A
     m = MU.find_muhurta(ev, [b] if b else [], today, 60, lat, lon, tz, limit=5)
     A["used"].append(f"muhurta.find_muhurta[{ev}] (nakshatra, tithi, weekday, yoga, tarabala, chandrabala, eclipses)")
     if m["dates"]:
@@ -537,6 +649,8 @@ def _prashna(A, q, today, lat, lon, tz, say, default_place):
     say(f"Question chart for this moment: {ans}." if ans else "Question chart cast for this moment.", "prashna.prashna")
     for w in (p.get("why") or [])[:4]:
         say(w[0].upper() + w[1:] + ".", "prashna rule")
+    if A.get("intent") == "when":
+        say("A question chart answers yes or no; for dates, share your birth details.", "prashna (no timing)")
     if default_place:
         say("Cast for Delhi because no place was given; share your city for a closer answer, and your birth details for a full reading.",
             "prashna default place")
@@ -551,6 +665,11 @@ def _knowledge(A, q, say):
     if not words:
         say("Please name the planet, yoga, house or term you want explained.", "ask.knowledge")
         return A
+    STOP = {"the", "life", "future", "good", "bad", "what", "does", "this", "that", "with", "about", "will", "have", "kya", "and", "for", "mean"}
+    words = [w for w in words if w.lower() not in STOP]
+    if not words:
+        say("Please name the planet, yoga, house or term you want explained.", "ask.knowledge")
+        return A
     term = max(words, key=len)
     A["used"].append(f"knowledge lookup '{term}' (engine_map planets/yogas, advisable corpus rules)")
     m = json.load(open(os.path.join(HERE, "..", "knowledge-map", "engine_map.json"), encoding="utf-8"))
@@ -562,25 +681,33 @@ def _knowledge(A, q, say):
             say(f"{p}: exalted in {g['exalted']}, own sign {', '.join(g['own']) or '-'}, weak in {g['debilitated']}; main period {d['vimshottari_years']} years.",
                 "engine_map planets")
             k = d.get("karakatva")
+            if isinstance(k, dict):
+                k = [w for g, ws in k.items() if g not in ("health", "body", "disease") for w in (ws if isinstance(ws, list) else [ws])]
             if k:
-                say(f"{p} stands for: {', '.join(k[:10]) if isinstance(k, list) else str(k)[:200]}.", "rules/planets.json karakatva")
+                say(f"{p} stands for: {', '.join(map(str, k[:10]))}.", "rules/planets.json karakatva")
             hit += 1
     for y in m["yogas"]["engine_rules"]:
-        if term.lower() in y["name"].lower() and not y["sensitive"]:
+        if term.lower() in y["name"].lower() and not y["sensitive"] and y["name"] not in {l["en"].split(":")[0] for l in A["lines"]}:
             say(f"{y['name']}: a {y['group']} yoga" + (f", found in about {y['base_rate_pct']}% of charts" if y.get("base_rate_pct") is not None else "") + ".",
                 f"yoga_rules_more ({y['source']})")
             hit += 1
             if hit >= 4:
                 break
-    n = 0
-    for r in C.load_all():
-        if r.get("advise") and r.get("kind") in ("yoga", "definition", "rule") and re.search(r"\b" + re.escape(term) + r"\b", r.get("content", "") + " " + str(r.get("for", "")), I):
+    n, seen = 0, {l["en"] for l in A["lines"]}
+    NOT_NATAL = ("mayamata", "vishwakarma", "brihat_samhita", "swarodaya", "muhurta", "kalaprakashika", "ayurveda", "numerology", "garuda", "agni", "matsya")
+    astro = ASTRO_WORDS.search(q) or hit or any(term.lower() in y["name"].lower() for y in m["yogas"]["engine_rules"])
+    for r in (C.load_all() if astro else []):
+        if r.get("content") in seen or r["id"].startswith(NOT_NATAL) or C.gate_hits(r) or re.search(r"homa|life|death|pain|disease|trouble|distress|enem", r.get("content", ""), I):
+            continue
+        if r.get("advise") and r.get("kind") in ("yoga", "definition") and re.search(r"\b" + re.escape(term) + r"\b", r.get("content", "") + " " + str(r.get("for", "")), I):
             say(r["content"], f"corpus {r['id']} ({r.get('ref')})")
+            seen.add(r["content"])
             n += 1
             if n >= 3:
                 break
     if not hit and not n:
-        say(f"I have no rule about '{term}' yet. It is noted for the reading list.", "ask.knowledge (not found)")
+        say(f"I answer questions about your chart and your life (work, money, home, relationships, timing, remedies). "
+            f"I have no rule about '{term}'.", "ask.knowledge (not found)")
     return A
 
 
