@@ -20,14 +20,17 @@ astrologer's view. It keeps everything, sensitive areas too, and labels each are
 
 ## 1. Order of judgement
 
-The layers are applied in a fixed order. A weaker layer can never overturn a stronger one.
+The layers are applied in a fixed order. A weaker layer can never overturn a stronger one: when the books and
+yogas would turn a clear promise (|B| of 0.05 or more) the other way, the final effect is set to 0 (mixed) instead.
+Book placement rules look at the same planets as the promise, so they are a second reading of the same
+facts, not fully independent proof; that is why their cap is small.
 
 | Step | Layer | What it holds | How it counts |
 |---|---|---|---|
 | 0 | Gates | Birth-time stability (lagna and the divisional charts that shift within the checked minutes); safety-only areas | If the lagna shifts, lagna and house book rules are skipped. If D9 shifts, navamsa and drekkana rules are skipped. Safety-only areas are not read. |
 | 1 | Promise | `domain_model.domain_reading`, which covers: planets (lordship, occupation, aspect, karaka, Jaimini chara karaka, varga, arudha, node dispositor); houses (SAV, multi-step chains); `classical_links` patterns (dhana, raja, parivartana, badhaka...); capacity (baladi avastha) | The base score B, from -1 to +1. |
 | 2 | Books | `classical_match.read`: corpus placement rules that hold for the chart. Each is weighed by dignity, needs 2 or more books agreeing, and must beat the base rate of 400 charts. | Signal = sum of (tone x score, capped at 2). Adjustment = 0.15 x tanh(signal / 2). |
-| 3 | Yogas | Rule-yogas from `yoga_registry`, good or hard. Cancelled, popular and conflicting yogas are not scored. | Each yoga = weight x rarity (1 - base rate) x sign. Adjustment = 0.10 x tanh(3 x signal). |
+| 3 | Yogas | Rule-yogas from `yoga_registry`. The tone (good, hard, neutral) is read from the yoga's name (`HARD`, `NEUTRAL` lists), because the registry tags them all good. Cancelled, popular, neutral and conflicting yogas are listed, not scored. Yogas that are life-area patterns already inside the promise are not scored again. | Each yoga = weight x rarity (1 - base rate) x sign. Adjustment = 0.10 x tanh(3 x signal). |
 | 4 | Votes | The sign of each layer, plus the KP cusp sub-lord promise | Changes only the agreement label ("k of n layers agree"), never the score. |
 | 5 | Notes | Jaimini rules (AK-AmK, karakamsha, AL, UL), argala, the KP cross-check, the double transit now | Shown, never scored. |
 
@@ -45,7 +48,7 @@ Why this order:
 
 Priority P = 0.6 x |F| + 0.4 x |pull of the running period on the area|.
 
-- The tiers are high (0.40 or more), medium (0.22 or more) and low.
+- The tiers are high (0.40 or more, and for scored areas a final effect of at least 0.15 either way), medium (0.22 or more) and low.
 - Care-only areas use the period pull alone, because they carry no verdict.
 - The areas are listed in priority order, so the reading starts where the chart is both marked and active now.
 
@@ -56,10 +59,12 @@ These steps run for every sub-period from today up to 30 years ahead:
 1. **Pull.** The area's pull = 0.6 x c(main-period lord) + 0.4 x c(sub-period lord), divided by the largest |c| in the
    area. Here c is the planet's contribution in the promise layer.
 2. **Switched on.** A period is switched on when its activation (the same sum taken in absolute values) is in the top
-   quarter of the person's whole life.
+   quarter of the person's life (birth to 100, counted by duration), and the sub-period lord itself carries at least
+   a quarter of the area's largest |c|. So one main period does not switch on all its sub-periods by itself.
 3. **Good or hard.** A pull above +0.2 reads good, below -0.2 reads hard, and anything in between reads mixed.
-4. **Narrowing.** Saturn and Jupiter are checked month by month. If both touch a main house of the area (by sign or
-   by aspect), that double transit narrows the window. Months when only Jupiter touches it are listed as support.
+   Care-only areas read "care period" only.
+4. **Narrowing.** Saturn and Jupiter are checked month by month. If both touch the same main house of the area (by
+   sign or by aspect), that double transit narrows the window. Months when only Jupiter touches it are listed as support.
 5. **Tradition's reading.** The book period rules for that main and sub-period (`classical_match.read_period`) are
    attached to each window.
 6. **Saturn from the Moon.** Sade Sati and Dhaiya spans come from the same monthly positions of Saturn.
@@ -72,9 +77,10 @@ carries this caveat.
 
 These owner rules apply to every client copy:
 
-- Each area is marked either "never in a client copy" (health, mind, conception, divorce, intimacy, safety...), "client
-  copy without timing" (marriage, family, parents, children, mood-related areas), or "client copy allowed through the
-  report gates".
+- Each area is marked, from its parent area: "astrologer only" (physical and mental health and every sub-area, conception,
+  divorce, intimacy, accidents, domestic safety); "general reading only, no timing and no book lines" (marriage, love,
+  children, family, parents, siblings and their sub-areas); "care steps only" (other care-only areas such as fraud);
+  or "allowed through the report gates". In the life timeline, † marks the first two kinds.
 - Client reports still go through their own gates: rule-only reports, no source names, no fear, gem or guarantee wording.
 
 ## 5. Coverage, stated plainly
@@ -90,7 +96,8 @@ Other parts of the engine are not inside this summary:
 - KP timing;
 - Lal Kitab house readings.
 
-Those modules feed the client reports directly. Adding them here is the next step.
+Those modules feed the client reports directly. Adding them here is the next step. Every summary prints this list
+under "Not included".
 
 ## 6. Weights at a glance
 

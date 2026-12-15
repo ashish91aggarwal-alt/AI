@@ -24,13 +24,23 @@ for i, b in enumerate(CHARTS):
         w = a["weights"]
         if not -1 <= a["final"] <= 1: fails.append("chart %d: %s final out of range" % (i, a["domain"]))
         if abs(w["books"]) > SE.W_BOOKS + 1e-9 or abs(w["yogas"]) > SE.W_YOGAS + 1e-9: fails.append("chart %d: %s layer over its cap" % (i, a["domain"]))
-        if abs(a["final"] - max(-1, min(1, w["promise"] + w["books"] + w["yogas"]))) > 0.002: fails.append("chart %d: %s final is not promise + layers" % (i, a["domain"]))
+        want = max(-1, min(1, w["promise"] + w["books"] + w["yogas"]))
+        if abs(w["promise"]) >= 0.05 and want * w["promise"] < 0: want = 0.0
+        if abs(a["final"] - want) > 0.002: fails.append("chart %d: %s final is not promise + layers" % (i, a["domain"]))
+        if abs(w["promise"]) >= 0.05 and a["final"] * w["promise"] < 0: fails.append("chart %d: %s layers reversed the promise" % (i, a["domain"]))
         if a["mode"] != "scored" and a["verdict"] not in ("care only, not scored",): fails.append("chart %d: care area %s got a verdict" % (i, a["domain"]))
         for x in a["books"]:
             if len(x["books"]) < 2: fails.append("chart %d: %s book line from one book" % (i, a["domain"]))
         for y in a["yogas"]:
             if y["conflict"] and y["signal"]: fails.append("chart %d: conflicting yoga scored" % i)
-        if a["domain"] in SE.CLIENT_NEVER and a["client"] != "never in a client copy": fails.append("chart %d: %s not marked private" % (i, a["domain"]))
+        root = DM.DOMAINS[a["domain"]].get("parent") or a["domain"]
+        if root in ("health_physical", "mental_health") and a["client_rule"] != "never": fails.append("chart %d: %s not marked astrologer only" % (i, a["domain"]))
+        for y in a["yogas"]:
+            if y["scored"] and (y["kind"] == "good") != (y["signal"] > 0): fails.append("chart %d: yoga %s scored against its tone" % (i, y["name"]))
+            if SE.HARD.search(y["name"]) and y["signal"] > 0: fails.append("chart %d: hard yoga %s scored as good" % (i, y["name"]))
+        if a["mode"] != "scored":
+            for t in a["timing"]:
+                if t["reading"] != "care period": fails.append("chart %d: care area %s got a good/hard window" % (i, a["domain"]))
         for t in a["timing"]:
             if not t["switched_on"]: fails.append("chart %d: quiet period listed as a window" % i)
             if t["end"] < TODAY.date().isoformat() or t["start"] > "%d-12-31" % (TODAY.year + SE.HORIZON_YEARS): fails.append("chart %d: window outside horizon" % i)

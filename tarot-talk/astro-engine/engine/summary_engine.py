@@ -82,12 +82,44 @@ KP_DOM = {"marriage": ["marriage_timing"], "job_career": ["career_job"], "childr
           "education": ["education_school"], "recovery_from_illness": ["health_physical"],
           "win_dispute": ["legal_disputes", "enemies_competition"], "business_gain": ["business"],
           "loan_get": ["debt_loans"], "loan_repay": ["debt_loans"]}
-# areas the owner keeps out of any client copy, and areas whose timing is never shown to a client
-CLIENT_NEVER = {"health_physical", "mental_health", "children_conception", "separation_divorce", "grief_loss",
-                "addiction_recovery", "accidents_safety", "healthy_ageing", "intimacy_wellbeing", "domestic_safety"}
-NO_CLIENT_TIMING = CLIENT_NEVER | {"marriage_timing", "marital_harmony", "love_romance", "children_wellbeing",
-                                   "family_harmony", "mother", "father", "siblings", "in_laws", "elder_care",
-                                   "burnout_stress", "sleep_recovery", "fitness_nutrition", "loneliness"}
+# owner rules: health and mind are never read to a client; marriage, children and family get no timing and no
+# book lines; care-only areas get care steps only. Derived from each area's parent, so sub-areas follow.
+NEVER_ROOTS = {"health_physical", "mental_health"}
+NEVER_EXTRA = {"children_conception", "separation_divorce", "intimacy_wellbeing", "accidents_safety", "domestic_safety"}
+NO_TIMING_ROOTS = {"marriage_timing", "marital_harmony", "love_romance", "children_wellbeing", "children_conception",
+                   "family_harmony", "mother", "father", "siblings"}
+
+
+def client_rule(dmn):
+    d = DM.DOMAINS[dmn]; root = d.get("parent") or dmn
+    if dmn in NEVER_EXTRA or dmn in NEVER_ROOTS or root in NEVER_ROOTS:
+        return "never"
+    if dmn in NO_TIMING_ROOTS or root in NO_TIMING_ROOTS:
+        return "no_timing"
+    if d.get("score_mode", "scored") != "scored":
+        return "care_only"
+    return "gates"
+
+
+CLIENT_TEXT = {"never": "astrologer only, never in a client copy",
+               "no_timing": "client: general reading only, no timing and no book lines",
+               "care_only": "client: care steps only, no reading or timing",
+               "gates": "client copy allowed through the report gates"}
+CLIENT_NEVER = {d for d in DM.DOMAINS if client_rule(d) == "never"}
+NO_CLIENT_TIMING = {d for d in DM.DOMAINS if client_rule(d) != "gates"}
+
+
+KEY_DOM = [(r"^mother_|_mother$|^matru", ["mother"]), (r"^father_|_father$|fortunate_father|prominent_father", ["father"]),
+           (r"sibling", ["siblings"]), (r"parent", ["mother", "father"]),
+           (r"intelligent|wise|inventive|strategic|perceptive|deep_thinker|limited_intellect", ["self_personality", "education_school"]),
+           (r"good_food|loves_nature|stays_home", ["self_personality"])]
+
+
+def _book_domains(key, theme):
+    for pat, doms in KEY_DOM:
+        if re.search(pat, key):
+            return doms
+    return THEME_DOM.get(theme, [])
 
 
 def _sgn(x, eps=0.05):
@@ -110,7 +142,7 @@ def book_layer(r, lagna_ok, nav_ok):
             continue                                         # not agreed, common in most charts, or contradicted
         V = CM.data()["vocab"][e["key"]]
         sign = {"+": 1, "-": -1}.get(e["tone"], 0)
-        for dmn in THEME_DOM.get(e["theme"], []):
+        for dmn in _book_domains(e["key"], e["theme"]):
             by.setdefault(dmn, []).append({"key": e["key"], "line": V["en"], "tone": e["tone"], "score": e["score"],
                                            "books": e["books"], "refs": [q["ref"] for q in e["rules"]],
                                            "signal": round(sign * min(e["score"], 2.0), 3),
@@ -118,26 +150,45 @@ def book_layer(r, lagna_ok, nav_ok):
     return by, x
 
 
-def yoga_layer(b, on):
+# yoga_registry tags every yoga_rules_more yoga "good"; the tone is read from the name (review, 15 Dec 2026)
+HARD = re.compile(r"(Raja|Dhana) Yoga Bhanga|Vivaha Bhanga|Ashubha|Grihanasha|Nasha|Tyakta|Vilambita|Dvivivaha|Bahu Stree|Jara|"
+                  r"Bhaga Chumbana|Vyabhichara|Kalatrashanda|Vikalangapatni|Putrakalatraheena|Anapatya|Vamsacheda|Putranasha|"
+                  r"[Ss]hapa|Shatrutva|Sodaranasha|Buddhi Jada|Durmukha|Asatyavadi|Mooka|Vakchalana|Pashchad Druta|^Kapata|"
+                  r"Parannabhojana|Shraddhannabhukta|Pamara|Apakeerti|Dushkriti|Kuhu|Bandhana|Matibhramana|Dehakashta|"
+                  r"Rogagrastha|^Balarishta \(|Mriti|Daridra|Kemadruma|Nisswa|Nirbhagya|Duryoga|Avayoga|Vanchana|Adhama|Rina")
+NEUTRAL = re.compile(r"^Sama |Varishtha|Ekaputra|Ekabhagini|Dattaputra|Dehasthaulya|Krishanga|Sada Sanchara|Kalanirdeshat Putra \(|"
+                     r"^Vivaha \(|Sheeghra Vivaha|^Ayu |Activation|Lagna lord amsa|Vaiseshikamsa|Arudha-Darapada|popular|Dwadasha|Kaal Amrita")
+
+
+def yoga_tone(name, kind, group):
+    if kind == "hard" or HARD.search(name):
+        return -1
+    if NEUTRAL.search(name) or kind in ("pattern", "popular") or group in ("info", "popular", None):
+        return 0
+    return 1
+
+
+def yoga_layer(b, on, ctx):
     import yoga_registry as YR
     import yoga_rules_more as YM
     group = {R["name"]: R["group"] for R in YM.RULES}
     reg = YR.register(b, on)
+    pnames = [str(p.get("name", "")) for p in ctx.get("patterns", [])]
     by, inside = {}, []
     for y in reg["present"]:
         kind, lvl = y.get("kind"), y.get("level")
         if lvl in ("cancelled", "popular") or kind == "popular":
             continue
-        if kind not in ("good", "hard"):
-            inside.append(y["name"])                      # engine yogas / lord-link patterns: already in layer 1
-            continue
+        base = y["name"].split(" (")[0]
+        if any(base and base.lower() in n.lower() for n in pnames):
+            inside.append(y["name"]); continue           # a classical_links pattern: already scored in layer 1
+        tone = yoga_tone(y["name"], kind, group.get(y["name"]))
         br = y.get("base_rate")
         rarity = round(1 - br / 100, 3) if isinstance(br, (int, float)) else 0.5
-        w = (y.get("weight") or 0.1) * rarity * (1 if kind == "good" else -1)
-        if y.get("conflict"):
-            w = 0.0                                       # textbook yogas that contradict: never one side alone
+        scored = kind in ("good", "hard") and tone != 0 and not y.get("conflict")
+        w = (y.get("weight") or 0.1) * rarity * tone if scored else 0.0
         for dmn in _yoga_domains(y["name"], group.get(y["name"], "")):
-            by.setdefault(dmn, []).append({"name": y["name"], "kind": kind, "why": y.get("why"), "source": y.get("source"),
+            by.setdefault(dmn, []).append({"name": y["name"], "kind": {1: "good", -1: "hard", 0: "neutral"}[tone], "scored": scored, "why": y.get("why"), "source": y.get("source"),
                                            "base_rate": br, "rarity": rarity, "signal": round(w, 3),
                                            "conflict": y.get("conflict"), "sensitive": y.get("sensitive")})
     return by, inside, reg
@@ -146,8 +197,12 @@ def yoga_layer(b, on):
 def kp_layer(b, on):
     import kp as KP
     out = {}
+    ev2d = {}
+    for dmn, d in DM.DOMAINS.items():
+        if d.get("kp"):
+            ev2d.setdefault(d["kp"], []).append(dmn)
     for ev, j in KP.judge_all(b, on)["events"].items():
-        for dmn in KP_DOM.get(ev, []):
+        for dmn in sorted(set(KP_DOM.get(ev, []) + ev2d.get(ev, []))):
             out.setdefault(dmn, []).append({"event": ev, "verdict": j.get("verdict"), "score": j.get("score"),
                                             "cusp_sub_lord": j.get("cusp_sub_lord"), "source": j.get("source")})
     return out
@@ -184,20 +239,32 @@ def sade_sati(moon_sign, months):
     return {"sade_sati": spans, "dhaiya (4th / 8th from Moon)": dhaiya, "source": "tradition (gochara from the Moon)"}
 
 
-def period_pulls(r, rows, today, years):
+AD_CUT = 0.25          # the sub-period lord's own |c| / max |c| must reach this for its period to switch on
+
+
+def period_pulls(r, rows, today, years, birth_iso):
     cmax = max(abs(v["c"]) for v in rows.values()) or 1
     allp = []
     for md in r["chart"]["vimshottari"]["mahadashas"]:
         for ad in md["sub"]:
+            if ad["end"] < birth_iso:
+                continue                                   # the cycle before birth is not part of this life
             c1, c2 = rows[md["lord"]]["c"] / cmax, rows[ad["lord"]]["c"] / cmax
             allp.append({"md": md["lord"], "ad": ad["lord"], "start": ad["start"], "end": ad["end"],
                          "pull": round(LEVELS[0] * c1 + LEVELS[1] * c2, 3),
-                         "activation": round(LEVELS[0] * abs(c1) + LEVELS[1] * abs(c2), 3)})
-    acts = sorted(p["activation"] for p in allp)
-    cut = acts[int(0.75 * (len(acts) - 1))] if acts else 1
+                         "activation": round(LEVELS[0] * abs(c1) + LEVELS[1] * abs(c2), 3), "ad_share": round(abs(c2), 3)})
+    # top quarter of the lifetime by duration (a long sub-period counts for its length), birth to 100 years
+    life_end = f"{int(birth_iso[:4]) + 100}"
+    days = lambda p: (datetime.fromisoformat(min(p["end"], life_end + "-12-31")) - datetime.fromisoformat(max(p["start"], birth_iso))).days
+    life = sorted([p for p in allp if p["start"] < life_end], key=lambda p: -p["activation"])
+    total, run, cut = sum(max(0, days(p)) for p in life) or 1, 0, 9.0
+    for p in life:
+        run += max(0, days(p))
+        if run / total > 0.25:
+            cut = p["activation"]; break
     now, end = today.date().isoformat(), f"{today.year + years}-12-31"
     for p in allp:
-        p["switched_on"] = p["activation"] >= cut
+        p["switched_on"] = p["activation"] >= cut and p["ad_share"] >= AD_CUT
         p["reading"] = ("good" if p["pull"] > 0.2 else "hard" if p["pull"] < -0.2 else "mixed") if p["switched_on"] else "quiet"
     return [p for p in allp if p["end"] >= now and p["start"] <= end]
 
@@ -207,25 +274,42 @@ def _touches(sign, planet, lagna, houses):
     return bool(hs & houses)
 
 
-def timing_for(dmn, rows, r, today, months, cchart, years):
+def _touched(sign, planet, lagna):
+    return {(s - lagna) % 12 + 1 for s in {sign} | aspects_of(planet, sign)}
+
+
+_PERIOD_CACHE = {}
+
+
+def _period_read(cchart, md, ad, lagna_ok, nav_ok):
+    k = (id(cchart), md, ad, lagna_ok, nav_ok)
+    if k not in _PERIOD_CACHE:
+        cchart.md, cchart.ad = md, ad
+        _PERIOD_CACHE[k] = CM.read_period(cchart, lagna_ok=lagna_ok, nav_ok=nav_ok)
+    return _PERIOD_CACHE[k]
+
+
+def timing_for(dmn, rows, r, today, months, cchart, years, birth_iso, lagna_ok=True, nav_ok=True, care=False):
     d = DM.DOMAINS[dmn]
     lagna = SIGNS.index(r["chart"]["lagna"]["sign"])
     prim = {int(h) for h, w in d["houses"]["primary"].items() if w > 0}
-    periods = period_pulls(r, rows, today, years)
+    periods = period_pulls(r, rows, today, years, birth_iso)
     out = []
     for p in periods:
         if not p["switched_on"]:
             continue
         s0, e0 = p["start"][:7], p["end"][:7]
         inside = [(m, s, j) for m, s, j in months if s0 <= m.strftime("%Y-%m") <= e0]
-        dt = _spans(inside, lambda s, j: _touches(s, "Saturn", lagna, prim) and _touches(j, "Jupiter", lagna, prim))
+        # double transit: Saturn and Jupiter both on the SAME main house (as transits.double_transit)
+        dt = _spans(inside, lambda s, j: bool(_touched(s, "Saturn", lagna) & _touched(j, "Jupiter", lagna) & prim))
         jup = _spans(inside, lambda s, j: _touches(j, "Jupiter", lagna, prim))
-        cchart.md, cchart.ad = p["md"], p["ad"]
-        pr = CM.read_period(cchart)
+        pr = _period_read(cchart, p["md"], p["ad"], lagna_ok, nav_ok)
         PV = CM.data()["period_vocab"]
         lines = [{"line": PV[e["key"]]["en"], "tone": e["tone"], "refs": [q["ref"] for q in e["rules"]], "score": e["score"],
                   "client_ok": e.get("held") is None}
-                 for e in pr["all"] if e.get("held") in (None, "private theme", "past the cap") and dmn in THEME_DOM.get(e["theme"], [])]
+                 for e in pr["all"] if e.get("held") in (None, "private theme", "past the cap") and dmn in _book_domains(e["key"], e["theme"])]
+        if care:
+            p = {**p, "reading": "care period"}             # care-only areas: no good / hard reading
         out.append({**p, "double_transit": dt, "jupiter_support": jup[:3], "book_period_lines": lines,
                     "strength": "narrowed by double transit" if dt else "period only"})
     return out
@@ -240,9 +324,10 @@ def summarise(b: BirthData, today: datetime | None = None, gender=None, years=HO
     lagna_ok, nav_ok = st["lagna_stable"], "D9" not in st["unstable_vargas"]
     ctx = DM._context(b, on, r)
     books, bx = book_layer(r, lagna_ok, nav_ok)
-    yogas, inside, reg = yoga_layer(b, on)
+    yogas, inside, reg = yoga_layer(b, on, ctx)
     kp = kp_layer(b, on)
     months = _transit_months(today, years)
+    birth_iso = f"{b.year:04d}-{b.month:02d}-{b.day:02d}"
     cchart = CM.Chart.from_analysis(r)
     md_now, ad_now = cchart.md, cchart.ad
     areas = []
@@ -257,15 +342,20 @@ def summarise(b: BirthData, today: datetime | None = None, gender=None, years=HO
         bsig = sum(x["signal"] for x in bk); ysig = sum(x["signal"] for x in ys)
         badj = round(W_BOOKS * math.tanh(bsig / 2), 3) if bk else 0.0
         yadj = round(W_YOGAS * math.tanh(ysig * 3), 3) if ys else 0.0
-        F = round(max(-1, min(1, B + badj + yadj)), 3)
+        F = max(-1, min(1, B + badj + yadj))
+        if abs(B) >= 0.05 and F * B < 0:
+            F = 0.0                                       # confirming layers may temper the promise, never reverse it
+        F = round(F, 3)
         votes = [("promise", _sgn(B))] + ([("books", _sgn(bsig))] if bk else []) + ([("yogas", _sgn(ysig, 0.01))] if ys else []) \
             + [("KP " + k["event"], _sgn(k["score"] or 0)) for k in kv if k.get("score") is not None]
         fs = _sgn(F)
         agree = sum(1 for _, v in votes if v == fs and fs != 0)
-        pull_now = dr["dasha_activation"]
+        cur = [p for p in period_pulls(r, dr["planets"], today, 0, birth_iso) if p["start"] <= on < p["end"]]
+        pull_now = cur[0]["pull"] if cur else 0.0
         # care-only areas carry no verdict, so only the running period's pull sets how soon they need care
         P = round((PRIORITY[0] * abs(F) if mode == "scored" else 0) + PRIORITY[1] * min(1, abs(pull_now)), 3)
-        tier = "high" if P >= TIER[0] else "medium" if P >= TIER[1] else "low"
+        # high needs a marked chart effect as well as an active period (a busy period alone is medium at most)
+        tier = "high" if P >= TIER[0] and (mode != "scored" or abs(F) >= 0.15) else "medium" if P >= TIER[1] else "low"
         en, hi = DM.W.label(F * 2)
         areas.append({
             "domain": dmn, "en": d["en"], "hi": d["hi"], "parent": d.get("parent"), "mode": mode,
@@ -280,9 +370,8 @@ def summarise(b: BirthData, today: datetime | None = None, gender=None, years=HO
             "patterns": [{"name": p.get("name"), "effect": p.get("effect")} for p in dr["patterns"]],
             "books": sorted(bk, key=lambda x: -abs(x["signal"])), "yogas": sorted(ys, key=lambda x: -abs(x["signal"])), "kp": kv,
             "notes": [n["why"] for n in dr["corroboration"]["notes"]], "ledger_size": len(dr["ledger"]),
-            "timing": timing_for(dmn, dr["planets"], r, today, months, cchart, years),
-            "client": ("never in a client copy" if dmn in CLIENT_NEVER else
-                       "client copy without timing" if dmn in NO_CLIENT_TIMING else "client copy allowed through the report gates"),
+            "timing": timing_for(dmn, dr["planets"], r, today, months, cchart, years, birth_iso, lagna_ok, nav_ok, care=mode != "scored"),
+            "client": CLIENT_TEXT[client_rule(dmn)], "client_rule": client_rule(dmn),
             "care": d.get("sensitive")})
     # life timeline: for each coming sub-period, the scored areas it switches on, good and hard
     life = {}
@@ -292,7 +381,8 @@ def summarise(b: BirthData, today: datetime | None = None, gender=None, years=HO
         for t in a["timing"]:
             k = (t["md"], t["ad"], t["start"], t["end"])
             e = life.setdefault(k, {"md": t["md"], "ad": t["ad"], "start": t["start"], "end": t["end"], "good": [], "hard": [], "mixed": []})
-            e[t["reading"] if t["reading"] in ("good", "hard") else "mixed"].append((a["en"], t["pull"], bool(t["double_transit"])))
+            nm = a["en"] + ("†" if a["client_rule"] != "gates" else "")
+            e[t["reading"] if t["reading"] in ("good", "hard") else "mixed"].append((nm, t["pull"], bool(t["double_transit"])))
     for e in life.values():
         for k in ("good", "hard", "mixed"):
             e[k] = [x for x in sorted(e[k], key=lambda x: -abs(x[1]))]
@@ -324,14 +414,19 @@ def to_markdown(S: dict, name: str = "Chart") -> str:
     ru = S["rules_used"]
     L += [f"- Book rules: {ru['corpus_rules']:,} in the corpus; {ru['encoded_as_chart_conditions']:,} are encoded as chart conditions; "
           f"{ru['book_rules_holding_for_chart']} hold for this chart. The rest are definitions, tables, remedies or not yet encoded.",
-          f"- Yogas: {ru['yogas_present']} present; {ru['yogas_counted_in_promise']} already counted inside the life-area model.", ""]
+          f"- Yogas: {ru['yogas_present']} present; {ru['yogas_counted_in_promise']} are life-area patterns already scored in the promise; "
+          "the rest are listed under their areas, scored only when their tone is clear (good or hard) and they do not conflict.", ""]
+    L += ["## Not included in this summary", "- Remedies (fault funnel, balance, arbiter), the annual chart (varshphal), other dasha systems "
+          "(Yogini, Chara, Narayana, conditional), KP significator timing, Lal Kitab house readings, nakshatra lore and birth-panchang lines. "
+          "They are in the engine and feed the client reports; they are not weighed here yet.",
+          "- Corpus rules that are not encoded as chart conditions (see Gates).", ""]
     rp = S["running_period"]
     L += ["## Running period", f"{rp['md']} main period, {rp['ad']} sub-period."]
     L += [f"- {l['en']} ({' · '.join(l['refs'])})" for l in rp["book_lines"]] or ["- No book period line passes the gates."]
     ss = S["sade_sati"]
     L += ["", "## Saturn from the Moon (next years)", "- Sade sati: " + ("; ".join(f"{a} to {b}" for a, b in ss["sade_sati"]) or "none in the horizon"),
           "- Dhaiya: " + ("; ".join(f"{a} to {b}" for a, b in ss["dhaiya (4th / 8th from Moon)"]) or "none"), ""]
-    L += ["## Life timeline (tentative)", "Each coming sub-period with the areas it switches on (scored areas only; * = Saturn and Jupiter both touch the area's main house inside the period).", "",
+    L += ["## Life timeline (tentative)", "Each coming sub-period with the areas it switches on (scored areas only; * = Saturn and Jupiter both on the same main house of the area inside the period; † = astrologer only or no timing in a client copy).", "",
           "| Period | Dates | Good | Hard | Mixed |", "|---|---|---|---|---|"]
     fmt = lambda xs: ", ".join(f"{n}{'*' if dt else ''}" for n, _, dt in xs[:6]) + (f" +{len(xs) - 6}" if len(xs) > 6 else "") or "-"
     for e in S["life_timeline"]:
@@ -365,8 +460,8 @@ def to_markdown(S: dict, name: str = "Chart") -> str:
         for x in a["books"]:
             L.append(f"- Books ({len(x['books'])} agree, {x['tone']}): {x['line']} [{' · '.join(x['refs'])}]" + ("" if x["client_ok"] else " (astrologer only)"))
         for y in a["yogas"]:
-            L.append(f"- Yoga {y['name']} ({y['kind']}, base rate {y['base_rate']}%, signal {y['signal']:+.3f}): {y['why']} [{y['source']}]"
-                     + (f" conflicts with {y['conflict']}, not scored" if y["conflict"] else ""))
+            L.append(f"- Yoga {y['name']} ({y['kind']}, base rate {y['base_rate']}%, " + (f"signal {y['signal']:+.3f}" if y["scored"] else "listed, not scored")
+                     + f"): {y['why']} [{y['source']}]" + (f"; conflicts with {y['conflict']}" if y["conflict"] else ""))
         for k in a["kp"]:
             L.append(f"- KP {k['event']}: {k['verdict']} (cusp sub-lord {k['cusp_sub_lord']})")
         for n in a["notes"]:
