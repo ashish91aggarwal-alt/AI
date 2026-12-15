@@ -15,6 +15,13 @@ birth-chart placement rules (planet in house / sign, from Moon or Sun, lagna, di
 5. Out of scope for now (2,476 rules): house lords, navamsa/drekkana, benefic/malefic groups, strength words,
    dasha, transit, female chart, lifespan. Next batches.
 
+## Batch 2 (15 Dec 2026): house lords and groups
+977 rules left out in batch 1 for house lords, benefic/malefic groups, multi-planet yogas and strength words were
+re-curated by 6 readers with new atoms (lord_in, lords_together, lord_with, lord_dignity, lord_aspected_by,
+lords_exchange, benefic_in, malefic_in, no_*_in, house_aspected_by_*, strong, weak, kendra, trikona, dusthana,
+lord_kendra/trikona/dusthana; max 4 atoms). 678 conditions added (2,112 in all). Review:
+reviews/2026-12-classical-batch2.md. New trait keys from batch 2 are private until reviewed for clients.
+
 ## Reading (engine/classical_match.py)
 Dignity weights (Saravali 5.25-26, neutral low per Phaladeepika 9.19), vargottama and retrograde
 (Phaladeepika 9.20), combust (Hora Sara 3.36), sign lord for sign rules (Brihat Jataka 17.13), nodes through

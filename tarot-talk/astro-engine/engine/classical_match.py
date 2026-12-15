@@ -14,7 +14,11 @@ How it weighs, the way a working astrologer reads the books, each step itself fr
   3. Hora Sara 3.36: a combust planet does not give the good results of its houses or yogas.
   4. Brihat Jataka 17.13: sign results come in full only when the planet and its sign lord are strong (applied to
      rules that name a sign). Uttara Kalamrita 6.20-21: Rahu and Ketu take their sign lord's strength.
-     Rules that name only the lagna sign carry no planet, so they get a middle weight.
+     Rules that name only the lagna sign carry no planet, so they get a middle weight; a list of lagnas that
+     stands for "planet X as lord of the Nth" is weighed by planet X.
+  Batch 2 atoms: house lords count signs from the lagna; benefics are Jupiter, Venus, Mercury (always) and the
+  waxing Moon; malefics are Sun, Mars, Saturn, Rahu, Ketu and the waning Moon; aspects on houses include the
+  nodes' 5th and 9th; a strong Moon is waxing and not in Scorpio, a weak Moon waning or in Scorpio.
   5. Agreement: a trait is shown to a client only when at least two different books give it for this chart, each
      with a weight above zero (a combust or debilitated planet's book does not count).
   6. Contradictions: when books give opposite traits (vocab "opposes"), the weaker side is dropped and the
@@ -91,9 +95,33 @@ def aspects(p: str, from_sign: int) -> set:
 
 class Chart:
     """Minimal birth-chart facts: sign index per planet, lagna sign index, combust and vargottama sets."""
-    def __init__(self, sign: dict, lagna: int, combust=(), vargottama=(), retro=()):
+    def __init__(self, sign: dict, lagna: int, combust=(), vargottama=(), retro=(), waxing=None):
         self.sign, self.lagna = dict(sign), lagna
         self.combust, self.vargottama, self.retro = set(combust), set(vargottama), set(retro) - {"Rahu", "Ketu"}
+        # waxing Moon: Moon 1-7 signs from the Sun (whole sign) when the exact phase is not given
+        self.waxing = waxing if waxing is not None else 1 <= (self.sign["Moon"] - self.sign["Sun"]) % 12 <= 6
+
+    def lord(self, h):
+        return LORD[(self.lagna + h - 1) % 12]
+
+    def benefics(self):
+        return {"Jupiter", "Venus", "Mercury"} | ({"Moon"} if self.waxing else set())
+
+    def malefics(self):
+        return {"Sun", "Mars", "Saturn", "Rahu", "Ketu"} | (set() if self.waxing else {"Moon"})
+
+    def in_h(self, h):
+        return [p for p in self.sign if self.house(p) == h]
+
+    def strong(self, p):
+        if p == "Moon":                                 # the Moon's strength is read from its phase (paksha bala)
+            return self.waxing and self.sign[p] != 7
+        return (dignity_of(p, self.sign[p]) in ("exalted", "moolatrikona", "own") or self.sign[p] in OWN.get(p, [])) and p not in self.combust
+
+    def weak(self, p):
+        if p == "Moon":
+            return (not self.waxing) or self.sign[p] == 7
+        return dignity_of(p, self.sign[p]) in ("debilitated", "enemy") or p in self.combust
 
     @classmethod
     def from_analysis(cls, r: dict):
@@ -102,7 +130,9 @@ class Chart:
         comb = [p for p, d in r["planets"].items() if "combust" in (d.get("strength_notes") or []) or d.get("combust")]
         varg = [p for p, d in r["planets"].items() if "vargottama" in (d.get("strength_notes") or [])]
         rt = [p for p, d in r["planets"].items() if d.get("retrograde")]
-        return cls(sg, lag, comb, varg, rt)
+        lon = {p["name"]: p["longitude"] for p in r["chart"]["planets"]}
+        wax = ((lon["Moon"] - lon["Sun"]) % 360) < 180 if "Moon" in lon and "Sun" in lon else None
+        return cls(sg, lag, comb, varg, rt, wax)
 
     def house(self, p):
         return (self.sign[p] - self.lagna) % 12 + 1
@@ -135,7 +165,33 @@ def atom(c: Chart, a: dict) -> bool:
     if k == "aspected_by": return c.sign[v[0]] in aspects(v[1], c.sign[v[1]])
     if k == "aspects_house": return (c.lagna + v[1] - 1) % 12 in aspects(v[0], c.sign[v[0]])
     if k == "alone": return not any(q != v and q not in ("Rahu", "Ketu") and c.sign[q] == c.sign[v] for q in c.sign)
+    # batch 2: house lords, benefic / malefic groups, kendra / trikona / dusthana, strong / weak
+    if k == "lord_in": return c.house(c.lord(v[0])) == v[1]
+    if k == "lords_together": a, b = c.lord(v[0]), c.lord(v[1]); return a != b and c.sign[a] == c.sign[b]
+    if k == "lord_with": a = c.lord(v[0]); return a != v[1] and c.sign[a] == c.sign[v[1]]
+    if k == "lord_dignity":
+        a = c.lord(v[0]); d = dignity_of(a, c.sign[a])
+        return d == v[1] or (v[1] == "own" and c.sign[a] in OWN.get(a, []))
+    if k == "lord_aspected_by": a = c.lord(v[0]); return c.sign[a] in aspects(v[1], c.sign[v[1]])
+    if k == "lords_exchange":
+        a, b = c.lord(v[0]), c.lord(v[1])
+        return a != b and c.house(a) == v[1] and c.house(b) == v[0]
+    if k == "benefic_in": return any(p in c.benefics() for p in c.in_h(v))
+    if k == "malefic_in": return any(p in c.malefics() for p in c.in_h(v))
+    if k == "no_malefic_in": return not any(p in c.malefics() for p in c.in_h(v))
+    if k == "no_benefic_in": return not any(p in c.benefics() for p in c.in_h(v))
+    if k in ("house_aspected_by_benefic", "house_aspected_by_malefic"):
+        grp = c.benefics() if k.endswith("benefic") else c.malefics()
+        hs = (c.lagna + v - 1) % 12
+        return any(hs in aspects(p, c.sign[p]) for p in grp)
+    if k == "strong": return c.strong(v)
+    if k == "weak": return c.weak(v)
+    if k in ("kendra", "trikona", "dusthana"): return c.house(v) in KTD[k]
+    if k in ("lord_kendra", "lord_trikona", "lord_dusthana"): return c.house(c.lord(v)) in KTD[k[5:]]
     raise ValueError("unknown atom " + k)
+
+
+KTD = {"kendra": (1, 4, 7, 10), "trikona": (1, 5, 9), "dusthana": (6, 8, 12)}
 
 
 def holds(c: Chart, cond: dict) -> bool:
@@ -144,20 +200,40 @@ def holds(c: Chart, cond: dict) -> bool:
     return all(atom(c, a) for a in cond["all"])
 
 
-def planets_in(cond: dict) -> list:
+PLANETS = {"Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"}
+
+
+def planets_in(cond: dict, c: "Chart" = None) -> list:
+    """The planets a rule's result rests on: those named, and the lords of the houses it names (batch 2)."""
     out = []
     for br in cond.get("any", [cond]):
+        if c is not None and len(cond.get("any", [])) > 1 and not all(atom(c, a) for a in br["all"]):
+            continue                                    # weigh only the branch that holds
         for a in br["all"]:
             (k, v), = a.items()
             if k == "lagna": out.append("@lagna")
-            elif k == "alone": out.append(v)
-            elif isinstance(v, list): out += [x for x in v if x in LORD or x in ("Sun", "Moon", "Rahu", "Ketu")]
+            elif k in ("alone", "strong", "weak", "kendra", "trikona", "dusthana"): out.append(v)
+            elif k.startswith("lord") and c is not None:
+                hs = v if isinstance(v, list) else [v]
+                if k in ("lords_together", "lords_exchange"):
+                    out += [c.lord(hs[0]), c.lord(hs[1])]          # both lords are named
+                else:
+                    out.append(c.lord(hs[0]))                      # lord_in [10, 4]: only the 10th lord is the subject
+                    if k == "lord_with": out.append(hs[1])
+            elif k in ("benefic_in", "malefic_in", "no_malefic_in", "no_benefic_in", "house_aspected_by_benefic", "house_aspected_by_malefic"):
+                continue
+            elif isinstance(v, list): out += [x for x in v if x in PLANETS]
     return list(dict.fromkeys(out))
 
 
 def weights(c: Chart, cond: dict):
     """(good, bad) multipliers for a matched rule, from the dignity of the planets it names (steps 1-4)."""
-    ps = planets_in(cond)
+    ps = planets_in(cond, c)
+    if ps == ["@lagna"] and "any" in cond and all(list(a)[0] == "lagna" for br in cond["any"] for a in br["all"]):
+        lags = [SIGNS.index(br["all"][0]["lagna"]) for br in cond["any"]]
+        for p in PLANETS - {"Rahu", "Ketu"}:            # "Venus as 11th lord" written as a list of lagnas: weigh Venus
+            if any(all(LORD[(L + h - 1) % 12] == p for L in lags) for h in range(1, 13)):
+                ps = [p]; break
     gs, bs = [], []
     for p in ps:
         if p == "@lagna":
@@ -178,7 +254,10 @@ def weights(c: Chart, cond: dict):
     return sum(gs) / len(gs), sum(bs) / len(bs)
 
 
-HOUSE_ATOMS = {"in_house", "lagna", "aspects_house"}
+HOUSE_ATOMS = {"in_house", "lagna", "aspects_house", "lord_in", "lords_together", "lord_with", "lord_dignity",
+               "lord_aspected_by", "lords_exchange", "benefic_in", "malefic_in", "no_malefic_in", "no_benefic_in",
+               "house_aspected_by_benefic", "house_aspected_by_malefic", "kendra", "trikona", "dusthana",
+               "lord_kendra", "lord_trikona", "lord_dusthana"}
 
 
 def uses_lagna(cond: dict) -> bool:
@@ -235,7 +314,8 @@ def sample_charts(n=400, seed=1515):
                 and min(abs(p["longitude"] - sun) % 360, 360 - abs(p["longitude"] - sun) % 360) < {"Mars": 17, "Mercury": 14, "Jupiter": 11, "Venus": 10, "Saturn": 15}[p["name"]]]
         varg = [p["name"] for p in v["planets"] if p.get("navamsa") == p["sign"]]
         rt = [p["name"] for p in v["planets"] if p.get("retrograde")]
-        out.append(Chart(sg, SIGNS.index(v["lagna"]["sign"]), comb, varg, rt))
+        moon = next(p for p in v["planets"] if p["name"] == "Moon")["longitude"]
+        out.append(Chart(sg, SIGNS.index(v["lagna"]["sign"]), comb, varg, rt, ((moon - sun) % 360) < 180))
     return out
 
 

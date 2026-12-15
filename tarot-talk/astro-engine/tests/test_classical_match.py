@@ -18,7 +18,7 @@ for r in D["rules"]:
     for t in r["traits"]:
         if t["key"] not in V: fails.append(r["id"] + ": unknown key " + t["key"])
     for br in r["cond"].get("any", [r["cond"]]):
-        if not 1 <= len(br["all"]) <= 3: fails.append(r["id"] + ": branch with %d atoms" % len(br["all"]))
+        if not 1 <= len(br["all"]) <= 4: fails.append(r["id"] + ": branch with %d atoms" % len(br["all"]))
 if len({r["id"] for r in D["rules"]}) != len(D["rules"]): fails.append("duplicate placement ids")
 
 # 2. client wording: short, no gate words, opposes symmetric
@@ -39,6 +39,15 @@ chk = [({"in_house": ["Jupiter", 4]}, True), ({"from_moon": ["Jupiter", 3]}, Tru
        ({"lagna": "Aries"}, True), ({"dignity": ["Mars", "exalted"]}, True), ({"with": ["Sun", "Mercury"]}, True),
        ({"aspected_by": ["Mars", "Jupiter"]}, True), ({"aspected_by": ["Sun", "Saturn"]}, True), ({"aspects_house": ["Saturn", 1]}, True),
        ({"alone": "Jupiter"}, True), ({"alone": "Sun"}, False), ({"not_in_sign": ["Venus", "Pisces"]}, False)]
+# batch 2 atoms on the same chart (Aries lagna: 10th lord Saturn in Libra = 7th; Moon waxing, Taurus 2nd from Aries Sun)
+chk += [({"lord_in": [10, 7]}, True), ({"lord_dignity": [10, "exalted"]}, True), ({"lord_with": [1, "Jupiter"]}, False),
+        ({"benefic_in": 4}, True), ({"malefic_in": 7}, True), ({"no_malefic_in": 4}, True), ({"kendra": "Jupiter"}, True),
+        ({"lord_kendra": 10}, True), ({"strong": "Mars"}, True), ({"weak": "Mercury"}, True), ({"lords_exchange": [1, 10]}, False),
+        ({"house_aspected_by_benefic": 10}, True), ({"lords_together": [1, 8]}, False)]
+# exchange by houses: Taurus lagna, Venus in Capricorn (9th), Saturn in Taurus (1st) = 1-9 exchange, not 1-10
+cx = M.Chart(dict(c.sign, Venus=S["Capricorn"], Saturn=S["Taurus"]), S["Taurus"])
+if not M.atom(cx, {"lords_exchange": [1, 9]}) or M.atom(cx, {"lords_exchange": [1, 10]}): fails.append("lords_exchange compares planets, not houses")
+if M.planets_in({"all": [{"lord_in": [10, 4]}]}, c) != ["Saturn"]: fails.append("lord_in weighs a planet the rule does not name")
 for a, want in chk:
     if M.atom(c, a) != want: fails.append("atom %s gave %s" % (a, not want))
 g, b = M.weights(c, {"all": [{"in_house": ["Sun", 1]}]})
