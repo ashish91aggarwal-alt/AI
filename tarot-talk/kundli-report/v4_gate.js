@@ -7,7 +7,7 @@ let fail = 0; const bad = m => { fail++; console.log("FAIL " + m); };
 for (const [name, date, time, lat, lon, tz] of PEOPLE) {
   const pack = JSON.parse(execFileSync("python3", [path.join(__dirname, "..", "astro-engine", "engine", "report_pack.py"), "--date", date, "--time", time, "--lat", String(lat), "--lon", String(lon), "--tz", String(tz), "--today", TODAY], { encoding: "utf8", maxBuffer: 64 << 20 }));
   const R = K.buildReport({ name, date, time, place: { name: "Test", lat, lon, tz: "Asia/Kolkata" }, scope: "complete", today: TODAY, pack });
-  const want = ["W", "N", "T", "Y", "A", "L", "R", "X"]; for (const ch of want) if (!R.sections.some(s => s.ch === ch)) bad(name + ": chapter " + ch + " missing");
+  const want = ["W", "N", "Y", "T", "A", "L", "R", "X"]; for (const ch of want) if (!R.sections.some(s => s.ch === ch)) bad(name + ": chapter " + ch + " missing");
   const txt = K.renderText ? K.renderText(R) : R.sections.map(s => s.blocks.map(b => JSON.stringify(b)).join("\n")).join("\n");
   // 1. no sentence of 7+ words twice (notes and table headers excepted)
   const seen = new Map();
@@ -19,7 +19,7 @@ for (const [name, date, time, lat, lon, tz] of PEOPLE) {
   for (const s of R.sections) if (s.id !== "w_planets") for (const b of s.blocks) if (b.t === "cards") for (const it of b.items) if (/ · \d+(st|nd|rd|th) house/.test(it.h)) bad(name + ": planet card outside Who you are (" + s.id + ")");
   const pc = R.sections.find(s => s.id === "w_planets"); if (!pc || pc.blocks.find(b => b.t === "cards").items.length !== 9) bad(name + ": not nine planet cards");
   // 3. each remedy once
-  const rem = R.sections.find(s => s.id === "r_remedies"), rows = rem ? rem.blocks.filter(b => b.t === "table").flatMap(b => b.rows.map(r => r[0])) : [];
+  const rem = R.sections.find(s => s.id === "r_kinds"), rows = rem ? rem.blocks.filter(b => b.t === "table").flatMap(b => b.rows.map(r => r[0])) : [];
   if (new Set(rows).size !== rows.length) bad(name + ": a remedy printed twice");
   if (!rows.length) bad(name + ": no remedies");
   console.log(name + ": " + R.sections.length + " sections, " + rows.length + " remedies");
