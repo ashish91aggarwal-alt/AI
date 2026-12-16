@@ -199,6 +199,24 @@ def sav_income_house(chart):
             "source": "single modern teacher (scouted); logic = 11th as gains from a house (bhavat bhavam, B)"}
 
 
+# Planet in the 7th house of the navamsha (D9) and the partner's temperament. Tier C: a single modern
+# teacher (scouted 16 Dec 2026); classical texts read the 7th lord and its navamsha instead. Traits only,
+# never fidelity, harm or a marriage verdict; wording softened from the reel ("obsessive" -> intense).
+D9_SEVENTH_NATURE = {
+    "Venus": "romantic, with an eye for style and beauty",
+    "Mars": "energetic and protective, can be quick-tempered",
+    "Rahu": "intense, clever and unconventional",
+    "Ketu": "detached, spiritual or inward-looking",
+}
+
+
+def d9_seventh_partner_nature(planets_in_d9_7th):
+    """Temperament hints for the partner from planets in the D9 7th house. Tier C."""
+    hits = {p: D9_SEVENTH_NATURE[p] for p in planets_in_d9_7th if p in D9_SEVENTH_NATURE}
+    return {"rule": "d9_seventh_partner_nature", "tier": "C", "traits": hits,
+            "source": "single modern teacher (@officiallovegautam DT9ZhIWk2Rn); not a classical verse"}
+
+
 def lore_for_chart(chart):
     moon = next(p for p in chart["planets"] if p["name"] == "Moon")
     j = moon["nakshatra_no"]
