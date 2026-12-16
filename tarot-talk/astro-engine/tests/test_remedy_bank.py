@@ -44,7 +44,8 @@ IGNORED = {  # not remedies: descriptions, effects, evidence notes, safety patte
     "remedy_universe.NAKSHATRA_SOURCE": "source note", "remedy_universe.MISSING_TODO": "to-do list", "remedy_universe.NAVAGRAHA_STOTRA_SOURCE": "source note", "remedy_universe.JAIMINI_AK": "source note", "remedy_universe.KP_SIG": "source note", "remedy_audit.PRACTICE_NAME": "regex of practice names for dedupe", "remedy_audit.TAGS": "audit tags", "remedy_audit.HINDI_SUBST": "audit word map", "remedy_audit.SUBST": "audit word map", "remedy_audit.SKIP": "audit keys",
     "remedy_systems.SYSTEMS": "registry of systems", "remedy_checklist.CHECKLIST": "reference checklist",
     "vastu16.ZONES": "zone names and meanings", "vastu16.ZONE_TIER": "source note", "vastu16.AVOID": "what we never advise",
-    "vastu16.HOW_TO_MEASURE": "how to read a compass", "vastu16.ELEMENT": "element map", "vastu16.MAIN": "labels"}
+    "vastu16.HOW_TO_MEASURE": "how to read a compass", "vastu16.ELEMENT": "element map", "vastu16.MAIN": "labels",
+    "vastu_layout.ROOMS": "room placement rules with verse refs (layout check, not remedies)", "vastu_layout.ROOM_ALIAS": "labels"}
 
 
 def scan():

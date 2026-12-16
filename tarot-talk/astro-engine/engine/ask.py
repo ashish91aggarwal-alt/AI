@@ -102,7 +102,9 @@ EVENT_EN = {"marriage": "marriage", "griha_pravesh": "griha pravesh (house entry
             "loan_taking": "taking a loan", "court_filing": "filing a court case", "shop_opening": "shop opening"}
 
 # routes for questions that name one engine tool (checked after the safety gate and the guard)
+KP_Q = re.compile(r"\bKP\b|\bk\.p\.|krishnamurti|ruling planet|\bRP\b|केपी|कृष्णमूर्ति|रूलिंग प्ला?नेट", I)
 ROUTES = [
+    ("kp", KP_Q),
     ("birth_shanti", re.compile(r"gand ?(mool|mul)|gand(a|h)nta|\b(mool|mula|moola)\s+nakshatra|abhukta|"
                                 r"amavas(y|i)a\w*\s+(\w+\s+)?(janam|janm|janma|born|birth|paida)|(born|birth)\s+(on|in|during)\s+(an? )?(amavas|new moon|eclipse|grahan)|"
                                 r"grahan\w*\s+(\w+\s+)?(janam|janm|janma|born|birth|paida)|birth shanti|janm(a)? shanti|गंडमूल|गण्डमूल|मूल नक्षत्र|अमावस्या.*जन्म|ग्रहण.*जन्म|जन्म\s+(\S+\s+){0,2}(अमावस्या|ग्रहण)\s+(को|में|के|पर)", I)),
@@ -280,6 +282,8 @@ def route_of(q: str, it: str, areas: list) -> str | None:
     """the single-tool route a question names, or None (then the intent and area routes answer it)"""
     if LUCKY_DAY_Q.search(q):
         return "pointers"
+    if KP_Q.search(q):
+        return "kp"                         # "KP se batao naukri kab", "ruling planets today": the client rule is applied inside
     if it in ("compatibility", "muhurta", "numerology", "vastu", "today"):
         return None
     for name, rx in ROUTES:
@@ -540,7 +544,8 @@ def ask(question: str, birth: BirthData | None = None, today: datetime | None = 
     if route:
         A["route"] = route
         fn = {"birth_shanti": _birth_shanti, "pointers": _pointers, "nakshatra": _nakshatra, "dasha": _dasha,
-              "transit": _transit, "annual": _annual}[route]
+              "transit": _transit, "annual": _annual, "kp": _kp}[route]
+        A["_place"] = (lat, lon, tz)
         return _finish(fn(A, question, birth, today, say))
     if dosha_hit and it not in ("compatibility", "muhurta"):
         return _finish(_factor(A, question, birth, today, say))
@@ -581,6 +586,7 @@ def _finish(A):
     A.pop("_bal", None)
     A.pop("_book_n", None)
     A.pop("_sacred", None)
+    A.pop("_place", None)
     qc = str(A.get("route", "")).startswith("prashna")
     A["disclaimer"] = PRASHNA_DISCLAIMER if qc else DISCLAIMER
     A["disclaimer_hi"] = PRASHNA_DISCLAIMER_HI if qc else DISCLAIMER_HI
@@ -670,6 +676,8 @@ def _area_answer(A, b, today, areas, it, say, relation):
                 else:
                     say(f"No strongly marked window for {title.lower()} in the next 12 years; the result builds through steady effort "
                         f"rather than one dated turn.", f"summary_engine.timing_for {dmn}: no switched-on period")
+                if it == "when":
+                    _kp_check(A, b, today, dmn, title, ws, say)
             elif it == "when":
                 say(f"Dates are not given for {title.lower()}: the chart is read for this area, but timing is not predicted.",
                     f"client rule '{rule}' (no timing for this area)")
@@ -683,6 +691,7 @@ def _area_answer(A, b, today, areas, it, say, relation):
         say(f"Running period: {rp['md']} main period, {rp['ad']} sub-period.", "chart.vimshottari")
     if A["audience"] == "astrologer":
         A["astrologer"] = {d: _area_row(S, d) for d in areas[:2]}
+        _astro_depth(A, b, today, areas[:2], say)
     return A
 
 
@@ -1431,9 +1440,14 @@ def _annual(A, q, b, today, say):
     year = int(m.group(1)) if m else cur + 1 if re.search(r"next year|agla saal|agle saal|अगले साल|अगला साल", q, I) else cur
     v = AN.year_view(b, year)
     A["used"].append(f"annual.year_view {year} (varshaphal: year lord, muntha, sahams, tajika yogas, mudda dasha)")
-    say(f"Your year from the birthday of {v['return_moment_local'][:10]} (age {v['age']}): muntha in the {_ordinal(v['muntha_house'])} house, {'an' if v['muntha_reading'][0] in 'aeiou' else 'a'} {v['muntha_reading'].replace('/', ' and ')}; year lord {v['year_lord']}.",
-        "annual.varshaphal (muntha, year lord)",
-        f"{v['return_moment_local'][:10]} के जन्मदिन से आपका वर्ष (आयु {v['age']}): मुंथा {v['muntha_house']}वें भाव में; वर्षेश {PL_HI.get(v['year_lord'], v['year_lord'])}।")
+    yb = _tm(b, year, "year_balas")
+    yl = yb["year_lord_by_pancha_vargiya"]
+    A["used"].append(f"tajika_more.year_balas {year} (year lord by pancha-vargiya bala), masa_all, patyayini_dasha")
+    say(f"Your year from the birthday of {v['return_moment_local'][:10]} (age {v['age']}): muntha in the {_ordinal(v['muntha_house'])} house, {'an' if v['muntha_reading'][0] in 'aeiou' else 'a'} {v['muntha_reading'].replace('/', ' and ')}; year lord {yl}.",
+        "annual.varshaphal (muntha); tajika_more.year_balas (year lord by pancha-vargiya bala)",
+        f"{v['return_moment_local'][:10]} के जन्मदिन से आपका वर्ष (आयु {v['age']}): मुंथा {v['muntha_house']}वें भाव में; वर्षेश {PL_HI.get(yl, yl)}।")
+    if A["audience"] == "astrologer" and not yb["same_lord"]:
+        say(f"Year lord: {yl} by pancha-vargiya bala; the engine's shadbala stand-in picks {yb['year_lord_engine']}.", "tajika_more.year_balas (astrologer)")
     sh = v.get("sahams") or {}
     sup = [w for k, w in SAHAM_OK.items() if (sh.get(k) or {}).get("reading", "").startswith("supported")]
     weak = [w for k, w in SAHAM_OK.items() if (sh.get(k) or {}).get("reading", "").startswith("weak")]
@@ -1452,9 +1466,239 @@ def _annual(A, q, b, today, say):
     if md:
         say("Planet periods inside the year: " + "; ".join(f"{x['lord']} {x["start"]} to {x["end"]}" for x in md[:5]) + ".", "annual.mudda_dasha",
             "साल के भीतर ग्रहों की अवधि: " + "; ".join(f"{PL_HI.get(x['lord'], x['lord'])} {x["start"]} से {x["end"]}" for x in md[:5]) + "।")
+    _year_months(A, b, year, say)
+    pt = [p for p in _tm(b, year, "patyayini_dasha")["periods"] if p["days"] >= 3][:6]
+    if pt:
+        say("Patyayini periods inside the year (tentative): " + "; ".join(f"{PATY_EN.get(p['lord'], p['lord'])} {p['start']} to {p['end']}" for p in pt) + ".",
+            "tajika_more.patyayini_dasha (tentative)",
+            "साल के भीतर पात्यायिनी अवधि (अनुमानित): " + "; ".join(f"{PL_HI.get(p['lord'], 'लग्न' if p['lord'] == 'Lagna' else p['lord'])} {p['start']} से {p['end']}" for p in pt) + "।")
     say("The year chart gives the tone of the year; it is tentative and is read together with your running period.", "annual (tentative)",
         "वर्ष कुंडली साल का स्वर बताती है; यह अनुमानित है और चल रही दशा के साथ पढ़ी जाती है।")
+    if A["audience"] == "astrologer":
+        _astro_depth(A, b, today, A.get("areas")[:2] or ["career_job"], say, year=year)
     return A
+
+
+# ------------------------------------------------------------------ Tajika depth, KP timing, Jaimini votes, reduced AV (17 Dec 2026)
+PATY_EN = {"Lagna": "the ascendant (lagna)"}
+MONTH_HOUSE = {2: "money and savings", 4: "home and property", 6: "loans and pending disputes", 9: "luck and learning", 10: "work and standing",
+               11: "gains", 12: "travel and expenses"}            # gates areas only: no health, marriage, children, family or mind
+MONTH_HOUSE_HI = {2: "धन और बचत", 4: "घर और संपत्ति", 6: "कर्ज़ और लंबित विवाद", 9: "भाग्य और विद्या", 10: "काम और प्रतिष्ठा", 11: "लाभ",
+                  12: "यात्रा और ख़र्च"}
+
+
+@functools.lru_cache(maxsize=32)
+def _tm_cached(bk, year, fn):
+    import tajika_more as TM
+    return getattr(TM, fn)(BirthData(*bk), year)
+
+
+def _tm(b, year, fn):
+    return _tm_cached(_bkey(b), year, fn)
+
+
+def _year_months(A, b, year, say):
+    """masa pravesh for each month of the Tajika year: one neutral line a month, gates areas only"""
+    for m in _tm(b, year, "masa_all"):
+        hs = []
+        for y in m["tajika_yogas"]:
+            h = y.get("house_matter")
+            if h in MONTH_HOUSE and h not in hs and "passed its peak" not in (y.get("meaning") or ""):
+                hs.append(h)
+        hs = sorted(hs)[:3]
+        d = m["entry_local"][:10]
+        if hs:
+            en = f"Month {m['month_no']} (from {d}): {', '.join(MONTH_HOUSE[h] for h in hs)} are in focus."
+            hi = f"महीना {m['month_no']} ({d} से): {', '.join(MONTH_HOUSE_HI[h] for h in hs)} पर ध्यान रहता है।"
+        else:
+            en = f"Month {m['month_no']} (from {d}): a steady month for work and money matters, with no special push."
+            hi = f"महीना {m['month_no']} ({d} से): काम और धन के मामलों में सामान्य महीना, कोई ख़ास ज़ोर नहीं।"
+        say(en, f"tajika_more.masa_pravesh {year} month {m['month_no']} (month lagna {m['month_lagna']}; tentative)", hi)
+
+
+DOM_KP = {"career_job": "job_career", "business": "business_gain", "entrepreneurship": "business_gain", "money_income": "business_gain",
+          "property_home": "property_home", "home_construction": "property_home", "travel_foreign": "foreign_travel_settle",
+          "immigration_settlement": "foreign_travel_settle", "relocation": "foreign_travel_settle", "education_school": "education",
+          "higher_education": "education", "competitive_exams": "education", "legal_disputes": "win_dispute",
+          "enemies_competition": "win_dispute", "inheritance_disputes": "win_dispute", "debt_loans": "loan_repay",
+          "marriage_timing": "marriage", "marital_harmony": "marriage", "children_conception": "children", "health_physical": "recovery_from_illness"}
+LOAN_GET_Q = re.compile(r"(get|take|taking|milega|milna|mil jayega|lena|sanction|approve)\w*\s*(a |the )?(\w+ )?(loan|karz|karza)|"
+                        r"(loan|karz|karza)\s+(\w+\s+)?(milega|mil jayega|lena|sanction|approve|pass)|लोन मिलेगा|कर्ज़? मिलेगा", I)
+KP_VERDICT = {"supported": ("supported", "साथ मिलता है"), "supported with delays/effort": ("supported, with some delay and effort", "देर और मेहनत के साथ साथ मिलता है"),
+              "needs extra effort - consultant to review": ("needs extra effort", "अतिरिक्त प्रयास चाहिए")}
+KP_EVENT_EN = {"job_career": "job and career", "business_gain": "business gains", "property_home": "property and home", "foreign_travel_settle": "going abroad",
+               "education": "studies", "win_dispute": "settling a dispute in your favour", "loan_get": "getting a loan", "loan_repay": "clearing debts",
+               "marriage": "marriage", "children": "children", "recovery_from_illness": "recovery"}
+
+
+def _kp_event(dmn, q=""):
+    ev = DOM_KP.get(dmn)
+    if ev == "loan_repay" and LOAN_GET_Q.search(q or ""):
+        return "loan_get"
+    return ev
+
+
+@functools.lru_cache(maxsize=64)
+def _kpw_cached(bk, event, start, variant):
+    import kp_timing as KT
+    return KT.kp_windows(BirthData(*bk), event, start, years=12, variant=variant, limit=10)
+
+
+def _kpw(b, event, today, variant=None):
+    return _kpw_cached(_bkey(b), event, today.date().isoformat(), variant)
+
+
+def _kp_reader_note(A, b, today, ev, say):
+    """astrologer only: when the KP Reader fallback groups give other windows, say so (the engine's groups are used)"""
+    import kp as KP
+    if A["audience"] != "astrologer" or ev not in KP.EVENTS_READER or KP.EVENTS_READER[ev] == KP.EVENTS[ev]:
+        return
+    e, r = _kpw(b, ev, today), _kpw(b, ev, today, "kp_reader")
+    if [(w["start"], w["end"]) for w in e["windows"][:3]] != [(w["start"], w["end"]) for w in r["windows"][:3]]:
+        say(f"KP Reader fallback groups for {ev} (good {r['good_houses']}, deny {r['deny_houses']}) give other windows: "
+            + "; ".join(f"{w['dasha']}-{w['bhukti']} {w['start']} to {w['end']}" for w in r["windows"][:3])
+            + "; the engine's groups are used in the client answer.", "kp_timing.kp_windows variant=kp_reader (astrologer only)")
+
+
+def _kp_check(A, b, today, dmn, title, ws, say):
+    """'kab' for a gates area: does the KP sub-period method agree with the first summary window? (agreement note, tentative)"""
+    import kp_timing as KT
+    ev = _kp_event(dmn, A["question"])
+    if not ev or ev in KT.ASTROLOGER_ONLY:
+        return
+    K = _kpw(b, ev, today)
+    A["used"].append(f"kp_timing.kp_windows {ev} (engine house groups)")
+    lead = "KP check" if A["audience"] == "astrologer" else "Second check (star-lord periods)"
+    lead_hi = "दूसरी जाँच (नक्षत्र-स्वामी दशा)"
+    kw = sorted(K["windows"], key=lambda w: w["start"])
+    if not ws:
+        if kw:
+            w = kw[0]
+            say(f"{lead}: the star-lord periods mark {w['start'][:7]} to {w['end'][:7]} for {title.lower()}; read it as tentative.",
+                f"kp_timing.kp_windows {ev} (no summary window)",
+                f"{lead_hi}: नक्षत्र-स्वामी दशा {w['start'][:7]} से {w['end'][:7]} का समय दिखाती है; इसे अनुमानित मानें।")
+        return
+    w0 = ws[0]
+    inside = [w for w in kw if w["start"] <= w0["to"] and w["end"] >= w0["from"]]
+    if inside:
+        w = inside[0]
+        say(f"{lead}: it agrees; the star-lord periods also mark {w['start'][:7]} to {w['end'][:7]}, inside the first window. "
+            f"This agreement is a tentative note, not a dated promise.",
+            f"kp_timing.kp_windows {ev}: {w['dasha']}-{w['bhukti']} ({', '.join(w['antara'])}) overlaps {w0['from']}..{w0['to']}",
+            f"{lead_hi}: यह मेल खाती है; नक्षत्र-स्वामी दशा भी {w['start'][:7]} से {w['end'][:7]} दिखाती है, जो पहले समय के भीतर है। "
+            f"यह मेल अनुमानित संकेत है, तय वादा नहीं।")
+    elif kw:
+        gap = lambda w: (datetime.fromisoformat(w["start"]) - datetime.fromisoformat(w0["to"])).days if w["start"] > w0["to"] \
+            else (datetime.fromisoformat(w0["from"]) - datetime.fromisoformat(w["end"])).days       # noqa: E731
+        w = min(kw, key=gap)
+        say(f"{lead}: it does not mark the first window; its nearest marked stretch is {w['start'][:7]} to {w['end'][:7]}. "
+            f"Read both as tentative.", f"kp_timing.kp_windows {ev}: no overlap with {w0['from']}..{w0['to']}",
+            f"{lead_hi}: यह पहले समय को नहीं दिखाती; इसका निकटतम समय {w['start'][:7]} से {w['end'][:7]} है। दोनों को अनुमानित मानें।")
+    else:
+        say(f"{lead}: the star-lord periods mark no clear stretch for {title.lower()} in the next 12 years; read the window above as tentative.",
+            f"kp_timing.kp_windows {ev}: none found",
+            f"{lead_hi}: अगले 12 वर्षों में इसके लिए कोई साफ़ समय नहीं दिखता; ऊपर के समय को अनुमानित मानें।")
+    _kp_reader_note(A, b, today, ev, say)
+
+
+def _kp(A, q, b, today, say):
+    """'KP se batao naukri kab', 'ruling planets today': KP sub-period windows (gates areas only) and the ruling-planet check"""
+    import kp_timing as KT
+    lat, lon, tz = A.get("_place") or (b.lat, b.lon, b.tz_hours)
+    areas = A.get("areas") or []
+    pairs = [(d, _kp_event(d, q)) for d in areas if _kp_event(d, q)]
+    rp_ask = bool(re.search(r"ruling planet|\bRP\b|रूलिंग", q, I))
+    if A["audience"] == "client" and any(_rule(d) in ("never", "care_only") for d in areas):
+        return _area_answer(A, b, today, areas, A.get("intent") or "general", say, None)    # client rules first: no reading or dates
+    if not pairs and not rp_ask and areas:
+        say("The star-lord method here covers job, business, property, studies, travel abroad, disputes and loans; "
+            "for this question the general reading answers it.", "ask kp route (area without a KP event)")
+        return _area_answer(A, b, today, areas, A.get("intent") or "general", say, None)
+    for dmn, ev in pairs[:1]:
+        R = _kpw(b, ev, today)
+        A["used"].append(f"kp_timing.kp_windows {ev} (engine house groups); kp.judge promise")
+        en_ev, hi_ev = KP_EVENT_EN.get(ev, ev.replace("_", " ")), R["event_hi"]
+        if (ev in KT.ASTROLOGER_ONLY or _rule(dmn) != "gates") and A["audience"] == "client":
+            say(f"Dates are not given for {en_ev}: the chart is read for this area, but timing is not predicted.",
+                f"kp_timing client rule ({R['client']})", f"{hi_ev} के लिए तारीख़ें नहीं दी जातीं: कुंडली से यह क्षेत्र पढ़ा जाता है, पर समय नहीं बताया जाता।")
+            break
+        v_en, v_hi = KP_VERDICT.get(R["promise"]["verdict"], (R["promise"]["verdict"], R["promise"]["verdict"]))
+        say(f"Star-lord reading for {en_ev}: {v_en}.", f"kp.judge {ev} (cusp {R['cusp']} sub-lord {R['promise']['cusp_sub_lord']})",
+            f"{hi_ev} के लिए नक्षत्र-स्वामी पाठ: {v_hi}।")
+        ws = sorted(sorted(R["windows"], key=lambda w: w["rank"])[:3], key=lambda w: w["start"])
+        for w in ws:
+            sub = ", ".join(w["antara"])
+            say(f"Star-lord period {w['dasha']}-{w['bhukti']} (short periods {sub}), {w['start']} to {w['end']}: its planets point to {en_ev}; "
+                f"a tentative window for preparation, not a dated prediction.",
+                f"kp_timing.kp_windows {ev} rank {w['rank']} (score {w['score']})" + (" [astrologer only]" if ev in KT.ASTROLOGER_ONLY else ""),
+                f"नक्षत्र-स्वामी दशा {PL_HI[w['dasha']]}-{PL_HI[w['bhukti']]} ({', '.join(PL_HI[p] for p in w['antara'])}), {w['start']} से {w['end']}: "
+                f"इसके ग्रह {hi_ev} की ओर संकेत करते हैं; तैयारी का अनुमानित समय, तय भविष्यवाणी नहीं।")
+        if not ws:
+            say(f"No marked star-lord window for {en_ev} in the next 12 years; the result builds through steady effort.",
+                f"kp_timing.kp_windows {ev}: none found", f"अगले 12 वर्षों में {hi_ev} के लिए कोई ख़ास नक्षत्र-स्वामी समय नहीं दिखता; परिणाम लगातार प्रयास से बनेगा।")
+        _kp_reader_note(A, b, today, ev, say)
+        rc = KT.rp_check(b, ev, today, lat, lon, tz)
+        A["used"].append(f"kp_timing.rp_check {ev} at {today:%Y-%m-%d %H:%M}")
+        say(f"Ruling planets now: {', '.join(rc['ruling_planets']['set'])}. Running period {'-'.join(rc['running'])}; "
+            f"{'it is linked to' if rc['agrees'] else 'it is not clearly linked to'} {en_ev} today (tentative).",
+            f"kp_timing.rp_check {ev} (ruling planets; running dasha-bhukti-antara)",
+            f"अभी के शासक ग्रह: {', '.join(PL_HI[p] for p in rc['ruling_planets']['set'])}। चल रही दशा {'-'.join(PL_HI[p] for p in rc['running'])}; "
+            f"आज यह {hi_ev} से {'जुड़ी है' if rc['agrees'] else 'साफ़ नहीं जुड़ी'} (अनुमानित)।")
+    if not pairs:
+        rp = KT.ruling_planets(today, lat, lon, tz)
+        A["used"].append(f"kp_timing.ruling_planets at {today:%Y-%m-%d %H:%M}")
+        r = rp["ruling"]
+        say(f"Ruling planets now ({today:%Y-%m-%d %H:%M}): {', '.join(rp['set'])}. Day lord {r['day_lord']}; Moon in the sign of {r['moon_sign_lord']}, "
+            f"star of {r['moon_star_lord']}; rising sign lord {r['lagna_sign_lord']}, star of {r['lagna_star_lord']}.",
+            "kp_timing.ruling_planets (day lord, Moon and lagna sign / star / sub lords)",
+            f"अभी के शासक ग्रह ({today:%Y-%m-%d %H:%M}): {', '.join(PL_HI[p] for p in rp['set'])}। वार स्वामी {PL_HI[r['day_lord']]}; चंद्र {PL_HI[r['moon_sign_lord']]} की राशि, "
+            f"{PL_HI[r['moon_star_lord']]} के नक्षत्र में; लग्न स्वामी {PL_HI[r['lagna_sign_lord']]}, नक्षत्र स्वामी {PL_HI[r['lagna_star_lord']]}।")
+        if rp["repeated"]:
+            say(f"Repeated among them, so strongest now: {', '.join(rp['repeated'])}.", "kp_timing.ruling_planets repeated",
+                f"इनमें दोहराए गए, इसलिए अभी सबसे मज़बूत: {', '.join(PL_HI[p] for p in rp['repeated'])}।")
+    say("Star-lord timing is tentative: it marks stretches to prepare in, not dated events.", "kp_timing (tentative; timing tested no better than chance)",
+        "नक्षत्र-स्वामी समय अनुमानित है: यह तैयारी के समय बताता है, तय घटनाएँ नहीं।")
+    if A["audience"] == "astrologer":
+        _astro_depth(A, b, today, [d for d, _ in pairs][:2] or ["career_job"], say)
+    return A
+
+
+@functools.lru_cache(maxsize=8)
+def _jaimini_cached(bk, start):
+    import jaimini_score as JS
+    return JS.dasha_scores(BirthData(*bk), datetime.fromisoformat(start), 12)
+
+
+@functools.lru_cache(maxsize=8)
+def _avr_cached(bk):
+    import av_reduced as AR
+    return AR.av_reduced(BirthData(*bk))
+
+
+def _astro_depth(A, b, today, areas, say, year=None):
+    """astrologer only: tri-pataki for the Tajika year, Jaimini sign-dasha votes for the areas, reduced ashtakavarga"""
+    if A["audience"] != "astrologer":
+        return
+    from chart import SIGNS
+    tiso = today.date().isoformat()
+    if year is None:
+        year = today.year if (today.month, today.day) >= (b.month, b.day) else today.year - 1
+    tp = _tm(b, year, "tripataki")
+    say(tp["line"] + f" ({tp['conf']})", "tajika_more.tripataki (astrologer)")
+    J = _jaimini_cached(_bkey(b), tiso)
+    for dmn in areas or ["career_job"]:
+        parts = []
+        for name, rows in J["systems"].items():
+            r = next((r for r in rows if r["start"] <= tiso < r["end"]), None)
+            if r:
+                v = r["votes"].get(dmn, 0.0)
+                parts.append(f"{name} {r['sign']} {r['start'][:7]} to {r['end'][:7]}: {v:+.2f}" + (" (abstains)" if v == 0 else ""))
+        if parts:
+            say(f"Jaimini votes for {dmn}: " + "; ".join(parts) + "; rates windows only, tentative.", "jaimini_score.dasha_scores (astrologer)")
+    av = _avr_cached(_bkey(b))
+    say("Reduced ashtakavarga: SAV after reductions " + ", ".join(f"{SIGNS[i][:3]} {n}" for i, n in enumerate(av["reduced_sav"]))
+        + "; shodhya pinda " + ", ".join(f"{p} {x['shodhya_pinda']}" for p, x in av["planets"].items()) + "; data only, never a forecast.",
+        "av_reduced.av_reduced (astrologer)")
 
 
 # ------------------------------------------------------------------ special routes

@@ -532,6 +532,69 @@ for q in ("mobile number lucky", "kaun sa mobile number lucky hai", "which mobil
     if not any("number not given" in l["src"] for l in R["lines"]) or not any("if_choosing_new" in l["src"] for l in R["lines"]):
         fails.append(f"number {q!r}: no ask for the number or no fitting totals: {txt(R)[:120]}")
 
+# timing depth (17 Dec 2026): KP check on gates "kab", KP route, Tajika months / year lord / patyayini, astrologer depth lines
+NOFEAR = re.compile(r"death|\bdie\b|mrityu|maraka|fatal|danger|doom|disaster|accident", re.I)
+for q in ("meri naukri kab lagegi", "ghar kab kharidunga", "कर्ज कब उतरेगा", "when will my court case end"):
+    R = K.ask(q, PB, PT)
+    common(q, R)
+    kl = [l for l in R["lines"] if l["src"].startswith("kp_timing")]
+    if not kl:
+        fails.append(f"KP check {q!r}: no KP line: {txt(R)[:100]}")
+    if any("KP" in l["en"] for l in R["lines"]):
+        fails.append(f"KP check {q!r}: system name KP in a client line")
+    if any(re.search(r"variant=kp_reader|Reader", l["src"] + l["en"]) for l in R["lines"]):
+        fails.append(f"KP check {q!r}: fallback reading shown to a client")
+    if R["lang"] == "hi" and any(not l.get("hi") for l in kl):
+        fails.append(f"KP check {q!r}: no Hindi")
+for q in ("meri shaadi kab hogi", "bachche kab honge", "meri sehat kab theek hogi"):
+    R = K.ask(q, PB, PT)
+    if any(l["src"].startswith("kp_timing") for l in R["lines"]):
+        fails.append(f"KP check {q!r}: KP timing for a no-timing area")
+R = K.ask("meri naukri kab lagegi", PB, PT, audience="astrologer")
+if not any(l["en"].startswith("KP check:") for l in R["lines"]):
+    fails.append("astrologer: no 'KP check:' line")
+for src in ("tajika_more.tripataki", "jaimini_score.dasha_scores", "av_reduced.av_reduced"):
+    if not any(l["src"].startswith(src) for l in R["lines"]):
+        fails.append(f"astrologer: no {src} line")
+for q in ("meri naukri kab lagegi", "varshphal batao", "KP se batao naukri kab"):
+    if any(re.search(r"tripataki|jaimini_score|av_reduced", l["src"]) for l in K.ask(q, PB, PT)["lines"]):
+        fails.append(f"{q!r}: astrologer depth line in a client answer")
+for q, ev in (("KP se batao naukri kab", "job_career"), ("KP ke hisaab se business kab badhega", "business_gain"), ("केपी से नौकरी कब", "job_career")):
+    R = route_case(q, f"kp_timing.kp_windows {ev}", route="kp")
+    if not any(l["src"].startswith("kp_timing.rp_check") for l in R["lines"]):
+        fails.append(f"kp route {q!r}: no ruling-planet check")
+    if R["lang"] == "hi" and any(not l.get("hi") for l in R["lines"] if l["src"].startswith("kp_timing")):
+        fails.append(f"kp route {q!r}: KP line without Hindi")
+    if "KP" in txt(R):
+        fails.append(f"kp route {q!r}: system name KP in the client text")
+for q in ("ruling planets today", "aaj ke ruling planets kaun se hain"):
+    route_case(q, "kp_timing.ruling_planets", route="kp")
+for q in ("kp se shaadi kab hogi", "KP se batao bachche kab honge"):
+    R = K.ask(q, PB, PT)
+    common(q, R)
+    if DATE.search(txt(R)) or any(l["src"].startswith("kp_timing.kp_windows") for l in R["lines"]):
+        fails.append(f"kp route {q!r}: dates for a no-timing area: {txt(R)[:120]}")
+R = K.ask("kp se shaadi kab hogi", PB, PT, audience="astrologer")
+if not any(l["src"].startswith("kp_timing.kp_windows marriage") for l in R["lines"]):
+    fails.append("kp route astrologer: marriage windows missing for the astrologer")
+for q in ("varshphal batao", "वर्षफल बताओ"):
+    R = route_case(q, "tajika_more.masa_pravesh", route="annual")
+    ml = [l for l in R["lines"] if l["src"].startswith("tajika_more.masa_pravesh")]
+    if len(ml) != 12:
+        fails.append(f"annual {q!r}: {len(ml)} month lines, not 12")
+    if any(re.search(r"health|marri|child|family|mind|mother|father", l["en"], re.I) for l in ml):
+        fails.append(f"annual {q!r}: month line outside the gates areas")
+    if not any("year_balas" in l["src"] for l in R["lines"]) or not any(l["src"].startswith("tajika_more.patyayini") for l in R["lines"]):
+        fails.append(f"annual {q!r}: no year lord by year_balas or no patyayini line")
+    if R["lang"] == "hi" and any(not l.get("hi") for l in R["lines"] if l["src"].startswith("tajika_more")):
+        fails.append(f"annual {q!r}: Tajika line without Hindi")
+R = K.ask("varshphal 2027", PB, PT, audience="astrologer")
+if not any(l["src"].startswith("tajika_more.tripataki") for l in R["lines"]):
+    fails.append("annual astrologer: no tri-pataki line")
+for q, R in ALL[-40:]:
+    if R["audience"] == "client" and any(NOFEAR.search(l["en"]) for l in R["lines"] if re.search(r"kp_timing|tajika_more", l["src"])):
+        fails.append(f"{q!r}: fear word in a timing-depth line")
+
 # black magic: calm guard, the chart's free protective steps, no fear
 for q in ("black magic on me", "kisi ne kuch kar diya", "mujh par kala jadu hai kya", "किसी ने कुछ कर दिया है"):
     for bb in (PB, None):
