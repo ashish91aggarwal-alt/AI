@@ -283,8 +283,227 @@ def calc_tables(b: BirthData, v: dict, lons: dict, r: dict, unstable: list) -> d
             "kp_planets": [[x["planet"], x["sign"], x["star_lord"], x["sub_lord"]] for x in k["planets"]]}
 
 
-def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str | None = None, live=None, debt: bool = False) -> dict:
+# ================= v5 deep layer (16 Dec 2026): the engine modules built on 15-16 Dec, for the v5 kundli report
+# Each part is data plus rule-made lines; the JS report decides where a line goes (one home per fact) and strips sources.
+# Client-facing parts follow the owner's rules: timing only for areas whose summary_engine.client_rule is "gates",
+# KP windows only when client_ok, book remedies free (daan only when the balance says daan_ok), no gems or costly puja.
+_V5_AREAS = {"career_job": "work", "business": "work", "status_reputation": "work", "money_income": "money",
+             "savings_retention": "money", "debt_loans": "money", "property_home": "family",
+             "education_school": "growth", "higher_education": "growth", "travel_foreign": "growth"}
+_V5_KP = {"job_career": "work", "business_gain": "work", "property_home": "family", "foreign_travel_settle": "growth",
+          "education": "growth", "loan_repay": "money"}
+_V5_KP_EN = {"job_career": "job and career matters", "business_gain": "business gains", "property_home": "property and home",
+             "foreign_travel_settle": "travel or settling abroad", "education": "studies", "loan_repay": "clearing loans"}
+_V5_SKIP_REMEDY = __import__("re").compile(r"\bvrat|\bfast|eat only|\bcow\b|brahmin|gold|silver|\bgem|homa|yagya|priest|\bchild\b|son\b|daughter|wife|husband", __import__("re").I)
+
+
+def _v5_windows(b, today, debt, years=25):
+    """summary_engine windows for the gates areas only, trimmed to what the report shows; plus Sade Sati / dhaiya detail."""
+    import summary_engine as SE
+    S = SE.summarise(b, today)
     on = today.date().isoformat()
+    lim = f"{today.year + years}-12-31"
+    areas = []
+    for a in S["areas"]:
+        d = a.get("domain")
+        if d not in _V5_AREAS or a.get("client_rule") != "gates" or a.get("mode") != "scored" or (d == "debt_loans" and not debt):
+            continue
+        ws = []
+        for t in a.get("timing") or []:
+            if t["end"][:10] <= on or t["start"][:10] > lim:
+                continue
+            st = t.get("strongest_stretch") or {}
+            ag = t.get("agreement") or {}
+            ws.append({"md": t["md"], "ad": t["ad"], "start": t["start"][:10], "end": t["end"][:10], "reading": t["reading"],
+                       "transit_rating": t.get("transit_rating"), "double_transit": t.get("double_transit") or [],
+                       "stretch": {"lord": st.get("lord"), "start": st.get("start"), "end": st.get("end"), "role": st.get("role")} if st.get("lord") else None,
+                       "agree": {"count": ag.get("count"), "of": ag.get("of"),
+                                 "systems": [x["system"] for x in ag.get("systems", []) if x.get("agrees")]} if ag else None})
+        areas.append({"domain": d, "area": _V5_AREAS[d], "en": a["en"], "hi": a.get("hi"), "verdict": a.get("verdict"),
+                      "client_rule": a["client_rule"], "tier": a.get("tier"), "windows": ws})
+    ss = S.get("sade_sati") or {}
+    keep = lambda rows: [{"from": r["from"], "to": r["to"], "running_now": r.get("running_now"), "load": r.get("load"),
+                          "phases": [{k: ph.get(k) for k in ("phase", "sign", "from", "to", "saturn_bindus", "sav", "load", "saturn_reduced_bindus")} for ph in r.get("phases", [])]}
+                         for r in rows or []]
+    return {"areas": areas, "sade_sati": keep(ss.get("sade_sati_detail")), "dhaiya": keep(ss.get("dhaiya_detail")),
+            "saturn_pinda": ss.get("saturn_shodhya_pinda"), "caveat": S.get("caveat")}
+
+
+def _v5_rest(b, today, debt, live):
+    """everything in the v5 layer except the summary windows (runs beside them)."""
+    import re
+    from datetime import date as _date, timedelta as _td
+    out = {}
+    on = today.date().isoformat()
+    nY = today.year + 1
+    # 1.2 birth shanti: free or cheap lines only; sensitive conditions go to the astrologer appendix
+    try:
+        import birth_shanti as BS
+        sh = []
+        for x in BS.birth_shanti(b):
+            lines = [r["text"] for r in x["remedies"] if r["cost"] in ("free", "cheap") and not r["text"].startswith("Astrologer may")
+                     and not _V5_SKIP_REMEDY.search(r["text"]) and not re.search(r"parent|father|mother", r["text"], re.I)]
+            sh.append({"condition": x["condition"], "condition_hi": x["condition_hi"], "sensitive": bool(x["sensitive"]),
+                       "free": lines[:3], "refs": x.get("refs", [])})
+        out["shanti"] = sh
+    except Exception as e:  # noqa: BLE001
+        out["shanti_error"] = str(e)
+    # 1.5 numbers (tier C): Lo Shu planes, birth-day compound, personal numbers today
+    try:
+        import numbers_more as NM
+        nr = NM.numbers_report(b.year, b.month, b.day, today.date())
+        bc = nr.get("birth_day_compound")
+        out["numbers"] = {"planes_complete": nr["lo_shu"]["planes_complete"], "planes_empty": nr["lo_shu"]["planes_empty"],
+                          "birth_day_compound": bc if bc and bc.get("advisable") else None,
+                          "personal": {k: nr["personal"][k] for k in ("personal_year", "personal_month", "year_theme", "month_theme")}}
+    except Exception as e:  # noqa: BLE001
+        out["numbers_error"] = str(e)
+    # second check: KP windows for client-allowed events (marriage, children, health are never asked)
+    try:
+        import kp_timing as KT
+        kp = {}
+        for ev, area in _V5_KP.items():
+            if ev == "loan_repay" and not debt:
+                continue
+            w = KT.kp_windows(b, ev, today, years=10, limit=4)
+            if not w["lines"] or not all(x["client_ok"] for x in w["lines"]):
+                continue
+            kp[ev] = {"area": area, "what": _V5_KP_EN[ev], "verdict": w["promise"]["verdict"],
+                      "windows": [{k: x[k] for k in ("dasha", "bhukti", "antara", "start", "end", "rank")} for x in w["windows"][:2]]}
+        out["kp"] = kp
+    except Exception as e:  # noqa: BLE001
+        out["kp_error"] = str(e)
+    # Tajika month entry charts whose month starts in next calendar year
+    try:
+        import tajika_more as TM
+        ms = []
+        for y in (nY - 1, nY):
+            for m in TM.masa_all(b, y):
+                if m["entry_local"][:4] == str(nY):
+                    h = m["muntha_house_in_month_chart"]
+                    ms.append({"entry": m["entry_local"], "year": m["year"], "month_no": m["month_no"], "month_lagna": m["month_lagna"],
+                               "muntha_house": h, "area": HOUSE_KEY[h - 1],
+                               "reading": "growth" if h in (1, 4, 5, 7, 9, 10, 11) else "effort"})
+        out["masa"] = sorted(ms, key=lambda x: x["entry"])
+        yr = today.year if (today.month, today.day) >= (b.month, b.day) else today.year - 1
+        tp = TM.tripataki(b, yr + 1)
+        yb = TM.year_balas(b, yr + 1)
+        pd = TM.patyayini_dasha(b, yr + 1)
+        out["tajika_astro"] = {"year": yr + 1, "tripataki": {"tone": tp["tone"], "year_lagna": tp["year_lagna"], "malefic_vedha": tp["malefic_vedha"], "benefic_vedha": tp["benefic_vedha"]},
+                               "pancha_vargiya": {p: x["vimshopaka_of_20"] for p, x in yb["pancha_vargiya"].items()},
+                               "year_lord_by_bala": yb.get("year_lord_by_pancha_vargiya"), "year_lord_engine": yb.get("year_lord_engine"),
+                               "patyayini": [[x["lord"], x["start"], x["end"]] for x in pd["periods"]]}
+    except Exception as e:  # noqa: BLE001
+        out["masa_error"] = str(e)
+    # 8.2 / 8.3 book remedies: free (daan only when daan_ok), per planet and for the running period
+    try:
+        import remedy_texts as RT
+        bal = RT._balance(b, on, "career_job")
+        keep = lambda L: [{"en": x["en"].split(": ", 1)[1] if x["en"].startswith("For ") else x["en"], "planet": x["planet"], "kind": x["kind"],
+                           "daan": x["daan"], "id": x["id"]} for x in L if not x["costly"] and (x["free"] or x["daan"]) and not _V5_SKIP_REMEDY.search(x["en"])]
+        br = {p: keep(RT.book_remedies(b, planet=p, today=on, balance=bal, max_lines=6))[:3] for p in PL}
+        per = RT.book_remedies_full(b, today=on, balance=bal, max_lines=6)
+        out["book_remedies"] = {"planets": br, "period": [x for x in keep(per["lines"]) if x["kind"] == "dasha"][:2],
+                                "period_lords": per["period"]}
+    except Exception as e:  # noqa: BLE001
+        out["book_remedies_error"] = str(e)
+    # 8.4 muhurta: property dates for all; repay dates and days not to borrow only for the debt profile
+    try:
+        import muhurta as MU
+        lat, lon, tz = (live or (b.lat, b.lon, b.tz_hours))[:3]
+        fm = MU.find_muhurta("property_purchase", [b], today, 60, lat, lon, tz, limit=3)
+        mu = {"property": [{"date": x["date"], "vara": x["vara"], "nakshatra": x["nakshatra"], "tithi": x["tithi"], "window": (x["windows"] or [None])[0]} for x in fm["dates"]]}
+        if debt:
+            dr = MU.debt_repay_days(b, today, 60, 3, lat, lon, tz)
+            mu["repay"] = [{"date": x["date"], "vara": x["vara"], "window": x["window"], "kind": x["kind"]} for x in dr["dates"]]
+            la = MU.loan_avoid_days(today, 60, lat, lon, tz)
+            mu["loan_avoid"] = la["avoid_days"]
+        out["muhurta"] = mu
+    except Exception as e:  # noqa: BLE001
+        out["muhurta_error"] = str(e)
+    # 9.2 astrologer: reduced ashtakavarga, Jaimini sign votes now, KP reader fallbacks, variants that apply
+    try:
+        from av_reduced import av_reduced
+        ar = av_reduced(b)
+        out["av_reduced"] = {"reduced_total": {p: x["reduced_total"] for p, x in ar["planets"].items()},
+                             "shodhya_pinda": {p: x["shodhya_pinda"] for p, x in ar["planets"].items()}, "reduced_sav": ar["reduced_sav"]}
+    except Exception as e:  # noqa: BLE001
+        out["av_reduced_error"] = str(e)
+    try:
+        from jaimini_score import dasha_scores
+        js = dasha_scores(b, today, 1)
+        jv = {}
+        for name, rows in js["systems"].items():
+            now = next((r for r in rows if r["start"] <= on < r["end"]), None)
+            if now:
+                top = sorted(((d, v) for d, v in now["votes"].items() if d in _V5_AREAS and abs(v) >= 0.2), key=lambda t: -abs(t[1]))[:4]
+                jv[name] = {"sign": now["sign"], "end": now["end"], "house": now["house_from_lagna"], "quality": now["quality"], "votes": top}
+        out["jaimini_votes"] = jv
+    except Exception as e:  # noqa: BLE001
+        out["jaimini_votes_error"] = str(e)
+    try:
+        import kp as KPm
+        ja = KPm.judge_all(b, on)["events"]
+        out["kp_fallback"] = [{"event": e, "engine": j["verdict"], "reader": j["fallback"]["verdict"]} for e, j in ja.items() if j.get("fallback")]
+        import variants as VA
+        from links import mulank, bhagyank
+        app = []
+        if any(x["event"] in ("marriage", "children", "education", "business_gain", "loan_repay") for x in out["kp_fallback"]):
+            ids = {"marriage": "kp_marriage_deny", "children": "kp_children_deny", "education": "kp_education", "business_gain": "kp_business", "loan_repay": "kp_debt_repay"}
+            app += [ids[x["event"]] for x in out["kp_fallback"] if x["event"] in ids]
+        import swisseph as swe
+        from chart import _planet_longitudes
+        L = _planet_longitudes(b.jd_ut(), swe.SIDM_LAHIRI, False)
+        if ((L["Moon"][0] - L["Sun"][0]) % 360) < 180:
+            app.append("dasha_choice")
+        if mulank(b.day) in (4, 7) or bhagyank(b.year, b.month, b.day) in (4, 7):
+            app.append("number_4_7_planets")
+        out["variants"] = [{"id": i, "primary": VA.BY_ID[i]["primary"]["rule"], "fallback": VA.BY_ID[i]["fallbacks"][0]["rule"]} for i in app if i in VA.BY_ID]
+    except Exception as e:  # noqa: BLE001
+        out["variants_error"] = str(e)
+    return out
+
+
+def v5_start(b, today, debt=False, live=None):
+    """start the v5 layer in two worker processes (the slow summary beside the rest), so it runs while pack() works.
+    Returns a handle for v5_collect, or None when processes cannot start (v5_collect then runs it inline)."""
+    try:
+        from concurrent.futures import ProcessPoolExecutor
+        ex = ProcessPoolExecutor(2)
+        return ex, ex.submit(_v5_windows, b, today, debt), ex.submit(_v5_rest, b, today, debt, live)
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def v5_collect(h, b, today, debt=False, live=None) -> dict:
+    """the v5 layer as one dict; never raises (a failed part leaves an *_error key)."""
+    res = {}
+    if h is None:
+        for name, fn, args in (("rest", _v5_rest, (b, today, debt, live)), ("windows", _v5_windows, (b, today, debt))):
+            try:
+                res.update(fn(*args))
+            except Exception as e:  # noqa: BLE001
+                res[name + "_error"] = str(e)
+        return res
+    ex, f1, f2 = h
+    for name, f in (("rest", f2), ("windows", f1)):
+        try:
+            res.update(f.result())
+        except Exception as e:  # noqa: BLE001
+            res[name + "_error"] = str(e)
+    ex.shutdown()
+    return res
+
+
+def v5_deep(b, today, debt=False, live=None, parallel=True) -> dict:
+    return v5_collect(v5_start(b, today, debt, live) if parallel else None, b, today, debt, live)
+
+
+def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str | None = None, live=None, debt: bool = False,
+         deep: bool = False) -> dict:
+    on = today.date().isoformat()
+    v5h = v5_start(b, today, debt, live) if deep else None   # runs beside the rest of the pack (deep only from the CLI:
+    # yoga_registry calls pack() inside summary_engine, so a default of True would start workers inside workers)
     r = analyse(b, on)
     v = r["chart"]
     P = r["planets"]
@@ -468,8 +687,10 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
         fest = FE.year_calendar(today.year, b.lat, b.lon, b.tz_hours, start=today, end=today + __import__("datetime").timedelta(days=62))
     except Exception:
         fest = []
+    v5 = v5_collect(v5h, b, today, debt, live) if deep else None
     return {
         "_meta": {"model": "astro-engine report_pack", "on": on},
+        "v5": v5,
         "strength": {"planets": st, "helper": helper, "pressure": pressure, "weakest": weakest},
         "yogas": ys,
         "house_lords": lords,
@@ -528,6 +749,7 @@ def main(argv=None):
     ap.add_argument("--lat", type=float, required=True); ap.add_argument("--lon", type=float, required=True)
     ap.add_argument("--tz", type=float, default=5.5); ap.add_argument("--today"); ap.add_argument("--relation"); ap.add_argument("--gender")
     ap.add_argument("--debt", action="store_true")
+    ap.add_argument("--no-deep", action="store_true", help="leave out the v5 layer (summary windows, KP, muhurta...): for scopes that do not print it")
     ap.add_argument("--live", default=None, help="lat,lon,tz,name of where the person lives now (start-day times)")
     a = ap.parse_args(argv)
     y, m, d = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
@@ -536,7 +758,7 @@ def main(argv=None):
     live = None
     if a.live:
         la, lo, tzl = a.live.split(",")[:3]; live = (float(la), float(lo), float(tzl))
-    print(json.dumps(pack(b, today, a.relation, a.gender, live, a.debt), ensure_ascii=False, default=str))
+    print(json.dumps(pack(b, today, a.relation, a.gender, live, a.debt, deep=not a.no_deep), ensure_ascii=False, default=str))
 
 
 if __name__ == "__main__":

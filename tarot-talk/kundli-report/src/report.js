@@ -630,12 +630,33 @@ function buildReport(input) {
     const old = {}; for (const id of ["snapshot", "identity", "panchang", "janmaphal", "numbers", "basics", "signature", "chart", "placements", "lords", "strength", "yogas", "elements", "life", "nowperiod", "month", "year", "year2", "dasha", "sadesati", "remedies", "astro", "about", "closing"]) old[id] = take(id);
     const NEW = [], put = (id, ch, title, hi, blocks) => NEW.push({ id, scope: "all", title, hi, tier: "A", basis: basisTxt, blocks: blocks.filter(Boolean), ch });
     const blk = (s, t) => s ? s.blocks.filter(b => b.t === t) : [];
+    // ---------- v5 deep layer (16 Dec 2026): engine modules of 15-16 Dec via report_pack "v5" (summary windows, birth shanti,
+    // KP second check, year-chart months, book remedies, muhurta, astrologer data). One home per fact: a window running now is
+    // in Part 2, one opening next year in Part 4, the next one per area in Part 6, the rest in Part 7. Timing only for areas
+    // whose client_rule is "gates" (never health, marriage, children, family or mind); every window says tentative.
+    const V5 = K.v5 || {}, nY5 = inp.nowY + 1, nowISO = new Date(now).toISOString().slice(0, 10), nYend = nY5 + "-12-31";
+    const fmY = s => fmtMonth(Date.parse(String(s).slice(0, 7) + "-15T06:30:00Z"));
+    const span5 = (a, b) => { const A = fmY(a), B = fmY(b); return A === B ? A : A.slice(-4) === B.slice(-4) ? A.slice(0, -5) + " to " + B : A + " to " + B; };
+    const READW = { good: "supportive", hard: "go steady", mixed: "mixed" }, TRW = { strong: "strong support", usual: "usual support", weakened: "weaker support (obstructed)" }, TONEW = { good: "good", hard: "care", mixed: "mixed" };
+    const V5W = (V5.areas || []).filter(a => a.client_rule === "gates").flatMap(a => (a.windows || []).map(w => Object.assign({ a }, w)));
+    const winLines = (w, named) => [(named ? w.a.en + ", " : "") + w.md + " – " + w.ad + ", " + span5(w.start, w.end) + ", " + READW[w.reading] + " (tentative).",
+      w.transit_rating ? "Slow planets: " + TRW[w.transit_rating] + "." : null,
+      w.stretch ? "Strongest stretch: " + w.stretch.lord + ", " + span5(w.stretch.start, w.stretch.end) + "." : null,
+      w.agree ? "Timing systems agreeing: " + w.agree.count + " of " + w.agree.of + "." : null].filter(Boolean);
+    const winCards = ws => ({ t: "cards", items: ws.map(w => ({ h: w.a.en + (w.a.hi ? " (" + w.a.hi + ")" : ""), tag: "", tone: TONEW[w.reading] || "", x: winLines(w).join("\n") })) });
+    const W_NOW = V5W.filter(w => w.start <= nowISO && w.end > nowISO), W_YEAR = V5W.filter(w => w.start > nowISO && w.start <= nYend), W_LATER = V5W.filter(w => w.start > nYend).sort((x, y) => x.start < y.start ? -1 : 1);
+    const shown5 = new Set();
+    const LOADW = l => l === "lighter" ? "so a lighter stretch" : "so a slower stretch that asks more patience";
+    const ssLines = (rows, kind) => (rows || []).flatMap(r => r.phases.map(ph => { const inner = (ph.phase.match(/\(([^)]*)\)/) || [])[1] || ph.phase, head = ph.phase.replace(/\s*\(.*$/, ""); return (kind === "dhaiya" ? "Dhaiya" : "Sade Sati " + head) + " (" + inner + ", " + ph.sign + "), " + span5(ph.from, ph.to) + " – Saturn has " + ph.saturn_bindus + " of 8 points there, " + LOADW(ph.load) + "."; }));
+    const ssSplit = rows => [(rows || []).filter(r => r.from <= nYend.slice(0, 7) && r.to >= nowISO.slice(0, 7)), (rows || []).filter(r => r.from > nYend.slice(0, 7))];
 
     // ---------- W. WHO YOU ARE ----------
     const sigCards = old.signature ? old.signature.blocks.filter(b => b.t === "cards") : [];
     if (sigCards[0]) sigCards[0].items.forEach(it => { if (/^Lagna in/.test(it.h)) it.h += ", " + c.asc.deg.toFixed(1) + "°"; if (/^Birth star/.test(it.h)) { it.h += ", pada " + P.Moon.pada; it.x += " Its star lord is " + nakOf(P.Moon.lon).lord + "."; } if (/^Sun in/.test(it.h)) it.x += " Vedic astrology uses the sidereal zodiac, so your Vedic Sun sign is often one sign behind the Western one."; });
     put("w_nature", "W", "Your nature", "स्वभाव", sigCards.concat(old.elements ? old.elements.blocks : []));
-    if (old.janmaphal) put("w_granth", "W", old.janmaphal.title, old.janmaphal.hi, old.janmaphal.blocks);
+    if (old.janmaphal) { const sh = inp.profile.preference === "secular" ? [] : (V5.shanti || []).filter(x => !x.sensitive && x.free.length);
+      put("w_granth", "W", old.janmaphal.title, old.janmaphal.hi, old.janmaphal.blocks.concat(sh.length ? [{ t: "p", x: "**Birth conditions tradition marks for a simple prayer** (जन्म शांति). They are about the hour of birth, shared by everyone born then, and ask only a little prayer or giving." },
+        { t: "cards", items: sh.map(x => ({ h: x.condition + " (" + x.condition_hi + ")", tag: "", tone: "", x: x.free.join("\n") })) }] : [])); }
     // what two or more classical books agree on for this chart (engine/classical_match.py, batch 1, 15 Dec 2026)
     if (K.classical && K.classical.client && !K.classical.client.length) put("w_books", "W", "What the classical books agree on", "ग्रंथों की सहमति", [{ t: "p", x: "For your chart no trait is given by two or more classical books strongly enough, after weighing each planet's strength, to print here. Your planet cards below carry the readings." }]);
     if (K.classical && K.classical.client && K.classical.client.length) { const CL = K.classical, TH = { nature: "Nature", mind: "Mind", speech: "Speech", money: "Money", work: "Work", status: "Standing", learning: "Learning", home: "Home", travel: "Travel", spirit: "Faith", friends: "People" };
@@ -673,6 +694,9 @@ function buildReport(input) {
       const CPL = CP && CP.client ? CP.client.filter(l => !(((inp.profile || {}).preference === "secular") && l.theme === "spirit")) : [];
       if (CPL.length && md && CP.md === md.lord) nb5.push({ t: "p", x: "**What the books read for this period (" + pn(CP.md) + (CP.ad && ad && CP.ad === ad.lord ? " main period, " + pn(CP.ad) + " sub-period" : " main period") + ").** These come from the dasha chapters of the classical books, matched to where these planets sit in your chart and weighed by their strength. They describe the period as a whole, not a date." },
         { t: "list", items: CPL.map(l => (l.tone === "-" ? "Watch-point: " : "") + l.en + " (" + l.refs.join(" · ") + ")") });
+      if (W_NOW.length) nb5.push({ t: "p", x: "**Tentative windows running now** (अभी की संभावित अवधि). The full chart model marks these periods for work, money, home and growth. They are for preparation, never dated predictions." }, winCards(W_NOW));
+      { const [ssNow] = ssSplit(V5.sade_sati), [dhNow] = ssSplit(V5.dhaiya), run = ssLines(ssNow.filter(r => r.running_now), "ss").concat(ssLines(dhNow.filter(r => r.running_now), "dhaiya"));
+        if (run.length) nb5.push({ t: "list", items: run }); }
       put("n_period", "N", old.nowperiod.title, old.nowperiod.hi, nb5); }
     if (old.month) { const mb = old.month.blocks.filter(b => b.t !== "callout"); put("n_month", "N", old.month.title.replace(/^This month: /, "This month, "), old.month.hi, mb); }
 
@@ -729,7 +753,13 @@ function buildReport(input) {
         { t: "p", x: "**Your periods:** " + ads.join("; then ") + ".\nEvery dated change, with what to do, is in the preparation guide under Remedies." },
         { t: "p", x: "**Numbers:** personal year " + py + " (" + PYEAR_TXT[py] + ")." + (yearStrained[Y] ? "\n**Planet that presses most:** " + yearStrained[Y] + "; its steps are in Remedies." : "") }]);
       // the detail chapter without the numerology card (said in short) 
-      put("y_detail", "Y", Y + " in detail", Y + " वार्षिक फल", yS.blocks.filter(b => !(b.t === "cards" && b.items.length === 1 && /^Personal year/.test(b.items[0].h)) && !(b.t === "table" && /^Dasha running/.test(b.head[0]))).map(b => b.t === "table" && /^Sky events/.test(b.head[0]) ? Object.assign({}, b, { head: ["Other sky events in " + Y, b.head[1]], rows: b.rows.filter(r => !/ enters /.test(r[0])) }) : b));
+      const y5 = [], mi = yS.blocks.findIndex(b => b.t === "months");
+      if (V5.masa && V5.masa.length && Y === nY5) y5.push({ t: "p", x: "**Your year-chart months in " + Y + "** (मासिक वर्षफल). Each solar month after your birthday gets its own chart; the year's focus point moves through its houses." },
+        { t: "table", head: ["Month chart from", "Focus point falls in", "Reading there"], rows: V5.masa.map(m => [fmtDate(Date.parse(m.entry + ":00+05:30"), 1), ord(m.muntha_house) + " house (" + m.area + ")", m.reading === "growth" ? "growth" : "effort and care"]) });
+      if (Y === nY5 && W_YEAR.length) y5.push({ t: "p", x: "**Tentative windows that open in " + Y + "** (संभावित अवधि). For work, money, home and growth only; for preparation, never dated predictions." }, winCards(W_YEAR));
+      { const [ssY] = ssSplit(V5.sade_sati), [dhY] = ssSplit(V5.dhaiya), L5 = ssLines(ssY.filter(r => !r.running_now), "ss").concat(ssLines(dhY.filter(r => !r.running_now), "dhaiya"));
+        if (Y === nY5 && L5.length) y5.push({ t: "p", x: "**Saturn's stretches around your Moon sign that touch " + Y + "** (साढ़ेसाती और ढैय्या). Saturn's own points in each sign (0 to 8) set how the stretch feels." }, { t: "list", items: L5 }); }
+      put("y_detail", "Y", Y + " in detail", Y + " वार्षिक फल", (mi >= 0 ? yS.blocks.slice(0, mi + 1).concat(y5, yS.blocks.slice(mi + 1)) : yS.blocks.concat(y5)).filter(b => !(b.t === "cards" && b.items.length === 1 && /^Personal year/.test(b.items[0].h)) && !(b.t === "table" && /^Dasha running/.test(b.head[0]))).map(b => b.t === "table" && /^Sky events/.test(b.head[0]) ? Object.assign({}, b, { head: ["Other sky events in " + Y, b.head[1]], rows: b.rows.filter(r => !/ enters /.test(r[0])) }) : b));
 
       // ---------- A. AREA BY AREA ----------
       const H2A = { 10: "work", 2: "money", 11: "money", 7: "love", 4: "family", 5: "family", 9: "growth", 6: "health", 12: "growth" };
@@ -750,6 +780,11 @@ function buildReport(input) {
         return { label: a.label, tone: natTone, line: "**Birth chart, for life:**\n" + natTxt.join("\n") + (extra[a.id] ? "\n" + extra[a.id] : ""),
           tip: "**In " + Y + ":** " + TONE_WORD[t].toLowerCase() + ". " + lineOf(a, t) + (g.length ? "\nLighter months: " + g.join(", ") + "." : "") + (cc.length ? "\nGo-steady months: " + cc.join(", ") + "." : "") + (ph.length ? "\n**Dasha view:** " + ph.join(" ") : "") + "\n**What helps:** " + nat.map(n => n.tip.replace(/^What helps: /, "").replace(/\.$/, "")).join("; ") + "." };
       });
+      AREAS.forEach((a, i) => { const add = [];
+        for (const ar of (V5.areas || []).filter(z => z.area === a.id && z.client_rule === "gates")) { const w = W_LATER.find(z => z.a === ar); if (w) { shown5.add(w); add.push(winLines(w, true)[0] + (w.agree ? " Systems agreeing: " + w.agree.count + " of " + w.agree.of + "." : "")); } }
+        if (add.length) items[i].tip += "\n**Next tentative window after " + Y + ":**\n" + add.join("\n");
+        const kp = Object.values(V5.kp || {}).filter(k => k.area === a.id && k.windows.length).map(k => { const w = k.windows[0]; return "A second method marks " + k.what + " in " + w.dasha + " – " + w.bhukti + " – " + w.antara[0] + ", " + span5(w.start, w.end) + " (tentative)."; });
+        if (kp.length) items[i].tip += "\n**Second check:**\n" + kp.join("\n"); });
       put("a_areas", "A", "Area by area", "जीवन के क्षेत्र", [{ t: "tones", items }, { t: "note", kind: "info", x: "Each card: the label and the first part show what your birth chart promises for life; then " + Y + " month by month; then what your dasha periods say. The planets named here are described on their cards in Who you are. Health is read for care only, never judged from the chart. It is not medical advice." }]);
     }
 
@@ -761,6 +796,11 @@ function buildReport(input) {
       bl.push({ t: "cards", items: fut.map(x => { const hs = [P[x.lord].house].concat(c.houses.filter(h => h.lord === x.lord).map(h => h.n));
         return { h: pn(x.lord) + " mahadasha, " + fmtMonth(x.start) + " to " + fmtMonth(x.end) + " (age " + age(x.start) + " to " + age(x.end) + ")", tone: ks[x.lord] ? (ks[x.lord].E >= 0.5 ? "good" : ks[x.lord].E <= -0.5 ? "care" : "mixed") : "", x: MD_TXT[x.lord] + " " + x.lord + " " + touchTxt(x.lord) + (ks[x.lord] ? "; it is " + ks[x.lord].word + " and " + ks[x.lord].role : "") + "." + ([md && md.lord, ad && ad.lord].includes(x.lord) ? " Its day-to-day feel is the one described for " + x.lord + " in Where you are now, at full length." : " Day to day: " + periodLife(hs) + ".") }; }) });
       if (old.sadesati) bl.push(...old.sadesati.blocks);
+      { const ssL = ssLines(ssSplit(V5.sade_sati)[1], "ss").concat(ssLines(ssSplit(V5.dhaiya)[1], "dhaiya"));
+        if (ssL.length) bl.push({ t: "p", x: "**How each later Saturn stretch feels** (शनि का भार). Saturn's own points in each sign (0 to 8): 5 or more make a stretch lighter, 3 or fewer slower." }, { t: "list", items: ssL }); }
+      { const rest = W_LATER.filter(w => !shown5.has(w)).slice(0, 16);
+        if (rest.length) bl.push({ t: "p", x: "**More tentative windows after " + nY + "** (आगे की संभावित अवधि). From the full chart model, for work, money, home and growth; the first one for each area is on its card in Area by area." },
+          { t: "table", head: ["Area", "Period and reading", "Within it", "Systems agreeing"], rows: rest.map(w => [w.a.en, w.md + " – " + w.ad + ", " + span5(w.start, w.end) + ", " + READW[w.reading], [w.transit_rating ? "slow planets: " + TRW[w.transit_rating] : "", w.stretch ? "strongest stretch " + w.stretch.lord + ", " + span5(w.stretch.start, w.stretch.end) : ""].filter(Boolean).join("; ") || "-", w.agree ? w.agree.count + " of " + w.agree.of : "-"]) }); }
       if (K.lal_kitab && K.lal_kitab.dasha_now) bl.push({ t: "p", x: "Lal Kitab's own cycle is in " + K.lal_kitab.dasha_now.lord + "'s years until " + fmtDate(Date.parse(K.lal_kitab.dasha_now.end)) + "." });
       bl.push({ t: "note", kind: "info", x: "Dasha is counted from the Moon's exact position at birth. A birth time that is 4 minutes off moves these dates by about two to three weeks." });
       put("l_beyond", "L", "Life beyond " + nY, nY + " के बाद", bl); }
@@ -787,6 +827,17 @@ function buildReport(input) {
       if (K.lal_kitab && K.lal_kitab.sleeping_houses.length) K.lal_kitab.sleeping_houses.forEach(z => rows.family.push(["Wake your sleeping " + ord(z.house) + " house (" + hk(z.house) + ") with a step of " + z.awaken_with + ": " + (FREE_REMEDY[z.awaken_with] || "").replace(/\.?$/, ".") , "Lal Kitab: your " + ord(z.house) + " house"]));
       if (K.trees && !secular) rows.family.push(["Plant or adopt a " + K.trees.birth_star_tree + " (your birth-star tree) and water it regularly. " + cap1(K.trees.safety) + ".", "Birth star"]);
       if (L0) L0.missing.forEach(n => { if (LOSHU_HABIT[n] && R2.once(LOSHU_HABIT[n])) rows.behaviour.push([cap1(LOSHU_HABIT[n]) + " (fills the missing " + n + ")", "Lo Shu"]); });
+      // v5: free steps from the books for the plan's planets (daan only where the engine's balance allows it); a prayer step only
+      // for a planet that already has the plan's prayer, so the plan keeps two prayers; each step once (R2.once)
+      if (V5.book_remedies && V5.book_remedies.planets) { const BR = V5.book_remedies, PRAY = /worship|mantra|recite|hymn|stotra|prayer|pray|chant|puja|meditate|\bom\b|offer/i,
+        SKIP = /skull|consort|one-meal|\bvow\b|\bobserve\b|choti|in-laws|\bkeep the \w+ rule\b/i, prayP = new Set(rows.pooja.map(r => String(r[1]).split(":")[0]));
+        const addB = (p, x) => { const t = cap1(String(x.en).replace(/\s+/g, " ").trim()).replace(/\.?$/, "."); if (t.length > 120 || SKIP.test(t)) return false;
+          const k = x.daan ? "daan" : PRAY.test(t) ? "pooja" : "behaviour";
+          if (k === "pooja" && (secular || !prayP.has(p) || (XB[p] && XB[p].prayer_ok === false))) return false;
+          if (k === "daan" && secular) return false;
+          if (!R2.once(t)) return false; rows[k].push([t, forS(p)]); return true; };
+        orderAll.forEach(p => { let n = 0, np = 0; for (const x of BR.planets[p] || []) { if (n >= 2) break; const isP = !x.daan && PRAY.test(x.en); if (isP && np >= 1) continue; if (addB(p, x)) { n++; if (isP) np++; } } });
+        if (md && orderAll.includes(md.lord)) (BR.period || []).slice(0, 1).forEach(x => addB(md.lord, x)); }
       const head = ["What to do", "Planet: the areas it helps"];
       const left = orderAll.filter(p => PERSONA[p].worship && !rows.pooja.some(r => r[0].startsWith(PERSONA[p].worship)));
       if (left.length && !secular) rows.pooja.push(["Other prayers tradition names, left out to keep your plan to two: " + left.map(p => p + ": " + PERSONA[p].worship).join("; ") + ".", "Optional"]);
@@ -841,6 +892,12 @@ function buildReport(input) {
         const mtN = []; for (let m = 1; m <= 12; m++) mtN.push(toneOf(gochar(midTs(nY, m), moonS, FAST).score));
         const prep = [{ t: "p", x: "**Now, to the end of " + PY + ": close the year.**\n" + (leaveB.length ? "Leave behind:\n" + leaveB.map(x => "\u2022 " + x).join("\n") + "\n" : "") + "Start the step marked ★ now, so it is a habit before " + nY + " begins." },
           { t: "table", head: ["Date", "What changes", "What to do"], rows: ev.map(e => [fmtDate(e[0]), e[1], e[2]]) }];
+        { const MU = V5.muhurta || {}, dd = x => x.vara.slice(0, 3) + " " + fmtDate(Date.parse(x.date + "T06:30:00Z")) + (x.window ? ", " + x.window.replace(/\s*\(?([A-Za-z]+)( hour)?\)?$/, "").trim() : ""), L8 = [];
+          if (MU.property && MU.property.length) L8.push("**Good dates to buy or register property** (शुभ तिथि, next 60 days): " + MU.property.map(dd).join("; ") + ".");
+          if (inp.profile.debt && MU.repay && MU.repay.length) L8.push("**Good dates to repay a loan or pay extra on it** (ऋण चुकाना): " + MU.repay.map(dd).join("; ") + ".");
+          if (inp.profile.debt && MU.loan_avoid && MU.loan_avoid.length) { const byM = {}; MU.loan_avoid.forEach(x => { const d = new Date(Date.parse(x.date + "T06:30:00Z")); (byM[MONTHS[d.getUTCMonth()] + " " + d.getUTCFullYear()] = byM[MONTHS[d.getUTCMonth()] + " " + d.getUTCFullYear()] || []).push(d.getUTCDate()); });
+            L8.push("**Days not to take a new loan** (ऋण न लें, next 60 days): " + Object.entries(byM).map(([m, ds]) => m + ": " + ds.join(", ")).join("; ") + ". Tradition bars Tuesdays, Sankranti, Vriddhi and Vyatipata yoga, rikta tithis, eclipse days and a few stars for borrowing."); }
+          if (L8.length) prep.push({ t: "list", items: L8 }, { t: "note", kind: "info", x: "Times are local to where you live. These are traditional good and bad days for planning, not guarantees." }); }
         put("r_prep", "R", "Your preparation guide: " + PY + " to " + nY, "तैयारी", prep); }
     }
 
@@ -919,6 +976,10 @@ function buildReport(input) {
       if (L.full.length) lo.push("**Complete lines (a strength):** " + L.full.map(x => x[1]).join("; ") + ".");
       for (const n of L.missing) { const r = loR.find(z => z[0].includes("missing " + n + ")")); lo.push("**" + n + " missing (" + LOSHU_AREA[n] + "):** this quality does not come on its own, so it needs practice. What we do: " + (r ? "the Behaviour step “" + r[0].split(" ").slice(0, 6).join(" ") + "…” in Remedies." : LOSHU_HABIT[n] + ".") + " What to expect: the quality grows with the habit, usually within a few months."); }
       if (L.empty.length) lo.push("**Empty lines** (a full row, column or diagonal of the grid with no number in it): " + L.empty.map(x => x[1]).join("; ") + ". The habits for the missing numbers fill them.");
+      { const NV = V5.numbers || {}, has = ns => L.full.concat(L.empty).some(x => x[0].slice().sort().join() === ns.slice().sort().join());
+        (NV.planes_complete || []).filter(z => !has(z.numbers) && z.numbers.every(n => L.count[n])).forEach(z => lo.push("**" + z.plane + "** is complete: " + z.meaning + "."));
+        const bc = NV.birth_day_compound; if (bc && bc.meaning && D0 >= 10 && !(nmTot === bc.number)) lo.push("**Your birth day " + D0 + " as a compound number** is popularly read as " + bc.meaning.replace(/\.$/, "").replace(/^./, ch => ch.toLowerCase()) + ".");
+        const pz = NV.personal; if (pz && pz.personal_year === personalYear(D0, M0, inp.nowY) && pz.personal_month === personalMonth(pz.personal_year, inp.nowM)) lo.push("**This month, " + MONTHS[inp.nowM - 1] + " " + inp.nowY + ",** is personal month " + pz.personal_month + ", a month of " + PNUM_TXT[pz.personal_month] + "."); }
       nb.push({ t: "list", items: lo });
       const PYm = inp.nowY, pyA = personalYear(D0, M0, PYm), pyB = personalYear(D0, M0, PYm + 1), mts = [];
       for (let m = 1; m <= 12; m++) { const n = personalMonth(pyB, m); mts.push(MONTHS[m - 1] + ": " + PNUM_TXT[n]); }
@@ -948,7 +1009,20 @@ function buildReport(input) {
         "Special lagnas": "Extra rising points: the bhava lagna for self, the hora lagna for wealth and the ghati lagna for power (BPHS 5).", "Ashtottari dasha": "A 108-year period system used for some charts (BPHS 46).",
         "SAV, houses 9-12": "The total point score of a house (BPHS 66); 28 or more is strong, under 25 is thin.", "Good solar months to start": "Months when the Sun moves through these signs are better for new starts in your chart (transit rule from your Moon sign).",
         "Next planet to mature (popular)": "The popular age at which a planet is said to give its full results; a popular belief, not a classical rule.", "Yogas formed but cancelled": "Combinations that form but are undone by another rule, so they do not work.", "Jaimini karaka notes": "Notes on Jaimini's significators (Jaimini Sutras)." };
-      put("x_astro", "X", old.astro.title, old.astro.hi, old.astro.blocks.map(b => b.t === "kv" ? Object.assign({}, b, { rows: b.rows.map(r => CALC_DEF[r[0]] ? [r[0], r[1] + ". " + CALC_DEF[r[0]]] : r) }) : b)); }
+      // v5 astrologer data: reduced ashtakavarga, year-chart extras, Jaimini sign votes, KP reader differences, variants, sensitive birth conditions
+      const AX = [], num = o => Object.entries(o || {}).map(([k, v]) => k + " " + v).join(", "), TA = V5.tajika_astro;
+      if (V5.av_reduced) { AX.push(["Reduced ashtakavarga (trikona and ekadhipatya shodhana)", "planet totals " + num(V5.av_reduced.reduced_total) + "; reduced SAV, houses 1 to 12: " + V5.av_reduced.reduced_sav.join(", ")]);
+        AX.push(["Shodhya pinda", num(V5.av_reduced.shodhya_pinda) + ". Data for transit and longevity work; not read as a forecast"]); }
+      if (TA) { AX.push(["Tri-pataki chakra (year chart " + TA.year + ")", "year lagna " + TA.tripataki.year_lagna + "; malefics in vedha " + (TA.tripataki.malefic_vedha.join(", ") || "none") + "; benefics in vedha " + (TA.tripataki.benefic_vedha.join(", ") || "none") + "; tone: " + TA.tripataki.tone]);
+        AX.push(["Pancha-vargiya bala (year chart " + TA.year + ", of 20)", num(TA.pancha_vargiya) + "; year lord by this bala " + TA.year_lord_by_bala + (TA.year_lord_engine && TA.year_lord_engine !== TA.year_lord_by_bala ? " (engine's choice " + TA.year_lord_engine + ")" : " (same as the engine's choice)")]);
+        AX.push(["Patyayini dasha (year chart " + TA.year + ")", TA.patyayini.map(x => x[0] + " to " + x[2]).join("; ")]); }
+      if (V5.jaimini_votes && Object.keys(V5.jaimini_votes).length) AX.push(["Jaimini sign votes now (Chara, Narayana)", Object.entries(V5.jaimini_votes).map(([n, x]) => n.replace(/ \(Jaimini\)/, "") + " " + x.sign + " (" + ord(x.house) + ") to " + x.end + ", sign quality " + x.quality + (x.votes.length ? ", votes " + x.votes.map(v => v[0].replace(/_/g, " ") + " " + (v[1] > 0 ? "+" : "") + v[1]).join(", ") : ", no strong area vote")).join("; ")]);
+      if (V5.kp_fallback && V5.kp_fallback.length) AX.push(["KP: where the Readers' house groups differ", V5.kp_fallback.map(x => x.event.replace(/_/g, " ") + ": engine '" + x.engine + "', Readers '" + x.reader + "'").join("; ")]);
+      if (V5.variants && V5.variants.length) AX.push(["Text variants that apply to this chart", V5.variants.map(x => x.id.replace(/_/g, " ") + ": engine uses " + x.primary.charAt(0).toLowerCase() + x.primary.slice(1) + "; fallback " + x.fallback.charAt(0).toLowerCase() + x.fallback.slice(1)).join("; ")]);
+      const shS = (V5.shanti || []).filter(x => x.sensitive);
+      if (shS.length) AX.push(["Birth conditions (shanti), for the astrologer to word gently", shS.map(x => x.condition + (x.free.length ? ": " + x.free.join(" ") : "")).join("; ")]);
+      if (V5.saturn_pinda) AX.push(["Saturn's pindas (Sade Sati load data)", "rashi " + V5.saturn_pinda.rashi_pinda + ", graha " + V5.saturn_pinda.graha_pinda + ", shodhya " + V5.saturn_pinda.shodhya_pinda]);
+      put("x_astro", "X", old.astro.title, old.astro.hi, old.astro.blocks.map(b => b.t === "kv" ? Object.assign({}, b, { rows: b.rows.map(r => CALC_DEF[r[0]] ? [r[0], r[1] + ". " + CALC_DEF[r[0]]] : r) }) : b).concat(AX.length ? [{ t: "kv", rows: AX }] : [])); }
     if (old.about) put("x_about", "H", old.about.title, old.about.hi, old.about.blocks);
     const ORDV4 = ["W", "N", "P", "Y", "T", "A", "L", "R", "X", "H"];
     NEW.forEach((s, i) => { s.ord = ORDV4.indexOf(s.ch) * 100 + i; S.push(s); });
