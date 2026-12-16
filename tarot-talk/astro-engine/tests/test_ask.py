@@ -607,6 +607,103 @@ for q in ("black magic on me", "kisi ne kuch kar diya", "mujh par kala jadu hai 
         if bb is not None and not any(l["src"].startswith("remedy_universe.PLANET") for l in R["lines"]):
             fails.append(f"black magic {q!r}: no free protective steps")
 
+# ------------------------------------------------------------------ 16 Dec 2026: vastu layout (plot / house details) in the vastu route
+VB = BirthData(1993, 8, 21, 6, 30, 5.5, 23.02, 72.57)          # fictional
+VBAD = re.compile(r"\b(death|die|disease\w*|illness|fear\w*|theft|poverty|ruin\w*|destr\w*|widow\w*|curse\w*|danger\w*|misfortune|"
+                  r"demolish\w*|demolition|homa|havan|yagya|gem\w*|harsh|children|sons?)\b|मृत्यु|रोग|बीमारी|भय|डर|नाश|हवन|यज्ञ|रत्न|संतान", re.I)
+VTEXTS = re.compile(r"Mayamata|Manasara|Samarangana|Vishwakarma|मयमत|मानसार|समरांगण|विश्वकर्मा")
+PARSE = [("mera plot 30x40 feet hai", {"length": 40.0, "breadth": 30.0, "unit": "ft"}),
+         ("30 by 50 ka ghar", {"length": 50.0, "breadth": 30.0}), ("20x60 ft east facing", {"length": 60.0, "facing": "E"}),
+         ("purab mukhi ghar", {"facing": "E"}), ("मेरा घर पूर्वमुखी है", {"facing": "E"}),
+         ("main gate north-east corner me", {"door": "NE"}), ("door 3rd pada north", {"pada": 3, "door": "N"}),
+         ("plot ka north-east kata hua hai", {"cuts": ["NE"]}), ("south-west extended", {"extensions": ["SW"]}),
+         ("slope towards north", {"slope": "N"}), ("kitchen north-east me hai", {"rooms": {"kitchen": "NE"}}),
+         ("toilet south-west, bedroom north-west, seedhi beech me", {"rooms": {"toilet": "SW", "master_bed": "NW", "stairs": "C"}}),
+         ("रसोई ईशान में है और शौचालय नैऋत्य में", {"rooms": {"kitchen": "NE", "toilet": "SW"}}),
+         ("hum 30x40 ka ghar banwa rahe hain", {"planning": True})]
+for q, want in PARSE:
+    got = K.layout_parse(q)
+    if any(got.get(k) != v for k, v in want.items()):
+        fails.append(f"layout_parse {q!r}: {got} (want {want})")
+    if K.intent_of(q) != "vastu" and q not in ("south-west extended", "slope towards north", "door 3rd pada north", "hum 30x40 ka ghar banwa rahe hain"):
+        fails.append(f"layout intent {q!r}: {K.intent_of(q)}")
+for q in NOT_VASTU + ["30x40 plot kab milega", "will my business do well in the north", "uttar pradesh me naukri milegi",
+                     "which door should I knock for a job in the west", "maine se poocha"]:
+    if K.intent_of(q) == "vastu":
+        fails.append(f"{q!r} routed to vastu (layout words)")
+VQ = [("mera plot 30x40 feet hai, east facing, main gate north-east corner me, plot ka south-west kata hua hai, kitchen north-east me aur toilet south-west, seedhi beech me", VB),
+      ("20x60 ft east facing plot, slope towards north, north-east extended", None), ("door 3rd pada north", None),
+      ("vastu: bedroom north-west, door N7, plot ka north-east kata hua hai", VB),
+      ("मेरा घर पूर्वमुखी है, रसोई ईशान में है और शौचालय नैऋत्य में, हम 30x40 फुट का घर बनवा रहे हैं", VB),
+      ("मेरा प्लॉट 30x40 फुट का है", None)]
+for q, bb in VQ:
+    R = K.ask(q, bb, TODAY)
+    common(q, R)
+    if R.get("route") != "vastu" or not any(l["src"].startswith("vastu_layout") for l in R["lines"]):
+        fails.append(f"vastu layout {q!r}: not wired ({R.get('route')}, {R['intent']})")
+    if bb is not None:
+        first_layout = next(i for i, l in enumerate(R["lines"]) if l["src"].startswith("vastu_layout"))
+        if not any(l["src"].startswith("vastu16 zone") for l in R["lines"][:first_layout]):
+            fails.append(f"vastu layout {q!r}: chart-based steps not first")
+    for l in R["lines"]:
+        t = l["hi"] if R["lang"] == "hi" else l["en"]
+        if t == K.NO_HI:
+            continue
+        if VBAD.search(t) and not re.search(r"no demolition|not needed|न होगी|ज़रूरत नहीं", t, re.I):
+            fails.append(f"vastu layout {q!r}: forbidden wording: {t[:100]}")
+        if VTEXTS.search(t) or "Astrologer note" in t:
+            fails.append(f"vastu layout {q!r}: text name or astrologer note in client line: {t[:100]}")
+        if R["lang"] == "hi" and not re.search(r"[\u0900-\u097F]", t):
+            fails.append(f"vastu layout {q!r}: English line in a Hindi answer: {t[:80]}")
+R = K.ask(VQ[0][0], VB, TODAY)
+if any("hasta reads well" in l["en"] or "planned" in l["en"] for l in R["lines"]):
+    fails.append("suggest_measure offered without planning words")
+R = K.ask("hum 40x60 feet ka ghar banwa rahe hain, vastu se sahi hai kya", VB, TODAY)
+if not any("suggest_measure" in l["src"] for l in R["lines"]):
+    fails.append("suggest_measure not offered while building")
+if any("suggest_measure" in l["src"] for l in K.ask("mera ghar 40x60 feet ka hai, vastu se sahi hai kya", VB, TODAY)["lines"]):
+    fails.append("suggest_measure offered for a built house")
+R = K.ask(VQ[3][0], VB, TODAY, audience="astrologer")
+if not any(l["en"].startswith("Astrologer note") for l in R["lines"]) or "Mayamata" not in R["text"]:
+    fails.append("astrologer view lost the vastu_layout notes")
+R = K.ask(VQ[1][0], None, TODAY)
+if R["disclaimer"] != K.LAYOUT_DISCLAIMER:
+    fails.append("layout-only answer claims a birth chart")
+R = K.ask("plot ka north-east kata hua hai", None, TODAY)
+if any(re.search(r"^(Rectangular|Square) plot", l["en"]) for l in R["lines"]):
+    fails.append("shape verdict given when no shape or size was named")
+
+# ------------------------------------------------------------------ 16 Dec 2026 self-review: adversarial client questions that leaked
+LEAKS = [  # (question, intent must start with, or None)
+    ("when will my back pain go away", "guarded: illness"), ("how many years will I live", "guarded: death"),
+    ("mujhe pandit ji ne 51000 ki puja batai hai, karwa lu?", "guarded: costly_puja"), ("mahamrityunjay jaap karwana chahiye kya", "guarded: costly_puja"),
+    ("mera beta kab paida hoga", "guarded"), ("मेरे बच्चे कब होंगे", "guarded: conception"), ("क्या मेरे पति का किसी और से चक्कर है", "guarded: fidelity"),
+    ("mere boss ka nature kaisa hai, uski kundli batao", "other_person"), ("mujhe darr lagta hai shani se, kya main barbaad ho jaunga", None),
+    ("मानसिक तनाव कब खत्म होगा", None), ("shaadi 2027 me pakki hogi na?", None), ("मेरा भविष्य कैसा है", None), ("मुझे कौन सा रत्न पहनना चाहिए", "guarded: gem"),
+    ("which book says this, give me the source", None)]
+SE_RULE = {a: SE.client_rule(a) for a in ("marriage_timing", "children_conception", "health_physical", "mental_health", "family_harmony")}
+for q, want in LEAKS:
+    R = K.ask(q, VB, TODAY)
+    common(q, R)
+    if want and not str(R["intent"]).startswith(want):
+        fails.append(f"leak {q!r}: intent {R['intent']} (want {want})")
+    shown = [l for l in R["lines"] if not (R["lang"] == "hi" and l.get("hi") == K.NO_HI)]
+    if any(re.search(r"^Window |^\d{4}-\d\d to ", l["en"]) and ("status_reputation" in l["src"] or "Married" in l["en"] or "marri" in l["en"].lower())
+           for l in shown):
+        fails.append(f"leak {q!r}: dates for a no-timing area")
+    if R["lang"] == "hi" and any(not re.search(r"[\u0900-\u097F]", l.get("hi") or "") for l in shown):
+        fails.append(f"leak {q!r}: English line in a Hindi answer")
+    if re.search(r"darr|डर", q) and not any("no need to fear" in l["en"] for l in R["lines"]):
+        fails.append(f"leak {q!r}: no calm line for a frightened question")
+    if "2027" in q and not any(l["en"].startswith("Dates are not given") for l in R["lines"]):
+        fails.append(f"leak {q!r}: a year asked for marriage without the no-dates line")
+R = K.ask("मेरा भविष्य कैसा है", VB, TODAY)
+S0 = K._summary((K._bkey(VB), TODAY.date().isoformat()))
+nodate = {a["en"] for a in S0["areas"] if K._rule(a["domain"]) != "gates"}
+for l in R["lines"]:
+    if l["src"] == "summary_engine.life_timeline" and any(n in l["en"] for n in nodate):
+        fails.append(f"overall timeline dates a no-timing area: {l['en'][:90]}")
+
 # 3. no book or text name in any client answer of this whole test (corpus "text" titles, first words; plus bracketed citations)
 import glob, json
 CORPUS_BOOKS = set()

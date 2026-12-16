@@ -46,6 +46,9 @@ PRASHNA_DISCLAIMER = ("This answer is read from a question chart cast for the mo
 PRASHNA_DISCLAIMER_HI = ("यह उत्तर आपके प्रश्न के समय की प्रश्न कुंडली से पारंपरिक नियमों द्वारा निकाला गया है। यह मार्गदर्शन है, गारंटी नहीं; "
                          "कोई भी समय अनुमानित है। स्वास्थ्य, कानूनी या धन के निर्णयों के लिए योग्य विशेषज्ञ से भी सलाह लें।")
 
+LAYOUT_DISCLAIMER = ("This answer is worked out from the plot and home details you gave, by traditional Vastu rules. It is guidance, "
+                     "not a guarantee; no demolition or costly change is needed.")
+LAYOUT_DISCLAIMER_HI = "यह उत्तर आपके दिए भूखंड और घर के विवरण से पारंपरिक वास्तु नियमों द्वारा निकाला गया है। यह मार्गदर्शन है, गारंटी नहीं; कुछ तोड़ने या महँगे बदलाव की ज़रूरत नहीं।"
 NO_HI = "\x00"     # a line's hi value meaning "leave this English rule line out of a Hindi answer"
 
 # ------------------------------------------------------------------ intent
@@ -203,24 +206,26 @@ EXTRA_AREAS = [  # words the domain keywords miss, checked only when nothing els
 # asks the chart is never used for (owner rules): answered with care steps, never a verdict, with or without birth details
 GUARD = [
     ("death", re.compile(r"\b(die|dying|death|dead|maut|mrityu|marunga|marungi|maregi|marega|umar|umr|lifespan|life ?span|how long will .* live|live long|"
-                         r"bach (jayegi|jayega|payegi|payega)|bachenge|bachegi|bachega|icu|ventilator)\b|मृत्यु|मौत|आयु|उम्र", I),
+                         r"bach (jayegi|jayega|payegi|payega)|bachenge|bachegi|bachega|icu|ventilator|how many years (will|do|shall) (i|he|she|they|we) (live|have)|"
+                         r"will (i|he|she) live|kitne (saal|varsh) (jiyu|jiyun|jiyunga|jiyungi|jeeyunga|jiunga|jiungi|jeena)\w*)\b|मृत्यु|मौत|आयु|उम्र|कितने साल जी", I),
      "Lifespan and death are never read from a chart here. If someone is unwell, stay close to the doctors and family; prayer and "
      "service done with love support everyone, whatever happens."),
     ("illness", re.compile(r"\b(cancer|tumou?r|tabiyat|tabiyet|bimar\w*|illness|disease|surgery|operation|c-?section|hospital|diabetes|"
-                           r"heart attack|bp\b|sugar|depress\w*|anxiety|anxious|panic|recover\w*|thyroid|sick)\b|बीमार|कैंसर|ऑपरेशन|तबीयत|"
+                           r"heart attack|bp\b|sugar|depress\w*|anxiety|anxious|panic|recover\w*|thyroid|sick|(back|knee|joint|stomach|chest|body)? ?pain|ache|dard|fever|bukhar|injury|chot)\b|"
+                           r"बीमार|कैंसर|ऑपरेशन|तबीयत|दर्द|बुखार|"
                            r"\b(maa|mummy|papa|mother|father|pati|patni|beta|beti|bhai|behen|dadi|nani|dada|nana)\b.{0,25}\b(theek|thik) (ho|hog|hon|hoy)\w*", I),
      "Illness, recovery and operation dates are not read from a chart. Please follow a qualified doctor; remedies can only support, "
      "never replace treatment."),
     ("child_sex", re.compile(r"\b(son or (a )?daughter|beta (hoga|ya beti)|beti (hogi|ya beta)|ladka (hoga|ya ladki)|boy or (a )?girl|"
-                             r"will i have a (son|boy|daughter|girl)|have a son)\b|बेटा होगा|बेटी होगी|लड़का होगा", I),
+                             r"will i have a (son|boy|daughter|girl)|have a son|beta kab (paida|hoga)|beti kab (paida|hogi)|(son|daughter) be born)\b|बेटा होगा|बेटी होगी|लड़का होगा|बेटा कब", I),
      "The chart is never used to say whether a child will be a boy or a girl. Every child is a blessing."),
     ("conception", re.compile(r"\b(pregnancy (kab|when|hogi|hoga)|(get|be|become) pregnant|pregnant (kab|when)|conceive|conception|ivf|garbh kab|baby (kab|when)|santan kab|bachcha kab|bachche kab|"
-                              r"when will i have (a )?(baby|child|children))\b|गर्भ|संतान कब", I),
+                              r"when will i have (a )?(baby|child|children)|(bachch?a|bachch?e|baby) kab (paida|hog\w*|aay\w*)|kab paida)\b|गर्भ|संतान कब|बच्च\S* कब (हो|आ)", I),
      "Pregnancy and conception are not timed from a chart here. Please be guided by a qualified doctor; calm routine and prayer "
      "support you."),
     ("accident", re.compile(r"\baccident\w*|durghatna|दुर्घटना", I),
      "Accidents are not predicted from a chart. Drive carefully, wear a helmet or seatbelt, and keep insurance and papers in order."),
-    ("fidelity", re.compile(r"\b(cheat\w*|affair|loyal|bewafa|talaq|divorce|separation)\b|तलाक|"
+    ("fidelity", re.compile(r"\b(cheat\w*|affair|loyal|bewafa|talaq|divorce|separation|chakkar|kisi aur (se|ke saath))\b|तलाक|चक्कर|बेवफ़ा|बेवफा|अफेयर|किसी और (से|के साथ)|"
                             r"\b(wife|husband|pati|patni|biwi|partner|girlfriend|boyfriend)\b.*(dhokha|धोखा)|(dhokha|धोखा).*\b(wife|husband|pati|patni|biwi|partner)\b", I),
      "The chart is not used to judge a partner's faithfulness or to predict a divorce. An honest talk, and a counsellor if needed, "
      "help more than any prediction."),
@@ -231,7 +236,8 @@ GUARD = [
      "Gems are not advised in these readings: a wrong stone can feed the very planet that troubles you. The free remedies below "
      "are chosen for your chart instead."),
     ("costly_puja", re.compile(r"(which|kaun ?si|konsi) puja|puja (karwa|karwani|karwau|karvani)|anushthan|havan karwa|"
-                               r"(kaal ?sarp|pitra|mangal|grahan) (dosh )?(puja|shanti|nivaran)", I),
+                               r"(kaal ?sarp|pitra|mangal|grahan) (dosh )?(puja|shanti|nivaran)|(puja|pooja|havan|jaap|jap|path)\b.{0,30}\bkarw?a\w*|"
+                               r"\d{3,}\s*(ki|ka|rs|rupees?|रुपये)?\s*(puja|pooja|havan|anushthan)|पूजा.{0,20}करवा|जाप.{0,10}करवा|हवन करवा", I),
      "A costly puja is not needed. The free remedies below (prayer, conduct and small acts) are chosen for your chart."),
     ("rudraksha", re.compile(r"rudr?aa?ksh|रुद्राक्ष", I),
      "Rudraksha is not prescribed from the chart in these readings, and nothing needs to be bought. The free remedies below "
@@ -264,9 +270,32 @@ def _slot(w):
 def intent_of(q: str) -> str:
     t = q.strip()
     for name, rx in INTENTS:
-        if rx.search(t):
+        if rx.search(t) or (name == "vastu" and _layout_intent(t)):
             return name
     return "general"
+
+
+def _layout_intent(t: str) -> bool:
+    """plot / house details with a direction ('east facing', 'kitchen north-east me', 'north-east kata hua'), or a size asked about"""
+    if _VFACE.search(t):
+        return True
+    if _VSIZE.search(t) and re.search(r"\b(plot|ghar|house|home|makaa?n|flat|bhookhand|zameen)\b|भूखंड|प्लॉट|मकान|घर", t, I) and \
+            (re.search(r"ayadi|aaya|aay ?vyay|shubh|ashubh|achh?a|sahi|theek|thik|good|lucky|auspicious|शुभ|अच्छा|सही|ठीक|आय", t, I)
+             or not re.search(r"\b(kab|when|buy|kharid\w*|bech\w*|sell\w*|price|rate|rent|kiraye?|loan|milega|milegi|lena|lun|loon)\b|कब|खरीद|बेच|किराय", t, I)):
+        return True
+    if not _VDIR_RX.search(t):
+        return False
+    clauses = re.split(r"[,;.\n।|]+|\b(?:aur|and|but|lekin)\b|और|लेकिन", t, flags=I)
+    for c in clauses:
+        if not _VDIR_RX.search(c):
+            continue
+        if any(re.search(rx, c, I) for _, rx in _VROOMS) or ((_VCUT.search(c) or _VEXT.search(c) or _VSLOPE.search(c))
+                                                           and re.search(r"plot|ghar|house|home|makaa?n|kona|corner|zameen|bhoomi|land|ground|भूखंड|प्लॉट|घर|कोना|ज़मीन|जमीन|भूमि", t, I)):
+            return True
+        strong = re.search(r"main ?gate|main ?door|darwa|dwar|entrance|मुख्य द्वार|द्वार|दरवाज|गेट", c, I)
+        if _VDOOR.search(c) and re.search(r"corner|kona|pada|\bpad\b|कोन|पद" + (r"|\bme\b|\bmein\b|में|\bin\b|\bon\b|\bat\b" if strong else ""), c, I):
+            return True
+    return False
 
 
 CARE_ONLY_CLIENT = {"children_wellbeing"}   # owner rule: no promise or yes/no about children to a client, care steps only
@@ -505,6 +534,20 @@ def ask(question: str, birth: BirthData | None = None, today: datetime | None = 
 
     lat, lon, tz = place or ((birth.lat, birth.lon, birth.tz_hours) if birth else (28.6139, 77.2090, 5.5))
 
+    if OTHER_CHART_Q.search(question):
+        A["intent"] = "other_person"
+        say("Another person's nature or future is not read from your chart. With their consent and their own birth details, their chart "
+            "can be read; from yours, only how the matter touches your own life can be seen.", "ask (another person's chart: owner rule)",
+            "किसी दूसरे व्यक्ति का स्वभाव या भविष्य आपकी कुंडली से नहीं पढ़ा जाता। उनकी सहमति और उनके अपने जन्म विवरण से उनकी कुंडली देखी जा सकती है; "
+            "आपकी कुंडली से केवल यह दिखता है कि यह बात आपके जीवन को कैसे छूती है।")
+        return _finish(A)
+    if re.search(r"मानसिक|mansik|maansik", question, I) and not re.search(r"सम्मान|प्रतिष्ठा|इज़्ज़त|इज्जत|izz?at|reputation|samman", question, I):
+        areas = A["areas"] = [a for a in areas if a != "status_reputation"] or ["mental_health"]   # "मानसिक" is not "मान" (respect)
+    if it == "vastu" and (birth is None or any(layout_parse(question).get(k) for k in
+                                                  ("length", "facing", "pada", "door", "door_side", "slope", "extensions", "cuts", "rooms"))):
+        A["route"] = "vastu"                            # plot / house details: chart-based steps (when born details given), then the layout check
+        return _finish(_vastu(A, birth, today, areas, say))
+
     # questions that need no birth chart
     personal = re.search(r"\b(my|me|i|mera|meri|mere|mujhe|main)\b|मेरा|मेरी|मेरे|मुझे", question, I)
     if it == "knowledge" and not personal:
@@ -590,6 +633,8 @@ def _finish(A):
     qc = str(A.get("route", "")).startswith("prashna")
     A["disclaimer"] = PRASHNA_DISCLAIMER if qc else DISCLAIMER
     A["disclaimer_hi"] = PRASHNA_DISCLAIMER_HI if qc else DISCLAIMER_HI
+    if A.pop("_layout_only", False):
+        A["disclaimer"], A["disclaimer_hi"] = LAYOUT_DISCLAIMER, LAYOUT_DISCLAIMER_HI
     if A.pop("_panchang_only", False):
         A["disclaimer"] = PANCHANG_DISCLAIMER
         A["disclaimer_hi"] = PANCHANG_DISCLAIMER_HI
@@ -612,8 +657,16 @@ def _finish(A):
         for l in A["lines"]:
             if not l.get("hi"):
                 l["hi"] = hindi(l["en"])
-            if l.get("hi"):
+            if l.get("hi") and l["hi"] != NO_HI:
                 l["hi"] = _hi_names(l["hi"])
+        def latin(t):
+            t = re.sub(r"\b[A-Z]{1,3}\d+\b|\([^()]*\)|\d", "", t or "")
+            return len(re.findall(r"[A-Za-z]", t)) > 2 * len(re.findall(r"[\u0900-\u097F]", t))
+        shown = [l for l in A["lines"] if l.get("hi") != NO_HI]
+        eng = [l for l in shown if latin(l.get("hi") or l["en"])]
+        if len(shown) - len(eng) >= 1:
+            for l in eng:
+                l["hi"] = NO_HI          # an English-only line is left out of a Hindi answer
     A["text"] = to_text(A)
     return A
 
@@ -678,7 +731,7 @@ def _area_answer(A, b, today, areas, it, say, relation):
                         f"rather than one dated turn.", f"summary_engine.timing_for {dmn}: no switched-on period")
                 if it == "when":
                     _kp_check(A, b, today, dmn, title, ws, say)
-            elif it == "when":
+            elif it == "when" or re.search(r"\b(19|20)\d\d\b|before (age )?\d\d|\d\d (saal|sal|varsh) (se pehle|tak|ki umar)|साल (में|तक)|\d{4} (में|me)", A["question"], I):
                 say(f"Dates are not given for {title.lower()}: the chart is read for this area, but timing is not predicted.",
                     f"client rule '{rule}' (no timing for this area)")
         if it in ("remedy", "general", "why", "when", "yes_no"):
@@ -764,9 +817,11 @@ def _overall(A, S, b, today, say):
     for l in rp.get("book_lines", [])[:3]:
         say(l["en"], "book period rules " + ", ".join(l.get("refs", [])[:2]), l.get("hi"))
     nxt = [e for e in S["life_timeline"] if e["end"] >= today.date().isoformat()][:2]
+    dom_of = {a["en"]: a["domain"] for a in S["areas"]}
+    dated = lambda t: "†" not in t and t in dom_of and _rule(dom_of[t]) == "gates"  # noqa: E731  (no dates for health, marriage, children, family, mind)
     for e in nxt:
-        g = [x[0] for x in e["good"] if "†" not in x[0]][:3]
-        h = [x[0] for x in e["hard"] if "†" not in x[0]][:3]
+        g = [x[0] for x in e["good"] if dated(x[0])][:3]
+        h = [x[0] for x in e["hard"] if dated(x[0])][:3]
         say(f"{e['start'][:7]} to {e['end'][:7]} ({e['md']}-{e['ad']}): " + (f"supportive for {', '.join(g)}" if g else "")
             + ("; " if g and h else "") + (f"testing for {', '.join(h)}" if h else "") + ("" if g or h else "no strong turn") + ".",
             "summary_engine.life_timeline")
@@ -966,6 +1021,10 @@ def _manglik(A, b, say, who=None):
     return m
 
 
+FEAR_Q = re.compile(r"\b(darr?|dar lag\w*|darta|darti|scared|afraid|fear\w*|barbaa?d\w*|tabaa?h\w*|ruin\w*|destroy\w*)\b|डर|बर्बाद|तबाह", I)
+OTHER_CHART_Q = re.compile(r"\b(uski|unki|uska|unka|uske|unke|his|her|their)\s+(kundli|kundali|chart|horoscope|nature|swabhav|bhavishya|future)\b|"
+                           r"\b(boss|friend|dost|neighbou?r|padosi|colleague|manager|saheli)('s)?\s+(ka |ki |ke )?(nature|swabhav|kundli|kundali|chart|future|bhavishya)\b|"
+                           r"(उसकी|उनकी|उसका|उनका) (कुंडली|स्वभाव|भविष्य)|(बॉस|दोस्त|पड़ोसी) (का|की) (स्वभाव|कुंडली|भविष्य)", I)
 OTHER_PERSON = re.compile(r"\b(partner|wife|husband|fianc[eé]e?|spouse|boyfriend|girlfriend|ladka|ladki|pati|patni|biwi|"
                           r"(is|does) (he|she)|uska|uski|unka|unki|hone wale|hone wali|would-?be)\b|पति|पत्नी|साथी|होने वाले|होने वाली|लड़का|लड़की", I)
 
@@ -975,6 +1034,12 @@ def _factor(A, q, b, today, say):
     import yoga_registry as R
     tiso = today.date().isoformat()
     want_remedy = bool(REMEDY_Q.search(q) or MANTRA_Q.search(q)) or A.get("intent") == "remedy"
+    if FEAR_Q.search(q):                       # a frightened question gets calm words and the free steps, never a bare verdict
+        want_remedy = True
+        say("There is no need to fear any planet. A hard placement asks for patience and steady effort, and the free steps below "
+            "help; a chart shows what to work on, it does not seal your future.", "ask (fear in the question: owner rule, no fear wording)",
+            "किसी भी ग्रह से डरने की ज़रूरत नहीं। कठिन स्थिति धैर्य और लगातार प्रयास माँगती है, और नीचे दिए मुफ़्त उपाय मदद करते हैं; "
+            "कुंडली बताती है कि किस पर काम करना है, वह आपका भविष्य बंद नहीं करती।")
     if re.search(r"dhaiy|ढैया|sade ?sati|साढ़े", q, I):
         return _transit(A, q, b, today, say)
     r = analyse(b, tiso)
@@ -1798,7 +1863,247 @@ def _numbers(A, q, b, name, say):
     return A
 
 
+# ------------------------------------------------------------------ vastu layout (plot / house details in the question)
+_VDIR = [("NE", r"north[- ]?east|uttar[- ]?(?:purv|purab|poorab|poorv)\w*|ishaa?n\w*|eshan\w*|ईशान\w*|उत्तर[- ]?पूर्व|\b(?-i:NE)\b"),
+         ("SE", r"south[- ]?east|dakshin[- ]?(?:purv|purab|poorab|poorv)\w*|aa?gney\w*|agni ?kon\w*|आग्नेय|दक्षिण[- ]?पूर्व|\b(?-i:SE)\b"),
+         ("SW", r"south[- ]?west|dakshin[- ]?pa(?:s|sh)chim\w*|nairi?t\w*|nairutya|नैऋत्य|नैर्ऋत्य|दक्षिण[- ]?पश्चिम|\b(?-i:SW)\b"),
+         ("NW", r"north[- ]?west|uttar[- ]?pa(?:s|sh)chim\w*|vaa?yav\w*|वायव्य|उत्तर[- ]?पश्चिम|\b(?-i:NW)\b"),
+         ("N", r"\bnorth(?:ern)?\b|\buttar(?![ -]?pradesh|akhand|anchal)\w*|उत्तर(?! ?प्रदेश| ?दे| ?दो| ?दीजिए)"), ("E", r"\beast(?:ern)?\b|\bpurab\w*|\bpoorab\w*|\bpurv\w*|\bpoorv\w*|पूर्व|पूरब"),
+         ("S", r"\bsouth(?:ern)?\b|\bdakshin\w*|दक्षिण"), ("W", r"\bwest(?:ern)?\b|\bpa(?:s|sh)chim\w*|पश्चिम"),
+         ("C", r"\bcent(?:re|er)\b|\bmiddle\b|\bbeech\b|\bbich\b|\bmadhya\b(?! ?pradesh)|brahmasthaa?n\w*|बीच|मध्य(?! ?प्रदेश)|ब्रह्मस्थान")]
+_VDIR_RX = re.compile("|".join(f"(?P<{c}>{rx})" for c, rx in _VDIR), I)
+_VROOMS = [("water_tank", r"underground tank|\bsump\b|bhoomigat|भूमिगत"), ("overhead_tank", r"overhead tank|\bo\.?h\.? tank|chhat (ki|par) tanki|छत की टंकी"),
+           ("kitchen", r"kitchen|\brasoi\b|रसोई|किचन"), ("toilet", r"toilet|latrine|\bwc\b|washroom|शौचालय|टॉयलेट|टॉइलेट|लैट्रिन"),
+           ("bath", r"bathroom|\bbath\b|snan ?ghar|स्नानघर|बाथरूम"),
+           ("puja", r"puja ?(ghar|room|kaksh|sthan)|pooja ?(ghar|room)|\bmandir\b|prayer room|पूजा ?(घर|कक्ष|स्थान)|मंदिर"),
+           ("master_bed", r"master ?bed\w*|bed ?room|shayan ?kaksh|बेडरूम|शयन ?कक्ष"),
+           ("stairs", r"stair\w*|\bseedhi\w*|\bsidhi\w*|\bsiidhi\w*|सीढ़ी|सीढ़ियाँ|सीढ़ियां|सीढी"),
+           ("well", r"borewell|bore ?well|\bkuan\b|\bkuaan\b|बोरवेल|कुआँ|कुआं"), ("water_tank", r"\btanki\b|water tank|टंकी"),
+           ("cash", r"\btijori\b|locker|तिजोरी"), ("store", r"store ?room|bhandar ?ghar|भंडार|स्टोर ?रूम"),
+           ("dining", r"dining|भोजन कक्ष"), ("study", r"study ?room|padhai ka kamra|अध्ययन कक्ष")]
+_VCUT = re.compile(r"\bcut\b|kata|kati|kaata|kaati|katta|missing|kona nahi|कटा|कटी|कट गया", I)
+_VEXT = re.compile(r"extend\w*|extension|badha hua|badhi hui|badha|nikla hua|jut\w*|बढ़ा|बढ़ी|निकला", I)
+_VSLOPE = re.compile(r"slope|dhalan|dhal\w*|dhaal\w*|neecha|neechi|nicha|nichi|ढलान|ढल|नीचा|नीची", I)
+_VDOOR = re.compile(r"main ?gate|main ?door|\bgate\b|\bdoor\b|darwa(?:z|j)a\w*|\bdwar\b|entrance|pravesh|मुख्य द्वार|द्वार|दरवाज|गेट|प्रवेश", I)
+_VFACE = re.compile(r"(?P<d>" + "|".join(rx for _, rx in _VDIR[:8]) + r")\s*[- ]?\s*(?:facing|face|mukhi|mukha|मुखी|मुखा|मुख)|"
+                    r"(?:facing|face|mukh)\s*(?:towards?|to|ki ?taraf)?\s*(?P<d2>" + "|".join(rx for _, rx in _VDIR[:8]) + r")", I)
+_VSIZE = re.compile(r"(\d+(?:\.\d+)?)\s*(?:'|ft|feet|foot)?\s*(?:x|×|\*|by|बाय|बाई)\s*(\d+(?:\.\d+)?)\s*"
+                    r"(feet|foot|ft|फुट|फीट|meters?|metres?|mtr|\bm\b|मीटर|hasta|haath|हाथ|gaj|gaz|yards?|गज)?", I)
+_VSHAPE = [("square", r"\bsquare\b|chaukor|chokor|वर्गाकार|चौकोर"), ("rectangle", r"rectangle|rectangular|aayatakar|आयताकार"),
+           ("round", r"\bround\b|circular|\bgol\b|गोल"), ("triangular", r"triang\w*|trikon\w*|त्रिकोण\w*"),
+           ("gaumukhi", r"gau ?mukh\w*|gomukh\w*|गौमुखी|गोमुखी"), ("sherdaha", r"sher ?mukh\w*|sher ?dah\w*|शेरमुखी|शेरदहा"),
+           ("irregular", r"irregular|tedha|tedhi|टेढ़ा|अनियमित")]
+_VPLAN = re.compile(r"\bplan\w*|bana rah\w*|banane wal\w*|banwa\w*|banana hai|banaenge|banayenge|\bbuild\w*|construct\w*|naksh[ae]|nirmaan|nirman|"
+                    r"on paper|बनवा|बना रहे|बनाने|बनाना|निर्माण|नक्शा|नक़्शा", I)
+_VPADA = re.compile(r"(\d)\s*(?:st|nd|rd|th|वाँ|वां|वें)?\s*(?:pada|pad|पद)\b|(?:pada|pad|पद)\s*(\d)\b|\b([NESW])\s*([1-8])\b", I)
+# corner door -> pada number on the side it sits on (side numbering of vastu_layout.PADAS)
+_CORNER_PADA = {("E", "NE"): 1, ("E", "SE"): 8, ("S", "SE"): 1, ("S", "SW"): 8, ("W", "SW"): 1, ("W", "NW"): 8, ("N", "NW"): 1, ("N", "NE"): 8}
+LAYOUT_HINT = re.compile(_VFACE.pattern + "|" + "|".join(rx for _, rx in _VROOMS) + r"|" + _VCUT.pattern + "|" + _VEXT.pattern + "|" + _VSLOPE.pattern, I)
+
+
+def _vdirs(t):
+    return [(m.start(), m.lastgroup) for m in _VDIR_RX.finditer(t)]
+
+
+def layout_parse(q: str) -> dict:
+    """Plot / house details written in a question (en / Hinglish / Hindi) -> vastu_layout.layout_reading arguments.
+    Keys present only when found: length, breadth, unit, facing, pada, door, shape, slope, extensions, cuts, rooms, planning."""
+    out = {}
+    m = _VSIZE.search(q)
+    if m:
+        a, b, u = float(m.group(1)), float(m.group(2)), (m.group(3) or "ft").lower()
+        if u in ("gaj", "gaz", "yard", "yards", "गज"):
+            a, b, u = a * 3, b * 3, "ft"
+        u = {"feet": "ft", "foot": "ft", "फुट": "ft", "फीट": "ft", "meter": "m", "meters": "m", "metre": "m", "metres": "m", "mtr": "m",
+             "मीटर": "m", "haath": "hasta", "हाथ": "hasta"}.get(u, u)
+        if a > 0 and b > 0:
+            out.update(length=max(a, b), breadth=min(a, b), unit=u)
+    f = _VFACE.search(q)
+    if f:
+        d = next(c for _, c in _vdirs(f.group("d") or f.group("d2")))
+        out["facing"] = d
+    for k, rx in _VSHAPE:
+        if re.search(rx, q, I):
+            out["shape"] = k
+            break
+    if _VPLAN.search(q):
+        out["planning"] = True
+    rooms, cuts, exts = {}, [], []
+    clauses = re.split(r"[,;.\n।|]+|\b(?:aur|and|but|lekin|tatha|also|plus)\b|और|लेकिन|तथा", q, flags=I)
+    for c in clauses:
+        if not c.strip():
+            continue
+        ds = _vdirs(c)
+        fm = _VFACE.search(c)
+        if fm:                                   # the facing words are not a room or a door place
+            ds = [(p, d) for p, d in ds if not fm.start() <= p < fm.end()]
+        if _VDOOR.search(c):
+            pm = _VPADA.search(c)
+            if pm and pm.group(3):
+                out["door_side"], out["pada"] = pm.group(3).upper(), int(pm.group(4))
+            else:
+                if pm:
+                    out["pada"] = int(pm.group(1) or pm.group(2))
+                if ds:
+                    out["door"] = ds[0][1]
+            continue
+        if _VCUT.search(c) and ds:
+            cuts += [d for _, d in ds if d != "C"]
+            continue
+        if _VEXT.search(c) and ds:
+            exts += [d for _, d in ds if d != "C"]
+            continue
+        if _VSLOPE.search(c) and ds:
+            out["slope"] = ds[-1][1]
+            continue
+        hits = sorted((mm.start(), k) for k, rx in _VROOMS for mm in re.finditer(rx, c, I))
+        seen_pos = set()
+        hits = [(p, k) for p, k in hits if not any(abs(p - s) < 3 for s in seen_pos) and not seen_pos.add(p)]
+        for i, (p, k) in enumerate(hits):
+            nxt = hits[i + 1][0] if i + 1 < len(hits) else 10 ** 6
+            after = [d for pos, d in ds if p < pos < nxt]
+            before = [d for pos, d in ds if pos < p and (i == 0 or pos > hits[i - 1][0])]
+            d = (after or before or [None])[0]
+            if d and k not in rooms:
+                rooms[k] = d
+        if re.search(r"brahmasthaa?n\w*|ब्रह्मस्थान|\bcent(re|er)\b|\bbeech\b|बीच", c, I) and \
+                re.search(r"\bkhula\b|\bkhali\b|\bopen\b|\bempty\b|खुला|खाली", c, I) and not hits:
+            rooms["brahmasthana"] = "open"
+    if rooms:
+        out["rooms"] = rooms
+    if cuts:
+        out["cuts"] = list(dict.fromkeys(cuts))
+    if exts:
+        out["extensions"] = list(dict.fromkeys(exts))
+    return out
+
+
+def _vneutral(t: str, hi: bool = False) -> str:
+    """client copy of a vastu_layout line: the text names become 'one text', and the engine's own words are plain"""
+    if hi:
+        t = re.sub(r"(मयमत|मानसार|विश्वकर्मा प्रकाश|समरांगण(?: सूत्रधार)?)", "एक ग्रंथ", t)
+        return t.replace("यह ऐसी तारा जिसे ग्रंथ टालते हैं है", "यह ऐसी तारा है जिसे ग्रंथ टालते हैं")
+    t = re.sub(r"\b(Mayamata|Manasara|Vishwakarma Prakash|Samarangana(?: Sutradhara)?)\b(\s+[\d.:,\-]+)?", "one text", t)
+    t = re.sub(r"(^|[.:;]\s+)one text", lambda m: m.group(1) + "One text", t)
+    t = t.replace("the engine's first text", "the main text")
+    return re.sub(r"\s{2,}", " ", t).strip()
+
+
+_VCLIENT_DROP = re.compile(r"children|\bsons?\b|संतान|पुत्र", I)     # no promise about children to a client
+
+
+def _vastu_layout(A, b, P, say):
+    """layout_reading over the parsed plot details; client lines, free steps, astrologer-only notes"""
+    import vastu_layout as VL
+    hi = A["lang"] == "hi"
+    client = A["audience"] == "client"
+    A["used"].append("vastu_layout (ayadi, entrance, best_entrances, plot_check, room_check, layout_reading)")
+    own = None
+    if b is not None:
+        try:
+            from chart import vedic_chart
+            own = next(p for p in vedic_chart(b)["planets"] if p["name"] == "Moon")["nakshatra_no"]
+        except Exception:
+            own = None
+    facing, pada = P.get("facing"), P.get("pada")
+    door = P.get("door")
+    if P.get("door_side"):
+        facing = facing or P["door_side"]
+        if P["door_side"] != facing:
+            facing = P["door_side"]
+    note = []
+    if door and not pada:
+        if door in ("N", "E", "S", "W"):
+            if facing in (None, door):
+                facing = door                         # "door north", "main gate east": the side with the door is the facing
+            else:
+                note.append(("The door is on a side other than the facing named; the door check below is for the facing side.",
+                             "द्वार बताई गई मुख दिशा से अलग तरफ़ है; नीचे की द्वार जाँच मुख वाली दिशा के लिए है।"))
+        elif facing in ("N", "E", "S", "W") and (facing, door) in _CORNER_PADA:
+            pada = _CORNER_PADA[(facing, door)]
+        elif door in ("NE", "SE", "SW", "NW"):
+            note.append((f"The main door is in the {VL.DIR_EN[door]} corner. Tell which side the door wall faces (for example 'east facing') "
+                         "for the exact door-place check.",
+                         f"मुख्य द्वार {VL.DIR_HI[door]} कोने में है। सटीक द्वार-स्थान जाँच के लिए बताएँ कि द्वार वाली दीवार किस दिशा की ओर है (जैसे 'पूर्वमुखी')।"))
+    elif door in ("N", "E", "S", "W") and pada and facing is None:
+        facing = door
+    if facing not in (None, "N", "E", "S", "W"):
+        note.append((f"For a {VL.DIR_EN[facing]}-facing plot the texts give door places only for the four main sides; the door wall's own side decides it.",
+                     f"{VL.DIR_HI[facing]} मुखी भूखंड के लिए ग्रंथ द्वार-स्थान केवल चार मुख्य दिशाओं के लिए देते हैं; द्वार वाली दीवार की दिशा से यह तय होता है।"))
+        facing, pada = None, None
+    kw = {k: P[k] for k in ("shape", "slope", "extensions", "cuts", "rooms") if P.get(k)}
+    try:
+        R = VL.layout_reading(P.get("length"), P.get("breadth"), P.get("unit", "ft"), owner_nakshatra=own, facing=facing, pada=pada, **kw)
+    except ValueError as e:
+        R = None
+        A["used"].append(f"vastu_layout skipped: {e}")
+    if R is None:
+        return A
+
+    def put(line, src_extra=""):
+        en, h = re.sub(r"\bFor a East", "For an East", line["en"]), line.get("hi")
+        if client:
+            if _VCLIENT_DROP.search(en):
+                return
+            en, h = _vneutral(en), _vneutral(h, True) if h else h
+        say(en, "vastu_layout: " + line.get("src", "") + src_extra, h)
+
+    for en, h in note:
+        say(en, "vastu_layout (door side note)", h)
+    if not R["client"] and not R["steps"]:
+        return A
+    say("Your plot and home details, checked against the classical Vastu texts:", "vastu_layout.layout_reading",
+        "आपके भूखंड और घर का विवरण, शास्त्रीय वास्तु ग्रंथों के अनुसार:")
+    lines = [l for l in R["client"] if l.get("src") != "vastu_layout.layout_reading"]       # the summary is rebuilt below
+    guessed = not P.get("shape") and not P.get("length") and "plot" in R["sections"]
+    if guessed and R["sections"]["plot"]["client"]:
+        lines = [l for l in lines if l is not R["sections"]["plot"]["client"][0]]      # shape not given: no shape verdict
+    sec = R["sections"]
+    v = []
+    if "ayadi" in sec: v.append(sec["ayadi"]["overall"])
+    if "entrance" in sec: v.append({"best": "good", "side_door_ok": "fair"}.get(sec["entrance"]["verdict"], "adjust"))
+    if "plot" in sec and not guessed: v.append({"good": "good", "fair": "fair", "differs": "fair"}.get(sec["plot"]["shape"]["verdict"], "adjust"))
+    if "rooms" in sec:
+        rv = [r["verdict"] for lst in sec["rooms"]["rooms"].values() for r in (lst if isinstance(lst, list) else [lst])]
+        v.append("good" if all(x in ("good", "no_rule", "ok") for x in rv) else "fair")
+    if len(v) > 1:
+        g = v.count("good")
+        say(f"Overall: {g} of {len(v)} parts read well by the texts" + ("; the others have simple notes below." if g < len(v) else ".")
+            + " These are tradition rules, read as guidance only.", "vastu_layout.layout_reading summary",
+            f"कुल मिलाकर: {len(v)} में से {g} भाग ग्रंथों के अनुसार शुभ हैं" + ("; बाकी के लिए नीचे सरल बातें हैं।" if g < len(v) else "।")
+            + " ये परंपरा के नियम हैं, केवल मार्गदर्शन के रूप में पढ़ें।")
+    for l in lines:
+        put(l)
+    if P.get("planning") and "ayadi" in R["sections"] and R["sections"]["ayadi"]["overall"] != "good":
+        sug = [s for s in VL.suggest_measure(P["length"], P["breadth"], P.get("unit", "ft"), own) if s["overall"] == "good"]
+        if sug:
+            s0 = sug[0]
+            ft = lambda h: round(h * 1.5)  # noqa: E731
+            say(f"Since the house is still being planned, the texts allow adding or removing a unit: about {s0['length_hasta']} x "
+                f"{s0['breadth_hasta']} hasta (about {ft(s0['length_hasta'])} x {ft(s0['breadth_hasta'])} feet) reads well "
+                f"({s0['good_count']} good checks). Only for a plan on paper; nothing built needs changing.",
+                "vastu_layout.suggest_measure (Mayamata 9.18-19; Manasara 9.10-14)",
+                f"घर अभी योजना में है, इसलिए ग्रंथ एक इकाई घटाने-बढ़ाने की अनुमति देते हैं: लगभग {s0['length_hasta']} x {s0['breadth_hasta']} हस्त "
+                f"(लगभग {ft(s0['length_hasta'])} x {ft(s0['breadth_hasta'])} फुट) शुभ बैठता है ({s0['good_count']} शुभ जाँचें)। यह केवल कागज़ पर बनी योजना के लिए है; बना हुआ कुछ बदलने की ज़रूरत नहीं।")
+    for s in R["steps"]:
+        en = s["en"]
+        put({**s, "en": "Step: " + en, "hi": ("उपाय: " + s["hi"]) if s.get("hi") else None})
+    if not client:
+        for x in R["astro"]:
+            say("Astrologer note: " + x["en"], "vastu_layout astro: " + x.get("src", ""))
+    return A
+
+
 def _vastu(A, b, today, areas, say):
+    P = layout_parse(A["question"])
+    lay = any(P.get(k) for k in ("length", "facing", "pada", "door", "door_side", "shape", "slope", "extensions", "cuts", "rooms"))
+    if b is None:
+        if lay:
+            A["_layout_only"] = True
+            return _vastu_layout(A, None, P, say)
+        say("For this I need your birth date, time and place, or the plot details (size, facing, door, rooms).", "ask (needs a birth chart)",
+            "इसके लिए आपकी जन्म तिथि, समय और स्थान, या भूखंड का विवरण (माप, मुख, द्वार, कमरे) चाहिए।")
+        return A
     import problem_reading as PR, vastu16 as V
     r = PR.reading(b, areas[:1] or ["property_home"], today, text=A["question"])
     weak = [p for p, x in (r.get("balance") or {}).items() if x.get("action") in ("support", "build", "strengthen")] or \
@@ -1806,16 +2111,41 @@ def _vastu(A, b, today, areas, say):
     plan = V.vastu_plan(weak or ["Jupiter"])
     A["used"].append("vastu16.vastu_plan from the planets the chart asks to support (problem_reading balance)")
     for s in plan[:5]:
-        say(f"{s['zone']} ({s['degrees']}): {s['step']}" + (f" (for {s['planet']})" if s.get("planet") else ""), f"vastu16 zone {s['zone']}")
+        zh = VASTU_ZONE_HI.get(s["zone"], s["zone"])
+        deg = s["degrees"].replace(" to ", " से ").replace("degrees", "डिग्री")
+        say(f"{s['zone']} ({s['degrees']}): {s['step']}" + (f" (for {s['planet']})" if s.get("planet") else ""), f"vastu16 zone {s['zone']}",
+            f"{zh} ({deg}): {VASTU16_HI[s['planet']]}" + (f" ({PL_HI.get(s['planet'], s['planet'])} के लिए)" if s.get("planet") else "")
+            if s.get("planet") in VASTU16_HI else None)
     import variants as VR
     q = A["question"]
     for v in VR.client_variants("vastu"):
-        key = {"vastu_kitchen": r"kitchen|rasoi|रसोई", "vastu_bedroom": r"bed|sleep|bedroom|शयन", "vastu_well": r"well|bore|tank|water|paani|पानी"}.get(v["id"])
+        key = {"vastu_kitchen": r"kitchen|rasoi|रसोई|किचन", "vastu_bedroom": r"bed|sleep|bedroom|शयन|बेडरूम", "vastu_well": r"well|bore|tank|water|paani|पानी|टंकी|बोरवेल"}.get(v["id"])
         if key and re.search(key, q, I):
             alt = "; then ".join(f"{f['rule'].lower()}" for f in v["fallbacks"])
-            say(f"{v['primary']['rule']}. If that is not possible: {alt}.", f"variants {v['id']} (primary, then fallbacks)")
-    say("Vastu steps here are free or low-cost changes; no demolition is needed.", "vastu16 (free/cheap rule)")
+            say(f"{v['primary']['rule']}. If that is not possible: {alt}.", f"variants {v['id']} (primary, then fallbacks)", VARIANT_HI.get(v["id"]))
+    if lay:
+        _vastu_layout(A, b, P, say)                 # chart-based steps first, the plot / house check second
+    say("Vastu steps here are free or low-cost changes; no demolition is needed.", "vastu16 (free/cheap rule)",
+        "यहाँ दिए वास्तु उपाय मुफ़्त या कम खर्च के हैं; कुछ तोड़ने की ज़रूरत नहीं।")
     return A
+
+
+VASTU_ZONE_HI = {"North": "उत्तर", "North-East": "उत्तर-पूर्व (ईशान)", "East": "पूर्व", "South-East": "दक्षिण-पूर्व (आग्नेय)", "South": "दक्षिण",
+                 "South-West": "दक्षिण-पश्चिम (नैऋत्य)", "West": "पश्चिम", "North-West": "उत्तर-पश्चिम (वायव्य)"}
+VASTU16_HI = {
+    "Sun": "पूर्व को हल्का और खुला रखें; काली या बहुत गहरी चीज़ें पूर्व की दीवार से हटाएँ; पूर्व की दीवार पर उगते सूर्य का चित्र या ताँबे/पीतल का सूर्य।",
+    "Moon": "उत्तर-पश्चिम में चाँदी या स्टील के बर्तन में साफ़ पानी रखें, रोज़ बदलें और पौधे में डालें; वहाँ सफ़ेद या चाँदी जैसे रंग।",
+    "Mars": "दक्षिण को खुला रखने की बजाय भारी और बंद रखें; लाल या मिट्टी जैसे रंग; दक्षिण में पानी का फव्वारा न रखें।",
+    "Mercury": "उत्तर को सामान से खाली रखें और एक हरा पौधा रखें; नकदी का डिब्बा या हिसाब-किताब यहीं, उत्तर की ओर खुलता हुआ।",
+    "Jupiter": "उत्तर-पूर्व को साफ़, हल्का और नीचा रखें: पूजा स्थान, हल्का पीला रंग, भारी अलमारी नहीं, कूड़ादान नहीं।",
+    "Venus": "दक्षिण-पूर्व को अग्नि (रसोई, चूल्हा) के लिए रखें; क्रीम या हल्का गुलाबी रंग और सुगंध; यहाँ पानी की टंकी नहीं।",
+    "Saturn": "भारी सामान और पुरानी फ़ाइलें पश्चिम में रखें; गहरा नीला या स्लेटी रंग; इसे व्यवस्थित रखें, टूटी चीज़ें न रखें।",
+    "Rahu": "दक्षिण-पश्चिम को भारी और सूखा रखें: पानी नहीं, टूटी चीज़ों का ढेर नहीं; घर के मुखिया यहाँ बैठें या सोएँ।",
+    "Ketu": "परंपराएँ अलग हैं (उत्तर-पश्चिम या दक्षिण-पश्चिम); नई चीज़ें रखने की बजाय दोनों को साफ़ और व्यवस्थित रखें।",
+}
+VARIANT_HI = {"vastu_kitchen": "रसोई दक्षिण-पूर्व (आग्नेय) में। यह संभव न हो तो: उत्तर या उत्तर-पूर्व; फिर उत्तर-पश्चिम सामान्य दूसरी पसंद।",
+              "vastu_bedroom": "मुख्य शयनकक्ष दक्षिण-पश्चिम में। यह संभव न हो तो: दक्षिण; फिर पूर्व या दक्षिण-पूर्व।",
+              "vastu_well": "पानी का स्रोत (कुआँ, बोरवेल, टंकी) उत्तर-पूर्व में। यह संभव न हो तो: दक्षिण-पूर्व।"}
 
 
 def _today(A, b, today, lat, lon, say):
@@ -2155,6 +2485,10 @@ TIER_HI = {"high": "ऊँची", "medium": "मध्यम", "low": "कम"}
 TONE_HI = {"supportive": "सहायक", "testing": "परीक्षा का", "mixed": "मिश्रित"}
 
 
+GEM_HI = {"blue sapphire": "नीलम", "yellow sapphire": "पुखराज", "ruby": "माणिक", "pearl": "मोती", "red coral": "मूँगा", "coral": "मूँगा",
+          "emerald": "पन्ना", "diamond": "हीरा", "hessonite": "गोमेद", "cat's eye": "लहसुनिया", "cats eye": "लहसुनिया"}
+
+
 @functools.lru_cache(maxsize=1)
 def _area_hi():
     import domain_model as DM
@@ -2219,6 +2553,18 @@ def hindi(en: str) -> str | None:
     if m:
         return ("सहायक ग्रह: " if m.group(1) == "Helping" else "रोकने वाला ग्रह: ") + PL_HI.get(m.group(2), m.group(2)) + \
             (f" ({_hi_houses(m.group(3))})" if m.group(3) else "") + "।"
+    m = re.match(r"(\d{4}-\d\d) to (\d{4}-\d\d) \((\w+)-(\w+)\): (?:supportive for ([^;]+?))?(?:; )?(?:testing for (.+?))?(no strong turn)?\.$", en)
+    if m:
+        parts = ([", ".join(ah(x) for x in m.group(5).split(", ")) + " के लिए सहायक"] if m.group(5) else []) + \
+            ([", ".join(ah(x) for x in m.group(6).split(", ")) + " के लिए परीक्षा का"] if m.group(6) else [])
+        return (f"{m.group(1)} से {m.group(2)} ({PL_HI.get(m.group(3), m.group(3))}-{PL_HI.get(m.group(4), m.group(4))}): "
+                + ("; ".join(parts) or "कोई ख़ास मोड़ नहीं") + "। (अनुमानित)")
+    m = re.match(r"Do not wear (.+?) for (\w+): it would feed a harmful planet\.?$", en)
+    if m:
+        g = GEM_HI.get(m.group(1).lower(), m.group(1))
+        return f"{PL_HI.get(m.group(2), m.group(2))} के लिए {g} न पहनें: इससे कठिन ग्रह को और बल मिलेगा।"
+    if en.startswith("Never give offerings or pay for rituals at the cost of"):
+        return "भोजन, किराया, इलाज या कर्ज़ की किस्त की कीमत पर कभी चढ़ावा न दें, न किसी अनुष्ठान के लिए पैसे दें।"
     m = re.match(r"No strongly marked window for (.+) in the next 12 years", en)
     if m: return f"अगले 12 वर्षों में {ah(m.group(1))} के लिए कोई ख़ास समय नहीं दिखता; परिणाम लगातार प्रयास से बनेगा।"
     m = re.match(r"Dates are not given for (.+?):", en)

@@ -82,9 +82,9 @@ Weights:
 ## Yogas
 
 - Named yogas, doshas and points checked on every chart (yoga_registry): 331 (yoga_rules_more alone has 315 rules); plus whole families (all 66 lord pairs, all parivartana pairs, Malika, yuti, varga charts) counted once each in the catalogue.
-- Book yoga rules (from the texts): 3962 across 33 texts; 2216 advisable.
-- Book cancellation rules found: 469.
-- Total yoga definitions held: 699 named in the catalogue + 3962 book yoga rules + 4008 chart checks from the books = 8669.
+- Book yoga rules (from the texts): 4060 across 38 texts; 2280 advisable.
+- Book cancellation rules found: 613.
+- Total yoga definitions held: 699 named in the catalogue + 4060 book yoga rules + 5939 chart checks from the books = 10698.
 - Catalogue status: {'built': 447, 'family': 177, 'built_sensitive': 75, 'waiting': 10}
 
 Groups: raja 54, mind 44, wealth 38, bhava 37, marriage 24, body 21, family 15, jaimini 15, children 13, curse 12, property 10, longevity 10, chandra 9, info 8, popular 4, surya 1
@@ -96,12 +96,12 @@ Weights: weights.YOGA_RELATION: {'exchange': 1.0, 'conjunction': 0.9, 'mutual_as
 - Conflicting pairs (both found: neither shown): 13
 - Engine bhanga rules: Raja Yoga Bhanga, Shakata Bhanga, Kalatra Nasha / Vivaha Bhanga / Dampatya Viyoga (separation risk), Arishta Bhanga / Balarishta Bhanga, Dhana Yoga Bhanga, Shakata Bhanga, Arishta Bhanga / Balarishta Bhanga, Mangal Dosha Bhanga (popular)
 - Superseded: Anapatya / Aputra / Vamsacheda (children delayed or denied), Dushkriti (wrong deeds), Mriti (8th-house stress), Pamara (low conduct), Raja Yoga Bhanga, Yuddhat Pashchad Druta (wavers after a fight)
-- Book cancellation rules (full list in engine_map.json): 469
+- Book cancellation rules (full list in engine_map.json): 613
 
 ## Book rules
 
-- Corpus: 25330 rules in 64 files; 13070 advisable, rest kept for the private reading.
-- Chart checks: {'rules': 4008, 'by_batch': {'1': 1433, '2': 672, '3': 595, '4': 1308}, 'trait_keys': 239, 'period_keys': 108}
+- Corpus: 31694 rules in 81 files; 16609 advisable, rest kept for the private reading.
+- Chart checks: {'rules': 5939, 'by_batch': {'1': 1433, '2': 672, '3': 595, '4': 1308, '5': 1931}, 'trait_keys': 239, 'period_keys': 108}
 - GOOD_W (good result, by dignity, Saravali 5.25-26): {'exalted': 1.0, 'moolatrikona': 0.75, 'own': 0.5, 'friend': 0.25, 'neutral': 0.15, 'enemy': 0.12, 'debilitated': 0.0}
 - BAD_W (bad result, by dignity): {'exalted': 0.0, 'moolatrikona': 0.12, 'own': 0.18, 'friend': 0.25, 'neutral': 0.15, 'enemy': 0.75, 'debilitated': 1.0}
 - MIN_BOOKS (birth-chart line): 2
@@ -113,66 +113,83 @@ Weights: weights.YOGA_RELATION: {'exchange': 1.0, 'conjunction': 0.9, 'mutual_as
 | Text file | Rules | Advisable |
 |---|---|---|
 | jataka_tattva | 2280 | 1201 |
-| mansagari | 1284 | 553 |
-| sarvartha_chintamani | 1238 | 653 |
+| hora_ratnam_b | 1714 | 840 |
+| mansagari | 1284 | 535 |
+| sarvartha_chintamani | 1238 | 649 |
 | saravali_b | 1194 | 626 |
-| prashna_marga_b | 1169 | 638 |
+| prashna_marga_b | 1169 | 636 |
 | hora_ratnam | 1061 | 473 |
+| nadi_b | 961 | 731 |
 | bphs_w5b | 908 | 526 |
 | lal_kitab_1941_b | 790 | 583 |
 | prashna_marga_a | 765 | 290 |
-| brihat_samhita_w5b | 675 | 313 |
-| jataka_parijata_c | 671 | 483 |
-| brihat_samhita_w5a | 660 | 248 |
+| kalaprakashika_b | 705 | 440 |
+| nadi_c | 687 | 521 |
+| brihat_samhita_w5b | 675 | 309 |
+| jataka_parijata_c | 671 | 475 |
+| brihat_samhita_w5a | 660 | 247 |
 | hora_sara_b | 616 | 265 |
 | saravali_c | 555 | 306 |
-| jataka_parijata_e | 502 | 206 |
+| jataka_parijata_e | 502 | 199 |
 | lal_kitab_1941_a | 494 | 346 |
-| vishwakarma_prakash | 493 | 261 |
-| hora_sara_a | 427 | 163 |
+| vishwakarma_prakash | 493 | 260 |
+| deva_keralam_d | 488 | 188 |
+| deva_keralam_b | 449 | 143 |
+| hora_sara_a | 427 | 156 |
+| deva_keralam_c | 422 | 106 |
 | jaimini_sutras | 414 | 132 |
-| phaladeepika_b | 412 | 201 |
-| brihat_samhita_w5c | 408 | 204 |
+| phaladeepika_b | 412 | 200 |
+| brihat_samhita_w5c | 408 | 199 |
 | saravali_a | 407 | 214 |
 | jataka_parijata_b | 405 | 73 |
 | jataka_parijata_d | 405 | 237 |
-| mantra_mahodadhi_b | 393 | 166 |
+| mantra_mahodadhi_b | 393 | 164 |
 | brihat_jataka_b | 374 | 231 |
 | mantra_mahodadhi_a | 372 | 64 |
 | prashna_tantra | 372 | 192 |
-| mayamata | 341 | 254 |
+| mayamata | 341 | 252 |
 | bhavartha_ratnakara | 339 | 267 |
 | bphs_w5a | 325 | 146 |
 | nadi | 323 | 235 |
 | bphs_w5c | 311 | 85 |
-| phaladeepika_a | 280 | 205 |
+| phaladeepika_a | 280 | 202 |
 | remedy_leftovers | 271 | 183 |
-| brihat_jataka_a | 233 | 154 |
+| manasara | 246 | 188 |
+| brihat_jataka_a | 233 | 153 |
 | kalaprakashika | 232 | 117 |
 | muhurta_chintamani_b | 223 | 129 |
 | lal_kitab_1952_grammar | 218 | 162 |
-| bhrigu_sutras | 215 | 74 |
+| bhrigu_sutras | 215 | 73 |
 | swarodaya | 212 | 135 |
 | numerology | 206 | 134 |
-| uttara_kalamrita | 197 | 127 |
+| uttara_kalamrita | 197 | 126 |
 | ayurveda_links | 180 | 0 |
 | lal_kitab_1940 | 179 | 149 |
+| deva_keralam_e | 161 | 85 |
 | laghu_parashari | 153 | 103 |
-| brihat_samhita_remedy | 144 | 36 |
+| samarangana | 148 | 91 |
+| brihat_samhita_remedy | 144 | 35 |
 | tajika_neelakanthi | 133 | 111 |
 | chamatkar_chintamani | 127 | 47 |
 | garuda_ratnapariksha | 99 | 0 |
-| agni_purana_graha | 81 | 55 |
+| mayamata_b | 95 | 81 |
+| kp_reader_3 | 91 | 69 |
+| agni_purana_graha | 81 | 53 |
 | muhurta_chintamani_c | 68 | 49 |
 | shatpanchasika | 61 | 33 |
 | bphs_91_97 | 60 | 14 |
 | jataka_parijata | 60 | 47 |
-| matsya_93_94 | 60 | 21 |
-| vrata_texts_graha | 51 | 34 |
+| matsya_93_94 | 60 | 20 |
+| vrata_texts_graha | 51 | 32 |
 | jataka_parijata_gaps | 50 | 25 |
+| kp_reader_4 | 45 | 0 |
+| kp_reader_6 | 40 | 32 |
 | bphs_85_90 | 39 | 15 |
+| kp_reader_1 | 39 | 39 |
+| kp_reader_2 | 39 | 32 |
+| kp_reader_5 | 34 | 29 |
 | mantra_texts_graha | 33 | 24 |
-| navagraha_stotras | 33 | 30 |
-| brihat_samhita_47_pushyasnana | 31 | 12 |
+| navagraha_stotras | 33 | 29 |
+| brihat_samhita_47_pushyasnana | 31 | 11 |
 | yajnavalkya_grahashanti | 15 | 7 |
 | lal_kitab_original | 3 | 3 |
