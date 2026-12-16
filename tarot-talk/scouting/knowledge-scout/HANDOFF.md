@@ -98,7 +98,10 @@ Next batches: house-lord rules, navamsa, yogas with benefic/malefic groups, dash
   now holds 39 (muhurta, Tajika sahams, KP Reader house groups via kp.judge(variant='kp_reader'), vastu ayadi/doors/toilet, etc.).
 - Read and checked: KP Readers 1-6, BNN complete, Deva Keralam Book I (59-2718) and Book II Achyuta part (2719-3407,
   page 68 missing), Mayamata householder chapters (mayamata_b, Dagens OCR via tesseract). Corpus 32,053 rules.
-  Resume: Deva Keralam II Venkatesa part from sloka 1 (OCR line ~9370), then Book III (1998-4775).
+  Later the same day: Deva Keralam Books II-III complete (nadi branch fully read) and Hora Ratnam part 2 ch.6-10 read from
+  Hindi page scans (tesseract hin+san; checked, health/children wording swept to held back). Corpus 38,280 rules, 81% of mapped
+  chapters. What stays unread is out of scope (temple/town/sculpture vastu, Narapati war chakras), held back (ayurveda), or
+  has no free source (Lal Kitab 1952 pp.235+ and the 120-yr table, a classical Lo Shu text, modern numerology books).
 - New engine parts (each with a test): muhurta 10 more events + lagna_windows + loan_avoid_days; prashna types/direction/
   timing; matching porutham/cancellations/verdict; summary_engine sade sati spans, pratyantar stretch, bindus, vedha,
   agreement (+Jaimini votes); birth_shanti.py; rules/numbers_more.py (Lo Shu etc.); chart_facts.py; remedy_texts.py
