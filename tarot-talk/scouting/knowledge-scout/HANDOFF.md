@@ -93,6 +93,25 @@ Next batches: house-lord rules, navamsa, yogas with benefic/malefic groups, dash
 - Next reads: Hora Ratnam ch.1/3/4 (Book11.HoraRatnam10NoOCR), Kalaprakasika 13+ (kalaprakasika), BNN charts 60+ (bhrigu-nandi-nadi),
   Deva Keralam II-III (deva-keralam-2/3-chandrakala-nadi_202309), Manasara, Samarangana residential chapters.
 
+## 16 Dec 2026 "complete the engine" (PR 6, same branch)
+- Owner rule (16 Dec 02:40 IST): text conflicts are kept as fallbacks; engine rule first, other text next. rules/variants.py
+  now holds 39 (muhurta, Tajika sahams, KP Reader house groups via kp.judge(variant='kp_reader'), vastu ayadi/doors/toilet, etc.).
+- Read and checked: KP Readers 1-6, BNN complete, Deva Keralam Book I (59-2718) and Book II Achyuta part (2719-3407,
+  page 68 missing), Mayamata householder chapters (mayamata_b, Dagens OCR via tesseract). Corpus 32,053 rules.
+  Resume: Deva Keralam II Venkatesa part from sloka 1 (OCR line ~9370), then Book III (1998-4775).
+- New engine parts (each with a test): muhurta 10 more events + lagna_windows + loan_avoid_days; prashna types/direction/
+  timing; matching porutham/cancellations/verdict; summary_engine sade sati spans, pratyantar stretch, bindus, vedha,
+  agreement (+Jaimini votes); birth_shanti.py; rules/numbers_more.py (Lo Shu etc.); chart_facts.py; remedy_texts.py
+  (book remedies + private sacred_reading, Hindi in rules/remedy_texts_hi.json); bhavat_bhavam.py (relatives);
+  panchang_today.py; kp_timing.py; tajika_more.py (month charts, tri-pataki, patyayini); jaimini_score.py; av_reduced.py;
+  vastu_layout.py (ayadi, 32 door padas, plot, rooms).
+- ask.py routes all of these; two independent reviews (173 tricky questions), every leak is now a test in test_ask.py (~8 min).
+- Open, needs owner: (a) marriage with birth details still gets a no-date verdict ("likely, with steady effort");
+  (b) lucky colour/day rule is ours (lagna lord colour), not a book rule; (c) tri-pataki steps are one common reading,
+  unverified; (d) Lal Kitab 1952 farman pp.235+ and the 120-yr varshphal table have no free copy;
+  (e) Dagens vs Pandey Mayamata differences (house star from width; deposit left) kept as fallbacks.
+- Out of scope by choice: temple/town/sculpture chapters of vastu texts, Narapati war chakras, ayurveda (health).
+
 ## Next steps (in order)
 1. Owner merges PR 4. Then decide which open issues above to apply to the engine (batch, with tests).
 2. Still unread or partial: Lal Kitab 1952 farman pp.235+ and 120-yr varshphal table (no free readable copy;
