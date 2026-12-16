@@ -232,8 +232,9 @@ function fullReading(ctx) {
   const soft = t => typeof t === "string" ? fit(SOFT.reduce((a, [re, w]) => a.replace(re, w), t)) : t;
   const walk = b => !b ? b : Object.assign({}, b, b.x !== undefined ? { x: soft(b.x) } : {}, b.items ? { items: b.items.map(it => typeof it === "string" ? soft(it) : Object.assign({}, it, it.x ? { x: soft(it.x) } : {}, it.line ? { line: soft(it.line) } : {}, it.tip ? { tip: soft(it.tip) } : {}, it.h ? { h: soft(it.h) } : {})) } : {});
   const MONEY_POS = /\b(gains?|wealth|prosperit\w*|income grows|livelihood|money-making|riches|earns?)\b/i;
+  let loanNoteShown = false;                     // owner rule: no repeats; the loan caveat appears once, in the first chapter that reads gains
   return out.map(x => { const blocks = x.blocks.map(walk);
-    if (debt && x.id !== "fr_glance" && MONEY_POS.test(JSON.stringify(blocks))) blocks.splice(1, 0, { t: "note", kind: "warn", x: "With your loans: any gain read in this chapter comes " + GUARD + "." });
+    if (debt && !loanNoteShown && x.id !== "fr_glance" && MONEY_POS.test(JSON.stringify(blocks)) && (loanNoteShown = true)) blocks.splice(1, 0, { t: "note", kind: "warn", x: "With your loans: any gain read in this chapter comes " + GUARD + "." });
     return Object.assign({}, x, { blocks }); });
 }
 const SIGN_LORD_NAME = s => ["Mars", "Venus", "Mercury", "Moon", "Sun", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Saturn", "Jupiter"][s];
