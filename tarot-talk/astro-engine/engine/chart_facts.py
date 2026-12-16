@@ -39,6 +39,107 @@ FEAR = re.compile(r"marriage|love|spouse|child|santan|putra|progeny|debt|rina\b|
                   r"poverty|balarishta|kaal ?sarp|pitru|pitra|bandhan|jail|prison|accident|divorce", I)
 
 
+# Hindi (Devanagari) for yoga names in client lines: word by word; a parenthesis is kept only when it is in YOGA_PAREN_HI
+YOGA_WORD_HI = {
+    "activation": "सक्रियता", "adhama": "अधम", "adhi": "अधि", "akasmika": "आकस्मिक", "akhanda": "अखंड", "amala": "अमला", "amaranantha": "अमरानंत",
+    "amrita": "अमृत", "amsa": "अंश", "amsavatara": "अंशावतार", "anapatya": "अनपत्य", "anapha": "अनफा", "angaraka": "अंगारक", "annadana": "अन्नदान",
+    "anthya": "अंत्य", "apakeerti": "अपकीर्ति", "aputra": "अपुत्र", "ardhachandra": "अर्धचंद्र", "argala": "अर्गला", "arishta": "अरिष्ट",
+    "arudha": "आरूढ़", "asatyavadi": "असत्यवादी", "ashtalakshmi": "अष्टलक्ष्मी", "ashubha": "अशुभ", "ashubhamala": "अशुभमाला", "astra": "अस्त्र",
+    "asura": "असुर", "atmakaraka": "आत्मकारक", "avayoga": "अवयोग", "ayatna": "अयत्न", "ayatnadhanalabha": "अयत्नधनलाभ", "ayu": "आयु", "bahu": "बहु",
+    "bahudravyarjana": "बहुद्रव्यार्जन", "bahuputra": "बहुपुत्र", "balarishta": "बालारिष्ट", "balya": "बाल्य", "bandhana": "बंधन", "bandhu": "बंधु",
+    "bandhubhis": "बंधुभिः", "bhadra": "भद्र", "bhaga": "भग", "bhagya": "भाग्य", "bhanga": "भंग", "bharati": "भारती", "bharyasaha": "भार्यासह",
+    "bhaskara": "भास्कर", "bhava": "भाव", "bheri": "भेरी", "bhiti": "भीति", "bhojana": "भोजन", "bhoomi": "भूमि", "bhratrishapa": "भ्रातृशाप",
+    "bhratru": "भ्रातृ", "bhratrumooladdhana": "भ्रातृमूलाद्धन", "brahma": "ब्रह्म", "brahmana": "ब्राह्मण", "buddhi": "बुद्धि", "budha": "बुध",
+    "budhaditya": "बुधादित्य", "chakra": "चक्र", "chamara": "चामर", "chandal": "चांडाल", "chandika": "चंडिका", "chandra": "चंद्र", "chapa": "चाप",
+    "chatussagara": "चतुस्सागर", "chhatra": "छत्र", "chora": "चोर", "chumbana": "चुंबन", "daama": "दाम", "dainya": "दैन्य", "dampatya": "दांपत्य",
+    "danda": "दंड", "darapada": "दारपद", "daridra": "दरिद्र", "dattaputra": "दत्तपुत्र", "dehakashta": "देहकष्ट", "dehapushti": "देहपुष्टि",
+    "dehasthaulya": "देहस्थौल्य", "devendra": "देवेंद्र", "dhana": "धन", "dharma": "धर्म", "dhatrutva": "दातृत्व", "dhenu": "धेनु", "dosha": "दोष",
+    "dridhachitta": "दृढ़चित्त", "drishti": "दृष्टि", "druta": "द्रुत", "durmukha": "दुर्मुख", "durudhara": "दुरुधरा", "duryoga": "दुर्योग",
+    "dushkriti": "दुष्कृति", "dvivivaha": "द्विविवाह", "dwadasha": "द्वादश", "ekabhagini": "एकभगिनी", "ekaputra": "एकपुत्र", "gada": "गदा",
+    "gaja": "गज", "gajakesari": "गजकेसरी", "gandharva": "गंधर्व", "garuda": "गरुड़", "gauri": "गौरी", "ghati": "घटी", "go": "गो", "gola": "गोल",
+    "grahan": "ग्रहण", "griha": "गृह", "grihanasha": "गृहनाश", "guru": "गुरु", "hala": "हल", "hamsa": "हंस", "hara": "हर", "hari": "हरि",
+    "harsha": "हर्ष", "hora": "होरा", "indra": "इंद्र", "indu": "इंदु", "jada": "जड़", "jaimini": "जैमिनी", "jaladhi": "जलधि", "jara": "जार",
+    "jarajaputra": "जारजपुत्र", "jaya": "जय", "kaal": "काल", "kahala": "काहल", "kalanidhi": "कलानिधि", "kalanirdeshat": "कालनिर्देशात्",
+    "kalatra": "कलत्र", "kalatramooladdhana": "कलत्रमूलाद्धन", "kalatrashanda": "कलत्रषंड", "kalpadruma": "कल्पद्रुम", "kama": "काम",
+    "kamala": "कमल", "kapata": "कपट", "karakamsha": "कारकांश", "karmadhipati": "कर्माधिपति", "kartari": "कर्तरी", "kedara": "केदार",
+    "kemadruma": "केमद्रुम", "ketu": "केतु", "khadga": "खड्ग", "khala": "खल", "khyati": "ख्याति", "koota": "कूट", "krishanga": "कृशांग",
+    "kuhu": "कुहू", "kulavardhana": "कुलवर्धन", "kurma": "कूर्म", "kusuma": "कुसुम", "labha": "लाभ", "lagna": "लग्न", "lagnadhi": "लग्नाधि",
+    "lagnesha": "लग्नेश", "lakshmi": "लक्ष्मी", "lord": "स्वामी", "madhya": "मध्य", "maha": "महा", "mahabhagya": "महाभाग्य", "makuta": "मकुट",
+    "mala": "माला", "malavya": "मालव्य", "mangal": "मंगल", "mangala": "मंगल", "marud": "मरुत्", "matibhramana": "मतिभ्रमण", "matrika": "मातृक",
+    "matru": "मातृ", "matrudeerghayu": "मातृदीर्घायु", "matrumooladdhana": "मातृमूलाद्धन", "matrunasha": "मातृनाश", "matrushapa": "मातृशाप",
+    "matsya": "मत्स्य", "matula": "मातुल", "maturya": "माधुर्य", "mooka": "मूक", "mridanga": "मृदंग", "mriti": "मृति", "mukti": "मुक्ति",
+    "musala": "मुसल", "nala": "नल", "nasha": "नाश", "nauka": "नौका", "neecha": "नीच", "nipuna": "निपुण", "nirbhagya": "निर्भाग्य",
+    "nishkapata": "निष्कपट", "nishturabhashi": "निष्ठुरभाषी", "nisswa": "निःस्व", "paasha": "पाश", "paitrika": "पैतृक", "pamara": "पामर",
+    "papa": "पाप", "parakrama": "पराक्रम", "parannabhojana": "परान्नभोजन", "parihasaka": "परिहासक", "parivartana": "परिवर्तन", "parvata": "पर्वत",
+    "pashchad": "पश्चात्", "patni": "पत्नी", "pitrimooladdhana": "पितृमूलाद्धन", "pitrishapa": "पितृशाप", "pitru": "पितृ", "planets": "ग्रह",
+    "prakara": "प्राकार", "prapti": "प्राप्ति", "praveena": "प्रवीण", "pravrajya": "प्रव्रज्या", "pretashapa": "प्रेतशाप", "pujya": "पूज्य",
+    "punarvivaha": "पुनर्विवाह", "purva": "पूर्व", "pushkala": "पुष्कल", "putra": "पुत्र", "putrakalatraheena": "पुत्रकलत्रहीन",
+    "putramooladdhana": "पुत्रमूलाद्धन", "putranasha": "पुत्रनाश", "raja": "राज", "rajadhiraja": "राजाधिराज", "rajalakshana": "राजलक्षण",
+    "rajamantri": "राजमंत्री", "rajapujya": "राजपूज्य", "rajatulyata": "राजतुल्यता", "rajju": "रज्जु", "ravi": "रवि", "rina": "ऋण",
+    "rogagrastha": "रोगग्रस्त", "ruchaka": "रुचक", "sada": "सदा", "sahodara": "सहोदर", "sama": "सम", "samanvita": "समन्वित", "sampatti": "संपत्ति",
+    "samrajya": "साम्राज्य", "samudra": "समुद्र", "sanchara": "संचार", "saptasankhya": "सप्तसंख्य", "sarada": "शारदा", "sarala": "सरल",
+    "saraswati": "सरस्वती", "sarp": "सर्प", "sarpa": "सर्प", "sarpashapa": "सर्पशाप", "sarvatobhadra": "सर्वतोभद्र", "satkalatra": "सत्कलत्र",
+    "satputra": "सत्पुत्र", "satrumooladdhana": "शत्रुमूलाद्धन", "saudha": "सौध", "saukhya": "सौख्य", "shakata": "शकट", "shakti": "शक्ति",
+    "shani": "शनि", "shankha": "शंख", "shapa": "शाप", "shara": "शर", "sharira": "शरीर", "shasha": "शश", "shatrutva": "शत्रुत्व",
+    "shaurya": "शौर्य", "sheeghra": "शीघ्र", "shiva": "शिव", "shoola": "शूल", "shraddhannabhukta": "श्राद्धान्नभुक्त", "shrapit": "श्रापित",
+    "shrinatha": "श्रीनाथ", "shringataka": "शृंगाटक", "shubha": "शुभ", "shubhamala": "शुभमाला", "simhasana": "सिंहासन", "sneha": "स्नेह",
+    "sodaranasha": "सोदरनाश", "sri": "श्री", "srikanta": "श्रीकंठ", "stree": "स्त्री", "sukha": "सुख", "sumukha": "सुमुख", "sunapha": "सुनफा",
+    "suparijata": "सुपारिजात", "surya": "सूर्य", "sushubha": "सुशुभ", "sutakshaya": "सुतक्षय", "swamsha": "स्वांश",
+    "swaveeryaddhana": "स्ववीर्याद्धन", "teevra": "तीव्र", "tendency": "प्रवृत्ति", "trikalajnana": "त्रिकालज्ञान", "trilochana": "त्रिलोचन",
+    "tyakta": "त्यक्त", "ubhayachari": "उभयचरी", "upapada": "उपपद", "uttama": "उत्तम", "vagmi": "वाग्मी", "vahana": "वाहन",
+    "vaiseshikamsa": "वैशेषिकांश", "vajra": "वज्र", "vakchalana": "वाक्चलन", "vallaki": "वल्लकी", "vamsacheda": "वंशच्छेद", "vanchana": "वंचना",
+    "vapi": "वापी", "varishtha": "वरिष्ठ", "vasi": "वासि", "vasumati": "वसुमती", "vayasi": "वयसि", "vesi": "वेसि", "vichitra": "विचित्र",
+    "vidyut": "विद्युत्", "vihaga": "विहग", "vikalangapatni": "विकलांगपत्नी", "vilambita": "विलंबित", "vimala": "विमल", "viparita": "विपरीत",
+    "virinchi": "विरिंचि", "vish": "विष", "vishnu": "विष्णु", "vivaha": "विवाह", "viyoga": "वियोग", "vriddhi": "वृद्धि", "vyabhichara": "व्यभिचार",
+    "yava": "यव", "yoga": "योग", "yuddha": "युद्ध", "yuddhat": "युद्धात्", "yuga": "युग", "yukti": "युक्ति", "yupa": "यूप",
+    "sun": "सूर्य", "moon": "चंद्र", "mars": "मंगल", "mercury": "बुध", "jupiter": "गुरु", "venus": "शुक्र", "saturn": "शनि", "rahu": "राहु",
+    "chara": "चर", "dur": "दुर", "chatra": "छत्र", "kakshya": "कक्ष्या", "sreenatha": "श्रीनाथ", "dhanesha": "धनेश", "sahajesha": "सहजेश",
+    "chaturthesha": "चतुर्थेश", "panchamesha": "पंचमेश", "shashtesha": "षष्ठेश", "saptamesha": "सप्तमेश", "ashtamesha": "अष्टमेश",
+    "navamesha": "नवमेश", "dashamesha": "दशमेश", "ekadashesha": "एकादशेश", "dwadashesha": "द्वादशेश", "sahaja": "सहज", "shatru": "शत्रु",
+    "randhra": "रंध्र", "karma": "कर्म", "vyaya": "व्यय", "malika": "मालिका", "kendra": "केंद्र", "kona": "त्रिकोण", "trikona": "त्रिकोण",
+}
+YOGA_PAREN_HI = {"5th-9th lords": "5वें-9वें भाव के स्वामी", "kendra-kona lords": "केंद्र-त्रिकोण के स्वामी", "pancha mahapurusha": "पंच महापुरुष",
+                 "harsha": "हर्ष", "viparita": "विपरीत", "renunciation": "संन्यास", "sarala": "सरल", "vimala": "विमल", "moon-jupiter": "चंद्र-गुरु", "moon": "चंद्र से", "lagna": "लग्न से",
+                 "ak-amk": "आत्मकारक-अमात्यकारक", "trimurti": "त्रिमूर्ति", "parijata": "पारिजात", "bhava": "भाव",
+                 "property": "संपत्ति", "land": "भूमि", "self-earned wealth": "अपनी मेहनत का धन", "sudden money": "अचानक धन",
+                 "easy money": "आसानी से धन", "family property": "पारिवारिक संपत्ति", "early wealth": "जल्दी धन", "late wealth": "देर से धन",
+                 "mid-life wealth": "मध्य आयु में धन", "fine house": "सुंदर घर", "house without effort": "बिना मेहनत घर", "sharp mind": "तेज़ बुद्धि",
+                 "quick mind": "तेज़ बुद्धि", "skilled speaker": "कुशल वक्ता", "witty": "हाज़िरजवाब", "honest": "ईमानदार", "generous giver": "उदार दाता",
+                 "feeds others": "दूसरों को भोजन कराने वाला", "good food": "अच्छा भोजन", "good fighter": "कुशल योद्धा"}
+_DEV_RX = re.compile(r"[ऀ-ॿ]")
+_LAT_RX = re.compile(r"[A-Za-z]")
+_TR_CONS = [("ksh", "क्ष"), ("chh", "छ"), ("shh", "ष"), ("kh", "ख"), ("gh", "घ"), ("ch", "च"), ("jh", "झ"), ("th", "थ"), ("dh", "ध"), ("ph", "फ"),
+            ("bh", "भ"), ("sh", "श"), ("k", "क"), ("g", "ग"), ("c", "क"), ("j", "ज"), ("t", "त"), ("d", "द"), ("n", "न"), ("p", "प"), ("b", "ब"),
+            ("m", "म"), ("y", "य"), ("r", "र"), ("l", "ल"), ("v", "व"), ("w", "व"), ("s", "स"), ("h", "ह"), ("f", "फ"), ("z", "ज़"), ("q", "क"), ("x", "क्स")]
+_TR_VOW = [("aa", "आ", "ा"), ("ai", "ऐ", "ै"), ("au", "औ", "ौ"), ("ee", "ई", "ी"), ("ii", "ई", "ी"), ("oo", "ऊ", "ू"), ("uu", "ऊ", "ू"),
+           ("a", "अ", ""), ("i", "इ", "ि"), ("u", "उ", "ु"), ("e", "ए", "े"), ("o", "ओ", "ो")]
+
+
+def _translit(w: str) -> str:
+    """rough Roman -> Devanagari for a Sanskrit word not in YOGA_WORD_HI (so no Latin reaches a Hindi line)"""
+    w, out, i, after_c = w.lower(), "", 0, False
+    while i < len(w):
+        v = next((x for x in _TR_VOW if w.startswith(x[0], i)), None)
+        if v:
+            out += v[2] if after_c else v[1]; i += len(v[0]); after_c = False; continue
+        c = next((x for x in _TR_CONS if w.startswith(x[0], i)), None)
+        if c:
+            out += ("्" if after_c else "") + c[1]; i += len(c[0]); after_c = True; continue
+        out += w[i] if not w[i].isalpha() else ""; i += 1; after_c = False
+    return out
+
+
+def yoga_hi(name: str) -> str:
+    """'Raja yoga (kendra-kona lords)' -> 'राज योग (केंद्र-त्रिकोण के स्वामी)'; every Latin word is turned to Devanagari"""
+    pars = [YOGA_PAREN_HI.get(x.strip().lower()) for x in re.findall(r"\(([^)]*)\)", name)]
+    base = re.sub(r"\s*\([^)]*\)", "", name).strip()
+    hi = re.sub(r"[A-Za-z]+", lambda x: YOGA_WORD_HI.get(x.group(0).lower()) or _translit(x.group(0)), base).strip()
+    if not re.search(r"\byoga\b|dosha|tendency", base, I):
+        hi += " योग"
+    pars = [x for x in pars if x]
+    return f"{hi} ({', '.join(pars)})" if pars else hi
+
+
 def line(en: str, hi: str, src: str) -> dict:
     return {"en": en, "hi": hi, "src": src}
 
@@ -404,7 +505,7 @@ def _yogas(c, b, cl, L):
     names = list(dict.fromkeys(y["name"] for y in ok if y.get("level") not in ("pattern",)))
     pats = list(dict.fromkeys(y["name"] for y in ok if y.get("level") == "pattern"))
     if names:
-        L.append(line("Yogas formed in your chart: " + "; ".join(names[:12]) + ".", "आपकी कुंडली में बनने वाले योग: " + "; ".join(names[:12]) + "।",
+        L.append(line("Yogas formed in your chart: " + "; ".join(names[:12]) + ".", "आपकी कुंडली में बनने वाले योग: " + "; ".join(dict.fromkeys(yoga_hi(n) for n in names[:12])) + "।",
                       "yoga_registry.register (present, non-sensitive)"))
     else:
         L.append(line("No major named yoga is formed in your chart; the planets work through their own houses.",

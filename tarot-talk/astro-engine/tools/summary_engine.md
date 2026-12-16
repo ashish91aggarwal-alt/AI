@@ -86,6 +86,12 @@ These steps run for every sub-period from today up to 30 years ahead:
    (`extra_dashas.conditions`, `conditional_dasha`), are checked against every window. Vimshottari made the window,
    so it counts. Another system agrees when its period lord with the most overlap is itself active for the area
    (|c| / max |c| of at least 0.25, AD_CUT) in the window's direction (any direction for mixed and care windows).
+   Chara and Narayana dashas (Jaimini) are added through `jaimini_score.jaimini_votes`: each sign period carries a
+   vote per area in -1..+1 from the dasha sign's quality (occupants, rashi drishti, argala from the 2nd/4th/11th and
+   5th unless obstructed from the 12th/10th/3rd and 9th; malefics in the 3rd give argala) and the area's main houses
+   counted from that sign, scaled by relevance (the sign is a main house of the area, holds or aspects its chara
+   karaka, or holds its arudha). An area with no relevance in the sign abstains (vote 0, not agreeing). Such a
+   period agrees when its vote passes the same AD_CUT in the window's direction.
    `agreement` = {count, of, label "k of n timing systems", systems}. These systems only rate existing windows;
    they never make new ones. The summary lists them under `timing_systems`.
 9. **Tradition's reading.** The book period rules for that main and sub-period (`classical_match.read_period`) are
@@ -96,7 +102,10 @@ These steps run for every sub-period from today up to 30 years ahead:
    into one span (no more one-month spans). Spans that ended before today or start after the horizon are dropped.
    `sade_sati_detail` and `dhaiya_detail` give each span's phases (sign, months, Saturn's own bindus, SAV) and a load
    label: lighter, usual or heavier by the bindu step above (Saturn over a sign with many bindus is lighter), and
-   for the whole span by the month-weighted mean (+-0.34). `horizon` states what was listed.
+   for the whole span by the month-weighted mean (+-0.34). `horizon` states what was listed. Each phase also shows
+   `saturn_reduced_bindus` (Saturn's BAV after trikona and ekadhipatya shodhana, BPHS 67-69, `av_reduced.py`) and the
+   result carries `saturn_shodhya_pinda` (rashi, graha and shodhya pinda). These are data only: the load label still
+   uses the plain bindus.
 
 **Honesty rule.** The engine's blind tests on about 10,000 public life events found no timing method that beat chance
 (`data/public/README.md`). So the windows are for preparation and attention, never dated predictions. Every output
@@ -122,8 +131,9 @@ Other parts of the engine are not inside this summary:
 
 - remedies (fault funnel, balance, arbiter);
 - annual charts (varshphal);
-- Chara, Narayana and Kalachakra dashas (Yogini and the conditional dashas that hold only rate windows, see 3.8);
-- KP timing;
+- Kalachakra dasha (Yogini, Chara, Narayana and the conditional dashas that hold only rate windows, see 3.8);
+- KP timing (`engine/kp_timing.py`: dasha-bhukti-antara windows and ruling planets, run separately);
+- Tajika month charts, tri-pataki, pancha-vargiya bala and patyayini (`engine/tajika_more.py`);
 - Lal Kitab house readings.
 
 Those modules feed the client reports directly. Adding them here is the next step. Every summary prints this list

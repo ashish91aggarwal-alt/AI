@@ -11,6 +11,9 @@ def check(n, ok, info=""):
 
 DEV = re.compile(r"[ऀ-ॿ]")
 BAD_EN = re.compile(r"\b(gem|gems|ratna|ruby|pearl|coral|emerald|sapphire|diamond|homa|havan|yagya|gold|cow|brahmins?|death|die|dies|dead|disease\w*|illness|sick|widow\w*|marriage will|childless)\b", re.I)
+LATIN = re.compile(r"[A-Za-z][A-Za-z0-9'\-]*")
+ALLOWED_LATIN = re.compile(r"^D\d{1,2}$")              # varga codes (D9, D10); digits are not Latin
+def latin_words(s): return [w for w in LATIN.findall(s) if not ALLOWED_LATIN.match(w)]
 BAD_HI = re.compile(r"मृत्यु(?!ंजय)|मौत|रोग|बीमारी|रत्न|हवन|यज्ञ|विधवा")
 
 CASES = [  # question, kind, planet, house, varga, system
@@ -78,6 +81,7 @@ for i, b in enumerate(births):
         for l in f["lines"]:
             check("line keys", set(l) == {"en", "hi", "src"}, (q, l))
             check("hindi present", bool(DEV.search(l["hi"])), (q, l["hi"]))
+            check("no English words in hindi", not latin_words(l["hi"]), (q, latin_words(l["hi"]), l["hi"]))
             check("src present", bool(l["src"].strip()), (q, l))
             check("no unsafe en", not BAD_EN.search(l["en"]), (q, l["en"]))
             check("no unsafe hi", not BAD_HI.search(l["hi"]), (q, l["hi"]))
@@ -107,6 +111,14 @@ for i, b in enumerate(births):
 y = CF.facts(births[0], "which yogas are in my chart", ON)
 check("yogas data", "present" in y["data"] and "held_back_sensitive" in y["data"])
 check("no fear yoga in lines", not any(CF.FEAR.search(l["en"]) for l in y["lines"]), y["lines"])
+check("yoga lines all Hindi", not any(latin_words(l["hi"]) for l in y["lines"]), [l["hi"] for l in y["lines"]])
+import yoga_registry as YR, yoga_rules_more as YM
+_names = {n for g in YR.ENGINE_CHECKED.values() for n in g} | set(YR.EXTRA) | {r["name"] for r in YM.RULES} | {
+    "Nipuna (Budhaditya, Mercury not combust)", "Arudha Dhana (benefic 2nd/11th from AL)", "Sama (Moon panaphara from Sun)"}
+check("every yoga name has Hindi", not [n for n in _names if latin_words(CF.yoga_hi(n)) or not DEV.search(CF.yoga_hi(n))],
+      [(n, CF.yoga_hi(n)) for n in _names if latin_words(CF.yoga_hi(n))][:5])
+check("yoga_hi known", CF.yoga_hi("Raja yoga (kendra-kona lords)") == "राज योग (केंद्र-त्रिकोण के स्वामी)" and CF.yoga_hi("Mangal dosha") == "मंगल दोष",
+      (CF.yoga_hi("Raja yoga (kendra-kona lords)"), CF.yoga_hi("Mangal dosha")))
 check("not a fact question", CF.facts(births[0], "will i get a job", ON)["lines"] == [])
 
 print("FAILURES:" if fails else "ALL CHECKS PASSED")

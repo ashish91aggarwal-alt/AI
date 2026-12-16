@@ -13,6 +13,9 @@ def check(n, ok, info=""):
 
 DEV = re.compile(r"[\u0900-\u097F]")
 BAD_EN = re.compile(r"\b(death|die|dies|dead|disease\w*|illness|sick|accident|divorce|widow\w*|childless|miscarriage|surgery|will (marry|have|get)|delay)\b", re.I)
+LATIN = re.compile(r"[A-Za-z][A-Za-z0-9'\-]*")
+ALLOWED_LATIN = re.compile(r"^D\d{1,2}$")              # varga codes (D9, D10); digits are not Latin
+def latin_words(s): return [w for w in LATIN.findall(s) if not ALLOWED_LATIN.match(w)]
 BAD_HI = re.compile(r"मृत्यु|मौत|रोग|बीमारी|विधवा|तलाक|दुर्घटना")
 ON = "2026-12-15"
 
@@ -54,6 +57,7 @@ for b in births:
                 check("hindi", bool(DEV.search(l["hi"])), l["hi"])
                 check("no unsafe en", not BAD_EN.search(l["en"]), l["en"])
                 check("no unsafe hi", not BAD_HI.search(l["hi"]), l["hi"])
+                check("no English words in hindi", not latin_words(l["hi"]), (rel, area, latin_words(l["hi"]), l["hi"]))
             care = area in ("health", "marriage", "children", "longevity")
             check("care flag", r["care_only"] == care, (rel, area))
             if care:

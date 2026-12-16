@@ -20,6 +20,7 @@ chart; never for clients.
 from __future__ import annotations
 
 import functools
+import json
 import os
 import re
 import sys
@@ -76,6 +77,19 @@ HI_NAMES = [("Vishnu Sahasranama", "विष्णु सहस्रनाम"
 def _advisable_remedies() -> tuple:
     """corpus_loader.advisable(kind="remedy") read once per process (the corpus is static during a run)"""
     return tuple(CL.advisable(kind="remedy"))
+
+
+HI_TABLE = os.path.join(HERE, "..", "rules", "remedy_texts_hi.json")
+
+
+@functools.lru_cache(maxsize=1)
+def _hi_table() -> dict:
+    """rule id -> hand-checked Hindi step (rules/remedy_texts_hi.json); {} if the file is missing"""
+    try:
+        with open(HI_TABLE, encoding="utf-8") as f:
+            return {k: v for k, v in json.load(f).items() if not k.startswith("_")}
+    except (OSError, ValueError):  # pragma: no cover
+        return {}
 
 
 @functools.lru_cache(maxsize=1)
@@ -213,7 +227,7 @@ def book_remedies_full(b: BirthData, planet=None, dosha=None, period=None, *, to
         txt = CLAIM.sub("", re.sub(r"^remedy:\s*", "", r["content"].strip(), flags=I)).strip()
         txt = txt[0].upper() + txt[1:]
         txt = txt if txt.endswith(".") else txt + "."
-        h = hi_text(txt)
+        h = _hi_table().get(r["id"]) or hi_text(txt)
         if kind == "dasha":
             en = f"For the {md}{'-' + ad if ad else ''} period, the book suggests: {txt}"
             hi = f"{PLANETS_HI.get(md, md)}{'-' + PLANETS_HI.get(ad, ad) if ad else ''} दशा के लिए ग्रंथ का उपाय: {h or txt}"
