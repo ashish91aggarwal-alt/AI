@@ -78,3 +78,11 @@ opposite-tone pairs after coding; the engine keeps the stronger as primary and t
   `"advisable": false` and theme health / longevity / children etc. Never put them in client vocab.
 - Validate: `python3 tools/rule_ledger.py --file <stem>` must report 0 missing, 0 schema errors.
 - Write only your assigned `rules/coded/*.json` files. No commit.
+
+## Additions after wave 1
+- `"Lagna"` may be the subject of degree_range, in_varga, vargottama, in_navamsa. `{"not": cond}` is allowed.
+- Nadiamsa: `in_varga ["D150", P or "Lagna", <nadiamsa name>]`.
+- Never leave a natal/period `cond` empty. If the condition needs something the grammar lacks (avastha, bala,
+  count of planets, arudha, saham, sphuta), use domain `method` with `status: "not_built"`, a `needs` field naming
+  what is missing, and keep `traits` so it can be switched on when the evaluator learns it.
+- Sub-period levels below bhukti: a `levels` field {pratyantar: P, ...} on a period entry.

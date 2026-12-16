@@ -1,0 +1,231 @@
+{
+"file": "yajnavalkya_grahashanti",
+"coder": "wave rule-coder",
+"entries": {
+"yajnavalkya_grahashanti_1_1": {
+"domain": "remedy",
+"target": {
+"condition": "general prosperity"
+},
+"steps": [
+{
+"text": "Worship Vinayaka (Ganesha) together with the nine grahas",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"advisable": false
+},
+"yajnavalkya_grahashanti_1_2": {
+"domain": "remedy",
+"target": {
+"condition": "general prosperity"
+},
+"steps": [
+{
+"text": "Worship the grahas regularly with Aditya, Kartikeya and Ganapati",
+"kind": "prayer",
+"cost": "free"
+},
+{
+"text": "Offer gold and silver ornaments to them",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"advisable": false
+},
+"yajnavalkya_grahashanti_1_3": {
+"domain": "remedy",
+"target": {
+"condition": "wish for prosperity, peace, rain, long life, strength or protection from enemies"
+},
+"steps": [
+{
+"text": "Perform graha-yajna (worship of the nine planets)",
+"kind": "homa",
+"cost": "costly"
+}
+],
+"advisable": false
+},
+"yajnavalkya_grahashanti_1_4": {
+"domain": "method",
+"maps_to": "rules/planets.json",
+"status": "built",
+"data": [
+"Sun",
+"Moon",
+"Mars",
+"Mercury",
+"Jupiter",
+"Venus",
+"Saturn",
+"Rahu",
+"Ketu"
+],
+"advisable": true
+},
+"yajnavalkya_grahashanti_1_5": {
+"domain": "method",
+"maps_to": "rules/graha_shanti_texts.py:MANDALA_SEAT",
+"status": "not_built",
+"data": {
+"Sun": "copper",
+"Moon": "crystal",
+"Mars": "red sandalwood",
+"Mercury": "gold",
+"Jupiter": "gold",
+"Venus": "silver",
+"Saturn": "iron",
+"Rahu": "lead",
+"Ketu": "bell-metal"
+},
+"advisable": false,
+"note": "image materials table; not held in engine"
+},
+"yajnavalkya_grahashanti_1_6": {
+"domain": "remedy",
+"target": {
+"condition": "graha puja (images)"
+},
+"steps": [
+{
+"text": "Draw the planets on cloth in their own colours, or as a mandala of scented powders",
+"kind": "ritual",
+"cost": "cheap"
+},
+{
+"text": "Offer each planet clothes and flowers of its colour",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": true
+},
+"yajnavalkya_grahashanti_1_7": {
+"domain": "remedy",
+"target": {
+"condition": "graha puja"
+},
+"steps": [
+{
+"text": "Offer perfume, an ornament, incense and guggul to each planet",
+"kind": "ritual",
+"cost": "cheap"
+},
+{
+"text": "Prepare charu (cooked rice offering)",
+"kind": "ritual",
+"cost": "cheap"
+},
+{
+"text": "Worship each planet with its own mantra",
+"kind": "mantra",
+"cost": "free"
+}
+],
+"advisable": true
+},
+"yajnavalkya_grahashanti_1_8": {
+"domain": "method",
+"maps_to": "rules/graha_shanti_texts.py:VEDIC_MANTRA_OPENING",
+"status": "built",
+"advisable": true
+},
+"yajnavalkya_grahashanti_1_9": {
+"domain": "method",
+"maps_to": "rules/remedies.py:BPHS84",
+"status": "built",
+"data": {
+"Sun": "arka",
+"Moon": "palasha",
+"Mars": "khadira",
+"Mercury": "apamarga",
+"Jupiter": "pippala",
+"Venus": "udumbara",
+"Saturn": "shami",
+"Rahu": "durva",
+"Ketu": "kusha"
+},
+"advisable": false
+},
+"yajnavalkya_grahashanti_1_10": {
+"domain": "remedy",
+"target": {
+"condition": "graha homa"
+},
+"steps": [
+{
+"text": "Offer each planet's samidh dipped in honey, ghee, curd or milk 108 or 28 times",
+"kind": "homa",
+"cost": "costly"
+},
+{
+"text": "Feed Brahmins in honour of the planets",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"advisable": false
+},
+"yajnavalkya_grahashanti_1_11": {
+"domain": "method",
+"maps_to": "rules/graha_shanti_texts.py:NAIVEDYA",
+"status": "built",
+"data": {
+"Sun": "jaggery-rice",
+"Moon": "payasa",
+"Mars": "havishya rice",
+"Mercury": "milk-cooked shashtika rice",
+"Jupiter": "curd-rice",
+"Venus": "ghee-rice",
+"Saturn": "sesame powder",
+"Rahu": "meat (rejected)",
+"Ketu": "mixed-colour rice"
+},
+"advisable": false
+},
+"yajnavalkya_grahashanti_1_12": {
+"domain": "method",
+"maps_to": "rules/remedies.py:BPHS84",
+"status": "built",
+"data": {
+"Sun": "milch cow",
+"Moon": "conch",
+"Mars": "bull",
+"Mercury": "gold",
+"Jupiter": "cloth",
+"Venus": "white horse",
+"Saturn": "black cow",
+"Rahu": "iron/weapon",
+"Ketu": "goat"
+},
+"advisable": false
+},
+"yajnavalkya_grahashanti_1_13": {
+"domain": "remedy",
+"target": {
+"condition": "planet adverse to the person"
+},
+"steps": [
+{
+"text": "Worship the adverse planet with special care",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"advisable": true
+},
+"yajnavalkya_grahashanti_1_14": {
+"domain": "note",
+"reason": "mythic basis (Brahma's boon) for graha worship; no condition or prescription",
+"advisable": true
+},
+"yajnavalkya_grahashanti_1_15": {
+"domain": "note",
+"reason": "praise of planets' power over kings and the world; no condition",
+"advisable": true
+}
+}
+}

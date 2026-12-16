@@ -1,6 +1,6 @@
 {
 "file": "brihat_jataka_b",
-"coder": "seed from classical_placements",
+"coder": "seed from classical_placements + wave 1",
 "entries": {
 "brihat_jataka_b_17_1": {
 "domain": "natal",
@@ -4529,6 +4529,13665 @@
 ],
 "advisable": true,
 "in_placements": true
+},
+"brihat_jataka_b_15_1": {
+"domain": "method",
+"maps_to": "engine/classical.py:wealth_ascetic_yogas",
+"status": "partial",
+"data": {
+"Mars": "Shakya",
+"Mercury": "Jivika",
+"Jupiter": "Bhikshu",
+"Moon": "Vriddha",
+"Venus": "Charaka",
+"Saturn": "Nirgrantha",
+"Sun": "Vanyashana",
+"min_planets_one_sign": 4
+},
+"weight": 1.0,
+"advisable": true,
+"note": "engine version also needs the 10th lord in the group; BJ only needs 4+ strong planets in one sign"
+},
+"brihat_jataka_b_15_2": {
+"domain": "method",
+"maps_to": "engine/classical.py:wealth_ascetic_yogas",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "modifier: strongest pravrajya planet defeated in graha yuddha -> leaves the order"
+},
+"brihat_jataka_b_15_3": {
+"domain": "method",
+"maps_to": "engine/classical.py:wealth_ascetic_yogas",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "modifier: pravrajya planets combust -> reveres ascetics, not initiated"
+},
+"brihat_jataka_b_15_4": {
+"domain": "method",
+"maps_to": "engine/classical.py:wealth_ascetic_yogas",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "modifier: defeated and aspected -> seeks initiation, fails"
+},
+"brihat_jataka_b_15_5": {
+"domain": "method",
+"maps_to": "engine/classical.py:wealth_ascetic_yogas",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "Moon-sign lord unaspected aspecting Saturn, or Saturn aspecting a weak Moon-sign lord; needs Moon-sign-lord atom"
+},
+"brihat_jataka_b_15_6#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_drekkana": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_drekkana": [
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "renunciation",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_15_6#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Aquarius"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "renunciation",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_15_7": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Jupiter",
+9
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+},
+{
+"aspects_house": [
+"Saturn",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "spiritual_guide",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "renunciation",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": true,
+"note": "also needs a Rajayoga present; not coded"
+},
+"brihat_jataka_b_15_8": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Saturn",
+9
+]
+}
+]
+},
+"traits": [
+{
+"key": "renunciation",
+"tone": "~"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true,
+"note": "also needs a Rajayoga and no planet aspecting Saturn; not coded"
+},
+"brihat_jataka_b_16_1": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Ashwini"
+},
+"traits": [
+{
+"key": "ornament_style",
+"tone": "+"
+},
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "well_liked",
+"tone": "+"
+},
+{
+"key": "skilful",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_16_2": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Bharani"
+},
+"traits": [
+{
+"key": "determined",
+"tone": "+"
+},
+{
+"key": "truthful",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "skilful",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_16_3": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Krittika"
+},
+"traits": [
+{
+"key": "enjoys_good_food",
+"tone": "~"
+},
+{
+"key": "infidelity",
+"tone": "-"
+},
+{
+"key": "impressive_presence",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_16_4": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Rohini"
+},
+"traits": [
+{
+"key": "truthful",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "sweet_speech",
+"tone": "+"
+},
+{
+"key": "steady",
+"tone": "+"
+},
+{
+"key": "attractive",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_16_5": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Mrigashira"
+},
+"traits": [
+{
+"key": "restless",
+"tone": "~"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "timid",
+"tone": "~"
+},
+{
+"key": "eloquent",
+"tone": "+"
+},
+{
+"key": "hardworking",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "enjoys_pleasures",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_16_6": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Ardra"
+},
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+},
+{
+"key": "proud",
+"tone": "-"
+},
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_16_7": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Punarvasu"
+},
+"traits": [
+{
+"key": "self_disciplined",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "friendly",
+"tone": "+"
+},
+{
+"key": "health_issue",
+"tone": "-"
+},
+{
+"key": "contented",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_16_8": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Pushya"
+},
+"traits": [
+{
+"key": "calm",
+"tone": "+"
+},
+{
+"key": "well_liked",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_16_9": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Ashlesha"
+},
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+},
+{
+"key": "acquisitive",
+"tone": "-"
+},
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_16_10": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Magha"
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "has_support",
+"tone": "+"
+},
+{
+"key": "enjoys_pleasures",
+"tone": "+"
+},
+{
+"key": "religious",
+"tone": "+"
+},
+{
+"key": "hardworking",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_16_11": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Purva Phalguni"
+},
+"traits": [
+{
+"key": "sweet_speech",
+"tone": "+"
+},
+{
+"key": "generous",
+"tone": "+"
+},
+{
+"key": "impressive_presence",
+"tone": "+"
+},
+{
+"key": "fond_of_travel",
+"tone": "+"
+},
+{
+"key": "dutiful",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_16_12": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Uttara Phalguni"
+},
+"traits": [
+{
+"key": "well_liked",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "enjoys_pleasures",
+"tone": "~"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_16_13": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Hasta"
+},
+"traits": [
+{
+"key": "hardworking",
+"tone": "+"
+},
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "hard_hearted",
+"tone": "-"
+},
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_16_14": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Chitra"
+},
+"traits": [
+{
+"key": "fond_of_finery",
+"tone": "+"
+},
+{
+"key": "attractive",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_16_15": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Swati"
+},
+"traits": [
+{
+"key": "modest",
+"tone": "+"
+},
+{
+"key": "business_minded",
+"tone": "+"
+},
+{
+"key": "kind",
+"tone": "+"
+},
+{
+"key": "sweet_speech",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_16_16": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Vishakha"
+},
+"traits": [
+{
+"key": "jealous",
+"tone": "-"
+},
+{
+"key": "acquisitive",
+"tone": "-"
+},
+{
+"key": "impressive_presence",
+"tone": "+"
+},
+{
+"key": "eloquent",
+"tone": "+"
+},
+{
+"key": "quarrelsome",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_16_17": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Anuradha"
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "lives_abroad",
+"tone": "~"
+},
+{
+"key": "restless",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_16_18": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Jyeshtha"
+},
+"traits": [
+{
+"key": "few_friends",
+"tone": "~"
+},
+{
+"key": "contented",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "short_tempered",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_16_19": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Mula"
+},
+"traits": [
+{
+"key": "proud",
+"tone": "~"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "gentle",
+"tone": "+"
+},
+{
+"key": "steady",
+"tone": "+"
+},
+{
+"key": "enjoys_fine_things",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_16_20": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Purva Ashadha"
+},
+"traits": [
+{
+"key": "good_spouse",
+"tone": "+"
+},
+{
+"key": "proud",
+"tone": "~"
+},
+{
+"key": "loyal_friend",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_16_21": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Uttara Ashadha"
+},
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "religious",
+"tone": "+"
+},
+{
+"key": "many_friends",
+"tone": "+"
+},
+{
+"key": "grateful",
+"tone": "+"
+},
+{
+"key": "friendly",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_16_22": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Shravana"
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "good_spouse",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_16_23": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Dhanishta"
+},
+"traits": [
+{
+"key": "generous",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "musical",
+"tone": "+"
+},
+{
+"key": "acquisitive",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_16_24": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Shatabhisha"
+},
+"traits": [
+{
+"key": "truthful",
+"tone": "+"
+},
+{
+"key": "obstacles",
+"tone": "-"
+},
+{
+"key": "overcomes_rivals",
+"tone": "+"
+},
+{
+"key": "risk_taker",
+"tone": "~"
+},
+{
+"key": "stubborn",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_16_25": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Purva Bhadrapada"
+},
+"traits": [
+{
+"key": "worrier",
+"tone": "-"
+},
+{
+"key": "spouse_influence",
+"tone": "~"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "tight_with_money",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_16_26": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Uttara Bhadrapada"
+},
+"traits": [
+{
+"key": "eloquent",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "overcomes_rivals",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_16_27": {
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Revati"
+},
+"traits": [
+{
+"key": "body_build",
+"tone": "+"
+},
+{
+"key": "well_liked",
+"tone": "+"
+},
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_17_18": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:weights",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "sign result full only when planet, its sign and sign lord are all strong"
+},
+"brihat_jataka_b_18_56": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Sun",
+"Moon"
+]
+}
+]
+},
+"traits": [
+{
+"key": "birthmark",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_18_57": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "apply Moon-in-sign (ch.17) and Moon-aspect (ch.19) results to lagna sign too, scaled by lagna lord strength"
+},
+"brihat_jataka_b_19_1#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_1#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_1#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "influential",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_1#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_1#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_1#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "limited_wealth",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_2#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "limited_wealth",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_2#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_2#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "respected",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_2#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_2#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_2#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "works_for_others",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_3#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "technical_work",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_3#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_3#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_3#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "courageous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_3#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "craft_skills",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_3#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "limited_wealth",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_4#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "protective_work",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_4#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "writing_skill",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_4#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_4#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_4#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "technical_work",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_4#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "eye_trouble",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_5#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "interest_in_astrology",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_5#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_5#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_5#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "service_work",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_5#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_5#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_6#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_6#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "leadership",
+"tone": "+"
+},
+{
+"key": "protective_work",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_6#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "skilful",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_6#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "works_for_others",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_6#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "works_for_others",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_6#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "works_for_others",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_7#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_7#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "craft_skills",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_7#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "business_minded",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_7#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "harmful_acts",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_7#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "harmful_acts",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_7#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "harmful_acts",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_8#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "twins",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_8#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "modest",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_8#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "service_work",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_8#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_8#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "limited_wealth",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_8#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_9#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "protective",
+"tone": "+"
+},
+{
+"key": "close_to_family",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_9#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_9#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "generous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_9#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "proud",
+"tone": "-"
+},
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_9#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "proud",
+"tone": "-"
+},
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_9#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "proud",
+"tone": "-"
+},
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_10#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_10#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_10#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_10#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_10#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "limited_wealth",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_10#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_11#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_11#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "influential",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_11#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_11#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_11#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_11#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_12#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "witty",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_12#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_12#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_12#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_12#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_12#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_13": {
+"domain": "method",
+"maps_to": "engine/strength.py:d2",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "Moon aspected by planets in the same hora as the Moon: good"
+},
+"brihat_jataka_b_19_14": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "Moon aspected by lord of its drekkana/navamsa/dvadasamsa/trimsamsa or by planets in friendly signs: good"
+},
+"brihat_jataka_b_19_15": {
+"domain": "method",
+"maps_to": "engine/strength.py:d12",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "apply Moon-in-sign aspect table to Moon dvadasamsa sign"
+},
+"brihat_jataka_b_19_16#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "protective_work",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_16#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "harmful_acts",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_16#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "courageous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_16#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_16#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_16#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "quarrelsome",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_17#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Libra"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "limited_intellect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_17#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Libra"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_17#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Libra"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "writing_skill",
+"tone": "+"
+},
+{
+"key": "artistic",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_17#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Libra"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "writing_skill",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_17#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Libra"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "enjoys_comforts",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_17#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Libra"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_18#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Virgo"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "artistic",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_18#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Virgo"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_18#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Virgo"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "writing_skill",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_18#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Virgo"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "advisor",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_18#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Virgo"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "musical",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_18#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Virgo"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "technical_work",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_19#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_navamsa": [
+"Moon",
+"Cancer"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "body_build",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_19#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_navamsa": [
+"Moon",
+"Cancer"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "acquisitive",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_19#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_navamsa": [
+"Moon",
+"Cancer"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "renunciation",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_19#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_navamsa": [
+"Moon",
+"Cancer"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "influential",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_19#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_navamsa": [
+"Moon",
+"Cancer"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "gains_through_women",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_19#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_navamsa": [
+"Moon",
+"Cancer"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "dutiful",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_20#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_navamsa": [
+"Moon",
+"Leo"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "short_tempered",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_20#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_navamsa": [
+"Moon",
+"Leo"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "favoured_by_authority",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_20#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_navamsa": [
+"Moon",
+"Leo"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_20#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_navamsa": [
+"Moon",
+"Leo"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_20#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_navamsa": [
+"Moon",
+"Leo"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_20#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_navamsa": [
+"Moon",
+"Leo"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "harmful_acts",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_21#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Pisces"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_21#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Pisces"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "courageous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_21#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Pisces"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "witty",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_21#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Pisces"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "advisor",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_21#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Pisces"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "self_disciplined",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_21#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Pisces"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_22#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_22#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "discontented",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_22#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "proud",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_22#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "dutiful",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_22#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_22#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "tight_with_money",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_19_23": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "read Sun in each navamsa aspected by Moon and others like the Moon navamsa tables (19_16-22)"
+},
+"brihat_jataka_b_19_24": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:weights",
+"status": "not_built",
+"data": {
+"vargottama": "full",
+"own_navamsa": "middling",
+"other": "small",
+"bad_results": "reverse order"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_19_25": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:weights",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "strong navamsa lord: navamsa-aspect result replaces sign-aspect result"
+},
+"brihat_jataka_b_20_17": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"not_in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"not_in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"not_in_sign": [
+"Moon",
+"Cancer"
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+},
+{
+"key": "limited_intellect",
+"tone": "-"
+},
+{
+"key": "works_for_others",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_20_35": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"data": {
+"planet": "Mars",
+"copy_house_results_from": "Sun"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "Mars in the remaining houses gives the results of Sun there"
+},
+"brihat_jataka_b_20_44": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"data": {
+"planet": "Mercury",
+"copy_house_results_from": "Sun"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "Mercury in the remaining houses gives the results of Sun there"
+},
+"brihat_jataka_b_20_50": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"data": {
+"planet": "Venus",
+"copy_house_results_from": "Jupiter"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "Venus in the remaining houses gives the results of Jupiter there"
+},
+"brihat_jataka_b_20_53": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"data": {
+"planet": "Saturn",
+"copy_house_results_from": "Sun"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "Saturn in the remaining houses gives the results of Sun there"
+},
+"brihat_jataka_b_20_51": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"not_in_sign": [
+"Saturn",
+"Sagittarius"
+]
+},
+{
+"not_in_sign": [
+"Saturn",
+"Pisces"
+]
+},
+{
+"not_in_sign": [
+"Saturn",
+"Aquarius"
+]
+},
+{
+"not_in_sign": [
+"Saturn",
+"Capricorn"
+]
+},
+{
+"not_in_sign": [
+"Saturn",
+"Libra"
+]
+}
+]
+},
+"traits": [
+{
+"key": "limited_wealth",
+"tone": "-"
+},
+{
+"key": "health_issue",
+"tone": "-"
+},
+{
+"key": "passionate",
+"tone": "~"
+},
+{
+"key": "unclear_speech",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_20_54": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:weights",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "scale house result by sign dignity"
+},
+"brihat_jataka_b_20_55": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:weights",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "benefics build, malefics damage a house; reversed in 6/8/12 (Satyacharya)"
+},
+"brihat_jataka_b_20_56": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:weights",
+"status": "not_built",
+"data": {
+"exalted": 1.0,
+"moolatrikona": 0.75,
+"own": 0.5,
+"friend": 0.25,
+"enemy": "small",
+"debilitated": 0,
+"combust": 0
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_21_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"data": [
+"average in family",
+"family head",
+"respected by kin",
+"wealthy",
+"happy",
+"all comforts",
+"ruler"
+],
+"weight": 1.0,
+"advisable": true,
+"note": "count of planets in own signs 1..7; needs count atom"
+},
+"brihat_jataka_b_21_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"data": [
+"fed by others",
+"lives on friends help",
+"protected by kinsmen",
+"supported by relatives",
+"group leader",
+"army leader",
+"ruler"
+],
+"weight": 1.0,
+"advisable": true,
+"note": "count of planets in friendly signs 1..7"
+},
+"brihat_jataka_b_21_3": {
+"domain": "method",
+"maps_to": "engine/strength.py:compound_relations",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "one planet at deep exaltation aspected by friends: leader; joined by a friend: great wealth; needs friend-aspect atom"
+},
+"brihat_jataka_b_21_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"data": [
+"no wealth",
+"no comfort",
+"poor intellect",
+"sickness",
+"captivity",
+"killing",
+"grave crimes"
+],
+"weight": 1.0,
+"advisable": false,
+"note": "count of planets in enemy/debilitation signs 1..7"
+},
+"brihat_jataka_b_21_5": {
+"domain": "note",
+"reason": "debate on Aquarius lagna being inauspicious; Varahamihira rejects the blanket label: no condition",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_21_6#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Sun",
+"Leo"
+]
+},
+{
+"degree_range": [
+"Sun",
+0,
+15
+]
+}
+]
+},
+"traits": [
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "ambitious",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "impressive_presence",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_21_6#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Mars",
+"Leo"
+]
+},
+{
+"degree_range": [
+"Mars",
+0,
+15
+]
+}
+]
+},
+"traits": [
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "ambitious",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "impressive_presence",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_21_6#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Saturn",
+"Leo"
+]
+},
+{
+"degree_range": [
+"Saturn",
+0,
+15
+]
+}
+]
+},
+"traits": [
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "ambitious",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "impressive_presence",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_21_7#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Moon",
+"Cancer"
+]
+},
+{
+"degree_range": [
+"Moon",
+0,
+15
+]
+}
+]
+},
+"traits": [
+{
+"key": "gentle",
+"tone": "+"
+},
+{
+"key": "impressive_presence",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "sweet_speech",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_21_7#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Mercury",
+"Cancer"
+]
+},
+{
+"degree_range": [
+"Mercury",
+0,
+15
+]
+}
+]
+},
+"traits": [
+{
+"key": "gentle",
+"tone": "+"
+},
+{
+"key": "impressive_presence",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "sweet_speech",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_21_7#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Jupiter",
+"Cancer"
+]
+},
+{
+"degree_range": [
+"Jupiter",
+0,
+15
+]
+}
+]
+},
+"traits": [
+{
+"key": "gentle",
+"tone": "+"
+},
+{
+"key": "impressive_presence",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "sweet_speech",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_21_7#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Venus",
+"Cancer"
+]
+},
+{
+"degree_range": [
+"Venus",
+0,
+15
+]
+}
+]
+},
+"traits": [
+{
+"key": "gentle",
+"tone": "+"
+},
+{
+"key": "impressive_presence",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "sweet_speech",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_21_8#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Sun",
+"Leo"
+]
+},
+{
+"degree_range": [
+"Sun",
+15,
+30
+]
+}
+]
+},
+"traits": [
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true,
+"note": "middling: malefic in Sun hora of even sign"
+},
+"brihat_jataka_b_21_8#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Mars",
+"Leo"
+]
+},
+{
+"degree_range": [
+"Mars",
+15,
+30
+]
+}
+]
+},
+"traits": [
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true,
+"note": "middling: malefic in Sun hora of even sign"
+},
+"brihat_jataka_b_21_8#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Saturn",
+"Leo"
+]
+},
+{
+"degree_range": [
+"Saturn",
+15,
+30
+]
+}
+]
+},
+"traits": [
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true,
+"note": "middling: malefic in Sun hora of even sign"
+},
+"brihat_jataka_b_21_8#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Moon",
+"Cancer"
+]
+},
+{
+"degree_range": [
+"Moon",
+15,
+30
+]
+}
+]
+},
+"traits": [
+{
+"key": "gentle",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true,
+"note": "middling: benefic in Moon hora of odd sign"
+},
+"brihat_jataka_b_21_8#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Mercury",
+"Cancer"
+]
+},
+{
+"degree_range": [
+"Mercury",
+15,
+30
+]
+}
+]
+},
+"traits": [
+{
+"key": "gentle",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true,
+"note": "middling: benefic in Moon hora of odd sign"
+},
+"brihat_jataka_b_21_8#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Jupiter",
+"Cancer"
+]
+},
+{
+"degree_range": [
+"Jupiter",
+15,
+30
+]
+}
+]
+},
+"traits": [
+{
+"key": "gentle",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true,
+"note": "middling: benefic in Moon hora of odd sign"
+},
+"brihat_jataka_b_21_8#g": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Venus",
+"Cancer"
+]
+},
+{
+"degree_range": [
+"Venus",
+15,
+30
+]
+}
+]
+},
+"traits": [
+{
+"key": "gentle",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true,
+"note": "middling: benefic in Moon hora of odd sign"
+},
+"brihat_jataka_b_21_8#h": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Sun",
+"Cancer"
+]
+}
+]
+},
+"traits": [
+{
+"key": "low_status",
+"tone": "-"
+},
+{
+"key": "limited_wealth",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "malefic in Moon hora: lacks fame, wealth, strength"
+},
+"brihat_jataka_b_21_8#i": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Mars",
+"Cancer"
+]
+}
+]
+},
+"traits": [
+{
+"key": "low_status",
+"tone": "-"
+},
+{
+"key": "limited_wealth",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "malefic in Moon hora: lacks fame, wealth, strength"
+},
+"brihat_jataka_b_21_8#j": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Saturn",
+"Cancer"
+]
+}
+]
+},
+"traits": [
+{
+"key": "low_status",
+"tone": "-"
+},
+{
+"key": "limited_wealth",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "malefic in Moon hora: lacks fame, wealth, strength"
+},
+"brihat_jataka_b_21_8#k": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Moon",
+"Leo"
+]
+}
+]
+},
+"traits": [
+{
+"key": "plain_looks",
+"tone": "-"
+},
+{
+"key": "discontented",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "benefic in Sun hora: lacks gentleness, brightness, happiness"
+},
+"brihat_jataka_b_21_8#l": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Mercury",
+"Leo"
+]
+}
+]
+},
+"traits": [
+{
+"key": "plain_looks",
+"tone": "-"
+},
+{
+"key": "discontented",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "benefic in Sun hora: lacks gentleness, brightness, happiness"
+},
+"brihat_jataka_b_21_8#m": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Jupiter",
+"Leo"
+]
+}
+]
+},
+"traits": [
+{
+"key": "plain_looks",
+"tone": "-"
+},
+{
+"key": "discontented",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "benefic in Sun hora: lacks gentleness, brightness, happiness"
+},
+"brihat_jataka_b_21_8#n": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D2",
+"Venus",
+"Leo"
+]
+}
+]
+},
+"traits": [
+{
+"key": "plain_looks",
+"tone": "-"
+},
+{
+"key": "discontented",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "benefic in Sun hora: lacks gentleness, brightness, happiness"
+},
+"brihat_jataka_b_21_9": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_drekkana": [
+"Moon",
+"Cancer"
+]
+},
+{
+"in_drekkana": [
+"Moon",
+"Leo"
+]
+},
+{
+"in_drekkana": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_drekkana": [
+"Moon",
+"Virgo"
+]
+}
+]
+},
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "second clause (non-friend drekkana: takes that lord's build and nature) not coded"
+},
+"brihat_jataka_b_21_11#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"any": [
+{
+"degree_range": [
+"Moon",
+0,
+10
+]
+},
+{
+"degree_range": [
+"Moon",
+20,
+30
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "harmful_acts",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_11#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"any": [
+{
+"degree_range": [
+"Moon",
+10,
+20
+]
+},
+{
+"degree_range": [
+"Moon",
+20,
+30
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "harmful_acts",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_11#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"any": [
+{
+"degree_range": [
+"Moon",
+10,
+20
+]
+},
+{
+"degree_range": [
+"Moon",
+20,
+30
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "harmful_acts",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_11#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+},
+{
+"degree_range": [
+"Moon",
+10,
+20
+]
+}
+]
+},
+"traits": [
+{
+"key": "harmful_acts",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_11#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+},
+{
+"degree_range": [
+"Moon",
+20,
+30
+]
+}
+]
+},
+"traits": [
+{
+"key": "harmful_acts",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_11#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"any": [
+{
+"degree_range": [
+"Moon",
+0,
+10
+]
+},
+{
+"degree_range": [
+"Moon",
+20,
+30
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "harmful_acts",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_11#g": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"degree_range": [
+"Moon",
+20,
+30
+]
+}
+]
+},
+"traits": [
+{
+"key": "harmful_acts",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_12#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"degree_range": [
+"Moon",
+10,
+20
+]
+}
+]
+},
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_12#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"any": [
+{
+"degree_range": [
+"Moon",
+10,
+20
+]
+},
+{
+"degree_range": [
+"Moon",
+20,
+30
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_12#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"degree_range": [
+"Moon",
+0,
+10
+]
+}
+]
+},
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_12#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"any": [
+{
+"degree_range": [
+"Moon",
+0,
+10
+]
+},
+{
+"degree_range": [
+"Moon",
+10,
+20
+]
+},
+{
+"degree_range": [
+"Moon",
+20,
+30
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_12#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+},
+{
+"degree_range": [
+"Moon",
+20,
+30
+]
+}
+]
+},
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_12#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+},
+{
+"degree_range": [
+"Moon",
+20,
+30
+]
+}
+]
+},
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_12#g": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"degree_range": [
+"Moon",
+0,
+10
+]
+}
+]
+},
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_12#h": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"degree_range": [
+"Moon",
+0,
+10
+]
+}
+]
+},
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_14": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"armed": {
+"Aries": [
+1,
+3
+],
+"Gemini": [
+2,
+3
+],
+"Leo": [
+2,
+3
+],
+"Virgo": [
+2
+],
+"Libra": [
+3
+],
+"Sagittarius": [
+1,
+3
+],
+"Capricorn": [
+3
+]
+},
+"quadruped": {
+"Aries": [
+2
+],
+"Taurus": [
+2,
+3
+],
+"Cancer": [
+1
+],
+"Leo": [
+1,
+2,
+3
+],
+"Libra": [
+3
+],
+"Scorpio": [
+3
+],
+"Sagittarius": [
+1
+],
+"Capricorn": [
+1
+]
+}
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign exists; class table not built"
+},
+"brihat_jataka_b_21_15#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"navamsa_lagna": "Aries"
+},
+{
+"not": {
+"lagna": "Aries"
+}
+}
+]
+},
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_15#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"navamsa_lagna": "Taurus"
+},
+{
+"not": {
+"lagna": "Taurus"
+}
+}
+]
+},
+"traits": [
+{
+"key": "enjoys_pleasures",
+"tone": "~"
+},
+{
+"key": "high_expenses",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_15#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"navamsa_lagna": "Gemini"
+},
+{
+"not": {
+"lagna": "Gemini"
+}
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_15#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"navamsa_lagna": "Cancer"
+},
+{
+"not": {
+"lagna": "Cancer"
+}
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_15#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"navamsa_lagna": "Leo"
+},
+{
+"not": {
+"lagna": "Leo"
+}
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_15#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"navamsa_lagna": "Virgo"
+},
+{
+"not": {
+"lagna": "Virgo"
+}
+}
+]
+},
+"traits": [
+{
+"key": "sexual_health",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_15#g": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"navamsa_lagna": "Libra"
+},
+{
+"not": {
+"lagna": "Libra"
+}
+}
+]
+},
+"traits": [
+{
+"key": "courageous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_15#h": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"navamsa_lagna": "Scorpio"
+},
+{
+"not": {
+"lagna": "Scorpio"
+}
+}
+]
+},
+"traits": [
+{
+"key": "hard_life",
+"tone": "-"
+},
+{
+"key": "works_for_others",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_15#i": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"navamsa_lagna": "Sagittarius"
+},
+{
+"not": {
+"lagna": "Sagittarius"
+}
+}
+]
+},
+"traits": [
+{
+"key": "works_for_others",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_15#j": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"navamsa_lagna": "Capricorn"
+},
+{
+"not": {
+"lagna": "Capricorn"
+}
+}
+]
+},
+"traits": [
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_15#k": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"navamsa_lagna": "Aquarius"
+},
+{
+"not": {
+"lagna": "Aquarius"
+}
+}
+]
+},
+"traits": [
+{
+"key": "hard_hearted",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_15#l": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"navamsa_lagna": "Pisces"
+},
+{
+"not": {
+"lagna": "Pisces"
+}
+}
+]
+},
+"traits": [
+{
+"key": "courageous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_16": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "vargottama rising navamsa: head of the class that navamsa indicates (see 21_15)"
+},
+"brihat_jataka_b_21_17": {
+"domain": "method",
+"maps_to": "engine/strength.py:d12",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "rising dvadasamsa gives results of the same rising sign"
+},
+"brihat_jataka_b_21_18": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_varga": [
+"D30",
+"Mars",
+"Aries"
+]
+},
+{
+"in_varga": [
+"D30",
+"Mars",
+"Scorpio"
+]
+}
+]
+},
+"traits": [
+{
+"key": "good_spouse",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "ornament_style",
+"tone": "+"
+},
+{
+"key": "generous",
+"tone": "+"
+},
+{
+"key": "impressive_presence",
+"tone": "+"
+},
+{
+"key": "impulsive",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_21_19": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_varga": [
+"D30",
+"Saturn",
+"Capricorn"
+]
+},
+{
+"in_varga": [
+"D30",
+"Saturn",
+"Aquarius"
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+},
+{
+"key": "spouse_loss",
+"tone": "-"
+},
+{
+"key": "hard_hearted",
+"tone": "-"
+},
+{
+"key": "infidelity",
+"tone": "-"
+},
+{
+"key": "relatives_friction",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_20": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_varga": [
+"D30",
+"Jupiter",
+"Sagittarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Jupiter",
+"Pisces"
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "respected",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "hardworking",
+"tone": "+"
+},
+{
+"key": "enjoys_fine_things",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_21_21": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_varga": [
+"D30",
+"Mercury",
+"Gemini"
+]
+},
+{
+"in_varga": [
+"D30",
+"Mercury",
+"Virgo"
+]
+}
+]
+},
+"traits": [
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "musical",
+"tone": "+"
+},
+{
+"key": "artistic",
+"tone": "+"
+},
+{
+"key": "strategic",
+"tone": "+"
+},
+{
+"key": "writing_skill",
+"tone": "+"
+},
+{
+"key": "eloquent",
+"tone": "+"
+},
+{
+"key": "craft_skills",
+"tone": "+"
+},
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "respected",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_21_22": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_varga": [
+"D30",
+"Venus",
+"Taurus"
+]
+},
+{
+"in_varga": [
+"D30",
+"Venus",
+"Libra"
+]
+}
+]
+},
+"traits": [
+{
+"key": "many_children",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "many_relationships",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_21_23#a": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_varga": [
+"D30",
+"Sun",
+"Aries"
+]
+},
+{
+"in_varga": [
+"D30",
+"Sun",
+"Scorpio"
+]
+}
+]
+},
+"traits": [
+{
+"key": "courageous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_23#b": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_varga": [
+"D30",
+"Sun",
+"Capricorn"
+]
+},
+{
+"in_varga": [
+"D30",
+"Sun",
+"Aquarius"
+]
+}
+]
+},
+"traits": [
+{
+"key": "hard_hearted",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_23#c": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_varga": [
+"D30",
+"Sun",
+"Sagittarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Sun",
+"Pisces"
+]
+}
+]
+},
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_23#d": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_varga": [
+"D30",
+"Sun",
+"Gemini"
+]
+},
+{
+"in_varga": [
+"D30",
+"Sun",
+"Virgo"
+]
+}
+]
+},
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_23#e": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_varga": [
+"D30",
+"Sun",
+"Taurus"
+]
+},
+{
+"in_varga": [
+"D30",
+"Sun",
+"Libra"
+]
+}
+]
+},
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_24#a": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aries"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+"traits": [
+{
+"key": "low_energy",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_24#b": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+"traits": [
+{
+"key": "harmful_acts",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_24#c": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Pisces"
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_24#d": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Gemini"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Virgo"
+]
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_21_24#e": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Taurus"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Libra"
+]
+}
+]
+},
+"traits": [
+{
+"key": "well_liked",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_22_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "mutual karakas: planets in own/exalt/moolatrikona in kendras from one another; 10th from another strongest"
+},
+"brihat_jataka_b_22_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "worked example of 22_1 (Cancer lagna Moon, exalted Mars/Saturn/Sun/Jupiter); 4th/10th planets are karakas of lagna planet"
+},
+"brihat_jataka_b_22_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "one-way karaka: dignified planet in 10th from a dignified friend"
+},
+"brihat_jataka_b_22_5": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"kendra": "Jupiter"
+},
+{
+"lord_kendra": 1
+}
+]
+},
+"traits": [
+{
+"key": "good_middle_life",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true,
+"note": "also needs Moon-sign lord in a kendra; no atom"
+},
+"brihat_jataka_b_22_6": {
+"domain": "method",
+"maps_to": "engine/timeline.py:timeline",
+"status": "not_built",
+"data": {
+"prishtodaya": "late",
+"ubhayodaya": "middle",
+"shirshodaya": "early"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_22_7": {
+"domain": "method",
+"maps_to": "engine/timeline.py:timeline",
+"status": "not_built",
+"data": {
+"Sun": "early in sign",
+"Mars": "early in sign",
+"Jupiter": "middle",
+"Venus": "middle",
+"Saturn": "end",
+"Moon": "end",
+"Mercury": "always"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_23_3": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Virgo"
+},
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_sign": [
+"Saturn",
+"Pisces"
+]
+},
+{
+"in_house": [
+"Mars",
+5
+]
+}
+]
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_4#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"from_planet": [
+"Sun",
+"Venus",
+4
+]
+},
+{
+"from_planet": [
+"Mars",
+"Venus",
+4
+]
+},
+{
+"from_planet": [
+"Saturn",
+"Venus",
+4
+]
+}
+]
+},
+{
+"any": [
+{
+"from_planet": [
+"Sun",
+"Venus",
+8
+]
+},
+{
+"from_planet": [
+"Mars",
+"Venus",
+8
+]
+},
+{
+"from_planet": [
+"Saturn",
+"Venus",
+8
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "spouse_loss",
+"tone": "-"
+},
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_4#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"from_planet": [
+"Sun",
+"Venus",
+2
+]
+},
+{
+"from_planet": [
+"Mars",
+"Venus",
+2
+]
+},
+{
+"from_planet": [
+"Saturn",
+"Venus",
+2
+]
+}
+]
+},
+{
+"any": [
+{
+"from_planet": [
+"Sun",
+"Venus",
+12
+]
+},
+{
+"from_planet": [
+"Mars",
+"Venus",
+12
+]
+},
+{
+"from_planet": [
+"Saturn",
+"Venus",
+12
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "spouse_loss",
+"tone": "-"
+},
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_4#c": {
+"domain": "natal",
+"cond": {
+"not": {
+"any": [
+{
+"with": [
+"Venus",
+"Jupiter"
+]
+},
+{
+"with": [
+"Venus",
+"Mercury"
+]
+},
+{
+"with": [
+"Venus",
+"Moon"
+]
+},
+{
+"aspected_by": [
+"Venus",
+"Jupiter"
+]
+},
+{
+"aspected_by": [
+"Venus",
+"Mercury"
+]
+},
+{
+"aspected_by": [
+"Venus",
+"Moon"
+]
+}
+]
+}
+},
+"traits": [
+{
+"key": "spouse_loss",
+"tone": "-"
+},
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "rope clause; text likely meant within the 23_4 malefic setting"
+},
+"brihat_jataka_b_23_7#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_sign": [
+"Venus",
+"Cancer"
+]
+},
+{
+"degree_range": [
+"Venus",
+26.67,
+30
+]
+},
+{
+"no_benefic_in": 5
+}
+]
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_7#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_sign": [
+"Venus",
+"Scorpio"
+]
+},
+{
+"degree_range": [
+"Venus",
+26.67,
+30
+]
+},
+{
+"no_benefic_in": 5
+}
+]
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_7#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_sign": [
+"Venus",
+"Pisces"
+]
+},
+{
+"degree_range": [
+"Venus",
+26.67,
+30
+]
+},
+{
+"no_benefic_in": 5
+}
+]
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_8": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 1
+},
+{
+"malefic_in": 7
+},
+{
+"malefic_in": 12
+},
+{
+"in_house": [
+"Moon",
+5
+]
+},
+{
+"paksha": "krishna"
+}
+]
+},
+"traits": [
+{
+"key": "spouse_loss",
+"tone": "-"
+},
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_11": {
+"domain": "note",
+"reason": "male+female planet pair with Mars and Saturn 7th from them under benefic aspect: planets unnamed, too many combinations to atomise",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_23_13": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"kendra": "Saturn"
+}
+]
+},
+"traits": [
+{
+"key": "artistic",
+"tone": "+"
+},
+{
+"key": "craft_skills",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true,
+"note": "also needs Saturn aspecting the sign of the drekkana holding Mercury; no atom"
+},
+"brihat_jataka_b_23_17#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Sun"
+]
+},
+{
+"with": [
+"Moon",
+"Mars"
+]
+},
+{
+"with": [
+"Moon",
+"Saturn"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_17#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Cancer"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Sun"
+]
+},
+{
+"with": [
+"Moon",
+"Mars"
+]
+},
+{
+"with": [
+"Moon",
+"Saturn"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_20": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Sun",
+"Capricorn"
+]
+},
+{
+"any": [
+{
+"all": [
+{
+"from_planet": [
+"Mars",
+"Moon",
+2
+]
+},
+{
+"from_planet": [
+"Saturn",
+"Moon",
+12
+]
+}
+]
+},
+{
+"all": [
+{
+"from_planet": [
+"Mars",
+"Moon",
+12
+]
+},
+{
+"from_planet": [
+"Saturn",
+"Moon",
+2
+]
+}
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_21": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Sun",
+"Cancer"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_navamsa": [
+"Sun",
+"Cancer"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Leo"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_23#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"degree_range": [
+"Moon",
+10,
+20
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Mars"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_23#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_navamsa": [
+"Moon",
+"Pisces"
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Mars"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_23#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_navamsa": [
+"Moon",
+"Cancer"
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Mars"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_23#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_navamsa": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Mars"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_23#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_navamsa": [
+"Moon",
+"Aries"
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Mars"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_24": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"weight": 1.0,
+"advisable": false,
+"note": "Scorpio/Cancer/Taurus/Capricorn as 5th or 9th occupied or aspected by all malefics; needs all-malefics-on-house atom"
+},
+"brihat_jataka_b_23_25": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"weight": 1.0,
+"advisable": false,
+"note": "Sun, Moon, Mars, Saturn in 8,6,2,12 in any order (24 permutations): loss of sight by humour of strongest"
+},
+"brihat_jataka_b_23_26#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 3
+},
+{
+"not": {
+"house_aspected_by_benefic": 3
+}
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_26#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 5
+},
+{
+"not": {
+"house_aspected_by_benefic": 5
+}
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_26#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 9
+},
+{
+"not": {
+"house_aspected_by_benefic": 9
+}
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_26#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 11
+},
+{
+"not": {
+"house_aspected_by_benefic": 11
+}
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_27": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 7
+},
+{
+"not": {
+"house_aspected_by_benefic": 7
+}
+}
+]
+},
+"traits": [
+{
+"key": "physical_trait",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_29": {
+"domain": "omen",
+"observe": "halo (parivesha) round the Sun at birth",
+"effect": "born blind",
+"cond": {
+"in_house": [
+"Sun",
+1
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_32": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"paksha": "krishna"
+},
+{
+"in_house": [
+"Moon",
+12
+]
+},
+{
+"in_house": [
+"Saturn",
+12
+]
+}
+]
+},
+"traits": [
+{
+"key": "mental_affliction",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_33#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"navamsa_lord": [
+"Moon",
+"Jupiter"
+]
+},
+{
+"any": [
+{
+"dignity": [
+"Jupiter",
+"debilitated"
+]
+},
+{
+"dignity": [
+"Jupiter",
+"enemy"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "works_for_others",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "also applies when it is the Moon-sign lord; grade: Jupiter good, Moon middling, Sun low"
+},
+"brihat_jataka_b_23_33#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"navamsa_lord": [
+"Moon",
+"Moon"
+]
+},
+{
+"any": [
+{
+"dignity": [
+"Moon",
+"debilitated"
+]
+},
+{
+"dignity": [
+"Moon",
+"enemy"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "works_for_others",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "also applies when it is the Moon-sign lord; grade: Jupiter good, Moon middling, Sun low"
+},
+"brihat_jataka_b_23_33#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"navamsa_lord": [
+"Moon",
+"Sun"
+]
+},
+{
+"any": [
+{
+"dignity": [
+"Sun",
+"debilitated"
+]
+},
+{
+"dignity": [
+"Sun",
+"enemy"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "works_for_others",
+"tone": "-"
+},
+{
+"key": "low_status",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "also applies when it is the Moon-sign lord; grade: Jupiter good, Moon middling, Sun low"
+},
+"brihat_jataka_b_23_34": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"lagna": "Aries"
+},
+{
+"lagna": "Taurus"
+},
+{
+"lagna": "Sagittarius"
+}
+]
+},
+{
+"house_aspected_by_malefic": 1
+}
+]
+},
+"traits": [
+{
+"key": "physical_trait",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_35#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"lagna": "Aries"
+},
+{
+"lagna": "Scorpio"
+},
+{
+"lagna": "Leo"
+},
+{
+"lagna": "Capricorn"
+}
+]
+},
+{
+"house_aspected_by_malefic": 1
+}
+]
+},
+"traits": [
+{
+"key": "physical_trait",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_23_35#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"lagna": "Aquarius"
+},
+{
+"lagna": "Taurus"
+},
+{
+"lagna": "Sagittarius"
+}
+]
+},
+{
+"house_aspected_by_malefic": 1
+}
+]
+},
+"traits": [
+{
+"key": "physical_trait",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_23_36#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Sun",
+5
+]
+},
+{
+"in_house": [
+"Sun",
+9
+]
+}
+]
+},
+{
+"any": [
+{
+"aspected_by": [
+"Sun",
+"Mars"
+]
+},
+{
+"aspected_by": [
+"Sun",
+"Saturn"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "eye_trouble",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_36#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Saturn",
+5
+]
+},
+{
+"in_house": [
+"Saturn",
+9
+]
+}
+]
+},
+{
+"any": [
+{
+"aspected_by": [
+"Saturn",
+"Sun"
+]
+},
+{
+"aspected_by": [
+"Saturn",
+"Mars"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_36#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Mars",
+5
+]
+},
+{
+"in_house": [
+"Mars",
+9
+]
+}
+]
+},
+{
+"any": [
+{
+"aspected_by": [
+"Mars",
+"Sun"
+]
+},
+{
+"aspected_by": [
+"Mars",
+"Saturn"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_37": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"weight": 1.0,
+"advisable": false,
+"note": "all malefics in 12,5,2,9 or serpent/fetter/weapon rising drekkana aspected by malefics: imprisonment; needs all-malefics atom and drekkana class table"
+},
+"brihat_jataka_b_23_38#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "harsh_speech",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_38#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Moon",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "unclear_speech",
+"tone": "-"
+},
+{
+"key": "mental_affliction",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_38#c": {
+"domain": "omen",
+"observe": "halo (parivesha) round the Moon at birth",
+"effect": "speech and memory loss, wasting",
+"cond": {
+"with": [
+"Moon",
+"Saturn"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_23_39#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+10
+]
+},
+{
+"not": {
+"house_aspected_by_benefic": 10
+}
+}
+]
+},
+"traits": [
+{
+"key": "works_for_others",
+"tone": "~"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_23_39#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Mars",
+10
+]
+},
+{
+"not": {
+"house_aspected_by_benefic": 10
+}
+}
+]
+},
+"traits": [
+{
+"key": "works_for_others",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_23_39#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Saturn",
+10
+]
+},
+{
+"not": {
+"house_aspected_by_benefic": 10
+}
+}
+]
+},
+"traits": [
+{
+"key": "works_for_others",
+"tone": "-"
+},
+{
+"key": "low_status",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_24_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"weight": 1.0,
+"advisable": false,
+"note": "women's charts: husband's death from 8th, looks from lagna/Moon, husband from 7th of stronger of lagna/Moon"
+},
+"brihat_jataka_b_24_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"weight": 1.0,
+"advisable": false,
+"note": "woman with lagna and Moon both in even (or both odd) signs; needs odd/even-sign atom"
+},
+"brihat_jataka_b_24_3#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aries"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Scorpio"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_3#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aquarius"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "works_for_others",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_3#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Pisces"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_3#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Gemini"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Virgo"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_3#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Taurus"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Libra"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_4#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aries"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Scorpio"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_4#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aquarius"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_4#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Pisces"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_4#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Gemini"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Virgo"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "musical",
+"tone": "+"
+},
+{
+"key": "artistic",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_4#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Taurus"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Libra"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_5#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aries"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Scorpio"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_5#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aquarius"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "gender_nature",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_5#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Pisces"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_5#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Gemini"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Virgo"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_5#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Taurus"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Libra"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_6#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aries"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Scorpio"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "independent",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_6#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aquarius"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "spouse_loss",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_6#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Pisces"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_6#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Gemini"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Virgo"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "artistic",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_6#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Taurus"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Libra"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_7#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aries"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Scorpio"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "gender_nature",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_7#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aquarius"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_7#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Pisces"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "good_spouse",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_7#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Gemini"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Virgo"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "gender_nature",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_7#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Taurus"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Libra"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_8#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aries"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Scorpio"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_8#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aquarius"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "reserved_in_romance",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_8#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Pisces"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_8#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Gemini"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Virgo"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_8#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Taurus"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Libra"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_9#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aries"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Scorpio"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "works_for_others",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_9#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Aquarius"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_9#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Pisces"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "good_spouse",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_9#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Gemini"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Virgo"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_9#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_varga": [
+"D30",
+"Moon",
+"Taurus"
+]
+},
+{
+"in_varga": [
+"D30",
+"Moon",
+"Libra"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "text uses the stronger of lagna or Moon; coded for Moon only"
+},
+"brihat_jataka_b_24_10": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "use trimsamsa of the stronger of lagna and Moon"
+},
+"brihat_jataka_b_24_11#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Taurus"
+},
+{
+"lagna": "Libra"
+}
+]
+},
+{
+"navamsa_lagna": "Aquarius"
+},
+{
+"aspected_by": [
+"Venus",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Saturn",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "passionate",
+"tone": "~"
+},
+{
+"key": "gender_nature",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_24_11#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Taurus"
+},
+{
+"lagna": "Libra"
+}
+]
+},
+{
+"navamsa_lagna": "Aquarius"
+},
+{
+"navamsa_lord": [
+"Venus",
+"Saturn"
+]
+},
+{
+"navamsa_lord": [
+"Saturn",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "passionate",
+"tone": "~"
+},
+{
+"key": "gender_nature",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_24_12": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"lord_weak": 7
+},
+{
+"house_occupants_count": [
+7,
+0
+]
+},
+{
+"not": {
+"house_aspected_by_benefic": 7
+}
+}
+]
+},
+"traits": [
+{
+"key": "spouse_nature",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_24_13": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_house": [
+"Mercury",
+7
+]
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+}
+]
+},
+"traits": [
+{
+"key": "spouse_nature",
+"tone": "-"
+},
+{
+"key": "sexual_health",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_24_14": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Aries"
+},
+{
+"lagna": "Cancer"
+},
+{
+"lagna": "Libra"
+},
+{
+"lagna": "Capricorn"
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "spouse_travels",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_24_15": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_house": [
+"Sun",
+7
+]
+},
+{
+"any": [
+{
+"aspected_by": [
+"Sun",
+"Mars"
+]
+},
+{
+"aspected_by": [
+"Sun",
+"Saturn"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "spouse_loss",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_24_16": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"any": [
+{
+"aspected_by": [
+"Mars",
+"Sun"
+]
+},
+{
+"aspected_by": [
+"Mars",
+"Saturn"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "spouse_loss",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_24_17": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+},
+{
+"any": [
+{
+"aspected_by": [
+"Saturn",
+"Sun"
+]
+},
+{
+"aspected_by": [
+"Saturn",
+"Mars"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "may_stay_single",
+"tone": "~"
+},
+{
+"key": "marriage_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_24_18#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"malefic_in": 7
+},
+{
+"no_benefic_in": 7
+}
+]
+},
+"traits": [
+{
+"key": "spouse_loss",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_24_18#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"malefic_in": 7
+},
+{
+"benefic_in": 7
+}
+]
+},
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_24_18#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"malefic_in": 7
+},
+{
+"house_aspected_by_benefic": 7
+}
+]
+},
+"traits": [
+{
+"key": "spouse_loss",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "weak malefic in 7th aspected by benefic: put away by husband; weakness of the malefic not coded"
+},
+"brihat_jataka_b_24_19#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"navamsa_lord": [
+"Venus",
+"Mars"
+]
+},
+{
+"navamsa_lord": [
+"Mars",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_24_19#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"navamsa_lord": [
+"Venus",
+"Mars"
+]
+},
+{
+"navamsa_lord": [
+"Mars",
+"Venus"
+]
+},
+{
+"in_house": [
+"Moon",
+7
+]
+}
+]
+},
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_24_20#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Aries"
+},
+{
+"lagna": "Scorpio"
+}
+]
+},
+{
+"night_birth": true
+},
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"house_aspected_by_malefic": 1
+}
+]
+},
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_24_20#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Capricorn"
+},
+{
+"lagna": "Aquarius"
+}
+]
+},
+{
+"night_birth": true
+},
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"house_aspected_by_malefic": 1
+}
+]
+},
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_24_20#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Aries"
+},
+{
+"lagna": "Scorpio"
+}
+]
+},
+{
+"day_birth": true
+},
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"house_aspected_by_malefic": 1
+}
+]
+},
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_24_20#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Capricorn"
+},
+{
+"lagna": "Aquarius"
+}
+]
+},
+{
+"day_birth": true
+},
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"house_aspected_by_malefic": 1
+}
+]
+},
+"traits": [
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_24_21#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"navamsa_lagna": "Libra"
+},
+{
+"navamsa_lagna": "Taurus"
+}
+]
+},
+{
+"aspects_house": [
+"Saturn",
+7
+]
+}
+]
+},
+"traits": [
+{
+"key": "sexual_health",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "Saturn aspect on the 7th navamsa approximated by aspect on the 7th house"
+},
+"brihat_jataka_b_24_21#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"navamsa_lagna": "Gemini"
+},
+{
+"navamsa_lagna": "Virgo"
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "happy_marriage",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "7th navamsa owned by Jupiter"
+},
+"brihat_jataka_b_24_21#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"navamsa_lagna": "Scorpio"
+},
+{
+"navamsa_lagna": "Aries"
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "happy_marriage",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "7th navamsa owned by Venus"
+},
+"brihat_jataka_b_24_21#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"navamsa_lagna": "Sagittarius"
+},
+{
+"navamsa_lagna": "Pisces"
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "happy_marriage",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "7th navamsa owned by Mercury"
+},
+"brihat_jataka_b_24_21#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"navamsa_lagna": "Capricorn"
+}
+]
+},
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "happy_marriage",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "7th navamsa owned by Moon"
+},
+"brihat_jataka_b_24_22#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Cancer"
+},
+{
+"lagna": "Leo"
+},
+{
+"navamsa_lagna": "Cancer"
+},
+{
+"navamsa_lagna": "Leo"
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "spouse_nature",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "7th sign or 7th navamsa owned by Saturn"
+},
+"brihat_jataka_b_24_22#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Libra"
+},
+{
+"lagna": "Taurus"
+},
+{
+"navamsa_lagna": "Libra"
+},
+{
+"navamsa_lagna": "Taurus"
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "spouse_nature",
+"tone": "-"
+},
+{
+"key": "short_tempered",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "7th sign or 7th navamsa owned by Mars"
+},
+"brihat_jataka_b_24_22#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Scorpio"
+},
+{
+"lagna": "Aries"
+},
+{
+"navamsa_lagna": "Scorpio"
+},
+{
+"navamsa_lagna": "Aries"
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "spouse_nature",
+"tone": "+"
+},
+{
+"key": "happy_marriage",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "7th sign or 7th navamsa owned by Venus"
+},
+"brihat_jataka_b_24_22#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Sagittarius"
+},
+{
+"lagna": "Pisces"
+},
+{
+"navamsa_lagna": "Sagittarius"
+},
+{
+"navamsa_lagna": "Pisces"
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "spouse_nature",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "7th sign or 7th navamsa owned by Mercury"
+},
+"brihat_jataka_b_24_23#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Capricorn"
+},
+{
+"navamsa_lagna": "Capricorn"
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "spouse_nature",
+"tone": "+"
+},
+{
+"key": "passionate",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "7th sign or 7th navamsa owned by Moon"
+},
+"brihat_jataka_b_24_23#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Gemini"
+},
+{
+"navamsa_lagna": "Gemini"
+},
+{
+"lagna": "Virgo"
+},
+{
+"navamsa_lagna": "Virgo"
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "spouse_nature",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "7th sign or 7th navamsa owned by Jupiter"
+},
+"brihat_jataka_b_24_23#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Aquarius"
+},
+{
+"navamsa_lagna": "Aquarius"
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "spouse_nature",
+"tone": "+"
+},
+{
+"key": "hardworking",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "7th sign or 7th navamsa owned by Sun"
+},
+"brihat_jataka_b_24_24#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "jealous",
+"tone": "-"
+},
+{
+"key": "enjoys_comforts",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_24_24#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_house": [
+"Mercury",
+1
+]
+},
+{
+"in_house": [
+"Moon",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "skilful",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_24_24#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Mercury",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "well_liked",
+"tone": "+"
+},
+{
+"key": "artistic",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_24_24#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_house": [
+"Mercury",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_24_25#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"malefic_in": 8
+}
+]
+},
+"traits": [
+{
+"key": "spouse_loss",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "timing: period of the navamsa lord of the 8th lord"
+},
+"brihat_jataka_b_24_25#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"malefic_in": 8
+},
+{
+"benefic_in": 2
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_24_27": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"weak": "Moon"
+},
+{
+"weak": "Venus"
+},
+{
+"weak": "Mercury"
+},
+{
+"strong": "Mars"
+},
+{
+"strong": "Jupiter"
+}
+]
+},
+"traits": [
+{
+"key": "many_relationships",
+"tone": "~"
+},
+{
+"key": "infidelity",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "also needs odd lagna, Sun strong, Saturn middling"
+},
+"brihat_jataka_b_24_28": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"strong": "Jupiter"
+},
+{
+"strong": "Mars"
+},
+{
+"strong": "Mercury"
+},
+{
+"strong": "Venus"
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "spiritual_guide",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "also needs an even lagna; no odd/even atom"
+},
+"brihat_jataka_b_24_29": {
+"domain": "method",
+"maps_to": "engine/classical.py:wealth_ascetic_yogas",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "woman with malefic in 7th takes the ascetic path of the planet in the 9th"
+},
+"brihat_jataka_b_24_30": {
+"domain": "note",
+"reason": "occasions on which the women yogas are applied (birth, marriage, bride choice, wedding, query): usage, no condition",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_25_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read",
+"status": "not_built",
+"weight": 1.0,
+"advisable": false,
+"note": "empty 8th aspected by strong planet: its humour disturbed in body part of 8th sign"
+},
+"brihat_jataka_b_25_2#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "cause of death: fire"
+},
+"brihat_jataka_b_25_2#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Moon",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "cause of death: water"
+},
+"brihat_jataka_b_25_2#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Mars",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "cause of death: weapon"
+},
+"brihat_jataka_b_25_2#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Mercury",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "cause of death: fever"
+},
+"brihat_jataka_b_25_2#e": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Jupiter",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "cause of death: obscure illness"
+},
+"brihat_jataka_b_25_2#f": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Venus",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "cause of death: thirst"
+},
+"brihat_jataka_b_25_2#g": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Saturn",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "cause of death: hunger"
+},
+"brihat_jataka_b_25_3#a": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"lagna": "Gemini"
+},
+{
+"lagna": "Virgo"
+},
+{
+"lagna": "Sagittarius"
+},
+{
+"lagna": "Pisces"
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "8th movable: death abroad"
+},
+"brihat_jataka_b_25_3#b": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"lagna": "Aries"
+},
+{
+"lagna": "Cancer"
+},
+{
+"lagna": "Libra"
+},
+{
+"lagna": "Capricorn"
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "8th fixed: death at home"
+},
+"brihat_jataka_b_25_3#c": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"lagna": "Taurus"
+},
+{
+"lagna": "Leo"
+},
+{
+"lagna": "Scorpio"
+},
+{
+"lagna": "Aquarius"
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "8th dual: death on the road"
+},
+"brihat_jataka_b_25_5#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Sun",
+"Virgo"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+},
+{
+"any": [
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "through relatives"
+},
+"brihat_jataka_b_25_5#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"any": [
+{
+"lagna": "Gemini"
+},
+{
+"lagna": "Virgo"
+},
+{
+"lagna": "Sagittarius"
+},
+{
+"lagna": "Pisces"
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "drowning"
+},
+"brihat_jataka_b_25_7#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 5
+},
+{
+"malefic_in": 9
+},
+{
+"not": {
+"house_aspected_by_benefic": 5
+}
+},
+{
+"not": {
+"house_aspected_by_benefic": 9
+}
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+},
+{
+"key": "captivity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_25_7#b": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "not_built",
+"weight": 1.0,
+"advisable": false,
+"note": "serpent/noose/fetter drekkana on the 8th: death in captivity; needs drekkana class table"
+},
+"brihat_jataka_b_25_8": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+},
+{
+"in_house": [
+"Moon",
+7
+]
+},
+{
+"malefic_in": 7
+},
+{
+"in_sign": [
+"Venus",
+"Aries"
+]
+},
+{
+"in_house": [
+"Sun",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_25_9#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Sun",
+4
+]
+},
+{
+"in_house": [
+"Mars",
+4
+]
+}
+]
+},
+{
+"in_house": [
+"Saturn",
+10
+]
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_25_9#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 1
+},
+{
+"malefic_in": 5
+},
+{
+"malefic_in": 9
+},
+{
+"paksha": "krishna"
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_25_9#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+4
+]
+},
+{
+"in_house": [
+"Mars",
+10
+]
+},
+{
+"aspected_by": [
+"Sun",
+"Moon"
+]
+},
+{
+"paksha": "krishna"
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_25_9#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+4
+]
+},
+{
+"in_house": [
+"Mars",
+10
+]
+},
+{
+"aspected_by": [
+"Sun",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "blow by timber"
+},
+"brihat_jataka_b_25_10#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"paksha": "krishna"
+},
+{
+"in_house": [
+"Moon",
+8
+]
+},
+{
+"in_house": [
+"Mars",
+10
+]
+},
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"in_house": [
+"Sun",
+4
+]
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_25_10#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"paksha": "krishna"
+},
+{
+"in_house": [
+"Moon",
+10
+]
+},
+{
+"in_house": [
+"Mars",
+9
+]
+},
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"in_house": [
+"Sun",
+5
+]
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_25_12#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+10
+]
+},
+{
+"in_house": [
+"Mars",
+4
+]
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_25_12#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"in_house": [
+"Saturn",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_25_12#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Mars",
+"Libra"
+]
+},
+{
+"in_sign": [
+"Saturn",
+"Aries"
+]
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_25_12#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"paksha": "krishna"
+},
+{
+"in_house": [
+"Moon",
+10
+]
+},
+{
+"in_house": [
+"Sun",
+7
+]
+},
+{
+"in_house": [
+"Mars",
+4
+]
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_25_13": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"paksha": "krishna"
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+},
+{
+"strong": "Mars"
+},
+{
+"in_house": [
+"Saturn",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_25_14#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+7
+]
+},
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"in_house": [
+"Saturn",
+8
+]
+},
+{
+"in_house": [
+"Moon",
+4
+]
+},
+{
+"paksha": "krishna"
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_25_14#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Mars",
+5
+]
+},
+{
+"in_house": [
+"Saturn",
+8
+]
+},
+{
+"in_house": [
+"Moon",
+9
+]
+}
+]
+},
+"traits": [
+{
+"key": "death_manner",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_jataka_b_25_15": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "not_built",
+"weight": 1.0,
+"advisable": false,
+"note": "22nd drekkana from lagna drekkana and its lord show cause of death"
+},
+"brihat_jataka_b_25_16": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "not_built",
+"weight": 1.0,
+"advisable": false,
+"note": "place of death and length of unconsciousness from lagna planet / rising navamsa lord and unrisen lagna part"
+},
+"brihat_jataka_b_25_17": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "not_built",
+"weight": 1.0,
+"advisable": false,
+"note": "fate of the body by the 22nd drekkana nature (fiery, watery, mixed, serpent)"
+},
+"brihat_jataka_b_25_18": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "not_built",
+"data": {
+"Jupiter": "gods",
+"Moon": "ancestors",
+"Venus": "ancestors",
+"Sun": "human",
+"Mars": "human",
+"Saturn": "lower",
+"Mercury": "lower"
+},
+"weight": 1.0,
+"advisable": false,
+"note": "previous-birth world from lord of drekkana of stronger luminary"
+},
+"brihat_jataka_b_25_19": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "not_built",
+"weight": 1.0,
+"advisable": false,
+"note": "destination after death from strongest of lords of 6th/8th drekkanas or planet in 7th"
+},
+"brihat_jataka_b_26_1": {
+"domain": "method",
+"maps_to": "engine/prashna.py:nashta_jataka",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "lost-horoscope (nashta jataka) step: ayana"
+},
+"brihat_jataka_b_26_2": {
+"domain": "method",
+"maps_to": "engine/prashna.py:nashta_jataka",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "lost-horoscope (nashta jataka) step: Jupiter and age"
+},
+"brihat_jataka_b_26_3": {
+"domain": "method",
+"maps_to": "engine/prashna.py:nashta_jataka",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "lost-horoscope (nashta jataka) step: season (ritu)"
+},
+"brihat_jataka_b_26_4": {
+"domain": "method",
+"maps_to": "engine/prashna.py:nashta_jataka",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "lost-horoscope (nashta jataka) step: season correction"
+},
+"brihat_jataka_b_26_5": {
+"domain": "method",
+"maps_to": "engine/prashna.py:nashta_jataka",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "lost-horoscope (nashta jataka) step: tithi, day/night, ghatis"
+},
+"brihat_jataka_b_26_6": {
+"domain": "method",
+"maps_to": "engine/prashna.py:nashta_jataka",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "lost-horoscope (nashta jataka) step: lunar month and Moon"
+},
+"brihat_jataka_b_26_7": {
+"domain": "method",
+"maps_to": "engine/prashna.py:nashta_jataka",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "lost-horoscope (nashta jataka) step: Moon sign by distance"
+},
+"brihat_jataka_b_26_8": {
+"domain": "method",
+"maps_to": "engine/prashna.py:nashta_jataka",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "lost-horoscope (nashta jataka) step: birth lagna"
+},
+"brihat_jataka_b_26_9": {
+"domain": "method",
+"maps_to": "engine/prashna.py:nashta_jataka",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "lost-horoscope (nashta jataka) step: lagna by posture and shadow"
+},
+"brihat_jataka_b_26_10": {
+"domain": "method",
+"maps_to": "engine/prashna.py:nashta_jataka",
+"status": "not_built",
+"data": {
+"signs": {
+"Taurus": 10,
+"Leo": 10,
+"Gemini": 8,
+"Scorpio": 8,
+"Aries": 7,
+"Libra": 7,
+"Virgo": 5,
+"Capricorn": 5,
+"others": "sign number"
+},
+"planets": {
+"Jupiter": 10,
+"Mars": 8,
+"Venus": 7,
+"others": 5
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_26_11": {
+"domain": "method",
+"maps_to": "engine/prashna.py:nashta_jataka",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "lost-horoscope (nashta jataka) step: birth nakshatra"
+},
+"brihat_jataka_b_26_12": {
+"domain": "method",
+"maps_to": "engine/prashna.py:nashta_jataka",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "lost-horoscope (nashta jataka) step: four products"
+},
+"brihat_jataka_b_26_13": {
+"domain": "method",
+"maps_to": "engine/prashna.py:nashta_jataka",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "lost-horoscope (nashta jataka) step: year, season, month, paksha, tithi"
+},
+"brihat_jataka_b_26_14": {
+"domain": "method",
+"maps_to": "engine/prashna.py:nashta_jataka",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "lost-horoscope (nashta jataka) step: day/night and nakshatra"
+},
+"brihat_jataka_b_26_15": {
+"domain": "method",
+"maps_to": "engine/prashna.py:nashta_jataka",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "lost-horoscope (nashta jataka) step: ghati, lagna, navamsha"
+},
+"brihat_jataka_b_26_16": {
+"domain": "method",
+"maps_to": "engine/prashna.py:nashta_jataka",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "lost-horoscope (nashta jataka) step: nakshatra from name"
+},
+"brihat_jataka_b_26_17": {
+"domain": "method",
+"maps_to": "engine/prashna.py:nashta_jataka",
+"status": "not_built",
+"weight": 1.0,
+"advisable": true,
+"note": "lost-horoscope (nashta jataka) step: nakshatra from facing direction"
+},
+"brihat_jataka_b_26_18": {
+"domain": "note",
+"reason": "advice to choose among the nashta jataka methods of several schools: no condition",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_27_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Aries",
+"drekkana": 1,
+"class": [
+"male",
+"armed"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Aries",
+"drekkana": 2,
+"class": [
+"female",
+"quadruped"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Aries",
+"drekkana": 3,
+"class": [
+"male",
+"armed"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Taurus",
+"drekkana": 1,
+"class": [
+"female",
+"quadruped"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Taurus",
+"drekkana": 2,
+"class": [
+"male",
+"quadruped"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Taurus",
+"drekkana": 3,
+"class": [
+"male",
+"quadruped"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_7": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Gemini",
+"drekkana": 1,
+"class": [
+"female"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_8": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Gemini",
+"drekkana": 2,
+"class": [
+"male",
+"bird",
+"armed"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_9": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Gemini",
+"drekkana": 3,
+"class": [
+"male",
+"armed"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_10": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Cancer",
+"drekkana": 1,
+"class": [
+"male",
+"quadruped"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_11": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Cancer",
+"drekkana": 2,
+"class": [
+"female",
+"serpent"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_12": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Cancer",
+"drekkana": 3,
+"class": [
+"male",
+"serpent"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_13": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Leo",
+"drekkana": 1,
+"class": [
+"male",
+"quadruped",
+"bird"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_14": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Leo",
+"drekkana": 2,
+"class": [
+"male",
+"quadruped",
+"armed"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_15": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Leo",
+"drekkana": 3,
+"class": [
+"male",
+"quadruped",
+"armed"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_16": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Virgo",
+"drekkana": 1,
+"class": [
+"female"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_17": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Virgo",
+"drekkana": 2,
+"class": [
+"male",
+"armed"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_18": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Virgo",
+"drekkana": 3,
+"class": [
+"female"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_19": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Libra",
+"drekkana": 1,
+"class": [
+"male"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_20": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Libra",
+"drekkana": 2,
+"class": [
+"male",
+"bird"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_21": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Libra",
+"drekkana": 3,
+"class": [
+"male",
+"quadruped",
+"armed"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_22": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Scorpio",
+"drekkana": 1,
+"class": [
+"female",
+"serpent"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_23": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Scorpio",
+"drekkana": 2,
+"class": [
+"female",
+"serpent"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_24": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Scorpio",
+"drekkana": 3,
+"class": [
+"quadruped"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_25": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Sagittarius",
+"drekkana": 1,
+"class": [
+"male",
+"quadruped",
+"armed"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_26": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Sagittarius",
+"drekkana": 2,
+"class": [
+"female"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_27": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Sagittarius",
+"drekkana": 3,
+"class": [
+"male",
+"armed"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_28": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Capricorn",
+"drekkana": 1,
+"class": [
+"male",
+"fetter"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_29": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Capricorn",
+"drekkana": 2,
+"class": [
+"female"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_30": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Capricorn",
+"drekkana": 3,
+"class": [
+"male",
+"armed"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_31": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Aquarius",
+"drekkana": 1,
+"class": [
+"male",
+"bird"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_32": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Aquarius",
+"drekkana": 2,
+"class": [
+"female"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_33": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Aquarius",
+"drekkana": 3,
+"class": [
+"male"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_34": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Pisces",
+"drekkana": 1,
+"class": [
+"male"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_35": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Pisces",
+"drekkana": 2,
+"class": [
+"female"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_36": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"data": {
+"sign": "Pisces",
+"drekkana": 3,
+"class": [
+"male",
+"serpent"
+]
+},
+"weight": 1.0,
+"advisable": true,
+"note": "drekkana sign computed; form/class table not built"
+},
+"brihat_jataka_b_27_37": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:drekkana",
+"status": "partial",
+"weight": 1.0,
+"advisable": true,
+"note": "class summary: 35 human drekkanas (all but Scorpio 3); classes used for character, travel, thief and illness timing"
+},
+"brihat_jataka_b_28_1": {
+"domain": "note",
+"reason": "author's contents list of the work: no condition",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_28_2": {
+"domain": "note",
+"reason": "note on chapter numbering of editions: no condition",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_28_3": {
+"domain": "note",
+"reason": "contents of the Yatra (travel/muhurta) work: list, no condition",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_28_4": {
+"domain": "note",
+"reason": "three branches of jyotisha (ganita, hora, samhita): definition, no rule",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_28_5": {
+"domain": "note",
+"reason": "author's humility: no condition",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_28_6": {
+"domain": "note",
+"reason": "request to correct the text: no condition",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_28_7": {
+"domain": "note",
+"reason": "author colophon: no condition",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_jataka_b_28_8": {
+"domain": "note",
+"reason": "invocation and gratitude: no condition",
+"weight": 1.0,
+"advisable": true
+}
+},
+"new_vocab": {
+"renunciation": {
+"theme": "faith",
+"tone": "~",
+"client": false,
+"en": "Drawn to renunciation or monastic life",
+"hi": "वैराग्य या संन्यास की ओर झुकाव"
+},
+"health_issue": {
+"theme": "health",
+"tone": "-",
+"client": false,
+"en": "A health weakness is indicated",
+"hi": "स्वास्थ्य में कमजोरी का संकेत"
+},
+"eye_trouble": {
+"theme": "health",
+"tone": "-",
+"client": false,
+"en": "Eye or sight trouble indicated",
+"hi": "आँखों या दृष्टि की परेशानी का संकेत"
+},
+"mental_affliction": {
+"theme": "health",
+"tone": "-",
+"client": false,
+"en": "Mental or nervous affliction indicated",
+"hi": "मानसिक या तंत्रिका कष्ट का संकेत"
+},
+"sexual_health": {
+"theme": "health",
+"tone": "-",
+"client": false,
+"en": "Reproductive or sexual health issue indicated",
+"hi": "प्रजनन या यौन स्वास्थ्य की समस्या"
+},
+"death_manner": {
+"theme": "longevity",
+"tone": "~",
+"client": false,
+"en": "Classical indication about manner or place of death",
+"hi": "मृत्यु के प्रकार या स्थान का शास्त्रीय संकेत"
+},
+"spouse_loss": {
+"theme": "marriage",
+"tone": "-",
+"client": false,
+"en": "Loss of or separation from spouse indicated",
+"hi": "जीवनसाथी के वियोग या हानि का संकेत"
+},
+"spouse_nature": {
+"theme": "marriage",
+"tone": "~",
+"client": false,
+"en": "Nature or looks of the spouse described",
+"hi": "जीवनसाथी के स्वभाव या रूप का वर्णन"
+},
+"spouse_travels": {
+"theme": "marriage",
+"tone": "~",
+"client": false,
+"en": "Spouse often away from home",
+"hi": "जीवनसाथी अक्सर घर से दूर"
+},
+"infidelity": {
+"theme": "relations",
+"tone": "-",
+"client": false,
+"en": "Relations outside marriage indicated",
+"hi": "विवाह से बाहर संबंधों का संकेत"
+},
+"captivity": {
+"theme": "status",
+"tone": "-",
+"client": false,
+"en": "Confinement or imprisonment indicated",
+"hi": "बंधन या कारावास का संकेत"
+},
+"harmful_acts": {
+"theme": "nature",
+"tone": "-",
+"client": false,
+"en": "Inclined to violent or cruel acts",
+"hi": "हिंसक या क्रूर कर्मों की ओर झुकाव"
+},
+"birthmark": {
+"theme": "looks",
+"tone": "~",
+"client": false,
+"en": "A mole or mark on a particular body part",
+"hi": "शरीर के किसी भाग पर तिल या निशान"
+},
+"physical_trait": {
+"theme": "looks",
+"tone": "~",
+"client": false,
+"en": "A specific physical feature is indicated",
+"hi": "कोई विशेष शारीरिक लक्षण"
+},
+"gender_nature": {
+"theme": "nature",
+"tone": "~",
+"client": false,
+"en": "Manner more masculine or feminine than usual",
+"hi": "स्वभाव में पुरुषोचित या स्त्रियोचित झुकाव"
+},
+"twins": {
+"theme": "children",
+"tone": "~",
+"client": false,
+"en": "Twins indicated",
+"hi": "जुड़वाँ संतान का संकेत"
+},
+"good_middle_life": {
+"theme": "other",
+"tone": "+",
+"client": false,
+"en": "The middle part of life goes well",
+"hi": "जीवन का मध्य भाग अच्छा"
 }
 }
 }
