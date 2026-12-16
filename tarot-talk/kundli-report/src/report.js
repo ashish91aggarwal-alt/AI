@@ -835,7 +835,10 @@ function buildReport(input) {
           const k = x.daan ? "daan" : PRAY.test(t) ? "pooja" : "behaviour";
           if (k === "pooja" && (secular || !prayP.has(p) || (XB[p] && XB[p].prayer_ok === false))) return false;
           if (k === "daan" && secular) return false;
-          if (!R2.once(t)) return false; rows[k].push([t, forS(p)]); return true; };
+          if (!R2.once(t)) return false;
+          if (k === "pooja") { const row = rows.pooja.find(r => String(r[1]).split(":")[0] === p); if (!row) return false;   // same planet: an alternative, not a new step (plan stays at two prayers)
+            row[0] = String(row[0]).replace(/\.?$/, ".") + " Or: " + t.charAt(0).toLowerCase() + t.slice(1); return true; }
+          rows[k].push([t, forS(p)]); return true; };
         orderAll.forEach(p => { let n = 0, np = 0; for (const x of BR.planets[p] || []) { if (n >= 2) break; const isP = !x.daan && PRAY.test(x.en); if (isP && np >= 1) continue; if (addB(p, x)) { n++; if (isP) np++; } } });
         if (md && orderAll.includes(md.lord)) (BR.period || []).slice(0, 1).forEach(x => addB(md.lord, x)); }
       const head = ["What to do", "Planet: the areas it helps"];
