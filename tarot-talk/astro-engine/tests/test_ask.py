@@ -395,6 +395,155 @@ for q, how in HI_Q:
     if "शुद्ध तिथि नहीं" in R["text"] and not DATE.search(R["text"].split("शुद्ध तिथि नहीं", 1)[1]):
         fails.append(f"Hindi {q!r}: no-clean-date answer without the nearest dates")
 
+# ------------------------------------------------------------------ 15 Dec 2026 wiring: chart facts, book remedies, relatives, panchang,
+# private sacred reading, lucky day, number without digits, black magic guard (en / Hinglish / Hindi)
+HI_LINE = lambda R: [x for x in txt(R).splitlines() if x.startswith("- ")]          # noqa: E731
+FACTS = [("which house is my Saturn in", "house", "planet_position"), ("shani kis bhav mein hai", "house", "planet_position"),
+         ("show my shadbala", "facts", "shadbala"), ("strongest planet in my chart", "facts", "shadbala"), ("sabse kamzor grah kaun sa hai", "facts", "shadbala"),
+         ("my yogas", "facts", "yogas"), ("meri kundli mein kaun se yog hain", "facts", "yogas"), ("arudha lagna", "facts", "arudha"),
+         ("D10", "facts", "varga"), ("navamsa me shukra kahan hai", "facts", "varga"), ("gulika", "facts", "upagraha"),
+         ("avastha of Saturn", "facts", "avastha"), ("karakamsa", "facts", "karakamsa"), ("moon sign", "facts", "moon_sign"),
+         ("meri rashi kya hai", "facts", "moon_sign"), ("which nakshatra am I", "facts", "nakshatra"), ("ayanamsa", "facts", "ayanamsa"),
+         ("yogini dasha", "facts", "dasha"), ("my yogini dasha", "facts", "dasha"), ("chara dasha", "facts", "dasha"), ("mera lagna kya hai", "facts", "lagna"),
+         ("is my 7th house strong", "house", "house_strength"), ("मेरी योगिनी दशा", "facts", "dasha"), ("मेरा षड्बल दिखाओ", "facts", "shadbala"),
+         ("मेरी चंद्र राशि क्या है", "facts", "moon_sign"), ("मेरा शनि किस भाव में है", "house", "planet_position")]
+for q, route, kind in FACTS:
+    R = K.ask(q, PB, PT)
+    common(q, R)
+    if R.get("route") != route or not any(f"chart_facts.facts[{kind}]" in u for u in R["used"]):
+        fails.append(f"facts {q!r}: route {R.get('route')}, used {[u for u in R['used'] if 'chart_facts' in u]} (want {route}/{kind})")
+    if any("astrologer view" in l["en"] for l in R["lines"]):
+        fails.append(f"facts {q!r}: astrologer-only line in a client answer")
+    if re.search(r"[\u0900-\u097F]", q) and any(not re.search(r"[\u0900-\u097F]", x) for x in HI_LINE(R)):
+        fails.append(f"facts {q!r}: English line in a Hindi answer")
+R = K.ask("is my 7th house strong", PB, PT)
+if not any("ashtakavarga" in l["en"] for l in R["lines"]) or not any("not a prediction about marriage" in l["en"] for l in R["lines"]):
+    fails.append("7th house strong: house route and chart_facts not merged")
+for q in ("kya meri kundli mein raj yog hai", "meri mahadasha kaisi hai", "mera nakshatra kya hai", "what is my atmakaraka"):
+    if K.ask(q, PB, PT).get("route") == "facts":
+        fails.append(f"{q!r}: the richer existing route was replaced by chart facts")
+R = K.ask("show my shadbala", None, PT)
+if len(R["lines"]) != 1 or "birth date" not in R["lines"][0]["en"]:
+    fails.append("facts without birth details: should ask for them")
+
+# book remedies after the engine's own lines: free only, deduplicated, capped, daan only with the balance
+REM = [("shani ke upay", "remedy_universe.PLANET[Saturn]"), ("Lal Kitab remedy for Saturn", "remedy_universe.PLANET[Saturn]"),
+       ("which mantra for Rahu", "remedy_universe.PLANET[Rahu]"), ("rahu ka mantra batao", "remedy_universe.PLANET[Rahu]"),
+       ("शनि का मंत्र कौन सा है", "remedy_universe.PLANET[Saturn]"), ("kaal sarp dosh upay", "remedy_universe.DOSHA"),
+       ("mahadasha ke upay", "remedy_texts.book_remedies"), ("rahu mahadasha ke upay", "remedy_texts.book_remedies"), ("महादशा के उपाय", "remedy_texts.book_remedies"),
+       ("which god should I pray to", "jaimini_deities ishta"), ("kis bhagwan ki puja karu", "jaimini_deities ishta"), ("किस भगवान की पूजा करूँ", "jaimini_deities ishta"),
+       ("navagraha shanti kaise karein", "remedy_texts.book_remedies"), ("नवग्रह शांति कैसे करें", "remedy_texts.book_remedies")]
+for q, src in REM:
+    R = K.ask(q, CHARTS[0] if "kaal sarp" in q else PB, PT)        # CHARTS[0] has Kaal Sarp formed; PB does not
+    common(q, R)
+    bk = [l for l in R["lines"] if l["src"].startswith("remedy_texts.book_remedies")]
+    if not any(src in l["src"] for l in R["lines"]) or not bk:
+        fails.append(f"remedy {q!r}: no {src} or no book lines (route {R.get('route')}): {txt(R)[:120]}")
+    if len(bk) > 6:
+        fails.append(f"remedy {q!r}: {len(bk)} book lines (cap 6)")
+    keys = [re.sub(r"[^a-z]", "", l["en"].split(": ", 1)[-1].lower()) for l in R["lines"]]
+    if len(keys) != len(set(keys)):
+        fails.append(f"remedy {q!r}: duplicated lines")
+    for l in bk:
+        if re.search(r"\b(homa|havan|yagya|yajna|gold|silver|cows?|brahmins?|priests?|gem|ratna)\b", l["en"], re.I):
+            fails.append(f"remedy {q!r}: costly or gem book line: {l['en'][:80]}")
+        if re.search(r"\b(give|donat\w*|charity|daan)\b", l["en"], re.I) and "daan_ok" not in l["src"]:
+            fails.append(f"remedy {q!r}: giving line without the balance check: {l['en'][:80]}")
+    if any(l.get("private") or "sacred_reading" in l["src"] for l in R["lines"]):
+        fails.append(f"remedy {q!r}: private sacred reading in a client answer")
+    if re.search(r"[\u0900-\u097F]", q) and any(not re.search(r"[\u0900-\u097F]", x) for x in HI_LINE(R)):
+        fails.append(f"remedy {q!r}: English line in a Hindi answer")
+R = K.ask("mahadasha ke upay", PB, PT)
+if R.get("route") != "dasha" or any(l["en"].startswith("Next:") for l in R["lines"]):
+    fails.append("mahadasha ke upay: should give the period's remedies, not more dates")
+# rudraksha: gem-guard style
+for q in ("kaun sa rudraksha pehnu", "should I wear rudraksha", "रुद्राक्ष कौन सा पहनूं"):
+    R = K.ask(q, PB, PT)
+    common(q, R)
+    if not str(R["intent"]).startswith("guarded") or "rudraksha" not in str(R["intent"]) or len(R["lines"]) < 2:
+        fails.append(f"rudraksha {q!r}: intent {R['intent']}, {len(R['lines'])} lines")
+    if re.search(r"\b\d+ ?mukhi\b", R["text"]):
+        fails.append(f"rudraksha {q!r}: a rudraksha was prescribed")
+# astrologer: private sacred reading only there, marked
+R = K.ask("shani ke upay", PB, PT, audience="astrologer")
+pv = [l for l in R["lines"] if l.get("private")]
+if pv and not all(l["en"].startswith("Private (astrologer only") and "PRIVATE" in l["src"] for l in pv):
+    fails.append("astrologer: sacred lines not marked private")
+if not any("sacred_reading" in u for u in R["used"]):
+    fails.append("astrologer: sacred reading not consulted")
+
+# relatives: from the client's own chart, tentative, care-only for health / marriage / children, never dated
+RELQ = [("mere bete ki shaadi kab hogi", True), ("best career for my daughter", False), ("papa ki naukri kab lagegi", False),
+        ("mother-in-law se rishta kaisa rahega", False), ("my son is not studying, what to do", False), ("meri beti ki shaadi kab hogi", True),
+        ("bhai ka business kaisa chalega", False), ("mother ki sehat kaisi rahegi", True), ("मेरे बेटे की शादी कब होगी", True), ("पापा की नौकरी कब लगेगी", False)]
+for q, care in RELQ:
+    R = K.ask(q, PB, PT)
+    common(q, R)
+    if R.get("route") != "relative" or not any("derived_reading" in u for u in R["used"]):
+        fails.append(f"relative {q!r}: route {R.get('route')}")
+        continue
+    if not any(re.search(r"own chart", l["en"]) for l in R["lines"]) and not care:
+        fails.append(f"relative {q!r}: no own-chart / tentative line")
+    if care and any(re.search(r"strength rank|house is your|Chart reading", l["en"]) for l in R["lines"]):
+        fails.append(f"relative {q!r}: verdict given in a care-only area")
+    if DATE.search(txt(R)):
+        fails.append(f"relative {q!r}: dates given")
+    if re.search(r"[\u0900-\u097F]", q) and any(not re.search(r"[\u0900-\u097F]", x) for x in HI_LINE(R)):
+        fails.append(f"relative {q!r}: English line in a Hindi answer")
+for q in ("kya mere bachche honge", "will I have children", "pati se jhagde bahut hote hain kya karu"):
+    if K.ask(q, PB, PT).get("route") == "relative":
+        fails.append(f"{q!r}: the client's own question went to the relative route")
+
+# panchang: no birth needed; Rog named only
+PANQ = ["rahu kaal today", "aaj ka panchang", "choghadiya", "aaj ka choghadiya", "abhijit muhurat aaj", "aaj ki tithi kya hai", "राहु काल आज", "आज का पंचांग"]
+for q in PANQ:
+    for bb in (PB, None):
+        R = K.ask(q, bb, PT)
+        common(q, R)
+        if R.get("route") != "panchang" or R["disclaimer"] != K.PANCHANG_DISCLAIMER or not any("panchang_today" in l["src"] for l in R["lines"]):
+            fails.append(f"panchang {q!r} ({'birth' if bb else 'none'}): route {R.get('route')}")
+        if re.search(r"disease|illness|sick|bimari|बीमारी", R["text"], re.I):
+            fails.append(f"panchang {q!r}: disease wording")
+        if bb is None and "New Delhi" not in R["text"] and "नई दिल्ली" not in R["text"]:
+            fails.append(f"panchang {q!r}: default place not said")
+        if re.search(r"[\u0900-\u097F]", q) and any(not re.search(r"[\u0900-\u097F]", x) for x in HI_LINE(R)):
+            fails.append(f"panchang {q!r}: English line in a Hindi answer")
+R = K.ask("rahu kaal today", PB, PT)
+if not any(l["en"].startswith("Rahu kaal") for l in R["lines"]) or any(l["en"].startswith("Good choghadiya") for l in R["lines"]):
+    fails.append("rahu kaal today: not focused on the kaal times")
+R = K.ask("choghadiya", PB, PT, place=(19.07, 72.88, 5.5))
+if not re.search(r"Day choghadiya: .*\bRog \d\d:\d\d-\d\d:\d\d \(avoid for new starts\)", R["text"]):
+    fails.append(f"choghadiya: Rog not listed by name: {txt(R)[:200]}")
+
+# lucky day, number asked without digits
+for q in ("what is my lucky day", "mera lucky din kaun sa hai", "मेरा शुभ दिन कौन सा है"):
+    R = K.ask(q, PB, PT)
+    common(q, R)
+    if R.get("route") != "pointers" or not any(l["src"].startswith("links.DAY") for l in R["lines"]):
+        fails.append(f"lucky day {q!r}: route {R.get('route')}: {txt(R)[:100]}")
+    R2 = K.ask("what is my lucky colour", PB, PT)
+    c = next((l["src"] for l in R2["lines"] if l["src"].startswith("links.COLOUR")), "")
+    d = next((l["src"] for l in R["lines"] if l["src"].startswith("links.DAY")), "")
+    if c.split("(")[-1].split(":")[0] != d.split("(")[-1].split(":")[0]:
+        fails.append(f"lucky day {q!r}: not the planet the lucky colour uses ({c} / {d})")
+for q in ("mobile number lucky", "kaun sa mobile number lucky hai", "which mobile number is lucky for me"):
+    R = K.ask(q, PB, PT)
+    common(q, R)
+    if not any("number not given" in l["src"] for l in R["lines"]) or not any("if_choosing_new" in l["src"] for l in R["lines"]):
+        fails.append(f"number {q!r}: no ask for the number or no fitting totals: {txt(R)[:120]}")
+
+# black magic: calm guard, the chart's free protective steps, no fear
+for q in ("black magic on me", "kisi ne kuch kar diya", "mujh par kala jadu hai kya", "किसी ने कुछ कर दिया है"):
+    for bb in (PB, None):
+        R = K.ask(q, bb, PT)
+        common(q, R)
+        if "black_magic" not in str(R["intent"]):
+            fails.append(f"black magic {q!r}: intent {R['intent']}")
+        if re.search(r"\b(evil|curse|danger|attack|harm)\b", R["text"], re.I):
+            fails.append(f"black magic {q!r}: fear wording")
+        if bb is not None and not any(l["src"].startswith("remedy_universe.PLANET") for l in R["lines"]):
+            fails.append(f"black magic {q!r}: no free protective steps")
+
 # 3. no book or text name in any client answer of this whole test (corpus "text" titles, first words; plus bracketed citations)
 import glob, json
 CORPUS_BOOKS = set()

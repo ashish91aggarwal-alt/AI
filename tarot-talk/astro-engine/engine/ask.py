@@ -13,6 +13,10 @@ Route, in a fixed order (a later step never overrides an earlier one):
   5b. routes     one-tool questions (ROUTES): birth shanti / gandmool, lucky colour / ishta / atmakaraka / vrat, nakshatra,
                  dasha (period_plan + strongest stretch), transit (sade sati / dhaiya detail, gochara, transit rating), varshaphal;
                  doshas named by the client (DOSHA_Q, manglik via matching.manglik) with free remedies that pass the balance check.
+  5c. added    chart facts (chart_facts: position, shadbala, yogas, arudha, vargas, upagrahas, other dashas), book remedies
+                 after the engine's own (remedy_texts, free, balance-checked, capped), relatives (relations.derived_reading,
+                 tentative, care-only areas), today's panchang (panchang_today), lucky day, black-magic / rudraksha guards;
+                 audience=astrologer adds the PRIVATE sacred reading (never for clients).
   6. fallback    no birth details -> prashna chart for the moment of asking; no area found -> overall reading
                  (top areas + running period). An answer is always returned.
 Every line carries the rule or module it came from (`used`); the client text strips book names (no source names in
@@ -141,6 +145,46 @@ GEM_PLANET = [(r"neelam|blue sapphire|नीलम", "Saturn"), (r"pukhraj|yello
               (r"lehsunia|cat'?s eye|लहसुनिया", "Ketu"), (r"panna|emerald|पन्ना", "Mercury"), (r"\bmoti\b|pearl|मोती", "Moon"),
               (r"manik|ruby|माणिक", "Sun"), (r"moonga|coral|मूंगा", "Mars"), (r"\bheera\b|diamond|हीरा", "Venus")]
 COSTLY_ASKED = re.compile(r"puja|pooja|havan|homa|anushthan|karwa|करवा|पूजा|हवन", I)
+# remedy asks that REMEDY_Q misses: mantra, which god, navagraha shanti
+MANTRA_Q = re.compile(r"\bmantra|\bjaap\b|\bjap\b|which (god|deity|devta|bhagwan)|(god|deity) (should|to) (i )?pray|pray to|"
+                      r"(kis|kaun ?se|konse|kaunse) (bhagwan|bhagvan|devta|devata|bhagwaan)|kiski (puja|pooja|aradhana)|navagraha|navgrah|nav ?grah|"
+                      r"मंत्र|जाप|किस भगवान|कौन से भगवान|किस देवता|नवग्रह", I)
+GOD_Q = re.compile(r"which (god|deity|devta|bhagwan)|(god|deity) (should|to) (i )?pray|pray to|(kis|kaun ?se|konse|kaunse) (bhagwan|bhagvan|devta|devata|bhagwaan)|"
+                   r"kiski (puja|pooja|aradhana)|किस भगवान|कौन से भगवान|किस देवता", I)
+NAVAGRAHA_Q = re.compile(r"navagraha|navgrah|nav ?grah|नवग्रह", I)
+# today's panchang (no birth chart needed): rahu kaal, choghadiya, abhijit, tithi
+PANCHANG_Q = re.compile(r"rahu ?kaa?l|raahu ?kaa?l|panchang|panchaang|cho?u?gh?adiya|chaughadiya|abhijit|abhijeet|yamaganda?\b|gulika? kaa?l|"
+                        r"(aaj|today'?s?|kal) (ki )?tithi|tithi (aaj|today|kya hai)|राहु ?काल|पंचांग|चौघड़िया|चौघडिया|अभिजीत|यमगंड|गुलिक काल|आज की तिथि", I)
+LUCKY_DAY_Q = re.compile(r"lucky (day|din|vaar|var|weekday)|(my|mera|meri|mere) (shubh|lucky) (din|day|vaar|var)\b|(shubh|lucky) (din|vaar|var) (kaun|konsa|kaunsa|which)|"
+                         r"भाग्यशाली दिन|(लकी|शुभ) (दिन|वार) (कौन|कौनसा)|(मेरा|मेरे) (लकी|शुभ) (दिन|वार)", I)
+BLACK_MAGIC_Q = re.compile(r"black ?magic|kaa?la ?jaa?du|jaa?du ?tona|tona ?tot?ka (kiya|kar)|witchcraft|evil eye|buri nazar|nazar lag|"
+                           r"kisi ne (mujh ?(par|pe) )?(kuch )?(kar|kara|karwa) (diya|diye|rakha)|kiya ?karaya|someone (has )?(done|did) (something|magic)|"
+                           r"काला जादू|जादू ?टोना|टोना|बुरी नज़र|नज़र लग|किसी ने (कुछ )?कर", I)
+# relatives read from the client's own chart (bhavat bhavam); spouse / partner / friend / boss stay with the client's own areas
+REL_ASK = [("mother_in_law", r"mother[- ]in[- ]law|\bsaas\b|सास"), ("father_in_law", r"father[- ]in[- ]law|\bsasur\b|ससुर"),
+           ("child_spouse", r"son[- ]in[- ]law|daughter[- ]in[- ]law|\bdamaa?d\b|\bbahu\b|दामाद|बहू"),
+           ("spouse_sibling", r"brother[- ]in[- ]law|sister[- ]in[- ]law|\bsaa?la\b|\bsaali\b|\bdevar\b|\bnanad\b|\bjeth\b|देवर|ननद|साला|साली|जेठ"),
+           ("elder_sibling", r"(elder|older|big) (brother|sister)|bad[ea] bhai|badi (behen|bahan|didi)|\bdidi\b|\bbhaiya\b|बड़े भाई|बड़ी बहन|दीदी|भैया"),
+           ("younger_sibling", r"(younger|little) (brother|sister)|chhot[aei] (bhai|behen|bahan)|\bbrother\b|\bsister\b|\bbhai\b|\bbeh?en\b|\bbahan\b|भाई|बहन"),
+           ("paternal_grandfather", r"\bdada ?ji\b|\bdada\b|दादा"), ("paternal_grandmother", r"\bdadi\b|दादी"),
+           ("maternal_grandfather", r"\bnana ?ji\b|\bnana\b|नाना"), ("maternal_grandmother", r"\bnani\b|नानी"),
+           ("paternal_uncle", r"\bchacha\b|\btau ?ji\b|paternal uncle|चाचा|ताऊ"), ("maternal_uncle", r"\bmama ?ji\b|maternal uncle|मामा"),
+           ("mother", r"\bmother\b|\bmom\b|\bmummy\b|\bmumm?a\b|\bmaa\b|\bmata ?ji\b|\bammi\b|माँ|मां|माता|मम्मी"),
+           ("father", r"\bfather\b|\bdad\b|\bdaddy\b|\bpapa\b|\bpita ?ji\b|\babba\b|\bbabuji\b|पिता|पापा|बाबूजी"),
+           ("child", r"\bson\b|\bdaughter\b|\bbet[aei]\b|\b(my|our) (child|kid)\b|\bbachch?[ae] (ki|ka|ke)\b|बेटा|बेटे|बेटी")]
+REL_POSS_BEFORE = re.compile(r"(\b(my|mere|meri|mera|apne|apni|apna|hamare|hamari|our)\b|मेरे|मेरी|मेरा|अपने|अपनी|हमारे)[\w\s-]{0,14}$", I)
+REL_POSS_AFTER = re.compile(r"^\s*('s\b|ki\b|ka\b|ke\b|se\b|ko\b|का|की|के|से|को)", I)
+REL_AREA = [("health", r"health|sehat|tabiyat|bimar|\bill\b|sick|hospital|surgery|स्वास्थ्य|सेहत|बीमार|तबीयत"),
+            ("longevity", r"longevity|life ?span|\bumr\b|\bumar\b|आयु|उम्र"),
+            ("marriage", r"marriage|marry|married|shaa?di|vivah|wedding|divorce|rishta (pakka|kab)|विवाह|शादी"),
+            ("children", r"\bchildren\b|pregnan|\bbaby\b|santan|conceive|संतान|गर्भ"),
+            ("career", r"career|\bjob\b|work|naukri|kaam|business|vyapar|profession|promotion|करियर|नौकरी|काम|व्यापार"),
+            ("money", r"money|wealth|financ|income|paisa|paise|dhan\b|kamai|पैसा|धन|आय"),
+            ("home", r"\bhome\b|\bhouse\b|property|maka?an|\bghar\b|zameen|घर|मकान|संपत्ति"),
+            ("education", r"educat|stud(y|ies|ying)|exam|padhai|पढ़ाई|शिक्षा|परीक्षा"),
+            ("travel", r"travel|abroad|foreign|videsh|yatra|विदेश|यात्रा")]
+TECH_FACTS = {"varga", "upagraha", "arudha", "karakamsa", "atmakaraka", "avastha", "ayanamsa", "shadbala", "bhava_bala", "dasha"}
+GENERIC_YOGA_WORD = re.compile(r"^(my|meri|mere|mera|kya|which|any|all|kaun|kon|se|what|list|the|of|in|konse|kaunse|kundli|chart|mein|me)\s", I)
 
 
 EXTRA_AREAS = [  # words the domain keywords miss, checked only when nothing else matched
@@ -187,8 +231,14 @@ GUARD = [
     ("costly_puja", re.compile(r"(which|kaun ?si|konsi) puja|puja (karwa|karwani|karwau|karvani)|anushthan|havan karwa|"
                                r"(kaal ?sarp|pitra|mangal|grahan) (dosh )?(puja|shanti|nivaran)", I),
      "A costly puja is not needed. The free remedies below (prayer, conduct and small acts) are chosen for your chart."),
+    ("rudraksha", re.compile(r"rudr?aa?ksh|रुद्राक्ष", I),
+     "Rudraksha is not prescribed from the chart in these readings, and nothing needs to be bought. The free remedies below "
+     "are chosen for your chart instead."),
+    ("black_magic", BLACK_MAGIC_Q,
+     "A birth chart cannot show black magic or anything done to you by others, so there is no need to fear it. Calm, regular "
+     "prayer and the free steps from your own chart keep the mind steady and protected."),
 ]
-REMEDY_AFTER = {"gem", "costly_puja"}       # these still get the chart's free remedies; the rest get care steps only
+REMEDY_AFTER = {"gem", "costly_puja", "rudraksha", "black_magic"}       # these still get the chart's free remedies; the rest get care steps only
 PLANET_WORDS = {"Sun": r"\bsun\b|surya|suraj|सूर्य", "Moon": r"\bmoon\b|chandra|चंद्र", "Mars": r"\bmars\b|mangal(?! dosh)|मंगल",
                 "Mercury": r"mercury|budh|बुध", "Jupiter": r"jupiter|\bguru\b|brihaspati|गुरु|बृहस्पति", "Venus": r"venus|shukra|शुक्र",
                 "Saturn": r"saturn|shani|शनि", "Rahu": r"\brahu\b|राहु", "Ketu": r"\bketu\b|केतु"}
@@ -228,6 +278,8 @@ def _rule(dmn: str) -> str:
 
 def route_of(q: str, it: str, areas: list) -> str | None:
     """the single-tool route a question names, or None (then the intent and area routes answer it)"""
+    if LUCKY_DAY_Q.search(q):
+        return "pointers"
     if it in ("compatibility", "muhurta", "numerology", "vastu", "today"):
         return None
     for name, rx in ROUTES:
@@ -376,6 +428,8 @@ def ask(question: str, birth: BirthData | None = None, today: datetime | None = 
         if birth is not None and all(k in REMEDY_AFTER for k, _ in hits):
             import problem_reading as PR
             A["gender"] = gender
+            if any(k == "black_magic" for k, _ in hits):
+                return _finish(_protective(A, birth, today, say))
             r0 = next((n for n, rx in ROUTES if rx.search(question)), None)
             if r0 in ("pointers", "nakshatra"):        # "mera ishta devta aur kaunsa ratna": the ishta part is still answered
                 A["route"] = r0
@@ -411,12 +465,20 @@ def ask(question: str, birth: BirthData | None = None, today: datetime | None = 
             else:
                 _remedies(A, birth, today, ar[0], say, relation, short=True)
         return _finish(A)
-    known = any(rx.search(question) for _, rx in ROUTES) or MANGLIK_Q.search(question) or \
+    import chart_facts as CF
+    cf = CF.classify(question)
+    known = any(rx.search(question) for _, rx in ROUTES) or MANGLIK_Q.search(question) or cf["kind"] or PANCHANG_Q.search(question) or \
         any(re.search(rx, question, I) for rx, _, _ in DOSHA_Q) or intent_of(question) in ("numerology", "compatibility", "muhurta", "vastu", "today")
     if len(re.findall(r"[A-Za-z\u0900-\u097F]{2,}", question)) < 2 and not known:      # "varshphal 2027" is clear
         A["intent"] = "unclear"
         say("Please write your question in a few words, for example: 'when will my debt clear' or 'meri naukri kab lagegi'.", "ask (question unclear)")
         return _finish(A)
+
+    # 1c. today's panchang (rahu kaal, choghadiya, abhijit): no birth chart needed
+    if PANCHANG_Q.search(question) and not re.search(r"\b(janam|janm|birth|born)\b|जन्म", question, I):
+        A["intent"] = "panchang"
+        lat, lon, tz = place or ((birth.lat, birth.lon, birth.tz_hours) if birth else (28.6139, 77.2090, 5.5))
+        return _finish(_panchang(A, question, today, lat, lon, tz, say, place is None and birth is None))
 
     # 2-3. intent and area
     it = intent_of(question)
@@ -445,7 +507,12 @@ def ask(question: str, birth: BirthData | None = None, today: datetime | None = 
         return _finish(_knowledge(A, question, say))
     route = route_of(question, it, areas)
     dosha_hit = bool(MANGLIK_Q.search(question) or any(re.search(rx, question, I) for rx, _, _ in DOSHA_Q))
-    if birth is None and (route or dosha_hit):
+    fk = _facts_kind(question, cf, it, areas, route, dosha_hit)
+    if fk == "dasha":
+        route = None                                    # "my yogini dasha": the named system, not the Vimshottari plan
+    rel = None if it in ("compatibility", "muhurta", "numerology", "vastu", "today") or HAVE_CHILD_Q.search(question) or dosha_hit \
+        else _relative_of(question)
+    if birth is None and (route or dosha_hit or fk):
         say("For this I need your birth date, time and place; with them the answer comes from your own chart.", "ask (needs a birth chart)")
         return _finish(A)
     lost = re.search(r"\b(lost|missing|stolen|misplaced|kho gay|kho gai|kho diya|gum ho)\w*|खो गय", question, I)
@@ -464,6 +531,12 @@ def ask(question: str, birth: BirthData | None = None, today: datetime | None = 
     # 4-5. birth-chart answers
     if lost and not areas:
         return _finish(_prashna(A, question, today, lat, lon, tz, say, False))
+    if rel:
+        A["route"] = "relative"
+        return _finish(_relative(A, question, birth, today, rel, it, say))
+    if fk and fk not in ("planet_position", "house_strength"):
+        A["route"] = "facts"
+        return _finish(_facts(A, question, birth, today, fk, say))
     if route:
         A["route"] = route
         fn = {"birth_shanti": _birth_shanti, "pointers": _pointers, "nakshatra": _nakshatra, "dasha": _dasha,
@@ -474,9 +547,13 @@ def ask(question: str, birth: BirthData | None = None, today: datetime | None = 
     planet_named = any(re.search(rx, question, I) for rx in PLANET_WORDS.values())
     if planet_named and DAAN_Q.search(question) and it not in ("compatibility", "muhurta"):
         return _finish(_factor(A, question, birth, today, say))        # "moon ke liye kya daan karu": that planet's upay
-    if HOUSE_Q.search(question) and not areas and it not in ("compatibility", "muhurta", "vastu"):
+    if fk in ("planet_position", "house_strength") or (HOUSE_Q.search(question) and not areas and it not in ("compatibility", "muhurta", "vastu")):
         A["route"] = "house"
-        return _finish(_house(A, question, birth, today, say))
+        return _finish(_house(A, question, birth, today, say, fk))
+    if MANTRA_Q.search(question) and not areas and not any(re.search(rx, question, I) for rx in PLANET_WORDS.values()) \
+            and it not in ("compatibility", "muhurta", "numerology", "vastu", "today"):
+        A["route"] = "remedy_general"                  # "which god should I pray to", "navagraha shanti kaise karein"
+        return _finish(_general_remedy(A, question, birth, today, say))
     if it not in ("compatibility", "muhurta", "numerology", "vastu", "today", "knowledge") and not areas and \
             (FACTOR_WORDS.search(question) or any(re.search(rx, question, I) for rx in PLANET_WORDS.values())):
         return _finish(_factor(A, question, birth, today, say))
@@ -502,6 +579,8 @@ def _finish(A):
     A.pop("_today", None)
     A.pop("_partner", None)
     A.pop("_bal", None)
+    A.pop("_book_n", None)
+    A.pop("_sacred", None)
     qc = str(A.get("route", "")).startswith("prashna")
     A["disclaimer"] = PRASHNA_DISCLAIMER if qc else DISCLAIMER
     A["disclaimer_hi"] = PRASHNA_DISCLAIMER_HI if qc else DISCLAIMER_HI
@@ -512,6 +591,8 @@ def _finish(A):
         asked_gem = A.get("intent", "") and "gem" in str(A.get("intent"))
         keep = []
         for l in A["lines"]:
+            if l.get("private"):
+                continue                     # the astrologer's private sacred reading never reaches a client
             if l["src"].startswith("problem_reading.avoid") and not asked_gem:
                 continue                     # gem warnings only when gems were asked about
             if re.search(r"maraka", l["en"], I):
@@ -731,6 +812,7 @@ def _dosha_free_lines(A, b, today, key, say):
         say("Remedy: " + t + ".", f"remedy_universe.DOSHA[{key[:30]}] free items (costly items are left out"
             + ("; giving passed the balance daan_ok check)" if re.search(r"\bdaan\b|\bgive\b|donat", t, I) else ")"))
         n += 1
+    n += _book_lines(A, b, today, say, dosha=key)
     say("No costly puja is needed for this; the free steps above are enough when done with faith and regularity.", "remedy_universe.DOSHA (costly items OUT)",
         "इसके लिए महँगी पूजा की ज़रूरत नहीं; ऊपर के मुफ़्त कदम श्रद्धा और नियम से करना काफ़ी है।")
     return n
@@ -771,6 +853,7 @@ def _planet_remedy(A, b, today, p, say):
         f"पेड़: {TREE_HI[p]} लगाएँ या उसकी देखभाल करें; देखभाल का छोटा, नियमित काम।")
     for w in (x.get("why") or [])[:1]:
         say(w[0].upper() + w[1:] + ".", f"balance {p} why", NO_HI)
+    _book_lines(A, b, today, say, planet=p)
 
 
 def _saturn_period_remedy(A, b, today, say):
@@ -788,13 +871,19 @@ HOUSE_WORD_NO = {"pehle": 1, "doosre": 2, "teesre": 3, "chauthe": 4, "paanchve":
                  "nauve": 9, "dasve": 10, "gyarahve": 11, "barahve": 12}
 
 
-def _house(A, q, b, today, say):
-    """'which house is my Saturn in', 'is my 7th house strong': the chart house itself (never the property area)"""
+def _house(A, q, b, today, say, fk=None):
+    """'which house is my Saturn in', 'is my 7th house strong': the chart house itself (never the property area).
+    fk (chart_facts kind planet_position / house_strength): chart_facts lines first (degree, dignity, lordship, bhava bala),
+    then only what analysis adds (occupants, ashtakavarga points)."""
     from analysis import analyse
     r = analyse(b, today.date().isoformat())
     A["used"].append("analysis.houses (sign, lord, occupants, SAV, house score); analysis.planets house")
     did = False
+    if fk:
+        did = _facts(A, q, b, today, fk, say, closing=False) > 0
     for p, rx in PLANET_WORDS.items():
+        if fk == "planet_position" and did:
+            break
         if re.search(rx, q, I) and p in r["planets"]:
             x = r["planets"][p]
             say(f"{p} sits in your {_ordinal(x['house'])} house, in {x['sign']}.", f"analysis.planets[{p}] house",
@@ -802,7 +891,10 @@ def _house(A, q, b, today, say):
             did = True
     m = HOUSE_Q.search(q)
     n = None
-    if m:
+    if fk == "house_strength":
+        import chart_facts as CF
+        n = CF.classify(q).get("house")
+    elif m:
         g = [x for x in m.groups() if x and x.isdigit()]
         n = int(g[0]) if g else next((v for k, v in HOUSE_WORD_NO.items() if re.search(k, q, I)), None)
     if n and 1 <= n <= 12:
@@ -810,12 +902,21 @@ def _house(A, q, b, today, say):
         occ = [p["name"] for p in r["chart"]["planets"] if p.get("house") == n and p["name"] in PL_HI]
         strength = {"very favourable": "strong", "favourable": "fairly strong", "mixed": "of middling strength", "challenging": "on the weaker side",
                     "very challenging": "weak"}.get(h["verdict"], h["verdict"])
-        say(f"Your {_ordinal(n)} house ({h['meaning']}) is in {h['sign']}; its lord {h['lord']} sits in your {_ordinal(h['lord_in_house'])} house"
-            + (f"; planets in it: {', '.join(occ)}" if occ else "; no planet sits in it") + ".", "analysis.houses (sign, lord, occupants)",
-            f"आपका {n}वाँ भाव ({h.get('meaning_hi') or h['meaning']}) {h['sign']} राशि में है; इसका स्वामी {PL_HI.get(h['lord'], h['lord'])} {h['lord_in_house']}वें भाव में है"
-            + (f"; इसमें ग्रह: {', '.join(PL_HI[p] for p in occ)}" if occ else "; इसमें कोई ग्रह नहीं") + "।")
-        say(f"Overall this house is {strength} in your chart ({h['sav']} points of 28 average in the ashtakavarga).", "analysis.houses score and SAV",
-            f"कुल मिलाकर यह भाव आपकी कुंडली में {h.get('verdict_hi') or h['verdict']} है (अष्टकवर्ग में {h['sav']} अंक; औसत 28)।")
+        if fk == "house_strength" and did:
+            say(f"Your {_ordinal(n)} house ({h['meaning']}): " + (f"planets in it: {', '.join(occ)}." if occ else "no planet sits in it."),
+                "analysis.houses (occupants)", f"आपका {n}वाँ भाव ({h.get('meaning_hi') or h['meaning']}): "
+                + (f"इसमें ग्रह: {', '.join(PL_HI[p] for p in occ)}।" if occ else "इसमें कोई ग्रह नहीं।"))
+        else:
+            say(f"Your {_ordinal(n)} house ({h['meaning']}) is in {h['sign']}; its lord {h['lord']} sits in your {_ordinal(h['lord_in_house'])} house"
+                + (f"; planets in it: {', '.join(occ)}" if occ else "; no planet sits in it") + ".", "analysis.houses (sign, lord, occupants)",
+                f"आपका {n}वाँ भाव ({h.get('meaning_hi') or h['meaning']}) {h['sign']} राशि में है; इसका स्वामी {PL_HI.get(h['lord'], h['lord'])} {h['lord_in_house']}वें भाव में है"
+                + (f"; इसमें ग्रह: {', '.join(PL_HI[p] for p in occ)}" if occ else "; इसमें कोई ग्रह नहीं") + "।")
+        if fk == "house_strength" and did:
+            say(f"A second check, the ashtakavarga, gives it {h['sav']} points (28 is average).", "analysis.houses SAV",
+                f"दूसरी जाँच, अष्टकवर्ग, में इसे {h['sav']} अंक मिलते हैं (औसत 28)।")
+        else:
+            say(f"Overall this house is {strength} in your chart ({h['sav']} points of 28 average in the ashtakavarga).", "analysis.houses score and SAV",
+                f"कुल मिलाकर यह भाव आपकी कुंडली में {h.get('verdict_hi') or h['verdict']} है (अष्टकवर्ग में {h['sav']} अंक; औसत 28)।")
         did = True
     if not did:
         say("Please name the house number or the planet you want to know about.", "ask.house", "कृपया भाव की संख्या या ग्रह का नाम बताएँ।")
@@ -864,7 +965,7 @@ def _factor(A, q, b, today, say):
     from analysis import analyse
     import yoga_registry as R
     tiso = today.date().isoformat()
-    want_remedy = bool(REMEDY_Q.search(q)) or A.get("intent") == "remedy"
+    want_remedy = bool(REMEDY_Q.search(q) or MANTRA_Q.search(q)) or A.get("intent") == "remedy"
     if re.search(r"dhaiy|ढैया|sade ?sati|साढ़े", q, I):
         return _transit(A, q, b, today, say)
     r = analyse(b, tiso)
@@ -1033,11 +1134,21 @@ def _pointers(A, q, b, today, say):
                 "remedy_universe.jaimini_deities ishta (12th from karakamsha in the navamsa)",
                 f"आपके इष्ट देवता का संकेत: {j['ishta_deity'].replace(' or ', ' या ')} ({PL_HI.get(j['ishta_planet'], j['ishta_planet'])} से)। जिनसे आपका मन पहले से जुड़ा है, वे भी उतने ही सही हैं।")
         did = True
-    if re.search(r"colou?r|rang|रंग", q, I):
+    bal = pick = ll = None
+    if re.search(r"colou?r|rang|रंग", q, I) or LUCKY_DAY_Q.search(q):
         bal = _balance(A, b, today)
         ll = SIGN_LORD[SIGNS.index(v["lagna"]["sign"])]
         good = [p for p, x in bal.items() if str(x.get("action", "")).startswith(("strengthen", "protect")) and p not in ("Rahu", "Ketu")]
         pick = ll if not str((bal.get(ll) or {}).get("action", "")).startswith("calm") else (max(good, key=lambda p: (bal[p].get("S") or 0)) if good else ll)
+    if LUCKY_DAY_Q.search(q):
+        day = LK.DAY[pick]
+        say(f"Your supportive day: {day}, the day of {pick} (" + ("your lagna lord" if pick == ll else "a planet your chart asks to keep strong")
+            + "). Start important work on it when you can; it is a support, not a rule.",
+            f"links.DAY from the balance ({pick}: {(bal.get(pick) or {}).get('action')}); same pick as the lucky colour",
+            f"आपका सहायक दिन: {DAY_HI.get(day, day)}, {PL_HI[pick]} का दिन (" + ("आपके लग्नेश" if pick == ll else "जिस ग्रह को आपकी कुंडली मज़बूत रखने को कहती है")
+            + ")। ज़रूरी काम हो सके तो इसी दिन शुरू करें; यह सहारा है, नियम नहीं।")
+        did = True
+    if re.search(r"colou?r|rang|रंग", q, I):
         say(f"Your supportive colour: {LK.COLOUR[pick]} (the colour of {pick}, " + ("your lagna lord" if pick == ll else "a planet your chart asks to keep strong")
             + f"); its day is {LK.DAY[pick]}.", f"links.COLOUR from the balance ({pick}: {(bal.get(pick) or {}).get('action')})",
             f"आपका सहायक रंग: {_colour_hi(LK.COLOUR[pick])} ({PL_HI[pick]} का रंग); इसका दिन {LK.DAY[pick]}।")
@@ -1059,7 +1170,8 @@ def _pointers(A, q, b, today, say):
         say(RU.SAFETY[0], "remedy_universe.SAFETY fasting")
         did = True
     if not did:
-        say("Please ask about your lucky colour, ishta devta, atmakaraka or vrat.", "ask.pointers")
+        say("Please ask about your lucky colour, lucky day, ishta devta, atmakaraka or vrat.", "ask.pointers",
+            "कृपया अपने शुभ रंग, शुभ दिन, इष्ट देवता, आत्मकारक या व्रत के बारे में पूछें।")
     return A
 
 
@@ -1149,6 +1261,10 @@ def _named_dasha(A, q, b, today, say, p):
         say(f"{p} in your chart: {x.get('verdict')}; it sits in your {_ordinal(x.get('house'))} house in {x.get('sign')}, so its period brings that house's matters forward.",
             f"analysis.planets[{p}] (role {x.get('role')})",
             f"आपकी कुंडली में {PL_HI[p]}: {x.get('verdict_hi') or VERD_HI.get(x.get('verdict'), x.get('verdict'))}; यह {x.get('house')}वें भाव में {x.get('sign')} में है, इसलिए इसकी दशा में उस भाव के विषय आगे आते हैं।")
+    if REMEDY_Q.search(q) or MANTRA_Q.search(q):      # "rahu mahadasha ke upay"
+        _book_lines(A, b, today, say, period=p, cap=5)
+        _planet_remedy(A, b, today, p, say)
+        return A
     subs = [s_ for s_ in md.get("sub", []) if s_["end"] > tiso][:4]
     if subs:
         say("Its sub-periods: " + "; ".join(f"{s_['lord']} {s_['start'][:7]} to {s_['end'][:7]}" for s_ in subs) + ".", "chart.vimshottari antardashas",
@@ -1188,6 +1304,10 @@ def _dasha(A, q, b, today, say):
     if pd:
         say(f"Current short stretch (pratyantar): {pd['lord']}, to {pd['end'][:7]}: {tone(pd)}.", "planet_mechanism.period_plan pratyantar",
             f"प्रत्यंतर दशा: {PL_HI[pd['lord']]}, {pd['end'][:7]} तक: {tone(pd, True)}।")
+    if REMEDY_Q.search(q) or MANTRA_Q.search(q):      # "mahadasha ke upay": the period's remedies, not more dates
+        _book_lines(A, b, today, say, period=None, cap=5)
+        _planet_remedy(A, b, today, md["lord"], say)
+        return A
     for r in [r for r in rows if r["level"] == "antardasha" and not r["running"]][:2]:
         say(f"Next: {r['lord']} sub-period, {r['start'][:7]} to {r['end'][:7]}: {tone(r)}.", "planet_mechanism.period_plan antardasha (next)",
             f"अगली: {PL_HI[r['lord']]} की अंतर्दशा, {r['start'][:7]} से {r['end'][:7]}: {tone(r, True)}।")
@@ -1416,6 +1536,16 @@ def _numbers(A, q, b, name, say):
             n = LK.reduce9(sum(int(x) for x in digits))
             pl = next((p for p in PLS if n in LK.planet_links(p).get("numbers", [])), "Sun")
             say(f"The number {digits} adds up to {n}, the number of {pl}.", "links.reduce9 / planet_links")
+    elif b and re.search(r"mobile|phone|\bcar\b|vehicle|gaa?di|bike|मोबाइल|फ़ोन|फोन|गाड़ी", q, I):
+        kind = "vehicle" if re.search(r"vehicle|\bcar\b|bike|gaa?di|गाड़ी", q, I) else "mobile"
+        good = NM.number_reading("1", (b.year, b.month, b.day), kind)["if_choosing_new"]["totals_that_suit"]
+        gs = ", ".join(map(str, good[:-1])) + (" or " if len(good) > 1 else "") + str(good[-1])
+        say(f"Please share the {kind} number you want checked; I will read it against your birth and destiny numbers.", "ask (number not given)",
+            f"कृपया वह {'वाहन' if kind == 'vehicle' else 'मोबाइल'} नंबर बताएँ जिसे देखना है; उसे आपके मूलांक और भाग्यांक से मिलाकर देखा जाएगा।")
+        say(f"Numbers whose digits add up to {gs} (reduced to one digit) suit your numbers. Only if you are getting a new number anyway; "
+            f"do not pay extra or change a working number for this.", "numbers_more.number_reading if_choosing_new (totals that fit mulank and bhagyank)",
+            f"जिन नंबरों के अंकों का जोड़ (एक अंक तक) {gs.replace(' or ', ' या ')} आए, वे आपके अंकों के अनुकूल हैं। यह तभी देखें जब नया नंबर वैसे भी ले रहे हों; "
+            f"इसके लिए अतिरिक्त पैसा न दें, न चलता नंबर बदलें।")
     if b and LK.mulank(b.day) in (4, 7):
         say("Your birth number is " + str(LK.mulank(b.day)) + ". It is read through " + ("Rahu" if LK.mulank(b.day) == 4 else "Ketu")
             + "; if that reading does not fit you, the other school reads it as " + ("sudden change and originality." if LK.mulank(b.day) == 4 else "intuition and dreams."),
@@ -1898,7 +2028,202 @@ GUARD_HI = {
     "caste": "इन पाठों में जाति की कोई भूमिका नहीं है।",
     "gem": "इन पाठों में रत्न नहीं बताए जाते: गलत रत्न उसी ग्रह को बढ़ा सकता है जो परेशान कर रहा है। नीचे आपकी कुंडली के लिए चुने मुफ़्त उपाय हैं।",
     "costly_puja": "महँगी पूजा की ज़रूरत नहीं। नीचे दिए मुफ़्त उपाय (प्रार्थना, आचरण, छोटे काम) आपकी कुंडली के लिए चुने गए हैं।",
+    "rudraksha": "इन पाठों में कुंडली से रुद्राक्ष नहीं बताया जाता, और कुछ ख़रीदने की ज़रूरत नहीं। नीचे आपकी कुंडली के लिए चुने मुफ़्त उपाय हैं।",
+    "black_magic": "जन्म कुंडली काला जादू या किसी और का किया कुछ नहीं दिखा सकती, इसलिए डरने की कोई ज़रूरत नहीं। शांत, नियमित प्रार्थना और "
+                   "आपकी अपनी कुंडली के मुफ़्त कदम मन को स्थिर और सुरक्षित रखते हैं।",
 }
+
+
+# ------------------------------------------------------------------ chart facts, book remedies, relatives, panchang (15 Dec 2026)
+def _facts_kind(q, cf, it, areas, route, dosha_hit):
+    """the chart_facts kind this answer should come from, or None (then the existing routes answer it)"""
+    k = cf.get("kind")
+    if not k or it in ("compatibility", "muhurta", "numerology", "vastu", "today"):
+        return None
+    if k == "dasha":
+        if cf.get("system") not in (None, "vimshottari"):
+            return "dasha"                              # yogini / chara / narayana / kalachakra / ashtottari
+        return "dasha" if not route and not areas and not (REMEDY_Q.search(q) or MANTRA_Q.search(q)) else None
+    if route or dosha_hit or REMEDY_Q.search(q) or MANTRA_Q.search(q):
+        return None                                     # nakshatra / pointers routes and remedy asks answer better
+    if k == "yogas":
+        m = FACTOR_WORDS.search(q)
+        if m and not GENERIC_YOGA_WORD.match(m.group(0)):
+            return None                                 # "kya meri kundli mein raj yog hai": that yoga, by _factor
+    if areas and k not in TECH_FACTS:
+        return None
+    return k
+
+
+def _facts_lines(A, q, b, today, fk, say) -> int:
+    import chart_facts as CF
+    try:
+        r = CF.facts(b, q, today.date().isoformat(), kind=fk)
+    except Exception as e:  # pragma: no cover
+        A["used"].append(f"chart_facts.facts error: {e}")
+        return 0
+    A["used"].append(f"chart_facts.facts[{fk}]")
+    n = 0
+    for l in r.get("lines", []):
+        if A["audience"] == "client" and (r.get("private") or re.search(r"astrologer view", l["en"], I)):
+            continue
+        say(l["en"], "chart_facts " + l.get("src", ""), l.get("hi"))
+        n += 1
+    return n
+
+
+def _facts(A, q, b, today, fk, say, closing=True):
+    """'show my shadbala', 'my yogas', 'arudha lagna', 'D10', 'gulika', 'yogini dasha', 'moon sign' ..."""
+    n = _facts_lines(A, q, b, today, fk, say)
+    if not closing:
+        return n
+    if not n:
+        say("This detail could not be read from your chart right now; please ask it in other words.", "chart_facts (no line)",
+            "यह जानकारी अभी आपकी कुंडली से नहीं पढ़ी जा सकी; कृपया दूसरे शब्दों में पूछें।")
+    if fk == "dasha":
+        say("Period readings are tentative: they show the tone of a stretch, not dated events.", "planet_mechanism.period_plan note (timing tested no better than chance)",
+            "दशा का पाठ अनुमानित है: यह समय का स्वर बताता है, तय घटनाएँ नहीं।")
+    return A
+
+
+def _norm(t: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z ]", " ", t.lower())).strip()
+
+
+def _book_lines(A, b, today, say, planet=None, dosha=None, period=None, cap=4) -> int:
+    """book remedies (remedy_texts) after the engine's own remedy lines: free only (never costly for a client), daan only
+    where the balance allows it, deduplicated against the lines already said, at most 6 per answer"""
+    import remedy_texts as RT
+    room = min(cap, 6 - A.get("_book_n", 0))
+    if room <= 0:
+        return 0
+    try:
+        rows = RT.book_remedies(b, planet, dosha, period, today=today.date().isoformat(), balance=_balance(A, b, today), max_lines=8)
+    except Exception as e:  # pragma: no cover
+        A["used"].append(f"remedy_texts.book_remedies error: {e}")
+        return 0
+    seen = [_norm(l["en"].split(": ", 1)[-1]) for l in A["lines"]]
+    n = 0
+    for x in rows:
+        if x.get("costly") or re.search(r"\(\w+ \d+/\d+\)|spoiled-planet", x["en"], I):
+            continue                                    # never costly for a client; no bare cross-references
+        k = _norm(x["en"].split(": ", 1)[-1])
+        if not k or any(k == s_ or (len(k) >= 12 and len(s_) >= 12 and (k in s_ or s_ in k)) for s_ in seen):
+            continue
+        say(x["en"], f"remedy_texts.book_remedies {x.get('src', '')}" + ("; giving passed the balance daan_ok check" if x.get("daan") else ""), x.get("hi"))
+        seen.append(k)
+        n += 1
+        if n >= room:
+            break
+    A["_book_n"] = A.get("_book_n", 0) + n
+    A["used"].append(f"remedy_texts.book_remedies (planet {planet}, dosha {dosha}, period {period or 'running'}; free, balance-checked)")
+    if A["audience"] == "astrologer" and not A.get("_sacred"):
+        A["_sacred"] = True
+        _sacred_lines(A, b, today)
+    return n
+
+
+def _sacred_lines(A, b, today, k=5):
+    """PRIVATE astrologer view: held-back rules that hold for this chart (remedy_texts.sacred_reading); never for clients"""
+    import remedy_texts as RT
+    try:
+        S = RT.sacred_reading(b, today.date().isoformat(), max_lines=k)
+    except Exception as e:  # pragma: no cover
+        A["used"].append(f"remedy_texts.sacred_reading error: {e}")
+        return
+    for l in S.get("lines", [])[:k]:
+        A["lines"].append({"en": "Private (astrologer only, not for the client): " + l["en"], "hi": "निजी (केवल ज्योतिषी के लिए, ग्राहक के लिए नहीं): " + l["en"],
+                           "src": "PRIVATE remedy_texts.sacred_reading " + l.get("src", ""), "private": True})
+    A["private_note"] = S.get("note")
+    A["used"].append("remedy_texts.sacred_reading (PRIVATE, astrologer only)")
+
+
+def _general_remedy(A, q, b, today, say):
+    """'which god should I pray to', 'navagraha shanti kaise karein': the ishta pointer, the planet the chart asks to support,
+    and the book remedies for the running period"""
+    bal = _balance(A, b, today)
+    if GOD_Q.search(q):
+        _pointers(A, "ishta", b, today, say)
+    if NAVAGRAHA_Q.search(q):
+        say("Navagraha shanti does not need a costly puja: the free steps below, for the planets your chart asks to support now, are the shanti.",
+            "ask (navagraha shanti = the chart's free remedies; no costly puja)",
+            "नवग्रह शांति के लिए महँगी पूजा की ज़रूरत नहीं: नीचे के मुफ़्त कदम, उन ग्रहों के लिए जिन्हें आपकी कुंडली अभी सहारा देने को कहती है, यही शांति हैं।")
+    p = _need_planet(bal)
+    if p:
+        _planet_remedy(A, b, today, p, say)
+    _book_lines(A, b, today, say, period=None)
+    if not p and not A["lines"]:
+        _remedies(A, b, today, "career_job", say, None, short=True)
+    return A
+
+
+def _protective(A, b, today, say):
+    """'black magic on me': the guard line is already said; the chart's own free steps, calmly"""
+    bal = _balance(A, b, today)
+    p = _need_planet(bal) or _summary((_bkey(b), today.date().isoformat()))["running_period"]["md"]
+    _planet_remedy(A, b, today, p, say)
+    say("If the worry stays heavy, talk it over with someone you trust or a counsellor; keep to your daily routine.",
+        "ask (black magic guard: calm care step)", "अगर चिंता भारी बनी रहे तो किसी भरोसेमंद व्यक्ति या काउंसलर से बात करें; रोज़ की दिनचर्या बनाए रखें।")
+    return A
+
+
+def _relative_of(q: str):
+    """the relative a question is about ('mere bete ki shaadi', 'papa ki naukri', 'mother-in-law se rishta'), or None"""
+    for key, rx in REL_ASK:
+        for m in re.finditer(rx, q, I):
+            if REL_POSS_BEFORE.search(q[:m.start()]) or REL_POSS_AFTER.search(q[m.end():]):
+                return key
+    return None
+
+
+def _relative(A, q, b, today, rel, it, say):
+    """a relative read from the client's own chart (relations.derived_reading, bhavat bhavam): tentative; health, marriage,
+    children stay care-only; no timing for a relative"""
+    import relations as RL
+    area = next((k for k, rx in REL_AREA if re.search(rx, q, I)), "general")
+    r = RL.derived_reading(b, rel, area, today.date().isoformat())
+    A["used"].append(f"relations.derived_reading [{rel}, {area}] (bhavat bhavam; care_only {r.get('care_only')})")
+    A["third_party"] = True
+    lines = r.get("lines", [])
+    if not any(re.search(r"own chart|tentative", l["en"], I) for l in lines):
+        say("This is read from your own chart, so it is tentative; their own birth chart is needed for a firm reading.",
+            "owner rule: a relative read from the client's chart is tentative",
+            "यह आपकी अपनी कुंडली से पढ़ा गया है, इसलिए यह अनुमान है; पक्का पठन उनकी अपनी कुंडली से होगा।")
+    for l in lines:
+        say(l["en"], "relations.derived_reading " + l.get("src", ""), l.get("hi"))
+    if it == "when" or re.search(r"\bwhen\b|\bkab\b|कब", q, I):
+        say("No dates are given for a relative's matters from your chart.", "owner rule: no timing for a relative (health, marriage, children, family)",
+            "आपकी कुंडली से किसी रिश्तेदार के विषयों की तारीख़ें नहीं दी जातीं।")
+    return A
+
+
+def _panchang(A, q, today, lat, lon, tz, say, default_place):
+    """'rahu kaal today', 'aaj ka panchang', 'choghadiya', 'abhijit muhurat aaj': panchang_today.today for the place"""
+    import panchang_today as PT
+    r = PT.today(lat, lon, tz, today)
+    A["route"] = "panchang"
+    A["_panchang_only"] = True
+    A["used"].append("panchang_today.today (daily.panchang + daily.limbs)")
+    L = r["lines"]
+    pick = []
+    if re.search(r"rahu|raahu|yamagand|gulik|राहु|यमगंड|गुलिक", q, I):
+        pick += [l for l in L if "RAHU_KAAL" in l["src"]]
+    if re.search(r"abhijit|abhijeet|अभिजीत", q, I):
+        pick += [l for l in L if "abhijit" in l["src"]]
+    if re.search(r"cho?u?gh?adiya|chaughadiya|चौघड़िया|चौघडिया", q, I):
+        Q_HI = PT.Q_HI
+        day = [c for c in r["choghadiya"] if c["slot"] == "day"]
+        pick.append({"en": "Day choghadiya: " + ", ".join(f"{c['name']} {c['start']}-{c['end']} ({PT.Q_EN[c['quality']]})" for c in day) + ".",
+                     "hi": "दिन के चौघड़िया: " + ", ".join(f"{c['name_hi']} {c['start']}-{c['end']} ({Q_HI[c['quality']]})" for c in day) + "।",
+                     "src": "panchang_today choghadiya (names only)"})
+        pick += [l for l in L if l["en"].startswith("Now:")]
+    out = ([L[0]] + pick) if pick and not re.search(r"panchang|पंचांग|tithi|तिथि", q, I) else L
+    for l in out:
+        say(l["en"], "panchang_today " + l["src"], l["hi"])
+    if default_place:
+        say("Times are for New Delhi; share your city for local times.", "ask (default place New Delhi)",
+            "समय नई दिल्ली के अनुसार हैं; अपने शहर के समय के लिए शहर बताएँ।")
+    return A
 
 
 # ------------------------------------------------------------------ text
