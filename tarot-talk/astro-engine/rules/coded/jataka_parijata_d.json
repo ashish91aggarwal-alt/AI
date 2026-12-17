@@ -2646,6 +2646,2590 @@
 ],
 "advisable": true,
 "in_placements": true
+},
+"jataka_parijata_d_10_1-2": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "built",
+"weight": 1.0,
+"data": {
+"Sun": 48,
+"Moon": 49,
+"Mars": 39,
+"Mercury": 54,
+"Jupiter": 56,
+"Venus": 52,
+"Saturn": 39
+},
+"advisable": true
+},
+"jataka_parijata_d_10_3": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "partial",
+"needs": "bindu count per house in planet BAV: 5-7 good, 1-3 not auspicious",
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_4": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "partial",
+"needs": "house with 4 bindus mixed; 0 bindus disease, infamy",
+"traits": [
+{
+"key": "mixed_period",
+"tone": "~"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_5": {
+"domain": "method",
+"maps_to": "engine/transits.py:over_natal",
+"status": "not_built",
+"needs": "transit planet in sign with 1 or 2 bindus of its BAV",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "low_mood",
+"tone": "-"
+},
+{
+"key": "authority_friction",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_6": {
+"domain": "method",
+"maps_to": "engine/transits.py:over_natal",
+"status": "not_built",
+"needs": "transit in sign with 3 or 4 own bindus",
+"traits": [
+{
+"key": "tiring_travel",
+"tone": "-"
+},
+{
+"key": "mixed_period",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_7": {
+"domain": "method",
+"maps_to": "engine/transits.py:over_natal",
+"status": "not_built",
+"needs": "transit in sign with 5 or 6 own bindus",
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "overcomes_rivals",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_8": {
+"domain": "method",
+"maps_to": "engine/transits.py:over_natal",
+"status": "not_built",
+"needs": "transit in sign with 7 or 8 own bindus",
+"traits": [
+{
+"key": "respected",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_9": {
+"domain": "method",
+"maps_to": "engine/transits.py:over_natal",
+"status": "partial",
+"needs": "transit sign bindus in own BAV: >=5 good, fewer no good, 0 harmful",
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_10": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:weights",
+"status": "not_built",
+"needs": "dignified planets give bad when bindus below minimum",
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_11": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:weights",
+"status": "not_built",
+"needs": "weak planets give good when bindus above minimum",
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_12": {
+"domain": "method",
+"maps_to": "engine/transits.py:over_natal",
+"status": "not_built",
+"needs": "Saturn transit over sign with 0 bindus in a planet's BAV harms that planet's relative",
+"traits": [
+{
+"key": "relatives_friction",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_14": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "Sun in kendra/trikona with 5-8 bindus; age table",
+"traits": [
+{
+"key": "death_timing",
+"tone": "-"
+},
+{
+"key": "father_hardship",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"cond_partial": [
+{
+"any": [
+{
+"kendra": "Sun"
+},
+{
+"trikona": "Sun"
+}
+]
+}
+],
+"advisable": false
+},
+"jataka_parijata_d_10_15": {
+"domain": "method",
+"maps_to": "engine/classical.py:av_pinda",
+"status": "not_built",
+"needs": "2 net bindus after reductions for Sun in kendra with Moon, Saturn, Mercury",
+"traits": [
+{
+"key": "prominent_father",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"cond_partial": [
+{
+"kendra": "Sun"
+},
+{
+"with": [
+"Sun",
+"Moon"
+]
+},
+{
+"with": [
+"Sun",
+"Saturn"
+]
+},
+{
+"with": [
+"Sun",
+"Mercury"
+]
+}
+],
+"advisable": true
+},
+"jataka_parijata_d_10_16a": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "avoid solar month/sign with 0 bindus in Sun's or Moon's BAV",
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_16b": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "Moon in lagna with 1-3 bindus; with 2-3 planets",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "death_timing",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"cond_partial": [
+{
+"in_house": [
+"Moon",
+1
+]
+}
+],
+"advisable": false
+},
+"jataka_parijata_d_10_17": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "weak Moon (debilitated/enemy) in kendra/trikona/11 with 2-3 bindus destroys that bhava",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_18": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "strong Moon in kendra/trikona/11 with >=4 bindus; kendra with 8",
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_19": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "Mars exalted/own in 9/4/1/10 with 8 bindus; Mars in Sg/Ar/Le/Cp/Sc lagna with 4",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_20": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "Mars with 8 bindus; in 10th or 1st; exalted/own",
+"traits": [
+{
+"key": "leadership",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_21": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "Mercury in kendra/trikona with 8 bindus; exalted Mercury with 1-3",
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "enjoys_pleasures",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"note": "rest lost",
+"advisable": true
+},
+"jataka_parijata_d_10_22a": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "solar month of Mercury's highest-bindu sign for starting study",
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_22b": {
+"domain": "method",
+"maps_to": "engine/transits.py:over_natal",
+"status": "not_built",
+"needs": "Saturn transit over sign with 0 bindus in Mercury's BAV",
+"traits": [
+{
+"key": "relatives_friction",
+"tone": "-"
+},
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_23": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "sign with most bindus in Jupiter's BAV (conception lagna, direction for keeping wealth)",
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "cattle_wealth",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_25": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "Jupiter with 8 bindus in named positions (opening lost)",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_26": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "Jupiter yoga of 10.25 for priestly birth",
+"traits": [
+{
+"key": "generous",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "enthusiastic",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_27": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "Jupiter with Moon with 5-7 bindus",
+"traits": [
+{
+"key": "happy_marriage",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+},
+{
+"key": "overcomes_rivals",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"cond_partial": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+}
+],
+"advisable": true
+},
+"jataka_parijata_d_10_28": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "Venus in trikona/kendra with 7-8 bindus",
+"traits": [
+{
+"key": "leadership",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "enjoys_pleasures",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_29a": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"dignity": [
+"Venus",
+"debilitated"
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+12
+]
+},
+{
+"in_house": [
+"Venus",
+8
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "cancels the Venus raja yoga of 10.28",
+"advisable": true
+},
+"jataka_parijata_d_10_29b": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "not_built",
+"needs": "bedroom in direction of sign with fewest bindus in Venus's BAV",
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_30": {
+"domain": "method",
+"maps_to": "engine/transits.py:over_natal",
+"status": "not_built",
+"needs": "Saturn transit over 0-bindu sign of own BAV; exalted Saturn in kendra with 1-4 bindus",
+"traits": [
+{
+"key": "money_losses",
+"tone": "-"
+},
+{
+"key": "death_timing",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_31a": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "very strong Saturn in 1st with 5-6 bindus",
+"traits": [
+{
+"key": "money_losses",
+"tone": "-"
+},
+{
+"key": "hard_life",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"cond_partial": [
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"strong": "Saturn"
+}
+],
+"advisable": true
+},
+"jataka_parijata_d_10_31b": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "Saturn debilitated/enemy with >=5 bindus and Moon in auspicious varga",
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_32": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "weak Saturn in 5th or 1st with 4-5, 7 or 8 bindus",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "owns_property",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"cond_partial": [
+{
+"any": [
+{
+"in_house": [
+"Saturn",
+5
+]
+},
+{
+"in_house": [
+"Saturn",
+1
+]
+}
+]
+}
+],
+"advisable": false
+},
+"jataka_parijata_d_10_33": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "partial",
+"weight": 1.0,
+"note": "Prastara grid layout",
+"advisable": true
+},
+"jataka_parijata_d_10_34": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "partial",
+"weight": 1.0,
+"note": "Prastara row lords: Lagna, Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn",
+"advisable": true
+},
+"jataka_parijata_d_10_35": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:weights",
+"status": "not_built",
+"needs": "bindus give good, but debilitated/enemy/combust planet gives sorrow even with bindus",
+"traits": [
+{
+"key": "low_mood",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_36": {
+"domain": "method",
+"maps_to": "engine/chart.py:vedic_chart",
+"status": "built",
+"weight": 1.0,
+"note": "South-Indian chart diagram",
+"advisable": true
+},
+"jataka_parijata_d_10_37": {
+"domain": "method",
+"maps_to": "engine/classical.py:trikona_shodhana",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_38": {
+"domain": "method",
+"maps_to": "engine/classical.py:trikona_shodhana",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_39": {
+"domain": "method",
+"maps_to": "engine/classical.py:ekadhipatya_shodhana",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_40": {
+"domain": "method",
+"maps_to": "engine/classical.py:ekadhipatya_shodhana",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_41": {
+"domain": "method",
+"maps_to": "engine/classical.py:ekadhipatya_shodhana",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_42": {
+"domain": "method",
+"maps_to": "engine/classical.py:ekadhipatya_shodhana",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_43": {
+"domain": "method",
+"maps_to": "engine/classical.py:av_pinda",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_44-45a": {
+"domain": "method",
+"maps_to": "engine/classical.py:av_pinda",
+"status": "built",
+"weight": 1.0,
+"data": {
+"rashi_gunaka": [
+7,
+10,
+8,
+4,
+10,
+5,
+7,
+8,
+9,
+5,
+11,
+12
+],
+"graha_gunaka": {
+"Sun": 5,
+"Moon": 5,
+"Mars": 8,
+"Mercury": 5,
+"Jupiter": 10,
+"Venus": 7,
+"Saturn": 5
+}
+},
+"advisable": true
+},
+"jataka_parijata_d_10_44-45b": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:longevity",
+"status": "not_built",
+"needs": "pinda/30 years per planet",
+"traits": [
+{
+"key": "long_life",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_46": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:longevity",
+"status": "not_built",
+"needs": "exaltation/debilitation/combust corrections to AV years",
+"traits": [
+{
+"key": "long_life",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_47": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:longevity",
+"status": "not_built",
+"needs": "dignity and varga corrections to AV years",
+"traits": [
+{
+"key": "long_life",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_48": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:longevity",
+"status": "not_built",
+"needs": "sum of planet years (+lagna share)",
+"traits": [
+{
+"key": "long_life",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_49": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:longevity",
+"status": "not_built",
+"needs": "when to use AV longevity",
+"traits": [
+{
+"key": "long_life",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_50": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:longevity",
+"status": "not_built",
+"needs": "BAV bindus in occupied signs as years",
+"traits": [
+{
+"key": "long_life",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_51": {
+"domain": "method",
+"maps_to": "engine/transits.py:over_natal",
+"status": "not_built",
+"needs": "reduced total x karaka-house bindus /27 nakshatra; Saturn transit over it",
+"traits": [
+{
+"key": "relatives_friction",
+"tone": "-"
+},
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_52": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "built",
+"weight": 1.0,
+"note": "Sarvashtakavarga chart",
+"advisable": true
+},
+"jataka_parijata_d_10_53": {
+"domain": "method",
+"maps_to": "engine/corroboration.py:_sav",
+"status": "partial",
+"needs": "SAV per bhava: <25 little, 25-30 medium, >30 good",
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_54": {
+"domain": "method",
+"maps_to": "engine/corroboration.py:_sav",
+"status": "not_built",
+"needs": "well-placed planets do evil with low SAV",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_55": {
+"domain": "method",
+"maps_to": "engine/corroboration.py:_sav",
+"status": "not_built",
+"needs": "badly placed planets do good with high SAV",
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_56": {
+"domain": "method",
+"maps_to": "engine/corroboration.py:_sav",
+"status": "not_built",
+"needs": "SAV 11th > 10th, 12th < 11th, lagna > 12th",
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_57": {
+"domain": "method",
+"maps_to": "engine/corroboration.py:_sav",
+"status": "not_built",
+"needs": "SAV totals of three 4-sign groups for life thirds",
+"traits": [
+{
+"key": "ups_and_downs",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_58": {
+"domain": "method",
+"maps_to": "engine/corroboration.py:_sav",
+"status": "not_built",
+"needs": "compare thirds, optionally dropping 8th and 12th",
+"traits": [
+{
+"key": "ups_and_downs",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_59": {
+"domain": "method",
+"maps_to": "engine/corroboration.py:_sav",
+"status": "not_built",
+"needs": "benefics/malefics in each third; bindus of the third",
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "low_mood",
+"tone": "-"
+},
+{
+"key": "harsh_speech",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_60": {
+"domain": "method",
+"maps_to": "engine/corroboration.py:_sav",
+"status": "not_built",
+"needs": "years = lagna SAV, with a prosperous yoga",
+"traits": [
+{
+"key": "owns_vehicles",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_61": {
+"domain": "method",
+"maps_to": "engine/corroboration.py:_sav",
+"status": "not_built",
+"needs": "lifespan = lagna SAV",
+"traits": [
+{
+"key": "death_timing",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"cond_partial": [
+{
+"lord_in": [
+12,
+1
+]
+},
+{
+"lord_weak": 1
+},
+{
+"lord_weak": 8
+}
+],
+"advisable": false
+},
+"jataka_parijata_d_10_62": {
+"domain": "method",
+"maps_to": "engine/corroboration.py:_sav",
+"status": "not_built",
+"needs": "high SAV in 1st and 4th (likely 33)",
+"traits": [
+{
+"key": "leadership",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"cond_partial": [
+{
+"lord_in": [
+4,
+1
+]
+},
+{
+"lord_in": [
+1,
+4
+]
+}
+],
+"advisable": true
+},
+"jataka_parijata_d_10_63": {
+"domain": "method",
+"maps_to": "engine/corroboration.py:_sav",
+"status": "not_built",
+"needs": "1st, 4th, 11th each > 30 SAV",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "late_bloomer",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_64": {
+"domain": "method",
+"maps_to": "engine/corroboration.py:_sav",
+"status": "not_built",
+"needs": "4th and 9th SAV between 25 and 30",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "late_bloomer",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_65": {
+"domain": "method",
+"maps_to": "engine/corroboration.py:_sav",
+"status": "not_built",
+"needs": "many bindus (likely 40)",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"cond_partial": [
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"dignity": [
+"Jupiter",
+"exalted"
+]
+},
+{
+"lagna": "Aries"
+},
+{
+"in_sign": [
+"Sun",
+"Aries"
+]
+}
+],
+"advisable": true
+},
+"jataka_parijata_d_10_66": {
+"domain": "method",
+"maps_to": "engine/corroboration.py:_sav",
+"status": "not_built",
+"needs": "40 SAV in lagna",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"cond_partial": [
+{
+"in_sign": [
+"Jupiter",
+"Sagittarius"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Pisces"
+]
+},
+{
+"dignity": [
+"Mars",
+"exalted"
+]
+},
+{
+"in_sign": [
+"Saturn",
+"Aquarius"
+]
+}
+],
+"advisable": true
+},
+"jataka_parijata_d_10_67": {
+"domain": "method",
+"maps_to": "engine/corroboration.py:_sav",
+"status": "not_built",
+"needs": "quarter (sign triad from Aries) with most SAV gives direction of gain",
+"traits": [
+{
+"key": "gains_from_travel",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_68": {
+"domain": "method",
+"maps_to": "engine/transits.py:over_natal",
+"status": "not_built",
+"needs": "bindus lagna-to-Saturn x7 /27 nakshatra; Sun/malefic transit over it or trines",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_69": {
+"domain": "method",
+"maps_to": "engine/transits.py:over_natal",
+"status": "not_built",
+"needs": "similar computed nakshatras; benefic transit",
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_10_70": {
+"domain": "method",
+"maps_to": "engine/classical.py:trikona_shodhana",
+"status": "partial",
+"weight": 1.0,
+"note": "reduce SAV by trikona and ekadhipatya; cast out 12s",
+"advisable": true
+},
+"jataka_parijata_d_10_71": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:longevity",
+"status": "not_built",
+"needs": "Nakshatra Ayus from net SAV",
+"traits": [
+{
+"key": "long_life",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_10_72": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:longevity",
+"status": "not_built",
+"needs": "reconcile with other methods by multiples of 27",
+"traits": [
+{
+"key": "long_life",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_11_1": {
+"domain": "method",
+"maps_to": "engine/classical.py:bhava_bala",
+"status": "partial",
+"needs": "bhava occupied/aspected by Venus, Mercury, Jupiter or own lord, free of others",
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_11_2": {
+"domain": "method",
+"maps_to": "engine/classical.py:bhava_bala",
+"status": "partial",
+"needs": "bhavas with benefics or own lord, free of malefics",
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_11_3": {
+"domain": "method",
+"maps_to": "engine/classical.py:bhava_bala",
+"status": "partial",
+"needs": "bhava lord dignity spoils or advances bhava",
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_11_4": {
+"domain": "method",
+"maps_to": "engine/classical.py:bhava_bala",
+"status": "partial",
+"needs": "bhava lord in 6/8/12 or bhava holds lord of 6/8/12, no benefic aspect",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_11_5": {
+"domain": "method",
+"maps_to": "engine/classical.py:bhava_bala",
+"status": "partial",
+"needs": "bhava lord strong in kendra/trikona with benefic aspect",
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_11_6": {
+"domain": "method",
+"maps_to": "engine/bhavat_bhavam.py:derived_reading",
+"status": "not_built",
+"needs": "benefics or bhava lord in trines/kendras from the bhava",
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_11_7": {
+"domain": "method",
+"maps_to": "engine/bhavat_bhavam.py:derived_reading",
+"status": "not_built",
+"needs": "bhava lord 8th from bhava, combust/debilitated/enemy, no benefic",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_11_8": {
+"domain": "method",
+"maps_to": "engine/bhavat_bhavam.py:derived_reading",
+"status": "not_built",
+"needs": "occupants fail when bhava lord 6/8/12 from bhava or weak",
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_11_9": {
+"domain": "method",
+"maps_to": "engine/chart.py:navamsa_sign",
+"status": "not_built",
+"needs": "navamsa rescue of badly placed planet",
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_11_10": {
+"domain": "method",
+"maps_to": "engine/classical.py:bhava_bala",
+"status": "not_built",
+"needs": "dispositor of bhava lord placement",
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_11_11": {
+"domain": "method",
+"maps_to": "engine/bhavat_bhavam.py:derived_reading",
+"status": "not_built",
+"needs": "bhava lord, its friends and exaltation lord in 11/2/3 from bhava",
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_11_12": {
+"domain": "method",
+"maps_to": "engine/classical.py:bhava_bala",
+"status": "not_built",
+"needs": "bhava-sandhi proportional effect (Sripati)",
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_11_13": {
+"domain": "method",
+"maps_to": "engine/domain_model.py:domain_reading",
+"status": "built",
+"weight": 1.0,
+"note": "1st bhava significations",
+"advisable": true
+},
+"jataka_parijata_d_11_14a": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:atom",
+"status": "not_built",
+"needs": "auspiciousness of rising sign",
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+},
+{
+"key": "respected",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_11_14b": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"all": [
+{
+"lagna": "Aries"
+},
+{
+"aspects_house": [
+"Mars",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Taurus"
+},
+{
+"aspects_house": [
+"Venus",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Gemini"
+},
+{
+"aspects_house": [
+"Mercury",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Cancer"
+},
+{
+"aspects_house": [
+"Moon",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Leo"
+},
+{
+"aspects_house": [
+"Sun",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Virgo"
+},
+{
+"aspects_house": [
+"Mercury",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"aspects_house": [
+"Venus",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"aspects_house": [
+"Mars",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Sagittarius"
+},
+{
+"aspects_house": [
+"Jupiter",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Capricorn"
+},
+{
+"aspects_house": [
+"Saturn",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Aquarius"
+},
+{
+"aspects_house": [
+"Saturn",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Pisces"
+},
+{
+"aspects_house": [
+"Jupiter",
+1
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "skilful",
+"tone": "+"
+},
+{
+"key": "respected_in_family",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_11_15": {
+"domain": "method",
+"maps_to": "engine/chart.py:navamsa_sign",
+"status": "not_built",
+"needs": "lord of rising navamsa or strong planet in lagna for nature; lord of Moon navamsa for complexion",
+"traits": [
+{
+"key": "complexion",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_11_16": {
+"domain": "natal",
+"cond": [
+{
+"lord_strong": 1
+},
+{
+"any": [
+{
+"lord_kendra": 1
+},
+{
+"lord_trikona": 1
+}
+]
+},
+{
+"any": [
+{
+"lord_aspected_by": [
+1,
+"Jupiter"
+]
+},
+{
+"lord_aspected_by": [
+1,
+"Venus"
+]
+},
+{
+"lord_aspected_by": [
+1,
+"Mercury"
+]
+},
+{
+"lord_with": [
+1,
+"Jupiter"
+]
+},
+{
+"lord_with": [
+1,
+"Venus"
+]
+},
+{
+"lord_with": [
+1,
+"Mercury"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"note": "lord in a benefic's house not encoded",
+"advisable": true
+},
+"jataka_parijata_d_11_17": {
+"domain": "natal",
+"cond": [
+{
+"lord_dusthana": 1
+},
+{
+"any": [
+{
+"lord_aspected_by": [
+1,
+"Saturn"
+]
+},
+{
+"lord_aspected_by": [
+1,
+"Mars"
+]
+},
+{
+"lord_aspected_by": [
+1,
+"Sun"
+]
+},
+{
+"lord_with": [
+1,
+"Saturn"
+]
+},
+{
+"lord_with": [
+1,
+"Mars"
+]
+},
+{
+"lord_with": [
+1,
+"Rahu"
+]
+},
+{
+"lord_with": [
+1,
+"Ketu"
+]
+},
+{
+"lord_with": [
+1,
+"Sun"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "low_status",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "lord in a malefic's house not encoded",
+"advisable": true
+},
+"jataka_parijata_d_11_18a#a": {
+"domain": "natal",
+"cond": [
+{
+"lord_in": [
+10,
+1
+]
+}
+],
+"traits": [
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_11_18a#b": {
+"domain": "natal",
+"cond": [
+{
+"lord_in": [
+10,
+2
+]
+},
+{
+"lord_dignity": [
+10,
+"exalted"
+]
+}
+],
+"traits": [
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"weight": 1.5,
+"advisable": true
+},
+"jataka_parijata_d_11_18a#c": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"lord_kendra": 10
+},
+{
+"lord_trikona": 10
+}
+]
+},
+{
+"any": [
+{
+"lord_with": [
+10,
+"Jupiter"
+]
+},
+{
+"lord_with": [
+10,
+"Venus"
+]
+},
+{
+"lord_with": [
+10,
+"Mercury"
+]
+},
+{
+"lord_with": [
+10,
+"Moon"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "fond_of_travel",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_11_18b": {
+"domain": "natal",
+"cond": [
+{
+"lord_dusthana": 10
+}
+],
+"traits": [
+{
+"key": "tiring_travel",
+"tone": "-"
+},
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"note": "badly placed read as dusthana",
+"advisable": false
+},
+"jataka_parijata_d_11_20": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"lord_in": [
+2,
+1
+]
+},
+{
+"in_house": [
+"Mercury",
+1
+]
+},
+{
+"lord_in": [
+1,
+2
+]
+}
+]
+},
+{
+"no_malefic_in": 2
+},
+{
+"not": {
+"house_aspected_by_malefic": 2
+}
+}
+],
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_11_21": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"all": [
+{
+"lord_in": [
+9,
+9
+]
+},
+{
+"lord_in": [
+1,
+1
+]
+}
+]
+},
+{
+"lords_exchange": [
+9,
+1
+]
+}
+]
+},
+{
+"any": [
+{
+"lord_aspected_by": [
+9,
+"Jupiter"
+]
+},
+{
+"lord_with": [
+9,
+"Jupiter"
+]
+},
+{
+"lord_aspected_by": [
+1,
+"Jupiter"
+]
+},
+{
+"lord_with": [
+1,
+"Jupiter"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "lasting_wealth",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_11_22": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:atom",
+"status": "not_built",
+"needs": "planet 12th from lagna lord exalted/friend house/aspected by friend",
+"traits": [
+{
+"key": "lives_at_birthplace",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_11_23": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:atom",
+"status": "not_built",
+"needs": "lord of 12th from lagna lord enemy/debilitated/weak; friendly Venus aspect: stays there",
+"traits": [
+{
+"key": "lives_abroad",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_d_11_24": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:atom",
+"status": "not_built",
+"needs": "lord of 12th from lagna lord in kendra/trikona strong, hemmed by benefics",
+"traits": [
+{
+"key": "lives_abroad",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_11_25#a": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"lagna": "Aries"
+},
+{
+"lagna": "Cancer"
+},
+{
+"lagna": "Libra"
+},
+{
+"lagna": "Capricorn"
+}
+]
+},
+{
+"any": [
+{
+"all": [
+{
+"lagna": "Aries"
+},
+{
+"any": [
+{
+"in_sign": [
+"Mars",
+"Aries"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Cancer"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Libra"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Capricorn"
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Cancer"
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"any": [
+{
+"in_sign": [
+"Venus",
+"Aries"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Cancer"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Libra"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Capricorn"
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Capricorn"
+},
+{
+"any": [
+{
+"in_sign": [
+"Saturn",
+"Aries"
+]
+},
+{
+"in_sign": [
+"Saturn",
+"Cancer"
+]
+},
+{
+"in_sign": [
+"Saturn",
+"Libra"
+]
+},
+{
+"in_sign": [
+"Saturn",
+"Capricorn"
+]
+}
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "lives_abroad",
+"tone": "+"
+},
+{
+"key": "gains_from_travel",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"note": "aspected by planets in movable signs not encoded",
+"advisable": true
+},
+"jataka_parijata_d_11_25#b": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"lagna": "Taurus"
+},
+{
+"lagna": "Leo"
+},
+{
+"lagna": "Scorpio"
+},
+{
+"lagna": "Aquarius"
+}
+]
+},
+{
+"any": [
+{
+"all": [
+{
+"lagna": "Taurus"
+},
+{
+"any": [
+{
+"in_sign": [
+"Venus",
+"Taurus"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Leo"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Scorpio"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Aquarius"
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Leo"
+},
+{
+"any": [
+{
+"in_sign": [
+"Sun",
+"Taurus"
+]
+},
+{
+"in_sign": [
+"Sun",
+"Leo"
+]
+},
+{
+"in_sign": [
+"Sun",
+"Scorpio"
+]
+},
+{
+"in_sign": [
+"Sun",
+"Aquarius"
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"any": [
+{
+"in_sign": [
+"Mars",
+"Taurus"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Leo"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Scorpio"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Aquarius"
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Aquarius"
+},
+{
+"any": [
+{
+"in_sign": [
+"Saturn",
+"Taurus"
+]
+},
+{
+"in_sign": [
+"Saturn",
+"Leo"
+]
+},
+{
+"in_sign": [
+"Saturn",
+"Scorpio"
+]
+},
+{
+"in_sign": [
+"Saturn",
+"Aquarius"
+]
+}
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "lives_at_birthplace",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_d_11_26": {
+"domain": "natal",
+"cond": [
+{
+"lord_in": [
+1,
+6
+]
+},
+{
+"any": [
+{
+"lagna": "Aries"
+},
+{
+"lagna": "Scorpio"
+},
+{
+"lagna": "Leo"
+},
+{
+"lagna": "Capricorn"
+},
+{
+"lagna": "Aquarius"
+}
+]
+},
+{
+"any": [
+{
+"lord_with": [
+1,
+"Saturn"
+]
+},
+{
+"lord_with": [
+1,
+"Rahu"
+]
+},
+{
+"lord_with": [
+1,
+"Ketu"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "low_conduct",
+"tone": "-"
+},
+{
+"key": "low_status",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "malefic lagna lord; Saturn in malefic sign",
+"advisable": false
+}
+},
+"new_vocab": {
+"death_timing": {
+"theme": "longevity",
+"tone": "-",
+"client": false,
+"en": "Text gives a time of death (not shown).",
+"hi": "ग्रंथ मृत्यु-समय बताता है।"
+},
+"father_long": {
+"theme": "family",
+"tone": "~",
+"client": false,
+"en": "Concerning the father's life (text claim).",
+"hi": "पिता से संबंधित (ग्रंथ)।"
+},
+"lives_at_birthplace": {
+"theme": "travel",
+"tone": "~",
+"client": false,
+"en": "Stays in the place of birth.",
+"hi": "जन्मस्थान में ही निवास।"
+},
+"low_conduct": {
+"theme": "nature",
+"tone": "-",
+"client": false,
+"en": "Lowly habits (text claim).",
+"hi": "निम्न आचरण (ग्रंथ)।"
+},
+"mixed_period": {
+"theme": "other",
+"tone": "~",
+"client": false,
+"en": "mixed results",
+"hi": "मिश्रित फल"
+},
+"cattle_wealth": {
+"theme": "money",
+"tone": "+",
+"client": false,
+"en": "Happiness and gain from cattle.",
+"hi": "पशुधन से सुख।"
 }
 }
 }

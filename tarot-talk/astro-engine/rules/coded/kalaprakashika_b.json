@@ -1,0 +1,12773 @@
+{
+"file": "kalaprakashika_b",
+"coder": "wave rule-coder (hand)",
+"entries": {
+"kalaprakashika_b_13_1": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "built",
+"data": {
+"points": [
+"dina",
+"gana",
+"mahendra",
+"stree_deergha",
+"yoni",
+"rasi",
+"rasyadhipati",
+"vasya",
+"rajju",
+"vedha"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_2": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "built",
+"yoga": "dina",
+"data": {
+"agree": [
+2,
+4,
+6,
+8
+],
+"disagree": [
+3,
+5,
+7
+],
+"count": "bride to groom inclusive, mod 9"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_3": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "partial",
+"yoga": "dina",
+"needs": "second-round pada exceptions (3rd q1, 5th q4, 7th q3); third round harmless",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_4": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "partial",
+"yoga": "dina",
+"needs": "groom star 27th from bride: lesser flaw if same sign",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_5": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "not_built",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"needs": "vadha-vainasika: one star 22nd from other",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_6": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "not_built",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"needs": "named unhappy star pairs",
+"data": {
+"pairs": [
+[
+"Krittika",
+"Ashlesha"
+],
+[
+"Ashlesha",
+"Swati"
+],
+[
+"Chitra",
+"Purva Ashadha"
+],
+[
+"Anuradha",
+"Dhanishta"
+],
+[
+"Dhanishta",
+"Bharani"
+],
+[
+"Shatabhisha",
+"Krittika"
+]
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_7": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "not_built",
+"traits": [
+{
+"key": "happy_marriage",
+"tone": "+"
+}
+],
+"needs": "named happy star pairs override 7th-star rule",
+"data": {
+"pairs": [
+[
+"Ardra",
+"Uttara Phalguni"
+],
+[
+"Purva Phalguni",
+"Anuradha"
+],
+[
+"Chitra",
+"Pushya"
+],
+[
+"Punarvasu",
+"Hasta"
+]
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_8": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "not_built",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"needs": "named harmful star pairs",
+"data": {
+"Jyeshtha-Shatabhisha": "family harm",
+"Uttara Phalguni-Mrigashira": "death",
+"Hasta-Mula": "money loss"
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_9": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "not_built",
+"traits": [
+{
+"key": "child_sex",
+"tone": "~"
+}
+],
+"needs": "star pairs and children",
+"data": {
+"many_sons": [
+[
+"Rohini",
+"Magha"
+],
+[
+"Purva Bhadrapada",
+"Rohini"
+]
+],
+"daughters": [
+[
+"Ashwini",
+"Punarvasu"
+],
+[
+"Swati",
+"Uttara Ashadha"
+]
+],
+"bad_sons": [
+[
+"Vishakha",
+"Magha"
+]
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_10": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "not_built",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"needs": "star pairs and discord",
+"data": {
+"rancour": [
+[
+"Revati",
+"Ardra"
+],
+[
+"Jyeshtha",
+"Uttara Phalguni"
+]
+],
+"enmity": [
+[
+"Vishakha",
+"Shravana"
+]
+],
+"separation": [
+[
+"Ashwini",
+"Shravana"
+]
+],
+"widowhood": [
+[
+"Uttara Bhadrapada",
+"Mrigashira"
+]
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_11": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "not_built",
+"traits": [
+{
+"key": "happy_marriage",
+"tone": "+"
+}
+],
+"needs": "star pairs and prosperity",
+"data": {
+"enjoyment": [
+[
+"Uttara Ashadha",
+"Revati"
+]
+],
+"prosperity": [
+[
+"Mula",
+"Purva Bhadrapada"
+]
+],
+"affection": [
+[
+"Purva Ashadha",
+"Uttara Bhadrapada"
+]
+],
+"affluence": [
+[
+"Bharani",
+"Pushya"
+]
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_12": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "partial",
+"needs": "same birth star grading",
+"data": {
+"excellent": [
+"Rohini",
+"Ardra",
+"Magha",
+"Hasta",
+"Vishakha",
+"Shravana",
+"Uttara Bhadrapada",
+"Revati"
+],
+"neutral": [
+"Ashwini",
+"Krittika",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Purva Phalguni",
+"Uttara Phalguni",
+"Chitra",
+"Anuradha",
+"Purva Ashadha",
+"Uttara Ashadha"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_13": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "partial",
+"needs": "same birth star to avoid",
+"data": {
+"avoid": [
+"Bharani",
+"Ashlesha",
+"Swati",
+"Jyeshtha",
+"Mula",
+"Dhanishta",
+"Shatabhisha",
+"Purva Bhadrapada"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_14": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "not_built",
+"needs": "shared star across two signs: groom quarter earlier",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_15": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "not_built",
+"needs": "same sign: groom star before bride star",
+"data": {
+"exempt": [
+[
+"Bharani",
+"Krittika"
+],
+[
+"Dhanishta",
+"Shatabhisha"
+],
+[
+"Pushya",
+"Ashlesha"
+]
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_16": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "not_built",
+"needs": "groom star next after bride star allowed",
+"data": {
+"bride_stars": [
+"Ashwini",
+"Krittika",
+"Mrigashira",
+"Magha",
+"Hasta",
+"Swati",
+"Purva Ashadha",
+"Shatabhisha"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_17": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "not_built",
+"needs": "shared star spanning two signs: pada ordering",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_18": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "built",
+"yoga": "gana",
+"data": {
+"deva": [
+"Ashwini",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Hasta",
+"Swati",
+"Anuradha",
+"Shravana",
+"Revati"
+],
+"manushya": [
+"Bharani",
+"Rohini",
+"Ardra",
+"Purva Phalguni",
+"Uttara Phalguni",
+"Purva Ashadha",
+"Uttara Ashadha",
+"Purva Bhadrapada",
+"Uttara Bhadrapada"
+],
+"rakshasa": [
+"Krittika",
+"Ashlesha",
+"Magha",
+"Chitra",
+"Vishakha",
+"Jyeshtha",
+"Mula",
+"Dhanishta",
+"Shatabhisha"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_19": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "built",
+"yoga": "gana",
+"data": {
+"same": "excellent",
+"deva-manushya": "middling",
+"deva-rakshasa": "very bad"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_20": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "partial",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"yoga": "gana",
+"needs": "rakshasa flaw eased if bride star beyond 14th from groom",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_21": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "built",
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"yoga": "mahendra",
+"data": {
+"groom_from_bride": [
+4,
+7,
+10,
+13,
+16,
+19,
+22,
+25
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_22": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "built",
+"yoga": "stree_deergha",
+"data": {
+"beyond": 13,
+"alt": 7
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_23": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "built",
+"yoga": "yoni",
+"data": {
+"horse": [
+"Ashwini",
+"Shatabhisha"
+],
+"elephant": [
+"Bharani",
+"Revati"
+],
+"sheep": [
+"Pushya",
+"Krittika"
+],
+"serpent": [
+"Rohini",
+"Mrigashira"
+],
+"cat": [
+"Ashlesha",
+"Punarvasu"
+],
+"rat": [
+"Magha",
+"Purva Phalguni"
+],
+"cow": [
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada"
+],
+"buffalo": [
+"Swati",
+"Hasta"
+],
+"tiger": [
+"Vishakha",
+"Chitra"
+],
+"deer": [
+"Jyeshtha",
+"Anuradha"
+],
+"dog": [
+"Mula",
+"Ardra"
+],
+"monkey": [
+"Purva Ashadha",
+"Shravana"
+],
+"lion": [
+"Dhanishta",
+"Purva Bhadrapada"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_24": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "built",
+"yoga": "yoni",
+"data": {
+"hostile": [
+[
+"monkey",
+"sheep"
+],
+[
+"deer",
+"elephant"
+],
+[
+"horse",
+"buffalo"
+],
+[
+"cow",
+"tiger"
+],
+[
+"rat",
+"cat"
+],
+[
+"serpent",
+"rat"
+],
+[
+"serpent",
+"mongoose"
+],
+[
+"dog",
+"deer"
+]
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_25": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "built",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"yoga": "rasi",
+"data": {
+"groom_2nd_from_bride": "fatal unless even sign",
+"reverse": "long life"
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_26": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "built",
+"yoga": "rasi",
+"data": {
+"3rd": "misery",
+"11th": "happy",
+"4th": "poverty",
+"10th": "wealth"
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_27": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "built",
+"yoga": "rasi",
+"data": {
+"5th": "widowhood",
+"9th": "protects",
+"6th": "loss of sons",
+"8th": "gives sons",
+"6th_exceptions": [
+[
+"Aries",
+"Virgo"
+],
+[
+"Sagittarius",
+"Taurus"
+],
+[
+"Libra",
+"Pisces"
+],
+[
+"Aquarius",
+"Cancer"
+],
+[
+"Leo",
+"Capricorn"
+],
+[
+"Gemini",
+"Scorpio"
+]
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_28": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "built",
+"traits": [
+{
+"key": "happy_marriage",
+"tone": "+"
+}
+],
+"yoga": "rasi",
+"data": {
+"7th": "long happy life"
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_29": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "built",
+"yoga": "rasyadhipati",
+"data": {
+"Mars": [
+"Mercury",
+"Venus"
+],
+"Venus": "all but Sun, Moon",
+"Mercury": "all but Sun",
+"Moon": [
+"Mercury",
+"Jupiter"
+],
+"Sun": [
+"Jupiter"
+],
+"Jupiter": "all but Mars",
+"Saturn": "Jupiter hostile"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_30": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "built",
+"traits": [
+{
+"key": "happy_marriage",
+"tone": "+"
+}
+],
+"yoga": "vasya",
+"data": {
+"Aries": [
+"Leo",
+"Scorpio"
+],
+"Taurus": [
+"Cancer",
+"Leo"
+],
+"Gemini": [
+"Virgo"
+],
+"Cancer": [
+"Scorpio",
+"Sagittarius"
+],
+"Leo": [
+"Libra"
+],
+"Virgo": [
+"Gemini",
+"Pisces"
+],
+"Libra": [
+"Capricorn"
+],
+"Scorpio": [
+"Virgo",
+"Cancer"
+],
+"Sagittarius": [
+"Pisces"
+],
+"Capricorn": [
+"Aquarius",
+"Aries"
+],
+"Aquarius": [
+"Aries"
+],
+"Pisces": [
+"Capricorn"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_31": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "built",
+"yoga": "rajju",
+"data": {
+"pada": [
+"Ashwini",
+"Ashlesha",
+"Magha",
+"Jyeshtha",
+"Mula",
+"Revati"
+],
+"ooru": [
+"Bharani",
+"Pushya",
+"Purva Phalguni",
+"Anuradha",
+"Purva Ashadha",
+"Uttara Bhadrapada"
+],
+"nabhi": [
+"Krittika",
+"Punarvasu",
+"Uttara Phalguni",
+"Vishakha",
+"Uttara Ashadha",
+"Purva Bhadrapada"
+],
+"kantha": [
+"Rohini",
+"Ardra",
+"Hasta",
+"Swati",
+"Shravana",
+"Shatabhisha"
+],
+"siro": [
+"Mrigashira",
+"Chitra",
+"Dhanishta"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_32": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "built",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"yoga": "rajju",
+"data": {
+"pada": "foreign wandering",
+"ooru": "property loss",
+"nabhi": "loss of children",
+"kantha": "death of wife",
+"siro": "death of husband"
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_33": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "built",
+"yoga": "vedha",
+"data": {
+"pairs": [
+[
+"Ashwini",
+"Jyeshtha"
+],
+[
+"Bharani",
+"Anuradha"
+],
+[
+"Krittika",
+"Vishakha"
+],
+[
+"Rohini",
+"Swati"
+],
+[
+"Ardra",
+"Shravana"
+],
+[
+"Punarvasu",
+"Uttara Ashadha"
+],
+[
+"Pushya",
+"Purva Ashadha"
+],
+[
+"Ashlesha",
+"Mula"
+],
+[
+"Magha",
+"Revati"
+],
+[
+"Purva Phalguni",
+"Uttara Bhadrapada"
+],
+[
+"Uttara Phalguni",
+"Purva Bhadrapada"
+],
+[
+"Hasta",
+"Shatabhisha"
+],
+[
+"Mrigashira",
+"Chitra",
+"Dhanishta"
+]
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_34": {
+"domain": "method",
+"maps_to": "engine/matching.py:dosha_cancellations",
+"status": "partial",
+"needs": "rajju/vedha/gana/rasi flaws cancelled when moon-sign lords same, friends, or signs opposite",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_35": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "not_built",
+"needs": "weighting of main five points (dina, rajju first); varna-based priority",
+"weight": 1.0,
+"note": "varna priority kept as text data only",
+"advisable": false
+},
+"kalaprakashika_b_13_36": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "not_built",
+"needs": "per-point result text",
+"data": {
+"dina": "luck",
+"gana": "wealth",
+"mahendra": "attachment",
+"stree_deergha": "welfare",
+"yoni": "sons",
+"rasi": "family growth",
+"rasyadhipati": "grain",
+"vasya": "progeny",
+"rajju": "marital happiness",
+"vedha": "sons"
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_37": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "partial",
+"needs": "minimum five of ten agree; else omens",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_38": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "not_built",
+"needs": "star gender table",
+"data": {
+"female": [
+"Bharani",
+"Ardra",
+"Ashlesha",
+"Magha",
+"Purva Phalguni",
+"Uttara Phalguni",
+"Chitra",
+"Swati",
+"Vishakha",
+"Jyeshtha",
+"Purva Ashadha",
+"Uttara Ashadha",
+"Shravana",
+"Dhanishta"
+],
+"neuter": [
+"Mrigashira",
+"Shatabhisha",
+"Mula"
+],
+"male": [
+"Ashwini",
+"Krittika",
+"Rohini",
+"Punarvasu",
+"Pushya",
+"Hasta",
+"Anuradha",
+"Purva Bhadrapada",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_39": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "not_built",
+"needs": "star gender agreement: man male + woman female excellent; reverse no good",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_40": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "not_built",
+"needs": "star gotra (28 stars in seven sets of four); couple gotras should differ",
+"data": {
+"gotras": [
+"Marichi",
+"Vasishtha",
+"Angiras",
+"Atri",
+"Pulastya",
+"Pulaha",
+"Kratu"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_41": {
+"domain": "method",
+"maps_to": "engine/matching.py:porutham",
+"status": "not_built",
+"needs": "varna of moon signs (caste rule; not for client use)",
+"data": {
+"Brahmana": [
+"Cancer",
+"Pisces",
+"Scorpio"
+],
+"Kshatriya": [
+"Libra",
+"Leo",
+"Sagittarius"
+],
+"Vaishya": [
+"Aries",
+"Gemini",
+"Aquarius"
+],
+"Sudra": [
+"Taurus",
+"Virgo",
+"Capricorn"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_42": {
+"domain": "method",
+"maps_to": "engine/chart.py",
+"status": "not_built",
+"needs": "Abhijit = Uttara Ashadha pada 4 + Shravana pada 1",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_13_43": {
+"domain": "prashna",
+"qtype": "marriage",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Moon",
+3
+]
+},
+{
+"in_house": [
+"Moon",
+5
+]
+},
+{
+"in_house": [
+"Moon",
+7
+]
+},
+{
+"in_house": [
+"Moon",
+10
+]
+},
+{
+"in_house": [
+"Moon",
+11
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"verdict": "yes",
+"value": "marriage_happens",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_44#a": {
+"domain": "prashna",
+"qtype": "marriage",
+"cond": {
+"all": [
+{
+"any": [
+{
+"lagna": "Libra"
+},
+{
+"lagna": "Taurus"
+},
+{
+"lagna": "Cancer"
+}
+]
+},
+{
+"any": [
+{
+"benefic_in": 1
+},
+{
+"house_aspected_by_benefic": 1
+}
+]
+}
+]
+},
+"verdict": "yes",
+"value": "bride_found",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_44#b": {
+"domain": "prashna",
+"qtype": "marriage",
+"cond": {
+"all": [
+{
+"paksha": "krishna"
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+}
+]
+},
+{
+"house_aspected_by_malefic": 8
+}
+]
+},
+"verdict": "no",
+"value": "bride_not_found",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_45#a": {
+"domain": "prashna",
+"qtype": "marriage",
+"cond": {
+"any": [
+{
+"in_house": [
+"Moon",
+5
+]
+},
+{
+"in_house": [
+"Moon",
+6
+]
+},
+{
+"in_house": [
+"Moon",
+8
+]
+}
+]
+},
+"verdict": "no",
+"value": "couple_short_life",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_45#b": {
+"domain": "prashna",
+"qtype": "marriage",
+"cond": {
+"any": [
+{
+"all": [
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"benefic_in": 7
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"in_house": [
+"Mars",
+7
+]
+}
+]
+}
+]
+},
+"verdict": "no",
+"value": "husband_death_or_child_loss",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_13_46": {
+"domain": "prashna",
+"qtype": "marriage",
+"cond": {
+"all": [
+{
+"malefic_in": 5
+}
+]
+},
+"verdict": "no",
+"value": "woman_loses_sons",
+"weight": 0.5,
+"note": "malefic debilitated and aspected by enemies",
+"advisable": false
+},
+"kalaprakashika_b_14_1": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"ayana": "uttarayana"
+},
+"effect": "excellent; dakshinayana middling",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_2": {
+"domain": "transit",
+"cond": {
+"any": [
+{
+"transit": "Jupiter",
+"from_moon": 1
+},
+{
+"transit": "Jupiter",
+"from_moon": 3
+},
+{
+"transit": "Jupiter",
+"from_moon": 4
+},
+{
+"transit": "Jupiter",
+"from_moon": 6
+},
+{
+"transit": "Jupiter",
+"from_moon": 8
+},
+{
+"transit": "Jupiter",
+"from_moon": 10
+},
+{
+"transit": "Jupiter",
+"from_moon": 12
+}
+]
+},
+"traits": [
+{
+"key": "widowhood",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "at the wedding, from bride moon sign; muhurta check",
+"advisable": false
+},
+"kalaprakashika_b_14_3": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"bride_age": [
+5,
+6,
+7
+]
+},
+"effect": "Jupiter well placed",
+"weight": 1.0,
+"note": "historical; not for use",
+"advisable": false
+},
+"kalaprakashika_b_14_4": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"nakshatra": [
+"Rohini",
+"Mrigashira",
+"Magha",
+"Uttara Phalguni",
+"Hasta",
+"Swati",
+"Anuradha",
+"Mula",
+"Uttara Ashadha",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_5": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"nakshatra_face": "upward"
+},
+"bad": {
+"nakshatra_face": "downward/sideways"
+},
+"effect": "upward fruitful, downward harmful, sideways fever",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_6": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"tithi": [
+2,
+3,
+5,
+7,
+10,
+11,
+13
+]
+},
+"effect": "best; middling: krishna 1, 6, 8, 12, 15",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_7": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"paksha": "krishna",
+"tithi": [
+9,
+10,
+11,
+12,
+13,
+14,
+15
+]
+},
+"effect": "inauspicious after krishna ashtami",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_8": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:_amanta_month",
+"status": "built",
+"data": {
+"uttarayana_months": [
+"Pausha",
+"Magha",
+"Phalguna",
+"Chaitra",
+"Vaishakha",
+"Jyeshtha"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_9": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"lagna": [
+"Gemini",
+"Virgo",
+"Libra"
+]
+},
+"bad": {
+"lagna": [
+"Aries",
+"Capricorn",
+"Scorpio",
+"Pisces"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_10": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"bad": {
+"vara": [
+"Saturday",
+"Sunday",
+"Tuesday"
+]
+},
+"weight": 1.0,
+"note": "also navamsas of Moon/Mercury/Jupiter/Venus preferred",
+"advisable": true
+},
+"kalaprakashika_b_14_11": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"lagna": [
+"Gemini",
+"Virgo",
+"Libra"
+]
+},
+"bad": {
+"lagna": [
+"Aries",
+"Cancer",
+"Capricorn",
+"Aquarius",
+"Pisces",
+"Taurus",
+"Scorpio"
+]
+},
+"effect": "bride: Gemini good qualities, Virgo husband welfare, Libra devotion; Leo stays at father; Sagittarius half-dependent",
+"weight": 1.0,
+"note": "Taurus poverty, Scorpio grief",
+"advisable": false
+},
+"kalaprakashika_b_14_12": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"window": "7 days after Venus rises, before Venus sets, 8 days after Jupiter rises, 15 days before Jupiter sets"
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_13#a": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"planet_in": [
+[
+"Sun",
+1
+]
+]
+},
+"effect": "widowhood",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_13#b": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"planet_in": [
+[
+"Moon",
+1
+]
+]
+},
+"effect": "danger to bride",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_13#c": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"planet_in": [
+[
+"Mars",
+1
+]
+]
+},
+"effect": "danger to both",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_13#d": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Mercury",
+1
+]
+]
+},
+"effect": "fame",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_13#e": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+]
+]
+},
+"effect": "long life",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_13#f": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Venus",
+1
+]
+]
+},
+"effect": "long life",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_13#g": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"planet_in": [
+[
+"Saturn",
+1
+]
+]
+},
+"effect": "poverty",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_13#h": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"planet_in": [
+[
+"Rahu",
+1
+]
+]
+},
+"effect": "no children",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_13#i": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"planet_in": [
+[
+"Ketu",
+1
+]
+]
+},
+"effect": "no children",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_14#a": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"planet_in": [
+[
+"Sun",
+2
+],
+[
+"Mars",
+2
+],
+[
+"Saturn",
+2
+],
+[
+"Rahu",
+2
+],
+[
+"Ketu",
+2
+]
+]
+},
+"effect": "misery",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_14#b": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Moon",
+2
+],
+[
+"Mercury",
+2
+],
+[
+"Jupiter",
+2
+],
+[
+"Venus",
+2
+]
+]
+},
+"effect": "Moon children, Mercury/Jupiter wealth, Venus happiness",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_15": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Sun",
+3
+],
+[
+"Moon",
+3
+],
+[
+"Mars",
+3
+],
+[
+"Mercury",
+3
+],
+[
+"Jupiter",
+3
+],
+[
+"Venus",
+3
+],
+[
+"Saturn",
+3
+],
+[
+"Rahu",
+3
+],
+[
+"Ketu",
+3
+]
+]
+},
+"effect": "happiness and fortune",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_16#a": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Mercury",
+4
+],
+[
+"Jupiter",
+4
+],
+[
+"Venus",
+4
+]
+]
+},
+"effect": "happiness, prosperity, virtue",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_16#b": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"planet_in": [
+[
+"Sun",
+4
+],
+[
+"Moon",
+4
+],
+[
+"Mars",
+4
+],
+[
+"Saturn",
+4
+],
+[
+"Rahu",
+4
+],
+[
+"Ketu",
+4
+]
+]
+},
+"effect": "adversity, separation, poverty, hardship, bad character",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_17#a": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+5
+],
+[
+"Venus",
+5
+],
+[
+"Mercury",
+5
+],
+[
+"Moon",
+5
+]
+]
+},
+"effect": "many sons",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_17#b": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"planet_in": [
+[
+"Sun",
+5
+],
+[
+"Mars",
+5
+],
+[
+"Saturn",
+5
+],
+[
+"Rahu",
+5
+]
+]
+},
+"effect": "harm to children; Saturn/Rahu skin disease",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_18#a": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"planet_in": [
+[
+"Moon",
+6
+],
+[
+"Rahu",
+6
+]
+]
+},
+"effect": "Moon widowhood, Rahu poverty",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_18#b": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Mercury",
+6
+],
+[
+"Sun",
+6
+],
+[
+"Mars",
+6
+],
+[
+"Jupiter",
+6
+],
+[
+"Venus",
+6
+],
+[
+"Saturn",
+6
+],
+[
+"Ketu",
+6
+]
+]
+},
+"effect": "Mercury keeps couple together; others many sons",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_19": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"house_empty": [
+7
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_20": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"planet_in": [
+[
+"Sun",
+7
+],
+[
+"Moon",
+7
+],
+[
+"Mars",
+7
+],
+[
+"Mercury",
+7
+],
+[
+"Jupiter",
+7
+],
+[
+"Venus",
+7
+],
+[
+"Saturn",
+7
+],
+[
+"Rahu",
+7
+],
+[
+"Ketu",
+7
+]
+]
+},
+"effect": "each planet in 7th harmful (disrespect, neglect, conduct, children, madness, widowhood, poverty, misery)",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_21": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Saturn",
+8
+],
+[
+"Sun",
+8
+],
+[
+"Mars",
+8
+]
+]
+},
+"bad": {
+"planet_in": [
+[
+"Moon",
+8
+],
+[
+"Mercury",
+8
+],
+[
+"Jupiter",
+8
+],
+[
+"Venus",
+8
+],
+[
+"Rahu",
+8
+],
+[
+"Ketu",
+8
+]
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_22": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Sun",
+9
+],
+[
+"Moon",
+9
+],
+[
+"Mercury",
+9
+],
+[
+"Jupiter",
+9
+],
+[
+"Venus",
+9
+],
+[
+"Ketu",
+9
+]
+]
+},
+"bad": {
+"planet_in": [
+[
+"Rahu",
+9
+],
+[
+"Mars",
+9
+],
+[
+"Saturn",
+9
+]
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_23": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Moon",
+10
+],
+[
+"Mercury",
+10
+],
+[
+"Jupiter",
+10
+],
+[
+"Venus",
+10
+],
+[
+"Ketu",
+10
+]
+]
+},
+"bad": {
+"planet_in": [
+[
+"Mars",
+10
+],
+[
+"Sun",
+10
+],
+[
+"Saturn",
+10
+],
+[
+"Rahu",
+10
+]
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_24": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Sun",
+11
+],
+[
+"Moon",
+11
+],
+[
+"Mars",
+11
+],
+[
+"Mercury",
+11
+],
+[
+"Jupiter",
+11
+],
+[
+"Venus",
+11
+],
+[
+"Saturn",
+11
+],
+[
+"Rahu",
+11
+],
+[
+"Ketu",
+11
+]
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_25": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Venus",
+12
+],
+[
+"Jupiter",
+12
+],
+[
+"Mercury",
+12
+]
+]
+},
+"bad": {
+"planet_in": [
+[
+"Sun",
+12
+],
+[
+"Moon",
+12
+],
+[
+"Mars",
+12
+],
+[
+"Saturn",
+12
+],
+[
+"Rahu",
+12
+],
+[
+"Ketu",
+12
+]
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_26": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Sun",
+6
+],
+[
+"Venus",
+8
+],
+[
+"Moon",
+10
+]
+]
+},
+"effect": "vehicles, jewels, grain, wealth",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_27": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Venus",
+8
+],
+[
+"Sun",
+6
+],
+[
+"Saturn",
+3
+],
+[
+"Mars",
+3
+]
+]
+},
+"effect": "sons, grandsons, long virtuous wealthy life",
+"weight": 1.0,
+"note": "Moon in 4th or 7th",
+"advisable": false
+},
+"kalaprakashika_b_14_29": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Sun",
+10
+],
+[
+"Saturn",
+6
+],
+[
+"Jupiter",
+9
+],
+[
+"Mercury",
+12
+]
+]
+},
+"effect": "sons, grandsons, long healthy life",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_31": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Mercury",
+1
+],
+[
+"Venus",
+1
+],
+[
+"Sun",
+11
+],
+[
+"Mars",
+10
+],
+[
+"Jupiter",
+5
+]
+]
+},
+"effect": "prosperous sons, affluence",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_33": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Venus",
+8
+],
+[
+"Sun",
+11
+]
+]
+},
+"effect": "Mahendra: all happiness",
+"weight": 1.0,
+"note": "Mercury not combust",
+"advisable": true
+},
+"kalaprakashika_b_14_34": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Venus",
+1
+],
+[
+"Jupiter",
+10
+],
+[
+"Sun",
+11
+],
+[
+"Mercury",
+11
+]
+]
+},
+"effect": "Vishnu Priya: couple thoroughly happy",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_35": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Venus",
+1
+],
+[
+"Jupiter",
+11
+]
+],
+"house_empty": [
+8
+]
+},
+"effect": "Ardhanari: mutual devotion",
+"weight": 1.0,
+"note": "8th house empty",
+"advisable": true
+},
+"kalaprakashika_b_14_36": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Venus",
+2
+],
+[
+"Jupiter",
+12
+],
+[
+"Sun",
+8
+],
+[
+"Saturn",
+6
+]
+]
+},
+"effect": "Sreemati: happiness, affluence",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_37": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Venus",
+1
+],
+[
+"Jupiter",
+4
+],
+[
+"Mercury",
+2
+],
+[
+"Saturn",
+11
+]
+]
+},
+"effect": "Samudra: all happiness",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_38": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Mars",
+3
+],
+[
+"Saturn",
+6
+],
+[
+"Venus",
+9
+],
+[
+"Jupiter",
+12
+]
+]
+},
+"effect": "Mahavishnu: all happiness",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_39": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Saturn",
+3
+],
+[
+"Jupiter",
+6
+],
+[
+"Sun",
+10
+],
+[
+"Mars",
+11
+]
+]
+},
+"effect": "Pushya: happy in all respects",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_40": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Venus",
+1
+]
+]
+},
+"effect": "Sthavara: all welfare",
+"weight": 1.0,
+"note": "well dignified",
+"advisable": true
+},
+"kalaprakashika_b_14_41": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Venus",
+1
+],
+[
+"Jupiter",
+1
+]
+]
+},
+"effect": "Jaya: extremely happy",
+"weight": 1.0,
+"note": "both well dignified",
+"advisable": true
+},
+"kalaprakashika_b_14_42": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Mercury",
+1
+],
+[
+"Jupiter",
+1
+],
+[
+"Venus",
+1
+]
+]
+},
+"effect": "Vijaya: best wedding yoga",
+"weight": 1.0,
+"note": "well dignified",
+"advisable": true
+},
+"kalaprakashika_b_14_28": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Mars",
+3
+],
+[
+"Saturn",
+6
+]
+],
+"malefics_in": [
+3,
+6,
+10,
+11
+],
+"benefics_in": "kendra/trikona",
+"lord_exalted": 11
+},
+"effect": "sons, wealth, long life",
+"weight": 1.0,
+"note": "malefics 3/6/10/11 generic",
+"advisable": false
+},
+"kalaprakashika_b_14_30": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+]
+],
+"malefics_in": [
+6
+],
+"kendra": [
+"Mercury",
+"Venus"
+]
+},
+"effect": "grain, wealth, vehicles",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_32": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Mercury",
+1
+],
+[
+"Moon",
+2
+]
+],
+"malefics_in": [
+3,
+6,
+10,
+11
+]
+},
+"effect": "sons, long life, wealth, happiness",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_43": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Venus",
+1
+]
+],
+"moon_navamsa": "Cancer",
+"nakshatra": [
+"Punarvasu"
+]
+},
+"effect": "happy marriage, prosperous sons",
+"weight": 1.0,
+"note": "Moon in Cancer in own navamsa (Punarvasu pada 4)",
+"advisable": false
+},
+"kalaprakashika_b_14_44": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"ayana": "uttarayana"
+},
+"effect": "prosperity of sons and wealth",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_45": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"month": [
+"Chaitra",
+"Vaishakha",
+"Jyeshtha",
+"Shravana",
+"Ashvina",
+"Kartika",
+"Pausha",
+"Phalguna"
+]
+},
+"bad": {
+"month": [
+"Ashadha",
+"Bhadrapada",
+"Margashirsha",
+"Magha"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_46": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"month": [
+"Pausha",
+"Kartika",
+"Phalguna",
+"Vaishakha",
+"Jyeshtha"
+]
+},
+"effect": "Pausha/Kartika good character; Phalguna wealth; Vaishakha/Jyeshtha prosperity; Shravana/Ashvina/Chaitra middling",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_47": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"tara_from_birth": [
+2,
+4,
+6,
+8,
+9
+]
+},
+"effect": "fortune and land",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_48": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"nakshatra": [
+"Magha",
+"Mrigashira",
+"Hasta",
+"Swati",
+"Anuradha",
+"Revati",
+"Rohini",
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada"
+]
+},
+"effect": "per-star results (long life, devotion, money, affection, sons, servants)",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_49": {
+"domain": "method",
+"maps_to": "engine/panchang_today.py",
+"status": "partial",
+"data": {
+"Vasanta": [
+"Chaitra",
+"Vaishakha"
+],
+"Grishma": [
+"Jyeshtha",
+"Ashadha"
+],
+"Varsha": [
+"Shravana",
+"Bhadrapada"
+],
+"Sharad": [
+"Ashvina",
+"Kartika"
+],
+"Hemanta": [
+"Margashirsha",
+"Pausha"
+],
+"Shishira": [
+"Magha",
+"Phalguna"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_50": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"tithi": [
+4,
+9,
+14,
+15,
+30
+],
+"paksha": "krishna",
+"lagna": [
+"Aries",
+"Taurus",
+"Cancer",
+"Sagittarius",
+"Capricorn"
+],
+"yoga": [
+"Vyatipata"
+],
+"other": [
+"end of paksha/ritu/ayana/year",
+"Vishu",
+"Shadasitimukha",
+"debilitated Jupiter",
+"star hit by portents"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_51": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"tara_from_birth": [
+1,
+3,
+5,
+7,
+19
+],
+"malefic_star": "star just left, occupied or about to be entered by a malefic"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_52": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"other": [
+"end of paksha",
+"rikta tithi",
+"waning Moon",
+"end of ritu",
+"Vishu/Vyatipata",
+"Shadasitimukha",
+"end of year",
+"prishtodaya lagna",
+"sky redness"
+]
+},
+"effect": "relatives harm, poverty, loss, son death, disease, quarrels, ruin, regret, fire",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_53": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"tara_from_birth": [
+1,
+19,
+3,
+7
+]
+},
+"effect": "evil; 3rd harms friends; 7th disaster; malefic stars rancour/starvation/poverty",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_54": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"eclipse": true,
+"nakshatra": [
+"Ashwini",
+"Magha",
+"Mula"
+]
+},
+"effect": "death within six months",
+"weight": 0.5,
+"advisable": false
+},
+"kalaprakashika_b_14_55": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"moon_with": [
+"Sun",
+"Mars",
+"Mercury",
+"Jupiter",
+"Venus",
+"Saturn",
+"Rahu",
+"Ketu"
+]
+},
+"effect": "Sun poverty, Mars disease, Mercury sterility, Jupiter misfortune, Venus co-wife, Saturn travel, Rahu dissension, Ketu grief",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_14_56": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"birth_month_day_star": "only for first-born son"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_14_57": {
+"domain": "muhurta",
+"event": "marriage",
+"good": {
+"planet_in": [
+[
+"Mercury",
+1
+],
+[
+"Venus",
+1
+],
+[
+"Jupiter",
+1
+]
+]
+},
+"effect": "Mercury offsets 100 flaws, strong Venus 1000, dignified Jupiter 300000",
+"weight": 1.5,
+"advisable": true
+},
+"kalaprakashika_b_15_1": {
+"domain": "muhurta",
+"event": "first_menses",
+"good": {
+"month": [
+"Vaishakha",
+"Pausha",
+"Jyeshtha",
+"Shravana",
+"Bhadrapada",
+"Phalguna"
+]
+},
+"bad": {
+"month": [
+"Chaitra",
+"Ashvina",
+"Ashadha",
+"Kartika",
+"Margashirsha",
+"Magha"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_2": {
+"domain": "muhurta",
+"event": "first_menses",
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"bad": {
+"vara": [
+"Sunday",
+"Tuesday",
+"Saturday"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_3": {
+"domain": "muhurta",
+"event": "first_menses",
+"good": {
+"nakshatra": [
+"Bharani",
+"Rohini",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Magha",
+"Purva Phalguni",
+"Uttara Phalguni",
+"Hasta"
+]
+},
+"bad": {
+"nakshatra": [
+"Ashwini",
+"Krittika",
+"Ardra",
+"Ashlesha"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_4": {
+"domain": "muhurta",
+"event": "first_menses",
+"good": {
+"nakshatra": [
+"Chitra",
+"Swati",
+"Anuradha",
+"Purva Ashadha",
+"Uttara Ashadha",
+"Shravana",
+"Dhanishta",
+"Purva Bhadrapada",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"bad": {
+"nakshatra": [
+"Vishakha",
+"Jyeshtha",
+"Mula",
+"Shatabhisha"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_5": {
+"domain": "muhurta",
+"event": "first_menses",
+"good": {
+"tithi": [
+2,
+3,
+5,
+7,
+10,
+11,
+13,
+15
+]
+},
+"bad": {
+"tithi": [
+1,
+12,
+4,
+14,
+6,
+8,
+9,
+30
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_6": {
+"domain": "muhurta",
+"event": "first_menses",
+"good": {
+"lagna": [
+"Taurus",
+"Gemini",
+"Leo",
+"Virgo",
+"Libra",
+"Aquarius",
+"Pisces"
+]
+},
+"bad": {
+"lagna": [
+"Aries",
+"Cancer",
+"Scorpio",
+"Capricorn"
+]
+},
+"weight": 1.0,
+"note": "Sagittarius first half bad, second half good",
+"advisable": false
+},
+"kalaprakashika_b_15_7": {
+"domain": "muhurta",
+"event": "first_menses",
+"good": {
+"navamsa_lord": [
+"Mercury",
+"Sun",
+"Jupiter"
+]
+},
+"bad": {
+"navamsa_lord": [
+"Mars",
+"Venus",
+"Saturn",
+"Moon"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_8#a": {
+"domain": "muhurta",
+"event": "first_menses",
+"bad": {
+"planet_in": [
+[
+"Sun",
+1
+]
+]
+},
+"effect": "woman death",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_8#b": {
+"domain": "muhurta",
+"event": "first_menses",
+"good": {
+"planet_in": [
+[
+"Moon",
+1
+]
+]
+},
+"effect": "daughters",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_8#c": {
+"domain": "muhurta",
+"event": "first_menses",
+"bad": {
+"planet_in": [
+[
+"Mars",
+1
+]
+]
+},
+"effect": "miscarriage",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_8#d": {
+"domain": "muhurta",
+"event": "first_menses",
+"good": {
+"planet_in": [
+[
+"Mercury",
+1
+]
+]
+},
+"effect": "sons",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_8#e": {
+"domain": "muhurta",
+"event": "first_menses",
+"good": {
+"planet_in": [
+[
+"Venus",
+1
+]
+]
+},
+"effect": "long life, wealth, health",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_8#f": {
+"domain": "muhurta",
+"event": "first_menses",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+]
+]
+},
+"effect": "long life, wealth, health",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_8#g": {
+"domain": "muhurta",
+"event": "first_menses",
+"bad": {
+"planet_in": [
+[
+"Saturn",
+1
+]
+]
+},
+"effect": "enmity",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_8#h": {
+"domain": "muhurta",
+"event": "first_menses",
+"bad": {
+"planet_in": [
+[
+"Rahu",
+1
+]
+]
+},
+"effect": "grief",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_9": {
+"domain": "note",
+"reason": "definition: woman fortune and husband from 7th house",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_15_10#a": {
+"domain": "muhurta",
+"event": "first_menses",
+"bad": {
+"planet_in": [
+[
+"Sun",
+7
+]
+]
+},
+"effect": "widowhood",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_10#b": {
+"domain": "muhurta",
+"event": "first_menses",
+"good": {
+"planet_in": [
+[
+"Moon",
+7
+]
+]
+},
+"effect": "waxing well-being; waning consumption",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_10#c": {
+"domain": "muhurta",
+"event": "first_menses",
+"bad": {
+"planet_in": [
+[
+"Mars",
+7
+]
+]
+},
+"effect": "harms son",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_10#d": {
+"domain": "muhurta",
+"event": "first_menses",
+"good": {
+"planet_in": [
+[
+"Mercury",
+7
+]
+]
+},
+"effect": "sons",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_10#e": {
+"domain": "muhurta",
+"event": "first_menses",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+7
+]
+]
+},
+"effect": "wealth, long life",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_10#f": {
+"domain": "muhurta",
+"event": "first_menses",
+"good": {
+"planet_in": [
+[
+"Venus",
+7
+]
+]
+},
+"effect": "wishes fulfilled",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_10#g": {
+"domain": "muhurta",
+"event": "first_menses",
+"bad": {
+"planet_in": [
+[
+"Saturn",
+7
+]
+]
+},
+"effect": "prevents conception",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_10#h": {
+"domain": "muhurta",
+"event": "first_menses",
+"bad": {
+"planet_in": [
+[
+"Rahu",
+7
+]
+]
+},
+"effect": "death",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_11": {
+"domain": "method",
+"maps_to": "engine/daily.py:panchang",
+"status": "built",
+"data": {
+"Sunday": "Sun",
+"Monday": "Moon",
+"Tuesday": "Mars",
+"Wednesday": "Mercury",
+"Thursday": "Jupiter",
+"Friday": "Venus",
+"Saturday": "Saturn"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_15_12#a": {
+"domain": "muhurta",
+"event": "first_menses",
+"bad": {
+"vara": [
+"Sunday"
+],
+"planet_in": [
+[
+"Sun",
+1
+]
+]
+},
+"effect": "death",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_12#b": {
+"domain": "muhurta",
+"event": "first_menses",
+"bad": {
+"vara": [
+"Tuesday"
+],
+"planet_in": [
+[
+"Mars",
+1
+]
+]
+},
+"effect": "miscarriage",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_12#c": {
+"domain": "muhurta",
+"event": "first_menses",
+"bad": {
+"vara": [
+"Saturday"
+],
+"planet_in": [
+[
+"Saturn",
+1
+]
+]
+},
+"effect": "bad conduct",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_12#d": {
+"domain": "muhurta",
+"event": "first_menses",
+"good": {
+"vara": [
+"Wednesday"
+],
+"planet_in": [
+[
+"Mercury",
+1
+]
+]
+},
+"effect": "good sons",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_12#e": {
+"domain": "muhurta",
+"event": "first_menses",
+"good": {
+"vara": [
+"Friday"
+],
+"planet_in": [
+[
+"Venus",
+1
+]
+]
+},
+"effect": "happy healthy life",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_12#f": {
+"domain": "muhurta",
+"event": "first_menses",
+"good": {
+"vara": [
+"Thursday"
+],
+"planet_in": [
+[
+"Jupiter",
+1
+]
+]
+},
+"effect": "long life",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_13": {
+"domain": "muhurta",
+"event": "first_menses",
+"good": {
+"time": [
+"forenoon",
+"early night"
+]
+},
+"bad": {
+"time": [
+"afternoon",
+"after midnight"
+]
+},
+"effect": "noon and midnight middling",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_14": {
+"domain": "muhurta",
+"event": "first_menses",
+"bad": {
+"tara": "hostile to birth star",
+"lagna_from_moon": 8,
+"chandrashtama": true
+},
+"effect": "many griefs",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_15_15": {
+"domain": "note",
+"reason": "conduct after menstrual bath; translator notes practice differs; no condition",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_16_1": {
+"domain": "note",
+"reason": "conduct for first union: room, purity, peace of mind",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_16_2": {
+"domain": "muhurta",
+"event": "nisheka",
+"good": {
+"nakshatra": [
+"Rohini",
+"Uttara Phalguni",
+"Hasta",
+"Swati",
+"Anuradha",
+"Mula",
+"Uttara Ashadha",
+"Shravana",
+"Shatabhisha",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"bad": {
+"nakshatra": [
+"Bharani",
+"Krittika",
+"Ardra",
+"Ashlesha",
+"Magha",
+"Purva Phalguni",
+"Vishakha",
+"Jyeshtha",
+"Purva Ashadha",
+"Purva Bhadrapada"
+]
+},
+"effect": "best; middling Ashwini, Mrigashira, Punarvasu, Pushya, Chitra, Dhanishta; avoid rest",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_16_3": {
+"domain": "muhurta",
+"event": "nisheka",
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"bad": {
+"vara": [
+"Saturday",
+"Tuesday",
+"Sunday"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_16_4": {
+"domain": "muhurta",
+"event": "nisheka",
+"bad": {
+"tithi": [
+4,
+8,
+9,
+12,
+14,
+15,
+30
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_16_5": {
+"domain": "muhurta",
+"event": "nisheka",
+"bad": {
+"tara_from_birth": [
+1,
+10,
+19
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_16_6": {
+"domain": "muhurta",
+"event": "nisheka",
+"good": {
+"lagna": [
+"Taurus",
+"Gemini",
+"Cancer",
+"Leo",
+"Virgo",
+"Libra",
+"Pisces"
+]
+},
+"bad": {
+"lagna": [
+"Aries",
+"Scorpio",
+"Sagittarius",
+"Capricorn",
+"Aquarius"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_16_7": {
+"domain": "muhurta",
+"event": "nisheka",
+"good": {
+"day_after_menses": "even (son) / odd (daughter), days 1-16"
+},
+"effect": "child sex by day",
+"weight": 1.0,
+"note": "child-sex claim; not for client use",
+"advisable": false
+},
+"kalaprakashika_b_16_8": {
+"domain": "muhurta",
+"event": "nisheka",
+"bad": {
+"day_after_menses": [
+1,
+2,
+3,
+4
+]
+},
+"effect": "harm to couple, miscarriage",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_16_9": {
+"domain": "muhurta",
+"event": "nisheka",
+"good": {
+"day_after_menses": [
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+]
+},
+"effect": "child nature by day (8th noble son, 9th wicked girl, 15th short-lived daughter, 16th intelligent son)",
+"weight": 1.0,
+"note": "child-sex claims; not for client use",
+"advisable": false
+},
+"kalaprakashika_b_16_10": {
+"domain": "muhurta",
+"event": "nisheka",
+"good": {
+"moon_sign_parity": "even daughter / odd son",
+"sun_jupiter_odd": "son"
+},
+"effect": "child sex by nisheka chart",
+"weight": 1.0,
+"note": "child-sex claim; not for client use",
+"advisable": false
+},
+"kalaprakashika_b_16_11": {
+"domain": "muhurta",
+"event": "nisheka",
+"bad": {
+"planet_in": [
+[
+"Saturn",
+1
+]
+],
+"aspect": [
+[
+"Mars",
+"Saturn"
+]
+],
+"paksha": "krishna",
+"other": [
+"lagna and Moon hemmed by malefics, no benefic aspect"
+]
+},
+"effect": "danger to mother",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_16_12": {
+"domain": "muhurta",
+"event": "nisheka",
+"good": {
+"other": [
+"Saturn sign/navamsa lagna + Saturn 7th: child in 3 years",
+"Cancer lagna or Moon navamsa + Moon 7th: 12 years"
+]
+},
+"effect": "timing of child",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_16_13": {
+"domain": "muhurta",
+"event": "nisheka",
+"good": {
+"other": [
+"Sun, Moon, Mars, Venus own signs + Jupiter in 1/5/9: son",
+"Sagittarius lagna aspected by Mercury or Saturn: many children",
+"even/odd patterns: twins"
+]
+},
+"effect": "son, many children, twins",
+"weight": 1.0,
+"note": "child-sex claim",
+"advisable": false
+},
+"kalaprakashika_b_16_14": {
+"domain": "note",
+"reason": "text only summarises that specific nisheka charts give deformities; no conditions given in corpus",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_16_15": {
+"domain": "note",
+"reason": "text only summarises that certain nisheka charts give disease; no conditions given in corpus",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_16_16": {
+"domain": "muhurta",
+"event": "nisheka",
+"bad": {
+"other": [
+"Saturn and Mars ruling 7th from Sun (Sun in Cancer/Leo: 7th Capricorn/Aquarius ruled by Saturn; Sun in Libra/Taurus: Aries/Scorpio by Mars)"
+]
+},
+"effect": "husband falls ill",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_16_17": {
+"domain": "muhurta",
+"event": "nisheka",
+"bad": {
+"planet_in": [
+[
+"Sun",
+1
+],
+[
+"Saturn",
+7
+],
+[
+"Mars",
+7
+]
+],
+"alt": [
+"Saturn, Mars, Moon in lagna",
+"Moon in Saturn/Mars sign aspected only by them"
+]
+},
+"effect": "miscarriage",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_16_18": {
+"domain": "note",
+"reason": "conduct: calm mind at union",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_16_19": {
+"domain": "muhurta",
+"event": "nisheka",
+"good": {
+"house_empty": [
+1,
+8
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_17_1": {
+"domain": "muhurta",
+"event": "pumsavana",
+"good": {
+"pregnancy_month": [
+3,
+4,
+6,
+8
+],
+"nakshatra": [
+"Pushya",
+"Shravana"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_17_2": {
+"domain": "muhurta",
+"event": "pumsavana",
+"bad": {
+"tithi": [
+4,
+6,
+8,
+9,
+12,
+14,
+15,
+30
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_17_3": {
+"domain": "muhurta",
+"event": "pumsavana",
+"good": {
+"lagna": [
+"Aries",
+"Taurus",
+"Leo",
+"Libra",
+"Scorpio",
+"Sagittarius",
+"Capricorn",
+"Aquarius",
+"Pisces"
+]
+},
+"bad": {
+"lagna": [
+"Gemini",
+"Cancer",
+"Virgo"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_17_4": {
+"domain": "muhurta",
+"event": "pumsavana",
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_17_5": {
+"domain": "muhurta",
+"event": "pumsavana",
+"good": {
+"house_empty": [
+8
+],
+"planet_in": [
+[
+"Moon",
+1
+]
+],
+"other": [
+"or Moon in 12th with Venus aspecting lagna",
+"benefics in kendras/trines",
+"malefics only in 3/6/11"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_17_6": {
+"domain": "note",
+"reason": "scope: pumsavana rules apply only when done separately from seemanta",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_17_7": {
+"domain": "muhurta",
+"event": "seemanta",
+"good": {
+"pregnancy_month": [
+4,
+6,
+8
+],
+"alt_months": [
+5,
+7
+]
+},
+"weight": 1.0,
+"note": "only first pregnancy",
+"advisable": true
+},
+"kalaprakashika_b_17_8": {
+"domain": "muhurta",
+"event": "seemanta",
+"good": {
+"nakshatra": [
+"Rohini",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada",
+"Hasta",
+"Shravana",
+"Revati"
+]
+},
+"effect": "best; Ashwini, Anuradha, Mula if unavoidable",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_17_9": {
+"domain": "muhurta",
+"event": "seemanta",
+"bad": {
+"tithi": [
+4,
+6,
+8,
+9,
+14,
+30
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_17_10": {
+"domain": "muhurta",
+"event": "seemanta",
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"bad": {
+"vara": [
+"Sunday",
+"Tuesday",
+"Saturday"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_17_11": {
+"domain": "muhurta",
+"event": "seemanta",
+"good": {
+"house_empty": [
+8
+]
+},
+"bad": {
+"lagna": [
+"Leo",
+"Scorpio"
+]
+},
+"weight": 1.0,
+"note": "unless 8th lord in kendra aspected by benefics",
+"advisable": true
+},
+"kalaprakashika_b_17_12": {
+"domain": "muhurta",
+"event": "seemanta",
+"bad": {
+"tara_from_birth": [
+3,
+5,
+7,
+10,
+19,
+22,
+27
+],
+"chandrashtama": true
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_17_13": {
+"domain": "muhurta",
+"event": "seemanta",
+"bad": {
+"month": [
+"adhika"
+]
+},
+"weight": 1.0,
+"note": "combust Jupiter or Venus does no harm for seemanta",
+"advisable": true
+},
+"kalaprakashika_b_18_1": {
+"domain": "note",
+"reason": "advice: prepare birth room as delivery nears",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_18_2": {
+"domain": "muhurta",
+"event": "birth_room",
+"good": {
+"nakshatra": [
+"Ashwini",
+"Rohini",
+"Mrigashira",
+"Punarvasu",
+"Uttara Phalguni",
+"Hasta",
+"Chitra",
+"Swati",
+"Anuradha",
+"Uttara Ashadha",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_18_3": {
+"domain": "muhurta",
+"event": "birth_room",
+"bad": {
+"tithi": [
+4,
+9,
+14,
+8,
+15,
+30
+],
+"karana": [
+"Shakuni",
+"Chatushpada",
+"Naga",
+"Kimstughna",
+"Vishti"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_18_4": {
+"domain": "muhurta",
+"event": "birth_room",
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"bad": {
+"vara": [
+"Sunday",
+"Tuesday",
+"Saturday"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_18_5": {
+"domain": "muhurta",
+"event": "birth_room",
+"good": {
+"lagna": [
+"Taurus",
+"Leo",
+"Scorpio",
+"Aquarius"
+]
+},
+"bad": {
+"lagna": [
+"Aries",
+"Cancer",
+"Libra",
+"Capricorn"
+]
+},
+"effect": "dual signs middling",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_18_6": {
+"domain": "method",
+"maps_to": "engine/daily.py:panchang",
+"status": "built",
+"data": {
+"Shakuni": "2nd half Krishna 14",
+"Chatushpada": "1st half Amavasya",
+"Naga": "2nd half Amavasya",
+"Kimstughna": "1st half Shukla 1"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_19_1": {
+"domain": "muhurta",
+"event": "farm_entry",
+"good": {
+"nakshatra": [
+"Bharani",
+"Ardra",
+"Pushya",
+"Magha",
+"Uttara Phalguni",
+"Chitra",
+"Swati",
+"Anuradha",
+"Uttara Ashadha",
+"Uttara Bhadrapada"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_19_2": {
+"domain": "muhurta",
+"event": "farm_entry",
+"good": {
+"tithi": [
+1,
+3,
+5,
+7,
+11,
+13,
+15,
+2,
+10
+],
+"vara": [
+"Monday",
+"Tuesday",
+"Wednesday",
+"Thursday"
+]
+},
+"bad": {
+"tithi": [
+9,
+4,
+6,
+8,
+12,
+14
+]
+},
+"weight": 1.0,
+"note": "some reject Bhadra tithis 2,7,12; some allow Saturday",
+"advisable": true
+},
+"kalaprakashika_b_19_3": {
+"domain": "muhurta",
+"event": "ploughing",
+"good": {
+"lagna": [
+"Taurus",
+"Virgo",
+"Scorpio"
+],
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"bad": {
+"vara": [
+"Sunday",
+"Tuesday",
+"Saturday"
+]
+},
+"weight": 1.0,
+"note": "sign or star held by Sun favourable",
+"advisable": true
+},
+"kalaprakashika_b_19_4": {
+"domain": "muhurta",
+"event": "ploughing",
+"good": {
+"nakshatra": [
+"Rohini",
+"Punarvasu",
+"Pushya",
+"Uttara Phalguni",
+"Hasta",
+"Anuradha",
+"Mula",
+"Uttara Ashadha",
+"Uttara Bhadrapada"
+]
+},
+"effect": "some add Ashwini, Mrigashira, Magha, Chitra, Swati, Vishakha, Shravana, Dhanishta, Shatabhisha",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_19_5": {
+"domain": "muhurta",
+"event": "ploughing",
+"good": {
+"star_from_sun_star": [
+3,
+4,
+5,
+6,
+7,
+11,
+12,
+13,
+14,
+15,
+19,
+20,
+24,
+25,
+26
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_19_6": {
+"domain": "muhurta",
+"event": "ploughing",
+"bad": {
+"tithi": [
+4,
+6,
+8,
+9,
+12,
+14,
+15,
+30
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_19_7": {
+"domain": "muhurta",
+"event": "ploughing",
+"bad": {
+"tithi": [
+9,
+4,
+14
+]
+},
+"effect": "9 crop damage, 4 pests, 14 danger to owner",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_19_8": {
+"domain": "muhurta",
+"event": "ploughing",
+"good": {
+"lagna": [
+"Taurus",
+"Gemini",
+"Cancer",
+"Capricorn",
+"Pisces"
+]
+},
+"bad": {
+"lagna": [
+"Aries",
+"Leo",
+"Scorpio",
+"Aquarius"
+],
+"malefic_in": [
+1
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_19_9": {
+"domain": "muhurta",
+"event": "ploughing",
+"good": {
+"lagna": [
+"Taurus",
+"Gemini",
+"Cancer",
+"Virgo",
+"Libra",
+"Sagittarius",
+"Capricorn",
+"Pisces"
+]
+},
+"bad": {
+"lagna": [
+"Aries",
+"Leo",
+"Scorpio",
+"Aquarius"
+]
+},
+"effect": "Aries cattle harm, Leo crop damage, Scorpio fire, Aquarius theft",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_19_10": {
+"domain": "muhurta",
+"event": "ploughing",
+"good": {
+"paksha": "shukla",
+"moon_sign": [
+"Cancer",
+"Scorpio",
+"Pisces"
+],
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Venus",
+1
+]
+],
+"nakshatra": [
+"Rohini"
+],
+"lagna": [
+"Taurus"
+]
+},
+"weight": 1.0,
+"note": "alternatives, not all at once",
+"advisable": true
+},
+"kalaprakashika_b_19_11": {
+"domain": "note",
+"reason": "conduct: direction and number of furrows",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_19_12": {
+"domain": "note",
+"reason": "conduct: choice of plough animals",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_19_13": {
+"domain": "omen",
+"observe": "serpent or tortoise in the furrow while ploughing",
+"cond": null,
+"effect": "serpent: land soon lost; tortoise: profits rise",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_19_14": {
+"domain": "remedy",
+"target": {
+"condition": "impure objects found in the furrow"
+},
+"steps": [
+{
+"text": "pour ghee mixed with milk into the furrow and resume",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_19_15": {
+"domain": "muhurta",
+"event": "ploughing",
+"bad": {
+"star_from_sun_star": [
+1,
+2,
+3,
+4,
+5,
+6,
+13,
+14,
+15,
+16,
+17,
+18
+]
+},
+"effect": "1-6 hurt bullocks, 13-18 hurt owner",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_19_16": {
+"domain": "muhurta",
+"event": "sowing",
+"good": {
+"nakshatra": [
+"Rohini",
+"Pushya",
+"Magha",
+"Uttara Phalguni",
+"Hasta",
+"Swati",
+"Vishakha",
+"Anuradha",
+"Mula",
+"Uttara Ashadha",
+"Shravana",
+"Shatabhisha",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"effect": "middling Ashwini, Mrigashira, Punarvasu, Dhanishta",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_19_17": {
+"domain": "muhurta",
+"event": "sowing_root_crops",
+"good": {
+"nakshatra": [
+"Bharani",
+"Krittika",
+"Magha",
+"Purva Phalguni",
+"Vishakha",
+"Mula",
+"Purva Ashadha",
+"Purva Bhadrapada"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_19_18": {
+"domain": "muhurta",
+"event": "sowing_flowers_creepers",
+"good": {
+"nakshatra": [
+"Mrigashira",
+"Punarvasu",
+"Hasta",
+"Chitra",
+"Swati",
+"Anuradha",
+"Jyeshtha",
+"Revati"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_19_19": {
+"domain": "muhurta",
+"event": "sowing",
+"good": {
+"crop_star": {
+"solanum": "Bharani",
+"areca": "Ashwini",
+"trees": "Rohini",
+"sugarcane": "Punarvasu",
+"grain": "Chitra",
+"paddy": [
+"Swati",
+"Shravana"
+],
+"sesame": "Anuradha",
+"roots": "Mula",
+"black gram": "Shatabhisha"
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_19_20": {
+"domain": "muhurta",
+"event": "planting_coconut",
+"good": {
+"lagna": [
+"Aquarius"
+],
+"navamsa_lord": [
+"Venus"
+]
+},
+"weight": 1.0,
+"note": "Venus rules both rasi and navamsa (as given)",
+"advisable": true
+},
+"kalaprakashika_b_19_21": {
+"domain": "muhurta",
+"event": "sowing_pumpkin",
+"good": {
+"navamsa": "5th navamsa of Pisces",
+"ruler": "Venus"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_19_22": {
+"domain": "muhurta",
+"event": "sowing",
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"bad": {
+"tithi": [
+1,
+2,
+4,
+6,
+7,
+9,
+11,
+14
+],
+"karana": [
+"Vishti",
+"Shakuni",
+"Chatushpada",
+"Naga",
+"Kimstughna"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_19_23": {
+"domain": "muhurta",
+"event": "sowing",
+"good": {
+"seed_by_day": {
+"Sunday": "paddy, Sun rising",
+"Monday": "water flowers, Moon",
+"Tuesday": "ragi, Mars",
+"Wednesday": "palms, betel, coconut, Mercury",
+"Thursday": "fruit trees, Jupiter",
+"Friday": "flower trees, Venus",
+"Saturday": "black grains at noon, Saturn"
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_19_24": {
+"domain": "muhurta",
+"event": "farm_work",
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"effect": "profitable; Sunday/Tuesday/Saturday only certain work",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_19_25": {
+"domain": "muhurta",
+"event": "sowing",
+"good": {
+"lagna": [
+"Taurus",
+"Cancer",
+"Leo",
+"Capricorn",
+"Pisces"
+],
+"house_empty": [
+8
+],
+"moon_house": [
+2,
+3,
+4,
+5,
+7,
+10,
+11
+],
+"malefics_in": [
+3,
+6,
+11
+]
+},
+"bad": {
+"lagna": [
+"Aries",
+"Virgo",
+"Scorpio",
+"Sagittarius"
+],
+"planet_in": [
+[
+"Venus",
+7
+]
+]
+},
+"effect": "Libra, Gemini, Aquarius common",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_19_26": {
+"domain": "muhurta",
+"event": "sowing",
+"good": {
+"star_from_venus_star": [
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16,
+17,
+18
+]
+},
+"bad": {
+"star_from_venus_star": [
+1,
+2,
+3,
+4,
+5,
+6,
+19,
+20,
+21,
+22,
+23,
+24,
+25,
+26,
+27
+]
+},
+"effect": "1-3 blight, 4-6 empty stalks, 19-24 empty grain, 25-27 fail",
+"weight": 1.0,
+"note": "counting from star after Venus star assumed",
+"advisable": true
+},
+"kalaprakashika_b_20_1": {
+"domain": "muhurta",
+"event": "reaping",
+"good": {
+"nakshatra": [
+"Bharani",
+"Rohini",
+"Mrigashira",
+"Ardra",
+"Pushya",
+"Magha",
+"Uttara Phalguni",
+"Hasta",
+"Vishakha",
+"Anuradha",
+"Uttara Ashadha",
+"Shravana",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_20_2": {
+"domain": "muhurta",
+"event": "reaping",
+"bad": {
+"tithi": [
+4,
+8,
+9,
+11,
+12,
+14,
+30
+],
+"karana": [
+"Vishti",
+"Shakuni",
+"Chatushpada",
+"Naga",
+"Kimstughna"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_20_3": {
+"domain": "muhurta",
+"event": "reaping",
+"good": {
+"combo": [
+[
+"Pisces",
+"Bharani"
+],
+[
+"Scorpio",
+"Shravana"
+],
+[
+"Cancer",
+"Vishakha"
+]
+]
+},
+"effect": "prosperity, victory over rivals",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_20_4": {
+"domain": "muhurta",
+"event": "gathering_fruit",
+"good": {
+"lagna": [
+"Aries",
+"Cancer"
+],
+"planet_in": [
+[
+"Jupiter",
+4
+]
+]
+},
+"bad": {
+"time": [
+"after nightfall"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_20_5": {
+"domain": "muhurta",
+"event": "reaping",
+"bad": {
+"tara_from_birth": [
+1,
+10,
+19
+]
+},
+"effect": "loss",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_20_6": {
+"domain": "muhurta",
+"event": "storing_grain",
+"good": {
+"nakshatra": [
+"Bharani",
+"Rohini",
+"Mrigashira",
+"Purva Phalguni",
+"Ardra",
+"Punarvasu",
+"Pushya",
+"Magha",
+"Uttara Phalguni",
+"Hasta",
+"Swati",
+"Anuradha",
+"Mula",
+"Uttara Ashadha",
+"Shravana",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"bad": {
+"month": [
+"Shravana",
+"Bhadrapada"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_20_7": {
+"domain": "muhurta",
+"event": "storing_grain",
+"good": {
+"planet_in": [
+[
+"Saturn",
+4
+]
+]
+},
+"bad": {
+"tithi": [
+4,
+6,
+8,
+9,
+12,
+14,
+30
+],
+"karana": [
+"Vishti",
+"Shakuni",
+"Chatushpada",
+"Naga",
+"Kimstughna"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_20_8": {
+"domain": "muhurta",
+"event": "storing_grain",
+"good": {
+"vara": [
+"Monday",
+"Thursday",
+"Friday",
+"Saturday"
+],
+"lagna": [
+"Taurus",
+"Leo",
+"Scorpio",
+"Aquarius"
+]
+},
+"bad": {
+"vara": [
+"Tuesday",
+"Sunday"
+],
+"lagna": [
+"Aries",
+"Cancer",
+"Libra",
+"Capricorn"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_20_9": {
+"domain": "muhurta",
+"event": "storing_grain",
+"good": {
+"benefics_in": [
+1,
+4,
+5,
+7,
+9,
+10
+],
+"malefics_in": [
+3,
+6,
+11
+]
+},
+"bad": {
+"malefic_star": "sign a malefic holds, just left or about to enter"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_20_10": {
+"domain": "muhurta",
+"event": "storing_grain",
+"good": {
+"nakshatra": [
+"Rohini",
+"Ardra",
+"Pushya",
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Shravana",
+"Dhanishta",
+"Shatabhisha",
+"Uttara Bhadrapada"
+],
+"other": [
+"Jupiter and Saturn in or aspecting fixed navamsa"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_20_11": {
+"domain": "remedy",
+"target": {
+"condition": "before gathering grain"
+},
+"steps": [
+{
+"text": "scatter cooked rice and curd around the field for its deities",
+"kind": "ritual",
+"cost": "cheap"
+},
+{
+"text": "gather in silence; a maiden hands the first grain to a pregnant woman to keep",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_20_12": {
+"domain": "muhurta",
+"event": "storing_grain",
+"good": {
+"lagna": [
+"Taurus",
+"Leo",
+"Scorpio",
+"Aquarius"
+],
+"aspect": [
+[
+"Saturn",
+"lagna"
+]
+],
+"planet_in": [
+[
+"Jupiter",
+7
+]
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_20_13": {
+"domain": "muhurta",
+"event": "storing_grain",
+"good": {
+"month_star": [
+[
+"Magha",
+"Magha"
+],
+[
+"Phalguna",
+"Uttara Phalguni"
+],
+[
+"Pausha",
+"Pushya"
+],
+[
+"Shravana",
+"Shravana"
+]
+],
+"lagna": [
+"Taurus"
+]
+},
+"effect": "Dhanya Parvata",
+"weight": 1.0,
+"note": "Taurus rising for the first two",
+"advisable": true
+},
+"kalaprakashika_b_20_14": {
+"domain": "muhurta",
+"event": "storing_grain",
+"good": {
+"planet_in": [
+[
+"Saturn",
+1
+],
+[
+"Jupiter",
+7
+]
+],
+"moon_from_sun": 7
+},
+"effect": "Dhanya Meru",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_20_15": {
+"domain": "muhurta",
+"event": "storing_grain",
+"good": {
+"alt": [
+"after midday with Saturn or Gulika in lagna",
+"Saturn aspecting fixed lagna with Jupiter 7th",
+"Jupiter lagna, Moon 12th, Sun 6th"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_20_16": {
+"domain": "muhurta",
+"event": "storing_grain",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Moon",
+4
+],
+[
+"Sun",
+11
+],
+[
+"Saturn",
+7
+]
+]
+},
+"effect": "Dhanyarnava",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_20_17": {
+"domain": "muhurta",
+"event": "grain_withdrawal",
+"good": {
+"nakshatra": [
+"Ashwini",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Purva Phalguni",
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Shravana",
+"Dhanishta",
+"Purva Bhadrapada",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"bad": {
+"nakshatra": [
+"Bharani",
+"Krittika",
+"Rohini",
+"Ardra",
+"Chitra",
+"Swati",
+"Jyeshtha",
+"Mula",
+"Shatabhisha"
+]
+},
+"effect": "Ashlesha, Magha middling",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_20_18": {
+"domain": "muhurta",
+"event": "grain_withdrawal",
+"good": {
+"vara": [
+"Saturday"
+],
+"lagna": [
+"Sagittarius",
+"Pisces"
+]
+},
+"bad": {
+"tithi": [
+4,
+8,
+9,
+14,
+30
+],
+"karana": [
+"Vishti",
+"Shakuni",
+"Chatushpada",
+"Naga",
+"Kimstughna"
+],
+"vara": [
+"Sunday",
+"Tuesday",
+"Friday"
+]
+},
+"weight": 1.0,
+"note": "some allow Friday and rikta",
+"advisable": true
+},
+"kalaprakashika_b_20_19": {
+"domain": "muhurta",
+"event": "grain_withdrawal",
+"good": {
+"lagna": [
+"Taurus",
+"Leo",
+"Scorpio",
+"Aquarius"
+],
+"malefics_in": [
+3,
+6,
+11
+],
+"house_empty": [
+8
+]
+},
+"bad": {
+"lagna": [
+"Aries",
+"Cancer",
+"Libra",
+"Capricorn"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_1": {
+"domain": "muhurta",
+"event": "storing_wealth",
+"good": {
+"nakshatra": [
+"Mrigashira",
+"Ardra",
+"Pushya",
+"Uttara Phalguni",
+"Hasta",
+"Anuradha",
+"Uttara Ashadha",
+"Shravana",
+"Dhanishta",
+"Shatabhisha",
+"Uttara Bhadrapada"
+]
+},
+"bad": {
+"tithi": [
+4,
+9,
+14,
+15,
+30
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_2": {
+"domain": "muhurta",
+"event": "storing_wealth",
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"lagna": [
+"Taurus",
+"Leo",
+"Scorpio",
+"Aquarius"
+],
+"malefics_in": [
+3,
+6,
+11
+],
+"house_empty": [
+8
+]
+},
+"bad": {
+"karana": [
+"Vishti",
+"Shakuni",
+"Chatushpada",
+"Naga",
+"Kimstughna"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_3": {
+"domain": "muhurta",
+"event": "storing_wealth",
+"good": {
+"vargottama": [
+"Jupiter"
+],
+"kendra": [
+"Mercury",
+"Venus"
+]
+},
+"effect": "store grows greatly",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_4": {
+"domain": "muhurta",
+"event": "storing_wealth",
+"good": {
+"moon": "deep exaltation in rising navamsa",
+"planet_in": [
+[
+"Jupiter",
+7
+]
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_5": {
+"domain": "muhurta",
+"event": "storing_wealth",
+"good": {
+"planet_in": [
+[
+"Saturn",
+1
+]
+]
+},
+"effect": "Saturn in lagna very fortunate; Jupiter in lagna prosperity",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_6": {
+"domain": "muhurta",
+"event": "storing_wealth",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Venus",
+2
+],
+[
+"Mercury",
+11
+],
+[
+"Moon",
+10
+]
+]
+},
+"effect": "store stays firm",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_7": {
+"domain": "muhurta",
+"event": "hiring_staff",
+"good": {
+"vara": [
+"Thursday"
+],
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Sun",
+11
+],
+[
+"Saturn",
+6
+]
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_8": {
+"domain": "muhurta",
+"event": "storing_base_metals",
+"good": {
+"planet_in": [
+[
+"Venus",
+1
+],
+[
+"Moon",
+10
+],
+[
+"Jupiter",
+10
+]
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_9": {
+"domain": "muhurta",
+"event": "storing_fragrances",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Moon",
+12
+]
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_10": {
+"domain": "muhurta",
+"event": "starting_library",
+"good": {
+"alt": [
+"Mercury in deep exaltation",
+"Mercury exalted in lagna on Thursday"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_11": {
+"domain": "muhurta",
+"event": "silverware",
+"good": {
+"alt": [
+"Venus in Aquarius lagna on Saturday, Moon in Rohini, Jupiter aspecting Aquarius",
+"exalted Venus ruling lagna, Jupiter 7th, Sun 5th"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_12": {
+"domain": "remedy",
+"target": {
+"condition": "contested land"
+},
+"steps": [
+{
+"text": "take a handful of its earth with Cancer rising in the 4th pada of Bharani, Ardra, Vishakha or Hasta",
+"kind": "ritual",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_21_13": {
+"domain": "muhurta",
+"event": "land_possession",
+"good": {
+"planet_in": [
+[
+"Sun",
+1
+],
+[
+"Ketu",
+1
+]
+],
+"other": [
+"also in rising navamsa"
+]
+},
+"effect": "land stays permanently",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_21_14": {
+"domain": "muhurta",
+"event": "land_possession",
+"good": {
+"nakshatra": [
+"Ashwini",
+"Rohini",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Uttara Phalguni",
+"Hasta",
+"Swati",
+"Anuradha",
+"Uttara Ashadha",
+"Shravana",
+"Dhanishta",
+"Shatabhisha",
+"Uttara Bhadrapada"
+]
+},
+"bad": {
+"tithi": [
+4,
+9,
+14
+],
+"karana": [
+"Vishti"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_15": {
+"domain": "muhurta",
+"event": "land_cattle_purchase",
+"good": {
+"vara": [
+"Monday",
+"Tuesday",
+"Wednesday",
+"Saturday"
+],
+"other": [
+"day lord in lagna"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_16": {
+"domain": "muhurta",
+"event": "buying_sheep",
+"good": {
+"vara": [
+"Thursday"
+],
+"nakshatra": [
+"Pushya"
+],
+"lagna": [
+"Aries"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_17": {
+"domain": "muhurta",
+"event": "cattle_purchase",
+"good": {
+"nakshatra": [
+"Krittika",
+"Ardra",
+"Magha",
+"Ashlesha",
+"Swati",
+"Anuradha"
+]
+},
+"effect": "buying only; selling brings loss",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_18": {
+"domain": "muhurta",
+"event": "lending",
+"bad": {
+"nakshatra": [
+"Vishakha",
+"Krittika",
+"Bharani",
+"Magha",
+"Purva Phalguni",
+"Purva Ashadha",
+"Purva Bhadrapada",
+"Ardra",
+"Ashlesha",
+"Jyeshtha",
+"Mula"
+]
+},
+"effect": "not returned",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_19": {
+"domain": "muhurta",
+"event": "lending_gold",
+"bad": {
+"nakshatra": [
+"Krittika",
+"Magha",
+"Mula",
+"Shatabhisha",
+"Uttara Phalguni",
+"Punarvasu"
+],
+"tara_from_birth": [
+1
+]
+},
+"effect": "giver destitute",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_21_20": {
+"domain": "method",
+"maps_to": "engine/muhurta.py",
+"status": "partial",
+"data": {
+"sadharana": [
+"Vishakha",
+"Krittika"
+],
+"ugra": [
+"Bharani",
+"Magha",
+"Purva Phalguni",
+"Purva Ashadha",
+"Purva Bhadrapada"
+],
+"tikshna": [
+"Ardra",
+"Ashlesha",
+"Jyeshtha",
+"Mula"
+],
+"laghu": [
+"Ashwini",
+"Pushya",
+"Hasta"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_21": {
+"domain": "method",
+"maps_to": "engine/muhurta.py",
+"status": "partial",
+"data": {
+"mridu": [
+"Mrigashira",
+"Chitra",
+"Anuradha",
+"Revati"
+],
+"sthira": [
+"Rohini",
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada"
+],
+"chara": [
+"Punarvasu",
+"Swati",
+"Shravana",
+"Dhanishta",
+"Shatabhisha"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_22": {
+"domain": "muhurta",
+"event": "trade",
+"good": {
+"nakshatra": [
+"Ashwini",
+"Rohini",
+"Mrigashira",
+"Ardra",
+"Punarvasu",
+"Pushya",
+"Magha",
+"Purva Phalguni",
+"Uttara Phalguni",
+"Hasta",
+"Vishakha",
+"Jyeshtha",
+"Mula",
+"Uttara Ashadha",
+"Shatabhisha",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_23": {
+"domain": "muhurta",
+"event": "trade",
+"good": {
+"lagna": [
+"Taurus",
+"Gemini",
+"Leo",
+"Libra",
+"Scorpio"
+]
+},
+"bad": {
+"tithi": [
+4,
+6,
+8,
+9,
+12,
+14
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_21_24": {
+"domain": "muhurta",
+"event": "cattle_purchase",
+"good": {
+"nakshatra": [
+"Ashwini",
+"Punarvasu",
+"Pushya",
+"Hasta",
+"Swati",
+"Vishakha",
+"Jyeshtha",
+"Dhanishta",
+"Revati"
+]
+},
+"effect": "herd grows",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_22_1": {
+"domain": "muhurta",
+"event": "new_grain_meal",
+"good": {
+"nakshatra": [
+"Ashwini",
+"Rohini",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Magha",
+"Uttara Phalguni",
+"Hasta",
+"Chitra",
+"Swati",
+"Vishakha",
+"Anuradha",
+"Mula",
+"Uttara Ashadha",
+"Shravana",
+"Dhanishta",
+"Shatabhisha",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"bad": {
+"nakshatra": [
+"Bharani",
+"Krittika",
+"Ardra",
+"Ashlesha",
+"Purva Phalguni",
+"Jyeshtha",
+"Purva Ashadha",
+"Purva Bhadrapada"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_22_2": {
+"domain": "muhurta",
+"event": "new_grain_meal",
+"good": {
+"vara": [
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"bad": {
+"tithi": [
+4,
+6,
+8,
+9,
+12,
+14,
+15,
+30
+],
+"karana": [
+"Vishti"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_22_3": {
+"domain": "muhurta",
+"event": "new_grain_meal",
+"good": {
+"lagna": [
+"Taurus",
+"Cancer",
+"Leo",
+"Virgo",
+"Libra",
+"Sagittarius",
+"Capricorn",
+"Aquarius"
+]
+},
+"bad": {
+"lagna": [
+"Aries",
+"Scorpio",
+"Pisces"
+]
+},
+"effect": "Gemini middling; Devaratha calls Pisces best",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_22_4": {
+"domain": "muhurta",
+"event": "first_seasonal_produce",
+"good": {
+"lagna_by_item": {
+"flowers": "Aries",
+"fruit": "Pisces",
+"greens": "Scorpio"
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_22_5": {
+"domain": "muhurta",
+"event": "new_grain_meal",
+"good": {
+"house_empty": [
+9,
+10
+],
+"malefics_in": [
+3,
+6,
+11
+]
+},
+"bad": {
+"moon_house": [
+8,
+12
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_22_6": {
+"domain": "muhurta",
+"event": "new_grain_meal",
+"bad": {
+"month": [
+"Ashadha",
+"Margashirsha",
+"Magha"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_23_1": {
+"domain": "muhurta",
+"event": "new_clothes",
+"good": {
+"nakshatra": [
+"Ashwini",
+"Rohini",
+"Punarvasu",
+"Pushya",
+"Uttara Phalguni",
+"Hasta",
+"Chitra",
+"Swati",
+"Vishakha",
+"Anuradha",
+"Uttara Ashadha",
+"Dhanishta",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"bad": {
+"nakshatra": [
+"Bharani",
+"Krittika",
+"Mrigashira",
+"Ardra",
+"Ashlesha",
+"Magha",
+"Purva Phalguni",
+"Jyeshtha",
+"Mula",
+"Purva Ashadha",
+"Shravana",
+"Shatabhisha",
+"Purva Bhadrapada"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_23_2": {
+"domain": "muhurta",
+"event": "new_clothes",
+"good": {
+"nakshatra": [
+"Ashwini",
+"Rohini",
+"Punarvasu",
+"Pushya",
+"Uttara Phalguni",
+"Hasta"
+]
+},
+"bad": {
+"nakshatra": [
+"Bharani",
+"Krittika",
+"Mrigashira",
+"Ardra",
+"Ashlesha",
+"Magha",
+"Purva Phalguni"
+]
+},
+"effect": "per-star results (reward, wealth / fire, rats, disease)",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_23_3": {
+"domain": "muhurta",
+"event": "new_clothes",
+"good": {
+"nakshatra": [
+"Chitra",
+"Swati",
+"Vishakha",
+"Anuradha",
+"Uttara Ashadha",
+"Dhanishta",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"bad": {
+"nakshatra": [
+"Jyeshtha",
+"Mula",
+"Purva Ashadha",
+"Shravana",
+"Shatabhisha",
+"Purva Bhadrapada"
+]
+},
+"effect": "per-star results",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_23_4": {
+"domain": "muhurta",
+"event": "new_clothes",
+"good": {
+"tithi": [
+2,
+3,
+5,
+7,
+10,
+11,
+13
+]
+},
+"bad": {
+"tithi": [
+4,
+9,
+14,
+30
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_23_5": {
+"domain": "muhurta",
+"event": "new_clothes",
+"good": {
+"vara": [
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"bad": {
+"vara": [
+"Tuesday",
+"Saturday"
+]
+},
+"effect": "Sunday, Monday middling",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_23_6": {
+"domain": "muhurta",
+"event": "new_clothes",
+"good": {
+"vara": [
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"bad": {
+"vara": [
+"Sunday",
+"Monday",
+"Tuesday",
+"Saturday"
+]
+},
+"effect": "Sunday disease, Monday tears, Tuesday fire, Saturday grief",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_23_7": {
+"domain": "muhurta",
+"event": "new_clothes",
+"good": {
+"lagna": [
+"Taurus",
+"Gemini",
+"Cancer",
+"Virgo",
+"Libra",
+"Capricorn"
+]
+},
+"bad": {
+"lagna": [
+"Aries",
+"Leo",
+"Scorpio",
+"Sagittarius",
+"Aquarius",
+"Pisces"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_23_8": {
+"domain": "muhurta",
+"event": "new_clothes",
+"good": {
+"lagna": [
+"Taurus",
+"Gemini",
+"Virgo"
+]
+},
+"bad": {
+"lagna": [
+"Aries",
+"Leo",
+"Aquarius",
+"Scorpio",
+"Sagittarius",
+"Pisces"
+]
+},
+"effect": "Capricorn ordinary",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_24_1": {
+"domain": "muhurta",
+"event": "new_ornament",
+"good": {
+"nakshatra": [
+"Ashwini",
+"Rohini",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Magha",
+"Uttara Phalguni",
+"Hasta",
+"Chitra",
+"Swati",
+"Anuradha",
+"Uttara Ashadha",
+"Shravana",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_24_2": {
+"domain": "muhurta",
+"event": "new_ornament",
+"good": {
+"tithi": [
+1,
+5,
+6,
+10,
+11,
+15
+],
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"lagna": [
+"Taurus",
+"Gemini",
+"Virgo",
+"Sagittarius",
+"Pisces"
+],
+"yoga": [
+"Siddha",
+"Amrita"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_24_3": {
+"domain": "muhurta",
+"event": "new_ornament",
+"good": {
+"benefics_in": "kendra/trikona",
+"malefics_in": [
+3,
+6,
+11
+],
+"house_empty": [
+8
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_24_4": {
+"domain": "muhurta",
+"event": "new_ornament",
+"good": {
+"other": [
+"Jupiter exalted in rising navamsa"
+],
+"planet_in": [
+[
+"Mercury",
+4
+],
+[
+"Venus",
+4
+]
+]
+},
+"effect": "more ornaments follow",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_24_5": {
+"domain": "muhurta",
+"event": "new_ornament",
+"good": {
+"vara": [
+"Saturday"
+],
+"nakshatra": [
+"Rohini"
+],
+"other": [
+"Amrita ghatika"
+]
+},
+"effect": "lasting wealth",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_24_6": {
+"domain": "muhurta",
+"event": "new_ornament",
+"good": {
+"alt": [
+"exalted Jupiter in lagna",
+"Jupiter sign rising with Sun in 11th"
+]
+},
+"effect": "ornaments multiply",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_24_7": {
+"domain": "muhurta",
+"event": "new_clothes_ornament_vehicle",
+"good": {
+"other": [
+"Venus in kendra/trikona in own, exalted or friendly sign"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_24_8": {
+"domain": "muhurta",
+"event": "new_ornament",
+"good": {
+"other": [
+"Moon at deep exaltation in lagna"
+],
+"planet_in": [
+[
+"Jupiter",
+7
+]
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_24_9": {
+"domain": "muhurta",
+"event": "gold_ring",
+"good": {
+"alt": [
+"Aries rising with Sun at 10 Aries",
+"Mercury and Moon in the same pada of Mrigashira"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_24_10": {
+"domain": "muhurta",
+"event": "head_ornament",
+"good": {
+"alt": [
+"Moon at 3 Taurus with Taurus rising",
+"Cancer rising with Jupiter at 5 deg"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_24_11": {
+"domain": "muhurta",
+"event": "gem_jewellery",
+"good": {
+"other": [
+"Jupiter and Venus in moolatrikona (Sagittarius, Libra)"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_24_12": {
+"domain": "note",
+"reason": "conduct: left-nostril breath when first wearing new things",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_24_13": {
+"domain": "muhurta",
+"event": "luxury_first_use",
+"good": {
+"same_as": "new_clothes"
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_25_1": {
+"domain": "muhurta",
+"event": "foundation",
+"good": {
+"facing_stars": {
+"north": [
+"Ashlesha",
+"Krittika"
+],
+"south": [
+"Chitra",
+"Vishakha"
+],
+"east": [
+"Pushya",
+"Magha"
+],
+"west": [
+"Uttara Ashadha",
+"Shravana"
+]
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_2": {
+"domain": "method",
+"maps_to": "engine/strength.py",
+"status": "built",
+"data": {
+"Sun": "Leo",
+"Moon": "Taurus",
+"Mars": "Aries",
+"Mercury": "Virgo",
+"Jupiter": "Sagittarius",
+"Venus": "Libra",
+"Saturn": "Aquarius"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_3": {
+"domain": "muhurta",
+"event": "cowshed_foundation",
+"good": {
+"month": [
+"Jyeshtha",
+"Bhadrapada",
+"Margashirsha",
+"Phalguna"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_4": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"start_side_by_birth_lagna": {
+"east": [
+"Scorpio",
+"Sagittarius",
+"Capricorn",
+"Aquarius",
+"Pisces",
+"Aries"
+],
+"south": [
+"Aquarius",
+"Pisces",
+"Aries",
+"Taurus",
+"Gemini",
+"Cancer"
+],
+"west": [
+"Taurus",
+"Gemini",
+"Cancer",
+"Leo",
+"Virgo"
+],
+"north": [
+"Leo",
+"Virgo",
+"Libra",
+"Scorpio",
+"Sagittarius",
+"Capricorn"
+]
+}
+},
+"effect": "good",
+"weight": 1.0,
+"note": "ranges as given (overlap in text)",
+"advisable": true
+},
+"kalaprakashika_b_25_5": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"vastu_purusha_head": {
+"east": [
+"Bhadrapada",
+"Ashvina",
+"Kartika"
+],
+"south": [
+"Margashirsha",
+"Pausha",
+"Magha"
+],
+"west": [
+"Phalguna",
+"Chaitra",
+"Vaishakha"
+],
+"north": [
+"Jyeshtha",
+"Ashadha",
+"Shravana"
+]
+},
+"build_on": "stomach"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_6": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"build_on_vastu_purusha": [
+"head",
+"legs",
+"hands",
+"back"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"note": "head: father; legs: wife/children; hands/back: thieves",
+"advisable": false
+},
+"kalaprakashika_b_25_7": {
+"domain": "muhurta",
+"event": "house_construction",
+"good": {
+"nakshatra": [
+"Rohini",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Uttara Phalguni",
+"Chitra",
+"Swati",
+"Anuradha",
+"Mula",
+"Uttara Ashadha",
+"Shravana",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"effect": "middling Ashwini, Hasta, Dhanishta, Shatabhisha",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_8": {
+"domain": "muhurta",
+"event": "house_construction",
+"good": {
+"by_quarter": {
+"east": [
+"Rohini",
+"Mrigashira",
+"Punarvasu",
+"Pushya"
+],
+"south": [
+"Magha",
+"Swati",
+"Hasta",
+"Uttara Phalguni"
+],
+"west": [
+"Uttara Ashadha",
+"Shravana",
+"Mula"
+],
+"north": [
+"Dhanishta",
+"Uttara Bhadrapada",
+"Chitra",
+"Shatabhisha"
+],
+"any": [
+"Revati"
+]
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_9": {
+"domain": "muhurta",
+"event": "special_building",
+"good": {
+"by_type": {
+"town": [
+"Ashwini",
+"Chitra",
+"Revati"
+],
+"barracks": [
+"Uttara Bhadrapada"
+],
+"granary": [
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Anuradha",
+"Rohini",
+"Shravana",
+"Magha"
+],
+"dining_hall": [
+"Hasta"
+],
+"bedroom": [
+"Mula"
+]
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_10": {
+"domain": "muhurta",
+"event": "rest_house",
+"good": {
+"nakshatra": [
+"Bharani",
+"Ardra",
+"Jyeshtha",
+"Mula",
+"Krittika",
+"Vishakha",
+"Magha",
+"Uttara Ashadha",
+"Purva Phalguni"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_11": {
+"domain": "muhurta",
+"event": "special_building",
+"good": {
+"by_type": {
+"lamp_niche": [
+"Krittika"
+],
+"oven": [
+"Revati"
+],
+"dormitory": [
+"Purva Phalguni",
+"Swati"
+],
+"water_tank": [
+"Anuradha",
+"Mula",
+"Revati"
+]
+}
+},
+"weight": 1.0,
+"note": "oven: Mon-Fri not Tuesday, benefic lagna, 8th empty",
+"advisable": true
+},
+"kalaprakashika_b_25_12": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"layout": {
+"E": "exercise",
+"SE": "granary",
+"S": "dining",
+"SW": "birth room",
+"W": "bedroom",
+"NW": "worship",
+"N": "treasury",
+"NE": "kitchen"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_13": {
+"domain": "muhurta",
+"event": "foundation",
+"good": {
+"tithi": [
+1,
+3,
+5,
+7,
+11,
+13,
+15,
+2,
+6,
+10
+],
+"yoga": [
+"Siddha",
+"Amrita"
+],
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday",
+"Saturday"
+]
+},
+"bad": {
+"tithi": [
+9
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_14": {
+"domain": "muhurta",
+"event": "foundation",
+"good": {
+"lagna": [
+"Taurus",
+"Leo",
+"Scorpio",
+"Aquarius"
+]
+},
+"bad": {
+"lagna": [
+"Aries",
+"Cancer",
+"Libra",
+"Capricorn"
+]
+},
+"effect": "dual with benefics middling, without benefics avoid",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_15": {
+"domain": "muhurta",
+"event": "foundation",
+"good": {
+"lagna_from_sun": [
+-1
+]
+},
+"bad": {
+"lagna_from_sun": [
+0
+]
+},
+"effect": "sign after Sun good with benefic aspect",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_16": {
+"domain": "muhurta",
+"event": "foundation",
+"good": {
+"benefics_in": [
+1,
+2,
+9,
+12
+],
+"malefics_in": [
+3,
+6,
+11
+]
+},
+"bad": {
+"planet_in_house": [
+8
+]
+},
+"weight": 1.0,
+"note": "some keep 12th empty",
+"advisable": false
+},
+"kalaprakashika_b_25_17": {
+"domain": "muhurta",
+"event": "pillars_beams",
+"good": {
+"nakshatra_face": "sirodaya"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_18": {
+"domain": "muhurta",
+"event": "door_frame",
+"good": {
+"lagna": [
+"Taurus",
+"Leo",
+"Scorpio",
+"Aquarius"
+],
+"nakshatra": [
+"Rohini",
+"Mrigashira",
+"Uttara Phalguni",
+"Chitra",
+"Anuradha",
+"Uttara Ashadha",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_19": {
+"domain": "muhurta",
+"event": "doors_roof",
+"good": {
+"lagna": [
+"Gemini",
+"Virgo",
+"Sagittarius",
+"Pisces"
+],
+"vara": [
+"Wednesday",
+"Friday"
+],
+"nakshatra": [
+"Ashwini",
+"Pushya",
+"Hasta",
+"Rohini",
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_20": {
+"domain": "muhurta",
+"event": "veranda_pillars",
+"good": {
+"other": [
+"lagna, rising navamsa and Moon sign fixed, owned and aspected by benefics"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_21": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"timber": "new only, stacked facing east or north; odd number of pillars and doorways"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_22": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"cow_shed": "NW",
+"sheep_pen": "SW"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_23": {
+"domain": "muhurta",
+"event": "first_churning",
+"good": {
+"lagna": [
+"Cancer"
+],
+"nakshatra": [
+"Ashwini",
+"Punarvasu",
+"Pushya",
+"Hasta",
+"Swati",
+"Shravana",
+"Dhanishta",
+"Shatabhisha"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_24": {
+"domain": "muhurta",
+"event": "first_milking",
+"good": {
+"vara": [
+"Monday"
+],
+"planet_in": [
+[
+"Moon",
+1
+]
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_25": {
+"domain": "muhurta",
+"event": "lathe_work",
+"good": {
+"vara": [
+"Sunday"
+],
+"lagna": [
+"Leo"
+],
+"planet_in": [
+[
+"Sun",
+1
+]
+],
+"moon_nakshatra": [
+"Revati"
+],
+"navamsa_lord": [
+"Saturn",
+"Mars"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_26": {
+"domain": "muhurta",
+"event": "first_butter_melting",
+"good": {
+"nakshatra": [
+"Jyeshtha",
+"Krittika"
+],
+"vara": [
+"Wednesday"
+]
+},
+"weight": 1.0,
+"note": "buffalo/sheep butter: Monday with Vishakha",
+"advisable": true
+},
+"kalaprakashika_b_25_27": {
+"domain": "note",
+"reason": "principle: building life read from foundation moment",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_28": {
+"domain": "muhurta",
+"event": "foundation",
+"good": {
+"alt": [
+[
+[
+"Moon",
+10
+],
+[
+"Jupiter",
+4
+],
+[
+"Mars",
+11
+],
+[
+"Saturn",
+11
+]
+],
+[
+[
+"Jupiter",
+1
+],
+[
+"Mercury",
+7
+],
+[
+"Saturn",
+3
+],
+[
+"Sun",
+6
+],
+[
+"Venus",
+4
+]
+],
+[
+[
+"Venus",
+1
+],
+[
+"Mercury",
+10
+],
+[
+"Sun",
+11
+]
+]
+]
+},
+"effect": "building lasts 80 / 100 years",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_29": {
+"domain": "muhurta",
+"event": "foundation",
+"good": {
+"planet_in": [
+[
+"Venus",
+1
+],
+[
+"Jupiter",
+5
+],
+[
+"Sun",
+3
+],
+[
+"Mars",
+6
+]
+]
+},
+"effect": "lasts 200 years",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_30": {
+"domain": "muhurta",
+"event": "foundation",
+"good": {
+"alt": [
+[
+[
+"Moon",
+1
+],
+[
+"Jupiter",
+7
+],
+[
+"Mercury",
+10
+]
+],
+[
+[
+"Venus",
+10
+],
+[
+"Jupiter",
+7
+],
+[
+"Mercury",
+1
+]
+],
+[
+[
+"Venus",
+1
+],
+[
+"Jupiter",
+7
+]
+]
+]
+},
+"effect": "lasts 600 / 800 years",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_31": {
+"domain": "muhurta",
+"event": "foundation",
+"good": {
+"other": [
+"Sun, Venus, Mercury or Jupiter in fixed lagna; Jupiter or Mercury 7th; Moon 10th"
+]
+},
+"effect": "lasts 1000 years",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_32": {
+"domain": "note",
+"reason": "conduct: floor cleaning days",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_25_33": {
+"domain": "muhurta",
+"event": "whitewashing",
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"bad": {
+"tithi": [
+14
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_25_34": {
+"domain": "muhurta",
+"event": "house_repair",
+"bad": {
+"nakshatra": [
+"Krittika",
+"Magha",
+"Pushya",
+"Purva Phalguni",
+"Hasta",
+"Mula",
+"Revati"
+],
+"other": [
+"when Mars rules"
+]
+},
+"effect": "fire, danger to son",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_25_35": {
+"domain": "muhurta",
+"event": "roof_repair",
+"bad": {
+"vara": [
+"Tuesday"
+],
+"lagna": [
+"Aries",
+"Leo",
+"Sagittarius"
+],
+"planet_in": [
+[
+"Mars",
+1
+]
+]
+},
+"effect": "house fire",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_25_36": {
+"domain": "muhurta",
+"event": "roof_repair",
+"good": {
+"alt": [
+"Venus in lagna and Jupiter in kendra",
+"benefic in lagna, Moon in watery sign, Mon-Fri (not Tue)",
+"Friday Taurus/Libra with Venus",
+"Monday Moon in Cancer"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_25_37": {
+"domain": "muhurta",
+"event": "house_construction",
+"good": {
+"vara": [
+"Thursday"
+],
+"nakshatra": [
+"Rohini",
+"Mrigashira",
+"Ashlesha",
+"Uttara Phalguni",
+"Purva Ashadha",
+"Uttara Ashadha",
+"Shravana",
+"Uttara Bhadrapada"
+]
+},
+"effect": "royal status, righteous son",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_25_38": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"wood_from": [
+"shady/roadside/temple trees",
+"hollow",
+"lightning-struck",
+"rotten",
+"burnt",
+"cremation-ground",
+"crashed",
+"pasture",
+"prop trees",
+"bilva",
+"tinduka",
+"sleshmataka",
+"kongu"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_25_39": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"timber": "reused from dismantled house (salya)"
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_25_40": {
+"domain": "note",
+"reason": "conduct: a house needs doors, roof, worship, giving and feeding",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_25_41": {
+"domain": "vastu",
+"element": "entry",
+"cond": {
+"facing_by_birth_lagna": {
+"east": [
+"Cancer",
+"Pisces",
+"Scorpio"
+],
+"south": [
+"Capricorn",
+"Virgo",
+"Taurus"
+],
+"west": [
+"Aquarius",
+"Gemini",
+"Libra"
+],
+"north": [
+"Sagittarius",
+"Leo",
+"Aries"
+]
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_42": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"frontage_ninths": 9,
+"main_door_part_from_left": 4
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_43": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"frontage_eighths": {
+"east": [
+"discontent",
+"weakness",
+"money",
+"royal favour",
+"great wealth",
+"weakness",
+"happiness",
+"grief"
+],
+"south_1": "danger to life"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"note": "mixed per part; only listed parts given",
+"advisable": false
+},
+"kalaprakashika_b_25_44": {
+"domain": "muhurta",
+"event": "house_construction",
+"bad": {
+"other": [
+"owner wife pregnant",
+"Jupiter or Venus combust"
+]
+},
+"effect": "disaster to wife",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_25_45": {
+"domain": "muhurta",
+"event": "foundation",
+"good": {
+"tara_from_birth": [
+1,
+10
+]
+},
+"weight": 1.0,
+"note": "also ornamentation, farm work, education, coronation",
+"advisable": true
+},
+"kalaprakashika_b_25_46": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"grid": 16,
+"centre": "Brahma (4 squares)",
+"NE_corner": "Pisces",
+"then": "Aries, Taurus, Gemini along east and round"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_25_47": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"foundation_square": {
+"protects_kin": [
+"Aries",
+"Leo",
+"Sagittarius"
+],
+"royal_favour": [
+"Taurus",
+"Virgo",
+"Capricorn"
+],
+"sons": [
+"Gemini",
+"Libra",
+"Aquarius"
+],
+"harm": [
+"Cancer",
+"Scorpio",
+"Pisces"
+]
+}
+},
+"effect": "good",
+"weight": 1.0,
+"note": "watery-sign squares bad",
+"advisable": false
+},
+"kalaprakashika_b_26_1": {
+"domain": "muhurta",
+"event": "griha_pravesh",
+"good": {
+"paksha": "shukla",
+"krishna_tithi_upto": 10,
+"time": [
+"forenoon",
+"noon"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_26_2": {
+"domain": "muhurta",
+"event": "griha_pravesh",
+"good": {
+"nakshatra": [
+"Rohini",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Uttara Phalguni",
+"Hasta",
+"Anuradha",
+"Uttara Ashadha",
+"Shravana",
+"Shatabhisha",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_26_3": {
+"domain": "muhurta",
+"event": "griha_pravesh",
+"good": {
+"tithi": [
+2,
+3,
+5,
+7,
+10,
+11,
+13
+],
+"krishna_pratipada": true
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_26_4": {
+"domain": "muhurta",
+"event": "griha_pravesh",
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"bad": {
+"vara": [
+"Sunday",
+"Tuesday"
+]
+},
+"effect": "Saturday neutral",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_26_5": {
+"domain": "muhurta",
+"event": "griha_pravesh",
+"good": {
+"lagna": [
+"Taurus",
+"Leo",
+"Scorpio",
+"Aquarius"
+]
+},
+"bad": {
+"lagna": [
+"Aries",
+"Cancer",
+"Libra",
+"Capricorn"
+]
+},
+"effect": "dual middling; movable only with Taurus navamsa rising",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_26_6": {
+"domain": "muhurta",
+"event": "griha_pravesh",
+"good": {
+"lagna_from_moon": [
+1,
+3,
+6,
+10,
+11,
+12
+]
+},
+"bad": {
+"lagna_from_moon": [
+2,
+4,
+5,
+7,
+8,
+9
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_26_7": {
+"domain": "muhurta",
+"event": "griha_pravesh",
+"good": {
+"benefics_in": [
+1
+]
+},
+"weight": 1.0,
+"note": "night entry allowed with benefic in rising sign or navamsa",
+"advisable": true
+},
+"kalaprakashika_b_26_8": {
+"domain": "muhurta",
+"event": "griha_pravesh",
+"bad": {
+"venus_direction": [
+"front",
+"left"
+]
+},
+"weight": 1.0,
+"note": "no harm if Venus own/friend/exalted",
+"advisable": true
+},
+"kalaprakashika_b_26_9": {
+"domain": "muhurta",
+"event": "griha_pravesh",
+"good": {
+"house_empty": [
+8
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_26_10": {
+"domain": "note",
+"reason": "principle: these muhurtas should also suit the wife",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_27_1": {
+"domain": "note",
+"reason": "ideal of kingship; no condition",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_27_2": {
+"domain": "remedy",
+"target": {
+"condition": "coronation"
+},
+"steps": [
+{
+"text": "bright half, flawless day; forenoon Vedic blessings with gifts of gold",
+"kind": "ritual",
+"cost": "costly"
+},
+{
+"text": "crowning with music, then salutation to Vishnu, priests and elders",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_27_3": {
+"domain": "muhurta",
+"event": "taking_office",
+"good": {
+"nakshatra": [
+"Ashwini",
+"Rohini",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Uttara Phalguni",
+"Hasta",
+"Anuradha",
+"Uttara Ashadha",
+"Shravana",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_27_4": {
+"domain": "muhurta",
+"event": "taking_office",
+"good": {
+"paksha": "shukla",
+"tithi": [
+1,
+3,
+5,
+7,
+11,
+13,
+15,
+2,
+10
+],
+"house_empty": [
+8
+],
+"malefics_in": [
+3,
+6,
+11
+]
+},
+"bad": {
+"lagna": [
+"Libra",
+"Scorpio",
+"Virgo",
+"Capricorn"
+],
+"tithi": [
+9
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_27_5": {
+"domain": "muhurta",
+"event": "meeting_authority",
+"good": {
+"nakshatra": [
+"Ashwini",
+"Rohini",
+"Mrigashira",
+"Pushya",
+"Uttara Phalguni",
+"Hasta",
+"Chitra",
+"Anuradha",
+"Shravana",
+"Dhanishta",
+"Revati"
+],
+"lagna": [
+"Taurus",
+"Leo",
+"Scorpio",
+"Aquarius"
+],
+"paksha": "shukla",
+"vara": [
+"Sunday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"bad": {
+"tithi": [
+4,
+9,
+14
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_27_6": {
+"domain": "muhurta",
+"event": "meeting_authority",
+"good": {
+"lagna": [
+"Gemini",
+"Virgo"
+],
+"other": [
+"vargottama Jupiter in lagna",
+"Moon sign vasya to own moon sign",
+"day star vasya to ruler star"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_27_7": {
+"domain": "muhurta",
+"event": "first_vehicle_ride",
+"good": {
+"nakshatra": [
+"Ashwini",
+"Rohini",
+"Mrigashira",
+"Punarvasu",
+"Magha",
+"Uttara Phalguni",
+"Hasta",
+"Chitra",
+"Swati",
+"Anuradha",
+"Uttara Ashadha",
+"Shravana",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"bad": {
+"tithi": [
+1,
+6,
+11,
+15
+],
+"vara": [
+"Sunday",
+"Tuesday"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_27_8": {
+"domain": "muhurta",
+"event": "taking_up_arms",
+"good": {
+"nakshatra": [
+"Ashwini",
+"Bharani",
+"Krittika",
+"Ardra",
+"Ashlesha",
+"Magha",
+"Purva Phalguni",
+"Chitra",
+"Jyeshtha",
+"Shatabhisha",
+"Revati"
+],
+"tithi": [
+4,
+9,
+14
+],
+"karana": [
+"Vishti"
+],
+"vara": [
+"Sunday",
+"Tuesday",
+"Thursday"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_27_9": {
+"domain": "muhurta",
+"event": "first_revenue",
+"good": {
+"nakshatra": [
+"Mrigashira",
+"Punarvasu",
+"Uttara Phalguni",
+"Hasta",
+"Chitra",
+"Swati",
+"Shravana",
+"Dhanishta",
+"Shatabhisha"
+],
+"vara": [
+"Thursday",
+"Wednesday",
+"Friday"
+],
+"house_empty": [
+8
+]
+},
+"bad": {
+"tithi": [
+1,
+4,
+8,
+9,
+14,
+15,
+30
+],
+"lagna": [
+"Aries",
+"Scorpio",
+"Aquarius"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_27_10": {
+"domain": "muhurta",
+"event": "paying_tribute",
+"good": {
+"nakshatra": [
+"Mrigashira",
+"Pushya",
+"Uttara Phalguni",
+"Anuradha",
+"Shravana",
+"Shatabhisha"
+],
+"lagna": [
+"Taurus",
+"Leo",
+"Scorpio",
+"Aquarius"
+],
+"vara": [
+"Sunday",
+"Wednesday",
+"Thursday",
+"Saturday"
+]
+},
+"bad": {
+"tithi": [
+4,
+9,
+14
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_27_11": {
+"domain": "muhurta",
+"event": "elephant",
+"good": {
+"nakshatra": [
+"Ashwini",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Magha",
+"Uttara Phalguni",
+"Hasta",
+"Anuradha",
+"Uttara Ashadha",
+"Shravana",
+"Dhanishta",
+"Uttara Bhadrapada"
+],
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"weight": 1.0,
+"note": "first goad: Saturday with Capricorn or Aquarius rising",
+"advisable": false
+},
+"kalaprakashika_b_27_12": {
+"domain": "muhurta",
+"event": "elephant_stable",
+"good": {
+"other": [
+"Sun exalted or own sign",
+"Jupiter, Venus or Moon well placed in lagna",
+"Moon in benefic navamsa"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_27_13": {
+"domain": "muhurta",
+"event": "horse",
+"good": {
+"nakshatra": [
+"Ashwini",
+"Krittika",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Uttara Bhadrapada",
+"Hasta",
+"Swati",
+"Vishakha",
+"Anuradha",
+"Dhanishta"
+]
+},
+"weight": 1.0,
+"note": "Shatabhisha rules mares, Ashwini horses",
+"advisable": false
+},
+"kalaprakashika_b_27_14": {
+"domain": "muhurta",
+"event": "animal_purchase",
+"good": {
+"animal_star": {
+"sheep": [
+"Krittika",
+"Pushya"
+],
+"elephant": [
+"Bharani",
+"Revati"
+]
+},
+"other": [
+"benefic sign and amsa rising"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_27_15": {
+"domain": "note",
+"reason": "definitions of settlement types; no condition",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_27_16": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"town_quarters": {
+"E": "potters",
+"W": "meat sellers",
+"N": "oil sellers",
+"NE": "flower sellers",
+"outside": "painters",
+"SW": "caste group (historical)"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"note": "caste-based layout; not for client use",
+"advisable": false
+},
+"kalaprakashika_b_28_1": {
+"domain": "muhurta",
+"event": "deity_installation",
+"good": {
+"ayana": "uttarayana",
+"paksha": "shukla",
+"other": [
+"Jupiter and Venus strong and not combust",
+"Moon strong in benefic star"
+]
+},
+"bad": {
+"month": [
+"Magha"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_28_2": {
+"domain": "muhurta",
+"event": "deity_installation",
+"good": {
+"nakshatra": [
+"Rohini",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Uttara Phalguni",
+"Hasta",
+"Swati",
+"Uttara Ashadha",
+"Uttara Bhadrapada"
+]
+},
+"effect": "middling Ashwini, Chitra, Anuradha, Mula, Shravana, Dhanishta",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_28_3": {
+"domain": "muhurta",
+"event": "deity_installation",
+"good": {
+"tithi": [
+1,
+3,
+5,
+7,
+11,
+13,
+15,
+2,
+6,
+10
+],
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"bad": {
+"tithi": [
+9
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_28_4": {
+"domain": "muhurta",
+"event": "deity_installation",
+"good": {
+"lagna": [
+"Taurus",
+"Leo",
+"Scorpio",
+"Aquarius"
+]
+},
+"bad": {
+"lagna": [
+"Aries",
+"Cancer",
+"Libra",
+"Capricorn"
+]
+},
+"weight": 1.0,
+"note": "dual sign for a goddess",
+"advisable": true
+},
+"kalaprakashika_b_28_5": {
+"domain": "muhurta",
+"event": "deity_installation",
+"good": {
+"moon_sign": [
+"Taurus"
+]
+},
+"bad": {
+"moon_sign": [
+"Scorpio"
+]
+},
+"effect": "friendly sign gains; hostile sign enemies",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_28_6": {
+"domain": "muhurta",
+"event": "deity_installation",
+"bad": {
+"planet_in": [
+[
+"Sun",
+1
+],
+[
+"Mars",
+1
+],
+[
+"Rahu",
+1
+],
+[
+"Moon",
+1
+],
+[
+"Saturn",
+1
+]
+]
+},
+"effect": "devastation of the locality",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_28_7": {
+"domain": "muhurta",
+"event": "deity_installation",
+"good": {
+"planet_in": [
+[
+"Sun",
+3
+],
+[
+"Moon",
+3
+],
+[
+"Mars",
+3
+],
+[
+"Mercury",
+3
+],
+[
+"Jupiter",
+3
+],
+[
+"Venus",
+3
+],
+[
+"Saturn",
+3
+],
+[
+"Jupiter",
+2
+],
+[
+"Venus",
+2
+],
+[
+"Mercury",
+2
+],
+[
+"Jupiter",
+4
+],
+[
+"Venus",
+4
+],
+[
+"Mercury",
+4
+],
+[
+"Jupiter",
+5
+],
+[
+"Venus",
+5
+],
+[
+"Mercury",
+5
+],
+[
+"Sun",
+6
+],
+[
+"Mars",
+6
+],
+[
+"Saturn",
+6
+]
+]
+},
+"bad": {
+"planet_in": [
+[
+"Sun",
+2
+],
+[
+"Mars",
+2
+],
+[
+"Saturn",
+2
+],
+[
+"Sun",
+4
+],
+[
+"Mars",
+4
+],
+[
+"Saturn",
+4
+],
+[
+"Sun",
+5
+],
+[
+"Mars",
+5
+],
+[
+"Saturn",
+5
+],
+[
+"Moon",
+5
+],
+[
+"Jupiter",
+6
+],
+[
+"Moon",
+6
+],
+[
+"Venus",
+6
+]
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_28_8": {
+"domain": "muhurta",
+"event": "deity_installation",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+7
+],
+[
+"Moon",
+7
+]
+]
+},
+"bad": {
+"planet_in": [
+[
+"Sun",
+7
+],
+[
+"Saturn",
+7
+],
+[
+"Mercury",
+7
+],
+[
+"Mars",
+7
+],
+[
+"Venus",
+7
+]
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_28_9": {
+"domain": "muhurta",
+"event": "deity_installation",
+"good": {
+"house_empty": [
+8
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_28_10": {
+"domain": "muhurta",
+"event": "deity_installation",
+"good": {
+"benefics_in": [
+9,
+10,
+11
+],
+"planet_in": [
+[
+"Jupiter",
+12
+],
+[
+"Mercury",
+12
+]
+],
+"house_empty": [
+12
+]
+},
+"bad": {
+"malefics_in": [
+9,
+10
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_28_11": {
+"domain": "muhurta",
+"event": "deity_installation",
+"bad": {
+"other": [
+"end of ayana/year/tithi/star",
+"vedha stars",
+"Vyatipata",
+"eclipse",
+"shunya month/day/sign",
+"Shadasitimukha",
+"halo round Sun or Moon",
+"Sun not seen"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_1": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"sun_sign": [
+"Pisces",
+"Cancer",
+"Scorpio"
+],
+"other": [
+"Mars, Venus or Mercury retrograde or combust"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_2": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"sun_sign_middle": [
+"Leo",
+"Cancer"
+]
+},
+"effect": "disease, seven years without peace",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_3": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"paksha": "shukla"
+},
+"bad": {
+"paksha": "krishna"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_4": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"nakshatra": [
+"Mrigashira",
+"Pushya",
+"Hasta",
+"Anuradha",
+"Dhanishta",
+"Shravana",
+"Revati",
+"Ashwini"
+]
+},
+"effect": "middling Rohini, Punarvasu, Uttara Phalguni, Chitra, Mula, Uttara Ashadha, Shatabhisha",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_5": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"nakshatra": [
+"Bharani",
+"Krittika",
+"Ardra",
+"Ashlesha",
+"Magha",
+"Purva Phalguni",
+"Swati",
+"Vishakha",
+"Jyeshtha",
+"Purva Ashadha",
+"Purva Bhadrapada"
+],
+"tara_from_birth": [
+1
+]
+},
+"effect": "usable after ghatikas",
+"data": {
+"Krittika": 13,
+"Bharani": 7,
+"Magha": 14,
+"Purvas": 16,
+"Swati/Ashlesha/Vishakha/Ardra/Jyeshtha/janma": 14
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_6": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"tithi": [
+2,
+3,
+5,
+7,
+10,
+11,
+13
+]
+},
+"bad": {
+"tithi": [
+1,
+4,
+6,
+8,
+9,
+12,
+14,
+15,
+30
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_7": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"vara": [
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"lagna": [
+"Taurus",
+"Cancer",
+"Leo",
+"Libra",
+"Sagittarius"
+],
+"navamsa_lord": [
+"Mercury",
+"Jupiter",
+"Venus"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_8": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"nakshatra": [
+"Ardra",
+"Ashlesha",
+"Purva Ashadha",
+"Swati",
+"Vishakha",
+"Bharani",
+"Magha",
+"Krittika",
+"Purva Bhadrapada",
+"Jyeshtha",
+"Purva Phalguni"
+]
+},
+"effect": "misery, hunger, injury, wounds, danger, roaming, fever, no safe return",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_9": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"yoga": [
+"Vyatipata"
+],
+"other": [
+"Sankranti",
+"eclipse day"
+]
+},
+"effect": "health harm, wandering, confinement",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_10": {
+"domain": "omen",
+"observe": "wind against direction, halo round Sun/Moon, overcast sunless day, rain at start",
+"cond": {
+"event": "travel start"
+},
+"effect": "troubles, hunger, helplessness, hard return",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_11": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"tithi": [
+2,
+3,
+5,
+7,
+10,
+11,
+13
+]
+},
+"bad": {
+"tithi": [
+1,
+4,
+6,
+8,
+9,
+12,
+14,
+30,
+15
+]
+},
+"effect": "per-tithi results",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_12": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"paksha_tithi": [
+[
+"shukla",
+1
+],
+[
+"krishna",
+14
+]
+]
+},
+"effect": "loss of property, hard return",
+"weight": 1.0,
+"note": "some add 6, 8, 12",
+"advisable": true
+},
+"kalaprakashika_b_29_13": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"vara": [
+"Thursday",
+"Friday"
+]
+},
+"bad": {
+"vara": [
+"Sunday",
+"Monday",
+"Tuesday",
+"Wednesday",
+"Saturday"
+]
+},
+"effect": "per-weekday results",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_14": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"lagna": [
+"Taurus",
+"Cancer",
+"Leo",
+"Libra",
+"Sagittarius"
+]
+},
+"bad": {
+"lagna": [
+"Aries",
+"Gemini",
+"Virgo",
+"Scorpio",
+"Capricorn",
+"Aquarius",
+"Pisces"
+]
+},
+"weight": 1.0,
+"note": "Kalamrita differs on Aries and Pisces",
+"advisable": false
+},
+"kalaprakashika_b_29_15": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"lagna_from_moon": [
+1,
+2,
+3,
+6,
+11
+]
+},
+"bad": {
+"lagna_from_moon": [
+4,
+5,
+7,
+8,
+9,
+10,
+12
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_16": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"lagna_from_birth_lagna": [
+10
+]
+},
+"bad": {
+"lagna_from_birth_lagna": [
+1,
+5,
+9
+]
+},
+"effect": "7th pain then happiness; others as from moon sign",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_17": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"lagna_from_sun": [
+-1
+]
+},
+"bad": {
+"lagna_from_sun": [
+0,
+1
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_18": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"lagna": [
+"Gemini",
+"Leo",
+"Virgo",
+"Libra",
+"Scorpio",
+"Aquarius"
+]
+},
+"bad": {
+"lagna": [
+"Aries",
+"Taurus",
+"Cancer",
+"Sagittarius",
+"Capricorn",
+"Pisces"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_19": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"nakshatra_shoola": {
+"west": [
+"Jyeshtha",
+"Shravana",
+"Rohini",
+"Pushya"
+],
+"south": [
+"Magha",
+"Ashwini"
+],
+"north": [
+"Hasta",
+"Uttara Phalguni"
+],
+"SE": [
+"Jyeshtha"
+],
+"SW": [
+"Purva Bhadrapada"
+],
+"NW": [
+"Rohini"
+],
+"NE": [
+"Uttara Phalguni"
+]
+}
+},
+"weight": 1.0,
+"note": "as printed",
+"advisable": true
+},
+"kalaprakashika_b_29_20": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"vara_direction": {
+"Tuesday": "SE",
+"Wednesday": "SW",
+"Saturday": "NW"
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_21": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"lagna_direction": {
+"east": "Aries",
+"south": "Cancer",
+"west": "Libra",
+"north": "Capricorn"
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_22": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"lagna": "own/friend/exaltation sign of birth lagna lord"
+},
+"bad": {
+"lagna": "enemy/debilitation sign of birth lagna lord"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_23": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"navamsa_lord": [
+"Mercury",
+"Jupiter",
+"Venus"
+]
+},
+"bad": {
+"navamsa_lord": [
+"Sun",
+"Moon",
+"Mars",
+"Saturn"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_24": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"conveyance_by_direction": {
+"east": "elephant",
+"south": "car",
+"west": "horse",
+"north": "palanquin"
+}
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_25": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"moon_with": [
+"Mercury",
+"Jupiter",
+"Venus",
+"Rahu",
+"Sun",
+"Saturn",
+"Mars",
+"Ketu"
+]
+},
+"effect": "quarrels, wife, disease, disappointment, upheaval",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_26": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Venus",
+1
+]
+]
+},
+"effect": "profitable both ways",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_27": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"yogini": [
+"behind",
+"right"
+]
+},
+"bad": {
+"yogini": [
+"front",
+"left"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_28": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"yogini_shukla": {
+"E": [
+1,
+11
+],
+"SE": [
+3,
+13
+],
+"S": [
+5,
+15
+],
+"SW": [
+4,
+14
+],
+"W": [
+6
+],
+"NW": [
+7
+],
+"N": [
+2,
+12
+],
+"NE": [
+8
+],
+"sky": [
+9
+],
+"earth": [
+10
+]
+}
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_29": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"yogini_krishna": {
+"E": [
+6
+],
+"SE": [
+8
+],
+"S": [
+10
+],
+"SW": [
+9
+],
+"W": [
+1,
+11
+],
+"NW": [
+2,
+12
+],
+"N": [
+7
+],
+"NE": [
+3,
+13
+],
+"sky": [
+4,
+14
+],
+"earth": [
+5,
+30
+]
+}
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_30": {
+"domain": "method",
+"maps_to": "engine/muhurta.py",
+"status": "not_built",
+"needs": "yatra chakra yamas (8 x 1.5 h)",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_31": {
+"domain": "method",
+"maps_to": "engine/muhurta.py",
+"status": "not_built",
+"needs": "yatra chakra lord movement through fixed and dual signs",
+"data": {
+"order": [
+"Sun",
+"Mars",
+"Jupiter",
+"Mercury",
+"Venus",
+"Saturn",
+"Moon",
+"Rahu"
+],
+"start": "Pisces"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_32": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"yama_lord_direction": {
+"Sun": "E",
+"Venus": "SE",
+"Mars": "S",
+"Rahu": "SW",
+"Saturn": "W",
+"Moon": "NW",
+"Mercury": "N",
+"Jupiter": "NE"
+}
+},
+"effect": "victory over rivals",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_33": {
+"domain": "method",
+"maps_to": "engine/muhurta.py",
+"status": "partial",
+"data": {
+"Sun": "E",
+"Venus": "SE",
+"Mars": "S",
+"Rahu": "SW",
+"Saturn": "W",
+"Moon": "NW",
+"Mercury": "N",
+"Jupiter": "NE"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_34": {
+"domain": "method",
+"maps_to": "engine/muhurta.py",
+"status": "not_built",
+"needs": "nakshatra purusha body map from birth star",
+"data": {
+"face": 3,
+"eyes": 4,
+"neck": 4,
+"hands": 6,
+"sides": 2,
+"legs": 8
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_35": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"star_held_by": "Mars"
+},
+"effect": "injury to body part of that star",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_36": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"nakshatra": [
+"Purva Phalguni",
+"Purva Ashadha",
+"Purva Bhadrapada",
+"Bharani",
+"Jyeshtha",
+"Ashlesha",
+"Ardra"
+]
+},
+"effect": "danger beyond tenth mile",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_37": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"tithi_shoola": {
+"E": [
+1,
+9
+],
+"N": [
+2,
+10
+],
+"SE": [
+3,
+11
+],
+"SW": [
+4,
+12
+],
+"S": [
+5,
+13
+],
+"W": [
+6,
+14
+],
+"NW": [
+7,
+15
+],
+"NE": [
+8,
+30
+]
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_38": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"vara_shoola": {
+"E": [
+"Monday",
+"Saturday"
+],
+"S": [
+"Thursday"
+],
+"W": [
+"Sunday",
+"Friday"
+],
+"N": [
+"Tuesday",
+"Wednesday"
+]
+}
+},
+"data": {
+"usable_after_ghatikas": {
+"Monday": 8,
+"Saturday": 8,
+"Thursday": 22,
+"Sunday": 15,
+"Friday": 15,
+"Tuesday": 12,
+"Wednesday": 12
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_39": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"chandra_kantaka": {
+"fire": "W",
+"earth": "N",
+"air": "E",
+"water": "S"
+}
+},
+"weight": 1.0,
+"note": "Moon in the rising sign",
+"advisable": true
+},
+"kalaprakashika_b_29_40": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"by_direction": {
+"E": [
+"Pushya",
+"Mrigashira"
+],
+"S": [
+"Hasta",
+"Chitra"
+],
+"W": [
+"Shravana",
+"Anuradha"
+],
+"N": [
+"Dhanishta",
+"Ashwini",
+"Shravana"
+]
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_41": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"tithi_group_direction": {
+"E": "Nanda",
+"S": "Bhadra",
+"W": "Jaya",
+"N": "Purna"
+},
+"tithi": [
+30,
+4,
+9,
+14
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_42": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"vara_direction": {
+"E": [
+"Tuesday"
+],
+"S": [
+"Monday",
+"Saturday"
+],
+"W": [
+"Wednesday",
+"Thursday"
+],
+"N": [
+"Friday"
+]
+}
+},
+"weight": 1.5,
+"advisable": false
+},
+"kalaprakashika_b_29_43": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"direction_block": {
+"E": [
+[
+"Sun",
+1
+]
+],
+"SE": [
+[
+"Venus",
+11
+],
+[
+"Venus",
+12
+]
+],
+"S": [
+[
+"Mars",
+10
+]
+],
+"SW": [
+[
+"Rahu",
+8
+],
+[
+"Rahu",
+9
+]
+]
+}
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_44": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"direction_block": {
+"W": [
+[
+"Mercury",
+7
+]
+],
+"NW": [
+[
+"Moon",
+5
+],
+[
+"Moon",
+6
+]
+],
+"N": [
+[
+"Mercury",
+4
+]
+],
+"NE": [
+[
+"Jupiter",
+2
+]
+]
+}
+},
+"weight": 1.0,
+"note": "W with Mercury in 7th as printed",
+"advisable": false
+},
+"kalaprakashika_b_29_45": {
+"domain": "note",
+"reason": "continuation: neglect of the direction blocks brings disaster (see 29_43, 29_44)",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_46": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"guna_period_signs": {
+"sattva": [
+"Pisces",
+"Virgo",
+"Cancer",
+"Sagittarius"
+],
+"rajas": [
+"Taurus",
+"Scorpio",
+"Libra",
+"Aries"
+],
+"tamas": [
+"Gemini",
+"Leo",
+"Aquarius",
+"Capricorn"
+]
+}
+},
+"weight": 1.0,
+"note": "period table not in corpus",
+"advisable": true
+},
+"kalaprakashika_b_29_47": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"formula": "tithi*2/6, vara*3/8, star*4/6 exact division"
+},
+"effect": "illness, intimidation, affliction, disaster",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_48": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"sun_to_moon_stars_mod7": [
+1,
+4,
+5
+]
+},
+"bad": {
+"sun_to_moon_stars_mod7": [
+2,
+6,
+3,
+0
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_49": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"panchaka": "(tithi+vara+star+lagna + 15/12/10/8/4) mod 9 == 5"
+},
+"effect": "illness, fire, royal trouble, theft, disaster",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_50": {
+"domain": "note",
+"reason": "conduct before setting out",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_51": {
+"domain": "note",
+"reason": "conduct: breath and first step",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_52": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"breath_direction": {
+"left": [
+"E",
+"N"
+],
+"right": [
+"W",
+"S"
+]
+}
+},
+"effect": "fear of theft, risk to life",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_53": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"other": [
+"Moon strong, dignified, free of malefic aspect"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_54": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"other": [
+"equinox day"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_55": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"alt": [
+"Moon in 3/6/9/12 with Jupiter in kendra",
+"start Anuradha, halt Jyeshtha, resume Mula (likewise Mrigashira/Pushya, Hasta/Vishakha)",
+"Moon in lagna with Jupiter or Venus in kendra"
+]
+},
+"weight": 1.5,
+"advisable": false
+},
+"kalaprakashika_b_29_56": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"alt": [
+[
+[
+"Jupiter",
+1
+]
+],
+[
+[
+"Moon",
+7
+],
+[
+"Venus",
+5
+],
+[
+"Mercury",
+5
+]
+],
+[
+[
+"Venus",
+1
+],
+[
+"Mercury",
+2
+],
+[
+"Sun",
+3
+]
+]
+]
+},
+"weight": 1.0,
+"note": "first: Moon not in 8th",
+"advisable": false
+},
+"kalaprakashika_b_29_57": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"alt": [
+"Mercury 4th with Jupiter in 2nd, 7th or trine",
+"Jupiter in lagna cancels malefics in 8th",
+"benefics in kendras or trines"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_58": {
+"domain": "muhurta",
+"event": "travel",
+"good": {
+"alt": [
+"benefics 2nd and 11th with Sun 10th",
+"Jupiter lagna, malefics 3/6/11, Venus not 7th"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_59": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"kendra": "no benefic or malefics present"
+},
+"effect": "mixed when both",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_60": {
+"domain": "muhurta",
+"event": "travel_women",
+"bad": {
+"sun_sign": [
+"Cancer",
+"Virgo",
+"Aquarius"
+],
+"vara": [
+"Friday",
+"Wednesday"
+],
+"tithi": [
+1
+],
+"nakshatra": [
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada"
+],
+"venus_direction": [
+"front",
+"left"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_61": {
+"domain": "note",
+"reason": "exceptions to Venus-in-front rule (famine, unrest, wedding, sacrifice, in-town)",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_62": {
+"domain": "note",
+"reason": "exceptions to Venus-in-front rule (distance, protecting dependants, wife with husband)",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_63": {
+"domain": "remedy",
+"target": {
+"condition": "Venus in front at travel"
+},
+"steps": [
+{
+"text": "give a white horse, white cloth, a real pearl and silver to Brahmanas",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_64": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"venus_direction": [
+"front"
+],
+"who": "bride first going to husband home"
+},
+"weight": 1.0,
+"note": "some gotras exempt; Venus own/friend sign harmless",
+"advisable": false
+},
+"kalaprakashika_b_29_65": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"wife_pregnancy_month": [
+6,
+8
+],
+"month": [
+"Ashadha"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_66": {
+"domain": "remedy",
+"target": {
+"condition": "no good travel time available"
+},
+"steps": [
+{
+"text": "set out a few steps at a good moment and stay nearby, or send ahead a token (cloth, stick, umbrella, rosary, book, mirror, seat)",
+"kind": "ritual",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_67": {
+"domain": "remedy",
+"target": {
+"condition": "symbolic departure done"
+},
+"steps": [
+{
+"text": "leave within a week; redo if rain or storm intervenes",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_68": {
+"domain": "method",
+"maps_to": "engine/muhurta.py",
+"status": "not_built",
+"data": {
+"angula": "8 grains",
+"hasta": 24,
+"danda": 4,
+"krosa": 2000,
+"yojana": 4
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_69": {
+"domain": "omen",
+"observe": "maiden, cow, gems, flowers, curd, horse, Brahmanas, fire, two water pots, bull, lotus, sandal, grain, food, a corpse, white garland, weapons met at departure",
+"cond": {
+"event": "travel"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_70": {
+"domain": "omen",
+"observe": "mother with baby, cow with calf, conch, meat, ghee, milk, words go/win",
+"cond": {
+"event": "travel"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_71": {
+"domain": "omen",
+"observe": "whey, oiled/dishevelled person, ascetic, oil seller, red flowers, wet clothes, pig, hare, snake, salt, tripping, torn cloth, falling, weeping, words come/stop, quarrel, wailing",
+"cond": {
+"event": "travel"
+},
+"effect": "postpone journey",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_72": {
+"domain": "omen",
+"observe": "snake/cat, birds, sneeze, hare, number of Brahmanas or Sudras met",
+"cond": {
+"event": "travel"
+},
+"effect": "postpone 6 months / 3 days / 1 day / abandon; counts mixed",
+"weight": 1.0,
+"note": "caste-based count rule kept as text; not for client use",
+"advisable": false
+},
+"kalaprakashika_b_29_73": {
+"domain": "omen",
+"observe": "sneezing at departure; cow or buffalo sneeze",
+"cond": {
+"event": "travel"
+},
+"effect": "bad; bloodshed; disaster",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_74": {
+"domain": "remedy",
+"target": {
+"condition": "unpleasant voice at departure"
+},
+"steps": [
+{
+"text": "pause and do five or six pranayamas; sixteen if repeated; cancel if a third time",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_75": {
+"domain": "omen",
+"observe": "persons passing on the left",
+"cond": {
+"event": "travel"
+},
+"effect": "success, sooner or later",
+"weight": 1.0,
+"note": "varna by complexion; not for client use",
+"advisable": false
+},
+"kalaprakashika_b_29_76": {
+"domain": "omen",
+"observe": "dog urinating on rubbish, stick or wood",
+"cond": {
+"event": "travel"
+},
+"effect": "money loss, intimidation",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_77": {
+"domain": "muhurta",
+"event": "return_home",
+"bad": {
+"day_after_start": [
+8
+],
+"month_after_start": [
+9
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_78": {
+"domain": "muhurta",
+"event": "return_home",
+"good": {
+"lagna": [
+"Taurus",
+"Gemini",
+"Leo",
+"Virgo",
+"Sagittarius",
+"Aquarius",
+"Pisces"
+]
+},
+"bad": {
+"lagna": [
+"Aries",
+"Cancer",
+"Libra",
+"Scorpio",
+"Capricorn"
+]
+},
+"weight": 1.0,
+"note": "Scorpio with a benefic: gain",
+"advisable": false
+},
+"kalaprakashika_b_29_79": {
+"domain": "muhurta",
+"event": "moving_cattle",
+"good": {
+"nakshatra": [
+"Bharani",
+"Krittika",
+"Rohini",
+"Ashlesha",
+"Magha",
+"Purva Phalguni",
+"Uttara Phalguni",
+"Chitra",
+"Vishakha",
+"Shravana",
+"Shatabhisha",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"weight": 1.0,
+"note": "some reject Rohini",
+"advisable": true
+},
+"kalaprakashika_b_29_80": {
+"domain": "muhurta",
+"event": "moving_cattle",
+"bad": {
+"nakshatra": [
+"Punarvasu",
+"Anuradha",
+"Swati"
+]
+},
+"effect": "lameness, eye disease, illness",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_81": {
+"domain": "muhurta",
+"event": "moving_cattle",
+"bad": {
+"combo": [
+[
+"Friday",
+"Shravana"
+],
+[
+"Wednesday",
+"Rohini"
+],
+[
+14,
+"Chitra"
+],
+[
+15,
+"Uttara Phalguni"
+],
+[
+30,
+"Uttara Ashadha"
+]
+]
+},
+"weight": 1.0,
+"note": "pairing per text \"respectively\"; Uttara Bhadrapada unpaired",
+"advisable": true
+},
+"kalaprakashika_b_29_82": {
+"domain": "note",
+"reason": "scope: travel rules also for boat travel",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_29_83": {
+"domain": "muhurta",
+"event": "military_campaign",
+"good": {
+"alt": [
+[
+[
+"Venus",
+1
+],
+[
+"Sun",
+11
+],
+[
+"Moon",
+4
+]
+],
+"Pisces lagna with Venus",
+"Cancer lagna with Moon in Taurus"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_29_84": {
+"domain": "muhurta",
+"event": "military_campaign",
+"good": {
+"alt": [
+"Cancer lagna with Jupiter and Moon in 11th",
+"benefics in kendras/trines with Sun or Moon in 11th",
+"vargottama Venus or benefics"
+]
+},
+"effect": "enemies crushed",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_30_1": {
+"domain": "muhurta",
+"event": "illness_onset",
+"good": {
+"course_days": {
+"Ashwini": 9,
+"Bharani": 5,
+"Krittika": 7,
+"Rohini": 21,
+"Mrigashira": "5 or 9"
+}
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_30_2": {
+"domain": "muhurta",
+"event": "illness_onset",
+"good": {
+"course_days": {
+"Punarvasu": 7,
+"Pushya": 8,
+"Purva Phalguni": 21,
+"Uttara Phalguni": 9,
+"Hasta": 7
+}
+},
+"bad": {
+"nakshatra": [
+"Ardra",
+"Ashlesha",
+"Magha"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_30_3": {
+"domain": "muhurta",
+"event": "illness_onset",
+"good": {
+"course_days": {
+"Chitra": 8,
+"Swati": "10 or 45",
+"Vishakha": 25,
+"Anuradha": 10,
+"Jyeshtha": 12,
+"Mula": 10,
+"Purva Ashadha": 8,
+"Uttara Ashadha": 30
+}
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_30_4": {
+"domain": "muhurta",
+"event": "illness_onset",
+"good": {
+"course_days": {
+"Shravana": 8,
+"Dhanishta": 10,
+"Uttara Bhadrapada": 15,
+"Revati": 8
+}
+},
+"bad": {
+"nakshatra": [
+"Shatabhisha",
+"Purva Bhadrapada"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_30_5": {
+"domain": "muhurta",
+"event": "illness_onset",
+"bad": {
+"vara": [
+"Sunday",
+"Tuesday",
+"Saturday"
+],
+"tithi": [
+4,
+6,
+8,
+9,
+12,
+14,
+30
+]
+},
+"effect": "ends badly",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_30_6": {
+"domain": "muhurta",
+"event": "illness_onset",
+"bad": {
+"karana": [
+"Vishti",
+"Shakuni",
+"Chatushpada",
+"Naga",
+"Kimstughna"
+],
+"tara_from_birth": [
+1,
+3,
+5,
+7,
+10,
+19
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_30_7": {
+"domain": "muhurta",
+"event": "critical_days",
+"bad": {
+"chandrashtama": true,
+"tara_from_birth": [
+1,
+22
+],
+"vara": [
+"Tuesday",
+"Saturday",
+"Sunday"
+],
+"other": [
+"dagdha yoga",
+"88th pada from natal Moon",
+"vishanadi",
+"twilight"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_31_1": {
+"domain": "muhurta",
+"event": "medical_treatment",
+"good": {
+"nakshatra": [
+"Ashwini",
+"Rohini",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada",
+"Hasta",
+"Chitra",
+"Swati",
+"Anuradha",
+"Shravana",
+"Dhanishta",
+"Shatabhisha",
+"Revati"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_31_2": {
+"domain": "muhurta",
+"event": "medical_treatment",
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"nakshatra": [
+"Hasta",
+"Ashwini",
+"Chitra",
+"Punarvasu"
+],
+"lagna": [
+"Aries",
+"Cancer",
+"Libra",
+"Capricorn"
+]
+},
+"weight": 1.0,
+"note": "typhoid: Sunday, rikta tithi, Ardra/Bharani/Vishakha/Anuradha",
+"advisable": false
+},
+"kalaprakashika_b_31_3": {
+"domain": "muhurta",
+"event": "medical_treatment",
+"good": {
+"ugra_yoga": {
+"3": [
+"Rohini"
+],
+"8": [
+"Rohini",
+"Uttara Phalguni"
+],
+"4": [
+"Uttara Phalguni"
+],
+"5": [
+"Shravana"
+],
+"6": [
+"Mrigashira"
+],
+"7": [
+"Revati"
+],
+"9": [
+"Krittika"
+],
+"10": [
+"Pushya",
+"Rohini"
+],
+"12": [
+"Anuradha"
+],
+"11": [
+"Krittika",
+"Magha"
+],
+"13": [
+"Uttara Phalguni"
+]
+}
+},
+"weight": 1.0,
+"note": "tithi -> star; 3rd also Anuradha",
+"advisable": false
+},
+"kalaprakashika_b_31_4": {
+"domain": "muhurta",
+"event": "medical_treatment",
+"good": {
+"rheumatism": {
+"vara": "Thursday",
+"nakshatra": [
+"Shravana",
+"Ashlesha",
+"Ashwini"
+],
+"tithi": [
+3,
+8,
+13
+]
+}
+},
+"weight": 1.0,
+"note": "other disorders not detailed in corpus",
+"advisable": false
+},
+"kalaprakashika_b_31_5": {
+"domain": "muhurta",
+"event": "medical_treatment",
+"good": {
+"wind_phlegm": {
+"vara": "Tuesday",
+"nakshatra": [
+"Bharani",
+"Krittika",
+"Ardra"
+]
+},
+"leprosy": "malefic day/sign with malefic in 8th",
+"ascites": "Tuesday with harsh stars",
+"phthisis": "sadharana star aspected by retrograde planet"
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_31_6": {
+"domain": "muhurta",
+"event": "chronic_treatment",
+"good": {
+"lagna": [
+"Gemini",
+"Virgo",
+"Sagittarius",
+"Pisces"
+]
+},
+"bad": {
+"lagna": [
+"Taurus",
+"Leo",
+"Scorpio",
+"Aquarius"
+]
+},
+"weight": 1.0,
+"note": "movable sign with Sun and Moon also good",
+"advisable": false
+},
+"kalaprakashika_b_31_7": {
+"domain": "muhurta",
+"event": "surgery",
+"good": {
+"vara": [
+"Tuesday",
+"Saturday"
+],
+"house_empty": [
+8
+],
+"nakshatra": [
+"Ardra",
+"Jyeshtha",
+"Ashlesha",
+"Mula"
+],
+"tithi": [
+4,
+9,
+14
+],
+"lagna": [
+"Aries",
+"Cancer",
+"Virgo",
+"Taurus"
+]
+},
+"weight": 1.0,
+"note": "Mars strong",
+"advisable": false
+},
+"kalaprakashika_b_31_8": {
+"domain": "muhurta",
+"event": "preparing_medicine",
+"good": {
+"vara": [
+"Sunday",
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"tithi": [
+4,
+6,
+8,
+9,
+14
+],
+"lagna": [
+"Aries",
+"Cancer",
+"Libra",
+"Capricorn"
+],
+"house_empty": [
+6,
+7,
+8
+]
+},
+"bad": {
+"tithi": [
+2,
+12
+],
+"karana": [
+"Vishti"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_31_9": {
+"domain": "muhurta",
+"event": "preparing_rasayana",
+"good": {
+"other": [
+"good tithi, yoga, navamsa, star, lagna",
+"Saturn, Mars, Sun in lagna or kendras for panacea"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_31_10": {
+"domain": "muhurta",
+"event": "recovery_bath",
+"good": {
+"nakshatra": [
+"Ashwini",
+"Bharani",
+"Krittika",
+"Mrigashira",
+"Ardra",
+"Pushya",
+"Purva Phalguni",
+"Hasta",
+"Chitra",
+"Vishakha",
+"Mula",
+"Purva Ashadha",
+"Purva Bhadrapada"
+],
+"vara": [
+"Tuesday",
+"Wednesday",
+"Thursday"
+]
+},
+"bad": {
+"tithi": [
+4,
+8,
+9,
+14,
+30
+],
+"chandrashtama": true
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_31_11": {
+"domain": "muhurta",
+"event": "oil_bath",
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Friday",
+"Saturday"
+]
+},
+"bad": {
+"vara": [
+"Sunday",
+"Tuesday",
+"Thursday"
+]
+},
+"effect": "heartburn, fair skin, untimely death, wealth, poverty, danger, long life",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_31_12": {
+"domain": "muhurta",
+"event": "oil_bath",
+"good": {
+"tithi": [
+2,
+3,
+5,
+7,
+10,
+13
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_31_13": {
+"domain": "muhurta",
+"event": "oil_bath",
+"bad": {
+"tithi": [
+1,
+4,
+6,
+9,
+14,
+30
+]
+},
+"weight": 1.0,
+"note": "a little ghee lessens it",
+"advisable": false
+},
+"kalaprakashika_b_31_14": {
+"domain": "muhurta",
+"event": "oil_bath",
+"good": {
+"combo": [
+[
+"Thursday",
+"Swati",
+3
+],
+[
+"Thursday",
+"Swati",
+5
+]
+]
+},
+"bad": {
+"nakshatra": [
+"Jyeshtha",
+"Uttara Phalguni",
+"Shravana",
+"Ardra"
+],
+"tara_from_birth": [
+1,
+10,
+19
+],
+"other": [
+"Sankranti"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_31_15": {
+"domain": "method",
+"maps_to": "engine/muhurta.py",
+"status": "not_built",
+"needs": "panchanga limb weights",
+"data": {
+"tithi": 1,
+"nakshatra": 4,
+"karana": 6,
+"vara": 8
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_31_16": {
+"domain": "muhurta",
+"event": "oil_bath_women",
+"good": {
+"vara": [
+"Tuesday",
+"Friday"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_32_1": {
+"domain": "muhurta",
+"event": "debt_repayment",
+"good": {
+"nakshatra": [
+"Anuradha",
+"Ashwini"
+],
+"planet_in": [
+[
+"Moon",
+1
+]
+]
+},
+"effect": "Maitra muhurta clears debts",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_32_2": {
+"domain": "muhurta",
+"event": "debt_repayment",
+"good": {
+"gulika_in_lagna": true,
+"combo": [
+[
+"Tuesday",
+9
+],
+[
+"Saturday",
+14
+],
+[
+"Sunday",
+4
+]
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_32_3": {
+"domain": "muhurta",
+"event": "debt_repayment",
+"bad": {
+"karana": [
+"Vishti"
+],
+"gulika": true,
+"vara": [
+"Sunday",
+"Tuesday",
+"Saturday"
+],
+"tithi": [
+4,
+9,
+14
+]
+},
+"effect": "debts never end",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_32_4": {
+"domain": "muhurta",
+"event": "debt_repayment",
+"good": {
+"vara": [
+"Saturday"
+],
+"pradosha": true,
+"lagna": [
+"Aries",
+"Cancer",
+"Libra",
+"Capricorn"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_32_5": {
+"domain": "muhurta",
+"event": "lending_borrowing",
+"bad": {
+"planet_in": [
+[
+"Rahu",
+1
+]
+],
+"yoga": [
+"Vyatipata"
+],
+"eclipse": true
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_32_6": {
+"domain": "muhurta",
+"event": "debt_repayment",
+"good": {
+"malefics_in": [
+8
+],
+"nakshatra_quality": "good"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_1": {
+"domain": "method",
+"maps_to": "engine/nakshatra_lore.py",
+"status": "built",
+"data": {
+"taras": [
+"Janma",
+"Sampat",
+"Vipat",
+"Kshema",
+"Pratyari",
+"Sadhaka",
+"Vadha",
+"Maitra",
+"Parama-maitra"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_2": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"tara_from_birth": [
+2,
+4,
+6,
+8,
+9
+]
+},
+"bad": {
+"tara_from_birth": [
+1,
+3,
+5,
+7
+]
+},
+"effect": "Janma health/work fail, Vipat danger, Pratyari obstacles, Vadha slaughter; others good",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_33_3": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"tara_from_birth": [
+10
+],
+"second_round_padas": {
+"12": 1,
+"14": 4,
+"16": 3
+}
+},
+"weight": 1.0,
+"note": "10th half force; third round harmless",
+"advisable": true
+},
+"kalaprakashika_b_33_4": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"tara_from_birth": [
+22
+],
+"pada_from_birth": [
+88
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_33_5": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"chandrashtama": true
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_6": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"tara_from_birth": [
+27
+]
+},
+"effect": "no shraddha, marriage, shaving, journeys",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_33_7": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"nakshatra": [
+"Bharani",
+"Krittika",
+"Ardra",
+"Ashlesha",
+"Magha",
+"Purva Phalguni",
+"Jyeshtha",
+"Purva Ashadha",
+"Purva Bhadrapada"
+],
+"tara_from_birth": [
+1,
+10,
+19
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_8": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"tithi": [
+4,
+9,
+14,
+6,
+12,
+15
+],
+"shukla": [
+1
+],
+"krishna": [
+11,
+12,
+13,
+14,
+30
+]
+},
+"weight": 1.0,
+"note": "krishna 6-10 neutral",
+"advisable": true
+},
+"kalaprakashika_b_33_9": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"vara": [
+"Saturday",
+"Sunday",
+"Tuesday"
+],
+"lagna": [
+"Aries",
+"Scorpio",
+"Capricorn",
+"Aquarius"
+]
+},
+"weight": 1.0,
+"note": "daytime of those days",
+"advisable": true
+},
+"kalaprakashika_b_33_10": {
+"domain": "method",
+"maps_to": "engine/daily.py:panchang",
+"status": "built",
+"data": {
+"bad_yogas": [
+"Vyaghata",
+"Parigha",
+"Vajra",
+"Vyatipata",
+"Vaidhriti",
+"Ganda",
+"Atiganda",
+"Shula",
+"Vishkambha"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_11": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"karana": [
+"Vishti",
+"Shakuni",
+"Chatushpada",
+"Naga",
+"Kimstughna"
+]
+},
+"weight": 1.0,
+"note": "suit violent acts only",
+"advisable": false
+},
+"kalaprakashika_b_33_12": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"pada": {
+"1": [
+"Dhanishta",
+"Hasta"
+],
+"2": [
+"Vishakha",
+"Ardra"
+],
+"3": [
+"Uttara Bhadrapada",
+"Ashlesha"
+],
+"4": [
+"Bharani",
+"Mula"
+]
+},
+"time": "day"
+},
+"effect": "dina-mrityu",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_33_13": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"pada": {
+"1": [
+"Ashlesha",
+"Uttara Bhadrapada"
+],
+"2": [
+"Bharani",
+"Mula"
+],
+"3": [
+"Uttara Phalguni",
+"Shravana"
+],
+"4": [
+"Swati",
+"Mrigashira"
+]
+},
+"time": "day"
+},
+"effect": "dina-roga",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_33_14": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"star_from_new_moon_star": [
+2,
+6,
+9,
+11,
+13,
+18,
+27
+]
+},
+"effect": "Aseevisha",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_15": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"ekargala_yoga_star": {
+"Vishkambha": "Ashwini",
+"Vyatipata": "Ashlesha",
+"Shula": "Mrigashira",
+"Parigha": "Magha",
+"Ganda": "Mula",
+"Atiganda": "Anuradha",
+"Vajra": "Pushya",
+"Vyaghata": "Punarvasu",
+"Vaidhriti": "Chitra"
+}
+},
+"weight": 1.0,
+"note": "by day; continued in 33_16",
+"advisable": false
+},
+"kalaprakashika_b_33_16": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"ekargala": "Sun and Moon stars on one line of the diagram"
+},
+"effect": "disaster",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_33_17": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"shadasitimukha": {
+"movable": 5,
+"fixed": 7,
+"dual": 9
+},
+"skip_ghatikas": 60
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_18": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"eyed_stars": "remainder 16-27"
+},
+"bad": {
+"blind_stars": "remainder 1-6",
+"one_eyed": "7-15"
+},
+"weight": 1.0,
+"note": "count padas from Purva Bhadrapada mod 27",
+"advisable": true
+},
+"kalaprakashika_b_33_19": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"blind_tithi_cycle": "from krishna 11: 9 blind, 3 one-eyed, 6 two-eyed, 3 one-eyed, 6 two-eyed, 3 one-eyed"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_20": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"blind_signs": {
+"day": [
+"Aries",
+"Taurus",
+"Leo"
+],
+"night": [
+"Gemini",
+"Cancer",
+"Virgo"
+]
+},
+"deaf": {
+"morning": [
+"Libra",
+"Scorpio"
+],
+"evening": [
+"Sagittarius",
+"Capricorn"
+],
+"midday": [
+"Cancer",
+"Virgo"
+]
+},
+"lame": {
+"twilight": [
+"Aquarius",
+"Pisces"
+]
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_21": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"two_eyed": "success"
+},
+"bad": {
+"blind": "impede",
+"deaf": "loss of property",
+"lame": "longevity harm"
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_33_22": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"moon_from_jupiter": [
+6,
+8,
+12
+]
+},
+"effect": "Sakata yoga",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_23": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"kartari": "two retrograde malefics in 2nd and 12th from lagna"
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_33_24": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"shunya_by_month": {
+"Chaitra": {
+"tithi": [
+8,
+11
+],
+"nakshatra": [
+"Rohini",
+"Ashwini"
+],
+"lagna": "Aquarius"
+},
+"Vaishakha": {
+"tithi": [
+12
+],
+"nakshatra": [
+"Chitra",
+"Swati",
+"Uttara Ashadha"
+],
+"lagna": "Pisces"
+},
+"Jyeshtha": {
+"tithi": [
+13
+],
+"nakshatra": [
+"Punarvasu"
+],
+"lagna": "Taurus"
+},
+"Ashadha": {
+"tithi": [
+6
+],
+"nakshatra": [
+"Purva Phalguni",
+"Dhanishta"
+],
+"lagna": "Gemini"
+},
+"Shravana": {
+"tithi": [
+15
+],
+"nakshatra": [
+"Purva Ashadha"
+],
+"lagna": "Aries"
+},
+"Bhadrapada": {
+"tithi": [
+7
+],
+"nakshatra": [
+"Revati",
+"Shatabhisha"
+],
+"lagna": "Virgo"
+}
+}
+},
+"weight": 1.0,
+"note": "Ashvina entry cut off in corpus text",
+"advisable": true
+},
+"kalaprakashika_b_33_25": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"shunya_by_month": {
+"Kartika": {
+"tithi": [
+5
+],
+"nakshatra": [
+"Magha",
+"Pushya",
+"Mrigashira",
+"Krittika"
+],
+"lagna": "Libra"
+},
+"Margashirsha": {
+"tithi": [
+2
+],
+"nakshatra": [
+"Anuradha",
+"Uttara Bhadrapada",
+"Vishakha"
+],
+"lagna": "Sagittarius"
+},
+"Pausha": {
+"tithi": [
+1
+],
+"nakshatra": [
+"Hasta",
+"Ardra",
+"Ashlesha"
+],
+"lagna": "Cancer"
+},
+"Magha": {
+"tithi": [
+4,
+10
+],
+"nakshatra": [
+"Shravana",
+"Mula"
+],
+"lagna": "Capricorn"
+},
+"Phalguna": {
+"tithi": [
+14
+],
+"nakshatra": [
+"Jyeshtha",
+"Bharani"
+],
+"lagna": "Leo"
+}
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_26": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"shunya_sign_by_tithi": {
+"1": [
+"Libra",
+"Capricorn"
+],
+"2": [
+"Sagittarius",
+"Pisces"
+],
+"3": [
+"Capricorn",
+"Leo"
+],
+"4": [
+"Aquarius",
+"Taurus"
+],
+"5": [
+"Virgo",
+"Gemini"
+],
+"6": [
+"Aries",
+"Leo"
+],
+"7": [
+"Sagittarius",
+"Cancer"
+],
+"8": [
+"Gemini",
+"Virgo"
+],
+"9": [
+"Scorpio",
+"Leo"
+],
+"10": [
+"Scorpio",
+"Leo"
+],
+"11": [
+"Sagittarius",
+"Pisces"
+],
+"12": [
+"Libra",
+"Capricorn"
+],
+"13": [
+"Taurus",
+"Leo"
+]
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_27": {
+"domain": "muhurta",
+"event": "travel",
+"bad": {
+"star_shoola": {
+"E": "7 from Krittika",
+"S": "next 7",
+"W": "next 7 with Abhijit",
+"N": "last 7"
+},
+"maha_shoola": "15th from eclipse star"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_28": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"graha_shoola": "7 days either side of Moon eclipse star",
+"star_held_by_planet": "and adjacent stars (malefic only)"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_29": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"month_kind": [
+"visha-masa (no full moon)",
+"malai-masa (two full moons)"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_30": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"month_kind": [
+"samsarpa (no sankranti)",
+"amhaspati (two sankrantis)"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_31": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"sthoola": "count Sun star to Mula, same onward",
+"kantaka": "same from Mars star",
+"kantaka_sthoola": "sum"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_32": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"star_from_planet": {
+"Mars": [
+5,
+7,
+10,
+14,
+16,
+25
+],
+"Sun": [
+5,
+7,
+15,
+21
+],
+"Mercury": [
+8,
+18,
+24
+],
+"Jupiter": [
+9
+],
+"Venus": [
+10
+],
+"Saturn": [
+6,
+11,
+20
+],
+"Rahu": [
+5,
+11,
+13
+]
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_33": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"planet_in": [
+[
+"Saturn",
+5
+],
+[
+"Moon",
+6
+],
+[
+"Jupiter",
+6
+],
+[
+"Venus",
+7
+],
+[
+"Mars",
+9
+],
+[
+"Mercury",
+10
+],
+[
+"Sun",
+12
+]
+],
+"other": [
+"Jupiter in 8th with Moon and a malefic"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_34": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"sankranti_window_ghatikas": 30,
+"libra_ingress_ghatikas": 60,
+"cardinal_ingress_days": 3
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_35": {
+"domain": "method",
+"maps_to": "engine/daily.py:panchang",
+"status": "built",
+"data": {
+"parts": 8,
+"gulika": "Saturn part"
+},
+"weight": 1.0,
+"note": "book does not count Gulika as bad",
+"advisable": true
+},
+"kalaprakashika_b_33_36": {
+"domain": "method",
+"maps_to": "engine/daily.py:panchang",
+"status": "partial",
+"data": {
+"ardhaprahara": {
+"Sunday": 4,
+"Monday": 3,
+"Tuesday": 2,
+"Wednesday": 1,
+"Thursday": 7,
+"Friday": 6,
+"Saturday": 5
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_37": {
+"domain": "method",
+"maps_to": "engine/daily.py:panchang",
+"status": "built",
+"data": {
+"yamaganda": {
+"Sunday": 5,
+"Monday": 4,
+"Tuesday": 3,
+"Wednesday": 2,
+"Thursday": 1,
+"Friday": 7,
+"Saturday": 6
+},
+"kala": {
+"Sunday": 1,
+"Monday": 7,
+"Tuesday": 6,
+"Wednesday": 5,
+"Thursday": 4,
+"Friday": 3,
+"Saturday": 2
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_38": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"day_part": [
+"ardhaprahara",
+"yamaganda",
+"kala"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_39": {
+"domain": "method",
+"maps_to": "engine/daily.py:panchang",
+"status": "built",
+"data": {
+"hora": "first by weekday lord; next is sixth in weekday order"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_40": {
+"domain": "method",
+"maps_to": "engine/daily.py:panchang",
+"status": "built",
+"data": {
+"rahu_kala": {
+"Sunday": "16:30-18:00",
+"Monday": "07:30-09:00",
+"Tuesday": "15:00-16:30",
+"Wednesday": "12:00-13:30",
+"Thursday": "13:30-15:00",
+"Friday": "10:30-12:00",
+"Saturday": "09:00-10:30"
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_41": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"hora": {
+"Venus": "marriage",
+"Mercury": "childbirth",
+"Moon": "well-being",
+"Jupiter": "money"
+}
+},
+"bad": {
+"hora": {
+"Sun": "danger",
+"Saturn": "fetters",
+"Mars": "battle"
+}
+},
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_33_42": {
+"domain": "method",
+"maps_to": "engine/vargas.py",
+"status": "built",
+"data": {
+"shadvarga": [
+"D1",
+"D2",
+"D3",
+"D9",
+"D12",
+"D30"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_43": {
+"domain": "method",
+"maps_to": "engine/vargas.py",
+"status": "not_built",
+"needs": "Kalaprakashika drekkana variant",
+"data": {
+"movable": [
+1,
+5,
+9
+],
+"fixed": [
+9,
+1,
+5
+],
+"dual": [
+5,
+9,
+1
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_44": {
+"domain": "method",
+"maps_to": "engine/vargas.py",
+"status": "built",
+"data": {
+"odd": [
+"Sun",
+"Moon"
+],
+"even": [
+"Moon",
+"Sun"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_45": {
+"domain": "method",
+"maps_to": "engine/vargas.py",
+"status": "built",
+"data": {
+"odd": [
+[
+"Mars",
+5
+],
+[
+"Saturn",
+5
+],
+[
+"Jupiter",
+8
+],
+[
+"Mercury",
+7
+],
+[
+"Venus",
+5
+]
+],
+"even": [
+[
+"Venus",
+5
+],
+[
+"Mercury",
+7
+],
+[
+"Jupiter",
+8
+],
+[
+"Saturn",
+5
+],
+[
+"Mars",
+5
+]
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_46": {
+"domain": "method",
+"maps_to": "engine/vargas.py",
+"status": "built",
+"data": {
+"fire": "Aries",
+"earth": "Capricorn",
+"air": "Libra",
+"water": "Cancer"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_47": {
+"domain": "method",
+"maps_to": "engine/vargas.py",
+"status": "built",
+"data": {
+"navamsa": "3d20m = one pada"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_48": {
+"domain": "method",
+"maps_to": "engine/vargas.py",
+"status": "built",
+"data": {
+"dvadashamsa": "2.5 deg from sign"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_49": {
+"domain": "method",
+"maps_to": "engine/chart.py",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_50": {
+"domain": "method",
+"maps_to": "engine/strength.py",
+"status": "not_built",
+"needs": "ten dignities list",
+"data": {
+"list": [
+"strong",
+"exalted",
+"moolatrikona",
+"own",
+"kendra",
+"trikona",
+"good amsa",
+"friend sign",
+"own navamsa",
+"great-friend amsa"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_51": {
+"domain": "method",
+"maps_to": "engine/vargas.py",
+"status": "built",
+"data": {
+"D7": "odd from sign, even from 7th",
+"D10": "odd from sign, even from 9th per BPHS; this book says 10th"
+},
+"weight": 1.0,
+"note": "book variant for D10 even signs (from 10th) not built",
+"advisable": true
+},
+"kalaprakashika_b_33_52": {
+"domain": "method",
+"maps_to": "engine/vargas.py",
+"status": "partial",
+"data": {
+"D16_lords": "12 sign lords + Brahma, Vishnu, Rudra, Surya"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_53": {
+"domain": "method",
+"maps_to": "engine/vargas.py",
+"status": "built",
+"data": {
+"D60": "60 named parts, reversed for even signs"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_54": {
+"domain": "method",
+"maps_to": "engine/strength.py",
+"status": "not_built",
+"needs": "vaisheshikamsha grades",
+"data": {
+"2": "Parijata",
+"3": "Uttama",
+"4": "Gopura",
+"5": "Simhasana",
+"6": "Paravata",
+"7": "Devaloka",
+"8": "Kunkuma",
+"9": "Airavata",
+"10": "Vaiseshika"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_55": {
+"domain": "method",
+"maps_to": "engine/chart.py",
+"status": "built",
+"data": {
+"benefics": [
+"Jupiter",
+"Venus",
+"waxing Moon",
+"unafflicted Mercury"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_56": {
+"domain": "muhurta",
+"event": "marriage",
+"bad": {
+"other": [
+"Jupiter or Venus debilitated, enemy sign, combust, newly risen, setting, retrograde, mutually opposite"
+]
+},
+"weight": 1.0,
+"note": "also upanayana and celebrations",
+"advisable": true
+},
+"kalaprakashika_b_33_57": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"other": [
+"last 2 ghatikas of a star",
+"last 3 days of month",
+"last fortnight of year",
+"15 days before Jupiter sets"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_58": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"other": [
+"10 days before Venus sets",
+"10 days after Venus rises",
+"8 days after Jupiter rises"
+],
+"krishna": [
+9,
+10,
+11,
+12,
+13,
+14,
+30
+],
+"shukla": [
+1
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_59": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"forbidden_periods": "33_57/33_58"
+},
+"effect": "unhappy marriage, unsafe travel, short life for tonsured child, alarm, longevity harm, patron death, persecution",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_33_60": {
+"domain": "method",
+"maps_to": "engine/daily.py:panchang",
+"status": "built",
+"data": {
+"movable_karanas": [
+"Bava",
+"Balava",
+"Kaulava",
+"Taitila",
+"Gara",
+"Vanija",
+"Vishti"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_61": {
+"domain": "method",
+"maps_to": "engine/daily.py:panchang",
+"status": "built",
+"data": {
+"vishti": {
+"shukla": [
+"4b",
+"11b",
+"8a",
+"15a"
+],
+"krishna": [
+"3b",
+"10b",
+"7a",
+"14a"
+]
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_62": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"karana": [
+"Vishti",
+"Shakuni",
+"Chatushpada",
+"Naga",
+"Kimstughna"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_63": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"tithi": [
+4,
+6,
+8,
+9,
+12,
+14
+]
+},
+"data": {
+"Nanda": [
+1,
+6,
+11
+],
+"Bhadra": [
+2,
+7,
+12
+],
+"Jaya": [
+3,
+8,
+13
+],
+"Rikta": [
+4,
+9,
+14
+],
+"Purna": [
+5,
+10,
+15,
+30
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_64": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"nakshatra": [
+"Pushya",
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada",
+"Shravana",
+"Dhanishta",
+"Shatabhisha",
+"Rohini",
+"Ardra",
+"Ashwini",
+"Mrigashira",
+"Hasta",
+"Chitra",
+"Swati",
+"Anuradha",
+"Jyeshtha",
+"Punarvasu",
+"Revati"
+]
+},
+"bad": {
+"nakshatra": [
+"Bharani",
+"Krittika",
+"Ashlesha",
+"Magha",
+"Purva Phalguni",
+"Vishakha"
+]
+},
+"weight": 1.0,
+"note": "upward/sideways/downward faces; rest of downward list cut off in corpus",
+"advisable": true
+},
+"kalaprakashika_b_33_65": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"lagna": [
+"Gemini",
+"Leo",
+"Virgo",
+"Libra",
+"Scorpio",
+"Aquarius"
+],
+"lagna_from_sun": [
+-1
+]
+},
+"bad": {
+"lagna": [
+"Aries",
+"Taurus",
+"Cancer",
+"Sagittarius",
+"Capricorn"
+],
+"lagna_from_sun": [
+0
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_66": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"other": [
+"day spanning three stars or three tithis"
+]
+},
+"effect": "irreparable disaster",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_33_67": {
+"domain": "note",
+"reason": "conduct: one function per household per day; none during village installation festival",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_68": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"alive": [
+11,
+12,
+13,
+14,
+15,
+16,
+17,
+18
+]
+},
+"bad": {
+"lifeless_from_sun_star": [
+27,
+1,
+2,
+10,
+19
+]
+},
+"weight": 1.0,
+"note": "27=star before Sun star; half-alive 3-9 and 20-26",
+"advisable": true
+},
+"kalaprakashika_b_33_69": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"tyajya_start_ghatika": {
+"Ashwini": 50,
+"Bharani": 24,
+"Krittika": 30,
+"Rohini": 40,
+"Mrigashira": 14,
+"Ardra": 21,
+"Punarvasu": 30,
+"Pushya": 20,
+"Ashlesha": 32,
+"Magha": 30,
+"Purva Phalguni": 20,
+"Uttara Phalguni": 18,
+"Hasta": 21
+},
+"span": 4
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_70": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"tyajya_start_ghatika": {
+"Chitra": 20,
+"Swati": 14,
+"Vishakha": 14,
+"Anuradha": 10,
+"Jyeshtha": 14,
+"Mula": [
+20,
+56
+],
+"Purva Ashadha": 24,
+"Uttara Ashadha": 20,
+"Shravana": 10,
+"Dhanishta": 10,
+"Shatabhisha": 18,
+"Purva Bhadrapada": 6,
+"Uttara Bhadrapada": 24,
+"Revati": 30
+},
+"span": 4
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_71": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"vara_tyajya_ghatika": {
+"Sunday": 30,
+"Monday": 42,
+"Tuesday": 41,
+"Wednesday": 31,
+"Thursday": 2,
+"Friday": 22,
+"Saturday": 20
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_72": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"tithi_tyajya_ghatika_shukla": [
+24,
+12,
+55,
+5,
+54,
+5,
+34,
+10,
+21,
+7,
+29,
+6,
+13,
+21,
+35
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_73": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"vishanadi_navamsa": {
+"1": {
+"signs": [
+"Aries",
+"Taurus",
+"Virgo",
+"Sagittarius"
+],
+"days": [
+"Wednesday",
+"Saturday"
+]
+},
+"5": {
+"signs": [
+"Gemini",
+"Leo",
+"Libra",
+"Aquarius"
+],
+"days": [
+"Monday",
+"Friday"
+]
+},
+"9": {
+"signs": [
+"Cancer",
+"Scorpio",
+"Capricorn",
+"Pisces"
+],
+"days": [
+"Tuesday",
+"Thursday",
+"Sunday"
+]
+}
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_74": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"vishanadi_ghatika": [
+1,
+2,
+3,
+4
+]
+},
+"effect": "ruin, life, total ruin, family prosperity",
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_33_75": {
+"domain": "method",
+"maps_to": "engine/muhurta.py",
+"status": "partial",
+"data": {
+"adhika_interval": "2y 8m 16d"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_76": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"moon_star_from_planet": {
+"Jupiter": [
+7,
+9
+],
+"Venus": [
+10,
+15
+],
+"Saturn": [
+6,
+10,
+11,
+20
+]
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_77": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"moon_star_from_planet": {
+"Sun": [
+5,
+7,
+8,
+10,
+14,
+15,
+21
+],
+"Mars": [
+5,
+7,
+16,
+24,
+25
+]
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_78": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"moon_star_from_planet": {
+"Jupiter": [
+9
+]
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_79": {
+"domain": "method",
+"maps_to": "engine/classical.py:upagrahas",
+"status": "built",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"data": {
+"Dhuma": "Sun+133d20m",
+"Vyatipata": "360-Dhuma",
+"Parivesha": "Vyatipata+180",
+"Indradhanus": "360-Parivesha",
+"Dhumaketu": "Indradhanus+16d40m"
+},
+"weight": 1.0,
+"note": "text gives sign offsets; standard formula",
+"advisable": false
+},
+"kalaprakashika_b_33_80": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"narada_flaws": [
+"bad tithi/day/star/yoga/karana",
+"afflicted lagna or 7th",
+"sankranti",
+"strong malefics in shadvarga",
+"Venus in 6th",
+"Mars in 8th",
+"gandanta",
+"kartari"
+],
+"planet_in": [
+[
+"Venus",
+6
+],
+[
+"Mars",
+8
+]
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_81": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"moon_house": [
+6,
+8,
+12
+],
+"other": [
+"star held by a planet",
+"lagna 8th from either spouse moon sign"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_82": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"narada_flaws": [
+"lagna in tyajya",
+"dur-muhurta",
+"bad day parts",
+"ekargala",
+"eclipse",
+"utpata stars",
+"star held by two malefics",
+"malefic navamsa"
+],
+"yoga": [
+"Vyatipata",
+"Vaidhriti"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_83": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"ten_stars_from": "day star when Sun enters Ardra"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_84": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"hari_shayana": "Jyeshtha shukla 11 to Ashvina shukla 11 (as given)"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_85": {
+"domain": "omen",
+"observe": "untimely rain, wind, fog, dust storm, sunless day, halo round Sun or Moon",
+"cond": {
+"event": "starting work"
+},
+"effect": "bad time to start",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_33_86": {
+"domain": "remedy",
+"target": {
+"condition": "Kuhu yoga (birth/10th/19th star at new moon ending in tyajya)"
+},
+"steps": [
+{
+"text": "perform the prescribed homas and prayers before other functions",
+"kind": "homa",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"kalaprakashika_b_34_1": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"moon_house": [
+9,
+10
+],
+"aspect": "benefic on Moon"
+},
+"effect": "offsets bad taras 1,3,5,7,10,19",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_2": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"alt": [
+"Sun, Jupiter or Venus in 3/6/10/11",
+"Moon in 1,3,4,5,6,7,9,10,11"
+]
+},
+"effect": "offsets bad taras",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_3": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"alt": [
+"Moon well placed in own/friend navamsa aspected by benefics",
+"Sun-Moon 3/11 or 6/8 apart aspected by benefics with Moon and Venus dignified"
+]
+},
+"effect": "offsets bad stars",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_4": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"other": [
+"lagna lord and 10th lord friends"
+]
+},
+"effect": "88th pada harmless",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_5": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"tara_from_birth": [
+27
+],
+"events": [
+"ornaments",
+"harvest",
+"installation",
+"treatment",
+"new grain",
+"seemanta",
+"Vishnu worship",
+"farm start",
+"sowing"
+]
+},
+"bad": {
+"events": [
+"shaving",
+"upanayana",
+"marriage",
+"anniversary",
+"journey",
+"foundation"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_6": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"tara_from_birth": [
+27
+],
+"part": "latter half, esp. last pada"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_7": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"chandrashtama_kind": [
+"Sobhana",
+"Amala",
+"Siddha"
+]
+},
+"bad": {
+"chandrashtama_kind": [
+"Suddha",
+"Kaivarta",
+"Kshaya"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_8": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"other": [
+"waxing Moon in benefic sign and navamsa",
+"lords of moon sign and its 8th friends"
+]
+},
+"effect": "chandrashtama cancelled",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_9": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"other": [
+"malefic aspected by strong Jupiter/Venus/Mercury",
+"Venus aspect or company",
+"Jupiter star and neighbours good"
+]
+},
+"effect": "malefic-held star cancelled",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_10": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"other": [
+"day lord dignified or in lagna",
+"strong Moon in lagna in benefic or day-lord navamsa"
+]
+},
+"effect": "Gulika cancelled",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_11": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Venus",
+1
+]
+],
+"aspect": "benefic"
+},
+"effect": "cancels Gulika, ardhaprahara, bhujanga, gridhra",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_12": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"gulika_ok_for": [
+"harvest",
+"storing grain",
+"oil bath",
+"trade",
+"idol eye-opening",
+"shraddha",
+"ornaments",
+"debt repayment",
+"fire worship",
+"house opening",
+"perfume",
+"treatment",
+"riding",
+"initiation",
+"installation",
+"land gifts",
+"Veda study"
+]
+},
+"weight": 1.0,
+"note": "also black-magic rites (not for client)",
+"advisable": false
+},
+"kalaprakashika_b_34_13": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"benefics_in": "kendra/trikona",
+"malefics_in": [
+3,
+6,
+11
+],
+"nakshatra": [
+"Ashwini",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Dhanishta",
+"Chitra",
+"Hasta",
+"Revati"
+]
+},
+"effect": "ekargala cancelled",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_14": {
+"domain": "note",
+"reason": "regional scope of flaws (north of Sone, Magadha/Gauda, north of Narmada); location gate only",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_15": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"nakshatra": [
+"Rohini",
+"Shravana",
+"Hasta",
+"Mrigashira",
+"Anuradha",
+"Pushya",
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada"
+],
+"events": [
+"marriage",
+"nisheka",
+"pumsavana",
+"seemanta"
+]
+},
+"effect": "Aseevisha does not apply",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_16": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"alt": [
+"Moon in Jupiter navamsa aspected by Jupiter",
+"Moon in Ashlesha aspected by Jupiter",
+"waxing Moon in friend or Mercury navamsa"
+]
+},
+"effect": "Aseevisha cancelled",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_17": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"other": [
+"malefic day lord in 1/6/11/12",
+"Tuesday after midday",
+"Sun/Tue/Sat flaws end at nightfall",
+"strong day lord"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_18": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"after_midday": [
+"Vishti",
+"Vyatipata",
+"Vaidhriti",
+"janma star",
+"5th star"
+]
+},
+"effect": "flaws end at midday",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_19": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"other": [
+"strong benefics in lagna, kendras or trines"
+]
+},
+"effect": "eases malefic navamsa lord",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_20": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"other": [
+"benefics in kendras or strong trines",
+"Jupiter/Venus dignified in kendra",
+"Jupiter in kendra"
+]
+},
+"effect": "rikta, Vishti, Gulika, 6th, 8th and late dark days eased",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_21": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"other": [
+"benefics in lagna in benefic navamsa, joined/aspected by benefics, good day"
+]
+},
+"effect": "flaws cleared",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_22": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"other": [
+"Moon vargottama in lagna with Jupiter in simhasanamsa"
+]
+},
+"effect": "paksha-chhidra offset",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_23": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"alt": [
+"Jupiter or Venus in or aspecting lagna",
+"strong Jupiter/Venus in lagna",
+"Moon exalted in own navamsa"
+]
+},
+"effect": "offsets bad tithi/day/star/lagna; Shadasitimukha, Sakata, Asani",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_24": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"moon_sign": [
+"Cancer",
+"Taurus",
+"Sagittarius",
+"Pisces",
+"Gemini",
+"Virgo"
+]
+},
+"effect": "Sakata yoga cancelled",
+"weight": 1.0,
+"advisable": true
+},
+"kalaprakashika_b_34_25": {
+"domain": "muhurta",
+"event": "any",
+"good": {
+"alt": [
+"lagna lord in own sign with/aspected by Jupiter",
+"day star held by Jupiter",
+"strong benefics in kendras/trines"
+]
+},
+"effect": "shunya cancelled",
+"weight": 1.0,
+"advisable": true
+}
+},
+"new_vocab": {}
+}
