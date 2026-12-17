@@ -170,6 +170,1179 @@
 "traits": [],
 "advisable": false,
 "in_placements": true
+},
+"jataka_parijata_gaps_2_10": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "partial",
+"weight": 1.0,
+"data": {
+"shukla1-10": "middling",
+"shukla11-krishna5": "full",
+"krishna6-amavasya": "none"
+},
+"note": "Moon paksha strength by tithi bands; benefic join/aspect restores",
+"advisable": true
+},
+"jataka_parijata_gaps_2_11": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "partial",
+"weight": 1.0,
+"data": {
+"prishthodaya": [
+"Sun",
+"Mars",
+"Rahu",
+"Saturn"
+],
+"shirshodaya": [
+"Venus",
+"Moon",
+"Mercury"
+],
+"ubhayodaya": [
+"Jupiter"
+]
+},
+"note": "rising mode table (head_rising atom)",
+"advisable": true
+},
+"jataka_parijata_gaps_2_15": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"weight": 1.0,
+"data": {
+"veda": {
+"Jupiter": "Rig",
+"Venus": "Yajur",
+"Mars": "Sama",
+"Mercury": "Atharva"
+},
+"dhatu": [
+"Mars",
+"Sun"
+],
+"mula": [
+"Moon",
+"Saturn"
+],
+"jiva": [
+"Jupiter",
+"Venus"
+],
+"mixed": [
+"Mercury"
+]
+},
+"note": "Veda lordship and dhatu/mula/jiva classes",
+"advisable": true
+},
+"jataka_parijata_gaps_2_16": {
+"domain": "method",
+"maps_to": "engine/classical.py:avasthas",
+"status": "partial",
+"weight": 1.0,
+"data": [
+"dipta",
+"pramudita",
+"svastha",
+"shanta",
+"shakta",
+"prapidita",
+"dina",
+"khala",
+"vikala",
+"bhita"
+],
+"note": "ten avasthas list",
+"advisable": true
+},
+"jataka_parijata_gaps_2_21": {
+"domain": "remedy",
+"target": {
+"planet": "any"
+},
+"steps": [
+{
+"text": "gem by planet: Sun ruby, Moon pearl, Mars coral, Mercury emerald, Jupiter topaz, Venus diamond, Saturn blue sapphire, Rahu gomeda, Ketu cat's eye",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"note": "gem table; wearing advice is Mishra's Hindi gloss",
+"advisable": false
+},
+"jataka_parijata_gaps_2_38": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "built",
+"weight": 1.0,
+"data": {
+"drik": 1,
+"sthana": 5,
+"naisargika": 1,
+"cheshta": 5,
+"dig": 1,
+"kala": 7
+},
+"note": "six balas and their subdivision counts",
+"advisable": true
+},
+"jataka_parijata_gaps_2_39": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "not_built",
+"weight": 1.0,
+"needs": "ayana bala addition and full/three-quarter/half grading",
+"note": "yoga-born strength grading of shadbala total",
+"advisable": true
+},
+"jataka_parijata_gaps_2_40": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "built",
+"weight": 1.0,
+"data": {
+"Sun": 6.5,
+"Jupiter": 6.5,
+"Venus": 5.5,
+"Mercury": 7,
+"Moon": 6,
+"Saturn": 5,
+"Mars": 5
+},
+"advisable": true
+},
+"jataka_parijata_gaps_2_41": {
+"domain": "method",
+"maps_to": "engine/strength.py:compound_relations",
+"status": "built",
+"weight": 1.0,
+"data": {
+"temporary_friend_houses": [
+2,
+3,
+4,
+10,
+11,
+12
+]
+},
+"advisable": false
+},
+"jataka_parijata_gaps_2_42": {
+"domain": "method",
+"maps_to": "engine/strength.py:compound_relations",
+"status": "built",
+"weight": 1.0,
+"data": {
+"Sun": {
+"friends": [
+"Mars",
+"Moon",
+"Jupiter"
+],
+"enemies": [
+"Venus",
+"Saturn"
+],
+"neutral": [
+"Mercury"
+]
+},
+"Moon": {
+"friends": [
+"Sun",
+"Mercury"
+],
+"neutral": [
+"Jupiter",
+"Mars",
+"Venus",
+"Saturn"
+]
+}
+},
+"advisable": false
+},
+"jataka_parijata_gaps_2_43": {
+"domain": "method",
+"maps_to": "engine/strength.py:compound_relations",
+"status": "built",
+"weight": 1.0,
+"data": {
+"Mars": {
+"friends": [
+"Sun",
+"Moon",
+"Jupiter"
+],
+"enemies": [
+"Mercury"
+],
+"neutral": [
+"Venus",
+"Saturn"
+]
+},
+"Mercury": {
+"friends": [
+"Sun",
+"Venus"
+],
+"enemies": [
+"Moon"
+],
+"neutral": [
+"Saturn",
+"Jupiter",
+"Mars"
+]
+}
+},
+"advisable": false
+},
+"jataka_parijata_gaps_2_53": {
+"domain": "method",
+"maps_to": "engine/classical.py:body_areas",
+"status": "not_built",
+"weight": 1.0,
+"needs": "planet form table for looks",
+"note": "Sun's form: square-built, dark-red, honey eyes, bilious, scanty hair, sattvic",
+"advisable": true
+},
+"jataka_parijata_gaps_2_54": {
+"domain": "method",
+"maps_to": "engine/classical.py:body_areas",
+"status": "not_built",
+"weight": 1.0,
+"needs": "planet form table for looks",
+"note": "Moon's form: roving, soft-spoken, fine eyes, rounded body, phlegm-wind",
+"advisable": true
+},
+"jataka_parijata_gaps_2_55": {
+"domain": "method",
+"maps_to": "engine/classical.py:body_areas",
+"status": "not_built",
+"weight": 1.0,
+"needs": "planet form table for looks",
+"note": "Mars's form: fierce, youthful, bilious, thin waist, reddish-fair, tamasic",
+"advisable": true
+},
+"jataka_parijata_gaps_2_57": {
+"domain": "method",
+"maps_to": "engine/classical.py:body_areas",
+"status": "not_built",
+"weight": 1.0,
+"needs": "planet form table for looks",
+"note": "Jupiter's form: large body, yellowish, phlegmatic, tawny hair/eyes, sattvic",
+"advisable": true
+},
+"jataka_parijata_gaps_2_58": {
+"domain": "method",
+"maps_to": "engine/classical.py:body_areas",
+"status": "not_built",
+"weight": 1.0,
+"needs": "planet form table for looks",
+"note": "Venus's form: dark curly hair, well-proportioned, wind-phlegm, rajasic",
+"advisable": true
+},
+"jataka_parijata_gaps_2_59": {
+"domain": "method",
+"maps_to": "engine/classical.py:body_areas",
+"status": "not_built",
+"weight": 1.0,
+"needs": "planet form table for looks",
+"note": "Saturn's form: lean, dark, hard hair, thick teeth, tawny eyes, tamasic",
+"advisable": true
+},
+"jataka_parijata_gaps_2_60": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "not_built",
+"weight": 1.0,
+"needs": "association strength bonus",
+"note": "strengthening by company: Sun->Saturn, Saturn->Mars, Mars->Jupiter, Jupiter->Moon, Moon->Venus, Venus->Mercury, Mercury->Moon",
+"advisable": true
+},
+"jataka_parijata_gaps_2_67": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "partial",
+"weight": 1.0,
+"data": {
+"signs": [
+"Libra",
+"Capricorn",
+"Aquarius"
+],
+"house": 7,
+"other": "southern course, own drekkana/weekday/dasa, sign end, war, dark fortnight, retrograde"
+},
+"note": "Saturn strength conditions",
+"advisable": true
+},
+"jataka_parijata_gaps_2_68": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "not_built",
+"weight": 1.0,
+"needs": "Rahu/Ketu strength",
+"data": {
+"Rahu": {
+"signs": [
+"Aries",
+"Scorpio",
+"Aquarius",
+"Virgo",
+"Taurus",
+"Cancer"
+],
+"house": 10
+},
+"Ketu": {
+"signs": [
+"Virgo end",
+"Taurus",
+"Sagittarius"
+],
+"other": "night, portents"
+}
+},
+"note": "node strength",
+"advisable": true
+},
+"jataka_parijata_gaps_2_73": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "not_built",
+"weight": 1.0,
+"needs": "planet fault cancellation",
+"note": "fault cancellation ladder: Mercury cancels Rahu; Saturn 2; Mars 3; Venus 4",
+"advisable": true
+},
+"jataka_parijata_gaps_2_74": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "not_built",
+"weight": 1.0,
+"needs": "planet fault cancellation",
+"note": "fault cancellation ladder: Jupiter 5, Moon 6, Sun all 7 esp. uttarayana",
+"advisable": true
+},
+"jataka_parijata_gaps_2_76": {
+"domain": "natal",
+"cond": {
+"weak": "Moon"
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+},
+{
+"key": "trouble_from_women",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"note": "'adverse Moon' read as weak Moon; anaemia, water ills, jaundice; trouble via women and goddesses",
+"advisable": false
+},
+"jataka_parijata_gaps_2_77": {
+"domain": "natal",
+"cond": {
+"weak": "Mars"
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+},
+{
+"key": "injury_risk",
+"tone": "-"
+},
+{
+"key": "poverty",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"note": "'adverse Mars' read as weak Mars; weapons, fire, wounds, fear of warriors/Bhairava",
+"advisable": false
+},
+"jataka_parijata_gaps_2_78": {
+"domain": "natal",
+"cond": {
+"weak": "Mercury"
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+},
+{
+"key": "skin_trouble",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"note": "'adverse Mercury' read as weak Mercury; piles, belly, wind, skin, grief via learned men",
+"advisable": false
+},
+"jataka_parijata_gaps_2_79a": {
+"domain": "natal",
+"cond": {
+"weak": "Jupiter"
+},
+"traits": [
+{
+"key": "guru_curse",
+"tone": "-"
+},
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"note": "'adverse Jupiter' read as weak Jupiter; curses of teachers, gods, elders; gulma",
+"advisable": false
+},
+"jataka_parijata_gaps_10_13a": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"weight": 1.0,
+"needs": "bhinnashtakavarga bindu count",
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"note": "Sun in lagna, enemy portion or debilitated, 2-3 bindus",
+"cond": [
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"any": [
+{
+"dignity": [
+"Sun",
+"enemy"
+]
+},
+{
+"dignity": [
+"Sun",
+"debilitated"
+]
+}
+]
+}
+],
+"advisable": false
+},
+"jataka_parijata_gaps_10_13b": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"weight": 1.0,
+"needs": "bhinnashtakavarga bindu count",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"note": "Sun in lagna own/exalted with 5+ bindus: king, long-lived",
+"cond": [
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"any": [
+{
+"dignity": [
+"Sun",
+"own"
+]
+},
+{
+"dignity": [
+"Sun",
+"exalted"
+]
+}
+]
+}
+],
+"advisable": false
+},
+"jataka_parijata_gaps_10_24a": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"weight": 1.0,
+"needs": "sign with fewest bindus in Jupiter's ashtakavarga",
+"traits": [
+{
+"key": "unlucky",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"jataka_parijata_gaps_10_24b": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"weight": 1.0,
+"needs": "bhinnashtakavarga bindu count",
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "overcomes_rivals",
+"tone": "+"
+}
+],
+"note": "Jupiter in 6/8/12 with 5+ bindus",
+"cond": [
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+6
+]
+},
+{
+"in_house": [
+"Jupiter",
+8
+]
+},
+{
+"in_house": [
+"Jupiter",
+12
+]
+}
+]
+}
+],
+"advisable": false
+},
+"jataka_parijata_gaps_12_64": {
+"domain": "natal",
+"cond": [
+{
+"paksha": "krishna"
+},
+{
+"any": [
+{
+"malefic_in": 6
+},
+{
+"malefic_in": 8
+},
+{
+"malefic_in": 12
+}
+]
+},
+{
+"malefic_in": 4
+}
+],
+"traits": [
+{
+"key": "mother_longevity",
+"tone": "-"
+}
+],
+"weight": 1.5,
+"note": "waning Moon read as krishna paksha; 'without doubt'",
+"advisable": false
+},
+"jataka_parijata_gaps_12_65": {
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Saturn",
+4
+]
+},
+{
+"house_aspected_by_malefic": 4
+},
+{
+"any": [
+{
+"lord_dignity": [
+8,
+"debilitated"
+]
+},
+{
+"lord_dignity": [
+8,
+"enemy"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "mother_longevity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "malefic aspect on Saturn read as malefic aspect on 4th",
+"advisable": false
+},
+"jataka_parijata_gaps_12_66": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"malefic_in": 3
+},
+{
+"malefic_in": 5
+}
+]
+},
+{
+"any": [
+{
+"lord_dignity": [
+4,
+"debilitated"
+]
+},
+{
+"lord_dignity": [
+4,
+"enemy"
+]
+}
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Saturn"
+]
+},
+{
+"with": [
+"Moon",
+"Mars"
+]
+},
+{
+"with": [
+"Moon",
+"Rahu"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "mother_wellbeing",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "'Moon with malefics' coded as Moon with Saturn/Mars/Rahu",
+"advisable": false
+},
+"jataka_parijata_gaps_12_67": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"lord_in": [
+4,
+9
+]
+},
+{
+"lords_together": [
+4,
+6
+]
+}
+]
+},
+{
+"all": [
+{
+"lord_in": [
+4,
+4
+]
+},
+{
+"lords_together": [
+4,
+9
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_gaps_13_29": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"lagna": "Aquarius"
+},
+{
+"lagna": "Capricorn"
+},
+{
+"lagna": "Taurus"
+},
+{
+"lagna": "Gemini"
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Saturn",
+5
+]
+},
+{
+"aspects_house": [
+"Saturn",
+5
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "adopted_child",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"note": "5th in Mercury/Saturn sign expressed via lagna; Mandi alternative not encoded",
+"advisable": true
+},
+"jataka_parijata_gaps_13_31": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"lagna": "Pisces"
+},
+{
+"lagna": "Scorpio"
+},
+{
+"lagna": "Libra"
+},
+{
+"lagna": "Leo"
+}
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+}
+],
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "5th = Cancer/Pisces/Aquarius/Sagittarius via lagna; results of 13.30",
+"advisable": false
+},
+"jataka_parijata_gaps_15_80": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"lord_dignity": [
+12,
+"own"
+]
+},
+{
+"lord_dignity": [
+12,
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "enjoys_comforts",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"note": "benefic vargas and benefic aspect on 12th lord not encoded (benefic unnamed)",
+"advisable": true
+},
+"jataka_parijata_gaps_15_81": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"lord_dignity": [
+12,
+"exalted"
+]
+}
+]
+},
+"traits": [
+{
+"key": "enjoys_comforts",
+"tone": "+"
+},
+{
+"key": "enjoys_fine_things",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"note": "deep exaltation read as exalted; alt: 12th lord aspected by 9th lord (no atom)",
+"advisable": true
+},
+"jataka_parijata_gaps_16_41": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"malefic_in": 7
+}
+],
+"traits": [
+{
+"key": "renunciate",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"note": "ascetic path of the planet in 9th",
+"advisable": false
+},
+"jataka_parijata_gaps_17_106": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "built",
+"weight": 1.0,
+"data": {
+"Sun": 5,
+"Moon": 21,
+"Mars": 7,
+"Mercury": 9,
+"Jupiter": 10,
+"Venus": 16,
+"Saturn": 4
+},
+"advisable": true
+},
+"jataka_parijata_gaps_18_13": {
+"domain": "note",
+"reason": "general principle: good dasa brings happiness; weak planets' results faint; no specific condition",
+"weight": 1.0,
+"advisable": true
+},
+"jataka_parijata_gaps_18_38": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:sign_dashas",
+"status": "not_built",
+"weight": 1.0,
+"needs": "Shula dasha karaka-sign timing",
+"traits": [
+{
+"key": "parents_loss",
+"tone": "-"
+}
+],
+"note": "karakas for self (8th,3rd lords), father (Sun,Venus), mother (Moon,Mars); Shula sign dasa may be fatal",
+"advisable": false
+},
+"jataka_parijata_gaps_18_59": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:read_period",
+"status": "not_built",
+"weight": 1.0,
+"needs": "dasha phase split",
+"note": "benefic dasa phases: bhava ruled at start, varga mid, aspects at end",
+"advisable": true
+},
+"jataka_parijata_gaps_18_60": {
+"domain": "period",
+"cond": {
+"dasha": "Sun"
+},
+"traits": [
+{
+"key": "questionable_means",
+"tone": "~"
+},
+{
+"key": "health_issue",
+"tone": "-"
+},
+{
+"key": "away_from_family",
+"tone": "-"
+},
+{
+"key": "parents_health",
+"tone": "-"
+},
+{
+"key": "property_loss",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_gaps_18_75": {
+"domain": "period",
+"cond": [
+{
+"dasha": "Moon"
+},
+{
+"bhukti": "Mars"
+}
+],
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+},
+{
+"key": "short_tempered",
+"tone": "-"
+},
+{
+"key": "loss_of_position",
+"tone": "-"
+},
+{
+"key": "money_losses",
+"tone": "-"
+},
+{
+"key": "sibling_friction",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jataka_parijata_gaps_18_76": {
+"domain": "period",
+"cond": [
+{
+"dasha": "Moon"
+},
+{
+"bhukti": "Rahu"
+}
+],
+"traits": [
+{
+"key": "enemy_trouble",
+"tone": "-"
+},
+{
+"key": "health_issue",
+"tone": "-"
+},
+{
+"key": "loss_of_kin",
+"tone": "-"
+},
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+}
+},
+"new_vocab": {
+"trouble_from_women": {
+"theme": "relations",
+"tone": "-",
+"client": false,
+"en": "trouble through women",
+"hi": "स्त्रियों से परेशानी"
+},
+"guru_curse": {
+"theme": "faith",
+"tone": "-",
+"client": false,
+"en": "burden of elders' or teachers' displeasure",
+"hi": "गुरु/बड़ों के शाप का भार"
+},
+"unlucky": {
+"theme": "other",
+"tone": "-",
+"client": false,
+"en": "efforts often miss their mark",
+"hi": "प्रयास अक्सर विफल"
+},
+"health_issue": {
+"theme": "health",
+"tone": "-",
+"client": false,
+"en": "A health weakness is indicated",
+"hi": "स्वास्थ्य में कमजोरी का संकेत"
+},
+"injury_risk": {
+"theme": "health",
+"tone": "-",
+"client": false,
+"en": "risk of injury",
+"hi": "चोट का भय"
+},
+"poverty": {
+"theme": "money",
+"tone": "-",
+"client": false,
+"en": "Hard money times, may depend on others.",
+"hi": "धन की तंगी, दूसरों पर निर्भरता।"
+},
+"skin_trouble": {
+"theme": "health",
+"tone": "-",
+"client": false,
+"en": "Skin disease.",
+"hi": "त्वचा रोग।"
+},
+"mother_longevity": {
+"theme": "longevity",
+"tone": "~",
+"client": false,
+"en": "Mother's lifespan (text claim).",
+"hi": "माता की आयु (ग्रंथ का कथन)।"
+},
+"father_conduct": {
+"theme": "family",
+"tone": "-",
+"client": false,
+"en": "Text questions father's conduct.",
+"hi": "पिता के आचरण पर प्रश्न (ग्रंथ)।"
+},
+"renunciate": {
+"theme": "faith",
+"tone": "~",
+"client": false,
+"en": "Becomes a renunciate (pravrajya).",
+"hi": "संन्यास योग।"
+},
+"parents_loss": {
+"theme": "family",
+"tone": "-",
+"client": false,
+"en": "Early loss of or separation from parents.",
+"hi": "माता-पिता से जल्दी बिछोह।"
+},
+"parents_health": {
+"theme": "family",
+"tone": "-",
+"client": false,
+"en": "parents' health or life needs care",
+"hi": ""
+},
+"loss_of_position": {
+"theme": "career",
+"tone": "-",
+"client": false,
+"en": "Loss of position or work.",
+"hi": "पद या काम की हानि।"
+},
+"enemy_trouble": {
+"theme": "relations",
+"tone": "-",
+"client": false,
+"en": "Rivals and opponents can trouble you.",
+"hi": "विरोधी और शत्रु परेशान कर सकते हैं।"
+},
+"loss_of_kin": {
+"theme": "family",
+"tone": "-",
+"client": false,
+"en": "Loss or separation from relatives.",
+"hi": "परिजनों से हानि या बिछड़ना।"
 }
 }
 }

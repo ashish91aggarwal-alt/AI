@@ -1,6 +1,6 @@
 {
 "file": "bphs_w5b",
-"coder": "seed from classical_placements",
+"coder": "wave 5 hand-coded (bphs_w5b/saravali_c coder)",
 "entries": {
 "bphs_w5b_36_3": {
 "domain": "natal",
@@ -16275,6 +16275,3564 @@
 "traits": [],
 "advisable": true,
 "in_placements": true
+},
+"bphs_w5b_35_1": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "built",
+"data": {
+"Ashraya": 3,
+"Dala": 2,
+"Akriti": 20,
+"Sankhya": 7
+},
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_2": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "built",
+"note": "name list of the 32 Nabhasa yogas",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_3": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "built",
+"yoga": "Rajju/Musala/Nala",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_4": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "built",
+"yoga": "Mala/Sarpa",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_5": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "built",
+"yoga": "Gada/Shakata/Vihaga/Shringataka/Hala",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_6": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "built",
+"yoga": "Vajra/Yava",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_7": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "built",
+"yoga": "Kamala/Vapi",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_8": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "built",
+"yoga": "Yupa/Shara/Shakti/Danda",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_9": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "built",
+"yoga": "Nauka/Koota/Chhatra/Chapa",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_10": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "built",
+"yoga": "Chakra/Samudra",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_11": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Sankhya yogas",
+"needs": "rule that Sankhya yoga is void when another Nabhasa yoga is present",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_12": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Rajju",
+"traits": [
+{
+"key": "fond_of_travel",
+"tone": "+"
+},
+{
+"key": "charming",
+"tone": "+"
+},
+{
+"key": "gains_from_travel",
+"tone": "+"
+},
+{
+"key": "cruel",
+"tone": "-"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Rajju (detected by nabhasa_yogas)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_35_13": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Musala",
+"traits": [
+{
+"key": "respected",
+"tone": "+"
+},
+{
+"key": "wise",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "favoured_by_authority",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "many_children",
+"tone": "+"
+},
+{
+"key": "steady",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Musala (detected by nabhasa_yogas)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_14": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Nala",
+"traits": [
+{
+"key": "body_build",
+"tone": "~"
+},
+{
+"key": "acquisitive",
+"tone": "~"
+},
+{
+"key": "skilful",
+"tone": "+"
+},
+{
+"key": "helpful",
+"tone": "+"
+},
+{
+"key": "charming",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Nala (detected by nabhasa_yogas)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_15": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Mala",
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+},
+{
+"key": "enjoys_comforts",
+"tone": "+"
+},
+{
+"key": "enjoys_good_food",
+"tone": "+"
+},
+{
+"key": "enjoys_pleasures",
+"tone": "+"
+},
+{
+"key": "impressive_presence",
+"tone": "+"
+},
+{
+"key": "liked_by_women",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Mala (detected by nabhasa_yogas)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_35_16": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Sarpa",
+"traits": [
+{
+"key": "deceitful",
+"tone": "-"
+},
+{
+"key": "cruel",
+"tone": "-"
+},
+{
+"key": "poverty",
+"tone": "-"
+},
+{
+"key": "low_mood",
+"tone": "-"
+},
+{
+"key": "depends_on_others",
+"tone": "-"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Sarpa (detected by nabhasa_yogas)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_35_17": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Gada",
+"traits": [
+{
+"key": "hardworking",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "performs_rites",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "musical",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Gada (detected by nabhasa_yogas)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_18": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Shakata",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "limited_intellect",
+"tone": "-"
+},
+{
+"key": "hard_life",
+"tone": "-"
+},
+{
+"key": "poverty",
+"tone": "-"
+},
+{
+"key": "few_friends",
+"tone": "-"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Shakata (detected by nabhasa_yogas)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_35_19": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Vihaga",
+"traits": [
+{
+"key": "fond_of_travel",
+"tone": "~"
+},
+{
+"key": "service_work",
+"tone": "~"
+},
+{
+"key": "questionable_means",
+"tone": "-"
+},
+{
+"key": "shameless",
+"tone": "-"
+},
+{
+"key": "quarrelsome",
+"tone": "-"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Vihaga (detected by nabhasa_yogas)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_35_20": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Shringataka",
+"traits": [
+{
+"key": "quarrelsome",
+"tone": "-"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "favoured_by_authority",
+"tone": "+"
+},
+{
+"key": "good_spouse",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Shringataka (detected by nabhasa_yogas)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_21": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Hala",
+"traits": [
+{
+"key": "enjoys_good_food",
+"tone": "~"
+},
+{
+"key": "poverty",
+"tone": "-"
+},
+{
+"key": "agriculture_work",
+"tone": "~"
+},
+{
+"key": "low_mood",
+"tone": "-"
+},
+{
+"key": "restless",
+"tone": "-"
+},
+{
+"key": "few_friends",
+"tone": "-"
+},
+{
+"key": "works_for_others",
+"tone": "-"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Hala (detected by nabhasa_yogas)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_22": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Vajra",
+"traits": [
+{
+"key": "happy_early_life",
+"tone": "+"
+},
+{
+"key": "happy_later_life",
+"tone": "+"
+},
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "charming",
+"tone": "+"
+},
+{
+"key": "unlucky",
+"tone": "-"
+},
+{
+"key": "quarrelsome",
+"tone": "-"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Vajra (detected by nabhasa_yogas)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_23": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Yava",
+"traits": [
+{
+"key": "ascetic_rites",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "good_middle_life",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "generous",
+"tone": "+"
+},
+{
+"key": "steady",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Yava (detected by nabhasa_yogas)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_24": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Kamala",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "long_life",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Kamala (detected by nabhasa_yogas)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_35_25": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Vapi",
+"traits": [
+{
+"key": "lasting_wealth",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Vapi (detected by nabhasa_yogas)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_26": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Yupa",
+"traits": [
+{
+"key": "spiritual_study",
+"tone": "+"
+},
+{
+"key": "performs_rites",
+"tone": "+"
+},
+{
+"key": "married",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "ascetic_rites",
+"tone": "+"
+},
+{
+"key": "respected",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Yupa (detected by nabhasa_yogas)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_27": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Shara",
+"traits": [
+{
+"key": "weapon_skill",
+"tone": "~"
+},
+{
+"key": "animal_work",
+"tone": "~"
+},
+{
+"key": "craft_skills",
+"tone": "~"
+},
+{
+"key": "cruel",
+"tone": "-"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Shara (detected by nabhasa_yogas)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_35_28": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Shakti",
+"traits": [
+{
+"key": "poverty",
+"tone": "-"
+},
+{
+"key": "obstacles",
+"tone": "-"
+},
+{
+"key": "low_mood",
+"tone": "-"
+},
+{
+"key": "lazy",
+"tone": "-"
+},
+{
+"key": "long_life",
+"tone": "+"
+},
+{
+"key": "weapon_skill",
+"tone": "~"
+},
+{
+"key": "determined",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Shakti (detected by nabhasa_yogas)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_35_29": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Danda",
+"traits": [
+{
+"key": "child_loss",
+"tone": "-"
+},
+{
+"key": "spouse_loss",
+"tone": "-"
+},
+{
+"key": "poverty",
+"tone": "-"
+},
+{
+"key": "hard_hearted",
+"tone": "-"
+},
+{
+"key": "detached_from_family",
+"tone": "-"
+},
+{
+"key": "low_mood",
+"tone": "-"
+},
+{
+"key": "works_for_others",
+"tone": "-"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Danda (detected by nabhasa_yogas)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_35_30": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Nauka",
+"traits": [
+{
+"key": "land_and_water_work",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "poor_conduct",
+"tone": "-"
+},
+{
+"key": "unkempt",
+"tone": "-"
+},
+{
+"key": "tight_with_money",
+"tone": "-"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Nauka (detected by nabhasa_yogas)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_35_31": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Koota",
+"traits": [
+{
+"key": "stretches_truth",
+"tone": "-"
+},
+{
+"key": "protective_work",
+"tone": "~"
+},
+{
+"key": "poverty",
+"tone": "-"
+},
+{
+"key": "deceitful",
+"tone": "-"
+},
+{
+"key": "cruel",
+"tone": "-"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Koota (detected by nabhasa_yogas)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_35_32": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Chhatra",
+"traits": [
+{
+"key": "helpful",
+"tone": "+"
+},
+{
+"key": "kind",
+"tone": "+"
+},
+{
+"key": "favoured_by_authority",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "happy_early_life",
+"tone": "+"
+},
+{
+"key": "happy_later_life",
+"tone": "+"
+},
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Chhatra (detected by nabhasa_yogas)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_35_33": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Chapa",
+"traits": [
+{
+"key": "stretches_truth",
+"tone": "-"
+},
+{
+"key": "secretive",
+"tone": "-"
+},
+{
+"key": "theft_tendency",
+"tone": "-"
+},
+{
+"key": "unlucky",
+"tone": "-"
+},
+{
+"key": "happy_middle_life",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Chapa (detected by nabhasa_yogas)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_35_34": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Ardhachandra",
+"traits": [
+{
+"key": "army_command",
+"tone": "+"
+},
+{
+"key": "impressive_presence",
+"tone": "+"
+},
+{
+"key": "favoured_by_authority",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "fond_of_finery",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Ardhachandra (detected by nabhasa_yogas)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_35": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Chakra",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Chakra (detected by nabhasa_yogas)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_36": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Samudra",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "lasting_wealth",
+"tone": "+"
+},
+{
+"key": "enjoys_pleasures",
+"tone": "+"
+},
+{
+"key": "well_liked",
+"tone": "+"
+},
+{
+"key": "kind",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Samudra (detected by nabhasa_yogas)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_37": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Vallaki",
+"traits": [
+{
+"key": "musical",
+"tone": "+"
+},
+{
+"key": "artistic",
+"tone": "+"
+},
+{
+"key": "skilful",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Vallaki (detected by nabhasa_yogas)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_38": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Daama",
+"traits": [
+{
+"key": "helpful",
+"tone": "+"
+},
+{
+"key": "honest_earnings",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "many_children",
+"tone": "+"
+},
+{
+"key": "courageous",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Daama (detected by nabhasa_yogas)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_39": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Paasha",
+"traits": [
+{
+"key": "captivity",
+"tone": "-"
+},
+{
+"key": "skilful",
+"tone": "+"
+},
+{
+"key": "deceitful",
+"tone": "-"
+},
+{
+"key": "talkative",
+"tone": "~"
+},
+{
+"key": "has_servants",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Paasha (detected by nabhasa_yogas)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_35_40": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Kedara",
+"traits": [
+{
+"key": "helpful",
+"tone": "+"
+},
+{
+"key": "agriculture_work",
+"tone": "~"
+},
+{
+"key": "truthful",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "fickle_minded",
+"tone": "-"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Kedara (detected by nabhasa_yogas)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_41": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Shoola",
+"traits": [
+{
+"key": "lazy",
+"tone": "-"
+},
+{
+"key": "poverty",
+"tone": "-"
+},
+{
+"key": "harmful_acts",
+"tone": "-"
+},
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Shoola (detected by nabhasa_yogas)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_35_42": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Yuga",
+"traits": [
+{
+"key": "less_religious",
+"tone": "-"
+},
+{
+"key": "poverty",
+"tone": "-"
+},
+{
+"key": "low_status",
+"tone": "-"
+},
+{
+"key": "childlessness",
+"tone": "-"
+},
+{
+"key": "parents_loss",
+"tone": "-"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Yuga (detected by nabhasa_yogas)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_35_43": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "partial",
+"yoga": "Gola",
+"traits": [
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "poverty",
+"tone": "-"
+},
+{
+"key": "limited_intellect",
+"tone": "-"
+},
+{
+"key": "unkempt",
+"tone": "-"
+},
+{
+"key": "low_mood",
+"tone": "-"
+}
+],
+"needs": "yoga-present atom for Nabhasa yoga Gola (detected by nabhasa_yogas)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_35_44": {
+"domain": "method",
+"maps_to": "engine/classical.py:nabhasa_yogas",
+"status": "built",
+"data": {
+"timing": "all dashas, whole life"
+},
+"note": "Nabhasa results are lifelong, not tied to a dasha",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_36_1#a": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"benefic_in": 1
+}
+]
+},
+{
+"all": [
+{
+"benefic_in": 2
+},
+{
+"benefic_in": 12
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "eloquent",
+"tone": "+"
+},
+{
+"key": "charming",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"note": "Shubha yoga",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_36_1#b": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"malefic_in": 1
+}
+]
+},
+{
+"all": [
+{
+"malefic_in": 2
+},
+{
+"malefic_in": 12
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "lustful",
+"tone": "-"
+},
+{
+"key": "sinful_tendency",
+"tone": "-"
+},
+{
+"key": "questionable_means",
+"tone": "-"
+}
+],
+"note": "Ashubha yoga",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_36_2": {
+"domain": "method",
+"maps_to": "engine/analysis.py:find_yogas",
+"status": "partial",
+"yoga": "Gajakesari",
+"traits": [
+{
+"key": "impressive_presence",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "favoured_by_authority",
+"tone": "+"
+}
+],
+"needs": "'joined or aspected by any benefic' and 'not in enemy sign / not combust' as one yoga test",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_36_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:match",
+"status": "not_built",
+"needs": "benefics-in-kendras count and 7th/8th empty-or-benefic-only test",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "eloquent",
+"tone": "+"
+},
+{
+"key": "generous",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"yoga": "Parvata",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_36_7": {
+"domain": "method",
+"maps_to": "engine/yoga_registry.py:extra_yogas",
+"status": "partial",
+"yoga": "Shankha",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "good_spouse",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "kind",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"needs": "5th and 6th lords in mutual kendras; lords in a movable sign",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_36_9": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:match",
+"status": "not_built",
+"needs": "all other planets in kendras/trines/own/exalted signs (count test)",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"yoga": "Mridanga",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_36_10": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+7,
+10
+]
+},
+{
+"lord_dignity": [
+10,
+"exalted"
+]
+},
+{
+"lords_together": [
+10,
+9
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"note": "Shrinatha yoga",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_36_12": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"benefic_in": 9
+},
+{
+"benefic_in": 1
+},
+{
+"benefic_in": 5
+},
+{
+"malefic_in": 5
+},
+{
+"malefic_in": 4
+},
+{
+"malefic_in": 8
+}
+]
+},
+"traits": [
+{
+"key": "interest_in_astrology",
+"tone": "+"
+},
+{
+"key": "kind",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"note": "Matsya yoga",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_36_13": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:match",
+"status": "not_built",
+"needs": "benefics in 5/6/7 and malefics in 3/11/1 each in own, exalted or friendly signs",
+"traits": [
+{
+"key": "leadership",
+"tone": "+"
+},
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "helpful",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"yoga": "Koorma",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_36_14": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lords_exchange": [
+2,
+9
+]
+},
+{
+"any": [
+{
+"all": [
+{
+"lord_kendra": 1
+}
+]
+},
+{
+"all": [
+{
+"lord_trikona": 1
+}
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "influential",
+"tone": "+"
+},
+{
+"key": "grateful",
+"tone": "+"
+},
+{
+"key": "skilful",
+"tone": "+"
+}
+],
+"note": "Khadga yoga",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_36_15": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_kendra": 9
+},
+{
+"any": [
+{
+"all": [
+{
+"lord_dignity": [
+9,
+"own"
+]
+}
+]
+},
+{
+"all": [
+{
+"lord_dignity": [
+9,
+"moolatrikona"
+]
+}
+]
+},
+{
+"all": [
+{
+"lord_dignity": [
+9,
+"exalted"
+]
+}
+]
+}
+]
+},
+{
+"lord_strong": 1
+}
+]
+},
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "many_children",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"note": "Lakshmi yoga",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_36_16": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"all": [
+{
+"lagna": "Taurus"
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Leo"
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Scorpio"
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Aquarius"
+}
+]
+}
+]
+},
+{
+"kendra": "Venus"
+},
+{
+"trikona": "Moon"
+},
+{
+"in_house": [
+"Saturn",
+10
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "generous",
+"tone": "+"
+},
+{
+"key": "enjoys_pleasures",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "respected_in_family",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"note": "Kusuma yoga; 'Moon in a trine with a benefic' - the benefic companion is not coded, hence weight 0.5",
+"advisable": true
+},
+"bphs_w5b_36_18": {
+"domain": "method",
+"maps_to": "engine/yoga_registry.py:extra_yogas",
+"status": "partial",
+"yoga": "Kalpadruma (Parijata)",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "religious",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "kind",
+"tone": "+"
+}
+],
+"needs": "dispositor chain of the lagna lord incl. navamsa dispositor",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_36_19": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:match",
+"status": "not_built",
+"needs": "benefics counted in houses from a house lord's position (2nd lord, 7th lord, lagna lord)",
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"yoga": "Hari/Hara/Brahma",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_36_20": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"benefic_in": 7
+},
+{
+"benefic_in": 8
+},
+{
+"no_malefic_in": 7
+},
+{
+"no_malefic_in": 8
+},
+{
+"not": {
+"house_aspected_by_malefic": 7
+}
+},
+{
+"not": {
+"house_aspected_by_malefic": 8
+}
+}
+]
+},
+"traits": [
+{
+"key": "respected",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"note": "Lagnadhi yoga",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_36_21": {
+"domain": "method",
+"maps_to": "engine/vargas.py:vimshopaka",
+"status": "not_built",
+"needs": "vaisheshikamsha (Parijata/Gopura/Simhasana... count of own vargas) of the lagna lord",
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "favoured_by_authority",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_37_1#a": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"from_sun": [
+"Moon",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"from_sun": [
+"Moon",
+4
+]
+}
+]
+},
+{
+"all": [
+{
+"from_sun": [
+"Moon",
+7
+]
+}
+]
+},
+{
+"all": [
+{
+"from_sun": [
+"Moon",
+10
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "limited_wealth",
+"tone": "-"
+},
+{
+"key": "skill_gaps",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_37_1#b": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"from_sun": [
+"Moon",
+2
+]
+}
+]
+},
+{
+"all": [
+{
+"from_sun": [
+"Moon",
+5
+]
+}
+]
+},
+{
+"all": [
+{
+"from_sun": [
+"Moon",
+8
+]
+}
+]
+},
+{
+"all": [
+{
+"from_sun": [
+"Moon",
+11
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "modest_wealth",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_37_1#c": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"from_sun": [
+"Moon",
+3
+]
+}
+]
+},
+{
+"all": [
+{
+"from_sun": [
+"Moon",
+6
+]
+}
+]
+},
+{
+"all": [
+{
+"from_sun": [
+"Moon",
+9
+]
+}
+]
+},
+{
+"all": [
+{
+"from_sun": [
+"Moon",
+12
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "skilful",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_37_2#a": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"day_birth": true
+},
+{
+"any": [
+{
+"all": [
+{
+"navamsa_dignity": [
+"Moon",
+"own"
+]
+}
+]
+},
+{
+"all": [
+{
+"navamsa_dignity": [
+"Moon",
+"friend"
+]
+}
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_37_2#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"night_birth": true
+},
+{
+"any": [
+{
+"all": [
+{
+"navamsa_dignity": [
+"Moon",
+"own"
+]
+}
+]
+},
+{
+"all": [
+{
+"navamsa_dignity": [
+"Moon",
+"friend"
+]
+}
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_37_2#c": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"day_birth": true
+},
+{
+"any": [
+{
+"all": [
+{
+"navamsa_dignity": [
+"Moon",
+"own"
+]
+}
+]
+},
+{
+"all": [
+{
+"navamsa_dignity": [
+"Moon",
+"friend"
+]
+}
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "limited_wealth",
+"tone": "-"
+}
+],
+"note": "'otherwise' read as the swapped aspect",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_37_2#d": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"night_birth": true
+},
+{
+"any": [
+{
+"all": [
+{
+"navamsa_dignity": [
+"Moon",
+"own"
+]
+}
+]
+},
+{
+"all": [
+{
+"navamsa_dignity": [
+"Moon",
+"friend"
+]
+}
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "limited_wealth",
+"tone": "-"
+}
+],
+"note": "'otherwise' read as the swapped aspect",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_37_3": {
+"domain": "method",
+"maps_to": "engine/classical.py:moon_sun_yogas",
+"status": "built",
+"yoga": "Adhi yoga",
+"traits": [
+{
+"key": "leadership",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "advisor",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom (benefics 6/7/8 from Moon)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_37_4": {
+"domain": "method",
+"maps_to": "engine/classical.py:moon_sun_yogas",
+"status": "not_built",
+"needs": "count of benefics in upachayas from the Moon (3 = very rich, 2 = moderate, 1 = little)",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_37_5": {
+"domain": "method",
+"maps_to": "engine/classical.py:moon_sun_yogas",
+"status": "built",
+"yoga": "Sunapha/Anapha/Durudhara",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_37_6#a": {
+"domain": "method",
+"maps_to": "engine/classical.py:moon_sun_yogas",
+"status": "built",
+"yoga": "Sunapha",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "self_made",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom (Sunapha)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_37_6#b": {
+"domain": "method",
+"maps_to": "engine/classical.py:moon_sun_yogas",
+"status": "built",
+"yoga": "Anapha",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "charming",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom (Anapha)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_37_6#c": {
+"domain": "method",
+"maps_to": "engine/classical.py:moon_sun_yogas",
+"status": "built",
+"yoga": "Durudhara",
+"traits": [
+{
+"key": "enjoys_pleasures",
+"tone": "+"
+},
+{
+"key": "generous",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+},
+{
+"key": "has_servants",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom (Durudhara)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_37_7": {
+"domain": "method",
+"maps_to": "engine/analysis.py:find_yogas",
+"status": "built",
+"yoga": "Kemadruma",
+"traits": [
+{
+"key": "low_status",
+"tone": "-"
+},
+{
+"key": "study_obstacles",
+"tone": "-"
+},
+{
+"key": "poverty",
+"tone": "-"
+},
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"needs": "yoga-present atom (Kemadruma incl. kendra-from-lagna cancellation)",
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_38_1": {
+"domain": "method",
+"maps_to": "engine/classical.py:moon_sun_yogas",
+"status": "built",
+"yoga": "Vesi/Vosi/Ubhayachari",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_38_2#a": {
+"domain": "method",
+"maps_to": "engine/classical.py:moon_sun_yogas",
+"status": "built",
+"yoga": "Vesi",
+"traits": [
+{
+"key": "truthful",
+"tone": "+"
+},
+{
+"key": "tall",
+"tone": "~"
+},
+{
+"key": "lazy",
+"tone": "-"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "modest_wealth",
+"tone": "~"
+}
+],
+"needs": "yoga-present atom (Vesi)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_38_2#b": {
+"domain": "method",
+"maps_to": "engine/classical.py:moon_sun_yogas",
+"status": "built",
+"yoga": "Vosi",
+"traits": [
+{
+"key": "skilful",
+"tone": "+"
+},
+{
+"key": "generous",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom (Vosi)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_38_2#c": {
+"domain": "method",
+"maps_to": "engine/classical.py:moon_sun_yogas",
+"status": "built",
+"yoga": "Ubhayachari",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"needs": "yoga-present atom (Ubhayachari)",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_38_3": {
+"domain": "method",
+"maps_to": "engine/classical.py:moon_sun_yogas",
+"status": "partial",
+"needs": "flip result tone when the forming planets are malefics",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_1": {
+"domain": "method",
+"maps_to": "engine/chart.py:vimshottari",
+"status": "built",
+"note": "Vimshottari is the default dasha",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_2": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:all_rare",
+"status": "partial",
+"note": "list of other dasha systems; several built in rare_more/extra_dashas",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_3": {
+"domain": "method",
+"maps_to": "engine/chart.py:vimshottari",
+"status": "built",
+"data": {
+"order": [
+"Sun",
+"Moon",
+"Mars",
+"Rahu",
+"Jupiter",
+"Saturn",
+"Mercury",
+"Ketu",
+"Venus"
+],
+"seed": "Krittika"
+},
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_4": {
+"domain": "method",
+"maps_to": "engine/chart.py:vimshottari",
+"status": "built",
+"data": {
+"Sun": 6,
+"Moon": 10,
+"Mars": 7,
+"Rahu": 18,
+"Jupiter": 16,
+"Saturn": 19,
+"Mercury": 17,
+"Ketu": 7,
+"Venus": 20
+},
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_5": {
+"domain": "method",
+"maps_to": "engine/chart.py:vimshottari",
+"status": "built",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_6": {
+"domain": "method",
+"maps_to": "engine/annual.py:ashtottari",
+"status": "built",
+"data": {
+"Sun": 6,
+"Moon": 15,
+"Mars": 8,
+"Mercury": 17,
+"Saturn": 10,
+"Jupiter": 19,
+"Rahu": 12,
+"Venus": 21
+},
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_7": {
+"domain": "method",
+"maps_to": "engine/annual.py:ashtottari",
+"status": "built",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_8": {
+"domain": "method",
+"maps_to": "engine/annual.py:ashtottari",
+"status": "not_built",
+"needs": "applicability test: day birth Krishna paksha or night birth Shukla paksha",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_9": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:conditional_dasha",
+"status": "built",
+"data": {
+"Sun": 11,
+"Mars": 12,
+"Jupiter": 13,
+"Saturn": 14,
+"Ketu": 15,
+"Moon": 16,
+"Mercury": 17,
+"Venus": 18
+},
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_10": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:conditional_dasha",
+"status": "built",
+"data": {
+"Sun": 7,
+"Jupiter": 9,
+"Ketu": 11,
+"Mercury": 13,
+"Rahu": 15,
+"Mars": 17,
+"Saturn": 19,
+"Moon": 21
+},
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_11": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:conditional_dasha",
+"status": "built",
+"data": {
+"Sun": 12,
+"Mercury": 13,
+"Saturn": 14,
+"Mars": 15,
+"Venus": 16,
+"Moon": 17,
+"Jupiter": 18
+},
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_12": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:conditional_dasha",
+"status": "built",
+"data": {
+"Sun": 5,
+"Moon": 5,
+"Venus": 10,
+"Mercury": 10,
+"Jupiter": 20,
+"Mars": 20,
+"Saturn": 30
+},
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_13": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:conditional_dasha",
+"status": "built",
+"data": {
+"each": 12
+},
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_14": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:conditional_dasha",
+"status": "partial",
+"data": {
+"each": 9
+},
+"note": "engine condition uses lagna lord in 7th or 7th lord in lagna; text says lagna lord in 1st or 7th",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_15": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:conditional_dasha",
+"status": "built",
+"data": {
+"Jupiter": 10,
+"Sun": 10,
+"Mars": 10,
+"others": 6
+},
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_16": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:conditional_dasha",
+"status": "built",
+"data": {
+"Moon": 1,
+"Sun": 2,
+"Jupiter": 3,
+"Mars": 4,
+"Mercury": 5,
+"Saturn": 6,
+"Venus": 7,
+"Rahu": 8
+},
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_17": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:planet_dashas",
+"status": "built",
+"note": "Kala dasha",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_18": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:sign_dashas",
+"status": "built",
+"note": "Chakra dasha",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_19": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "built",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_20": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "built",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_21": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "built",
+"data": {
+"Sun": 5,
+"Moon": 21,
+"Mars": 7,
+"Mercury": 9,
+"Jupiter": 10,
+"Venus": 16,
+"Saturn": 4
+},
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_22": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "not_built",
+"needs": "fraction of the birth nakshatra pada elapsed (start/middle/end)",
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"note": "'some hold' - hedged",
+"advisable": false
+},
+"bphs_w5b_46_23": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "built",
+"data": {
+"Aries": 100,
+"Taurus": 85,
+"Gemini": 83,
+"Cancer": 86
+},
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_24": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "built",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_25": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "not_built",
+"needs": "gati (Manduki/Markati/Simhavalokana) detection between successive sign dashas",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_26": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "not_built",
+"needs": "kalachakra gati event in the running dasha sequence",
+"traits": [
+{
+"key": "relatives_friction",
+"tone": "-"
+},
+{
+"key": "parents_health",
+"tone": "-"
+},
+{
+"key": "danger_risk",
+"tone": "-"
+},
+{
+"key": "poisoning_risk",
+"tone": "-"
+},
+{
+"key": "enemy_trouble",
+"tone": "-"
+},
+{
+"key": "fear_of_king",
+"tone": "-"
+},
+{
+"key": "fever_illness",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_46_27": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "not_built",
+"needs": "kalachakra gati event in the running dasha sequence",
+"traits": [
+{
+"key": "money_losses",
+"tone": "-"
+},
+{
+"key": "property_loss",
+"tone": "-"
+},
+{
+"key": "parents_loss",
+"tone": "-"
+},
+{
+"key": "lazy",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_46_28": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "not_built",
+"needs": "kalachakra gati event in the running dasha sequence",
+"traits": [
+{
+"key": "fear_of_animals",
+"tone": "-"
+},
+{
+"key": "unsteady_friendships",
+"tone": "-"
+},
+{
+"key": "relatives_friction",
+"tone": "-"
+},
+{
+"key": "injury_risk",
+"tone": "-"
+},
+{
+"key": "poisoning_risk",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "home_needs_care",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_46_29": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "not_built",
+"needs": "kalachakra gati event in the running dasha sequence",
+"traits": [
+{
+"key": "spouse_health",
+"tone": "-"
+},
+{
+"key": "children_concerns",
+"tone": "-"
+},
+{
+"key": "fever_illness",
+"tone": "-"
+},
+{
+"key": "loss_of_position",
+"tone": "-"
+},
+{
+"key": "danger_risk",
+"tone": "-"
+},
+{
+"key": "father_hardship",
+"tone": "-"
+},
+{
+"key": "wanderer",
+"tone": "-"
+},
+{
+"key": "home_needs_care",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_46_30": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "not_built",
+"needs": "kalachakra gati event in the running dasha sequence",
+"traits": [
+{
+"key": "fever_illness",
+"tone": "-"
+},
+{
+"key": "sibling_loss",
+"tone": "-"
+},
+{
+"key": "spouse_health",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+},
+{
+"key": "extended_family",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_46_31": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "not_built",
+"needs": "kalachakra gati event; gives favourable/unfavourable travel directions",
+"traits": [
+{
+"key": "travel_abroad",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_32": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "not_built",
+"needs": "kalachakra gati event in the running dasha sequence",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "imprisonment",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_46_33": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "not_built",
+"needs": "kalachakra navamsa (amsha) of birth",
+"traits": [
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "theft_tendency",
+"tone": "-"
+},
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "favoured_by_authority",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_46_34": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "not_built",
+"needs": "planets in the kalachakra Deha and Jeeva signs",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "timid",
+"tone": "-"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "enjoys_comforts",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_46_35": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "not_built",
+"needs": "good/bad tone of a kalachakra sign dasha from the nature of the sign lord and occupants",
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_36": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "not_built",
+"needs": "kalachakra running-sign atom (dasha of the lagna sign)",
+"traits": [
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "enjoys_comforts",
+"tone": "+"
+},
+{
+"key": "royal_honour",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5b_46_37": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "not_built",
+"needs": "kalachakra running-sign atom (dasha of the 2nd-house sign)",
+"traits": [
+{
+"key": "enjoys_good_food",
+"tone": "+"
+},
+{
+"key": "happy_family",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "sweet_speech",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_38": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "not_built",
+"needs": "kalachakra running-sign atom (dasha of the 3rd-house sign)",
+"traits": [
+{
+"key": "close_to_siblings",
+"tone": "+"
+},
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "patient",
+"tone": "+"
+},
+{
+"key": "fond_of_finery",
+"tone": "+"
+},
+{
+"key": "respected",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_39": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "not_built",
+"needs": "kalachakra running-sign atom (dasha of the 4th-house sign)",
+"traits": [
+{
+"key": "close_to_family",
+"tone": "+"
+},
+{
+"key": "owns_property",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_40": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "not_built",
+"needs": "kalachakra running-sign atom (dasha of the 5th-house sign)",
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "favoured_by_authority",
+"tone": "+"
+},
+{
+"key": "many_friends",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "courageous",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5b_46_41": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:kalachakra",
+"status": "not_built",
+"needs": "kalachakra running-sign atom (dasha of the 6th-house sign)",
+"traits": [
+{
+"key": "fear_of_king",
+"tone": "-"
+},
+{
+"key": "danger_risk",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+}
+},
+"new_vocab": {
+"cruel": {
+"theme": "nature",
+"tone": "-",
+"client": false,
+"en": "cruel or merciless",
+"hi": "निर्दयी"
+},
+"deceitful": {
+"theme": "nature",
+"tone": "-",
+"client": false,
+"en": "deceitful",
+"hi": "छली"
+},
+"poverty": {
+"theme": "money",
+"tone": "-",
+"client": false,
+"en": "Hard money times, may depend on others.",
+"hi": "धन की तंगी, दूसरों पर निर्भरता।"
+},
+"performs_rites": {
+"theme": "faith",
+"tone": "+",
+"client": false,
+"en": "performs sacrifices and rites",
+"hi": ""
+},
+"shameless": {
+"theme": "nature",
+"tone": "-",
+"client": false,
+"en": "Unabashed, lacks restraint.",
+"hi": "निर्लज्ज स्वभाव।"
+},
+"agriculture_work": {
+"theme": "career",
+"tone": "~",
+"client": false,
+"en": "Agricultural work.",
+"hi": "कृषि कार्य।"
+},
+"happy_early_life": {
+"theme": "mind",
+"tone": "+",
+"client": false,
+"en": "Happy early life.",
+"hi": "आरंभिक जीवन सुखी।"
+},
+"unlucky": {
+"theme": "status",
+"tone": "-",
+"client": false,
+"en": "Luck may need patience.",
+"hi": "भाग्य के लिए धैर्य चाहिए।"
+},
+"ascetic_rites": {
+"theme": "faith",
+"tone": "+",
+"client": false,
+"en": "Keeps vows, fasts and Vedic rites",
+"hi": "व्रत, उपवास और वैदिक कर्म में रुचि"
+},
+"good_middle_life": {
+"theme": "other",
+"tone": "+",
+"client": false,
+"en": "The middle part of life goes well",
+"hi": "जीवन का मध्य भाग अच्छा"
+},
+"weapon_skill": {
+"theme": "career",
+"tone": "~",
+"client": false,
+"en": "Lives by weapons, arms or force.",
+"hi": "हथियार या बल से आजीविका।"
+},
+"animal_work": {
+"theme": "career",
+"tone": "~",
+"client": false,
+"en": "Work with cattle or animals.",
+"hi": "पशुपालन से जुड़ा काम।"
+},
+"lazy": {
+"theme": "nature",
+"tone": "-",
+"client": false,
+"en": "Tends towards laziness.",
+"hi": "आलस्य की प्रवृत्ति।"
+},
+"child_loss": {
+"theme": "children",
+"tone": "-",
+"client": false,
+"en": "Text speaks of loss of or no children.",
+"hi": "ग्रंथ संतान-हानि या संतानहीनता बताता है।"
+},
+"spouse_loss": {
+"theme": "marriage",
+"tone": "-",
+"client": false,
+"en": "Loss of or separation from spouse indicated",
+"hi": "जीवनसाथी के वियोग या हानि का संकेत"
+},
+"unkempt": {
+"theme": "looks",
+"tone": "-",
+"client": false,
+"en": "May neglect dress and grooming.",
+"hi": "पहनावे और साफ-सफाई की ओर ध्यान कम हो सकता है।"
+},
+"theft_tendency": {
+"theme": "nature",
+"tone": "-",
+"client": false,
+"en": "Text speaks of theft tendency.",
+"hi": "चोरी की प्रवृत्ति (ग्रंथ का कथन)।"
+},
+"happy_middle_life": {
+"theme": "mind",
+"tone": "+",
+"client": false,
+"en": "Happy middle life.",
+"hi": "मध्य जीवन सुखी।"
+},
+"army_command": {
+"theme": "status",
+"tone": "+",
+"client": false,
+"en": "Head of an army or force.",
+"hi": "सेना/दल का नायक।"
+},
+"captivity": {
+"theme": "status",
+"tone": "-",
+"client": false,
+"en": "Confinement or imprisonment indicated",
+"hi": "बंधन या कारावास का संकेत"
+},
+"has_servants": {
+"theme": "status",
+"tone": "+",
+"client": false,
+"en": "Has servants and helpers.",
+"hi": "सेवक और सहायक होते हैं।"
+},
+"harmful_acts": {
+"theme": "nature",
+"tone": "-",
+"client": false,
+"en": "Inclined to violent or cruel acts",
+"hi": "हिंसक या क्रूर कर्मों की ओर झुकाव"
+},
+"childlessness": {
+"theme": "children",
+"tone": "-",
+"client": false,
+"en": "Childlessness (text claim).",
+"hi": "संतानहीनता (ग्रंथ का कथन)।"
+},
+"parents_loss": {
+"theme": "family",
+"tone": "-",
+"client": false,
+"en": "Early loss of or separation from parents.",
+"hi": "माता-पिता से जल्दी बिछोह।"
+},
+"lustful": {
+"theme": "nature",
+"tone": "-",
+"client": false,
+"en": "Strong sensual drive, may stray.",
+"hi": "काम-वासना प्रबल, भटकाव संभव।"
+},
+"sinful_tendency": {
+"theme": "nature",
+"tone": "-",
+"client": false,
+"en": "Inclined toward wrongful deeds.",
+"hi": "गलत कर्मों की ओर झुकाव।"
+},
+"tall": {
+"theme": "looks",
+"tone": "~",
+"client": false,
+"en": "Tall body.",
+"hi": "लंबा कद।"
+},
+"parents_health": {
+"theme": "family",
+"tone": "-",
+"client": false,
+"en": "parents' health or life needs care",
+"hi": ""
+},
+"danger_risk": {
+"theme": "health",
+"tone": "-",
+"client": false,
+"en": "Risk of danger (fire, water, animals, thieves).",
+"hi": "आग, जल, पशु या चोर से खतरा।"
+},
+"poisoning_risk": {
+"theme": "health",
+"tone": "-",
+"client": false,
+"en": "Risk from poison, snakes or bites.",
+"hi": "विष, सांप या काटने का खतरा।"
+},
+"enemy_trouble": {
+"theme": "relations",
+"tone": "-",
+"client": false,
+"en": "Rivals and opponents can trouble you.",
+"hi": "विरोधी और शत्रु परेशान कर सकते हैं।"
+},
+"fear_of_king": {
+"theme": "status",
+"tone": "-",
+"client": false,
+"en": "Trouble or fear from authority.",
+"hi": "शासन या अधिकारी से भय/परेशानी।"
+},
+"fever_illness": {
+"theme": "health",
+"tone": "-",
+"client": false,
+"en": "Illness such as fever or bile disorders.",
+"hi": "ज्वर या पित्त जैसे रोग।"
+},
+"fear_of_animals": {
+"theme": "health",
+"tone": "-",
+"client": false,
+"en": "danger from animals, snakes or dogs",
+"hi": ""
+},
+"injury_risk": {
+"theme": "health",
+"tone": "-",
+"client": false,
+"en": "risk of injury",
+"hi": "चोट का भय"
+},
+"spouse_health": {
+"theme": "marriage",
+"tone": "-",
+"client": false,
+"en": "The spouse's health needs care.",
+"hi": "जीवनसाथी के स्वास्थ्य का ध्यान।"
+},
+"loss_of_position": {
+"theme": "career",
+"tone": "-",
+"client": false,
+"en": "Loss of position or work.",
+"hi": "पद या काम की हानि।"
+},
+"wanderer": {
+"theme": "travel",
+"tone": "-",
+"client": false,
+"en": "May move about a lot without settling.",
+"hi": "बिना ठहराव के बहुत घूमना।"
+},
+"sibling_loss": {
+"theme": "family",
+"tone": "-",
+"client": false,
+"en": "Text speaks of loss of siblings.",
+"hi": "ग्रंथ भाई-बहनों की हानि बताता है।"
+},
+"extended_family": {
+"theme": "family",
+"tone": "~",
+"client": false,
+"en": "uncles, aunts, grandparents, cousins",
+"hi": "चाचा, बुआ, दादा, चचेरे भाई"
+},
+"travel_abroad": {
+"theme": "travel",
+"tone": "~",
+"client": false,
+"en": "Travel to distant or foreign places.",
+"hi": "दूर या विदेश यात्रा।"
+},
+"imprisonment": {
+"theme": "status",
+"tone": "-",
+"client": false,
+"en": "Confinement or imprisonment (text claim).",
+"hi": "बंधन/कारावास (ग्रंथ का कथन)।"
+},
+"royal_honour": {
+"theme": "status",
+"tone": "+",
+"client": false,
+"en": "Honour and favour from rulers.",
+"hi": "शासन से मान-सम्मान।"
 }
 }
 }

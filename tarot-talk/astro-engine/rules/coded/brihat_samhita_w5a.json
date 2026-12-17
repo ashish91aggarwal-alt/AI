@@ -1,0 +1,3106 @@
+{
+"file": "brihat_samhita_w5a",
+"coder": "wave 5",
+"entries": {
+"brihat_samhita_w5a_1_1": {
+"domain": "note",
+"reason": "invocation to the Sun; no condition",
+"advisable": false
+},
+"brihat_samhita_w5a_1_2": {
+"domain": "note",
+"reason": "authority of the work; no condition",
+"advisable": true
+},
+"brihat_samhita_w5a_1_3": {
+"domain": "muhurta",
+"event": "any",
+"bad": {
+"vara": [
+"Tuesday"
+]
+},
+"weight": 1.0,
+"note": "Tuesday called inauspicious for good works",
+"advisable": true
+},
+"brihat_samhita_w5a_1_4": {
+"domain": "note",
+"reason": "cosmogony views listed and set aside",
+"advisable": true
+},
+"brihat_samhita_w5a_1_5": {
+"domain": "note",
+"reason": "definition of Samhita branch; no condition",
+"advisable": true
+},
+"brihat_samhita_w5a_1_6": {
+"domain": "note",
+"reason": "scope of the book; no condition",
+"advisable": true
+},
+"brihat_samhita_w5a_2_1": {
+"domain": "note",
+"reason": "qualities expected of an astrologer; no chart condition",
+"advisable": true
+},
+"brihat_samhita_w5a_2_2": {
+"domain": "note",
+"reason": "virtues of an astrologer; no chart condition",
+"advisable": true
+},
+"brihat_samhita_w5a_2_3": {
+"domain": "note",
+"reason": "astronomy knowledge required of astrologer; no condition",
+"advisable": true
+},
+"brihat_samhita_w5a_2_4": {
+"domain": "method",
+"maps_to": "engine/festivals.py:year_calendar",
+"status": "partial",
+"data": {
+"yuga_years": 4320000,
+"ayana_months": 6,
+"ritu_months": 2,
+"paksha_days": 15,
+"yama": "1/8 day",
+"muhurta": "1/30 day",
+"nadi_min": 24,
+"vinadi_s": 24,
+"prana_s": 4
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_2_5": {
+"domain": "method",
+"maps_to": "engine/festivals.py:year_calendar",
+"status": "partial",
+"weight": 1.0,
+"note": "calendar units: solar/savana/sidereal/lunar months, adhika, 60-year cycle, lords of year/month/day/hora",
+"advisable": true
+},
+"brihat_samhita_w5a_2_6": {
+"domain": "method",
+"maps_to": "engine/festivals.py:year_calendar",
+"status": "not_built",
+"data": [
+"human",
+"divine",
+"Jupiter",
+"ancestral",
+"sidereal",
+"solar",
+"lunar",
+"savana",
+"Brahma"
+],
+"weight": 1.0,
+"note": "nine measures of time",
+"advisable": true
+},
+"brihat_samhita_w5a_2_7": {
+"domain": "note",
+"reason": "advice to verify planet places by observation; no condition",
+"advisable": true
+},
+"brihat_samhita_w5a_2_8": {
+"domain": "method",
+"maps_to": "engine/transits.py:eclipses_on_natal",
+"status": "partial",
+"weight": 1.0,
+"note": "eclipse timing, magnitude, colour must be computed",
+"advisable": true
+},
+"brihat_samhita_w5a_2_9": {
+"domain": "method",
+"maps_to": "engine/chart.py:vedic_chart",
+"status": "built",
+"weight": 1.0,
+"note": "spherical astronomy, rising times of signs",
+"advisable": true
+},
+"brihat_samhita_w5a_2_10": {
+"domain": "note",
+"reason": "on answering objections; no condition",
+"advisable": false
+},
+"brihat_samhita_w5a_2_11": {
+"domain": "note",
+"reason": "claim that a well-trained astrologer's predictions hold; no condition",
+"advisable": false
+},
+"brihat_samhita_w5a_2_12": {
+"domain": "method",
+"maps_to": "engine/vargas.py:d10",
+"status": "partial",
+"weight": 1.0,
+"note": "vargas and shadbala knowledge required (strength.py:shadbala)",
+"advisable": true
+},
+"brihat_samhita_w5a_2_13": {
+"domain": "note",
+"reason": "list of horoscopy topics an astrologer must know; no condition",
+"advisable": false
+},
+"brihat_samhita_w5a_2_14": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "partial",
+"weight": 1.0,
+"note": "muhurta and yatra limbs to judge",
+"advisable": true
+},
+"brihat_samhita_w5a_2_15": {
+"domain": "note",
+"reason": "statecraft topics an astrologer must know; no condition",
+"advisable": false
+},
+"brihat_samhita_w5a_2_16": {
+"domain": "note",
+"reason": "list of Samhita topics",
+"advisable": true
+},
+"brihat_samhita_w5a_2_17": {
+"domain": "note",
+"reason": "list of Samhita topics continued",
+"advisable": true
+},
+"brihat_samhita_w5a_2_18": {
+"domain": "note",
+"reason": "advice to kings to keep four observers; no condition",
+"advisable": true
+},
+"brihat_samhita_w5a_2_19": {
+"domain": "note",
+"reason": "praise of astrologer: king without one ruined; no chart condition",
+"advisable": false
+},
+"brihat_samhita_w5a_2_20": {
+"domain": "note",
+"reason": "praise of astrologer; no condition",
+"advisable": true
+},
+"brihat_samhita_w5a_2_21": {
+"domain": "note",
+"reason": "praise: engage a learned astrologer; no chart condition",
+"advisable": false
+},
+"brihat_samhita_w5a_2_22": {
+"domain": "note",
+"reason": "praise: merit of astrologer; no condition",
+"advisable": true
+},
+"brihat_samhita_w5a_2_23": {
+"domain": "note",
+"reason": "honour due to astrologers; no condition",
+"advisable": false
+},
+"brihat_samhita_w5a_2_24": {
+"domain": "note",
+"reason": "warning against untrained astrologers; no condition",
+"advisable": false
+},
+"brihat_samhita_w5a_2_25": {
+"domain": "note",
+"reason": "warning against mocking astrology; no condition",
+"advisable": false
+},
+"brihat_samhita_w5a_2_26": {
+"domain": "note",
+"reason": "whom not to consult; no condition",
+"advisable": true
+},
+"brihat_samhita_w5a_2_27": {
+"domain": "note",
+"reason": "praise of complete astrologer; no condition",
+"advisable": true
+},
+"brihat_samhita_w5a_2_28": {
+"domain": "remedy",
+"target": {
+"condition": "bad dreams, sad thoughts, ill omens"
+},
+"steps": [
+{
+"text": "Listen to the account of the Moon's motion through the nakshatras",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_2_29": {
+"domain": "note",
+"reason": "praise of astrologer's loyalty; no condition",
+"advisable": true
+},
+"brihat_samhita_w5a_3_1": {
+"domain": "method",
+"maps_to": "engine/transits.py:ingress_and_stations",
+"status": "partial",
+"data": {
+"old": {
+"dakshinayana": "mid-Ashlesha",
+"uttarayana": "start Dhanishtha"
+},
+"now": {
+"dakshinayana": "Cancer",
+"uttarayana": "Capricorn"
+}
+},
+"weight": 1.0,
+"note": "solstice points shift (precession)",
+"advisable": true
+},
+"brihat_samhita_w5a_3_2": {
+"domain": "note",
+"reason": "how to observe the solstice by horizon point or gnomon shadow",
+"advisable": true
+},
+"brihat_samhita_w5a_3_3": {
+"domain": "omen",
+"observe": "Sun turns its course (solstice) before reaching Capricorn / Cancer",
+"effect": "early_solstice_regions_suffer",
+"cond": {
+"before_capricorn": "west and south suffer",
+"before_cancer": "north and east suffer"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_4": {
+"domain": "omen",
+"observe": "Sun turns at the solstice on time and in normal appearance",
+"effect": "prosperity_good_crops",
+"cond": {
+"abnormal": "fear"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_5": {
+"domain": "omen",
+"observe": "dark ketu Tvashta darkens the Sun on a non-new-moon day",
+"effect": "kings_and_people_perish",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_6": {
+"domain": "note",
+"reason": "definition: 33 dark spots called sons of Rahu; effects by colour/place/shape",
+"advisable": true
+},
+"brihat_samhita_w5a_3_7": {
+"domain": "omen",
+"observe": "spots on Sun or Moon",
+"effect": "sun_spots_misery_moon_spots_happiness",
+"cond": {
+"moon_bad_shapes": [
+"crow",
+"headless body",
+"weapon"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_8": {
+"domain": "omen",
+"observe": "sunspots",
+"effect": "troubled_weather_earthquakes",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_9": {
+"domain": "omen",
+"observe": "spear-shaped or ketu spots on the Sun",
+"effect": "kings_of_land_suffer",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_10": {
+"domain": "omen",
+"observe": "after sunspots",
+"effect": "famine_scant_rain",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_11": {
+"domain": "omen",
+"observe": "shape of sunspot: rod / headless body / crow / pike",
+"effect": "spot_shape_results",
+"cond": {
+"rod": "king dies",
+"headless_body": "disease",
+"crow": "robbers",
+"pike": "famine"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_12": {
+"domain": "omen",
+"observe": "sunspots shaped like umbrella, flag or chamara; spark or smoke-like spots",
+"effect": "king_deposed_subjects_suffer",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_13": {
+"domain": "omen",
+"observe": "number and colour of sunspots",
+"effect": "famine_or_king_dies",
+"cond": {
+"one": "famine",
+"two_or_more": "king dies",
+"colours_white_red_yellow_black": "four varnas in turn"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_14": {
+"domain": "omen",
+"observe": "part of the solar disc showing spots",
+"effect": "matching_region_suffers",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_15": {
+"domain": "omen",
+"observe": "colour of Sun as rays withdraw: copper / green-yellow / white",
+"effect": "officials_die",
+"cond": {
+"copper": "general",
+"green_yellow": "prince",
+"white": "royal priest"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_16": {
+"domain": "omen",
+"observe": "many-coloured or smoky Sun",
+"effect": "rain_or_robber_fear",
+"cond": {
+"rain_immediate": true
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_17": {
+"domain": "omen",
+"observe": "Sun colour fitting the season (Sisira copper/red-black, Vasanta blue-crimson, Grishma whitish-gold, Varsha white, Sarad lotus, Hemanta blood-red)",
+"effect": "people_happy",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_3_18": {
+"domain": "omen",
+"observe": "sharp-rayed Sun in rains coloured white/red/yellow/black",
+"effect": "varnas_harmed_in_turn",
+"cond": {
+"soft_rays": "happiness"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_19": {
+"domain": "omen",
+"observe": "blood-red Sun in Grishma / black in Varsha / yellow in Hemanta",
+"effect": "fear_drought_disease",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_20": {
+"domain": "omen",
+"observe": "rainbow across the Sun's disc; clear disc in winter",
+"effect": "kings_fight_or_rain",
+"cond": {
+"rainbow": "kings fight",
+"clear_winter": "immediate rain"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_21": {
+"domain": "omen",
+"observe": "Sun Sirisha-flower coloured / peacock-plume coloured in rains",
+"effect": "rain_or_long_drought",
+"cond": {
+"sirisha": "immediate rain",
+"peacock": "no rain 12 years"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_22": {
+"domain": "omen",
+"observe": "black / ash-pale / holed Sun",
+"effect": "reptile_fear_foreign_kings_king_perishes",
+"cond": {
+"holed": "king whose birth star holds the Sun perishes"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_23": {
+"domain": "omen",
+"observe": "hare-blood coloured Sun outside rising/setting; moon-like Sun",
+"effect": "war_king_slain",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_24": {
+"domain": "omen",
+"observe": "Sun pot-like / broken / rayless / gate-like / umbrella-like",
+"effect": "hunger_king_dies_capital_perishes",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_25": {
+"domain": "omen",
+"observe": "flag or bow-shaped, quivering or sharp-rayed Sun; black lines on disc",
+"effect": "wars_king_killed_by_minister",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_26": {
+"domain": "omen",
+"observe": "meteor, thunderbolt or lightning crosses the rising Sun",
+"effect": "king_dies_foreign_rule",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_27": {
+"domain": "omen",
+"observe": "halo at sunrise and sunset for several days, or blood-red Sun then",
+"effect": "king_deposed",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_28": {
+"domain": "omen",
+"observe": "clouds shaped like weapons / animals covering Sun at rising or setting",
+"effect": "strife_fears",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_29": {
+"domain": "note",
+"reason": "simile: planets near the Sun are purified; no result stated",
+"advisable": false
+},
+"brihat_samhita_w5a_3_30": {
+"domain": "omen",
+"observe": "halo around Sun by side: north / south / both / above / below",
+"effect": "halo_side_results",
+"cond": {
+"north": "rain",
+"south": "wind",
+"both": "floods",
+"above": "king perishes",
+"below": "subjects perish"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_3_31": {
+"domain": "omen",
+"observe": "Sun blood-red at mid-heaven or reddened by dust storm",
+"effect": "king_dies",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_1": {
+"domain": "note",
+"reason": "explanation of lunar phases (astronomy)",
+"advisable": true
+},
+"brihat_samhita_w5a_4_2": {
+"domain": "omen",
+"observe": "Moon passes south of Jyeshtha, Mula, the Ashadhas",
+"effect": "seeds_forests_harmed_fire_fear",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_3": {
+"domain": "omen",
+"observe": "Moon passes south of Visakha and Anuradha / through middle of Magha or Visakha",
+"effect": "evil_or_prosperity",
+"cond": {
+"south_of_visakha_anuradha": "evil",
+"middle_of_magha_visakha": "prosperity"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_4": {
+"domain": "method",
+"maps_to": "engine/transits.py:ingress_and_stations",
+"status": "not_built",
+"data": {
+"from_Revati_6": "east",
+"from_Ardra_12": "central",
+"from_Jyeshtha_9": "west"
+},
+"weight": 1.0,
+"note": "junction-star positions for Moon conjunction",
+"advisable": true
+},
+"brihat_samhita_w5a_4_5": {
+"domain": "omen",
+"observe": "crescent horns low and far apart like a boat",
+"effect": "sailors_suffer_general_prosperity",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_6": {
+"domain": "omen",
+"observe": "crescent north horn higher by half, plough-like",
+"effect": "land_prospers",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_4_7": {
+"domain": "omen",
+"observe": "crescent south horn higher by half",
+"effect": "southern_ruler_dies_war",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_8": {
+"domain": "omen",
+"observe": "equal horns on Pratipada / rod-shaped Moon",
+"effect": "plenty_or_cattle_suffer",
+"cond": {
+"tithi": 1
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_9": {
+"domain": "omen",
+"observe": "bow-shaped Moon / Moon stretched north-south like cart pole",
+"effect": "war_or_earthquake_in_month",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_10": {
+"domain": "omen",
+"observe": "north horn slightly high and bent, south straight",
+"effect": "pilgrims_suffer_no_rain",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_11": {
+"domain": "omen",
+"observe": "one horn higher and bent down / horns meeting in circle",
+"effect": "cows_suffer_rulers_lose_seats",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_12": {
+"domain": "omen",
+"observe": "north horn higher / south horn higher",
+"effect": "crops_rain_or_famine",
+"cond": {
+"north_higher": "good crops and rain",
+"south_higher": "famine"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_13": {
+"domain": "omen",
+"observe": "one sees a one-horned, down-bent or falsely full Moon on Pratipada",
+"effect": "observer_dies",
+"cond": {
+"tithi": 1
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_14": {
+"domain": "omen",
+"observe": "apparent size of Moon: small / big / thin middle / broad",
+"effect": "famine_or_prosperity",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_15": {
+"domain": "omen",
+"observe": "waxing Moon's horn occults Mars / Saturn / Mercury / Jupiter / Venus",
+"effect": "occultation_groups_suffer",
+"cond": {
+"paksha": "shukla"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_16": {
+"domain": "omen",
+"observe": "Moon occults Venus",
+"effect": "regions_suffer_7_months",
+"cond": {
+"occultation": [
+"Moon",
+"Venus"
+],
+"months": 7
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_17": {
+"domain": "omen",
+"observe": "Moon occults Jupiter",
+"effect": "regions_suffer_10_months",
+"cond": {
+"occultation": [
+"Moon",
+"Jupiter"
+],
+"months": 10
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_18": {
+"domain": "omen",
+"observe": "Moon occults Mars",
+"effect": "regions_suffer_6_months",
+"cond": {
+"occultation": [
+"Moon",
+"Mars"
+],
+"months": 6
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_19": {
+"domain": "omen",
+"observe": "Moon occults Saturn",
+"effect": "regions_suffer_10_months",
+"cond": {
+"occultation": [
+"Moon",
+"Saturn"
+],
+"months": 10
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_20": {
+"domain": "omen",
+"observe": "Moon occults Mercury",
+"effect": "some_regions_suffer_rest_happy",
+"cond": {
+"occultation": [
+"Moon",
+"Mercury"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_21": {
+"domain": "omen",
+"observe": "Moon eclipsed by a ketu (comet)",
+"effect": "prosperity_health_lost",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_22": {
+"domain": "omen",
+"observe": "meteor crosses the eclipsed Moon",
+"effect": "king_of_moon_nakshatra_dies",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_23": {
+"domain": "omen",
+"observe": "Moon ash-coloured, sharp-rayed, red, rayless or broken",
+"effect": "hunger_war_disease_robbers",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_4_24": {
+"domain": "omen",
+"observe": "Moon white like snow or crystal, waxing and waning normally",
+"effect": "prosperity",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_4_25": {
+"domain": "omen",
+"observe": "bright vs dark lunar fortnight",
+"effect": "prosperity_waxing_adversity_waning",
+"cond": {
+"paksha": [
+"shukla",
+"krishna"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_1": {
+"domain": "note",
+"reason": "mythological views of Rahu",
+"advisable": true
+},
+"brihat_samhita_w5a_5_2": {
+"domain": "note",
+"reason": "argument against demon theory of eclipses",
+"advisable": true
+},
+"brihat_samhita_w5a_5_3": {
+"domain": "note",
+"reason": "astronomical cause of eclipses",
+"advisable": true
+},
+"brihat_samhita_w5a_5_4": {
+"domain": "note",
+"reason": "why solar eclipses differ by place",
+"advisable": true
+},
+"brihat_samhita_w5a_5_5": {
+"domain": "note",
+"reason": "false eclipse beliefs rejected",
+"advisable": true
+},
+"brihat_samhita_w5a_5_6": {
+"domain": "method",
+"maps_to": "engine/transits.py:eclipses_on_natal",
+"status": "partial",
+"weight": 1.0,
+"note": "solar eclipse magnitude/timing by parallax",
+"advisable": true
+},
+"brihat_samhita_w5a_5_7": {
+"domain": "method",
+"maps_to": "engine/transits.py:eclipses_on_natal",
+"status": "not_built",
+"data": [
+"Brahma",
+"Moon",
+"Indra",
+"Kubera",
+"Varuna",
+"Agni",
+"Yama"
+],
+"weight": 1.0,
+"note": "six-month eclipse-season (parva) lords in cycle",
+"advisable": true
+},
+"brihat_samhita_w5a_5_8": {
+"domain": "omen",
+"observe": "eclipse falling in Brahma's or Moon's parva",
+"effect": "parva_brahma_moon",
+"cond": {
+"parva_lord": [
+"Brahma",
+"Moon"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_9": {
+"domain": "omen",
+"observe": "eclipse in Indra's or Kubera's parva",
+"effect": "parva_indra_kubera",
+"cond": {
+"parva_lord": [
+"Indra",
+"Kubera"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_10": {
+"domain": "omen",
+"observe": "eclipse in Varuna's or Agni's parva",
+"effect": "parva_varuna_agni_good_crops",
+"cond": {
+"parva_lord": [
+"Varuna",
+"Agni"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_11": {
+"domain": "omen",
+"observe": "eclipse in Yama's parva or the irregular next parva",
+"effect": "drought_famine",
+"cond": {
+"parva_lord": "Yama"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_12": {
+"domain": "omen",
+"observe": "eclipse earlier or later than computed time",
+"effect": "miscarriage_war_or_crop_fear",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_13": {
+"domain": "omen",
+"observe": "lunar and solar eclipse in the same month",
+"effect": "army_revolt_war",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_14": {
+"domain": "omen",
+"observe": "eclipse at rising or setting; total eclipse aspected by malefic",
+"effect": "crops_lost_kings_suffer",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_15": {
+"domain": "omen",
+"observe": "eclipse by section of the day (half-risen to setting)",
+"effect": "eclipse_daypart_groups_suffer",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_16": {
+"domain": "omen",
+"observe": "eclipse in northern / southern ayana; first contact direction",
+"effect": "varnas_suffer_by_ayana",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_17": {
+"domain": "omen",
+"observe": "eclipsed limb of disc: corner / south / north / east / west",
+"effect": "eclipse_limb_results",
+"cond": {
+"east": "abundant rain"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_18": {
+"domain": "omen",
+"observe": "eclipse in Aries",
+"effect": "regions_suffer",
+"cond": {
+"eclipse_sign": "Aries"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_19": {
+"domain": "omen",
+"observe": "eclipse in Taurus",
+"effect": "herdsmen_cows_suffer",
+"cond": {
+"eclipse_sign": "Taurus"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_20": {
+"domain": "omen",
+"observe": "eclipse in Gemini",
+"effect": "regions_suffer",
+"cond": {
+"eclipse_sign": "Gemini"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_21": {
+"domain": "omen",
+"observe": "eclipse in Cancer",
+"effect": "regions_suffer_grain_lost",
+"cond": {
+"eclipse_sign": "Cancer"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_22": {
+"domain": "omen",
+"observe": "eclipse in Leo / Virgo",
+"effect": "regions_suffer",
+"cond": {
+"eclipse_sign": [
+"Leo",
+"Virgo"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_23": {
+"domain": "omen",
+"observe": "eclipse in Libra / Scorpio",
+"effect": "regions_suffer",
+"cond": {
+"eclipse_sign": [
+"Libra",
+"Scorpio"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_24": {
+"domain": "omen",
+"observe": "eclipse in Sagittarius / Capricorn",
+"effect": "regions_suffer",
+"cond": {
+"eclipse_sign": [
+"Sagittarius",
+"Capricorn"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_25": {
+"domain": "omen",
+"observe": "eclipse in Aquarius / Pisces",
+"effect": "regions_suffer",
+"cond": {
+"eclipse_sign": [
+"Aquarius",
+"Pisces"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_26": {
+"domain": "method",
+"maps_to": "engine/transits.py:eclipses_on_natal",
+"status": "not_built",
+"data": [
+"Savya",
+"Apasavya",
+"Leha",
+"Grasana",
+"Nirodha",
+"Avamardana",
+"Aroha",
+"Aghrata",
+"Madhyatama",
+"Tamontya"
+],
+"weight": 1.0,
+"note": "ten kinds of eclipse",
+"advisable": true
+},
+"brihat_samhita_w5a_5_27": {
+"domain": "omen",
+"observe": "eclipse begins on left side (Savya) / right side (Apasavya)",
+"effect": "rain_joy_or_harm_by_rulers",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_28": {
+"domain": "omen",
+"observe": "disc only licked by darkness (Leha eclipse)",
+"effect": "happiness_rain",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_5_29": {
+"domain": "omen",
+"observe": "a third to half covered (Grasana eclipse)",
+"effect": "rich_lands_decline",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_30": {
+"domain": "omen",
+"observe": "darkness stays as dark ball within (Nirodha eclipse)",
+"effect": "happiness",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_5_31": {
+"domain": "omen",
+"observe": "total and lasting eclipse (Avamardana)",
+"effect": "chief_rulers_suffer",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_32": {
+"domain": "omen",
+"observe": "disc darkened again right after the eclipse ends (Arohana)",
+"effect": "kings_at_war",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_33": {
+"domain": "omen",
+"observe": "small part dimmed like breath on mirror (Aghrata)",
+"effect": "good_rain",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_5_34": {
+"domain": "omen",
+"observe": "annular eclipse, dark centre bright rim (Madhyatama)",
+"effect": "central_lands_suffer",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_35": {
+"domain": "omen",
+"observe": "dark rim and lighter centre (Tamontya)",
+"effect": "crops_damaged_robbers",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_36": {
+"domain": "omen",
+"observe": "eclipsed disc white",
+"effect": "prosperity_priests_suffer",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_37": {
+"domain": "omen",
+"observe": "eclipsed disc yellow / gold / dawn-coloured / red-black",
+"effect": "eclipse_colour_results",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_38": {
+"domain": "omen",
+"observe": "eclipsed disc pigeon / blood / gold / black",
+"effect": "starvation_disease",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_39": {
+"domain": "omen",
+"observe": "eclipsed disc topaz / burning / ore-like",
+"effect": "eclipse_colour_results",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_40": {
+"domain": "omen",
+"observe": "eclipsed disc durva / patali / red dust / sunrise colours",
+"effect": "deaths_lightning_weapons",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_41": {
+"domain": "omen",
+"observe": "eclipse aspected by Mercury / Mars / Venus",
+"effect": "eclipse_aspect_results",
+"cond": {
+"aspecting": [
+"Mercury",
+"Mars",
+"Venus"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_42": {
+"domain": "omen",
+"observe": "Jupiter aspects the eclipsed disc",
+"effect": "eclipse_evils_cancelled",
+"cond": {
+"aspecting": "Jupiter"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_43": {
+"domain": "omen",
+"observe": "portent during eclipse: meteor / dust storm / earthquake / darkness / thunderbolt",
+"effect": "another_eclipse_after_6_to_36_months",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_5_44": {
+"domain": "omen",
+"observe": "Mars eclipsed (occulted) by Rahu",
+"effect": "regions_suffer",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_45": {
+"domain": "omen",
+"observe": "Mercury eclipsed by Rahu",
+"effect": "regions_suffer",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_46": {
+"domain": "omen",
+"observe": "Jupiter eclipsed by Rahu",
+"effect": "scholars_kings_perish",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_47": {
+"domain": "omen",
+"observe": "Venus eclipsed by Rahu",
+"effect": "regions_women_suffer",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_48": {
+"domain": "omen",
+"observe": "Saturn eclipsed by Rahu",
+"effect": "regions_perish",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_49": {
+"domain": "omen",
+"observe": "eclipse in lunar month Kartika",
+"effect": "eclipse_month_kartika",
+"cond": {
+"eclipse_month": "Kartika"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_50": {
+"domain": "omen",
+"observe": "eclipse in lunar month Margasirsha",
+"effect": "eclipse_month_margasirsha",
+"cond": {
+"eclipse_month": "Margasirsha"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_51": {
+"domain": "omen",
+"observe": "eclipse in lunar month Pausha",
+"effect": "eclipse_month_pausha",
+"cond": {
+"eclipse_month": "Pausha"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_52": {
+"domain": "omen",
+"observe": "eclipse in lunar month Magha",
+"effect": "eclipse_month_magha",
+"cond": {
+"eclipse_month": "Magha"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_53": {
+"domain": "omen",
+"observe": "eclipse in lunar month Phalguna",
+"effect": "eclipse_month_phalguna",
+"cond": {
+"eclipse_month": "Phalguna"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_54": {
+"domain": "omen",
+"observe": "eclipse in lunar month Chaitra",
+"effect": "eclipse_month_chaitra",
+"cond": {
+"eclipse_month": "Chaitra"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_55": {
+"domain": "omen",
+"observe": "eclipse in lunar month Vaisakha",
+"effect": "eclipse_month_vaisakha",
+"cond": {
+"eclipse_month": "Vaisakha"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_56": {
+"domain": "omen",
+"observe": "eclipse in lunar month Jyeshtha",
+"effect": "eclipse_month_jyeshtha",
+"cond": {
+"eclipse_month": "Jyeshtha"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_57": {
+"domain": "omen",
+"observe": "eclipse in lunar month Ashadha",
+"effect": "eclipse_month_ashadha",
+"cond": {
+"eclipse_month": "Ashadha"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_58": {
+"domain": "omen",
+"observe": "eclipse in lunar month Sravana",
+"effect": "eclipse_month_sravana",
+"cond": {
+"eclipse_month": "Sravana"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_59": {
+"domain": "omen",
+"observe": "eclipse in lunar month Bhadrapada",
+"effect": "eclipse_month_bhadrapada",
+"cond": {
+"eclipse_month": "Bhadrapada"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_60": {
+"domain": "omen",
+"observe": "eclipse in lunar month Asvayuja",
+"effect": "eclipse_month_asvayuja",
+"cond": {
+"eclipse_month": "Asvayuja"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_61": {
+"domain": "method",
+"maps_to": "engine/transits.py:eclipses_on_natal",
+"status": "not_built",
+"data": [
+"right jaw",
+"left jaw",
+"right belly",
+"left belly",
+"right anus",
+"left anus",
+"vomiting",
+"decay",
+"central opening",
+"terminal opening"
+],
+"weight": 1.0,
+"note": "ten eclipse endings",
+"advisable": true
+},
+"brihat_samhita_w5a_5_62": {
+"domain": "omen",
+"observe": "lunar eclipse ending at SE (right jaw)",
+"effect": "crops_lost_good_rain",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_63": {
+"domain": "omen",
+"observe": "lunar eclipse ending at NE (left jaw)",
+"effect": "prince_fear_land_prospers",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_64": {
+"domain": "omen",
+"observe": "lunar eclipse ending south / north (belly)",
+"effect": "prince_suffers_or_miscarriage",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_65": {
+"domain": "omen",
+"observe": "lunar eclipse ending SW or NW",
+"effect": "genital_disease",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_66": {
+"domain": "omen",
+"observe": "lunar eclipse starting and ending at east point",
+"effect": "prosperity_joy",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_5_67": {
+"domain": "omen",
+"observe": "eclipse starting east, ending west",
+"effect": "hunger_war",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_68": {
+"domain": "omen",
+"observe": "centre clears first / rim clears first",
+"effect": "eclipse_clearing_results",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_69": {
+"domain": "method",
+"maps_to": "engine/transits.py:eclipses_on_natal",
+"status": "not_built",
+"weight": 1.0,
+"note": "solar eclipse endings read as lunar with east/west swapped",
+"advisable": true
+},
+"brihat_samhita_w5a_5_70": {
+"domain": "omen",
+"observe": "omen within 7 days after eclipse: dust storm / snow / earthquake / meteor / clouds / thunder / lightning",
+"effect": "post_eclipse_omens",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_71": {
+"domain": "omen",
+"observe": "within 7 days after eclipse: halo / false fire / storm / rainbow / planetary war / comet",
+"effect": "post_eclipse_omens",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_72": {
+"domain": "omen",
+"observe": "good rain within 7 days of an eclipse",
+"effect": "eclipse_evils_cancelled",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_5_73": {
+"domain": "omen",
+"observe": "solar eclipse on new moon right after a lunar eclipse",
+"effect": "quarrels_spouses",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_5_74": {
+"domain": "omen",
+"observe": "lunar eclipse on full moon right after a solar eclipse",
+"effect": "rites_performed_happiness",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_5_75": {
+"domain": "transit",
+"cond": {
+"transit": "eclipse",
+"over": [
+"natal_sun_sign",
+"natal_moon_sign",
+"lagna",
+"birth_nakshatra"
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+},
+{
+"key": "mother_worries",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "translator's note; eclipse on natal Sun sign: father's side, Moon sign: mother's side, lagna/birth star: self; grammar B lacks eclipse atom",
+"maps_to": "engine/transits.py:eclipses_on_natal",
+"advisable": false
+},
+"brihat_samhita_w5a_5_76": {
+"domain": "remedy",
+"target": {
+"condition": "eclipse in 19th nakshatra from birth star"
+},
+"steps": [
+{
+"text": "Gifts",
+"kind": "daan",
+"cost": "cheap"
+},
+{
+"text": "Homa",
+"kind": "homa",
+"cost": "costly"
+},
+{
+"text": "Worship and japa",
+"kind": "mantra",
+"cost": "free"
+},
+{
+"text": "Eclipse bath",
+"kind": "snana",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"note": "translator's note",
+"advisable": false
+},
+"brihat_samhita_w5a_5_77": {
+"domain": "remedy",
+"target": {
+"planet": "Rahu",
+"condition": "eclipse day"
+},
+"steps": [
+{
+"text": "Give a serpent of gold or flour to Brahmins",
+"kind": "daan",
+"cost": "costly"
+},
+{
+"text": "Recite Mrityunjaya and similar mantras",
+"kind": "mantra",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"note": "translator's note",
+"advisable": false
+},
+"brihat_samhita_w5a_5_78": {
+"domain": "remedy",
+"target": {
+"condition": "eclipse"
+},
+"steps": [
+{
+"text": "No japa while the eclipse grows; recite as it declines and ends; new mantras may be learnt during it",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"note": "translator's note on japa timing",
+"advisable": true
+},
+"brihat_samhita_w5a_5_79": {
+"domain": "remedy",
+"target": {
+"condition": "eclipse in one's lagna"
+},
+"steps": [
+{
+"text": "Bath with water from four mantra-charged pots with earths, panchagavya, pearl, conch, crystal, sandal, mustard and herbs by four Brahmins",
+"kind": "snana",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"note": "translator's note after Matsya Purana",
+"advisable": false
+},
+"brihat_samhita_w5a_5_80": {
+"domain": "remedy",
+"target": {
+"condition": "eclipse in one's lagna, after the bath"
+},
+"steps": [
+{
+"text": "Give cloth and cows to Brahmins",
+"kind": "daan",
+"cost": "costly"
+},
+{
+"text": "Worship chosen deity; tie cloth with five gems and mantra gold plate over head, then give it away",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"note": "translator's note",
+"advisable": false
+},
+"brihat_samhita_w5a_6_1": {
+"domain": "method",
+"maps_to": "engine/transits.py:ingress_and_stations",
+"status": "not_built",
+"data": [
+"Ushna",
+"Asrumukha",
+"Vyala",
+"Rudhiranana",
+"Asimusala"
+],
+"weight": 1.0,
+"note": "five kinds of Mars retrogression counted from its heliacal rising nakshatra",
+"advisable": true
+},
+"brihat_samhita_w5a_6_2": {
+"domain": "omen",
+"observe": "Mars turns retrograde in 7th-9th nakshatra from its heliacal rising (Ushna)",
+"effect": "fire_workers_disease",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_6_3": {
+"domain": "omen",
+"observe": "Mars retrograde from 10th-12th nakshatra (Asrumukha)",
+"effect": "disease_drought",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_6_4": {
+"domain": "omen",
+"observe": "Mars retrograde from 13th-14th (Vyala)",
+"effect": "beasts_suffer",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_6_5": {
+"domain": "omen",
+"observe": "Mars retrograde from 15th-16th (Rudhiranana)",
+"effect": "face_disease_land_prospers",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_6_6": {
+"domain": "omen",
+"observe": "Mars retrograde from 17th-18th (Asimusala)",
+"effect": "robbers_drought_wars",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_6_7": {
+"domain": "omen",
+"observe": "Mars rising in a Phalguni, retrograde in U.Ashadha, setting in Rohini",
+"effect": "three_worlds_afflicted",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_6_8": {
+"domain": "omen",
+"observe": "Mars rising in Sravana and retrograde in Pushya",
+"effect": "crowned_kings_suffer",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_6_9": {
+"domain": "omen",
+"observe": "Mars crossing/retrograde in Magha; nearing Visakha; cutting Rohini",
+"effect": "war_drought_famine",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_6_10": {
+"domain": "omen",
+"observe": "Mars south of Rohini; smoky or flame-tipped Mars",
+"effect": "prices_rise_little_rain",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_6_11": {
+"domain": "omen",
+"observe": "Mars transiting Rohini, Sravana, Mula, U.Phalguni, U.Ashadha, U.Bhadrapada or Jyeshtha",
+"effect": "rain_clouds_scattered",
+"cond": {
+"planet": "Mars",
+"nakshatra": [
+"Rohini",
+"Shravana",
+"Mula",
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada",
+"Jyeshtha"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_6_12": {
+"domain": "omen",
+"observe": "Mars transiting Sravana, Magha, Punarvasu, Hasta, Mula, P.Bhadrapada, Ashvini, Visakha or Rohini",
+"effect": "prosperity",
+"cond": {
+"planet": "Mars",
+"nakshatra": [
+"Shravana",
+"Magha",
+"Punarvasu",
+"Hasta",
+"Mula",
+"Purva Bhadrapada",
+"Ashwini",
+"Vishakha",
+"Rohini"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_6_13": {
+"domain": "omen",
+"observe": "Mars large, clear, red like kimsuka, or on northern path",
+"effect": "prosperity",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_7_1": {
+"domain": "omen",
+"observe": "Mercury's heliacal rising after combustion",
+"effect": "flood_fire_storm_price_swings",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_7_2": {
+"domain": "omen",
+"observe": "Mercury grazing Sravana, Dhanishtha, Rohini, Mrigasira or U.Ashadha",
+"effect": "drought_disease",
+"cond": {
+"planet": "Mercury",
+"nakshatra": [
+"Shravana",
+"Dhanishta",
+"Rohini",
+"Mrigashira",
+"Uttara Ashadha"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_7_3": {
+"domain": "omen",
+"observe": "Mercury cutting Ardra to Magha",
+"effect": "war_hunger_drought",
+"cond": {
+"planet": "Mercury",
+"nakshatra": [
+"Ardra",
+"Punarvasu",
+"Pushya",
+"Ashlesha",
+"Magha"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_7_4": {
+"domain": "omen",
+"observe": "Mercury grazing the six nakshatras from Hasta",
+"effect": "cows_suffer_grain_plentiful",
+"cond": {
+"planet": "Mercury",
+"nakshatra": [
+"Hasta",
+"Chitra",
+"Swati",
+"Vishakha",
+"Anuradha",
+"Jyeshtha"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_7_5": {
+"domain": "omen",
+"observe": "Mercury cutting U.Phalguni, Krittika, U.Bhadrapada, Bharani",
+"effect": "blood_flesh_bone_disorders",
+"cond": {
+"planet": "Mercury",
+"nakshatra": [
+"Uttara Phalguni",
+"Krittika",
+"Uttara Bhadrapada",
+"Bharani"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_7_6": {
+"domain": "omen",
+"observe": "Mercury in Ashvini, Satabhisha, Mula, Revati",
+"effect": "traders_physicians_boatmen_suffer",
+"cond": {
+"planet": "Mercury",
+"nakshatra": [
+"Ashwini",
+"Shatabhisha",
+"Mula",
+"Revati"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_7_7": {
+"domain": "omen",
+"observe": "Mercury cutting a Purva nakshatra",
+"effect": "hunger_war_thieves",
+"cond": {
+"planet": "Mercury",
+"nakshatra": [
+"Purva Phalguni",
+"Purva Ashadha",
+"Purva Bhadrapada"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_7_8": {
+"domain": "method",
+"maps_to": "engine/transits.py:ingress_and_stations",
+"status": "not_built",
+"data": {
+"Prakrita": [
+"Swati",
+"Bharani",
+"Rohini",
+"Krittika"
+],
+"Misra": [
+"Mrigashira",
+"Ardra",
+"Magha",
+"Ashlesha"
+],
+"Samkshipta": [
+"Pushya",
+"Punarvasu",
+"Purva Phalguni",
+"Uttara Phalguni"
+],
+"Tikshna": [
+"Purva Bhadrapada",
+"Uttara Bhadrapada",
+"Vishakha",
+"Ashwini",
+"Revati"
+],
+"Yogantika": [
+"Mula",
+"Purva Ashadha",
+"Uttara Ashadha"
+],
+"Ghora": [
+"Shravana",
+"Chitra",
+"Dhanishta"
+],
+"Papa": [
+"Hasta",
+"Anuradha",
+"Jyeshtha"
+]
+},
+"weight": 1.0,
+"note": "seven courses of Mercury (Parasara)",
+"advisable": true
+},
+"brihat_samhita_w5a_7_9": {
+"domain": "method",
+"maps_to": "engine/transits.py:ingress_and_stations",
+"status": "not_built",
+"data": {
+"Prakrita": 40,
+"Misra": 30,
+"Samkshipta": 22,
+"Tikshna": 18,
+"Yogantika": 9,
+"Ghora": 15,
+"Papa": 11
+},
+"weight": 1.0,
+"note": "days the course effect lasts",
+"advisable": true
+},
+"brihat_samhita_w5a_7_10": {
+"domain": "omen",
+"observe": "Mercury's course (gati) type",
+"effect": "mercury_course_results",
+"cond": {
+"Prakrita": "health rain crops",
+"Samkshipta_Misra": "mixed",
+"others": "adversity"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_7_11": {
+"domain": "omen",
+"observe": "Mercury's motion: direct / over-retrograde / retrograde / irregular",
+"effect": "mercury_motion_results",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_7_12": {
+"domain": "omen",
+"observe": "Mercury rising in Ashadha, Sravana, Vaisakha or Magha",
+"effect": "fear_on_rising_happiness_moving",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_7_13": {
+"domain": "omen",
+"observe": "Mercury heliacal rising in Kartika or Asvayuja",
+"effect": "wars_fire_disease_hunger",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_7_14": {
+"domain": "omen",
+"observe": "Mercury setting / rising",
+"effect": "siege_begins_or_lifts",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_7_15": {
+"domain": "omen",
+"observe": "Mercury gold, parrot-green, glossy or large",
+"effect": "people_happy_else_misery",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_1": {
+"domain": "method",
+"maps_to": "engine/transits.py:ingress_and_stations",
+"status": "not_built",
+"weight": 1.0,
+"note": "Jupiter's 12-year names from the nakshatra of its heliacal rising; two nakshatras per year, 5th/11th/12th three",
+"advisable": true
+},
+"brihat_samhita_w5a_8_2": {
+"domain": "omen",
+"observe": "Jupiter's year named Kartika (by heliacal rising nakshatra)",
+"effect": "jupiter_year_kartika",
+"cond": {
+"jupiter_year": "Kartika"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_3": {
+"domain": "omen",
+"observe": "Jupiter's year named Margasirsha (by heliacal rising nakshatra)",
+"effect": "jupiter_year_margasirsha",
+"cond": {
+"jupiter_year": "Margasirsha"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_4": {
+"domain": "omen",
+"observe": "Jupiter's year named Pausha (by heliacal rising nakshatra)",
+"effect": "jupiter_year_pausha",
+"cond": {
+"jupiter_year": "Pausha"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_8_5": {
+"domain": "omen",
+"observe": "Jupiter's year named Magha (by heliacal rising nakshatra)",
+"effect": "jupiter_year_magha",
+"cond": {
+"jupiter_year": "Magha"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_8_6": {
+"domain": "omen",
+"observe": "Jupiter's year named Phalguna (by heliacal rising nakshatra)",
+"effect": "jupiter_year_phalguna",
+"cond": {
+"jupiter_year": "Phalguna"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_7": {
+"domain": "omen",
+"observe": "Jupiter's year named Chaitra (by heliacal rising nakshatra)",
+"effect": "jupiter_year_chaitra",
+"cond": {
+"jupiter_year": "Chaitra"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_8": {
+"domain": "omen",
+"observe": "Jupiter's year named Vaisakha (by heliacal rising nakshatra)",
+"effect": "jupiter_year_vaisakha",
+"cond": {
+"jupiter_year": "Vaisakha"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_9": {
+"domain": "omen",
+"observe": "Jupiter's year named Jyeshtha (by heliacal rising nakshatra)",
+"effect": "jupiter_year_jyeshtha",
+"cond": {
+"jupiter_year": "Jyeshtha"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_10": {
+"domain": "omen",
+"observe": "Jupiter's year named Ashadha (by heliacal rising nakshatra)",
+"effect": "jupiter_year_ashadha",
+"cond": {
+"jupiter_year": "Ashadha"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_11": {
+"domain": "omen",
+"observe": "Jupiter's year named Sravana (by heliacal rising nakshatra)",
+"effect": "jupiter_year_sravana",
+"cond": {
+"jupiter_year": "Sravana"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_12": {
+"domain": "omen",
+"observe": "Jupiter's year named Bhadrapada (by heliacal rising nakshatra)",
+"effect": "jupiter_year_bhadrapada",
+"cond": {
+"jupiter_year": "Bhadrapada"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_13": {
+"domain": "omen",
+"observe": "Jupiter's year named Asvayuja (by heliacal rising nakshatra)",
+"effect": "jupiter_year_asvayuja",
+"cond": {
+"jupiter_year": "Asvayuja"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_8_14": {
+"domain": "omen",
+"observe": "Jupiter on northern / southern / middle path",
+"effect": "health_north_reverse_south",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_8_15": {
+"domain": "omen",
+"observe": "Jupiter covers two / two and a half / more nakshatras in a year",
+"effect": "prosperity_or_crops_injured",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_8_16": {
+"domain": "omen",
+"observe": "Jupiter's colour; Jupiter seen by day",
+"effect": "jupiter_colour_results",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_17": {
+"domain": "omen",
+"observe": "benefics or malefics transiting the Vatsara-purusha nakshatras (Rohini, Krittika, Ashadhas, Ashlesha, Magha)",
+"effect": "year_body_results",
+"cond": {
+"body": [
+"Rohini",
+"Krittika"
+],
+"navel": [
+"Purva Ashadha",
+"Uttara Ashadha"
+],
+"heart": "Ashlesha",
+"bladder": "Magha"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_18": {
+"domain": "method",
+"maps_to": "engine/festivals.py:year_calendar",
+"status": "not_built",
+"data": {
+"formula": "S + (44S+8589)/3750, mod 60 = cycle year; /5 = yuga"
+},
+"weight": 1.0,
+"note": "computing Jupiter 60-year cycle from Saka year",
+"advisable": false
+},
+"brihat_samhita_w5a_8_19": {
+"domain": "method",
+"maps_to": "engine/festivals.py:year_calendar",
+"status": "not_built",
+"data": [
+"Vishnu",
+"Jupiter",
+"Indra",
+"Agni",
+"Tvashta",
+"Ahirbudhnya",
+"Pitris",
+"Vasudeva",
+"Soma",
+"Indragni",
+"Ashvins",
+"Bhaga"
+],
+"weight": 1.0,
+"note": "lords of twelve 5-year yugas",
+"advisable": true
+},
+"brihat_samhita_w5a_8_20": {
+"domain": "method",
+"maps_to": "engine/festivals.py:year_calendar",
+"status": "not_built",
+"data": {
+"Samvatsara": "Agni",
+"Parivatsara": "Sun",
+"Idavatsara": "Moon",
+"Anuvatsara": "Prajapati",
+"Idvatsara": "Rudra"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_8_21": {
+"domain": "omen",
+"observe": "year within the 5-year yuga",
+"effect": "rain_by_yuga_year",
+"cond": {
+"1": "good",
+"3": "excess",
+"4": "moderate late",
+"5": "slight"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_8_22": {
+"domain": "omen",
+"observe": "which third of the 12 yugas",
+"effect": "prosperity_declines_by_third",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_23": {
+"domain": "omen",
+"observe": "Prabhava year (Jupiter rising at start of Dhanishtha in Magha)",
+"effect": "samvatsara_prabhava",
+"cond": {
+"samvatsara": "Prabhava"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_24": {
+"domain": "omen",
+"observe": "60-year cycle (samvatsara) year: Vibhava, Sukla, Pramoda, Prajapati",
+"effect": "samvatsara_results",
+"cond": {
+"samvatsara": [
+"Vibhava",
+"Sukla",
+"Pramoda",
+"Prajapati"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_25": {
+"domain": "omen",
+"observe": "60-year cycle (samvatsara) year: Angira, Srimukha, Bhava, Yuva, Dhata",
+"effect": "samvatsara_results",
+"cond": {
+"samvatsara": [
+"Angira",
+"Srimukha",
+"Bhava",
+"Yuva",
+"Dhata"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_26": {
+"domain": "omen",
+"observe": "60-year cycle (samvatsara) year: Isvara, Bahudhanya, Pramathin, Vikrama, Vrisha",
+"effect": "samvatsara_results",
+"cond": {
+"samvatsara": [
+"Isvara",
+"Bahudhanya",
+"Pramathin",
+"Vikrama",
+"Vrisha"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_27": {
+"domain": "omen",
+"observe": "60-year cycle (samvatsara) year: Chitrabhanu, Subhanu, Tarana, Parthiva, Vyaya",
+"effect": "samvatsara_results",
+"cond": {
+"samvatsara": [
+"Chitrabhanu",
+"Subhanu",
+"Tarana",
+"Parthiva",
+"Vyaya"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_28": {
+"domain": "omen",
+"observe": "60-year cycle (samvatsara) year: Sarvajit, Sarvadhari, Virodhi, Vikrita, Khara",
+"effect": "samvatsara_results",
+"cond": {
+"samvatsara": [
+"Sarvajit",
+"Sarvadhari",
+"Virodhi",
+"Vikrita",
+"Khara"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_29": {
+"domain": "omen",
+"observe": "60-year cycle (samvatsara) year: Nandana, Vijaya, Jaya, Manmatha, Durmukha",
+"effect": "samvatsara_results",
+"cond": {
+"samvatsara": [
+"Nandana",
+"Vijaya",
+"Jaya",
+"Manmatha",
+"Durmukha"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_30": {
+"domain": "omen",
+"observe": "60-year cycle (samvatsara) year: Hemalamba, Vilambi, Vikari, Sarvari, Plava",
+"effect": "samvatsara_results",
+"cond": {
+"samvatsara": [
+"Hemalamba",
+"Vilambi",
+"Vikari",
+"Sarvari",
+"Plava"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_31": {
+"domain": "omen",
+"observe": "60-year cycle (samvatsara) year: Sobhakrit, Subhakrit, Krodhi, Visvavasu, Parabhava",
+"effect": "samvatsara_results",
+"cond": {
+"samvatsara": [
+"Sobhakrit",
+"Subhakrit",
+"Krodhi",
+"Visvavasu",
+"Parabhava"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_32": {
+"domain": "omen",
+"observe": "60-year cycle (samvatsara) year: Plavanga, Kilaka, Saumya, Sadharana, Rodhakrit",
+"effect": "samvatsara_results",
+"cond": {
+"samvatsara": [
+"Plavanga",
+"Kilaka",
+"Saumya",
+"Sadharana",
+"Rodhakrit"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_33": {
+"domain": "omen",
+"observe": "60-year cycle (samvatsara) year: Paridhavi, Pramadi, Ananda, Rakshasa, Anala",
+"effect": "samvatsara_results",
+"cond": {
+"samvatsara": [
+"Paridhavi",
+"Pramadi",
+"Ananda",
+"Rakshasa",
+"Anala"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_34": {
+"domain": "omen",
+"observe": "60-year cycle (samvatsara) year: Pingala, Kalayukta, Siddharthi, Raudra, Durmati",
+"effect": "samvatsara_results",
+"cond": {
+"samvatsara": [
+"Pingala",
+"Kalayukta",
+"Siddharthi",
+"Raudra",
+"Durmati"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_35": {
+"domain": "omen",
+"observe": "60-year cycle (samvatsara) year: Dundubhi, Udgari, Raktakshi, Krodhana, Kshaya",
+"effect": "samvatsara_results",
+"cond": {
+"samvatsara": [
+"Dundubhi",
+"Udgari",
+"Raktakshi",
+"Krodhana",
+"Kshaya"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_8_36": {
+"domain": "omen",
+"observe": "Jupiter large, pure-rayed, white, unhurt by other planets",
+"effect": "people_happy",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_9_1": {
+"domain": "method",
+"maps_to": "engine/transits.py:ingress_and_stations",
+"status": "not_built",
+"data": [
+"Naga",
+"Gaja",
+"Airavata",
+"Vrishabha",
+"Go",
+"Jaradgava",
+"Mriga",
+"Aja",
+"Dahana"
+],
+"weight": 1.0,
+"note": "nine vithis of Venus, three nakshatras each (variant schemes)",
+"advisable": true
+},
+"brihat_samhita_w5a_9_2": {
+"domain": "note",
+"reason": "variant views on northern/middle/southern paths; author only reports them",
+"advisable": true
+},
+"brihat_samhita_w5a_9_3": {
+"domain": "omen",
+"observe": "Venus setting or rising in northern / middle / southern path",
+"effect": "prosperity_north_misery_south",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_4": {
+"domain": "omen",
+"observe": "Venus heliacal rising in Bharani to Mrigasira (first mandala)",
+"effect": "prosperity_some_regions_fear",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_5": {
+"domain": "omen",
+"observe": "a planet crosses Venus in the first mandala",
+"effect": "rulers_perish",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_6": {
+"domain": "omen",
+"observe": "Venus rising in Ardra to Ashlesha (second mandala)",
+"effect": "moderate_rain_crops",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_7": {
+"domain": "omen",
+"observe": "a planet crosses Venus in second mandala",
+"effect": "lawlessness",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_8": {
+"domain": "omen",
+"observe": "Venus rising in Magha to Hasta (third mandala)",
+"effect": "crops_suffer_hunger",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_9": {
+"domain": "omen",
+"observe": "planet crosses Venus in third mandala",
+"effect": "groups_suffer",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_10": {
+"domain": "omen",
+"observe": "Venus rising in Svati to Anuradha (fourth mandala)",
+"effect": "no_fear_prosperity",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_11": {
+"domain": "omen",
+"observe": "planet crosses Venus in fourth mandala",
+"effect": "rulers_perish",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_12": {
+"domain": "omen",
+"observe": "Venus rising in Jyeshtha to Sravana (fifth mandala)",
+"effect": "hunger_disease_regions",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_13": {
+"domain": "omen",
+"observe": "planet crosses Venus in fifth mandala",
+"effect": "rulers_perish",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_14": {
+"domain": "omen",
+"observe": "Venus rising in Dhanishtha to Ashvini (sixth mandala)",
+"effect": "wealth_crops",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_15": {
+"domain": "omen",
+"observe": "planet crosses Venus in sixth mandala",
+"effect": "regions_suffer",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_16": {
+"domain": "omen",
+"observe": "Venus rising or crossed in west of Svati/Jyeshtha mandalas or east of Magha mandala",
+"effect": "happiness",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_9_17": {
+"domain": "omen",
+"observe": "Venus visible before sunset / all day / at noon with Moon",
+"effect": "fear_hunger_disease",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_18": {
+"domain": "omen",
+"observe": "Venus in Krittika / Rohini",
+"effect": "floods_or_ravage",
+"cond": {
+"planet": "Venus",
+"nakshatra": [
+"Krittika",
+"Rohini"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_19": {
+"domain": "omen",
+"observe": "Venus in Mrigasira to Pushya",
+"effect": "venus_nakshatra_results",
+"cond": {
+"planet": "Venus",
+"nakshatra": [
+"Mrigashira",
+"Ardra",
+"Punarvasu",
+"Pushya"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_20": {
+"domain": "omen",
+"observe": "Venus in Ashlesha to U.Phalguni",
+"effect": "venus_nakshatra_results",
+"cond": {
+"planet": "Venus",
+"nakshatra": [
+"Ashlesha",
+"Magha",
+"Purva Phalguni",
+"Uttara Phalguni"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_21": {
+"domain": "omen",
+"observe": "Venus in Hasta to Visakha",
+"effect": "venus_nakshatra_results",
+"cond": {
+"planet": "Venus",
+"nakshatra": [
+"Hasta",
+"Chitra",
+"Swati",
+"Vishakha"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_22": {
+"domain": "omen",
+"observe": "Venus in Anuradha, Jyeshtha, Mula",
+"effect": "rulers_fight_drought",
+"cond": {
+"planet": "Venus",
+"nakshatra": [
+"Anuradha",
+"Jyeshtha",
+"Mula"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_23": {
+"domain": "omen",
+"observe": "Venus in P.Ashadha to Dhanishtha",
+"effect": "venus_nakshatra_results",
+"cond": {
+"planet": "Venus",
+"nakshatra": [
+"Purva Ashadha",
+"Uttara Ashadha",
+"Shravana",
+"Dhanishta"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_24": {
+"domain": "omen",
+"observe": "Venus in Satabhisha to Bharani",
+"effect": "venus_nakshatra_results",
+"cond": {
+"planet": "Venus",
+"nakshatra": [
+"Shatabhisha",
+"Purva Bhadrapada",
+"Uttara Bhadrapada",
+"Revati",
+"Ashwini",
+"Bharani"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_25": {
+"domain": "omen",
+"observe": "Venus rising or setting on dark-half 8th, 14th or 15th",
+"effect": "floods",
+"cond": {
+"paksha": "krishna",
+"tithi": [
+8,
+14,
+15
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_9_26": {
+"domain": "omen",
+"observe": "Jupiter and Venus 180 degrees apart (east and west)",
+"effect": "disease_no_rain",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_27": {
+"domain": "omen",
+"observe": "Jupiter, Mercury, Mars and Saturn moving just ahead of Venus",
+"effect": "strife_storms_no_rain",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_28": {
+"domain": "omen",
+"observe": "Saturn just ahead of Venus",
+"effect": "eye_wind_disorders_groups",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_29": {
+"domain": "omen",
+"observe": "Mars just ahead of Venus",
+"effect": "fire_weapons_drought",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_30": {
+"domain": "omen",
+"observe": "Jupiter just ahead of Venus",
+"effect": "priests_cows_suffer_autumn_crops",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_31": {
+"domain": "omen",
+"observe": "Mercury just ahead of Venus",
+"effect": "rain_disease_summer_crops",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_32": {
+"domain": "omen",
+"observe": "Venus fire / blood-red / gold / green / ash-black colour",
+"effect": "venus_colour_bad",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_9_33": {
+"domain": "omen",
+"observe": "Venus white like curd or Moon, direct, winning planetary war",
+"effect": "golden_age_happiness",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_10_1": {
+"domain": "omen",
+"observe": "glossy Saturn in Sravana, Svati, Hasta, Ardra, Bharani or P.Phalguni",
+"effect": "abundant_rain",
+"cond": {
+"planet": "Saturn",
+"nakshatra": [
+"Shravana",
+"Swati",
+"Hasta",
+"Ardra",
+"Bharani",
+"Purva Phalguni"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_10_2": {
+"domain": "omen",
+"observe": "Saturn in Ashlesha, Satabhisha, Jyeshtha / Mula",
+"effect": "prosperity_slight_rain_or_hunger",
+"cond": {
+"planet": "Saturn",
+"nakshatra": [
+"Ashlesha",
+"Shatabhisha",
+"Jyeshtha",
+"Mula"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_10_3": {
+"domain": "omen",
+"observe": "Saturn transiting Ashwini / Bharani",
+"effect": "saturn_nakshatra_groups_suffer",
+"cond": {
+"planet": "Saturn",
+"nakshatra": [
+"Ashwini",
+"Bharani"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_10_4": {
+"domain": "omen",
+"observe": "Saturn transiting Krittika / Rohini",
+"effect": "saturn_nakshatra_groups_suffer",
+"cond": {
+"planet": "Saturn",
+"nakshatra": [
+"Krittika",
+"Rohini"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_10_5": {
+"domain": "omen",
+"observe": "Saturn transiting Mrigashira / Ardra",
+"effect": "saturn_nakshatra_groups_suffer",
+"cond": {
+"planet": "Saturn",
+"nakshatra": [
+"Mrigashira",
+"Ardra"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_10_6": {
+"domain": "omen",
+"observe": "Saturn transiting Punarvasu / Pushya",
+"effect": "saturn_nakshatra_groups_suffer",
+"cond": {
+"planet": "Saturn",
+"nakshatra": [
+"Punarvasu",
+"Pushya"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_10_7": {
+"domain": "omen",
+"observe": "Saturn transiting Ashlesha / Magha",
+"effect": "saturn_nakshatra_groups_suffer",
+"cond": {
+"planet": "Saturn",
+"nakshatra": [
+"Ashlesha",
+"Magha"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_10_8": {
+"domain": "omen",
+"observe": "Saturn transiting Purva Phalguni / Uttara Phalguni",
+"effect": "saturn_nakshatra_groups_suffer",
+"cond": {
+"planet": "Saturn",
+"nakshatra": [
+"Purva Phalguni",
+"Uttara Phalguni"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_10_9": {
+"domain": "omen",
+"observe": "Saturn transiting Hasta",
+"effect": "saturn_nakshatra_groups_suffer",
+"cond": {
+"planet": "Saturn",
+"nakshatra": [
+"Hasta"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_10_10": {
+"domain": "omen",
+"observe": "Saturn transiting Chitra / Swati",
+"effect": "saturn_nakshatra_groups_suffer",
+"cond": {
+"planet": "Saturn",
+"nakshatra": [
+"Chitra",
+"Swati"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_10_11": {
+"domain": "omen",
+"observe": "Saturn transiting Vishakha",
+"effect": "saturn_nakshatra_groups_suffer",
+"cond": {
+"planet": "Saturn",
+"nakshatra": [
+"Vishakha"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_10_12": {
+"domain": "omen",
+"observe": "Saturn transiting Anuradha",
+"effect": "saturn_nakshatra_groups_suffer",
+"cond": {
+"planet": "Saturn",
+"nakshatra": [
+"Anuradha"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_10_13": {
+"domain": "omen",
+"observe": "Saturn transiting Jyeshtha / Mula",
+"effect": "saturn_nakshatra_groups_suffer",
+"cond": {
+"planet": "Saturn",
+"nakshatra": [
+"Jyeshtha",
+"Mula"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_10_14": {
+"domain": "omen",
+"observe": "Saturn transiting Purva Ashadha / Uttara Ashadha",
+"effect": "saturn_nakshatra_groups_suffer",
+"cond": {
+"planet": "Saturn",
+"nakshatra": [
+"Purva Ashadha",
+"Uttara Ashadha"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_10_15": {
+"domain": "omen",
+"observe": "Saturn transiting Shravana / Dhanishta",
+"effect": "saturn_nakshatra_groups_suffer",
+"cond": {
+"planet": "Saturn",
+"nakshatra": [
+"Shravana",
+"Dhanishta"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_10_16": {
+"domain": "omen",
+"observe": "Saturn transiting Shatabhisha / Purva Bhadrapada / Uttara Bhadrapada",
+"effect": "saturn_nakshatra_groups_suffer",
+"cond": {
+"planet": "Saturn",
+"nakshatra": [
+"Shatabhisha",
+"Purva Bhadrapada",
+"Uttara Bhadrapada"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_10_17": {
+"domain": "omen",
+"observe": "Saturn transiting Revati",
+"effect": "saturn_nakshatra_groups_suffer",
+"cond": {
+"planet": "Saturn",
+"nakshatra": [
+"Revati"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_10_18": {
+"domain": "omen",
+"observe": "Saturn in Krittika while Jupiter in Visakha; or both in one nakshatra",
+"effect": "people_wicked_towns_suffer",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_10_19": {
+"domain": "omen",
+"observe": "Saturn many-coloured / yellow / blood-red / ash",
+"effect": "saturn_colour_bad",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_10_20": {
+"domain": "omen",
+"observe": "Saturn bright like vaidurya or atasi flower",
+"effect": "people_happy",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_1": {
+"domain": "note",
+"reason": "sources on comets; comets cannot be computed",
+"advisable": true
+},
+"brihat_samhita_w5a_11_2": {
+"domain": "note",
+"reason": "definition of ketu as non-burning light",
+"advisable": false
+},
+"brihat_samhita_w5a_11_3": {
+"domain": "note",
+"reason": "number of ketus; effects depend on look and place",
+"advisable": true
+},
+"brihat_samhita_w5a_11_4": {
+"domain": "omen",
+"observe": "comet seen for N days",
+"effect": "effect_lasts_n_months_from_3_weeks",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_11_5": {
+"domain": "omen",
+"observe": "comet small, clear, white, brief vs rainbow-shaped or multi-tailed",
+"effect": "health_or_unhappiness",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_6": {
+"domain": "omen",
+"observe": "25 tailed garland-like comets east and west (sons of Sun)",
+"effect": "kings_quarrel",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_7": {
+"domain": "omen",
+"observe": "25 fire/blood-coloured comets in SE (sons of Agni)",
+"effect": "fear",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_8": {
+"domain": "omen",
+"observe": "25 black bent-tailed comets in south (sons of Yama)",
+"effect": "deaths",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_9": {
+"domain": "omen",
+"observe": "23 round tailless oily comets in NE (sons of Earth)",
+"effect": "fear_hunger",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_10": {
+"domain": "omen",
+"observe": "comets bright like Moon or silver in north (sons of Moon)",
+"effect": "people_happy",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_11_11": {
+"domain": "omen",
+"observe": "single three-tailed three-coloured comet (Brahmadanda)",
+"effect": "worlds_end",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_12": {
+"domain": "omen",
+"observe": "84 large white comets in N/NE (sons of Venus)",
+"effect": "people_unhappy",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5a_11_13": {
+"domain": "omen",
+"observe": "60 glossy double-tailed Kanaka comets (sons of Saturn)",
+"effect": "great_misery",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_14": {
+"domain": "omen",
+"observe": "65 white tailless Vikacha comets in south (sons of Jupiter)",
+"effect": "unhappiness",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_15": {
+"domain": "omen",
+"observe": "51 faint long white Taskara comets (sons of Mercury)",
+"effect": "misery",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_16": {
+"domain": "omen",
+"observe": "60 blood-red three-tailed Kaunkuma comets in north (sons of Mars)",
+"effect": "misery",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_17": {
+"domain": "note",
+"reason": "Tamasa-Kilaka ketus are Sun/Moon spots; see ch 3",
+"advisable": true
+},
+"brihat_samhita_w5a_11_18": {
+"domain": "omen",
+"observe": "120 flame or garland-like Visvarupa comets (sons of Agni)",
+"effect": "fire_fear",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_19": {
+"domain": "omen",
+"observe": "77 dark-red discless whisk-like Aruna comets (sons of Vayu)",
+"effect": "misery",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_20": {
+"domain": "note",
+"reason": "classification of Ganaka and Brahma's comets; no result",
+"advisable": true
+},
+"brihat_samhita_w5a_11_21": {
+"domain": "omen",
+"observe": "32 bamboo-cluster Kanka comets (sons of Varuna)",
+"effect": "misery",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_22": {
+"domain": "omen",
+"observe": "96 headless-trunk Kabandha comets (sons of Yama)",
+"effect": "great_fear",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_23": {
+"domain": "note",
+"reason": "count of corner comets; total 1000",
+"advisable": true
+},
+"brihat_samhita_w5a_11_24": {
+"domain": "omen",
+"observe": "Vasa ketu large glossy in west, head north",
+"effect": "deaths_then_prosperity",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_25": {
+"domain": "omen",
+"observe": "Asthi ketu / Sastra ketu",
+"effect": "fear_wars_deaths",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_26": {
+"domain": "omen",
+"observe": "Kapala ketu on new moon in east / Raudra ketu in SE",
+"effect": "hunger_death_drought",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_27": {
+"domain": "omen",
+"observe": "Chala ketu rising west, growing north and setting south",
+"effect": "regions_perish_disease_10_18_months",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_28": {
+"domain": "omen",
+"observe": "Sveta ketu east at midnight and Ka ketu west together 7 days",
+"effect": "prosperity_or_ten_years_war",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_29": {
+"domain": "omen",
+"observe": "Sveta ketu twisted and dull crossing a third of sky; Rasmi ketu in Krittika",
+"effect": "great_loss_of_life",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_30": {
+"domain": "omen",
+"observe": "Dhruva ketu glossy; seen in army, houses, trees",
+"effect": "happiness_or_death_near",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5a_11_31": {
+"domain": "omen",
+"observe": "Kumuda ketu, white-lily coloured in west, seen one night",
+"effect": "ten_years_happiness",
+"weight": 1.0,
+"advisable": true
+}
+}
+}

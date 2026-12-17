@@ -1,6 +1,6 @@
 {
 "file": "hora_sara_b",
-"coder": "seed from classical_placements",
+"coder": "seed from classical_placements + wave rule-coder (hora_sara_b hand)",
 "entries": {
 "hora_sara_b_20_13": {
 "domain": "natal",
@@ -4361,6 +4361,942 @@
 ],
 "advisable": true,
 "in_placements": true
+},
+"hora_sara_b_17_1": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "built",
+"data": {
+"planet": "Sun",
+"total_bindus": 48
+},
+"weight": 1.0,
+"note": "standard Parashari BAV table",
+"advisable": true
+},
+"hora_sara_b_17_2": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "built",
+"data": {
+"planet": "Moon",
+"total_bindus": 49
+},
+"weight": 1.0,
+"note": "standard Parashari BAV table",
+"advisable": true
+},
+"hora_sara_b_17_3": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "built",
+"data": {
+"planet": "Mars",
+"total_bindus": 39
+},
+"weight": 1.0,
+"note": "standard Parashari BAV table",
+"advisable": true
+},
+"hora_sara_b_17_4": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "built",
+"data": {
+"planet": "Mercury",
+"total_bindus": 54
+},
+"weight": 1.0,
+"note": "standard Parashari BAV table",
+"advisable": true
+},
+"hora_sara_b_17_5": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "built",
+"data": {
+"planet": "Jupiter",
+"total_bindus": 56
+},
+"weight": 1.0,
+"note": "standard Parashari BAV table",
+"advisable": true
+},
+"hora_sara_b_17_6": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "built",
+"data": {
+"planet": "Venus",
+"total_bindus": 52
+},
+"weight": 1.0,
+"note": "standard Parashari BAV table",
+"advisable": true
+},
+"hora_sara_b_17_7": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "built",
+"data": {
+"planet": "Saturn",
+"total_bindus": 39
+},
+"weight": 1.0,
+"note": "standard Parashari BAV table",
+"advisable": true
+},
+"hora_sara_b_17_8#a": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "bindus held by the dasha lord in its own BAV; dasha lord dignity",
+"traits": [
+{
+"key": "difficult_period",
+"tone": "-"
+},
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "0 bindus or debilitated/enemy sign: trouble, loss; 1-3 loss of money",
+"advisable": false
+},
+"hora_sara_b_17_8#b": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "bindus held by the dasha lord in its own BAV",
+"traits": [
+{
+"key": "wishes_fulfilled",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"note": "5+ bindus fulfils desires; 4 middling",
+"advisable": false
+},
+"hora_sara_b_17_9": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "bindus of planets in own/exalted/upachaya signs in their BAV",
+"weight": 1.0,
+"note": "same bindu test as 17_8",
+"advisable": true
+},
+"hora_sara_b_17_10": {
+"domain": "method",
+"maps_to": "engine/nakshatra_lore.py:_sav_by_house",
+"status": "partial",
+"weight": 1.0,
+"note": "good house + many bindus doubly good, else reverse; all 12 houses from lagna",
+"advisable": true
+},
+"hora_sara_b_17_11": {
+"domain": "method",
+"maps_to": "engine/knowledge_map.py:houses_and_areas",
+"status": "built",
+"data": {
+"1": "body",
+"2": "speech, wealth",
+"3": "courage, siblings",
+"4": "comfort, mother",
+"5": "intellect, children",
+"6": "opponents, wounds"
+},
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_12": {
+"domain": "method",
+"maps_to": "engine/knowledge_map.py:houses_and_areas",
+"status": "built",
+"data": {
+"7": "spouse",
+"8": "illness, end of life",
+"9": "luck, dharma",
+"10": "work, fame",
+"11": "gains",
+"12": "expenses"
+},
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_13": {
+"domain": "method",
+"maps_to": "engine/domain_model.py:quality",
+"status": "built",
+"weight": 1.0,
+"note": "malefic in house spoils, benefic flourishes, mixed mixed",
+"advisable": true
+},
+"hora_sara_b_17_14": {
+"domain": "method",
+"maps_to": "engine/domain_model.py:quality",
+"status": "partial",
+"weight": 1.0,
+"note": "dignity overrides natural nature",
+"advisable": true
+},
+"hora_sara_b_17_15": {
+"domain": "method",
+"maps_to": "engine/knowledge_map.py:planets",
+"status": "built",
+"data": {
+"Sun": [
+"influence",
+"father"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"hora_sara_b_17_16": {
+"domain": "method",
+"maps_to": "engine/knowledge_map.py:planets",
+"status": "built",
+"data": {
+"Moon": [
+"mind",
+"mother"
+],
+"Mars": [
+"brothers",
+"courage"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"hora_sara_b_17_17": {
+"domain": "method",
+"maps_to": "engine/knowledge_map.py:planets",
+"status": "built",
+"data": {
+"Mercury": [
+"speech",
+"action"
+],
+"Jupiter": [
+"sons",
+"wealth"
+],
+"Venus": [
+"marriage",
+"vehicles"
+],
+"Saturn": [
+"lifespan",
+"livelihood"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_18": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "partial",
+"weight": 1.0,
+"note": "weak planet gives weak results; Saturn reverse",
+"advisable": true
+},
+"hora_sara_b_17_19": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "partial",
+"weight": 1.0,
+"note": "results proportional to bindus in occupied sign; dasha needs AV",
+"advisable": true
+},
+"hora_sara_b_17_20": {
+"domain": "method",
+"maps_to": "engine/classical.py:av_pinda",
+"status": "not_built",
+"needs": "sodhya pinda x bindus 9th from Sun / 27 star; Saturn transit over it",
+"traits": [
+{
+"key": "parents_loss",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_21": {
+"domain": "transit",
+"cond": {
+"transit": "Saturn",
+"from_moon": 9
+},
+"traits": [
+{
+"key": "parents_loss",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"note": "only while Sun or Moon dasha runs (period gate not in grammar B)",
+"advisable": false
+},
+"hora_sara_b_17_22": {
+"domain": "period",
+"cond": {
+"dasha_lord_of": 4
+},
+"traits": [
+{
+"key": "parents_loss",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"note": "4th = 8th from 9th; also dasha of the navamsa lord of the 4th lord (not in grammar)",
+"advisable": false
+},
+"hora_sara_b_17_23": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"lord_in": [
+4,
+1
+]
+},
+{
+"dasha_lord_of": 4
+}
+]
+},
+"traits": [
+{
+"key": "parents_loss",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "native performs father's last rites by then",
+"advisable": false
+},
+"hora_sara_b_17_24": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"any": [
+{
+"lord_in": [
+9,
+11
+]
+},
+{
+"lord_in": [
+9,
+1
+]
+}
+]
+},
+{
+"dasha_lord_of": 9
+}
+]
+},
+"traits": [
+{
+"key": "parents_loss",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"note": "especially counted from the Moon sign",
+"advisable": false
+},
+"hora_sara_b_17_25": {
+"domain": "method",
+"maps_to": "engine/relations.py",
+"status": "not_built",
+"needs": "father's chart: native lagna 3rd from father's lagna",
+"traits": [
+{
+"key": "inheritance",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"hora_sara_b_17_26": {
+"domain": "method",
+"maps_to": "engine/relations.py",
+"status": "not_built",
+"needs": "father's chart: native lagna 10th from father's; father's lagna lord in native's lagna",
+"traits": [
+{
+"key": "prominent_father",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"hora_sara_b_17_27": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "Sun's BAV bindus of the sign the Sun transits",
+"weight": 1.0,
+"note": "avoid that solar month for marriage talks and auspicious acts",
+"advisable": true
+},
+"hora_sara_b_17_28": {
+"domain": "method",
+"maps_to": "engine/classical.py:av_pinda",
+"status": "not_built",
+"needs": "sodhya pinda x 8th-house bindus / 12 -> month",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_29": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "Moon's BAV: stars of signs with zero bindus",
+"weight": 1.0,
+"note": "avoid those nakshatras for marriage",
+"advisable": true
+},
+"hora_sara_b_17_30": {
+"domain": "transit",
+"cond": {
+"transit": "Moon",
+"from_moon": 8
+},
+"traits": [
+{
+"key": "worrier",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "also trines of the 8th",
+"advisable": false
+},
+"hora_sara_b_17_31": {
+"domain": "method",
+"maps_to": "engine/classical.py:av_pinda",
+"status": "not_built",
+"needs": "Moon sodhya pinda x bindus 4th from Moon / 27; Saturn transit",
+"traits": [
+{
+"key": "mother_worries",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_32": {
+"domain": "transit",
+"cond": {
+"transit": "Saturn",
+"from_moon": 4
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+},
+{
+"key": "long_journeys",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"note": "or Saturn aspecting the 4th from Moon; 'before noon'",
+"advisable": false
+},
+"hora_sara_b_17_33": {
+"domain": "method",
+"maps_to": "engine/transits.py:over_natal",
+"status": "not_built",
+"needs": "Sun transit over trines of navamsas of 4th and 8th lords from Moon",
+"traits": [
+{
+"key": "mother_worries",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_34": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "partial",
+"needs": "Mars BAV for brothers and wealth",
+"traits": [
+{
+"key": "close_to_siblings",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"hora_sara_b_17_35": {
+"domain": "method",
+"maps_to": "engine/av_reduced.py:av_reduced",
+"status": "not_built",
+"needs": "Mercury reduced BAV remainder sign; Saturn transit",
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_36": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "bindus in 5th from Jupiter in Jupiter BAV minus those from debilitated/enemy planets",
+"traits": [
+{
+"key": "children_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_37": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "Jupiter BAV bindus minus malefic-held signs",
+"traits": [
+{
+"key": "children_concerns",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_38": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "Jupiter BAV bindus in 5th from lagna and from Jupiter (>3)",
+"traits": [
+{
+"key": "childlessness",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_39": {
+"domain": "note",
+"reason": "link line: children questions use these rules; no condition",
+"weight": 1.0,
+"advisable": true
+},
+"hora_sara_b_17_40": {
+"domain": "method",
+"maps_to": "engine/av_reduced.py:av_reduced",
+"status": "partial",
+"needs": "Venus reduced BAV signs with bindus as timing of land, wife, wealth",
+"traits": [
+{
+"key": "marriage_timing",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"hora_sara_b_17_41": {
+"domain": "method",
+"maps_to": "engine/matching.py:chart_comparison",
+"status": "not_built",
+"needs": "spouse Moon sign from navamsa dispositor of 7th lord / 7th lord exaltation or own / 9th from Moon or lagna",
+"weight": 1.0,
+"advisable": true
+},
+"hora_sara_b_17_42": {
+"domain": "method",
+"maps_to": "engine/matching.py:chart_comparison",
+"status": "not_built",
+"needs": "spouse's Moon sign check",
+"traits": [
+{
+"key": "childlessness",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_43": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "bindus in 7th and 9th",
+"traits": [
+{
+"key": "many_relationships",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_46": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Moon",
+7
+]
+},
+{
+"in_house": [
+"Moon",
+12
+]
+}
+]
+},
+{
+"any": [
+{
+"with": [
+"Venus",
+"Mars"
+]
+},
+{
+"with": [
+"Venus",
+"Saturn"
+]
+},
+{
+"with": [
+"Venus",
+"Sun"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "relatives_friction",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"note": "Moon also in a malefic's navamsa (not encoded); displaced through a woman",
+"advisable": false
+},
+"hora_sara_b_17_47": {
+"domain": "method",
+"maps_to": "engine/vargas.py:all_vargas",
+"status": "not_built",
+"needs": "describe spouse from navamsa sign of Venus or 7th/9th lord",
+"traits": [
+{
+"key": "spouse_nature",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_48": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "Saturn BAV bindus lagna->Saturn and Saturn->lagna as ages",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_49": {
+"domain": "method",
+"maps_to": "engine/classical.py:av_pinda",
+"status": "not_built",
+"needs": "Saturn sodhya pinda x 8th bindus / 27 lifespan",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_50": {
+"domain": "method",
+"maps_to": "engine/classical.py:av_pinda",
+"status": "not_built",
+"needs": "Saturn BAV zero-bindu signs; sodhya pinda / 12 sign for Moon transit",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_51": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "built",
+"weight": 1.0,
+"note": "SAV for judging dasas, journeys, marriage timing",
+"advisable": true
+},
+"hora_sara_b_17_52": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "built",
+"data": {
+"good": ">=30",
+"middling": "25-30"
+},
+"weight": 1.0,
+"advisable": true
+},
+"hora_sara_b_17_53": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "partial",
+"weight": 1.0,
+"note": "few bindus harmful; act when planets move through well-filled signs",
+"advisable": true
+},
+"hora_sara_b_17_54": {
+"domain": "method",
+"maps_to": "engine/nakshatra_lore.py:sav_wealth_balance",
+"status": "built",
+"traits": [
+{
+"key": "enjoys_comforts",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"note": "lagna bindus > 12th: enjoys wealth; else poverty",
+"advisable": false
+},
+"hora_sara_b_17_55": {
+"domain": "method",
+"maps_to": "engine/nakshatra_lore.py:_sav_by_house",
+"status": "partial",
+"weight": 1.0,
+"note": "6th many bindus more enmity, 12th heavy spending, 8th caution",
+"advisable": true
+},
+"hora_sara_b_17_56": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"data": {
+"khandas": [
+[
+"Pisces",
+"Gemini"
+],
+[
+"Cancer",
+"Libra"
+],
+[
+"Scorpio",
+"Aquarius"
+]
+]
+},
+"needs": "three khanda SAV totals",
+"weight": 1.0,
+"advisable": true
+},
+"hora_sara_b_17_57": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "khanda SAV totals and dasha lord's khanda",
+"traits": [
+{
+"key": "successful",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"hora_sara_b_17_58": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "bindus lagna->Saturn x7 /27 as year",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_59": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "bindus lagna->Mars x7 /27 as year",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_60": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "navamsa numbers of Saturn plus lagna as year",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_61": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "navamsa numbers of Rahu/Mars/benefic plus lagna as year",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_62": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "navamsa number of 8th lord x SAV 8th /12; Sun transit",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"hora_sara_b_17_63": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "SAV by four directional sign groups",
+"weight": 1.0,
+"note": "richest direction for livelihood",
+"advisable": true
+},
+"hora_sara_b_17_64": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "not_built",
+"needs": "Sun's current sign SAV; directions of 2nd and 8th lords",
+"weight": 1.0,
+"note": "begin farming, land deals when Sun in high-bindu sign",
+"advisable": true
+},
+"hora_sara_b_17_65": {
+"domain": "note",
+"reason": "source note: Siddhasena summary",
+"weight": 1.0,
+"advisable": true
+}
+},
+"new_vocab": {
+"difficult_period": {
+"theme": "other",
+"tone": "-",
+"client": false,
+"en": "a difficult stretch",
+"hi": "कठिन समय"
+},
+"parents_loss": {
+"theme": "family",
+"tone": "-",
+"client": false,
+"en": "Early loss of or separation from parents.",
+"hi": "माता-पिता से जल्दी बिछोह।"
+},
+"childlessness": {
+"theme": "children",
+"tone": "-",
+"client": false,
+"en": "Childlessness (text claim).",
+"hi": "संतानहीनता (ग्रंथ का कथन)।"
+},
+"spouse_nature": {
+"theme": "marriage",
+"tone": "~",
+"client": false,
+"en": "Text describes the spouse's nature.",
+"hi": "ग्रंथ जीवनसाथी का स्वभाव बताता है।"
 }
 }
 }

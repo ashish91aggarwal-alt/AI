@@ -1,0 +1,2218 @@
+{
+"file": "vishwakarma_prakash",
+"coder": "wave 2",
+"entries": {
+"vishwakarma_prakash_1_1": {
+"domain": "note",
+"reason": "invocation and lineage of the vastu teaching",
+"advisable": true
+},
+"vishwakarma_prakash_1_2": {
+"domain": "note",
+"reason": "myth of the origin of Vastu Purusha",
+"advisable": true
+},
+"vishwakarma_prakash_1_3": {
+"domain": "note",
+"reason": "myth: birth panchanga of Vastu Purusha; no prescription",
+"advisable": true
+},
+"vishwakarma_prakash_1_4": {
+"domain": "remedy",
+"target": {
+"condition": "before founding any construction"
+},
+"steps": [
+{
+"text": "Worship Vastu Purusha before founding villages, towns, houses, water works and gardens",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"note": "text threatens poverty and obstacles if skipped",
+"advisable": false
+},
+"vishwakarma_prakash_1_5": {
+"domain": "remedy",
+"target": {
+"condition": "house start, entry, main door, yearly rites, birth, thread, marriage, renovation"
+},
+"steps": [
+{
+"text": "Perform vastu puja on these occasions",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_1_6": {
+"domain": "remedy",
+"target": {
+"condition": "lightning strike, breakage, defilement, snakes, owls/crows roosting, jackals crying, daily quarrels, pigeons/bees nesting, repeated misfortune"
+},
+"steps": [
+{
+"text": "Perform vastu shanti",
+"kind": "homa",
+"cost": "costly"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_1_7": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"colour_by_varna": {
+"brahmin": "white",
+"kshatriya": "red",
+"vaishya": "yellow",
+"shudra": "black"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"vishwakarma_prakash_1_8": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"smell_by_varna": {
+"brahmin": "fragrant",
+"kshatriya": "blood",
+"vaishya": "honey",
+"shudra": "liquor"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"vishwakarma_prakash_1_9": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"taste_by_varna": {
+"brahmin": "sweet",
+"kshatriya": "astringent",
+"vaishya": "sour",
+"shudra": "bitter"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"note": "Samarangana gives vaishya pungent",
+"advisable": false
+},
+"vishwakarma_prakash_1_10": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"plot_shape": [
+"square",
+"round",
+"bhadrapitha",
+"pot",
+"tiger",
+"lion",
+"bull",
+"horse",
+"elephant"
+]
+},
+"effect": "good",
+"weight": 1.5,
+"advisable": true
+},
+"vishwakarma_prakash_1_11": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"plot_shape": [
+"triangular",
+"cart",
+"winnowing basket",
+"fan",
+"drum",
+"snake",
+"frog",
+"donkey",
+"python",
+"crane",
+"owl",
+"crow",
+"hammer",
+"concave"
+],
+"hard_to_reach": true
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"vishwakarma_prakash_1_12": {
+"domain": "vastu",
+"element": "slope",
+"cond": {
+"lower_to": [
+"N",
+"E"
+],
+"higher": [
+"S",
+"W"
+],
+"firm": true
+},
+"effect": "good",
+"weight": 1.5,
+"advisable": true
+},
+"vishwakarma_prakash_1_13": {
+"domain": "vastu",
+"element": "slope",
+"cond": {
+"by_varna": {
+"brahmin": "deep",
+"king": "high",
+"vaishya": "level"
+},
+"level_good_colour": "all"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"vishwakarma_prakash_1_14": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"grass_by_varna": {
+"brahmin": [
+"kusha",
+"kasha"
+],
+"kshatriya": "durva",
+"vaishya": "fruit, flowers, creepers",
+"shudra": "rough grass"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"vishwakarma_prakash_1_15": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"near": [
+"river-eroded land",
+"big rocks",
+"hill foot",
+"pits",
+"cracks",
+"fierce wind",
+"anthills",
+"dens",
+"shrines",
+"cremation ground",
+"crossroads",
+"great tree",
+"temples",
+"officials houses"
+],
+"far_from_roads": true
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"vishwakarma_prakash_1_16": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"colour_smell_taste": "good"
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"note": "discoloured/foul/tasteless gives the reverse",
+"advisable": true
+},
+"vishwakarma_prakash_1_17": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"plot_shape": {
+"square": "grain",
+"elephant": "wealth",
+"lion": "gifted sons",
+"bull": "cattle, vehicles",
+"round/seat": "livelihood",
+"trident": "courage, wealth",
+"linga": "ascetics",
+"palace/flag": "status",
+"pot": "wealth"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_1_18": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"plot_shape": {
+"triangular": "sons",
+"cart": "comfort",
+"winnowing basket": "wealth",
+"fan": "dharma"
+}
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_1_19": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"plot_shape": {
+"drum": "family line",
+"snake/frog": "fear",
+"donkey": "poverty",
+"python": "fear of death"
+}
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "poverty",
+"tone": "-"
+},
+{
+"key": "lineage_break",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_1_20": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"plot_shape": [
+"concave",
+"hammer",
+"crow",
+"owl",
+"snake",
+"knotted bamboo"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+},
+{
+"key": "lineage_break",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_1_21": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"plot_shape": [
+"boar",
+"camel",
+"goat",
+"bow",
+"axe"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_1_22": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"plot_shape": [
+"chameleon",
+"corpse"
+],
+"hard_to_reach": true,
+"wrongdoers_lived": true
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_1_23": {
+"domain": "vastu",
+"element": "slope",
+"cond": {
+"pleasing": true,
+"firm": true,
+"slope_to": [
+"N",
+"E",
+"NE"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": true
+},
+"vishwakarma_prakash_1_24": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"sounds_deep_when_struck": "strong-voiced sons",
+"raised": "progressing sons",
+"level": "comfort"
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_1_25": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"rough_uneven": "suits shudras, forts, robbers only"
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"vishwakarma_prakash_1_26": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"own_varna_colour": true,
+"white": "good for all"
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_1_27": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"grass": {
+"kusha/kasha": "spiritual sons",
+"durva": "brave sons",
+"fruit trees": "wealth and sons"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_1_28": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"defects": [
+"river-cut",
+"stones in middle",
+"pits",
+"cracks",
+"crooked"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_1_29": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"defects": [
+"winnowing basket",
+"cat",
+"stick",
+"pestle",
+"windy",
+"bear land",
+"rough",
+"dry hard"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_1_30": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"near": {
+"shrine platform": "fear",
+"anthill": "calamity",
+"jackal den": "son death"
+}
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"vishwakarma_prakash_1_31": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"at": {
+"crossroads": "ill fame",
+"near temple": "anxiety",
+"near officials": "money loss",
+"hollow": "trouble",
+"many pits": "water shortage",
+"tortoise shape": "money loss"
+}
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "money_losses",
+"tone": "-"
+},
+{
+"key": "ill_repute",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_1_32": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"test": "1-hasta pit refill",
+"excess": "best",
+"exact": "middling",
+"short": "poor"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"vishwakarma_prakash_1_33": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"test": "pit water after 100 steps",
+"level_dropped": true
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"vishwakarma_prakash_1_34": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"test": "four-wick ghee lamp in pit",
+"all_burn": true
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"vishwakarma_prakash_1_35": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"settlement_quarters_by_varna": {
+"brahmin": "E",
+"kshatriya": "S",
+"vaishya": "W",
+"shudra": "N"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"vishwakarma_prakash_1_36": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"test": "seed sprouting",
+"3_nights": "good",
+"5": "middling",
+"7": "poor"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"vishwakarma_prakash_1_37": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"test": "sow sesame/barley/mustard",
+"nothing_sprouts": true
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"vishwakarma_prakash_1_38": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"test": "flowers in pit",
+"white_top": "brahmin",
+"red": "kshatriya",
+"yellow": "vaishya"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"vishwakarma_prakash_1_39": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"test": "throw dust up",
+"falls": "decline",
+"hangs": "middling",
+"rises": "progress"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"vishwakarma_prakash_1_40": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"fertile": true,
+"fit_for_cattle": true,
+"good_neighbours": true,
+"start_time_by_astrologer": true
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"vishwakarma_prakash_1_41": {
+"domain": "omen",
+"observe": "auspicious sights at house start or entry (deer, curd, milk, white umbrella, fish, couple, lotus, songs, white bull, married women, lamp, rain)",
+"effect": "good_omen_house_start",
+"advisable": false
+},
+"vishwakarma_prakash_1_42": {
+"domain": "omen",
+"observe": "inauspicious sights at house start or entry (harsh words, liquor, chaff, snake slough, embers, salt, oil, excrement, sick person, fighting animals, fire or smoke)",
+"effect": "buried_bones_do_not_live",
+"advisable": false
+},
+"vishwakarma_prakash_1_43": {
+"domain": "remedy",
+"target": {
+"condition": "start of construction"
+},
+"steps": [
+{
+"text": "Bathe, worship Ganesha and the nine grahas on a kalasha",
+"kind": "prayer",
+"cost": "cheap"
+},
+{
+"text": "Plaster spot with cow dung, sprinkle panchagavya and herb water, level the land",
+"kind": "ritual",
+"cost": "cheap"
+},
+{
+"text": "Honour astrologer and priests",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_1_44": {
+"domain": "remedy",
+"target": {
+"condition": "start of construction"
+},
+"steps": [
+{
+"text": "Set a water pot with gold piece, grains, herbs, wrapped in red cloth; invoke grahas, Varuna, dikpalas, family deities; offer bali; recite Rudra hymns; worship Vastu",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_1_45": {
+"domain": "remedy",
+"target": {
+"condition": "start of construction"
+},
+"steps": [
+{
+"text": "Bow to Vastu Purusha and pray he accept worship and keep the house full of wealth and grain",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"advisable": true
+},
+"vishwakarma_prakash_1_46": {
+"domain": "remedy",
+"target": {
+"condition": "start of construction"
+},
+"steps": [
+{
+"text": "Draw the serpent-like figure of Vastu Purusha on the ground with flour or rice",
+"kind": "ritual",
+"cost": "free"
+}
+],
+"advisable": true
+},
+"vishwakarma_prakash_1_47": {
+"domain": "remedy",
+"target": {
+"condition": "start of digging"
+},
+"steps": [
+{
+"text": "Invoke Vastu Purusha with Vedic mantras, recite Vishnor ratam asi or Namostu sarpebhyo, begin digging at his belly with the naga mantra",
+"kind": "mantra",
+"cost": "free"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_1_48": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"good": {
+"door_faces": "direction Vastu Purusha (Rahu) faces",
+"sun_groups_from": "Leo: E,S,W,N"
+},
+"note": "text says grief and fear otherwise",
+"advisable": false
+},
+"vishwakarma_prakash_1_49": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"data": {
+"altar": "Taurus",
+"house": "Leo",
+"temple": "Pisces",
+"water works": "Capricorn"
+},
+"note": "start of three-month Rahu groups by Sun sign",
+"advisable": true
+},
+"vishwakarma_prakash_1_50": {
+"domain": "muhurta",
+"event": "digging_start",
+"weight": 1.0,
+"good": {
+"dig_at": "empty hollow at left flank of Vastu Purusha"
+},
+"bad": {
+"corner": "where his face lies"
+},
+"note": "Rahu moves through corners in reverse from NE by solar month",
+"advisable": true
+},
+"vishwakarma_prakash_1_51": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"note": "Rahu-direction check applies especially to three- and four-wing houses, with nakshatra check",
+"advisable": true
+},
+"vishwakarma_prakash_1_52": {
+"domain": "muhurta",
+"event": "digging_start",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Mula",
+"Ashlesha",
+"Purva Phalguni",
+"Purva Ashadha",
+"Purva Bhadrapada",
+"Vishakha",
+"Bharani",
+"Krittika"
+],
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"note": "Moon and tara strong for doer",
+"advisable": true
+},
+"vishwakarma_prakash_1_53": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"bad": {
+"rahu_direction_from_sun_scorpio": "E,S,W,N by three-month groups"
+},
+"note": "pillar there ends line, door fire risk, travel loses work",
+"advisable": false
+},
+"vishwakarma_prakash_1_54": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"data": {
+"weekday_rahu_from_Sunday": [
+"S",
+"N",
+"SE",
+"W",
+"S",
+"NW",
+"?"
+]
+},
+"note": "OCR incomplete",
+"advisable": true
+},
+"vishwakarma_prakash_1_55": {
+"domain": "muhurta",
+"event": "digging_start",
+"weight": 1.0,
+"good": {
+"dig_at": "belly of Rahu"
+},
+"bad": {
+"dig_at": [
+"head",
+"back",
+"tail"
+]
+},
+"advisable": false
+},
+"vishwakarma_prakash_1_56": {
+"domain": "muhurta",
+"event": "digging_start",
+"weight": 1.0,
+"good": {
+"start_corner_by_sun_sign": {
+"SE": [
+"Leo",
+"Virgo",
+"Libra"
+],
+"NE": [
+"Scorpio",
+"Sagittarius",
+"Capricorn"
+],
+"NW": [
+"Aquarius",
+"Pisces",
+"Aries"
+],
+"SW": [
+"Taurus",
+"Gemini",
+"Cancer"
+]
+}
+},
+"advisable": true
+},
+"vishwakarma_prakash_1_57": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"good": {
+"moon_star_group": [
+"south (wealth)",
+"north (comfort)"
+]
+},
+"bad": {
+"moon_star_group": [
+"front (owner fear)",
+"back (worker harm)"
+]
+},
+"note": "seven stars from Krittika E, Magha S, Anuradha W, Dhanishta N",
+"advisable": false
+},
+"vishwakarma_prakash_1_58": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"bad": {
+"moon_and_building_star": "in front or behind (seven-shalaka)"
+},
+"advisable": true
+},
+"vishwakarma_prakash_1_59": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"good": {
+"moon": "left or right of house facing"
+},
+"bad": {
+"moon": "front or behind"
+},
+"advisable": true
+},
+"vishwakarma_prakash_1_60": {
+"domain": "remedy",
+"target": {
+"condition": "first digging"
+},
+"steps": [
+{
+"text": "Worship the digging tool, Bhairava and dikpalas; salute Earth with Shivo namasi; meditate on Shiva with Uma",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"advisable": true
+},
+"vishwakarma_prakash_1_61": {
+"domain": "omen",
+"observe": "depth an iron rod sinks at first strike (odd angulas sons, even daughters, fractional bad)",
+"effect": "children_sex_omen",
+"advisable": false
+},
+"vishwakarma_prakash_1_62": {
+"domain": "omen",
+"observe": "auspicious sounds or finds while digging (chant, music, curd, durva, conch, pearls, crystal, fine soil)",
+"effect": "land_brings_happiness",
+"advisable": true
+},
+"vishwakarma_prakash_1_63": {
+"domain": "omen",
+"observe": "inauspicious finds while digging (thorns, scorpions, iron hammer, hair, embers, ash, leather, bone, salt, blood)",
+"effect": "land_inauspicious",
+"advisable": false
+},
+"vishwakarma_prakash_2_1": {
+"domain": "remedy",
+"target": {
+"condition": "night before building, plot test"
+},
+"steps": [
+{
+"text": "Worship Ganesha, lokapalas, Earth, nine grahas on a kalasha; honour Lakshmi; bali to Padma and Bhadrakali; set pots of grains, herbs, gems; chant Rudra hymn facing east",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_2_2": {
+"domain": "omen",
+"observe": "dreams of king sleeping on darbha after dikpala worship, the night before building",
+"effect": "dream_omen_building",
+"advisable": false
+},
+"vishwakarma_prakash_2_3": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"note": "square the plot and fix true directions by shanku circle",
+"advisable": true
+},
+"vishwakarma_prakash_2_4": {
+"domain": "vastu",
+"element": "slope",
+"cond": {
+"slope_to": {
+"E": "prosperity",
+"N": "family growth",
+"NE": "treasures"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": true
+},
+"vishwakarma_prakash_2_5": {
+"domain": "vastu",
+"element": "slope",
+"cond": {
+"slope_to": [
+"SE",
+"S",
+"SW",
+"W",
+"NW"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"vishwakarma_prakash_2_6": {
+"domain": "vastu",
+"element": "plot",
+"cond": {
+"not_squared_to_quarters": true,
+"crooked": true
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "poverty",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_2_7": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"good": {
+"month": [
+"Vaishakha",
+"Shravana",
+"Kartika",
+"Margashirsha",
+"Phalguna"
+]
+},
+"bad": {
+"month": [
+"Chaitra",
+"Jyeshtha",
+"Ashadha",
+"Bhadrapada",
+"Ashvina",
+"Pausha",
+"Magha"
+]
+},
+"advisable": false
+},
+"vishwakarma_prakash_2_8": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"good": {
+"sun_sign": [
+"Aries",
+"Taurus",
+"Cancer",
+"Leo",
+"Libra",
+"Scorpio",
+"Capricorn",
+"Aquarius"
+]
+},
+"bad": {
+"sun_sign": [
+"Gemini",
+"Virgo",
+"Sagittarius",
+"Pisces"
+]
+},
+"note": "dual signs faulty",
+"advisable": false
+},
+"vishwakarma_prakash_2_9": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"good": {
+"month": [
+"Jyeshtha",
+"Kartika",
+"Magha",
+"Bhadrapada",
+"Tapas",
+"Tapasya",
+"Madhava",
+"Nabhas",
+"Isha",
+"Urja"
+]
+},
+"note": "solar reckoning",
+"advisable": true
+},
+"vishwakarma_prakash_2_10": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"note": "grass/leaf/wood house may start in forbidden month on good day; stone/brick not",
+"material_exception": true,
+"advisable": true
+},
+"vishwakarma_prakash_2_11": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"note": "bad solar month with good lunar month: permanent house may start when needed",
+"solar_lunar_exception": true,
+"advisable": true
+},
+"vishwakarma_prakash_2_12": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "owner transit, ashtakavarga and vama-vedha check in house muhurta",
+"advisable": true
+},
+"vishwakarma_prakash_2_13": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:match",
+"status": "not_built",
+"needs": "house-start owner dasha/antardasha strength by varna lord",
+"traits": [],
+"weight": 1.0,
+"note": "brahmin Jupiter/Venus, kshatriya Sun/Mars, vaishya Moon/Mercury, shudra Saturn strong",
+"advisable": false
+},
+"vishwakarma_prakash_2_14": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "Sun and Moon transit strength of builder",
+"advisable": true
+},
+"vishwakarma_prakash_2_15": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:match",
+"status": "not_built",
+"needs": "transit strength of each planet at house start",
+"traits": [],
+"weight": 1.0,
+"note": "weak Sun hurts builder, Moon wife, Venus wealth, Jupiter comfort, Mercury children, Mars brothers, Saturn servants",
+"advisable": false
+},
+"vishwakarma_prakash_2_16": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "clean Sun transit; dasha/antardasha lords not weak in transit",
+"advisable": true
+},
+"vishwakarma_prakash_2_17#a": {
+"domain": "transit",
+"cond": {
+"transit": "Sun",
+"from_moon": 1
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"context": "house start",
+"advisable": false
+},
+"vishwakarma_prakash_2_17#b": {
+"domain": "transit",
+"cond": {
+"transit": "Sun",
+"from_moon": 2
+},
+"traits": [
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"context": "house start",
+"advisable": false
+},
+"vishwakarma_prakash_2_17#c": {
+"domain": "transit",
+"cond": {
+"transit": "Sun",
+"from_moon": 3
+},
+"traits": [
+{
+"key": "wealth_gain",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"context": "house start",
+"advisable": false
+},
+"vishwakarma_prakash_2_17#d": {
+"domain": "transit",
+"cond": {
+"transit": "Sun",
+"from_moon": 4
+},
+"traits": [
+{
+"key": "worrier",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"context": "house start",
+"advisable": false
+},
+"vishwakarma_prakash_2_17#e": {
+"domain": "transit",
+"cond": {
+"transit": "Sun",
+"from_moon": 5
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"context": "house start",
+"advisable": false
+},
+"vishwakarma_prakash_2_17#f": {
+"domain": "transit",
+"cond": {
+"transit": "Sun",
+"from_moon": 6
+},
+"traits": [
+{
+"key": "overcomes_rivals",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"context": "house start",
+"advisable": false
+},
+"vishwakarma_prakash_2_17#g": {
+"domain": "transit",
+"cond": {
+"transit": "Sun",
+"from_moon": 7
+},
+"traits": [
+{
+"key": "spouse_health",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"context": "house start",
+"advisable": false
+},
+"vishwakarma_prakash_2_17#h": {
+"domain": "transit",
+"cond": {
+"transit": "Sun",
+"from_moon": 8
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"context": "house start",
+"advisable": false
+},
+"vishwakarma_prakash_2_17#i": {
+"domain": "transit",
+"cond": {
+"transit": "Sun",
+"from_moon": 9
+},
+"traits": [
+{
+"key": "less_religious",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"context": "house start",
+"advisable": false
+},
+"vishwakarma_prakash_2_17#j": {
+"domain": "transit",
+"cond": {
+"transit": "Sun",
+"from_moon": 10
+},
+"traits": [
+{
+"key": "hardworking",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"context": "house start",
+"advisable": false
+},
+"vishwakarma_prakash_2_17#k": {
+"domain": "transit",
+"cond": {
+"transit": "Sun",
+"from_moon": 11
+},
+"traits": [
+{
+"key": "wealth_gain",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"context": "house start",
+"advisable": false
+},
+"vishwakarma_prakash_2_17#l": {
+"domain": "transit",
+"cond": {
+"transit": "Sun",
+"from_moon": 12
+},
+"traits": [
+{
+"key": "high_expenses",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"context": "house start",
+"advisable": false
+},
+"vishwakarma_prakash_2_18": {
+"domain": "transit",
+"cond": {
+"transit": "Sun",
+"from_moon": [
+2,
+5,
+7,
+9
+]
+},
+"traits": [
+{
+"key": "ordinary_period",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"context": "house start",
+"note": "in 2,5,9 good after 13 degrees",
+"advisable": true
+},
+"vishwakarma_prakash_2_19": {
+"domain": "remedy",
+"target": {
+"condition": "planet combust, debilitated, in hostile sign, infant/old, retrograde, fast or afflicted at house start"
+},
+"steps": [
+{
+"text": "Worship that planet before starting the house",
+"kind": "prayer",
+"cost": "cheap"
+}
+],
+"advisable": true
+},
+"vishwakarma_prakash_2_20": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:to_hasta",
+"status": "partial",
+"note": "hasta = one fifth of the measurer height toe to raised ring fingertip",
+"advisable": true
+},
+"vishwakarma_prakash_2_21": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"bad": {
+"tithi": "Krishna 6 to Shukla 6",
+"vara": [
+"Sunday",
+"Tuesday"
+],
+"karana": [
+"Vishti"
+],
+"yoga": [
+"Vyatipata",
+"Vaidhriti"
+],
+"other": [
+"gandanta stars",
+"Sankranti day",
+"dagdha tithis"
+]
+},
+"advisable": true
+},
+"vishwakarma_prakash_2_22": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"bad": {
+"yoga": [
+"Shula",
+"Vyaghata",
+"Vishkambha",
+"Ganda",
+"Parigha"
+],
+"tithi": [
+30
+],
+"other": [
+"Krakacha",
+"Dagdha",
+"Vajra yogas",
+"stars spoiled by portents"
+]
+},
+"advisable": true
+},
+"vishwakarma_prakash_2_23": {
+"domain": "muhurta",
+"event": "pillar_raising",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Swati",
+"Anuradha",
+"Jyeshtha",
+"Dhanishta",
+"Purva Phalguni",
+"Rohini"
+]
+},
+"advisable": true
+},
+"vishwakarma_prakash_2_24": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "built",
+"data": {
+"yoni": "L x B / 8",
+"order": [
+"Dhvaja",
+"Dhumra",
+"Simha",
+"Shvana",
+"Vrisha",
+"Khara",
+"Gaja",
+"Kaka"
+],
+"directions": [
+"E",
+"SE",
+"S",
+"SW",
+"W",
+"NW",
+"N",
+"NE"
+]
+},
+"advisable": true
+},
+"vishwakarma_prakash_2_25": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"aya": [
+"Dhvaja",
+"Simha",
+"Vrisha",
+"Gaja"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"note": "even ayas bring sorrow in ordinary houses",
+"advisable": true
+},
+"vishwakarma_prakash_2_26": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"aya_in_own_direction": [
+"Dhvaja",
+"Simha",
+"Gaja",
+"Vrisha"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"vishwakarma_prakash_2_27": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "partial",
+"data": {
+"Vrisha/Simha/Gaja": "boxes, tents, forts",
+"Gaja": "wells, tanks, beds",
+"Simha": "thrones",
+"Vrisha": "dishes",
+"Dhvaja": "umbrellas",
+"Dhumra": "kitchens",
+"Khara": "traders",
+"Kaka": "huts"
+},
+"advisable": true
+},
+"vishwakarma_prakash_2_28": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"aya": "Shvana",
+"for": "mlechha communities"
+},
+"effect": "good",
+"weight": 0.5,
+"advisable": false
+},
+"vishwakarma_prakash_2_29": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "not_built",
+"data": {
+"elephant": [
+"Gaja",
+"Dhvaja"
+],
+"horse": [
+"Dhvaja",
+"Khara",
+"Vrisha"
+],
+"camel": [
+"Gaja",
+"Dhvaja",
+"Vrisha"
+],
+"cow": [
+"Vrisha",
+"Dhvaja"
+],
+"cots": "Vrisha",
+"seats": "Simha",
+"goldsmith": "Dhvaja"
+},
+"advisable": true
+},
+"vishwakarma_prakash_2_30": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"aya_by_varna": {
+"brahmin": "Dhvaja, W-facing",
+"kshatriya": "Simha, N-facing",
+"vaishya": "Vrisha, E-facing"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"vishwakarma_prakash_2_31": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"varna": "brahmin",
+"aya": "Simha"
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"note": "Dhvaja success, Vrisha cattle, Gaja wealth",
+"advisable": false
+},
+"vishwakarma_prakash_2_32": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "built",
+"data": {
+"multipliers": [
+9,
+9,
+6,
+8,
+3,
+8,
+8,
+4,
+8
+],
+"divisors": [
+8,
+7,
+9,
+12,
+8,
+27,
+15,
+27,
+120
+],
+"items": [
+"aya",
+"vara",
+"amsha",
+"dravya",
+"rina",
+"nakshatra",
+"tithi",
+"yoga",
+"ayu"
+]
+},
+"advisable": true
+},
+"vishwakarma_prakash_2_33": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"owner_name_star_eq_house_star": true,
+"or_same_nadi": true
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"vishwakarma_prakash_2_34": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"aya_gt_vyaya": true
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"note": "more expense means poverty",
+"advisable": true
+},
+"vishwakarma_prakash_2_35": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "built",
+"data": {
+"amsha": "(area + name letters + vyaya) / 3",
+"1": "Indra rise",
+"2": "Yama trouble",
+"3/0": "King comfort"
+},
+"advisable": false
+},
+"vishwakarma_prakash_2_36": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"owner_name_sign_to_house_sign": [
+"2-12",
+"5-9",
+"6-8"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"note": "other relations bring wealth",
+"advisable": false
+},
+"vishwakarma_prakash_2_37": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"good": {
+"moon_from_owner": [
+7,
+1,
+3,
+10,
+11
+]
+},
+"bad": {
+"moon_from_owner": [
+4,
+8,
+12,
+5,
+9
+]
+},
+"advisable": false
+},
+"vishwakarma_prakash_2_38": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "partial",
+"note": "vastu name-sign nakshatra grouping; owner name sign used",
+"advisable": true
+},
+"vishwakarma_prakash_2_39": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"bad": {
+"vara": [
+"Sunday",
+"Tuesday"
+],
+"lagna": [
+"Leo",
+"Aries",
+"Scorpio"
+],
+"navamsa_of": [
+"Sun",
+"Mars"
+]
+},
+"note": "fire risk",
+"advisable": true
+},
+"vishwakarma_prakash_2_40": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"house_star_tara_from_owner_name_star": [
+"Vipat",
+"Pratyari",
+"Nidhana"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"vishwakarma_prakash_2_41": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"house_star_from_name_star": [
+"Pratyari",
+23,
+7,
+16,
+25
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"vishwakarma_prakash_2_42": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"bad": {
+"tithi": [
+4,
+9,
+14,
+30
+],
+"yoga": [
+"Vyatipata",
+"Vaidhriti"
+],
+"owner_star_eq_house_star": true
+},
+"advisable": false
+},
+"vishwakarma_prakash_2_43": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"house_ayu_short": true
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"vishwakarma_prakash_2_44": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"owner_house_match": [
+"same nadi",
+"same tara",
+"gana clash",
+"yoni clash",
+"Yama share",
+"varna clash",
+"malefic weekday"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"vishwakarma_prakash_2_45": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"by_owner_hand": true,
+"odd_length_width": true
+},
+"effect": "good",
+"weight": 1.0,
+"note": "adjust angulas until good",
+"advisable": true
+},
+"vishwakarma_prakash_2_46": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "built",
+"data": {
+"range_hastas": [
+11,
+32
+]
+},
+"advisable": true
+},
+"vishwakarma_prakash_2_47": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "not_built",
+"note": "old house: no income-expense or month checks; foundation stone at plot centre",
+"advisable": true
+},
+"vishwakarma_prakash_2_48": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"prayer": "NE",
+"kitchen": "SE"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"vishwakarma_prakash_2_49": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:room_check",
+"status": "built",
+"data": {
+"bath": "E",
+"store": "N",
+"churning": "E-SE",
+"ghee": "SE-S",
+"latrine": "S-SW",
+"study": "SW-W",
+"grief": "W-NW",
+"pleasure": "NW-N",
+"medicine": "N-NE",
+"dining": "W",
+"bedroom": "S",
+"general store": "NE-E",
+"armoury": "SW",
+"granary": "NW"
+},
+"advisable": true
+},
+"vishwakarma_prakash_2_50": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"birthing_room": "SW"
+},
+"effect": "good",
+"weight": 1.0,
+"note": "mother enters on good day in bright fortnight",
+"advisable": true
+},
+"vishwakarma_prakash_2_51": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"alinda_on": "laghu positions",
+"not_on": "guru positions"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"vishwakarma_prakash_2_52": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"house_types_good": [
+"Dhruva",
+"Dhanya",
+"Jaya",
+"Nanda",
+"Kanta",
+"Manorama",
+"Sumukha",
+"Dhanada",
+"Vipula",
+"Vijaya"
+],
+"bad": [
+"Khara",
+"Durmukha",
+"Ugra",
+"Ripuda",
+"Kshaya",
+"Akranda"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"note": "mixed list",
+"advisable": false
+},
+"vishwakarma_prakash_2_53": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:room_check",
+"status": "not_built",
+"note": "sixteen types follow verandah directions on light positions clockwise",
+"advisable": true
+},
+"vishwakarma_prakash_2_54": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"no_verandah": true,
+"or_length_gt_twice_width": true,
+"name": "Kapala"
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "authority_friction",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"vishwakarma_prakash_2_55": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"door_on_alinda_side": true
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"vishwakarma_prakash_2_56": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"height_eq_width": "good",
+"one_wing_max": "2x width",
+"two_wing": "double",
+"three_wing": "triple",
+"four_wing": "5x"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"vishwakarma_prakash_2_57": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"roof_crown": "1/3",
+"two_wings": [
+"S",
+"W"
+],
+"three_wings": [
+"S",
+"W",
+"N"
+],
+"centre_unbuilt": true
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"vishwakarma_prakash_2_58": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"wings_by_varna": {
+"brahmin": 4,
+"kshatriya": 3,
+"vaishya": 2,
+"shudra": 1
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"vishwakarma_prakash_2_59": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"verandahs_match_wings": true,
+"boundary_wall_height": "as wings"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"vishwakarma_prakash_2_60": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"quarters_by_varna": {
+"brahmin": "E",
+"kshatriya": "N",
+"vaishya": "S",
+"shudra": "W"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"vishwakarma_prakash_2_61": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "not_built",
+"data": {
+"king_main_house_width": 108,
+"length": "+1/4",
+"four_more": "each 8 less"
+},
+"advisable": true
+},
+"vishwakarma_prakash_2_62": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "not_built",
+"data": {
+"commander": 64,
+"minister": 60,
+"queens": "half minister",
+"crown prince": 80
+},
+"advisable": true
+},
+"vishwakarma_prakash_2_63": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "not_built",
+"data": {
+"astrologer/physician/priest": "40 x 46h16a"
+},
+"advisable": true
+},
+"vishwakarma_prakash_2_64": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "not_built",
+"data": {
+"brahmin": 32,
+"step": 4,
+"length": "+1/10"
+},
+"advisable": false
+},
+"vishwakarma_prakash_2_65": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"four_wing_height_max_hastas": 100
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"vishwakarma_prakash_2_66": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "not_built",
+"data": {
+"wing": "(area+70)/14",
+"alinda": "(area+70)/35"
+},
+"advisable": true
+},
+"vishwakarma_prakash_2_67": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"outer_passage": "1/3 wing",
+"clothes": "east part",
+"bedroom": "west part"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+}
+},
+"new_vocab": {
+"poverty": {
+"theme": "money",
+"tone": "-",
+"client": false,
+"en": "Hard money times, may depend on others.",
+"hi": "धन की तंगी, दूसरों पर निर्भरता।"
+},
+"lineage_break": {
+"theme": "children",
+"tone": "-",
+"client": false,
+"en": "classical yoga for break of family line",
+"hi": ""
+},
+"ill_repute": {
+"theme": "status",
+"tone": "-",
+"client": false,
+"en": "ill repute",
+"hi": "अपयश"
+},
+"wealth_gain": {
+"theme": "money",
+"tone": "+",
+"client": false,
+"en": "A spell of gains in money.",
+"hi": "धन-लाभ का समय।"
+},
+"spouse_health": {
+"theme": "marriage",
+"tone": "-",
+"client": false,
+"en": "spouse's health",
+"hi": "जीवनसाथी का स्वास्थ्य"
+}
+}
+}

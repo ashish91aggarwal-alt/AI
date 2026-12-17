@@ -1,0 +1,5571 @@
+{
+"file": "lal_kitab_1941_b",
+"coder": "wave 2 (hand coded)",
+"entries": {
+"lal_kitab_1941_b_ke_1": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 4,
+"effect": {
+"key": "lk_planet_spoiled",
+"tone": "-"
+},
+"traits": [
+{
+"key": "lk_planet_spoiled",
+"tone": "-"
+},
+{
+"key": "mother_worries",
+"tone": "-"
+},
+{
+"key": "hearing_trouble",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "acts like a Moon eclipse for about a year"
+},
+"lal_kitab_1941_b_ke_2": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 4,
+"effect": {
+"key": "children_blessed",
+"tone": "+"
+},
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"upay": [
+"Do the Jupiter remedies; they lift the trouble of both Moon and Ketu."
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ke_3": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 4,
+"effect": {
+"key": "child_sex",
+"tone": "~"
+},
+"traits": [
+{
+"key": "child_sex",
+"tone": "~"
+},
+{
+"key": "steady",
+"tone": "+"
+},
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"when": "up to Ketu's age (48)",
+"advisable": false,
+"note": "more daughters than sons: children's sex result, advisable false per spec"
+},
+"lal_kitab_1941_b_ke_4": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 5,
+"effect": {
+"key": "lk_planet_mixed",
+"tone": "~"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "Ketu in 5 follows Jupiter's condition; difference judged from house 9"
+},
+"lal_kitab_1941_b_ke_5": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 5,
+"effect": {
+"key": "late_bloomer",
+"tone": "+"
+},
+"traits": [
+{
+"key": "late_bloomer",
+"tone": "+"
+},
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"when": "after age 24",
+"advisable": true,
+"note": "\"if the conditions are not met\" (conditions of ke_4); hardship improves after 24"
+},
+"lal_kitab_1941_b_ke_6#a": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 5,
+"cond": [
+{
+"in_house": [
+"Ketu",
+5
+]
+},
+{
+"weak": "Jupiter"
+}
+],
+"effect": {
+"key": "children_late",
+"tone": "~"
+},
+"traits": [
+{
+"key": "children_late",
+"tone": "~"
+},
+{
+"key": "breathing_trouble",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"when": "till age 45",
+"advisable": false
+},
+"lal_kitab_1941_b_ke_6#b": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 5,
+"cond": [
+{
+"in_house": [
+"Ketu",
+5
+]
+},
+{
+"weak": "Jupiter"
+},
+{
+"any": [
+{
+"with": [
+"Ketu",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Ketu",
+"Saturn"
+]
+}
+]
+}
+],
+"effect": {
+"key": "child_loss",
+"tone": "-"
+},
+"weight": 1.0,
+"when": "restored in Saturn's age (36)",
+"advisable": false,
+"note": "\"Saturn linked\" read as conjunct or aspecting"
+},
+"lal_kitab_1941_b_ke_7#a": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 5,
+"cond": [
+{
+"in_house": [
+"Ketu",
+5
+]
+},
+{
+"any": [
+{
+"dignity": [
+"Jupiter",
+"exalted"
+]
+},
+{
+"strong": "Jupiter"
+}
+]
+}
+],
+"effect": {
+"key": "lk_planet_helps",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "Jupiter's own matters weaken"
+},
+"lal_kitab_1941_b_ke_7#b": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 5,
+"cond": [
+{
+"in_house": [
+"Ketu",
+5
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+6
+]
+},
+{
+"in_house": [
+"Jupiter",
+2
+]
+},
+{
+"in_house": [
+"Sun",
+4
+]
+},
+{
+"in_house": [
+"Sun",
+6
+]
+},
+{
+"in_house": [
+"Sun",
+2
+]
+},
+{
+"in_house": [
+"Moon",
+4
+]
+},
+{
+"in_house": [
+"Moon",
+6
+]
+},
+{
+"in_house": [
+"Moon",
+2
+]
+}
+]
+}
+],
+"effect": {
+"key": "many_children",
+"tone": "+"
+},
+"traits": [
+{
+"key": "many_children",
+"tone": "+"
+},
+{
+"key": "child_sex",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "\"at least five sons\": child sex result"
+},
+"lal_kitab_1941_b_ke_8": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 6,
+"effect": {
+"key": "overcomes_rivals",
+"tone": "+"
+},
+"traits": [
+{
+"key": "overcomes_rivals",
+"tone": "+"
+},
+{
+"key": "mother_worries",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "mother and maternal uncle may suffer but not the native"
+},
+"lal_kitab_1941_b_ke_9": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 6,
+"effect": {
+"key": "lk_planet_helps",
+"tone": "+"
+},
+"traits": [
+{
+"key": "lk_planet_helps",
+"tone": "+"
+},
+{
+"key": "close_to_siblings",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "helps when other planets are bad; Mercury keeps peace with sister; no help to Venus"
+},
+"lal_kitab_1941_b_ke_10#a": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 6,
+"cond": [
+{
+"in_house": [
+"Ketu",
+6
+]
+},
+{
+"alone": "Ketu"
+}
+],
+"effect": {
+"key": "lk_planet_spoiled",
+"tone": "-"
+},
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ke_10#b": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 6,
+"cond": [
+{
+"in_house": [
+"Ketu",
+6
+]
+},
+{
+"not": {
+"alone": "Ketu"
+}
+}
+],
+"effect": {
+"key": "obstacles",
+"tone": "-"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "turns bad for the companion planet too"
+},
+"lal_kitab_1941_b_ke_11": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 6,
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"upay": [
+"Wear a gold ring on the left hand."
+],
+"weight": 1.0,
+"advisable": false
+},
+"lal_kitab_1941_b_ke_12#a": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 6,
+"effect": {
+"key": "maternal_uncle_support",
+"tone": "+"
+},
+"traits": [
+{
+"key": "maternal_uncle_support",
+"tone": "+"
+},
+{
+"key": "relatives_friction",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "uncle rescues in crisis, yet Ketu not kind to maternal family"
+},
+"lal_kitab_1941_b_ke_12#b": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 6,
+"cond": [
+{
+"in_house": [
+"Ketu",
+6
+]
+},
+{
+"strong": "Jupiter"
+}
+],
+"effect": {
+"key": "children_blessed",
+"tone": "+"
+},
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ke_13": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 7,
+"effect": {
+"key": "overcomes_rivals",
+"tone": "+"
+},
+"traits": [
+{
+"key": "overcomes_rivals",
+"tone": "+"
+},
+{
+"key": "late_bloomer",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"when": "money after 24, by 40",
+"advisable": true
+},
+"lal_kitab_1941_b_ke_14": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 7,
+"effect": {
+"key": "lk_planet_spoiled",
+"tone": "-"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "house 1 suffers in Ketu matters"
+},
+"lal_kitab_1941_b_ke_15": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 7,
+"cond": [
+{
+"in_house": [
+"Ketu",
+7
+]
+},
+{
+"with": [
+"Ketu",
+"Mercury"
+]
+}
+],
+"effect": {
+"key": "overcomes_rivals",
+"tone": "+"
+},
+"traits": [
+{
+"key": "overcomes_rivals",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"when": "opponents till 24; money at 40",
+"advisable": true
+},
+"lal_kitab_1941_b_ke_16": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 8,
+"effect": {
+"key": "long_lifespan",
+"tone": "+"
+},
+"traits": [
+{
+"key": "long_lifespan",
+"tone": "+"
+},
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"when": "till 48",
+"advisable": false
+},
+"lal_kitab_1941_b_ke_17": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 8,
+"cond": [
+{
+"in_house": [
+"Ketu",
+8
+]
+},
+{
+"in_house": [
+"Moon",
+2
+]
+}
+],
+"effect": {
+"key": "many_children",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ke_18": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 8,
+"effect": {
+"key": "children_blessed",
+"tone": "+"
+},
+"upay": [
+"Bury a piece of a black-and-white blanket in a cremation ground; tie in items of any planet sharing house 8."
+],
+"weight": 1.0,
+"advisable": false
+},
+"lal_kitab_1941_b_ke_19": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 9,
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"upay": [
+"Keep and care for a two-coloured dog (or a dog with pups) at home."
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ke_20#a": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 9,
+"effect": {
+"key": "father_fortunate",
+"tone": "+"
+},
+"traits": [
+{
+"key": "father_fortunate",
+"tone": "+"
+},
+{
+"key": "few_children",
+"tone": "~"
+},
+{
+"key": "maternal_uncle_trouble",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ke_20#b": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 9,
+"cond": [
+{
+"in_house": [
+"Ketu",
+9
+]
+},
+{
+"strong": "Moon"
+},
+{
+"strong": "Jupiter"
+}
+],
+"effect": {
+"key": "close_to_parents",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ke_21": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 9,
+"effect": {
+"key": "parent_friction",
+"tone": "~"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "the parent of the worse of Moon (mother) / Jupiter (father) suffers; needs comparison"
+},
+"lal_kitab_1941_b_ke_22": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 9,
+"cond": [
+{
+"in_house": [
+"Ketu",
+9
+]
+},
+{
+"malefic_in": 3
+}
+],
+"effect": {
+"key": "children_concerns",
+"tone": "-"
+},
+"weight": 0.5,
+"advisable": true,
+"note": "\"unfriendly planet\" read as malefic; improves after the 7th-house planet's years"
+},
+"lal_kitab_1941_b_ke_23": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 9,
+"effect": {
+"key": "courageous",
+"tone": "+"
+},
+"traits": [
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "loyal_friend",
+"tone": "+"
+},
+{
+"key": "lives_abroad",
+"tone": "+"
+},
+{
+"key": "successful",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "about three sons; long, good life abroad"
+},
+"lal_kitab_1941_b_ke_24": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 9,
+"effect": {
+"key": "self_made",
+"tone": "+"
+},
+"traits": [
+{
+"key": "self_made",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "courageous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ke_25": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 9,
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"upay": [
+"Keep a square gold brick at home, or wear gold in the ears."
+],
+"weight": 1.0,
+"advisable": false
+},
+"lal_kitab_1941_b_ke_26": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 10,
+"effect": {
+"key": "lk_planet_mixed",
+"tone": "~"
+},
+"traits": [
+{
+"key": "lk_planet_mixed",
+"tone": "~"
+},
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "Saturn decides the outcome"
+},
+"lal_kitab_1941_b_ke_27#a": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 10,
+"cond": [
+{
+"in_house": [
+"Ketu",
+10
+]
+},
+{
+"strong": "Saturn"
+}
+],
+"effect": {
+"key": "wealthy",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ke_27#b": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 10,
+"cond": [
+{
+"in_house": [
+"Ketu",
+10
+]
+},
+{
+"weak": "Saturn"
+}
+],
+"effect": {
+"key": "money_losses",
+"tone": "-"
+},
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ke_28": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 10,
+"upay": [
+"Use Ketu remedies or the Moon's water.",
+"Place milk and honey under the house foundation."
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ke_29#a": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 10,
+"cond": [
+{
+"in_house": [
+"Ketu",
+10
+]
+},
+{
+"alone": "Ketu"
+}
+],
+"effect": {
+"key": "has_support",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "Mars helps"
+},
+"lal_kitab_1941_b_ke_29#b": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 10,
+"cond": [
+{
+"in_house": [
+"Ketu",
+10
+]
+},
+{
+"not": {
+"alone": "Ketu"
+}
+}
+],
+"effect": {
+"key": "has_support",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "Moon's grace helps"
+},
+"lal_kitab_1941_b_ke_30": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 10,
+"effect": {
+"key": "wealthy",
+"tone": "+"
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"lal_kitab_1941_b_ke_31": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 10,
+"upay": [
+"Before age 45, keep a pure silver vessel filled with honey at home."
+],
+"weight": 1.0,
+"when": "by age 45",
+"advisable": false
+},
+"lal_kitab_1941_b_ke_32": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 10,
+"upay": [
+"After 48, keep a dog."
+],
+"weight": 1.0,
+"when": "after 48",
+"advisable": true
+},
+"lal_kitab_1941_b_ke_33": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 10,
+"cond": [
+{
+"in_house": [
+"Ketu",
+10
+]
+},
+{
+"in_house": [
+"Saturn",
+4
+]
+}
+],
+"effect": {
+"key": "children_concerns",
+"tone": "-"
+},
+"weight": 1.0,
+"advisable": false,
+"note": "cure as for Ketu 8 (blanket burial)"
+},
+"lal_kitab_1941_b_ke_34": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 11,
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"upay": [
+"Keep a black-and-white stone linked to Ketu; keep Ketu steady."
+],
+"weight": 1.0,
+"advisable": false
+},
+"lal_kitab_1941_b_ke_35": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 11,
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"upay": [
+"Keep a bond with (care for) a black dog."
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ke_36": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 11,
+"effect": {
+"key": "wealthy",
+"tone": "+"
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "self_made",
+"tone": "+"
+},
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "son (Ketu) and house (Saturn) matters stay weak"
+},
+"lal_kitab_1941_b_ke_37#a": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 11,
+"cond": [
+{
+"in_house": [
+"Ketu",
+11
+]
+},
+{
+"not": {
+"in_house": [
+"Mercury",
+3
+]
+}
+}
+],
+"effect": {
+"key": "high_position",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ke_37#b": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 11,
+"cond": [
+{
+"in_house": [
+"Ketu",
+11
+]
+},
+{
+"in_house": [
+"Mercury",
+3
+]
+}
+],
+"effect": {
+"key": "low_mood",
+"tone": "-"
+},
+"traits": [
+{
+"key": "low_mood",
+"tone": "-"
+},
+{
+"key": "fluctuating_wealth",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ke_38": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 11,
+"effect": {
+"key": "mother_wellbeing",
+"tone": "-"
+},
+"weight": 1.0,
+"advisable": false
+},
+"lal_kitab_1941_b_ke_39": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 11,
+"cond": [
+{
+"in_house": [
+"Ketu",
+11
+]
+},
+{
+"female": true
+}
+],
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ke_40": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 12,
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "happy_family",
+"tone": "+"
+},
+{
+"key": "close_to_family",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ke_41": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 12,
+"effect": {
+"key": "successful",
+"tone": "+"
+},
+"traits": [
+{
+"key": "successful",
+"tone": "+"
+},
+{
+"key": "respected",
+"tone": "+"
+},
+{
+"key": "many_children",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"when": "from son's age 24",
+"advisable": true
+},
+"lal_kitab_1941_b_ke_42": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 12,
+"effect": {
+"key": "happy_family",
+"tone": "+"
+},
+"upay": [
+"Dip the thumb in milk and suck it."
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ke_43": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 12,
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"upay": [
+"Keep a two-coloured (black and white) dog at home."
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ju_1": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+}
+],
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "father_fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ju_2": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+6
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+},
+{
+"in_house": [
+"Jupiter",
+11
+]
+}
+]
+}
+],
+"effect": {
+"key": "ancestral_debt",
+"tone": "-"
+},
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ju_3": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+}
+],
+"effect": {
+"key": "wise",
+"tone": "+"
+},
+"traits": [
+{
+"key": "wise",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+},
+{
+"key": "spiritual_seeker",
+"tone": "+"
+},
+{
+"key": "maternal_uncle_trouble",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "ruler or yogi"
+},
+"lal_kitab_1941_b_ju_4": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"not": {
+"with": [
+"Jupiter",
+"Sun"
+]
+}
+}
+],
+"effect": {
+"key": "obstacles",
+"tone": "-"
+},
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+},
+{
+"key": "palm_sign",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": true,
+"note": "\"never together in chart or palm\"; palm part not computable"
+},
+"lal_kitab_1941_b_ju_5": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+}
+],
+"effect": {
+"key": "law_and_justice",
+"tone": "+"
+},
+"traits": [
+{
+"key": "law_and_justice",
+"tone": "+"
+},
+{
+"key": "timid",
+"tone": "~"
+},
+{
+"key": "lk_planet_spoiled",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "spoil Ketu in their seven-year period"
+},
+"lal_kitab_1941_b_ju_6": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+}
+],
+"effect": {
+"key": "mother_happy",
+"tone": "+"
+},
+"traits": [
+{
+"key": "mother_happy",
+"tone": "+"
+},
+{
+"key": "has_support",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "LK aspect"
+},
+"lal_kitab_1941_b_ju_7": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Saturn"
+]
+}
+],
+"effect": {
+"key": "lk_planet_asleep",
+"tone": "-"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "LK aspect; both burn out"
+},
+"lal_kitab_1941_b_ju_8": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"from_planet": [
+"Jupiter",
+"Sun",
+7
+]
+}
+],
+"effect": {
+"key": "works_for_others",
+"tone": "~"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "ruled by the lord of the sign they occupy"
+},
+"lal_kitab_1941_b_ju_9": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 1,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+}
+],
+"effect": {
+"key": "high_position",
+"tone": "+"
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "happy_family",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ju_10": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 1,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+}
+],
+"effect": {
+"key": "long_lifespan",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": false
+},
+"lal_kitab_1941_b_ju_11": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 2,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+},
+{
+"in_house": [
+"Jupiter",
+2
+]
+}
+],
+"effect": {
+"key": "spiritual_guide",
+"tone": "+"
+},
+"traits": [
+{
+"key": "spiritual_guide",
+"tone": "+"
+},
+{
+"key": "owns_property",
+"tone": "+"
+},
+{
+"key": "courageous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ju_12#a": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 3,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+},
+{
+"in_house": [
+"Jupiter",
+3
+]
+}
+],
+"effect": {
+"key": "family_fortune",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ju_12#b": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 3,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+},
+{
+"in_house": [
+"Jupiter",
+3
+]
+}
+],
+"effect": {
+"key": "children_concerns",
+"tone": "-"
+},
+"weight": 0.5,
+"advisable": true,
+"note": "only if the native is greedy (not computable)"
+},
+"lal_kitab_1941_b_ju_13#a": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 4,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+}
+],
+"effect": {
+"key": "mother_happy",
+"tone": "+"
+},
+"traits": [
+{
+"key": "mother_happy",
+"tone": "+"
+},
+{
+"key": "has_support",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ju_13#b": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 4,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Saturn",
+10
+]
+}
+],
+"effect": {
+"key": "lk_planet_spoiled",
+"tone": "-"
+},
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ju_14": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 5,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+}
+],
+"effect": {
+"key": "children_blessed",
+"tone": "+"
+},
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "overcomes_rivals",
+"tone": "+"
+},
+{
+"key": "religious",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ju_15": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 5,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+},
+{
+"in_house": [
+"Mercury",
+5
+]
+}
+],
+"effect": {
+"key": "lk_planet_asleep",
+"tone": "-"
+},
+"traits": [
+{
+"key": "lk_planet_asleep",
+"tone": "-"
+},
+{
+"key": "father_hardship",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ju_16": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+6
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+},
+{
+"in_house": [
+"Jupiter",
+11
+]
+}
+]
+}
+],
+"effect": {
+"key": "lk_planet_mixed",
+"tone": "~"
+},
+"weight": 1.0,
+"when": "old age",
+"advisable": true
+},
+"lal_kitab_1941_b_ju_17": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+9
+]
+},
+{
+"in_house": [
+"Jupiter",
+12
+]
+}
+]
+}
+],
+"effect": {
+"key": "happy_family",
+"tone": "+"
+},
+"traits": [
+{
+"key": "happy_family",
+"tone": "+"
+},
+{
+"key": "family_fortune",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ju_18": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 8,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+},
+{
+"in_house": [
+"Jupiter",
+8
+]
+}
+],
+"effect": {
+"key": "long_lifespan",
+"tone": "+"
+},
+"traits": [
+{
+"key": "long_lifespan",
+"tone": "+"
+},
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"lal_kitab_1941_b_ju_19": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+}
+],
+"effect": {
+"key": "father_fortunate",
+"tone": "+"
+},
+"upay": [
+"Father and son sleep on the same bedding; if apart, the son sleeps on a sheet or rug from the father's bedding."
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_ju_20": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+}
+],
+"upay": [
+"If the father's sheet is not possible, keep Jupiter items under the back at night."
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jm_1": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+}
+],
+"effect": {
+"key": "wealthy",
+"tone": "+"
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "gains_from_travel",
+"tone": "+"
+},
+{
+"key": "inheritance",
+"tone": "+"
+},
+{
+"key": "has_support",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jm_2#a": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+2
+]
+},
+{
+"in_house": [
+"Jupiter",
+3
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+},
+{
+"in_house": [
+"Jupiter",
+6
+]
+}
+]
+}
+],
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jm_2#b": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+8
+]
+},
+{
+"in_house": [
+"Jupiter",
+9
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+},
+{
+"in_house": [
+"Jupiter",
+11
+]
+},
+{
+"in_house": [
+"Jupiter",
+12
+]
+}
+]
+}
+],
+"effect": {
+"key": "wealthy",
+"tone": "+"
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "helpful",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jm_3": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"any": [
+{
+"all": [
+{
+"aspected_by": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Mars"
+]
+}
+]
+},
+{
+"all": [
+{
+"aspected_by": [
+"Jupiter",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Venus"
+]
+}
+]
+},
+{
+"all": [
+{
+"aspected_by": [
+"Jupiter",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Mars"
+]
+}
+]
+}
+]
+}
+],
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "LK aspect by a pair"
+},
+"lal_kitab_1941_b_jm_4": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Sun"
+]
+}
+],
+"effect": {
+"key": "business_minded",
+"tone": "+"
+},
+"traits": [
+{
+"key": "business_minded",
+"tone": "+"
+},
+{
+"key": "writing_skill",
+"tone": "+"
+},
+{
+"key": "helpful",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jm_5": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Venus"
+]
+}
+],
+"effect": {
+"key": "marriage_strain",
+"tone": "-"
+},
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"when": "from marriage",
+"advisable": true
+},
+"lal_kitab_1941_b_jm_6": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Mars"
+]
+}
+],
+"effect": {
+"key": "wealthy",
+"tone": "+"
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "happy_family",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jm_7#a": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"strong": "Saturn"
+}
+],
+"effect": {
+"key": "lk_planet_helps",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jm_7#b": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"weak": "Saturn"
+}
+],
+"effect": {
+"key": "talkative",
+"tone": "-"
+},
+"traits": [
+{
+"key": "talkative",
+"tone": "-"
+},
+{
+"key": "less_religious",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jm_7#c": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"in_house": [
+"Mercury",
+2
+]
+}
+],
+"effect": {
+"key": "father_hardship",
+"tone": "-"
+},
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jm_7#d": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"in_house": [
+"Mercury",
+4
+]
+}
+],
+"effect": {
+"key": "mother_worries",
+"tone": "-"
+},
+"traits": [
+{
+"key": "mother_worries",
+"tone": "-"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jm_8": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Saturn"
+]
+}
+],
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "helpful",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jm_9": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"from_planet": [
+"Jupiter",
+"Moon",
+7
+]
+}
+],
+"effect": {
+"key": "parent_longevity",
+"tone": "-"
+},
+"weight": 0.5,
+"advisable": false,
+"note": "\"may\"; triggered by house-building or marriage"
+},
+"lal_kitab_1941_b_jm_10": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"from_planet": [
+"Jupiter",
+"Moon",
+7
+]
+}
+],
+"upay": [
+"Set up a Ketu seat in the ground, or place Ketu items in the house foundation or wear them around the neck."
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jm_11#a": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 1,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+}
+],
+"effect": {
+"key": "obstacles",
+"tone": "-"
+},
+"weight": 1.0,
+"when": "marriage, new house or son before 28",
+"advisable": false
+},
+"lal_kitab_1941_b_jm_11#b": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 1,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"empty_from": [
+"Jupiter",
+7
+]
+}
+],
+"effect": {
+"key": "parent_longevity",
+"tone": "-"
+},
+"weight": 1.0,
+"advisable": false,
+"note": "house 7 empty"
+},
+"lal_kitab_1941_b_jm_12": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 1,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+}
+],
+"upay": [
+"Bury Mars items in the earth."
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jm_13": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 1,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+}
+],
+"effect": {
+"key": "family_fortune",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jm_14#a": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 2,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+2
+]
+}
+],
+"effect": {
+"key": "multiple_income",
+"tone": "+"
+},
+"traits": [
+{
+"key": "multiple_income",
+"tone": "+"
+},
+{
+"key": "mother_happy",
+"tone": "+"
+},
+{
+"key": "inheritance",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jm_14#b": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 2,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+2
+]
+},
+{
+"any": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Mercury"
+]
+}
+]
+}
+],
+"effect": {
+"key": "lk_planet_spoiled",
+"tone": "-"
+},
+"traits": [
+{
+"key": "lk_planet_spoiled",
+"tone": "-"
+},
+{
+"key": "relatives_friction",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "ties with wife's sister not good"
+},
+"lal_kitab_1941_b_jm_15": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 3,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+3
+]
+}
+],
+"effect": {
+"key": "self_made",
+"tone": "+"
+},
+"traits": [
+{
+"key": "self_made",
+"tone": "+"
+},
+{
+"key": "close_to_siblings",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "Mercury bad in every way"
+},
+"lal_kitab_1941_b_jm_16": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 4,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+}
+],
+"effect": {
+"key": "has_support",
+"tone": "+"
+},
+"traits": [
+{
+"key": "has_support",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "contented",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"when": "from birth",
+"advisable": true
+},
+"lal_kitab_1941_b_jm_17": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 5,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+}
+],
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "business_minded",
+"tone": "+"
+},
+{
+"key": "writing_skill",
+"tone": "+"
+},
+{
+"key": "helpful",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jm_18": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 6,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+6
+]
+}
+],
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jm_19": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 6,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+6
+]
+}
+],
+"effect": {
+"key": "obstacles",
+"tone": "-"
+},
+"upay": [
+"Avoid building a public well or a well on farmland."
+],
+"weight": 1.0,
+"advisable": true,
+"note": "conduct rule"
+},
+"lal_kitab_1941_b_jm_20": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 7,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+}
+],
+"effect": {
+"key": "hard_childhood",
+"tone": "-"
+},
+"traits": [
+{
+"key": "hard_childhood",
+"tone": "-"
+},
+{
+"key": "parent_friction",
+"tone": "-"
+},
+{
+"key": "money_losses",
+"tone": "-"
+},
+{
+"key": "business_minded",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"when": "parents from 24; money from marriage/daughter's birth",
+"advisable": true,
+"note": "brokerage pays"
+},
+"lal_kitab_1941_b_jm_21": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 8,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+8
+]
+}
+],
+"effect": {
+"key": "long_lifespan",
+"tone": "+"
+},
+"traits": [
+{
+"key": "long_lifespan",
+"tone": "+"
+},
+{
+"key": "sibling_friction",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "Saturn/Mars items from mother's house ruin"
+},
+"lal_kitab_1941_b_jm_22": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 9,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+9
+]
+}
+],
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "close_to_parents",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "provided he does not live on a daughter's money"
+},
+"lal_kitab_1941_b_jm_23": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 9,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+9
+]
+}
+],
+"upay": [
+"Do not use a daughter's money or grain."
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jm_24": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 10,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+],
+"effect": {
+"key": "self_made",
+"tone": "~"
+},
+"traits": [
+{
+"key": "self_made",
+"tone": "~"
+},
+{
+"key": "little_inheritance",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jm_25#a": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 11,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+11
+]
+}
+],
+"effect": {
+"key": "helpful",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "own fortune rests on house 3 planets"
+},
+"lal_kitab_1941_b_jm_25#b": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 11,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+11
+]
+},
+{
+"empty_from": [
+"Jupiter",
+5
+]
+}
+],
+"effect": {
+"key": "lk_planet_asleep",
+"tone": "-"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "house 3 empty"
+},
+"lal_kitab_1941_b_jm_26": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 12,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+12
+]
+}
+],
+"effect": {
+"key": "spiritual_seeker",
+"tone": "+"
+},
+"traits": [
+{
+"key": "spiritual_seeker",
+"tone": "+"
+},
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"when": "from a daughter's birth or marriage",
+"advisable": true
+},
+"lal_kitab_1941_b_jm_27": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 12,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"in_house": [
+"Jupiter",
+12
+]
+}
+],
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"upay": [
+"Bury an empty silver vessel in the house foundation."
+],
+"weight": 1.0,
+"advisable": false
+},
+"lal_kitab_1941_b_jv_1": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+}
+],
+"effect": {
+"key": "romantic",
+"tone": "+"
+},
+"traits": [
+{
+"key": "romantic",
+"tone": "+"
+},
+{
+"key": "fortunate",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "period years given as 4/2/60/20 (as text)"
+},
+"lal_kitab_1941_b_jv_2": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+}
+],
+"effect": {
+"key": "lk_planet_mixed",
+"tone": "~"
+},
+"traits": [
+{
+"key": "lk_planet_mixed",
+"tone": "~"
+},
+{
+"key": "birth_circumstances",
+"tone": "-"
+},
+{
+"key": "lustful",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "artificial Saturn of Ketu nature"
+},
+"lal_kitab_1941_b_jv_3": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 1,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+}
+],
+"effect": {
+"key": "home_needs_care",
+"tone": "-"
+},
+"traits": [
+{
+"key": "home_needs_care",
+"tone": "-"
+},
+{
+"key": "spiritual_seeker",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"lal_kitab_1941_b_jv_4": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 2,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"in_house": [
+"Jupiter",
+2
+]
+}
+],
+"effect": {
+"key": "land_and_water_work",
+"tone": "+"
+},
+"traits": [
+{
+"key": "land_and_water_work",
+"tone": "+"
+},
+{
+"key": "children_concerns",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "gold work fails, clay/earth work pays"
+},
+"lal_kitab_1941_b_jv_5": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 3,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"in_house": [
+"Jupiter",
+3
+]
+}
+],
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "spouse_influence",
+"tone": "+"
+},
+{
+"key": "close_to_siblings",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jv_6": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 4,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+}
+],
+"effect": {
+"key": "spouse_loss",
+"tone": "-"
+},
+"traits": [
+{
+"key": "spouse_loss",
+"tone": "-"
+},
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"lal_kitab_1941_b_jv_7": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 5,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+}
+],
+"effect": {
+"key": "learned",
+"tone": "+"
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jv_8": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 6,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"in_house": [
+"Jupiter",
+6
+]
+}
+],
+"effect": {
+"key": "child_loss",
+"tone": "-"
+},
+"weight": 1.0,
+"advisable": false
+},
+"lal_kitab_1941_b_jv_9": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 7,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+}
+],
+"effect": {
+"key": "poverty",
+"tone": "-"
+},
+"traits": [
+{
+"key": "poverty",
+"tone": "-"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"lal_kitab_1941_b_jv_10": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 7,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+}
+],
+"effect": {
+"key": "contented",
+"tone": "+"
+},
+"traits": [
+{
+"key": "contented",
+"tone": "+"
+},
+{
+"key": "adopted_child",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "\"or friendly\" Mercury not coded"
+},
+"lal_kitab_1941_b_jv_11": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 8,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"in_house": [
+"Jupiter",
+8
+]
+}
+],
+"effect": {
+"key": "wealthy",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "Venus gives its house-8 result"
+},
+"lal_kitab_1941_b_jv_12": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 9,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"in_house": [
+"Jupiter",
+9
+]
+}
+],
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jv_13": {
+"domain": "note",
+"reason": "OCR unclear line (longing for past times, others' deaths) for Jupiter-Venus in 10; no usable result",
+"weight": 1.0,
+"advisable": false
+},
+"lal_kitab_1941_b_jv_14": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+11
+]
+},
+{
+"in_house": [
+"Jupiter",
+12
+]
+}
+]
+}
+],
+"effect": {
+"key": "business_minded",
+"tone": "~"
+},
+"weight": 0.5,
+"advisable": true,
+"note": "OCR garbled"
+},
+"lal_kitab_1941_b_jma_1": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mars"
+]
+}
+],
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "has_support",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "period years illness 34, children 8, loss 5 (as text)"
+},
+"lal_kitab_1941_b_jma_2": {
+"domain": "note",
+"reason": "count of an unclear item (1 / 2-5 / >5) gives chief, throne or Brahman-knower; what is counted is unreadable",
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jma_3": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mars"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Saturn"
+]
+}
+],
+"effect": {
+"key": "has_support",
+"tone": "+"
+},
+"traits": [
+{
+"key": "has_support",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jma_4": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mars"
+]
+},
+{
+"weak": "Mars"
+}
+],
+"effect": {
+"key": "relatives_friction",
+"tone": "-"
+},
+"traits": [
+{
+"key": "relatives_friction",
+"tone": "-"
+},
+{
+"key": "loss_of_kin",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false,
+"note": "\"bad Mars aspecting\": aspect by a second Mars not computable; read as weak Mars"
+},
+"lal_kitab_1941_b_jma_5": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 1,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mars"
+]
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+}
+],
+"effect": {
+"key": "lk_planet_mixed",
+"tone": "~"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "each gives its own house-1 result"
+},
+"lal_kitab_1941_b_jma_6": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 2,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mars"
+]
+},
+{
+"in_house": [
+"Jupiter",
+2
+]
+}
+],
+"effect": {
+"key": "close_to_family",
+"tone": "+"
+},
+"traits": [
+{
+"key": "close_to_family",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jma_7": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 3,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mars"
+]
+},
+{
+"in_house": [
+"Jupiter",
+3
+]
+}
+],
+"effect": {
+"key": "religious",
+"tone": "+"
+},
+"traits": [
+{
+"key": "religious",
+"tone": "+"
+},
+{
+"key": "inheritance",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jma_8": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 4,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mars"
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+}
+],
+"effect": {
+"key": "children_blessed",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jma_9": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 5,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mars"
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+}
+],
+"effect": {
+"key": "wealthy",
+"tone": "+"
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "generous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"when": "till 28",
+"advisable": true
+},
+"lal_kitab_1941_b_jma_10": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 5,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mars"
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+}
+],
+"upay": [
+"Give in charity; do not accept charity."
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jma_11": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 6,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mars"
+]
+},
+{
+"in_house": [
+"Jupiter",
+6
+]
+}
+],
+"effect": {
+"key": "siblings_count",
+"tone": "~"
+},
+"traits": [
+{
+"key": "siblings_count",
+"tone": "~"
+},
+{
+"key": "father_fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "native eldest brother; Mercury gives its house-2 money result"
+},
+"lal_kitab_1941_b_jma_12": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 7,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mars"
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+}
+],
+"effect": {
+"key": "steady_income",
+"tone": "+"
+},
+"traits": [
+{
+"key": "steady_income",
+"tone": "+"
+},
+{
+"key": "debts",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jma_13": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 8,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mars"
+]
+},
+{
+"in_house": [
+"Jupiter",
+8
+]
+}
+],
+"effect": {
+"key": "lk_planet_mixed",
+"tone": "~"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "each gives own house-8 result via blood relatives"
+},
+"lal_kitab_1941_b_jma_14": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 9,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mars"
+]
+},
+{
+"in_house": [
+"Jupiter",
+9
+]
+}
+],
+"effect": {
+"key": "happy_family",
+"tone": "+"
+},
+"traits": [
+{
+"key": "happy_family",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jma_15#a": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 10,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mars"
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+},
+{
+"empty_from": [
+"Jupiter",
+7
+]
+}
+],
+"effect": {
+"key": "wealth_in_name_only",
+"tone": "~"
+},
+"traits": [
+{
+"key": "wealth_in_name_only",
+"tone": "~"
+},
+{
+"key": "questionable_means",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "house 4 empty; sadhu or rich by theft"
+},
+"lal_kitab_1941_b_jma_15#b": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 10,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mars"
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+},
+{
+"not": {
+"empty_from": [
+"Jupiter",
+7
+]
+}
+}
+],
+"effect": {
+"key": "lk_planet_mixed",
+"tone": "~"
+},
+"weight": 1.0,
+"advisable": false,
+"note": "decided by planets in house 4"
+},
+"lal_kitab_1941_b_jma_16": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 11,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mars"
+]
+},
+{
+"in_house": [
+"Jupiter",
+11
+]
+}
+],
+"effect": {
+"key": "high_position",
+"tone": "+"
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "has_support",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "while father and brother live; afterwards empty"
+},
+"lal_kitab_1941_b_jma_17": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 12,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mars"
+]
+},
+{
+"in_house": [
+"Jupiter",
+12
+]
+}
+],
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "happy_family",
+"tone": "+"
+},
+{
+"key": "influential",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jme_1": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+}
+],
+"effect": {
+"key": "lk_planet_spoiled",
+"tone": "-"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "Mercury result turns bad"
+},
+"lal_kitab_1941_b_jme_2": {
+"domain": "method",
+"maps_to": "engine/lal_kitab_rules.py:analyse_teva",
+"status": "not_built",
+"needs": "LK principle: Jupiter lets planets join, Mercury lets them yield; both bad removes these powers",
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jme_4#a": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+}
+],
+"effect": {
+"key": "detached_from_family",
+"tone": "~"
+},
+"traits": [
+{
+"key": "detached_from_family",
+"tone": "~"
+},
+{
+"key": "works_with_authority",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jme_3#a": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"strong": "Saturn"
+}
+],
+"effect": {
+"key": "wealth_gain",
+"tone": "+"
+},
+"weight": 0.5,
+"advisable": false
+},
+"lal_kitab_1941_b_jme_3#b": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"weak": "Saturn"
+}
+],
+"effect": {
+"key": "money_losses",
+"tone": "-"
+},
+"traits": [
+{
+"key": "money_losses",
+"tone": "-"
+},
+{
+"key": "easily_confused",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"lal_kitab_1941_b_jme_4#b": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"from_planet": [
+"Jupiter",
+"Mercury",
+7
+]
+}
+],
+"effect": {
+"key": "obstacles",
+"tone": "-"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "\"sinks his own boat\""
+},
+"lal_kitab_1941_b_jme_5": {
+"domain": "method",
+"maps_to": "engine/lal_kitab_rules.py:DRISHTI",
+"status": "partial",
+"data": {
+"100%": "very bad",
+"50%": "bad",
+"25%": "mildly bad"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "Mercury aspect on Jupiter by LK aspect strength"
+},
+"lal_kitab_1941_b_jme_6": {
+"domain": "method",
+"maps_to": "engine/lal_kitab_rules.py:analyse_teva",
+"status": "not_built",
+"needs": "LK earlier/later house order of Jupiter and Mercury",
+"traits": [
+{
+"key": "lk_planet_helps",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"when": "Jupiter good till 34; Mercury bad 35-54",
+"advisable": true
+},
+"lal_kitab_1941_b_jme_7": {
+"domain": "method",
+"maps_to": "engine/lal_kitab_rules.py:analyse_teva",
+"status": "not_built",
+"needs": "LK earlier/later house order of Mercury and Jupiter",
+"traits": [
+{
+"key": "lk_planet_mixed",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"when": "till 34 Mercury good; 35-54 Jupiter good",
+"advisable": true
+},
+"lal_kitab_1941_b_jme_8": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"strong": "Jupiter"
+},
+{
+"dignity": [
+"Mercury",
+"exalted"
+]
+}
+],
+"effect": {
+"key": "high_position",
+"tone": "+"
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "writing_skill",
+"tone": "+"
+},
+{
+"key": "honest_earnings",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "LK exalted house for Mercury (6)"
+},
+"lal_kitab_1941_b_jme_9": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Moon"
+]
+}
+],
+"effect": {
+"key": "tiring_travel",
+"tone": "-"
+},
+"traits": [
+{
+"key": "tiring_travel",
+"tone": "-"
+},
+{
+"key": "restless",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jme_10": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"any": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Mercury"
+]
+}
+]
+}
+],
+"effect": {
+"key": "lk_planet_spoiled",
+"tone": "-"
+},
+"traits": [
+{
+"key": "lk_planet_spoiled",
+"tone": "-"
+},
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"when": "from 34",
+"advisable": false
+},
+"lal_kitab_1941_b_jme_11": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"aspected_by": [
+"Mercury",
+"Jupiter"
+]
+}
+],
+"effect": {
+"key": "business_minded",
+"tone": "+"
+},
+"traits": [
+{
+"key": "business_minded",
+"tone": "+"
+},
+{
+"key": "craft_skills",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jme_12": {
+"domain": "method",
+"maps_to": "engine/lal_kitab_rules.py:VARSHPHAL_ROWS",
+"status": "partial",
+"needs": "varshphal house positions of Jupiter, Mercury, Saturn, Sun",
+"weight": 1.0,
+"advisable": true,
+"note": "Jupiter freed when annual chart moves it to a Saturn/Sun house, etc."
+},
+"lal_kitab_1941_b_jme_13": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+}
+],
+"effect": {
+"key": "lk_planet_mixed",
+"tone": "~"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "good one of Sun/Moon/Saturn decides; Mercury helps in houses 2 and 4"
+},
+"lal_kitab_1941_b_jme_14": {
+"domain": "lal_kitab",
+"planet": "Mercury",
+"cond": [
+{
+"any": [
+{
+"with": [
+"Mercury",
+"Moon"
+]
+},
+{
+"with": [
+"Mercury",
+"Jupiter"
+]
+}
+]
+}
+],
+"effect": {
+"key": "lk_planet_spoiled",
+"tone": "-"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "suppresses Moon or Jupiter alone, is suppressed when both are together"
+},
+"lal_kitab_1941_b_jme_15": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+}
+],
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"upay": [
+"Use Mercury's green items (green paper).",
+"Plant a peepal sapling for Jupiter."
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jme_16": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"any": [
+{
+"weak": "Jupiter"
+},
+{
+"weak": "Mercury"
+}
+]
+}
+],
+"effect": {
+"key": "money_losses",
+"tone": "-"
+},
+"traits": [
+{
+"key": "money_losses",
+"tone": "-"
+},
+{
+"key": "children_concerns",
+"tone": "-"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jme_17": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"any": [
+{
+"weak": "Jupiter"
+},
+{
+"weak": "Mercury"
+}
+]
+}
+],
+"upay": [
+"Do the Rahu-Ketu remedies."
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jme_18": {
+"domain": "method",
+"maps_to": "engine/lal_kitab_rules.py:analyse_teva",
+"status": "not_built",
+"data": {
+"Jupiter": {
+"1-5": "Saturn and Sun",
+"6-11": "Saturn",
+"12": "both"
+},
+"Mercury": {
+"1-2": "Saturn",
+"3-8": "Sun",
+"9-12": "Saturn"
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jme_19": {
+"domain": "note",
+"reason": "palmistry: fingertip whorls decide result; no chart condition",
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_jme_20": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 1,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+}
+],
+"effect": {
+"key": "high_position",
+"tone": "~"
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "~"
+},
+{
+"key": "poverty",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "ruler/officer or poor sadhu (one whorl)"
+},
+"lal_kitab_1941_b_jme_21": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 2,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"in_house": [
+"Jupiter",
+2
+]
+}
+],
+"effect": {
+"key": "spiritual_study",
+"tone": "+"
+},
+"traits": [
+{
+"key": "spiritual_study",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "teacher",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "three whorls"
+},
+"lal_kitab_1941_b_jme_22": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 3,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"in_house": [
+"Jupiter",
+3
+]
+}
+],
+"effect": {
+"key": "patient",
+"tone": "+"
+},
+"traits": [
+{
+"key": "patient",
+"tone": "+"
+},
+{
+"key": "grateful",
+"tone": "+"
+},
+{
+"key": "courageous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "Venus turns poor; seven whorls"
+},
+"lal_kitab_1941_b_jme_23": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 4,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+}
+],
+"effect": {
+"key": "skilful",
+"tone": "+"
+},
+"traits": [
+{
+"key": "skilful",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "two whorls"
+},
+"lal_kitab_1941_b_jme_24": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 5,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+}
+],
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": false,
+"note": "unless a son is born on Thursday or a daughter on Wednesday; five whorls"
+},
+"lal_kitab_1941_b_jme_26": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 6,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"in_house": [
+"Jupiter",
+6
+]
+}
+],
+"effect": {
+"key": "religious",
+"tone": "~"
+},
+"traits": [
+{
+"key": "religious",
+"tone": "~"
+},
+{
+"key": "enjoys_pleasures",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "six whorls"
+},
+"lal_kitab_1941_b_jme_27": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 7,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+}
+],
+"effect": {
+"key": "spiritual_study",
+"tone": "+"
+},
+"traits": [
+{
+"key": "spiritual_study",
+"tone": "+"
+},
+{
+"key": "fluctuating_wealth",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "three whorls"
+},
+"lal_kitab_1941_b_jme_28": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 7,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+}
+],
+"effect": {
+"key": "child_loss",
+"tone": "-"
+},
+"traits": [
+{
+"key": "child_loss",
+"tone": "-"
+},
+{
+"key": "adopted_child",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"lal_kitab_1941_b_jme_29": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 8,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"in_house": [
+"Jupiter",
+8
+]
+}
+],
+"effect": {
+"key": "health_watch",
+"tone": "-"
+},
+"weight": 1.0,
+"advisable": false,
+"note": "eight whorls"
+},
+"lal_kitab_1941_b_jme_30": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 9,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"in_house": [
+"Jupiter",
+9
+]
+}
+],
+"effect": {
+"key": "unlucky",
+"tone": "-"
+},
+"traits": [
+{
+"key": "unlucky",
+"tone": "-"
+},
+{
+"key": "short_lifespan",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "four whorls"
+},
+"lal_kitab_1941_b_jme_31": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 10,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+],
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "successful",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "ten whorls"
+},
+"lal_kitab_1941_b_jme_32": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 11,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"in_house": [
+"Jupiter",
+11
+]
+}
+],
+"effect": {
+"key": "wealthy",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "nine whorls"
+},
+"lal_kitab_1941_b_jme_33": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 12,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"in_house": [
+"Jupiter",
+12
+]
+}
+],
+"effect": {
+"key": "kind",
+"tone": "+"
+},
+"traits": [
+{
+"key": "kind",
+"tone": "+"
+},
+{
+"key": "long_lifespan",
+"tone": "+"
+},
+{
+"key": "modest_wealth",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false,
+"note": "twelve whorls"
+},
+"lal_kitab_1941_b_jme_25": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 5,
+"cond": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+}
+],
+"upay": [
+"For money, wear a gold wire in the ear.",
+"For protection, wear silver in the nose."
+],
+"weight": 1.0,
+"advisable": false,
+"note": "when a son is born on Thursday or a daughter on Wednesday"
+},
+"lal_kitab_1941_b_js_1": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Saturn"
+]
+}
+],
+"effect": {
+"key": "lk_planet_mixed",
+"tone": "~"
+},
+"traits": [
+{
+"key": "lk_planet_mixed",
+"tone": "~"
+},
+{
+"key": "wealth_gain",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"when": "money grows from the wedding day",
+"advisable": true,
+"note": "period years sorrow 11, loss 15, wealth 12 (as text)"
+},
+"lal_kitab_1941_b_js_2": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"any": [
+{
+"all": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Saturn",
+3
+]
+},
+{
+"in_house": [
+"Saturn",
+6
+]
+},
+{
+"in_house": [
+"Saturn",
+9
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+6
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+}
+]
+}
+]
+}
+]
+},
+{
+"not": {
+"in_house": [
+"Jupiter",
+10
+]
+}
+}
+],
+"effect": {
+"key": "wealthy",
+"tone": "+"
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "contented",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true,
+"note": "neither debilitated (Saturn 1, Jupiter 10); \"one in 1, other in its own LK houses\""
+},
+"lal_kitab_1941_b_js_3": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"any": [
+{
+"all": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Saturn",
+3
+]
+},
+{
+"in_house": [
+"Saturn",
+6
+]
+},
+{
+"in_house": [
+"Saturn",
+9
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+6
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+}
+]
+}
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+]
+}
+],
+"effect": {
+"key": "lk_planet_mixed",
+"tone": "~"
+},
+"traits": [
+{
+"key": "lk_planet_mixed",
+"tone": "~"
+},
+{
+"key": "loyal_friend",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"lal_kitab_1941_b_js_4": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"weak": "Jupiter"
+},
+{
+"strong": "Saturn"
+}
+],
+"effect": {
+"key": "lk_planet_helps",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true,
+"note": "both together implied by section"
+},
+"lal_kitab_1941_b_js_5": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"strong": "Jupiter"
+},
+{
+"weak": "Saturn"
+}
+],
+"effect": {
+"key": "helpful",
+"tone": "+"
+},
+"traits": [
+{
+"key": "helpful",
+"tone": "+"
+},
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"lal_kitab_1941_b_js_6": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"cond": [
+{
+"with": [
+"Jupiter",
+"Saturn"
+]
+},
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"strong": "Jupiter"
+},
+{
+"strong": "Saturn"
+}
+],
+"effect": {
+"key": "fortunate",
+"tone": "+"
+},
+"weight": 1.0,
+"advisable": true
+}
+},
+"new_vocab": {
+"lk_planet_spoiled": {
+"theme": "other",
+"tone": "-",
+"client": false,
+"en": "Lal Kitab: the named planet's own matters are spoiled.",
+"hi": "लाल किताब: उस ग्रह की अपनी चीज़ें बिगड़ती हैं।"
+},
+"lk_planet_asleep": {
+"theme": "other",
+"tone": "~",
+"client": false,
+"en": "Lal Kitab: the planet sleeps and gives little result.",
+"hi": "लाल किताब: ग्रह सोया रहता है, कम फल देता है।"
+},
+"lk_planet_helps": {
+"theme": "other",
+"tone": "+",
+"client": false,
+"en": "Lal Kitab: the planet helps and gives good results.",
+"hi": "लाल किताब: ग्रह सहायता करता है, शुभ फल देता है।"
+},
+"lk_planet_mixed": {
+"theme": "other",
+"tone": "~",
+"client": false,
+"en": "Lal Kitab: the planet gives mixed or doubtful results.",
+"hi": "लाल किताब: ग्रह मिला-जुला या संदिग्ध फल देता है।"
+},
+"ancestral_debt": {
+"theme": "family",
+"tone": "-",
+"client": false,
+"en": "Lal Kitab ancestral debt (rin) in the chart.",
+"hi": "लाल किताब: कुंडली में पितृ ऋण।"
+},
+"long_lifespan": {
+"theme": "longevity",
+"tone": "+",
+"client": false,
+"en": "Text speaks of a long life (classical claim).",
+"hi": "ग्रंथ लंबी आयु बताता है।"
+},
+"short_lifespan": {
+"theme": "longevity",
+"tone": "-",
+"client": false,
+"en": "Text speaks of a short life (classical claim).",
+"hi": "ग्रंथ अल्प आयु बताता है।"
+},
+"parent_longevity": {
+"theme": "longevity",
+"tone": "-",
+"client": false,
+"en": "Text speaks about a parent's lifespan.",
+"hi": "ग्रंथ माता-पिता की आयु के बारे में बताता है।"
+},
+"hearing_trouble": {
+"theme": "health",
+"tone": "-",
+"client": false,
+"en": "Ears and hearing need care.",
+"hi": "कान और सुनने का ध्यान रखें।"
+},
+"breathing_trouble": {
+"theme": "health",
+"tone": "-",
+"client": false,
+"en": "Breathing or chest trouble indicated.",
+"hi": "सांस या छाती की तकलीफ़ का संकेत।"
+},
+"palm_sign": {
+"theme": "other",
+"tone": "~",
+"client": false,
+"en": "Lal Kitab palm sign linked to the placement.",
+"hi": "लाल किताब: स्थिति से जुड़ा हस्त-चिह्न।"
+},
+"child_sex": {
+"theme": "children",
+"tone": "~",
+"client": false,
+"en": "Classical indication of the sex of a child",
+"hi": "संतान के लिंग का शास्त्रीय संकेत"
+},
+"children_late": {
+"theme": "children",
+"tone": "~",
+"client": false,
+"en": "children come late in life",
+"hi": "संतान देर से"
+},
+"child_loss": {
+"theme": "children",
+"tone": "-",
+"client": false,
+"en": "Text speaks of loss of or no children.",
+"hi": "ग्रंथ संतान-हानि या संतानहीनता बताता है।"
+},
+"maternal_uncle_support": {
+"theme": "family",
+"tone": "+",
+"client": false,
+"en": "Happiness from maternal uncles.",
+"hi": "मामा से सुख।"
+},
+"maternal_uncle_trouble": {
+"theme": "family",
+"tone": "-",
+"client": false,
+"en": "No happiness from maternal uncles.",
+"hi": "मामा से सुख नहीं।"
+},
+"lustful": {
+"theme": "nature",
+"tone": "-",
+"client": false,
+"en": "Strong sensual drive, may stray.",
+"hi": "काम-वासना प्रबल, भटकाव संभव।"
+},
+"spouse_loss": {
+"theme": "marriage",
+"tone": "-",
+"client": false,
+"en": "Loss of or separation from spouse indicated",
+"hi": "जीवनसाथी के वियोग या हानि का संकेत"
+},
+"poverty": {
+"theme": "money",
+"tone": "-",
+"client": false,
+"en": "Hard money times, may depend on others.",
+"hi": "धन की तंगी, दूसरों पर निर्भरता।"
+},
+"loss_of_kin": {
+"theme": "family",
+"tone": "-",
+"client": false,
+"en": "Loss or separation from relatives.",
+"hi": "परिजनों से हानि या बिछड़ना।"
+},
+"wealth_in_name_only": {
+"theme": "money",
+"tone": "~",
+"client": false,
+"en": "Wealthy in name only.",
+"hi": "केवल नाम का धनी।"
+},
+"wealth_gain": {
+"theme": "money",
+"tone": "+",
+"client": false,
+"en": "A spell of gains in money.",
+"hi": "धन-लाभ का समय।"
+},
+"unlucky": {
+"theme": "status",
+"tone": "-",
+"client": false,
+"en": "Luck may need patience.",
+"hi": "भाग्य के लिए धैर्य चाहिए।"
+}
+}
+}

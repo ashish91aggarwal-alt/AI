@@ -1,6 +1,85 @@
 {
 "file": "jaimini_sutras",
 "coder": "seed from classical_placements",
+"new_vocab": {
+"manner_of_death": {
+"theme": "longevity",
+"tone": "-",
+"client": false,
+"en": "Classical indication on the manner or timing of death (not for clients).",
+"hi": "मृत्यु के प्रकार/समय का शास्त्रीय संकेत (ग्राहक हेतु नहीं)।"
+},
+"child_sex": {
+"theme": "children",
+"tone": "~",
+"client": false,
+"en": "Classical indication on the sex of a child (not for clients).",
+"hi": "संतान के लिंग का शास्त्रीय संकेत (ग्राहक हेतु नहीं)।"
+},
+"pregnancy_concerns": {
+"theme": "children",
+"tone": "-",
+"client": false,
+"en": "Pregnancy may need extra care.",
+"hi": "गर्भावस्था में अतिरिक्त सावधानी चाहिए।"
+},
+"childbirth_timing": {
+"theme": "children",
+"tone": "~",
+"client": false,
+"en": "Classical note on time of delivery.",
+"hi": "प्रसव के समय का शास्त्रीय संकेत।"
+},
+"twins": {
+"theme": "children",
+"tone": "~",
+"client": false,
+"en": "Classical indication of twins.",
+"hi": "जुड़वाँ संतान का शास्त्रीय संकेत।"
+},
+"spouse_longevity": {
+"theme": "longevity",
+"tone": "-",
+"client": false,
+"en": "Classical widowhood/spouse-longevity indication (not for clients).",
+"hi": "जीवनसाथी की आयु का शास्त्रीय संकेत (ग्राहक हेतु नहीं)।"
+},
+"moksha_inclined": {
+"theme": "faith",
+"tone": "+",
+"client": false,
+"en": "Leans toward liberation and inner freedom.",
+"hi": "मोक्ष और आंतरिक मुक्ति की ओर झुकाव।"
+},
+"body_part_defect": {
+"theme": "health",
+"tone": "-",
+"client": false,
+"en": "Classical indication of a weak or marked body part.",
+"hi": "किसी अंग की कमजोरी का शास्त्रीय संकेत।"
+},
+"paternity_question": {
+"theme": "family",
+"tone": "-",
+"client": false,
+"en": "Classical paternity / legitimacy rule (never for clients).",
+"hi": "पितृत्व संबंधी शास्त्रीय नियम (ग्राहक हेतु कभी नहीं)।"
+},
+"caste_marker": {
+"theme": "other",
+"tone": "~",
+"client": false,
+"en": "Classical varna attribution (never for clients).",
+"hi": "शास्त्रीय वर्ण निर्धारण (ग्राहक हेतु कभी नहीं)।"
+},
+"refined_taste": {
+"theme": "nature",
+"tone": "+",
+"client": false,
+"en": "Refined, cultured tastes.",
+"hi": "परिष्कृत, सुसंस्कृत रुचि।"
+}
+},
 "entries": {
 "jaimini_sutras_3_1_1": {
 "domain": "natal",
@@ -484,6 +563,6421 @@
 ],
 "advisable": true,
 "in_placements": true
+},
+"jaimini_sutras_3_1_2": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"lords_together": [
+1,
+5
+]
+},
+{
+"lords_exchange": [
+1,
+5
+]
+}
+]
+},
+{
+"any": [
+{
+"lord_dignity": [
+1,
+"exalted"
+]
+},
+{
+"lord_dignity": [
+1,
+"debilitated"
+]
+}
+]
+},
+{
+"any": [
+{
+"lord_dignity": [
+5,
+"exalted"
+]
+},
+{
+"lord_dignity": [
+5,
+"debilitated"
+]
+}
+]
+},
+{
+"house_aspected_by_benefic": 5
+}
+],
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "influential",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"weight": 1.5,
+"note": "navamsa exaltation/debility variant and mutual aspect not coded",
+"advisable": true
+},
+"jaimini_sutras_3_1_7": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "position relative to the Atmakaraka planet (AK as a variable)",
+"data": {
+"planets": [
+"Venus",
+"Mars",
+"Ketu"
+],
+"houses_from_AK": [
+1,
+2,
+4
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_1_8": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "not_built",
+"needs": "bhava strength of houses 1, 7, 9",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_1_9": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"house_occupants_count": [
+1,
+1
+]
+},
+{
+"house_occupants_count": [
+7,
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"house_occupants_count": [
+1,
+2
+]
+},
+{
+"house_occupants_count": [
+7,
+2
+]
+}
+]
+},
+{
+"all": [
+{
+"house_occupants_count": [
+1,
+3
+]
+},
+{
+"house_occupants_count": [
+7,
+3
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "late_bloomer",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"note": "equal number of planets in 1 and 7 (counts 1-3)",
+"advisable": true
+},
+"jaimini_sutras_3_1_10": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"house_occupants_count": [
+2,
+1
+]
+},
+{
+"house_occupants_count": [
+4,
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"house_occupants_count": [
+2,
+2
+]
+},
+{
+"house_occupants_count": [
+4,
+2
+]
+}
+]
+},
+{
+"all": [
+{
+"house_occupants_count": [
+2,
+3
+]
+},
+{
+"house_occupants_count": [
+4,
+3
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "early_earner",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"note": "equal number of planets in 2 and 4 (counts 1-3)",
+"advisable": true
+},
+"jaimini_sutras_3_1_11": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "some planet in the 4th exalted, together with 3.1.10 equal counts",
+"weight": 1.5,
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"advisable": true
+},
+"jaimini_sutras_3_1_12": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+11
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+}
+]
+},
+{
+"any": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"house_aspected_by_benefic": 1
+}
+]
+}
+],
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "owns_property",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"note": "reading of houses uncertain (commentator); benefic link approximated by benefic aspect on lagna",
+"advisable": true
+},
+"jaimini_sutras_3_1_14": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "at least one exalted or debilitated planet in each of houses 1 and 7",
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_1_15": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Moon and Venus joining/aspecting the AK sign and its lord (Jaimini rashi aspect, AK variable)",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_1_16": {
+"domain": "method",
+"maps_to": "engine/vargas.py:all_vargas",
+"status": "not_built",
+"needs": "planets in benefic vargas linked to the 4th",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_1_20": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "repeat raja yogas from karakamsa, navamsa lagna and drekkana lagna as reference lagnas",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_1_21": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"benefic_in": 1
+},
+{
+"house_aspected_by_benefic": 1
+}
+]
+},
+{
+"any": [
+{
+"benefic_in": 7
+},
+{
+"house_aspected_by_benefic": 7
+}
+]
+}
+],
+"traits": [
+{
+"key": "spiritual_guide",
+"tone": "+"
+},
+{
+"key": "religious",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"note": "benefic link to Moon and Jupiter also required; not expressible as a general atom",
+"advisable": true
+},
+"jaimini_sutras_3_1_23": {
+"domain": "natal",
+"cond": [
+{
+"no_malefic_in": 1
+},
+{
+"no_malefic_in": 7
+},
+{
+"house_aspected_by_benefic": 1
+},
+{
+"house_aspected_by_benefic": 7
+}
+],
+"traits": [
+{
+"key": "spiritual_guide",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"note": "also no malefic in Moon sign or Jupiter sign (not coded)",
+"advisable": true
+},
+"jaimini_sutras_3_1_24": {
+"domain": "natal",
+"cond": [
+{
+"any": [
+{
+"benefic_in": 1
+},
+{
+"house_aspected_by_benefic": 1
+}
+]
+},
+{
+"any": [
+{
+"benefic_in": 7
+},
+{
+"house_aspected_by_benefic": 7
+}
+]
+}
+],
+"traits": [
+{
+"key": "works_with_authority",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"note": "also benefic link to Jupiter and Moon (not coded)",
+"advisable": true
+},
+"jaimini_sutras_3_1_25": {
+"domain": "natal",
+"cond": [
+{
+"no_benefic_in": 1
+},
+{
+"no_benefic_in": 4
+},
+{
+"no_benefic_in": 7
+},
+{
+"no_benefic_in": 10
+},
+{
+"no_benefic_in": 5
+},
+{
+"no_benefic_in": 9
+}
+],
+"traits": [
+{
+"key": "works_for_others",
+"tone": "~"
+},
+{
+"key": "public_service",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_1_26": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "karakamsa sign counted from natal lagna (kendra/trikona)",
+"traits": [
+{
+"key": "family_fortune",
+"tone": "+"
+},
+{
+"key": "birth_circumstances",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_1_27": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "lagna lord and AK both in exalted navamsa (AK variable)",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "family_fortune",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_1_28": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "cancellation of 3.1.27 by malefic link to lagna lord and AK",
+"traits": [
+{
+"key": "high_position",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_1_29": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; equal benefic counts in navamsa of 9th and AL",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_1_30": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "not_built",
+"needs": "strength of AK, lagna and 5th with benefic link",
+"traits": [
+{
+"key": "enjoys_comforts",
+"tone": "+"
+},
+{
+"key": "impressive_presence",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_2_1": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini longevity bracket (kakshya) computation; maraka pairs lagna lord+8th lord, lagna+AK",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_2": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini longevity bracket (kakshya) computation; stronger of lagna and 7th",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_10": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini longevity bracket (kakshya) computation; sign-type pairs (movable/fixed/dual) for longevity bracket",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_11": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini longevity bracket (kakshya) computation; three reference points AK, lagna, Moon",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_17": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini longevity bracket (kakshya) computation; choosing bracket by strong Sun link",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_29": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini longevity bracket (kakshya) computation; Brahma and Maheshwara signs",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_27": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini longevity bracket (kakshya) computation; one sign earlier = 9 years less in navamsa dasha",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_3": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini longevity bracket (kakshya) computation; Saturn/Mars aspect on Jupiter in kendra",
+"cond_hint": [
+{
+"kendra": "Jupiter"
+},
+{
+"aspected_by": [
+"Jupiter",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Mars"
+]
+}
+],
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_4": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini longevity bracket (kakshya) computation; bracket reduction when Moon 8/12 from Jupiter or lagna",
+"cond_hint": {
+"any": [
+{
+"in_house": [
+"Moon",
+8
+]
+},
+{
+"in_house": [
+"Moon",
+12
+]
+},
+{
+"from_planet": [
+"Moon",
+"Jupiter",
+8
+]
+},
+{
+"from_planet": [
+"Moon",
+"Jupiter",
+12
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_5": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini longevity bracket (kakshya) computation; position relative to the Atmakaraka planet (AK as a variable)",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_6": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini longevity bracket (kakshya) computation; Moon 7th from lagna or AK",
+"cond_hint": {
+"in_house": [
+"Moon",
+7
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_7": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini longevity bracket (kakshya) computation; Saturn in the 7th of the reference -> end in first part of bracket",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_8": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini longevity bracket (kakshya) computation; Rahu in the 7th of the reference -> end in middle part of bracket",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_9": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini longevity bracket (kakshya) computation; Ketu in the 7th of the reference -> end in last part of bracket",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_12": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini longevity bracket (kakshya) computation; Saturn 7th from or with lagna, Moon, AK",
+"cond_hint": {
+"any": [
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+},
+{
+"with": [
+"Saturn",
+"Moon"
+]
+},
+{
+"from_moon": [
+"Saturn",
+7
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_13": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini longevity bracket (kakshya) computation; Saturn in 2, 3 or 12",
+"cond_hint": {
+"any": [
+{
+"in_house": [
+"Saturn",
+2
+]
+},
+{
+"in_house": [
+"Saturn",
+3
+]
+},
+{
+"in_house": [
+"Saturn",
+12
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_14": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini longevity bracket (kakshya) computation; Saturn in reference signs or their 7ths",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_15": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini longevity bracket (kakshya) computation; benefic link to Saturn cancels reduction",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_16": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini longevity bracket (kakshya) computation; Saturn with lords of lagna/Moon/AK or their 7ths",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_18": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "chara / niryana (navamsa) dasha sign timing; dwara and bahya signs both afflicted",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_19": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "chara / niryana (navamsa) dasha sign timing; Moon in/aspecting dwara sign",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_20": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "chara / niryana (navamsa) dasha sign timing; benefic link to bahya sign",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_21": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "chara / niryana (navamsa) dasha sign timing; malefics in 1 and 8 shift end one sign earlier",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_22": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "chara / niryana (navamsa) dasha sign timing; dashas of 8th sign and trines with malefics",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_23": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "chara / niryana (navamsa) dasha sign timing; navamsa dasha of 8th from lagna and AK",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_24": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "chara / niryana (navamsa) dasha sign timing; Saturn in that 8th or its navamsa",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_25": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "chara / niryana (navamsa) dasha sign timing; mixed benefic/malefic 8th prevents",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_26": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "chara / niryana (navamsa) dasha sign timing; cruel/Rudra planet 7th or 8th from lagna, Moon or AK",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_28": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "chara / niryana (navamsa) dasha sign timing; dashas/antardashas of 8th sign from Sun and Venus",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_30": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "chara / niryana (navamsa) dasha sign timing; movable navamsa dasha near end of bracket",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_31": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "chara / niryana (navamsa) dasha sign timing; signs 3/6/8/12 from 6th or its lord",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_37": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "chara / niryana (navamsa) dasha sign timing; antardasha of 6th lord or 6th sign",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_32": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "cruel planets 3/6/8/12 from 6th house or 6th lord (relative to lord: variable)",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_33": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Saturn, Rahu, Moon together 3/6/8/12 from the 6th or its lord",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_34": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Saturn, Rahu, Moon together in trines from the 6th or its lord",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_35": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "malefics in 6th, its trines, or 3/6/8/12 from 6th or 6th lord",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_2_36": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"malefic_in": 1
+},
+{
+"house_aspected_by_malefic": 1
+},
+{
+"malefic_in": 5
+},
+{
+"house_aspected_by_malefic": 5
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"note": "8th and 12th from the 6th = lagna and 5th; also from 6th lord (not coded); childhood danger",
+"advisable": false
+},
+"jaimini_sutras_3_3_1": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; padas of lagna and 7th",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_2": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; movable sign 8th from padas: death abroad",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_3": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; malefics 3rd from padas",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_4": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; Mercury with malefics 3rd from padas, malefic in AL",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_5": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; movable 3rd from padas",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_6": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; movable 5th/7th from padas",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_7": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; 3rds from padas movable vs fixed/dual",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_8": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; Aries/Jupiter in Aries and 3rd from padas",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_9": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; malefic aspect on 3rds from padas with Jupiter in Aries",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_10": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; Ketu in padas or their 3rds",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_11": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; Ketu afflicted, relative to padas",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_12": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; benefics 8th from padas",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_13": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; malefics in padas and 3/8/11",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_14": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; cruel planets in all those places",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_15": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; Rahu aspecting those places",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_16": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; Rahu and Saturn among them",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_17": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; Mars and Ketu 2nd/3rd from padas",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_19": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; Rahu and Moon 3rd and 8th from padas",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_20": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; 6th sign and 3/6/8 from padas",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_21": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; Taurus/Cancer vargas 3/5/6/8 from padas with Mars",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_23": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; Libra or vargas 3/6/8 from lagna, AK or padas",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_24": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; Leo or its navamsa in 3/8 from padas",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_25": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; Cancer/Scorpio navamsa 3/8 from padas",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_26": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; Scorpio and Leo aspecting 8th from lagna, AL or AK",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_18": {
+"domain": "note",
+"reason": "sutra text corrupt; commentator gives only tentative meaning",
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_22": {
+"domain": "method",
+"maps_to": "engine/vargas.py:all_vargas",
+"status": "not_built",
+"needs": "Moon in Cancer/Taurus vargas in 3/4 from lagna, AK or padas",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_27": {
+"domain": "natal",
+"cond": {
+"in_house": [
+"Saturn",
+8
+]
+},
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"note": "also 8th from AL or AK (not coded); poison",
+"advisable": false
+},
+"jaimini_sutras_3_3_28": {
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Saturn",
+8
+]
+},
+{
+"house_aspected_by_benefic": 8
+}
+],
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"note": "benefic aspect softens 3.3.27 to digestive trouble; AL/AK variants not coded",
+"advisable": false
+},
+"jaimini_sutras_3_3_29": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "8th etc. from karakamsa lord sign (lord-relative counting)",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_30": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"karakamsa_sign": "Virgo"
+},
+{
+"karakamsa_sign": "Aries"
+},
+{
+"karakamsa_sign": "Libra"
+},
+{
+"karakamsa_sign": "Taurus"
+}
+]
+},
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"note": "Aries/Pisces in 8th/12th from karakamsa: karakamsa Virgo/Libra (Aries 8th/12th... ) approximated; also from its lord; natural death",
+"advisable": false
+},
+"jaimini_sutras_3_3_31": {
+"domain": "natal",
+"cond": {
+"karakamsa_sign": "Libra"
+},
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "Taurus 8th from karakamsa = karakamsa Libra; or from its lord (not coded)",
+"advisable": false
+},
+"jaimini_sutras_3_3_32": {
+"domain": "natal",
+"cond": {
+"karakamsa_sign": "Scorpio"
+},
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "Gemini 8th from karakamsa = karakamsa Scorpio",
+"advisable": false
+},
+"jaimini_sutras_3_3_33": {
+"domain": "natal",
+"cond": {
+"karakamsa_sign": "Sagittarius"
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "Cancer 8th from karakamsa = karakamsa Sagittarius; repeated fever",
+"advisable": false
+},
+"jaimini_sutras_3_3_34": {
+"domain": "natal",
+"cond": {
+"karakamsa_sign": "Capricorn"
+},
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "Leo 8th from karakamsa = karakamsa Capricorn",
+"advisable": false
+},
+"jaimini_sutras_3_3_35": {
+"domain": "natal",
+"cond": {
+"house_from_karakamsa": [
+"Saturn",
+8
+]
+},
+"traits": [
+{
+"key": "overcomes_rivals",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "fear of enemies",
+"advisable": false
+},
+"jaimini_sutras_3_3_36": {
+"domain": "natal",
+"cond": {
+"karakamsa_sign": "Pisces"
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "Libra 8th from karakamsa = karakamsa Pisces; skin disease",
+"advisable": false
+},
+"jaimini_sutras_3_3_37": {
+"domain": "natal",
+"cond": {
+"karakamsa_sign": "Sagittarius"
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "Cancer there (repeat of 3.3.33 reading): water-borne disease",
+"advisable": false
+},
+"jaimini_sutras_3_3_38": {
+"domain": "natal",
+"cond": {
+"karakamsa_sign": "Taurus"
+},
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "Sagittarius 8th from karakamsa = karakamsa Taurus; weapons",
+"advisable": false
+},
+"jaimini_sutras_3_3_39": {
+"domain": "natal",
+"cond": {
+"karakamsa_sign": "Gemini"
+},
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "Capricorn 8th from karakamsa = karakamsa Gemini",
+"advisable": false
+},
+"jaimini_sutras_3_3_40": {
+"domain": "natal",
+"cond": {
+"house_from_karakamsa": [
+"Sun",
+8
+]
+},
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "8th from karakamsa (or its lord: not coded)",
+"advisable": false
+},
+"jaimini_sutras_3_3_41": {
+"domain": "natal",
+"cond": {
+"house_from_karakamsa": [
+"Moon",
+8
+]
+},
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "8th from karakamsa (or its lord: not coded)",
+"advisable": false
+},
+"jaimini_sutras_3_3_43": {
+"domain": "natal",
+"cond": {
+"house_from_karakamsa": [
+"Mercury",
+8
+]
+},
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "8th from karakamsa (or its lord: not coded)",
+"advisable": false
+},
+"jaimini_sutras_3_3_44": {
+"domain": "natal",
+"cond": {
+"house_from_karakamsa": [
+"Jupiter",
+8
+]
+},
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+},
+{
+"key": "relatives_friction",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "8th from karakamsa (or its lord: not coded)",
+"advisable": false
+},
+"jaimini_sutras_3_3_45": {
+"domain": "natal",
+"cond": {
+"house_from_karakamsa": [
+"Venus",
+8
+]
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "8th from karakamsa (or its lord: not coded)",
+"advisable": false
+},
+"jaimini_sutras_3_3_46": {
+"domain": "natal",
+"cond": {
+"house_from_karakamsa": [
+"Saturn",
+8
+]
+},
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "8th from karakamsa (or its lord: not coded)",
+"advisable": false
+},
+"jaimini_sutras_3_3_47": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"house_from_karakamsa": [
+"Rahu",
+8
+]
+},
+{
+"house_from_karakamsa": [
+"Ketu",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "Rahu or Ketu 8th from karakamsa",
+"advisable": false
+},
+"jaimini_sutras_3_3_42": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Mars 8th from karakamsa lord (lord-relative)",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_48": {
+"domain": "natal",
+"cond": [
+{
+"house_from_karakamsa": [
+"Saturn",
+8
+]
+},
+{
+"house_from_karakamsa": [
+"Rahu",
+8
+]
+}
+],
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_49": {
+"domain": "natal",
+"cond": [
+{
+"house_from_karakamsa": [
+"Jupiter",
+8
+]
+},
+{
+"house_from_karakamsa": [
+"Rahu",
+8
+]
+}
+],
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_50": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jupiter and Saturn aspecting 8th from karakamsa (rashi aspect); nature from their signs",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_51": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "position relative to the Atmakaraka planet (AK as a variable); AK degree group",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_52": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "position relative to the Atmakaraka planet (AK as a variable); AK degree_range 0-5 (head) with malefic link",
+"data": {
+"degrees": [
+0,
+5
+],
+"part": "head"
+},
+"traits": [
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_53": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "position relative to the Atmakaraka planet (AK as a variable); AK degree_range 5-10 (hair) with malefic link",
+"data": {
+"degrees": [
+5,
+10
+],
+"part": "hair"
+},
+"traits": [
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_54": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "position relative to the Atmakaraka planet (AK as a variable); AK degree_range 10-15 (blood) with malefic link",
+"data": {
+"degrees": [
+10,
+15
+],
+"part": "blood"
+},
+"traits": [
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_55": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "position relative to the Atmakaraka planet (AK as a variable); AK degree_range 15-20 (eyes) with malefic link",
+"data": {
+"degrees": [
+15,
+20
+],
+"part": "eyes"
+},
+"traits": [
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_56": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "position relative to the Atmakaraka planet (AK as a variable); AK degree_range 20-25 (wild animals) with malefic link",
+"data": {
+"degrees": [
+20,
+25
+],
+"part": "wild animals"
+},
+"traits": [
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_57": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "position relative to the Atmakaraka planet (AK as a variable); AK degree_range 25-30 (tongue/speech) with malefic link",
+"data": {
+"degrees": [
+25,
+30
+],
+"part": "tongue/speech"
+},
+"traits": [
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_58": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "position relative to the Atmakaraka planet (AK as a variable); AK with Rahu/Ketu",
+"traits": [
+{
+"key": "unclear_speech",
+"tone": "-"
+},
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_59": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "position relative to the Atmakaraka planet (AK as a variable); AK with Saturn and Gulika",
+"traits": [
+{
+"key": "unclear_speech",
+"tone": "-"
+},
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_60": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "position relative to the Atmakaraka planet (AK as a variable); Mars with AK",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_61": {
+"domain": "method",
+"maps_to": "engine/vargas.py:all_vargas",
+"status": "not_built",
+"needs": "navamsa of 7th from lagna or AK",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_62": {
+"domain": "method",
+"maps_to": "engine/vargas.py:all_vargas",
+"status": "not_built",
+"needs": "Sun in navamsa of 7th from lagna/AK",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_63": {
+"domain": "method",
+"maps_to": "engine/vargas.py:all_vargas",
+"status": "not_built",
+"needs": "Sagittarius 8th from navamsa of AK or lagna",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_64": {
+"domain": "method",
+"maps_to": "engine/vargas.py:all_vargas",
+"status": "not_built",
+"needs": "Sagittarius navamsa in the 7th",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_65": {
+"domain": "method",
+"maps_to": "engine/vargas.py:all_vargas",
+"status": "not_built",
+"needs": "Aquarius 8th from navamsa of AK or lagna",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_66": {
+"domain": "method",
+"maps_to": "engine/vargas.py:all_vargas",
+"status": "not_built",
+"needs": "Aquarius 11th from navamsa of AK or lagna",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_67": {
+"domain": "method",
+"maps_to": "engine/vargas.py:all_vargas",
+"status": "not_built",
+"needs": "cruel planet in odd sign in navamsa of AK/lagna",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_68": {
+"domain": "method",
+"maps_to": "engine/vargas.py:all_vargas",
+"status": "not_built",
+"needs": "count of Saturn/Mars/Rahu vargas on AK or lagna",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_69": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "lord of 8th from AK navamsa with Saturn, Mars, Rahu",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_70": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Sun in/aspecting the sign of lord of 8th from karakamsa",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_71": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Moon/Mars link with lord of 8th from karakamsa",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_72": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Saturn link with lord of 8th from karakamsa",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_73": {
+"domain": "natal",
+"cond": {
+"house_from_karakamsa": [
+"Saturn",
+1
+]
+},
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "Saturn in karakamsa: as 3.3.72",
+"advisable": false
+},
+"jaimini_sutras_3_3_74": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "apply 8th-from-navamsa rules from other chara karakas for relatives",
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_75": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "reversal when the causing planets are debilitated",
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_76": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Saturn with lord of 8th from karakamsa",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_77": {
+"domain": "method",
+"maps_to": "engine/bhavat_bhavam.py:derived_house",
+"status": "built",
+"data": {
+"dandahara": 11
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_3_78": {
+"domain": "note",
+"reason": "introductory sutra: house meanings counted from the 11th follow",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_3_79": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini maraka house for relatives; 2nd from lagna judges own death",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_80": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini maraka house for relatives; 12th judges parents death",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_81": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini maraka house for relatives; 10th judges siblings/kin death",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_82": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini maraka house for relatives; 8th judges wife death",
+"traits": [
+{
+"key": "spouse_longevity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_83": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini maraka house for relatives; 7th judges son death",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_84": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini maraka house for relatives; 12th judges enemies death",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_85": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "malefics in the maraka place of a relative (relative-house table)",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_86": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "malefics 8th from a relative house",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_87": {
+"domain": "natal",
+"cond": {
+"malefic_in": 7
+},
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"note": "trouble through women; alternative count from 11th not coded",
+"advisable": false
+},
+"jaimini_sutras_3_3_88": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "death places: 8th from lagna, 3rd from karakamsa, navamsa of 6th",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_89": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "position relative to the Atmakaraka planet (AK as a variable); AK 8th from lagna, 9th from karakamsa or 6th from lagna",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_90": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Aquarius in the death places of 3.3.88",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_91": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Sagittarius in the death places of 3.3.88",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_92": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Capricorn in the death places of 3.3.88",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_93": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Aquarius in the death places of 3.3.88",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_94": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Virgo in the death places of 3.3.88",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_95": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "2nd sign from Sun and Saturn with odd/even (Jaimini) reckoning",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_96": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "2nd from Sun/Saturn (Jaimini reckoning) is Sagittarius or Aries",
+"traits": [
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_97": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "2nd from Sun/Saturn falling in 6th or 8th",
+"traits": [
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_98": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Ketu in that 2nd (or Virgo/Scorpio) with malefic aspect",
+"traits": [
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_99": {
+"domain": "note",
+"reason": "introductory sutra: another sign-strength method follows",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_3_100": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini sign strength: sign with benefics strong",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_3_101": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini sign strength: sign strength in quarters",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_3_102": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini sign strength: movable<fixed<dual",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_3_103": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini sign strength: benefic-aspected sign three-quarter strength",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_3_104": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini sign strength: benefic aspect on trines",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_3_105": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini sign strength: benefics aspecting navamsa trines",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_3_106": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini sign strength: bhava strength follows natural strength",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_3_107": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini sign strength: planet as strong as its sign",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_3_108": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "6th from stronger of lagna and 7th as maraka",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_109": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "3rd from AK as maraka",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_110": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "chara / niryana (navamsa) dasha sign timing; signs in lagna and 9th for mother",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_111": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "chara / niryana (navamsa) dasha sign timing; matri/pitri karakas, 9th sign, lord, trines for parents",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_112": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "chara / niryana (navamsa) dasha sign timing; Mars navamsa exception for mother",
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_113": {
+"domain": "method",
+"maps_to": "engine/extra_dashas.py:narayana",
+"status": "not_built",
+"needs": "chara / niryana (navamsa) dasha sign timing; chara/sthira niryana dasha for parents",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_114": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "maraka by sign type of lagna/AK (3rd if movable; 9th/7th if fixed or dual)",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_115": {
+"domain": "method",
+"maps_to": "engine/bhavat_bhavam.py:derived_house",
+"status": "built",
+"data": {
+"welfare_house": 9
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_3_116": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "3rd from lagna or AK as general maraka",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_117": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "choose stronger maraka place over the 3rd",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_3_118": {
+"domain": "note",
+"reason": "cross-reference: unstated points follow earlier chapters",
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_1": {
+"domain": "note",
+"reason": "introductory: results from the 9th from AL follow",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_4_2": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; upagraha in 9th from AL",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "respected",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_4_3": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; arudha padas (AL, A7) as reference points; conception lagna from father lagna and 5th",
+"traits": [
+{
+"key": "childbirth_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_4": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; arudha padas (AL, A7) as reference points; 3rd from Sun for parents",
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_5": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; arudha padas (AL, A7) as reference points; padas of father 5th / adhana lagna for child",
+"traits": [
+{
+"key": "children_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_6": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; arudha padas (AL, A7) as reference points; Mercury and Venus in those padas",
+"traits": [
+{
+"key": "pregnancy_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_7": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; arudha padas (AL, A7) as reference points; Sun 7th or 2nd from those padas",
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_8": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; arudha padas (AL, A7) as reference points; Sun 12th from those padas removes 3.4.7",
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_9": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; arudha padas (AL, A7) as reference points; Libra in those padas",
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_11": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; arudha padas (AL, A7) as reference points; Sun in trines or A7",
+"traits": [
+{
+"key": "pregnancy_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_12": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; arudha padas (AL, A7) as reference points; Sun in 2nd from prashna/adhana lagna",
+"traits": [
+{
+"key": "pregnancy_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_10": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "position relative to the Atmakaraka planet (AK as a variable); Sun in AK sign or its 3rd",
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_13": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Sun in Aries navamsa",
+"traits": [
+{
+"key": "child_sex",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_14": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Sun in Jupiter trimshamsha",
+"traits": [
+{
+"key": "child_sex",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_15": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Sun linked with Moon",
+"traits": [
+{
+"key": "children_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_16": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; benefic signs/planets 7th from adhana lagna",
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_17": {
+"domain": "method",
+"maps_to": "engine/planet_mechanism.py",
+"status": "partial",
+"data": {
+"Venus": "karaka of reproductive fluids"
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_4_18": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Venus aspect/transit over parents varnada lagna",
+"traits": [
+{
+"key": "childbirth_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_19": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Moon link with these lagnas",
+"traits": [
+{
+"key": "pregnancy_concerns",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_20": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Moon, Mercury, Venus in adhana lagna and its 5th",
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_21": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; link of 9th and 4th signs or lords",
+"traits": [
+{
+"key": "children_timing",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_22": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Saturn and Moon in lagna or 5th",
+"traits": [
+{
+"key": "pregnancy_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_23": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Saturn and Moon link (false pregnancy)",
+"traits": [
+{
+"key": "pregnancy_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_24": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Ketu (Venus, Rahu variants)",
+"traits": [
+{
+"key": "pregnancy_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_25": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; dwadashamsha and its lord for sex/nature of foetus",
+"traits": [
+{
+"key": "child_sex",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_26": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; dwadashamsha non-biped sign",
+"traits": [
+{
+"key": "pregnancy_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_27": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Rahu and Moon in 1st and 5th",
+"traits": [
+{
+"key": "courageous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_28": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Rahu and Moon in 3rd or 11th",
+"traits": [
+{
+"key": "timid",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_29": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Rahu and Moon in 7th, 10th or karakamsa",
+"traits": [
+{
+"key": "timid",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_30": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; sign in 5th and its lord for child nature",
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_31": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "debilitated vs exalted planets in karakamsa (any planet)",
+"traits": [
+{
+"key": "determined",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_32": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "debilitated/exalted planets in 12th and 5th from karakamsa",
+"traits": [
+{
+"key": "determined",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_33": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Sun in adhana lagna (life force)",
+"traits": [
+{
+"key": "pregnancy_concerns",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_34": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Sun reaching trines of strongest sign",
+"traits": [
+{
+"key": "childbirth_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_35": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; strongest sign male",
+"traits": [
+{
+"key": "child_sex",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_36": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; female sign/navamsa",
+"traits": [
+{
+"key": "child_sex",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_37": {
+"domain": "note",
+"reason": "introductory: further special rules",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_4_38": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Ketu and Saturn in adhana lagna",
+"traits": [
+{
+"key": "pregnancy_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_39": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Saturn-Rahu: dark in adhana lagna",
+"traits": [
+{
+"key": "complexion",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_40": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Saturn-Venus: dusky/fair (unclear) in adhana lagna",
+"traits": [
+{
+"key": "complexion",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_41": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Saturn-Mercury: very dark in adhana lagna",
+"traits": [
+{
+"key": "complexion",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_42": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Saturn-Mars: reddish in adhana lagna",
+"traits": [
+{
+"key": "complexion",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_43": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Saturn-Moon: very fair in adhana lagna",
+"traits": [
+{
+"key": "complexion",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_44": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; navamsa of highest-degree planet for complexion",
+"traits": [
+{
+"key": "complexion",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_45": {
+"domain": "note",
+"reason": "narrative: child arises from union of seed",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_3_4_46": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; malefic aspect on 2nd from adhana/prashna/karakamsa",
+"traits": [
+{
+"key": "pregnancy_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_47": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Venus link",
+"traits": [
+{
+"key": "child_sex",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_48": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; mixed aspects reduce good results",
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_49": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; navamsa of lagna and child karakas for number",
+"traits": [
+{
+"key": "twins",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_50": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; dual signs in 7th and 9th with malefics",
+"traits": [
+{
+"key": "pregnancy_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_51": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; weigh strength of result-giving signs",
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_3_4_52": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "chara / niryana (navamsa) dasha sign timing; father dasha of 2nd from AK and lagna",
+"traits": [
+{
+"key": "children_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_1_1": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "stronger of lagna and 8th as body",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_2": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "stronger of house and Moon-sign equivalent",
+"data": {
+"house": 7,
+"part": "heart"
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_3": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "stronger of house and Moon-sign equivalent",
+"data": {
+"house": 1,
+"part": "head"
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_4": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "stronger of house and Moon-sign equivalent",
+"data": {
+"house": 2,
+"part": "face"
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_5": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "stronger of house and Moon-sign equivalent",
+"data": {
+"house": 3,
+"part": "neck"
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_6": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "stronger of house and Moon-sign equivalent",
+"data": {
+"house": 4,
+"part": "arms"
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_7": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "stronger of house and Moon-sign equivalent",
+"data": {
+"house": 5,
+"part": "belly"
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_8": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "stronger of house and Moon-sign equivalent",
+"data": {
+"house": 6,
+"part": "thighs/hips"
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_9": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "stronger of house and Moon-sign equivalent",
+"data": {
+"house": 7,
+"part": "back"
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_10": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "stronger of house and Moon-sign equivalent",
+"data": {
+"house": 8,
+"part": "anus"
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_11": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "stronger of house and Moon-sign equivalent",
+"data": {
+"house": 9,
+"part": "feet"
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_12": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "stronger of house and Moon-sign equivalent",
+"data": {
+"house": 10,
+"part": "eyes"
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_14": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "stronger of house and Moon-sign equivalent",
+"data": {
+"house": 12,
+"part": "nose"
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_13": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "stronger of 3rd and 11th from lagna and Moon",
+"data": {
+"houses": [
+3,
+11
+],
+"part": "ears (stronger = right)"
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_15": {
+"domain": "note",
+"reason": "summary: twelve houses of lagna and Moon mapped to body parts (see 4.1.2-14)",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_16": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "not_built",
+"needs": "bhava strength of body-part houses",
+"traits": [
+{
+"key": "strong_constitution",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_17": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "not_built",
+"needs": "weak body-part house aspected by malefic",
+"traits": [
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_1_18": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "not_built",
+"needs": "strong body-part house aspected by benefics",
+"traits": [
+{
+"key": "strong_constitution",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_19": {
+"domain": "note",
+"reason": "principle: judge body-part strength from birth chart; holds for life",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_20": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "mother/father karaka in house before a body-part house",
+"traits": [
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_1_21": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; links of lagna lord, 8th lord, Sun, Moon, Mars, Venus",
+"traits": [
+{
+"key": "paternity_question",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_1_22": {
+"domain": "note",
+"reason": "principle: judge all bhavas the same way",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_23": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "body sign 6th from father/mother karaka",
+"traits": [
+{
+"key": "paternity_question",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_1_24": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "varna of child",
+"traits": [
+{
+"key": "caste_marker",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_1_25": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "varna table (never for clients)",
+"data": {
+"brahmin": [
+"Jupiter",
+"Moon",
+"Mercury",
+"Venus"
+],
+"kshatriya": [
+"Sun",
+"Mars"
+],
+"shudra": [
+"Saturn"
+],
+"outsider": [
+"Rahu"
+],
+"chandala": [
+"Ketu"
+]
+},
+"traits": [
+{
+"key": "caste_marker",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_1_26": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; varna from 9th and 7th",
+"traits": [
+{
+"key": "caste_marker",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_1_27": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "body sign 12th from parent karakas",
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_1_28": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "many malefics 12th from parent karakas",
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+},
+{
+"key": "many_relationships",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_1_29": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "body sign 3rd from lagna or parent karakas",
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_30": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "body sign 6th from adhana lagna/parent karakas (text partly lost)",
+"traits": [
+{
+"key": "ups_and_downs",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_1_31": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "body sign (stronger of lagna/8th) with Saturn, Rahu or Ketu",
+"traits": [
+{
+"key": "low_mood",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_1_32": {
+"domain": "natal",
+"cond": [
+{
+"lord_in": [
+12,
+9
+]
+},
+{
+"lord_in": [
+2,
+9
+]
+},
+{
+"lord_with": [
+12,
+"Sun"
+]
+},
+{
+"strong": "Sun"
+}
+],
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"note": "Mitra-Varuna yoga",
+"advisable": true
+},
+"jaimini_sutras_4_1_33": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; benefic link to 3rd from adhana lagna or body",
+"traits": [
+{
+"key": "moksha_inclined",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_34": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; benefics in/aspecting 7th from adhana lagna or body",
+"traits": [
+{
+"key": "refined_taste",
+"tone": "+"
+},
+{
+"key": "romantic",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_35": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "pranapada position; strong pranapada and adhana lagna",
+"traits": [
+{
+"key": "refined_taste",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_36": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "pranapada position; pranapada in 4th sign",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_1_37": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "pranapada position; pranapada in Aquarius",
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_38": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "pranapada position; pranapada in Sagittarius",
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_1_39": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "pranapada position; pranapada in Leo",
+"traits": [
+{
+"key": "plain_looks",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_1_40": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "pranapada position; pranapada in Sagittarius",
+"traits": [
+{
+"key": "respected",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_41": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "pranapada position; pranapada in Aquarius",
+"traits": [
+{
+"key": "stretches_truth",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_1_42": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "pranapada position; benefics in/aspecting 3rd from pranapada",
+"traits": [
+{
+"key": "close_to_parents",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_43": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "pranapada position; malefics/mixed 3rd from pranapada",
+"traits": [
+{
+"key": "close_to_parents",
+"tone": "+"
+},
+{
+"key": "close_to_siblings",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_44": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "pranapada position; mixed planets with pranapada sign",
+"traits": [
+{
+"key": "close_to_family",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_1_45": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "pranapada position; malefics 5th from pranapada",
+"traits": [
+{
+"key": "low_mood",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_1_46": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "pranapada position; Moon and Rahu aspecting planets 5th from pranapada",
+"traits": [
+{
+"key": "low_mood",
+"tone": "-"
+},
+{
+"key": "fluctuating_wealth",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_1_47": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "pranapada position; Pisces/Scorpio aspect cancels 4.1.46",
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_1_48": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "pranapada position; Jupiter aspecting 11th/2nd/9th from pranapada cancels evil",
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_1": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "arudha padas (AL, A7) as reference points; stronger of 9th and AL as maraka",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_2": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Rudra planet sign as maraka",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_3": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "strong 8th as maraka",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_4": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Jaimini sign strength: odd signs stronger",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_2_5": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:rashi_aspects",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_2_6": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:rashi_aspects",
+"status": "partial",
+"needs": "ordinary (lesser) mutual aspect via benefics",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_2_7": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"any": [
+{
+"in_house": [
+"Mercury",
+12
+]
+},
+{
+"in_house": [
+"Mercury",
+4
+]
+},
+{
+"in_house": [
+"Mercury",
+8
+]
+},
+{
+"in_house": [
+"Mercury",
+5
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+12
+]
+},
+{
+"in_house": [
+"Venus",
+4
+]
+},
+{
+"in_house": [
+"Venus",
+8
+]
+},
+{
+"in_house": [
+"Venus",
+5
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"note": "Mercury and Venus in 12/4/8 trines or 5th; exact reading uncertain",
+"advisable": false
+},
+"jaimini_sutras_4_2_8": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "Gemini/Sagittarius in 3rd and 6th cancel 4.2.7",
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_9": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; 3rd lords from adhana lagna and father karaka together",
+"traits": [
+{
+"key": "twins",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_10": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; both 3rd lords strong",
+"traits": [
+{
+"key": "twins",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_11": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; twin yoga with strong lord of AK sign",
+"traits": [
+{
+"key": "pregnancy_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_12": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; strong lords of 8th from adhana lagna and father karaka",
+"traits": [
+{
+"key": "childbirth_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_13": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; benefics in 8ths and strong lagna",
+"traits": [
+{
+"key": "childbirth_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_14": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; mixed/weak 8ths",
+"traits": [
+{
+"key": "childbirth_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_15": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; equal planets in both 8ths",
+"traits": [
+{
+"key": "childbirth_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_16": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; strong 2nds from adhana lagna and father bhava",
+"traits": [
+{
+"key": "childbirth_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_17": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Jupiter and Moon in 11th or 9th, strong 3rd",
+"traits": [
+{
+"key": "childbirth_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_18": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Jupiter-Moon in Aries or Leo",
+"traits": [
+{
+"key": "childbirth_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_19": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; adhana AK and lagna longitudes for birth time",
+"traits": [
+{
+"key": "childbirth_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_20": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Sun at adhana reaching exaltation/debility",
+"traits": [
+{
+"key": "childbirth_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_21": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Rahu and Mars in kendra/trikona/upachaya of adhana lagna; Rahu in 2nd",
+"traits": [
+{
+"key": "body_part_defect",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_22": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Mars aspecting that Rahu",
+"traits": [
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_23": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Saturn in 2nd/pada with Jupiter link",
+"traits": [
+{
+"key": "manner_of_death",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_24": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Saturn in benefic vargas",
+"traits": [
+{
+"key": "health_watch",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_25": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; 5th/12th from adhana lagna or 9th from AK navamsa as birth sign",
+"traits": [
+{
+"key": "childbirth_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_26": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; 9th from adhana bhava lagna as birth lagna",
+"traits": [
+{
+"key": "childbirth_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_27": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; 4th from adhana lagna/AK as birth lagna",
+"traits": [
+{
+"key": "childbirth_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_28": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; 8th as birth lagna if 11th aspects",
+"traits": [
+{
+"key": "childbirth_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_29": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; lagna lord aspecting adhana lagna",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_30": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; 9th lord aspecting adhana lagna",
+"traits": [
+{
+"key": "limited_wealth",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_31": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; 11th lord aspecting lagna",
+"traits": [
+{
+"key": "high_expenses",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_32": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; 12th lord aspecting adhana lagna",
+"traits": [
+{
+"key": "steady_income",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_2_33": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; 9th lord aspecting (good work, health)",
+"traits": [
+{
+"key": "strong_constitution",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_34": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; 5th lord aspecting lagna",
+"traits": [
+{
+"key": "influential",
+"tone": "+"
+},
+{
+"key": "respected",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_2_35": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; 4th lord aspecting",
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_2_36": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; 3rd lord aspecting lagna",
+"traits": [
+{
+"key": "short_tempered",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_37": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; 2nd lord aspecting",
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_2_38": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; all planets aspecting adhana lagna",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "influential",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_2_39": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; lords aspecting 2nd and 4th",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_2_40": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; same from varnada, pada, trines",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_2_41": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; lords aspecting Venus sign at adhana",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_2_42": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; benefics in trines of varnada lagna and pada",
+"traits": [
+{
+"key": "moksha_inclined",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_2_43": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; benefics with kala bala in kendras/trines of varnada or pada",
+"traits": [
+{
+"key": "moksha_inclined",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_2_44": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "partial",
+"data": {
+"tribhaga_day": [
+"Mercury",
+"Sun",
+"Saturn"
+],
+"tribhaga_night": [
+"Moon",
+"Venus",
+"Mars"
+],
+"always": "Jupiter",
+"abda/masa/vara/hora": [
+15,
+30,
+45,
+60
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_1": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Mercury and Venus in even sign/navamsa",
+"traits": [
+{
+"key": "child_sex",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_2": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; navamsa parts x 720000 anuliptas",
+"traits": [
+{
+"key": "childbirth_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_3": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; multiply by 9 for birth navamsa",
+"traits": [
+{
+"key": "childbirth_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_4": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; navamsa lord colour",
+"traits": [
+{
+"key": "complexion",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_5": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; navamsa/lord gender",
+"traits": [
+{
+"key": "child_sex",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_6": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "hora lagna / ghatika lagna / varnada lagna; same from varnada",
+"traits": [
+{
+"key": "child_sex",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_7": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "hora lagna / ghatika lagna / varnada lagna; varnada 12th from adhana lagna",
+"traits": [
+{
+"key": "child_sex",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_8": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "hora lagna / ghatika lagna / varnada lagna; varnada dasha reckoned like chara dasha",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_9": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "hora lagna / ghatika lagna / varnada lagna; constitution from varnada sign/navamsa",
+"traits": [
+{
+"key": "body_build",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_10": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "strongest planet in AK navamsa for form",
+"traits": [
+{
+"key": "body_build",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_11": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "planet colour table",
+"data": {
+"red": [
+"Sun",
+"Mars"
+],
+"dusky": [
+"Mercury",
+"Venus"
+],
+"dark": [
+"Saturn",
+"Rahu",
+"Ketu"
+],
+"fair": [
+"Jupiter",
+"Moon"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_12": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "thirds of movable/fixed/dual signs",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_13": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "ghatika lagna computation",
+"data": {
+"per_day": 60
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_14": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "bhava lagna computation",
+"data": {
+"ghatis_per_sign": 5
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_15": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "vighatika lagna computation",
+"data": {
+"vighatis_per_sign": 5
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_16": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "hora lagna / ghatika lagna / varnada lagna; majority odd/even of special lagnas",
+"traits": [
+{
+"key": "child_sex",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_17": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; hora lagna / ghatika lagna / varnada lagna; adhana hora lagna rising in delivery month",
+"traits": [
+{
+"key": "childbirth_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_18": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; hora lagna / ghatika lagna / varnada lagna; planets in adhana hora lagna",
+"traits": [
+{
+"key": "child_sex",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_19": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; hora lagna / ghatika lagna / varnada lagna; Saturn and Moon",
+"traits": [
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_20": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; hora lagna / ghatika lagna / varnada lagna; Saturn and Venus",
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_21": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; hora lagna / ghatika lagna / varnada lagna; Saturn-Ketu or Mercury navamsa",
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_22": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; hora lagna / ghatika lagna / varnada lagna; Moon and Venus",
+"traits": [
+{
+"key": "passionate",
+"tone": "~"
+},
+{
+"key": "skilful",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_23": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "hora lagna / ghatika lagna / varnada lagna; navamsa of hora lagna",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_24": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "hora lagna / ghatika lagna / varnada lagna; Mercury and Venus in hora navamsa",
+"traits": [
+{
+"key": "reserved_in_romance",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_25": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "hora lagna / ghatika lagna / varnada lagna; Ketu in hora navamsa",
+"traits": [
+{
+"key": "reserved_in_romance",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_26": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "hora lagna / ghatika lagna / varnada lagna; Mercury/Venus alone or afflicted Ketu in hora navamsa",
+"traits": [
+{
+"key": "many_relationships",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_27": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"malefic_in": 7
+},
+{
+"malefic_in": 8
+},
+{
+"all": [
+{
+"in_house": [
+"Mars",
+8
+]
+},
+{
+"in_house": [
+"Ketu",
+8
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "spouse_longevity",
+"tone": "-"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"note": "debilitated malefics reverse; same/odd navamsa variant not coded",
+"advisable": false
+},
+"jaimini_sutras_4_3_28": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "hora lagna / ghatika lagna / varnada lagna; 5th of hora lagna for form",
+"traits": [
+{
+"key": "body_build",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_29": {
+"domain": "natal",
+"cond": [
+{
+"in_navamsa": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_navamsa": [
+"Mercury",
+"Gemini"
+]
+},
+{
+"in_navamsa": [
+"Venus",
+"Gemini"
+]
+}
+],
+"traits": [
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"note": "read in hora lagna context; navamsa reading assumed",
+"advisable": true
+},
+"jaimini_sutras_4_3_30": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "hora lagna / ghatika lagna / varnada lagna; Ketu in Ketu navamsa",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_31": {
+"domain": "natal",
+"cond": {
+"aspects_house": [
+"Sun",
+1
+]
+},
+"traits": [
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"note": "with the planets of 4.3.30; crooked teeth",
+"advisable": false
+},
+"jaimini_sutras_4_3_32": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"aspects_house": [
+"Mars",
+1
+]
+},
+{
+"lord_aspected_by": [
+1,
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "short_tempered",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_33": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"house_aspected_by_benefic": 1
+}
+]
+},
+"traits": [
+{
+"key": "gentle",
+"tone": "+"
+},
+{
+"key": "modest",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"note": "benefics aspecting lagna or its lord",
+"advisable": true
+},
+"jaimini_sutras_4_3_34": {
+"domain": "natal",
+"cond": {
+"malefic_in": 1
+},
+"traits": [
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_35": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"benefic_in": 1
+},
+{
+"house_aspected_by_benefic": 1
+}
+]
+}
+],
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "gentle",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_36": {
+"domain": "natal",
+"cond": [
+{
+"benefic_in": 1
+},
+{
+"malefic_in": 1
+}
+],
+"traits": [
+{
+"key": "ups_and_downs",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"note": "mixed planets in lagna: mixed nature",
+"advisable": true
+},
+"jaimini_sutras_4_3_37": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "planets in 8th give lagna results at half strength",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_38": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"benefic_in": 5
+},
+{
+"benefic_in": 9
+},
+{
+"benefic_in": 3
+},
+{
+"benefic_in": 6
+},
+{
+"benefic_in": 11
+}
+]
+},
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "attractive",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_39": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "debilitated planets in 5/9/3/6/11 reverse 4.3.38",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_40": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "debilitated planets in 2nd and 8th favourable",
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_41": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "malefics in benefic signs favourable; benefics in odd signs act as malefics",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_42": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "hora lagna / ghatika lagna / varnada lagna; varnada of 6th in 12th",
+"traits": [
+{
+"key": "strong_constitution",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_43": {
+"domain": "note",
+"reason": "introductory: results of navamsa in lagna follow",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_44": {
+"domain": "method",
+"maps_to": "engine/vargas.py:all_vargas",
+"status": "not_built",
+"needs": "navamsa lagna sign counted from rasi lagna (12th)",
+"traits": [
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_45": {
+"domain": "method",
+"maps_to": "engine/vargas.py:all_vargas",
+"status": "not_built",
+"needs": "navamsa lagna sign counted from rasi lagna (9th)",
+"traits": [
+{
+"key": "passionate",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_46": {
+"domain": "method",
+"maps_to": "engine/vargas.py:all_vargas",
+"status": "not_built",
+"needs": "navamsa lagna sign counted from rasi lagna (11th)",
+"traits": [
+{
+"key": "moksha_inclined",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_47": {
+"domain": "method",
+"maps_to": "engine/vargas.py:all_vargas",
+"status": "not_built",
+"needs": "navamsa lagna sign 9th from lagna (alt reading)",
+"traits": [
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_48": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"navamsa_lagna": "Leo"
+},
+{
+"in_navamsa": [
+"Sun",
+"Leo"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "spouse_longevity",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"note": "Sun in trines of navamsa lagna variant approximated",
+"advisable": false
+},
+"jaimini_sutras_4_3_49": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"navamsa_lagna": "Cancer"
+}
+]
+},
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"note": "or Moon in trines of navamsa lagna (not coded)",
+"advisable": true
+},
+"jaimini_sutras_4_3_50": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"from_moon": [
+"Mars",
+5
+]
+},
+{
+"from_moon": [
+"Mars",
+9
+]
+}
+]
+},
+"traits": [
+{
+"key": "plain_looks",
+"tone": "-"
+},
+{
+"key": "short_tempered",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "or Mars in navamsa trines",
+"advisable": false
+},
+"jaimini_sutras_4_3_51": {
+"domain": "method",
+"maps_to": "engine/vargas.py:all_vargas",
+"status": "not_built",
+"needs": "Mercury alone in trines of navamsa lagna",
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_52": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"from_planet": [
+"Mercury",
+"Jupiter",
+5
+]
+}
+]
+},
+{
+"from_planet": [
+"Mercury",
+"Jupiter",
+9
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+},
+{
+"in_house": [
+"Jupiter",
+9
+]
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "happy_marriage",
+"tone": "+"
+},
+{
+"key": "good_spouse",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_53": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+5
+]
+},
+{
+"in_house": [
+"Venus",
+9
+]
+},
+{
+"from_planet": [
+"Venus",
+"Jupiter",
+5
+]
+},
+{
+"from_planet": [
+"Venus",
+"Jupiter",
+9
+]
+}
+]
+},
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_54": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"in_house": [
+"Saturn",
+5
+]
+},
+{
+"in_house": [
+"Saturn",
+9
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "body_build",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"note": "also from navamsa lagna",
+"advisable": true
+},
+"jaimini_sutras_4_3_55": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_house": [
+"Rahu",
+1
+]
+},
+{
+"in_house": [
+"Rahu",
+5
+]
+},
+{
+"in_house": [
+"Rahu",
+9
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "protective_work",
+"tone": "+"
+},
+{
+"key": "hardworking",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"note": "also from navamsa lagna",
+"advisable": true
+},
+"jaimini_sutras_4_3_56": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_house": [
+"Ketu",
+1
+]
+},
+{
+"in_house": [
+"Ketu",
+5
+]
+},
+{
+"in_house": [
+"Ketu",
+9
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "harsh_speech",
+"tone": "-"
+},
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "also from navamsa lagna",
+"advisable": false
+},
+"jaimini_sutras_4_3_57": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "hora lagna / ghatika lagna / varnada lagna; same rules from varnada",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_58": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "hora lagna / ghatika lagna / varnada lagna; Ketu in varnada",
+"traits": [
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_59": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "hora lagna / ghatika lagna / varnada lagna; trimshamsha dasha of varnada",
+"traits": [
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_60": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "built",
+"note": "higher degree = stronger (chara karaka ordering)",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_61": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "lords of pregnancy months",
+"data": [
+"Venus",
+"Moon",
+"Mars",
+"Mercury",
+"Jupiter",
+"Saturn",
+"Rahu",
+"Ketu"
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_62": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "ignore lords of 9th and 10th month",
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_63": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; lords of month 2 and 7 in the 7th",
+"traits": [
+{
+"key": "pregnancy_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_64": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "position relative to the Atmakaraka planet (AK as a variable); mixed planets in 1 and 8, Mercury in trine, AK trimshamsha",
+"traits": [
+{
+"key": "body_part_defect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_65": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; lagna navamsa for form, sex, nature",
+"traits": [
+{
+"key": "child_sex",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_66": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Rahu/Ketu in lagna navamsa, vargottama hora lagna",
+"traits": [
+{
+"key": "pregnancy_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_67": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; same from Moon navamsa",
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_3_68": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "partial",
+"data": {
+"forward": [
+"odd signs",
+"Taurus",
+"Scorpio"
+],
+"backward": [
+"even signs",
+"Aquarius",
+"Leo"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_69": {
+"domain": "method",
+"maps_to": "engine/vargas.py:all_vargas",
+"status": "not_built",
+"needs": "strength and nature of navamsa sign for child",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_70": {
+"domain": "note",
+"reason": "instruction: other female-chart yogas left to the astrologer",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_3_71": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "hora lagna / ghatika lagna / varnada lagna; judge also from Jupiter, Sun, AK, lagna and their varnada",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_4_1": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "mother's chart 5th for child's qualities (needs mother chart)",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_4_2": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"benefic_in": 1
+},
+{
+"benefic_in": 4
+},
+{
+"benefic_in": 7
+},
+{
+"benefic_in": 10
+},
+{
+"benefic_in": 5
+},
+{
+"benefic_in": 9
+}
+]
+},
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"note": "read in the parents' charts; benefic vargas variant not coded",
+"advisable": true
+},
+"jaimini_sutras_4_4_3": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "count of male vs female planets/signs in kendras and trines",
+"traits": [
+{
+"key": "child_sex",
+"tone": "~"
+},
+{
+"key": "more_daughters",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_4_4": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "chart of first menstruation",
+"traits": [
+{
+"key": "children_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_4_5": {
+"domain": "natal",
+"cond": [
+{
+"female": true
+},
+{
+"malefic_in": 8
+}
+],
+"traits": [
+{
+"key": "spouse_longevity",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "exalted: late, debilitated: early; Moon-Mars aspect makes certain",
+"advisable": false
+},
+"jaimini_sutras_4_4_6": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; planets in 7th of adhana chart describe union",
+"traits": [
+{
+"key": "spouse_influence",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_4_7": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; Sun, Rahu, Venus or Jupiter on 7th of adhana/prashna",
+"traits": [
+{
+"key": "children_timing",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_4_8": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; same from Moon",
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_4_9": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; many combined conditions (Jupiter vargas on Moon, Mars in Pisces navamsa, Moon between Rahu and Mars)",
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_4_10": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"needs": "adhana (conception) chart or prashna chart for pregnancy; benefic vs Rahu/Mars/Saturn influence on labour",
+"traits": [
+{
+"key": "pregnancy_concerns",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"jaimini_sutras_4_4_11": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"needs": "female chart: children from 7th",
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_4_12": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"data": {
+"child_karakas_extra": [
+"Mercury",
+"Ketu"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_4_13": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"data": {
+"children_from": [
+"9th",
+"Moon"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"jaimini_sutras_4_4_14": {
+"domain": "method",
+"maps_to": "engine/jaimini.py:jaimini",
+"status": "not_built",
+"data": {
+"putrakarakas_extra": [
+"lord of AK sign",
+"lagna lord"
+]
+},
+"weight": 1.0,
+"advisable": true
 }
 }
 }
