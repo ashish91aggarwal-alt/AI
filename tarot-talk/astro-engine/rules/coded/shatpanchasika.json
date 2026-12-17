@@ -1,1998 +1,2132 @@
 {
-"file": "shatpanchasika",
-"coder": "auto_code",
-"entries": {
-"shatpanchasika_1_1": {
-"advisable": true,
-"auto": true,
-"domain": "method",
-"maps_to": "unmapped",
-"status": "reference",
-"topic": "invocation and aim",
-"data": "Prithuyasas, son of Varahamihira, bows to the Sun and writes a brief prashna work for the good of others, to judge success, failure, gain and loss from planets and lagna at a query."
-},
-"shatpanchasika_1_8": {
-"advisable": true,
-"auto": true,
-"domain": "method",
-"maps_to": "unmapped",
-"status": "reference",
-"topic": "object in the querist's mind",
-"data": "In an odd sign the nine navamsas run mineral, plant, animal, three times over; in an even sign the order is reversed. The rising navamsa shows what the query is about."
-},
-"shatpanchasika_4_5": {
-"advisable": true,
-"auto": true,
-"domain": "natal",
-"cond": [
-{
-"in_house": [
-"Moon",
-2
-]
-}
-],
-"traits": [],
-"effect_text": "Moon in the 2nd, 7th, 10th, 11th, 6th or 3rd aspected by Jupiter: happiness and gain through a young woman.",
-"tone": "+",
-"weight": 1.0
-},
-"shatpanchasika_7_3": {
-"advisable": true,
-"auto": true,
-"domain": "natal",
-"cond": [
-{
-"in_house": [
-"Moon",
-3
-]
-}
-],
-"traits": [],
-"effect_text": "Moon in the 3rd, 5th, 7th, 11th or 6th aspected by Jupiter, Sun and Mercury: the marriage takes place; also when benefics hold trikonas and kendras.",
-"tone": "~",
-"weight": 1.0
-},
-"shatpanchasika_1_2": {
-"domain": "method",
-"maps_to": "unmapped",
-"status": "reference",
-"topic": "kendras in a query: 1 loss/shift, 4 gain, 10 going away, 7 return",
-"advisable": true
-},
-"shatpanchasika_1_3": {
-"domain": "prashna",
-"qtype": "traveller_return",
-"cond": {
-"any": [
-{
-"benefic_in": 4
-},
-{
-"malefic_in": 4
-}
-]
-},
-"verdict": "timing",
-"value": "return_when_planet_enters_4th",
-"weight": 0.5,
-"advisable": true,
-"note": "transit of a planet into the 4th from query lagna is the trigger; natal placement approximates"
-},
-"shatpanchasika_1_4": {
-"domain": "prashna",
-"qtype": "any",
-"cond": {
-"any": [
-{
-"benefic_in": 1
-},
-{
-"house_aspected_by_benefic": 1
-}
-]
-},
-"verdict": "yes",
-"value": "house_prospers",
-"weight": 0.5,
-"advisable": true,
-"note": "applies to any bhava; lagna used as the sample house"
-},
-"shatpanchasika_1_5": {
-"domain": "prashna",
-"qtype": "any",
-"cond": {
-"any": [
-{
-"any": [
-{
-"benefic_in": 1
-}
-]
-},
-{
-"head_rising": true
-}
-]
-},
-"verdict": "yes",
-"value": "success",
-"weight": 1.0,
-"advisable": true,
-"note": "benefic navamsa rising not tested"
-},
-"shatpanchasika_1_6": {
-"domain": "prashna",
-"qtype": "lost_item",
-"cond": {
-"all": [
-{
-"moon_in": 1
-},
-{
-"aspected_by": [
-"Moon",
-"Jupiter"
-]
-}
-]
-},
-"verdict": "yes",
-"value": "article_restored",
-"weight": 0.5,
-"advisable": true,
-"note": "full Moon test not included; also Venus aspect or strong benefic in 11th"
-},
-"shatpanchasika_1_7": {
-"domain": "method",
-"maps_to": "engine/prashna.py",
-"status": "not_built",
-"topic": "object in mind by navamsa lordship: own navamsa aspecting own navamsa mineral, other jeeva, moola",
-"advisable": true
-},
-"shatpanchasika_2_1": {
-"domain": "prashna",
-"qtype": "any",
-"cond": {
-"any": [
-{
-"lagna": "Taurus"
-},
-{
-"lagna": "Leo"
-},
-{
-"lagna": "Scorpio"
-},
-{
-"lagna": "Aquarius"
-}
-]
-},
-"verdict": "key",
-"value": "position_gained_no_movement",
-"weight": 0.5,
-"advisable": false
-},
-"shatpanchasika_2_2": {
-"domain": "prashna",
-"qtype": "any",
-"cond": {
-"any": [
-{
-"lagna": "Aries"
-},
-{
-"lagna": "Cancer"
-},
-{
-"lagna": "Libra"
-},
-{
-"lagna": "Capricorn"
-}
-]
-},
-"verdict": "key",
-"value": "much_moving_loss_possible",
-"weight": 0.5,
-"advisable": false
-},
-"shatpanchasika_2_3": {
-"domain": "prashna",
-"qtype": "any",
-"cond": {
-"any": [
-{
-"aspected_by": [
-"Moon",
-"Jupiter"
-]
-},
-{
-"aspected_by": [
-"Moon",
-"Venus"
-]
-},
-{
-"house_aspected_by_benefic": 1
-}
-]
-},
-"verdict": "yes",
-"value": "success",
-"weight": 0.5,
-"advisable": true,
-"note": "benefic aspect on lagna or Moon"
-},
-"shatpanchasika_2_4": {
-"domain": "prashna",
-"qtype": "court_case",
-"cond": {
-"any": [
-{
-"all": [
-{
-"malefic_in": 5
-},
-{
-"malefic_in": 6
-}
-]
-},
-{
-"malefic_in": 4
-}
-]
-},
-"verdict": "key",
-"value": "enemy_turns_back",
-"weight": 0.5,
-"advisable": false
-},
-"shatpanchasika_2_5": {
-"domain": "prashna",
-"qtype": "court_case",
-"cond": {
-"any": [
-{
-"lagna": "Sagittarius"
-},
-{
-"lagna": "Leo"
-},
-{
-"lagna": "Scorpio"
-},
-{
-"lagna": "Aries"
-}
-]
-},
-"verdict": "key",
-"value": "enemy_defeated",
-"weight": 0.5,
-"advisable": false
-},
-"shatpanchasika_2_6": {
-"domain": "prashna",
-"qtype": "travel",
-"cond": {
-"any": [
-{
-"all": [
-{
-"lagna_kind": "movable"
-},
-{
-"any": [
-{
-"benefic_in": 1
-}
-]
-}
-]
-},
-{
-"lagna_kind": "fixed"
-}
-]
-},
-"verdict": "yes",
-"value": "setting_out_success",
-"weight": 0.5,
-"advisable": true,
-"note": "malefic in movable lagna harm and fixed-lagna-with-malefic noted in text"
-},
-"shatpanchasika_2_7": {
-"domain": "prashna",
-"qtype": "court_case",
-"cond": {
-"any": [
-{
-"all": [
-{
-"lagna_kind": "movable"
-},
-{
-"any": [
-{
-"in_sign": [
-"Moon",
-"Taurus"
-]
-},
-{
-"in_sign": [
-"Moon",
-"Leo"
-]
-},
-{
-"in_sign": [
-"Moon",
-"Scorpio"
-]
-},
-{
-"in_sign": [
-"Moon",
-"Aquarius"
-]
-}
-]
-}
-]
-},
-{
-"all": [
-{
-"lagna_kind": "fixed"
-},
-{
-"any": [
-{
-"in_sign": [
-"Moon",
-"Aries"
-]
-},
-{
-"in_sign": [
-"Moon",
-"Cancer"
-]
-},
-{
-"in_sign": [
-"Moon",
-"Libra"
-]
-},
-{
-"in_sign": [
-"Moon",
-"Capricorn"
-]
-}
-]
-}
-]
-}
-]
-},
-"verdict": "key",
-"value": "enemy_will_not_or_will_come",
-"weight": 0.5,
-"advisable": false,
-"note": "first branch enemy will not come, second he will come"
-},
-"shatpanchasika_2_8": {
-"domain": "prashna",
-"qtype": "court_case",
-"cond": {
-"all": [
-{
-"lagna_kind": "fixed"
-},
-{
-"any": [
-{
-"in_sign": [
-"Moon",
-"Gemini"
-]
-},
-{
-"in_sign": [
-"Moon",
-"Virgo"
-]
-},
-{
-"in_sign": [
-"Moon",
-"Sagittarius"
-]
-},
-{
-"in_sign": [
-"Moon",
-"Pisces"
-]
-}
-]
-}
-]
-},
-"verdict": "key",
-"value": "enemy_goes_back",
-"weight": 0.5,
-"advisable": false
-},
-"shatpanchasika_2_9": {
-"domain": "prashna",
-"qtype": "court_case",
-"cond": {
-"any": [
-{
-"all": [
-{
-"any": [
-{
-"in_sign": [
-"Moon",
-"Aries"
-]
-},
-{
-"in_sign": [
-"Moon",
-"Cancer"
-]
-},
-{
-"in_sign": [
-"Moon",
-"Libra"
-]
-},
-{
-"in_sign": [
-"Moon",
-"Capricorn"
-]
-}
-]
-},
-{
-"lagna_kind": "dual"
-}
-]
-},
-{
-"all": [
-{
-"lagna_kind": "movable"
-},
-{
-"any": [
-{
-"in_sign": [
-"Moon",
-"Gemini"
-]
-},
-{
-"in_sign": [
-"Moon",
-"Virgo"
-]
-},
-{
-"in_sign": [
-"Moon",
-"Sagittarius"
-]
-},
-{
-"in_sign": [
-"Moon",
-"Pisces"
-]
-}
-]
-},
-{
-"any": [
-{
-"aspected_by": [
-"Moon",
-"Mars"
-]
-},
-{
-"aspected_by": [
-"Moon",
-"Saturn"
-]
-}
-]
-}
-]
-}
-]
-},
-"verdict": "key",
-"value": "enemy_turns_back_or_clash",
-"weight": 0.5,
-"advisable": false
-},
-"shatpanchasika_2_10": {
-"domain": "prashna",
-"qtype": "travel",
-"cond": {
-"all": [
-{
-"lagna_kind": "movable"
-},
-{
-"any": [
-{
-"in_house": [
-"Sun",
-1
-]
-},
-{
-"in_house": [
-"Saturn",
-1
-]
-},
-{
-"in_house": [
-"Mercury",
-1
-]
-},
-{
-"in_house": [
-"Venus",
-1
-]
-}
-]
-}
-]
-},
-"verdict": "timing",
-"value": "quick_march",
-"weight": 0.5,
-"advisable": false,
-"note": "retrograde exception not tested"
-},
-"shatpanchasika_2_11": {
-"domain": "prashna",
-"qtype": "court_case",
-"cond": {
-"all": [
-{
-"lagna_kind": "fixed"
-},
-{
-"aspected_by": [
-"Moon",
-"Jupiter"
-]
-},
-{
-"aspected_by": [
-"Moon",
-"Saturn"
-]
-}
-]
-},
-"verdict": "key",
-"value": "no_verdict_on_enemy",
-"weight": 0.3,
-"advisable": false,
-"note": "Moon used as proxy for lagna aspect; follow-on malefic placements read in text"
-},
-"shatpanchasika_2_12": {
-"domain": "prashna",
-"qtype": "court_case",
-"cond": {
-"any": [
-{
-"all": [
-{
-"in_house": [
-"Sun",
-4
-]
-},
-{
-"in_house": [
-"Moon",
-4
-]
-}
-]
-},
-{
-"all": [
-{
-"in_house": [
-"Mercury",
-4
-]
-},
-{
-"in_house": [
-"Jupiter",
-4
-]
-},
-{
-"in_house": [
-"Venus",
-4
-]
-}
-]
-}
-]
-},
-"verdict": "key",
-"value": "army_not_or_soon_arrives",
-"weight": 0.5,
-"advisable": false
-},
-"shatpanchasika_2_13": {
-"domain": "prashna",
-"qtype": "court_case",
-"cond": {
-"any": [
-{
-"lagna": "Aries"
-},
-{
-"lagna": "Sagittarius"
-},
-{
-"lagna": "Leo"
-},
-{
-"lagna": "Taurus"
-},
-{
-"lagna": "Capricorn"
-},
-{
-"lagna": "Virgo"
-},
-{
-"lagna": "Taurus"
-},
-{
-"lagna": "Aquarius"
-}
-]
-},
-"verdict": "key",
-"value": "enemy_retreats",
-"weight": 0.5,
-"advisable": false
-},
-"shatpanchasika_2_14": {
-"domain": "prashna",
-"qtype": "court_case",
-"cond": {
-"any": [
-{
-"all": [
-{
-"lagna_kind": "fixed"
-},
-{
-"any": [
-{
-"in_house": [
-"Saturn",
-1
-]
-},
-{
-"in_house": [
-"Jupiter",
-1
-]
-}
-]
-}
-]
-},
-{
-"all": [
-{
-"lagna_kind": "movable"
-},
-{
-"any": [
-{
-"in_house": [
-"Sun",
-1
-]
-},
-{
-"in_house": [
-"Jupiter",
-1
-]
-}
-]
-}
-]
-}
-]
-},
-"verdict": "key",
-"value": "enemy_halts_or_arrives",
-"weight": 0.5,
-"advisable": false
-},
-"shatpanchasika_2_15": {
-"domain": "method",
-"maps_to": "engine/prashna.py",
-"status": "partial",
-"topic": "return time: houses from lagna to strongest planet equals months",
-"advisable": true
-},
-"shatpanchasika_2_16": {
-"domain": "method",
-"maps_to": "engine/prashna.py",
-"status": "partial",
-"topic": "return months multiplier by navamsa type of strongest planet: movable x1, fixed x2, dual x3",
-"advisable": true
-},
-"shatpanchasika_2_17": {
-"domain": "method",
-"maps_to": "engine/prashna.py",
-"status": "partial",
-"topic": "return when lord of 7th from query lagna turns retrograde (other teachers)",
-"advisable": true
-},
-"shatpanchasika_2_18": {
-"domain": "method",
-"maps_to": "engine/prashna.py",
-"status": "partial",
-"topic": "enemy arrives in days equal to Moon sign distance from lagna if no planet between",
-"advisable": true
-},
-"shatpanchasika_3_1": {
-"domain": "prashna",
-"qtype": "court_case",
-"cond": {
-"any": [
-{
-"all": [
-{
-"benefic_in": 10
-},
-{
-"benefic_in": 1
-},
-{
-"benefic_in": 7
-}
-]
-},
-{
-"all": [
-{
-"in_house": [
-"Mars",
-9
-]
-},
-{
-"in_house": [
-"Saturn",
-9
-]
-}
-]
-},
-{
-"all": [
-{
-"in_house": [
-"Mercury",
-9
-]
-},
-{
-"in_house": [
-"Jupiter",
-9
-]
-},
-{
-"in_house": [
-"Venus",
-9
-]
-}
-]
-}
-]
-},
-"verdict": "key",
-"value": "ruler_wins_or_loses",
-"weight": 0.5,
-"advisable": false
-},
-"shatpanchasika_3_2": {
-"domain": "prashna",
-"qtype": "court_case",
-"cond": {
-"any": [
-{
-"malefic_in": 12
-},
-{
-"malefic_in": 10
-},
-{
-"malefic_in": 11
-}
-]
-},
-"verdict": "key",
-"value": "attackers_succeed",
-"weight": 0.5,
-"advisable": false
-},
-"shatpanchasika_3_3": {
-"domain": "prashna",
-"qtype": "court_case",
-"cond": {
-"any": [
-{
-"all": [
-{
-"any": [
-{
-"benefic_in": 1
-},
-{
-"benefic_in": 12
-},
-{
-"benefic_in": 11
-}
-]
-},
-{
-"any": [
-{
-"lagna": "Libra"
-},
-{
-"lagna": "Virgo"
-},
-{
-"lagna": "Gemini"
-},
-{
-"lagna": "Aquarius"
-}
-]
-}
-]
-},
-{
-"any": [
-{
-"in_sign": [
-"Mars",
-"Gemini"
-]
-},
-{
-"in_sign": [
-"Mars",
-"Virgo"
-]
-},
-{
-"in_sign": [
-"Mars",
-"Sagittarius"
-]
-},
-{
-"in_sign": [
-"Mars",
-"Pisces"
-]
-}
-]
-}
-]
-},
-"verdict": "key",
-"value": "peace_or_continued_fighting",
-"weight": 0.5,
-"advisable": false
-},
-"shatpanchasika_3_4": {
-"domain": "prashna",
-"qtype": "court_case",
-"cond": {
-"any": [
-{
-"all": [
-{
-"any": [
-{
-"benefic_in": 1
-},
-{
-"benefic_in": 4
-},
-{
-"benefic_in": 7
-},
-{
-"benefic_in": 10
-}
-]
-},
-{
-"any": [
-{
-"lagna": "Libra"
-},
-{
-"lagna": "Virgo"
-},
-{
-"lagna": "Gemini"
-},
-{
-"lagna": "Aquarius"
-}
-]
-}
-]
-},
-{
-"any": [
-{
-"malefic_in": 1
-},
-{
-"malefic_in": 4
-},
-{
-"malefic_in": 7
-},
-{
-"malefic_in": 10
-}
-]
-}
-]
-},
-"verdict": "key",
-"value": "peace_or_war_goes_on",
-"weight": 0.5,
-"advisable": false
-},
-"shatpanchasika_3_5": {
-"domain": "prashna",
-"qtype": "traveller_return",
-"cond": {
-"any": [
-{
-"in_house": [
-"Jupiter",
-2
-]
-},
-{
-"in_house": [
-"Jupiter",
-3
-]
-},
-{
-"in_house": [
-"Venus",
-2
-]
-},
-{
-"in_house": [
-"Venus",
-3
-]
-}
-]
-},
-"verdict": "timing",
-"value": "returns_very_soon",
-"weight": 1.0,
-"advisable": true
-},
-"shatpanchasika_4_1": {
-"domain": "prashna",
-"qtype": "any",
-"cond": {
-"all": [
-{
-"any": [
-{
-"benefic_in": 1
-},
-{
-"benefic_in": 4
-},
-{
-"benefic_in": 7
-},
-{
-"benefic_in": 10
-},
-{
-"benefic_in": 5
-},
-{
-"benefic_in": 9
-}
-]
-},
-{
-"no_malefic_in": 8
-}
-]
-},
-"verdict": "yes",
-"value": "wishes_fulfilled",
-"weight": 0.5,
-"advisable": true,
-"note": "malefics outside kendras not fully tested"
-},
-"shatpanchasika_4_2": {
-"domain": "prashna",
-"qtype": "business_deal",
-"cond": {
-"any": [
-{
-"benefic_in": 3
-},
-{
-"benefic_in": 5
-},
-{
-"benefic_in": 11
-},
-{
-"benefic_in": 7
-}
-]
-},
-"verdict": "yes",
-"value": "gain_advances",
-"weight": 0.5,
-"advisable": true
-},
-"shatpanchasika_4_3": {
-"domain": "prashna",
-"qtype": "job",
-"cond": {
-"any": [
-{
-"any": [
-{
-"benefic_in": 10
-},
-{
-"benefic_in": 7
-}
-]
-},
-{
-"any": [
-{
-"benefic_in": 2
-},
-{
-"benefic_in": 5
-},
-{
-"benefic_in": 1
-}
-]
-}
-]
-},
-"verdict": "yes",
-"value": "post_honour_wealth",
-"weight": 0.5,
-"advisable": true
-},
-"shatpanchasika_4_4": {
-"domain": "prashna",
-"qtype": "any",
-"cond": {
-"any": [
-{
-"in_house": [
-"Moon",
-10
-]
-},
-{
-"in_house": [
-"Moon",
-1
-]
-}
-]
-},
-"verdict": "key",
-"value": "moon_10_good_moon_1_no_good",
-"weight": 0.5,
-"advisable": true
-},
-"shatpanchasika_4_6": {
-"domain": "prashna",
-"qtype": "business_deal",
-"cond": {
-"any": [
-{
-"malefic_in": 1
-},
-{
-"malefic_in": 3
-},
-{
-"malefic_in": 9
-},
-{
-"malefic_in": 5
-},
-{
-"malefic_in": 8
-}
-]
-},
-"verdict": "no",
-"value": "failure_loss",
-"weight": 0.5,
-"advisable": false
-},
-"shatpanchasika_4_7": {
-"domain": "prashna",
-"qtype": "general",
-"cond": {
-"all": [
-{
-"any": [
-{
-"benefic_in": 1
-},
-{
-"benefic_in": 7
-},
-{
-"benefic_in": 8
-},
-{
-"benefic_in": 5
-}
-]
-},
-{
-"any": [
-{
-"in_house": [
-"Moon",
-3
-]
-},
-{
-"in_house": [
-"Moon",
-6
-]
-},
-{
-"in_house": [
-"Moon",
-10
-]
-},
-{
-"in_house": [
-"Moon",
-11
-]
-}
-]
-}
-]
-},
-"verdict": "yes",
-"value": "sick_recovers",
-"weight": 0.5,
-"advisable": false
-},
-"shatpanchasika_5_1": {
-"domain": "prashna",
-"qtype": "traveller_return",
-"cond": {
-"any": [
-{
-"in_house": [
-"Jupiter",
-5
-]
-},
-{
-"in_house": [
-"Jupiter",
-2
-]
-},
-{
-"in_house": [
-"Jupiter",
-3
-]
-},
-{
-"in_house": [
-"Venus",
-5
-]
-},
-{
-"in_house": [
-"Venus",
-2
-]
-},
-{
-"in_house": [
-"Venus",
-3
-]
-},
-{
-"in_house": [
-"Mercury",
-5
-]
-},
-{
-"in_house": [
-"Mercury",
-2
-]
-},
-{
-"in_house": [
-"Mercury",
-3
-]
-}
-]
-},
-"verdict": "timing",
-"value": "early_return",
-"weight": 0.5,
-"advisable": true
-},
-"shatpanchasika_5_2": {
-"domain": "prashna",
-"qtype": "traveller_return",
-"cond": {
-"any": [
-{
-"all": [
-{
-"any": [
-{
-"in_house": [
-"Jupiter",
-6
-]
-},
-{
-"in_house": [
-"Jupiter",
-7
-]
-},
-{
-"in_house": [
-"Venus",
-6
-]
-},
-{
-"in_house": [
-"Venus",
-7
-]
-},
-{
-"in_house": [
-"Mercury",
-6
-]
-},
-{
-"in_house": [
-"Mercury",
-7
-]
-},
-{
-"in_house": [
-"Sun",
-6
-]
-},
-{
-"in_house": [
-"Sun",
-7
-]
-},
-{
-"in_house": [
-"Mars",
-6
-]
-},
-{
-"in_house": [
-"Mars",
-7
-]
-},
-{
-"in_house": [
-"Saturn",
-6
-]
-},
-{
-"in_house": [
-"Saturn",
-7
-]
-},
-{
-"in_house": [
-"Moon",
-6
-]
-},
-{
-"in_house": [
-"Moon",
-7
-]
-}
-]
-},
-{
-"any": [
-{
-"in_house": [
-"Jupiter",
-1
-]
-},
-{
-"in_house": [
-"Jupiter",
-4
-]
-},
-{
-"in_house": [
-"Jupiter",
-7
-]
-},
-{
-"in_house": [
-"Jupiter",
-10
-]
-}
-]
-}
-]
-},
-{
-"any": [
-{
-"in_house": [
-"Mercury",
-1
-]
-},
-{
-"in_house": [
-"Mercury",
-5
-]
-},
-{
-"in_house": [
-"Mercury",
-9
-]
-},
-{
-"in_house": [
-"Venus",
-1
-]
-},
-{
-"in_house": [
-"Venus",
-5
-]
-},
-{
-"in_house": [
-"Venus",
-9
-]
-}
-]
-}
-]
-},
-"verdict": "yes",
-"value": "returns_soon",
-"weight": 0.5,
-"advisable": true
-},
-"shatpanchasika_5_3": {
-"domain": "prashna",
-"qtype": "traveller_return",
-"cond": {
-"all": [
-{
-"in_house": [
-"Moon",
-8
-]
-},
-{
-"no_malefic_in": 1
-},
-{
-"no_malefic_in": 4
-},
-{
-"no_malefic_in": 7
-},
-{
-"no_malefic_in": 10
-}
-]
-},
-"verdict": "yes",
-"value": "returns_safely",
-"weight": 1.0,
-"advisable": true
-},
-"shatpanchasika_5_4": {
-"domain": "prashna",
-"qtype": "missing_person",
-"cond": {
-"any": [
-{
-"malefic_in": 6
-},
-{
-"any": [
-{
-"malefic_in": 1
-},
-{
-"malefic_in": 4
-},
-{
-"malefic_in": 7
-},
-{
-"malefic_in": 10
-}
-]
-}
-]
-},
-"verdict": "no",
-"value": "lost_dead_or_waylaid",
-"weight": 0.5,
-"advisable": false
-},
-"shatpanchasika_5_5": {
-"domain": "prashna",
-"qtype": "traveller_return",
-"cond": {
-"all": [
-{
-"malefic_in": 3
-},
-{
-"not": {
-"any": [
-{
-"house_aspected_by_benefic": 3
-}
-]
-}
-}
-]
-},
-"verdict": "key",
-"value": "moved_to_other_country",
-"weight": 1.0,
-"advisable": true
-},
-"shatpanchasika_5_6": {
-"domain": "method",
-"maps_to": "engine/prashna.py",
-"status": "partial",
-"topic": "days to return: count from lagna to first sign holding direct planet times 12; retrograde count as is",
-"advisable": true
-},
-"shatpanchasika_6_1": {
-"domain": "prashna",
-"qtype": "lost_item",
-"cond": {
-"any": [
-{
-"lagna": "Taurus"
-},
-{
-"lagna": "Leo"
-},
-{
-"lagna": "Scorpio"
-},
-{
-"lagna": "Aquarius"
-}
-]
-},
-"verdict": "key",
-"value": "taken_by_own_circle",
-"weight": 0.5,
-"advisable": false,
-"note": "fixed navamsa and vargottama branches not tested"
-},
-"shatpanchasika_6_2": {
-"domain": "method",
-"maps_to": "engine/prashna.py",
-"status": "not_built",
-"topic": "article location by lagna decanate: near door, middle of house, backyard",
-"advisable": true
-},
-"shatpanchasika_6_3": {
-"domain": "prashna",
-"qtype": "lost_item",
-"cond": {
-"any": [
-{
-"moon_in": 1
-},
-{
-"head_rising": true
-}
-]
-},
-"verdict": "yes",
-"value": "property_recovered",
-"weight": 0.5,
-"advisable": true,
-"note": "full Moon, benefic occupancy and strong benefic in 11th partly tested"
-},
-"shatpanchasika_6_4": {
-"domain": "method",
-"maps_to": "engine/prashna.py",
-"status": "partial",
-"topic": "direction of lost property from strongest planet in a kendra else lagna sign direction",
-"advisable": true
-},
-"shatpanchasika_6_5": {
-"domain": "method",
-"maps_to": "engine/prashna.py",
-"status": "not_built",
-"topic": "distance in yojanas from navamsas past first or middle navamsa of lagna sign",
-"advisable": true
-},
-"shatpanchasika_6_6": {
-"domain": "method",
-"maps_to": "engine/prashna.py",
-"status": "not_built",
-"topic": "details of theft read from rising navamsa, decanate, sign and lagna lord",
-"advisable": true
-},
-"shatpanchasika_7_1": {
-"domain": "prashna",
-"qtype": "general",
-"cond": {
-"any": [
-{
-"in_house": [
-"Saturn",
-1
-]
-},
-{
-"in_house": [
-"Saturn",
-3
-]
-},
-{
-"in_house": [
-"Saturn",
-5
-]
-},
-{
-"in_house": [
-"Saturn",
-7
-]
-},
-{
-"in_house": [
-"Saturn",
-9
-]
-},
-{
-"in_house": [
-"Saturn",
-11
-]
-}
-]
-},
-"verdict": "key",
-"value": "boy_born",
-"weight": 1.0,
-"advisable": false
-},
-"shatpanchasika_7_2": {
-"domain": "prashna",
-"qtype": "marriage",
-"cond": {
-"any": [
-{
-"in_house": [
-"Saturn",
-2
-]
-},
-{
-"in_house": [
-"Saturn",
-4
-]
-},
-{
-"in_house": [
-"Saturn",
-6
-]
-},
-{
-"in_house": [
-"Saturn",
-8
-]
-},
-{
-"in_house": [
-"Saturn",
-10
-]
-},
-{
-"in_house": [
-"Saturn",
-12
-]
-}
-]
-},
-"verdict": "yes",
-"value": "bride_gained",
-"weight": 1.0,
-"advisable": true
-},
-"shatpanchasika_7_4": {
-"domain": "prashna",
-"qtype": "general",
-"cond": {
-"any": [
-{
-"all": [
-{
-"from_planet": [
-"Venus",
-"Moon",
-7
-]
-},
-{
-"from_planet": [
-"Saturn",
-"Sun",
-7
-]
-}
-]
-},
-{
-"all": [
-{
-"in_house": [
-"Venus",
-4
-]
-},
-{
-"in_house": [
-"Saturn",
-8
-]
-}
-]
-},
-{
-"all": [
-{
-"in_house": [
-"Venus",
-8
-]
-},
-{
-"in_house": [
-"Saturn",
-4
-]
-}
-]
-},
-{
-"all": [
-{
-"any": [
-{
-"in_house": [
-"Venus",
-2
-]
-},
-{
-"in_house": [
-"Venus",
-3
-]
-}
-]
-},
-{
-"any": [
-{
-"in_house": [
-"Saturn",
-2
-]
-},
-{
-"in_house": [
-"Saturn",
-3
-]
-}
-]
-}
-]
-}
-]
-},
-"verdict": "key",
-"value": "rain_comes",
-"weight": 0.5,
-"advisable": true,
-"note": "only valid in rainy season"
-},
-"shatpanchasika_7_5": {
-"domain": "prashna",
-"qtype": "general",
-"cond": {
-"any": [
-{
-"all": [
-{
-"any": [
-{
-"benefic_in": 3
-},
-{
-"benefic_in": 2
-},
-{
-"benefic_in": 1
-},
-{
-"benefic_in": 4
-},
-{
-"benefic_in": 7
-},
-{
-"benefic_in": 10
-}
-]
-},
-{
-"paksha": "shukla"
-}
-]
-},
-{
-"any": [
-{
-"in_sign": [
-"Moon",
-"Cancer"
-]
-},
-{
-"in_sign": [
-"Moon",
-"Scorpio"
-]
-},
-{
-"in_sign": [
-"Moon",
-"Pisces"
-]
-}
-]
-}
-]
-},
-"verdict": "key",
-"value": "rain",
-"weight": 0.5,
-"advisable": true,
-"note": "watery sign test approximated by Moon in a watery sign"
-},
-"shatpanchasika_7_6": {
-"domain": "prashna",
-"qtype": "general",
-"cond": {
-"in_house": [
-"Mercury",
-1
-]
-},
-"verdict": "key",
-"value": "woman_pregnant",
-"weight": 0.5,
-"advisable": false,
-"note": "sex-of-child part needs rising varga gender and aspects; only pregnancy clause coded"
-},
-"shatpanchasika_7_7": {
-"domain": "method",
-"maps_to": "engine/prashna.py",
-"status": "not_built",
-"topic": "age of person asked about from planet joining or aspecting lagna",
-"advisable": true
-},
-"shatpanchasika_7_8": {
-"domain": "method",
-"maps_to": "unmapped",
-"status": "reference",
-"topic": "whom the querist thinks of by planet house: 1 close, 3 brothers, 5 children, 4 mother, 6 enemy, 7 wife, 9 pious, 10 teacher",
-"advisable": true
-},
-"shatpanchasika_7_9": {
-"domain": "method",
-"maps_to": "engine/prashna.py",
-"status": "not_built",
-"topic": "querist himself, friend or enemy by relation of lagna occupant to rising navamsa lord",
-"advisable": true
-},
-"shatpanchasika_7_10": {
-"domain": "method",
-"maps_to": "engine/prashna.py",
-"status": "not_built",
-"topic": "abroad query: movable lagna with movable navamsa 6th to 9th; planet just left 7th direct returns",
-"advisable": true
-},
-"shatpanchasika_7_11": {
-"domain": "prashna",
-"qtype": "general",
-"cond": {
-"any": [
-{
-"in_house": [
-"Sun",
-7
-]
-},
-{
-"in_house": [
-"Venus",
-7
-]
-},
-{
-"in_house": [
-"Mars",
-7
-]
-},
-{
-"in_house": [
-"Jupiter",
-7
-]
-},
-{
-"in_house": [
-"Mercury",
-7
-]
-},
-{
-"in_house": [
-"Moon",
-7
-]
-},
-{
-"in_house": [
-"Saturn",
-7
-]
-}
-]
-},
-"verdict": "key",
-"value": "woman_type_by_7th_planet",
-"weight": 0.3,
-"advisable": false,
-"note": "identity of woman by occupant; read from text"
-}
-}
+ "file": "shatpanchasika",
+ "coder": "auto_code",
+ "entries": {
+  "shatpanchasika_1_1": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "invocation and aim",
+   "data": "Prithuyasas, son of Varahamihira, bows to the Sun and writes a brief prashna work for the good of others, to judge success, failure, gain and loss from planets and lagna at a query."
+  },
+  "shatpanchasika_1_8": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "object in the querist's mind",
+   "data": "In an odd sign the nine navamsas run mineral, plant, animal, three times over; in an even sign the order is reversed. The rising navamsa shows what the query is about."
+  },
+  "shatpanchasika_1_2": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "kendras in a query: 1 loss/shift, 4 gain, 10 going away, 7 return",
+   "advisable": true
+  },
+  "shatpanchasika_1_3": {
+   "domain": "prashna",
+   "qtype": "traveller_return",
+   "cond": {
+    "any": [
+     {
+      "benefic_in": 4
+     },
+     {
+      "malefic_in": 4
+     }
+    ]
+   },
+   "verdict": "timing",
+   "value": "return_when_planet_enters_4th",
+   "weight": 0.5,
+   "advisable": true,
+   "note": "transit of a planet into the 4th from query lagna is the trigger; natal placement approximates"
+  },
+  "shatpanchasika_1_4": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": {
+    "any": [
+     {
+      "benefic_in": 1
+     },
+     {
+      "house_aspected_by_benefic": 1
+     }
+    ]
+   },
+   "verdict": "yes",
+   "value": "house_prospers",
+   "weight": 0.5,
+   "advisable": true,
+   "note": "applies to any bhava; lagna used as the sample house"
+  },
+  "shatpanchasika_1_5": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": {
+    "any": [
+     {
+      "any": [
+       {
+        "benefic_in": 1
+       }
+      ]
+     },
+     {
+      "head_rising": true
+     }
+    ]
+   },
+   "verdict": "yes",
+   "value": "success",
+   "weight": 1.0,
+   "advisable": true,
+   "note": "benefic navamsa rising not tested"
+  },
+  "shatpanchasika_1_6": {
+   "domain": "prashna",
+   "qtype": "lost_item",
+   "cond": {
+    "all": [
+     {
+      "moon_in": 1
+     },
+     {
+      "aspected_by": [
+       "Moon",
+       "Jupiter"
+      ]
+     }
+    ]
+   },
+   "verdict": "yes",
+   "value": "article_restored",
+   "weight": 0.5,
+   "advisable": true,
+   "note": "full Moon test not included; also Venus aspect or strong benefic in 11th"
+  },
+  "shatpanchasika_1_7": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "not_built",
+   "topic": "object in mind by navamsa lordship: own navamsa aspecting own navamsa mineral, other jeeva, moola",
+   "advisable": true
+  },
+  "shatpanchasika_2_1": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": {
+    "any": [
+     {
+      "lagna": "Taurus"
+     },
+     {
+      "lagna": "Leo"
+     },
+     {
+      "lagna": "Scorpio"
+     },
+     {
+      "lagna": "Aquarius"
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "position_gained_no_movement",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "shatpanchasika_2_2": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": {
+    "any": [
+     {
+      "lagna": "Aries"
+     },
+     {
+      "lagna": "Cancer"
+     },
+     {
+      "lagna": "Libra"
+     },
+     {
+      "lagna": "Capricorn"
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "much_moving_loss_possible",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "shatpanchasika_2_3": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": {
+    "any": [
+     {
+      "aspected_by": [
+       "Moon",
+       "Jupiter"
+      ]
+     },
+     {
+      "aspected_by": [
+       "Moon",
+       "Venus"
+      ]
+     },
+     {
+      "house_aspected_by_benefic": 1
+     }
+    ]
+   },
+   "verdict": "yes",
+   "value": "success",
+   "weight": 0.5,
+   "advisable": true,
+   "note": "benefic aspect on lagna or Moon"
+  },
+  "shatpanchasika_2_4": {
+   "domain": "prashna",
+   "qtype": "court_case",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "malefic_in": 5
+       },
+       {
+        "malefic_in": 6
+       }
+      ]
+     },
+     {
+      "malefic_in": 4
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "enemy_turns_back",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "shatpanchasika_2_5": {
+   "domain": "prashna",
+   "qtype": "court_case",
+   "cond": {
+    "any": [
+     {
+      "lagna": "Sagittarius"
+     },
+     {
+      "lagna": "Leo"
+     },
+     {
+      "lagna": "Scorpio"
+     },
+     {
+      "lagna": "Aries"
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "enemy_defeated",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "shatpanchasika_2_6": {
+   "domain": "prashna",
+   "qtype": "travel",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "lagna_kind": "movable"
+       },
+       {
+        "any": [
+         {
+          "benefic_in": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "lagna_kind": "fixed"
+     }
+    ]
+   },
+   "verdict": "yes",
+   "value": "setting_out_success",
+   "weight": 0.5,
+   "advisable": true,
+   "note": "malefic in movable lagna harm and fixed-lagna-with-malefic noted in text"
+  },
+  "shatpanchasika_2_7": {
+   "domain": "prashna",
+   "qtype": "court_case",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "lagna_kind": "movable"
+       },
+       {
+        "any": [
+         {
+          "in_sign": [
+           "Moon",
+           "Taurus"
+          ]
+         },
+         {
+          "in_sign": [
+           "Moon",
+           "Leo"
+          ]
+         },
+         {
+          "in_sign": [
+           "Moon",
+           "Scorpio"
+          ]
+         },
+         {
+          "in_sign": [
+           "Moon",
+           "Aquarius"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "lagna_kind": "fixed"
+       },
+       {
+        "any": [
+         {
+          "in_sign": [
+           "Moon",
+           "Aries"
+          ]
+         },
+         {
+          "in_sign": [
+           "Moon",
+           "Cancer"
+          ]
+         },
+         {
+          "in_sign": [
+           "Moon",
+           "Libra"
+          ]
+         },
+         {
+          "in_sign": [
+           "Moon",
+           "Capricorn"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "enemy_will_not_or_will_come",
+   "weight": 0.5,
+   "advisable": false,
+   "note": "first branch enemy will not come, second he will come"
+  },
+  "shatpanchasika_2_8": {
+   "domain": "prashna",
+   "qtype": "court_case",
+   "cond": {
+    "all": [
+     {
+      "lagna_kind": "fixed"
+     },
+     {
+      "any": [
+       {
+        "in_sign": [
+         "Moon",
+         "Gemini"
+        ]
+       },
+       {
+        "in_sign": [
+         "Moon",
+         "Virgo"
+        ]
+       },
+       {
+        "in_sign": [
+         "Moon",
+         "Sagittarius"
+        ]
+       },
+       {
+        "in_sign": [
+         "Moon",
+         "Pisces"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "enemy_goes_back",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "shatpanchasika_2_9": {
+   "domain": "prashna",
+   "qtype": "court_case",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "any": [
+         {
+          "in_sign": [
+           "Moon",
+           "Aries"
+          ]
+         },
+         {
+          "in_sign": [
+           "Moon",
+           "Cancer"
+          ]
+         },
+         {
+          "in_sign": [
+           "Moon",
+           "Libra"
+          ]
+         },
+         {
+          "in_sign": [
+           "Moon",
+           "Capricorn"
+          ]
+         }
+        ]
+       },
+       {
+        "lagna_kind": "dual"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "lagna_kind": "movable"
+       },
+       {
+        "any": [
+         {
+          "in_sign": [
+           "Moon",
+           "Gemini"
+          ]
+         },
+         {
+          "in_sign": [
+           "Moon",
+           "Virgo"
+          ]
+         },
+         {
+          "in_sign": [
+           "Moon",
+           "Sagittarius"
+          ]
+         },
+         {
+          "in_sign": [
+           "Moon",
+           "Pisces"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "aspected_by": [
+           "Moon",
+           "Mars"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Moon",
+           "Saturn"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "enemy_turns_back_or_clash",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "shatpanchasika_2_10": {
+   "domain": "prashna",
+   "qtype": "travel",
+   "cond": {
+    "all": [
+     {
+      "lagna_kind": "movable"
+     },
+     {
+      "any": [
+       {
+        "in_house": [
+         "Sun",
+         1
+        ]
+       },
+       {
+        "in_house": [
+         "Saturn",
+         1
+        ]
+       },
+       {
+        "in_house": [
+         "Mercury",
+         1
+        ]
+       },
+       {
+        "in_house": [
+         "Venus",
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "timing",
+   "value": "quick_march",
+   "weight": 0.5,
+   "advisable": false,
+   "note": "retrograde exception not tested"
+  },
+  "shatpanchasika_2_11": {
+   "domain": "prashna",
+   "qtype": "court_case",
+   "cond": {
+    "all": [
+     {
+      "lagna_kind": "fixed"
+     },
+     {
+      "aspected_by": [
+       "Moon",
+       "Jupiter"
+      ]
+     },
+     {
+      "aspected_by": [
+       "Moon",
+       "Saturn"
+      ]
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "no_verdict_on_enemy",
+   "weight": 0.3,
+   "advisable": false,
+   "note": "Moon used as proxy for lagna aspect; follow-on malefic placements read in text"
+  },
+  "shatpanchasika_2_12": {
+   "domain": "prashna",
+   "qtype": "court_case",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "in_house": [
+         "Sun",
+         4
+        ]
+       },
+       {
+        "in_house": [
+         "Moon",
+         4
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Mercury",
+         4
+        ]
+       },
+       {
+        "in_house": [
+         "Jupiter",
+         4
+        ]
+       },
+       {
+        "in_house": [
+         "Venus",
+         4
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "army_not_or_soon_arrives",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "shatpanchasika_2_13": {
+   "domain": "prashna",
+   "qtype": "court_case",
+   "cond": {
+    "any": [
+     {
+      "lagna": "Aries"
+     },
+     {
+      "lagna": "Sagittarius"
+     },
+     {
+      "lagna": "Leo"
+     },
+     {
+      "lagna": "Taurus"
+     },
+     {
+      "lagna": "Capricorn"
+     },
+     {
+      "lagna": "Virgo"
+     },
+     {
+      "lagna": "Taurus"
+     },
+     {
+      "lagna": "Aquarius"
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "enemy_retreats",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "shatpanchasika_2_14": {
+   "domain": "prashna",
+   "qtype": "court_case",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "lagna_kind": "fixed"
+       },
+       {
+        "any": [
+         {
+          "in_house": [
+           "Saturn",
+           1
+          ]
+         },
+         {
+          "in_house": [
+           "Jupiter",
+           1
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "lagna_kind": "movable"
+       },
+       {
+        "any": [
+         {
+          "in_house": [
+           "Sun",
+           1
+          ]
+         },
+         {
+          "in_house": [
+           "Jupiter",
+           1
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "enemy_halts_or_arrives",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "shatpanchasika_2_15": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "partial",
+   "topic": "return time: houses from lagna to strongest planet equals months",
+   "advisable": true
+  },
+  "shatpanchasika_2_16": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "partial",
+   "topic": "return months multiplier by navamsa type of strongest planet: movable x1, fixed x2, dual x3",
+   "advisable": true
+  },
+  "shatpanchasika_2_17": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "partial",
+   "topic": "return when lord of 7th from query lagna turns retrograde (other teachers)",
+   "advisable": true
+  },
+  "shatpanchasika_2_18": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "partial",
+   "topic": "enemy arrives in days equal to Moon sign distance from lagna if no planet between",
+   "advisable": true
+  },
+  "shatpanchasika_3_1": {
+   "domain": "prashna",
+   "qtype": "court_case",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "benefic_in": 10
+       },
+       {
+        "benefic_in": 1
+       },
+       {
+        "benefic_in": 7
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Mars",
+         9
+        ]
+       },
+       {
+        "in_house": [
+         "Saturn",
+         9
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Mercury",
+         9
+        ]
+       },
+       {
+        "in_house": [
+         "Jupiter",
+         9
+        ]
+       },
+       {
+        "in_house": [
+         "Venus",
+         9
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "ruler_wins_or_loses",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "shatpanchasika_3_2": {
+   "domain": "prashna",
+   "qtype": "court_case",
+   "cond": {
+    "any": [
+     {
+      "malefic_in": 12
+     },
+     {
+      "malefic_in": 10
+     },
+     {
+      "malefic_in": 11
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "attackers_succeed",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "shatpanchasika_3_3": {
+   "domain": "prashna",
+   "qtype": "court_case",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "any": [
+         {
+          "benefic_in": 1
+         },
+         {
+          "benefic_in": 12
+         },
+         {
+          "benefic_in": 11
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "lagna": "Libra"
+         },
+         {
+          "lagna": "Virgo"
+         },
+         {
+          "lagna": "Gemini"
+         },
+         {
+          "lagna": "Aquarius"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "in_sign": [
+         "Mars",
+         "Gemini"
+        ]
+       },
+       {
+        "in_sign": [
+         "Mars",
+         "Virgo"
+        ]
+       },
+       {
+        "in_sign": [
+         "Mars",
+         "Sagittarius"
+        ]
+       },
+       {
+        "in_sign": [
+         "Mars",
+         "Pisces"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "peace_or_continued_fighting",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "shatpanchasika_3_4": {
+   "domain": "prashna",
+   "qtype": "court_case",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "any": [
+         {
+          "benefic_in": 1
+         },
+         {
+          "benefic_in": 4
+         },
+         {
+          "benefic_in": 7
+         },
+         {
+          "benefic_in": 10
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "lagna": "Libra"
+         },
+         {
+          "lagna": "Virgo"
+         },
+         {
+          "lagna": "Gemini"
+         },
+         {
+          "lagna": "Aquarius"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "malefic_in": 1
+       },
+       {
+        "malefic_in": 4
+       },
+       {
+        "malefic_in": 7
+       },
+       {
+        "malefic_in": 10
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "peace_or_war_goes_on",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "shatpanchasika_3_5": {
+   "domain": "prashna",
+   "qtype": "traveller_return",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Jupiter",
+       2
+      ]
+     },
+     {
+      "in_house": [
+       "Jupiter",
+       3
+      ]
+     },
+     {
+      "in_house": [
+       "Venus",
+       2
+      ]
+     },
+     {
+      "in_house": [
+       "Venus",
+       3
+      ]
+     }
+    ]
+   },
+   "verdict": "timing",
+   "value": "returns_very_soon",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "shatpanchasika_4_1": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "benefic_in": 1
+       },
+       {
+        "benefic_in": 4
+       },
+       {
+        "benefic_in": 7
+       },
+       {
+        "benefic_in": 10
+       },
+       {
+        "benefic_in": 5
+       },
+       {
+        "benefic_in": 9
+       }
+      ]
+     },
+     {
+      "no_malefic_in": 8
+     }
+    ]
+   },
+   "verdict": "yes",
+   "value": "wishes_fulfilled",
+   "weight": 0.5,
+   "advisable": true,
+   "note": "malefics outside kendras not fully tested"
+  },
+  "shatpanchasika_4_2": {
+   "domain": "prashna",
+   "qtype": "business_deal",
+   "cond": {
+    "any": [
+     {
+      "benefic_in": 3
+     },
+     {
+      "benefic_in": 5
+     },
+     {
+      "benefic_in": 11
+     },
+     {
+      "benefic_in": 7
+     }
+    ]
+   },
+   "verdict": "yes",
+   "value": "gain_advances",
+   "weight": 0.5,
+   "advisable": true
+  },
+  "shatpanchasika_4_3": {
+   "domain": "prashna",
+   "qtype": "job",
+   "cond": {
+    "any": [
+     {
+      "any": [
+       {
+        "benefic_in": 10
+       },
+       {
+        "benefic_in": 7
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "benefic_in": 2
+       },
+       {
+        "benefic_in": 5
+       },
+       {
+        "benefic_in": 1
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "yes",
+   "value": "post_honour_wealth",
+   "weight": 0.5,
+   "advisable": true
+  },
+  "shatpanchasika_4_4": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Moon",
+       10
+      ]
+     },
+     {
+      "in_house": [
+       "Moon",
+       1
+      ]
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "moon_10_good_moon_1_no_good",
+   "weight": 0.5,
+   "advisable": true
+  },
+  "shatpanchasika_4_6": {
+   "domain": "prashna",
+   "qtype": "business_deal",
+   "cond": {
+    "any": [
+     {
+      "malefic_in": 1
+     },
+     {
+      "malefic_in": 3
+     },
+     {
+      "malefic_in": 9
+     },
+     {
+      "malefic_in": 5
+     },
+     {
+      "malefic_in": 8
+     }
+    ]
+   },
+   "verdict": "no",
+   "value": "failure_loss",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "shatpanchasika_4_7": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "benefic_in": 1
+       },
+       {
+        "benefic_in": 7
+       },
+       {
+        "benefic_in": 8
+       },
+       {
+        "benefic_in": 5
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "in_house": [
+         "Moon",
+         3
+        ]
+       },
+       {
+        "in_house": [
+         "Moon",
+         6
+        ]
+       },
+       {
+        "in_house": [
+         "Moon",
+         10
+        ]
+       },
+       {
+        "in_house": [
+         "Moon",
+         11
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "yes",
+   "value": "sick_recovers",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "shatpanchasika_5_1": {
+   "domain": "prashna",
+   "qtype": "traveller_return",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Jupiter",
+       5
+      ]
+     },
+     {
+      "in_house": [
+       "Jupiter",
+       2
+      ]
+     },
+     {
+      "in_house": [
+       "Jupiter",
+       3
+      ]
+     },
+     {
+      "in_house": [
+       "Venus",
+       5
+      ]
+     },
+     {
+      "in_house": [
+       "Venus",
+       2
+      ]
+     },
+     {
+      "in_house": [
+       "Venus",
+       3
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       5
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       2
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       3
+      ]
+     }
+    ]
+   },
+   "verdict": "timing",
+   "value": "early_return",
+   "weight": 0.5,
+   "advisable": true
+  },
+  "shatpanchasika_5_2": {
+   "domain": "prashna",
+   "qtype": "traveller_return",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "any": [
+         {
+          "in_house": [
+           "Jupiter",
+           6
+          ]
+         },
+         {
+          "in_house": [
+           "Jupiter",
+           7
+          ]
+         },
+         {
+          "in_house": [
+           "Venus",
+           6
+          ]
+         },
+         {
+          "in_house": [
+           "Venus",
+           7
+          ]
+         },
+         {
+          "in_house": [
+           "Mercury",
+           6
+          ]
+         },
+         {
+          "in_house": [
+           "Mercury",
+           7
+          ]
+         },
+         {
+          "in_house": [
+           "Sun",
+           6
+          ]
+         },
+         {
+          "in_house": [
+           "Sun",
+           7
+          ]
+         },
+         {
+          "in_house": [
+           "Mars",
+           6
+          ]
+         },
+         {
+          "in_house": [
+           "Mars",
+           7
+          ]
+         },
+         {
+          "in_house": [
+           "Saturn",
+           6
+          ]
+         },
+         {
+          "in_house": [
+           "Saturn",
+           7
+          ]
+         },
+         {
+          "in_house": [
+           "Moon",
+           6
+          ]
+         },
+         {
+          "in_house": [
+           "Moon",
+           7
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "in_house": [
+           "Jupiter",
+           1
+          ]
+         },
+         {
+          "in_house": [
+           "Jupiter",
+           4
+          ]
+         },
+         {
+          "in_house": [
+           "Jupiter",
+           7
+          ]
+         },
+         {
+          "in_house": [
+           "Jupiter",
+           10
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "in_house": [
+         "Mercury",
+         1
+        ]
+       },
+       {
+        "in_house": [
+         "Mercury",
+         5
+        ]
+       },
+       {
+        "in_house": [
+         "Mercury",
+         9
+        ]
+       },
+       {
+        "in_house": [
+         "Venus",
+         1
+        ]
+       },
+       {
+        "in_house": [
+         "Venus",
+         5
+        ]
+       },
+       {
+        "in_house": [
+         "Venus",
+         9
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "yes",
+   "value": "returns_soon",
+   "weight": 0.5,
+   "advisable": true
+  },
+  "shatpanchasika_5_3": {
+   "domain": "prashna",
+   "qtype": "traveller_return",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Moon",
+       8
+      ]
+     },
+     {
+      "no_malefic_in": 1
+     },
+     {
+      "no_malefic_in": 4
+     },
+     {
+      "no_malefic_in": 7
+     },
+     {
+      "no_malefic_in": 10
+     }
+    ]
+   },
+   "verdict": "yes",
+   "value": "returns_safely",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "shatpanchasika_5_4": {
+   "domain": "prashna",
+   "qtype": "missing_person",
+   "cond": {
+    "any": [
+     {
+      "malefic_in": 6
+     },
+     {
+      "any": [
+       {
+        "malefic_in": 1
+       },
+       {
+        "malefic_in": 4
+       },
+       {
+        "malefic_in": 7
+       },
+       {
+        "malefic_in": 10
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "no",
+   "value": "lost_dead_or_waylaid",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "shatpanchasika_5_5": {
+   "domain": "prashna",
+   "qtype": "traveller_return",
+   "cond": {
+    "all": [
+     {
+      "malefic_in": 3
+     },
+     {
+      "not": {
+       "any": [
+        {
+         "house_aspected_by_benefic": 3
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "moved_to_other_country",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "shatpanchasika_5_6": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "partial",
+   "topic": "days to return: count from lagna to first sign holding direct planet times 12; retrograde count as is",
+   "advisable": true
+  },
+  "shatpanchasika_6_1": {
+   "domain": "prashna",
+   "qtype": "lost_item",
+   "cond": {
+    "any": [
+     {
+      "lagna": "Taurus"
+     },
+     {
+      "lagna": "Leo"
+     },
+     {
+      "lagna": "Scorpio"
+     },
+     {
+      "lagna": "Aquarius"
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "taken_by_own_circle",
+   "weight": 0.5,
+   "advisable": false,
+   "note": "fixed navamsa and vargottama branches not tested"
+  },
+  "shatpanchasika_6_2": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "not_built",
+   "topic": "article location by lagna decanate: near door, middle of house, backyard",
+   "advisable": true
+  },
+  "shatpanchasika_6_3": {
+   "domain": "prashna",
+   "qtype": "lost_item",
+   "cond": {
+    "any": [
+     {
+      "moon_in": 1
+     },
+     {
+      "head_rising": true
+     }
+    ]
+   },
+   "verdict": "yes",
+   "value": "property_recovered",
+   "weight": 0.5,
+   "advisable": true,
+   "note": "full Moon, benefic occupancy and strong benefic in 11th partly tested"
+  },
+  "shatpanchasika_6_4": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "partial",
+   "topic": "direction of lost property from strongest planet in a kendra else lagna sign direction",
+   "advisable": true
+  },
+  "shatpanchasika_6_5": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "not_built",
+   "topic": "distance in yojanas from navamsas past first or middle navamsa of lagna sign",
+   "advisable": true
+  },
+  "shatpanchasika_6_6": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "not_built",
+   "topic": "details of theft read from rising navamsa, decanate, sign and lagna lord",
+   "advisable": true
+  },
+  "shatpanchasika_7_1": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Saturn",
+       1
+      ]
+     },
+     {
+      "in_house": [
+       "Saturn",
+       3
+      ]
+     },
+     {
+      "in_house": [
+       "Saturn",
+       5
+      ]
+     },
+     {
+      "in_house": [
+       "Saturn",
+       7
+      ]
+     },
+     {
+      "in_house": [
+       "Saturn",
+       9
+      ]
+     },
+     {
+      "in_house": [
+       "Saturn",
+       11
+      ]
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "boy_born",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "shatpanchasika_7_2": {
+   "domain": "prashna",
+   "qtype": "marriage",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Saturn",
+       2
+      ]
+     },
+     {
+      "in_house": [
+       "Saturn",
+       4
+      ]
+     },
+     {
+      "in_house": [
+       "Saturn",
+       6
+      ]
+     },
+     {
+      "in_house": [
+       "Saturn",
+       8
+      ]
+     },
+     {
+      "in_house": [
+       "Saturn",
+       10
+      ]
+     },
+     {
+      "in_house": [
+       "Saturn",
+       12
+      ]
+     }
+    ]
+   },
+   "verdict": "yes",
+   "value": "bride_gained",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "shatpanchasika_7_4": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "from_planet": [
+         "Venus",
+         "Moon",
+         7
+        ]
+       },
+       {
+        "from_planet": [
+         "Saturn",
+         "Sun",
+         7
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Venus",
+         4
+        ]
+       },
+       {
+        "in_house": [
+         "Saturn",
+         8
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Venus",
+         8
+        ]
+       },
+       {
+        "in_house": [
+         "Saturn",
+         4
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "any": [
+         {
+          "in_house": [
+           "Venus",
+           2
+          ]
+         },
+         {
+          "in_house": [
+           "Venus",
+           3
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "in_house": [
+           "Saturn",
+           2
+          ]
+         },
+         {
+          "in_house": [
+           "Saturn",
+           3
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "rain_comes",
+   "weight": 0.5,
+   "advisable": true,
+   "note": "only valid in rainy season"
+  },
+  "shatpanchasika_7_5": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "any": [
+         {
+          "benefic_in": 3
+         },
+         {
+          "benefic_in": 2
+         },
+         {
+          "benefic_in": 1
+         },
+         {
+          "benefic_in": 4
+         },
+         {
+          "benefic_in": 7
+         },
+         {
+          "benefic_in": 10
+         }
+        ]
+       },
+       {
+        "paksha": "shukla"
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "in_sign": [
+         "Moon",
+         "Cancer"
+        ]
+       },
+       {
+        "in_sign": [
+         "Moon",
+         "Scorpio"
+        ]
+       },
+       {
+        "in_sign": [
+         "Moon",
+         "Pisces"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "rain",
+   "weight": 0.5,
+   "advisable": true,
+   "note": "watery sign test approximated by Moon in a watery sign"
+  },
+  "shatpanchasika_7_6": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": {
+    "in_house": [
+     "Mercury",
+     1
+    ]
+   },
+   "verdict": "key",
+   "value": "woman_pregnant",
+   "weight": 0.5,
+   "advisable": false,
+   "note": "sex-of-child part needs rising varga gender and aspects; only pregnancy clause coded"
+  },
+  "shatpanchasika_7_7": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "not_built",
+   "topic": "age of person asked about from planet joining or aspecting lagna",
+   "advisable": true
+  },
+  "shatpanchasika_7_8": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "whom the querist thinks of by planet house: 1 close, 3 brothers, 5 children, 4 mother, 6 enemy, 7 wife, 9 pious, 10 teacher",
+   "advisable": true
+  },
+  "shatpanchasika_7_9": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "not_built",
+   "topic": "querist himself, friend or enemy by relation of lagna occupant to rising navamsa lord",
+   "advisable": true
+  },
+  "shatpanchasika_7_10": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "not_built",
+   "topic": "abroad query: movable lagna with movable navamsa 6th to 9th; planet just left 7th direct returns",
+   "advisable": true
+  },
+  "shatpanchasika_7_11": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Sun",
+       7
+      ]
+     },
+     {
+      "in_house": [
+       "Venus",
+       7
+      ]
+     },
+     {
+      "in_house": [
+       "Mars",
+       7
+      ]
+     },
+     {
+      "in_house": [
+       "Jupiter",
+       7
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       7
+      ]
+     },
+     {
+      "in_house": [
+       "Moon",
+       7
+      ]
+     },
+     {
+      "in_house": [
+       "Saturn",
+       7
+      ]
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "woman_type_by_7th_planet",
+   "weight": 0.3,
+   "advisable": false,
+   "note": "identity of woman by occupant; read from text"
+  },
+  "shatpanchasika_4_5": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "in_house": [
+         "Moon",
+         2
+        ]
+       },
+       {
+        "in_house": [
+         "Moon",
+         7
+        ]
+       },
+       {
+        "in_house": [
+         "Moon",
+         10
+        ]
+       },
+       {
+        "in_house": [
+         "Moon",
+         11
+        ]
+       },
+       {
+        "in_house": [
+         "Moon",
+         6
+        ]
+       },
+       {
+        "in_house": [
+         "Moon",
+         3
+        ]
+       }
+      ]
+     },
+     {
+      "aspected_by": [
+       "Moon",
+       "Jupiter"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "gains_through_women",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "shatpanchasika_7_3#a": {
+   "domain": "prashna",
+   "qtype": "marriage",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "in_house": [
+         "Moon",
+         3
+        ]
+       },
+       {
+        "in_house": [
+         "Moon",
+         5
+        ]
+       },
+       {
+        "in_house": [
+         "Moon",
+         7
+        ]
+       },
+       {
+        "in_house": [
+         "Moon",
+         11
+        ]
+       },
+       {
+        "in_house": [
+         "Moon",
+         6
+        ]
+       }
+      ]
+     },
+     {
+      "aspected_by": [
+       "Moon",
+       "Jupiter"
+      ]
+     },
+     {
+      "aspected_by": [
+       "Moon",
+       "Sun"
+      ]
+     },
+     {
+      "aspected_by": [
+       "Moon",
+       "Mercury"
+      ]
+     }
+    ]
+   },
+   "verdict": "yes",
+   "value": "the marriage takes place",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "shatpanchasika_7_3#b": {
+   "domain": "prashna",
+   "qtype": "marriage",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "benefic_in": 5
+       },
+       {
+        "benefic_in": 9
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "benefic_in": 1
+       },
+       {
+        "benefic_in": 4
+       },
+       {
+        "benefic_in": 7
+       },
+       {
+        "benefic_in": 10
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "yes",
+   "value": "the marriage takes place",
+   "weight": 1.0,
+   "advisable": true
+  }
+ },
+ "new_vocab": {}
 }
