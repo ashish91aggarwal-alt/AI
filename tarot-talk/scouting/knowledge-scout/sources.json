@@ -1,32 +1,140 @@
 {
  "note": "Teachers are rotated one per day (next_teacher). Add handles freely. 'until' = cursor for older reels; empty = start from newest.",
- "next_teacher": 0,
+ "next_teacher": 1,
  "teachers": [
-  {"handle": "officiallovegautam", "name": "Love Gautam", "focus": "nakshatra, navatara, ashtakavarga",
-   "until": "2026-02-20T13:55:00.000Z", "newest_seen": "2026-12-14",
-   "watched": ["Dgz4_PBToOb","Dg7hBz_TCBO","DgkcjVPvkMv","DgcM4boTiXo","DgKnZqwzBX0","DewqWRYTkxs","DftPQdxzOEn",
-               "DfJ-BgMTDey","De_VVVET4jH","DePWLUET0q0","DeMyFGjzH9c","DeG23wIzp0y","Dd8ZGwSzxXE","DcYGDoVzQnO",
-               "Dbk0VN-TbB1","DanU87CzlFx","DaUWfc0z45B","DZxdESIzm1p","DYZC427TklJ","DVLm8THEgs6"],
-   "to_watch": ["DW6657KExz_","DVkuYfcE1ve","DcvLpK4TsFM","DY8-IfGT66K","DZdLDgLze-4","DY1n_IsT3mb","DZmYdkDTPQW",
-                "DYkEo5gTKdl","DWzED2UkyWp","DWQMVOaS7SX","Df_Xwaszy6O","De3qFV8zEsu"]},
-  {"handle": null, "name": "find: a nakshatra or KP teacher with worked charts (one web search, verify handle)", "until": "", "watched": [], "to_watch": []}
+  {
+   "handle": "officiallovegautam",
+   "name": "Love Gautam",
+   "focus": "nakshatra, navatara, ashtakavarga",
+   "until": "2025-12-31T03:45:19.000Z",
+   "newest_seen": "2026-12-14",
+   "watched": [
+    "Dgz4_PBToOb",
+    "Dg7hBz_TCBO",
+    "DgkcjVPvkMv",
+    "DgcM4boTiXo",
+    "DgKnZqwzBX0",
+    "DewqWRYTkxs",
+    "DftPQdxzOEn",
+    "DfJ-BgMTDey",
+    "De_VVVET4jH",
+    "DePWLUET0q0",
+    "DeMyFGjzH9c",
+    "DeG23wIzp0y",
+    "Dd8ZGwSzxXE",
+    "DcYGDoVzQnO",
+    "Dbk0VN-TbB1",
+    "DanU87CzlFx",
+    "DaUWfc0z45B",
+    "DZxdESIzm1p",
+    "DYZC427TklJ",
+    "DVLm8THEgs6",
+    "DUcy7o6ExYU",
+    "DT9ZhIWk2Rn",
+    "DUubvcjk8fl"
+   ],
+   "to_watch": [
+    "DW6657KExz_",
+    "DVkuYfcE1ve",
+    "DcvLpK4TsFM",
+    "DY8-IfGT66K",
+    "DZdLDgLze-4",
+    "DY1n_IsT3mb",
+    "DZmYdkDTPQW",
+    "DYkEo5gTKdl",
+    "DWzED2UkyWp",
+    "DWQMVOaS7SX",
+    "Df_Xwaszy6O",
+    "De3qFV8zEsu",
+    "DU5dV_nkrGj",
+    "DTRs8Mlk-R5",
+    "DUKWOmrE2dB"
+   ]
+  },
+  {
+   "handle": null,
+   "name": "find: a nakshatra or KP teacher with worked charts (one web search, verify handle)",
+   "until": "",
+   "watched": [],
+   "to_watch": []
+  }
  ],
  "texts": [
-  {"name": "Phaladeepika (Mantreswara)", "url": "https://www.wisdomlib.org/hinduism/book/phaladeepika-by-mantreswara-text-and-translation", "tier": "A"},
-  {"name": "Brihat Jataka (Varahamihira)", "url": "https://www.wisdomlib.org/hinduism/book/brihat-jataka-by-varahamihira-sanskrit-english", "tier": "A"},
-  {"name": "Brihat Samhita (Varahamihira)", "url": "https://www.wisdomlib.org/hinduism/book/brihat-samhita", "tier": "A"},
-  {"name": "BPHS (Santhanam translation)", "url": "https://archive.org/download/BPHSEnglish/BPHS%20-%201%20RSanthanam.pdf", "tier": "A"},
-  {"name": "Mansagari (Hindi tika)", "url": "archive.org item manasagari-paddhati-with-hindi-tika-vanshidhar_202401", "tier": "B"}
+  {
+   "name": "Phaladeepika (Mantreswara)",
+   "url": "https://www.wisdomlib.org/hinduism/book/phaladeepika-by-mantreswara-text-and-translation",
+   "tier": "A"
+  },
+  {
+   "name": "Brihat Jataka (Varahamihira)",
+   "url": "https://www.wisdomlib.org/hinduism/book/brihat-jataka-by-varahamihira-sanskrit-english",
+   "tier": "A"
+  },
+  {
+   "name": "Brihat Samhita (Varahamihira)",
+   "url": "https://www.wisdomlib.org/hinduism/book/brihat-samhita",
+   "tier": "A"
+  },
+  {
+   "name": "BPHS (Santhanam translation)",
+   "url": "https://archive.org/download/BPHSEnglish/BPHS%20-%201%20RSanthanam.pdf",
+   "tier": "A"
+  },
+  {
+   "name": "Mansagari (Hindi tika)",
+   "url": "archive.org item manasagari-paddhati-with-hindi-tika-vanshidhar_202401",
+   "tier": "B"
+  }
  ],
  "topic_queue": [
-  {"topic": "Sarvatobhadra chakra: grid and vedha lines (front, left, right by motion), so transit_on_special can use real vedha", "source": "Phaladeepika 26.44-51", "kind": "build"},
-  {"topic": "Nakshatra pada results for the Moon and lagna", "source": "Brihat Jataka / Phaladeepika", "kind": "learn"},
-  {"topic": "Nakshatra gana, yoni, nadi meanings beyond matching (birth-star nature)", "source": "Muhurta Chintamani, Brihat Samhita", "kind": "learn"},
-  {"topic": "Ashtakavarga: kakshya (sub-division) timing and Shodhya pinda", "source": "BPHS 66-72", "kind": "learn"},
-  {"topic": "Panch mahapurusha cancellation conditions and results by sign", "source": "BPHS 75, Phaladeepika 6", "kind": "check"},
-  {"topic": "Sade sati three phases: what the texts say vs popular phase meanings", "source": "Phaladeepika 26 (Saturn from Moon)", "kind": "check"},
-  {"topic": "Lagna lord in each house: results", "source": "BPHS 24", "kind": "check"},
-  {"topic": "9th lord in each house: results (bhagya)", "source": "BPHS 24", "kind": "check"},
-  {"topic": "Trik (6/8/12) lords' dashas: results", "source": "BPHS 47-56, Phaladeepika 20", "kind": "check"}
+  {
+   "topic": "Sarvatobhadra chakra: grid and vedha lines (front, left, right by motion), so transit_on_special can use real vedha",
+   "source": "Phaladeepika 26.44-51",
+   "kind": "build"
+  },
+  {
+   "topic": "Nakshatra pada results for the Moon and lagna",
+   "source": "Brihat Jataka / Phaladeepika",
+   "kind": "learn"
+  },
+  {
+   "topic": "Nakshatra gana, yoni, nadi meanings beyond matching (birth-star nature)",
+   "source": "Muhurta Chintamani, Brihat Samhita",
+   "kind": "learn"
+  },
+  {
+   "topic": "Ashtakavarga: kakshya (sub-division) timing and Shodhya pinda",
+   "source": "BPHS 66-72",
+   "kind": "learn"
+  },
+  {
+   "topic": "Panch mahapurusha cancellation conditions and results by sign",
+   "source": "BPHS 75, Phaladeepika 6",
+   "kind": "check"
+  },
+  {
+   "topic": "Sade sati three phases: what the texts say vs popular phase meanings",
+   "source": "Phaladeepika 26 (Saturn from Moon)",
+   "kind": "check"
+  },
+  {
+   "topic": "Lagna lord in each house: results",
+   "source": "BPHS 24",
+   "kind": "check"
+  },
+  {
+   "topic": "9th lord in each house: results (bhagya)",
+   "source": "BPHS 24",
+   "kind": "check"
+  },
+  {
+   "topic": "Trik (6/8/12) lords' dashas: results",
+   "source": "BPHS 47-56, Phaladeepika 20",
+   "kind": "check"
+  },
+  {
+   "topic": "Nakshatra classes: the work each suits (Brihat Samhita 98.4-9) into muhurta.py next to STAR_GROUP",
+   "kind": "build"
+  }
  ]
 }
