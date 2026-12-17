@@ -859,6 +859,7 @@ def main(argv=None):
     ap.add_argument("--lat", type=float, required=True); ap.add_argument("--lon", type=float, required=True)
     ap.add_argument("--tz", type=float, default=5.5); ap.add_argument("--today"); ap.add_argument("--relation"); ap.add_argument("--gender")
     ap.add_argument("--debt", action="store_true")
+    ap.add_argument("--story", default=None, help="path to a private file with the client's life events (life_story.py format)")
     ap.add_argument("--no-deep", action="store_true", help="leave out the v5 layer (summary windows, KP, muhurta...): for scopes that do not print it")
     ap.add_argument("--live", default=None, help="lat,lon,tz,name of where the person lives now (start-day times)")
     a = ap.parse_args(argv)
@@ -868,7 +869,13 @@ def main(argv=None):
     live = None
     if a.live:
         la, lo, tzl = a.live.split(",")[:3]; live = (float(la), float(lo), float(tzl))
-    print(json.dumps(pack(b, today, a.relation, a.gender, live, a.debt, deep=not a.no_deep), ensure_ascii=False, default=str))
+    out = pack(b, today, a.relation, a.gender, live, a.debt, deep=not a.no_deep)
+    try:
+        import life_story as LS
+        out["story"] = LS.read(b, open(a.story).read() if a.story and os.path.exists(a.story) else "", today.date().isoformat(), a.debt)
+    except Exception as e:  # noqa: BLE001
+        out["story"] = {"error": str(e)}
+    print(json.dumps(out, ensure_ascii=False, default=str))
 
 
 if __name__ == "__main__":

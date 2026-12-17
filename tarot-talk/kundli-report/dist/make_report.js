@@ -72,6 +72,7 @@ if (a.date && a.time && place && a.date !== true && a.time !== true) {
   if (a.gender && a.gender !== true) args.push("--gender", a.gender);
   if (a.debt === "yes") args.push("--debt");
   if (a.today && a.today !== true) args.push("--today", a.today);
+  if (a.story && a.story !== true) args.push("--story", a.story);    // private file of the client's life events, outside the repo
   // the v5 layer (summary windows, KP check, muhurta, book remedies...) is printed only by the complete report without questions
   if ((a.scope && a.scope !== "complete") || (a.problems && a.problems !== true)) args.push("--no-deep");
   try { pack = JSON.parse(require("child_process").execFileSync("python3", args, { encoding: "utf8", maxBuffer: 64 << 20 })); }
