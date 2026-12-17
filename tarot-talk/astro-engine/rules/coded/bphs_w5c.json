@@ -2498,6 +2498,5035 @@
 }
 ],
 "when": null
+},
+"bphs_w5c_73_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "ray (rashmi) computation from deep debilitation point times max rays /6",
+"advisable": true,
+"needs": "ray (rashmi) strength method",
+"data": "planet maximum rays; subtract deep debilitation; if >6 signs take 12 minus"
+},
+"bphs_w5c_73_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "ray correction multipliers by dignity",
+"advisable": true,
+"needs": "ray (rashmi) strength method",
+"data": "exalted x3, moolatrikona x2, own x3/2, great friend 4/3, friend 6/5, inimical 1/2, great inimical 2/5, neutral 1"
+},
+"bphs_w5c_73_9": {
+"domain": "note",
+"reason": "judge ray results against the person own background and status at birth",
+"advisable": true
+},
+"bphs_w5c_73_10": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "rays over 50 by family background (varna) show sovereign, ruler, wealthy, learned",
+"advisable": false,
+"needs": "ray (rashmi) strength method"
+},
+"bphs_w5c_73_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "planet moving from debilitation to exaltation gives full effect, reverse gives less",
+"advisable": true,
+"needs": "arohi/avarohi motion test"
+},
+"bphs_w5c_73_12": {
+"domain": "note",
+"reason": "all results follow the rays; judging without rays incomplete",
+"advisable": true
+},
+"bphs_w5c_74_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Sudarshana chakra: lagna, Moon and Sun each as first house",
+"advisable": true,
+"needs": "Sudarshana chakra evaluator"
+},
+"bphs_w5c_74_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Sudarshana: Sun good in 1st, malefic elsewhere",
+"advisable": true,
+"needs": "Sudarshana chakra evaluator"
+},
+"bphs_w5c_74_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:holds",
+"status": "partial",
+"topic": "house prospers if occupied/aspected by lord or benefic; harmed by malefic",
+"advisable": true
+},
+"bphs_w5c_74_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:holds",
+"status": "partial",
+"topic": "mixed influence on a house: occupant, then aspector; count and strength decide",
+"advisable": true
+},
+"bphs_w5c_74_7": {
+"domain": "method",
+"maps_to": "engine/classical_match.py:holds",
+"status": "partial",
+"topic": "empty unaspected house judged by its lord",
+"advisable": true
+},
+"bphs_w5c_74_8": {
+"domain": "method",
+"maps_to": "engine/strength.py:saptavargaja",
+"status": "partial",
+"topic": "natural benefic in mostly malefic vargas loses good (saptavarga)",
+"advisable": true
+},
+"bphs_w5c_74_9": {
+"domain": "note",
+"reason": "declare results only after weighing every good and bad factor",
+"advisable": true
+},
+"bphs_w5c_74_10": {
+"domain": "note",
+"reason": "use Sudarshana only when lagna, Moon and Sun are in three different signs",
+"advisable": true
+},
+"bphs_w5c_74_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Sudarshana year dasha: each house from 1st rules one year, 12-year cycle",
+"advisable": true,
+"needs": "Sudarshana chakra evaluator"
+},
+"bphs_w5c_74_12": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Sudarshana month, day and ghatika periods",
+"advisable": true,
+"needs": "Sudarshana chakra evaluator"
+},
+"bphs_w5c_74_13": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Sudarshana period: benefics in 1,4,7,10,5,9,8 from ruling house good; in 6th or 12th bad",
+"advisable": true,
+"needs": "Sudarshana chakra evaluator"
+},
+"bphs_w5c_74_14": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Sudarshana period: malefics in 3,6,11 from ruling house good",
+"advisable": true,
+"needs": "Sudarshana chakra evaluator"
+},
+"bphs_w5c_74_15": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "partial",
+"topic": "cross-check Sudarshana period with ashtakavarga",
+"advisable": true
+},
+"bphs_w5c_75_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_sign": [
+"Mars",
+"Aries"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Scorpio"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Capricorn"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"in_house": [
+"Mars",
+4
+]
+},
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"in_house": [
+"Mars",
+10
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "enthusiastic",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "devoted",
+"tone": "+"
+},
+{
+"key": "spiritual_study",
+"tone": "+"
+},
+{
+"key": "complexion",
+"tone": "~"
+},
+{
+"key": "perceptive",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Ruchaka yoga traits: long face, fine brows, dark-red complexion, loves contest, occult lore"
+},
+"bphs_w5c_75_3": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_sign": [
+"Mars",
+"Aries"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Scorpio"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Capricorn"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"in_house": [
+"Mars",
+4
+]
+},
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"in_house": [
+"Mars",
+10
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "hard_hearted",
+"tone": "-"
+},
+{
+"key": "short_tempered",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "protector of thieves, cruel in temper"
+},
+"bphs_w5c_75_4": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_sign": [
+"Mars",
+"Aries"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Scorpio"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Capricorn"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"in_house": [
+"Mars",
+4
+]
+},
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"in_house": [
+"Mars",
+10
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "long_life",
+"tone": "~"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "rules Sahya and Vindhya region; dies at seventy by fire or weapons"
+},
+"bphs_w5c_75_5": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_sign": [
+"Mercury",
+"Gemini"
+]
+},
+{
+"in_sign": [
+"Mercury",
+"Virgo"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Mercury",
+1
+]
+},
+{
+"in_house": [
+"Mercury",
+4
+]
+},
+{
+"in_house": [
+"Mercury",
+7
+]
+},
+{
+"in_house": [
+"Mercury",
+10
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "spiritual_study",
+"tone": "+"
+},
+{
+"key": "independent",
+"tone": "+"
+},
+{
+"key": "generous",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "impressive_presence",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Bhadra traits: lion-like lustre, broad chest, protects family, shares wealth"
+},
+"bphs_w5c_75_6": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_sign": [
+"Mercury",
+"Gemini"
+]
+},
+{
+"in_sign": [
+"Mercury",
+"Virgo"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Mercury",
+1
+]
+},
+{
+"in_house": [
+"Mercury",
+4
+]
+},
+{
+"in_house": [
+"Mercury",
+7
+]
+},
+{
+"in_house": [
+"Mercury",
+10
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "rules Madhya Desha, lives a hundred years"
+},
+"bphs_w5c_75_7": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_sign": [
+"Jupiter",
+"Sagittarius"
+]
+},
+{
+"in_sign": [
+"Jupiter",
+"Pisces"
+]
+},
+{
+"in_sign": [
+"Jupiter",
+"Cancer"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "sweet_speech",
+"tone": "+"
+},
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "passionate",
+"tone": "+"
+},
+{
+"key": "enjoys_pleasures",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Hamsa traits: swan-like voice, handsome, kingly, sharp mind"
+},
+"bphs_w5c_75_8": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_sign": [
+"Jupiter",
+"Sagittarius"
+]
+},
+{
+"in_sign": [
+"Jupiter",
+"Pisces"
+]
+},
+{
+"in_sign": [
+"Jupiter",
+"Cancer"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "rules between Ganga and Yamuna, dies at a hundred"
+},
+"bphs_w5c_75_9": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_sign": [
+"Venus",
+"Taurus"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Libra"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Pisces"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+4
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+10
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "impressive_presence",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Malavya traits: fine lips, slim waist, moon-like lustre, deep voice"
+},
+"bphs_w5c_75_10": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_sign": [
+"Venus",
+"Taurus"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Libra"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Pisces"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+4
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+10
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "seventy years ruling Sindhu and Malwa"
+},
+"bphs_w5c_75_11": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_sign": [
+"Saturn",
+"Capricorn"
+]
+},
+{
+"in_sign": [
+"Saturn",
+"Aquarius"
+]
+},
+{
+"in_sign": [
+"Saturn",
+"Libra"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"in_house": [
+"Saturn",
+4
+]
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+},
+{
+"in_house": [
+"Saturn",
+10
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "wise",
+"tone": "+"
+},
+{
+"key": "strategic",
+"tone": "+"
+},
+{
+"key": "passionate",
+"tone": "+"
+},
+{
+"key": "loves_nature",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Sasa traits: small teeth and face, wise, loves forests and hills, fond of women"
+},
+"bphs_w5c_75_12": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_sign": [
+"Saturn",
+"Capricorn"
+]
+},
+{
+"in_sign": [
+"Saturn",
+"Aquarius"
+]
+},
+{
+"in_sign": [
+"Saturn",
+"Libra"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"in_house": [
+"Saturn",
+4
+]
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+},
+{
+"in_house": [
+"Saturn",
+10
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "questionable_means",
+"tone": "-"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "takes others wealth, rules many lands, departs at seventy"
+},
+"bphs_w5c_76_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "strongest of Mars/Mercury/Jupiter/Venus/Saturn gives elemental temperament",
+"advisable": true,
+"needs": "strongest of Mars/Mercury/Jupiter/Venus/Saturn gives elemental temperament",
+"traits": [
+{
+"key": "intense",
+"tone": "~"
+}
+]
+},
+"bphs_w5c_76_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "strong Sun fiery temperament, strong Moon watery; dasha lustre by element",
+"advisable": true,
+"needs": "strong Sun fiery temperament, strong Moon watery; dasha lustre by element",
+"traits": [
+{
+"key": "calm",
+"tone": "~"
+}
+]
+},
+"bphs_w5c_76_9": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"strong": "Sun"
+},
+{
+"strong": "Mars"
+}
+]
+},
+"traits": [
+{
+"key": "successful",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "impressive_presence",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "fire element dominant: golden glow, bright eyes, success"
+},
+"bphs_w5c_76_10": {
+"domain": "natal",
+"cond": {
+"strong": "Mercury"
+},
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "religious",
+"tone": "+"
+},
+{
+"key": "attractive",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "earth element dominant"
+},
+"bphs_w5c_76_11": {
+"domain": "natal",
+"cond": {
+"strong": "Jupiter"
+},
+"traits": [
+{
+"key": "eloquent",
+"tone": "+"
+},
+{
+"key": "musical",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "ether element dominant"
+},
+"bphs_w5c_76_12": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"strong": "Moon"
+},
+{
+"strong": "Venus"
+}
+]
+},
+"traits": [
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "enjoys_good_food",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "water element dominant"
+},
+"bphs_w5c_76_13": {
+"domain": "natal",
+"cond": {
+"strong": "Saturn"
+},
+"traits": [
+{
+"key": "easily_confused",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "low_mood",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "air element dominant: unclean body, dull mind, rheumatism, sorrow"
+},
+"bphs_w5c_76_14": {
+"domain": "note",
+"reason": "element effects full when planet strong, reduced when weak; scaling rule",
+"advisable": true
+},
+"bphs_w5c_76_15": {
+"domain": "note",
+"reason": "debilitated or badly placed element planet reverses effects; powerless planet effects imaginary",
+"advisable": true
+},
+"bphs_w5c_77_7": {
+"domain": "note",
+"reason": "classify people by guna traits and fit them to suitable work",
+"advisable": true
+},
+"bphs_w5c_77_8": {
+"domain": "note",
+"reason": "the single dominant guna rules; if none dominates all act equally",
+"advisable": true
+},
+"bphs_w5c_77_9": {
+"domain": "note",
+"reason": "employer-employee and husband-wife bonds stable when both share a guna class",
+"advisable": true
+},
+"bphs_w5c_77_10": {
+"domain": "note",
+"reason": "harmony if groom/master has better attributes than bride/servant; bitterness if reverse",
+"advisable": false
+},
+"bphs_w5c_77_11": {
+"domain": "note",
+"reason": "attributes come from parents, birth time and company; time and company weigh more",
+"advisable": true
+},
+"bphs_w5c_77_12": {
+"domain": "note",
+"reason": "predict by the guna dominant at birth",
+"advisable": true
+},
+"bphs_w5c_78_1": {
+"domain": "method",
+"maps_to": "engine/prashna.py:prashna",
+"status": "not_built",
+"topic": "finding unknown birth data from the prashna lagna",
+"advisable": true,
+"needs": "birth-data rectification from prashna"
+},
+"bphs_w5c_78_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "birth year Jupiter sign from dwadasamsa of prashna lagna",
+"advisable": true,
+"needs": "birth-data rectification from prashna"
+},
+"bphs_w5c_78_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "ayana from first/second hora of prashna lagna",
+"advisable": true,
+"needs": "birth-data rectification from prashna"
+},
+"bphs_w5c_78_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "season from drekkana lord of prashna lagna",
+"advisable": true,
+"needs": "birth-data rectification from prashna",
+"data": "Saturn Shishira, Sun/Mars Grishma, Venus Vasanta, Moon Varsha, Mercury Sharad, Jupiter Hemanta"
+},
+"bphs_w5c_78_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "ayana-season conflict substitution (Mercury for Mars, Venus for Moon, Saturn for Jupiter)",
+"advisable": true,
+"needs": "birth-data rectification from prashna"
+},
+"bphs_w5c_78_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "birth month and Sun degree from drekkana",
+"advisable": true,
+"needs": "birth-data rectification from prashna"
+},
+"bphs_w5c_78_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "birth year by adding multiples of 12 to Jupiter sign gap",
+"advisable": true,
+"needs": "birth-data rectification from prashna"
+},
+"bphs_w5c_78_8": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "birth time from Sun degree difference at sunrise",
+"advisable": true,
+"needs": "birth-data rectification from prashna"
+},
+"bphs_w5c_79_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "four or more strong planets in one house make an ascetic (order by strongest planet)",
+"advisable": true,
+"needs": "four or more strong planets in one house make an ascetic (order by strongest planet)",
+"traits": [
+{
+"key": "spiritual_seeker",
+"tone": "+"
+},
+{
+"key": "detached_from_family",
+"tone": "+"
+}
+]
+},
+"bphs_w5c_79_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "strong ascetic planets combust: reveres order but not initiated",
+"advisable": true,
+"needs": "strong ascetic planets combust: reveres order but not initiated",
+"traits": [
+{
+"key": "spiritual_seeker",
+"tone": "~"
+}
+]
+},
+"bphs_w5c_79_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "other planets combust by Sun: joins Sun order (tapasvi)",
+"advisable": true,
+"needs": "other planets combust by Sun: joins Sun order (tapasvi)",
+"traits": [
+{
+"key": "spiritual_seeker",
+"tone": "+"
+}
+]
+},
+"bphs_w5c_79_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Moon-sign lord unaspected aspecting Saturn: initiation into stronger order",
+"advisable": true,
+"needs": "Moon-sign lord unaspected aspecting Saturn: initiation into stronger order",
+"traits": [
+{
+"key": "spiritual_seeker",
+"tone": "+"
+}
+]
+},
+"bphs_w5c_79_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "weak Moon-sign lord aspected only by Saturn: Saturn order (nirgrantha)",
+"advisable": true,
+"needs": "weak Moon-sign lord aspected only by Saturn: Saturn order (nirgrantha)",
+"traits": [
+{
+"key": "spiritual_seeker",
+"tone": "+"
+}
+]
+},
+"bphs_w5c_79_6": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Aquarius"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "spiritual_seeker",
+"tone": "+"
+},
+{
+"key": "detached_from_family",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Moon in Saturn drekkana not coded; Saturn or Mars navamsa aspected by Saturn"
+},
+"bphs_w5c_79_8": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "ascetic planet defeated in planetary war: leaves the order later",
+"advisable": true,
+"needs": "ascetic planet defeated in planetary war: leaves the order later",
+"traits": [
+{
+"key": "spiritual_seeker",
+"tone": "~"
+}
+]
+},
+"bphs_w5c_79_9": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "all ascetic planets strong: enters orders of all",
+"advisable": true,
+"needs": "all ascetic planets strong: enters orders of all",
+"traits": [
+{
+"key": "spiritual_seeker",
+"tone": "+"
+}
+]
+},
+"bphs_w5c_79_10": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "order of the first planet dasha; changes at the next such dasha",
+"advisable": true,
+"needs": "order of the first planet dasha; changes at the next such dasha",
+"traits": [
+{
+"key": "spiritual_seeker",
+"tone": "~"
+}
+]
+},
+"bphs_w5c_79_11": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Jupiter",
+9
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Saturn"
+]
+},
+{
+"aspects_house": [
+"Saturn",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "spiritual_guide",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "plus rajayoga not tested; Moon aspected by Saturn not coded"
+},
+"bphs_w5c_79_12": {
+"domain": "natal",
+"cond": {
+"in_house": [
+"Saturn",
+9
+]
+},
+"traits": [
+{
+"key": "spiritual_seeker",
+"tone": "+"
+},
+{
+"key": "detached_from_family",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "unaspected not tested; with rajayoga takes order before ruling; without wandering ascetic"
+},
+"bphs_w5c_80_1": {
+"domain": "note",
+"reason": "all male-chart rules apply to women; appearance from lagna, children from 5th",
+"advisable": true
+},
+"bphs_w5c_80_2": {
+"domain": "note",
+"reason": "female chart: husband fortune from 7th, widowhood from 8th; unsuitable effects go to husband",
+"advisable": false
+},
+"bphs_w5c_80_3": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Taurus"
+},
+{
+"lagna": "Cancer"
+},
+{
+"lagna": "Virgo"
+},
+{
+"lagna": "Scorpio"
+},
+{
+"lagna": "Capricorn"
+},
+{
+"lagna": "Pisces"
+}
+]
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "steady",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "woman with lagna and Moon in even signs: feminine, beautiful, steady"
+},
+"bphs_w5c_80_4": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Aries"
+},
+{
+"lagna": "Gemini"
+},
+{
+"lagna": "Leo"
+},
+{
+"lagna": "Libra"
+},
+{
+"lagna": "Sagittarius"
+},
+{
+"lagna": "Aquarius"
+}
+]
+},
+{
+"any": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "body_build",
+"tone": "~"
+},
+{
+"key": "independent",
+"tone": "~"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "both in odd signs: masculine form and bearing"
+},
+"bphs_w5c_80_5": {
+"domain": "note",
+"reason": "one odd one even: traits of both, stronger of lagna or Moon prevails",
+"advisable": false
+},
+"bphs_w5c_80_6": {
+"domain": "note",
+"reason": "female results depend on rasi and trimsamsa of the stronger of lagna or Moon",
+"advisable": true
+},
+"bphs_w5c_80_14": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"no_malefic_in": 7
+},
+{
+"no_benefic_in": 7
+},
+{
+"not": {
+"aspects_house": [
+"Jupiter",
+7
+]
+}
+}
+]
+},
+"traits": [
+{
+"key": "good_spouse",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "7th empty of occupants not tested; husband cowardly"
+},
+"bphs_w5c_80_15": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Aries"
+},
+{
+"lagna": "Cancer"
+},
+{
+"lagna": "Libra"
+},
+{
+"lagna": "Capricorn"
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "detached_from_family",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 0.3,
+"note": "movable sign in 7th (7th sign from lagna approximated by lagna being movable); husband often away"
+},
+"bphs_w5c_80_16": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_house": [
+"Mercury",
+7
+]
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+}
+]
+},
+"traits": [
+{
+"key": "good_spouse",
+"tone": "-"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5c_80_20": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"malefic_in": 7
+},
+{
+"weak": "Saturn"
+}
+]
+},
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "weak malefic in 7th: widowed young"
+},
+"bphs_w5c_80_21": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"benefic_in": 7
+}
+]
+},
+"traits": [
+{
+"key": "happy_marriage",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "benefic in 7th: marital happiness and chastity; mixed branch skipped"
+},
+"bphs_w5c_80_22": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_navamsa": [
+"Mars",
+"Taurus"
+]
+},
+{
+"in_navamsa": [
+"Venus",
+"Aries"
+]
+}
+]
+},
+"traits": [
+{
+"key": "many_relationships",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "relations with other men"
+},
+"bphs_w5c_80_23": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_sign": [
+"Mars",
+"Aries"
+]
+},
+{
+"in_house": [
+"Mars",
+7
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "good_spouse",
+"tone": "-"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "7th or setting navamsa of Mars: husband fond of other women and irritable; sign test approximated"
+},
+"bphs_w5c_80_24": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_house": [
+"Mercury",
+7
+]
+}
+]
+},
+"traits": [
+{
+"key": "good_spouse",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "7th/navamsa of Mercury: husband learned; Jupiter, Venus branches similar"
+},
+"bphs_w5c_80_25": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+}
+]
+},
+"traits": [
+{
+"key": "good_spouse",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "husband old and foolish"
+},
+"bphs_w5c_80_26": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Aquarius"
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "good_spouse",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.3,
+"note": "7th Leo: husband very gentle and hard-working; 7th Leo = Aquarius lagna"
+},
+"bphs_w5c_80_35": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"with": [
+"Moon",
+"Venus"
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Saturn"
+]
+},
+{
+"with": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+{
+"malefic_in": 8
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5c_80_36": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_navamsa": [
+"Venus",
+"Aries"
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.2,
+"note": "7th in Mars navamsa: diseased reproductive organ; benefic navamsa healthy; navamsa of 7th not expressible"
+},
+"bphs_w5c_80_37": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Gemini"
+},
+{
+"lagna": "Virgo"
+}
+]
+},
+{
+"with": [
+"Venus",
+"Moon"
+]
+}
+]
+},
+"traits": [
+{
+"key": "enjoys_comforts",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5c_80_38": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"in_house": [
+"Mercury",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+1
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Moon, Mercury, Venus in lagna; Jupiter branch happy wealthy with children"
+},
+"bphs_w5c_80_39": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"lagna": "Leo"
+},
+{
+"in_house": [
+"Sun",
+8
+]
+},
+{
+"in_house": [
+"Moon",
+8
+]
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Mercury",
+8
+]
+},
+{
+"in_house": [
+"Moon",
+8
+]
+}
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "8th Leo/Cancer with Sun and Moon; 8th Gemini/Virgo/Cancer with Mercury and Moon: one child; 8th sign not tested"
+},
+"bphs_w5c_80_40": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Aries"
+},
+{
+"lagna": "Scorpio"
+},
+{
+"lagna": "Capricorn"
+},
+{
+"lagna": "Aquarius"
+}
+]
+},
+{
+"with": [
+"Moon",
+"Venus"
+]
+},
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"any": [
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5c_80_41": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"female": true
+},
+{
+"in_house": [
+"Rahu",
+7
+]
+},
+{
+"in_house": [
+"Sun",
+7
+]
+}
+]
+},
+{
+"all": [
+{
+"female": true
+},
+{
+"in_house": [
+"Jupiter",
+8
+]
+},
+{
+"in_house": [
+"Rahu",
+8
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "5th occupied not tested; stillborn child"
+},
+"bphs_w5c_80_42": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_house": [
+"Jupiter",
+8
+]
+},
+{
+"in_house": [
+"Venus",
+8
+]
+},
+{
+"in_house": [
+"Mars",
+8
+]
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Mars",
+8
+]
+},
+{
+"in_house": [
+"Saturn",
+8
+]
+}
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5c_80_43": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"malefic_in": 12
+},
+{
+"malefic_in": 2
+},
+{
+"in_house": [
+"Moon",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "relatives_friction",
+"tone": "-"
+},
+{
+"key": "parent_friction",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "lagna and Moon hemmed between malefics; ruins husband and father families"
+},
+"bphs_w5c_80_44": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Visha Kanya by weekday, nakshatra and tithi combination",
+"advisable": false,
+"needs": "Visha Kanya by weekday, nakshatra and tithi combination",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+]
+},
+"bphs_w5c_80_45": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Visha Kanya by malefic and benefic in lagna and two planets in enemy signs",
+"advisable": false,
+"needs": "Visha Kanya by malefic and benefic in lagna and two planets in enemy signs",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+]
+},
+"bphs_w5c_80_46": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Visha Kanya results: stillborn child, defective organ, lacking clothes",
+"advisable": false,
+"needs": "Visha Kanya results: stillborn child, defective organ, lacking clothes",
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+]
+},
+"bphs_w5c_80_47": {
+"domain": "note",
+"reason": "Visha Kanya effects cancelled by 7th lord or benefic in 7th from lagna or Moon",
+"advisable": false
+},
+"bphs_w5c_80_49": {
+"domain": "note",
+"reason": "same yoga in both partners cancels it (manglik matching)",
+"advisable": false
+},
+"bphs_w5c_80_50": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"aspected_by": [
+"Venus",
+"Saturn"
+]
+},
+{
+"in_navamsa": [
+"Venus",
+"Capricorn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "passionate",
+"tone": "+"
+},
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_80_51": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"strong": "Jupiter"
+},
+{
+"strong": "Mars"
+},
+{
+"strong": "Mercury"
+},
+{
+"strong": "Venus"
+},
+{
+"any": [
+{
+"lagna": "Taurus"
+},
+{
+"lagna": "Cancer"
+},
+{
+"lagna": "Virgo"
+},
+{
+"lagna": "Scorpio"
+},
+{
+"lagna": "Capricorn"
+},
+{
+"lagna": "Pisces"
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "spiritual_guide",
+"tone": "+"
+},
+{
+"key": "wise",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"bphs_w5c_80_52": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"malefic_in": 7
+},
+{
+"any": [
+{
+"malefic_in": 8
+},
+{
+"malefic_in": 9
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "spiritual_seeker",
+"tone": "+"
+},
+{
+"key": "may_stay_single",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "malefic in 7th and some planet in 8th; ascetic life"
+},
+"bphs_w5c_80_53": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+8
+]
+},
+{
+"in_house": [
+"Venus",
+8
+]
+},
+{
+"in_house": [
+"Mercury",
+8
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "unafflicted benefic in 8th: she dies before husband"
+},
+"bphs_w5c_80_54": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "equal benefics and malefics of equal strength in a woman chart",
+"advisable": false,
+"needs": "equal benefics and malefics of equal strength in a woman chart",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "~"
+}
+]
+},
+"bphs_w5c_81_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "woman soles: even soft pink happy; pale hard uneven misery (palmistry/sole reading)",
+"advisable": false,
+"needs": "woman soles: even soft pink happy; pale hard uneven misery (palmistry/sole reading)",
+"traits": [
+{
+"key": "happy",
+"tone": "~"
+}
+]
+},
+"bphs_w5c_81_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "woman sole marks: conch, swastika, wheel, lotus etc comfort; snake, rat, crow poverty",
+"advisable": false,
+"needs": "woman sole marks: conch, swastika, wheel, lotus etc comfort; snake, rat, crow poverty",
+"traits": [
+{
+"key": "happy",
+"tone": "~"
+}
+]
+},
+"bphs_w5c_81_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "woman toenails pink smooth comfort; black or split misery",
+"advisable": false,
+"needs": "woman toenails pink smooth comfort; black or split misery",
+"traits": [
+{
+"key": "happy",
+"tone": "~"
+}
+]
+},
+"bphs_w5c_81_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "woman great toe shape",
+"advisable": false,
+"needs": "woman great toe shape",
+"traits": [
+{
+"key": "happy",
+"tone": "~"
+}
+]
+},
+"bphs_w5c_81_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "woman toes: soft round good, long loose morals, thin poverty",
+"advisable": false,
+"needs": "woman toes: soft round good, long loose morals, thin poverty",
+"traits": [
+{
+"key": "happy",
+"tone": "~"
+}
+]
+},
+"bphs_w5c_81_6": {
+"domain": "omen",
+"observe": "woman toes irregular/spaced/overlapping; dust raised walking; small toe off ground",
+"cond": null,
+"effect": "short life, guile, servitude, poverty, widowhood, unchastity",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_7": {
+"domain": "omen",
+"observe": "woman back of feet raised soft / veined / hairy / bony",
+"cond": null,
+"effect": "queen; travel; servant; defective organ",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_8": {
+"domain": "omen",
+"observe": "woman heels even/stout/high/long",
+"cond": null,
+"effect": "well-formed organ; defective; unchaste; misery",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_9": {
+"domain": "omen",
+"observe": "woman shins even smooth round hairless",
+"cond": null,
+"effect": "queen",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_10": {
+"domain": "omen",
+"observe": "woman knees round smooth firm / bony / loose",
+"cond": null,
+"effect": "auspicious; loose morals; poverty",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_11": {
+"domain": "omen",
+"observe": "woman thighs like elephant trunk close soft / flat hairy",
+"cond": null,
+"effect": "queen; poverty",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_12": {
+"domain": "omen",
+"observe": "woman waist 24 finger-widths / flat long sunken hairy",
+"cond": null,
+"effect": "fortunate; widowhood and misery",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_13": {
+"domain": "omen",
+"observe": "woman hips raised fleshy wide",
+"cond": null,
+"effect": "auspicious; contrary inauspicious",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_14": {
+"domain": "omen",
+"observe": "woman genital shapes; raised left side or right side; conch-shaped",
+"cond": null,
+"effect": "daughters/sons; no children",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_15": {
+"domain": "omen",
+"observe": "woman lower belly soft wide / hairy veined",
+"cond": null,
+"effect": "auspicious; inauspicious",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_16": {
+"domain": "omen",
+"observe": "woman navel deep right-turning / raised left-turning knotted",
+"cond": null,
+"effect": "good; bad",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_17": {
+"domain": "omen",
+"observe": "woman belly wide / frog-like / raised / wrinkled / folds",
+"cond": null,
+"effect": "many sons; ruler son; childless; ascetic; servant",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_18": {
+"domain": "omen",
+"observe": "woman sides even soft / raised hairy veined",
+"cond": null,
+"effect": "auspicious; inauspicious",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_19": {
+"domain": "omen",
+"observe": "woman chest even hairless / broad hairy",
+"cond": null,
+"effect": "auspicious; inauspicious",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_20": {
+"domain": "omen",
+"observe": "woman breasts equal full firm / apart thin; right/left raised",
+"cond": null,
+"effect": "lucky; unlucky; sons/daughters",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_21": {
+"domain": "omen",
+"observe": "woman shoulders even / raised hairy thin",
+"cond": null,
+"effect": "lucky; unlucky",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_22": {
+"domain": "omen",
+"observe": "woman armpits soft smooth / deep sweaty veined",
+"cond": null,
+"effect": "auspicious; inauspicious",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_23": {
+"domain": "omen",
+"observe": "woman arms smooth round / bony hairy short veined",
+"cond": null,
+"effect": "auspicious; inauspicious",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_24": {
+"domain": "omen",
+"observe": "woman thumbs lotus-bud / fleshless irregular",
+"cond": null,
+"effect": "auspicious; inauspicious",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_25": {
+"domain": "omen",
+"observe": "woman palms pink soft few lines / many lines / no lines / visible veins",
+"cond": null,
+"effect": "comfort; widowhood; poverty; lives on alms",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_26": {
+"domain": "omen",
+"observe": "woman back of hands full soft / veined sunken hairy",
+"cond": null,
+"effect": "auspicious; inauspicious",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_27": {
+"domain": "omen",
+"observe": "woman palm lines: clear pink deep; fish, swastika, lotus, conch, umbrella, tortoise",
+"cond": null,
+"effect": "comfort; wealth; queen; mother of a ruler",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_28": {
+"domain": "omen",
+"observe": "woman palm figures: balance, elephant, house, chariot, plough, whisk, trident, sword",
+"cond": null,
+"effect": "merchant wife; learned son; farmer wife; queen",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_29": {
+"domain": "omen",
+"observe": "woman palm line thumb root to little finger root; crow, frog, jackal, snake shapes",
+"cond": null,
+"effect": "widowhood; misery",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_30": {
+"domain": "omen",
+"observe": "woman fingers tender tapering / small thin spaced hairy",
+"cond": null,
+"effect": "auspicious; misery",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_31": {
+"domain": "omen",
+"observe": "woman fingernails pink raised / sunken dirty yellow spotted",
+"cond": null,
+"effect": "auspicious; inauspicious",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_32": {
+"domain": "omen",
+"observe": "woman back fleshy / hairy veined",
+"cond": null,
+"effect": "auspicious; inauspicious",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_33": {
+"domain": "omen",
+"observe": "woman neck three-folded round / thick / irregular / flat or small",
+"cond": null,
+"effect": "auspicious; widowhood; servitude; no children",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_34": {
+"domain": "omen",
+"observe": "woman throat straight full / thin veined hairy",
+"cond": null,
+"effect": "auspicious; inauspicious",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_35": {
+"domain": "omen",
+"observe": "woman chin pink tender firm / broad hairy cleft",
+"cond": null,
+"effect": "auspicious; unlucky",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_36": {
+"domain": "omen",
+"observe": "woman cheeks firm raised round / hard sunken",
+"cond": null,
+"effect": "good; misfortune",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_37": {
+"domain": "omen",
+"observe": "woman mouth normal firm round fragrant",
+"cond": null,
+"effect": "lucky; otherwise inauspicious",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_38": {
+"domain": "omen",
+"observe": "woman lips red smooth divided lower / thin coarse dry dark",
+"cond": null,
+"effect": "queen; misery and widowhood",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_39": {
+"domain": "omen",
+"observe": "woman teeth smooth milk-white 32 even / yellow black spaced double",
+"cond": null,
+"effect": "lucky; misfortune",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_40": {
+"domain": "omen",
+"observe": "woman tongue red soft / white / dark / thick / long",
+"cond": null,
+"effect": "comfort; water danger; quarrelsome; poverty; eats anything; madness",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_41": {
+"domain": "omen",
+"observe": "woman palate red soft / white / yellow / black / dry",
+"cond": null,
+"effect": "good luck; widowhood; asceticism; no children; large family",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_42": {
+"domain": "omen",
+"observe": "woman laughter raised cheeks teeth hidden",
+"cond": null,
+"effect": "lucky; otherwise not",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_43": {
+"domain": "omen",
+"observe": "woman nose even round small nostrils / red shrunken tip / flat",
+"cond": null,
+"effect": "auspicious; widowhood; servitude",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_44": {
+"domain": "omen",
+"observe": "woman eyes large clear black pupils / raised / round / honey / pigeon / blind left or right",
+"cond": null,
+"effect": "lucky; short life; loose morals; fortune; wicked; adultery; no children",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_45": {
+"domain": "omen",
+"observe": "woman eyelashes soft black / thick scattered tawny",
+"cond": null,
+"effect": "fortunate; misery",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_46": {
+"domain": "omen",
+"observe": "woman eyebrows round bow-shaped smooth black",
+"cond": null,
+"effect": "happiness and fame",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_47": {
+"domain": "omen",
+"observe": "woman ears long with round turn / small uneven thin veined",
+"cond": null,
+"effect": "children and happiness; misery",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_48": {
+"domain": "omen",
+"observe": "woman forehead half-moon three fingers; swastika; very long raised hairy",
+"cond": null,
+"effect": "fortunate with husband and children; queen; misery",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_49": {
+"domain": "omen",
+"observe": "woman head high round / spread flat big uneven",
+"cond": null,
+"effect": "happiness; misery",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_81_50": {
+"domain": "omen",
+"observe": "woman hair soft black long fine / yellow thin",
+"cond": null,
+"effect": "fortunate; unlucky",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_82_1": {
+"domain": "omen",
+"observe": "mole or hair mark on woman left or man right side; chest; red mark on right breast",
+"cond": null,
+"effect": "auspicious; fortunate; many children and comforts",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_82_2": {
+"domain": "omen",
+"observe": "red mark on woman left breast",
+"cond": null,
+"effect": "only one son",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_82_3": {
+"domain": "omen",
+"observe": "mole on woman right breast",
+"cond": null,
+"effect": "many daughters and sons",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_82_4": {
+"domain": "omen",
+"observe": "red mole on forehead or between brows; on cheeks",
+"cond": null,
+"effect": "rule or high position; enjoys sweet food",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_82_5": {
+"domain": "omen",
+"observe": "red mark on woman nose, navel, ears, thighs",
+"cond": null,
+"effect": "consort of ruler; blackish adulteress or widow; man moles on ears, cheeks, neck first child male",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_82_6": {
+"domain": "omen",
+"observe": "trident mark on forehead",
+"cond": null,
+"effect": "queen for a woman, king for a man",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_82_7": {
+"domain": "omen",
+"observe": "right-turned hair whorl on heart, navel, hands, right back; left-turned",
+"cond": null,
+"effect": "auspicious; inauspicious",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_82_8": {
+"domain": "omen",
+"observe": "whorl on waist, private parts, stomach, mid-back, neck, forehead, head centre",
+"cond": null,
+"effect": "bad; widowhood; adultery",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_82_9": {
+"domain": "omen",
+"observe": "man with short-life signs marries woman with lucky marks",
+"cond": null,
+"effect": "gains longer life",
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_83_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"weak": "Jupiter"
+},
+{
+"lord_weak": 1
+},
+{
+"lord_weak": 5
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5
+},
+"bphs_w5c_83_3": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+5
+]
+},
+{
+"in_house": [
+"Mars",
+5
+]
+},
+{
+"in_house": [
+"Rahu",
+5
+]
+},
+{
+"in_house": [
+"Saturn",
+5
+]
+},
+{
+"weak": "Jupiter"
+},
+{
+"lord_weak": 5
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"bphs_w5c_83_8": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"in_house": [
+"Rahu",
+1
+]
+},
+{
+"lord_with": [
+5,
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Sarpa curse: Mercury 5th lord in Mars navamsa; Gulika not coded"
+},
+"bphs_w5c_83_10": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+5
+]
+},
+{
+"in_house": [
+"Saturn",
+5
+]
+},
+{
+"in_house": [
+"Mars",
+5
+]
+},
+{
+"in_house": [
+"Rahu",
+5
+]
+},
+{
+"in_house": [
+"Mercury",
+5
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+},
+{
+"lord_weak": 1
+},
+{
+"lord_weak": 5
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "Sarpa curse yoga"
+},
+"bphs_w5c_83_14": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+5
+]
+},
+{
+"dignity": [
+"Sun",
+"debilitated"
+]
+},
+{
+"malefic_in": 4
+},
+{
+"malefic_in": 6
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Pitri curse: debilitated Sun in Saturn navamsa in 5th hemmed by malefics"
+},
+"bphs_w5c_83_15": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Sun",
+5
+]
+},
+{
+"in_house": [
+"Sun",
+9
+]
+}
+]
+},
+{
+"malefic_in": 1
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Pitri curse: Sun as 5th lord in a trine with a malefic hemmed; lordship not tested"
+},
+"bphs_w5c_83_17": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+1,
+5
+]
+},
+{
+"lord_dignity": [
+5,
+"debilitated"
+]
+},
+{
+"malefic_in": 1
+},
+{
+"malefic_in": 5
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Pitri curse: weak lagna lord in 5th, 5th lord combust (debilitated approximated)"
+},
+"bphs_w5c_83_18": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lords_exchange": [
+5,
+10
+]
+},
+{
+"malefic_in": 1
+},
+{
+"malefic_in": 5
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "Pitri curse"
+},
+"bphs_w5c_83_19": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_with": [
+10,
+"Mars"
+]
+},
+{
+"lord_with": [
+5,
+"Mars"
+]
+},
+{
+"malefic_in": 1
+},
+{
+"malefic_in": 5
+},
+{
+"malefic_in": 10
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Pitri curse"
+},
+"bphs_w5c_83_20": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"lord_in": [
+10,
+6
+]
+},
+{
+"lord_in": [
+10,
+8
+]
+},
+{
+"lord_in": [
+10,
+12
+]
+}
+]
+},
+{
+"lord_with": [
+1,
+"Saturn"
+]
+},
+{
+"lord_with": [
+5,
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Pitri curse: Jupiter in malefic sign not tested"
+},
+"bphs_w5c_83_21": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"in_house": [
+"Sun",
+5
+]
+},
+{
+"in_house": [
+"Mars",
+5
+]
+},
+{
+"in_house": [
+"Saturn",
+5
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Rahu",
+8
+]
+},
+{
+"in_house": [
+"Rahu",
+12
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+8
+]
+},
+{
+"in_house": [
+"Jupiter",
+12
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Pitri curse"
+},
+"bphs_w5c_83_23": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+12,
+1
+]
+},
+{
+"lord_in": [
+8,
+5
+]
+},
+{
+"lord_in": [
+10,
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "Pitri curse"
+},
+"bphs_w5c_83_33": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_with": [
+5,
+"Moon"
+]
+},
+{
+"lord_with": [
+5,
+"Saturn"
+]
+},
+{
+"lord_with": [
+5,
+"Rahu"
+]
+},
+{
+"lord_with": [
+5,
+"Mars"
+]
+},
+{
+"any": [
+{
+"lord_in": [
+5,
+5
+]
+},
+{
+"lord_in": [
+5,
+9
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Matri curse"
+},
+"bphs_w5c_83_34": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+5
+]
+},
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"lord_with": [
+4,
+"Mars"
+]
+},
+{
+"lord_with": [
+4,
+"Saturn"
+]
+},
+{
+"lord_with": [
+4,
+"Rahu"
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Matri curse"
+},
+"bphs_w5c_83_35": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+1,
+6
+]
+},
+{
+"lord_in": [
+5,
+6
+]
+},
+{
+"lord_in": [
+4,
+8
+]
+},
+{
+"lord_in": [
+8,
+1
+]
+},
+{
+"lord_in": [
+10,
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "Matri curse"
+},
+"bphs_w5c_83_36": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+6,
+1
+]
+},
+{
+"lord_in": [
+8,
+1
+]
+},
+{
+"lord_in": [
+4,
+12
+]
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+{
+"in_house": [
+"Moon",
+5
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Matri curse; malefics with Moon/Jupiter not fully coded"
+},
+"bphs_w5c_83_37": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Moon",
+7
+]
+},
+{
+"in_house": [
+"Rahu",
+4
+]
+},
+{
+"in_house": [
+"Saturn",
+5
+]
+},
+{
+"paksha": "krishna"
+},
+{
+"malefic_in": 2
+},
+{
+"malefic_in": 12
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Matri curse; hemming approximated"
+},
+"bphs_w5c_83_39": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Cancer"
+},
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"in_house": [
+"Rahu",
+1
+]
+},
+{
+"in_house": [
+"Moon",
+5
+]
+},
+{
+"in_house": [
+"Saturn",
+5
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "Matri curse"
+},
+"bphs_w5c_83_40": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"in_house": [
+"Rahu",
+5
+]
+},
+{
+"in_house": [
+"Sun",
+8
+]
+},
+{
+"in_house": [
+"Saturn",
+12
+]
+},
+{
+"lord_dusthana": 1
+},
+{
+"lord_dusthana": 4
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Matri curse; lords in 6/8/12 approximated as dusthana"
+},
+"bphs_w5c_83_41": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Mars",
+8
+]
+},
+{
+"in_house": [
+"Rahu",
+8
+]
+},
+{
+"in_house": [
+"Jupiter",
+8
+]
+},
+{
+"in_house": [
+"Saturn",
+5
+]
+},
+{
+"in_house": [
+"Moon",
+5
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "Matri curse"
+},
+"bphs_w5c_83_47": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_with": [
+3,
+"Rahu"
+]
+},
+{
+"in_house": [
+"Mars",
+5
+]
+},
+{
+"in_house": [
+"Rahu",
+5
+]
+},
+{
+"lord_in": [
+1,
+8
+]
+},
+{
+"lord_in": [
+5,
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Bhratri curse"
+},
+"bphs_w5c_83_48": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"in_house": [
+"Saturn",
+5
+]
+},
+{
+"lord_in": [
+3,
+9
+]
+},
+{
+"in_house": [
+"Mars",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Bhratri curse; Mars in both lagna and 8th is contradictory in text"
+},
+"bphs_w5c_83_49": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Jupiter",
+3
+]
+},
+{
+"dignity": [
+"Jupiter",
+"debilitated"
+]
+},
+{
+"in_house": [
+"Saturn",
+5
+]
+},
+{
+"in_house": [
+"Moon",
+8
+]
+},
+{
+"in_house": [
+"Mars",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "Bhratri curse"
+},
+"bphs_w5c_83_51": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 12
+},
+{
+"malefic_in": 2
+},
+{
+"malefic_in": 4
+},
+{
+"malefic_in": 6
+},
+{
+"any": [
+{
+"lord_dusthana": 1
+}
+]
+},
+{
+"any": [
+{
+"lord_dusthana": 5
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Bhratri curse; hemming approximated"
+},
+"bphs_w5c_83_53": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Saturn",
+5
+]
+},
+{
+"in_house": [
+"Rahu",
+5
+]
+},
+{
+"in_house": [
+"Mercury",
+12
+]
+},
+{
+"in_house": [
+"Mars",
+12
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Bhratri curse; 5th in Mercury sign not tested"
+},
+"bphs_w5c_83_54": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+1,
+3
+]
+},
+{
+"lord_in": [
+3,
+5
+]
+},
+{
+"malefic_in": 1
+},
+{
+"malefic_in": 3
+},
+{
+"malefic_in": 5
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "Bhratri curse"
+},
+"bphs_w5c_83_61": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Mercury",
+5
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+},
+{
+"in_house": [
+"Mars",
+5
+]
+},
+{
+"in_house": [
+"Rahu",
+5
+]
+},
+{
+"in_house": [
+"Saturn",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "Matula curse"
+},
+"bphs_w5c_83_62": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+1,
+5
+]
+},
+{
+"lord_in": [
+5,
+5
+]
+},
+{
+"lord_with": [
+5,
+"Saturn"
+]
+},
+{
+"lord_with": [
+5,
+"Mars"
+]
+},
+{
+"lord_with": [
+5,
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Matula curse"
+},
+"bphs_w5c_83_63": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+5,
+1
+]
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+},
+{
+"lord_with": [
+1,
+"Mercury"
+]
+},
+{
+"combust": "Mercury"
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Matula curse; combust 5th lord approximated"
+},
+"bphs_w5c_83_64": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+1,
+1
+]
+},
+{
+"lord_in": [
+4,
+1
+]
+},
+{
+"in_house": [
+"Moon",
+5
+]
+},
+{
+"in_house": [
+"Mercury",
+5
+]
+},
+{
+"in_house": [
+"Mars",
+5
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "Matula curse"
+},
+"bphs_w5c_83_67": {
+"domain": "note",
+"reason": "cause of no-son: insulting a Brahmin out of pride in past life; karmic explanation",
+"advisable": false
+},
+"bphs_w5c_83_69": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+9,
+5
+]
+},
+{
+"lord_in": [
+5,
+8
+]
+},
+{
+"lord_with": [
+5,
+"Jupiter"
+]
+},
+{
+"lord_with": [
+5,
+"Mars"
+]
+},
+{
+"lord_with": [
+5,
+"Rahu"
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Brahmana curse"
+},
+"bphs_w5c_83_77": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+1,
+5
+]
+},
+{
+"lord_in": [
+5,
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Patni curse; Saturn navamsa of 7th lord (digit unclear) not coded"
+},
+"bphs_w5c_83_80": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 2
+},
+{
+"malefic_in": 5
+},
+{
+"lord_in": [
+7,
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "Patni curse"
+},
+"bphs_w5c_83_82": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"lord_in": [
+1,
+6
+]
+},
+{
+"lord_in": [
+1,
+8
+]
+},
+{
+"lord_in": [
+1,
+12
+]
+}
+]
+},
+{
+"any": [
+{
+"lord_in": [
+7,
+6
+]
+},
+{
+"lord_in": [
+7,
+8
+]
+},
+{
+"lord_in": [
+7,
+12
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+6
+]
+},
+{
+"in_house": [
+"Jupiter",
+8
+]
+},
+{
+"in_house": [
+"Jupiter",
+12
+]
+}
+]
+},
+{
+"lord_dignity": [
+5,
+"enemy"
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Patni curse (Venus as 9th lord)"
+},
+"bphs_w5c_83_83": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Sun",
+"Moon"
+]
+},
+{
+"malefic_in": 12
+},
+{
+"malefic_in": 1
+},
+{
+"malefic_in": 2
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Patni curse: 5th sign Taurus/Libra not tested; Sun and Moon together"
+},
+"bphs_w5c_83_84": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Saturn",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"lord_in": [
+8,
+5
+]
+},
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Rahu",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "Patni curse"
+},
+"bphs_w5c_83_86": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+2,
+8
+]
+},
+{
+"lord_in": [
+7,
+8
+]
+},
+{
+"in_house": [
+"Mars",
+5
+]
+},
+{
+"in_house": [
+"Saturn",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Patni curse; Jupiter with malefic not tested"
+},
+"bphs_w5c_83_87": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Rahu",
+1
+]
+},
+{
+"in_house": [
+"Saturn",
+5
+]
+},
+{
+"in_house": [
+"Mars",
+9
+]
+},
+{
+"lord_in": [
+5,
+8
+]
+},
+{
+"lord_in": [
+7,
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "Patni curse"
+},
+"bphs_w5c_83_90": {
+"domain": "note",
+"reason": "cause of no-son: failure to do parents shraddha in past life; karmic explanation",
+"advisable": false
+},
+"bphs_w5c_83_91": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Saturn",
+5
+]
+},
+{
+"in_house": [
+"Sun",
+5
+]
+},
+{
+"in_house": [
+"Moon",
+7
+]
+},
+{
+"paksha": "krishna"
+},
+{
+"in_house": [
+"Rahu",
+12
+]
+},
+{
+"in_house": [
+"Jupiter",
+12
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "Preta curse"
+},
+"bphs_w5c_83_93": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 1
+},
+{
+"in_house": [
+"Sun",
+12
+]
+},
+{
+"in_house": [
+"Mars",
+5
+]
+},
+{
+"in_house": [
+"Saturn",
+5
+]
+},
+{
+"in_house": [
+"Mercury",
+5
+]
+},
+{
+"lord_in": [
+5,
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "Preta curse"
+},
+"bphs_w5c_83_95": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Rahu",
+1
+]
+},
+{
+"in_house": [
+"Moon",
+8
+]
+},
+{
+"in_house": [
+"Saturn",
+8
+]
+},
+{
+"lord_in": [
+1,
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "Preta curse"
+},
+"bphs_w5c_83_96": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_dignity": [
+5,
+"debilitated"
+]
+},
+{
+"dignity": [
+"Jupiter",
+"debilitated"
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Preta curse; aspect by debilitated planets not coded"
+},
+"bphs_w5c_83_98": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"lord_in": [
+7,
+6
+]
+},
+{
+"lord_in": [
+7,
+8
+]
+},
+{
+"lord_in": [
+7,
+12
+]
+}
+]
+},
+{
+"in_house": [
+"Moon",
+5
+]
+},
+{
+"in_house": [
+"Saturn",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Preta curse; Gulika not coded"
 }
 }
 }

@@ -644,6 +644,2591 @@
 "status": "reference",
 "topic": "good omens seen in front",
 "data": "Good sights at setting out: priests, horse, elephant, fruit, grain, milk, curd, cow, mustard, lotus, clean cloth, music, peacock, flowers, full pot, umbrella, a young girl, white bull, mother with child, lit fire, mirror, ghee, flag, honey, Veda chant."
+},
+"muhurta_chintamani_b_3_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "who each named sankranti favours (Ghora labourers, Dhvankshi traders, Mahodari robbers, Mandakini rulers...)",
+"advisable": false
+},
+"muhurta_chintamani_b_3_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "time of day of solar ingress strikes varnas/beings",
+"advisable": false
+},
+"muhurta_chintamani_b_3_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "punya kaal: 16 ghatis before and after ingress; exact span from Sun disc and motion",
+"advisable": true
+},
+"muhurta_chintamani_b_3_8": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "night ingress: holy time before midnight second half of previous day, after midnight first half of next",
+"advisable": true
+},
+"muhurta_chintamani_b_3_9": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "ingress at midnight: both days holy; Karka before sunrise previous day; Makara after sunset next day",
+"advisable": true
+},
+"muhurta_chintamani_b_3_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "special holy time per ingress (16 ghatis before for Karka etc.; after for Mithuna etc.)",
+"advisable": true
+},
+"muhurta_chintamani_b_3_12": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "tropical (sayana) ingresses before sidereal by ayanamsha/daily motion; meritorious",
+"advisable": false
+},
+"muhurta_chintamani_b_3_14": {
+"domain": "omen",
+"observe": "ingress star class (jaghanya, brihat, sama) and first moonrise star",
+"cond": null,
+"effect": "grain price: dear / cheap / steady",
+"advisable": false,
+"weight": 0.5
+},
+"muhurta_chintamani_b_3_16": {
+"domain": "omen",
+"observe": "Sun posture at ingress by karana (asleep, seated, standing)",
+"cond": null,
+"effect": "dearness and drought / neutral / cheap grain and rain",
+"advisable": false,
+"weight": 0.5
+},
+"muhurta_chintamani_b_3_18": {
+"domain": "omen",
+"observe": "ingress emblems (mount, cloth, food) and Sun posture",
+"cond": null,
+"effect": "loss to matching things and beings that month",
+"advisable": false,
+"weight": 0.5
+},
+"muhurta_chintamani_b_3_20": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "acts by strong planet or its weekday: Sun rulers, Moon any work, Mars battle, Mercury study, Jupiter marriage, Venus travel, Saturn initiation",
+"advisable": false
+},
+"muhurta_chintamani_b_3_21": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "strength carried by ingress: tarabala at Moon sign change helps 2.25 days; strong Moon at Sun ingress a month",
+"advisable": false
+},
+"muhurta_chintamani_b_4_4": {
+"domain": "method",
+"maps_to": "engine/transits.py",
+"status": "built",
+"topic": "transit vedha exception: father and son pairs (Sun-Saturn, Moon-Mercury) do not obstruct",
+"advisable": true
+},
+"muhurta_chintamani_b_4_5": {
+"domain": "method",
+"maps_to": "engine/transits.py",
+"status": "partial",
+"topic": "reverse (vama) vedha: bad transit house turns good when paired good house occupied",
+"advisable": true
+},
+"muhurta_chintamani_b_4_6": {
+"domain": "method",
+"maps_to": "engine/transits.py",
+"status": "partial",
+"topic": "Shukla paksha Moon in 2,5,9 from birth sign good if no vedha from 6,8,4",
+"advisable": true
+},
+"muhurta_chintamani_b_4_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "where vedha is counted from (Narada, Kashyapa, Brihaspati opinions)",
+"advisable": true
+},
+"muhurta_chintamani_b_4_8": {
+"domain": "omen",
+"observe": "eclipse falls in birth star or counted from birth sign",
+"cond": null,
+"effect": "death if in birth star; otherwise in turn body pain, loss, wealth, distress, ...",
+"advisable": false,
+"weight": 0.5
+},
+"muhurta_chintamani_b_4_11": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:_score_lagna",
+"status": "partial",
+"topic": "Moon spoiled by malefics on both sides or mended by benefic navamsha aspected by Jupiter",
+"advisable": true
+},
+"muhurta_chintamani_b_4_12": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Moon strength by first day of fortnight (Shukla/Krishna Pratipada)",
+"advisable": true,
+"needs": "fortnight-first-day Moon strength"
+},
+"muhurta_chintamani_b_4_19": {
+"domain": "muhurta",
+"event": "any",
+"advisable": true,
+"weight": 0.5,
+"bad": {
+"note": "tara cycle: in first nine stars 3rd, 5th, 7th taras wholly bad; second nine thirds; third nine all good"
+},
+"note": "tara by cycle",
+"needs": "tarabala by cycle of nine"
+},
+"muhurta_chintamani_b_4_20": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Moon avastha from stars passed and ghatis elapsed",
+"advisable": true,
+"needs": "Moon avastha calculation"
+},
+"muhurta_chintamani_b_4_27": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "part of sign where planets act: Sun/Mars start, Venus/Jupiter middle, Moon/Saturn end, Mercury throughout",
+"advisable": true,
+"needs": "planet-part-of-sign timing"
+},
+"muhurta_chintamani_b_5_1": {
+"domain": "muhurta",
+"event": "menarche",
+"advisable": false,
+"weight": 1.0,
+"good": {
+"month": [
+"Magha",
+"Margashirsha",
+"Vaishakha",
+"Ashvina",
+"Phalguna",
+"Jyeshtha",
+"Shravana"
+],
+"paksha": "shukla",
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"note": "first menses auspicious times; by day"
+},
+"muhurta_chintamani_b_5_3": {
+"domain": "muhurta",
+"event": "menarche",
+"advisable": false,
+"weight": 1.0,
+"bad": {
+"month": [
+"Bhadra"
+],
+"tithi": [
+4,
+9,
+14,
+6,
+8,
+12,
+30
+],
+"yoga": [
+"Vaidhriti",
+"Vyatipata"
+]
+},
+"note": "first menses inauspicious: Bhadra, sleep, sankranti, Amavasya, rikta, twilight, eclipse"
+},
+"muhurta_chintamani_b_5_4": {
+"domain": "muhurta",
+"event": "menarche_bath",
+"advisable": false,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Hasta",
+"Swati",
+"Ashwini",
+"Mrigashira",
+"Anuradha",
+"Dhanishta",
+"Jyeshtha"
+],
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"bad": {
+"tithi": [
+4,
+6,
+8,
+9,
+12,
+14,
+30
+]
+},
+"note": "first purifying bath; dhruva stars also good"
+},
+"muhurta_chintamani_b_5_5": {
+"domain": "muhurta",
+"event": "garbhadhana",
+"advisable": false,
+"weight": 1.0,
+"bad": {
+"nakshatra": [
+"Mula",
+"Bharani",
+"Ashwini",
+"Revati"
+],
+"yoga": [
+"Vyatipata",
+"Vaidhriti"
+]
+},
+"note": "avoid gandanta, 7th star and birth star, eclipse, parents shraddha, first half of Parigha, 8th from birth sign or lagna"
+},
+"muhurta_chintamani_b_5_6": {
+"domain": "muhurta",
+"event": "garbhadhana",
+"advisable": false,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Mrigashira",
+"Hasta",
+"Anuradha",
+"Rohini",
+"Swati",
+"Shravana",
+"Dhanishta",
+"Shatabhisha"
+]
+},
+"bad": {
+"vara": [
+"Sunday",
+"Tuesday",
+"Saturday"
+],
+"tithi": [
+4,
+9,
+14,
+6
+]
+},
+"note": "at night in three Uttaras and listed stars good"
+},
+"muhurta_chintamani_b_5_7": {
+"domain": "muhurta",
+"event": "garbhadhana",
+"advisable": false,
+"weight": 0.5,
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Venus",
+1
+]
+]
+},
+"note": "benefics in kendra-trikona, malefics in 3,6,11, lagna seen by Sun/Mars/Jupiter, Moon in odd sign; even nights 4-16"
+},
+"muhurta_chintamani_b_5_8": {
+"domain": "muhurta",
+"event": "simantonnayana",
+"advisable": false,
+"weight": 1.0,
+"good": {
+"vara": [
+"Thursday",
+"Sunday",
+"Tuesday"
+],
+"nakshatra": [
+"Mrigashira",
+"Pushya",
+"Mula",
+"Shravana",
+"Punarvasu",
+"Hasta"
+]
+},
+"bad": {
+"tithi": [
+4,
+9,
+14,
+30,
+12,
+6,
+8
+]
+},
+"note": "6th or 8th month; month lord strong; benefics kendra-trikona; male lagna or navamsha"
+},
+"muhurta_chintamani_b_5_10": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:_personal",
+"status": "partial",
+"topic": "whose chandrabala counts: woman for marriage and pregnancy rites; husband for travel",
+"advisable": true
+},
+"muhurta_chintamani_b_5_11": {
+"domain": "muhurta",
+"event": "punsavana",
+"advisable": false,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Shravana",
+"Rohini",
+"Pushya"
+]
+},
+"note": "punsavana 3rd month; Vishnu worship 8th month; 8th house empty, before noon"
+},
+"muhurta_chintamani_b_5_12": {
+"domain": "muhurta",
+"event": "naming",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"nakshatra": []
+},
+"bad": {
+"yoga": [
+"Vyatipata"
+],
+"tithi": [
+4,
+9,
+14
+]
+},
+"note": "jatakarma and naming on 11th or 12th day if not done at birth; mridu, dhruva, kshipra, chara stars; avoid parva, sankranti"
+},
+"muhurta_chintamani_b_5_13": {
+"domain": "muhurta",
+"event": "delivery_bath",
+"advisable": false,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Revati",
+"Rohini",
+"Mrigashira",
+"Hasta",
+"Swati",
+"Ashwini",
+"Anuradha"
+],
+"vara": [
+"Sunday",
+"Tuesday",
+"Thursday"
+]
+},
+"bad": {
+"nakshatra": [
+"Ardra",
+"Punarvasu",
+"Pushya",
+"Shravana",
+"Magha",
+"Bharani",
+"Vishakha",
+"Krittika",
+"Mula",
+"Chitra"
+]
+}
+},
+"muhurta_chintamani_b_5_14": {
+"domain": "omen",
+"observe": "month of first tooth; teeth at birth",
+"cond": null,
+"effect": "months 1-5 harm; 6 enjoyment, 7 father joy, 8 strength, 9 wealth, 10-11 comfort, 12 prosperity",
+"advisable": false,
+"weight": 0.5
+},
+"muhurta_chintamani_b_5_16": {
+"domain": "muhurta",
+"event": "first_cradle",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"nakshatra": [
+"Rohini"
+]
+},
+"note": "first cradle day 10, 12, 16, 18 or 32; mridu, kshipra, dhruva stars; first outing 4th month"
+},
+"muhurta_chintamani_b_5_17": {
+"domain": "muhurta",
+"event": "jala_puja",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday"
+],
+"nakshatra": [
+"Shravana",
+"Pushya",
+"Punarvasu",
+"Mrigashira",
+"Hasta",
+"Mula",
+"Anuradha"
+]
+},
+"bad": {
+"tithi": [
+4,
+9,
+14
+],
+"month": [
+"Chaitra",
+"Pausha"
+]
+}
+},
+"muhurta_chintamani_b_5_18": {
+"domain": "muhurta",
+"event": "annaprashana",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"paksha": "shukla",
+"nakshatra": []
+},
+"bad": {
+"tithi": [
+1,
+4,
+6,
+8,
+9,
+11,
+12,
+14,
+30
+],
+"vara": [
+"Saturday",
+"Tuesday",
+"Sunday"
+],
+"lagna": [
+"Pisces",
+"Aries",
+"Scorpio"
+]
+},
+"note": "mridu, kshipra, dhruva, chara stars; boys even months from 6, girls odd from 5; forenoon"
+},
+"muhurta_chintamani_b_5_19": {
+"domain": "muhurta",
+"event": "annaprashana",
+"advisable": true,
+"weight": 0.5,
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Venus",
+1
+]
+],
+"house_empty": [
+10
+]
+},
+"note": "benefics in 1,4,7,3; malefics 3,6,11; Moon not in 1,6,8"
+},
+"muhurta_chintamani_b_5_20": {
+"domain": "omen",
+"observe": "planet in 9,5,12,1,4,7,8 at annaprashana (weak Moon, Jupiter, Mercury, Mars, Sun, Saturn, Venus)",
+"cond": null,
+"effect": "future of child: begging, rites, long life, wisdom, bile illness, skin disease, food trouble, enjoyment",
+"advisable": false,
+"weight": 0.5
+},
+"muhurta_chintamani_b_5_21": {
+"domain": "muhurta",
+"event": "seat_on_ground",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Rohini",
+"Mrigashira",
+"Jyeshtha",
+"Anuradha",
+"Hasta",
+"Ashwini",
+"Pushya"
+]
+},
+"bad": {
+"tithi": [
+4,
+9,
+14
+]
+},
+"note": "5th month, Mars strong; worship Earth and Varaha"
+},
+"muhurta_chintamani_b_5_22": {
+"domain": "omen",
+"observe": "objects set before child (cloth, weapon, book, pen, gold, silver): first thing picked",
+"cond": null,
+"effect": "livelihood of child",
+"advisable": false,
+"weight": 0.5
+},
+"muhurta_chintamani_b_5_23": {
+"domain": "muhurta",
+"event": "first_betel",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Rohini",
+"Mrigashira",
+"Revati",
+"Chitra",
+"Anuradha",
+"Hasta",
+"Ashwini",
+"Pushya",
+"Shravana",
+"Mula",
+"Punarvasu",
+"Jyeshtha",
+"Swati",
+"Dhanishta"
+],
+"lagna": [
+"Gemini",
+"Capricorn",
+"Virgo",
+"Aquarius"
+]
+},
+"bad": {
+"vara": [
+"Tuesday",
+"Saturday"
+]
+}
+},
+"muhurta_chintamani_b_5_24": {
+"domain": "muhurta",
+"event": "karnavedha",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"nakshatra": [
+"Shravana",
+"Dhanishta",
+"Punarvasu"
+]
+},
+"bad": {
+"month": [
+"Chaitra",
+"Pausha"
+],
+"tithi": [
+4,
+9,
+14
+]
+},
+"note": "month 6-8 or day 12/16; odd year; mridu and kshipra stars; not the birth month, even year or birth star"
+},
+"muhurta_chintamani_b_5_25": {
+"domain": "muhurta",
+"event": "karnavedha",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"lagna": [
+"Taurus",
+"Libra",
+"Sagittarius",
+"Pisces"
+],
+"house_empty": [
+8
+],
+"planet_in": [
+[
+"Jupiter",
+1
+]
+]
+},
+"note": "benefics in trikona, kendra, 3, 11; malefics 3,6,11"
+},
+"muhurta_chintamani_b_5_26": {
+"domain": "muhurta",
+"event": "any",
+"advisable": true,
+"weight": 0.5,
+"bad": {
+"note": "Dakshinayana (Karka to Makara ingress) bars temple consecration, marriage, agnyadhana, tonsure, upanayana, coronation, house entry"
+},
+"note": "fixed-date rites not done in Dakshinayana",
+"needs": "ayana of the date"
+},
+"muhurta_chintamani_b_5_27": {
+"domain": "muhurta",
+"event": "any",
+"advisable": true,
+"weight": 0.5,
+"bad": {
+"note": "Jupiter or Venus young, set or old; comet rising"
+},
+"note": "rites barred while Jupiter or Venus combust/young/old",
+"needs": "Jupiter/Venus asta (combustion) state at date"
+},
+"muhurta_chintamani_b_5_28": {
+"domain": "omen",
+"observe": "comet type (three-crested Brahmaputra, red Kaunkuma, dark Kilaka)",
+"cond": null,
+"effect": "destruction; war between kings; harshness",
+"advisable": false,
+"weight": 0.5
+},
+"muhurta_chintamani_b_5_30": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "alternative young/old periods for Jupiter/Venus (10 days or 7 days; Moon young half a day old three days)",
+"advisable": true
+},
+"muhurta_chintamani_b_5_31": {
+"domain": "muhurta",
+"event": "chudakarma",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"bad": {
+"tithi": [
+1,
+4,
+6,
+8,
+9,
+12,
+14,
+15,
+30
+]
+},
+"note": "odd year; Uttarayana except Chaitra; 8th empty save Venus; Jyeshtha, mridu, chara, kshipra stars except Anuradha"
+},
+"muhurta_chintamani_b_5_32": {
+"domain": "muhurta",
+"event": "chudakarma",
+"advisable": false,
+"weight": 0.5,
+"bad": {
+"vara": [
+"Monday",
+"Tuesday",
+"Saturday",
+"Sunday"
+],
+"note": "with weak Moon"
+}
+},
+"muhurta_chintamani_b_5_33": {
+"domain": "muhurta",
+"event": "chudakarma",
+"advisable": true,
+"weight": 0.5,
+"good": {
+"planet_in": [
+[
+"Mercury",
+1
+],
+[
+"Jupiter",
+1
+],
+[
+"Venus",
+1
+]
+]
+},
+"note": "Mercury, Jupiter, Venus in kendras; tara 2,4,6,8"
+},
+"muhurta_chintamani_b_5_34": {
+"domain": "muhurta",
+"event": "chudakarma",
+"advisable": false,
+"weight": 0.5,
+"bad": {
+"note": "mother over five months pregnant, unless child over five"
+}
+},
+"muhurta_chintamani_b_5_35": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "bad tara excused for tonsure if Moon in 9,5, exalted, own/benefic varga",
+"advisable": true
+},
+"muhurta_chintamani_b_5_36": {
+"domain": "muhurta",
+"event": "any",
+"advisable": false,
+"weight": 0.5,
+"bad": {
+"note": "mother menstruating or within a month of a daughter or 20 days of a son birth; eldest child marriage in Jyeshtha"
+}
+},
+"muhurta_chintamani_b_5_37": {
+"domain": "muhurta",
+"event": "shaving",
+"advisable": true,
+"weight": 1.0,
+"bad": {
+"vara": [
+"Saturday",
+"Tuesday",
+"Sunday"
+],
+"tithi": [
+4,
+9,
+14,
+8,
+15,
+30
+]
+},
+"note": "avoid 9th day after last shave, twilight, rikta, sankranti, night"
+},
+"muhurta_chintamani_b_5_38": {
+"domain": "muhurta",
+"event": "shaving",
+"advisable": false,
+"weight": 0.5,
+"good": {
+"note": "any day for sacrifice, marriage, parent death, release, ruler or priest order"
+},
+"bad": {
+"note": "man whose wife is pregnant avoids shaving"
+}
+},
+"muhurta_chintamani_b_5_39": {
+"domain": "muhurta",
+"event": "shaving",
+"advisable": false,
+"weight": 0.5,
+"bad": {
+"nakshatra": [
+"Krittika",
+"Anuradha",
+"Rohini",
+"Magha"
+]
+},
+"note": "shaving repeatedly in listed stars said to bring death within a year; kings may shave every 5th day"
+},
+"muhurta_chintamani_b_5_40": {
+"domain": "muhurta",
+"event": "akshararambha",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"tithi": [
+11,
+12,
+10,
+2,
+6,
+5,
+3
+],
+"nakshatra": [
+"Hasta",
+"Ashwini",
+"Pushya",
+"Shravana",
+"Swati",
+"Revati",
+"Punarvasu",
+"Ardra",
+"Chitra",
+"Anuradha"
+]
+},
+"note": "5th year; Sun in Uttarayana; non-chara benefic lagna"
+},
+"muhurta_chintamani_b_5_41": {
+"domain": "muhurta",
+"event": "vidyarambha",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Mrigashira",
+"Ardra",
+"Punarvasu",
+"Hasta",
+"Chitra",
+"Swati",
+"Shravana",
+"Dhanishta",
+"Shatabhisha",
+"Ashwini",
+"Mula",
+"Pushya",
+"Ashlesha"
+],
+"vara": [
+"Sunday",
+"Thursday",
+"Friday"
+],
+"tithi": [
+6,
+5,
+3,
+11,
+12,
+10,
+2
+]
+}
+},
+"muhurta_chintamani_b_5_42": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "upanayana age by varna (5/8, 6/11, 8/12 year)",
+"advisable": false
+},
+"muhurta_chintamani_b_5_43": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Uttara",
+"Rohini",
+"Ashlesha",
+"Swati",
+"Punarvasu",
+"Shravana",
+"Dhanishta",
+"Shatabhisha",
+"Mula",
+"Ardra"
+],
+"vara": [
+"Sunday",
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"tithi": [
+2,
+3,
+5,
+10,
+11,
+12
+],
+"paksha": "shukla"
+}
+},
+"muhurta_chintamani_b_5_44": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": false,
+"weight": 1.0,
+"bad": {
+"planet_in": [
+[
+"Venus",
+6
+],
+[
+"Venus",
+8
+],
+[
+"Jupiter",
+6
+],
+[
+"Jupiter",
+8
+],
+[
+"Moon",
+12
+],
+[
+"Venus",
+12
+]
+]
+},
+"note": "lagna lord, Moon in 6/8; malefics in lagna, 8, 5 worst"
+},
+"muhurta_chintamani_b_5_45": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": true,
+"weight": 0.5,
+"good": {
+"lagna": [
+"Taurus",
+"Cancer"
+],
+"note": "benefics anywhere but 8,6,12; malefics 3,6,11; full Moon in Taurus/Cancer lagna"
+}
+},
+"muhurta_chintamani_b_5_47": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "shakha lord strength for upanayana (Veda-lord, varna-lord, Jupiter, Venus)",
+"advisable": true,
+"needs": "Veda-lord and varna-lord assignment"
+},
+"muhurta_chintamani_b_5_48": {
+"domain": "omen",
+"observe": "upanayana in birth star, month, lagna or tithi",
+"cond": null,
+"effect": "more learning for first son of priest",
+"advisable": false,
+"weight": 0.5
+},
+"muhurta_chintamani_b_5_49": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:_personal",
+"status": "partial",
+"topic": "Jupiter from child birth sign for upanayana/girl marriage: 9,5,11,2,7 good; 10,6,3,1 after worship; 4,8,12 bad",
+"advisable": true
+},
+"muhurta_chintamani_b_5_50": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:_personal",
+"status": "partial",
+"topic": "Jupiter in 12/8/4 excused if exalted/own/friend/vargottama",
+"advisable": true
+},
+"muhurta_chintamani_b_5_51": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": true,
+"weight": 1.0,
+"bad": {
+"tithi": [
+4,
+7,
+8,
+9,
+13,
+14,
+15,
+1,
+30
+],
+"vara": [
+"Saturday"
+],
+"paksha": "krishna_after_panchami"
+}
+},
+"muhurta_chintamani_b_5_52": {
+"domain": "omen",
+"observe": "lagna navamsha at upanayana (Sun harsh, Moon dull, Mars sinful, Mercury clever, Jupiter master, Venus ritualist, Saturn foolish)",
+"cond": null,
+"effect": "character of boy",
+"advisable": false,
+"weight": 0.5
+},
+"muhurta_chintamani_b_5_53": {
+"domain": "omen",
+"observe": "Moon navamsha at upanayana (benefic/malefic/Karka)",
+"cond": null,
+"effect": "lifelong learning; poverty; sorrow",
+"advisable": false,
+"weight": 0.5
+},
+"muhurta_chintamani_b_5_54": {
+"domain": "omen",
+"observe": "planet in kendra at upanayana",
+"cond": null,
+"effect": "profession: Sun royal servant, Moon trade, Mars arms, Mercury teacher, Jupiter scholar, Venus wealth, Saturn servant",
+"advisable": false,
+"weight": 0.5
+},
+"muhurta_chintamani_b_5_55": {
+"domain": "omen",
+"observe": "Sun with Venus/Jupiter/Moon, Mars, Saturn at upanayana",
+"cond": null,
+"effect": "without virtues, pitiless, shameless; benefics together skill",
+"advisable": false,
+"weight": 0.5
+},
+"muhurta_chintamani_b_5_56": {
+"domain": "omen",
+"observe": "Moon in Venus navamsha, Venus in 5/9, Jupiter in lagna at upanayana",
+"cond": null,
+"effect": "knows all Vedas",
+"advisable": false,
+"weight": 0.5
+},
+"muhurta_chintamani_b_5_57": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": true,
+"weight": 1.0,
+"bad": {
+"tithi": [
+12,
+14,
+15,
+30,
+1,
+8
+]
+},
+"note": "anadhyaya days: Shukla 12 and 14, Purnima, Amavasya, Pratipada, Ashtami, sankranti"
+},
+"muhurta_chintamani_b_5_59": {
+"domain": "omen",
+"observe": "omen or anadhyaya after upanayana before brahmaudana",
+"cond": null,
+"effect": "hinders study; pacify first",
+"advisable": true,
+"weight": 0.5
+},
+"muhurta_chintamani_b_5_61": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "mother menstruates after nandi shraddha: move rite or do pacification",
+"advisable": true
+},
+"muhurta_chintamani_b_5_62": {
+"domain": "muhurta",
+"event": "chhurika_bandhana",
+"advisable": false,
+"weight": 0.5,
+"bad": {
+"month": [
+"Chaitra"
+],
+"vara": [
+"Tuesday"
+]
+},
+"note": "dagger-tying before warrior prince marriage; Mars, Jupiter, Venus set"
+},
+"muhurta_chintamani_b_5_63": {
+"domain": "muhurta",
+"event": "samavartana",
+"advisable": false,
+"weight": 0.5,
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"note": "keshanta 16th year with tonsure timings; samavartana with upanayana timings"
+},
+"muhurta_chintamani_b_7_1": {
+"domain": "muhurta",
+"event": "vadhu_pravesha",
+"advisable": true,
+"weight": 0.5,
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"note": "bride enters within 16 days on even days or 5th,7th,9th; after that 1st,3rd,5th year or odd months; Sun, Moon, Jupiter strong from groom sign"
+},
+"muhurta_chintamani_b_7_2": {
+"domain": "muhurta",
+"event": "vadhu_pravesha",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Rohini",
+"Uttara",
+"Ashwini",
+"Pushya",
+"Hasta",
+"Chitra",
+"Anuradha",
+"Mrigashira",
+"Revati",
+"Shravana",
+"Dhanishta",
+"Mula",
+"Magha",
+"Swati"
+]
+},
+"bad": {
+"tithi": [
+4,
+9,
+14
+],
+"vara": [
+"Sunday",
+"Tuesday"
+]
+}
+},
+"muhurta_chintamani_b_7_3": {
+"domain": "muhurta",
+"event": "vadhu_pravesha",
+"advisable": true,
+"weight": 0.5,
+"bad": {
+"month": [
+"Jyeshtha",
+"Ashadha",
+"Pausha"
+]
+},
+"note": "bride stays at father house in first Jyeshtha, adhika, Ashadha, Pausha or kshaya month; first Chaitra at husband house"
+},
+"muhurta_chintamani_b_8_1": {
+"domain": "muhurta",
+"event": "dviragamana",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"lagna": [
+"Gemini",
+"Pisces",
+"Virgo",
+"Libra",
+"Taurus"
+]
+},
+"note": "odd years from marriage; Sun in Kumbha, Vrishchika or Mesha; kshipra, dhruva, chara stars"
+},
+"muhurta_chintamani_b_8_2": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": false,
+"weight": 0.5,
+"bad": {
+"note": "Venus ahead or to the right for a woman with child, pregnant or newly married"
+},
+"needs": "Venus direction (shukra) relative to travel direction"
+},
+"muhurta_chintamani_b_8_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Venus-ahead exceptions: going to a city, local unrest, leaving a place, marriage, pilgrimage, royal summons",
+"advisable": true
+},
+"muhurta_chintamani_b_9_1": {
+"domain": "muhurta",
+"event": "agnyadhana",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Krittika",
+"Vishakha",
+"Rohini",
+"Uttara",
+"Revati",
+"Mrigashira",
+"Jyeshtha",
+"Pushya"
+]
+},
+"bad": {
+"tithi": [
+4,
+9,
+14
+]
+},
+"note": "in Uttarayana; Moon, Mars, Jupiter, Venus not debilitated or set"
+},
+"muhurta_chintamani_b_9_2": {
+"domain": "muhurta",
+"event": "agnyadhana",
+"advisable": true,
+"weight": 1.0,
+"bad": {
+"lagna": [
+"Cancer",
+"Capricorn",
+"Pisces",
+"Aquarius"
+],
+"house_empty": [
+8
+]
+},
+"note": "Sun, Moon, Jupiter, Mars in 1,4-7,9,10; Mercury, Venus, Saturn, nodes in 3,6,10,11"
+},
+"muhurta_chintamani_b_9_3": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"lagna": "Sagittarius"
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Mars",
+"Aries"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"in_house": [
+"Mars",
+10
+]
+}
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Moon",
+3
+]
+},
+{
+"in_house": [
+"Moon",
+6
+]
+},
+{
+"in_house": [
+"Moon",
+11
+]
+},
+{
+"in_house": [
+"Sun",
+3
+]
+},
+{
+"in_house": [
+"Sun",
+6
+]
+},
+{
+"in_house": [
+"Sun",
+11
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "religious",
+"tone": "+"
+},
+{
+"key": "spiritual_guide",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "chart at agnyadhana (electional chart) predicting the performer later does great Vedic sacrifices"
+},
+"muhurta_chintamani_b_10_1": {
+"domain": "muhurta",
+"event": "coronation",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"note": "Uttarayana; Jupiter, Venus, Moon visible; Mars, Sun, lagna lord strong"
+},
+"bad": {
+"month": [
+"Chaitra"
+],
+"tithi": [
+4,
+9,
+14
+],
+"vara": [
+"Tuesday"
+]
+}
+},
+"muhurta_chintamani_b_10_2": {
+"domain": "muhurta",
+"event": "coronation",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Jyeshtha",
+"Shravana",
+"Hasta",
+"Ashwini",
+"Pushya",
+"Mrigashira",
+"Revati",
+"Chitra",
+"Anuradha",
+"Rohini",
+"Uttara"
+],
+"lagna": [
+"Gemini",
+"Leo",
+"Virgo",
+"Libra",
+"Scorpio",
+"Aquarius"
+]
+}
+},
+"muhurta_chintamani_b_10_3": {
+"domain": "muhurta",
+"event": "coronation",
+"advisable": false,
+"weight": 0.5,
+"bad": {
+"planet_in": [
+[
+"Saturn",
+1
+],
+[
+"Mars",
+1
+],
+[
+"Saturn",
+8
+],
+[
+"Mars",
+8
+],
+[
+"Saturn",
+4
+],
+[
+"Saturn",
+7
+]
+]
+},
+"note": "malefic in lagna illness, 8th death, 5th trouble to children, 2nd/12th poverty, 10th idleness, 4th/7th loss of throne"
+},
+"muhurta_chintamani_b_10_4": {
+"domain": "omen",
+"observe": "Sampat and Prithvi-sthiti yogas at coronation (Jupiter in 1,9,5; Mars 6; Venus 10; Saturn 3; Sun 11)",
+"cond": null,
+"effect": "lasting royal fortune and stable rule",
+"advisable": false,
+"weight": 0.5
+},
+"muhurta_chintamani_b_11_1": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": true,
+"weight": 0.5,
+"good": {
+"note": "travel dates for a ruler with known birth yogas; query lagna or omens otherwise"
+}
+},
+"muhurta_chintamani_b_11_2": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": false,
+"weight": 0.5,
+"good": {
+"note": "birth sign/lagna or their lords in query lagna, or query lagna 3,6,10,11 from them"
+},
+"needs": "query-chart relation to birth chart"
+},
+"muhurta_chintamani_b_11_3": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": false,
+"weight": 0.5,
+"good": {
+"lagna": [
+"Gemini",
+"Leo",
+"Virgo",
+"Libra",
+"Scorpio",
+"Aquarius"
+]
+},
+"note": "victory if opponent birth sign/lagna 4th or 7th from query lagna"
+},
+"muhurta_chintamani_b_11_4": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": true,
+"weight": 0.5,
+"good": {
+"lagna": [
+"Aries",
+"Cancer",
+"Libra",
+"Capricorn"
+]
+},
+"note": "query asked in pleasant place with flowers, grass, temple, respectfully"
+},
+"muhurta_chintamani_b_11_5": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": false,
+"weight": 0.5,
+"bad": {
+"planet_in": [
+[
+"Moon",
+1
+],
+[
+"Mars",
+1
+],
+[
+"Saturn",
+1
+],
+[
+"Saturn",
+4
+],
+[
+"Saturn",
+7
+],
+[
+"Saturn",
+8
+]
+]
+},
+"note": "Moon or Mars in query lagna seen by Saturn; Sun in lagna with Moon in 7/8"
+},
+"muhurta_chintamani_b_11_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "direction blocked at query: planets in trine to Mars or Moon in trine to Sun",
+"advisable": true,
+"needs": "query-time direction lord logic"
+},
+"muhurta_chintamani_b_11_7": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"note": "Sun in Dhanu, Mesha, Simha; middling Makara, Kumbha, Mithuna, Kanya, Vrishabha, Tula"
+},
+"bad": {
+"note": "Sun in Karka, Vrishchika, Mina"
+},
+"month": [
+"Dhanu",
+"Mesha",
+"Simha"
+]
+},
+"muhurta_chintamani_b_11_8": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": true,
+"weight": 1.0,
+"bad": {
+"note": "tara remainders 1,3,5,7 (Janma, Vipat, Pratyari, Vadha) barred"
+}
+},
+"muhurta_chintamani_b_11_9": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": true,
+"weight": 1.0,
+"bad": {
+"tithi": [
+6,
+8,
+12,
+1,
+15,
+30,
+4,
+9,
+14
+]
+}
+},
+"muhurta_chintamani_b_11_11": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": true,
+"weight": 0.5,
+"bad": {
+"note": "east: Jyeshtha/Mon/Sat; south: Purva Bhadrapada/Thu; west: Rohini/Sun/Fri; north: Uttara Phalguni/Tue/Wed"
+},
+"needs": "travel direction chosen"
+},
+"muhurta_chintamani_b_11_12": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": true,
+"weight": 0.5,
+"good": {
+"nakshatra": [
+"Shravana",
+"Hasta",
+"Pushya",
+"Mrigashira"
+]
+},
+"bad": {
+"nakshatra": [
+"Uttara",
+"Rohini",
+"Vishakha",
+"Krittika",
+"Mula",
+"Jyeshtha",
+"Ardra",
+"Ashlesha",
+"Ashwini",
+"Abhijit"
+]
+},
+"note": "barred stars depend on day third; Shravana, Hasta, Pushya, Mrigashira good always"
+},
+"muhurta_chintamani_b_11_13": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": true,
+"weight": 0.5,
+"bad": {
+"nakshatra": [
+"Revati",
+"Chitra",
+"Anuradha",
+"Bharani",
+"Magha",
+"Swati",
+"Punarvasu",
+"Dhanishta",
+"Shatabhisha"
+]
+},
+"note": "barred by night third"
+},
+"muhurta_chintamani_b_11_15": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": true,
+"weight": 0.5,
+"bad": {
+"nakshatra": [
+"Swati",
+"Magha"
+]
+},
+"note": "other view: first half Krittika Magha Swati, second half Chitra Ashlesha Bharani; Shukra bars all Swati Magha"
+},
+"muhurta_chintamani_b_11_17": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Sun and Moon jiva/mrita paksha state (paksha of each planet)",
+"advisable": false,
+"needs": "Sun and Moon jiva/mrita paksha state (paksha of each planet)"
+},
+"muhurta_chintamani_b_11_18": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "attacker/defender Moon-Sun jiva paksha comparison",
+"advisable": false,
+"needs": "attacker/defender Moon-Sun jiva paksha comparison"
+},
+"muhurta_chintamani_b_11_20": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "kula/akula/kulakula day classification",
+"advisable": false,
+"needs": "kula/akula/kulakula day classification"
+},
+"muhurta_chintamani_b_11_22": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "pantha-rahu Sun and Moon path (dharma/artha/kama/moksha) pairing",
+"advisable": true,
+"needs": "pantha-rahu Sun and Moon path (dharma/artha/kama/moksha) pairing"
+},
+"muhurta_chintamani_b_11_24": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "tithi-direction-month death chart",
+"advisable": false,
+"needs": "tithi-direction-month death chart"
+},
+"muhurta_chintamani_b_11_25": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "sarvanka test: (tithi+star+vara) mod 7, 8, 3; zero remainders bad",
+"advisable": true,
+"needs": "sarvanka arithmetic on tithi, nakshatra, vara"
+},
+"muhurta_chintamani_b_11_26": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "sarvanka third-place zero remainder death",
+"advisable": false,
+"needs": "sarvanka arithmetic on tithi, nakshatra, vara"
+},
+"muhurta_chintamani_b_11_27": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "mahadala/bhramana: Sun-to-Moon star count mod 7 in {2,7},{3,6} barred",
+"advisable": true,
+"needs": "Sun-to-Moon nakshatra count mod 7"
+},
+"muhurta_chintamani_b_11_28": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "himbara yoga: (Sun-to-Moon star count + tithi) mod 9 = 7 very good for travel",
+"advisable": true,
+"needs": "Sun-to-Moon nakshatra count plus tithi mod 9"
+},
+"muhurta_chintamani_b_11_37": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "parigha danda star-direction division",
+"advisable": true,
+"needs": "parigha danda star-direction division"
+},
+"muhurta_chintamani_b_11_38": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "corner directions by star group; crossing parigha in urgency",
+"advisable": true,
+"needs": "corner directions by star group; crossing parigha in urgency"
+},
+"muhurta_chintamani_b_11_39": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": true,
+"weight": 0.5,
+"good": {
+"nakshatra": [
+"Anuradha",
+"Hasta",
+"Pushya",
+"Ashwini"
+]
+},
+"bad": {
+"note": "retrograde planet in kendra or lagna, its vargas and weekday barred"
+}
+},
+"muhurta_chintamani_b_11_40": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Sun/Moon ayana versus travel direction",
+"advisable": true,
+"needs": "Sun/Moon ayana versus travel direction"
+},
+"muhurta_chintamani_b_11_41": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "ayana breach",
+"advisable": false,
+"needs": "ayana breach"
+},
+"muhurta_chintamani_b_11_42": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Venus in front (three ways) vs travel direction",
+"advisable": true,
+"needs": "Venus in front (three ways) vs travel direction"
+},
+"muhurta_chintamani_b_11_43": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Venus retrograde/debilitated with Mercury position vs direction",
+"advisable": false,
+"needs": "Venus retrograde/debilitated with Mercury position vs direction"
+},
+"muhurta_chintamani_b_11_44": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "blind Venus window and Venus setting en route",
+"advisable": true,
+"needs": "blind Venus window and Venus setting en route"
+},
+"muhurta_chintamani_b_11_45": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": true,
+"weight": 1.0,
+"bad": {
+"lagna": [
+"Aquarius"
+]
+},
+"note": "Kumbha lagna or navamsha loses money or purpose"
+},
+"muhurta_chintamani_b_11_46": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": true,
+"weight": 1.0,
+"bad": {
+"lagna": [
+"Pisces"
+]
+},
+"note": "Mina lagna or navamsha strays onto crooked roads; lagna held by benefic lords of birth sign is good"
+},
+"muhurta_chintamani_b_11_47": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "8th from birth sign/lagna or 6th from opponent as departure lagna",
+"advisable": false,
+"needs": "8th from birth sign/lagna or 6th from opponent as departure lagna"
+},
+"muhurta_chintamani_b_11_48": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": true,
+"weight": 0.5,
+"bad": {
+"lagna": [
+"Pisces",
+"Aquarius"
+]
+},
+"note": "any lagna but Mina and Kumbha, or Moon vargottama, gives what is wished; boat trip needs watery sign or navamsha"
+},
+"muhurta_chintamani_b_11_49": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "direction sign rising ahead/right or behind/left",
+"advisable": false,
+"needs": "direction sign rising ahead/right or behind/left"
+},
+"muhurta_chintamani_b_11_50": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "victory lagna from birth-chart relation to opponent",
+"advisable": false,
+"needs": "victory lagna from birth-chart relation to opponent"
+},
+"muhurta_chintamani_b_11_52": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "direction lord in kendra and lalatika",
+"advisable": true,
+"needs": "direction lord in kendra and lalatika"
+},
+"muhurta_chintamani_b_11_54": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "prasthana star sequence (leave, halt, go on)",
+"advisable": false,
+"needs": "prasthana star sequence (leave, halt, go on)"
+},
+"muhurta_chintamani_b_11_55": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "time of day versus direction (dawn, dusk, midnight, noon)",
+"advisable": true,
+"needs": "time of day versus direction (dawn, dusk, midnight, noon)"
+},
+"muhurta_chintamani_b_11_57": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Jupiter",
+4
+],
+[
+"Jupiter",
+5
+],
+[
+"Jupiter",
+7
+],
+[
+"Jupiter",
+9
+],
+[
+"Jupiter",
+10
+],
+[
+"Venus",
+1
+],
+[
+"Venus",
+4
+],
+[
+"Venus",
+5
+],
+[
+"Venus",
+7
+],
+[
+"Venus",
+9
+],
+[
+"Venus",
+10
+],
+[
+"Mercury",
+1
+],
+[
+"Mercury",
+4
+],
+[
+"Mercury",
+5
+],
+[
+"Mercury",
+7
+],
+[
+"Mercury",
+9
+],
+[
+"Mercury",
+10
+],
+[
+"Mars",
+3
+],
+[
+"Mars",
+6
+],
+[
+"Mars",
+10
+],
+[
+"Mars",
+11
+],
+[
+"Saturn",
+3
+],
+[
+"Saturn",
+6
+],
+[
+"Saturn",
+10
+],
+[
+"Saturn",
+11
+]
+]
+},
+"bad": {
+"planet_in": [
+[
+"Moon",
+1
+],
+[
+"Moon",
+6
+],
+[
+"Moon",
+8
+],
+[
+"Moon",
+12
+],
+[
+"Saturn",
+10
+],
+[
+"Venus",
+7
+]
+]
+},
+"note": "lagna lord in 6,7,8,12 also bad"
+},
+"muhurta_chintamani_b_11_58": {
+"domain": "note",
+"reason": "Which strength to use per traveller (ruler yoga/lagna, priest Moon/tara, thief omens, others muhurta) is selection guidance, not a chart condition",
+"advisable": false
+},
+"muhurta_chintamani_b_11_59": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": false,
+"weight": 0.5,
+"good": {
+"planet_in": [
+[
+"Venus",
+3
+],
+[
+"Moon",
+10
+],
+[
+"Saturn",
+6
+],
+[
+"Mars",
+6
+],
+[
+"Mercury",
+4
+],
+[
+"Jupiter",
+1
+]
+]
+},
+"note": "ruler defeats enemies swiftly; alt: Jupiter 1, Moon 8, Sun 6"
+},
+"muhurta_chintamani_b_11_60": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": false,
+"weight": 0.5,
+"good": {
+"planet_in": [
+[
+"Sun",
+1
+],
+[
+"Saturn",
+6
+],
+[
+"Moon",
+10
+],
+[
+"Jupiter",
+1
+],
+[
+"Moon",
+7
+],
+[
+"Mercury",
+4
+],
+[
+"Venus",
+4
+]
+]
+},
+"note": "subdues opponent army or brings wealth"
+},
+"muhurta_chintamani_b_11_61": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": true,
+"weight": 0.5,
+"good": {
+"planet_in": [
+[
+"Venus",
+4
+],
+[
+"Venus",
+3
+],
+[
+"Venus",
+11
+]
+],
+"house_empty": [
+7,
+8,
+9
+]
+},
+"note": "malefics only in 9,8,7 per text; Venus aspected by Jupiter in kendra; much wealth"
+},
+"muhurta_chintamani_b_11_62": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": false,
+"weight": 0.5,
+"good": {
+"planet_in": [
+[
+"Mercury",
+1
+],
+[
+"Mercury",
+4
+],
+[
+"Mercury",
+5
+],
+[
+"Mercury",
+7
+],
+[
+"Mercury",
+9
+],
+[
+"Mercury",
+10
+],
+[
+"Jupiter",
+1
+],
+[
+"Jupiter",
+4
+],
+[
+"Jupiter",
+5
+],
+[
+"Jupiter",
+7
+],
+[
+"Jupiter",
+9
+],
+[
+"Jupiter",
+10
+],
+[
+"Venus",
+1
+],
+[
+"Venus",
+4
+],
+[
+"Venus",
+5
+],
+[
+"Venus",
+7
+],
+[
+"Venus",
+9
+],
+[
+"Venus",
+10
+]
+]
+},
+"note": "one = yoga, two = adhiyoga, three = yogadhiyoga"
+},
+"muhurta_chintamani_b_11_63": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"tithi": [
+10
+],
+"month": [
+"Ashvina"
+],
+"nakshatra": [
+"Shravana"
+]
+},
+"note": "Vijaya Dashami success for every journey"
+},
+"muhurta_chintamani_b_11_64": {
+"domain": "note",
+"reason": "State of mind rule: judge travel by lagna, omens and a glad mind; subjective, no chart condition",
+"advisable": true
+},
+"muhurta_chintamani_b_11_65": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "events barring travel (rites, impurity, untimely rain) and calendar of local weather",
+"advisable": true,
+"needs": "events barring travel (rites, impurity, untimely rain) and calendar of local weather"
+},
+"muhurta_chintamani_b_11_66": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "same-day trip: skip shula/Venus/yogini checks and judge arrival time",
+"advisable": true,
+"needs": "same-day trip: skip shula/Venus/yogini checks and judge arrival time"
+},
+"muhurta_chintamani_b_11_67": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "tri-navami: 9th tithi/star/weekday counted from homecoming or setting out",
+"advisable": true,
+"needs": "tri-navami: 9th tithi/star/weekday counted from homecoming or setting out"
+},
+"muhurta_chintamani_b_11_69": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "star dohada: food to eat, see or recall before leaving by nakshatra (Ashwini urad, Bharani sesame rice, Rohini curd...)",
+"advisable": false
+},
+"muhurta_chintamani_b_11_71": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "direction dohada: fish before going west",
+"advisable": false
+},
+"muhurta_chintamani_b_11_74": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "tithi dohada: 6 gold-washed water, 10 cow urine, 14 blood",
+"advisable": false
+},
+"muhurta_chintamani_b_11_75": {
+"domain": "remedy",
+"target": {
+"condition": "departure"
+},
+"steps": [
+{
+"text": "walk 32 steps right foot first, give sesame, ghee, gold, copper vessel to astrologer or priest, mount the direction vehicle",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": false
+},
+"muhurta_chintamani_b_11_76": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "vehicle by direction: east elephant, south chariot, west horse, north palanquin",
+"advisable": false
+},
+"muhurta_chintamani_b_11_77": {
+"domain": "remedy",
+"target": {
+"condition": "departure"
+},
+"steps": [
+{
+"text": "leave from temple, guru house, own house or chief spouse house after havishya food, priests leave, auspicious sights",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": true
+},
+"muhurta_chintamani_b_11_78": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "token departure: send a dear item ahead in the right direction and leave later",
+"advisable": false
+},
+"muhurta_chintamani_b_11_79": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "token-departure distance per sage (Garga another house, Shukra village border, Bharadvaja arrow flight, Vasishtha outside village)",
+"advisable": true
+},
+"muhurta_chintamani_b_11_80": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "prasthana halt duration: ruler 10 days, chief 7, others 5",
+"advisable": true
+},
+"muhurta_chintamani_b_11_82": {
+"domain": "note",
+"reason": "Leaving after eating oil, jaggery, salt, cooked meat or after insulting wife or priest: behavioural taboo, not a chart condition",
+"advisable": false
+},
+"muhurta_chintamani_b_11_83": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "untimely rain Pausha to Chaitra; fault lasts until ground is trodden",
+"advisable": true
+},
+"muhurta_chintamani_b_11_84": {
+"domain": "remedy",
+"target": {
+"condition": "departure"
+},
+"steps": [
+{
+"text": "if travel unavoidable after untimely rain or bad omen give gold Sun and Moon images to priests, gold with ghee for bad omen, then go",
+"kind": "daan",
+"cost": "medium"
+}
+],
+"advisable": false
+},
+"muhurta_chintamani_b_11_86": {
+"domain": "omen",
+"observe": "good sights at departure: courtesan, meat, goat, weapons, corpse not mourned",
+"cond": null,
+"effect": "auspicious departure",
+"advisable": false,
+"weight": 1.0
+},
+"muhurta_chintamani_b_11_87": {
+"domain": "omen",
+"observe": "bad sights ahead: childless woman, leather, husk, bones, snake, salt, coals, oil, sick or naked person, blood, quarrel, sneeze, widow, pregnant woman, shaven head",
+"cond": null,
+"effect": "inauspicious departure",
+"advisable": false,
+"weight": 1.0
+},
+"muhurta_chintamani_b_11_88": {
+"domain": "omen",
+"observe": "naming vs seeing monitor lizard, porcupine, boar, snake, hare (good named, bad seen); monkey, bear reversed",
+"cond": null,
+"effect": "omen reading by naming or seeing",
+"advisable": false,
+"weight": 0.5
+},
+"muhurta_chintamani_b_11_89": {
+"domain": "omen",
+"observe": "koel, lizard, female pigeon, sow, jackal and male-named birds on the left",
+"cond": null,
+"effect": "good departure omen",
+"advisable": true,
+"weight": 1.0
+},
+"muhurta_chintamani_b_11_90": {
+"domain": "omen",
+"observe": "chhikkara deer, pikka, bhasa, shrikantha, monkey, ruru deer, crow, bear, dog on the right",
+"cond": null,
+"effect": "good departure omen",
+"advisable": true,
+"weight": 1.0
+},
+"muhurta_chintamani_b_11_91": {
+"domain": "omen",
+"observe": "animals and birds moving to the right; odd deer on the right; donkey braying on the left",
+"cond": null,
+"effect": "good departure omen",
+"advisable": true,
+"weight": 1.0
+},
+"muhurta_chintamani_b_11_92": {
+"domain": "omen",
+"observe": "after bad omen wait 11 pranas, second 16 pranas, third do not travel",
+"cond": null,
+"effect": "delay then proceed or cancel",
+"advisable": true,
+"weight": 1.0
+},
+"muhurta_chintamani_b_11_93": {
+"domain": "muhurta",
+"event": "homecoming",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Chitra",
+"Anuradha",
+"Mrigashira",
+"Revati",
+"Rohini",
+"Uttara"
+]
+},
+"note": "middling: Ashwini Pushya Hasta Abhijit Shravana Dhanishta Shatabhisha Punarvasu Swati"
+},
+"muhurta_chintamani_b_11_94": {
+"domain": "muhurta",
+"event": "homecoming",
+"advisable": false,
+"weight": 1.0,
+"bad": {
+"nakshatra": [
+"Vishakha",
+"Krittika",
+"Mula",
+"Jyeshtha",
+"Ardra",
+"Ashlesha",
+"Purva",
+"Bharani",
+"Magha"
+]
+},
+"note": "Vishakha harms wife, Krittika house, Mula Jyeshtha Ardra Ashlesha son, Purvas Bharani Magha self"
+},
+"muhurta_chintamani_b_11_95": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": true,
+"weight": 0.5,
+"bad": {
+"tithi": [
+4,
+6,
+9,
+12,
+14
+],
+"vara": [
+"Saturday",
+"Sunday",
+"Tuesday"
+]
+},
+"note": "also ayana, nakshatra, masa, yogini, kala, vara shulas, Venus or Mercury ahead, lalatika, parigha, impurity, mrita-paksha, Panchaka south, Abhijit"
+},
+"muhurta_chintamani_b_11_96": {
+"domain": "muhurta",
+"event": "travel",
+"advisable": true,
+"weight": 0.5,
+"bad": {
+"lagna": [
+"Aries",
+"Taurus",
+"Cancer",
+"Sagittarius",
+"Capricorn",
+"Aquarius",
+"Pisces"
+],
+"planet_in": [
+[
+"Saturn",
+10
+],
+[
+"Venus",
+7
+]
+]
+},
+"note": "also 8th from birth sign, 6th from opponent, their lords, kendra retrogrades, rear-rising signs"
 }
 }
 }

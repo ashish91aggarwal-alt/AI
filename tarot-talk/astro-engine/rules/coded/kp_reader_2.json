@@ -235,6 +235,110 @@
 "status": "reference",
 "topic": "outer planets and Fortuna",
 "data": "Uranus, Neptune and Fortuna (Part of Fortune) are also described and used in KP charts for aspects."
+},
+"kp_reader_2_sg_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "positive ascendant",
+"advisable": true,
+"data": "A positive sign rising gives more vitality and drive than a negative one, unless a strong masculine planet sits near the ascendant cusp."
+},
+"kp_reader_2_sg_3": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "sex of children (general)",
+"advisable": false,
+"data": "5th cusp, 5th lord and its sign masculine: mostly sons; feminine: mostly daughters (general rule)."
+},
+"kp_reader_2_sg_6": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "movable signs on angles",
+"advisable": true,
+"data": "Movable signs on the angles or holding most planets: enterprising, independent, quick, seeks leadership and change."
+},
+"kp_reader_2_sg_7": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "fixed signs on angles",
+"advisable": true,
+"data": "Fixed signs on the angles or holding most planets: firm, patient, slow to decide, persistent, succeeds in the end."
+},
+"kp_reader_2_sg_8": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "common signs",
+"advisable": true,
+"data": "Common signs on the angles: versatile but changeable mind; common signs linked with 2, 6, 10 suit serving others as agent, clerk, teacher, editor, speaker."
+},
+"kp_reader_2_sg_9": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "movable ascendant health",
+"advisable": false,
+"data": "Movable signs rising incline to ailments of head, stomach and kidneys and functional disorders."
+},
+"kp_reader_2_sg_11": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "fruitful signs and marriage/children",
+"advisable": false,
+"data": "Fruitful signs on the 5th and 7th cusps with their lords in fruitful signs show early union; on 5 and 11 promise children; barren signs there lessen chances."
+},
+"kp_reader_2_sg_12": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "mute signs and speech",
+"advisable": false,
+"data": "Watery signs are mute signs; Mercury (or the 6th lord) in the 2nd in a mute sign afflicted by Mars or Saturn indicates stammer or speech impediment."
+},
+"kp_reader_2_hs_0": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "house extent",
+"advisable": true,
+"data": "A house runs from its cusp to the next cusp (Placidus); the 1st begins at the rising point, the 12th is the part that rose just before birth."
+},
+"kp_reader_2_hs_1b": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "longevity houses",
+"advisable": false,
+"data": "Houses 1, 3, 8 judge span of life; the 12th to any house negates it, so 12, 2, 7 (12th to 1, 3, 8) are maraka houses."
+},
+"kp_reader_2_hs_neg": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "12th from a house",
+"advisable": true,
+"data": "The 12th house from any house negates or spoils that house's matters (basis of KP denial houses)."
+},
+"kp_reader_2_hs_der": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "derived houses",
+"advisable": true,
+"data": "Read relatives and others by counting from their house: e.g. 7th = third younger sibling (3rd from 5th), second child, mother's property (4th from 4th), servant's earnings (2nd from 6th)."
+},
+"kp_reader_2_pl_7": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "nodes",
+"advisable": true,
+"data": "Nodes give results of planets conjoined or aspecting them, then of their star lord and sign lord (as in Readers 1 and 3)."
 }
 }
 }

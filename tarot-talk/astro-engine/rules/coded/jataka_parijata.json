@@ -405,6 +405,421 @@
 }
 ],
 "when": null
+},
+"jataka_parijata_2_26": {
+"domain": "method",
+"maps_to": "engine/strength.py:drishti_value",
+"status": "partial",
+"topic": "special aspect strength: Saturn quarter, Jupiter trine, Mars three-quarter, all full on 7th",
+"advisable": true
+},
+"jataka_parijata_2_28": {
+"domain": "method",
+"maps_to": "engine/strength.py:saptavargaja",
+"status": "partial",
+"topic": "positional strength from vargas: three or more good vargas",
+"advisable": true
+},
+"jataka_parijata_2_29": {
+"domain": "method",
+"maps_to": "engine/strength.py:ashtakavarga",
+"status": "partial",
+"topic": "planets not auspicious without benefic aspect: debilitated, with enemies, few ashtakavarga bindus, combust, defeated in war",
+"advisable": true
+},
+"jataka_parijata_2_30": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "partial",
+"topic": "war, ayana and natural strength order",
+"advisable": true
+},
+"jataka_parijata_2_33": {
+"domain": "method",
+"maps_to": "engine/strength.py:compound_relations",
+"status": "built",
+"topic": "compound friendship five-fold",
+"advisable": true
+},
+"jataka_parijata_2_35": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "khara/mandi (gulika) lordship check for 11th, 9th, 7th lords by sign modality",
+"advisable": true,
+"needs": "khara/mandi (gulika) lordship check for 11th, 9th, 7th lords by sign modality",
+"traits": [
+{
+"key": "trouble",
+"tone": "-"
+}
+]
+},
+"jataka_parijata_2_41": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "partial",
+"topic": "Sun strength by drekkana, hora, weekday, navamsa, ayana, midday, 10th house",
+"advisable": true
+},
+"jataka_parijata_2_42": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "partial",
+"topic": "Moon strength by sign, weekday, drekkana, hora, night, 4th house, ayana",
+"advisable": true
+},
+"jataka_parijata_2_43": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"paksha": "shukla"
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mercury"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "royal_destiny",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0,
+"note": "full Moon taken as bright half"
+},
+"jataka_parijata_2_44": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "partial",
+"topic": "Mars strength by weekday, navamsa, drekkana, sign, night, retrogression, south ayana, sign start",
+"advisable": true
+},
+"jataka_parijata_2_47": {
+"domain": "method",
+"maps_to": "engine/strength.py:saptavargaja",
+"status": "partial",
+"topic": "Venus auspicious in exaltation, own varga, weekday, mid-sign (verse partly illegible)",
+"advisable": true
+},
+"jataka_parijata_2_48": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "bhava sandhi: planet in starting portion of a bhava gives no bhava or yoga results (tentative reading)",
+"advisable": true
+},
+"jataka_parijata_2_49": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "planets in six signs ahead of Sun prone; behind supine and give happiness and wealth",
+"advisable": true,
+"needs": "sign-offset from Sun test",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+]
+},
+"jataka_parijata_2_50": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "sign duration order and Rahu strength east of planets (tentative)",
+"advisable": true
+},
+"jataka_parijata_2_51": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"with": [
+"Moon",
+"Sun"
+]
+},
+{
+"in_house": [
+"Mercury",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+},
+{
+"in_house": [
+"Mars",
+2
+]
+},
+{
+"in_house": [
+"Venus",
+6
+]
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+}
+]
+},
+"traits": [
+{
+"key": "fruitless_planet",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"jataka_parijata_2_52": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"in_house": [
+"Sun",
+6
+]
+},
+{
+"in_house": [
+"Sun",
+8
+]
+}
+]
+},
+{
+"in_house": [
+"Sun",
+12
+]
+},
+{
+"dignity": [
+"Sun",
+"debilitated"
+]
+}
+]
+},
+"traits": [
+{
+"key": "head_pain",
+"tone": "-"
+},
+{
+"key": "fever",
+"tone": "-"
+},
+{
+"key": "ill_health",
+"tone": "-"
+},
+{
+"key": "authority_friction",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "malefic Sun approximated as afflicted by debilitation or dusthana"
+},
+"jataka_parijata_2_53": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"dignity": [
+"Venus",
+"debilitated"
+]
+},
+{
+"in_house": [
+"Venus",
+6
+]
+},
+{
+"in_house": [
+"Venus",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "urinary_disease",
+"tone": "-"
+},
+{
+"key": "ill_health",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "afflicted Venus approximated by debilitation or dusthana"
+},
+"jataka_parijata_2_54": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"dignity": [
+"Saturn",
+"debilitated"
+]
+},
+{
+"in_house": [
+"Saturn",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "poverty",
+"tone": "-"
+},
+{
+"key": "joint_pain",
+"tone": "-"
+},
+{
+"key": "ill_health",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "Saturn and Ketu troubles combined; afflicted state approximated"
+},
+"jataka_parijata_2_55": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_house": [
+"Rahu",
+1
+]
+},
+{
+"in_house": [
+"Rahu",
+8
+]
+},
+{
+"in_house": [
+"Rahu",
+12
+]
+}
+]
+},
+"traits": [
+{
+"key": "epilepsy",
+"tone": "-"
+},
+{
+"key": "fear",
+"tone": "-"
+},
+{
+"key": "leprosy",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "afflicted Rahu approximated by bad houses"
+},
+"jataka_parijata_2_56": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "sign portion in which each planet acts: Sun, Mars start; Saturn, Moon end; Jupiter, Venus middle; Mercury always",
+"advisable": true
+},
+"jataka_parijata_2_58": {
+"domain": "method",
+"maps_to": "engine/strength.py",
+"status": "reference",
+"topic": "baladi avastha by degree: infant, boy, youth, old, dying; reversed in even signs",
+"advisable": true
+},
+"jataka_parijata_2_59": {
+"domain": "method",
+"maps_to": "engine/strength.py",
+"status": "reference",
+"topic": "jagrat, swapna, sushupti avastha by dignity of navamsa",
+"advisable": true
+},
+"jataka_parijata_2_60": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "timing of results by rising type of sign: early, late or always",
+"advisable": true
 }
 }
 }

@@ -4006,6 +4006,1774 @@
 "status": "reference",
 "topic": "Pisces auspicious",
 "data": "For Pisces lagna Mars and the Moon are auspicious."
+},
+"laghu_parashari_3_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "of the two maraka houses the first (2nd) is more powerful per text; Verma reads 7th as stronger",
+"advisable": false
+},
+"laghu_parashari_3_4": {
+"domain": "period",
+"cond": {
+"any": [
+{
+"dasha_lord_of": 2
+},
+{
+"dasha_lord_of": 7
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "death occurs in dasa of the lords of maraka houses 2 and 7"
+},
+"laghu_parashari_3_5": {
+"domain": "period",
+"cond": {
+"any": [
+{
+"all": [
+{
+"dasha_lord_of": 2
+},
+{
+"malefic_in": 2
+}
+]
+},
+{
+"all": [
+{
+"dasha_lord_of": 7
+},
+{
+"malefic_in": 7
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "malefics in maraka houses with maraka lords: death in their dasas"
+},
+"laghu_parashari_3_6": {
+"domain": "period",
+"cond": {
+"dasha_lord_of": 12
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "else death in dasa-bhukti of the 12th lord"
+},
+"laghu_parashari_3_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "maraka dasa-bhukti running at the end of the longevity span ends life",
+"advisable": false
+},
+"laghu_parashari_3_8": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "maraka dasa-bhuktis before end of longevity span only cause disease, sorrow and troubles",
+"advisable": false
+},
+"laghu_parashari_3_9": {
+"domain": "period",
+"cond": {
+"any": [
+{
+"dasha_lord_of": 7
+},
+{
+"dasha_lord_of": 2
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "if first marakas dasas fall outside longevity span: planets related to 7th or 2nd lord"
+},
+"laghu_parashari_3_10": {
+"domain": "period",
+"cond": {
+"dasha_lord_of": 8
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "if that fails death in dasa-bhukti of planets like the 8th lord"
+},
+"laghu_parashari_3_11": {
+"domain": "period",
+"cond": {
+"any": [
+{
+"all": [
+{
+"dasha": "Mercury"
+},
+{
+"any": [
+{
+"dignity": [
+"Mercury",
+"debilitated"
+]
+},
+{
+"combust": "Mercury"
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"dasha": "Jupiter"
+},
+{
+"any": [
+{
+"dignity": [
+"Jupiter",
+"debilitated"
+]
+},
+{
+"combust": "Jupiter"
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"dasha": "Venus"
+},
+{
+"any": [
+{
+"dignity": [
+"Venus",
+"debilitated"
+]
+},
+{
+"combust": "Venus"
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"dasha": "Moon"
+},
+{
+"any": [
+{
+"dignity": [
+"Moon",
+"debilitated"
+]
+},
+{
+"combust": "Moon"
+}
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "auspicious planets debilitated or combust: death in their dasa-bhukti"
+},
+"laghu_parashari_3_12": {
+"domain": "period",
+"cond": {
+"any": [
+{
+"dasha_lord_of": 11
+},
+{
+"dasha_lord_of": 6
+},
+{
+"dasha_lord_of": 3
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "else death in dasa-bhukti of inauspicious 11th, 6th and 3rd lords"
+},
+"laghu_parashari_3_13": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "maraka order: 7th lord, 2nd lord, Venus with kendradhipati dosha, kendra-lord Jupiter, then 12th lord; those in maraka houses first grade",
+"advisable": false
+},
+"laghu_parashari_3_14": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "maraka planets outside maraka houses are second grade only when further afflicted",
+"advisable": false
+},
+"laghu_parashari_3_15": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "last order of marakas: 8th lord wherever placed, then 11th, 6th and 3rd lords",
+"advisable": false
+},
+"laghu_parashari_3_16": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "a single maraka cannot kill, only adverse results; must be associated with a malefic",
+"advisable": false
+},
+"laghu_parashari_3_17": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Jupiter and Venus as kendra lords strong marakas especially in 7th; malefics owning 7th turn neutral",
+"advisable": false
+},
+"laghu_parashari_3_18": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Mars owning 2nd and 7th for Taurus or Libra lagna not a severe maraka",
+"advisable": false
+},
+"laghu_parashari_3_19": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"lagna": "Cancer"
+},
+{
+"dasha": "Saturn"
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Cancer lagna Saturn is maraka owning 7th and 8th"
+},
+"laghu_parashari_3_20": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Saturn"
+},
+{
+"any": [
+{
+"with": [
+"Saturn",
+"Jupiter"
+]
+},
+{
+"with": [
+"Saturn",
+"Venus"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "Saturn related to maraka planets becomes prime maraka"
+},
+"laghu_parashari_3_21": {
+"domain": "period",
+"cond": {
+"dasha": "Saturn"
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "evil Saturn related to auspicious maraka gives yoga first, maraka results at end"
+},
+"laghu_parashari_3_22": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "dasa-bhukti of 7th or 2nd lord with transit Saturn crossing natal Sun",
+"advisable": false,
+"needs": "dasa-bhukti of 7th or 2nd lord with transit Saturn crossing natal Sun"
+},
+"laghu_parashari_3_23": {
+"domain": "period",
+"cond": {
+"any": [
+{
+"in_house": [
+"Rahu",
+2
+]
+},
+{
+"in_house": [
+"Rahu",
+7
+]
+},
+{
+"in_house": [
+"Rahu",
+8
+]
+},
+{
+"in_house": [
+"Rahu",
+12
+]
+},
+{
+"in_house": [
+"Ketu",
+2
+]
+},
+{
+"in_house": [
+"Ketu",
+7
+]
+},
+{
+"in_house": [
+"Ketu",
+8
+]
+},
+{
+"in_house": [
+"Ketu",
+12
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "Rahu or Ketu in 2,7,8,12 or conjunct a maraka becomes maraka in its bhukti"
+},
+"laghu_parashari_3_24": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Rahu",
+3
+]
+},
+{
+"in_house": [
+"Rahu",
+6
+]
+},
+{
+"in_house": [
+"Rahu",
+11
+]
+}
+]
+},
+{
+"malefic_in": 3
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "Rahu conjunct evil planets in 3, 6 or 11 becomes a maraka"
+},
+"laghu_parashari_3_27": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_strong": 1
+},
+{
+"strong": "Moon"
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+}
+]
+},
+{
+"no_malefic_in": 3
+}
+]
+},
+"traits": [
+{
+"key": "longevity",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "strong lagna, lagna lord, Moon with benefic aspect, malefics in 3/6/11, Jupiter in lagna: longer life"
+},
+"laghu_parashari_3_28": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_weak": 1
+},
+{
+"weak": "Moon"
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "weak lagna, lagna lord and Moon, malefics in kendra/kona/8th: shorter life"
+},
+"laghu_parashari_4_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "planets do not give full results in their own bhukti of own dasa; only partial results",
+"advisable": true
+},
+"laghu_parashari_4_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "planets give characteristic results in bhuktis of related (sambandhi) and like-natured (sadharmi) planets",
+"advisable": true
+},
+"laghu_parashari_4_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "yogakaraka dasa full results in bhukti of another related yogakaraka or auspicious planet",
+"advisable": true
+},
+"laghu_parashari_4_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "maraka dasa with another maraka bhukti gives death if longevity expired, otherwise very evil",
+"advisable": false
+},
+"laghu_parashari_4_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "dasa of yogakaraka with bhukti of maraka or reverse gives mixed results",
+"advisable": true
+},
+"laghu_parashari_4_8": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "ordinary bhukti between two auspicious (or inauspicious) bhuktis gives results like adjacent bhuktis",
+"advisable": true
+},
+"laghu_parashari_4_9": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "bhukti of unrelated contrary-natured (viruddha-dharmi) planets judged by their own natures",
+"advisable": true
+},
+"laghu_parashari_4_12": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "trikona lord dasa with unrelated trishadaya lord bhukti gives mixed results",
+"advisable": true
+},
+"laghu_parashari_4_13": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"any": [
+{
+"lord_kendra": 1
+},
+{
+"lord_kendra": 4
+},
+{
+"lord_kendra": 7
+},
+{
+"lord_kendra": 10
+}
+]
+},
+{
+"any": [
+{
+"lords_together": [
+1,
+5
+]
+},
+{
+"lords_together": [
+1,
+9
+]
+},
+{
+"lords_together": [
+4,
+5
+]
+},
+{
+"lords_together": [
+4,
+9
+]
+},
+{
+"lords_together": [
+7,
+5
+]
+},
+{
+"lords_together": [
+7,
+9
+]
+},
+{
+"lords_together": [
+10,
+5
+]
+},
+{
+"lords_together": [
+10,
+9
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "auspicious",
+"tone": "+"
+},
+{
+"key": "raja_yoga",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "kendra lord dasa with related trikona lord bhukti auspicious; and reverse"
+},
+"laghu_parashari_4_14": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "both kendra and trikona lords blemished and related: feeble auspicious results",
+"advisable": true
+},
+"laghu_parashari_4_15": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "both kendra and trikona lords blemished and unrelated: inauspicious results",
+"advisable": true
+},
+"laghu_parashari_4_16": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "unblemished unrelated kendra and trikona lords: ordinary good; one blemished unrelated: almost nothing",
+"advisable": true
+},
+"laghu_parashari_4_17": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "raja yoga starting in yogakaraka dasa with related maraka bhukti: only fame from authority; comforts in evil planet bhukti",
+"advisable": false
+},
+"laghu_parashari_4_18": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "yogakaraka dasa with related auspicious bhukti: considerably large raja yoga results",
+"advisable": true
+},
+"laghu_parashari_4_19": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "yogakaraka dasa with unrelated auspicious bhukti: ordinary results",
+"advisable": true
+},
+"laghu_parashari_4_20": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "yogakaraka dasa results by bhukti: least in maraka, a little more inauspicious, large auspicious, full another yogakaraka",
+"advisable": true
+},
+"laghu_parashari_4_21": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "maraka dasa: related maraka bhukti dreadful, related inauspicious a little less, related auspicious neutral",
+"advisable": false
+},
+"laghu_parashari_4_22": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "inauspicious dasa: related maraka bhukti adverse, related auspicious fairly good, related yogakaraka auspicious",
+"advisable": true
+},
+"laghu_parashari_4_23": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "auspicious dasa: related yogakaraka bhukti extremely good, auspicious good, related maraka neutral or mixed",
+"advisable": true
+},
+"laghu_parashari_4_25": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "auspicious planets related to yogakarakas: in auspicious dasa the yogakaraka bhukti seldom gives yogakaraka results",
+"advisable": true
+},
+"laghu_parashari_4_26": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "dasa lord presides; bhukti lords are subordinates seldom independent",
+"advisable": true
+},
+"laghu_parashari_4_27": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Rahu",
+1
+]
+},
+{
+"in_house": [
+"Rahu",
+4
+]
+},
+{
+"in_house": [
+"Rahu",
+7
+]
+},
+{
+"in_house": [
+"Rahu",
+10
+]
+},
+{
+"in_house": [
+"Rahu",
+5
+]
+},
+{
+"in_house": [
+"Rahu",
+9
+]
+},
+{
+"in_house": [
+"Ketu",
+1
+]
+},
+{
+"in_house": [
+"Ketu",
+4
+]
+},
+{
+"in_house": [
+"Ketu",
+7
+]
+},
+{
+"in_house": [
+"Ketu",
+10
+]
+},
+{
+"in_house": [
+"Ketu",
+5
+]
+},
+{
+"in_house": [
+"Ketu",
+9
+]
+}
+]
+},
+{
+"dasha": "Rahu"
+}
+]
+},
+"traits": [
+{
+"key": "raja_yoga",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.3,
+"note": "Rahu-Ketu in kendra or trikona unrelated give yogakaraka results in own dasa during yogakaraka bhuktis"
+},
+"laghu_parashari_4_28": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Rahu-Ketu unconjoined act for the house they occupy; conjunct a lord they act for that lord",
+"advisable": true
+},
+"laghu_parashari_4_30": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "inauspicious dasa with unrelated auspicious bhukti gives evil results",
+"advisable": true
+},
+"laghu_parashari_4_31": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "inauspicious dasa with related auspicious bhukti gives mixed results",
+"advisable": true
+},
+"laghu_parashari_4_32": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "inauspicious dasa with related yogakaraka bhukti gives mixed results",
+"advisable": true
+},
+"laghu_parashari_4_33": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "inauspicious dasa with unrelated yogakaraka bhukti extremely inauspicious",
+"advisable": false
+},
+"laghu_parashari_4_34": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "inauspicious lords in reducing order: 8th, 11th, 6th, 3rd; then lesser Jupiter, Venus, Mercury, strong Moon as kendra lords",
+"advisable": true
+},
+"laghu_parashari_4_35": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "inauspicious dasa: neutral (2nd/12th lord) bhukti somewhat evil; another inauspicious greatly evil",
+"advisable": true
+},
+"laghu_parashari_4_36": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "maraka dasa with related auspicious bhukti does not bring death",
+"advisable": false
+},
+"laghu_parashari_4_37": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "maraka dasa with unrelated inauspicious bhukti brings death",
+"advisable": false
+},
+"laghu_parashari_4_39": {
+"domain": "period",
+"cond": {
+"any": [
+{
+"all": [
+{
+"dasha": "Venus"
+},
+{
+"bhukti": "Saturn"
+}
+]
+},
+{
+"all": [
+{
+"dasha": "Saturn"
+},
+{
+"bhukti": "Venus"
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "results_exchanged",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "whatever Saturn and Venus are to give they give in each others bhukti"
+},
+"laghu_parashari_4_40": {
+"domain": "period",
+"cond": {
+"any": [
+{
+"all": [
+{
+"dasha": "Venus"
+},
+{
+"bhukti": "Saturn"
+},
+{
+"strong": "Venus"
+},
+{
+"strong": "Saturn"
+}
+]
+},
+{
+"all": [
+{
+"dasha": "Saturn"
+},
+{
+"bhukti": "Venus"
+},
+{
+"strong": "Venus"
+},
+{
+"strong": "Saturn"
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealth_loss",
+"tone": "-"
+},
+{
+"key": "status_fall",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Venus and Saturn both strong yogakarakas: even a king becomes a beggar (UK 6.29-30)"
+},
+"laghu_parashari_4_47": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "raja yoga native peaks in yoga planets dasa-bhukti; if never come still lives in comfort",
+"advisable": true
+},
+"laghu_parashari_5_4": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Aries"
+},
+{
+"with": [
+"Jupiter",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "yoga_absent",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Aries lagna: Jupiter-Saturn relation forms no yoga; Jupiter gives evil"
+},
+"laghu_parashari_5_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Aries lagna Venus not maraka merely by owning maraka houses (Verma calls corrupt)",
+"advisable": false
+},
+"laghu_parashari_5_6": {
+"domain": "natal",
+"cond": {
+"lagna": "Aries"
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "Aries lagna Saturn, Mercury and Venus become marakas in reducing order"
+},
+"laghu_parashari_5_8": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Aries"
+},
+{
+"any": [
+{
+"with": [
+"Jupiter",
+"Saturn"
+]
+},
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "yoga_spoilt",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "lagna-specific spoilt combination per Verma"
+},
+"laghu_parashari_5_12": {
+"domain": "natal",
+"cond": {
+"lagna": "Taurus"
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "Taurus lagna Jupiter and other inauspicious planets can become marakas"
+},
+"laghu_parashari_5_14": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Taurus"
+},
+{
+"any": [
+{
+"with": [
+"Venus",
+"Mercury"
+]
+},
+{
+"with": [
+"Mars",
+"Mercury"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "yoga_spoilt",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "lagna-specific spoilt combination per Verma"
+},
+"laghu_parashari_5_17": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Gemini"
+},
+{
+"with": [
+"Jupiter",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "yoga_absent",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Gemini lagna Jupiter-Saturn gives no yoga: 9th-10th lords also owning 8th/11th"
+},
+"laghu_parashari_5_18": {
+"domain": "natal",
+"cond": {
+"lagna": "Gemini"
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "~"
+}
+],
+"advisable": false,
+"weight": 0.2,
+"note": "Gemini lagna Saturn cannot kill; inauspicious planets that become marakas can"
+},
+"laghu_parashari_5_19": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "variant reading: Gemini lagna the Moon (2nd lord) does not kill",
+"advisable": false
+},
+"laghu_parashari_5_21": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Gemini"
+},
+{
+"any": [
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"with": [
+"Jupiter",
+"Saturn"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "yoga_spoilt",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "lagna-specific spoilt combination per Verma"
+},
+"laghu_parashari_5_24": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Cancer lagna Sun does not kill; look to other planets as marakas",
+"advisable": false
+},
+"laghu_parashari_5_26": {
+"domain": "natal",
+"cond": {
+"lagna": "Cancer"
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "Cancer lagna inauspicious Venus, Mercury and others become marakas (variant: Saturn)"
+},
+"laghu_parashari_5_28": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Cancer"
+},
+{
+"any": [
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"with": [
+"Jupiter",
+"Saturn"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "yoga_spoilt",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "lagna-specific spoilt combination per Verma"
+},
+"laghu_parashari_5_31": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Leo"
+},
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "yoga_absent",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Leo lagna Jupiter-Venus combination alone gives no good"
+},
+"laghu_parashari_5_33": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Leo lagna Mercury has maraka qualities but does not himself kill",
+"advisable": false
+},
+"laghu_parashari_5_35": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Leo"
+},
+{
+"any": [
+{
+"with": [
+"Mars",
+"Saturn"
+]
+},
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"with": [
+"Jupiter",
+"Saturn"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "yoga_spoilt",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "lagna-specific spoilt combination per Verma"
+},
+"laghu_parashari_5_38": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Virgo lagna Venus does not kill (variant Sun); Mars and others become marakas",
+"advisable": false
+},
+"laghu_parashari_5_40": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Virgo"
+},
+{
+"any": [
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"with": [
+"Jupiter",
+"Saturn"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "yoga_spoilt",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "lagna-specific spoilt combination per Verma"
+},
+"laghu_parashari_5_45": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Libra lagna Mars has maraka nature but does not kill; Jupiter and others become marakas",
+"advisable": false
+},
+"laghu_parashari_5_47": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"any": [
+{
+"with": [
+"Mars",
+"Mercury"
+]
+},
+{
+"with": [
+"Mars",
+"Venus"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "yoga_spoilt",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "lagna-specific spoilt combination per Verma"
+},
+"laghu_parashari_5_50": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Scorpio lagna Jupiter does not kill; Mercury and other marakas can",
+"advisable": false
+},
+"laghu_parashari_5_52": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"any": [
+{
+"with": [
+"Mars",
+"Jupiter"
+]
+},
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"with": [
+"Jupiter",
+"Saturn"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "yoga_spoilt",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "lagna-specific spoilt combination per Verma"
+},
+"laghu_parashari_5_55": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"lagna": "Sagittarius"
+},
+{
+"dasha": "Saturn"
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "Sagittarius lagna Saturn is a maraka who kills; Venus and others when acting as marakas"
+},
+"laghu_parashari_5_57": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Sagittarius"
+},
+{
+"any": [
+{
+"with": [
+"Mars",
+"Mercury"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "yoga_spoilt",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "lagna-specific spoilt combination per Verma"
+},
+"laghu_parashari_5_61": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Capricorn lagna Saturn himself not maraka; Mars and other inauspicious planets with maraka nature kill",
+"advisable": false
+},
+"laghu_parashari_5_63": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Capricorn"
+},
+{
+"any": [
+{
+"with": [
+"Moon",
+"Mercury"
+]
+},
+{
+"with": [
+"Mars",
+"Mercury"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "yoga_spoilt",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "lagna-specific spoilt combination per Verma"
+},
+"laghu_parashari_5_67": {
+"domain": "natal",
+"cond": {
+"lagna": "Aquarius"
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "Aquarius lagna Jupiter, Mars and others kill when endowed with maraka power"
+},
+"laghu_parashari_5_69": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Aquarius"
+},
+{
+"any": [
+{
+"with": [
+"Sun",
+"Mercury"
+]
+},
+{
+"with": [
+"Mars",
+"Mercury"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "yoga_spoilt",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "lagna-specific spoilt combination per Verma"
+},
+"laghu_parashari_5_73": {
+"domain": "natal",
+"cond": {
+"lagna": "Pisces"
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "Pisces lagna Mars maraka but does not kill; Saturn and Mercury marakas"
+},
+"laghu_parashari_5_75": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Pisces"
+},
+{
+"any": [
+{
+"with": [
+"Mars",
+"Mercury"
+]
+},
+{
+"with": [
+"Mercury",
+"Jupiter"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "yoga_spoilt",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "lagna-specific spoilt combination per Verma"
+},
+"laghu_parashari_5_76": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "judge good and bad results of all twelve houses from lagna and combine carefully",
+"advisable": true
+},
+"laghu_parashari_5_77": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"lords_together": [
+1,
+5
+]
+},
+{
+"lords_together": [
+1,
+9
+]
+},
+{
+"lords_together": [
+4,
+5
+]
+},
+{
+"lords_together": [
+4,
+9
+]
+},
+{
+"lords_together": [
+7,
+5
+]
+},
+{
+"lords_together": [
+7,
+9
+]
+},
+{
+"lords_together": [
+10,
+5
+]
+},
+{
+"lords_together": [
+10,
+9
+]
+}
+]
+},
+"traits": [
+{
+"key": "auspicious",
+"tone": "+"
+},
+{
+"key": "raja_yoga",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "combination of trikona and kendra lords produces all kinds of auspicious results"
+},
+"laghu_parashari_5_78": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "after lagna rules also weigh Nabhasa and other yogas, placements, aspects, navamsa before giving results",
+"advisable": true
 }
 }
 }

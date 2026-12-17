@@ -1151,6 +1151,4927 @@
 "status": "reference",
 "topic": "Yugadi days",
 "data": "Vaishakha Shukla 3, Kartika Shukla 9, Magha new moon, Bhadrapada Krishna 13."
+},
+"kalaprakashika_1_1": {
+"domain": "note",
+"reason": "Knowing tithi, vara, nakshatra, yoga, karana brings prosperity: benefit statement for the panchanga",
+"advisable": false
+},
+"kalaprakashika_1_3": {
+"domain": "note",
+"reason": "No day is wholly auspicious; choose where good outweighs bad: muhurta principle",
+"advisable": true
+},
+"kalaprakashika_2_1": {
+"domain": "muhurta",
+"event": "jatakarma",
+"advisable": true,
+"weight": 0.5,
+"note": "soon after birth before first feeding or cutting cord, else later auspicious day"
+},
+"kalaprakashika_2_2": {
+"domain": "muhurta",
+"event": "father_first_look",
+"advisable": false,
+"weight": 0.5,
+"good": {
+"lagna": [
+"Taurus",
+"Cancer",
+"Leo",
+"Sagittarius",
+"Pisces"
+]
+},
+"note": "fixed lagna with dignified Moon"
+},
+"kalaprakashika_2_7": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"any": [
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"in_house": [
+"Mars",
+1
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Sun",
+2
+]
+},
+{
+"in_house": [
+"Saturn",
+2
+]
+},
+{
+"in_house": [
+"Mars",
+2
+]
+}
+]
+},
+{
+"in_house": [
+"Rahu",
+4
+]
+}
+]
+},
+"traits": [
+{
+"key": "parent_friction",
+"tone": "-"
+},
+{
+"key": "child_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Sun, Moon, Mars, Ketu in lagna harm parents; Sun, Saturn, Mars in 2nd the mother; Rahu 4th the child; Moon with malefic in 6th or malefic in 7th the mother"
+},
+"kalaprakashika_2_8": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Moon",
+8
+]
+},
+{
+"in_house": [
+"Moon",
+9
+]
+},
+{
+"in_house": [
+"Moon",
+10
+]
+}
+]
+},
+{
+"not": {
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+]
+}
+}
+]
+},
+"traits": [
+{
+"key": "child_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Moon 8,9,10 without Jupiter in kendra harms son; Sun, Saturn, Mars in 12th harm parents; planet in 8th harms; any planet in 11th good"
+},
+"kalaprakashika_2_10": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Sun",
+7
+]
+},
+{
+"in_house": [
+"Sun",
+3
+]
+},
+{
+"in_house": [
+"Sun",
+2
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Saturn",
+7
+]
+},
+{
+"in_house": [
+"Saturn",
+3
+]
+},
+{
+"in_house": [
+"Saturn",
+2
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "danger to child at once; Moon 4th and Mars 7th danger to mother within seven days"
+},
+"kalaprakashika_2_11": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+12
+]
+},
+{
+"in_house": [
+"Saturn",
+12
+]
+},
+{
+"in_house": [
+"Moon",
+7
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "with waning Moon; Rahu or Ketu in 9th with malefic aspect within three days"
+},
+"kalaprakashika_2_12": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"any": [
+{
+"in_house": [
+"Rahu",
+1
+]
+},
+{
+"in_house": [
+"Ketu",
+1
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Rahu",
+4
+]
+},
+{
+"in_house": [
+"Ketu",
+4
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Rahu",
+7
+]
+},
+{
+"in_house": [
+"Ketu",
+7
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Rahu",
+10
+]
+},
+{
+"in_house": [
+"Ketu",
+10
+]
+}
+]
+},
+{
+"malefic_in": 3
+}
+]
+},
+"traits": [
+{
+"key": "child_wellbeing",
+"tone": "-"
+},
+{
+"key": "sibling_friction",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Rahu or Ketu in kendra endangers son; malefics in 3rd harm brothers"
+},
+"kalaprakashika_2_13": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"malefic_in": 1
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Saturn with another malefic in lagna: danger to life at sixteen"
+},
+"kalaprakashika_2_14": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_house": [
+"Saturn",
+7
+]
+},
+{
+"in_house": [
+"Sun",
+7
+]
+},
+{
+"in_house": [
+"Mars",
+7
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+},
+{
+"key": "mother_wellbeing",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Saturn 7th the father, Sun the mother, Mars the native; Sun with malefic in movable sign: poison, water or weapon"
+},
+"kalaprakashika_2_15": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"in_house": [
+"Saturn",
+4
+]
+},
+{
+"in_house": [
+"Moon",
+7
+]
+},
+{
+"in_house": [
+"Mars",
+10
+]
+}
+]
+},
+{
+"all": [
+{
+"lagna": "Virgo"
+},
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Moon",
+1
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "accident_risk",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "drowning in a well or riot; Sun Pisces, Moon Virgo with malefic: through women of the house"
+},
+"kalaprakashika_2_16": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Sun",
+4
+]
+},
+{
+"in_house": [
+"Mars",
+4
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Moon",
+8
+]
+},
+{
+"in_house": [
+"Moon",
+9
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Sun",
+4
+]
+},
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"in_house": [
+"Saturn",
+10
+]
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Saturn",
+2
+]
+},
+{
+"in_house": [
+"Moon",
+4
+]
+},
+{
+"in_house": [
+"Mars",
+10
+]
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Mars",
+5
+]
+},
+{
+"in_house": [
+"Sun",
+10
+]
+},
+{
+"in_house": [
+"Moon",
+8
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "accident_risk",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "fire, trident, weapon, wounds, vermin, trees or vehicles"
+},
+"kalaprakashika_2_17": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"lagna": "Gemini"
+},
+{
+"lagna": "Virgo"
+}
+]
+},
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"malefic_in": 1
+}
+]
+},
+"traits": [
+{
+"key": "accident_risk",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "drowning, horned animals or fanged beasts"
+},
+"kalaprakashika_2_18": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"lord_in": [
+5,
+5
+]
+},
+{
+"benefic_in": 5
+}
+]
+},
+"traits": [
+{
+"key": "child_wellbeing",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "5th held by its lord or benefic: good sons; Mars in 5th endangers son (#b)"
+},
+"kalaprakashika_2_18#b": {
+"domain": "natal",
+"cond": {
+"in_house": [
+"Mars",
+5
+]
+},
+"traits": [
+{
+"key": "child_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5
+},
+"kalaprakashika_2_19": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"benefic_in": 7
+},
+{
+"no_malefic_in": 7
+}
+]
+},
+"traits": [
+{
+"key": "spouse_quality",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "7th held by benefics: good wife; malefic aspect spoils"
+},
+"kalaprakashika_2_20": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"lagna": "Virgo"
+},
+{
+"in_house": [
+"Sun",
+12
+]
+},
+{
+"in_house": [
+"Saturn",
+12
+]
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Sun",
+7
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+5
+]
+},
+{
+"in_house": [
+"Venus",
+9
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"in_house": [
+"Mars",
+1
+]
+}
+]
+},
+{
+"in_house": [
+"Moon",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "harm to wife; malefics 4th and 8th from Venus: fire or fall"
+},
+"kalaprakashika_2_21": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"in_house": [
+"Sun",
+6
+]
+},
+{
+"in_house": [
+"Moon",
+12
+]
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Moon",
+10
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"malefic_in": 4
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "eye_trouble",
+"tone": "-"
+},
+{
+"key": "child_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Sun 6 and Moon 12 spouses lose sight; Moon 10, Venus 7, malefics 4: ends family line"
+},
+"kalaprakashika_2_23": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 1
+},
+{
+"no_benefic_in": 1
+},
+{
+"not": {
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+]
+}
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "malefics unmixed aspecting lagna and Moon with Jupiter outside kendras; aspect to Moon not coded"
+},
+"kalaprakashika_2_24": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"any": [
+{
+"in_house": [
+"Rahu",
+1
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Rahu",
+4
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Rahu",
+7
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Rahu",
+10
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Rahu kendra risk at 10 or 16; Mars 8th lord with Jupiter and malefic-aspected Moon: death in three years unless Venus aspects"
+},
+"kalaprakashika_2_25": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"in_house": [
+"Saturn",
+5
+]
+},
+{
+"in_house": [
+"Sun",
+5
+]
+},
+{
+"in_house": [
+"Moon",
+5
+]
+}
+]
+},
+{
+"malefic_in": 8
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Mars ruling 4,6,8 with retrograde Venus: danger at two; Saturn+Sun+Moon 5th: ninth year; malefic 8th: within a year"
+},
+"kalaprakashika_2_26": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+6
+]
+},
+{
+"in_house": [
+"Venus",
+8
+]
+}
+]
+}
+]
+},
+{
+"in_house": [
+"Ketu",
+1
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"malefic_in": 1
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Ketu in lagna two months; Saturn with malefic sixteen days; Moon Leo with Venus 6 or 8 six years"
+},
+"kalaprakashika_2_27": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_house": [
+"Moon",
+6
+]
+},
+{
+"in_house": [
+"Moon",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "danger within a year, sooner with malefic aspect, after eight years with benefic aspect alone",
+"planet": "Moon"
+},
+"kalaprakashika_2_28": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Saturn",
+8
+]
+},
+{
+"in_house": [
+"Mars",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+},
+{
+"key": "mother_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Saturn and Mars in 8th from the Sun without benefic aspect: father dies early; approximated by house 8; malefics 7,8,9 from Moon threaten mother and child"
+},
+"kalaprakashika_2_29": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"lagna": "Pisces"
+},
+{
+"in_house": [
+"Sun",
+3
+]
+},
+{
+"in_house": [
+"Moon",
+3
+]
+}
+]
+},
+{
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"in_house": [
+"Moon",
+5
+]
+},
+{
+"in_house": [
+"Moon",
+9
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Sun",
+4
+]
+},
+{
+"in_house": [
+"Sun",
+8
+]
+}
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "illness and danger in three days"
+},
+"kalaprakashika_2_30": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"not": {
+"in_house": [
+"Jupiter",
+1
+]
+}
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "Mars alone in kendra without Jupiter: stillbirth; Sun lagna + planet 8th + Jupiter outside kendras: dies after birth"
+},
+"kalaprakashika_2_31": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+4
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+10
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "death when Mars returns to that point; lagna lord in 8th aspected by all malefics: four months"
+},
+"kalaprakashika_2_32": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"in_house": [
+"Moon",
+3
+]
+},
+{
+"malefic_in": 3
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Moon",
+11
+]
+},
+{
+"malefic_in": 11
+}
+]
+},
+{
+"malefic_in": 3
+},
+{
+"malefic_in": 5
+},
+{
+"malefic_in": 9
+},
+{
+"malefic_in": 10
+}
+]
+},
+"traits": [
+{
+"key": "hearing_trouble",
+"tone": "-"
+},
+{
+"key": "speech_trouble",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "hearing, teeth, speech; benefic aspect relief not coded"
+},
+"kalaprakashika_2_33": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_house": [
+"Saturn",
+12
+]
+},
+{
+"in_house": [
+"Mars",
+12
+]
+},
+{
+"in_house": [
+"Sun",
+8
+]
+},
+{
+"in_house": [
+"Moon",
+6
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Rahu",
+1
+]
+},
+{
+"in_house": [
+"Sun",
+7
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "eye_trouble",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Saturn 12th right eye, Mars left; Rahu lagna with Sun 7th blindness"
+},
+"kalaprakashika_2_34": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Mula birth pada (pada 1 father, 2 mother, 3 property, 4 good)",
+"advisable": false,
+"needs": "Mula birth pada (pada 1 father, 2 mother, 3 property, 4 good)"
+},
+"kalaprakashika_2_35": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Purvashadha with Sagittarius lagna or Pushya with Cancer lagna by pada effects",
+"advisable": false,
+"needs": "Purvashadha with Sagittarius lagna or Pushya with Cancer lagna by pada effects"
+},
+"kalaprakashika_2_36": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "pada-specific parent loss (Hasta/Bharani 3, Uttara Phalguni 1, Hasta 2, Ashlesha 3)",
+"advisable": false,
+"needs": "pada-specific parent loss (Hasta/Bharani 3, Uttara Phalguni 1, Hasta 2, Ashlesha 3)"
+},
+"kalaprakashika_2_39": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "rising navamsha lord in Jyeshtha birth: lord-specific harm",
+"advisable": false,
+"needs": "rising navamsha lord in Jyeshtha birth: lord-specific harm"
+},
+"kalaprakashika_2_40": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "dina-mrityu and dina-roga periods coincidence (not defined in this chapter)",
+"advisable": false
+},
+"kalaprakashika_2_42": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "gandanta birth (nakshatra, rashi, tithi) effects",
+"advisable": false,
+"needs": "gandanta birth (nakshatra, rashi, tithi) effects"
+},
+"kalaprakashika_2_43": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "birth in bad sub-periods (Vishti, Gulika, Yamaganda, Vyatipata, Parigha, Shula, Vaidhriti)",
+"advisable": false,
+"needs": "birth in bad sub-periods (Vishti, Gulika, Yamaganda, Vyatipata, Parigha, Shula, Vaidhriti)"
+},
+"kalaprakashika_2_44": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "birth in eclipsed or malefic-ruled star",
+"advisable": false,
+"needs": "birth in eclipsed or malefic-ruled star"
+},
+"kalaprakashika_2_46": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "exalted planet count: 1 free of misfortune, 2 territory ruler, 3 king, 4 emperor, 5 lord of earth",
+"advisable": true,
+"needs": "count of exalted planets"
+},
+"kalaprakashika_2_48": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Sunapha/Anapha/Durudhura (Moon yogas)",
+"advisable": false,
+"needs": "Sunapha/Anapha/Durudhura (Moon yogas)"
+},
+"kalaprakashika_2_49": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Vesi/Vasi/Ubhayachari (Sun yogas) fame",
+"advisable": true,
+"needs": "Vesi/Vasi/Ubhayachari (Sun yogas) fame"
+},
+"kalaprakashika_2_51": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "doubtful parentage: hora lord in enemy sign without Jupiter aspect",
+"advisable": false,
+"needs": "doubtful parentage: hora lord in enemy sign without Jupiter aspect"
+},
+"kalaprakashika_2_52": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 7
+},
+{
+"malefic_in": 12
+},
+{
+"in_house": [
+"Moon",
+5
+]
+},
+{
+"weak": "Moon"
+}
+]
+},
+"traits": [
+{
+"key": "child_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "wife without offspring per some"
+},
+"kalaprakashika_2_53": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"malefic_in": 7
+}
+]
+},
+"traits": [
+{
+"key": "health_issue",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "enlarged testicles; or birth in dina-mrityu/dina-roga"
+},
+"kalaprakashika_2_58": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"lagna": "Sagittarius"
+},
+{
+"lagna": "Capricorn"
+}
+]
+},
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "Sagittarius first half evil ways, second half wealth; Jupiter there: ruler; Capricorn weak intellect, wealth, happiness; navamsha half not coded"
+},
+"kalaprakashika_2_72": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"dignity": [
+"Sun",
+"exalted"
+]
+},
+{
+"dignity": [
+"Moon",
+"exalted"
+]
+},
+{
+"dignity": [
+"Mars",
+"exalted"
+]
+},
+{
+"dignity": [
+"Mercury",
+"exalted"
+]
+},
+{
+"dignity": [
+"Jupiter",
+"exalted"
+]
+},
+{
+"dignity": [
+"Venus",
+"exalted"
+]
+},
+{
+"dignity": [
+"Saturn",
+"exalted"
+]
+}
+]
+},
+"traits": [
+{
+"key": "protected",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "planet exalted in lagna cancels adverse effects; coded as any exalted planet; lagna position not coded"
+},
+"kalaprakashika_2_73": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"lord_in": [
+1,
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+4
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+10
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "royal_favour",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "lagna lord, Jupiter or Venus in kendra"
+},
+"kalaprakashika_2_74": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"strong": "Mercury"
+},
+{
+"any": [
+{
+"in_house": [
+"Mercury",
+1
+]
+},
+{
+"in_house": [
+"Mercury",
+4
+]
+},
+{
+"in_house": [
+"Mercury",
+7
+]
+},
+{
+"in_house": [
+"Mercury",
+10
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"strong": "Venus"
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+4
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+10
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"strong": "Jupiter"
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "protected",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "strong benefic in kendra shields from other ills"
+},
+"kalaprakashika_2_75": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+]
+},
+{
+"no_malefic_in": 8
+}
+]
+},
+"traits": [
+{
+"key": "longevity",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "Venus in hora lagna and Jupiter in kendra with no malefic 8th: 120 years; hora lagna not coded"
+},
+"kalaprakashika_2_76": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"dignity": [
+"Jupiter",
+"own"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+9
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Jupiter",
+"exalted"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+9
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Jupiter",
+"friend"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+9
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Venus",
+"own"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+4
+]
+},
+{
+"in_house": [
+"Venus",
+5
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+9
+]
+},
+{
+"in_house": [
+"Venus",
+10
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Venus",
+"exalted"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+4
+]
+},
+{
+"in_house": [
+"Venus",
+5
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+9
+]
+},
+{
+"in_house": [
+"Venus",
+10
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Venus",
+"friend"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+4
+]
+},
+{
+"in_house": [
+"Venus",
+5
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+9
+]
+},
+{
+"in_house": [
+"Venus",
+10
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Mercury",
+"own"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Mercury",
+1
+]
+},
+{
+"in_house": [
+"Mercury",
+4
+]
+},
+{
+"in_house": [
+"Mercury",
+5
+]
+},
+{
+"in_house": [
+"Mercury",
+7
+]
+},
+{
+"in_house": [
+"Mercury",
+9
+]
+},
+{
+"in_house": [
+"Mercury",
+10
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Mercury",
+"exalted"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Mercury",
+1
+]
+},
+{
+"in_house": [
+"Mercury",
+4
+]
+},
+{
+"in_house": [
+"Mercury",
+5
+]
+},
+{
+"in_house": [
+"Mercury",
+7
+]
+},
+{
+"in_house": [
+"Mercury",
+9
+]
+},
+{
+"in_house": [
+"Mercury",
+10
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Mercury",
+"friend"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Mercury",
+1
+]
+},
+{
+"in_house": [
+"Mercury",
+4
+]
+},
+{
+"in_house": [
+"Mercury",
+5
+]
+},
+{
+"in_house": [
+"Mercury",
+7
+]
+},
+{
+"in_house": [
+"Mercury",
+9
+]
+},
+{
+"in_house": [
+"Mercury",
+10
+]
+}
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "protected",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "well-placed benefic in kendra or trine"
+},
+"kalaprakashika_2_78": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"strong": "Jupiter"
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+9
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"strong": "Mercury"
+},
+{
+"any": [
+{
+"in_house": [
+"Mercury",
+1
+]
+},
+{
+"in_house": [
+"Mercury",
+4
+]
+},
+{
+"in_house": [
+"Mercury",
+5
+]
+},
+{
+"in_house": [
+"Mercury",
+7
+]
+},
+{
+"in_house": [
+"Mercury",
+9
+]
+},
+{
+"in_house": [
+"Mercury",
+10
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"strong": "Venus"
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+4
+]
+},
+{
+"in_house": [
+"Venus",
+5
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+9
+]
+},
+{
+"in_house": [
+"Venus",
+10
+]
+}
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "protected",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "strong Jupiter, Mercury or Venus; Venus in 7th and Mercury in 4th excepted"
+},
+"kalaprakashika_2_79": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity",
+"tone": "+"
+},
+{
+"key": "protected",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "a hundred years; sinks 8th-house planets ill"
+},
+"kalaprakashika_2_80": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+1,
+1
+]
+},
+{
+"vargottama": "Jupiter"
+}
+]
+},
+"traits": [
+{
+"key": "protected",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.3,
+"note": "benefic lagna lord in lagna in benefic vargottama; lord identity not coded"
+},
+"kalaprakashika_2_81": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+"traits": [
+{
+"key": "miserly",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.3,
+"note": "Moon in evil sign aspected by its lord or friend"
+},
+"kalaprakashika_2_82": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"strong": "Moon"
+},
+{
+"dignity": [
+"Moon",
+"own"
+]
+},
+{
+"vargottama": "Moon"
+},
+{
+"benefic_in": 1
+}
+]
+},
+"traits": [
+{
+"key": "protected",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Moon dignified, full, vargottama, with or aspected by benefics"
+},
+"kalaprakashika_2_83": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"strong": "Sun"
+},
+{
+"strong": "Moon"
+},
+{
+"no_malefic_in": 1
+}
+]
+},
+"traits": [
+{
+"key": "protected",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "Sun and Moon in good vargas with benefics free of malefic contact"
+},
+"kalaprakashika_2_84": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_house": [
+"Moon",
+7
+]
+}
+]
+},
+{
+"malefic_in": 7
+},
+{
+"in_house": [
+"Mars",
+8
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "woman: husband much older; malefics in 7th early widowhood; Mars 8th widowhood"
+},
+"kalaprakashika_2_85": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Scorpio"
+},
+{
+"lagna": "Capricorn"
+},
+{
+"lagna": "Aquarius"
+},
+{
+"lagna": "Aries"
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Moon",
+1
+]
+}
+]
+},
+{
+"malefic_in": 1
+}
+]
+},
+"traits": [
+{
+"key": "character_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "text predicts immoral life for her and her mother"
+},
+"kalaprakashika_2_87": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lord_with": [
+7,
+"Venus"
+]
+},
+{
+"lord_with": [
+7,
+"Mercury"
+]
+},
+{
+"lord_with": [
+7,
+"Jupiter"
+]
+},
+{
+"lord_with": [
+7,
+"Sun"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "spouse_quality",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.3,
+"note": "7th lord Venus handsome husband, Mercury learned, Jupiter virtuous, Sun amiable; lord identity approximated by conjunction"
+},
+"kalaprakashika_2_88": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"lord_weak": 7
+},
+{
+"no_malefic_in": 7
+},
+{
+"no_benefic_in": 7
+}
+]
+},
+"traits": [
+{
+"key": "spouse_quality",
+"tone": "-"
+},
+{
+"key": "child_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "weak empty 7th aspected only by malefics: contemptible husband"
+},
+"kalaprakashika_2_89": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"lagna": "Aries"
+},
+{
+"lagna": "Cancer"
+},
+{
+"lagna": "Libra"
+},
+{
+"lagna": "Capricorn"
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "spouse_abroad",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 0.3,
+"note": "7th movable with lord in movable: husband abroad; fixed with fixed: stays home; 7th sign not coded, lagna used loosely"
+},
+"kalaprakashika_2_90": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"in_house": [
+"Sun",
+7
+]
+},
+{
+"in_house": [
+"Mars",
+7
+]
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Sun 7th rejected by husband, Mars young widow, Saturn immoral life"
+},
+"kalaprakashika_2_91": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Moon",
+7
+]
+},
+{
+"in_house": [
+"Mars",
+7
+]
+}
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "child_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "Mars-Venus navamsha exchange adultery; Saturn and Venus lagna with afflicted 5th barren"
+},
+"kalaprakashika_2_92": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"benefic_in": 7
+},
+{
+"no_malefic_in": 7
+}
+]
+},
+"traits": [
+{
+"key": "spouse_quality",
+"tone": "+"
+},
+{
+"key": "pleasure",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "benefic 7th lord: loved by husband"
+},
+"kalaprakashika_2_94": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"in_house": [
+"Mercury",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Moon",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"in_house": [
+"Mercury",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Mercury",
+1
+]
+}
+]
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "respected",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "Mercury lagna with Venus and Moon self-willed; Moon+Mercury respectable; Venus+Mercury rich; Jupiter wealth sons friends"
+},
+"kalaprakashika_2_95": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"any": [
+{
+"all": [
+{
+"malefic_in": 8
+},
+{
+"in_navamsa": [
+"Mars",
+"Aries"
+]
+}
+]
+},
+{
+"malefic_in": 1
+},
+{
+"malefic_in": 9
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "malefic in 8th in own navamsha she dies in its dasha; malefics 1,8,9 misfortune"
+},
+"kalaprakashika_2_96": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"benefic_in": 9
+}
+]
+},
+"traits": [
+{
+"key": "longevity",
+"tone": "+"
+},
+{
+"key": "marriage_happiness",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "benefic in 9th gives long happy life with husband and sons despite malefics in 7th and 8th"
+},
+"kalaprakashika_3_1": {
+"domain": "muhurta",
+"event": "first_ornaments",
+"advisable": false,
+"weight": 0.5,
+"note": "day of 5th star from birth star, especially for girls"
+},
+"kalaprakashika_3_3": {
+"domain": "muhurta",
+"event": "naming",
+"advisable": true,
+"weight": 0.5,
+"note": "10th, 12th or 16th day, else later auspicious day"
+},
+"kalaprakashika_3_4": {
+"domain": "muhurta",
+"event": "naming",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Ashwini",
+"Rohini",
+"Mrigashira",
+"Ardra",
+"Punarvasu",
+"Pushya",
+"Uttara-Phalguni",
+"Hasta",
+"Swati",
+"Anuradha",
+"Shravana",
+"Dhanishta",
+"Shatabhisha",
+"Revati"
+]
+}
+},
+"kalaprakashika_3_5": {
+"domain": "muhurta",
+"event": "naming",
+"advisable": true,
+"weight": 1.0,
+"bad": {
+"tithi": [
+4,
+6,
+8,
+9,
+10,
+14,
+15,
+30
+],
+"karana": [
+"Shakuni",
+"Vishti"
+]
+}
+},
+"kalaprakashika_3_7": {
+"domain": "muhurta",
+"event": "naming",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"lagna": [
+"Taurus",
+"Leo",
+"Scorpio",
+"Aquarius",
+"Gemini",
+"Virgo",
+"Sagittarius",
+"Pisces"
+],
+"house_empty": [
+8
+]
+},
+"note": "benefic amsha, lagna, decanate, hora; fixed signs best; forenoon only"
+},
+"kalaprakashika_3_9": {
+"domain": "muhurta",
+"event": "naming",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Jupiter",
+4
+],
+[
+"Jupiter",
+7
+],
+[
+"Jupiter",
+10
+],
+[
+"Jupiter",
+5
+],
+[
+"Jupiter",
+9
+],
+[
+"Mercury",
+1
+],
+[
+"Mercury",
+4
+],
+[
+"Mercury",
+7
+],
+[
+"Mercury",
+10
+]
+]
+},
+"note": "malefic in 11th, Mercury in benefic navamsha"
+},
+"kalaprakashika_3_10": {
+"domain": "muhurta",
+"event": "naming",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"paksha": "shukla",
+"planet_in": [
+[
+"Venus",
+11
+],
+[
+"Jupiter",
+1
+],
+[
+"Jupiter",
+4
+],
+[
+"Jupiter",
+7
+],
+[
+"Jupiter",
+10
+],
+[
+"Moon",
+1
+],
+[
+"Moon",
+4
+],
+[
+"Moon",
+7
+],
+[
+"Moon",
+10
+]
+]
+},
+"note": "wealth; or benefic lagna, malefic 3rd, Venus 12th, Moon dignified"
+},
+"kalaprakashika_3_11": {
+"domain": "muhurta",
+"event": "first_cradle",
+"advisable": true,
+"weight": 0.5,
+"note": "10th, 12th, 16th or 32nd day"
+},
+"kalaprakashika_3_12": {
+"domain": "muhurta",
+"event": "first_feeding",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Ashwini",
+"Rohini",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Magha",
+"Uttara-Phalguni",
+"Hasta",
+"Chitra",
+"Swati",
+"Anuradha",
+"Dhanishta",
+"Uttarashadha",
+"Shravana"
+]
+},
+"note": "31st day or 10th star from birth star"
+},
+"kalaprakashika_3_13": {
+"domain": "muhurta",
+"event": "first_feeding",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"bad": {
+"tithi": [
+4,
+6,
+8,
+9,
+14,
+30
+],
+"lagna": [
+"Aries",
+"Scorpio",
+"Pisces"
+]
+},
+"note": "avoid Sthira and Vishti karanas, Sun sign; forenoon or noon"
+},
+"kalaprakashika_3_14": {
+"domain": "muhurta",
+"event": "first_feeding",
+"advisable": false,
+"weight": 1.0,
+"bad": {
+"planet_in": [
+[
+"Sun",
+10
+],
+[
+"Moon",
+10
+],
+[
+"Mars",
+10
+],
+[
+"Mercury",
+10
+],
+[
+"Jupiter",
+10
+],
+[
+"Venus",
+10
+],
+[
+"Saturn",
+10
+]
+]
+}
+},
+"kalaprakashika_3_15": {
+"domain": "muhurta",
+"event": "upanishkramana",
+"advisable": true,
+"weight": 0.5,
+"note": "3rd month show Sun, 4th month Moon and cow"
+},
+"kalaprakashika_3_17": {
+"domain": "muhurta",
+"event": "annaprashana",
+"advisable": true,
+"weight": 0.5,
+"note": "son 6th month else 8th, 10th, 12th; daughter odd months 7th, 9th, 11th"
+},
+"kalaprakashika_3_18": {
+"domain": "muhurta",
+"event": "annaprashana",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Ashwini",
+"Rohini",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Uttara-Phalguni",
+"Hasta",
+"Chitra",
+"Swati",
+"Anuradha",
+"Uttarashadha",
+"Shravana",
+"Dhanishta",
+"Shatabhisha",
+"Uttara-Bhadrapada",
+"Revati"
+]
+}
+},
+"kalaprakashika_3_19": {
+"domain": "muhurta",
+"event": "annaprashana",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"lagna": [
+"Taurus",
+"Aquarius",
+"Libra",
+"Virgo",
+"Leo",
+"Cancer",
+"Capricorn"
+]
+},
+"bad": {
+"tithi": [
+4,
+6,
+8,
+9,
+14
+],
+"vara": [
+"Sunday",
+"Tuesday",
+"Saturday"
+]
+}
+},
+"kalaprakashika_3_20": {
+"domain": "muhurta",
+"event": "annaprashana",
+"advisable": true,
+"weight": 0.5,
+"note": "2nd, 4th, 6th, 8th, 10th, 11th, 13th, 15th, 17th, 19th star from birth star favourable",
+"tara": [
+2,
+4,
+6,
+8,
+10,
+11,
+13,
+15,
+17,
+19
+]
+},
+"kalaprakashika_3_21": {
+"domain": "muhurta",
+"event": "annaprashana",
+"advisable": false,
+"weight": 0.5,
+"bad": {
+"note": "birth star"
+}
+},
+"kalaprakashika_3_22": {
+"domain": "muhurta",
+"event": "annaprashana",
+"advisable": true,
+"weight": 1.0,
+"bad": {
+"planet_in": [
+[
+"Mars",
+8
+],
+[
+"Venus",
+7
+],
+[
+"Mercury",
+9
+]
+],
+"house_empty": [
+10
+]
+},
+"note": "planets in 6th breed ill-feeling; month matters most so combust Jupiter or Venus is no bar"
+},
+"kalaprakashika_4_1": {
+"domain": "muhurta",
+"event": "karnavedha",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Mrigashira",
+"Ardra",
+"Punarvasu",
+"Pushya",
+"Hasta",
+"Chitra",
+"Shravana",
+"Dhanishta",
+"Revati"
+]
+},
+"note": "12th or 16th day or 6th,7th,8th,10th month; avoid nakshatra-sandhi"
+},
+"kalaprakashika_4_2": {
+"domain": "muhurta",
+"event": "karnavedha",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"tithi": [
+2,
+3,
+5,
+6,
+7,
+10,
+11,
+12,
+13
+],
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"lagna": [
+"Taurus",
+"Gemini",
+"Cancer",
+"Virgo",
+"Libra",
+"Sagittarius",
+"Pisces"
+]
+}
+},
+"kalaprakashika_4_3": {
+"domain": "muhurta",
+"event": "karnavedha",
+"advisable": true,
+"weight": 1.0,
+"bad": {
+"planet_in": [
+[
+"Venus",
+6
+],
+[
+"Venus",
+8
+],
+[
+"Mercury",
+8
+]
+],
+"house_empty": [
+8
+]
+},
+"note": "day touching two stars or tithis risks hurting ear; forenoon best"
+},
+"kalaprakashika_5_1": {
+"domain": "muhurta",
+"event": "chaula",
+"advisable": true,
+"weight": 0.5,
+"note": "3rd (best), 5th or 7th year from birth or conception"
+},
+"kalaprakashika_5_2": {
+"domain": "muhurta",
+"event": "chaula",
+"advisable": false,
+"weight": 0.5,
+"bad": {
+"note": "mother pregnant unless child over five"
+}
+},
+"kalaprakashika_5_3": {
+"domain": "muhurta",
+"event": "chaula",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"month": [
+"Capricorn",
+"Aquarius",
+"Pisces",
+"Aries",
+"Taurus",
+"Gemini"
+]
+},
+"note": "Uttarayana best"
+},
+"kalaprakashika_5_4": {
+"domain": "muhurta",
+"event": "chaula",
+"advisable": true,
+"weight": 0.5,
+"good": {
+"note": "Jupiter and Venus bright not combust; malefics weak"
+}
+},
+"kalaprakashika_5_5": {
+"domain": "muhurta",
+"event": "chaula",
+"advisable": false,
+"weight": 1.0,
+"good": {
+"paksha": "shukla"
+},
+"bad": {
+"paksha": "krishna"
+},
+"note": "Krishna harmful except first five or seven tithis"
+},
+"kalaprakashika_5_6": {
+"domain": "muhurta",
+"event": "chaula",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Ashwini",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Hasta",
+"Chitra",
+"Shravana",
+"Dhanishta",
+"Revati",
+"Rohini",
+"Uttara-Phalguni",
+"Swati",
+"Uttarashadha",
+"Shatabhisha",
+"Uttara-Bhadrapada"
+]
+}
+},
+"kalaprakashika_5_8": {
+"domain": "muhurta",
+"event": "chaula",
+"advisable": true,
+"weight": 0.5,
+"good": {
+"nakshatra": [
+"Anuradha"
+]
+},
+"note": "except for the very first shaving"
+},
+"kalaprakashika_5_9": {
+"domain": "muhurta",
+"event": "chaula",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"vara": [
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+]
+},
+"bad": {
+"vara": [
+"Sunday",
+"Tuesday",
+"Saturday"
+]
+},
+"note": "Monday only Shukla; Wednesday not if Mercury with malefic"
+},
+"kalaprakashika_5_10": {
+"domain": "muhurta",
+"event": "chaula",
+"advisable": false,
+"weight": 0.3,
+"good": {
+"vara": [
+"Sunday",
+"Tuesday",
+"Saturday"
+]
+},
+"note": "of bad days Sunday suits brahmins, Tuesday kshatriyas, Saturday vaishyas"
+},
+"kalaprakashika_5_12": {
+"domain": "muhurta",
+"event": "chaula",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"tithi": [
+2,
+3,
+5,
+7,
+10,
+11,
+13
+]
+},
+"bad": {
+"tithi": [
+1,
+4,
+6,
+8,
+9,
+14,
+15,
+30
+]
+}
+},
+"kalaprakashika_5_13": {
+"domain": "muhurta",
+"event": "chaula",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"lagna": [
+"Taurus",
+"Gemini",
+"Cancer",
+"Virgo",
+"Libra",
+"Capricorn",
+"Pisces"
+]
+},
+"bad": {
+"lagna": [
+"Aquarius",
+"Aries",
+"Leo",
+"Scorpio",
+"Sagittarius"
+]
+}
+},
+"kalaprakashika_5_14": {
+"domain": "muhurta",
+"event": "chaula",
+"advisable": false,
+"weight": 1.0,
+"bad": {
+"lagna": [
+"Leo",
+"Scorpio",
+"Aries",
+"Sagittarius",
+"Aquarius"
+]
+},
+"note": "Leo, Scorpio disease; Aries affliction; Sagittarius fear of government; Aquarius family ruin"
+},
+"kalaprakashika_5_15": {
+"domain": "muhurta",
+"event": "general",
+"advisable": true,
+"weight": 0.5,
+"good": {
+"note": "lagna equals the sign the Moon held at birth"
+},
+"note": "farming, travel, shaving, marriage, feeding, dressing, first riding"
+},
+"kalaprakashika_5_16": {
+"domain": "muhurta",
+"event": "chaula",
+"advisable": false,
+"weight": 1.0,
+"bad": {
+"planet_in": [
+[
+"Sun",
+7
+],
+[
+"Mars",
+7
+],
+[
+"Saturn",
+7
+],
+[
+"Venus",
+7
+],
+[
+"Rahu",
+7
+],
+[
+"Ketu",
+7
+]
+]
+},
+"note": "Sun, Mars child dies; Saturn wealth loss; Venus all; Rahu/Ketu failure"
+},
+"kalaprakashika_5_17": {
+"domain": "muhurta",
+"event": "chaula",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"planet_in": [
+[
+"Venus",
+8
+]
+],
+"house_empty": [
+8
+]
+},
+"note": "8th empty except Venus"
+},
+"kalaprakashika_5_19": {
+"domain": "muhurta",
+"event": "chaula",
+"advisable": true,
+"weight": 0.5,
+"note": "first shave on 2nd, 6th, 8th or 9th day after tonsure; avoid 3rd, 5th, 7th, 22nd day, Chandrashtama, birth star and its 10th and 19th"
+},
+"kalaprakashika_5_20": {
+"domain": "muhurta",
+"event": "chaula",
+"advisable": true,
+"weight": 0.5,
+"note": "shave on bad day soon followed by one on good day"
+},
+"kalaprakashika_5_21": {
+"domain": "muhurta",
+"event": "chaula",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"lagna": [
+"Pisces",
+"Aries",
+"Taurus",
+"Gemini",
+"Cancer",
+"Leo"
+],
+"planet_in": [
+[
+"Sun",
+11
+]
+]
+},
+"note": "with Venus or Mercury"
+},
+"kalaprakashika_5_22": {
+"domain": "muhurta",
+"event": "chaula",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"planet_in": [
+[
+"Venus",
+1
+],
+[
+"Sun",
+11
+],
+[
+"Mercury",
+12
+]
+]
+}
+},
+"kalaprakashika_6_1": {
+"domain": "muhurta",
+"event": "aksharabhyasa",
+"advisable": true,
+"weight": 0.5,
+"note": "5th year in Uttarayana, not Sun in Aquarius, before upanayana; child faces west"
+},
+"kalaprakashika_6_2": {
+"domain": "muhurta",
+"event": "aksharabhyasa",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"paksha": "shukla",
+"nakshatra": [
+"Ashwini",
+"Ardra",
+"Punarvasu",
+"Hasta",
+"Chitra",
+"Swati",
+"Anuradha",
+"Shravana",
+"Revati"
+]
+},
+"bad": {
+"tithi": [
+1,
+4,
+6,
+8,
+9,
+14,
+15,
+30
+]
+}
+},
+"kalaprakashika_6_3": {
+"domain": "muhurta",
+"event": "aksharabhyasa",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"vara": [
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"lagna": [
+"Gemini",
+"Virgo",
+"Sagittarius",
+"Pisces"
+],
+"house_empty": [
+8
+]
+},
+"bad": {
+"vara": [
+"Tuesday",
+"Saturday"
+]
+}
+},
+"kalaprakashika_7_1": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": false,
+"weight": 0.5,
+"note": "brahmin 5th or 8th year, kshatriya 11th, vaishya 12th; last ages 16, 20, 24"
+},
+"kalaprakashika_7_2": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": false,
+"weight": 1.0,
+"good": {
+"month": [
+"Chaitra",
+"Vaishakha"
+]
+},
+"note": "brahmin Chaitra Vaishakha; kshatriya Jyeshtha Ashadha; vaishya Ashvina Kartika"
+},
+"kalaprakashika_7_3": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": false,
+"weight": 1.0,
+"good": {
+"planet_in": [
+[
+"Jupiter",
+2
+],
+[
+"Jupiter",
+5
+],
+[
+"Jupiter",
+7
+],
+[
+"Jupiter",
+9
+],
+[
+"Jupiter",
+11
+]
+]
+},
+"bad": {
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Jupiter",
+3
+],
+[
+"Jupiter",
+4
+],
+[
+"Jupiter",
+6
+],
+[
+"Jupiter",
+8
+],
+[
+"Jupiter",
+12
+]
+]
+}
+},
+"kalaprakashika_7_5": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"paksha": "shukla",
+"month": [
+"Capricorn",
+"Aquarius",
+"Pisces",
+"Aries",
+"Taurus",
+"Gemini"
+]
+},
+"note": "Jupiter and Venus not combust (Jupiter within 11 degrees, Venus 10)"
+},
+"kalaprakashika_7_7": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Ashwini",
+"Rohini",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Uttara-Phalguni",
+"Hasta",
+"Chitra",
+"Swati",
+"Anuradha",
+"Uttarashadha",
+"Shravana",
+"Dhanishta",
+"Shatabhisha",
+"Uttara-Bhadrapada",
+"Revati"
+]
+}
+},
+"kalaprakashika_7_8": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"tithi": [
+2,
+3,
+5,
+6,
+7,
+10,
+13
+]
+},
+"bad": {
+"tithi": [
+4,
+8,
+9,
+14,
+15,
+30
+]
+},
+"note": "11,12 middling; Krishna 1,2,3"
+},
+"kalaprakashika_7_9": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"vara": [
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"lagna": [
+"Taurus",
+"Gemini",
+"Cancer",
+"Leo",
+"Virgo",
+"Libra",
+"Sagittarius"
+]
+},
+"bad": {
+"vara": [
+"Saturday",
+"Tuesday"
+]
+}
+},
+"kalaprakashika_7_15": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": true,
+"weight": 0.5,
+"good": {
+"note": "planets in inimical signs harmless if in friendly navamsha and benefic aspect"
+}
+},
+"kalaprakashika_7_17": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": false,
+"weight": 0.5,
+"good": {
+"note": "Jupiter, Venus or Veda lord exalted or own: mastery of Vedas"
+}
+},
+"kalaprakashika_7_19": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": false,
+"weight": 0.3,
+"good": {
+"nakshatra": [
+"Shravana",
+"Punarvasu"
+]
+},
+"note": "Moon in benefic navamsha observant; malefic navamsha poor; 4th pada of Shravana or Punarvasu dutiful"
+},
+"kalaprakashika_7_20": {
+"domain": "muhurta",
+"event": "general",
+"advisable": true,
+"weight": 0.5,
+"bad": {
+"note": "10th, 16th, 18th, 23rd, 25th stars from birth star (Karma, Sanghata, Samudaya, Vinasha, Manasa)"
+},
+"tara": [
+10,
+16,
+18,
+23,
+25
+]
+},
+"kalaprakashika_7_21": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": false,
+"weight": 1.0,
+"bad": {
+"planet_in": [
+[
+"Sun",
+1
+],
+[
+"Sun",
+4
+],
+[
+"Sun",
+7
+],
+[
+"Sun",
+10
+],
+[
+"Mars",
+1
+],
+[
+"Mars",
+4
+],
+[
+"Mars",
+7
+],
+[
+"Mars",
+10
+],
+[
+"Saturn",
+1
+],
+[
+"Saturn",
+4
+],
+[
+"Saturn",
+7
+],
+[
+"Saturn",
+10
+],
+[
+"Rahu",
+1
+],
+[
+"Rahu",
+4
+],
+[
+"Rahu",
+7
+],
+[
+"Rahu",
+10
+],
+[
+"Ketu",
+1
+],
+[
+"Ketu",
+4
+],
+[
+"Ketu",
+7
+],
+[
+"Ketu",
+10
+]
+]
+},
+"note": "Sphurjita, Sphutita, Rudhita, Rundhra, Ugra yogas"
+},
+"kalaprakashika_7_22": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": false,
+"weight": 0.5,
+"bad": {
+"note": "Moon aspected by Mars pupil blind; Sun in 12th aspected by strong Mars teacher blind"
+}
+},
+"kalaprakashika_7_23": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": false,
+"weight": 0.3,
+"good": {
+"note": "exceptions to teacher blindness: Sun ruling 12th, Moon aspect, lagna and 9th lords"
+}
+},
+"kalaprakashika_7_24": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": false,
+"weight": 0.3,
+"bad": {
+"note": "Moon in Sun navamsha weapons; own navamsha outcast; Saturn navamsha death"
+}
+},
+"kalaprakashika_7_25": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": true,
+"weight": 0.5,
+"bad": {
+"note": "birth star and 5th, 7th, 10th, 19th, 22nd, 27th from it; Chandrashtama; tyajya; Vishti; afternoons, nights, twilight"
+}
+},
+"kalaprakashika_7_27": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": true,
+"weight": 0.5,
+"good": {
+"note": "at least one benefic in 6th, 7th or 8th from the Moon (Adhi yoga)"
+}
+},
+"kalaprakashika_7_28": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Jupiter",
+4
+],
+[
+"Jupiter",
+5
+],
+[
+"Jupiter",
+7
+],
+[
+"Jupiter",
+9
+],
+[
+"Jupiter",
+10
+],
+[
+"Mercury",
+10
+],
+[
+"Sun",
+11
+],
+[
+"Venus",
+1
+]
+]
+},
+"note": "Jupiter kendra/trine with Sun or Venus 12th and Mercury 2nd; or Mercury 10, Sun 11, Venus lagna"
+},
+"kalaprakashika_7_29": {
+"domain": "muhurta",
+"event": "upanayana",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"lagna": [
+"Pisces",
+"Gemini"
+],
+"planet_in": [
+[
+"Sun",
+11
+],
+[
+"Mercury",
+10
+]
+]
+},
+"note": "Pisces lagna with Jupiter or Venus; Gemini lagna with Mars Aries, Venus Taurus, Moon Cancer"
+},
+"kalaprakashika_8_2": {
+"domain": "muhurta",
+"event": "vidyarambha",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Mrigashira",
+"Ardra",
+"Punarvasu",
+"Pushya",
+"Hasta",
+"Chitra",
+"Swati",
+"Shravana",
+"Dhanishta",
+"Shatabhisha",
+"Ashwini",
+"Rohini",
+"Uttara-Phalguni",
+"Uttarashadha",
+"Uttara-Bhadrapada",
+"Revati"
+]
+}
+},
+"kalaprakashika_8_3": {
+"domain": "muhurta",
+"event": "vidyarambha",
+"advisable": true,
+"weight": 0.5,
+"note": "stars by subject: grammar, logic, astrology differ by subject"
+},
+"kalaprakashika_8_4": {
+"domain": "muhurta",
+"event": "vidyarambha",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Pushya",
+"Dhanishta",
+"Shravana"
+]
+}
+},
+"kalaprakashika_8_5": {
+"domain": "muhurta",
+"event": "vidyarambha",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"tithi": [
+2,
+3,
+5,
+6,
+10,
+11
+]
+},
+"bad": {
+"tithi": [
+4,
+8,
+9,
+14,
+15,
+30
+],
+"vara": [
+"Saturday",
+"Tuesday"
+]
+}
+},
+"kalaprakashika_8_7": {
+"domain": "muhurta",
+"event": "vidyarambha",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"lagna": [
+"Gemini",
+"Virgo",
+"Sagittarius",
+"Pisces"
+],
+"house_empty": [
+8
+]
+},
+"note": "Wednesday morning begin, Monday evening finish; malefics 3,6,11 good"
+},
+"kalaprakashika_8_8": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Saraswata yoga forms 1-5 (Mercury, Sun, Moon positions on Wednesday Hasta)",
+"advisable": true,
+"needs": "time-of-birth/muhurta exact amsha and weekday-star combinations"
+},
+"kalaprakashika_8_9": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Saraswata yoga forms 6-10",
+"advisable": true,
+"needs": "exact degree and weekday-hora combinations"
+},
+"kalaprakashika_8_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Vidya yoga (Jupiter at Cancer 5 in own hora on Thursday etc.)",
+"advisable": true,
+"needs": "hora and exact degree"
+},
+"kalaprakashika_8_12": {
+"domain": "note",
+"reason": "Begin education with these rules in mind, otherwise little learning: exhortation",
+"advisable": true
+},
+"kalaprakashika_9_1": {
+"domain": "muhurta",
+"event": "upakarma",
+"advisable": true,
+"weight": 0.5,
+"note": "Yajurvedis full moon after Ashadha new moon; Rigvedis Shravana day; Samavedis Shukla Panchami with Hasta; not on eclipse or sankranti"
+},
+"kalaprakashika_9_2": {
+"domain": "muhurta",
+"event": "upakarma",
+"advisable": false,
+"weight": 0.5,
+"bad": {
+"note": "adhimasa, malamasa, eclipse, ruler death, invasion, sankranti, Veda lord combust"
+}
+},
+"kalaprakashika_9_3": {
+"domain": "muhurta",
+"event": "upakarma",
+"advisable": true,
+"weight": 0.5,
+"good": {
+"month": [
+"Cancer",
+"Leo"
+]
+},
+"note": "south of Narmada Sun in Cancer, north Sun in Leo"
+},
+"kalaprakashika_9_4": {
+"domain": "muhurta",
+"event": "upakarma",
+"advisable": true,
+"weight": 0.5,
+"bad": {
+"note": "eclipse or sankranti before midnight bars that day; after midnight no matter"
+}
+},
+"kalaprakashika_9_5": {
+"domain": "muhurta",
+"event": "upakarma",
+"advisable": true,
+"weight": 0.5,
+"bad": {
+"nakshatra": [
+"Mula",
+"Purvashadha",
+"Uttarashadha"
+]
+}
+},
+"kalaprakashika_9_8": {
+"domain": "muhurta",
+"event": "upakarma",
+"advisable": false,
+"weight": 0.3,
+"note": "full moon ending 12 ghatikas after sunrise do upakarma and Gayatri homa same day"
+},
+"kalaprakashika_9_9": {
+"domain": "muhurta",
+"event": "upakarma",
+"advisable": false,
+"weight": 0.5,
+"good": {
+"nakshatra": [
+"Uttarashadha",
+"Shravana",
+"Dhanishta",
+"Shatabhisha",
+"Purva-Bhadrapada",
+"Uttara-Bhadrapada"
+]
+}
+},
+"kalaprakashika_10_2": {
+"domain": "muhurta",
+"event": "diksha",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Rohini",
+"Ardra",
+"Punarvasu",
+"Pushya",
+"Magha",
+"Uttara-Phalguni",
+"Hasta",
+"Chitra",
+"Swati",
+"Anuradha",
+"Jyeshtha",
+"Mula",
+"Uttarashadha",
+"Shravana",
+"Dhanishta",
+"Uttara-Bhadrapada",
+"Revati"
+]
+}
+},
+"kalaprakashika_10_3": {
+"domain": "muhurta",
+"event": "diksha",
+"advisable": true,
+"weight": 1.0,
+"bad": {
+"month": [
+"Ashadha",
+"Bhadrapada",
+"Margashirsha",
+"Magha"
+]
+},
+"note": "birth star, its 10th and 19th, sankranti day and Wednesday good"
+},
+"kalaprakashika_10_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "mantra chakra non-Ari cells: siddha, sadhya, susiddha results by first letter",
+"advisable": true,
+"needs": "mantra chakra letter classification"
+},
+"kalaprakashika_10_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "mantra chakra Ari cells: family, kin, servants, son, daughter, wife, self",
+"advisable": false,
+"needs": "mantra chakra letter classification"
+},
+"kalaprakashika_10_7": {
+"domain": "note",
+"reason": "Narasimha, Aditya, Adi-Varaha and Devi mantras need no chakra test: exemption",
+"advisable": true
+},
+"kalaprakashika_11_1": {
+"domain": "muhurta",
+"event": "veda_study",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Mrigashira",
+"Ardra",
+"Punarvasu",
+"Pushya",
+"Hasta",
+"Chitra",
+"Swati",
+"Anuradha",
+"Shravana",
+"Dhanishta",
+"Shatabhisha",
+"Ashwini",
+"Rohini",
+"Uttara-Phalguni",
+"Uttarashadha",
+"Uttara-Bhadrapada",
+"Revati"
+]
+}
+},
+"kalaprakashika_11_2": {
+"domain": "muhurta",
+"event": "veda_study",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"vara": [
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"lagna": [
+"Gemini",
+"Virgo",
+"Sagittarius",
+"Pisces"
+]
+},
+"bad": {
+"vara": [
+"Saturday",
+"Tuesday"
+]
+}
+},
+"kalaprakashika_11_3": {
+"domain": "muhurta",
+"event": "veda_study",
+"advisable": true,
+"weight": 0.5,
+"bad": {
+"tithi": [
+4,
+7,
+13
+]
+},
+"note": "if lasting till midnight stop recitation till midnight"
+},
+"kalaprakashika_11_5": {
+"domain": "muhurta",
+"event": "veda_study",
+"advisable": true,
+"weight": 0.5,
+"bad": {
+"tithi": [
+13
+]
+},
+"note": "Trayodashi night; only Shiva worship if it ends by midnight"
+},
+"kalaprakashika_11_6": {
+"domain": "muhurta",
+"event": "veda_study",
+"advisable": true,
+"weight": 0.5,
+"bad": {
+"note": "mental distress, heavy rain, thunder, eclipse, earthquake, fireball: pause three days; after upakarma"
+}
+},
+"kalaprakashika_11_7": {
+"domain": "omen",
+"observe": "hare, Chandala or sheep passing between teacher and pupil (six months); cow, frog, mongoose, crow, rat, dog, cock, cat (three days)",
+"cond": null,
+"effect": "stop Veda study",
+"advisable": false,
+"weight": 1.0
+},
+"kalaprakashika_11_8": {
+"domain": "muhurta",
+"event": "veda_study",
+"advisable": true,
+"weight": 0.5,
+"bad": {
+"month": [
+"Aries",
+"Cancer",
+"Libra",
+"Capricorn"
+],
+"tithi": [
+11
+]
+},
+"note": "sankrantis into those signs; Ashadha and Kartika Shukla Ekadashi; Manvadi, Yugadi days"
+},
+"kalaprakashika_12_1": {
+"domain": "muhurta",
+"event": "samavartana",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Rohini",
+"Mrigashira",
+"Punarvasu",
+"Pushya",
+"Hasta",
+"Anuradha",
+"Uttarashadha",
+"Shravana",
+"Uttara-Bhadrapada",
+"Revati",
+"Swati"
+]
+}
+},
+"kalaprakashika_12_2": {
+"domain": "muhurta",
+"event": "samavartana",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"vara": [
+"Sunday",
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"lagna": [
+"Taurus",
+"Gemini",
+"Virgo",
+"Libra",
+"Capricorn",
+"Pisces"
+],
+"tithi": [
+2,
+3,
+5,
+7,
+10,
+11,
+13
+]
+}
 }
 }
 }

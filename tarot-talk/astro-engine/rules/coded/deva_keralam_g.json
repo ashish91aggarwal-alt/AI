@@ -464,6 +464,6823 @@
 "effect_text": "Progress after 20 through officials; distress in 30th year; prosperity after 35; obstacles in between.",
 "tone": "+",
 "weight": 1.0
+},
+"deva_keralam_g_10_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "modality (movable/fixed/dual) pair test for lagna lord/8th lord, lagna/Moon, lagna/hora lagna",
+"advisable": false,
+"needs": "modality (movable/fixed/dual) pair test for lagna lord/8th lord, lagna/Moon, lagna/hora lagna",
+"traits": [
+{
+"key": "long_life",
+"tone": "~"
+}
+]
+},
+"deva_keralam_g_10_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Ayur lagna and chaturthamsa computation",
+"advisable": false,
+"needs": "Ayur lagna and chaturthamsa computation",
+"traits": [
+{
+"key": "long_life",
+"tone": "~"
+}
+]
+},
+"deva_keralam_g_10_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "bhava lord in 6/8/12 from lagna spoils the bhava (all bhavas)",
+"advisable": true,
+"needs": "bhava lord in 6/8/12 from lagna spoils the bhava (all bhavas)",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_23_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Matta Matanga yoga: angle and trine lords in own signs/exchange",
+"advisable": false,
+"needs": "Matta Matanga yoga: angle and trine lords in own signs/exchange",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_25_1": {
+"domain": "note",
+"reason": "cancellation of Matta Matanga when lagna lord in enemy/debilitation; modifier of 23_1",
+"advisable": true
+},
+"deva_keralam_g_26_2": {
+"domain": "note",
+"reason": "translator note on what spoils Malaviya (debilitation navamsa, Mercury in Pisces, combust)",
+"advisable": true
+},
+"deva_keralam_g_27_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Venus",
+"Pisces"
+]
+},
+{
+"with": [
+"Jupiter",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+},
+{
+"key": "low_mood",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 1.0,
+"note": "Malaviya by Venus in Pisces cancelled when Jupiter joins Saturn; troubled life"
+},
+"deva_keralam_g_28_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "all planets in exaltation signs but debilitation navamsas",
+"advisable": true,
+"needs": "all planets in exaltation signs but debilitation navamsas",
+"traits": [
+{
+"key": "hard_life",
+"tone": "-"
+},
+{
+"key": "low_status",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_29_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "exaltation vs navamsa mismatch (generic any planet)",
+"advisable": true,
+"needs": "exaltation vs navamsa mismatch (generic any planet)",
+"traits": [
+{
+"key": "ups_and_downs",
+"tone": "~"
+}
+]
+},
+"deva_keralam_g_30_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "two or three planets exalted in dusthanas",
+"advisable": true,
+"needs": "two or three planets exalted in dusthanas",
+"traits": [
+{
+"key": "hard_life",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_31_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "three planets in own signs with yogakaraka navamsas",
+"advisable": true,
+"needs": "three planets in own signs with yogakaraka navamsas",
+"traits": [
+{
+"key": "enjoys_comforts",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_31_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "four planets in exaltation",
+"advisable": false,
+"needs": "four planets in exaltation",
+"traits": [
+{
+"key": "limited_wealth",
+"tone": "-"
+},
+{
+"key": "low_status",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "tight_with_money",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_32_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "planet debilitated in sign but exalted in navamsa (generic)",
+"advisable": true,
+"needs": "planet debilitated in sign but exalted in navamsa (generic)",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "enjoys_pleasures",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_33_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "benefics in 6/7/8 from full Moon or lagna",
+"advisable": false,
+"needs": "benefics in 6/7/8 from full Moon or lagna",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "long_life",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_35_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Sun",
+"Moon"
+]
+},
+{
+"any": [
+{
+"benefic_in": 6
+},
+{
+"benefic_in": 7
+},
+{
+"benefic_in": 8
+}
+]
+},
+{
+"malefic_in": 9
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Sun, Moon and all benefics in 6,7,8; malefics in 9th: kingly with army"
+},
+"deva_keralam_g_36_1": {
+"domain": "note",
+"reason": "a planet in 5th from reference voids the Adhi yoga; cancellation modifier",
+"advisable": true
+},
+"deva_keralam_g_37_1": {
+"domain": "note",
+"reason": "contrast of Chandradhi and Lagnadhi yoga results; refers to Adhi yoga entries",
+"advisable": true
+},
+"deva_keralam_g_38_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Chandradhi yoga with Sun in 7th from Moon",
+"advisable": false,
+"needs": "Chandradhi yoga with Sun in 7th from Moon",
+"traits": [
+{
+"key": "long_life",
+"tone": "~"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "many_children",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_39_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Lagnadhi yoga with Moon joined to malefic",
+"advisable": false,
+"needs": "Lagnadhi yoga with Moon joined to malefic",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_40_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"strong": "Saturn"
+},
+{
+"with": [
+"Saturn",
+"Venus"
+]
+},
+{
+"in_navamsa": [
+"Saturn",
+"Capricorn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "enjoys_pleasures",
+"tone": "+"
+},
+{
+"key": "skilful",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "strong Saturn with Venus in own vargas and yogakaraka navamsa; navamsa assumed Capricorn (own) not stated"
+},
+"deva_keralam_g_41_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Saturn",
+"Jupiter"
+]
+},
+{
+"vargottama": "Saturn"
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Saturn with a benefic (Jupiter taken as sample) vargottama: raja yoga"
+},
+"deva_keralam_g_42_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "malefics debilitated, benefics strong in angles/trines, 9th and 10th lords together",
+"advisable": false,
+"needs": "malefics debilitated, benefics strong in angles/trines, 9th and 10th lords together",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "long_life",
+"tone": "+"
+},
+{
+"key": "wise",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_43_1": {
+"domain": "note",
+"reason": "planets in own/friend/exalt etc. bring auspiciousness in dasas; generic strength statement",
+"advisable": true
+},
+"deva_keralam_g_44_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Saturn",
+"Mars"
+]
+},
+{
+"malefic_in": 5
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "malefic in 5th with Saturn; 5th lord in 6/8 branch in #b"
+},
+"deva_keralam_g_44_1#b": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"lord_in": [
+5,
+6
+]
+},
+{
+"lord_in": [
+5,
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "5th lord in 6th or 8th with malefic; malefic not tested"
+},
+"deva_keralam_g_44_2": {
+"domain": "natal",
+"cond": {
+"lord_strong": 5
+},
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "works_with_authority",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0,
+"note": "5th lord strong"
+},
+"deva_keralam_g_46_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+5,
+5
+]
+},
+{
+"any": [
+{
+"lord_dignity": [
+5,
+"exalted"
+]
+},
+{
+"lord_dignity": [
+5,
+"own"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "5th lord in own navamsa and exalted/own sign; debilitation clause doubted by translator"
+},
+"deva_keralam_g_48_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Aries"
+},
+{
+"any": [
+{
+"lord_in": [
+9,
+4
+]
+}
+]
+},
+{
+"in_house": [
+"Venus",
+5
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Chaamara yoga: 9th lord exalted with 4th lord; prosperity after 16; exaltation not tested"
+},
+"deva_keralam_g_48_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"lagna": "Cancer"
+},
+{
+"lagna": "Aries"
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+4
+]
+},
+{
+"in_house": [
+"Venus",
+5
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+9
+]
+},
+{
+"in_house": [
+"Venus",
+10
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Chaamara yoga with Venus in angle/trine: raja yoga effects from 12; untimely death danger in the 12th year"
+},
+"deva_keralam_g_52_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Jupiter",
+"Pisces"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+},
+{
+"in_house": [
+"Jupiter",
+9
+]
+}
+]
+},
+{
+"any": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Moon"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "successful",
+"tone": "+"
+},
+{
+"key": "late_bloomer",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "prosperity after 16th year"
+},
+"deva_keralam_g_53_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Venus joins or aspects arudha of lagna or 9th",
+"advisable": true,
+"needs": "Venus joins or aspects arudha of lagna or 9th",
+"traits": [
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "successful",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_54_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "strong Venus in/aspecting 11th from arudha lagna, or Venus with Moon in lagna",
+"advisable": true,
+"needs": "strong Venus in/aspecting 11th from arudha lagna, or Venus with Moon in lagna",
+"traits": [
+{
+"key": "owns_vehicles",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_55_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"dignity": [
+"Moon",
+"exalted"
+]
+},
+{
+"in_house": [
+"Mercury",
+7
+]
+},
+{
+"in_house": [
+"Sun",
+6
+]
+},
+{
+"in_house": [
+"Venus",
+5
+]
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Saturn",
+3
+]
+},
+{
+"in_house": [
+"Mars",
+3
+]
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "owns_property",
+"tone": "+"
+},
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0,
+"note": "rise after 25, more after 30; big wealth at 16"
+},
+"deva_keralam_g_55_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"dignity": [
+"Moon",
+"exalted"
+]
+},
+{
+"in_house": [
+"Mercury",
+7
+]
+},
+{
+"in_house": [
+"Sun",
+6
+]
+},
+{
+"in_house": [
+"Venus",
+5
+]
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Saturn",
+3
+]
+},
+{
+"in_house": [
+"Mars",
+3
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "same chart: fear of untimely death in a fight in 16th year; death in 61st or 71st"
+},
+"deva_keralam_g_60_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "one of 2nd/10th/11th lords in angle from Moon; Jupiter rules 2nd/5th/11th; fixed lagna",
+"advisable": true,
+"needs": "one of 2nd/10th/11th lords in angle from Moon; Jupiter rules 2nd/5th/11th; fixed lagna",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_61_1": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"malefic_in": 8
+},
+{
+"malefic_in": 12
+}
+]
+},
+"traits": [
+{
+"key": "hard_life",
+"tone": "-"
+},
+{
+"key": "body_build",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "yoga cancelled: grief, somewhat defective body; applies only to 60_1 fixed lagna; Moon-weak branch skipped"
+},
+"deva_keralam_g_63_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Uttama/Madhyama classes of Moon-based yoga",
+"advisable": true,
+"needs": "Uttama/Madhyama classes of Moon-based yoga",
+"traits": [
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "respected",
+"tone": "+"
+},
+{
+"key": "works_for_others",
+"tone": "~"
+}
+]
+},
+"deva_keralam_g_63_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Adhama/Adhamaadhama classes",
+"advisable": false,
+"needs": "Adhama/Adhamaadhama classes",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "quarrelsome",
+"tone": "-"
+},
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_69_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "three planets exalted/own/debilitated",
+"advisable": true,
+"needs": "three planets exalted/own/debilitated",
+"traits": [
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "limited_intellect",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_70_1": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"in_sign": [
+"Sun",
+"Aries"
+]
+},
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Mercury",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Mercury",
+1
+]
+},
+{
+"in_sign": [
+"Mercury",
+"Virgo"
+]
+}
+]
+},
+{
+"all": [
+{
+"in_sign": [
+"Jupiter",
+"Cancer"
+]
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "eloquent",
+"tone": "+"
+},
+{
+"key": "secretive",
+"tone": "+"
+},
+{
+"key": "wise",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "great scholar; Sun and Mercury in lagna in Aries/Virgo; Jupiter exalted in Cancer lagna"
+},
+"deva_keralam_g_72_1": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_house": [
+"Jupiter",
+10
+]
+},
+{
+"in_house": [
+"Jupiter",
+6
+]
+}
+]
+},
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "benefic navamsa not tested"
+},
+"deva_keralam_g_72_2": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_navamsa": [
+"Jupiter",
+"Cancer"
+]
+},
+{
+"in_navamsa": [
+"Jupiter",
+"Leo"
+]
+},
+{
+"in_navamsa": [
+"Jupiter",
+"Libra"
+]
+}
+]
+},
+"traits": [
+{
+"key": "low_mood",
+"tone": "-"
+},
+{
+"key": "study_obstacles",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "navamsa pairs by sign pairing approximated"
+},
+"deva_keralam_g_72_5": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_house": [
+"Jupiter",
+2
+]
+},
+{
+"in_house": [
+"Jupiter",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "skilful",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5
+},
+"deva_keralam_g_72_6": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+},
+{
+"in_house": [
+"Jupiter",
+9
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "children_concerns",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Pushkara navamsa not tested; grief through child after 21/31 if weak"
+},
+"deva_keralam_g_79_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "all planets in Pushkara navamsas",
+"advisable": true,
+"needs": "all planets in Pushkara navamsas",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "enjoys_pleasures",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_80_1": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_navamsa": [
+"Sun",
+"Gemini"
+]
+},
+{
+"in_navamsa": [
+"Sun",
+"Sagittarius"
+]
+},
+{
+"in_navamsa": [
+"Sun",
+"Virgo"
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Sun in particular navamsa (degree band partly specified); short life"
+},
+"deva_keralam_g_81_1": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_house": [
+"Sun",
+12
+]
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "danger to father in childhood; Saturn in Ashwini branch skipped"
+},
+"deva_keralam_g_82_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Moon",
+5
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "danger to father in first dasa"
+},
+"deva_keralam_g_83_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Amala yoga: any benefic in 10th from Moon, navamsa 2,4,6,9 from Moon free of malefics",
+"advisable": true,
+"needs": "Amala yoga: any benefic in 10th from Moon, navamsa 2,4,6,9 from Moon free of malefics",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "lasting_wealth",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_83_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_moon": [
+"Jupiter",
+10
+]
+},
+{
+"aspects_house": [
+"Venus",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"deva_keralam_g_86_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "debilitated planet dispositor or exaltation lord in angle from Moon (neecha bhanga)",
+"advisable": true,
+"needs": "debilitated planet dispositor or exaltation lord in angle from Moon (neecha bhanga)",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "generous",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_89_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Moon",
+2
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+9
+]
+},
+{
+"in_house": [
+"Venus",
+2
+]
+},
+{
+"in_house": [
+"Venus",
+3
+]
+},
+{
+"in_house": [
+"Venus",
+12
+]
+},
+{
+"in_house": [
+"Venus",
+11
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "eloquent",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "worships Siva after 20; son in old age"
+},
+"deva_keralam_g_92_1": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_house": [
+"Venus",
+5
+]
+},
+{
+"in_house": [
+"Venus",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "favoured_by_authority",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "dispositor strong not tested"
+},
+"deva_keralam_g_93_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+2,
+7
+]
+},
+{
+"in_house": [
+"Moon",
+2
+]
+},
+{
+"in_sign": [
+"Mercury",
+"Aries"
+]
+},
+{
+"with": [
+"Venus",
+"Sun"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Pisces"
+]
+}
+]
+},
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "enjoys_pleasures",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"deva_keralam_g_94_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+8,
+8
+]
+},
+{
+"in_house": [
+"Mercury",
+6
+]
+}
+]
+},
+"traits": [
+{
+"key": "limited_wealth",
+"tone": "-"
+},
+{
+"key": "obstacles",
+"tone": "-"
+},
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "fluctuating_wealth",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"deva_keralam_g_95_1": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"lord_in": [
+8,
+6
+]
+},
+{
+"lord_in": [
+8,
+12
+]
+},
+{
+"lord_in": [
+6,
+8
+]
+},
+{
+"lord_in": [
+6,
+12
+]
+},
+{
+"lord_in": [
+12,
+6
+]
+},
+{
+"lord_in": [
+12,
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Vipareeta-type; one of lords in the stated houses (mutual aspect clause not tested)"
+},
+"deva_keralam_g_96_1": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"lords_exchange": [
+6,
+8
+]
+},
+{
+"lords_exchange": [
+6,
+12
+]
+},
+{
+"lords_exchange": [
+8,
+12
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "emperor; exchange branch only"
+},
+"deva_keralam_g_97_1": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_house": [
+"Venus",
+2
+]
+},
+{
+"in_house": [
+"Venus",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "enjoys_pleasures",
+"tone": "+"
+},
+{
+"key": "generous",
+"tone": "+"
+},
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "Rajayogamsa term unclear"
+},
+"deva_keralam_g_98_1": {
+"domain": "natal",
+"cond": {
+"lords_together": [
+6,
+8
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "6th and 8th lords together with/aspected by Saturn; Saturn aspect not tested"
+},
+"deva_keralam_g_99_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+5
+]
+},
+{
+"in_house": [
+"Venus",
+9
+]
+}
+]
+},
+{
+"aspected_by": [
+"Venus",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+},
+{
+"key": "many_relationships",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "lover of married woman, trades in women (as printed)"
+},
+"deva_keralam_g_100_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Moon",
+10
+]
+},
+{
+"in_house": [
+"Moon",
+2
+]
+},
+{
+"in_house": [
+"Moon",
+6
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+10
+]
+},
+{
+"in_house": [
+"Venus",
+2
+]
+},
+{
+"in_house": [
+"Venus",
+6
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "favoured_by_authority",
+"tone": "+"
+},
+{
+"key": "enjoys_pleasures",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "text: Moon and Venus in 10th or its trines (1/5/9 read from 10th: 10,2,6)"
+},
+"deva_keralam_g_101_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+8
+]
+},
+{
+"in_house": [
+"Venus",
+12
+]
+},
+{
+"in_house": [
+"Venus",
+4
+]
+}
+]
+},
+{
+"any": [
+{
+"aspected_by": [
+"Venus",
+"Saturn"
+]
+},
+{
+"dignity": [
+"Venus",
+"exalted"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "many_relationships",
+"tone": "~"
+},
+{
+"key": "gains_through_women",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "union with princess or wealthy woman"
+},
+"deva_keralam_g_102_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_dignity": [
+9,
+"exalted"
+]
+},
+{
+"lord_strong": 9
+},
+{
+"lord_aspected_by": [
+9,
+"Moon"
+]
+},
+{
+"any": [
+{
+"any": [
+{
+"in_house": [
+"Mercury",
+1
+]
+},
+{
+"in_house": [
+"Mercury",
+4
+]
+},
+{
+"in_house": [
+"Mercury",
+7
+]
+},
+{
+"in_house": [
+"Mercury",
+10
+]
+}
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "long_life",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "attractive",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "no brothers; Mercury in angle or trine approximated by angle"
+},
+"deva_keralam_g_104_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"lord_dignity": [
+1,
+"exalted"
+]
+},
+{
+"vargottama": "Jupiter"
+}
+]
+},
+{
+"lord_aspected_by": [
+1,
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "spiritual_seeker",
+"tone": "+"
+},
+{
+"key": "religious",
+"tone": "+"
+},
+{
+"key": "wise",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "lagna lord vargottama not expressible; exalted branch coded"
+},
+"deva_keralam_g_105_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Jupiter/Venus in angle/trine and in 12th from navamsa lagna",
+"advisable": true,
+"needs": "Jupiter/Venus in angle/trine and in 12th from navamsa lagna",
+"traits": [
+{
+"key": "spiritual_seeker",
+"tone": "+"
+},
+{
+"key": "religious",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_106_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "12th lord Deva shashtiamsa aspected by Jupiter in Mercury navamsa",
+"advisable": true,
+"needs": "12th lord Deva shashtiamsa aspected by Jupiter in Mercury navamsa",
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "spiritual_seeker",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_107_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "nonstandard amsa names (Vignanamsa etc.); translator says unusable",
+"advisable": false,
+"needs": "nonstandard amsa names (Vignanamsa etc.); translator says unusable",
+"traits": [
+{
+"key": "spiritual_study",
+"tone": "~"
+}
+]
+},
+"deva_keralam_g_110_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "nonstandard amsa names (Sarasvathamsa, Saradamsa); translator unusable",
+"advisable": false,
+"needs": "nonstandard amsa names (Sarasvathamsa, Saradamsa); translator unusable",
+"traits": [
+{
+"key": "writing_skill",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_113_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"lord_dignity": [
+9,
+"exalted"
+]
+},
+{
+"lord_dignity": [
+9,
+"friend"
+]
+}
+]
+},
+{
+"any": [
+{
+"dignity": [
+"Jupiter",
+"exalted"
+]
+},
+{
+"dignity": [
+"Jupiter",
+"friend"
+]
+}
+]
+},
+{
+"not": {
+"lord_dusthana": 9
+}
+}
+]
+},
+"traits": [
+{
+"key": "public_service",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "owns_property",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5
+},
+"deva_keralam_g_114_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+10
+]
+},
+{
+"in_house": [
+"Moon",
+2
+]
+},
+{
+"aspects_house": [
+"Jupiter",
+10
+]
+},
+{
+"aspects_house": [
+"Jupiter",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"deva_keralam_g_115_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Jupiter",
+"Cancer"
+]
+},
+{
+"aspected_by": [
+"Jupiter",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+},
+{
+"key": "long_life",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Mars aspect on Jupiter in Cancer"
+},
+"deva_keralam_g_116_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+4,
+4
+]
+},
+{
+"any": [
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+]
+}
+]
+},
+{
+"lord_strong": 1
+}
+]
+},
+"traits": [
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "determined",
+"tone": "+"
+},
+{
+"key": "strategic",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Kahala yoga (Parasara formation per translator: 4th lord and Jupiter in mutual angles, strong lagna lord); mutual angle not tested"
+},
+"deva_keralam_g_117_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "lords of arudha lagna and hora lagna benefics in benefic signs",
+"advisable": true,
+"needs": "lords of arudha lagna and hora lagna benefics in benefic signs",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "respected_in_family",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_118_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"lagna": "Taurus"
+},
+{
+"lagna": "Leo"
+},
+{
+"lagna": "Scorpio"
+},
+{
+"lagna": "Aquarius"
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+2
+]
+},
+{
+"in_house": [
+"Jupiter",
+11
+]
+}
+]
+},
+{
+"strong": "Jupiter"
+}
+]
+},
+"traits": [
+{
+"key": "owns_vehicles",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Moon in fixed lagna approximated; text says Moon in a fixed lagna"
+},
+"deva_keralam_g_119_1": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"lord_with": [
+4,
+"Jupiter"
+]
+},
+{
+"lord_aspected_by": [
+4,
+"Jupiter"
+]
+},
+{
+"lord_with": [
+9,
+"Jupiter"
+]
+},
+{
+"lord_aspected_by": [
+9,
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "favoured_by_authority",
+"tone": "+"
+},
+{
+"key": "generous",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"deva_keralam_g_120_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+1,
+11
+]
+},
+{
+"lord_in": [
+11,
+9
+]
+},
+{
+"any": [
+{
+"lord_in": [
+9,
+10
+]
+},
+{
+"lords_together": [
+9,
+10
+]
+},
+{
+"lords_together": [
+9,
+2
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"deva_keralam_g_121_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_strong": 9
+},
+{
+"any": [
+{
+"lord_kendra": 9
+},
+{
+"lord_trikona": 9
+}
+]
+},
+{
+"any": [
+{
+"lord_with": [
+9,
+"Jupiter"
+]
+},
+{
+"lord_with": [
+9,
+"Venus"
+]
+},
+{
+"lord_aspected_by": [
+9,
+"Jupiter"
+]
+},
+{
+"lord_aspected_by": [
+9,
+"Venus"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"deva_keralam_g_122_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Cancer"
+},
+{
+"dignity": [
+"Jupiter",
+"exalted"
+]
+},
+{
+"benefic_in": 5
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "works_with_authority",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"deva_keralam_g_123_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Moon in Cancer navamsa; Venus in angle and 2nd from Moon; first line incomplete",
+"advisable": false,
+"needs": "Moon in Cancer navamsa; Venus in angle and 2nd from Moon; first line incomplete",
+"traits": [
+{
+"key": "owns_vehicles",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_124_1": {
+"domain": "note",
+"reason": "translator says ignore this verse; no results given",
+"advisable": false
+},
+"deva_keralam_g_126_1": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"dignity": [
+"Jupiter",
+"exalted"
+]
+},
+{
+"in_house": [
+"Jupiter",
+2
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Venus",
+"exalted"
+]
+},
+{
+"in_house": [
+"Venus",
+2
+]
+}
+]
+},
+{
+"all": [
+{
+"any": [
+{
+"dignity": [
+"Jupiter",
+"exalted"
+]
+},
+{
+"dignity": [
+"Venus",
+"exalted"
+]
+},
+{
+"dignity": [
+"Mercury",
+"exalted"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+},
+{
+"in_house": [
+"Venus",
+4
+]
+},
+{
+"in_house": [
+"Venus",
+5
+]
+},
+{
+"in_house": [
+"Mercury",
+4
+]
+},
+{
+"in_house": [
+"Mercury",
+5
+]
+}
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "exalted planet in 4/5 or benefic in 2nd; malefic-debilitated partner clause not tested"
+},
+"deva_keralam_g_126_2": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"dignity": [
+"Jupiter",
+"debilitated"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Venus",
+"debilitated"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+4
+]
+},
+{
+"in_house": [
+"Venus",
+5
+]
+}
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "limited_wealth",
+"tone": "-"
+},
+{
+"key": "low_status",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "debilitated planet in 4/5"
+},
+"deva_keralam_g_128_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "planet in 10th from Moon (Sun/Mars, Mercury, Jupiter, Venus, Saturn results)",
+"advisable": true,
+"needs": "planet in 10th from Moon (Sun/Mars, Mercury, Jupiter, Venus, Saturn results)",
+"traits": [
+{
+"key": "successful",
+"tone": "~"
+}
+]
+},
+"deva_keralam_g_129_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"benefic_in": 1
+},
+{
+"no_malefic_in": 1
+}
+]
+},
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "long_life",
+"tone": "+"
+},
+{
+"key": "favoured_by_authority",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "strong benefic in lagna with weak malefics"
+},
+"deva_keralam_g_129_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Moon in lagna aspected by its sign lord",
+"advisable": true,
+"needs": "Moon in lagna aspected by its sign lord",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_131_1": {
+"domain": "natal",
+"cond": {
+"malefic_in": 1
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "low_energy",
+"tone": "-"
+},
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"deva_keralam_g_131_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "malefic in lagna aspected by 8th/4th/6th lord",
+"advisable": false,
+"needs": "malefic in lagna aspected by 8th/4th/6th lord",
+"traits": [
+{
+"key": "limited_wealth",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_131_3": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Saturn",
+5
+]
+},
+{
+"in_house": [
+"Saturn",
+9
+]
+}
+]
+},
+{
+"in_navamsa": [
+"Saturn",
+"Leo"
+]
+}
+]
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"deva_keralam_g_131_4": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Rahu",
+4
+]
+},
+{
+"in_house": [
+"Saturn",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "7th lord in eunuch navamsa not coded; loss of two or three; verse end lost"
+},
+"deva_keralam_g_134_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 7
+},
+{
+"lord_with": [
+7,
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "wife suffers stomach and womb disorders"
+},
+"deva_keralam_g_134_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+9,
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+]
+},
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "~"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "marries a woman with physical disability; Jupiter sign and malefic partly coded"
+},
+"deva_keralam_g_137_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+7
+]
+},
+{
+"in_house": [
+"Rahu",
+7
+]
+}
+]
+},
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "two wives both sickly; healthy if Jupiter aspects"
+},
+"deva_keralam_g_138_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 1
+},
+{
+"malefic_in": 9
+},
+{
+"with": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "three wives"
+},
+"deva_keralam_g_139_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Sun on 7th cusp in 7th-sign navamsa (degree-based)",
+"advisable": false,
+"needs": "Sun on 7th cusp in 7th-sign navamsa (degree-based)",
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+]
+},
+"deva_keralam_g_139_2": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"malefic_in": 7
+},
+{
+"lord_in": [
+7,
+7
+]
+},
+{
+"malefic_in": 9
+}
+]
+},
+{
+"lord_in": [
+7,
+6
+]
+}
+]
+},
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "trouble to wife"
+},
+"deva_keralam_g_141_1": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"malefic_in": 2
+},
+{
+"lord_weak": 2
+}
+]
+},
+{
+"all": [
+{
+"malefic_in": 9
+},
+{
+"lord_weak": 9
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "a second marriage"
+},
+"deva_keralam_g_142_1": {
+"domain": "natal",
+"cond": {
+"lord_strong": 4
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "craft_skills",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "born among artisans; Mercury joins lagna branch skipped"
+},
+"deva_keralam_g_143_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Vikrutha"
+]
+}
+]
+},
+"traits": [
+{
+"key": "birth_circumstances",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Libra lagna Vikrutha nadiamsa: first half born in a city; second half small village by small river, fourth child"
+},
+"deva_keralam_g_145_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Vikrutha"
+]
+}
+]
+},
+"traits": [
+{
+"key": "prominent_father",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+},
+{
+"key": "hard_childhood",
+"tone": "-"
+},
+{
+"key": "independent",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "first half: father in government service, only child, later chief treasurer in the south"
+},
+"deva_keralam_g_145_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Vikrutha"
+]
+}
+]
+},
+"traits": [
+{
+"key": "detached_from_family",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "close_to_siblings",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "second half: father earns abroad, moves often; sickly; farming, cattle and grain"
+},
+"deva_keralam_g_150_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Vikrutha"
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "religious",
+"tone": "+"
+},
+{
+"key": "gentle",
+"tone": "+"
+},
+{
+"key": "artistic",
+"tone": "+"
+},
+{
+"key": "generous",
+"tone": "+"
+},
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "father lives with cousin and gains his wealth; knows medicine; eats meat and visits prostitutes; first half"
+},
+"deva_keralam_g_155_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Vikrutha"
+]
+}
+]
+},
+"traits": [
+{
+"key": "secretive",
+"tone": "+"
+},
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "complexion",
+"tone": "~"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "father charming to women with secret affairs; dark soft body; venereal and ear disorders; cunning with opponents; celebrity"
+},
+"deva_keralam_g_158_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Vikrutha"
+]
+}
+]
+},
+"traits": [
+{
+"key": "prominent_sibling",
+"tone": "+"
+},
+{
+"key": "overcomes_rivals",
+"tone": "+"
+},
+{
+"key": "patient",
+"tone": "+"
+},
+{
+"key": "courageous",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "paternal uncle patient, deep, brave; first half"
+},
+"deva_keralam_g_160_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Vikrutha"
+]
+}
+]
+},
+"traits": [
+{
+"key": "family_fortune",
+"tone": "~"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "paternal grandfather tragic end; paternal grandmother and maternal grandfather long-lived"
+},
+"deva_keralam_g_160_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Vikrutha"
+]
+}
+]
+},
+"traits": [
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "writing_skill",
+"tone": "+"
+},
+{
+"key": "religious",
+"tone": "+"
+},
+{
+"key": "respected",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "cares for maternal uncle; builds tanks and gardens; devoted to Siva and Vishnu; sons by Sun god grace"
+},
+"deva_keralam_g_165_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Vikrutha"
+]
+}
+]
+},
+{
+"in_varga": [
+"D150",
+"Venus",
+"Sudha"
+]
+},
+{
+"in_varga": [
+"D150",
+"Moon",
+"Sumathi"
+]
+}
+]
+},
+"traits": [
+{
+"key": "happy_family",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "enjoys_comforts",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "long-lived parents; maternal aunt fortunate with children; rich enjoys like a king"
+},
+"deva_keralam_g_167_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Vikrutha"
+]
+}
+]
+},
+"traits": [
+{
+"key": "close_to_siblings",
+"tone": "+"
+},
+{
+"key": "siblings_count",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "seven brothers, one with physical defect, two famous; elder sister long married"
+},
+"deva_keralam_g_168_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "brother birth-sign calculation (3rd lord drekkana, Mars navamsa trine, 12th from Mars)",
+"advisable": true,
+"needs": "derived brother moon-sign tables"
+},
+"deva_keralam_g_168_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "relative birth star calculation by father bhava doubling",
+"advisable": true,
+"needs": "nakshatra relation tables"
+},
+"deva_keralam_g_171_1": {
+"domain": "note",
+"reason": "verse too garbled to render",
+"advisable": false
+},
+"deva_keralam_g_173_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"any": [
+{
+"lord_dignity": [
+5,
+"exalted"
+]
+},
+{
+"lord_dignity": [
+5,
+"debilitated"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "prominent_father",
+"tone": "+"
+},
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Libra lagna with Saturn exalted/debilitated; navamsa and between-benefics not coded"
+},
+"deva_keralam_g_175_1": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Vikrutha"
+]
+}
+]
+},
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "birth dasa brings great fortune; lagna lord bhukti marriage in family"
+},
+"deva_keralam_g_176_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Vikrutha"
+]
+}
+]
+},
+"traits": [
+{
+"key": "favoured_by_authority",
+"tone": "+"
+},
+{
+"key": "fond_of_finery",
+"tone": "+"
+},
+{
+"key": "respected",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5
+},
+"deva_keralam_g_177_1": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Vikrutha"
+]
+}
+]
+},
+{
+"bhukti": "Venus"
+}
+]
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "father_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Venus bhukti in first dasa: indigestion; father distress; first dasa not tested"
+},
+"deva_keralam_g_180_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Jagathi"
+]
+},
+{
+"in_sign": [
+"Sun",
+"Leo"
+]
+},
+{
+"in_navamsa": [
+"Sun",
+"Scorpio"
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5
+},
+"deva_keralam_g_180_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Jagathi"
+]
+},
+{
+"in_sign": [
+"Sun",
+"Leo"
+]
+},
+{
+"in_navamsa": [
+"Sun",
+"Sagittarius"
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+},
+{
+"key": "wary_of_water",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "distress to father; water danger in 6th lord bhukti"
+},
+"deva_keralam_g_186_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Sun",
+"Leo"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Leo"
+]
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "writing_skill",
+"tone": "+"
+},
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "works_for_others",
+"tone": "~"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "chief among scholars; serves a widow"
+},
+"deva_keralam_g_187_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Sun",
+"Leo"
+]
+},
+{
+"in_sign": [
+"Mercury",
+"Leo"
+]
+}
+]
+},
+"traits": [
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "religious",
+"tone": "+"
+},
+{
+"key": "generous",
+"tone": "+"
+},
+{
+"key": "truthful",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"deva_keralam_g_189_1": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_sign": [
+"Venus",
+"Leo"
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_sign": [
+"Venus",
+"Gemini"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "law_and_justice",
+"tone": "~"
+},
+{
+"key": "quarrelsome",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "wrecks undertakings or chief judge (translator)"
+},
+"deva_keralam_g_190_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Leo"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Jagathi"
+]
+},
+{
+"in_house": [
+"Sun",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+},
+{
+"key": "passionate",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "father harsh, sensual, honoured, effective; weapon injury risk; Sun with three planets not coded"
+},
+"deva_keralam_g_192_1": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"lagna": "Leo"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Jagathi"
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "father danger (cholera) near 2nd dasa; transit timing not coded"
+},
+"deva_keralam_g_195_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "3rd dasa of the birth chart (Libra lagna Vikrutha nadiamsa)",
+"advisable": true,
+"needs": "3rd dasa of the birth chart (Libra lagna Vikrutha nadiamsa)",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+},
+{
+"key": "authority_friction",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_196_1": {
+"domain": "note",
+"reason": "verse incoherent (garbled)",
+"advisable": false
+},
+"deva_keralam_g_197_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Kalachakra Deha rasi / Jeeva rasi with malefic",
+"advisable": false,
+"needs": "Kalachakra Deha rasi / Jeeva rasi with malefic",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_198_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "timing of father death by dasa and transit",
+"advisable": false,
+"needs": "timing of father death by dasa and transit",
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_199_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "malefic transit over Deha/Jeeva rasi at Kalachakra junctions",
+"advisable": true,
+"needs": "malefic transit over Deha/Jeeva rasi at Kalachakra junctions",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_200_2": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Vikrutha"
+]
+}
+]
+},
+{
+"in_sign": [
+"Venus",
+"Sagittarius"
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Aquarius rasi dasa fever 2-3 weeks (Kalachakra dasa not coded)"
+},
+"deva_keralam_g_202_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Bhagya yoga/chakra mixed verses",
+"advisable": false,
+"needs": "Bhagya yoga/chakra mixed verses",
+"traits": [
+{
+"key": "prominent_father",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_211_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "father official displeasure then honours (Libra lagna dasa)",
+"advisable": true,
+"needs": "father official displeasure then honours (Libra lagna dasa)",
+"traits": [
+{
+"key": "authority_friction",
+"tone": "-"
+},
+{
+"key": "prominent_father",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_213_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Saturn transit; professional rivalry; context unclear",
+"advisable": false,
+"needs": "Saturn transit; professional rivalry; context unclear",
+"traits": [
+{
+"key": "wealthy",
+"tone": "~"
+}
+]
+},
+"deva_keralam_g_214_1": {
+"domain": "natal",
+"cond": {
+"lord_in": [
+1,
+2
+]
+},
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "11th lord in Scorpio navamsa and lagna lord in 2nd: Jupiter transit at end of Scorpio/Sagittarius brings a son; many women; second marriage; transit part not coded"
+},
+"deva_keralam_g_218_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Saturn transit in Scorpio and malefics at chakra sandhi",
+"advisable": false,
+"needs": "Saturn transit in Scorpio and malefics at chakra sandhi",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_220_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "4th lord bhukti in lagna lord dasa; Taurus Kalachakra dasa",
+"advisable": true,
+"needs": "4th lord bhukti in lagna lord dasa; Taurus Kalachakra dasa",
+"traits": [
+{
+"key": "gains_from_property",
+"tone": "+"
+},
+{
+"key": "relatives_friction",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_224_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Pisces bhukti, father travels, loses wealth",
+"advisable": false,
+"needs": "Pisces bhukti, father travels, loses wealth",
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_227_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Aries bhukti in Libra dasa; lagna-sign bhukti in Moon-sign dasa",
+"advisable": false,
+"needs": "Aries bhukti in Libra dasa; lagna-sign bhukti in Moon-sign dasa",
+"traits": [
+{
+"key": "ups_and_downs",
+"tone": "~"
+}
+]
+},
+"deva_keralam_g_229_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Aries/Leo/Sagittarius Kalachakra dasas with Sun transit in Scorpio/Aquarius",
+"advisable": true,
+"needs": "Aries/Leo/Sagittarius Kalachakra dasas with Sun transit in Scorpio/Aquarius",
+"traits": [
+{
+"key": "low_energy",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_230_1": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"lords_exchange": [
+9,
+11
+]
+},
+{
+"all": [
+{
+"lord_in": [
+9,
+11
+]
+},
+{
+"lord_in": [
+11,
+11
+]
+}
+]
+},
+{
+"all": [
+{
+"lord_in": [
+9,
+1
+]
+},
+{
+"lord_in": [
+11,
+1
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0,
+"note": "9th and 11th lords exchanged/together; in lagna happiness"
+},
+"deva_keralam_g_233_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Sumathi nadiamsa with 10th lord in 2nd; first dasa",
+"advisable": true,
+"needs": "Sumathi nadiamsa with 10th lord in 2nd; first dasa",
+"traits": [
+{
+"key": "gains_from_property",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_234_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Sumathi nadiamsa first dasa bhuktis",
+"advisable": false,
+"needs": "Sumathi nadiamsa first dasa bhuktis",
+"traits": [
+{
+"key": "successful",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_236_1": {
+"domain": "note",
+"reason": "verse incomplete; bhukti of 11th and 9th lords",
+"advisable": false
+},
+"deva_keralam_g_237_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Vikrutha nadiamsa; transit over 12th lord navamsa sign",
+"advisable": false,
+"needs": "Vikrutha nadiamsa; transit over 12th lord navamsa sign",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_237_2": {
+"domain": "natal",
+"cond": {
+"lord_in": [
+2,
+11
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "steady",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Kalachakra dasa of 2nd rasi brings abundant wealth; dasa part not coded"
+},
+"deva_keralam_g_240_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Libra lagna Vikrutha second half; 2nd rasi dasa",
+"advisable": false,
+"needs": "Libra lagna Vikrutha second half; 2nd rasi dasa",
+"traits": [
+{
+"key": "hard_childhood",
+"tone": "-"
+},
+{
+"key": "property_loss",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_242_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Vikrutha"
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+},
+{
+"key": "favoured_by_authority",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "2nd lord dasa good: sister has a son, happiness via ruler; father strained by kin disputes"
+},
+"deva_keralam_g_244_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "3rd lord dasa; Saturn transit over 7th lord navamsa sign",
+"advisable": true,
+"needs": "3rd lord dasa; Saturn transit over 7th lord navamsa sign",
+"traits": [
+{
+"key": "marriage_timing",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_245_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "bhuktis of navamsa dispositors of lagna/7th/5th lords",
+"advisable": true,
+"needs": "bhuktis of navamsa dispositors of lagna/7th/5th lords",
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_246_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "auspicious bhuktis of signs holding 6/8/12 lords and angle/trine lords",
+"advisable": true,
+"needs": "auspicious bhuktis of signs holding 6/8/12 lords and angle/trine lords",
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_247_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "fragment: all bhuktis except Aquarius good",
+"advisable": true,
+"needs": "fragment: all bhuktis except Aquarius good",
+"traits": [
+{
+"key": "ups_and_downs",
+"tone": "~"
+}
+]
+},
+"deva_keralam_g_248_1": {
+"domain": "period",
+"cond": {
+"lord_dignity": [
+4,
+"exalted"
+]
+},
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "4th rasi dasa happiness per natal yogas; danger if lagna and 4th both hold malefics"
+},
+"deva_keralam_g_250_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Libra lagna; Capricorn dasa",
+"advisable": true,
+"needs": "Libra lagna; Capricorn dasa",
+"traits": [
+{
+"key": "mother_wellbeing",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_251_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Libra lagna; dasas/bhuktis of Cancer, Scorpio, Taurus, Capricorn",
+"advisable": true,
+"needs": "Libra lagna; dasas/bhuktis of Cancer, Scorpio, Taurus, Capricorn",
+"traits": [
+{
+"key": "mother_wellbeing",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_252_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Libra lagna; 4th sign dasa",
+"advisable": true,
+"needs": "Libra lagna; 4th sign dasa",
+"traits": [
+{
+"key": "enjoys_comforts",
+"tone": "+"
+},
+{
+"key": "favoured_by_authority",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_253_1": {
+"domain": "natal",
+"cond": {
+"lord_dignity": [
+5,
+"exalted"
+]
+},
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "works_with_authority",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "5th rasi dasa: many sons, wealth; if only own sign/navamsa mere happiness; dasa not coded"
+},
+"deva_keralam_g_254_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "6th rasi dasa; malefic-sign bhuktis",
+"advisable": false,
+"needs": "6th rasi dasa; malefic-sign bhuktis",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_256_1": {
+"domain": "natal",
+"cond": {
+"lord_in": [
+7,
+1
+]
+},
+"traits": [
+{
+"key": "happy_family",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "7th lord dasa: happiness and a son marriage; dasa not coded"
+},
+"deva_keralam_g_256_2": {
+"domain": "natal",
+"cond": {
+"lord_in": [
+7,
+1
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "8th lord dasa brings death in 48th or 54th year; dasa not coded"
+},
+"deva_keralam_g_258_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Vikrutha"
+]
+}
+]
+},
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "death at its proper time, not untimely"
+},
+"deva_keralam_g_259_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Libra"
+},
+{
+"in_navamsa": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"any": [
+{
+"in_sign": [
+"Jupiter",
+"Sagittarius"
+]
+},
+{
+"in_sign": [
+"Jupiter",
+"Pisces"
+]
+}
+]
+},
+{
+"with": [
+"Jupiter",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "adopted_child",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Moon in Jupiter navamsa: Sagittarius assumed first of Jupiter signs"
+},
+"deva_keralam_g_260_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Moon",
+"Ketu"
+]
+},
+{
+"with": [
+"Mars",
+"Rahu"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Taurus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "adopted_child",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Moon in Kinnara shashtiamsa not coded; Mars with Rahu in Taurus"
+},
+"deva_keralam_g_261_1": {
+"domain": "natal",
+"cond": {
+"in_varga": [
+"D150",
+"Lagna",
+"Kinnara"
+]
+},
+"traits": [
+{
+"key": "respected",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "writing_skill",
+"tone": "+"
+},
+{
+"key": "father_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Kinnara first half: father troubled in childhood; honoured, learned in poetry, teaches philosophy; second half child trouble"
+},
+"deva_keralam_g_261_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Moon",
+4
+]
+},
+{
+"malefic_in": 4
+}
+]
+},
+"traits": [
+{
+"key": "mother_worries",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0,
+"note": "worries for mother in early years"
+},
+"deva_keralam_g_264_1": {
+"domain": "natal",
+"cond": {
+"in_varga": [
+"D150",
+"Lagna",
+"Kinnara"
+]
+},
+"traits": [
+{
+"key": "charming",
+"tone": "+"
+},
+{
+"key": "works_with_authority",
+"tone": "+"
+},
+{
+"key": "sweet_speech",
+"tone": "+"
+},
+{
+"key": "playful",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "two mothers"
+},
+"deva_keralam_g_265_1": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+}
+]
+},
+"traits": [
+{
+"key": "gentle",
+"tone": "+"
+},
+{
+"key": "liked_by_women",
+"tone": "+"
+},
+{
+"key": "helpful",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "polite",
+"tone": "+"
+},
+{
+"key": "passionate",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.3,
+"note": "born in Moon hora: hora not coded, approximated; weight low"
+},
+"deva_keralam_g_266_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Chandra yoga (undefined)",
+"advisable": false,
+"needs": "Chandra yoga (undefined)",
+"traits": [
+{
+"key": "prominent_father",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_267_1": {
+"domain": "period",
+"cond": {
+"in_varga": [
+"D150",
+"Lagna",
+"Kinnara"
+]
+},
+"traits": [
+{
+"key": "mother_worries",
+"tone": "+"
+},
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "grief about mother; difficulties and money losses in first dasa"
+},
+"deva_keralam_g_268_1": {
+"domain": "natal",
+"cond": {
+"lagna": "Leo"
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "tight_with_money",
+"tone": "-"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "many_relationships",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Leo (lagna?): king-like but gives up religion, poor, miserly; Libra navamsa branch doubtful"
+},
+"deva_keralam_g_269_1": {
+"domain": "natal",
+"cond": {
+"with": [
+"Moon",
+"Ketu"
+]
+},
+"traits": [
+{
+"key": "birth_circumstances",
+"tone": "~"
+},
+{
+"key": "step_parent",
+"tone": "~"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "breast-fed by another woman; father has several wives"
+},
+"deva_keralam_g_270_1": {
+"domain": "natal",
+"cond": {
+"in_house": [
+"Sun",
+1
+]
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "enjoys_pleasures",
+"tone": "+"
+},
+{
+"key": "works_with_authority",
+"tone": "+"
+},
+{
+"key": "generous",
+"tone": "+"
+},
+{
+"key": "questionable_conduct",
+"tone": "-"
+},
+{
+"key": "advisor",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "bilious body, sensual, serves ruler, liberal, good minister"
+},
+"deva_keralam_g_270_2": {
+"domain": "natal",
+"cond": {
+"in_house": [
+"Venus",
+1
+]
+},
+"traits": [
+{
+"key": "enjoys_pleasures",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "siblings_struggle",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "sensual, has children, no siblings"
+},
+"deva_keralam_g_272_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Kinnara"
+]
+},
+{
+"in_house": [
+"Moon",
+4
+]
+}
+]
+},
+"traits": [
+{
+"key": "siblings_count",
+"tone": "~"
+},
+{
+"key": "siblings_struggle",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "one elder brother, one younger sister; brother passes away"
+},
+"deva_keralam_g_273_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Kinnara"
+]
+},
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"aspects_house": [
+"Jupiter",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "eloquent",
+"tone": "+"
+},
+{
+"key": "multiple_marriages",
+"tone": "~"
+},
+{
+"key": "respected",
+"tone": "+"
+},
+{
+"key": "inheritance",
+"tone": "+"
+},
+{
+"key": "religious",
+"tone": "+"
+},
+{
+"key": "kind",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "knows three languages, two wives; Sun aspected by Jupiter not exact"
+},
+"deva_keralam_g_276_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_varga": [
+"D150",
+"Jupiter",
+"Kinnara"
+]
+}
+]
+},
+"traits": [
+{
+"key": "helpful",
+"tone": "+"
+},
+{
+"key": "religious",
+"tone": "+"
+},
+{
+"key": "prominent_father",
+"tone": "+"
+},
+{
+"key": "generous",
+"tone": "+"
+},
+{
+"key": "siblings_count",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "runs temple festivals"
+},
+"deva_keralam_g_280_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Saturn",
+5
+]
+},
+{
+"lord_with": [
+9,
+"Rahu"
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "father windy disorders (paralysis, rheumatism)"
+},
+"deva_keralam_g_281_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Kinnara"
+]
+},
+{
+"vargottama": "Moon"
+}
+]
+},
+"traits": [
+{
+"key": "study_obstacles",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 0.3,
+"note": "thread ceremony and education start by Jupiter transit; timing not coded"
+},
+"deva_keralam_g_281_2": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Kinnara"
+]
+},
+{
+"vargottama": "Moon"
+}
+]
+},
+"traits": [
+{
+"key": "marriage_timing",
+"tone": "~"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "marriage 8th/10th year; danger 5th year; indigestion and ulcers"
+},
+"deva_keralam_g_285_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Mercury",
+"Leo"
+]
+},
+{
+"any": [
+{
+"with": [
+"Mercury",
+"Mars"
+]
+},
+{
+"aspected_by": [
+"Mercury",
+"Mars"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "eye disorders, curable early"
+},
+"deva_keralam_g_287_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Sun",
+"Venus"
+]
+},
+{
+"in_sign": [
+"Sun",
+"Leo"
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "eye trouble mid-life; Jupiter aspect on 2nd lord not coded"
+},
+"deva_keralam_g_288_1": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"from_moon": [
+"Mars",
+7
+]
+},
+{
+"with": [
+"Sun",
+"Rahu"
+]
+}
+]
+},
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "multiple_marriages",
+"tone": "~"
+},
+{
+"key": "mother_wellbeing",
+"tone": "-"
+},
+{
+"key": "father_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "in 2nd dasa; stepmother quarrels"
+},
+"deva_keralam_g_291_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Saturn transit in Capricorn navamsa/end of Sagittarius; mundane relevance per translator",
+"advisable": false,
+"needs": "Saturn transit in Capricorn navamsa/end of Sagittarius; mundane relevance per translator",
+"traits": [
+{
+"key": "authority_friction",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_295_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "fever dangers at listed ages; death 61st",
+"advisable": false,
+"needs": "fever dangers at listed ages; death 61st",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_298_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Saturn transit at end of Sagittarius/Capricorn with Jupiter in Capricorn",
+"advisable": false,
+"needs": "Saturn transit at end of Sagittarius/Capricorn with Jupiter in Capricorn",
+"traits": [
+{
+"key": "ups_and_downs",
+"tone": "~"
+}
+]
+},
+"deva_keralam_g_300_1": {
+"domain": "note",
+"reason": "result lost in OCR",
+"advisable": false
+},
+"deva_keralam_g_301_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Kinnara nadiamsa: death at junction of 5th/6th dasa; 4th dasa prosperity",
+"advisable": false,
+"needs": "Kinnara nadiamsa: death at junction of 5th/6th dasa; 4th dasa prosperity",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_301_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Kinnara nadiamsa: age 15 meets ruler; Saturn bhukti fortune; Jupiter transit",
+"advisable": false,
+"needs": "Kinnara nadiamsa: age 15 meets ruler; Saturn bhukti fortune; Jupiter transit",
+"traits": [
+{
+"key": "favoured_by_authority",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_308_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Leo lagna Kinnara bhuktis of Moon, Rahu, Jupiter, Mercury",
+"advisable": false,
+"needs": "Leo lagna Kinnara bhuktis of Moon, Rahu, Jupiter, Mercury",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_309_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Leo"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Kinnara"
+]
+},
+{
+"any": [
+{
+"in_sign": [
+"Jupiter",
+"Sagittarius"
+]
+},
+{
+"in_sign": [
+"Jupiter",
+"Pisces"
+]
+}
+]
+},
+{
+"with": [
+"Jupiter",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "lives_abroad",
+"tone": "+"
+},
+{
+"key": "late_bloomer",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "prosperity at 16 and after 21; riches via a different ruler or country in 3rd dasa"
+},
+"deva_keralam_g_311_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Leo"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Kinnara"
+]
+},
+{
+"with": [
+"Jupiter",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "good_spouse",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "favoured_by_authority",
+"tone": "+"
+},
+{
+"key": "religious",
+"tone": "+"
+},
+{
+"key": "respected",
+"tone": "+"
+},
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Jupiter with Saturn in own navamsa not tested"
+},
+"deva_keralam_g_314_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Leo"
+},
+{
+"with": [
+"Sun",
+"Venus"
+]
+},
+{
+"with": [
+"Sun",
+"Mercury"
+]
+},
+{
+"aspected_by": [
+"Sun",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "favoured_by_authority",
+"tone": "+"
+},
+{
+"key": "sweet_speech",
+"tone": "+"
+},
+{
+"key": "well_liked",
+"tone": "+"
+},
+{
+"key": "enjoys_pleasures",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "attractive",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "aspected by 9th lord Mars (Leo lagna)"
+},
+"deva_keralam_g_314_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Leo"
+},
+{
+"with": [
+"Sun",
+"Venus"
+]
+},
+{
+"with": [
+"Sun",
+"Mercury"
+]
+},
+{
+"aspected_by": [
+"Sun",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "birth_circumstances",
+"tone": "-"
+},
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "aspected by another malefic (Saturn taken): questionable birth"
+},
+"deva_keralam_g_316_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "junction of 5th/6th dasa; Saturn at end of Sagittarius/Capricorn",
+"advisable": false,
+"needs": "junction of 5th/6th dasa; Saturn at end of Sagittarius/Capricorn",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_317_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Leo"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Kinnara"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Scorpio"
+]
+},
+{
+"vargottama": "Moon"
+}
+]
+},
+"traits": [
+{
+"key": "low_mood",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "goes to hell after death (Chandra Nadi); afterlife claim"
+},
+"deva_keralam_g_319_1": {
+"domain": "note",
+"reason": "houses 7/5/9 and 3/6/8/12 give grief or happiness per yogas; verse incomplete and disputed",
+"advisable": false
+},
+"deva_keralam_g_324_1": {
+"domain": "note",
+"reason": "karaka vargottama/own/exalted/winning war gives good results for the bhava; general strength rule",
+"advisable": true
+},
+"deva_keralam_g_326_1": {
+"domain": "note",
+"reason": "planet in dusthana but exalted/own/vargottama still auspicious; bhava lord in own bhava prospers the bhava",
+"advisable": true
+},
+"deva_keralam_g_328_1": {
+"domain": "note",
+"reason": "dispositor of bhava lord gives that bhava results; strength conditions",
+"advisable": true
+},
+"deva_keralam_g_328_2": {
+"domain": "natal",
+"cond": {
+"lord_in": [
+9,
+4
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+},
+{
+"key": "parent_friction",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "bhava lords between 9th and 4th lords or in debility with prosperity: native dies before parents; coded loosely"
+},
+"deva_keralam_g_331_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"lord_dignity": [
+5,
+"exalted"
+]
+}
+]
+},
+{
+"no_malefic_in": 5
+}
+]
+},
+"traits": [
+{
+"key": "many_children",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "5th lord or Jupiter deeply exalted aspected by a benefic in odd navamsa; odd navamsa not coded"
+},
+"deva_keralam_g_332_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Saturn",
+3
+]
+},
+{
+"malefic_in": 5
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "no son; Vandhyavastha of 8th lord not coded"
+},
+"deva_keralam_g_333_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "weak Saturn in 8th/trine from lagna/8th from navamsa lagna",
+"advisable": false,
+"needs": "weak Saturn in 8th/trine from lagna/8th from navamsa lagna",
+"traits": [
+{
+"key": "adopted_child",
+"tone": "~"
+},
+{
+"key": "children_concerns",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_334_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "5th lord/Jupiter/benefic in 5th from navamsa lagna",
+"advisable": false,
+"needs": "5th lord/Jupiter/benefic in 5th from navamsa lagna",
+"traits": [
+{
+"key": "more_daughters",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_338_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"lagna": "Taurus"
+},
+{
+"lagna": "Leo"
+},
+{
+"lagna": "Scorpio"
+},
+{
+"lagna": "Aquarius"
+}
+]
+},
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+}
+]
+},
+"traits": [
+{
+"key": "siblings_count",
+"tone": "~"
+},
+{
+"key": "siblings_struggle",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "two long-lived sisters; later loss of brothers and sons; navamsa options not tested"
+},
+"deva_keralam_g_340_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Kutila"
+]
+},
+{
+"in_sign": [
+"Jupiter",
+"Aquarius"
+]
+},
+{
+"in_navamsa": [
+"Jupiter",
+"Pisces"
+]
+}
+]
+},
+"traits": [
+{
+"key": "close_to_siblings",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "sister husband long-lived; born a Brahmin (caste, not coded), always happy"
+},
+"deva_keralam_g_342_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"navamsa_lagna": "Virgo"
+}
+]
+},
+"traits": [
+{
+"key": "hard_childhood",
+"tone": "-"
+},
+{
+"key": "siblings_count",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Durbhaga; poverty and dangers in childhood; no elder sibling"
+},
+"deva_keralam_g_343_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"in_house": [
+"Mars",
+3
+]
+},
+{
+"dignity": [
+"Mars",
+"exalted"
+]
+},
+{
+"in_navamsa": [
+"Mars",
+"Leo"
+]
+}
+]
+},
+"traits": [
+{
+"key": "lives_abroad",
+"tone": "~"
+},
+{
+"key": "siblings_count",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "a brother leaves country; three long-lived sisters"
+},
+"deva_keralam_g_344_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"in_varga": [
+"D150",
+"Jupiter",
+"Kutila"
+]
+}
+]
+},
+"traits": [
+{
+"key": "siblings_count",
+"tone": "+"
+},
+{
+"key": "siblings_struggle",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "has brothers; only two sisters long-lived"
+},
+"deva_keralam_g_345_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"with": [
+"Moon",
+"Mars"
+]
+},
+{
+"in_navamsa": [
+"Mars",
+"Leo"
+]
+}
+]
+},
+"traits": [
+{
+"key": "hard_childhood",
+"tone": "-"
+},
+{
+"key": "late_bloomer",
+"tone": "+"
+},
+{
+"key": "mother_happy",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "prosperity after 27 via brother-in-law"
+},
+"deva_keralam_g_348_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Kutila"
+]
+}
+]
+},
+"traits": [
+{
+"key": "late_bloomer",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "same results; prospers after 30"
+},
+"deva_keralam_g_349_1": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Kutila"
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "end of 2nd/start of 3rd dasa: danger to father; native prospers"
+},
+"deva_keralam_g_350_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+},
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Cancer"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Virgo"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Aquarius"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "hard_childhood",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "less happiness in Saturn dasa; smallpox in childhood then recovery"
+},
+"deva_keralam_g_352_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Rahu",
+1
+]
+},
+{
+"aspected_by": [
+"Rahu",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "toxic fever, fire trouble; else skin disease, fear of imprisonment, secret cruel acts"
+},
+"deva_keralam_g_354_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Scorpio lagna Durbhaga: thread ceremony timing by Jupiter/Saturn transit",
+"advisable": true,
+"needs": "Scorpio lagna Durbhaga: thread ceremony timing by Jupiter/Saturn transit",
+"traits": [
+{
+"key": "study_obstacles",
+"tone": "~"
+}
+]
+},
+"deva_keralam_g_356_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Jupiter transit year brings fever",
+"advisable": false,
+"needs": "Jupiter transit year brings fever",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_357_1": {
+"domain": "natal",
+"cond": {
+"in_house": [
+"Saturn",
+7
+]
+},
+"traits": [
+{
+"key": "marriage_timing",
+"tone": "~"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Saturn in 7th: marriage at end of its dasa; Venus navamsa case: early childhood marriage"
+},
+"deva_keralam_g_358_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Saturn transit over 7th lord navamsa sign; father brothers by ashtakavarga",
+"advisable": false,
+"needs": "Saturn transit over 7th lord navamsa sign; father brothers by ashtakavarga",
+"traits": [
+{
+"key": "relatives_friction",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_360_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"in_house": [
+"Ketu",
+7
+]
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+}
+]
+},
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "-"
+},
+{
+"key": "questionable_conduct",
+"tone": "-"
+},
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "two wives; Venus in malefic navamsa; relations outside marriage; Venus in Aries branch"
+},
+"deva_keralam_g_363_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"lord_with": [
+5,
+"Mercury"
+]
+},
+{
+"malefic_in": 7
+}
+]
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "5th lord Jupiter with 8th lord Mercury; loss of children as born; 3rd dasa or Saturn transit not coded"
+},
+"deva_keralam_g_365_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "mundane: ruler death by Saturn transit; translator says irrelevant",
+"advisable": false,
+"needs": "mundane: ruler death by Saturn transit; translator says irrelevant",
+"traits": [
+{
+"key": "low_status",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_367_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Scorpio Kutila: fortunate period from 27; revolt danger at 29/30",
+"advisable": false,
+"needs": "Scorpio Kutila: fortunate period from 27; revolt danger at 29/30",
+"traits": [
+{
+"key": "ups_and_downs",
+"tone": "~"
+}
+]
+},
+"deva_keralam_g_369_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "mundane drought by Rahu trine to Saturn navamsa; translator says not meaningful",
+"advisable": false,
+"needs": "mundane drought by Rahu trine to Saturn navamsa; translator says not meaningful",
+"traits": [
+{
+"key": "low_mood",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_375_1": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"in_varga": [
+"D150",
+"Jupiter",
+"Kutila"
+]
+}
+]
+},
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "fortune in 2nd dasa in a riverside town"
+},
+"deva_keralam_g_376_1": {
+"domain": "note",
+"reason": "untranslatable fragment",
+"advisable": false
+},
+"deva_keralam_g_377_1": {
+"domain": "note",
+"reason": "mundane: ruler weakens by Saturn transit over Sun navamsa; irrelevant per translator",
+"advisable": false
+},
+"deva_keralam_g_378_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Scorpio lagna 8th lord dasa; obstructive planet bhukti",
+"advisable": false,
+"needs": "Scorpio lagna 8th lord dasa; obstructive planet bhukti",
+"traits": [
+{
+"key": "relatives_friction",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_379_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Saturn transits natal Venus degree/natal Saturn sum; sister marital separation",
+"advisable": false,
+"needs": "Saturn transits natal Venus degree/natal Saturn sum; sister marital separation",
+"traits": [
+{
+"key": "relatives_friction",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_380_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Venus/obstructive bhukti in Saturn dasa; Scorpio lagna",
+"advisable": true,
+"needs": "Venus/obstructive bhukti in Saturn dasa; Scorpio lagna",
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+},
+{
+"key": "relatives_friction",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_382_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Jupiter",
+"Aquarius"
+]
+},
+{
+"in_navamsa": [
+"Jupiter",
+"Pisces"
+]
+}
+]
+},
+"traits": [
+{
+"key": "more_daughters",
+"tone": "+"
+},
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "only two daughters long-lived; others die early"
+},
+"deva_keralam_g_383_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Kutila"
+]
+}
+]
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "loses children as born; phlegm disorders; first half"
+},
+"deva_keralam_g_389_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Saturn transit over 8th lord navamsa sign / trines / aspected signs",
+"advisable": true,
+"needs": "Saturn transit over 8th lord navamsa sign / trines / aspected signs",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_390_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"paksha": "krishna"
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+},
+{
+"in_house": [
+"Rahu",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "lung tuberculosis"
+},
+"deva_keralam_g_392_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Scorpio Kutila Saturn second round transit",
+"advisable": false,
+"needs": "Scorpio Kutila Saturn second round transit",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_395_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Scorpio"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Sachiva"
+]
+},
+{
+"with": [
+"Mercury",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "modest_wealth",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "only limited prosperity (8th lordship of Mercury)"
+},
+"deva_keralam_g_396_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 1
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "poor_conduct",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "sickness from betraying others; Saturn transit condition not coded"
+},
+"deva_keralam_g_398_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Saturn transit over 4th lord navamsa sign/trines",
+"advisable": true,
+"needs": "Saturn transit over 4th lord navamsa sign/trines",
+"traits": [
+{
+"key": "relatives_friction",
+"tone": "-"
+},
+{
+"key": "obstacles",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_400_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Jupiter transit over 9th lord/lagna lord navamsa sign/trines",
+"advisable": true,
+"needs": "Jupiter transit over 9th lord/lagna lord navamsa sign/trines",
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_402_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Scorpio Kutila Jupiter transits: honours, wealth, clothes",
+"advisable": true,
+"needs": "Scorpio Kutila Jupiter transits: honours, wealth, clothes",
+"traits": [
+{
+"key": "favoured_by_authority",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "enjoys_comforts",
+"tone": "+"
+}
+]
+},
+"deva_keralam_g_404_1": {
+"domain": "note",
+"reason": "general transit natures: adverse Saturn difficulty, Rahu restlessness, good Jupiter happiness",
+"advisable": true
+},
+"deva_keralam_g_405_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Scorpio Kutila 7th lord dasa; first bhukti distress in bad Sun-transit months",
+"advisable": false,
+"needs": "Scorpio Kutila 7th lord dasa; first bhukti distress in bad Sun-transit months",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+]
+},
+"deva_keralam_g_406_1": {
+"domain": "note",
+"reason": "Jupiter transit auspicious in yogakaraka sign/navamsa; Sun transit months; general timing note",
+"advisable": true
 }
 }
 }

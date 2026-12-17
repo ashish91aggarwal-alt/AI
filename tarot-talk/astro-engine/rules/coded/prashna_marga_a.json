@@ -14025,6 +14025,1645 @@
 "status": "reference",
 "topic": "yuga longevity",
 "data": "Lifespans in Krita, Treta, Dvapara, Kali are 1000, 500, 250, 125 years; planets in signs and navamsas of these yugas give full, half, quarter, eighth of their dasha years."
+},
+"prashna_marga_a_15_36": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "identity of the preta by Gulika in kin house; fixed sign recent, movable long ago",
+"advisable": false
+},
+"prashna_marga_a_15_38": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "who is attacked by grahas: the miserly, cruel, frightened, exhausted, unclean, sickly or alone at night",
+"advisable": false
+},
+"prashna_marga_a_15_39": {
+"domain": "note",
+"reason": "Spirits attack through disrespect, debts, enmity and failure as divinely decreed: causal statement",
+"advisable": false
+},
+"prashna_marga_a_15_40": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "haunts of grahas: caves, hilltops, forests, riverbanks, tanks, wells, cowsheds, empty houses, cremation grounds, crossroads",
+"advisable": false
+},
+"prashna_marga_a_15_42": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "motives of grahas: bali-kama leave once fed, rati-kama can be pacified, hantu-kama do not leave",
+"advisable": false
+},
+"prashna_marga_a_15_43": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "deva graha calm and bathing; asura graha reviles gods, cruel",
+"advisable": false
+},
+"prashna_marga_a_15_44": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "naga graha, yaksha, gandharva signs of possession",
+"advisable": false
+},
+"prashna_marga_a_15_45": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "rakshasa, heydra, kasmala graha signs",
+"advisable": false
+},
+"prashna_marga_a_15_46": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "nisteja, bhasmaka, pitru, krisha, vinayaka, pralapa graha signs",
+"advisable": false
+},
+"prashna_marga_a_15_47": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "apasmara, brahmana, kshatriya, vaishya, sudra graha signs",
+"advisable": false
+},
+"prashna_marga_a_15_48": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "hantu-kama, bali-kama, rati-kama signs",
+"advisable": false
+},
+"prashna_marga_a_15_49": {
+"domain": "note",
+"reason": "After studying signs identify the graha and prescribe remedies: procedure",
+"advisable": false
+},
+"prashna_marga_a_15_52": {
+"domain": "method",
+"maps_to": "engine/prashna.py",
+"status": "reference",
+"topic": "houses of harm (badhaka): movable 11th, fixed 9th, dual 7th from arudha",
+"advisable": true
+},
+"prashna_marga_a_15_53": {
+"domain": "method",
+"maps_to": "engine/prashna.py",
+"status": "reference",
+"topic": "second view of badhaka: Aquarius for movable signs; Scorpio for Leo, Virgo, Scorpio, Sagittarius",
+"advisable": false
+},
+"prashna_marga_a_15_54": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "of three badhaka views, first and third accepted by all, second by few",
+"advisable": true
+},
+"prashna_marga_a_15_55": {
+"domain": "prashna",
+"cond": {
+"any": [
+{
+"aspects_house": [
+"Saturn",
+1
+]
+},
+{
+"lords_together": [
+7,
+1
+]
+},
+{
+"lords_together": [
+7,
+11
+]
+}
+]
+},
+"traits": [
+{
+"key": "evil_eye_affliction",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 0.3,
+"note": "badhaka lord aspecting lagna or lagna lord, or 7th lord in house of harm, or 7th and badhaka lords joined: drishti badha; badhaka lord not coded"
+},
+"prashna_marga_a_15_56": {
+"domain": "prashna",
+"cond": {
+"all": [
+{
+"any": [
+{
+"lagna": "Aries"
+},
+{
+"lagna": "Cancer"
+},
+{
+"lagna": "Libra"
+},
+{
+"lagna": "Capricorn"
+}
+]
+},
+{
+"malefic_in": 1
+},
+{
+"in_house": [
+"Mars",
+7
+]
+}
+]
+},
+"traits": [
+{
+"key": "devata_affliction",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "movable lagna with malefic and Mars in 7th: devatas evil glance"
+},
+"prashna_marga_a_15_57": {
+"domain": "prashna",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"in_house": [
+"Rahu",
+1
+]
+},
+{
+"in_house": [
+"Ketu",
+1
+]
+}
+]
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "pisacha_affliction",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "non-benefics in lagna, Saturn in 7th, Moon aspected by malefics: pisacha illness"
+},
+"prashna_marga_a_15_58": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "devata intent: badhaka and lagna lords friendly enjoyment; enemies kill; neutral food and drink",
+"advisable": false
+},
+"prashna_marga_a_15_59": {
+"domain": "prashna",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Saturn",
+7
+]
+},
+{
+"malefic_in": 7
+}
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "intimacy_attack",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.2,
+"note": "planet in house of harm aspected by Venus: attacked during intimacy; badhaka house not coded"
+},
+"prashna_marga_a_15_62": {
+"domain": "prashna",
+"cond": {
+"any": [
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+},
+{
+"lord_aspected_by": [
+2,
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "jihva_dosha",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.2,
+"note": "2nd lord with or aspected by badhaka lord: harm of words; badhaka lord approximated"
+},
+"prashna_marga_a_15_63": {
+"domain": "prashna",
+"cond": {
+"any": [
+{
+"in_house": [
+"Mercury",
+7
+]
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+},
+{
+"lagna": "Gemini"
+},
+{
+"lagna": "Capricorn"
+}
+]
+},
+"traits": [
+{
+"key": "bala_graha_affliction",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.2,
+"note": "Mercury or Saturn in house of harm, or Gemini or Capricorn as house of harm: child afflicted by bala grahas"
+},
+"prashna_marga_a_15_64": {
+"domain": "prashna",
+"cond": {
+"any": [
+{
+"in_house": [
+"Rahu",
+4
+]
+},
+{
+"in_house": [
+"Rahu",
+5
+]
+},
+{
+"in_house": [
+"Rahu",
+7
+]
+},
+{
+"in_house": [
+"Rahu",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "poison_food_illness",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Gulika or Rahu in 4,5,7,8: illness from poisoned food; by enemies if 6th lord joins"
+},
+"prashna_marga_a_15_65": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "disease from doshas or sorcery: Mercury strongest abhichara; lagna strongest doshas; 6th lord stronger enemies; 8th lord stronger doshas",
+"advisable": false
+},
+"prashna_marga_a_15_66": {
+"domain": "prashna",
+"cond": {
+"any": [
+{
+"lords_together": [
+6,
+7
+]
+},
+{
+"lords_together": [
+6,
+11
+]
+}
+]
+},
+"traits": [
+{
+"key": "enemy_affliction",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "badhaka lord linked with 6th house or lord: affliction from enemies; badhaka lord approximated by 7th/11th"
+},
+"prashna_marga_a_15_67": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "benefic badhaka lord: mahabhichara; malefic: kshudrabhichara",
+"advisable": false
+},
+"prashna_marga_a_15_68": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "enemy caste from 6th house or lord, agent from house of harm or lord; sign groups Brahmin to Sudra",
+"advisable": false
+},
+"prashna_marga_a_15_70": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "enemy caste by 6th lord, agent by 10th lord; motive by 6th lord sign: Mars land, Mercury gold, Jupiter fruits or silver",
+"advisable": false
+},
+"prashna_marga_a_15_71": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "who the enemy is: dhatu, mula, jiva motive; lagna movable kin, fixed housemate, dual outsider",
+"advisable": false
+},
+"prashna_marga_a_15_72": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "enemy direction, caste and distance from 6th house or lord; sorcerer from badhaka house",
+"advisable": false
+},
+"prashna_marga_a_15_73": {
+"domain": "prashna",
+"cond": {
+"any": [
+{
+"all": [
+{
+"any": [
+{
+"lagna": "Aries"
+},
+{
+"lagna": "Cancer"
+},
+{
+"lagna": "Libra"
+},
+{
+"lagna": "Capricorn"
+}
+]
+},
+{
+"in_house": [
+"Mars",
+11
+]
+}
+]
+},
+{
+"all": [
+{
+"any": [
+{
+"lagna": "Taurus"
+},
+{
+"lagna": "Leo"
+},
+{
+"lagna": "Scorpio"
+},
+{
+"lagna": "Aquarius"
+}
+]
+},
+{
+"in_house": [
+"Mars",
+9
+]
+}
+]
+},
+{
+"all": [
+{
+"any": [
+{
+"lagna": "Gemini"
+},
+{
+"lagna": "Virgo"
+},
+{
+"lagna": "Sagittarius"
+},
+{
+"lagna": "Pisces"
+}
+]
+},
+{
+"in_house": [
+"Mars",
+7
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "sorcery_sickness",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Mars in 11/9/7 by lagna type aspected by 6th lord: sickness by sorcery; aspect by 6th lord not coded"
+},
+"prashna_marga_a_15_74": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "hidden charmed articles: Gulika in kendra with Saturn buried; Mandi 4th in house; watery in water",
+"advisable": false
+},
+"prashna_marga_a_15_75": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "containers of charms: Saturn kendra to Mandi latrines; Mandi in Aries to Cancer animal skin, pot, bamboo",
+"advisable": false
+},
+"prashna_marga_a_15_76": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "where charm placed: badhaka lord upward sign treetops; downward underground; sideways stones or logs",
+"advisable": false
+},
+"prashna_marga_a_15_77": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "charm sites by planet: Sun temples, Moon springs, Mars cremation grounds, Jupiter learning places, Venus treasuries, Saturn dirty places",
+"advisable": false
+},
+"prashna_marga_a_15_80": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "who performs remedy by querist gaze: right up, down, left up, left down",
+"advisable": false
+},
+"prashna_marga_a_15_81": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "touch and kind of badha: chest, forehead, navel devatas; sides, back, neck serpents; brows, ears pisachas",
+"advisable": false
+},
+"prashna_marga_a_15_82": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "which devata troubles by badhaka lord sign: Mercury house deities; Jupiter temple deities; Saturn low-group deities",
+"advisable": false
+},
+"prashna_marga_a_15_90": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "nature of affliction from arudha, remedies from lagna; afflicted arudha disease halts; afflicted lagna illness grows",
+"advisable": false
+},
+"prashna_marga_a_15_91": {
+"domain": "prashna",
+"cond": {
+"any": [
+{
+"benefic_in": 9
+},
+{
+"lord_strong": 9
+},
+{
+"all": [
+{
+"lord_strong": 1
+},
+{
+"any": [
+{
+"with": [
+"Sun",
+"Jupiter"
+]
+}
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "remedies_succeed",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "benefics in 9th, good 9th lord, or lagna lord with Sun or Jupiter: remedies succeed"
+},
+"prashna_marga_a_15_92": {
+"domain": "prashna",
+"cond": {
+"any": [
+{
+"all": [
+{
+"no_malefic_in": 1
+},
+{
+"no_malefic_in": 4
+},
+{
+"no_malefic_in": 6
+},
+{
+"no_malefic_in": 8
+},
+{
+"no_malefic_in": 11
+},
+{
+"benefic_in": 4
+},
+{
+"benefic_in": 7
+},
+{
+"benefic_in": 10
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "recovery",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "1,4,6,8,11 free of malefics with benefics in 4,7,10: recovery; lagna kind not coded"
+},
+"prashna_marga_a_15_93": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "badhaka in sattvic, rajasic, tamasic sign or navamsha: remedies by persons of that nature",
+"advisable": true
+},
+"prashna_marga_a_15_94": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "performers by caste: badhaka in Sun/Moon sign Brahmins; Jupiter temple singers; Mercury potters",
+"advisable": false
+},
+"prashna_marga_a_15_95": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "choose physician by benefic 10th; remedy performer by Jupiter in 4, 9, 11, water-decreasing and upward lagna",
+"advisable": false
+},
+"prashna_marga_a_16_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "examine longevity first then other trends, as the rishis say",
+"advisable": false
+},
+"prashna_marga_a_16_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "whereabouts of querist from movable, fixed, dual lagna and navamsha-lagna; arudha lord sign",
+"advisable": false
+},
+"prashna_marga_a_16_3": {
+"domain": "method",
+"maps_to": "engine/prashna.py",
+"status": "reference",
+"topic": "success and victory come in the direction of the lagna lord",
+"advisable": true
+},
+"prashna_marga_a_16_4": {
+"domain": "prashna",
+"cond": {
+"any": [
+{
+"all": [
+{
+"dignity": [
+"Sun",
+"exalted"
+]
+},
+{
+"in_house": [
+"Sun",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Sun",
+"exalted"
+]
+},
+{
+"in_house": [
+"Sun",
+7
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Moon",
+"exalted"
+]
+},
+{
+"in_house": [
+"Moon",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Moon",
+"exalted"
+]
+},
+{
+"in_house": [
+"Moon",
+7
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Mars",
+"exalted"
+]
+},
+{
+"in_house": [
+"Mars",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Mars",
+"exalted"
+]
+},
+{
+"in_house": [
+"Mars",
+7
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Mercury",
+"exalted"
+]
+},
+{
+"in_house": [
+"Mercury",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Mercury",
+"exalted"
+]
+},
+{
+"in_house": [
+"Mercury",
+7
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Jupiter",
+"exalted"
+]
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Jupiter",
+"exalted"
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Venus",
+"exalted"
+]
+},
+{
+"in_house": [
+"Venus",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Venus",
+"exalted"
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Saturn",
+"exalted"
+]
+},
+{
+"in_house": [
+"Saturn",
+1
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Saturn",
+"exalted"
+]
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealth",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.3,
+"note": "exalted planet in arudha or 7th from it: wealth through that planet sources; arudha approximated by lagna/7th"
+},
+"prashna_marga_a_16_5": {
+"domain": "prashna",
+"cond": {
+"benefic_in": 4
+},
+"traits": [
+{
+"key": "future_bright",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.3,
+"note": "six houses from latter half of 4th with benefics: bright future; with malefics: poor (#b)"
+},
+"prashna_marga_a_16_5#b": {
+"domain": "prashna",
+"cond": {
+"malefic_in": 4
+},
+"traits": [
+{
+"key": "future_poor",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 0.3
+},
+"prashna_marga_a_16_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "past from houses: for Libra-Pisces lagnas six houses from latter 10th show past; for Aries-Virgo lagnas houses 4-10 past",
+"advisable": true
+},
+"prashna_marga_a_16_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "means to win: strongest planet in lagna, upachaya or kendra decides; Jupiter, Venus gentle persuasion; Moon gifts; Saturn, Rahu, Mercury division",
+"advisable": true
+},
+"prashna_marga_a_16_8": {
+"domain": "prashna",
+"cond": {
+"all": [
+{
+"any": [
+{
+"benefic_in": 1
+},
+{
+"benefic_in": 4
+},
+{
+"benefic_in": 7
+},
+{
+"benefic_in": 10
+},
+{
+"benefic_in": 11
+}
+]
+},
+{
+"benefic_in": 4
+},
+{
+"benefic_in": 11
+}
+]
+},
+"traits": [
+{
+"key": "treasure_in_house",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "all benefics in kendras or 11th and 4th: wealth in the house; direction of benefics"
+},
+"prashna_marga_a_16_10": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "persons met on a journey: strong planets in 7th or kendras show caste, sex, dress; marks by planet",
+"advisable": false
+},
+"prashna_marga_a_16_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "marriage query: wife traits from arudha lord, husband from 7th lord from arudha; native lagna lord, children 5th lord",
+"advisable": true
+},
+"prashna_marga_a_16_13": {
+"domain": "note",
+"reason": "Raman omits stanzas 22-24 as signs covered in chapter 2: editorial note",
+"advisable": true
+},
+"prashna_marga_a_16_14": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "eight parts of the day ruled from weekday lord in order; Jupiter, Mercury, Venus aim fully met; Moon in time",
+"advisable": true
+},
+"prashna_marga_a_16_15": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "query ghatis x4 /7: 1 death, 2 travel, 3 quarrels, 4 happiness, 5 departure, 6 happiness with wife, 0 imprisonment",
+"advisable": false
+},
+"prashna_marga_a_16_16": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "bhuta from breath, first letter or time: earth straight stick, water down, fire up, air angular, ether merging",
+"advisable": false
+},
+"prashna_marga_a_16_19": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "bhuta results: earth sick neither dies nor recovers; water wishes met; fire enmity and death; air comings and goings; ether new diseases",
+"advisable": false
+},
+"prashna_marga_a_16_20": {
+"domain": "note",
+"reason": "Use the earlier chapters bhuta rules as well: cross-reference",
+"advisable": true
+},
+"prashna_marga_a_16_21": {
+"domain": "prashna",
+"cond": {
+"any": [
+{
+"lord_with": [
+1,
+"Saturn"
+]
+},
+{
+"lord_with": [
+1,
+"Mars"
+]
+},
+{
+"lord_with": [
+1,
+"Rahu"
+]
+},
+{
+"lord_with": [
+1,
+"Ketu"
+]
+}
+]
+},
+"traits": [
+{
+"key": "danger_from_beasts",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "lagna lord with malefic: danger from men or beasts by lagna sign"
+},
+"prashna_marga_a_16_22": {
+"domain": "prashna",
+"cond": {
+"with": [
+"Saturn",
+"Mars"
+]
+},
+"traits": [
+{
+"key": "fire_danger",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.2,
+"note": "Saturn in destructive star with Mars or Ketu: house in danger of fire; nakshatra not coded"
+},
+"prashna_marga_a_16_23": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "gain and loss of metals by planets in lagna and 2nd: Sun lagna Venus 2nd gold gained, etc.",
+"advisable": false
+},
+"prashna_marga_a_16_24": {
+"domain": "prashna",
+"cond": {
+"any": [
+{
+"in_sign": [
+"Sun",
+"Libra"
+]
+},
+{
+"dignity": [
+"Sun",
+"debilitated"
+]
+},
+{
+"dignity": [
+"Mercury",
+"debilitated"
+]
+},
+{
+"dignity": [
+"Mars",
+"debilitated"
+]
+},
+{
+"dignity": [
+"Sun",
+"enemy"
+]
+}
+]
+},
+"traits": [
+{
+"key": "loss",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.3,
+"note": "Sun in lagna in debility or enemy sign: loss of cattle; Mercury vermin; Mars danger to kin; lagna position not coded"
+},
+"prashna_marga_a_16_25": {
+"domain": "prashna",
+"cond": {
+"all": [
+{
+"any": [
+{
+"all": [
+{
+"dignity": [
+"Jupiter",
+"exalted"
+]
+},
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Jupiter",
+"own"
+]
+},
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Venus",
+"exalted"
+]
+},
+{
+"with": [
+"Venus",
+"Moon"
+]
+}
+]
+},
+{
+"all": [
+{
+"dignity": [
+"Venus",
+"own"
+]
+},
+{
+"with": [
+"Venus",
+"Moon"
+]
+}
+]
+}
+]
+},
+{
+"in_house": [
+"Moon",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "favour",
+"tone": "+"
+},
+{
+"key": "livestock_gain",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Jupiter or Venus exalted/own with Moon in lagna: gods and people favour, livestock within 15 days"
+},
+"prashna_marga_a_16_26": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "first letter number x5 /8: illness caused by Indra, Agni, Yama, Nirriti, Varuna, Vayu, Kubera, Shiva; number /3 recovery",
+"advisable": false
+},
+"prashna_marga_a_16_29": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "betel leaf reading: count leaves as houses 1 onward; faded or torn afflict that house",
+"advisable": false
+},
+"prashna_marga_a_16_30": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "tambula lagna: (2 x leaves x5 + 1)/7 remainder gives planet; its sign is tambula lagna",
+"advisable": false
+},
+"prashna_marga_a_16_31": {
+"domain": "prashna",
+"cond": {
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+9
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+}
+]
+},
+"traits": [
+{
+"key": "success",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.2,
+"note": "ruler query on capturing elephants: Jupiter in 1,7,9,5 linked to Virgo; 11th lord of quadruped sign in kendra or trine; other conditions not coded"
+},
+"prashna_marga_a_16_32": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Gulika with Sun: someone ill at home, ruler anger, royal messenger; with Moon: women quarrel, news of distant quarrel",
+"advisable": false
+},
+"prashna_marga_a_16_33": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Gulika with Mars: quarrels of dog-owners, corpse or meat brought; Mercury: new vessels, dignitary, quarrel",
+"advisable": false
+},
+"prashna_marga_a_16_34": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Gulika with Jupiter: tree falls, worried Brahmin, plantains, elder of family dies",
+"advisable": false
+},
+"prashna_marga_a_16_35": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Gulika with Venus: rats, broken vessels, milk; Saturn: angry priest leaves, neighbours die; Rahu",
+"advisable": false
+},
+"prashna_marga_a_16_36": {
+"domain": "prashna",
+"cond": {
+"any": [
+{
+"in_house": [
+"Sun",
+12
+]
+},
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Sun",
+4
+]
+},
+{
+"in_house": [
+"Sun",
+7
+]
+},
+{
+"in_house": [
+"Sun",
+10
+]
+},
+{
+"lord_in": [
+9,
+1
+]
+},
+{
+"lord_kendra": 9
+},
+{
+"lord_in": [
+9,
+12
+]
+}
+]
+},
+"traits": [
+{
+"key": "last_rites_performed",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.3,
+"note": "Sun or 9th lord in own or movable sign or navamsha, in or aspecting 12th, or in kendra: performs parents rites; sign type not coded"
+},
+"prashna_marga_a_16_37": {
+"domain": "prashna",
+"cond": {
+"malefic_in": 9
+},
+"traits": [
+{
+"key": "last_rites_blocked",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "malefics in 9th: rites not done; benefics ahead of malefics: started then stopped"
+},
+"prashna_marga_a_16_38": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "son and father charts: son lagna 8th from father Moon performs father rites",
+"advisable": false
+},
+"prashna_marga_a_16_39": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "son lagna 9th, 11th or 2nd from father Moon: guided by father; inherits",
+"advisable": false
+},
+"prashna_marga_a_16_40": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "son star ruled by 12th lord from father Moon: sorrow through travels; son lagna 6th: hostile",
+"advisable": false
+},
+"prashna_marga_a_16_41": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "son present at father end: movable 9th absent; dual hears news away; fixed with benefics present",
+"advisable": false
+},
+"prashna_marga_a_16_42": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house name lagna: first letter of house name by avakahada letter scheme",
+"advisable": true
+},
+"prashna_marga_a_16_43": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "bhumi jataka: house chart; Jupiter in 9th, 1st, 5th; fix star and Moon by avakahada",
+"advisable": true
+},
+"prashna_marga_a_16_44": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "malefics transiting house lagna or Moon or their 8ths: evil to occupants, livestock disease",
+"advisable": false
+},
+"prashna_marga_a_16_45": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Jupiter transiting house lagna, Moon or their 5th or 9th: women, cows or buffaloes conceive",
+"advisable": true
+},
+"prashna_marga_a_16_46": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Jupiter in 3, 6, 8, 12 of house chart: quarrels, ruler wrath, murder",
+"advisable": false
+},
+"prashna_marga_a_16_47": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "becoming the head: lords of first padas of stars of Sun, Moon, Mars, lagna lord, 10th lord in 1,5,9,11 soon; 6,8,12 never",
+"advisable": false
+},
+"prashna_marga_a_16_48": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Indra and Nirriti star groups; 28 stars from Krittika allotted to eight directions",
+"advisable": false
+},
+"prashna_marga_a_16_50": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "prana, deha, mrityu points from star counts; all on one line: death",
+"advisable": false
+},
+"prashna_marga_a_16_51": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Krittika to Sun star count with birth-star point and yogini: native may die; relatives may die",
+"advisable": false
+},
+"prashna_marga_a_16_52": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "yogini rises Sunday to Saturday E, N, SE, SW, S, W, NE; mrityu rises NW daily",
+"advisable": false
+},
+"prashna_marga_a_16_53": {
+"domain": "note",
+"reason": "Yogini fearsome killing figure tramples 4th sign from hers and cuts the 7th: descriptive",
+"advisable": false
+},
+"prashna_marga_a_16_55": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "yogini and mrityu sphuta: ghatis x96/30 gives signs and degrees; subtract from yogini or mrityu sign position",
+"advisable": true
+},
+"prashna_marga_a_16_56": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "mrityu entering at query: querist dies; leaving: he lives; sign by direction",
+"advisable": false
+},
+"prashna_marga_a_16_57": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "mrityu entering by direction in first half of a yama: E ruler death nearby, SE arson, S fainting",
+"advisable": false
+},
+"prashna_marga_a_16_58": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Sara Samgraha mrityu rises Sun E, Tue SE, Thu S, Wed SW, Fri W, Sat NW, Mon N; kala likewise anticlockwise",
+"advisable": false
+},
+"prashna_marga_a_16_59": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "yogini stays with kala and mrityu in yama 1; yogini aspects her 7th; arudha 4th or 7th from yogini: death",
+"advisable": false
+},
+"prashna_marga_a_16_61": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "yogini aspecting birth lagna or arudha: querist meets death",
+"advisable": false
+},
+"prashna_marga_a_16_62": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "hell in this life: doshas (sthunas, visha ghati, vishti, gandanta, vaidhriti, lata, parivesha) afflicting lagna, Moon or Sun",
+"advisable": false
+},
+"prashna_marga_a_16_63": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "kantaka and sthuna star counts from Mula; rakta-sthuna 138 minus Mars",
+"advisable": false
+},
+"prashna_marga_a_16_65": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "yuga signs and wealth: Krita-yuga signs get unasked; Treta aspiring; Dvapara trade; Kali not by these ways",
+"advisable": false
 }
 },
 "new_vocab": {

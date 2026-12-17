@@ -1036,6 +1036,1775 @@
 "status": "reference",
 "topic": "house furniture",
 "data": "Chapter 50 gives sizes of house furniture: lamp-posts 11 to 28 angulas or 1 to 9 cubits (a front lamp-post in proportion to the house), fans, round mirrors, leaf baskets, swings, and cages and nests for pet birds and animals."
+},
+"manasara_2_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "which cubit for what: kishku vehicles/couches, prajapatya mansions, dhanurmushti edifices, dhanurgraha villages",
+"advisable": true
+},
+"manasara_2_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "measuring rod: shami, khadira, tamala or tamarind soaked three months, one cubit long, one angula wide, half thick",
+"advisable": true
+},
+"manasara_2_8": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "measuring cord of coconut fibre, kusha, banyan bark, cotton; Vishnu guards rod, Vasuki cord, Brahma measurement",
+"advisable": true
+},
+"manasara_2_9": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"cord_ply": {
+"gods_brahmin_king": 3,
+"vaishya": 2,
+"shudra": 1
+}
+},
+"effect": "good",
+"advisable": false,
+"weight": 1.0
+},
+"manasara_2_10": {
+"domain": "note",
+"reason": "Measuring with the proper rod and cord brings success: general exhortation, no testable condition",
+"advisable": true
+},
+"manasara_3_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "site test by contour, colour, smell, features, sound, taste and touch before measuring",
+"advisable": true
+},
+"manasara_3_3": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"brahmin": "square white sweet north slope fig",
+"kshatriya": "eighth longer red bitter east slope peepal",
+"vaishya": "sixth longer yellow sour east",
+"shudra": "quarter longer black pungent banyan"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0,
+"note": "site by varna"
+},
+"manasara_3_4": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"first_two_best": true,
+"gods_brahmin_king": "all sites",
+"vaishya_shudra": "own kind"
+},
+"effect": "good",
+"advisable": false,
+"weight": 0.5
+},
+"manasara_4_1": {
+"domain": "vastu",
+"element": "plot",
+"cond": {
+"shape": "four-sided",
+"high": [
+"S",
+"W"
+],
+"low": [
+"N",
+"E"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_4_2": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"fauna": [
+"horse",
+"cow"
+],
+"plants": [
+"bamboo",
+"reed"
+],
+"trees": [
+"peepal",
+"neem",
+"ashoka",
+"saptaparna",
+"mango"
+],
+"level": true,
+"soil": "soft one-coloured fragrant"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_4_3": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"water": "pond south",
+"look": "green",
+"soil": "pleasing in palm"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_4_4": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"free_of": [
+"worms",
+"termites",
+"rats",
+"bones",
+"shells",
+"loose sand",
+"holes",
+"husk",
+"cinders",
+"gravel"
+],
+"texture": "clayey firm"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_4_5": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"smell": [
+"honey",
+"oil",
+"ghee",
+"burning",
+"birds",
+"fish",
+"corpse"
+]
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_4_6": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"near": [
+"palace",
+"meeting hall",
+"tomb",
+"dye works",
+"smithy",
+"road junction"
+],
+"trees": [
+"thorny",
+"sala"
+],
+"shape": [
+"tortoise-back",
+"round",
+"triangular",
+"club",
+"drum",
+"bird-beak",
+"fish"
+]
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_4_7": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"animals": [
+"snake holes",
+"boars",
+"monkeys",
+"jackals",
+"owls",
+"cats"
+],
+"open_many_sides": true,
+"worm_holed": true
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_4_8": {
+"domain": "note",
+"reason": "Choosing the ground wrongly is the source of all troubles: exhortation to care",
+"advisable": true
+},
+"manasara_4_9": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"colours_tastes": "varied",
+"fertile": true,
+"fragrant": true
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_5_2": {
+"domain": "remedy",
+"target": {
+"condition": "site preparation"
+},
+"steps": [
+{
+"text": "sow all seeds with cow dung and watch them sprout; bring cows, oxen and calves to tread and low on the ground till fragrant",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": false
+},
+"manasara_5_3": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"test": "water pit",
+"depth_cubit": 1,
+"shape": "square",
+"fill": "water to brim"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0,
+"note": "test on good day, star and lagna with blessings"
+},
+"manasara_5_6": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"water_pit_next_morning": "some water left"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_5_7": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"water_pit_next_morning": [
+"dried up",
+"only wet"
+]
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0
+},
+"manasara_5_8": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"refill_test": "earth left over",
+"fair": "just fills",
+"bad": "does not fill"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0,
+"note": "surplus earth good, exact fill fair, shortfall bad"
+},
+"manasara_5_9": {
+"domain": "note",
+"reason": "After the tests the owner walks round the site and picks ground good in every way: procedural",
+"advisable": true
+},
+"manasara_5_10": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "oxen for ploughing: white, brown, red or yellow; avoid spotted, crossed-horned, too young or old, lame, toothless",
+"advisable": true
+},
+"manasara_5_11": {
+"domain": "remedy",
+"target": {
+"condition": "site ploughing"
+},
+"steps": [
+{
+"text": "gold rings on horns and hoofs, gold forehead plate and ear ornaments for the oxen",
+"kind": "ritual",
+"cost": "expensive"
+}
+],
+"advisable": false
+},
+"manasara_5_14": {
+"domain": "note",
+"reason": "Site work done in ignorance ruins prospects: exhortation to follow the rules",
+"advisable": false
+},
+"manasara_6_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "set the gnomon at sunrise on a very auspicious day in either half of year and fortnight, not purnima or amavasya; leave till evening",
+"advisable": true
+},
+"manasara_6_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "level a four-cubit square at the site centre with water the day before the gnomon",
+"advisable": true
+},
+"manasara_6_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "gnomon wood: kritamala, shami, sandal, red sandal, khadira, tinduka, white milk-tree, kubhadanta",
+"advisable": true
+},
+"manasara_6_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "east-west line: circle of twice the gnomon length, mark shadow tip forenoon (west) and afternoon (east), join them",
+"advisable": true
+},
+"manasara_6_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "north-south line: fish figure from east-west line ends; shadow leans south from Makara, north from Karka",
+"advisable": true
+},
+"manasara_6_9": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "no correction in Virgo and Taurus in later twenty days; discretion allowed in doubt",
+"advisable": true
+},
+"manasara_6_10": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "fix due east first and most accurately; NE and other corners by the same fish construction",
+"advisable": true
+},
+"manasara_6_11": {
+"domain": "vastu",
+"element": "entry",
+"cond": {
+"temple_seeking_liberation": "faces east",
+"house_seeking_enjoyment": "faces NE"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_6_12": {
+"domain": "vastu",
+"element": "entry",
+"cond": {
+"facing": "SE"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0,
+"note": "source of all troubles; avoid for every building"
+},
+"manasara_6_13": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "cord eight rods long of three cotton or jute strands twisted right; stretch from SW then other sides",
+"advisable": true
+},
+"manasara_6_14": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "peg two at ends of central line, four at quarters, four at corners, a cubit or two outside the lines",
+"advisable": true
+},
+"manasara_6_15": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "pegs of khadira or madhuka, 21 or 25 angulas, fist thick, needle pointed",
+"advisable": true
+},
+"manasara_6_16": {
+"domain": "remedy",
+"target": {
+"condition": "foundation pegs"
+},
+"steps": [
+{
+"text": "architect and owner face east or north, peg in left hand and hammer in right, strike each peg eight times with blessings; carpenter drives the rest from the SW corner",
+"kind": "ritual",
+"cost": "free"
+}
+],
+"advisable": true
+},
+"manasara_7_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "25-plot grid with one deity per plot; 64-plot Manduka (even) and 81-plot Paramashayika (odd) serve all buildings",
+"advisable": true
+},
+"manasara_7_13": {
+"domain": "note",
+"reason": "Keep the Vastu Purusha plan intact; no part faulty, neither more nor less: exhortation",
+"advisable": true
+},
+"manasara_7_14": {
+"domain": "note",
+"reason": "A plan spoilt through ignorance ruins the owner: warning",
+"advisable": false
+},
+"manasara_8_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "ordinary offering (temples) curd and boiled rice; special offering (villages) adds unbroken rice, incense, lamps",
+"advisable": true
+},
+"manasara_8_11": {
+"domain": "note",
+"reason": "Without the offerings the site is destroyed by fierce demons: warning",
+"advisable": false
+},
+"manasara_8_12": {
+"domain": "note",
+"reason": "With the offerings the place enjoys prosperity, contentment, peace and welfare: result statement",
+"advisable": true
+},
+"manasara_9_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "order of work: measure site, mark grid, offerings, layout, foundations, first entry",
+"advisable": true
+},
+"manasara_9_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "a measure may be altered one unit so aya falls auspicious",
+"advisable": true
+},
+"manasara_9_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "aya and star from length, vyaya and yoni from breadth, weekday and tithi from perimeter",
+"advisable": true
+},
+"manasara_9_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "aya greater than vyaya good; aya less than vyaya faulty; no remainder auspicious",
+"advisable": true
+},
+"manasara_9_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "odd star remainder auspicious, even not; yonis by natural rank",
+"advisable": true
+},
+"manasara_9_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "weekday remainders Friday, Thursday, Monday, Wednesday good; bad weekday inert if good yoga present",
+"advisable": true
+},
+"manasara_9_8": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "weekday-star yogas Gauda, Mrityu, Siddhi for Sunday-Wednesday with Vishakha-Swati; translator notes mismatch",
+"advisable": false
+},
+"manasara_9_9": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "tithi avoid amavasya, ashtami, navami; amsha all but eighth good; gana all but Asura and Manusha",
+"advisable": true
+},
+"manasara_11_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "heights for Jati class; Chhanda, Vikalpa, Abhasa take 3/4, 1/2, 1/4",
+"advisable": true
+},
+"manasara_11_6": {
+"domain": "note",
+"reason": "Reversed height rules are said to cause the owner death: warning",
+"advisable": false
+},
+"manasara_11_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "storeys by rank: kings 1 to 12, others 1 to 3, stables one, temples to 12",
+"advisable": false
+},
+"manasara_11_8": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "small houses and small temples use small measures with few storeys",
+"advisable": true
+},
+"manasara_12_1": {
+"domain": "note",
+"reason": "Foundation deposit filled with every item auspicious, fewer items unprosperous",
+"advisable": false
+},
+"manasara_12_2": {
+"domain": "remedy",
+"target": {
+"condition": "foundation"
+},
+"steps": [
+{
+"text": "dig pit as deep as basement is high with equal sides, bail water, consolidate floor with seven earths (river, hill, anthill, crab hole, sea shore, hilltop, cowshed)",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": true
+},
+"manasara_12_3": {
+"domain": "remedy",
+"target": {
+"condition": "foundation deposit"
+},
+"steps": [
+{
+"text": "lotus root centre, blue lotus east, water-lily south, saugandhika west, gunja north; eight grains in the directions",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": true
+},
+"manasara_12_8": {
+"domain": "remedy",
+"target": {
+"condition": "foundation deposit"
+},
+"steps": [
+{
+"text": "svastika of gold, bull of iron, Lakshmi of copper, mirror of silver, minerals, gems, herbs, sandal, camphor, cloves",
+"kind": "ritual",
+"cost": "medium"
+}
+],
+"advisable": true
+},
+"manasara_12_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "deposit at foot of wall or pillars, slightly right, by plinth; wrong depth warned",
+"advisable": true
+},
+"manasara_12_12": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house deposits by varna: brahmins gold disc, water-pot, staff; kshatriyas elephant, sword; vaishyas balance; shudras plough and yoke",
+"advisable": true
+},
+"manasara_12_15": {
+"domain": "muhurta",
+"event": "first_brick",
+"advisable": true,
+"weight": 1.0,
+"note": "lay first brick at auspicious moment toward E, NE, SW, NW or S at plinth end, herbs with it"
+},
+"manasara_12_16": {
+"domain": "remedy",
+"target": {
+"condition": "first bricks"
+},
+"steps": [
+{
+"text": "mark sha (east), sha (south), sa (west), ha (north), Om (centre) on five bricks; architect and owner lay by turns with herbs at centre",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": true
+},
+"manasara_12_17": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "male bricks for temples of male gods; dig pit at night, lay bricks by day; house foundations project inward, village outward",
+"advisable": true
+},
+"manasara_35_3": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"house_length_vs_breadth": [
+"1",
+"1.25",
+"1.5",
+"1.75",
+"2",
+"2.25",
+"2.5",
+"2.75",
+"3"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_35_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "upper storeys each one sixth to one tenth lower than the one below",
+"advisable": true
+},
+"manasara_35_6": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"palace_style_top_towers": "gods, brahmins, kings",
+"vaishya_shudra": "omit top towers"
+},
+"effect": "good",
+"advisable": false,
+"weight": 0.5
+},
+"manasara_35_7": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"verandah": "around house",
+"porch": "back",
+"pavilion": "front"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_35_8": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"hall": "central for gods",
+"people": "side halls",
+"housewife_quarters": "left"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_35_9": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"single_row_house": [
+"E",
+"S",
+"W"
+],
+"north_entrance": "unsuited to kings"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_35_10": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"wings_joined": "S+W Svastika good; E+S, E+N, W+N ruinous"
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0
+},
+"manasara_35_11": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"two_wing_house": "join S and W wings"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_35_12": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"three_wing_Maulika": "wrong joins E-N, W-N, E-S faulty"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 0.5,
+"note": "text muddled"
+},
+"manasara_35_13": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"Svastika": "courtesans",
+"Maulika": "chiefs"
+},
+"effect": "good",
+"advisable": false,
+"weight": 0.5
+},
+"manasara_35_15": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"single_row_east": "door W",
+"south": "door N",
+"west": "door E",
+"north": "door S"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_35_17": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"length_parts": 9,
+"right_of_hall": 5,
+"left": 3,
+"door": "between, off middle"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_35_18": {
+"domain": "note",
+"reason": "House should suit owner rashi and mistress of the house: matching rule needing owner chart",
+"advisable": true
+},
+"manasara_35_20": {
+"domain": "vastu",
+"element": "entry",
+"cond": {
+"sun_sign_to_start_wing": {
+"E": [
+"Capricorn",
+"Aquarius"
+],
+"S": [
+"Aries",
+"Taurus"
+],
+"W": [
+"Cancer",
+"Leo"
+],
+"N": [
+"Libra",
+"Scorpio"
+]
+},
+"no_building": [
+"Gemini",
+"Virgo",
+"Sagittarius",
+"Pisces"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_35_21": {
+"domain": "vastu",
+"element": "plot",
+"cond": {
+"vastu_purusha": "face down, hands and feet to corners",
+"never": "reversed"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0,
+"note": "never build with him reversed"
+},
+"manasara_35_24": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"storey_height": "SW tallest, NE and E lowest"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_35_25": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"pillar_over_pillar": true,
+"wall_over_wall": true,
+"wall_on_pillar": "faulty",
+"pillar_above_wall": "auspicious"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_35_26": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"main_door": "just left of middle line or middle of length"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_35_27": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"upper_doors": "above one another same size",
+"wall_over_door": "harms prosperity"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_35_28": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"inner_pillars": "none in hall and shrine room",
+"stairs": "every storey",
+"doors": "minor symmetrical"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_35_29": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house ayadi: aya, vyaya, star on length; yoni on breadth; tithi and weekday on perimeter",
+"advisable": true
+},
+"manasara_35_30": {
+"domain": "note",
+"reason": "Decorated upper floors said to bring beauty, fortune, health, comfort",
+"advisable": false
+},
+"manasara_36_1": {
+"domain": "note",
+"reason": "Dwellings may be sited in village, city, trading town, fortified town, hermitage, river bank or hill",
+"advisable": true
+},
+"manasara_36_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "81-plot grid over house compound; every plot except Brahma central may be built",
+"advisable": true
+},
+"manasara_36_4": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"main_house": {
+"brahmin": [
+"Aryaman",
+"Vivasvat",
+"Mitra",
+"Bhudhara"
+],
+"king": [
+"S",
+"W"
+],
+"vaishya": [
+"W",
+"N"
+],
+"shudra": [
+"SW",
+"N",
+"NE"
+],
+"all": [
+"NW",
+"SE"
+]
+}
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_36_5": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"room": "kitchen",
+"zone": [
+"N",
+"NE",
+"Parjanya"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_36_6": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"zone": [
+"Antariksha",
+"Agni",
+"Pushan"
+],
+"region": "SE"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_36_7": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"room": "dining hall",
+"zone": [
+"S",
+"SW"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_36_8": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"room": "worship",
+"brahmin": "NW",
+"others": [
+"Aditi",
+"Isha"
+]
+},
+"effect": "good",
+"advisable": false,
+"weight": 1.0
+},
+"manasara_36_9": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"room": "women's quarters",
+"zone": [
+"Bhallata",
+"Mriga",
+"Gandharva",
+"Bhringaraja",
+"Antariksha"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0,
+"note": "by class"
+},
+"manasara_36_10": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"room": "bedroom",
+"zone": [
+"Satya",
+"Antariksha"
+],
+"region": "E towards SE"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_36_11": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"room": "pleasure room",
+"zone": [
+"Shosha",
+"Asura",
+"Varuna"
+],
+"region": "W"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_36_12": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"room": "treasury",
+"zone": [
+"Soma",
+"Mriga"
+],
+"region": "N"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_36_13": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"room": "sacrificial chapel",
+"zone": "Naga",
+"region": "NW"
+},
+"effect": "good",
+"advisable": false,
+"weight": 1.0
+},
+"manasara_36_14": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"room": "bathroom",
+"zone": "Aditi",
+"region": "N to NE"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_36_15": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"room": "servants and guards",
+"charioteers": [
+"S",
+"SW"
+],
+"servants": [
+"Indra",
+"Mahendra"
+],
+"guards": "beyond NE"
+},
+"effect": "good",
+"advisable": false,
+"weight": 1.0
+},
+"manasara_36_16": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"room": "cowshed",
+"zone": [
+"Pushan",
+"Vitatha"
+],
+"region": "SE",
+"vehicle_shed": "left of gate"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_36_17": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"newborn_pavilion": [
+"Apa",
+"Apavatsa"
+],
+"wedding": "near centre",
+"dressing": [
+"Indra",
+"Indraraja"
+],
+"daughters": [
+"Rudra",
+"Rudrajaya"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0,
+"note": "family event rooms"
+},
+"manasara_36_18": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"study": "Mriga N",
+"audience_hall": "NE of outer court",
+"amusement": "Soma N"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_36_19": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"queens": [
+"Grihakshata",
+"Yama"
+],
+"crown_prince": [
+"Varuna",
+"Pushpadanta"
+],
+"police": "right of gate"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0,
+"note": "palace staff"
+},
+"manasara_36_20": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"main_door_plots": [
+"Mahendra E",
+"Grihakshata S",
+"Pushpadanta W",
+"Mukhya N"
+],
+"kings": "omit Mukhya"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_36_21": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"rice_pounding": [
+"SE",
+"NW"
+],
+"granary": [
+"Naga",
+"Mukhya"
+],
+"flower_pavilion": [
+"Shosha",
+"Asura"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_36_22": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"stairs": "four corners and four directions"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_36_23": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"music_hall": [
+"Bhallata",
+"Naga"
+],
+"fowl": "Roga NW",
+"sheep_goats": [
+"Dauvarika",
+"Sugriva"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_36_24": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"daily_shrine": "Roga of outer wall",
+"palace_walls": "1 to 5"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_36_25": {
+"domain": "note",
+"reason": "Main and minor houses differ only by cost; main building follows owner liking",
+"advisable": true
+},
+"manasara_36_26": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "wall size follows court size; gate houses 1 to 3 storeys by class",
+"advisable": true
+},
+"manasara_37_1": {
+"domain": "muhurta",
+"event": "griha_pravesha",
+"advisable": true,
+"weight": 1.0,
+"bad": {
+"month": [
+"Gemini",
+"Sagittarius",
+"Virgo",
+"Pisces"
+]
+},
+"note": "solar months of Sun"
+},
+"manasara_37_2": {
+"domain": "muhurta",
+"event": "griha_pravesha",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"paksha": "shukla",
+"lagna": [
+"Taurus",
+"Leo",
+"Scorpio",
+"Aquarius"
+]
+},
+"note": "Moon in fixed sign, good star"
+},
+"manasara_37_3": {
+"domain": "remedy",
+"target": {
+"condition": "house entry"
+},
+"steps": [
+{
+"text": "architect and builder lead; build a 5, 7 or 9 cubit pavilion with 12 or 16 posts before the house, decked with cloth, sow seeds there",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": true
+},
+"manasara_37_16": {
+"domain": "note",
+"reason": "Entering after going round the house with artists, elephants, horses, soldiers, drums is auspicious",
+"advisable": false
+},
+"manasara_38_1": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"main_doors": 4,
+"sides": "four",
+"minor": "any number"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_38_2": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"corridor_doors": "middle",
+"roof_openings": "NE of roof",
+"water_outlet": "foot of wall"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_38_3": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"great_door": "two leaves",
+"steps": "symmetrical in front"
+},
+"effect": "good",
+"advisable": true,
+"weight": 0.5,
+"note": "verse unclear"
+},
+"manasara_38_4": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"side": "E",
+"part": "Mahendra or just left of middle",
+"grid": 9
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_38_5": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"side": "E/NE small",
+"parts": [
+"Isha",
+"Parjanya",
+"Aditi",
+"Udita",
+"Jayanta",
+"Mriga"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_38_6": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"side": "S",
+"part": "Grihakshata or left of middle",
+"small": [
+"Vitatha",
+"Pushan",
+"Agni",
+"Antariksha",
+"Mriga",
+"Satya"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_38_7": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"side": "W",
+"part": "Pushpadanta left of middle",
+"small": [
+"Sugriva",
+"Dauvarika",
+"Mriga",
+"Bhringaraja",
+"Gandharva"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_38_8": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"side": "N",
+"part": "Bhallata left of middle",
+"small": [
+"Mukhya",
+"Naga",
+"Roga",
+"Shosha",
+"Asura"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_38_9": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"room": "kitchen",
+"door": "middle or left of front",
+"windows": "2 to 12 latticed under beam",
+"vents": [
+"SW",
+"NE"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_38_10": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"dwelling": "entrance on one of nine parts",
+"left": 4,
+"right": 5
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_38_11": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"house": "left of middle line across length",
+"temple": "exact middle"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_39_2": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"door_width_over_height": 0.5
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_39_3": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"door_height": "main pillar height divided in 8, 9 or 10, less one part",
+"width": "half height"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_39_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "door ayadi: six aya formulas on door height (Jati) or width (other classes)",
+"advisable": true
+},
+"manasara_39_7": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"door_size_matches_house": true
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_39_8": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"door_size": "too small or too large for building"
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0
+},
+"manasara_39_9": {
+"domain": "note",
+"reason": "Doors with Shantika and other proportions bring health, long life, success, happiness",
+"advisable": false
+},
+"manasara_39_10": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"door_proportions": "reversed"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0,
+"note": "misfortune to the king and others"
+},
+"manasara_39_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "door pillars as high as the door; pivots and holes; wooden door on stone base",
+"advisable": true
+},
+"manasara_39_14": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "leaf thickness one to five parts; each leaf one piece; right leaf wider by one to three angulas",
+"advisable": true
+},
+"manasara_39_16": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "temple left leaf larger and middle latticed; houses lattices in windows not doors",
+"advisable": true
+},
+"manasara_39_18": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"door_members": "plain, unornamented"
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0
+},
+"manasara_39_19": {
+"domain": "note",
+"reason": "Doors in right places with right measures are the source of all prosperity",
+"advisable": true
+},
+"manasara_44_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "beds 21 to 37 angulas wide, length twice breadth or 3:5; faulty if larger or smaller",
+"advisable": true
+},
+"manasara_44_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "bed base Shribandha/Pratibhadra for gods, brahmins, kings; Padabandha/Vedibhadra for others",
+"advisable": false
+},
+"manasara_44_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "swing beds hang from four chains joined at top",
+"advisable": true
+},
+"manasara_44_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "bed woods: vakula, red sandal, neem, sandal, shami; legs of milky tree, tinduka, teak",
+"advisable": true
+},
+"manasara_44_8": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"swing_bed": "eye-like openings"
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0,
+"note": "loss of son, life, wealth"
+},
+"manasara_44_9": {
+"domain": "note",
+"reason": "Beds and swings made by rule bring fortune, happiness and pleasure",
+"advisable": true
+},
+"manasara_15_1": {
+"domain": "muhurta",
+"event": "timber_collection",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"month": [
+"Magha"
+],
+"paksha": "krishna"
+},
+"note": "best four months from Magha; good day and lagna; owner fasts and watches omens"
+},
+"manasara_15_2": {
+"domain": "omen",
+"observe": "omens on the way to fetch timber: full jug, bull, elephant, mirror, garland, umbrella good; loose-haired, maimed, oil pot, lone ascetic bad",
+"cond": null,
+"effect": "good or bad omens for timber collection",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_15_6": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"tree_falls": [
+"S",
+"W",
+"NE",
+"SW"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0,
+"note": "SE, NW or upward rebound bad; sound of bull horse elephant best"
+},
+"manasara_15_8": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "mark the log, cover with new cloth, carry by cart to workshop at auspicious moment",
+"advisable": true
+},
+"manasara_15_9": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "woods: khadira and sal supports, amaltas planks, coconut palm bamboo areca posts, sandal tamarind brackets",
+"advisable": true
+},
+"manasara_15_10": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"pillars": "even spacing in straight lines",
+"pillar_at_end_of_another": "defeats purpose"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_15_11": {
+"domain": "muhurta",
+"event": "pillar_raising",
+"advisable": true,
+"weight": 1.0,
+"good": {
+"paksha": "shukla",
+"month": [
+"Pausha",
+"Chaitra",
+"Vaishakha",
+"Ashadha",
+"Shravana",
+"Ashvina",
+"Kartika"
+]
+},
+"note": "good day and lagna; other months in need"
+},
+"manasara_17_1": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"join": [
+"male+male",
+"female+female",
+"male+female"
+],
+"never": "neuter with male or female"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"manasara_17_2": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"pillar_top": "made in two parts"
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0,
+"note": "owner death"
+},
+"manasara_17_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "joined wood: root end and forepart set as prescribed",
+"advisable": true
+},
+"manasara_17_4": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"join": "new with old"
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0,
+"note": "famine to the land"
+},
+"manasara_17_5": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"joint_nail": "middle of central pillar"
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0,
+"note": "owner death; nail root beyond pillar loss and misery"
+},
+"manasara_17_6": {
+"domain": "note",
+"reason": "Joints made by rule at root, ends, face and sides are the source of prosperity",
+"advisable": true
 }
 }
 }

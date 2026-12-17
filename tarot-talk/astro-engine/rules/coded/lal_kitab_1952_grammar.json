@@ -1139,6 +1139,1194 @@
 "status": "reference",
 "topic": "dharmi teva (verse)",
 "data": "Saturn in 11 or with Jupiter, or Rahu/Ketu with the Moon or in 4, makes a dharmi chart that gives comfort; dharmi people help everyone."
+},
+"lal_kitab_1952_grammar_basis_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "remedies only clear an obstacle in the flow of fate; cannot add or cut fate; never use to attack others",
+"advisable": true
+},
+"lal_kitab_1952_grammar_basis_2": {
+"domain": "lal_kitab",
+"upay": [
+"for doubtful results use very cheap and simple remedies"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1952_grammar_basis_3": {
+"domain": "note",
+"reason": "Book names only heavy clear-cut events (long illness, paralysis) and skips minor troubles",
+"advisable": false
+},
+"lal_kitab_1952_grammar_basis_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "varshphal: Rahu and Ketu need not stay seven houses apart; planets move freely by the table",
+"advisable": true
+},
+"lal_kitab_1952_grammar_basis_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "conjunct planets in birth chart stay together in every yearly chart; house-lord counting dropped",
+"advisable": true
+},
+"lal_kitab_1952_grammar_basis_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "planet effect judged firm when its own objects, relatives or trades are present and steady",
+"advisable": true
+},
+"lal_kitab_1952_grammar_basis_8": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "judge a planet by concrete events (snake incidents, house collapse, eye trouble) rather than period calculation",
+"advisable": true
+},
+"lal_kitab_1952_grammar_basis_10": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "same birth time different lives: book adds grammar, readings, yoga rules and palm signs",
+"advisable": true
+},
+"lal_kitab_1952_grammar_planets_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "masnui Venus: Rahu and Ketu together form an artificial Venus (house 2 joint seat)",
+"advisable": true
+},
+"lal_kitab_1952_grammar_planets_10": {
+"domain": "lal_kitab",
+"cond": {
+"all": [
+{
+"in_house": [
+"Jupiter",
+2
+]
+},
+{
+"in_house": [
+"Rahu",
+2
+]
+}
+]
+},
+"effect": {
+"key": "jupiter_silent",
+"tone": "-"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "Jupiter with Rahu in house 2 goes silent but not lost; Rahu in 2 stays under Jupiter"
+},
+"lal_kitab_1952_grammar_planets_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "planets form enemy party led by Rahu and friend party led by Ketu",
+"advisable": false
+},
+"lal_kitab_1952_grammar_planets_13": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "a planet may show its effect in half or a quarter of its period",
+"advisable": true
+},
+"lal_kitab_1952_grammar_planets_14": {
+"domain": "lal_kitab",
+"cond": {
+"any": [
+{
+"with": [
+"Sun",
+"Rahu"
+]
+},
+{
+"with": [
+"Moon",
+"Ketu"
+]
+}
+]
+},
+"effect": {
+"key": "longevity_concerns",
+"tone": "-"
+},
+"advisable": false,
+"weight": 0.5,
+"note": "Sun with Rahu solar eclipse, Moon with Ketu lunar eclipse; text links to three years off life"
+},
+"lal_kitab_1952_grammar_planets_15": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Saturn usually good in certain early years, adverse around father, money, property years; ordinary 36-39",
+"advisable": true
+},
+"lal_kitab_1952_grammar_planets_16": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "fortune can rise through Mercury at 23 and Mars at 31; other planets at own ages",
+"advisable": true
+},
+"lal_kitab_1952_grammar_planets_18": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "kayam planet: steady, exalted or debased with no other planet affecting acts whole span; otherwise general period",
+"advisable": true
+},
+"lal_kitab_1952_grammar_planets_19": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "40-day margin: bad effects linger 40 days, good begin 40 days before (up to 43 days)",
+"advisable": true
+},
+"lal_kitab_1952_grammar_planets_20": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "signs of coming year: friendly planet things appear 40 days before new year; papi signs if bad effects persist",
+"advisable": true
+},
+"lal_kitab_1952_grammar_planets_24": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "planets bad in first 35-year round will not give bad results in second round",
+"advisable": true
+},
+"lal_kitab_1952_grammar_planets_25": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "father-son tie reckoned to close at 70 years because of the 35-year cycle",
+"advisable": true
+},
+"lal_kitab_1952_grammar_planets_28": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "birth-time planet in pakka house of birth-day planet; day planet rashiphal (remediable), time planet grahphal (fixed)",
+"advisable": true
+},
+"lal_kitab_1952_grammar_planets_29": {
+"domain": "lal_kitab",
+"cond": {
+"with": [
+"Mercury",
+"Sun"
+]
+},
+"effect": {
+"key": "mercury_badly_placed",
+"tone": "-"
+},
+"advisable": true,
+"weight": 0.5,
+"note": "Mercury badly placed with Sun or Saturn spoils both, makes Mars bad and Rahu adverse"
+},
+"lal_kitab_1952_grammar_planets_29#b": {
+"domain": "lal_kitab",
+"cond": {
+"with": [
+"Mercury",
+"Saturn"
+]
+},
+"effect": {
+"key": "mercury_badly_placed",
+"tone": "-"
+},
+"advisable": true,
+"weight": 0.5
+},
+"lal_kitab_1952_grammar_planets_35": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "scapegoat planets: Saturn to Venus (wife), Mercury to Venus, bad Mars to Ketu (son), Venus to Moon (mother)",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 2 has no debility; houses 5 and 11 neither exaltation nor debility; house 8 no exaltation",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Rahu exalted in 3 and 6 debased in 9 and 12; Ketu exalted in 9 and 12 debased in 3 and 6",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "empty house 6 ruled by Mercury or Ketu; empty 12 by Jupiter or Rahu",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_8": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 1 is the throne, planet is king; house 7 empty results doubtful; 8 empty nothing blocks king view",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_9": {
+"domain": "lal_kitab",
+"cond": {
+"all": [
+{
+"house_occupants_count": [
+1,
+3
+]
+},
+{
+"house_occupants_count": [
+7,
+1
+]
+}
+]
+},
+"effect": {
+"key": "lone_planet_overloaded",
+"tone": "-"
+},
+"advisable": true,
+"weight": 0.3,
+"note": "many planets in house 1 with a lone planet in 7 overload the lone one; help: roti to four creatures",
+"advice": "share roti with four creatures"
+},
+"lal_kitab_1952_grammar_houses_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 2 fed by house 9; with 8 empty its planets do good; with 2 empty Jupiter luck winds pass by",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_12": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "planets in house 2 always good in old age; artificial Mars and papi planets there do not harm",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_13": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 9 planets give results from start of life; house 2 counted back from end of life",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_14": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 2 sees 6 and receives 8; judge 2, 6, 8 together",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_15": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 3 exit route of life; bad planets harsh; any planet in 3 holds back 8 harm; Jupiter in 3 opens secrets",
+"advisable": false
+},
+"lal_kitab_1952_grammar_houses_16": {
+"domain": "lal_kitab",
+"cond": {
+"house_occupants_count": [
+4,
+0
+]
+},
+"effect": {
+"key": "moon_like_results",
+"tone": "~"
+},
+"advisable": true,
+"weight": 0.5,
+"note": "empty house 4 gives Moon-like results; planets of 4 wake at night help in old age; Rahu/Ketu quiet; Saturn like a snake"
+},
+"lal_kitab_1952_grammar_houses_17": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Moon outside houses 1,4,7,10 and house 4 empty or one lone planet: that planet and Moon do good even if Moon weak",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_18": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "shield house 5 from poison of 6 and 10: keep the thing of house 5 planet in ground or ancestral home",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_20": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "bad Saturn or Venus with good Moon at that time turns effect excellent",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_21": {
+"domain": "lal_kitab",
+"cond": {
+"any": [
+{
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Sun",
+5
+]
+},
+{
+"in_house": [
+"Jupiter",
+5
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+1
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+1
+]
+}
+]
+},
+{
+"in_house": [
+"Venus",
+5
+]
+}
+]
+}
+]
+},
+"effect": {
+"key": "health_trouble",
+"tone": "-"
+},
+"advisable": false,
+"weight": 0.5,
+"note": "Sun/Jupiter in 5 with Venus or papi in 1 (or reverse) marks bad time for health; Jupiter-5 illness ends after new child"
+},
+"lal_kitab_1952_grammar_houses_22": {
+"domain": "lal_kitab",
+"cond": {
+"house_occupants_count": [
+6,
+0
+]
+},
+"effect": {
+"key": "houses_2_12_asleep",
+"tone": "-"
+},
+"advisable": true,
+"weight": 0.5,
+"note": "with house 6 empty, planets of 2 and 12 asleep; wake 6 by serving daughters children",
+"advice": "serve your daughters children"
+},
+"lal_kitab_1952_grammar_houses_23": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "planet in house 6 gives fixed results no remedy changes; Saturn in 6 reverse look on 2; Mercury and Rahu in 6 never harm 2 or fist houses",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_24": {
+"domain": "lal_kitab",
+"cond": {
+"house_occupants_count": [
+1,
+0
+]
+},
+"effect": {
+"key": "house7_asleep",
+"tone": "-"
+},
+"advisable": true,
+"weight": 0.5,
+"note": "house 7 household mill sleeps when house 1 empty; fortune sun rises from age 5; Venus guides the mill"
+},
+"lal_kitab_1952_grammar_houses_25": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "female planets act on women and male on men; with more than two planets in 7 effects fall on father or native",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_26": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 8 planets act by like-for-like; Sun, Jupiter or Moon there close 8 look on 2; Mercury in 8 always bad",
+"advisable": false
+},
+"lal_kitab_1952_grammar_houses_27": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "if house 8 hostile, new things of house 11 planet bought bring trouble; bring friend planet things",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_28": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 9 planet starts fortune; sleeping planet woken by varshphal gives good results from its age for as many years again",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_29": {
+"domain": "lal_kitab",
+"cond": {
+"any": [
+{
+"in_house": [
+"Sun",
+9
+]
+},
+{
+"in_house": [
+"Moon",
+9
+]
+}
+]
+},
+"effect": {
+"key": "children_protected",
+"tone": "+"
+},
+"advisable": true,
+"weight": 0.5,
+"note": "Sun or Moon in 9: papi planets in 5 do not harm children"
+},
+"lal_kitab_1952_grammar_houses_30": {
+"domain": "lal_kitab",
+"cond": {
+"house_occupants_count": [
+10,
+0
+]
+},
+"effect": {
+"key": "house4_no_good",
+"tone": "-"
+},
+"advisable": true,
+"weight": 0.5,
+"note": "house 10 double speed; sleeps when 2 empty; with 10 empty house 4 planets give no good"
+},
+"lal_kitab_1952_grammar_houses_32": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Rahu, Ketu and Mercury in house 10 follow Saturn: double good if Saturn good, double bad if not",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_33": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 11 income and tie with world; planets take Saturn nature; Ketu ruins Moon and vice versa; Jupiter ruins Rahu",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_34": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 11 planet turns bad: use its or friend remedy provided no papi in house 1; else remedy house 9 planet or Jupiter",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_35": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "all planets appeal to house 12; houses 2 and 12 act together; relative of house 12 planet gives rest",
+"advisable": true
+},
+"lal_kitab_1952_grammar_houses_38": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "empty house ruled by owner of its sign; empty 9 by Jupiter; empty 6 by Mercury or Ketu",
+"advisable": true
+},
+"lal_kitab_1952_grammar_sleep_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "houses 1-6 first side, 7-12 later side; empty first side puts later planets to sleep and vice versa",
+"advisable": true
+},
+"lal_kitab_1952_grammar_sleep_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "sleeping planet waking by itself without remedy spoils all results in last year of its period",
+"advisable": true
+},
+"lal_kitab_1952_grammar_sleep_6": {
+"domain": "lal_kitab",
+"cond": {
+"house_occupants_count": [
+10,
+0
+]
+},
+"effect": {
+"key": "house2_planets_sleep",
+"tone": "-"
+},
+"advisable": true,
+"weight": 0.5,
+"note": "no planet in 10: planets of 2 sleep; none in 2: planets of 10 sleep (#b)"
+},
+"lal_kitab_1952_grammar_sleep_6#b": {
+"domain": "lal_kitab",
+"cond": {
+"house_occupants_count": [
+2,
+0
+]
+},
+"effect": {
+"key": "house10_planets_sleep",
+"tone": "-"
+},
+"advisable": true,
+"weight": 0.5
+},
+"lal_kitab_1952_grammar_drishti_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "earlier house planet affects later one not reverse: 3 sees 9 not 9 sees 3; 6 sees 12 not reverse",
+"advisable": true
+},
+"lal_kitab_1952_grammar_drishti_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 8 alone looks backwards at house 2; via 2,6,12 effect reaches 6 and 12 at 25%",
+"advisable": true
+},
+"lal_kitab_1952_grammar_drishti_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "fist houses 1-7, 4-10 blend fully; planet looking at 7th reverses own effect for later house relatives",
+"advisable": true
+},
+"lal_kitab_1952_grammar_drishti_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "mixing with a planet changes mutual friendship; mixing into a house changes effect of house things for all planets",
+"advisable": true
+},
+"lal_kitab_1952_grammar_drishti_8": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "planets in collision houses harm each other when time comes",
+"advisable": true
+},
+"lal_kitab_1952_grammar_drishti_9": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "dhokha relation: planets doubly strong; good or bad decided by rules for dhokha planet in house 10",
+"advisable": true
+},
+"lal_kitab_1952_grammar_drishti_10": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "friends in adjoining houses count as joined; enemies separated by wall cannot join to fight",
+"advisable": false
+},
+"lal_kitab_1952_grammar_drishti_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "planets in sudden-strike relation hit suddenly harming money and life",
+"advisable": false
+},
+"lal_kitab_1952_grammar_rin_2": {
+"domain": "lal_kitab",
+"cond": {
+"any": [
+{
+"all": [
+{
+"in_house": [
+"Jupiter",
+2
+]
+},
+{
+"in_house": [
+"Rahu",
+2
+]
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Jupiter",
+5
+]
+},
+{
+"in_house": [
+"Rahu",
+5
+]
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Jupiter",
+9
+]
+},
+{
+"in_house": [
+"Rahu",
+9
+]
+}
+]
+},
+{
+"all": [
+{
+"in_house": [
+"Jupiter",
+12
+]
+},
+{
+"in_house": [
+"Rahu",
+12
+]
+}
+]
+}
+]
+},
+"effect": {
+"key": "pitri_rin",
+"tone": "-"
+},
+"advisable": true,
+"weight": 0.5,
+"note": "pitri rin from house 9 planets or other planets in Jupiter houses (2,5,9,12) poisoning Jupiter; Rahu silencing Jupiter typical"
+},
+"lal_kitab_1952_grammar_rin_3": {
+"domain": "lal_kitab",
+"upay": [
+"remedy both the planet that got spoiled and the planet at its root that spoils it, each for its own period"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1952_grammar_rin_4": {
+"domain": "lal_kitab",
+"upay": [
+"family remedies keep the 40/43 count in weeks (every 8th day); never two remedies at once; leave a 40/43 gap"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1952_grammar_rin_5": {
+"domain": "lal_kitab",
+"cond": {
+"all": [
+{
+"in_house": [
+"Rahu",
+12
+]
+},
+{
+"in_house": [
+"Ketu",
+6
+]
+}
+]
+},
+"effect": {
+"key": "rin_worldly_only",
+"tone": "~"
+},
+"advisable": true,
+"weight": 0.3,
+"note": "Rahu 12 and Ketu 6 only debased with no good planet in 3-8: rin weighs on worldly matters"
+},
+"lal_kitab_1952_grammar_rin_15": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "rin judged only from birth chart, never varshphal, and only if houses 9/12 afflicted",
+"advisable": true
+},
+"lal_kitab_1952_grammar_rin_16": {
+"domain": "lal_kitab",
+"upay": [
+"every blood relative contributes an equal share to the rin remedy; wife parents need not; one who refuses keeps burden in his line"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1952_grammar_dasha_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "LK mahadasha periods: Jupiter 16, Sun 6, Moon 20, Mars 7, Mercury 17, Saturn 19, Rahu 18, Ketu 7 (120 years)",
+"advisable": true
+},
+"lal_kitab_1952_grammar_dasha_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "fortune planet, rashiphal planet, exalted or kayam planet or good planet never falls into mahadasha",
+"advisable": true
+},
+"lal_kitab_1952_grammar_dasha_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Jupiter mahadasha starts from its 9th year; as guru gives no bad effect for half span (8 years)",
+"advisable": true
+},
+"lal_kitab_1952_grammar_dasha_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "weak planet with weak equals enters mahadasha from month it turns bad on the throne, or from birth if all weak",
+"advisable": true
+},
+"lal_kitab_1952_grammar_dasha_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "planet in mahadasha harms only the things of the house it sits in",
+"advisable": true
+},
+"lal_kitab_1952_grammar_dhokha_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "birth house 10 planet returning to 10 by varshphal is dhokha planet; deceives fully in 10, kindly in 2 or 4, badly in 8",
+"advisable": true
+},
+"lal_kitab_1952_grammar_upay_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "grahphal has no remedy; rashiphal and deceit planet push can be handled by human effort",
+"advisable": true
+},
+"lal_kitab_1952_grammar_upay_2": {
+"domain": "lal_kitab",
+"upay": [
+"care for the beings and things of papi planets; Ketu remedy corrects bad Rahu and Rahu remedy corrects bad Ketu"
+],
+"advisable": false,
+"weight": 1.0
+},
+"lal_kitab_1952_grammar_upay_4": {
+"domain": "lal_kitab",
+"upay": [
+"when a planet turns bad, neutralise one of its two artificial components with another planet (bad Venus: make Rahu good)"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1952_grammar_upay_10": {
+"domain": "lal_kitab",
+"upay": [
+"use things of an exalted planet in the chart to remove a bad planet effect"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1952_grammar_upay_11": {
+"domain": "lal_kitab",
+"upay": [
+"when borrowing help (Mars for papi, Mercury for female planets) check the helper is not itself grahphal"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1952_grammar_upay_17": {
+"domain": "lal_kitab",
+"upay": [
+"each remedy runs at least 40 and at most 43 days without a break; missing even day 39 voids it"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1952_grammar_upay_18": {
+"domain": "lal_kitab",
+"upay": [
+"if remedy must stop but effect should stay, keep a vessel filled with milk"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1952_grammar_upay_19": {
+"domain": "lal_kitab",
+"upay": [
+"do remedies between sunrise and sunset; night belongs to Saturn; no special weekday needed"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1952_grammar_upay_20": {
+"domain": "lal_kitab",
+"upay": [
+"any real blood relative can do the remedy on the native behalf"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1952_grammar_upay_24": {
+"domain": "lal_kitab",
+"upay": [
+"a bad planet remedy done at wedding rites is very effective; do the groom own"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1952_grammar_upay_31": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "a planet gives house result only when its own thing is present in that house direction or place",
+"advisable": true
+},
+"lal_kitab_1952_grammar_upay_32": {
+"domain": "lal_kitab",
+"upay": [
+"order of remedies for sleeping or ruined planet: owner of empty house, then mahadasha helpers, then remove enmity, then Sun"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1952_grammar_upay_33": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "planet shows exalted or debased result only in the year varshphal brings it to that house",
+"advisable": true
+},
+"lal_kitab_1952_grammar_upay_35": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "male planets rule by day, female planets by night, Mercury and papi planets at dawn and dusk",
+"advisable": true
+},
+"lal_kitab_1952_grammar_misc_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "planet coming to house 1 by varshphal first acts on the house where it sits in birth chart, then enemies, then friends",
+"advisable": false
+},
+"lal_kitab_1952_grammar_misc_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 4 planets good from coming to throne but fade after their age; house 2 planets good while 8 empty",
+"advisable": true
+},
+"lal_kitab_1952_grammar_misc_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "exalted planet never gives bad effects to enemy with it or one it aspects; planet in own sign always good",
+"advisable": false
+},
+"lal_kitab_1952_grammar_misc_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "if all planets bad in birth chart native has courage and results excellent",
+"advisable": true
+},
+"lal_kitab_1952_grammar_misc_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "after a 100-year cycle family conditions surely change",
+"advisable": false
+},
+"lal_kitab_1952_grammar_misc_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "all planets count as adult from the day Sun first reaches house 1 by varshphal; before that fate decided at 7 or 8",
+"advisable": true
+},
+"lal_kitab_1952_grammar_misc_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "habits show the strong planet: strong Sun less salt more sweet; strong Mars less sweet more salt",
+"advisable": true
+},
+"lal_kitab_1952_grammar_misc_8": {
+"domain": "lal_kitab",
+"cond": {
+"any": [
+{
+"with": [
+"Jupiter",
+"Sun"
+]
+},
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"with": [
+"Sun",
+"Mercury"
+]
+},
+{
+"with": [
+"Sun",
+"Saturn"
+]
+},
+{
+"with": [
+"Mercury",
+"Saturn"
+]
+}
+]
+},
+"effect": {
+"key": "self_earned",
+"tone": "+"
+},
+"advisable": true,
+"weight": 0.5,
+"note": "Jupiter-Sun, Jupiter-Mercury, Sun-Mercury, Sun-Saturn, Mercury-Saturn: self-earned means not parental property"
+},
+"lal_kitab_1952_grammar_misc_9": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "two male planets in one house drop mutual enmity but keep friendship",
+"advisable": true
+},
+"lal_kitab_1952_grammar_misc_10": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 1 king, 8 eyes, 7 legs; enemies in 8 or 7 cripple the king; lone planet in 7 crushed by many in 1",
+"advisable": false
+},
+"lal_kitab_1952_grammar_misc_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 8 planet sends sudden troubles to 2 via 6; if 4 planet hostile to 8 the poison does not reach 2",
+"advisable": false
+},
+"lal_kitab_1952_grammar_misc_12": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 9 shows elders; with planets in 3 effect starts from brothers births; Sun or Moon in 11 shields from papi in 5",
+"advisable": true
+},
+"lal_kitab_1952_grammar_misc_13": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 10 extent of field of fortune, house 2 soil, house 4 water; empty 4 or papi there spoils bright 2",
+"advisable": true
+},
+"lal_kitab_1952_grammar_misc_15": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "planet in debility or enemy house acts badly; exalted, own or friend house good; pakka house average good",
+"advisable": false
+},
+"lal_kitab_1952_grammar_misc_20": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "planet ages tie to life stages: Jupiter 16 learning, Sun 22 earning, Moon 24, Venus 25, Mars 28, Mercury 34, Saturn 36",
+"advisable": true
+},
+"lal_kitab_1952_grammar_misc_22": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "chart from palm: line from one mount to another places planets; Rahu 12 and Ketu 6 when no mark",
+"advisable": true
+},
+"lal_kitab_1952_grammar_misc_23": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house chart (makaan kundli): map birth chart onto house plan; Sun in 9 open courtyard in centre",
+"advisable": true
+},
+"lal_kitab_1952_grammar_varsh_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "varshphal from events when birth details uncertain: build yearly chart from a sure event",
+"advisable": true
+},
+"lal_kitab_1952_grammar_varsh_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "a childs own fate not reliable before 12 nor a mans after 70",
+"advisable": true
+},
+"lal_kitab_1952_grammar_varsh_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "single planet by age remainder: divide age by planet birth house; remainder is its house that year (0 = birth house)",
+"advisable": true
+},
+"lal_kitab_1952_grammar_varsh_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "houses as months: house 1 Baisakh, 2 Jeth, 3 Asadh; planet acts in that house month",
+"advisable": true
+},
+"lal_kitab_1952_grammar_varsh_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "month of planet yearly result by Sun house in that varshphal",
+"advisable": true
+},
+"lal_kitab_1952_grammar_varsh_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "varshphal and solar change start from 1 Baisakh (about 13 April) in Aries/house 1",
+"advisable": true
+},
+"lal_kitab_1952_grammar_teva_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "with Jupiter and Venus together the native lives his own birth; after 12 years no push from past births",
+"advisable": true
+},
+"lal_kitab_1952_grammar_teva_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "a minor chart stays minor in planetary terms all life; help from others aids such a native",
+"advisable": true
+},
+"lal_kitab_1952_grammar_teva_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "after marriage the man chart dominates both lives; if man leaves the woman own chart returns",
+"advisable": false
+},
+"lal_kitab_1952_grammar_teva_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "read each planet alone then combined; combinations can reverse single results (Mars+Mercury in 8 excellent; Venus+Ketu in 9 excellent)",
+"advisable": true
+},
+"lal_kitab_1952_grammar_teva_8": {
+"domain": "note",
+"reason": "Warnings about meat, liquor, lies mean only that the native tends to that fault; read calmly",
+"advisable": false
+},
+"lal_kitab_1952_grammar_teva_9": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "each house has sign owner (ground) and pakka owner (building); their friendship and visiting planet shape result",
+"advisable": true
 }
 }
 }

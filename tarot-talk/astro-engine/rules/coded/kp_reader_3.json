@@ -125,6 +125,630 @@
 "status": "reference",
 "topic": "temperament from ascendant sub lord",
 "data": "Sagittarius self-focused, forgets favours; Capricorn ambitious for money and power, efficient; Aquarius prefers solitude, can turn lethargic; Pisces broods when things go wrong. Each comes with advice to correct the trait."
+},
+"kp_reader_3_th_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "star lord predominance",
+"advisable": true,
+"data": "A planet gives the results of the lord of the star it occupies (houses that star lord occupies and owns) more strongly than those of its own sign or house."
+},
+"kp_reader_3_th_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "planet, star, sub roles",
+"advisable": true,
+"data": "The planet is the source of the result; its star lord shows the nature of the matter; its sub lord decides whether that matter turns out favourable or unfavourable."
+},
+"kp_reader_3_th_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "fast-changing events",
+"advisable": true,
+"data": "Cusps move faster than planets; the ascendant stays about 2 hours in a sign and 50-58 minutes in a star, so the cusp sub explains changes within minutes."
+},
+"kp_reader_3_th_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "transit in 11th",
+"advisable": true,
+"data": "A planet transiting a good house does not give uniform good: during its passage through each star and sub the result follows that star lord's houses and that sub lord's verdict (e.g. Saturn in the 11th)."
+},
+"kp_reader_3_sub_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "sign role",
+"advisable": true,
+"data": "The sign shows the planet's strength (exalted, debilitated, own, vargottama, friend) and colours results by its qualities: element, movable/fixed/common, fruitful, mute or voiced, human or bestial."
+},
+"kp_reader_3_sub_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "sign split by stars",
+"advisable": true,
+"data": "Each sign holds three star lords; a planet's results are the joint matters of sign lord and star lord (e.g. Taurus 0-10 Venus-Sun, 10-23d20 Venus-Moon, 23d20-30 Venus-Mars)."
+},
+"kp_reader_3_sub_3": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "profession from 10th cusp sub",
+"advisable": true,
+"data": "The sub lord of the meridian (10th cusp) narrows the profession among those shown by its sign and star lords; twins with the 10th cusp in different subs follow different careers."
+},
+"kp_reader_3_sub_4": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "significator of a house as source",
+"advisable": true,
+"data": "A planet signifying house 1 brings results by one's own effort; 3 through brothers or publication; 4 through mother or property; 5 through speculation, arts or children; the sub decides gain or loss."
+},
+"kp_reader_3_sub_5": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "timing",
+"advisable": true,
+"data": "A matter happens in the joint period of the planet, its star lord and its sub lord."
+},
+"kp_reader_3_sub_6": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "sub of benefic or malefic",
+"advisable": true,
+"data": "Same star, different sub: in the sub of a planet unfavourable to the matter it brings loss, failure or discord; in the sub of a favourable planet, gain, success and harmony (e.g. litigation won or lost, business profit or loss)."
+},
+"kp_reader_3_star_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "star results by lagna",
+"advisable": true,
+"data": "Per lagna, a planet in any of a lord's three stars gives the matters of the houses that lord owns from that lagna (e.g. Aries: Venus stars give 2 and 7), at birth or in transit."
+},
+"kp_reader_3_star_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "stars of the nodes",
+"advisable": true,
+"data": "Rahu and Ketu own no house: their stars give the results of planets conjoined with or aspecting the node; if none, of the node's star lord and sign lord."
+},
+"kp_reader_3_star_3": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "occupation versus ownership",
+"advisable": true,
+"data": "Read a planet as the star lord's houses, but the house the planet itself occupies is stronger than the houses it owns; blend both."
+},
+"kp_reader_3_bm_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "benefic to whom",
+"advisable": true,
+"data": "A planet good for the native may be bad for a relative (house counted from that relative); so call a planet benefic only for a named matter or person."
+},
+"kp_reader_3_bm_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "benefic by lordship",
+"advisable": true,
+"data": "Classify by star: planets in stars of the lords of the houses through which the native wants a result are his benefics; e.g. stars of the 11th lord fulfil wishes, if the sub lord is also favourable."
+},
+"kp_reader_3_bm_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "good star, bad sub",
+"advisable": true,
+"data": "A planet in a good star but in the sub of a 12th-house significator brings loss, separation or disappointment in place of the star's promise."
+},
+"kp_reader_3_bm_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "bad star, good sub",
+"advisable": true,
+"data": "A planet in the star of an unfavourable lord but in a favourable sub gives temporary relief during that planet's sub-period, though the general trend stays difficult."
+},
+"kp_reader_3_bm_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "health from ascendant significators",
+"advisable": false,
+"data": "For health the significator of the ascendant should not also signify 6, 8 or 12; significators of good houses in good subs keep one well."
+},
+"kp_reader_3_bm_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "6/8/12 from any house",
+"advisable": true,
+"data": "A house's significator gives good results only if it is not in the star and sub of significators of the 6th, 8th and 12th counted from that house, nor joined with their lords."
+},
+"kp_reader_3_bm_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "child birth",
+"advisable": false,
+"data": "A planet in a star of the lord of 2 and 5 (e.g. Jupiter for Scorpio) gives a child in its period if its sub lord is the 11th lord; not if the sub lord is the 12th lord."
+},
+"kp_reader_3_bm_8": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "occupation-based benefics",
+"advisable": true,
+"data": "Each person's benefics depend on the matter he seeks: a publisher, agent, broker or secretary needs a strong 3rd house, so planets in stars of 3rd-house significators are his benefics."
+},
+"kp_reader_3_cusp_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "ascendant sub lord",
+"advisable": true,
+"data": "The ascendant sub lord, by the houses it signifies, shows how the native's life runs; read it with each other house it signifies."
+},
+"kp_reader_3_cusp_3": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "ascendant sub lord signifying 1 and 6",
+"advisable": false,
+"data": "Asc sub lord signifying 1 and 6: frequent sickness and slow recovery, attachment to pets, maternal uncle and servants; also wins litigation and elections."
+},
+"kp_reader_3_cusp_5": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "ascendant sub lord signifying 1 and 8",
+"advisable": false,
+"data": "Asc sub lord signifying 1 and 8: danger, accident or injury; also legacy, insurance, gratuity, arrears, occult experience."
+},
+"kp_reader_3_cusp_6": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "ascendant sub lord signifying 1 and 12",
+"advisable": false,
+"data": "Asc sub lord signifying 1 and 12: hindrances, secret opposition, being cheated, hospitalisation even for minor ailments, risk of confinement; also liking for yoga, occult study and solitude."
+},
+"kp_reader_3_cusp_7": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "2nd cusp sub lord: service or business",
+"advisable": true,
+"data": "2nd cusp sub lord signifying 1 and 2: earns by own effort; 1, 2 and 6 (or 10 without 7): service; 1, 7 and 10: business."
+},
+"kp_reader_3_cusp_8": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "2nd cusp sub lord signifying 1, 2 and 12",
+"advisable": false,
+"data": "2nd cusp sub lord signifying 1, 2 and 12 joined with Sun, Moon or Venus: loss of vision; with Saturn: tooth trouble; Saturn and Moon: gum disease and bad breath."
+},
+"kp_reader_3_cs_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "significator definition",
+"advisable": true,
+"data": "Planets occupying a star are significators of the house occupied by that star lord; work this out for every planet to get each planet's set of houses."
+},
+"kp_reader_3_cs_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "lagna significator and its sub",
+"advisable": false,
+"data": "A significator of the lagna in a sub whose lord signifies 6 gives illness; in a sub of an 8th significator, danger; in a sub of a 12th significator, running away, confinement or hospital."
+},
+"kp_reader_3_cs_3": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "2nd house significator by sub",
+"advisable": true,
+"data": "Significator of 2 in a sub of 6: borrows; of 8 or 12: lends or repays; of 11: gain (money, in-law, child); of 3: gain through a brother."
+},
+"kp_reader_3_cs_3b": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "2nd house significator by sub",
+"advisable": true,
+"data": "Significator of 2 in a sub of 4 and 11: buys house or car; of 4 and 12: sells property for cash; of 10 and 12: lets out property."
+},
+"kp_reader_3_cs_4": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "7th house significator by sub",
+"advisable": true,
+"data": "Significator of 7 in a sub of 2 or 11: union, marriage, reunion; of 12 or 6: separation; of 4: partner earns name and money; of 5: partner gains and enjoys."
+},
+"kp_reader_3_cs_5": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "7th significator in 8th-significator sub",
+"advisable": false,
+"data": "Significator of 7 in a sub of an 8th significator: income, or danger to the partner; if that sub lord also signifies 1 and 7 (maraka to the 7th), the partner's death."
+},
+"kp_reader_3_cs_6": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "reference",
+"topic": "relatives by derived houses",
+"advisable": false,
+"data": "Judge relatives from their house (mother 4, father 9, child 5) and derived houses; houses 2 and 7 from that house and its badhaka lord harm that relative; planets in their subs time the loss."
+},
+"kp_reader_3_long_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "longevity houses",
+"advisable": false,
+"data": "Houses 1, 8 and 3 are longevity houses; 2, 7 and 12 are maraka (and 12 moksha). Judge 1, 8, 3 first, then 2, 7, 12."
+},
+"kp_reader_3_long_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "build and stature",
+"advisable": true,
+"data": "Physique: the sign of the ascendant sub lord's star lord gives the general type, the star modifies it, the sub lord decides tall or short, stout or thin; Jupiter's aspect to the ascendant cusp adds weight, Saturn's makes lean."
+},
+"kp_reader_3_death_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "mode of end",
+"advisable": false,
+"data": "Danger comes in the joint period of the sign, star and sub lords of the 8th cusp and the star lord of the 8th lord; 8th sub lord Jupiter: peaceful end, Mars: sudden, Saturn: lingering."
+},
+"kp_reader_3_death_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "place of end",
+"advisable": false,
+"data": "8th cusp sub lord signifying 1, 4, 10: end at home; 3: on a short journey; 6, 8 or 12: in hospital, jail or unknown place; 9: far away or on a long journey."
+},
+"kp_reader_3_dis_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "illness and recovery timing",
+"advisable": false,
+"data": "Illness comes in periods of planets signifying both 1 and 6 (6 with 2 only means service or borrowing); recovery when 11th significators, also of 5, operate."
+},
+"kp_reader_3_dis_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "eyesight",
+"advisable": false,
+"data": "Lagna lord with Sun and Venus in 6, 8 or 12 shows blindness from birth; malefics in 4 and 5 also harm sight (traditional rules quoted)."
+},
+"kp_reader_3_fin_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "wealth significators",
+"advisable": true,
+"data": "Wealth: strongest are planets in the stars of occupants of 2, 6, 10 or 11; then those occupants; then planets in stars of the lords of 2, 6, 10, 11 and in subs of their significators; then the lords."
+},
+"kp_reader_3_fin_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "speculation",
+"advisable": false,
+"data": "Houses 2 and 5 give chance to gain by speculation; if the 5th significator also signifies 6 and 11 one gains, if 8 and 12 one loses (5 shows the mode, other houses the outcome)."
+},
+"kp_reader_3_debt_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "borrowing and repaying",
+"advisable": true,
+"data": "Receipt of money: houses 2, 6, 10, 11; discharge of debt: 4, 5, 8, 12. Borrowing: 2 with 6; repayment: 8 and 12. Benefics in 4, 5, 8, 12 clear debts in their periods."
+},
+"kp_reader_3_debt_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "debt with 8th sub lord",
+"advisable": true,
+"data": "If the 8th cusp sub lord signifies 5, 6, 8 and 12, difficulties come together and one borrows from many."
+},
+"kp_reader_3_debt_4": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "recovering money lent",
+"advisable": true,
+"data": "Money lent is recovered in periods of significators of 2, 6, 10, 11, and when the borrower runs significators of 2, 6, 10 or 11 counted from one's 7th."
+},
+"kp_reader_3_debt_5": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "pledged property",
+"advisable": true,
+"data": "Redemption of pledged property: houses 4, 10 and 11; houses 8 and 12 show it will finally be disposed of."
+},
+"kp_reader_3_prop_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "owning a building",
+"advisable": true,
+"data": "To own a building judge houses 4, 11 and 12; 4th lord connected with 3, 8 or 12 shows disposal; for disposal judge 3, 5 and 10 (12th from 4, 2nd from 4, 7th from 4)."
+},
+"kp_reader_3_prop_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "vehicle",
+"advisable": true,
+"data": "Vehicle: houses 4, 9, 10 and 11 from the ascendant with good aspect of Venus, Moon or Jupiter; benefics (not malefics) in the 6th, 7th, 8th from a house make it thrive."
+},
+"kp_reader_3_edu_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "education",
+"advisable": true,
+"data": "Dasa lords connected with 4 and 9 give education; regular schooling and college: 4 and 11; studying away from home: 9 and 12, with 11 for success; education stops in periods of significators of 3, 5 or 8."
+},
+"kp_reader_3_edu_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "fees and scholarship",
+"advisable": true,
+"data": "8 and 12 connected with 4 show paying fees; scholarship when dasa and bhukti lords connect 4 and 6, or 4, 6 and 11."
+},
+"kp_reader_3_edu_3": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "doctorate",
+"advisable": true,
+"data": "Thesis is submitted in joint periods of significators of 4 and 9; if the 9th significator also signifies 11 one gets the doctorate, if 12 not at that attempt."
+},
+"kp_reader_3_farm_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "farming",
+"advisable": true,
+"data": "Mars, Venus, Moon and Jupiter connected with houses 2, 6 and 10 incline one to farming."
+},
+"kp_reader_3_ovs_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "going overseas",
+"advisable": true,
+"data": "One goes overseas only if the 12th cusp sub lord signifies 3, 9 or 12; it happens in the joint periods of significators of 3, 9 and 12."
+},
+"kp_reader_3_job_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "service and self-earning",
+"advisable": true,
+"data": "Service and self-acquisition: houses 2, 6 and 10 (with 11 for promotion or reinstatement); significator order: planets in stars of occupants of 2, 6, 10; occupants; planets in stars of their lords; the lords."
+},
+"kp_reader_3_job_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "business",
+"advisable": true,
+"data": "For business judge 2, 7 and 10; houses 6 and 7 show those one buys from, 7 and 12 those one sells to."
+},
+"kp_reader_3_job_3": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "horary yes for job",
+"advisable": true,
+"data": "In a job query, if the 11th cusp sub lord is connected in any way with 2, 6, 10 or 11, the answer is yes."
+},
+"kp_reader_3_job_4": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "transfer",
+"advisable": true,
+"data": "Transfer (and change of residence): houses 3, 9, 12, connected with 6 or 10; for a spouse's transfer count 3, 9, 12 from the 7th; for the spouse's promotion 2, 6, 10, 11 from the 7th."
+},
+"kp_reader_3_job_5": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "end of service",
+"advisable": true,
+"data": "Termination of service or resignation: houses 1, 5, 9, 12 (12th from 2, 6, 10); regaining a lost position or seniority: 10 and 11."
+},
+"kp_reader_3_job_6": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "settlement of accounts",
+"advisable": true,
+"data": "Settlement of an account: houses 2 and 11."
+},
+"kp_reader_3_job_7": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "deputation, selection, confirmation",
+"advisable": true,
+"data": "Deputation with higher pay: 5, 9, 11 (12 for a new place); news of selection: 11th significator also of 3; promotion: joint periods of 2, 6 or 10 with 11; confirmation: subs of planets in fixed signs."
+},
+"kp_reader_3_pol_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "politics",
+"advisable": true,
+"data": "Politics: cusps 1, 6, 9, 10 should receive good aspects and their occupants be in stars and subs of planets connected with 1, 6, 9, 10, 11; popularity from 10 and 11, fortune from 1 and 9."
+},
+"kp_reader_3_friend_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "loss through friends",
+"advisable": true,
+"data": "If the 11th lord is in the star and sub of planets signifying 4, 5, 7, 8, 9 or 12, one loses through friends."
+},
+"kp_reader_3_gift_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "gifts",
+"advisable": true,
+"data": "Receiving: houses 2, 3, 6, 11; giving away: 8, 9, 12, 5 (the 2, 3, 6, 11 counted from the 7th)."
+},
+"kp_reader_3_jail_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "confinement",
+"advisable": false,
+"data": "Confinement: houses 3, 8, 12 (timed by malefics tied to 2, 12); release in periods of benefics in stars of 2 and 11 significators; malefic in 3, 6, 9, 12 in fixed sign: long term; house arrest 4, 8, 12."
+},
+"kp_reader_3_q_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "official action",
+"advisable": false,
+"data": "Secret official inquiry: planets connected with 10 and 12 operate; suspension: joint periods of planets connected with 5 or 9 and 12."
+},
+"kp_reader_3_q_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "horary desire denied",
+"advisable": true,
+"data": "In horary, if the 11th cusp sub lord is retrograde, the desire is not fulfilled."
+},
+"kp_reader_3_q_3": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "speech style",
+"advisable": false,
+"data": "2nd cusp sub lord Mars linked with Mercury: speaks untruth; Saturn linked with Mercury: withholds news; Mercury alone: gives full detail; Venus: peacemaker."
+},
+"kp_reader_3_q_4": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "spending habit",
+"advisable": true,
+"data": "2nd cusp sub lord Mars or in a Mars star: spends freely (with 10, earns and spends more); Saturn: thrifty; 12th sub lord Mars linked with Jupiter: spends beyond income."
+},
+"kp_reader_3_q_5": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "courage and contentment",
+"advisable": true,
+"data": "3rd cusp sub lord shows courage and judgment: if it also signifies 2, 10 or 11, one undertakes and succeeds; 3rd sub lord Mars: never content, ambitious; Saturn: little ambition, sluggish."
+},
+"kp_reader_3_q_6": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "business partner",
+"advisable": true,
+"data": "Partner leaves when 7th significators also signify 6 (or sit in a 6th sub); you end it when they signify 12; a new partner when 7th significators also signify 11 and connect to 2 or 10."
+},
+"kp_reader_3_q_7": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "accident on a journey",
+"advisable": false,
+"data": "If the significator of 3 (short journey) or 9 (long journey) also signifies 6 and 8, accident; with 12 also, hospitalisation."
+},
+"kp_reader_3_q_8": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "tenants",
+"advisable": true,
+"data": "Tenant vacates in joint periods of significators of 6 and 8 (3rd from 6); a new tenant comes in joint periods of significators of 6, 9 and 4."
+},
+"kp_reader_3_q_9": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "8th house money",
+"advisable": true,
+"data": "8th is the 2nd from the 7th (the other party's money): significator of 8 and 12 means you pay or lend; of 6, 8 and 11 means you receive money."
+},
+"kp_reader_3_q_10": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "engagement",
+"advisable": true,
+"data": "Marriage comes in joint periods of significators of 2, 7 and 11; engagement when such a significator also signifies 3 (own agreement) and 9 (other side's consent)."
+},
+"kp_reader_3_q_11": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "marriage obstructed",
+"advisable": true,
+"data": "If the sub lord of the obstructing houses (1, 6, 10, 12) also signifies 11, the marriage is stopped through friends or an elder sibling."
+},
+"kp_reader_3_q_12": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "will a person support me",
+"advisable": true,
+"data": "If the other person's ruling planet signifies your 5th and 12th houses, he will vote against you."
+},
+"kp_reader_3_q_13": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "first love",
+"advisable": false,
+"data": "If the sign, star and sub lords of a cusp match the other person's ruling planets at birth, you are the one meant; if the 2nd cusp lords match a lover's ruling planets, there was an earlier tie."
+},
+"kp_reader_3_bm_9": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "traditional lordship view",
+"advisable": false,
+"data": "Quoted Jataka Chandrika: lords of 3, 6, 8, 11 malefic, lords of 1, 5, 9, 10 benefic; KP reads the first as harmful only to health and longevity, not to other matters."
 }
 }
 }

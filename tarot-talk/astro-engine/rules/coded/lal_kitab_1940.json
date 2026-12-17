@@ -1417,6 +1417,972 @@
 }
 ],
 "when": null
+},
+"lal_kitab_1940_a06_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "grahaphal is king and rashiphal its minister; remediable minister is the planet to work on",
+"advisable": true
+},
+"lal_kitab_1940_a06_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Sun itself never rashiphal; outside houses 1 and 5 lord of its sign becomes rashiphal; remedy that planet",
+"advisable": true
+},
+"lal_kitab_1940_a06_7": {
+"domain": "lal_kitab",
+"planet": "Sun",
+"house": 1,
+"effect": {
+"key": "no_remedy_needed",
+"tone": "+"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "Sun in house 1 or 5 helps friendly and hostile planets alike; no rashiphal question"
+},
+"lal_kitab_1940_a06_7#b": {
+"domain": "lal_kitab",
+"planet": "Sun",
+"house": 5,
+"effect": {
+"key": "no_remedy_needed",
+"tone": "+"
+},
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1940_a06_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Moon always rashiphal, especially helpful in houses 3, 7 and 8",
+"advisable": true
+},
+"lal_kitab_1940_a06_12": {
+"domain": "lal_kitab",
+"planet": "Moon",
+"house": 3,
+"effect": {
+"key": "mars_made_good",
+"tone": "+"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "makes Mars fully good; success in every struggle or dispute"
+},
+"lal_kitab_1940_a06_13": {
+"domain": "lal_kitab",
+"planet": "Moon",
+"house": 7,
+"effect": {
+"key": "lakshmi_grace",
+"tone": "+"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "full good effect like Lakshmi grace"
+},
+"lal_kitab_1940_a06_14": {
+"domain": "lal_kitab",
+"planet": "Moon",
+"house": 8,
+"effect": {
+"key": "long_life",
+"tone": "+"
+},
+"advisable": false,
+"weight": 1.0,
+"note": "long life"
+},
+"lal_kitab_1940_a06_21": {
+"domain": "lal_kitab",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+9
+]
+},
+{
+"in_house": [
+"Mars",
+9
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Mercury",
+3
+]
+},
+{
+"in_house": [
+"Mercury",
+9
+]
+}
+]
+}
+]
+},
+"effect": {
+"key": "planets_asleep",
+"tone": "-"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "Mercury neither speaks nor lets them speak; all three treated as asleep"
+},
+"lal_kitab_1940_a06_30": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Rahu or Ketu rashiphal in houses 1,4,7,10: only planets exalted in those houses can help",
+"advisable": true
+},
+"lal_kitab_1940_a09_32": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Lal Kitab day starts at sunrise, not midnight; night belongs to previous day",
+"advisable": true
+},
+"lal_kitab_1940_a09_34": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "birth weekday and hour ruled by same planet: never harms or deceives, nor brings the end then",
+"advisable": false
+},
+"lal_kitab_1940_a09_35": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "birth-time planet is fortune planet (grahaphal); birth-day planet marks its pakka house",
+"advisable": true
+},
+"lal_kitab_1940_a09_36": {
+"domain": "lal_kitab",
+"upay": [
+"remedy the birth-day planet, not the birth-time planet (Tuesday morning birth: do Mars general remedy)"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1940_a10_38": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "search order for fortune planet: exalted, nine planets, houses 1,7,4,10, then 9,3,11,5,2,6,12",
+"advisable": true
+},
+"lal_kitab_1940_a10_39": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "earlier houses empty: later house planets asleep, need fortune-waking planet",
+"advisable": true
+},
+"lal_kitab_1940_a10_41": {
+"domain": "lal_kitab",
+"upay": [
+"a remedy completes in 40 days at least and 43 at most; half or a quarter of period gives half or quarter effect"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1940_a11_42": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "person strong in a planet uses less of its item: Sun type less salt more sweet; Mars type reverse",
+"advisable": true
+},
+"lal_kitab_1940_a11_43": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "planets in houses 1,7,4,10 good or bad are foundation stones of nature and fortune",
+"advisable": true
+},
+"lal_kitab_1940_a12_44": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "all planets count as adult from year Sun turn first starts in varshphal; Sun in house 1, 5 or 11 at birth adult at once",
+"advisable": true
+},
+"lal_kitab_1940_a12_45": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "before Sun turn starts, verdict of past deeds works with changes around every 7th or 8th year",
+"advisable": true
+},
+"lal_kitab_1940_a13_46": {
+"domain": "lal_kitab",
+"cond": {
+"all": [
+{
+"house_occupants_count": [
+1,
+0
+]
+},
+{
+"house_occupants_count": [
+7,
+0
+]
+},
+{
+"house_occupants_count": [
+4,
+0
+]
+},
+{
+"house_occupants_count": [
+10,
+0
+]
+}
+]
+},
+"effect": {
+"key": "fortune_doubtful_to_12",
+"tone": "-"
+},
+"advisable": true,
+"weight": 0.5,
+"note": "houses 1,7,4,10 empty or only malefics or lone Mercury: fortune doubtful up to age 12"
+},
+"lal_kitab_1940_a01_48": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 8 looks backward instead of forward; the snare of hardship",
+"advisable": true
+},
+"lal_kitab_1940_a01_49": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "birth lagna always read as Aries in house 1; other houses follow in fixed order",
+"advisable": true
+},
+"lal_kitab_1940_a1415_50": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "planets in earlier houses pass effect into later houses; house 8 passes backward",
+"advisable": true
+},
+"lal_kitab_1940_a1415_51": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "read houses 6, 8 and 12 fully first; without them whole reading meaningless",
+"advisable": true
+},
+"lal_kitab_1940_a18_53": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 6: Jupiter, Mars, Saturn rashiphal; Sun bad effect from 6 helped by Mercury remedy",
+"advisable": true
+},
+"lal_kitab_1940_a18_54": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 7: Jupiter, Moon and Rahu are rashiphal",
+"advisable": true
+},
+"lal_kitab_1940_a18_55": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 8: Moon always rashiphal",
+"advisable": true
+},
+"lal_kitab_1940_a18_56": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 9: Mercury weakest, Saturn rashiphal; planets in 9 give results from early life for full period",
+"advisable": true
+},
+"lal_kitab_1940_a18_57": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 10: Mercury and Ketu are rashiphal",
+"advisable": true
+},
+"lal_kitab_1940_a18_59": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house a planet aspects is its courtyard; owner of house has final say over planets in courtyard",
+"advisable": true
+},
+"lal_kitab_1940_a60_61": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "planets bad in first 35-year round do not give bad results in second round",
+"advisable": true
+},
+"lal_kitab_1940_a20_62": {
+"domain": "lal_kitab",
+"cond": {
+"weak": "Jupiter"
+},
+"effect": {
+"key": "jupiter_recovers_second_round",
+"tone": "+"
+},
+"advisable": true,
+"weight": 0.5,
+"note": "Jupiter failing in first 35 years from ancestral debt: no remedy needed; makes up loss in second 35-year round"
+},
+"lal_kitab_1940_a62_63": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "destroyed (nasht) planet signs from the body: Saturn lost eyebrow hair; Rahu falling fingernails; Ketu toenails",
+"advisable": true
+},
+"lal_kitab_1940_a62_64": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "exalted planets give good results; with hostile planet stop giving good but do no harm",
+"advisable": true
+},
+"lal_kitab_1940_a144_76": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "no remedy for grahaphal; only rashiphal doubt and deceiving planet (dhoke ka grah) by human effort",
+"advisable": true
+},
+"lal_kitab_1940_a144_83": {
+"domain": "lal_kitab",
+"upay": [
+"when a planet turns bad establish a planet cancelling the harmful one of its two artificial components (bad Saturn = Venus+Jupiter)"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1940_a144_85": {
+"domain": "lal_kitab",
+"upay": [
+"for each fixed (pakka) planet use remedies written in Lal Kitab itself"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1940_a144_95": {
+"domain": "lal_kitab",
+"upay": [
+"before a remedy ensure the helper planet is not itself grahaphal"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1940_a144_96": {
+"domain": "lal_kitab",
+"upay": [
+"each remedy runs at least 40 and at most 43 days; half or quarter of period already shows effect"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1940_a144_97": {
+"domain": "lal_kitab",
+"upay": [
+"family remedies (pitri, matri rin) same 40-43 count weekly, once every eighth day"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1940_a144_98": {
+"domain": "lal_kitab",
+"upay": [
+"missing even the 39th or 40th day voids the remedy; restart and complete full period"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1940_a138_101": {
+"domain": "lal_kitab",
+"planet": "Moon",
+"house": 3,
+"effect": {
+"key": "means_in_struggles",
+"tone": "+"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "never short of means in struggles; turns bad Mars good; protects siblings and wealth"
+},
+"lal_kitab_1940_a138_102": {
+"domain": "lal_kitab",
+"cond": {
+"with": [
+"Moon",
+"Saturn"
+]
+},
+"effect": {
+"key": "tainted_wealth",
+"tone": "-"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "Moon wealth turns dark: even pure money feels tainted"
+},
+"lal_kitab_1940_a138_103": {
+"domain": "lal_kitab",
+"cond": {
+"any": [
+{
+"with": [
+"Moon",
+"Mercury"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Sun"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+]
+},
+"effect": {
+"key": "moon_good",
+"tone": "+"
+},
+"advisable": true,
+"weight": 0.5,
+"note": "with Mercury steady Moon gives no bad result; Sun or Jupiter aspecting gives good results"
+},
+"lal_kitab_1940_a138_104": {
+"domain": "lal_kitab",
+"planet": "Moon",
+"house": 7,
+"effect": {
+"key": "sudden_shocks",
+"tone": "-"
+},
+"advisable": false,
+"weight": 1.0,
+"note": "sudden unexpected shocks in household life from Rahu-Ketu and unseen influences"
+},
+"lal_kitab_1940_a178_112": {
+"domain": "lal_kitab",
+"upay": [
+"a round iron ball coloured red puts every planet on its proper course; cannot change what a planet gives"
+],
+"advisable": true,
+"weight": 1.0
+},
+"lal_kitab_1940_a178_113": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house 6 is Ketu house; Mercury and Ketu counted together; Mercury fixed place goes with Venus to house 7",
+"advisable": true
+},
+"lal_kitab_1940_f10_116": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "40 overlap days between planet periods: bad planet may act 40 days after its end; next starts 40 days early",
+"advisable": true
+},
+"lal_kitab_1940_f11_118": {
+"domain": "lal_kitab",
+"cond": {
+"with": [
+"Mercury",
+"Sun"
+]
+},
+"effect": {
+"key": "mercury_silent",
+"tone": "-"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "when Sun is with Mercury, Mercury effect absent"
+},
+"lal_kitab_1940_f11_119": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "up to age 12 no illness counted as the childs own",
+"advisable": false
+},
+"lal_kitab_1940_f12_120": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "conditions change every 7th year; lines do not change after 21",
+"advisable": true
+},
+"lal_kitab_1940_f12_121": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "every 8th year counted as risky in short-life cases",
+"advisable": false
+},
+"lal_kitab_1940_f13_122": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "a childs lines not relied on until age 12",
+"advisable": true
+},
+"lal_kitab_1940_f113_136": {
+"domain": "lal_kitab",
+"cond": {
+"all": [
+{
+"dignity": [
+"Jupiter",
+"debilitated"
+]
+},
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+}
+]
+},
+"effect": {
+"key": "conduct_flaws",
+"tone": "-"
+},
+"advisable": false,
+"weight": 0.5,
+"note": "Jupiter debilitated by Venus: money not spoiled but conduct and bodily flaws"
+},
+"lal_kitab_1940_f113_137": {
+"domain": "lal_kitab",
+"cond": {
+"all": [
+{
+"dignity": [
+"Sun",
+"debilitated"
+]
+},
+{
+"with": [
+"Sun",
+"Rahu"
+]
+}
+]
+},
+"effect": {
+"key": "government_trouble",
+"tone": "-"
+},
+"advisable": true,
+"weight": 0.5,
+"note": "Sun debilitated by Rahu: trouble from government, wasteful spending, mental troubles"
+},
+"lal_kitab_1940_f113_138": {
+"domain": "lal_kitab",
+"cond": {
+"with": [
+"Sun",
+"Ketu"
+]
+},
+"effect": {
+"key": "travel_loss",
+"tone": "-"
+},
+"advisable": true,
+"weight": 0.5,
+"note": "Sun weakened by Ketu: losses on travel, trouble from feet"
+},
+"lal_kitab_1940_f113_139": {
+"domain": "lal_kitab",
+"cond": {
+"all": [
+{
+"dignity": [
+"Sun",
+"debilitated"
+]
+},
+{
+"with": [
+"Sun",
+"Venus"
+]
+}
+]
+},
+"effect": {
+"key": "weak_character",
+"tone": "-"
+},
+"advisable": false,
+"weight": 0.5,
+"note": "Sun debilitated by Venus: weak character, domination by spouse"
+},
+"lal_kitab_1940_f113_140": {
+"domain": "lal_kitab",
+"cond": {
+"any": [
+{
+"in_house": [
+"Mars",
+8
+]
+},
+{
+"in_house": [
+"Ketu",
+6
+]
+}
+]
+},
+"effect": {
+"key": "mother_children_loss",
+"tone": "-"
+},
+"advisable": false,
+"weight": 0.3,
+"note": "bad Mars in 8, Ketu bad in 6: deaths of mother or children and illnesses"
+},
+"lal_kitab_1940_f118_141": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "finger marks place planet in house: read 12-house kundli result; mark on mount: read mount result",
+"advisable": true
+},
+"lal_kitab_1940_f118_142": {
+"domain": "lal_kitab",
+"planet": "Sun",
+"house": 1,
+"effect": {
+"key": "honest_self_earned",
+"tone": "+"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "honesty, self-earned wealth and property, charity, old customs, learning, good children, government ties; temper in nature"
+},
+"lal_kitab_1940_f118_143": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "during Sun best effect Moon, Venus, Mercury never act badly; Mercury silent half its period (17 years) with Sun",
+"advisable": true
+},
+"lal_kitab_1940_f118_144": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Sun counts in house 1 only if a Sun star appears on its mount toward Mercury; otherwise house 5",
+"advisable": true
+},
+"lal_kitab_1940_f118_145": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 2,
+"effect": {
+"key": "honour_wealth_in_laws",
+"tone": "+"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "honour and wealth through in-laws and companions; Venus is its foe but alone gives lifelong comfort"
+},
+"lal_kitab_1940_f118_146": {
+"domain": "lal_kitab",
+"planet": "Mars",
+"house": 3,
+"effect": {
+"key": "friends_courage",
+"tone": "+"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "good Mars friends, brothers, in-laws, courage; bad Mars hostile people, uncles, quarrels"
+},
+"lal_kitab_1940_f118_147": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Mars without the Sun counts as bad Mars; sound head line cancels bad Mars",
+"advisable": true
+},
+"lal_kitab_1940_f118_148": {
+"domain": "lal_kitab",
+"planet": "Moon",
+"house": 4,
+"effect": {
+"key": "mother_property_peace",
+"tone": "+"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "mother, ancestral property, farmland, unseen help, wells and water, peace, travel, dwelling"
+},
+"lal_kitab_1940_f118_149": {
+"domain": "lal_kitab",
+"cond": {
+"with": [
+"Moon",
+"Sun"
+]
+},
+"effect": {
+"key": "moon_takes_sun_result",
+"tone": "+"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "Moon takes Sun result; both give excellent results"
+},
+"lal_kitab_1940_f118_150": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 5,
+"effect": {
+"key": "children_house",
+"tone": "+"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "house of children; Sun house so Venus and Mercury never act badly"
+},
+"lal_kitab_1940_f118_151": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 6,
+"effect": {
+"key": "maternal_family_income",
+"tone": "+"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "maternal family, life at home and abroad, sons, income upon income; best with Jupiter"
+},
+"lal_kitab_1940_f118_152": {
+"domain": "lal_kitab",
+"planet": "Venus",
+"house": 7,
+"effect": {
+"key": "spouse_love_comfort",
+"tone": "+"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "spouse, love, lifelong comfort, farm goods, vehicles, music; Sun, Moon, Rahu spoil it"
+},
+"lal_kitab_1940_f118_153": {
+"domain": "lal_kitab",
+"planet": "Mercury",
+"house": 7,
+"effect": {
+"key": "craft_skill_trade",
+"tone": "+"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "craft and skill, friendship, writing and speaking, trade in ready goods"
+},
+"lal_kitab_1940_f118_154": {
+"domain": "lal_kitab",
+"planet": "Saturn",
+"house": 8,
+"effect": {
+"key": "health_sorrow_end",
+"tone": "-"
+},
+"advisable": false,
+"weight": 1.0,
+"note": "house of health, sorrow, illness and the end; bad Mars and Saturn act badly"
+},
+"lal_kitab_1940_f118_155": {
+"domain": "lal_kitab",
+"planet": "Jupiter",
+"house": 9,
+"effect": {
+"key": "dharma_charity",
+"tone": "+"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "dharma, charity, pilgrimage, father comfort, family leadership; bad Mars, Venus, Mercury spoil it"
+},
+"lal_kitab_1940_f118_156": {
+"domain": "lal_kitab",
+"planet": "Saturn",
+"house": 10,
+"effect": {
+"key": "wealth_shrewdness",
+"tone": "+"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "wealth through sharp eye, building materials, public works; Sun, Moon, Mars each waste a third"
+},
+"lal_kitab_1940_f118_157": {
+"domain": "lal_kitab",
+"planet": "Ketu",
+"house": 11,
+"effect": {
+"key": "income",
+"tone": "+"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "all income; Ketu strongest gives wealth upon wealth but keeps Moon away; income not savings"
+},
+"lal_kitab_1940_f118_158": {
+"domain": "lal_kitab",
+"planet": "Rahu",
+"house": 12,
+"effect": {
+"key": "expense_comfort",
+"tone": "~"
+},
+"advisable": true,
+"weight": 1.0,
+"note": "expense and comfort of wealth; Mars here silences Rahu; Mercury here makes speculative trade poor"
+},
+"lal_kitab_1940_f118_159": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "every planet gives its full effect even within half or a quarter of its period",
+"advisable": true
+},
+"lal_kitab_1940_f118_160": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "text gives a lifespan for each house (75, 80, 85/96, 90 years)",
+"advisable": false
+},
+"lal_kitab_1940_f95_161": {
+"domain": "vastu",
+"element": "plot",
+"cond": {
+"corners": "four right angles"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0,
+"note": "plots with other corner counts called inauspicious"
+},
+"lal_kitab_1940_f95_162": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "room size: (length+breadth) x3 - 1 /8 in owner forearm; odd remainder good, even bad",
+"advisable": true
+},
+"lal_kitab_1940_f95_164": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"remainder": [
+8,
+0
+]
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0,
+"note": "vulture house, Saturn seat of the end"
+},
+"lal_kitab_1940_f95_165": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"main_door": {
+"E": "best",
+"W": "second",
+"N": "spiritual long-term",
+"S": "worst"
+}
+},
+"effect": "good",
+"advisable": false,
+"weight": 1.0
+},
+"lal_kitab_1940_f95_166": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"beams": {
+"parallel_to_entrance": "good",
+"crossing_sleeper_chest": "bad"
+}
+},
+"effect": "good",
+"advisable": false,
+"weight": 1.0
+},
+"lal_kitab_1940_f95_171": {
+"domain": "vastu",
+"element": "tree",
+"cond": {
+"neglected_peepal_or_fouled_well": true
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0,
+"note": "ruin as far as shade falls"
+},
+"lal_kitab_1940_f95_173": {
+"domain": "vastu",
+"element": "tree",
+"cond": {
+"kikar_at_home": true
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0,
+"note": "family left without children"
+},
+"lal_kitab_1940_f58_179": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "father-son years pair across 7-year steps to 70; after 70 own fortune not relied on; childs lines not before 12",
+"advisable": true
 }
 }
 }

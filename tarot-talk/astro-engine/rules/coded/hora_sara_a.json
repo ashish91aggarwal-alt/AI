@@ -3288,6 +3288,5642 @@
 "status": "reference",
 "topic": "ether lustre",
 "data": "Ether nature: knows words and meanings deeply, conscientious, respected, loose joints, weak limbs, sky-like nature, tall."
+},
+"hora_sara_a_1_7": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "partial",
+"topic": "sign strength by body form (biped lagna, quadruped 10th, reptile 7th, watery 4th)",
+"advisable": true
+},
+"hora_sara_a_1_12": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "sign strength by rising mode (day/night, hind/head first) and aspect by lord/Mercury/Jupiter",
+"advisable": true,
+"needs": "sign bala by rising mode"
+},
+"hora_sara_a_2_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "hora order and direction lordship of signs",
+"advisable": true,
+"data": "odd signs Sun hora first, even Moon first; Aries/Taurus/Gemini/Cancer trines rule E/S/W/N"
+},
+"hora_sara_a_2_10": {
+"domain": "method",
+"maps_to": "engine/strength.py:compound_relations",
+"status": "partial",
+"topic": "natural friendship rule from moolatrikona",
+"advisable": true
+},
+"hora_sara_a_2_11": {
+"domain": "method",
+"maps_to": "engine/strength.py:compound_relations",
+"status": "built",
+"topic": "temporary friendship (2,3,4,10,11,12 from each other)",
+"advisable": true
+},
+"hora_sara_a_2_13": {
+"domain": "method",
+"maps_to": "engine/strength.py:drishti_value",
+"status": "partial",
+"topic": "aspect strength fractions and rays",
+"advisable": true,
+"data": "full 7th; 3/4 on 4,8; 1/2 on 5,9; 1/4 on 3,10; rays Sun..Saturn 20,8,10,10,12,14,16"
+},
+"hora_sara_a_2_18": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "planet alone in own sign gives results of its own nature",
+"advisable": true,
+"needs": "generic any-planet own-sign alone/unaspected test"
+},
+"hora_sara_a_2_27": {
+"domain": "note",
+"reason": "a person takes the nature and looks of the strongest planet; needs the strongest-planet pick, no stated trait list",
+"advisable": false
+},
+"hora_sara_a_3_1": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "partial",
+"topic": "sun strength by course, sign, vargas, weekday, degree, twilight/eclipse",
+"advisable": true
+},
+"hora_sara_a_3_2": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "partial",
+"topic": "moon strength by sign, course, time, paksha, degree",
+"advisable": true
+},
+"hora_sara_a_3_3": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "partial",
+"topic": "mars strength by war, retro, combust, sign, course, night, vara",
+"advisable": true
+},
+"hora_sara_a_3_4": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "partial",
+"topic": "mercury strength by combust, sign, retro, drekkana, degree",
+"advisable": true
+},
+"hora_sara_a_3_5": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "partial",
+"topic": "jupiter strength by sign, time of day, course, war, retro",
+"advisable": true
+},
+"hora_sara_a_3_6": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "partial",
+"topic": "venus strength by house, retro, west/east, afternoon, war",
+"advisable": true
+},
+"hora_sara_a_3_7": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "partial",
+"topic": "saturn strength by paksha, night, retro, sign, course, rising",
+"advisable": true
+},
+"hora_sara_a_3_8": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "not_built",
+"topic": "rahu strength by sign, conjunction, halo, sign end",
+"advisable": true,
+"needs": "node bala and omens (halo, rainbow, meteor)"
+},
+"hora_sara_a_3_9": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "not_built",
+"topic": "ketu strength by sign half, night, omens",
+"advisable": true,
+"needs": "node bala and omens (halo, rainbow, meteor)"
+},
+"hora_sara_a_3_10": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "not_built",
+"topic": "Sun strong in fire/Jupiter signs as lagna or 10th",
+"advisable": true,
+"needs": "sign-as-house strength (sthana by bhava)"
+},
+"hora_sara_a_3_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Moon strong by sign as lagna/4th/7th/10th",
+"advisable": true,
+"needs": "sign-as-house strength by half-sign"
+},
+"hora_sara_a_3_12": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Mars strong by sign as house",
+"advisable": true,
+"needs": "sign-as-house strength by half-sign"
+},
+"hora_sara_a_3_13": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Mercury strong by sign as house",
+"advisable": true,
+"needs": "sign-as-house strength by half-sign"
+},
+"hora_sara_a_3_14": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Jupiter strong by sign as lagna/4th/10th",
+"advisable": true,
+"needs": "sign-as-house strength"
+},
+"hora_sara_a_3_15": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Venus strong by sign as house",
+"advisable": true,
+"needs": "sign-as-house strength by half-sign"
+},
+"hora_sara_a_3_16": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Saturn strong by sign as house",
+"advisable": true,
+"needs": "sign-as-house strength; rising mode of sign"
+},
+"hora_sara_a_3_17": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "built",
+"topic": "directional strength (dig bala)",
+"advisable": true,
+"data": "Mercury/Jupiter lagna, Moon/Venus 4th, Saturn 7th, Sun/Mars 10th"
+},
+"hora_sara_a_3_18": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "partial",
+"topic": "house strength by kendra/panaphara/apoklima",
+"advisable": true
+},
+"hora_sara_a_3_20": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"strong": "Sun"
+},
+{
+"strong": "Moon"
+}
+]
+},
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "even weak planets give good dasha results; modelled as luminaries strong gives general fortune"
+},
+"hora_sara_a_3_22": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "combust planets give no good results",
+"advisable": true,
+"needs": "generic any-planet combust modifier on other rules"
+},
+"hora_sara_a_3_23": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "strong benefics make fortunate, bright, good-looking",
+"advisable": true,
+"needs": "aggregate benefic strength",
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "attractive",
+"tone": "+"
+}
+]
+},
+"hora_sara_a_3_24": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "malefics stronger than benefics",
+"advisable": false,
+"needs": "aggregate malefic vs benefic strength",
+"traits": [
+{
+"key": "poor_conduct",
+"tone": "-"
+},
+{
+"key": "easily_confused",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_4_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "conception timing: transit Moon from woman chart with Mars",
+"advisable": false,
+"needs": "conception-chart (garbhadhana) evaluator"
+},
+"hora_sara_a_4_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "conception fit nights after menses",
+"advisable": false,
+"needs": "conception-chart (garbhadhana) evaluator"
+},
+"hora_sara_a_4_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "conception timing for child: Moon in upachaya aspected by male benefic",
+"advisable": false,
+"needs": "conception-chart (garbhadhana) evaluator"
+},
+"hora_sara_a_4_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "conception yoga for a son (luminaries/Venus/Jupiter in own signs)",
+"advisable": false,
+"needs": "conception-chart (garbhadhana) evaluator"
+},
+"hora_sara_a_4_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Jupiter in lagna/5/9 makes conception excellent",
+"advisable": false,
+"needs": "conception-chart (garbhadhana) evaluator"
+},
+"hora_sara_a_4_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "conception: male child yoga",
+"advisable": false,
+"needs": "conception-chart evaluator with child-sex rule",
+"traits": [
+{
+"key": "children_concerns",
+"tone": "~"
+}
+]
+},
+"hora_sara_a_4_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "conception: female child yoga",
+"advisable": false,
+"needs": "conception-chart evaluator with child-sex rule",
+"traits": [
+{
+"key": "more_daughters",
+"tone": "~"
+}
+]
+},
+"hora_sara_a_4_8": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "conception: twins by Mercury in dual lagna",
+"advisable": false,
+"needs": "conception-chart evaluator"
+},
+"hora_sara_a_4_9": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "conception: twins by Moon/Venus in even signs",
+"advisable": false,
+"needs": "conception-chart evaluator"
+},
+"hora_sara_a_4_10": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "conception: neuter child by Sun/Moon aspect",
+"advisable": false,
+"needs": "conception-chart evaluator"
+},
+"hora_sara_a_4_11": {
+"domain": "note",
+"reason": "gloss: conception yogas useless without virility; no chart condition",
+"advisable": false
+},
+"hora_sara_a_4_13": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "foetal growth by month lord",
+"advisable": false,
+"needs": "monthly foetus lords during pregnancy"
+},
+"hora_sara_a_4_14": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "delivery month by conception-lagna lord sign nature",
+"advisable": false,
+"needs": "conception chart"
+},
+"hora_sara_a_4_15": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "boy by odd lagna with male planets in pregnancy prashna",
+"advisable": false,
+"needs": "prashna pregnancy query"
+},
+"hora_sara_a_4_16": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "sex of child by querist gesture and female planets in prashna",
+"advisable": false,
+"needs": "querist gesture observation"
+},
+"hora_sara_a_4_17": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "delivery timing in pregnancy prashna",
+"advisable": false,
+"needs": "delivery timing by Moon transit through derived signs"
+},
+"hora_sara_a_4_18": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "strong 4th lord shows comfortable child in womb",
+"advisable": false,
+"needs": "pregnancy prashna"
+},
+"hora_sara_a_5_2": {
+"domain": "note",
+"reason": "houses 1-6 act directly, 7-12 indirectly; interpretive rule, no result",
+"advisable": true
+},
+"hora_sara_a_5_3": {
+"domain": "natal",
+"cond": {
+"strong": "Sun"
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Sun is father karaka; strong Sun read as father well"
+},
+"hora_sara_a_5_3#b": {
+"domain": "natal",
+"cond": {
+"strong": "Moon"
+},
+"traits": [
+{
+"key": "mother_wellbeing",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Moon is mother karaka; strong Moon read as mother well"
+},
+"hora_sara_a_5_4": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"with": [
+"Sun",
+"Saturn"
+]
+},
+{
+"with": [
+"Sun",
+"Mars"
+]
+},
+{
+"aspected_by": [
+"Sun",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Sun",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Sun joined/aspected/hemmed by malefics; Saturn/Mars taken as malefics; hemming not coded"
+},
+"hora_sara_a_5_5": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_sun": [
+"Saturn",
+6
+]
+},
+{
+"from_sun": [
+"Mars",
+8
+]
+},
+{
+"no_benefic_in": 1
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "malefics 6th and 8th (or 4th and 8th) from Sun with no benefic help; approximated, benefic-help not tested"
+},
+"hora_sara_a_5_7": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Mars",
+4
+]
+},
+{
+"in_navamsa": [
+"Mars",
+"Leo"
+]
+},
+{
+"not": {
+"aspected_by": [
+"Mars",
+"Jupiter"
+]
+}
+},
+{
+"not": {
+"aspected_by": [
+"Mars",
+"Venus"
+]
+}
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Mars in 4th or 9th in Leo/Capricorn/Aquarius navamsa unaspected by Jupiter/Venus; only 4th+Leo branch coded"
+},
+"hora_sara_a_5_8": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"malefic_in": 5
+},
+{
+"malefic_in": 9
+}
+]
+},
+{
+"no_benefic_in": 5
+},
+{
+"no_benefic_in": 9
+}
+]
+},
+"traits": [
+{
+"key": "mother_wellbeing",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "waning Moon not tested; malefics 5th/9th from Moon approximated by house"
+},
+"hora_sara_a_5_9": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_moon": [
+"Saturn",
+4
+]
+},
+{
+"from_moon": [
+"Mars",
+4
+]
+}
+]
+},
+"traits": [
+{
+"key": "parent_friction",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Saturn and Mars in a kendra from Moon in same navamsa: raised by two mothers; kendra approximated by 4th from Moon, same-navamsa not tested"
+},
+"hora_sara_a_5_10": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "birth in father or mother home by strength",
+"advisable": true,
+"needs": "Saturn/Mars/lagna lord strength comparison"
+},
+"hora_sara_a_5_11": {
+"domain": "natal",
+"cond": {
+"in_sign": [
+"Sun",
+"Aries"
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Sun in movable sign and navamsa not aspecting lagna: father away at birth; only Aries sample, needs movable-sign group",
+"needs": "movable-sign group and navamsa match"
+},
+"hora_sara_a_5_12": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"dignity": [
+"Jupiter",
+"debilitated"
+]
+},
+{
+"not_in_sign": [
+"Moon",
+"Aries"
+]
+}
+]
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Jupiter debilitated with Moon at sign junction and mixed benefics/malefics: dull or mute child; junction not coded"
+},
+"hora_sara_a_5_15": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "child of another father (paternity doubt)",
+"advisable": true,
+"needs": "Jupiter aspect to Moon/lagna and luminary exchange",
+"traits": [
+{
+"key": "birth_circumstances",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_5_16": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "moles/scars on limb by sign with benefics",
+"advisable": true,
+"needs": "Kalapurusha body-part mapping of signs",
+"traits": [
+{
+"key": "body_build",
+"tone": "~"
+}
+]
+},
+"hora_sara_a_5_19": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "birth at lagna junction: short life/stillbirth",
+"advisable": false,
+"needs": "lagna junction (sandhi) degree",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_5_20": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "gandanta birth harms family; if lives, royal",
+"advisable": false,
+"needs": "gandanta degree test",
+"traits": [
+{
+"key": "birth_circumstances",
+"tone": "~"
+}
+]
+},
+"hora_sara_a_5_21": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Sun",
+"Moon"
+]
+},
+{
+"malefic_in": 3
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "luminaries with malefics in malefic-owned 3rd: sickly, up to 3 years; coded loosely"
+},
+"hora_sara_a_5_22": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_with": [
+8,
+"Moon"
+]
+},
+{
+"lord_kendra": 8
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Moon with 8th lord in a kendra and a planet in the 8th: infant death; planet in 8th not tested"
+},
+"hora_sara_a_5_23": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_moon": [
+"Mars",
+7
+]
+},
+{
+"from_moon": [
+"Sun",
+7
+]
+},
+{
+"in_house": [
+"Rahu",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "death within ten days"
+},
+"hora_sara_a_5_24": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 4
+},
+{
+"malefic_in": 8
+},
+{
+"malefic_in": 2
+},
+{
+"malefic_in": 12
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "malefics in 4,8,2,12: sickness and death in 10 days; 22nd-drekkana branch skipped"
+},
+"hora_sara_a_5_25": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "infant life precarious",
+"advisable": false,
+"needs": "count of weak planets in 3/6/9/12 and lagna lord affliction",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_5_26": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "bad muhurta/Ketu rising with omens",
+"advisable": false,
+"needs": "birth muhurta and omen observation",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_5_27": {
+"domain": "note",
+"reason": "refers to unspecified Yavana adverse yogas; no condition stated",
+"advisable": false
+},
+"hora_sara_a_5_28": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "eclipse birth ominous",
+"advisable": false,
+"needs": "eclipse at birth and malefic count on lagna",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_5_29": {
+"domain": "natal",
+"cond": {
+"combust": "Moon"
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "lagna lord, Moon-sign lord and Moon navamsa lord all combust; coded only Moon combust, dispositor lords need combust-lord atom"
+},
+"hora_sara_a_5_30": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"in_house": [
+"Moon",
+5
+]
+},
+{
+"in_house": [
+"Moon",
+7
+]
+},
+{
+"in_house": [
+"Moon",
+8
+]
+},
+{
+"in_house": [
+"Moon",
+9
+]
+},
+{
+"in_house": [
+"Moon",
+12
+]
+}
+]
+},
+{
+"not": {
+"aspected_by": [
+"Moon",
+"Jupiter"
+]
+}
+},
+{
+"not": {
+"aspected_by": [
+"Moon",
+"Venus"
+]
+}
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Moon with only malefics, no benefics (approximated by absence of Jupiter/Venus aspect)"
+},
+"hora_sara_a_5_31": {
+"domain": "natal",
+"cond": {
+"lord_dusthana": 1
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "lagna lord and Moon dispositor in 6/8/12 or combust: death in year shown by sign; year not coded"
+},
+"hora_sara_a_5_32": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Moon",
+6
+]
+},
+{
+"in_house": [
+"Moon",
+8
+]
+}
+]
+},
+{
+"lord_in": [
+1,
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Moon in 6th/8th with lagna lord in lagna: short life; waning-Moon/day branch skipped"
+},
+"hora_sara_a_5_33": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "death in 7th year",
+"advisable": false,
+"needs": "marana pada (death-quarter) and waning Moon",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_5_34": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"weak": "Moon"
+},
+{
+"aspected_by": [
+"Moon",
+"Rahu"
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "weak Moon aspected by Rahu: life to 6th/8th year; lagna-lord-in-7th branch skipped"
+},
+"hora_sara_a_5_35": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_with": [
+1,
+"Rahu"
+]
+},
+{
+"lord_in": [
+1,
+7
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "lagna lord with Rahu in 7th: death in 21 units"
+},
+"hora_sara_a_5_36": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "death by poison or water",
+"advisable": false,
+"needs": "Sun+Moon longitude sum (sphuta) sign",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_5_37": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 8
+},
+{
+"lord_kendra": 1
+},
+{
+"no_benefic_in": 8
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "malefic in 8th, lagna lord in kendra with malefic, no benefic aspect: death in 7th year; kendra-with-malefic approximated"
+},
+"hora_sara_a_5_38": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Mercury",
+"Sun"
+]
+},
+{
+"aspected_by": [
+"Mercury",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Mercury with Sun aspected by benefics (Jupiter used): death in 11th year"
+},
+"hora_sara_a_5_40": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Moon at fateful degree with malefic: death of child and mother",
+"advisable": false,
+"needs": "fateful degree test on Moon",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_5_41": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_strong": 1
+},
+{
+"lord_kendra": 1
+}
+]
+},
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "strong lagna lord in kendra/trine overcomes infant-death yogas; cancellation rule"
+},
+"hora_sara_a_5_42": {
+"domain": "natal",
+"cond": {
+"benefic_in": 1
+},
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "strong benefic in a kendra not with 8th lord cancels arishta; coded loose (benefic in lagna), cancellation"
+},
+"hora_sara_a_5_43": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"strong": "Jupiter"
+},
+{
+"strong": "Venus"
+},
+{
+"strong": "Mercury"
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "strong planet in 1/4/10 not with Sun removes short-life yogas; Jupiter used as sample"
+},
+"hora_sara_a_5_44": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "all planets aspecting Moon or lagna cancels evil yogas",
+"advisable": false,
+"needs": "aspect count on Moon/lagna by all planets",
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+}
+]
+},
+"hora_sara_a_6_1": {
+"domain": "note",
+"reason": "general: arishta yogas apply to adults; running in evil planet period raises danger; no specific condition",
+"advisable": false
+},
+"hora_sara_a_6_2": {
+"domain": "natal",
+"cond": {
+"lord_with": [
+1,
+"Sun"
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "death in 20th year; benefic-aspect/kendra malefics not tested"
+},
+"hora_sara_a_6_3": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Sun",
+4
+]
+},
+{
+"in_house": [
+"Sun",
+7
+]
+},
+{
+"in_house": [
+"Sun",
+10
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"in_house": [
+"Saturn",
+4
+]
+},
+{
+"in_house": [
+"Saturn",
+7
+]
+},
+{
+"in_house": [
+"Saturn",
+10
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "end within 20 years or injury"
+},
+"hora_sara_a_6_4": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Jupiter",
+10
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Moon",
+5
+]
+},
+{
+"in_house": [
+"Moon",
+9
+]
+}
+]
+},
+{
+"with": [
+"Mars",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "movable lagna not tested; death in 20th year"
+},
+"hora_sara_a_6_5": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Moon",
+8
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Scorpio"
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "waning Moon not tested; short life, at most 25 if Saturn and Mars aspect"
+},
+"hora_sara_a_6_6": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 8
+},
+{
+"any": [
+{
+"in_house": [
+"Moon",
+6
+]
+},
+{
+"in_house": [
+"Moon",
+8
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "malefics 8th from Moon, weak benefics in 3/6/9/12: life at most 25; partly coded"
+},
+"hora_sara_a_6_7": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_kendra": 8
+},
+{
+"weak": "Moon"
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "8th lords from Moon and lagna in kendras: life not beyond 30; from-Moon lord not tested"
+},
+"hora_sara_a_6_8": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 2
+},
+{
+"malefic_in": 12
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+8
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Rahu",
+7
+]
+},
+{
+"in_house": [
+"Rahu",
+8
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "malefics 2 and 12 with Jupiter and Rahu in 7/8: life not above thirty"
+},
+"hora_sara_a_6_9": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+7
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Moon",
+6
+]
+},
+{
+"in_house": [
+"Moon",
+8
+]
+}
+]
+},
+{
+"with": [
+"Rahu",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "malefic with Sun in 7th, Rahu, Moon in 6/8: life 30"
+},
+"hora_sara_a_6_10": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Mars",
+5
+]
+},
+{
+"in_house": [
+"Saturn",
+5
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "waning Moon not tested: short life"
+},
+"hora_sara_a_6_11": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Sun",
+"Moon"
+]
+},
+{
+"with": [
+"Sun",
+"Rahu"
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "Sun and Moon with Rahu: death at 28; Jupiter 12th aggravates"
+},
+"hora_sara_a_6_12": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_with": [
+8,
+"Moon"
+]
+},
+{
+"lord_kendra": 8
+},
+{
+"malefic_in": 8
+},
+{
+"no_benefic_in": 1
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "planet in 8th; no benefics in kendras approximated by lagna; life 32"
+},
+"hora_sara_a_6_13": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"lord_kendra": 8
+},
+{
+"malefic_in": 8
+},
+{
+"lord_weak": 1
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "waning Moon not tested; life 30"
+},
+"hora_sara_a_6_14": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "end in 27th year by lord sphuta in kendra/8th with malefic",
+"advisable": false,
+"needs": "lagna-lord plus 8th-lord longitude sum (sphuta)",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_6_15": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_trikona": 8
+},
+{
+"lord_in": [
+1,
+8
+]
+},
+{
+"malefic_in": 8
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "lagna lord in 8th with malefics, 8th lord trine: life to 24"
+},
+"hora_sara_a_6_16": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"aspected_by": [
+"Jupiter",
+"Saturn"
+]
+},
+{
+"malefic_in": 1
+},
+{
+"malefic_in": 8
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Jupiter aspected by Saturn or with Rahu; life 22"
+},
+"hora_sara_a_6_17": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+1,
+1
+]
+},
+{
+"with": [
+"Sun",
+"Moon"
+]
+},
+{
+"in_house": [
+"Sun",
+4
+]
+},
+{
+"lord_kendra": 8
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Sun and Moon in 4th with malefics; end at 30"
+},
+"hora_sara_a_6_18": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_kendra": 8
+},
+{
+"lord_weak": 1
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "8th lord in kendra, weak lagna lord: life 30 or 32"
+},
+"hora_sara_a_6_19": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"weak": "Moon"
+},
+{
+"lord_weak": 1
+},
+{
+"lord_dusthana": 1
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Moon and lagna lord aspected by malefics in apoklimas: life 40; apoklima approximated by dusthana"
+},
+"hora_sara_a_6_20": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+4
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+10
+]
+}
+]
+},
+{
+"lord_dusthana": 1
+},
+{
+"night_birth": true
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "born before nightfall approximated by night_birth; life 36"
+},
+"hora_sara_a_6_21": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"dignity": [
+"Sun",
+"enemy"
+]
+},
+{
+"malefic_in": 2
+},
+{
+"malefic_in": 12
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "Sun in enemy-sign lagna hemmed by malefics: always sick, end at 36"
+},
+"hora_sara_a_6_22": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Moon",
+1
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "benefics outside kendras and Gulika muhurta not tested: life 36"
+},
+"hora_sara_a_6_23": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+8,
+1
+]
+},
+{
+"benefic_in": 8
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "fixed lagna not tested: life 40"
+},
+"hora_sara_a_6_24": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "lagna lord in 8th navamsa with 8th lord in lagna navamsa: life 50",
+"advisable": false,
+"needs": "navamsa house of lagna lord and 8th lord",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_6_25": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"no_benefic_in": 1
+},
+{
+"no_malefic_in": 1
+},
+{
+"malefic_in": 5
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "empty kendras, malefics in 5th: life 60"
+},
+"hora_sara_a_6_26": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_in": [
+1,
+12
+]
+},
+{
+"lord_weak": 1
+},
+{
+"not": {
+"in_house": [
+"Jupiter",
+1
+]
+}
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "life 60"
+},
+"hora_sara_a_6_27": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_kendra": 8
+},
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"with": [
+"Sun",
+"Saturn"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Sun",
+3
+]
+},
+{
+"in_house": [
+"Sun",
+6
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "life 44"
+},
+"hora_sara_a_6_28": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"vargottama": "Moon"
+},
+{
+"in_house": [
+"Moon",
+1
+]
+},
+{
+"any": [
+{
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+},
+{
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "life 48; weak benefics not tested"
+},
+"hora_sara_a_6_29": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "benefics in malefic signs and navamsas: medium life",
+"advisable": false,
+"needs": "benefic sign/navamsa nature test",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_6_30": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Moon",
+8
+]
+},
+{
+"in_house": [
+"Moon",
+12
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "dual lagna sign not tested; life 52"
+},
+"hora_sara_a_6_31": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"any": [
+{
+"in_sign": [
+"Sun",
+"Cancer"
+]
+},
+{
+"in_sign": [
+"Sun",
+"Scorpio"
+]
+}
+]
+},
+{
+"in_house": [
+"Moon",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "life 50; Jupiter outside kendras not tested"
+},
+"hora_sara_a_6_32": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 4
+},
+{
+"malefic_in": 8
+},
+{
+"no_benefic_in": 4
+},
+{
+"no_benefic_in": 8
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "medium life"
+},
+"hora_sara_a_6_33": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"malefic_in": 4
+},
+{
+"malefic_in": 10
+},
+{
+"in_house": [
+"Moon",
+12
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "medium life"
+},
+"hora_sara_a_6_34": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"navamsa_lord": [
+"Saturn",
+"Saturn"
+]
+},
+{
+"any": [
+{
+"lord_with": [
+8,
+"Moon"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "lagna lord in Saturn navamsa not coded; Moon with 8th lord in 6/8/12; life 58"
+},
+"hora_sara_a_6_35": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "all planets in 6,8,12: raja yoga and life 58",
+"advisable": false,
+"needs": "all planets in 6/8/12 count",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_6_36": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 6
+},
+{
+"malefic_in": 8
+},
+{
+"malefic_in": 12
+},
+{
+"no_benefic_in": 8
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "malefics counted from lagna lord not lagna; life 60"
+},
+"hora_sara_a_6_37": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"combust": "Moon"
+},
+{
+"not": {
+"in_house": [
+"Jupiter",
+1
+]
+}
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "lagna and Moon-sign lords combust or in 7/8; life 65"
+},
+"hora_sara_a_6_38": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+1
+]
+},
+{
+"in_house": [
+"Mars",
+1
+]
+},
+{
+"in_house": [
+"Saturn",
+1
+]
+},
+{
+"weak": "Jupiter"
+},
+{
+"any": [
+{
+"in_house": [
+"Moon",
+5
+]
+},
+{
+"in_house": [
+"Moon",
+12
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "life 70"
+},
+"hora_sara_a_6_39": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "4+ planets in 1-4 long life wise wealthy; 5-8 life 60; 9-12 short",
+"advisable": true,
+"needs": "planet count by house group",
+"traits": [
+{
+"key": "long_life",
+"tone": "~"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+]
+},
+"hora_sara_a_6_40": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "life 80 or 60 by house nature",
+"advisable": true,
+"needs": "malefic/benefic house nature test",
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+}
+]
+},
+"hora_sara_a_6_41": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Moon",
+4
+]
+},
+{
+"lord_in": [
+1,
+11
+]
+},
+{
+"any": [
+{
+"benefic_in": 10
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "strong lagna lord; life 80"
+},
+"hora_sara_a_6_42": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_navamsa": [
+"Sun",
+"Sagittarius"
+]
+},
+{
+"in_navamsa": [
+"Mars",
+"Sagittarius"
+]
+},
+{
+"in_navamsa": [
+"Saturn",
+"Sagittarius"
+]
+}
+]
+},
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Sun Mars Saturn in kendras in Sagittarius/Pisces navamsa; only Sagittarius coded; life 85"
+},
+"hora_sara_a_6_43": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_strong": 1
+},
+{
+"no_malefic_in": 1
+}
+]
+},
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "malefics in malefic houses, benefics in benefic houses; approximated"
+},
+"hora_sara_a_6_45": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"no_malefic_in": 1
+},
+{
+"no_malefic_in": 4
+},
+{
+"no_malefic_in": 7
+},
+{
+"no_malefic_in": 10
+},
+{
+"no_malefic_in": 5
+},
+{
+"no_malefic_in": 9
+},
+{
+"no_malefic_in": 8
+},
+{
+"lord_kendra": 1
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 1.5,
+"note": "life 100 disease-free"
+},
+"hora_sara_a_6_46": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "long life, weapons and kingdom",
+"advisable": true,
+"needs": "navamsa modality (movable/fixed/dual) groups",
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+]
+},
+"hora_sara_a_6_47": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "100 years disease-free",
+"advisable": true,
+"needs": "odd/even navamsa and amsa tests",
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+}
+]
+},
+"hora_sara_a_6_48": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lord_kendra": 8
+},
+{
+"malefic_in": 8
+},
+{
+"malefic_in": 12
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "8th lord stronger than lagna lord not tested; short or medium life with hardship"
+},
+"hora_sara_a_6_49": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Mercury",
+"Jupiter"
+]
+},
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"in_house": [
+"Saturn",
+9
+]
+}
+]
+},
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "lives a yuga with tonics (exaggeration)"
+},
+"hora_sara_a_6_50": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+},
+{
+"with": [
+"Mercury",
+"Saturn"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+6
+]
+},
+{
+"in_house": [
+"Jupiter",
+8
+]
+},
+{
+"in_house": [
+"Jupiter",
+12
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "same navamsa not tested; lives 2000 years (mythic)"
+},
+"hora_sara_a_6_51": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "ascetic from boyhood, lives a yuga, writes shastras",
+"advisable": true,
+"needs": "all-planets navamsa group test",
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+},
+{
+"key": "spiritual_seeker",
+"tone": "+"
+}
+]
+},
+"hora_sara_a_6_52": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "lives a yuga with wealth",
+"advisable": true,
+"needs": "navamsa-of-Saturn test",
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+]
+},
+"hora_sara_a_6_53": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Mars",
+9
+]
+},
+{
+"lord_in": [
+9,
+9
+]
+},
+{
+"any": [
+{
+"in_navamsa": [
+"Moon",
+"Scorpio"
+]
+},
+{
+"in_navamsa": [
+"Moon",
+"Aries"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+},
+{
+"key": "wise",
+"tone": "+"
+},
+{
+"key": "writing_skill",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Muni yoga; aspect by Mars on 9th lord approximated by Mars in 9th"
+},
+"hora_sara_a_6_54": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"paksha": "shukla"
+},
+{
+"any": [
+{
+"in_house": [
+"Moon",
+11
+]
+},
+{
+"in_house": [
+"Moon",
+1
+]
+}
+]
+},
+{
+"in_house": [
+"Saturn",
+9
+]
+}
+]
+},
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "countless years (mythic)"
+},
+"hora_sara_a_6_55": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Saturn",
+"Jupiter"
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Saturn",
+2
+]
+},
+{
+"in_house": [
+"Saturn",
+9
+]
+},
+{
+"in_house": [
+"Saturn",
+10
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Sun",
+1
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Mercury",
+1
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "liked by sages, long life"
+},
+"hora_sara_a_6_56": {
+"domain": "note",
+"reason": "praise of the above long-life yogas: sage-like control, caves, divine medicines; no new condition",
+"advisable": false
+},
+"hora_sara_a_6_57": {
+"domain": "note",
+"reason": "caution that these are Yavana yogas to be judged within dasa; no condition",
+"advisable": false
+},
+"hora_sara_a_7_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "longevity share from arc of deep debilitation times full years",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "deductions for combustion enemy sign etc left to guru",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "malefic/benefic house reductions (12th..7th) of longevity share",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "enemy sign, combust, war, node-range reductions",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "lagna years = navamsas passed; quarter adjustments",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_8": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "exact longevity from exaltation-debilitation distance with lagna strength",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_9": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "amsayu: longitude in signs x108/12 remainder",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_10": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "amsayu multipliers (double own, treble retro/exalt, halve fall)",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "which method (amsayu/pindayu/naisargika) by strongest of lagna/Sun/Moon",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_12": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "jeevasarma arc-from-fall formula",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_13": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "jeevasarma exceptions and lagna adjustments",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_14": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "jeevasarma reduction to a seventh",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_15": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "ashtakavarga trinal reduction",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_16": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "ashtakavarga ekadhipatya reduction",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_18": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "shodhya pinda longevity x7/27",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_19": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "ashtakavarga pinda reductions and 324/365",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_20": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "ashtakavarga best longevity method when Moon angular",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_21": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "sum BAV reduce cap 12 factor x7/27",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_22": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "sharing longevity among planets by BAV dasa years",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_23": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "fallback to exaltation-debilitation method when conjunctions confuse",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_24": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "Manittha: use samudaya ashtakavarga when Moon in kendra with planet",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_25": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "all planets in one non-kendra house: ayurdaya cannot be estimated",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_7_26": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "extreme lives not fixed by dasa; malefics in 6/8/12 short, benefics long",
+"advisable": false,
+"needs": "ayurdaya (longevity span) calculator"
+},
+"hora_sara_a_8_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "which dasa runs first (Hora Sara dasa order)",
+"advisable": true,
+"needs": "dasa order by strongest of lagna/Sun/Moon then kendras"
+},
+"hora_sara_a_8_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "three life stages governed by lagna, Sun, Moon by strength",
+"advisable": true,
+"needs": "lagna/Sun/Moon life-stage dasas"
+},
+"hora_sara_a_8_3": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"strong": "Moon"
+},
+{
+"not": {
+"aspected_by": [
+"Moon",
+"Saturn"
+]
+}
+},
+{
+"not": {
+"aspected_by": [
+"Moon",
+"Mars"
+]
+}
+}
+]
+},
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Moon dispositor exalted/friend/own, Moon shows lagna lord qualities; dispositor test not coded"
+},
+"hora_sara_a_8_4": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"benefic_in": 3
+},
+{
+"benefic_in": 6
+},
+{
+"benefic_in": 11
+}
+]
+},
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "benefics in 3,6,11 happy early life; malefic branch (late-life spouse, money, children) split into #b"
+},
+"hora_sara_a_8_4#b": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"malefic_in": 3
+},
+{
+"malefic_in": 6
+},
+{
+"malefic_in": 11
+}
+]
+},
+"traits": [
+{
+"key": "late_bloomer",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "malefics in 3/6/11: spouse, money, children in second half of life"
+},
+"hora_sara_a_8_5": {
+"domain": "note",
+"reason": "dasa starting point disputed; learn from teacher",
+"advisable": true
+},
+"hora_sara_a_8_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "descending dasa fades, ascending full results",
+"advisable": true,
+"needs": "arohi/avarohi (rising/falling) dasa state of planet vs exaltation"
+},
+"hora_sara_a_8_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "mixed results when exalted in one division and debilitated in another",
+"advisable": true,
+"needs": "per-varga dignity comparison"
+},
+"hora_sara_a_8_8": {
+"domain": "note",
+"reason": "Sun gives vitality to dasas, Moon renews; star planets under luminaries; interpretive",
+"advisable": true
+},
+"hora_sara_a_8_10": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "bad-placed planet still gives results if it has power; hostile sign may give kingdom",
+"advisable": true,
+"needs": "dasa strength override"
+},
+"hora_sara_a_8_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "planet in Sun hora full results; Moon hora dream-like",
+"advisable": true,
+"needs": "hora of planet (Sun hora / Moon hora)"
+},
+"hora_sara_a_8_12": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "planet in lagna/exaltation/own sign/drekkana gives fully good dasa; navamsa mixed",
+"advisable": true,
+"needs": "generic any-planet dignity in dasa"
+},
+"hora_sara_a_8_13": {
+"domain": "period",
+"cond": {
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "start of a dasa (Moon in Cancer): harmed by a woman, cattle harm; Mars-sign branch: landlord harm"
+},
+"hora_sara_a_8_14": {
+"domain": "period",
+"cond": {
+"any": [
+{
+"in_sign": [
+"Moon",
+"Gemini"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Virgo"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Pisces"
+]
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "enjoys_comforts",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Moon in Mercury sign at dasa start: learning, friends; in Jupiter sign: comforts, home, respect; dasa-start Moon placement"
+},
+"hora_sara_a_8_15": {
+"domain": "period",
+"cond": {
+"any": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Capricorn"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+}
+]
+},
+"traits": [
+{
+"key": "enjoys_good_food",
+"tone": "+"
+},
+{
+"key": "enjoys_comforts",
+"tone": "+"
+},
+{
+"key": "service_work",
+"tone": "~"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Moon in Venus sign at dasa start: food drink comforts, also loss; Saturn sign: pleasure via spouse, menial work"
+},
+"hora_sara_a_8_16": {
+"domain": "period",
+"cond": {
+"in_sign": [
+"Moon",
+"Leo"
+]
+},
+"traits": [
+{
+"key": "harsh_speech",
+"tone": "-"
+},
+{
+"key": "quarrelsome",
+"tone": "-"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "Moon in Leo at dasa start: forests, hurting others, quarrels with spouse and son"
+},
+"hora_sara_a_8_17": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "dasa lord in friend sign, exaltation, upachaya, trine or 7th gives good results",
+"advisable": true,
+"needs": "dasa lord placement at dasa start (generic dasa lord)",
+"traits": [
+{
+"key": "successful",
+"tone": "+"
+}
+]
+},
+"hora_sara_a_8_18": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "bad Moon spoils even exalted dasa lord",
+"advisable": true,
+"needs": "Moon placement at dasa start overriding dasa lord",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_8_19": {
+"domain": "note",
+"reason": "closing advice to weigh all rules before predicting",
+"advisable": true
+},
+"hora_sara_a_9_4": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Sun"
+},
+{
+"dignity": [
+"Sun",
+"exalted"
+]
+}
+]
+},
+"traits": [
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "authority_friction",
+"tone": "-"
+},
+{
+"key": "inheritance",
+"tone": "+"
+},
+{
+"key": "well_liked",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"hora_sara_a_9_5": {
+"domain": "period",
+"cond": {
+"dasha": "Sun"
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "sibling_friction",
+"tone": "-"
+},
+{
+"key": "relatives_friction",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Sun past exaltation (just after exaltation point): belly/head trouble, quarrels with own people, animal danger; position past exaltation not coded"
+},
+"hora_sara_a_9_11": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Sun"
+},
+{
+"dignity": [
+"Sun",
+"debilitated"
+]
+}
+]
+},
+"traits": [
+{
+"key": "property_loss",
+"tone": "-"
+},
+{
+"key": "children_concerns",
+"tone": "-"
+},
+{
+"key": "lives_abroad",
+"tone": "-"
+},
+{
+"key": "debts",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "loss of farming, children, friends, wealth, spouse; abroad; fear of thieves and fire"
+},
+"hora_sara_a_9_12": {
+"domain": "period",
+"cond": {
+"dasha": "Sun"
+},
+"traits": [
+{
+"key": "favoured_by_authority",
+"tone": "+"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "questionable_means",
+"tone": "~"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Sun past fall: wealth from rulers, spouse enmity, gain by cheating; past-fall position not coded"
+},
+"hora_sara_a_9_19": {
+"domain": "note",
+"reason": "dasa results lapse if death combinations exist; overriding rule",
+"advisable": false
+},
+"hora_sara_a_9_20": {
+"domain": "note",
+"reason": "dasa results vary with parents deeds; weigh all yogas",
+"advisable": true
+},
+"hora_sara_a_9_21": {
+"domain": "period",
+"cond": {
+"dasha": "Sun"
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "first dasa Sun bad for parents brings paralysis; lagna dasa grief, Moon dasa blocks learning; first-dasa and parents-affliction not coded"
+},
+"hora_sara_a_10_2": {
+"domain": "period",
+"cond": {
+"dasha": "Moon"
+},
+"traits": [
+{
+"key": "successful",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "three arohi Moon dasas all-round success; avarohi destruction; arohi state not coded"
+},
+"hora_sara_a_10_5": {
+"domain": "period",
+"cond": {
+"dasha": "Moon"
+},
+"traits": [
+{
+"key": "low_energy",
+"tone": "-"
+},
+{
+"key": "relatives_friction",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Moon dasa also: physical strength, disliked by kin, sleepy, lazy"
+},
+"hora_sara_a_10_7": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Moon"
+},
+{
+"dignity": [
+"Moon",
+"exalted"
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+},
+{
+"key": "spouse_influence",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"hora_sara_a_10_8": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Moon"
+},
+{
+"dignity": [
+"Moon",
+"moolatrikona"
+]
+}
+]
+},
+"traits": [
+{
+"key": "lives_abroad",
+"tone": "~"
+},
+{
+"key": "gains_from_property",
+"tone": "+"
+},
+{
+"key": "relatives_friction",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"hora_sara_a_10_9": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Moon"
+},
+{
+"all": [
+{
+"in_sign": [
+"Moon",
+"Taurus"
+]
+},
+{
+"degree_range": [
+"Moon",
+10,
+20
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "respected",
+"tone": "+"
+},
+{
+"key": "happy_marriage",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"hora_sara_a_10_16": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Moon"
+},
+{
+"dignity": [
+"Moon",
+"debilitated"
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "low_mood",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"hora_sara_a_10_17": {
+"domain": "period",
+"cond": {
+"dasha": "Moon"
+},
+"traits": [
+{
+"key": "limited_wealth",
+"tone": "-"
+},
+{
+"key": "business_minded",
+"tone": "~"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Moon just past fall: lords a woman of small means, trade money, genital illness, paralysis; past-fall not coded"
+},
+"hora_sara_a_10_21": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Moon"
+},
+{
+"vargottama": "Moon"
+}
+]
+},
+"traits": [
+{
+"key": "parent_friction",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "losses_through_authority",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "as given in translation (enmity with powerful man, teeth/eye/ear trouble, deserted by spouse and sons); text says vargottama Moon"
+},
+"hora_sara_a_10_24": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Moon"
+},
+{
+"vargottama": "Moon"
+}
+]
+},
+"traits": [
+{
+"key": "leadership",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0,
+"note": "wishes of previous sign mature; chief of his people"
+},
+"hora_sara_a_10_26": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Moon"
+},
+{
+"in_house": [
+"Moon",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "limited_wealth",
+"tone": "-"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "waning Moon not tested; diseases and poverty through spouse"
+},
+"hora_sara_a_10_28": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Moon"
+},
+{
+"combust": "Moon"
+}
+]
+},
+"traits": [
+{
+"key": "low_status",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "wary_of_water",
+"tone": "-"
+},
+{
+"key": "lives_abroad",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "loss of position or exile, ruin, jaundice, water danger"
+},
+"hora_sara_a_10_29": {
+"domain": "period",
+"cond": {
+"dasha": "Moon"
+},
+"traits": [
+{
+"key": "relatives_friction",
+"tone": "~"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "sixth dasa of life Moon: waning harms own people, full gives wealth; dasa ordinal not coded"
+},
+"hora_sara_a_11_2": {
+"domain": "period",
+"cond": {
+"dasha": "Mars"
+},
+"traits": [
+{
+"key": "successful",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Mars dasa medium results as if exalted whether facing up or down, retro or direct"
+},
+"hora_sara_a_11_4": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Mars"
+},
+{
+"dignity": [
+"Mars",
+"moolatrikona"
+]
+}
+]
+},
+"traits": [
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "passionate",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "good_spouse",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"hora_sara_a_11_9": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Mars"
+},
+{
+"in_sign": [
+"Mars",
+"Cancer"
+]
+}
+]
+},
+"traits": [
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "overcomes_rivals",
+"tone": "+"
+},
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Mars just past fall in Cancer: rare virtues, anal trouble, elephants/horses wealth"
+},
+"hora_sara_a_11_15": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Mars"
+},
+{
+"all": [
+{
+"dignity": [
+"Mars",
+"exalted"
+]
+},
+{
+"degree_range": [
+"Mars",
+26,
+30
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "owns_vehicles",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "determined",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.5,
+"note": "deep exaltation point read as degrees 26-30 of Capricorn (assumption); vehicles, kingdom, jewels"
+},
+"hora_sara_a_11_16": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Mars"
+},
+{
+"in_sign": [
+"Mars",
+"Capricorn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "hardworking",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "helpful",
+"tone": "+"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Mars in Capricorn past deep exaltation: hard work, danger from reptiles/weapons, helps the downtrodden"
+},
+"hora_sara_a_11_19": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Mars"
+},
+{
+"all": [
+{
+"in_navamsa": [
+"Mars",
+"Aries"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Aries"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "strong_constitution",
+"tone": "+"
+},
+{
+"key": "courageous",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 0.5,
+"note": "Mars same sign and navamsa (vargottama); house gives double; army fame"
+},
+"hora_sara_a_11_20": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Mars"
+},
+{
+"navamsa_dignity": [
+"Mars",
+"debilitated"
+]
+}
+]
+},
+"traits": [
+{
+"key": "restless",
+"tone": "-"
+},
+{
+"key": "unsteady_friendships",
+"tone": "-"
+}
+],
+"advisable": true,
+"weight": 1.0,
+"note": "wanders unhappy, good results burnt"
+},
+"hora_sara_a_11_21": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Mars"
+},
+{
+"combust": "Mars"
+}
+]
+},
+"traits": [
+{
+"key": "worrier",
+"tone": "-"
+},
+{
+"key": "intense",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0,
+"note": "worried by every trouble, bent on destruction"
+},
+"hora_sara_a_11_23": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Mars"
+},
+{
+"any": [
+{
+"dignity": [
+"Mars",
+"exalted"
+]
+},
+{
+"in_house": [
+"Mars",
+10
+]
+},
+{
+"in_house": [
+"Mars",
+11
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "overcomes_rivals",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "upward-facing Mars not coded"
+},
+"hora_sara_a_12_10": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Mercury"
+},
+{
+"dignity": [
+"Mercury",
+"exalted"
+]
+}
+]
+},
+"traits": [
+{
+"key": "wise",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "writing_skill",
+"tone": "+"
+},
+{
+"key": "political_skill",
+"tone": "+"
+},
+{
+"key": "overcomes_rivals",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"hora_sara_a_12_11": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Mercury"
+},
+{
+"dignity": [
+"Mercury",
+"moolatrikona"
+]
+}
+]
+},
+"traits": [
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "lives_abroad",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"hora_sara_a_12_12": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Mercury"
+},
+{
+"dignity": [
+"Mercury",
+"own"
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "relatives_friction",
+"tone": "-"
+},
+{
+"key": "limited_wealth",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "as translated (limb defect, enmity with own people, loss of pleasures and wealth); translation uncertain"
+},
+"hora_sara_a_12_19": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Mercury"
+},
+{
+"dignity": [
+"Mercury",
+"debilitated"
+]
+}
+]
+},
+"traits": [
+{
+"key": "worrier",
+"tone": "-"
+},
+{
+"key": "low_energy",
+"tone": "-"
+},
+{
+"key": "limited_wealth",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "depends_on_others",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"hora_sara_a_12_21": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Mercury"
+},
+{
+"combust": "Mercury"
+}
+]
+},
+"traits": [
+{
+"key": "property_loss",
+"tone": "-"
+},
+{
+"key": "low_mood",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"hora_sara_a_12_22": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Mercury"
+},
+{
+"vargottama": "Mercury"
+}
+]
+},
+"traits": [
+{
+"key": "ups_and_downs",
+"tone": "~"
+}
+],
+"advisable": true,
+"weight": 1.0,
+"note": "always a mixture of good and bad, two or three fold"
+},
+"hora_sara_a_13_5": {
+"domain": "note",
+"reason": "judge Jupiter dasa by sign; pointer to sign rules",
+"advisable": true
+},
+"hora_sara_a_13_9": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Jupiter"
+},
+{
+"dignity": [
+"Jupiter",
+"exalted"
+]
+}
+]
+},
+"traits": [
+{
+"key": "successful",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "enjoys_comforts",
+"tone": "+"
+},
+{
+"key": "respected",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"hora_sara_a_13_10": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Jupiter"
+},
+{
+"in_sign": [
+"Jupiter",
+"Cancer"
+]
+}
+]
+},
+"traits": [
+{
+"key": "restless",
+"tone": "-"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "parent_friction",
+"tone": "-"
+},
+{
+"key": "property_loss",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Jupiter past deep exaltation: roaming, difficult spouse, grief over parents, sells ancestral property"
+},
+"hora_sara_a_13_15": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Jupiter"
+},
+{
+"dignity": [
+"Jupiter",
+"moolatrikona"
+]
+}
+]
+},
+"traits": [
+{
+"key": "respected",
+"tone": "+"
+},
+{
+"key": "wise",
+"tone": "+"
+},
+{
+"key": "public_service",
+"tone": "+"
+},
+{
+"key": "gains_through_women",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"hora_sara_a_13_17": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Jupiter"
+},
+{
+"all": [
+{
+"dignity": [
+"Jupiter",
+"debilitated"
+]
+},
+{
+"degree_range": [
+"Jupiter",
+0,
+5
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "relatives_friction",
+"tone": "-"
+},
+{
+"key": "works_for_others",
+"tone": "-"
+},
+{
+"key": "limited_wealth",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "deep debilitation read as first degrees of Capricorn (assumption)"
+},
+"hora_sara_a_13_21": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Jupiter"
+},
+{
+"vargottama": "Jupiter"
+}
+]
+},
+"traits": [
+{
+"key": "respected",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "happy_family",
+"tone": "+"
+},
+{
+"key": "plain_looks",
+"tone": "~"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"hora_sara_a_13_22": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Jupiter"
+},
+{
+"combust": "Jupiter"
+}
+]
+},
+"traits": [
+{
+"key": "ups_and_downs",
+"tone": "~"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "combust: grief and joy equal; fall/enemy-sign branch (loss of children, spouse, wealth, illness) in #b"
+},
+"hora_sara_a_13_22#b": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Jupiter"
+},
+{
+"any": [
+{
+"dignity": [
+"Jupiter",
+"debilitated"
+]
+},
+{
+"dignity": [
+"Jupiter",
+"enemy"
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "limited_wealth",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"hora_sara_a_14_5": {
+"domain": "note",
+"reason": "judge Venus dasa by sign after checking inimical/fallen sign or navamsa",
+"advisable": true
+},
+"hora_sara_a_14_12": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Venus"
+},
+{
+"vargottama": "Venus"
+}
+]
+},
+"traits": [
+{
+"key": "authority_friction",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "limited_wealth",
+"tone": "-"
+},
+{
+"key": "restless",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "as translated: troubled by rulers and thieves, unhealthy, begging, roams"
+},
+"hora_sara_a_14_20": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Venus"
+},
+{
+"all": [
+{
+"any": [
+{
+"dignity": [
+"Venus",
+"exalted"
+]
+},
+{
+"in_house": [
+"Venus",
+12
+]
+},
+{
+"in_house": [
+"Venus",
+10
+]
+},
+{
+"in_house": [
+"Venus",
+11
+]
+}
+]
+},
+{
+"not": {
+"with": [
+"Venus",
+"Saturn"
+]
+}
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "wise",
+"tone": "+"
+},
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "free of malefic company: only Saturn excluded"
+},
+"hora_sara_a_15_6": {
+"domain": "period",
+"cond": {
+"dasha": "Saturn"
+},
+"traits": [
+{
+"key": "low_status",
+"tone": "-"
+},
+{
+"key": "hardworking",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Saturn just past fall: grain from farming, grief from fall in position; past-fall not coded"
+},
+"hora_sara_a_15_11": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Saturn"
+},
+{
+"dignity": [
+"Saturn",
+"exalted"
+]
+}
+]
+},
+"traits": [
+{
+"key": "wise",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "respected",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"advisable": true,
+"weight": 1.0
+},
+"hora_sara_a_15_15": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Saturn"
+},
+{
+"dignity": [
+"Saturn",
+"moolatrikona"
+]
+}
+]
+},
+"traits": [
+{
+"key": "enjoys_comforts",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+},
+{
+"key": "wise",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"hora_sara_a_15_17": {
+"domain": "period",
+"cond": {
+"all": [
+{
+"dasha": "Saturn"
+},
+{
+"combust": "Saturn"
+}
+]
+},
+"traits": [
+{
+"key": "discontented",
+"tone": "-"
+},
+{
+"key": "questionable_means",
+"tone": "~"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "worrier",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 1.0
+},
+"hora_sara_a_15_18": {
+"domain": "note",
+"reason": "use the stronger of sign or amsa placement; equal gives balanced; method of judging",
+"advisable": true
+},
+"hora_sara_a_15_19": {
+"domain": "note",
+"reason": "advice to understand the native before predicting",
+"advisable": true
+},
+"hora_sara_a_16_1": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "mixed-nature planet dasa: weak home/happiness/money, lives in others houses, respected learned",
+"advisable": true,
+"needs": "mixed-nature planet classification",
+"traits": [
+{
+"key": "home_needs_care",
+"tone": "-"
+},
+{
+"key": "limited_wealth",
+"tone": "-"
+},
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "respected",
+"tone": "+"
+}
+]
+},
+"hora_sara_a_16_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "retrograde planet dasa: prestige valour wealth; good sign/navamsa and not 6/8: own kingdom",
+"advisable": true,
+"needs": "retrograde dasa lord generic",
+"traits": [
+{
+"key": "respected",
+"tone": "+"
+},
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+]
+},
+"hora_sara_a_16_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "bad acts, reviled by kin, lives abroad, dependent",
+"advisable": false,
+"needs": "retrograde dasa lord in fall/enemy sign",
+"traits": [
+{
+"key": "poor_conduct",
+"tone": "-"
+},
+{
+"key": "relatives_friction",
+"tone": "-"
+},
+{
+"key": "lives_abroad",
+"tone": "-"
+},
+{
+"key": "depends_on_others",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_16_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "2 years extreme grief in Rahu sub-period; separation and illness",
+"advisable": false,
+"needs": "Rahu hemmed by malefics, sub/sub-sub lord enmity",
+"traits": [
+{
+"key": "low_mood",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_16_5": {
+"domain": "period",
+"cond": {
+"dasha": "Rahu"
+},
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "benefic joined with Rahu gives bad results; end of dasa illness, grief, displacement; benefic-conjunction not coded"
+},
+"hora_sara_a_16_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "wandering, exile, loss of position, insults",
+"advisable": false,
+"needs": "dasa lord enmity to lagna lord or Moon-sign lord",
+"traits": [
+{
+"key": "restless",
+"tone": "-"
+},
+{
+"key": "low_status",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_16_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "bad dasa results despite benefic nature",
+"advisable": true,
+"needs": "dasa lord placement generic (benefic in hostile/fall sign or 6/12)",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_16_10": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "death at end of dasa of killer planet",
+"advisable": false,
+"needs": "dasa timing of death (lagna lord or 8th planet)",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_16_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "karaka planets and 9th-10th lord kendra yoga give good results",
+"advisable": true,
+"needs": "karaka planet relation (kendra/11th from another)",
+"traits": [
+{
+"key": "successful",
+"tone": "+"
+}
+]
+},
+"hora_sara_a_16_12": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "karaka makes chief of community; dasa fulfils wishes",
+"advisable": true,
+"needs": "karaka planet dasa",
+"traits": [
+{
+"key": "leadership",
+"tone": "+"
+},
+{
+"key": "wishes_fulfilled",
+"tone": "+"
+}
+]
+},
+"hora_sara_a_16_14": {
+"domain": "period",
+"cond": {
+"dasha": "Moon"
+},
+"traits": [
+{
+"key": "study_obstacles",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "dasa lord in malefic navamsa hinders boyhood education; any dasa lord, navamsa nature not coded"
+},
+"hora_sara_a_16_15": {
+"domain": "method",
+"maps_to": "engine/yoga_registry.py",
+"status": "built",
+"topic": "Pancha Mahapurusha yoga set (Ruchaka Bhadra Hamsa Malavya Sasa)",
+"advisable": true
+},
+"hora_sara_a_16_16": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"all": [
+{
+"any": [
+{
+"in_sign": [
+"Jupiter",
+"Cancer"
+]
+},
+{
+"in_sign": [
+"Jupiter",
+"Sagittarius"
+]
+},
+{
+"in_sign": [
+"Jupiter",
+"Pisces"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Jupiter",
+1
+]
+},
+{
+"in_house": [
+"Jupiter",
+4
+]
+},
+{
+"in_house": [
+"Jupiter",
+7
+]
+},
+{
+"in_house": [
+"Jupiter",
+10
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"any": [
+{
+"in_sign": [
+"Venus",
+"Taurus"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Libra"
+]
+},
+{
+"in_sign": [
+"Venus",
+"Pisces"
+]
+}
+]
+},
+{
+"any": [
+{
+"in_house": [
+"Venus",
+1
+]
+},
+{
+"in_house": [
+"Venus",
+4
+]
+},
+{
+"in_house": [
+"Venus",
+7
+]
+},
+{
+"in_house": [
+"Venus",
+10
+]
+}
+]
+}
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "virtuous",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "Hamsa/Malavya as sample of the Mahapurusha yogas; elephants/horses/jewels, king of kings"
+},
+"hora_sara_a_16_17": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "weak planets give only sons and money, not kingdom",
+"advisable": true,
+"needs": "weak Sun, Moon, and planets generic",
+"traits": [
+{
+"key": "wealthy",
+"tone": "~"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+}
+]
+},
+"hora_sara_a_16_18": {
+"domain": "note",
+"reason": "superior yogas give happiness, adverse only bad; general",
+"advisable": true
+},
+"hora_sara_a_16_19": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "things begun in dasa of fallen planet do not mature",
+"advisable": true,
+"needs": "start-of-work in dasa of a fallen planet",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_16_20": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "debilitated 6th/8th lord from lagna lord brings harm",
+"advisable": false,
+"needs": "6th/8th from lagna-lord house lord dasa; text incomplete",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_16_21": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"malefic_in": 6
+},
+{
+"malefic_in": 8
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"advisable": false,
+"weight": 0.5,
+"note": "malefic in 6th or 8th unaspected by well-placed planets: death through disease or travel; non-aspect not tested"
+},
+"hora_sara_a_16_23": {
+"domain": "note",
+"reason": "body lustre shows results and inner qualities; observation of person, no chart condition",
+"advisable": false
+},
+"hora_sara_a_16_29": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "weak planet results unreal",
+"advisable": true,
+"needs": "weak planet results as dreams, Mahapurusha from weak planets",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+]
+},
+"hora_sara_a_16_30": {
+"domain": "note",
+"reason": "advice to weigh appearance, community, qualities, family, country and age before predicting",
+"advisable": false
+},
+"hora_sara_a_10_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "not_built",
+"topic": "all planets in lunar half of signs: good results",
+"advisable": true,
+"needs": "lunar-half (Moon-lord side) of zodiac test for all planets",
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+]
 }
 }
 }

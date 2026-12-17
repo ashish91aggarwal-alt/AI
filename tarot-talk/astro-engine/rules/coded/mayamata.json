@@ -1380,6 +1380,2333 @@
 "status": "reference",
 "topic": "images of deities",
 "data": "Chapter 36 gives forms and proportions of images (Brahma, Vishnu, Shiva's forms, Ganesha, Surya, dikpalas and others) and the eye-opening rite; iconography, not relevant to householders."
+},
+"mayamata_2_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "site tests: colour, smell, taste, shape, direction, sound, touch; mark limits",
+"advisable": true
+},
+"mayamata_2_5": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"varna": "brahmin",
+"shape": "square",
+"colour": "white",
+"slope": "north",
+"taste": "astringent-sweet",
+"tree": "udumbara"
+},
+"effect": "good",
+"advisable": false,
+"weight": 0.5,
+"note": "brahmin site; happiness"
+},
+"mayamata_2_6": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"varna": "kshatriya",
+"length_over_width": "1/8",
+"colour": "red",
+"slope": "east",
+"taste": "bitter",
+"tree": "ashvattha"
+},
+"effect": "good",
+"advisable": false,
+"weight": 0.5,
+"note": "ruler site; all wealth"
+},
+"mayamata_2_7": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"varna": "vaishya",
+"length_over_width": "1/6",
+"colour": "yellow",
+"slope": "east",
+"taste": "sour",
+"tree": "plaksha"
+},
+"effect": "good",
+"advisable": false,
+"weight": 0.5,
+"note": "vaishya site; good fortune"
+},
+"mayamata_2_8": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"varna": "shudra",
+"length_over_width": "1/4",
+"colour": "black",
+"slope": "east",
+"taste": "pungent",
+"tree": "nyagrodha"
+},
+"effect": "good",
+"advisable": false,
+"weight": 0.5,
+"note": "shudra site; wealth and grain"
+},
+"mayamata_2_9": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "who may take which site (varna rule)",
+"advisable": false
+},
+"mayamata_3_1": {
+"domain": "vastu",
+"element": "plot",
+"cond": {
+"shape": "regular or rectangular",
+"high": [
+"S",
+"W"
+],
+"low": [
+"N",
+"E"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_3_2": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"sounds": [
+"horse",
+"elephant",
+"flute",
+"vina",
+"water",
+"drum"
+],
+"scents": [
+"punnaga",
+"jasmine",
+"lotus",
+"grain",
+"patala"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 0.5,
+"note": "omen-like sensory test"
+},
+"mayamata_3_3": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"smell": "cattle",
+"colour": "one",
+"texture": "compact smooth",
+"fertile": true
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_3_4": {
+"domain": "vastu",
+"element": "tree",
+"cond": {
+"trees": [
+"bilva",
+"neem",
+"nirgundi",
+"pindita",
+"saptaparna",
+"mango"
+],
+"site_level": true
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_3_5": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"colour": [
+"white",
+"red",
+"yellow",
+"dove-dark"
+],
+"tastes": "all six"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_3_6": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"water_flow": "clockwise (W to E or S to N)"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_3_7": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"water_at": "about a man's height when dug"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_3_8": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"free_of": [
+"skulls",
+"stones",
+"worms",
+"anthills",
+"bones",
+"holes",
+"charcoal",
+"roots",
+"spikes",
+"rubble",
+"old wells",
+"wood",
+"gravel",
+"ashes",
+"husk"
+],
+"sand": "fine"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_3_9": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"smell": [
+"curd",
+"ghee",
+"honey",
+"oil",
+"blood",
+"corpse",
+"fish",
+"birds"
+]
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_3_10": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"adjacent": [
+"assembly hall",
+"sacred tree shrine",
+"royal palace",
+"temple"
+]
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_3_11": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"shape": [
+"thorny trees",
+"round",
+"triangular",
+"irregular",
+"vajra many-angled",
+"tortoise-back"
+]
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_3_12": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"shadow_of": [
+"outcaste dwelling",
+"tanner house"
+]
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0
+},
+"mayamata_3_13": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"road": [
+"junction of 1-4 roads",
+"no clear access road"
+]
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_3_14": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"shape": [
+"sunk in middle",
+"panava drum",
+"bird",
+"muraja drum",
+"fish"
+],
+"big_trees": "at four corners"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_3_15": {
+"domain": "vastu",
+"element": "tree",
+"cond": {
+"village shrine-tree": true,
+"sala at corners": true,
+"snake lair": true,
+"mixed-tree garden": true
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_3_16": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"types": [
+"cremation ground",
+"hermitage",
+"saline",
+"worm-ridden",
+"monkey/boar/snake/axe/winnow/mortar/conch/stake/cat/chameleon/lizard shaped"
+]
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_3_17": {
+"domain": "vastu",
+"element": "entry",
+"cond": {
+"many ways in": true,
+"road running into plot": true
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_3_18": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"built_on_rejected_land": true
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0,
+"note": "great faults even if unknowing"
+},
+"mayamata_3_19": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"summary": "one-colour soil, six tastes, horse/elephant sounds, cow smell, no stones/husk/bones, high S and W, water running east"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_4_2": {
+"domain": "remedy",
+"target": {
+"condition": "before building: ploughing and sowing the site"
+},
+"steps": [
+{
+"text": "Plough the site, sow all seed mixed with cow dung and wait till it sprouts and bears fruit.",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": false
+},
+"mayamata_4_3": {
+"domain": "remedy",
+"target": {
+"condition": "before building: purifying land with cattle"
+},
+"steps": [
+{
+"text": "Keep cows with bulls and calves on the plot so their walking, breath, dung and urine purify it; then sprinkle holy water.",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": false
+},
+"mayamata_4_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "test pit: square pit one hasta deep at centre aligned to directions",
+"advisable": true
+},
+"mayamata_4_6": {
+"domain": "remedy",
+"target": {
+"condition": "test pit worship"
+},
+"steps": [
+{
+"text": "After worshipping the pit, at nightfall fill it with water mixed with sandal paste, rice and gems.",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": false
+},
+"mayamata_4_8": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"test_pit": "some water left at dawn"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_4_9": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"test_pit": "muddy or dry at dawn"
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0
+},
+"mayamata_4_10": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"refill_test": "soil left over best; just fills middling; short poor"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_4_11": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"test_pit_water_turns": "clockwise"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_5_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "unit by object: hasta for houses, vitasti for vehicles and beds, angula, yava",
+"advisable": true
+},
+"mayamata_6_1": {
+"domain": "remedy",
+"target": {
+"condition": "fixing directions by gnomon"
+},
+"steps": [
+{
+"text": "Find the directions with a gnomon at sunrise in the Sun northward course, bright fortnight, on a good day and star, with clear sky.",
+"kind": "ritual",
+"cost": "free"
+}
+],
+"advisable": true
+},
+"mayamata_6_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "levelling the gnomon spot with water",
+"advisable": true
+},
+"mayamata_6_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "gnomon woods: danta, sandal, khadira, kadara, shami, teak, tinduka",
+"advisable": true
+},
+"mayamata_6_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "method: circle of twice gnomon length; shadow tips give west-east line; fish figure gives north-south",
+"advisable": true
+},
+"mayamata_6_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "measuring cord: 8 dandas; palm, ketaka, cotton, kusha or banyan bark",
+"advisable": true
+},
+"mayamata_6_8": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "cord thickness by varna",
+"advisable": false
+},
+"mayamata_6_9": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "pegs: khadira, madhuka etc 11-21 angulas; sthapati holds peg left, strikes eight times",
+"advisable": true
+},
+"mayamata_6_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "first cord for a house near garbha point south side",
+"advisable": true
+},
+"mayamata_6_12": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "cords for settlements starting north-west; centre cords named trisutra, dhana, dhanya, sukha",
+"advisable": true
+},
+"mayamata_6_13": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "digging for offerings around the centre; verse unclear",
+"advisable": true
+},
+"mayamata_7_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "larger vastu grids: each deity gains a cell per grid until Indrakanta",
+"advisable": true
+},
+"mayamata_7_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "64-cell Manduka grid for all works; 64 and 81 cell grids",
+"advisable": true
+},
+"mayamata_7_16": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"vastu_purusha_limbs": "do not press with pillars, walls or other parts"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_7_17": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"pressed_limb": "owner suffers disease in the same limb"
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0
+},
+"mayamata_8_1": {
+"domain": "remedy",
+"target": {
+"condition": "vastu offerings (bali)"
+},
+"steps": [
+{
+"text": "Make offerings to each grid deity in its own cell, in order starting from Brahma, each with its own food.",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": true
+},
+"mayamata_8_14": {
+"domain": "remedy",
+"target": {
+"condition": "carrier of the offerings"
+},
+"steps": [
+{
+"text": "A maiden or courtesan purified by nyasa carries the offerings.",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": false
+},
+"mayamata_8_16": {
+"domain": "remedy",
+"target": {
+"condition": "after the offerings"
+},
+"steps": [
+{
+"text": "After satisfying the deities take leave of them so layout can begin; remember Brahma and outer deities places for temples and doors.",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": true
+},
+"mayamata_9_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "ayadi adjustment: add or remove dandas so measure avoids clash with aya, vyaya, star, yoni, age, tithi, weekday, owner name/star",
+"advisable": true
+},
+"mayamata_9_5": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"yoni": [
+"Dhvaja",
+"Simha",
+"Vrisha",
+"Gaja"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_9_7": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"aya_vs_vyaya": "aya more than vyaya"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0,
+"note": "more vyaya brings loss and trouble"
+},
+"mayamata_9_8": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "village grades by brahmin households; single brahmin village kutika",
+"advisable": false
+},
+"mayamata_9_10": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"centre (navel)": "never cut by street or wall"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_9_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "doors, drains and side doors by grid cell (Bhallata, Mahendra, Grihakshata, Pushpadanta gates; Vitatha, Jayanta, Sugriva, Mukhya drains)",
+"advisable": true
+},
+"mayamata_9_12": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"village": "ringed by moat and rampart; on south bank of river"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_9_13": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "temples and quarters of each deity, varna and trade in village grid",
+"advisable": false
+},
+"mayamata_9_14": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "facing of village temples: Shiva east/west, Vishnu any, Mothers north, Sun temple door west",
+"advisable": true
+},
+"mayamata_9_15": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "village house widths 3,5,7,9 dandas; named house types",
+"advisable": true
+},
+"mayamata_9_16": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "outer settlements; cremation ground 500 dandas north-east",
+"advisable": false
+},
+"mayamata_9_17": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"misplaced": [
+"tanneries",
+"cremation grounds",
+"tanks",
+"temples",
+"stores",
+"roads"
+]
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0
+},
+"mayamata_9_18": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"neglect": [
+"empty temples and markets",
+"garbage heaps",
+"filth on roads"
+]
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_9_19": {
+"domain": "remedy",
+"target": {
+"condition": "village foundation deposit"
+},
+"steps": [
+{
+"text": "Place a foundation deposit (earth, roots, grain in iron, metals, gems in copper box) with offerings at the centre; without it the village fails.",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"advisable": false
+},
+"mayamata_11_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "height classes: Shantika, Paushtika, Jayada, Adbhuta, Sarvakamika",
+"advisable": true
+},
+"mayamata_11_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "how to measure height: width outside pillars; height from base to finial",
+"advisable": true
+},
+"mayamata_11_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "storeys by rank (gods 12; brahmins 9-10; kings 5-11; vaishyas/shudras 3-4)",
+"advisable": false
+},
+"mayamata_11_5": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"height_over_hastas": 100,
+"width_over_hastas": 70
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_12_1": {
+"domain": "remedy",
+"target": {
+"condition": "foundation deposit (garbha)"
+},
+"steps": [
+{
+"text": "Lay a deposit holding every prescribed item; one lacking items or none brings misfortune.",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": false
+},
+"mayamata_12_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "deposit pit: as deep as base is high, square, lined, filled with water; earths and eight grains clockwise from NE",
+"advisable": true
+},
+"mayamata_12_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "deposit casket: copper, 3-26 angulas, 25 or 9 compartments",
+"advisable": false
+},
+"mayamata_12_4": {
+"domain": "remedy",
+"target": {
+"condition": "day before deposit"
+},
+"steps": [
+{
+"text": "The day before, scent and decorate the spot, clean the casket with panchagavya, draw the grid on rice, worship deities, set five pots of scented water.",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": false
+},
+"mayamata_12_5": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "deposit contents: metals, gems, herbs, scents on set cells",
+"advisable": false
+},
+"mayamata_12_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house deposits by varna: emblems in gold, silver, copper or iron",
+"advisable": false
+},
+"mayamata_12_8": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "mixed houses combine general and class deposits",
+"advisable": true
+},
+"mayamata_12_9": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"deposit_at": "right side of door on Pushpadanta, Bhallata, Mahendra or Grihakshata cell"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_12_10": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "room deposits by use: kitchen, store, treasury, bedroom symbols",
+"advisable": true
+},
+"mayamata_12_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "halls and pavilions deposit under southern corner pillar, second pillar or right door pillar; dance halls get instruments",
+"advisable": true
+},
+"mayamata_12_12": {
+"domain": "remedy",
+"target": {
+"condition": "pregnant wife and house deposit"
+},
+"steps": [
+{
+"text": "If the owner wife is pregnant, the owner should not lay the house deposit.",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"advisable": true
+},
+"mayamata_12_13": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"casket": "right of door or owner's room, face inward; centre face outward"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_12_15": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "deposit for wells, tanks, dams: gold fish, frog, crab, snake, swan in a pot, pit north or east",
+"advisable": false
+},
+"mayamata_12_16": {
+"domain": "remedy",
+"target": {
+"condition": "laying deposit and first bricks"
+},
+"steps": [
+{
+"text": "Lay the deposit at night on a good muhurta and the four first bricks by day with earth, roots, grain, metals, gems, herbs, scents, seeds.",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": true
+},
+"mayamata_12_18": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"first_brick": "under NE pillar then clockwise from SE; pit not deeper than 2/5 width"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_12_19": {
+"domain": "remedy",
+"target": {
+"condition": "sequence of the deposit rite"
+},
+"steps": [
+{
+"text": "On a good day and hora lay casket items by day, earth, roots and eight grains at night, offer bali, then set the deposit in the water of the pit at door and pillar bases.",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": false
+},
+"mayamata_15_3": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"pillars": "set against rules"
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0
+},
+"mayamata_15_4": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"stone pillars": "temples only, not human houses"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_15_5": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"pillars": "odd number in human houses; temples even or odd"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_15_6": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"measuring_line": "correct from outside, inside or middle of pillars and walls"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_15_7": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"timber": "dense glossy heartwood, straight, not too old or young, flawless"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_15_8": {
+"domain": "vastu",
+"element": "tree",
+"cond": {
+"source": "holy places, hills, forests, pilgrim spots"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_15_9": {
+"domain": "vastu",
+"element": "tree",
+"cond": {
+"pillar_woods": [
+"khadira",
+"sala",
+"madhuka",
+"rajadana",
+"shami",
+"tilaka",
+"neem",
+"asana",
+"shirisha",
+"tamala",
+"jackfruit",
+"saptaparna"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_15_10": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"stone": "one colour, firm, smooth, laid facing east or north"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_15_11": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"bricks": "dense, evenly fired, ringing, no cracks"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_15_12": {
+"domain": "vastu",
+"element": "tree",
+"cond": {
+"reject": [
+"near temples",
+"cut or wounded",
+"lightning or forest fire",
+"haunted ground",
+"by main roads",
+"used by birds"
+]
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_15_13": {
+"domain": "vastu",
+"element": "tree",
+"cond": {
+"reject": [
+"broken by wind or elephants",
+"dead",
+"shelter of outcastes"
+]
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0
+},
+"mayamata_15_14": {
+"domain": "vastu",
+"element": "tree",
+"cond": {
+"reject": [
+"intertwined",
+"termite-eaten",
+"creeper-choked",
+"nest-bearing",
+"out-of-season fruiting",
+"near cremation grounds or wells"
+]
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_15_15": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"stone": "temples and houses of brahmins, kings, ascetics not vaishyas or shudras"
+},
+"effect": "good",
+"advisable": false,
+"weight": 1.0
+},
+"mayamata_15_19": {
+"domain": "vastu",
+"element": "tree",
+"cond": {
+"sap_on_cutting": "flowing water or milky"
+},
+"effect": "good",
+"advisable": true,
+"weight": 0.5,
+"note": "omen of tree cutting: growth and children"
+},
+"mayamata_15_20": {
+"domain": "vastu",
+"element": "tree",
+"cond": {
+"sap_on_cutting": "red"
+},
+"effect": "bad",
+"advisable": false,
+"weight": 0.5,
+"note": "omen of death; abandon the tree"
+},
+"mayamata_15_21": {
+"domain": "vastu",
+"element": "tree",
+"cond": {
+"fall_sound": "lion, tiger, elephant good; weeping, laughing, screaming, humming bad",
+"falls_toward": "E or N good"
+},
+"effect": "good",
+"advisable": true,
+"weight": 0.5,
+"note": "omen of felling"
+},
+"mayamata_15_22": {
+"domain": "vastu",
+"element": "tree",
+"cond": {
+"falls": "root-first, caught on another tree, middle breaking, top breaking"
+},
+"effect": "bad",
+"advisable": false,
+"weight": 0.5,
+"note": "omen of felling"
+},
+"mayamata_15_23": {
+"domain": "remedy",
+"target": {
+"condition": "carrying timber"
+},
+"steps": [
+{
+"text": "Square and straighten the log, wrap the muhurta pillar in white cloth; carry by cart, for shudras on men shoulders.",
+"kind": "ritual",
+"cost": "free"
+}
+],
+"advisable": false
+},
+"mayamata_15_24": {
+"domain": "remedy",
+"target": {
+"condition": "seasoning timber"
+},
+"steps": [
+{
+"text": "Bring timber in through an auspicious gate, lay it on sand with tops east or north, guard till dry, leave unmoved for six months.",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"advisable": true
+},
+"mayamata_15_25": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "muhurta pillar woods and size by varna",
+"advisable": false
+},
+"mayamata_15_26": {
+"domain": "vastu",
+"element": "tree",
+"cond": {
+"not_for_houses": [
+"bilva",
+"palasha",
+"kutaja",
+"pilu",
+"lodhra",
+"kadamba",
+"parijata",
+"shirisha",
+"tamarind",
+"badara",
+"vakula",
+"agaru",
+"karpura"
+]
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_15_27": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "clay for bricks: use coppery-red soil, tread 40 times, mix with bark water",
+"advisable": false
+},
+"mayamata_15_28": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "making bricks: 4-8 angulas wide, twice as long; dry, fire evenly",
+"advisable": true
+},
+"mayamata_15_29": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"reused_or_forbidden_material": true
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_17_3": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"joints": "pillar end meets tenon end or tenon ends mid-pillar; mid-joint over mid-pillar"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0,
+"note": "ruin, illness, decline"
+},
+"mayamata_17_4": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"joints_nails_tenons": "on cells of direction, corner and door gods"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_17_5": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"tenon": "at centre or quarter point of timber",
+"correct": "left or right of centre line"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0,
+"note": "tenon at very middle brings quick loss"
+},
+"mayamata_17_6": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"joints": "reversed counter-joints or forbidden places"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0,
+"note": "loss of all wealth"
+},
+"mayamata_17_7": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"join": "old timber with new"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_17_8": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"joints": "proper"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_17_9": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"joint": "above Brahmasthana (house centre)"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_17_10": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"pillar": "on the Brahmasthana"
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0,
+"note": "destroys owner; beams passing over are no fault"
+},
+"mayamata_17_11": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"wood_genders": "male to male, female to female, neuter to neuter"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_26_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "hall length may exceed width by 1/4, 1/2, 3/4 or double; monasteries double or more",
+"advisable": true
+},
+"mayamata_26_6": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"single_wing": "E, S, W or N; S or W recommended for dwellings"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_26_7": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"L_house_wings": [
+"E+N",
+"E+S",
+"W+N"
+]
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0
+},
+"mayamata_26_8": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"L_house_wings": [
+"S",
+"W"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_26_9": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"three_wings": [
+"S+W+N (wealth)",
+"E+S+W (victory)"
+],
+"lacking_S_or_W": "every fault"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_26_10": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "L-shaped house for courtesans, winnow shape for harsh trades; close open sides with walls and doors",
+"advisable": true
+},
+"mayamata_26_12": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "four-wing houses square; main wing 2 of 6-9 parts; seven- and ten-wing for kings",
+"advisable": true
+},
+"mayamata_26_13": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"human_house": "odd number of hastas, pillars, beams"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_26_14": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"non-royal house": "door beside the middle, not central"
+},
+"effect": "good",
+"advisable": false,
+"weight": 1.0
+},
+"mayamata_26_15": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "deposit in wall or pillar pit; right of house centre or left of main wing",
+"advisable": true
+},
+"mayamata_26_16": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"on_central_axis_vamsha": true
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_26_23": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"house_star_agrees_with_owner_birth_star": true
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_26_25": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"room": "women's quarters",
+"zone": "NW-N (Vayu to Soma) or rear enclosure"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0,
+"note": "birth room and latrine in SW (Nirriti)"
+},
+"mayamata_26_26": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"room": "dining",
+"zone": "S (Yama)",
+"money_store": "N (Soma)",
+"granary": "SE (Agni)",
+"cooking": "Antariksha cell E of SE"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_26_27": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"room": "prayer",
+"zone": "NE (Isha)",
+"well": "NE",
+"bath": "N (Uditi)"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_26_28": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "doors and inner walls may follow the owner wish",
+"advisable": true
+},
+"mayamata_26_29": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"cowshed": "SE",
+"goats_sheep": "SW",
+"buffaloes": "NW",
+"horses_elephants": "NE",
+"vehicles": "left of door"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_26_30": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "rules hold for four classes; kings houses add three walls, rows and inner quarters",
+"advisable": true
+},
+"mayamata_27_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "compound wall: square, 6-9 hastas high, top a quarter thinner than base",
+"advisable": true
+},
+"mayamata_27_3": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "compound wall four gates with doors and gate-house; fence alternative",
+"advisable": true
+},
+"mayamata_27_5": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"house_in_compound": "three, two or one wing unlucky; four wings recommended"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_27_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "small measures for humble people, large for great",
+"advisable": false
+},
+"mayamata_27_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "laying out: boundary cord, grid cells, six cords, four vamshas, eight siras",
+"advisable": true
+},
+"mayamata_27_8": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"vital_points": "hit by pillars or walls"
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0,
+"note": "ruin of house and owner"
+},
+"mayamata_27_9": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "four wings named Annalaya, Dhanyalaya, Dhanalaya, Sukhalaya for E, S, W, N centre lines",
+"advisable": true
+},
+"mayamata_27_11": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "pillar count parity by class",
+"advisable": false
+},
+"mayamata_27_12": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "central altar 3 spans with Brahma seat; offerings three times a day",
+"advisable": false
+},
+"mayamata_27_14": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "pillar woods by class",
+"advisable": false
+},
+"mayamata_27_15": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "pavilion passage 3 to 6 hastas wide",
+"advisable": true
+},
+"mayamata_27_16": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "wing centres shifted right of centre lines by 12, 9, 7, 5 angulas",
+"advisable": true
+},
+"mayamata_27_17": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"room_doors": "open inward",
+"house_door": "open outward"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_27_18": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Sukhalaya (north comfort wing) cells and sizes",
+"advisable": false
+},
+"mayamata_27_19": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "common house proportions: pillar height equals wall height; spacing 1/3 or 1/5 of width",
+"advisable": true
+},
+"mayamata_27_20": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"wing": "north",
+"door": "Mahendra cell",
+"drain": "Mukhya cell"
+},
+"effect": "good",
+"advisable": false,
+"weight": 1.0,
+"note": "seat of wealth for brahmins"
+},
+"mayamata_27_21": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"wing": "east",
+"kitchen": "Mahendra/Arka/Satya/Bhrisha",
+"door": "Grihakshata",
+"drain": "Jayanta"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0,
+"note": "suits kings: treasury and vehicles"
+},
+"mayamata_27_22": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"wing": "south",
+"granary": "Grihakshata/Arka/Gandharva/Bhringaraja/Vivasvan",
+"door": "Pushpadanta",
+"drain": "Vitatha"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0,
+"note": "gives vaishyas wealth, grain, comfort"
+},
+"mayamata_27_23": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"wing": "west",
+"money_store": "Pushpadanta/Asura/Shosha/Varuna/Mitra",
+"door": "Bhallata",
+"drain": "Sugriva"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0,
+"note": "gives shudras wealth and grain"
+},
+"mayamata_27_24": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "upper parts: bracket, beam, joists, roof, cornice, fascia; big door on south (unclear)",
+"advisable": true
+},
+"mayamata_27_26": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"deposit_at": "right of main door on Pushpadanta, Bhallata, Mahendra or Grihakshata cell"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_27_27": {
+"domain": "remedy",
+"target": {
+"condition": "house muhurta pillar"
+},
+"steps": [
+{
+"text": "Over the deposit raise the muhurta pillar of khadira, madhuka or rajadana, buried 5 to 3 spans, top shaped like a lotus bud, worshipped by the household.",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": true
+},
+"mayamata_27_28": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"centre": "free of pillars; middle wall not meeting pillar middle"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_27_29": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "inner doors by wing: comfort wing SE, granary inner door NW",
+"advisable": true
+},
+"mayamata_27_30": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "deities in joined houses; no pillar at centre",
+"advisable": true
+},
+"mayamata_27_32": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "front verandah proportions",
+"advisable": true
+},
+"mayamata_27_33": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"owner_bed": "never along a vamsha (grid) line"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_27_34": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "owner apartment: paired pillars, place on every floor",
+"advisable": true
+},
+"mayamata_27_35": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"roof_ribs": "too few drain wealth; too many bring debt and bondage",
+"finials": "3 vaishya/shudra, 5 or 7 kings, 9 brahmins, 11 gods"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_27_36": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"stone": "pillars, floors or walls in human dwellings"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_27_37": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "floor and base height; central court lower than base",
+"advisable": true
+},
+"mayamata_27_38": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "other rooms follow the main building",
+"advisable": true
+},
+"mayamata_27_39": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"cooked_rice_and_salt_water_pots": "NE",
+"hearth": "Antariksha",
+"mortar": "Satya",
+"cooking": "Isha"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_27_41": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "hearth shapes by class",
+"advisable": false
+},
+"mayamata_27_42": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "number of finials 1,3,5,7,9,11",
+"advisable": false
+},
+"mayamata_27_43": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "rooms on grid cells: eating Aryaka/Indra/Savindra; study Vivasvan; birth room Sugriva etc.",
+"advisable": true
+},
+"mayamata_27_45": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Kayabhara house for rich vaishya: layout cells",
+"advisable": false
+},
+"mayamata_27_46": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Tulaniya house for rich shudra: layout cells",
+"advisable": false
+},
+"mayamata_27_47": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"roof_water": "falls all round outside the wall, or roof edge short of wall"
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0,
+"note": "end of line, loss of wealth"
+},
+"mayamata_27_48": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"height": "proportioned from width and length"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_27_49": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "house door size relative to pillar height",
+"advisable": true
+},
+"mayamata_27_50": {
+"domain": "remedy",
+"target": {
+"condition": "timing of wing construction"
+},
+"steps": [
+{
+"text": "Build the east wing when the rising Sun casts shadows, west in the afternoon, south tall and wide, north when light is soft.",
+"kind": "ritual",
+"cost": "free"
+}
+],
+"advisable": true
+},
+"mayamata_27_51": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"main_door": [
+"Rakshasa(Grihakshata)",
+"Pushpadanta",
+"Bhallata",
+"Mahendra"
+],
+"between": "wall and pillar"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0,
+"note": "increases wealth, family and cattle"
+},
+"mayamata_27_52": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"owner_room": "right",
+"wife_room": "left"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0,
+"note": "reverse keeps them unhappy"
+},
+"mayamata_27_53": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"plan_mixed": "centre, rooms, pillars, walls out of place"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0,
+"note": "loses all wealth"
+},
+"mayamata_27_54": {
+"domain": "remedy",
+"target": {
+"condition": "start month for each wing (solar month)"
+},
+"steps": [
+{
+"text": "Start the east wing with Sun in Aries or Taurus, granary in Cancer or Leo, money wing in Libra or Scorpio, comfort wing in Capricorn or Aquarius.",
+"kind": "ritual",
+"cost": "free"
+}
+],
+"advisable": true
+},
+"mayamata_27_55": {
+"domain": "remedy",
+"target": {
+"condition": "months to avoid building"
+},
+"steps": [
+{
+"text": "With Sun in Pisces, Gemini, Virgo or Sagittarius build no house in any direction; ignoring is said to bring death or loss of servants.",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"advisable": false
+},
+"mayamata_28_1": {
+"domain": "remedy",
+"target": {
+"condition": "entering the house"
+},
+"steps": [
+{
+"text": "Enter only once the house is finished; do not hurry into an unfinished house or delay long after completion.",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"advisable": false
+},
+"mayamata_28_2": {
+"domain": "remedy",
+"target": {
+"condition": "entry muhurta"
+},
+"steps": [
+{
+"text": "Enter on a good nakshatra, tithi, weekday, hora, muhurta, navamsha, karana and lagna.",
+"kind": "ritual",
+"cost": "free"
+}
+],
+"advisable": true
+},
+"mayamata_28_4": {
+"domain": "remedy",
+"target": {
+"condition": "night vigil before entry"
+},
+"steps": [
+{
+"text": "At night hold the preparatory rite in the NE; decorate with canopy, flags and cloth; the sthapati in white attends.",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": false
+},
+"mayamata_28_12": {
+"domain": "remedy",
+"target": {
+"condition": "after the entry rite"
+},
+"steps": [
+{
+"text": "The sthapati bows and leaves with tools and people; leftover offering food is put into water for the house deities.",
+"kind": "ritual",
+"cost": "free"
+}
+],
+"advisable": false
+},
+"mayamata_28_13": {
+"domain": "remedy",
+"target": {
+"condition": "cleansing before entry"
+},
+"steps": [
+{
+"text": "Clean the house, sprinkle water scented with kushtha, agaru and sandal and the pots gem-water, scatter puffed rice, set eight grains, wealth and gems.",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": false
+},
+"mayamata_28_19": {
+"domain": "remedy",
+"target": {
+"condition": "entry faults"
+},
+"steps": [
+{
+"text": "Do not enter without a deposit, without feeding brahmins and builders, or without the water-rite; do not enter unhappy.",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"advisable": false
+},
+"mayamata_30_2": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "door height twice width plus 6 or 9 angulas; small doors",
+"advisable": true
+},
+"mayamata_30_3": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"height_to_width": "exactly twice"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_30_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "temple door heights 7/8, 8/9, 9/10 of pillar",
+"advisable": true
+},
+"mayamata_30_6": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "door leaves: two for gods, brahmins, kings; one for others",
+"advisable": false
+},
+"mayamata_30_7": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "door leaf build: height, iron straps, socket and pivot",
+"advisable": true
+},
+"mayamata_30_8": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"leaf": "odd number of planks with no middle joint"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_30_9": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "battens and fittings; bolt on right leaf",
+"advisable": true
+},
+"mayamata_30_10": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"sound": "drum, elephant, lion, vina, flute good; groaning, screaming, humming bad"
+},
+"effect": "good",
+"advisable": true,
+"weight": 0.5,
+"note": "omen from door sound"
+},
+"mayamata_30_11": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"bolt": "too short or rubbing frame"
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0,
+"note": "loss of kin, rivals"
+},
+"mayamata_30_12": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"door": "opens or shuts by itself"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 0.5,
+"note": "omen: loss of kin and wealth"
+},
+"mayamata_30_13": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"in_front_of_door": [
+"tree",
+"post",
+"well",
+"road",
+"anthill",
+"ash heap"
+]
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_30_14": {
+"domain": "note",
+"reason": "royal door lore: brahmin killed by door leaf; king entering by great door lives long; omen/legend",
+"advisable": false
+},
+"mayamata_30_15": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "doors of gods, brahmins, kings may be central",
+"advisable": false
+},
+"mayamata_30_16": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"zone": [
+"E Mahendra",
+"S Rakshasa",
+"W Pushpadanta",
+"N Bhallata"
+],
+"other_places": "faulty"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_30_17": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"width": "too wide or narrow",
+"leaf": "stays where stopped, equal top and bottom"
+},
+"effect": "good",
+"advisable": true,
+"weight": 0.5,
+"note": "exact measure gives health"
+},
+"mayamata_30_18": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"drains": [
+"Jayanta",
+"Vitatha",
+"Sugriva",
+"Mukhya"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_30_19": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"side_doors": [
+"Parjanya",
+"Bhrisha",
+"Pusha",
+"Bhringaraja",
+"Dauvarika",
+"Shosha",
+"Naga",
+"Aditi"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_30_20": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "steps at the door; door frame set into ground; outer wall marks limit",
+"advisable": true
+},
+"mayamata_32_3": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"room": "bedroom",
+"bed_head": [
+"E",
+"S"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_32_4": {
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "bed legs by class",
+"advisable": false
+},
+"mayamata_32_6": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"puja_stand_wood": [
+"nyagrodha",
+"udumbara",
+"vata",
+"peepal",
+"bilva",
+"amalaka"
+]
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_35_2": {
+"domain": "remedy",
+"target": {
+"condition": "rebuilding a worn building"
+},
+"steps": [
+{
+"text": "Rebuild on the same site or elsewhere, not shifted into directions or corners; a building beyond repair is rebuilt from a new foundation deposit.",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"advisable": true
+},
+"mayamata_35_4": {
+"domain": "remedy",
+"target": {
+"condition": "repair material"
+},
+"steps": [
+{
+"text": "Use the same or better material in repairs, make it at least as large as before; old clay images go into water, wood into fire.",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"advisable": false
+},
+"mayamata_35_5": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"repair": "never smaller than before; extend all round or to north or east"
+},
+"effect": "good",
+"advisable": true,
+"weight": 1.0
+},
+"mayamata_35_6": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"extension": "toward south or west"
+},
+"effect": "bad",
+"advisable": false,
+"weight": 1.0,
+"note": "ruin of the building"
+},
+"mayamata_35_7": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"rebuild": "fewer upper storeys than before"
+},
+"effect": "bad",
+"advisable": true,
+"weight": 1.0
 }
 }
 }
