@@ -85,3 +85,11 @@
 - Green/teal grade: mask it to dark ground pixels (luma < 0.27), else blue-shaded skin turns sickly.
 - Name-reveal cartoons: first name on frame 1, then every 0.5 s; names in an arc above the crown (they do not fit beside the head); closed smiling eyes from the start.
 - Dings over music: bells at 0.7 with music at 0.4 read clearly; bells at 0.16 over full music were masked. `tarot-talk/previews/mix_calm.sh` does the riser start, dings and fade.
+
+## Quality notes (2026-12-17 previews DfUuxJfxLOn, DgqLu3CoT38)
+- Free stock that downloads from the cloud run: vidIQ `vidiq_find_broll` (1 credit per search) gives direct videos.pexels.com links; GBIF API (`mediaType=StillImage&license=CC0_1_0`) gives CC0 animal photos on inaturalist-open-data.s3.amazonaws.com. Openverse and Commons still return 429. Check the media item's own licence, and look at each clip: searches for "indian woman" often return non-Indian people.
+- Word montage: cut on round(beat*30) frames at 109 BPM (2 beats = 1.1 s); soft dark blur behind each word; headline above the heads, zoom the shot ~1.18 and crop from the top to make room.
+- 24/25 fps stock: `setpts=N/30/TB` plays it frame-for-frame at 30 fps with no duplicate-frame judder.
+- Sad animal face from a neutral photo: cv2.remap with small gaussian pushes (inner brows up, mouth corners down), then thin translucent tear lines and a drop that slides as a separate overlay.
+- A code-drawn phone or hand on a real photo reads as clip-art (overall score stuck at 3): use a photo cut-out for anything the subject holds.
+- colorbalance on a grey sky turns it purple; grade the upper sky and the lower clouds separately with a soft vertical mask.
