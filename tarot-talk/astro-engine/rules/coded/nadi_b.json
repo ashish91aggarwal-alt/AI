@@ -19704,6 +19704,6877 @@
 }
 ],
 "when": null
+},
+"nadi_b_60_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "planet exchange Venus-Jupiter; rules 7th from Moon; Rahu sign",
+"traits": [
+{
+"key": "mother_loss_child",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_60_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Jupiter alone on one side of Rahu-Ketu axis",
+"traits": [
+{
+"key": "restless",
+"tone": "-"
+},
+{
+"key": "study_obstacles",
+"tone": "-"
+},
+{
+"key": "lives_abroad",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_60_6": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Venus",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "mother_wellbeing",
+"tone": "~"
+},
+{
+"key": "gains_from_travel",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true
+},
+"nadi_b_60_8": {
+"domain": "transit",
+"cond": {
+"transit": "Rahu",
+"natal_planet": "Sun"
+},
+"traits": [
+{
+"key": "father_hardship",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_60_10": {
+"domain": "transit",
+"cond": {
+"transit": "Jupiter",
+"natal_planet": "Sun"
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_60_11": {
+"domain": "transit",
+"cond": {
+"transit": "Jupiter",
+"natal_planet": "Rahu"
+},
+"traits": [
+{
+"key": "study_obstacles",
+"tone": "-"
+},
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_60_12": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Rahu into Gemini aspected by natal Sun and Saturn",
+"traits": [
+{
+"key": "works_with_authority",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_60_13": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter passing natal Ketu (ordering of transit)",
+"traits": [
+{
+"key": "married",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_60_14": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter return to natal sign plus natal Moon aspect, age 36",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_60_15": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter over natal Mars and Venus together",
+"traits": [
+{
+"key": "owns_property",
+"tone": "+"
+},
+{
+"key": "happy_family",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_62_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "forest sign classification; Saturn+Mercury",
+"traits": [
+{
+"key": "communication_work",
+"tone": "+"
+},
+{
+"key": "owns_property",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_63_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "forest sign; empty 12th and 7th from Saturn; Jupiter in Taurus",
+"traits": [
+{
+"key": "modest_wealth",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_63_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "planets in 4 following signs from Mars; Jupiter 6th and Mercury 3rd from Saturn",
+"traits": [
+{
+"key": "hardworking",
+"tone": "+"
+},
+{
+"key": "limited_wealth",
+"tone": "-"
+},
+{
+"key": "business_minded",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_66_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Jupiter meets Saturn then Rahu in sequence; Venus with Ketu",
+"traits": [
+{
+"key": "good_spouse",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_67_7": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn meets Jupiter in sequence of rounds",
+"traits": [
+{
+"key": "career_changes",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_67_8": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "commercial sign classification for Jupiter",
+"traits": [
+{
+"key": "business_minded",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_67_10": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Sun",
+"Jupiter",
+5
+]
+},
+{
+"from_planet": [
+"Mercury",
+"Jupiter",
+5
+]
+},
+{
+"from_planet": [
+"Ketu",
+"Jupiter",
+5
+]
+}
+]
+},
+"traits": [
+{
+"key": "many_children",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_67_11": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn in signs Cancer-Leo with age window",
+"traits": [
+{
+"key": "owns_property",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_69_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "female planets after Sun, Venus+Ketu after Moon",
+"traits": [
+{
+"key": "father_hardship",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_69_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mars with 3 planets opposite, exchange Mars-Mercury",
+"traits": [
+{
+"key": "many_siblings",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true
+},
+"nadi_b_69_8": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Venus+Ketu opposing Jupiter, Saturn aspects Venus",
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"nadi_b_70_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "no planet in 2nd from Mercury; transit Mercury with Mars, Rahu",
+"traits": [
+{
+"key": "study_obstacles",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_70_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Venus 12th from Sun aspected by Moon, empty 2nd and 7th from Sun, Mars+Rahu+Moon after",
+"traits": [
+{
+"key": "father_fortunate",
+"tone": "-"
+},
+{
+"key": "service_work",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_71_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Sun",
+"Mercury"
+]
+},
+{
+"in_sign": [
+"Sun",
+"Gemini"
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_fortunate",
+"tone": "+"
+},
+{
+"key": "law_and_justice",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true
+},
+"nadi_b_74_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"dignity": [
+"Moon",
+"debilitated"
+]
+}
+]
+},
+"traits": [
+{
+"key": "close_to_siblings",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_74_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Venus sign in 2nd from Mercury+Mars, Moon 3rd",
+"traits": [
+{
+"key": "multiple_income",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_74_6": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"aspected_by": [
+"Jupiter",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_76_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Moon not 2nd/7th from Sun (negation of two house atoms)",
+"traits": [
+{
+"key": "parent_friction",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_76_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mars alone outside Rahu-Ketu axis",
+"traits": [
+{
+"key": "mother_worries",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_78_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "7th lord from Sun in 2nd, 5th lord from Sun in 7th (lords from Sun)",
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_78_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Mercury meets Rahu before Moon",
+"traits": [
+{
+"key": "study_obstacles",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_78_7": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Mars",
+"Rahu"
+]
+},
+{
+"from_planet": [
+"Mars",
+"Mercury",
+4
+]
+}
+]
+},
+"traits": [
+{
+"key": "business_minded",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_78_8": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn over sign aspected by natal Venus",
+"traits": [
+{
+"key": "money_making_skill",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_80_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Sun hemmed between Mars and Venus+Rahu",
+"traits": [
+{
+"key": "father_hardship",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_81_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "exchange Sun-Mars; Venus 12th from Sun; Moon between",
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_83_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Moon as 7th lord from Sun in dual sign",
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_84_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Sun+Mercury hemmed between Mars and Venus+Saturn",
+"traits": [
+{
+"key": "father_hardship",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_85_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Moon+Saturn 2nd from Mercury; Moon-Jupiter exchange with exalted Jupiter",
+"traits": [
+{
+"key": "study_obstacles",
+"tone": "-"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_85_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn over natal Jupiter second round",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_87_3": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Mercury",
+"Moon",
+2
+]
+},
+{
+"from_planet": [
+"Venus",
+"Moon",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"nadi_b_88_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "exchange Sun-Jupiter; Ketu 7th from Sun; Mercury+Venus 7th from Moon",
+"traits": [
+{
+"key": "technical_work",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_88_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn+Jupiter vs Moon+Venus+Mercury on opposite sides of node axis",
+"traits": [
+{
+"key": "family_fortune",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_89_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Mercury",
+"Venus"
+]
+},
+{
+"combust": "Mercury"
+},
+{
+"combust": "Venus"
+}
+]
+},
+"traits": [
+{
+"key": "study_obstacles",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_90_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Sun",
+"Ketu"
+]
+},
+{
+"in_sign": [
+"Sun",
+"Virgo"
+]
+},
+{
+"from_planet": [
+"Mercury",
+"Sun",
+2
+]
+},
+{
+"from_planet": [
+"Venus",
+"Sun",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_fortunate",
+"tone": "+"
+},
+{
+"key": "advisor",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_92_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Sun+Jupiter one side of axis; Saturn-Mars exchange with Rahu between",
+"traits": [
+{
+"key": "close_to_parents",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_93_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"with": [
+"Sun",
+"Mercury"
+]
+},
+{
+"in_sign": [
+"Sun",
+"Sagittarius"
+]
+}
+]
+},
+"traits": [
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "limited_intellect",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_93_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"from_sun": [
+"Mars",
+11
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "gains_through_spouse",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_93_4": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"from_planet": [
+"Saturn",
+"Venus",
+2
+]
+},
+{
+"from_planet": [
+"Rahu",
+"Venus",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "many_relationships",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"nadi_b_93_5": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_sun": [
+"Jupiter",
+10
+]
+}
+]
+},
+"traits": [
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "strategic",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_95_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Saturn",
+"Venus"
+]
+},
+{
+"dignity": [
+"Saturn",
+"debilitated"
+]
+},
+{
+"from_planet": [
+"Mars",
+"Saturn",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "money_making_skill",
+"tone": "+"
+},
+{
+"key": "musical",
+"tone": "+"
+},
+{
+"key": "finance_work",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_96_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "female chart; Rahu moving towards Mars in Sagittarius (sequence)",
+"traits": [
+{
+"key": "study_obstacles",
+"tone": "-"
+},
+{
+"key": "sibling_friction",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_96_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "male chart; Rahu moving towards Mars in Sagittarius",
+"traits": [
+{
+"key": "father_hardship",
+"tone": "-"
+},
+{
+"key": "mother_worries",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_98_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "2 signs behind Sun empty; Saturn Aries; Rahu+Moon Aquarius",
+"traits": [
+{
+"key": "father_fortunate",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_98_7": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Venus+Ketu; Rahu+Moon 5th from Jupiter; Venus 2nd from Sun",
+"traits": [
+{
+"key": "mother_wellbeing",
+"tone": "-"
+},
+{
+"key": "step_parent",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_98_8": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Sun",
+"Jupiter",
+10
+]
+},
+{
+"from_planet": [
+"Mars",
+"Jupiter",
+10
+]
+},
+{
+"from_planet": [
+"Mercury",
+"Jupiter",
+10
+]
+},
+{
+"from_planet": [
+"Venus",
+"Sun",
+2
+]
+},
+{
+"from_planet": [
+"Ketu",
+"Sun",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_fortunate",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "gains_from_travel",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_98_9": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Sun",
+"Mars"
+]
+},
+{
+"dignity": [
+"Mars",
+"debilitated"
+]
+}
+]
+},
+"traits": [
+{
+"key": "obstacles",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": true
+},
+"nadi_b_98_11": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Moon in anishtamsa with Rahu; Jupiter in Libra",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_99_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Sun with 3 planets in Taurus (count of planets)",
+"traits": [
+{
+"key": "father_fortunate",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_101_4": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"with": [
+"Jupiter",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "study_obstacles",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_101_6": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"with": [
+"Mercury",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "many_relationships",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"nadi_b_102_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Jupiter own sign with Moon; Rahu 2nd from them",
+"traits": [
+{
+"key": "strong_constitution",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": true
+},
+"nadi_b_102_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Sun+Mercury Pisces with empty adjacent signs",
+"traits": [
+{
+"key": "birth_circumstances",
+"tone": "-"
+},
+{
+"key": "father_wellbeing",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_104_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Moon",
+"Jupiter"
+]
+},
+{
+"with": [
+"Moon",
+"Rahu"
+]
+},
+{
+"in_sign": [
+"Moon",
+"Sagittarius"
+]
+}
+]
+},
+"traits": [
+{
+"key": "gains_from_travel",
+"tone": "+"
+},
+{
+"key": "has_support",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true
+},
+"nadi_b_105_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Rahu approaching natal Jupiter",
+"traits": [
+{
+"key": "hard_childhood",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_105_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Rahu over natal Sun with Mars",
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_105_4": {
+"domain": "note",
+"reason": "caste-labelled spouse description at marriage age; no stated condition",
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_107_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Mars",
+"Jupiter",
+12
+]
+},
+{
+"from_planet": [
+"Rahu",
+"Jupiter",
+12
+]
+},
+{
+"from_planet": [
+"Mars",
+"Venus",
+12
+]
+},
+{
+"from_planet": [
+"Rahu",
+"Venus",
+12
+]
+}
+]
+},
+"traits": [
+{
+"key": "name_detail",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_107_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter in Taurus with age window",
+"traits": [
+{
+"key": "father_fortunate",
+"tone": "+"
+},
+{
+"key": "owns_property",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_107_6": {
+"domain": "note",
+"reason": "reading method advice to an astrologer; no chart condition",
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_109_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_sun": [
+"Venus",
+2
+]
+},
+{
+"from_sun": [
+"Ketu",
+3
+]
+},
+{
+"from_sun": [
+"Saturn",
+4
+]
+}
+]
+},
+"traits": [
+{
+"key": "business_minded",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_113_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn over Sun then Rahu aspected by Jupiter",
+"traits": [
+{
+"key": "works_with_authority",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_114_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Jupiter Taurus; Ketu Aries; empty Gemini; Rahu Libra",
+"traits": [
+{
+"key": "name_detail",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_114_3": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_sun": [
+"Venus",
+2
+]
+},
+{
+"from_sun": [
+"Mercury",
+2
+]
+},
+{
+"from_sun": [
+"Mars",
+2
+]
+},
+{
+"from_planet": [
+"Venus",
+"Saturn",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_fortunate",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+},
+{
+"key": "owns_property",
+"tone": "+"
+},
+{
+"key": "gains_through_spouse",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_115_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Moon in Saturn sign exchanging with Saturn",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "spiritual_seeker",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_116_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Sun+Jupiter+Moon; 7th lord Mars with Venus Pisces; exchange Venus-Jupiter",
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_116_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn Virgo over Rahu aspected by Venus, Mars, Ketu",
+"traits": [
+{
+"key": "owns_property",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_116_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Moon-Venus link through Venus-Jupiter exchange",
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_117_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"with": [
+"Jupiter",
+"Venus"
+]
+},
+{
+"with": [
+"Jupiter",
+"Mars"
+]
+},
+{
+"dignity": [
+"Moon",
+"exalted"
+]
+}
+]
+},
+"traits": [
+{
+"key": "birth_circumstances",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_117_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Sun",
+"Jupiter",
+2
+]
+},
+{
+"no_benefic_in": 2
+},
+{
+"no_benefic_in": 3
+},
+{
+"no_benefic_in": 4
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"nadi_b_118_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter over natal Rahu beside Saturn+Mars",
+"traits": [
+{
+"key": "study_obstacles",
+"tone": "-"
+},
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_119_3": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_sun": [
+"Saturn",
+2
+]
+},
+{
+"from_sun": [
+"Venus",
+2
+]
+},
+{
+"from_sun": [
+"Mercury",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "business_minded",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_119_5": {
+"domain": "transit",
+"cond": {
+"transit": "Jupiter",
+"natal_planet": "Mars"
+},
+"traits": [
+{
+"key": "owns_property",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_120_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn second round over natal Sun sign, age window",
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_120_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Venus with 3 planets after it; Sun next",
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_120_9": {
+"domain": "transit",
+"cond": {
+"transit": "Saturn",
+"natal_planet": "Sun"
+},
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_120_10": {
+"domain": "transit",
+"cond": {
+"transit": "Saturn",
+"natal_planet": "Rahu"
+},
+"traits": [
+{
+"key": "works_for_others",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_120_11": {
+"domain": "transit",
+"cond": {
+"transit": "Saturn",
+"natal_planet": "Jupiter"
+},
+"traits": [
+{
+"key": "debts",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_120_12": {
+"domain": "transit",
+"cond": {
+"transit": "Saturn",
+"natal_planet": "Venus"
+},
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_121_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn meets Ketu then Venus; Venus in 6th",
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_122_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mercury aspecting its exaltation sign",
+"traits": [
+{
+"key": "modest_wealth",
+"tone": "~"
+},
+{
+"key": "gains_through_spouse",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_122_5": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Mars",
+"Venus",
+7
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "modest",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"nadi_b_124_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Sun",
+"Saturn",
+7
+]
+},
+{
+"from_planet": [
+"Venus",
+"Saturn",
+7
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"nadi_b_125_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn Sagittarius with empty 2nd, 12th, 7th; meets Rahu only",
+"traits": [
+{
+"key": "study_obstacles",
+"tone": "-"
+},
+{
+"key": "hardworking",
+"tone": "+"
+},
+{
+"key": "limited_wealth",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_125_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mercury near exaltation and exalted Jupiter behind Mars",
+"traits": [
+{
+"key": "siblings_count",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_126_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Mars",
+"Saturn",
+11
+]
+},
+{
+"empty_from": [
+"Saturn",
+12
+]
+}
+]
+},
+"traits": [
+{
+"key": "prominent_sibling",
+"tone": "+"
+},
+{
+"key": "high_expenses",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_126_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mercury, Ketu, Sun in signs after Venus",
+"traits": [
+{
+"key": "good_saver",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true
+},
+"nadi_b_127_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter in natal sign Cancer",
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_130_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Venus+Mars+Mercury Scorpio, Saturn+Moon next, Venus meets Saturn then Rahu",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_130_2": {
+"domain": "note",
+"reason": "wife description with no stated condition (as chart 130)",
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_130_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "empty signs between Saturn, Rahu, Jupiter",
+"traits": [
+{
+"key": "few_children",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_130_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn Libra under Jupiter aspect then Rahu in dual sign",
+"traits": [
+{
+"key": "service_work",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_130_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn natal Jupiter second round",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_130_7": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn in Scorpio natal cluster",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_130_10": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn natal sign second round",
+"traits": [
+{
+"key": "career_changes",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_131_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Jupiter midway between Rahu and Ketu",
+"traits": [
+{
+"key": "prominent_sibling",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true
+},
+"nadi_b_131_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "retrograde exalted Jupiter alone Cancer aspecting Sun; effective sign shift",
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_134_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "female chart; planetary war Mars vs Mercury under Rahu",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "family_fortune",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_134_8": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter Pisces age window",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_134_9": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter Virgo age window",
+"traits": [
+{
+"key": "close_to_siblings",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_134_10": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"not": {
+"female": true
+}
+}
+]
+},
+"traits": [
+{
+"key": "service_work",
+"tone": "~"
+},
+{
+"key": "fortunate",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_135_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "node axis between Jupiter and Saturn",
+"traits": [
+{
+"key": "hardworking",
+"tone": "+"
+},
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_135_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn return to natal sign aspected by natal Jupiter",
+"traits": [
+{
+"key": "finance_work",
+"tone": "+"
+},
+{
+"key": "lives_abroad",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_136_4": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Venus",
+"Mars",
+2
+]
+},
+{
+"from_planet": [
+"Jupiter",
+"Mars",
+3
+]
+},
+{
+"from_planet": [
+"Ketu",
+"Mars",
+4
+]
+}
+]
+},
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_137_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn+Rahu with empty sides; Moon+Mercury+Jupiter 6th from Saturn",
+"traits": [
+{
+"key": "quarrelsome",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_138_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"aspected_by": [
+"Sun",
+"Saturn"
+]
+},
+{
+"from_planet": [
+"Venus",
+"Sun",
+12
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"nadi_b_138_3": {
+"domain": "note",
+"reason": "past-life curse narrative; no chart condition stated beyond chart 138",
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_139_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Jupiter+Mars+Ketu in Leo; debilitated Venus 2nd from Jupiter",
+"traits": [
+{
+"key": "name_detail",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_139_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn meets Venus, Sun, Rahu in sequence",
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_139_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "exchange Sun-Mars; Mars Leo; debilitated Venus Virgo",
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_142_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Jupiter",
+"Ketu"
+]
+},
+{
+"in_sign": [
+"Jupiter",
+"Leo"
+]
+}
+]
+},
+"traits": [
+{
+"key": "name_detail",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_142_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Jupiter+Ketu+Mars with 4 empty signs each side",
+"traits": [
+{
+"key": "restless",
+"tone": "-"
+},
+{
+"key": "hard_childhood",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_142_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn Aquarius second round with exalted Venus",
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "marriage_timing",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_142_6": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Sun",
+"Saturn",
+3
+]
+},
+{
+"from_planet": [
+"Venus",
+"Saturn",
+3
+]
+},
+{
+"from_planet": [
+"Mercury",
+"Saturn",
+3
+]
+}
+]
+},
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "business_minded",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_146_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Venus leaves Capricorn and meets Ketu (sequence)",
+"traits": [
+{
+"key": "more_daughters",
+"tone": "~"
+},
+{
+"key": "many_children",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_146_8": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Moon over Sun+Mercury+Mars then Saturn+Rahu",
+"traits": [
+{
+"key": "owns_vehicles",
+"tone": "+"
+},
+{
+"key": "owns_property",
+"tone": "+"
+},
+{
+"key": "multiple_income",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_149_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_sign": [
+"Moon",
+"Cancer"
+]
+},
+{
+"from_planet": [
+"Ketu",
+"Venus",
+7
+]
+}
+]
+},
+"traits": [
+{
+"key": "more_daughters",
+"tone": "~"
+},
+{
+"key": "children_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_150_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter meeting Saturn+Rahu+Venus then Sun+Mars+Mercury",
+"traits": [
+{
+"key": "service_work",
+"tone": "+"
+},
+{
+"key": "beauty_luxury_work",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_150_4": {
+"domain": "note",
+"reason": "wife health note tied to chart 150; no new condition",
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_150_5": {
+"domain": "note",
+"reason": "caste-worded statement; not coded as a condition",
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_151_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn meets Sun+Mars in Pisces aspected by Jupiter; Mercury+Saturn+Venus Aquarius",
+"traits": [
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "technical_work",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_152_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Jupiter strengthened by exchange",
+"traits": [
+{
+"key": "long_life",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_152_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "retrograde Jupiter aspecting Saturn+Venus+Moon and Sun+Mars",
+"traits": [
+{
+"key": "prominent_sibling",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_153_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn and Jupiter opposite sides of node axis",
+"traits": [
+{
+"key": "lives_abroad",
+"tone": "~"
+},
+{
+"key": "self_made",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_153_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn in Cancer-Leo age window",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_155_3": {
+"domain": "note",
+"reason": "temperament label of wife with no stated condition",
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_155_4": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Mars",
+"Jupiter",
+12
+]
+},
+{
+"empty_from": [
+"Jupiter",
+2
+]
+},
+{
+"empty_from": [
+"Jupiter",
+3
+]
+}
+]
+},
+"traits": [
+{
+"key": "ordinary_period",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": true
+},
+"nadi_b_156_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mars-Venus exchange; Saturn meets Sun, Rahu, Mars",
+"traits": [
+{
+"key": "questionable_means",
+"tone": "-"
+},
+{
+"key": "sibling_friction",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_157_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Sun",
+"Venus"
+]
+},
+{
+"with": [
+"Sun",
+"Saturn"
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_fortunate",
+"tone": "+"
+},
+{
+"key": "beauty_luxury_work",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_158_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Saturn",
+"Sun"
+]
+},
+{
+"from_planet": [
+"Venus",
+"Saturn",
+2
+]
+},
+{
+"dignity": [
+"Venus",
+"exalted"
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_fortunate",
+"tone": "+"
+},
+{
+"key": "business_minded",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_158_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Venus and Mars across node axis; Jupiter 2nd from Mars",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_158_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn Virgo opposite natal Venus",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_159_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mars 12th from Jupiter aspected by Sun; Saturn+Mercury 12th from Sun",
+"traits": [
+{
+"key": "many_children",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_162_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn and Rahu a few signs ahead of Mars",
+"traits": [
+{
+"key": "late_bloomer",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_162_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter exaltation sign fourth round",
+"traits": [
+{
+"key": "marriage_timing",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_162_7": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Jupiter",
+"Ketu",
+5
+]
+}
+]
+},
+"traits": [
+{
+"key": "pilgrimage",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_163_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn second round over Venus; Mars 2nd from Venus",
+"traits": [
+{
+"key": "favoured_by_authority",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_163_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn Capricorn-Aquarius aspected by natal Moon",
+"traits": [
+{
+"key": "career_changes",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_163_7": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"retrograde": "Jupiter"
+}
+]
+},
+"traits": [
+{
+"key": "lives_abroad",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_163_9": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mars 2nd and retrograde Jupiter 3rd from Venus+Moon",
+"traits": [
+{
+"key": "favoured_by_authority",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_163_11": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"retrograde": "Jupiter"
+},
+{
+"aspected_by": [
+"Mars",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "has_support",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_163_13": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter meets Rahu sixth round",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_163_14": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Mars",
+"Venus",
+2
+]
+},
+{
+"from_planet": [
+"Jupiter",
+"Venus",
+3
+]
+},
+{
+"from_planet": [
+"Saturn",
+"Venus",
+7
+]
+}
+]
+},
+"traits": [
+{
+"key": "many_children",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_163_15": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Moon+Venus; Jupiter in Venus sign",
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+},
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_166_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Venus+Jupiter with Rahu next; Sun with Rahu",
+"traits": [
+{
+"key": "obstacles",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_166_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn+Mars vs Venus+Jupiter across node axis; transit Saturn into Scorpio-Sagittarius",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_166_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter Aquarius and Leo",
+"traits": [
+{
+"key": "service_work",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_166_7": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Venus crosses Rahu with Sun before reaching Saturn",
+"traits": [
+{
+"key": "happy",
+"tone": "-"
+},
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_166_8": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn aspecting Leo with Sun 11th from Saturn",
+"traits": [
+{
+"key": "works_with_authority",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_166_10": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn+Mars vs Venus+Jupiter across node axis",
+"traits": [
+{
+"key": "low_energy",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_168_1": {
+"domain": "note",
+"reason": "wife health note tied to chart 168; no new condition",
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_168_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn exaltation sign Libra",
+"traits": [
+{
+"key": "owns_property",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_168_6": {
+"domain": "note",
+"reason": "caste-worded statement; no chart condition",
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_170_8": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Rahu",
+"Jupiter",
+2
+]
+},
+{
+"from_planet": [
+"Saturn",
+"Jupiter",
+4
+]
+},
+{
+"from_planet": [
+"Moon",
+"Jupiter",
+5
+]
+}
+]
+},
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_171_4": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_sun": [
+"Saturn",
+8
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_173_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter into Taurus age 19",
+"traits": [
+{
+"key": "service_work",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_173_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter Pisces third round",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "marriage_timing",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_173_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter over natal Ketu in Gemini",
+"traits": [
+{
+"key": "career_changes",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_174_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"dignity": [
+"Sun",
+"debilitated"
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_fortunate",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": true
+},
+"nadi_b_174_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter Taurus-Gemini and Virgo-Libra",
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_174_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn in signs of Venus and Jupiter",
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_176_5": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Ketu",
+"Venus",
+3
+]
+},
+{
+"from_planet": [
+"Moon",
+"Venus",
+5
+]
+}
+]
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+},
+{
+"key": "child_timing",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_178_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Saturn",
+"Sun"
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_182_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter Pisces",
+"traits": [
+{
+"key": "lives_abroad",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_183_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mercury at end of Leo about to enter Virgo (degree and sign)",
+"traits": [
+{
+"key": "intelligent",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_183_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Jupiter Sagittarius opposite Venus Gemini; Rahu+Mars behind Jupiter",
+"traits": [
+{
+"key": "property_loss",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_183_9": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"aspected_by": [
+"Venus",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_183_10": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"from_planet": [
+"Sun",
+"Venus",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "inheritance",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_183_11": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"retrograde": "Jupiter"
+},
+{
+"aspected_by": [
+"Jupiter",
+"Venus"
+]
+}
+]
+},
+"traits": [
+{
+"key": "stays_home",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_183_13": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn Scorpio natal Mars+Rahu",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+},
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_186_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mars lord of 2nd from Saturn with Rahu; exalted Mercury aspected by Saturn",
+"traits": [
+{
+"key": "public_service",
+"tone": "+"
+},
+{
+"key": "works_with_authority",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_191_3": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Mars",
+"Ketu"
+]
+}
+]
+},
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": true
+},
+"nadi_b_191_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn Virgo with transit Jupiter Libra",
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_192_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mars with Venus; commercial sign next",
+"traits": [
+{
+"key": "business_minded",
+"tone": "+"
+},
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_195_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Venus+Mars with Cancer next",
+"traits": [
+{
+"key": "career_changes",
+"tone": "~"
+},
+{
+"key": "modest",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_196_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "retrograde Jupiter acting from Capricorn opposite Venus",
+"traits": [
+{
+"key": "father_fortunate",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_196_7": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mercury with Mars in Gemini; Venus alone next",
+"traits": [
+{
+"key": "study_obstacles",
+"tone": "-"
+},
+{
+"key": "artistic",
+"tone": "+"
+},
+{
+"key": "musical",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_196_9": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mercury meets Venus, Rahu, Jupiter, Saturn; 3 empty signs after Venus",
+"traits": [
+{
+"key": "learned",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_196_10": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Venus 2nd from Mars in hostile sign",
+"traits": [
+{
+"key": "sibling_friction",
+"tone": "-"
+},
+{
+"key": "property_loss",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_196_12": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Venus",
+"Rahu"
+]
+}
+]
+},
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"nadi_b_196_14": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"not": {
+"female": true
+}
+},
+{
+"in_sign": [
+"Rahu",
+"Aries"
+]
+}
+]
+},
+"traits": [
+{
+"key": "obstacles",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": true
+},
+"nadi_b_196_15": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn-Jupiter exchange meeting Ketu; Sun, Mars, Mercury outside path",
+"traits": [
+{
+"key": "religious",
+"tone": "+"
+},
+{
+"key": "spiritual_seeker",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_196_16": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter over natal Ketu",
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_196_17": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn over natal Venus Cancer then Leo, Virgo",
+"traits": [
+{
+"key": "works_with_authority",
+"tone": "+"
+},
+{
+"key": "artistic",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_196_18": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "planets in every sign Aquarius to Cancer (chain)",
+"traits": [
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "fond_of_travel",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_196_19": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "planets in every sign Aquarius to Cancer (chain)",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_196_20": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Venus over wife point then Jupiter, Saturn, Moon, Ketu",
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_199_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "debilitated Mars; Venus with hostile Mercury; Jupiter meets Saturn then Ketu",
+"traits": [
+{
+"key": "married",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_200_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Sun+Mercury Leo aspect Jupiter; Jupiter-Saturn exchange; Saturn meets Mars, Mercury, Venus, Rahu",
+"traits": [
+{
+"key": "teacher",
+"tone": "+"
+},
+{
+"key": "technical_work",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_201_3": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"with": [
+"Moon",
+"Mercury"
+]
+},
+{
+"with": [
+"Venus",
+"Rahu"
+]
+}
+]
+},
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_201_4": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"aspected_by": [
+"Mars",
+"Jupiter"
+]
+},
+{
+"aspected_by": [
+"Mercury",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "gains_through_spouse",
+"tone": "+"
+},
+{
+"key": "owns_property",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"nadi_b_201_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Jupiter passes six planets before Venus (sequence)",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "teacher",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_202_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Jupiter Aquarius; Saturn Pisces; Ketu Aries; Mars 7th from Saturn; Sun+Mercury+Venus Scorpio",
+"traits": [
+{
+"key": "religious",
+"tone": "+"
+},
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "musical",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_202_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Moon between Taurus and Virgo (sign range)",
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_202_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Jupiter, Saturn, Ketu in sequence; Mars aspects Saturn",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_202_7": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn Virgo second round",
+"traits": [
+{
+"key": "service_work",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_203_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Venus as 7th+12th lord from Sun in Libra with Rahu+Mars",
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_203_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn into Aries second round",
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_204_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Sun hemmed between Venus and Jupiter",
+"traits": [
+{
+"key": "has_support",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_204_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Sun path through Rahu, Venus-Mercury, alone; Jupiter 3rd; Saturn meets Ketu",
+"traits": [
+{
+"key": "father_fortunate",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_206_3": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Mercury",
+"Saturn",
+11
+]
+}
+]
+},
+"traits": [
+{
+"key": "business_minded",
+"tone": "+"
+},
+{
+"key": "gains_through_friends",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_207_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn over Moon+Mercury then Sun",
+"traits": [
+{
+"key": "works_with_authority",
+"tone": "+"
+},
+{
+"key": "sibling_friction",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_208_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn over natal Venus in Capricorn",
+"traits": [
+{
+"key": "marriage_timing",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_209_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Venus about to enter Pisces (degree/sign boundary)",
+"traits": [
+{
+"key": "gains_through_women",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_211_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Sun+Mercury Taurus; 4 empty signs after",
+"traits": [
+{
+"key": "teacher",
+"tone": "+"
+},
+{
+"key": "father_fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_211_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "female; exalted Mars; Mars-Saturn exchange",
+"traits": [
+{
+"key": "gains_through_spouse",
+"tone": "+"
+},
+{
+"key": "owns_property",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_212_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn return to natal sign; Ketu influences Jupiter, Saturn, Mars",
+"traits": [
+{
+"key": "spiritual_seeker",
+"tone": "+"
+},
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_213_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mercury alone Cancer opposite exalted retrograde Mars",
+"traits": [
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_213_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter in Leo then Libra",
+"traits": [
+{
+"key": "lives_abroad",
+"tone": "+"
+},
+{
+"key": "has_support",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_213_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter in Sagittarius",
+"traits": [
+{
+"key": "parent_friction",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_215_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn+Ketu; Venus+Mercury 4th; Mercury-Moon exchange",
+"traits": [
+{
+"key": "business_minded",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_215_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter Cancer over natal Venus+Mercury",
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+},
+{
+"key": "owns_property",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_216_1": {
+"domain": "note",
+"reason": "archer pattern naming rule; name divination, no chart condition",
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_216_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Venus in Cancer with Mercury; Sun 2nd from Venus in Leo",
+"traits": [
+{
+"key": "service_work",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_217_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"with": [
+"Jupiter",
+"Moon"
+]
+},
+{
+"from_planet": [
+"Saturn",
+"Jupiter",
+2
+]
+},
+{
+"from_planet": [
+"Ketu",
+"Jupiter",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "birth_circumstances",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_217_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mars-Saturn exchange across Pisces; Libra group aspecting Aries",
+"traits": [
+{
+"key": "prominent_sibling",
+"tone": "+"
+},
+{
+"key": "lives_abroad",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_217_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "female; Mars aspects Cancer with lord in watery sign; Venus 7th from Aries",
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_217_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "female; exalted lone Mars aspected by exchange",
+"traits": [
+{
+"key": "technical_work",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+},
+{
+"key": "business_minded",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_217_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "female; Venus own sign with Rahu+Sun; exalted Mars",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "owns_property",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_218_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn Virgo second round",
+"traits": [
+{
+"key": "steady_income",
+"tone": "+"
+},
+{
+"key": "father_wellbeing",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_221_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mars 3rd from Venus with empty 2nd; Mars-Saturn exchange",
+"traits": [
+{
+"key": "healing_skill",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_222_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn+Moon+Ketu; Saturn meets Rahu and Mercury; 2nd from Saturn aspected by Mercury",
+"traits": [
+{
+"key": "business_minded",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_222_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "exchange Saturn-Mars",
+"traits": [
+{
+"key": "sibling_friction",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_222_7": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mars touches Ketu via exchange with Saturn",
+"traits": [
+{
+"key": "sibling_friction",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_223_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "only Rahu in signs ahead of Saturn (Aries to Sagittarius)",
+"traits": [
+{
+"key": "late_bloomer",
+"tone": "-"
+},
+{
+"key": "teacher",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_224_2": {
+"domain": "transit",
+"cond": {
+"transit": "Saturn",
+"natal_planet": "Rahu"
+},
+"traits": [
+{
+"key": "questionable_means",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"nadi_b_224_3": {
+"domain": "transit",
+"cond": {
+"transit": "Saturn",
+"natal_planet": "Sun"
+},
+"traits": [
+{
+"key": "high_expenses",
+"tone": "-"
+},
+{
+"key": "gains_through_friends",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true
+},
+"nadi_b_225_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn meets Rahu first then Moon",
+"traits": [
+{
+"key": "healing_skill",
+"tone": "+"
+},
+{
+"key": "interest_in_astrology",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_226_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "female; all planets following Ketu",
+"traits": [
+{
+"key": "lives_abroad",
+"tone": "+"
+},
+{
+"key": "spiritual_seeker",
+"tone": "+"
+},
+{
+"key": "generous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_230_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "planets both sides of Jupiter; Moon 7th from Jupiter",
+"traits": [
+{
+"key": "siblings_count",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_231_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Jupiter+exalted Sun+debilitated Saturn",
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_231_3": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Mars",
+"Jupiter",
+2
+]
+},
+{
+"from_planet": [
+"Venus",
+"Jupiter",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "beauty_luxury_work",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_231_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "all planets on Ketu side; Venus own sign; Sun+Jupiter 12th from Mars",
+"traits": [
+{
+"key": "siblings_count",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_231_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mercury+Ketu Pisces; Venus own sign with Mars",
+"traits": [
+{
+"key": "many_relationships",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_234_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter second round ages 26-29",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_235_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "retrograde Saturn+Jupiter turning back to Ketu; Venus Cancer",
+"traits": [
+{
+"key": "spiritual_seeker",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_235_3": {
+"domain": "note",
+"reason": "trade detail of chart 235 with no condition",
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_236_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter meets Venus first",
+"traits": [
+{
+"key": "business_minded",
+"tone": "+"
+},
+{
+"key": "finance_work",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_236_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Sun just moved from Virgo to Libra",
+"traits": [
+{
+"key": "favoured_by_authority",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_236_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Venus-Mercury exchange; Mercury+Mars with Sun",
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_236_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn passes Rahu, Venus, Mercury, Mars, Sun",
+"traits": [
+{
+"key": "multiple_income",
+"tone": "+"
+},
+{
+"key": "business_minded",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_237_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "retrograde Saturn+Jupiter leaning on Ketu; Mars Libra",
+"traits": [
+{
+"key": "healing_skill",
+"tone": "+"
+},
+{
+"key": "technical_work",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_238_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn crossing Libra",
+"traits": [
+{
+"key": "high_expenses",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_239_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Jupiter with three planets; Mars-Saturn exchange",
+"traits": [
+{
+"key": "siblings_count",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_239_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mars+Moon entering node zone; just past exaltation; Mars 10th from Jupiter",
+"traits": [
+{
+"key": "prominent_sibling",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_239_7": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn Leo second round",
+"traits": [
+{
+"key": "owns_property",
+"tone": "+"
+},
+{
+"key": "technical_work",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_239_8": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Sun",
+"Venus"
+]
+},
+{
+"in_house": [
+"Rahu",
+5
+]
+}
+]
+},
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_242_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn+Jupiter Taurus within node enclosure",
+"traits": [
+{
+"key": "religious",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_242_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mars meets Saturn, Jupiter, Mercury, Venus, Rahu in sequence",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "happy_family",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_243_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"with": [
+"Mercury",
+"Venus"
+]
+},
+{
+"with": [
+"Mercury",
+"Rahu"
+]
+},
+{
+"in_sign": [
+"Mercury",
+"Virgo"
+]
+},
+{
+"dignity": [
+"Venus",
+"debilitated"
+]
+}
+]
+},
+"traits": [
+{
+"key": "study_obstacles",
+"tone": "-"
+},
+{
+"key": "low_mood",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_243_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"from_planet": [
+"Saturn",
+"Mars",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_243_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "female; Jupiter+Saturn Taurus; Mars and Ketu in preceding signs",
+"traits": [
+{
+"key": "religious",
+"tone": "+"
+},
+{
+"key": "good_spouse",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_243_4": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"from_planet": [
+"Mercury",
+"Mars",
+6
+]
+},
+{
+"from_planet": [
+"Venus",
+"Mars",
+6
+]
+},
+{
+"from_planet": [
+"Rahu",
+"Mars",
+6
+]
+}
+]
+},
+"traits": [
+{
+"key": "many_relationships",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_243_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "7th lord from Jupiter in 12th from it; 6th lord 5th with its lord",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_243_6": {
+"domain": "note",
+"reason": "mixed work description of father (writing, secret service, menial); no clear result",
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_243_7": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mercury after Sun; empty signs to Ketu; Mars 9th from Sun",
+"traits": [
+{
+"key": "siblings_count",
+"tone": "~"
+},
+{
+"key": "few_children",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_243_8": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Mars",
+"Jupiter",
+12
+]
+},
+{
+"from_planet": [
+"Saturn",
+"Mars",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "siblings_count",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_243_9": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter into Pisces at 58",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_244_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mars behind Jupiter+Ketu; Saturn with Jupiter; Rahu behind Sun",
+"traits": [
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_244_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Sun and Moon both within node axis",
+"traits": [
+{
+"key": "close_to_parents",
+"tone": "-"
+},
+{
+"key": "close_to_siblings",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_245_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Saturn",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "gentle",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_245_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn+Jupiter over natal Rahu in Leo",
+"traits": [
+{
+"key": "communication_work",
+"tone": "+"
+},
+{
+"key": "writing_skill",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_246_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn Leo second round; Saturn with Jupiter",
+"traits": [
+{
+"key": "law_and_justice",
+"tone": "+"
+},
+{
+"key": "career_changes",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_247_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Venus 2nd from Mercury; hostile friend 3rd",
+"traits": [
+{
+"key": "limited_intellect",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_248_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "retrograde Saturn Aries; Jupiter Taurus; Sun Sagittarius aspects 2nd from Jupiter",
+"traits": [
+{
+"key": "finance_work",
+"tone": "+"
+},
+{
+"key": "works_with_authority",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_248_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mars Aries before Saturn in nakshatra order",
+"traits": [
+{
+"key": "career_changes",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_248_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Sun Sagittarius with empty behind; Venus 2nd",
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_248_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "retrograde Venus Capricorn behind Ketu; Sun behind Venus",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_248_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn Cancer second round, Rahu Leo, Mercury opposite",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_249_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": true
+},
+"nadi_b_249_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "female; Venus meets Mercury in Taurus, Mars, Rahu in sequence",
+"traits": [
+{
+"key": "study_obstacles",
+"tone": "-"
+},
+{
+"key": "children_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_249_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "female; Mars meets Rahu first",
+"traits": [
+{
+"key": "marriage_timing",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_252_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "empty 2nd from Saturn; exalted Jupiter 3rd; Rahu, Sun, Mars, Venus following",
+"traits": [
+{
+"key": "business_minded",
+"tone": "+"
+},
+{
+"key": "technical_work",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_252_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mars+Venus in an auspicious sign (sign class)",
+"traits": [
+{
+"key": "owns_property",
+"tone": "+"
+},
+{
+"key": "hardworking",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_253_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Sun just out of debilitation with Venus; retrograde Saturn 7th",
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_253_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Rahu+Moon 2nd from Jupiter; retrograde Jupiter",
+"traits": [
+{
+"key": "lives_abroad",
+"tone": "~"
+},
+{
+"key": "mother_wellbeing",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_253_5": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"retrograde": "Saturn"
+}
+]
+},
+"traits": [
+{
+"key": "career_changes",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_253_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "retrograde Saturn Taurus; Mars-Venus exchange; retrograde Jupiter Cancer to Gemini",
+"traits": [
+{
+"key": "business_minded",
+"tone": "+"
+},
+{
+"key": "land_and_water_work",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_253_8": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "female; Saturn in Venus sign; Mercury+Venus 2nd from Mars",
+"traits": [
+{
+"key": "good_spouse",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_253_9": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "female; Venus-Mars exchange",
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_253_10": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Jupiter Cancer with Moon+Rahu ahead; Saturn alone with Sun foe opposite",
+"traits": [
+{
+"key": "marriage_timing",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_253_12": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn into Cancer",
+"traits": [
+{
+"key": "career_changes",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_254_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "female; retrograde Jupiter Cancer; Rahu then Moon after",
+"traits": [
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_254_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "female; Mars aspected by retrograde Saturn; Venus 2nd, Moon 12th from Mars",
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_254_5": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_sign": [
+"Mars",
+"Libra"
+]
+}
+]
+},
+"traits": [
+{
+"key": "proud",
+"tone": "+"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_255_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn 7th from Mars; Jupiter-Mercury exchange; Mercury+Venus 2nd from Mars",
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+},
+{
+"key": "spiritual_seeker",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_257_4": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Sun",
+"Mercury"
+]
+},
+{
+"with": [
+"Sun",
+"Venus"
+]
+},
+{
+"from_planet": [
+"Ketu",
+"Sun",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"nadi_b_259_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "empty 2nd from Jupiter; Saturn behind; Venus Pisces; nodes enclose",
+"traits": [
+{
+"key": "siblings_count",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_259_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn Virgo second round with exalted natal Venus opposite",
+"traits": [
+{
+"key": "fortunate",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_260_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mars outside Rahu-Ketu enclosure",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_263_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn over natal Moon in Virgo",
+"traits": [
+{
+"key": "owns_property",
+"tone": "+"
+},
+{
+"key": "career_changes",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_264_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn Taurus to Leo second round",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+},
+{
+"key": "law_and_justice",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_265_1": {
+"domain": "note",
+"reason": "palmistry correlate of Rahu between Mars and Venus; not a life result",
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_265_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Sun and Venus within 3 degrees same nakshatra",
+"traits": [
+{
+"key": "more_daughters",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_266_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Venus-Sun exchange; Venus+Jupiter",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_266_6": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Rahu",
+"Saturn",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "ordinary_period",
+"tone": "~"
+},
+{
+"key": "works_with_authority",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true
+},
+"nadi_b_266_9": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mars Venus sign; Saturn 2nd and Rahu 3rd from Mars",
+"traits": [
+{
+"key": "law_and_justice",
+"tone": "-"
+},
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_266_10": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn hemmed between Rahu and Mars",
+"traits": [
+{
+"key": "tiring_travel",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_268_3": {
+"domain": "transit",
+"cond": {
+"transit": "Saturn",
+"natal_planet": "Jupiter"
+},
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_268_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn Libra with natal Venus next sign",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "owns_property",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_270_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mercury Sagittarius; Venus-Mars exchange; Mercury meets Ketu then Mars+Saturn",
+"traits": [
+{
+"key": "study_obstacles",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_270_5": {
+"domain": "note",
+"reason": "spouse family trouble tied to chart 270; no new condition",
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_270_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn+Mars; Rahu ahead; Jupiter-Sun exchange; Venus+Mercury further",
+"traits": [
+{
+"key": "beauty_luxury_work",
+"tone": "+"
+},
+{
+"key": "craft_skills",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_271_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mercury Sagittarius with five planets trailing",
+"traits": [
+{
+"key": "limited_intellect",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_271_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Ketu retrograde meets Mercury, Venus, Moon",
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_273_3": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Saturn",
+"Mars"
+]
+},
+{
+"with": [
+"Jupiter",
+"Rahu"
+]
+},
+{
+"in_sign": [
+"Jupiter",
+"Cancer"
+]
+}
+]
+},
+"traits": [
+{
+"key": "beauty_luxury_work",
+"tone": "~"
+},
+{
+"key": "business_minded",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"nadi_b_273_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter leaving Cancer third round",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_274_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Sun",
+"Venus"
+]
+},
+{
+"with": [
+"Sun",
+"Rahu"
+]
+},
+{
+"from_planet": [
+"Jupiter",
+"Sun",
+2
+]
+},
+{
+"from_planet": [
+"Mercury",
+"Sun",
+2
+]
+},
+{
+"from_planet": [
+"Mars",
+"Sun",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_fortunate",
+"tone": "+"
+},
+{
+"key": "works_with_authority",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_275_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"with": [
+"Mars",
+"Jupiter"
+]
+},
+{
+"with": [
+"Mars",
+"Venus"
+]
+},
+{
+"with": [
+"Mars",
+"Mercury"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Leo"
+]
+}
+]
+},
+"traits": [
+{
+"key": "modest_wealth",
+"tone": "~"
+},
+{
+"key": "service_work",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_275_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_sign": [
+"Mars",
+"Leo"
+]
+}
+]
+},
+"traits": [
+{
+"key": "few_children",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"nadi_b_276_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Jupiter alone Virgo with empty sides; Venus near exaltation opposite",
+"traits": [
+{
+"key": "low_status",
+"tone": "-"
+},
+{
+"key": "hard_life",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_277_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Jupiter aspects 2nd from Venus",
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_277_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "retrograde Jupiter Virgo with 2nd, 12th, 7th empty; Venus aspects Leo",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_277_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "exchange Jupiter-Mercury",
+"traits": [
+{
+"key": "married",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_277_7": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "no planets 2nd or 12th from Saturn; strong foe in 7th",
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_277_8": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Jupiter with no planets in 2nd, 12th, 7th",
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_277_10": {
+"domain": "note",
+"reason": "reading ethics advice; no chart condition",
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_278_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn-Mercury exchange; Saturn+Moon+Rahu; Jupiter 4th",
+"traits": [
+{
+"key": "artistic",
+"tone": "+"
+},
+{
+"key": "technical_work",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_278_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "exalted foe Venus 2nd from Sun",
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "-"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_280_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Venus+Mercury+Mars 8th from Jupiter; exalted Sun 2nd from Venus; Saturn+Rahu 11th, Ketu 5th",
+"traits": [
+{
+"key": "spiritual_seeker",
+"tone": "+"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_282_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"with": [
+"Venus",
+"Mars"
+]
+},
+{
+"dignity": [
+"Venus",
+"exalted"
+]
+}
+]
+},
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "multiple_marriages",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"nadi_b_282_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mercury as 4th+7th lord from Venus in 2nd from Venus",
+"traits": [
+{
+"key": "happy_marriage",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_282_4": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Rahu",
+"Sun",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "works_with_authority",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": true
+},
+"nadi_b_282_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Jupiter Leo; Saturn+Moon next; Venus 7th from Saturn",
+"traits": [
+{
+"key": "food_habits",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_284_4": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn meets only Ketu from Virgo to Taurus",
+"traits": [
+{
+"key": "late_bloomer",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_285_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"retrograde": "Mercury"
+}
+]
+},
+"traits": [
+{
+"key": "study_obstacles",
+"tone": "-"
+},
+{
+"key": "intelligent",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_286_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Sun",
+"Jupiter",
+12
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_wellbeing",
+"tone": "~"
+},
+{
+"key": "longevity_concerns",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_286_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn+Mars+Rahu+Moon commercial sign; Mercury+Venus 2nd from Saturn",
+"traits": [
+{
+"key": "service_work",
+"tone": "~"
+},
+{
+"key": "beauty_luxury_work",
+"tone": "+"
+},
+{
+"key": "owns_vehicles",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_286_4": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"from_planet": [
+"Mercury",
+"Saturn",
+2
+]
+},
+{
+"from_planet": [
+"Venus",
+"Saturn",
+2
+]
+},
+{
+"from_planet": [
+"Sun",
+"Saturn",
+3
+]
+},
+{
+"from_planet": [
+"Jupiter",
+"Saturn",
+4
+]
+}
+]
+},
+"traits": [
+{
+"key": "hardworking",
+"tone": "+"
+},
+{
+"key": "business_minded",
+"tone": "+"
+},
+{
+"key": "high_position",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_286_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn Pisces aspected by Jupiter, through Gemini",
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_286_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Mars+Saturn+Rahu; transit Jupiter Cancer third round",
+"traits": [
+{
+"key": "marriage_timing",
+"tone": "-"
+},
+{
+"key": "married",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_287_5": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn Virgo second round",
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "respected",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_287_6": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Jupiter Libra third time",
+"traits": [
+{
+"key": "marriage_timing",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_288_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn+Rahu in commercial sign (sign class)",
+"traits": [
+{
+"key": "works_for_others",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_288_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "4 planets 7th from Saturn; Mars Cancer",
+"traits": [
+{
+"key": "business_minded",
+"tone": "+"
+},
+{
+"key": "technical_work",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_290_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"with": [
+"Venus",
+"Mercury"
+]
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "artistic",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_290_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"with": [
+"Mars",
+"Saturn"
+]
+},
+{
+"with": [
+"Mars",
+"Rahu"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Gemini"
+]
+}
+]
+},
+"traits": [
+{
+"key": "marriage_strain",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_293_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "Saturn+Mercury+Sun Cancer; Venus 2nd; Jupiter+Mars+Moon 3rd from Saturn",
+"traits": [
+{
+"key": "business_minded",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_294_1": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "female; Mars+Venus+Jupiter together; Moon next sign",
+"traits": [
+{
+"key": "many_relationships",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_294_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"not": {
+"female": true
+}
+},
+{
+"with": [
+"Mars",
+"Venus"
+]
+},
+{
+"with": [
+"Mars",
+"Jupiter"
+]
+}
+]
+},
+"traits": [
+{
+"key": "many_relationships",
+"tone": "~"
+},
+{
+"key": "marriage_strain",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_295_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Sun",
+"Mercury"
+]
+},
+{
+"in_sign": [
+"Sun",
+"Leo"
+]
+},
+{
+"from_sun": [
+"Mars",
+2
+]
+},
+{
+"from_sun": [
+"Ketu",
+4
+]
+}
+]
+},
+"traits": [
+{
+"key": "father_fortunate",
+"tone": "+"
+},
+{
+"key": "law_and_justice",
+"tone": "+"
+},
+{
+"key": "longevity_concerns",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_297_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"with": [
+"Mars",
+"Sun"
+]
+},
+{
+"with": [
+"Mars",
+"Jupiter"
+]
+},
+{
+"in_sign": [
+"Mars",
+"Libra"
+]
+}
+]
+},
+"traits": [
+{
+"key": "works_with_authority",
+"tone": "+"
+},
+{
+"key": "healing_skill",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_297_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"with": [
+"Venus",
+"Mars"
+]
+}
+]
+},
+"traits": [
+{
+"key": "questionable_conduct",
+"tone": "-"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"nadi_b_298_3": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn Libra second round",
+"traits": [
+{
+"key": "mother_wellbeing",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"nadi_b_300_2": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Jupiter",
+"Ketu"
+]
+},
+{
+"in_sign": [
+"Jupiter",
+"Scorpio"
+]
+},
+{
+"from_planet": [
+"Venus",
+"Jupiter",
+2
+]
+}
+]
+},
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"advisable": true
+},
+"nadi_b_301_1": {
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_sign": [
+"Saturn",
+"Cancer"
+]
+},
+{
+"with": [
+"Jupiter",
+"Ketu"
+]
+},
+{
+"in_sign": [
+"Jupiter",
+"Scorpio"
+]
+}
+]
+},
+"traits": [
+{
+"key": "teacher",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"nadi_b_303_2": {
+"domain": "method",
+"maps_to": "engine/classical_match.py",
+"status": "not_built",
+"needs": "transit Saturn Virgo second round with natal Venus Pisces opposite",
+"traits": [
+{
+"key": "gains_through_spouse",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+}
+},
+"new_vocab": {
+"mother_loss_child": {
+"theme": "other",
+"tone": "-",
+"client": false,
+"en": "mother loss child",
+"hi": "mother loss child"
+},
+"many_siblings": {
+"theme": "other",
+"tone": "+",
+"client": false,
+"en": "many siblings",
+"hi": "many siblings"
 }
 }
 }
