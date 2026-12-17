@@ -230,6 +230,51 @@ def _classical(r, lagna_ok, nav_ok=True):
             "nav_used": nav_ok, "period": {"md": p["md"], "ad": p["ad"], "client": p["client"], "held": p_held, "matched": p["matched"]}}
 
 
+CLIENT_AXES = ["money", "status", "fortune", "mind", "temper", "courage", "rivals", "faith", "speech", "property",
+               "spending", "friends", "conduct"]          # health, looks, marriage, children, family: never to clients
+AXIS_NAME = {"money": ("Money", "धन"), "status": ("Standing", "पद-प्रतिष्ठा"), "fortune": ("Luck and effort", "भाग्य"),
+             "mind": ("Learning", "बुद्धि"), "temper": ("Temper", "स्वभाव"), "courage": ("Drive", "साहस"),
+             "rivals": ("Rivals", "शत्रु"), "faith": ("Faith", "धर्म"), "speech": ("Speech", "वाणी"),
+             "property": ("Property", "संपत्ति"), "spending": ("Giving and spending", "दान-खर्च"),
+             "friends": ("People around you", "मित्र"), "conduct": ("Conduct", "आचरण")}
+
+
+def _coded(v: dict, gender, lagna_ok=True):
+    """All 38,280 coded book rules run on this chart (engine/coded_eval.py), weighed and resolved
+    (engine/coded_weigh.py): conflicting readings keep the weaker side as a fallback (owner, 16 Dec 2026).
+    Client lines only for the allowed axes, only where this chart leans clearly away from most charts."""
+    import coded_eval as CE, coded_weigh as CW
+    c = CE.FullChart.from_vedic(v, female=(gender == "female") if gender else None)
+    if not lagna_ok:
+        c.lagna_lon = None
+    res = CW.read_chart(c)
+    V = json.load(open(os.path.join(HERE, "..", "rules", "classical_placements.json")))["vocab"]
+    ok = lambda k: k in V and V[k].get("client") and V[k]["theme"] not in ("health", "looks", "marriage", "children", "family", "longevity")
+    lines = []
+    for ax in CLIENT_AXES:
+        a = res["axes"].get(ax)
+        if not a or (a["strength"] or 0) < 1.0:
+            continue
+        lead = [k for k in a["keys"] if "(fallback)" not in k and ok(k)][:2]
+        if not lead:
+            continue
+        fb = [k for k in (a["fallback"] or {}).get("keys", []) if "(fallback)" not in k and ok(k)][:1]
+        lines.append({"axis": ax, "name": AXIS_NAME[ax][0], "name_hi": AXIS_NAME[ax][1], "tone": a["lead"],
+                      "strength": a["strength"], "en": [V[k]["en"] for k in lead], "hi": [V[k]["hi"] for k in lead],
+                      "fallback_en": [V[k]["en"] for k in fb], "fallback_hi": [V[k]["hi"] for k in fb],
+                      "rules": sum(len(res["traits"][k]["primary"]) for k in lead if k in res["traits"])})
+    lines.sort(key=lambda x: -x["strength"])
+    return {"client": lines, "fired": res["fired"], "unknown": res["unknown"], "not_holding": res["not_holding"],
+            "axes": res["axes"]}
+
+
+def _safe_coded(v, gender, lagna_ok):
+    try:
+        return _coded(v, gender, lagna_ok)
+    except Exception as e:  # noqa: BLE001
+        return {"error": str(e), "client": []}
+
+
 def calc_tables(b: BirthData, v: dict, lons: dict, r: dict, unstable: list) -> dict:
     """Pure calculations for the report's Part 2 (AstroSage-style calculation block): Shodashvarga signs,
     the Navamsa chart, Ashtakavarga (BAV per planet, SAV), and KP cusps and planets. No readings."""
@@ -715,6 +760,7 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
         "children": RX.children(r, j, r["ashtakavarga"]["sav"], gender, "D7" in bts["unstable_vargas"]),
         "trees": tree_remedy(birth_nak, PL),
         "classical": _classical(r, bts["lagna_stable"], "D9" not in bts["unstable_vargas"]),
+        "coded": _safe_coded(v, gender, bts["lagna_stable"]),
         "festivals": fest,
         "lal_kitab": {"effects": {p_: __import__("lal_kitab").EFFECT[p_][P[p_]["house"]] for p_ in PL},
                       "sleeping_houses": lk["sleeping_houses"], "nabalig": lk["nabalig"], "dharmi": lk["dharmi"], "andha": lk["andha"],

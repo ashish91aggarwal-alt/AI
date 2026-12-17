@@ -664,6 +664,12 @@ function buildReport(input) {
         { t: "p", x: "These lines come from the classical Jyotish books, matched to where your planets sit. A line is shown only when at least two books say it for your chart, after weighing each planet's strength, and only when it is more marked in your chart than in most charts." },
         { t: "table", head: ["Part of life", "What the books say", "Books agreeing"], rows: CL.client.map(l => [TH[l.theme] || l.theme, (l.tone === "-" ? "Watch-point: " : "") + l.en, String(l.books.length) + " (" + l.refs.join(" · ") + ")"]) },
         { t: "note", kind: "info", x: "Each line is a tendency the texts describe, not a verdict. Health, looks, marriage, children and family lines are not printed here." + (CL.lagna_used ? "" : " Your birth time is not exact enough for the lagna, so only lines that do not need it are used.") + (CL.nav_used === false ? " Your birth time is not exact enough for the navamsa, so navamsa lines are left out." : "") }]); }
+    // every coded book rule run on this chart and weighed; the other reading is kept as a fallback (17 Dec 2026)
+    if (K.coded && K.coded.client && K.coded.client.length) { const CD = K.coded.client.filter(l => !(l.axis === "faith" && inp.profile.preference === "secular"));
+      if (CD.length) put("w_weighed", "W", "Where your chart leans, all books weighed", "सभी ग्रंथों का निचोड़", [
+        { t: "p", x: "Every rule the engine has read from the classical books was checked against your chart. Where the books disagree, the reading with more weight (stronger book, more books agreeing, a more exact match) comes first, and the other reading is kept below it. A part of life is shown only where your chart leans clearly away from most charts." },
+        { t: "cards", items: CD.map(l => ({ h: l.name, tag: "", tone: l.tone === "+" ? "good" : "care", x: l.en.join("\n") + (l.fallback_en.length ? "\nIf this does not match your life, the other reading is: " + l.fallback_en.join(" ") : "") })) },
+        { t: "note", kind: "info", x: "Each line is a tendency the texts describe, not a verdict. Health, looks, marriage, children and family are not read here." }]); }
     const kundliB = old.chart ? old.chart.blocks.find(b => b.t === "kundli") : null, posT = old.chart ? old.chart.blocks.find(b => b.t === "table") : null;
     let R4rows = null, R4focus = [];
     const pcards = PL.map(p => {
