@@ -3115,6 +3115,354 @@
 ],
 "advisable": true,
 "in_placements": true
+},
+"bphs_w5a_1_1": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "what astrology is",
+"data": "Jyotisha is the chief limb of the Veda, with three parts: Hora (birth charts), Ganita (calculation) and Samhita (collections); Hora is the most excellent."
+},
+"bphs_w5a_1_2": {
+"advisable": true,
+"auto": true,
+"domain": "remedy",
+"target": {
+"condition": "who may be taught astrology"
+},
+"steps": [
+{
+"text": "Teach this science only to calm students who honour teachers and elders, speak truth and are devout; teaching an unwilling, unbelieving or crafty person brings sorrow.",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"when": null
+},
+"bphs_w5a_1_3": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "cosmology: Vishnu",
+"data": "Vishnu has no beginning; he made and runs the universe with one quarter of his power, the other three quarters known only to mature sages; Vasudeva is both seen and unseen."
+},
+"bphs_w5a_1_4": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "cosmology: three shaktis",
+"data": "Three powers: Sri Shakti (sattva), Bhoo Shakti (rajas), Neela Shakti (tamas). Vishnu's fourth form appears as Sankarshana (tamas), Pradyumna (rajas) and Aniruddha (sattva)."
+},
+"bphs_w5a_1_5": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "cosmology: evolutes",
+"data": "Mahattattva, Ahamkara and Brahma arise from Sankarshana, Pradyumna and Aniruddha in that order; each has all three gunas with the guna of its source leading."
+},
+"bphs_w5a_1_6": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "cosmology: three ahamkaras",
+"data": "Ahamkara is threefold: sattvik gives the devas, rajasik the sense organs, tamasik the five elements."
+},
+"bphs_w5a_1_7": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "cosmology: three functions",
+"data": "Vishnu with Sri Shakti sustains the three worlds; with Bhoo Shakti he is Brahma who creates; with Neela Shakti he is Shiva who dissolves."
+},
+"bphs_w5a_1_8": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "jivatma and paramatma parts",
+"data": "The Lord is in all beings. Every being has a jivatma part and a paramatma part; in the grahas, Brahma, Shiva and their shaktis the paramatma part leads, in others the jivatma part."
+},
+"bphs_w5a_2_1": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "avatars",
+"data": "Rama, Krishna, Narasimha and Varaha are wholly paramatma; the other avatars of Vishnu also carry a jiva part."
+},
+"bphs_w5a_2_2": {
+"advisable": false,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "why the grahas exist",
+"data": "The unborn Lord took the form of the nine grahas to give living beings the fruits of their karma, to destroy demonic forces and to sustain the divine."
+},
+"bphs_w5a_2_3": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "graha-avatar table",
+"data": "Sun-Rama, Moon-Krishna, Mars-Narasimha, Mercury-Buddha, Jupiter-Vamana, Venus-Parashurama, Saturn-Kurma, Rahu-Varaha, Ketu-Matsya; other incarnations also come through grahas. Beings with more paramatma part are divine."
+},
+"bphs_w5a_2_4": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "jiva and the grahas",
+"data": "Beings with more jiva part are mortals: born from the grahas, they live by karma and return to them; avatars' paramatma part also returns to its graha; at pralaya the grahas merge in Vishnu."
+},
+"bphs_w5a_9_3": {
+"advisable": false,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Moon",
+6
+]
+}
+],
+"traits": [],
+"effect_text": "Moon in the 6th, 8th or 12th aspected by a malefic: the child dies soon.",
+"tone": "-",
+"weight": 1.0
+},
+"bphs_w5a_9_9": {
+"advisable": false,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Saturn",
+10
+]
+}
+],
+"traits": [],
+"effect_text": "Saturn in the 10th, Moon in the 6th, Mars in the 7th: immediate death of child with its mother.",
+"tone": "-",
+"weight": 1.0
+},
+"bphs_w5a_9_11": {
+"advisable": false,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Sun",
+9
+]
+}
+],
+"traits": [],
+"effect_text": "Sun in the 9th, Mars in the 7th, Jupiter and Venus in the 11th: life of only a month.",
+"tone": "~",
+"weight": 1.0
+},
+"bphs_w5a_9_16": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "sandhya",
+"data": "Morning sandhya is 3 ghatis before the half-disc of the Sun rises; evening sandhya is 3 ghatis after sunset."
+},
+"bphs_w5a_9_23": {
+"advisable": false,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Saturn",
+12
+]
+}
+],
+"traits": [],
+"effect_text": "Saturn in the 12th, Sun in the 9th and Mars in the 8th without benefic aspect: instant death.",
+"tone": "-",
+"weight": 1.0
+},
+"bphs_w5a_9_43": {
+"advisable": false,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Moon",
+6
+]
+}
+],
+"traits": [],
+"effect_text": "Moon in the 6th, Saturn in lagna, Mars in the 7th: father will not have a long life.",
+"tone": "~",
+"weight": 1.0
+},
+"bphs_w5a_9_47": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "parent karakas",
+"data": "The Sun is the karaka of the father and the Moon of the mother for all beings."
+},
+"bphs_w5a_12_15": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "drekkana limbs",
+"data": "1st drekkana rising: houses 1-7 = head, eyes, ears, nose, temples, chin, face. 2nd: neck, shoulders, arms, sides, heart, belly, navel. 3rd: pelvis, anus/genitals, testes, thighs, knees, calves, feet."
+},
+"bphs_w5a_16_21": {
+"advisable": false,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Rahu",
+5
+]
+}
+],
+"traits": [],
+"effect_text": "Rahu in the 5th, 5th lord with a malefic, Jupiter debilitated: loss of a child at 32.",
+"tone": "-",
+"weight": 1.0
+},
+"bphs_w5a_17_1": {
+"advisable": false,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "6th house",
+"data": "The 6th house shows diseases, ulcers and wounds."
+},
+"bphs_w5a_17_4": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "planet-limb for wounds",
+"data": "Afflicted so: Sun head, Moon face, Mars neck, Mercury navel, Jupiter nose, Venus eyes, Saturn feet, Rahu/Ketu abdomen."
+},
+"bphs_w5a_17_20": {
+"advisable": false,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Rahu",
+6
+]
+}
+],
+"traits": [],
+"effect_text": "Rahu in the 6th, lagna lord in the 8th, Mandi in a kendra: consumption at 26.",
+"tone": "~",
+"weight": 1.0
+},
+"bphs_w5a_18_19": {
+"advisable": true,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Moon",
+7
+]
+}
+],
+"traits": [],
+"effect_text": "Moon in the 7th, 7th lord in the 12th and Venus weak: no marital happiness.",
+"tone": "~",
+"weight": 1.0
+},
+"bphs_w5a_18_42": {
+"advisable": false,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Mars",
+6
+]
+}
+],
+"traits": [],
+"effect_text": "Mars in the 6th, Rahu in the 7th, Saturn in the 8th: the wife will not live long.",
+"tone": "-",
+"weight": 1.0
+},
+"bphs_w5a_20_2": {
+"advisable": true,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Jupiter",
+9
+]
+}
+],
+"traits": [],
+"effect_text": "Jupiter in the 9th, 9th lord in a kendra, strong lagna lord: very fortunate.",
+"tone": "+",
+"weight": 1.0
+},
+"bphs_w5a_21_1": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "10th house",
+"data": "Effects of the 10th house are told as taught by Brahma, Garga and others."
+},
+"bphs_w5a_22_1": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "11th house",
+"data": "A well-disposed 11th house keeps one happy at all times."
 }
 }
 }

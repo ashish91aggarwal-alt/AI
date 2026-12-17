@@ -4906,6 +4906,359 @@
 ],
 "advisable": true,
 "in_placements": true
+},
+"nadi_bnn_intro_1": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Nadi method",
+"data": "In Nadi reading the lagna is not primary; it only fixes where planets stand that day. Results are read from karaka planets and their relative placements."
+},
+"nadi_bnn_intro_2": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "karaka: births of children",
+"data": "Jupiter is the karaka read for births of children."
+},
+"nadi_bnn_intro_3": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "karaka: education",
+"data": "Mercury is the karaka read for education."
+},
+"nadi_bnn_intro_4": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "karaka: profession / karma",
+"data": "Saturn is lord of karma (work), neither good nor bad by himself; results depend on his placement, and his transit shows the changes in work."
+},
+"nadi_bnn_intro_5": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "karaka: marriage",
+"data": "Venus is the karaka read for marriage."
+},
+"nadi_bnn_intro_7": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "how to judge a planet",
+"data": "Judge a planet's results from its sign, that sign's lord, planets with it, planets in the 7th and 12th from it, and any sign exchange it has with another planet."
+},
+"nadi_bnn_intro_9": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "reader's method",
+"data": "For any life area take its karaka planet, look at the signs on either side of it (2nd and 12th from it) and the 7th from it, and read the combination."
+},
+"nadi_bnn_intro_10": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "comparing similar charts",
+"data": "When comparing a chart with a similar example chart, small differences in the Moon's or Mercury's position may be treated as negligible."
+},
+"nadi_bnn_c1_9": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "native's siblings",
+"data": "Jupiter stands for the native. Planets in the sign behind Jupiter show elder siblings (Moon there: elder sister); the planets Jupiter crosses as he moves forward show younger siblings, male planets brothers and Venus a sister."
+},
+"nadi_bnn_c1_10": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "timing by Jupiter's rounds",
+"data": "Life events are timed by Jupiter's transit from birth in rounds of twelve years, about one sign per year; each round he meets the natal planets in order."
+},
+"nadi_bnn_c1_22": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "work vs enjoyment of its fruit",
+"data": "Work is Saturn's, enjoying its fruit is Jupiter's (the soul). Jupiter passing over planets placed just before Saturn passes the boost on to Saturn, raising the career."
+},
+"nadi_bnn_c2_10_11": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "caution on mother readings",
+"data": "Moon with a malefic plus a sign exchange does not always point to a bad history for the mother; the sign, planets involved and karakas must be weighed together."
+},
+"nadi_bnn_c2_10_28": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Venus",
+"condition": "wife's serious illness"
+},
+"steps": [
+{
+"text": "The wife suffers a serious illness, eased by pilgrimage to Haridwar or Rameswaram.",
+"kind": "conduct",
+"cost": "costly"
+}
+],
+"when": null
+},
+"nadi_bnn_c2_10_35": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Moon",
+"condition": "past-life wrong (daivadroha)"
+},
+"steps": [
+{
+"text": "48 Somavara (Monday) vratas are prescribed for a past wrong against the gods; claimed fame in government circles and freedom from ill-health, happy family.",
+"kind": "vrata",
+"cost": "free"
+}
+],
+"when": "48 Mondays"
+},
+"nadi_bnn_c11_20_5": {
+"advisable": true,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Jupiter",
+"condition": "past-karma troubles"
+},
+"steps": [
+{
+"text": "Japa of the Narayana mantra is advised for relief; the son becomes learned and supports the parents.",
+"kind": "mantra",
+"cost": "free"
+}
+],
+"when": null
+},
+"nadi_bnn_c11_20_6": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Jupiter",
+"condition": "past-karma troubles"
+},
+"steps": [
+{
+"text": "Homa with the Narayana japa and charity to Brahmins is added to the remedy.",
+"kind": "homa",
+"cost": "costly"
+}
+],
+"when": null
+},
+"nadi_bnn_c21_30_10": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "husband karaka (female)",
+"data": "In a woman's chart Mars stands for the husband."
+},
+"nadi_bnn_c31_40_14": {
+"advisable": false,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_sign": [
+"Venus",
+"Cancer"
+]
+}
+],
+"traits": [],
+"effect_text": "Venus in Cancer, Leo empty and Jupiter in Virgo (Moon 6th and Venus 11th from Jupiter): two marriages.",
+"tone": "~",
+"weight": 1.0
+},
+"nadi_bnn_c41_50_10": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Moon",
+"condition": "relief from past-life troubles"
+},
+"steps": [
+{
+"text": "Propitiate the Goddess at Madurai with religious offerings, and feed and give presents to five unmarried girls (kanya).",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"when": null
+},
+"nadi_bnn_c41_50_34": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Jupiter",
+"condition": "cough from past-life act"
+},
+"steps": [
+{
+"text": "For a past-life killing of a calf, feed Brahmins, give a cow in charity or visit Gokarna.",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"when": null
+},
+"nadi_bnn_c41_50_37": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "partial aspect",
+"data": "Debilitated Venus in Virgo does not give full aspect to its exaltation sign Pisces."
+},
+"nadi_bnn_c41_50_40": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "partner karaka shifts",
+"data": "When Mars sits in Venus's sign, Venus becomes the planet of the partner."
+},
+"nadi_bnn_c41_50_42": {
+"advisable": true,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Venus",
+"condition": "marital and legal trouble"
+},
+"steps": [
+{
+"text": "Worship the Almighty and give clothing to girls under twelve, honouring them (kanya puja).",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"when": null
+},
+"nadi_bnn_c51_59_26": {
+"advisable": true,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Saturn",
+"condition": "losses and hardship"
+},
+"steps": [
+{
+"text": "Propitiate one's chosen deity and recite the Narasimha Kavacha.",
+"kind": "mantra",
+"cost": "free"
+}
+],
+"when": "from age 50"
+},
+"nadi_dk1_1_30_2": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Vasudha nadiamsa span",
+"data": "Vasudha nadiamsa spans 0deg-0deg12' of a movable sign, 29deg48'-30deg of a fixed sign and 15deg-15deg12' of a dual sign (translator's table)."
+},
+"nadi_dk1_1_30_12": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "names of dasas in sequence",
+"data": "Dasas counted from birth are named Janma, Sampat, Vipat, Kshema, Pratyak, Sadhaka, Vadha (Nidhana), Maitra, Parama Maitra; odd ones are read as inauspicious, even as auspicious (translator's yardstick)."
+},
+"nadi_dk1_31_58_3": {
+"advisable": true,
+"auto": true,
+"domain": "period",
+"cond": [
+{
+"dasha": "Moon"
+}
+],
+"traits": [],
+"effect_text": "In the Moon's dasa there are difficulties; the first half of that dasa brings bewilderment.",
+"tone": "~",
+"weight": 1.0
+},
+"nadi_dk1_31_58_13": {
+"advisable": false,
+"auto": true,
+"domain": "period",
+"cond": [
+{
+"dasha": "Mars"
+},
+{
+"bhukti": "Jupiter"
+}
+],
+"traits": [],
+"effect_text": "Mars dasa, Jupiter sub-period: extreme trouble to the native and kin and loss of female children; failing that, financial ruin at the end of Mars dasa.",
+"tone": "-",
+"weight": 1.0
+},
+"nadi_dk1_31_58_16": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"condition": "untimely death fear"
+},
+"steps": [
+{
+"text": "A later dasa brings fear of untimely death, for which remedies are to be done (translator: Mrityunjaya japa/homa).",
+"kind": "homa",
+"cost": "costly"
+}
+],
+"when": null
 }
 }
 }

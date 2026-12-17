@@ -1,0 +1,921 @@
+{
+"file": "deva_keralam_i",
+"coder": "auto_code",
+"entries": {
+"deva_keralam_i_1206_2": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Naga nadiamsa span (note)",
+"data": "(note) Naga nadiamsa: 29°26'-29°48' movable, 0°12'-0°24' fixed, 14°24'-14°36' dual signs."
+},
+"deva_keralam_i_1212_2": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Swaaha nadiamsa span (note)",
+"data": "(note) Swaaha nadiamsa: 22°00'-22°12' movable, 7°48'-8°00' fixed, 7°00'-7°12' dual signs."
+},
+"deva_keralam_i_1225_2": {
+"advisable": true,
+"auto": true,
+"domain": "period",
+"cond": [
+{
+"dasha": "Moon"
+}
+],
+"traits": [],
+"effect_text": "Her dasa (after the first) gives father wealth and happiness, mixed results.",
+"tone": "+",
+"weight": 1.0
+},
+"deva_keralam_i_1227_2": {
+"advisable": false,
+"auto": true,
+"domain": "period",
+"cond": [
+{
+"dasha": "Moon"
+}
+],
+"traits": [],
+"effect_text": "Moon dasa gives wealth and cattle but loss of a sibling; trouble in paternal grandmother's family; father's efforts fulfil duties.",
+"tone": "-",
+"weight": 1.0
+},
+"deva_keralam_i_1245_1": {
+"advisable": true,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Saturn",
+7
+]
+}
+],
+"traits": [],
+"effect_text": "7th year distresses father; king's wrath blocks father's prosperity.",
+"tone": "+",
+"weight": 1.0
+},
+"deva_keralam_i_1246_1": {
+"advisable": true,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Sun",
+6
+]
+}
+],
+"traits": [],
+"effect_text": "Father gains royal favour in native's 5th year.",
+"tone": "+",
+"weight": 1.0
+},
+"deva_keralam_i_1259_1": {
+"advisable": true,
+"auto": true,
+"domain": "period",
+"cond": [
+{
+"dasha": "Mars"
+}
+],
+"traits": [],
+"effect_text": "Limited happiness from change of king; distress to sister; Mercury bhukti distress, Jupiter bhukti good.",
+"tone": "+",
+"weight": 1.0
+},
+"deva_keralam_i_1270_3": {
+"advisable": false,
+"auto": true,
+"domain": "period",
+"cond": [
+{
+"dasha": "Jupiter"
+}
+],
+"traits": [],
+"effect_text": "Jupiter dasa: Saturn bhukti wealth, grain, pilgrimage; Mercury bhukti illness, family distress then relief; Ketu bhukti loses wealth, fear of king, thieves, fire; Venus bhukti progeny joy, in-law trouble; Sun/Moon bhukti leaves country, illness.",
+"tone": "-",
+"weight": 1.0
+},
+"deva_keralam_i_1283_1": {
+"advisable": false,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Rahu",
+12
+]
+}
+],
+"traits": [],
+"effect_text": "Rahu in 12th denies heaven after death; a malefic with Samrajya yoga does the same for the father.",
+"tone": "-",
+"weight": 1.0
+},
+"deva_keralam_i_1288_3": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Damini, Kedara, mritavastha (note)",
+"data": "(note) Damini: 7 planets in six signs; Kedara: in four signs. Mritavastha: last 6° of odd sign or first 6° of even sign."
+},
+"deva_keralam_i_1305_1": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Ketu",
+"condition": "father's illness; remedy"
+},
+"steps": [
+{
+"text": "Father may get spleen or gland swelling and cough; remedy: recite the twelve names of the Sun on Sundays and give red silk cloth to an astrologer; said to restore father's health.",
+"kind": "mantra",
+"cost": "cheap"
+}
+],
+"when": "Sundays"
+},
+"deva_keralam_i_1314_2": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Mudrika nadiamsa span (note)",
+"data": "(note) Mudrika nadiamsa: 18°24'-18°36' movable, 11°24'-11°36' fixed, 3°24'-3°36' dual signs."
+},
+"deva_keralam_i_1364_2": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Saturn",
+"condition": "progeny remedy"
+},
+"steps": [
+{
+"text": "Give a gold Naga linga on Monday evening (pradosha) for children's long life; else many daughters and sons lost at birth.",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"when": "Monday pradosha"
+},
+"deva_keralam_i_1370_1": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Jupiter",
+"condition": "sons via Pradosha vrata"
+},
+"steps": [
+{
+"text": "Long-lived sons through keeping the Pradosha vow.",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"when": "pradosha"
+},
+"deva_keralam_i_1373_1": {
+"advisable": true,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Rahu",
+9
+]
+}
+],
+"traits": [],
+"effect_text": "Rahu in 9th brings distress or poverty; lagna lord's dasa happy in first half, prosperity lost in second.",
+"tone": "+",
+"weight": 1.0
+},
+"deva_keralam_i_1374_1": {
+"advisable": false,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_sign": [
+"Moon",
+"Libra"
+]
+}
+],
+"traits": [],
+"effect_text": "First two dasas happy; maternal aunt long-lived, maternal grandfather dies early; mother lost after 8, father at 32 or 34, elder brother before; two wives lost; others: river region, ailments, mixed life.",
+"tone": "~",
+"weight": 1.0
+},
+"deva_keralam_i_1380_1": {
+"advisable": true,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Rahu",
+9
+]
+}
+],
+"traits": [],
+"effect_text": "Distress and sadness for ten years after age 30.",
+"tone": "~",
+"weight": 1.0
+},
+"deva_keralam_i_1383_1": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"condition": "8th lord dasa; remedy"
+},
+"steps": [
+{
+"text": "First bhukti of 8th lord's dasa much distress; elder brother marries; sibling and nephew fevers; fever at dasa junction eased by propitiation: donate a pot of honey to regain health.",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"when": "8th lord dasa"
+},
+"deva_keralam_i_1389_1": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Saturn",
+"condition": "Soola yoga; remedy"
+},
+"steps": [
+{
+"text": "Second half of Saturn dasa: grief, danger to wife and brothers, father's death then poverty, esp. Rahu/Mercury bhukti with bad Jupiter and Sun transits; severe fever; donating a pot of honey said to overcome it.",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"when": "Saturn dasa"
+},
+"deva_keralam_i_1411_1": {
+"advisable": false,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_sign": [
+"Saturn",
+"Libra"
+]
+}
+],
+"traits": [],
+"effect_text": "Revolt and public strife; native loses fortune through enemies or dies; prosperity starts with the dasa linked to Lakshmi yoga.",
+"tone": "~",
+"weight": 1.0
+},
+"deva_keralam_i_1421_1": {
+"advisable": false,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Jupiter's 4th round of transit",
+"data": "Jupiter transit in 4th round: 9th auspicious, 11th prosperity and pilgrimage, 10th enemies destroyed, 12th wealth, 1st difficulties, 2nd gains, 3rd happiness, 4th prosperity, 5th family marriage and wealth."
+},
+"deva_keralam_i_1426_1": {
+"advisable": false,
+"auto": true,
+"domain": "period",
+"cond": [
+{
+"dasha": "Mercury"
+}
+],
+"traits": [],
+"effect_text": "Mercury dasa: Moon bhukti royal wrath; Mars wealth; Rahu mixed, family split, son's schooling, daughter's child; Jupiter wealth, business; Saturn first half happy and son's marriage, second half danger, son harmed.",
+"tone": "+",
+"weight": 1.0
+},
+"deva_keralam_i_1430_1": {
+"advisable": false,
+"auto": true,
+"domain": "period",
+"cond": [
+{
+"dasha": "Mercury"
+}
+],
+"traits": [],
+"effect_text": "Many difficulties and great danger in bad solar month, relatives distressed, poor health, fear of untimely end; remedies advised.",
+"tone": "-",
+"weight": 1.0
+},
+"deva_keralam_i_1443_2": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "text confusion (note)",
+"data": "(note) Slokas 1443-1508 are confused about lagna and add yogas like Matanga, Koorma; translator drops some and takes them as Aquarius lagna, Maalini."
+},
+"deva_keralam_i_1470_1": {
+"advisable": false,
+"auto": true,
+"domain": "period",
+"cond": [
+{
+"dasha": "Moon"
+}
+],
+"traits": [],
+"effect_text": "Moon dasa: brothers lost, danger to wife, trouble to children; 4th dasa daughters; 5th dasa mental distress but daughter's marriage; dasa of a debilitated planet brings hardship and wealth loss.",
+"tone": "-",
+"weight": 1.0
+},
+"deva_keralam_i_1483_1": {
+"advisable": false,
+"auto": true,
+"domain": "period",
+"cond": [
+{
+"dasha": "Mars"
+}
+],
+"traits": [],
+"effect_text": "10th lord Mars dasa: friends lost, sister troubled, mother in danger. Mother deranged in old age, killed by wild animal in forest; others: if 11th lord with Rahu in malefic shashtiamsa; father dies pitiably abroad in childhood.",
+"tone": "-",
+"weight": 1.0
+},
+"deva_keralam_i_1495_1": {
+"advisable": false,
+"auto": true,
+"domain": "period",
+"cond": [
+{
+"dasha": "Moon"
+}
+],
+"traits": [],
+"effect_text": "Moon dasa: Jupiter bhukti brings spouse's death and quick remarriage (its start and end good); Saturn bhukti auspicious.",
+"tone": "~",
+"weight": 1.0
+},
+"deva_keralam_i_1503_1": {
+"advisable": false,
+"auto": true,
+"domain": "period",
+"cond": [
+{
+"dasha": "Mars"
+}
+],
+"traits": [],
+"effect_text": "Many difficulties, danger of untimely death, trouble to peers; daughters lost or wealth lost at end of dasa.",
+"tone": "-",
+"weight": 1.0
+},
+"deva_keralam_i_1510_2": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Achala nadiamsa span (note)",
+"data": "(note) Achala nadiamsa: 23°00'-23°12' movable, 6°48'-7°00' fixed, 8°00'-8°12' dual signs."
+},
+"deva_keralam_i_1521_1": {
+"advisable": false,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Moon",
+7
+]
+}
+],
+"traits": [],
+"effect_text": "Moon in 7th: two (or three) wives, little marital joy; first half, Saturn aspecting 7th lord: two wives, first childless; 5th lord aspected by Rahu, Saturn in 11th: progeny hurdles; second half: native or first wife gravely ill.",
+"tone": "-",
+"weight": 1.0
+},
+"deva_keralam_i_1526_1": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Jupiter",
+"condition": "progeny hurdles; remedy"
+},
+"steps": [
+{
+"text": "Blamed on a Brahmin's curse from past life; remedy: bathe at Sethu, worship Shiva, give a gold Naga linga on Monday evening; then children come.",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"when": "Monday evening"
+},
+"deva_keralam_i_1526_2": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Sun",
+"condition": "son via Sun vow"
+},
+"steps": [
+{
+"text": "After delays, a son through keeping vows to the Sun God.",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"when": null
+},
+"deva_keralam_i_1569_1": {
+"advisable": true,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Sun",
+2
+]
+}
+],
+"traits": [],
+"effect_text": "Sun in 2nd, 4th, 5th, 11th: worships Brahmins and gods; Sun in 9th: dislikes father, very dark; Sun-Mercury in 9th: charming, happy, loves wife; Sun-Mars in 9th: very intelligent.",
+"tone": "~",
+"weight": 1.0
+},
+"deva_keralam_i_1573_1": {
+"advisable": false,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Rahu",
+9
+]
+}
+],
+"traits": [],
+"effect_text": "Lives in a forest-ringed city or riverside town; in exaltation navamsa: very fortunate and intelligent, but many brothers-in-law lost, mother-in-law grieves.",
+"tone": "+",
+"weight": 1.0
+},
+"deva_keralam_i_1576_1": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Jupiter",
+"condition": "Jupiter in 11th; Agada"
+},
+"steps": [
+{
+"text": "Jupiter with Venus in 11th: wealth; with Saturn too: many dead children (efforts lengthen their lives); Jupiter in Agada: little father's joy, two brothers, sisters, grief over a son; remedy: donate 'Sisumaara' for children's longevity.",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"when": null
+},
+"deva_keralam_i_1581_1": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Moon",
+"condition": "danger to children; remedy"
+},
+"steps": [
+{
+"text": "Danger to children by poison, fire or water; remedy: propitiate the Moon, worship an image of crescent-crowned Shiva, give gifts to astrologers; children then prosper.",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"when": null
+},
+"deva_keralam_i_1584_1": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Saturn",
+"condition": "children; remedy"
+},
+"steps": [
+{
+"text": "Harm to children from past-life Brahmin's curse; remedy: bathe at Sethu, give gold cobra image, do japa; then two sons and a daughter. Parasara: Jupiter in Agada gives two long-lived sons, others lost.",
+"kind": "mantra",
+"cost": "costly"
+}
+],
+"when": null
+},
+"deva_keralam_i_1588_1": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Saturn",
+"condition": "dead children; remedy"
+},
+"steps": [
+{
+"text": "Children die at birth (Garga) unless prescribed remedies done, which ensure their longevity.",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"when": null
+},
+"deva_keralam_i_1609_2": {
+"advisable": false,
+"auto": true,
+"domain": "period",
+"cond": [
+{
+"dasha": "Rahu"
+}
+],
+"traits": [],
+"effect_text": "Rahu dasa: Mars or Moon bhukti gains; Venus bhukti anguish, leaves country, mixed; Moon bhukti returns home; Mars bhukti blocks progress; after 26 Lakshmi yoga: money, ornaments, sons.",
+"tone": "+",
+"weight": 1.0
+},
+"deva_keralam_i_1629_1": {
+"advisable": false,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Jupiter",
+11
+]
+}
+],
+"traits": [],
+"effect_text": "Jupiter dasa/bhukti: pilgrimages; merit grows after 30; distress at 22. 4th dasa: first or Saturn bhukti children born then lost; Mercury bhukti a child and happiness; kin and friends distressed, brothers and children lost.",
+"tone": "~",
+"weight": 1.0
+},
+"deva_keralam_i_1644_1": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Saturn",
+"condition": "Saturn transit; illness remedy"
+},
+"steps": [
+{
+"text": "Saturn in sign of Mars' navamsa or trines: difficulties; illness in malefic bhuktis, to be eased by propitiating Saturn. Rest (kings, ministers, Pandya/Chola, wars) irrelevant.",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"when": "Saturn transit"
+},
+"deva_keralam_i_1655_1": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"condition": "untimely death; remedy"
+},
+"steps": [
+{
+"text": "Fear of untimely death at 42, 45 or 54; remedy: worship an image of the zodiac, then recite a suitable mantra with charity; said to restore health.",
+"kind": "mantra",
+"cost": "costly"
+}
+],
+"when": "ages 42, 45, 54"
+},
+"deva_keralam_i_1689_2": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "shashtiamsa lords (note)",
+"data": "(note) Each 30' shashtiamsa is ruled in turn by the lord of the sign, then lords of following signs; 13th, 25th, 37th, 49th return to the sign's lord."
+},
+"deva_keralam_i_1699_2": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Kshama nadiamsa span (note)",
+"data": "(note) Kshama nadiamsa: 6°36'-6°48' movable, 23°12'-23°24' fixed, 21°36'-21°48' dual signs."
+},
+"deva_keralam_i_1703_2": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Yama shashtiamsa span (note)",
+"data": "(note) Yama shashtiamsa: 17°00'-17°30' of odd signs, 12°30'-13°00' of even signs."
+},
+"deva_keralam_i_1705_2": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Saturn",
+"condition": "miscarriages; remedy"
+},
+"steps": [
+{
+"text": "Spouse somewhat sickly with miscarriages; remedy: couple bathes at Sethu; then long-lived children, no more miscarriages.",
+"kind": "snana",
+"cost": "free"
+}
+],
+"when": null
+},
+"deva_keralam_i_1715_1": {
+"advisable": false,
+"auto": true,
+"domain": "period",
+"cond": [
+{
+"dasha": "Jupiter"
+}
+],
+"traits": [],
+"effect_text": "Jupiter as 2nd dasa lord transiting 8th: distress, mixed, many relatives lost. 6th lord Jupiter dasa: royal wrath; elder brother first progresses then troubled.",
+"tone": "-",
+"weight": 1.0
+},
+"deva_keralam_i_1729_1": {
+"advisable": false,
+"auto": true,
+"domain": "period",
+"cond": [
+{
+"dasha": "Jupiter"
+}
+],
+"traits": [],
+"effect_text": "Venus transiting 5th: limited money gain; Rahu transiting 8th from Jupiter or 12th from lagna: illness to native and paternal uncle; kin celebrate births; fever in bad solar months.",
+"tone": "~",
+"weight": 1.0
+},
+"deva_keralam_i_1740_2": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Kulaghna shashtiamsa span (note)",
+"data": "(note) Kulaghna shashtiamsa: 3°30'-4°00' odd signs, 26°00'-26°30' even signs; a planet here hinders progeny."
+},
+"deva_keralam_i_1752_2": {
+"advisable": false,
+"auto": true,
+"domain": "period",
+"cond": [
+{
+"dasha": "Saturn"
+},
+{
+"bhukti": "Venus"
+}
+],
+"traits": [],
+"effect_text": "Saturn dasa Venus bhukti: first wife dies; Mercury bhukti: fear of her untimely death, wind and digestive trouble; remedies advised.",
+"tone": "-",
+"weight": 1.0
+},
+"deva_keralam_i_1756_1": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Saturn",
+"condition": "7th house blemish; remedy"
+},
+"steps": [
+{
+"text": "First wife lost; remedy: worship an image of the zodiac and give gifts to astrologer to ward off harm to her.",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"when": null
+},
+"deva_keralam_i_1801_2": {
+"advisable": true,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_sign": [
+"Moon",
+"Aquarius"
+]
+}
+],
+"traits": [],
+"effect_text": "Saturn dasa mostly bad with some good; Moon vargottama in Aquarius: Jupiter bhukti gives health and no hurdles; Moon in Gemini/Libra: Saturn dasa mixed.",
+"tone": "+",
+"weight": 1.0
+},
+"deva_keralam_i_1824_1": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "index",
+"data": "Next slokas: Mars in Sobhana, Mercury in Melapa, Venus in Mohana nadiamsa."
+},
+"deva_keralam_i_1826_2": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Sobhana nadiamsa span (note)",
+"data": "(note) Sobhana nadiamsa: 16°00'-16°12' movable, 13°48'-14°00' fixed, 1°00'-1°12' dual signs."
+},
+"deva_keralam_i_1850_1": {
+"advisable": true,
+"auto": true,
+"domain": "period",
+"cond": [
+{
+"dasha": "Venus"
+}
+],
+"traits": [],
+"effect_text": "Many difficulties in second half of Venus dasa.",
+"tone": "~",
+"weight": 1.0
+},
+"deva_keralam_i_1895_1": {
+"advisable": true,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Sun",
+11
+]
+}
+],
+"traits": [],
+"effect_text": "Sun in 11th (Gemini) with three planets: wealthy from birth; Sun in 11th in Pisces navamsa: great wealth, only child, plenty of grain, paternal wealth.",
+"tone": "+",
+"weight": 1.0
+},
+"deva_keralam_i_1900_3": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "Paasa nadiamsa span (note)",
+"data": "(note) Paasa nadiamsa: 4°48'-5°00' movable, 25°00'-25°12' fixed, 19°48'-20°00' dual signs."
+},
+"deva_keralam_i_1925_2": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Sun",
+"condition": "Roga Moorthy remedy"
+},
+"steps": [
+{
+"text": "Make, worship and donate a sulphur image of the fierce disease deity (about ten gold coins), offer sesame, rice, flowers, recite a prayer for health; said to cure father instantly.",
+"kind": "mantra",
+"cost": "costly"
+}
+],
+"when": null
+},
+"deva_keralam_i_1937_1": {
+"advisable": false,
+"auto": true,
+"domain": "remedy",
+"target": {
+"planet": "Sun",
+"condition": "father's illness; remedy"
+},
+"steps": [
+{
+"text": "Donate pots of honey and ghee; lakh Mrityunjaya japa with 10,000 homa, tarpana, Brahmin feeding; propitiate Saturn and Mars; zodiac worship and charity said to cure father and avert untimely death.",
+"kind": "homa",
+"cost": "costly"
+}
+],
+"when": null
+},
+"deva_keralam_i_1941_1": {
+"advisable": false,
+"auto": true,
+"domain": "period",
+"cond": [
+{
+"dasha": "Venus"
+},
+{
+"bhukti": "Mars"
+}
+],
+"traits": [],
+"effect_text": "Venus dasa Mars bhukti: father's illness grows; Saturn in Leo: father ill, poorer; Sun in Bahu Dhanya: father in danger at 16, ill at 21, 22, 26, end of Venus dasa; Moon Paasa, Jupiter Bahu Dhanya: father dies at 16.",
+"tone": "-",
+"weight": 1.0
+},
+"deva_keralam_i_1958_1": {
+"advisable": true,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Sun",
+11
+]
+}
+],
+"traits": [],
+"effect_text": "Plenty of wealth and happiness; rich paternal wealth.",
+"tone": "+",
+"weight": 1.0
+},
+"deva_keralam_i_1959_1": {
+"advisable": false,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_sign": [
+"Moon",
+"Aries"
+]
+}
+],
+"traits": [],
+"effect_text": "Spends on unworthy things, lustful, later righteous, varied business; Moon in Paasa: danger from relatives and wrong acts in 2nd dasa, lazy; rise in 3rd dasa; lagna lord dasa and Jupiter's 3rd round: steady wealth.",
+"tone": "~",
+"weight": 1.0
+},
+"deva_keralam_i_1972_1": {
+"advisable": false,
+"auto": true,
+"domain": "natal",
+"cond": [
+{
+"in_house": [
+"Ketu",
+12
+]
+}
+],
+"traits": [],
+"effect_text": "Trouble from cats, rats and poisonous fevers; 4th dasa results apply; remedies advised.",
+"tone": "-",
+"weight": 1.0
+}
+}
+}
