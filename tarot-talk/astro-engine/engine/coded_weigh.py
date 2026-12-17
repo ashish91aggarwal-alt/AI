@@ -293,3 +293,90 @@ if __name__ == "__main__":
         print(len(rows), "conflicts,", sum(r["tie"] for r in rows), "ties")
     if "--base" in sys.argv:
         print(len(build_base()), "traits in base rate")
+
+
+# ---------- per planet and per period (17 Dec 2026: "feed the weighed rules into planet cards, remedies, timing")
+PLANETS7 = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
+
+
+def planets_named(cond, chart=None, out=None):
+    """Planets a condition rests on: named ones, plus the lords of houses it names (when a chart is given)."""
+    out = set() if out is None else out
+    if isinstance(cond, list):
+        for a in cond: planets_named(a, chart, out)
+    elif isinstance(cond, dict):
+        for k, v in cond.items():
+            if k in ("any", "all", "not"):
+                planets_named(v, chart, out); continue
+            for x in (v if isinstance(v, list) else [v]):
+                if x in PLANETS7: out.add(x)
+            if chart is not None and k.startswith("lord") and isinstance(v, (list, int)):
+                h = v[0] if isinstance(v, list) else v
+                if isinstance(h, int) and 1 <= h <= 12: out.add(chart.lord(h))
+    return out
+
+
+def planet_tilt(ids, chart=None):
+    """Sum of + minus - scores of the fired rules that rest on each planet ('~' ignored)."""
+    E = ce.coded()
+    t = {p: 0.0 for p in PLANETS7}
+    for i in ids:
+        e = E[i]
+        ps = planets_named(e.get("cond"), chart)
+        if not ps: continue
+        for tr in traits_of(e):
+            if tr["tone"] == "~": continue
+            s = score(i, e, tr["key"], tr["tone"]) * (1 if tr["tone"] == "+" else -1) / len(ps)
+            for p in ps: t[p] += s
+    return {p: round(x, 3) for p, x in t.items()}
+
+
+def planet_traits(ids, chart=None):
+    """Per planet: its resolved traits (only from rules resting on it)."""
+    E = ce.coded()
+    by = defaultdict(list)
+    for i in ids:
+        for p in planets_named(E[i].get("cond"), chart): by[p].append(i)
+    return {p: resolve(v) for p, v in by.items()}
+
+
+def base_planets():
+    return json.load(open(BASE)).get("planet_tilt", {}) if os.path.exists(BASE) else {}
+
+
+def build_planet_base(n=200, seed=1718):
+    import random, statistics
+    from chart import BirthData, vedic_chart
+    rng = random.Random(seed)
+    d = defaultdict(list)
+    for _ in range(n):
+        b = BirthData(rng.randint(1950, 2010), rng.randint(1, 12), rng.randint(1, 28), rng.randint(0, 23),
+                      rng.randint(0, 59), 5.5, 28.61, 77.21)
+        c = ce.FullChart.from_vedic(vedic_chart(b), female=rng.random() < 0.5)
+        for p, x in planet_tilt(ce.run(c, domains={"natal", "lal_kitab"})["true"], c).items(): d[p].append(x)
+    pb = {p: {"mean": round(statistics.mean(v), 3), "sd": round(statistics.pstdev(v) or 1.0, 3)} for p, v in d.items()}
+    j = json.load(open(BASE)); j["planet_tilt"] = pb
+    json.dump(j, open(BASE, "w"), indent=0)
+    return pb
+
+
+def planet_z(ids, chart=None):
+    """How far each planet's book tilt sits from random charts, in standard deviations."""
+    pb = base_planets()
+    t = planet_tilt(ids, chart)
+    return {p: round((t[p] - pb[p]["mean"]) / pb[p]["sd"], 2) if p in pb else 0.0 for p in t}
+
+
+def period_reads(chart, subs):
+    """subs: [(md, ad, start, end)]. Period rules re-run with that md/ad; per period the resolved axes."""
+    out = []
+    md0, ad0 = chart.md, chart.ad
+    try:
+        for md, ad, s, e in subs:
+            chart.md, chart.ad = md, ad
+            r = ce.run(chart, domains={"period"})
+            res = resolve(r["true"])
+            out.append({"md": md, "ad": ad, "start": s, "end": e, "fired": len(r["true"]), "traits": res})
+    finally:
+        chart.md, chart.ad = md0, ad0
+    return out

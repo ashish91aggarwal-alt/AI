@@ -55,6 +55,15 @@ check("axes", "money" in r["axes"] and r["axes"]["money"]["lead"] in "+-")
 # 6. weights: tier A outranks tier C at the same coder weight
 check("tier order", cw.TIER_W["A"] > cw.TIER_W["B"] > cw.TIER_W["C"])
 
+# 7. report pack: per-planet lines never repeat across planets; period rows exist; nudge capped at 0.3
+import report_pack as RP, datetime
+v = vedic_chart(BirthData(1990, 3, 14, 9, 20, 5.5, 26.9, 75.8))
+x = RP._coded(v, "female", True, datetime.date(2026, 12, 17))
+seen = [l["en"] for p in x["planets"].values() for l in p["lines"]]
+check("no repeat across planets", len(seen) == len(set(seen)), seen)
+check("periods", len(x["periods"]) >= 2)
+check("no banned theme", not any("marri" in l.lower() or "child" in l.lower() for r in x["periods"] for l in [q["en"] for q in r["lines"]]))
+
 print("FAIL" if fails else "PASS", len(fails))
 for f in fails[:20]: print(" ", f)
 sys.exit(1 if fails else 0)

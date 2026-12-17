@@ -239,17 +239,22 @@ AXIS_NAME = {"money": ("Money", "धन"), "status": ("Standing", "पद-प्
              "friends": ("People around you", "मित्र"), "conduct": ("Conduct", "आचरण")}
 
 
-def _coded(v: dict, gender, lagna_ok=True):
+BANNED_THEMES = ("health", "looks", "marriage", "children", "family", "longevity", "mind")
+
+
+def _coded(v: dict, gender, lagna_ok=True, today=None):
     """All 38,280 coded book rules run on this chart (engine/coded_eval.py), weighed and resolved
     (engine/coded_weigh.py): conflicting readings keep the weaker side as a fallback (owner, 16 Dec 2026).
-    Client lines only for the allowed axes, only where this chart leans clearly away from most charts."""
+    Client lines only for allowed parts of life, only where this chart leans clearly away from most charts.
+    17 Dec: also per planet (cards and the strength used for remedies) and per coming sub-period."""
     import coded_eval as CE, coded_weigh as CW
     c = CE.FullChart.from_vedic(v, female=(gender == "female") if gender else None)
     if not lagna_ok:
         c.lagna_lon = None
     res = CW.read_chart(c)
-    V = json.load(open(os.path.join(HERE, "..", "rules", "classical_placements.json")))["vocab"]
-    ok = lambda k: k in V and V[k].get("client") and V[k]["theme"] not in ("health", "looks", "marriage", "children", "family", "longevity")
+    D = json.load(open(os.path.join(HERE, "..", "rules", "classical_placements.json")))
+    V, PV = D["vocab"], D["period_vocab"]
+    ok = lambda k, VV=V: k in VV and VV[k].get("client") and VV[k]["theme"] not in BANNED_THEMES
     lines = []
     for ax in CLIENT_AXES:
         a = res["axes"].get(ax)
@@ -264,13 +269,64 @@ def _coded(v: dict, gender, lagna_ok=True):
                       "fallback_en": [V[k]["en"] for k in fb], "fallback_hi": [V[k]["hi"] for k in fb],
                       "rules": sum(len(res["traits"][k]["primary"]) for k in lead if k in res["traits"])})
     lines.sort(key=lambda x: -x["strength"])
-    return {"client": lines, "fired": res["fired"], "unknown": res["unknown"], "not_holding": res["not_holding"],
-            "axes": res["axes"]}
-
-
-def _safe_coded(v, gender, lagna_ok):
+    # per planet: tilt against random charts, and up to two client lines (with the other reading as fallback)
+    fired = CE.run(c, domains={"natal", "lal_kitab"})["true"]
+    z = CW.planet_z(fired, c)
+    pt = CW.planet_traits(fired, c)
+    base = CW.base_rates()
+    # each line goes to the one planet whose rules carry it most, so no line repeats across planet cards,
+    # and only lines stronger than in most charts are kept
+    best = {}
+    for p, T in pt.items():
+        for k, t in T.items():
+            if not ok(k) or t["tone"] == "~" or V[k]["tone"] != t["tone"]:
+                continue
+            b = base.get(k, {})
+            rel = t["score"] / max(b.get("p80") or 0.5, 0.5)
+            if rel >= 1.0 and rel > best.get(k, (0, None))[0]:
+                best[k] = (rel, p)
+    planets = {}
+    for p, T in pt.items():
+        mine = sorted([(rel, k) for k, (rel, q) in best.items() if q == p], reverse=True)[:2]
+        out = []
+        for _, k in mine:
+            t = T[k]
+            fbk = [q for q in V[k].get("opposes", []) if ok(q) and q in T and T[q]["tone"] == V[q]["tone"]][:1]
+            out.append({"en": V[k]["en"], "hi": V[k]["hi"], "tone": t["tone"], "rules": len(t["primary"]),
+                        "fallback_en": [V[q]["en"] for q in fbk]})
+        planets[p] = {"z": z.get(p, 0.0), "lines": out}
+    # coming sub-periods (about 3 years): the period chapters of the books, weighed per sub-period
+    periods = []
     try:
-        return _coded(v, gender, lagna_ok)
+        import datetime as _dt
+        t0 = (today or _dt.date.today()).isoformat()
+        t1 = ((today or _dt.date.today()) + _dt.timedelta(days=3 * 365)).isoformat()
+        subs = [(m["lord"], s["lord"], s["start"], s["end"]) for m in v["vimshottari"]["mahadashas"]
+                for s in m.get("sub", []) if s["end"] > t0 and s["start"] < t1]
+        okp = lambda k: (k in PV and PV[k].get("client") and PV[k]["theme"] not in BANNED_THEMES)
+        # the books praise most periods, so each sub-period is read against all 81 of this chart
+        allp = CW.period_reads(c, [(m, a, "", "") for m in CW.PLANETS7 for a in CW.PLANETS7])
+        mean = {}
+        for r in allp:
+            for k, t in r["traits"].items():
+                mean[k] = mean.get(k, 0.0) + (t["score"] if t["tone"] in ("+", "-") and okp(k) and t["tone"] == PV[k]["tone"] else 0.0) / 81
+        for r in CW.period_reads(c, subs):
+            ls = []
+            for k, t in r["traits"].items():
+                if okp(k) and t["tone"] == PV[k]["tone"] and t["score"] > 1.5 * mean.get(k, 0.0):
+                    ls.append((t["score"] - mean.get(k, 0.0), {"en": PV[k]["en"], "hi": PV[k]["hi"], "tone": t["tone"],
+                               "fallback": bool(t.get("fallback"))}))
+            ls.sort(key=lambda x: -x[0])
+            periods.append({"md": r["md"], "ad": r["ad"], "start": r["start"], "end": r["end"], "lines": [x for _, x in ls[:3]]})
+    except Exception:  # noqa: BLE001
+        periods = []
+    return {"client": lines, "fired": res["fired"], "unknown": res["unknown"], "not_holding": res["not_holding"],
+            "axes": res["axes"], "planets": planets, "periods": periods}
+
+
+def _safe_coded(v, gender, lagna_ok, today=None):
+    try:
+        return _coded(v, gender, lagna_ok, today)
     except Exception as e:  # noqa: BLE001
         return {"error": str(e), "client": []}
 
@@ -580,6 +636,14 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
                  "house": d["house"], "sign": d["sign"], "owns": d["owns"], "why": why,
                  "vimshopaka": vs[p]["score_of_20"] if p in vs else None,
                  "ishta_kashta": ik[p]["net"] if p in ik else None}
+    # the weighed book rules nudge each planet's net effect (capped at 0.3 either way), so the planet cards,
+    # helper / pressure and the remedy choice all read the books too (17 Dec 2026)
+    coded = _safe_coded(v, gender, bts["lagna_stable"], today.date() if hasattr(today, "date") else None)
+    for p in PL:
+        zb = (coded.get("planets") or {}).get(p, {}).get("z", 0.0) or 0.0
+        nudge = max(-0.3, min(0.3, 0.1 * zb))
+        st[p]["E_books"] = round(nudge, 2)
+        st[p]["E"] = round(st[p]["E"] + nudge, 2)
     nonnode = [p for p in PL if p not in ("Rahu", "Ketu")]
     helper = max(PL, key=lambda p: st[p]["E"])
     pressure = min(PL, key=lambda p: st[p]["E"])
@@ -760,7 +824,7 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
         "children": RX.children(r, j, r["ashtakavarga"]["sav"], gender, "D7" in bts["unstable_vargas"]),
         "trees": tree_remedy(birth_nak, PL),
         "classical": _classical(r, bts["lagna_stable"], "D9" not in bts["unstable_vargas"]),
-        "coded": _safe_coded(v, gender, bts["lagna_stable"]),
+        "coded": coded,
         "festivals": fest,
         "lal_kitab": {"effects": {p_: __import__("lal_kitab").EFFECT[p_][P[p_]["house"]] for p_ in PL},
                       "sleeping_houses": lk["sleeping_houses"], "nabalig": lk["nabalig"], "dharmi": lk["dharmi"], "andha": lk["andha"],
