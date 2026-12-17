@@ -121,7 +121,9 @@ SAHAM = {   # name: (A, B, reverse at night) ; saham = A - B + lagna (+30 if lag
 }
 
 
-def sahams(vc: dict, day: bool) -> dict:
+def sahams(vc: dict, day: bool, variant: str = "engine") -> dict:
+    """variant 'tajika_neelakanthi' (fallback, rules/variants.py): Asha = Saturn - Venus, Mitra = Guru saham - Punya + Venus,
+    no Labha saham (not among that text's 50)."""
     P = {p["name"]: p["longitude"] for p in vc["planets"]}
     asc = vc["lagna"]["longitude"]
     asc_s = int(asc // 30)
@@ -130,9 +132,16 @@ def sahams(vc: dict, day: bool) -> dict:
         P[f"H{h}"] = norm(asc + 30 * (h - 1))
         P[f"L{h}"] = P[SIGN_LORD[(asc_s + h - 1) % 12]]
     out = {}
-    for name, (a, b_, rev) in SAHAM.items():
+    table = dict(SAHAM)
+    if variant == "tajika_neelakanthi":
+        table["Asha (hopes)"] = ("Saturn", "Venus", True)
+        table.pop("Labha (gains)", None)
+    for name, (a, b_, rev) in table.items():
         A, B = (P[a], P[b_]) if (day or not rev) else (P[b_], P[a])
         v = norm(A - B + asc)
+        if variant == "tajika_neelakanthi" and name.startswith("Mitra"):
+            guru = norm((P["Jupiter"] - P["Sun"] if day else P["Sun"] - P["Jupiter"]) + asc)   # Guru saham (Tajika: Jupiter - Sun by day)
+            v = norm(guru - P["Punya"] + P["Venus"])
         if not ((asc - B) % 360 < (A - B) % 360):            # lagna not between B and A (counting forward)
             v = norm(v + 30)
         s_ = int(v // 30)

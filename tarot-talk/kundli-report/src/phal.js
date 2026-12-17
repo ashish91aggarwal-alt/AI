@@ -191,7 +191,11 @@ function phalReport(ctx, L) {
     { t: "h4", x: T(SIGNS[asc] + " lagna", SIGNS_HI[asc] + " लग्न") }, { t: "p", x: hi ? PH_LAGNA_HI[asc] : PH_LAGNA_EN[asc] }, ...deep(PX_LAGNA[asc]),
     { t: "p", x: T("The ruler of your 1st house (you yourself), " + lg + ", sits in " + hs(P[lg].house) + ", so your energy goes most into " + HN[P[lg].house] + ".", "आपके पहले भाव (आप खुद) का स्वामी " + PN(lg) + " " + hs(P[lg].house) + " में है, इसलिए आपकी ऊर्जा सबसे ज़्यादा " + HN[P[lg].house] + " में लगती है।") },
     { t: "h4", x: T("Moon in " + SIGNS[moon.sign], "चंद्र " + SIGNS_HI[moon.sign] + " राशि में") }, { t: "p", x: hi ? PH_MOON_HI[moon.sign] : PH_MOON_EN[moon.sign] }, ...deep(PX_MOON[moon.sign]),
-    { t: "h4", x: T(nk[0] + " nakshatra", nk[1] + " नक्षत्र") }, { t: "p", x: T("Your birth star gives this nature: " + FR_NAK[moon.nak] + ".", "आपका जन्म नक्षत्र यह स्वभाव देता है: " + PH_NAK_HI[moon.nak] + "।") }, ...deep(PX_NAK[moon.nak])].filter(Boolean));
+    { t: "h4", x: T(nk[0] + " nakshatra", nk[1] + " नक्षत्र") }, { t: "p", x: T("Your birth star gives this nature: " + FR_NAK[moon.nak] + ".", "आपका जन्म नक्षत्र यह स्वभाव देता है: " + PH_NAK_HI[moon.nak] + "।") }, ...deep(PX_NAK[moon.nak]),
+    // what two or more classical books agree on (engine/classical_match.py); same lines as the kundli report, in the reader's language
+    ...(K && K.classical && K.classical.client && K.classical.client.length ? [{ t: "h4", x: T("What the classical books agree on", "ग्रंथ क्या कहते हैं") },
+      { t: "p", x: T("Each line below is said by at least two classical books for where your planets sit, after weighing each planet's strength.", "नीचे की हर बात कम से कम दो शास्त्रीय ग्रंथ आपके ग्रहों की स्थिति के लिए कहते हैं, हर ग्रह की ताकत तौलने के बाद।") },
+      { t: "list", items: K.classical.client.filter(l => !(secular && l.theme === "spirit")).map(l => (l.tone === "-" ? T("Watch-point: ", "ध्यान दें: ") : "") + T(l.en, l.hi)) }] : [])].filter(Boolean));
 
   // 3. planets, each with its own do and don't (said here once; the summary in chapter 6 only lists them)
   const ORDER = PL.slice().sort((a, b) => (weekP.has(b) - weekP.has(a)) || (faultP.has(b) - faultP.has(a)));
@@ -337,6 +341,9 @@ function phalReport(ctx, L) {
       const before = bs + (hard ? (prof.work === "business" ? T("build a cash buffer and clear the costliest loan and dead stock.", "नकद अलग रखें, सबसे महँगा कर्ज़ और डेड स्टॉक निकालें।") : T("keep three months of expenses aside and avoid new EMIs.", "तीन महीने का खर्च अलग रखें और नई किस्तें न लें।"))
         : good ? (prof.work === "business" ? T("have stock and orders ready to use it.", "माल और ऑर्डर तैयार रखें ताकि इसका फ़ायदा उठा सकें।") : T("update your CV and skills to use it.", "इसका फ़ायदा उठाने के लिए अपना बायोडाटा और हुनर तैयार रखें।")) : T("fix accounts, pricing and routines.", "हिसाब, कीमत और दिनचर्या ठीक करें।"));
       return PN(r.lord) + T(" sub-period, ", " की अंतर्दशा, ") + D(r.start) + T(" to ", " से ") + D(r.end) + (r.running ? T(" (running now). ", " (अभी चल रही है)। ") : (hi ? "। " : ". ")) + (owns ? owns.trim() + " " : "") + says(r) + T(". ", "। ") + (r.running ? T("What to do now: ", "अभी क्या करें: ") + before.slice(bs.length) : before) + " " + T("During it: ", "इसके दौरान: ") + PHX[r.lord].c[I]; }) });
+  { const CP = K && K.classical && K.classical.period;   // the books' dasha chapters for the running period (classical_match.read_period)
+    if (CP && CP.client && CP.client.length && md && CP.md === md.lord) pr.push({ t: "p", x: T("What the books read for this " + md.lord + " period" + (CP.ad && ad && CP.ad === ad.lord ? " (" + CP.ad + " sub-period)" : "") + ", as a whole and not as a date:", "शास्त्र इस " + PN(md.lord) + " दशा" + (CP.ad && ad && CP.ad === ad.lord ? " (" + PN(CP.ad) + " अंतर्दशा)" : "") + " के बारे में यह कहते हैं; यह पूरे दौर की बात है, किसी तारीख की नहीं:") },
+      { t: "list", items: CP.client.filter(l => !(secular && l.theme === "spirit")).map(l => (l.tone === "-" ? T("Watch-point: ", "ध्यान दें: ") : "") + T(l.en, l.hi)) }); }
   if (debt) pr.push({ t: "p", x: T("Never borrow, invest or stock up because a period looks good. Use good periods to repay.", "अच्छा समय देखकर कभी उधार, निवेश या ज़्यादा माल न लें। अच्छे समय का इस्तेमाल कर्ज़ चुकाने में करें।") });
   // the next main periods
   if (c.dashas) { const nx = c.dashas.filter(x => x.start > R.nowMs).slice(0, 3);

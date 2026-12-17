@@ -1,0 +1,2484 @@
+{
+"file": "samarangana",
+"coder": "wave 2",
+"entries": {
+"samarangana_8_1": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"data": {
+"Jangala": "dry, little water, thorny, breezy",
+"Anupa": "low, watery, marshy, cold",
+"Sadharana": "mixed"
+},
+"note": "country/region classes; engine takes no region input",
+"advisable": true
+},
+"samarangana_8_2": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"note": "sixteen named kinds of land by use (revenue, cattle, mines, trade, forest...) for settling towns; classification only",
+"advisable": true
+},
+"samarangana_8_3": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"features": [
+"hills",
+"sweet-water streams with easy fords",
+"groves",
+"ponds",
+"grain fields",
+"pasture",
+"fuel and grass",
+"level",
+"safe"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"note": "settlement land",
+"advisable": true
+},
+"samarangana_8_4": {
+"domain": "vastu",
+"element": "slope",
+"cond": {
+"slope_to": [
+"E",
+"N"
+],
+"water_around": true,
+"trees": true,
+"grasses": [
+"durva",
+"munja",
+"kusha"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_8_5": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"smell": [
+"saffron",
+"aloe wood",
+"camphor",
+"cardamom",
+"sandal",
+"lotus",
+"champak",
+"jasmine",
+"rice",
+"sesame",
+"coriander",
+"milk",
+"curd",
+"honey",
+"ghee"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"note": "other texts (Mayamata 3.10, Manasara 4.21) reject curd/ghee/honey smells",
+"advisable": true
+},
+"samarangana_8_6": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"smell": [
+"cow urine",
+"cow dung",
+"liquor",
+"elephant ichor"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_8_7": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"colour_by_varna": {
+"brahmin": "white",
+"kshatriya": "red",
+"vaishya": "yellow",
+"shudra": "dark"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_8_8": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"taste_by_varna": {
+"brahmin": "sweet",
+"kshatriya": "astringent",
+"vaishya": "pungent",
+"shudra": "bitter"
+},
+"sweet": "good for all"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_8_9": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"touch": "cool in hot season, warm in cold season"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_8_10": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"sound": [
+"drums",
+"lutes",
+"flutes",
+"elephant",
+"horse",
+"sea"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_8_11": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"any": [
+"cinders",
+"charcoal",
+"skulls",
+"bones",
+"chaff",
+"hair",
+"poison",
+"stones",
+"rat heaps",
+"anthills",
+"low",
+"holed",
+"infertile",
+"saline",
+"uneven",
+"water flowing wrong way",
+"dry thorny trees",
+"scavenger birds",
+"worms"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_8_12": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"smell": [
+"oil",
+"corpse",
+"marrow",
+"blood",
+"bdellium",
+"bird droppings"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_8_13": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"colour": [
+"smoky",
+"mixed",
+"colourless",
+"dull"
+],
+"taste": [
+"saltish",
+"sour",
+"astringent"
+],
+"touch": [
+"rough",
+"always hot or cold"
+],
+"sound": [
+"jackal",
+"camel",
+"dog",
+"donkey",
+"waterfall",
+"broken pot"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_8_14#a": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"found_while_ploughing": [
+"bricks",
+"stones"
+]
+},
+"effect": "good",
+"weight": 0.5,
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": false
+},
+"samarangana_8_14#b": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"found_while_ploughing": [
+"bones"
+]
+},
+"effect": "bad",
+"weight": 0.5,
+"traits": [
+{
+"key": "lineage_break",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"samarangana_8_14#c": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"found_while_ploughing": [
+"snakes",
+"reptiles"
+]
+},
+"effect": "bad",
+"weight": 0.5,
+"traits": [
+{
+"key": "theft_risk",
+"tone": "-"
+}
+],
+"note": "one further find cut in text signals fire risk",
+"advisable": false
+},
+"samarangana_8_15": {
+"domain": "vastu",
+"element": "slope",
+"cond": {
+"slope_to": [
+"N",
+"E",
+"NE"
+],
+"inside": "level like a mirror",
+"grass": true
+},
+"effect": "good",
+"weight": 1.0,
+"note": "one line also rejects east-flowing streams; translation unclear",
+"advisable": true
+},
+"samarangana_8_16": {
+"domain": "remedy",
+"target": {
+"condition": "before soil test of a building plot"
+},
+"steps": [
+{
+"text": "On a good day, fast, bathe, wear white garland and clothes, have blessings said and worship the vastu gods, then dig the test pit at the plot centre",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"advisable": true
+},
+"samarangana_8_17": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"test": "refill pit with its own earth",
+"excess": "best",
+"exact": "middling",
+"short": "inferior"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_8_18": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"test": "pit finds",
+"shells_or_conches": "very good",
+"free_of": [
+"chaff",
+"hair",
+"stones",
+"charcoal",
+"cinders",
+"bones"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_8_19": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"test": "fill pit with water, walk 100 steps",
+"same_level": "grants every wish",
+"sinks_half_or_more": "inferior"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_8_20": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"test": "coloured garlands in pit overnight",
+"fresh_colour_class_prospers": true
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_8_21": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"test": "four lamps in pit",
+"longest_burning_direction_favours_its_class": true
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_9_1": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:to_hasta",
+"status": "partial",
+"data": {
+"angula_yavas": [
+8,
+7,
+6
+],
+"hasta_angulas": 24
+},
+"advisable": true
+},
+"samarangana_9_2": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"measuring_rod_wood": [
+"khadira",
+"anjana",
+"cane"
+],
+"avoid": [
+"knotty",
+"thin",
+"burnt",
+"old",
+"split",
+"weak",
+"hollow"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_9_3": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:to_hasta",
+"status": "not_built",
+"data": {
+"rod_joint_deities": [
+"Brahma",
+"Agni",
+"Yama",
+"Vishvakarma",
+"Varuna",
+"Vayu",
+"Kubera",
+"Rudra",
+"Vishnu"
+]
+},
+"note": "hold rod between deities",
+"advisable": true
+},
+"samarangana_9_4": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"rod_held_on_deity_mark": true
+},
+"effect": "bad",
+"weight": 1.0,
+"note": "results by deity: headache, fire, architect death, dysentery, gout, money loss, royal fear, family trouble",
+"advisable": false
+},
+"samarangana_9_5": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"rod_held_between": {
+"Brahma-Agni": "success and son",
+"Brahma-Yama": "work completed",
+"Vishvakarma-Agni": "owner and architect endure",
+"Yama-Varuna": "town flourishes",
+"Rudra-Vayu": "success",
+"Vishnu-Kubera": "enjoyments",
+"Varuna-Kubera": "drought"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"note": "mixed; Varuna-Kubera bad",
+"advisable": false
+},
+"samarangana_9_6": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:to_hasta",
+"status": "partial",
+"data": {
+"Prashaya 8 yava": "towns, roads, fields",
+"Sadharana 7 yava": "houses, wells, tanks, vehicles",
+"Matrashaya 6 yava": "small articles"
+},
+"advisable": true
+},
+"samarangana_9_7": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:to_hasta",
+"status": "not_built",
+"data": {
+"matra": 1,
+"kala": 2,
+"parva": 3,
+"mushti": 4,
+"tala": 5,
+"karapada": 6,
+"dishti": 7,
+"tuni": 8,
+"pradesha": 9,
+"shayatala": 10,
+"gokarna": 11,
+"vitasti": 12,
+"pada": 14,
+"ratni": 21,
+"aratni": 24,
+"kishku": 42,
+"vyama": 84,
+"chapa": 96,
+"danda": 106
+},
+"note": "angulas",
+"advisable": true
+},
+"samarangana_9_8": {
+"domain": "method",
+"maps_to": "engine/daily.py:panchang",
+"status": "partial",
+"data": {
+"kashtha": "15 nimesha",
+"kala": "30 kashtha",
+"muhurta": "30 kala",
+"day": "30 muhurta",
+"paksha": "15 days",
+"season": "2 months",
+"ayana": "3 seasons",
+"year": "2 ayanas"
+},
+"advisable": true
+},
+"samarangana_11_1": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:room_check",
+"status": "partial",
+"data": {
+"Brahma": "9 centre",
+"Aryama": "6 E",
+"Vivasvan": "6 S",
+"Mitra": "6 W",
+"Prithvidhara": "6 N",
+"SE": "Savitri, Savitra",
+"SW": "Jaya, Indra",
+"NW": "Rudra, Rajayakshma",
+"NE": "Apa, Apavatsa"
+},
+"note": "81-square grid inner deities",
+"advisable": true
+},
+"samarangana_11_2": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:entrance",
+"status": "built",
+"data": {
+"outer_ring_from_NE_clockwise": [
+"Isha",
+"Parjanya",
+"Jayanta",
+"Indra",
+"Surya",
+"Satya",
+"Bhrisha",
+"Antariksha",
+"Agni",
+"Pusha",
+"Vitatha",
+"Grihakshata",
+"Yama",
+"Gandharva",
+"Bhringaraja",
+"Mriga",
+"Pitri",
+"Dauvarika",
+"Sugriva",
+"Pushpadanta",
+"Varuna",
+"Asura",
+"Shosha",
+"Roga",
+"Vayu",
+"Naga",
+"Mukhya",
+"Bhallata",
+"Soma",
+"Bhujaga",
+"Aditi",
+"Diti"
+]
+},
+"advisable": true
+},
+"samarangana_11_3": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:room_check",
+"status": "not_built",
+"data": {
+"corner_goddesses": [
+"Charaki",
+"Vidari",
+"Putana",
+"Paparakshasi"
+]
+},
+"advisable": true
+},
+"samarangana_11_4": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:room_check",
+"status": "not_built",
+"data": {
+"grid": 100,
+"Brahma": 16,
+"Aryama_Vivasvan_Mitra_Prithvidhara": 8
+},
+"advisable": true
+},
+"samarangana_11_5": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:room_check",
+"status": "not_built",
+"data": {
+"grid": 64,
+"Brahma": 4,
+"inner_four": 2,
+"inner_corner_gods": 0.5,
+"outer_sixteen": 2
+},
+"advisable": true
+},
+"samarangana_11_6": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:room_check",
+"status": "not_built",
+"note": "great lines (vamsha) of the grid: Agni-Pitri, Roga-Vayu, Bhringaraja-Sugriva, Vitatha-Shosha, Mukhya-Bhrisha",
+"advisable": true
+},
+"samarangana_12_1": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:room_check",
+"status": "not_built",
+"note": "16-square and 1000-square grids; non-square plans use the same deity layout",
+"advisable": true
+},
+"samarangana_12_2": {
+"domain": "note",
+"reason": "Vastu Purusha body lying over the site, head NE; descriptive cosmology",
+"advisable": true
+},
+"samarangana_12_3": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:room_check",
+"status": "not_built",
+"note": "definition of vamsha/anuvamsha lines and marma points",
+"advisable": true
+},
+"samarangana_12_4": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"pillars_or_heavy_members_on": "marma points",
+"great_diagonals_broken": true
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_12_5": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"great_diagonals_broken": true,
+"marma_hurt": true
+},
+"effect": "bad",
+"weight": 1.0,
+"note": "owner harm, fire, disease, quarrels, money loss by kind of point",
+"advisable": false
+},
+"samarangana_13_1": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:room_check",
+"status": "not_built",
+"data": {
+"81": "homes of all classes, royal residences, temples",
+"100": "large palaces, pavilions",
+"64": "camps, villages, towns"
+},
+"advisable": true
+},
+"samarangana_13_2": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:room_check",
+"status": "not_built",
+"note": "great marma points: face, heart, navel, head, breasts of Vastu Purusha; centre-lines of portals",
+"advisable": true
+},
+"samarangana_13_3": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"door_or_wall_on": "marma",
+"pillar_on": "marma",
+"flagpole_on": "marma",
+"beam_on": "marma"
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_13_4": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"pegs_coils_posts_vents_on": "marma"
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"samarangana_13_5": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"bed_crossed_by": "anuvamsha lines",
+"pegs_in": [
+"bed canopy",
+"windows",
+"poles"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "theft_risk",
+"tone": "-"
+},
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"samarangana_13_6": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"door_at": "centre of house",
+"or_material": "mixed"
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_13_7": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"on_marma": [
+"flags",
+"lamps",
+"tall bamboos",
+"gourds",
+"cross-bolts"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"note": "no harm",
+"advisable": true
+},
+"samarangana_14_1": {
+"domain": "note",
+"reason": "deities mapped to the body of the Vastu Purusha; descriptive",
+"advisable": true
+},
+"samarangana_14_2": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:room_check",
+"status": "not_built",
+"data": {
+"81": "head NE",
+"64": "faces east"
+},
+"advisable": true
+},
+"samarangana_14_3": {
+"domain": "note",
+"reason": "identification of grid deities with other gods; descriptive",
+"advisable": true
+},
+"samarangana_20_1": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:entrance",
+"status": "built",
+"note": "front = door side",
+"advisable": true
+},
+"samarangana_20_2": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"one_side_exceeds": [
+"material",
+"length",
+"height",
+"breadth"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"note": "length harms line, breadth harms children",
+"advisable": false
+},
+"samarangana_20_3": {
+"domain": "vastu",
+"element": "slope",
+"cond": {
+"low_on": "left",
+"raised": "right"
+},
+"effect": "bad",
+"weight": 1.0,
+"note": "low on right: scant results",
+"advisable": false
+},
+"samarangana_20_4": {
+"domain": "vastu",
+"element": "slope",
+"cond": {
+"low_on": "W",
+"solid": "front"
+},
+"effect": "good",
+"weight": 1.0,
+"note": "low in front, high at rear brings trouble; translation unclear",
+"advisable": true
+},
+"samarangana_20_5": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"data": {
+"Sacchanna": "water outside",
+"Sakaksha": "water on both sides",
+"Saparikrama": "encircled",
+"Saprabha": "with verandahs"
+},
+"advisable": true
+},
+"samarangana_20_6": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"single_verandah": {
+"front": "royal favour",
+"right": "wealth",
+"left": "avoid",
+"rear": "avoid"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_20_7": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"verandahs": [
+"both sides",
+"front and rear"
+],
+"halaka_verandah": [
+"front",
+"right"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": true
+},
+"samarangana_20_8": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"halaka_verandah": "left and front",
+"verandahs": "rear and left"
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "spouse_health",
+"tone": "-"
+},
+{
+"key": "authority_friction",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"samarangana_20_9": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"finished_on_all_sides": true
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"advisable": false
+},
+"samarangana_20_10": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"three_wing": {
+"no_north_wing": "Hiranyanabha, riches",
+"no_east_wing": "Sukshetra, prosperity"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": true
+},
+"samarangana_20_11": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"three_wing": {
+"no_south_wing": "Chulli",
+"no_west_wing": "Pakshaghna"
+}
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "money_losses",
+"tone": "-"
+},
+{
+"key": "lineage_break",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"samarangana_20_12": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"two_wing": "south and west (Siddhartha)"
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "successful",
+"tone": "+"
+}
+],
+"advisable": true
+},
+"samarangana_20_13": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"two_wing": [
+"west+north (Yamasurya)",
+"east+north (Danda)",
+"east+south (Vata)",
+"north+south (Kacha)",
+"east+west (Chulli)"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_20_14": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"two_halls_one_wall": "Samghata"
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_20_15": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"note": "18 named sub-types per three-wing form by verandahs and air-holes",
+"advisable": true
+},
+"samarangana_22_1": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"note": "52 two-wing sub-types; Siddhartha types bring wealth, others carry parent-form results",
+"advisable": true
+},
+"samarangana_22_2": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"two_wing_subtypes": [
+"Yamasuryaka",
+"Vaivasvata",
+"Karala",
+"Shava",
+"Vigraha",
+"Dhumra",
+"Roga",
+"Kaliculli",
+"Anala",
+"Bhasma",
+"Kulaha"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "theft_risk",
+"tone": "-"
+},
+{
+"key": "imprisonment",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"samarangana_23_1": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"single_wing_good": [
+"Manorama",
+"Dhanada",
+"Vipula",
+"Vijaya"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "famous",
+"tone": "+"
+}
+],
+"note": "16 single-wing types listed",
+"advisable": false
+},
+"samarangana_23_2": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"single_wing_bad": [
+"Kshaya",
+"Akranda"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "loss_of_kin",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"samarangana_24_1": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"corner_chamber": {
+"SE": "Ishvara, all good",
+"SW": "sons and spouse",
+"S+NW+SE": "Nandana",
+"four clockwise": "Bhadraka"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_24_2": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"corner_chamber": [
+"NW",
+"NW+S",
+"NE (Khadaka, Langala)",
+"south quarter",
+"Viparita"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_24_3": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "partial",
+"data": {
+"size_groups": [
+16,
+20,
+24,
+28,
+32
+]
+},
+"note": "adjust so members avoid marma",
+"advisable": true
+},
+"samarangana_24_4": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "not_built",
+"data": {
+"roof_rise": "half storey",
+"plinth": "1 angula per hasta",
+"door_frame": "quarter of width",
+"pillar_base": "quarter of width"
+},
+"advisable": true
+},
+"samarangana_24_5": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"facing": "E",
+"pada": "Mahendra",
+"name": "Bhadra"
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "famous",
+"tone": "+"
+},
+{
+"key": "successful",
+"tone": "+"
+}
+],
+"advisable": true
+},
+"samarangana_24_6": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"facing": "S",
+"pada": "Grihakshata",
+"name": "Nandapithaka"
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"advisable": true
+},
+"samarangana_24_7": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"facing": "W",
+"pada": "Pushpadanta",
+"name": "Saurabha"
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"advisable": false
+},
+"samarangana_24_8": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"facing": "N",
+"pada": "Bhallata",
+"name": "Pushkara"
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "contented",
+"tone": "+"
+},
+{
+"key": "many_children",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": false
+},
+"samarangana_26_1": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"good": {
+"paksha": "shukla"
+},
+"note": "Moon and star strong for owner; also foundation stone, gates, pillars",
+"advisable": true
+},
+"samarangana_26_2": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"good": {
+"month": [
+"Vaishakha",
+"Shravana",
+"Margashirsha",
+"Pausha",
+"Phalguna"
+]
+},
+"advisable": true
+},
+"samarangana_26_3": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"bad": {
+"month": [
+"Chaitra",
+"Jyeshtha",
+"Bhadrapada",
+"Ashvina",
+"Kartika",
+"Magha"
+]
+},
+"advisable": false
+},
+"samarangana_26_4": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"good": {
+"tithi": [
+2,
+5,
+7,
+9,
+11,
+13
+]
+},
+"note": "5th best; list partly unclear",
+"advisable": true
+},
+"samarangana_26_5": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"good": {
+"paksha": "shukla",
+"sun_sign": [
+"Virgo",
+"Libra",
+"Scorpio"
+]
+},
+"facing": "W",
+"advisable": true
+},
+"samarangana_26_6": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"bad": {
+"sun_sign_by_facing": {
+"S": [
+"Aquarius",
+"Capricorn",
+"Sagittarius"
+],
+"E": [
+"Pisces",
+"Taurus",
+"Aries"
+],
+"N": [
+"Gemini",
+"Leo",
+"Cancer"
+]
+}
+},
+"advisable": true
+},
+"samarangana_26_7": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"bad": {
+"sun_sign_by_facing": "barred months of 26_6"
+},
+"note": "results: futility, royal punishment (S), loss and theft (E), poverty (N)",
+"advisable": false
+},
+"samarangana_26_8": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:to_hasta",
+"status": "partial",
+"note": "houses by working cubit or owner cubit; temples by working cubit",
+"advisable": true
+},
+"samarangana_26_9": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "built",
+"data": {
+"yoni": "L x B / 8",
+"order": [
+"Dhvaja",
+"Dhuma",
+"Simha",
+"Shvana",
+"Vrisha",
+"Khara",
+"Gaja",
+"Dhvanksha"
+]
+},
+"advisable": true
+},
+"samarangana_26_10": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"yoni": [
+"Dhvaja",
+"Vrisha",
+"Gaja"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"note": "Shvana brings conflict",
+"advisable": true
+},
+"samarangana_26_11": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"yoni": [
+"Khara",
+"Dhvanksha"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_26_12": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"yoni_by_varna": {
+"kshatriya": "Gaja",
+"vaishya": "Vrisha",
+"shudra": "Dhvaja"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_26_13": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"yoni_by_use": {
+"Simha": "seals, whisks",
+"Dhvaja": "umbrellas, wells, tanks, temples, pavilions",
+"Gaja": "weapons, carts, elephant stables",
+"Vrisha": "kitchen, water store, granary"
+},
+"avoid": "Simha for cattle and horse stables"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_26_14": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "partial",
+"note": "vyaya kinds Pishacha, Rakshasa, Yaksha by equality/excess/deficiency against income",
+"advisable": true
+},
+"samarangana_26_15": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "partial",
+"data": {
+"amsha": "(area + vyaya + name syllables) / 3",
+"shares": [
+"Indra",
+"Yama",
+"Raja"
+]
+},
+"advisable": true
+},
+"samarangana_26_16": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "built",
+"data": {
+"tara_avoid": [
+3,
+5,
+7
+],
+"middling": [
+1,
+2,
+8
+]
+},
+"advisable": true
+},
+"samarangana_26_17": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "not_built",
+"note": "house star gana should match owner gana",
+"advisable": true
+},
+"samarangana_26_18": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "built",
+"note": "six limbs; expense must be below income",
+"advisable": true
+},
+"samarangana_26_19": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"house_name_same_as_owner": true
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_26_20": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "not_built",
+"data": {
+"good_house_sign_from_owner": [
+1,
+3,
+4,
+7,
+10,
+11
+]
+},
+"advisable": true
+},
+"samarangana_26_21": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "not_built",
+"data": {
+"avoid_relations": [
+"6-8",
+"5-9",
+"2-12"
+]
+},
+"note": "texts say death, poverty, widowhood, loss of sons",
+"advisable": false
+},
+"samarangana_26_22": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "not_built",
+"data": {
+"house_life": "area x 8 / 120"
+},
+"note": "formula unclear",
+"advisable": false
+},
+"samarangana_26_23": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"good_income_expense": true,
+"finished_all_sides": true
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"advisable": true
+},
+"samarangana_26_24": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:room_check",
+"status": "not_built",
+"note": "six combinatorial methods (Meru, Khandameru, Pataka, Suchika, Uddishta, Nashta) for room arrangements",
+"advisable": true
+},
+"samarangana_28_1": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "not_built",
+"data": {
+"gate_height": "about 60 or 50 angulas per hasta of breadth",
+"width": "half height"
+},
+"advisable": true
+},
+"samarangana_28_2": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "not_built",
+"data": {
+"jambs": [
+"Devi",
+"Nandini",
+"Sundari",
+"?",
+"Bhadra"
+]
+},
+"advisable": true
+},
+"samarangana_28_3": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "not_built",
+"data": {
+"plinth": "width/16 + 4 hastas",
+"hall_width": {
+"big": 17,
+"middle": 10,
+"small": 5
+}
+},
+"advisable": true
+},
+"samarangana_28_4": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"pillar_type": [
+"Padmaka",
+"Ghatapallava",
+"Kubera",
+"Shridhara"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"note": "Ghatapallava very beneficial",
+"advisable": true
+},
+"samarangana_28_5": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"drains_all_round": "makara-mouth outlets",
+"avoid_ornaments": [
+"Pakshaji",
+"Dhvaja",
+"Simhakarna",
+"Kumara",
+"Ghanta"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_29_1": {
+"domain": "muhurta",
+"event": "furniture_making",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Pushya"
+],
+"muhurta": "Maitra"
+},
+"advisable": true
+},
+"samarangana_29_2": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"bed_wood": [
+"sandal",
+"tinisha",
+"arjuna",
+"tinduka",
+"sal",
+"haridaru",
+"devadaru",
+"syandana",
+"padmaka",
+"shriparni",
+"dadhiparna",
+"shimshapa"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_29_3": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:to_hasta",
+"status": "not_built",
+"data": {
+"king": [
+108,
+104,
+100
+],
+"prince": 90,
+"minister": 84,
+"army_chief": 78,
+"priest": 72
+},
+"note": "bed lengths in angulas",
+"advisable": true
+},
+"samarangana_29_4": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"bed_length_by_varna": {
+"brahmin": 70,
+"step_down": 2
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_29_5": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"bed_frame_tips": "clockwise"
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": true
+},
+"samarangana_29_6": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"bed_wood_kinds": 1
+},
+"effect": "good",
+"weight": 1.0,
+"note": "two kinds allowed",
+"advisable": true
+},
+"samarangana_29_7": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"bed_wood_kinds": 3
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_29_8": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"bed": "strong, no holes, no wobble"
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"note": "moving bed brings travel and disputes",
+"advisable": false
+},
+"samarangana_29_9": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"bed_wood_holes": [
+"Nishkuta",
+"Kolaksha",
+"Sukaranayana",
+"Vatsanabha",
+"Kalaka",
+"Bandhaka"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"note": "hole of same colour as wood harmless",
+"advisable": false
+},
+"samarangana_39_1": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"house_square_by_varna": {
+"brahmin": [
+"Bhallata",
+"Kubera",
+"Charaka",
+"Prithvidhara"
+],
+"kshatriya": [
+"Mahendra",
+"Arka",
+"Satya",
+"Aryaka"
+],
+"vaishya": [
+"Yama",
+"Gandharva",
+"Grihakshata"
+],
+"shudra": [
+"Varuna",
+"Pushpadanta",
+"Mitra",
+"Asura"
+]
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_39_2": {
+"domain": "vastu",
+"element": "entry",
+"cond": {
+"gate_house_by_varna": {
+"brahmin": [
+"E",
+"S"
+],
+"kshatriya": [
+"S",
+"W"
+],
+"vaishya": [
+"W",
+"N"
+],
+"shudra": [
+"N",
+"E"
+]
+}
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "children_blessed",
+"tone": "+"
+}
+],
+"advisable": false
+},
+"samarangana_39_3": {
+"domain": "vastu",
+"element": "entry",
+"cond": {
+"house_from_gate": [
+"right, entered clockwise (Purnabahu)",
+"aligned (Utsanga)"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"traits": [
+{
+"key": "children_blessed",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+}
+],
+"advisable": false
+},
+"samarangana_39_4": {
+"domain": "vastu",
+"element": "entry",
+"cond": {
+"house_from_gate": "left (Hinabahu)",
+"or": "gate reached over roof (Pratyakshaya)"
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "limited_wealth",
+"tone": "-"
+},
+{
+"key": "few_friends",
+"tone": "-"
+}
+],
+"advisable": true
+},
+"samarangana_39_5": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"storeys_by_rank": {
+"shudra": 3.5,
+"vaishya": 5.5,
+"kshatriya": 6.5,
+"brahmin": 7,
+"great king": 8.5
+},
+"heights_cubits": [
+20,
+40,
+60,
+80,
+100
+]
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_39_6": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"square_proportion": true,
+"straight": true,
+"not_at_centre": true,
+"on_12th_part_clockwise": true
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_39_7": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"obstructed_by": [
+"cart poles",
+"trees",
+"wall corners",
+"wells",
+"tanks",
+"squares",
+"streets"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_39_8": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"inside_passage": true,
+"door_within_door": true,
+"in_staircase_or_window": true
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_39_9": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"main_gate_at": "side",
+"upper_doors_stacked": true,
+"doors_stairs": "clockwise"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_39_10": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"at": [
+"centre of house",
+"centre of plinth",
+"thick flank",
+"footpath",
+"sloping ground"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_39_11": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"shadow_of": [
+"tower",
+"town temple"
+],
+"light_screened_by": [
+"ramparts",
+"walls",
+"pinnacles"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_39_12": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"shape": [
+"too tall",
+"too low",
+"hunched",
+"leaning outward",
+"bulging",
+"waisted"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "theft_risk",
+"tone": "-"
+},
+{
+"key": "poverty",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"samarangana_39_13": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"obstructed_by": [
+"lane",
+"square",
+"courtyard",
+"tank",
+"corner",
+"tree",
+"pillar",
+"water channel"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_39_14": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"front_back_doors_clash": "Bhinnadeha",
+"door_in_belly": true
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "quarrelsome",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"samarangana_39_15": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"best": {
+"E": "Mahendra",
+"S": [
+"Grihakshata",
+"Gandharva"
+],
+"W": "Pushpadanta",
+"N": "Bhallata"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_39_16": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"other_squares": "from fire corner onward"
+},
+"effect": "bad",
+"weight": 0.5,
+"note": "list garbled",
+"advisable": false
+},
+"samarangana_48_1": {
+"domain": "vastu",
+"element": "slope",
+"cond": {
+"sunken": {
+"SE": "fire",
+"S": "death",
+"SW": "disease",
+"W": "crop loss",
+"NW": "disputes, exile",
+"C": "disaster"
+}
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_48_2": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"full_of": [
+"chaff",
+"bones",
+"hair",
+"insect skins",
+"spikes",
+"cinders",
+"potsherds",
+"skulls",
+"charcoal"
+],
+"infertile": true
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_48_3": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"bad": {
+"month": [
+"Chaitra",
+"Jyeshtha",
+"Ashadha",
+"Bhadrapada",
+"Ashvina",
+"Kartika",
+"Magha"
+]
+},
+"advisable": false
+},
+"samarangana_48_4": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"building": [
+"bent",
+"shaking",
+"off directions",
+"out of line"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "quarrelsome",
+"tone": "-"
+},
+{
+"key": "many_enemies",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"samarangana_48_5": {
+"domain": "vastu",
+"element": "plot",
+"cond": {
+"anthills_at_corners": true,
+"shape": [
+"snake-crooked",
+"broken",
+"cornerless",
+"split",
+"isolated",
+"crooked"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "worrier",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"samarangana_48_6": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"no_air_holes": true,
+"no_verandah_front_back": true
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"samarangana_48_7": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"opens_to_back_of_other_house": "Khadaka"
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "many_enemies",
+"tone": "-"
+}
+],
+"advisable": true
+},
+"samarangana_48_8": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"defects": [
+"buried spikes",
+"no plinth",
+"matching corner joints",
+"raised top",
+"passage cutting a limb"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_48_9": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"path_between_own_two_houses": true
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "low_mood",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"samarangana_48_10": {
+"domain": "vastu",
+"element": "entry",
+"cond": {
+"Utsanga": "bad",
+"Purnabahu": "good",
+"Hinabahu": "bad"
+},
+"effect": "bad",
+"weight": 1.0,
+"note": "mixed: Purnabahu clockwise good, other two bad",
+"advisable": false
+},
+"samarangana_48_11": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"air_holes_misplaced": true,
+"NE_rooms_offline_doors": true
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "imprisonment",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"samarangana_48_12": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"two_rooms_face": "W",
+"name": "Vikokila"
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"samarangana_48_13": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"walls_bulge_outward": {
+"S": "royal punishment",
+"W": "theft",
+"N": "calamity",
+"E": "fire",
+"SW": "danger to life",
+"NW": "sons and servants",
+"NE": "cattle loss"
+}
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"samarangana_48_14": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"plan": [
+"Mallika (all walls bulge)",
+"Sankshipta (pinched)",
+"Mridumadhya (narrow middle)",
+"uneven raised corners"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "money_losses",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"samarangana_48_15": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"at": "centre"
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "lineage_break",
+"tone": "-"
+}
+],
+"advisable": false
+},
+"samarangana_48_16": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"new_gate_on_old": true,
+"mixed_new_old": true
+},
+"effect": "bad",
+"weight": 1.0,
+"traits": [
+{
+"key": "quarrelsome",
+"tone": "-"
+}
+],
+"advisable": true
+},
+"samarangana_48_17": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"reused_from_other_house": true,
+"lightning_burnt": true
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+}
+},
+"new_vocab": {
+"lineage_break": {
+"theme": "children",
+"tone": "-",
+"client": false,
+"en": "classical yoga for break of family line",
+"hi": ""
+},
+"theft_risk": {
+"theme": "money",
+"tone": "-",
+"client": false,
+"en": "risk of theft",
+"hi": "चोरी का भय"
+},
+"spouse_health": {
+"theme": "marriage",
+"tone": "-",
+"client": false,
+"en": "The spouse's health needs care.",
+"hi": "जीवनसाथी के स्वास्थ्य का ध्यान।"
+},
+"imprisonment": {
+"theme": "status",
+"tone": "-",
+"client": false,
+"en": "Confinement or imprisonment (text claim).",
+"hi": "बंधन/कारावास (ग्रंथ का कथन)।"
+},
+"loss_of_kin": {
+"theme": "family",
+"tone": "-",
+"client": false,
+"en": "Loss or separation from relatives.",
+"hi": "परिजनों से हानि या बिछड़ना।"
+},
+"poverty": {
+"theme": "money",
+"tone": "-",
+"client": false,
+"en": "poverty",
+"hi": "दरिद्रता"
+},
+"many_enemies": {
+"theme": "relations",
+"tone": "-",
+"client": false,
+"en": "many enemies",
+"hi": "अनेक शत्रु"
+}
+}
+}
