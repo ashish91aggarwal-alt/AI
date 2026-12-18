@@ -16,3 +16,8 @@
 - Bill counter machine: Freesound 178097 (CC0) -> sfx-library/real/bill-counter-machine.wav
 - Mulank 5 reel (IMG_2394): mulank5/plan5.json; 2 false-start takes + comment-CTA line cut.
 - Mix fix (owner: SFX sounded low quality): SFX bus ducking gentle (2.5:1), all SFX from sfx-kit (vidIQ pops/whooshes are dull, <2 kHz), loudness = fixed gain to -14 LUFS + 2-stage limiter (no dynamic loudnorm pumping). Big words drawn IN FRONT of Sakshi (dive_front) — owner: words were hidden behind her head.
+
+## Circle framing of the presenter (Dec 2026 fix)
+- The face circle is framed on her real face (YuNet, smoothed), not on the hair-top of the matte: big hair pushed her face to the bottom and left the top of the circle empty.
+- Crop half-size = 0.92 × face-box height; crop centre = face centre + 0.1 × face height, so the face sits at about 45% height and fills about 54% of the circle.
+- Falls back to the matte method only if no face is found.

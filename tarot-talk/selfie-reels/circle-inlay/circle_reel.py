@@ -89,6 +89,18 @@ def track(a):
         face = c if face is None else face * .82 + c * .18
     return face if face is not None else np.array([Wd / 2, 700.0])
 
+_yn = None; _fb = None
+def face_box(img):
+    """Smoothed face centre (x, y) and size from YuNet on a half-size frame; None if no face yet."""
+    global _yn, _fb
+    if _yn is None:
+        _yn = cv2.FaceDetectorYN.create(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'face_yunet.onnx'), '', (540, 960), 0.6)
+    sm = cv2.resize(img, (540, 960), interpolation=cv2.INTER_AREA); _, d = _yn.detect(sm)
+    if d is not None and len(d):
+        b = max(d, key=lambda r: r[2] * r[3]); v = np.array([(b[0] + b[2] / 2) * 2, (b[1] + b[3] / 2) * 2, b[2] * 2, b[3] * 2])
+        _fb = v if _fb is None else _fb * .85 + v * .15
+    return _fb
+
 def zoom(img, z, c, aim=None):
     aim = c if aim is None else aim
     tx = min(0, max(Wd - z * Wd, aim[0] - z * c[0])); ty = min(0, max(Ht - z * Ht, aim[1] - z * c[1]))
@@ -306,7 +318,11 @@ def frame(t):
         bgf = inlay(sh, lt)
         bgf = zoom(bgf, 1 + .04 * lt / ln, (Wd / 2, Ht / 2))
         cxc, cyc, D = sh.get('circ', [Wd // 2, P.get('circle_y', 420), 560]); R = int(560 * .5 / .62); k = min(1, lt * 7); Dk = int(D * (.82 + .18 * (1 - (1 - k) ** 3)))
-        x0, y0 = int(c[0] - R), int(c[1] - R * .92)
+        fb = face_box(comp)
+        if fb is not None:                               # frame on her real face: face centre at ~45% height, face ~54% of circle
+            R = int(.92 * fb[3]); x0, y0 = int(fb[0] - R), int(fb[1] + .1 * fb[3] - R)
+        else:
+            x0, y0 = int(c[0] - R), int(c[1] - R * .92)
         pad = cv2.copyMakeBorder(comp, 2 * R, 2 * R, 2 * R, 2 * R, cv2.BORDER_REPLICATE)
         crop = cv2.resize(pad[y0 + 2 * R:y0 + 4 * R, x0 + 2 * R:x0 + 4 * R], (Dk, Dk), interpolation=cv2.INTER_AREA)
         m = circle_mask(Dk); cx, cy = int(cxc), int(cyc)
