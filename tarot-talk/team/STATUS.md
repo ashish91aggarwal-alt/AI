@@ -10,7 +10,7 @@ _Built by `team/team.py build`. Do not edit by hand._
 | `astro` | 14 Dec 19:54 IST | Rule-only 50-year path reports done (v11) | blind review of v11; same rule-only gate for the kundli report | Raman book purchase |
 | `insta-api` | 12 Dec 23:54 IST | TT Insta Desk code pushed (tarot-talk/insta-desk); Meta app creation paused at Facebook password popup | Owner enters FB password -> app created -> add TT IG tester + token -> Cloudflare (Google login) -> Google OAuth client -> deploy | Owner: Facebook password re-entry |
 | `lead` | 09 Dec 08:44 IST | Moved all Tarot Talk work into one folder and set up the team system | Owner: git pull, reinstall the desktop app, and update the scheduled task's text | - |
-| `production` | 15 Dec 06:01 IST | Vivah Panchami animated-short prompt pack delivered (PR #3) | Wait for Ashish's ChatGPT plates, inspect, finalize master prompts | - |
+| `production` | 18 Dec 13:49 IST | Vivah Panchami animated-short prompt pack delivered (PR #3) | Wait for Ashish's ChatGPT plates, inspect, finalize master prompts | - |
 | `research` | 15 Dec 16:54 IST | wiring classical book rules (rules/corpus) into the kundli report via engine/classical_match.py | 60-chart check, report section, PR | - |
 
 ## Tasks
