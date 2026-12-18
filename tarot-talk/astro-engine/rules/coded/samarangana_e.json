@@ -1,0 +1,1869 @@
+{
+ "file": "samarangana_e",
+ "coder": "wave 3",
+ "entries": {
+  "samarangana_e_43_1": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "definition: building omens apply alike to sacrificial halls, houses, villages, towns, cities",
+   "advisable": true
+  },
+  "samarangana_e_43_2": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "definition: timber omens judged as for a sacrificial post: wear to wear, breakage to breakage, height to height",
+   "advisable": true
+  },
+  "samarangana_e_43_3": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "new_work": [
+     "compact",
+     "pleasant smell",
+     "good look",
+     "pleasant touch"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "declared blessed",
+   "advisable": true
+  },
+  "samarangana_e_43_4": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "new_work": "listless, without radiance",
+    "place": [
+     "town",
+     "village",
+     "house"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "note": "life of struggle and toil",
+   "advisable": false
+  },
+  "samarangana_e_43_5": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "new_structure": "looks shattered and rough"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "note": "delusion, disease and grief",
+   "advisable": false
+  },
+  "samarangana_e_43_6": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "house": "crowded yet looks without shade or shelter"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "owner cannot stay six months",
+   "advisable": false
+  },
+  "samarangana_e_43_7": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "place": "lively even when empty with all good marks"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "blessed; all aims fulfilled",
+   "advisable": true
+  },
+  "samarangana_e_43_8": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "town_part_pleasing": {
+     "front": "beloved wife, peace, wealth, crops",
+     "SE": "fame and gold",
+     "S": "strong army, wealth, crops",
+     "SW": "wealth and children"
+    },
+    "owner": "king"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_e_43_9": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "town_part_pleasing": {
+     "W": "sons, kin, crops, renown",
+     "NW": "growing retinue, sons, vehicles",
+     "N": "king defeats foes, priest thrives",
+     "NE": "rising joy"
+    },
+    "owner": "king"
+   },
+   "effect": "good",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "samarangana_e_43_10": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "town_part": "does not please the mind"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "damage impending to that same part",
+   "advisable": false
+  },
+  "samarangana_e_43_11": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "new_door_panel": [
+     "patchy",
+     "splits"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "loss of something feminine-named or harm to a woman",
+   "advisable": false
+  },
+  "samarangana_e_43_12": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "report omens seen at temples, gateways, ramparts, towers, stables, chariot sheds, granaries, armouries to the king",
+   "advisable": true
+  },
+  "samarangana_e_43_13": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "broken": [
+     "upper lintel collapse (king)",
+     "new latch, lock or key lost (village)"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "dooms the king or the village",
+   "advisable": false
+  },
+  "samarangana_e_43_14": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "principle: omens bad for the country are bad for householders' work and money",
+   "advisable": true
+  },
+  "samarangana_e_43_15": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "new_house": [
+     "breaks",
+     "gives way",
+     "bends down",
+     "collapses",
+     "bursts"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "note": "owner's death said to be certain",
+   "advisable": false
+  },
+  "samarangana_e_43_16": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "omen_validity_months": 12
+   },
+   "note": "omens of a new house hold for one year; a house surviving a year counts as old",
+   "advisable": true
+  },
+  "samarangana_e_43_17": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "new_house": [
+     "gourd-shaped pole (tumbika) breaks",
+     "building collapses"
+    ],
+    "within": "6 months"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "note": "eldest woman said to die",
+   "advisable": false
+  },
+  "samarangana_e_43_18": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "new_building": [
+     "collapse",
+     "rear beam or architrave fractures"
+    ],
+    "within": "1 year"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "note": "disaster for couriers and servants; owner dies, house ruined, maids perish",
+   "advisable": false
+  },
+  "samarangana_e_43_19": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "broken": {
+     "pent roof": "maiden's death",
+     "top rooms": "friend's death",
+     "trailing beams": "sons' death",
+     "crested iguanas attack": "mother's death"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_e_43_20": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "broken": {
+     "nagapashaka": "servants' death",
+     "panel": "brother's death",
+     "latch": "lady's murder",
+     "latch side": "son's death",
+     "door binding": "quick family disaster"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_e_43_21": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "broken_at_root": [
+     "Indrakila",
+     "cross beam",
+     "bolt"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "harm to family with sons and cattle",
+   "advisable": false
+  },
+  "samarangana_e_43_22": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "broken": "arched portal"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    },
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "note": "property lost; owner's death within thirteen days",
+   "advisable": false
+  },
+  "samarangana_e_43_23": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "collapse": {
+     "centre of building": "family elder dies",
+     "new staircase": "maids, cattle, gold lost",
+     "enclosure": "wife dies"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_e_43_24": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "broken": [
+     "window",
+     "strong support post",
+     "trunk-shaped member",
+     "horse figure",
+     "architrave",
+     "new dovecote or eaves",
+     "plinth pedestal"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "loss of a woman",
+   "advisable": false
+  },
+  "samarangana_e_43_25": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "broken": {
+     "aviary, pinnacle or raised beam": "wife's doom",
+     "frontal column": "master's murder",
+     "water sluice": "death of lineage head"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_e_43_26": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "holed": [
+     "high pinnacle",
+     "sanctum"
+    ],
+    "collapse": [
+     "palace circuit",
+     "roofs"
+    ],
+    "within": "6 months"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "note": "owner's sons die; wife's death",
+   "advisable": false
+  },
+  "samarangana_e_43_27": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "old_house_collapse": {
+     "dilapidated": "servant's death",
+     "perished": "loss",
+     "Mishra mixed": "loss of all property, death or leprosy"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_e_43_28": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "parts": "stand compact and strong (same parts as earlier omens)"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "long_life",
+     "tone": "+"
+    }
+   ],
+   "note": "wealth, long life, joy for all named",
+   "advisable": false
+  },
+  "samarangana_e_43_29": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "sinking": [
+     "pole inside the karnika",
+     "room plinth"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "owner meets grief",
+   "advisable": false
+  },
+  "samarangana_e_43_30": {
+   "domain": "remedy",
+   "target": {
+    "condition": "reading building omens"
+   },
+   "steps": [
+    {
+     "text": "Weigh strength and weakness of the omens diligently and state the truth; the expert gains fame, wealth and buildings.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_e_44_1": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "definition: architect needs scripture, practice, intelligence, conduct; body-marks lore, mathematics, astrology, prosody, lines, crafts, machines",
+   "advisable": true
+  },
+  "samarangana_e_44_2": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "architect": "takes office without study, with fake knowledge"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "note": "deserves king's punishment; untimely death to people",
+   "advisable": false
+  },
+  "samarangana_e_44_3": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "architect": [
+     "theory without practice",
+     "practice without theory"
+    ]
+   },
+   "effect": "bad",
+   "weight": 0.5,
+   "note": "falters like a coward in battle; led astray like a blind man",
+   "advisable": true
+  },
+  "samarangana_e_44_4": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "definition: architect's work covers plan, plot, measure, elevation, cost, fourteen kinds of lines and carvings, gandika cuts, joints",
+   "advisable": true
+  },
+  "samarangana_e_44_5": {
+   "domain": "remedy",
+   "target": {
+    "condition": "architect's temperament"
+   },
+   "steps": [
+    {
+     "text": "Be resourceful and skilful and never lose nerve at the work.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_e_44_6": {
+   "domain": "remedy",
+   "target": {
+    "condition": "architect's conduct"
+   },
+   "steps": [
+    {
+     "text": "Keep good conduct; anger, envy, greed, delusion and passion make even a learned architect a worry to others.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_e_44_7": {
+   "domain": "remedy",
+   "target": {
+    "condition": "architect's character"
+   },
+   "steps": [
+    {
+     "text": "Be honest and well behaved; steady character makes works succeed with good omens.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_e_44_8": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "data": {
+    "crafts": [
+     "painting",
+     "modelling/plaster",
+     "woodwork",
+     "earth-laying",
+     "stone work",
+     "metals and ores",
+     "gold work",
+     "chiselling"
+    ]
+   },
+   "advisable": true
+  },
+  "samarangana_e_44_9": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "architect": "knows the four-fold science with its eight components"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "note": "lasting fame",
+   "advisable": true
+  },
+  "samarangana_e_45_1": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "data": {
+    "components": [
+     "Vastu Purusha",
+     "town site and door lines",
+     "palace",
+     "banner raising or sanctum",
+     "royal apartments and intermediate spaces"
+    ]
+   },
+   "note": "components 1-5 of eight",
+   "advisable": true
+  },
+  "samarangana_e_45_2": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "data": {
+    "components": [
+     "dividing houses among four orders",
+     "host's sacrificial hall, altar, kotihoma",
+     "royal camp and fort"
+    ]
+   },
+   "note": "components 6-8 of eight",
+   "advisable": false
+  },
+  "samarangana_e_45_3": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "architect": "knows the eight components"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "note": "highest architect, honoured by kings",
+   "advisable": true
+  },
+  "samarangana_e_45_4": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "architect": "versed in neither theory nor practice"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "building may not succeed; brings no happiness",
+   "advisable": true
+  },
+  "samarangana_e_45_5": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "data": {
+    "enclosure_cubits": 18,
+    "gate": "E",
+    "host_hut_cubits": 16
+   },
+   "note": "sacrificial ground in town SE; east gate on Surya square; host's hut at rear facing east with pragvamsha hall",
+   "advisable": false
+  },
+  "samarangana_e_45_6": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "vedi_prakramas": {
+     "front_to_rear": 36,
+     "thatched part": 31,
+     "middle": 18,
+     "head": 24
+    },
+    "prakrama_padas": [
+     2,
+     3,
+     3.5
+    ]
+   },
+   "advisable": false
+  },
+  "samarangana_e_45_7": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "zone": "NE",
+    "use": "honoured in all sacrifices (head of purusha at pragvamsha)"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_e_45_8": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "fire_place": "exceeds two cubits, waist- to navel-high"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "famine or drought; cart-width between altars; uttara vedi N; host seat SE",
+   "advisable": false
+  },
+  "samarangana_e_45_9": {
+   "domain": "remedy",
+   "target": {
+    "condition": "pacification of a town"
+   },
+   "steps": [
+    {
+     "text": "In the town's fire spot (or round the Brahma seat if land is short) set a kotihoma and lakshahoma to the planets in the NE, performed by Vedic brahmins versed in purashcharana.",
+     "kind": "homa",
+     "cost": "costly"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_e_45_10": {
+   "domain": "remedy",
+   "target": {
+    "condition": "constant town pacification"
+   },
+   "steps": [
+    {
+     "text": "Keep up pacification by such brahmins; the king is victorious, misfortune and drought stay away and crops abound.",
+     "kind": "homa",
+     "cost": "costly"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_e_45_11": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "data": {
+    "grid": 81
+   },
+   "note": "sacrificial ground laid out on 81 squares; learn with brahmins who know the truth",
+   "advisable": true
+  },
+  "samarangana_e_45_12": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "army camp: square, round, long or uneven by land, wide lanes both sides, four gates; camp lanes half the town lanes",
+   "advisable": true
+  },
+  "samarangana_e_45_13": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "data": {
+    "king": [
+     "Mitra",
+     "Prithvidhara",
+     "Aryaman",
+     "Vivasvan"
+    ],
+    "ministers": "W",
+    "priest": "N",
+    "commander": "E",
+    "harem_and_stores": "S",
+    "moat_cubits": [
+     4,
+     5
+    ],
+    "grid": 64
+   },
+   "advisable": true
+  },
+  "samarangana_e_45_14": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "data": {
+    "fort_kinds": [
+     "water",
+     "mud",
+     "forest",
+     "desert",
+     "large hill"
+    ],
+    "best": "hill"
+   },
+   "note": "sixth kind unclear in OCR",
+   "advisable": true
+  },
+  "samarangana_e_45_15": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "data": {
+    "grid": 16,
+    "house_distance_from_brahma_cubits": 5,
+    "side_lanes_cubits": 3,
+    "other_lanes_cubits": 2
+   },
+   "note": "fort layout; open Brahma seat at centre",
+   "advisable": true
+  },
+  "samarangana_e_45_16": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "fort commander's house on Vivasvan, Aryaman, Mitra or Prithvidhara square as in a town; loyal archer guards; women, treasury, princes inside",
+   "advisable": true
+  },
+  "samarangana_e_47_1": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "data": {
+    "vedis": [
+     "Chaturashra",
+     "Sarvatobhadra",
+     "Shridhari",
+     "Padmini"
+    ]
+   },
+   "note": "used at sacrifices, weddings, deity installation, lustrations, fire offerings, coronations, Indra's banner",
+   "advisable": true
+  },
+  "samarangana_e_47_2": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "four vedis assigned in descending order of the social classes",
+   "advisable": false
+  },
+  "samarangana_e_47_3": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "vedi_cubits": {
+     "Chaturashra": 9,
+     "Sarvatobhadra": 8,
+     "Shridhari": 7,
+     "Padmini": 6
+    }
+   },
+   "advisable": true
+  },
+  "samarangana_e_47_4": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "data": {
+    "Chaturashra": "square",
+    "Sarvatobhadra": "projections on four sides",
+    "Shridhari": "twenty corners",
+    "Padmini": "lotus-petal base",
+    "height_parts": 3
+   },
+   "advisable": true
+  },
+  "samarangana_e_47_5": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "vedi_for_rite": {
+     "sacrifice": "Chaturashra",
+     "wedding": "Shridhari",
+     "deity installation": "Sarvatobhadra",
+     "lustration, fire offering, royal consecration, Indra's banner": "Padmini"
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_e_47_6": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "vedi construction: four openings with steps, doorkeeper and half-moon mark, four pillars, four domes, pots, corner figures, one to three amalasaka beams",
+   "advisable": true
+  },
+  "samarangana_e_47_7": {
+   "domain": "remedy",
+   "target": {
+    "condition": "raising vedi pillars"
+   },
+   "steps": [
+    {
+     "text": "Sprinkle pillar roots with jaggery, honey, ghee and milk-rice, set them, worship the deities and have brahmins say svasti.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "when": "when raising the vedi pillars",
+   "advisable": true
+  },
+  "samarangana_e_47_8": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "architect": "keeps the four vedis in mind"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "note": "honour among kings and architects",
+   "advisable": true
+  },
+  "samarangana_e_48_1": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "shadow_on_gate": [
+     "tree",
+     "flag shadow of pinnacle"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "note": "hunger, disease, disputes",
+   "advisable": false
+  },
+  "samarangana_e_48_2": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "house_star_from_owner_star": [
+     3,
+     5,
+     7
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "third, fifth, seventh taras not auspicious for owner",
+   "advisable": true
+  },
+  "samarangana_e_48_3": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "door_fault": {
+     "raised": "owner ill-disposed",
+     "skewed left": "loss of wealth"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_e_48_4": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "door_fault": {
+     "sunken": "owner ruled by wife",
+     "thrust forward": "son troubled",
+     "set back": "women frivolous",
+     "at the front part": "ends the owner"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_e_48_5": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "at_door_centre": [
+     "pegs",
+     "beams",
+     "poles",
+     "walls",
+     "round windows",
+     "vents"
+    ]
+   },
+   "effect": "bad",
+   "weight": 0.5,
+   "advisable": true
+  },
+  "samarangana_e_48_6": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "pictures": [
+     "itihasa and purana stories",
+     "wars",
+     "gruesome scenes"
+    ],
+    "place": "house"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "praised in temples",
+   "advisable": true
+  },
+  "samarangana_e_48_7": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "images": [
+     "magic tricks",
+     "farce",
+     "fierce and horrifying figures"
+    ],
+    "place": "house"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_e_48_8": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "door_fault": {
+     "opens by itself": "wealth driven out, strife among kin",
+     "shuts by itself": "result unclear",
+     "creaks": "fear, cold feet, miscarriage"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_e_48_9": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "building_material": [
+     "set upside down",
+     "facing W",
+     "facing S"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "west disaster, south desolation",
+   "advisable": false
+  },
+  "samarangana_e_48_10": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "door_beside_pillars_and_wall": "made in reverse order"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "many troubles",
+   "advisable": false
+  },
+  "samarangana_e_48_11": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "upper_storey": "projects beyond base cord"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "torment; keep upper dimensions like ground floor",
+   "advisable": true
+  },
+  "samarangana_e_48_12": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "lower than its raised verandah"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "note": "death, lasting sorrow, danger",
+   "advisable": false
+  },
+  "samarangana_e_48_13": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "upper_doors": "not in line with doors below"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "fearful",
+   "advisable": false
+  },
+  "samarangana_e_48_14": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "door_fault": {
+     "bloated": "hunger and fear",
+     "hunchbacked": "ends the line",
+     "too compressed": "pain",
+     "bent at end": "ruin",
+     "bulging out": "exile",
+     "turned off the directions": "danger from robbers"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_e_48_15": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "gate_obstruction": {
+     "overlapped by another gate": "ruin",
+     "in lane to a square": "exile, servants' hostility",
+     "struck by flag": "loss of wealth",
+     "struck by tree": "ailments for children"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_e_48_16": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "door_struck_by": {
+     "mud": "grief",
+     "trickling water": "expense",
+     "well": "epilepsy",
+     "temple": "ruin",
+     "post": "women's misconduct",
+     "Brahma spot": "end of the line"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_e_48_17": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "door_size": {
+     "larger than measure": "danger from king",
+     "smaller": "danger from thieves",
+     "with hole or crack": "illness and loss of property"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_e_48_18": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "before_door": {
+     "Indra's festival pole": "loss of power",
+     "oblong tank": "danger of attack",
+     "balance": "disappearance",
+     "potter's wheel": "heart disease",
+     "water": "poverty",
+     "rubbish heap": "disease and fever"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_e_48_19": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "before_door": {
+     "tavern or water shed": "loss of a son",
+     "mortar": "poverty",
+     "stone slab": "urinary trouble",
+     "water vessel": "a bad minister",
+     "ashes": "piles"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_e_48_20": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "before_gate": {
+     "covered by shadow": "poverty",
+     "vehicle, anthill or dune": "journeys abroad"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "fond_of_travel",
+     "tone": "~"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_e_48_21": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "door_fault": [
+     "very thin",
+     "misshapen",
+     "too high",
+     "slack",
+     "swollen",
+     "winding",
+     "too broad",
+     "spiked on top",
+     "narrow-bellied",
+     "on loose base",
+     "short",
+     "without side frames",
+     "stooped",
+     "off the cord"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "note": "property loss and constant disputes",
+   "advisable": false
+  },
+  "samarangana_e_48_22": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "door": "outer, neither very high nor very low"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "a lofty frightening door is not beneficial",
+   "advisable": true
+  },
+  "samarangana_e_48_23": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "knot_at_door_centre": "plate-like"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "dooms the architect and breaks the lineage",
+   "advisable": false
+  },
+  "samarangana_e_48_24": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "above_door": "main cross beam and rafters laid horizontally"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    }
+   ],
+   "note": "poverty, disease, torment",
+   "advisable": false
+  },
+  "samarangana_e_48_25": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "temple",
+    "flags": "along a diagonal"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "note": "shorten life, reduce wealth, harm health",
+   "advisable": false
+  },
+  "samarangana_e_48_26": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "beam": "Lalati fixed on threshold and upper block, or set inside uttaranga like a forehead"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "defilement or death to maidens; destroys the family",
+   "advisable": false
+  },
+  "samarangana_e_48_27": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "beam": "Yajnopavitini fixed slanting with a clod"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "calamity and discomfort to the family",
+   "advisable": false
+  },
+  "samarangana_e_48_28": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "architrave": "single, obstructed in the middle"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "note": "injury to bridegroom's body, loss of money",
+   "advisable": false
+  },
+  "samarangana_e_48_29": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "beam": [
+     "tips cutting walls",
+     "architrave plank resting on central Brahma square"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "breaks up the household",
+   "advisable": false
+  },
+  "samarangana_e_48_30": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "architrave_log": "knot between fixed and loose parts"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "dooms the architect's eldest son",
+   "advisable": false
+  },
+  "samarangana_e_48_31": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "dining_seat": "in line with a diagonal beam"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "note": "loses wealth",
+   "advisable": false
+  },
+  "samarangana_e_48_32": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "bed": "in line with a diagonal beam"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "note": "great illness",
+   "advisable": false
+  },
+  "samarangana_e_48_33": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "beams": "on diagonals",
+    "or": [
+     "lying crosswise",
+     "peg fixed in bedroom"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "note": "destruction and ailments; demons; bedroom peg death",
+   "advisable": false
+  },
+  "samarangana_e_48_34": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "ornaments_in_house": [
+     "Karnavata",
+     "Garuda",
+     "bells",
+     "flags",
+     "umbrellas",
+     "Simhakarna",
+     "pigeon-rows or scaffolds",
+     "aviaries",
+     "friezes or cornices"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_e_48_35": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "inside_house": [
+     "Indra's flag",
+     "parrot",
+     "gourd",
+     "half-diagonal"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "all kinds of harm",
+   "advisable": false
+  },
+  "samarangana_e_48_36": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "house": "built in haste or long delayed, scant or badly handled material, poorly prepared ground"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "bends in five ways; weak as a frail body",
+   "advisable": true
+  },
+  "samarangana_e_48_37": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "wood": [
+     "decayed",
+     "worm-eaten",
+     "mixed",
+     "deficient",
+     "curved",
+     "out of order",
+     "sharp",
+     "snout-like",
+     "slant-cornered",
+     "knotty",
+     "swollen-rooted",
+     "rough inside",
+     "root-cracked",
+     "tortoise-backed",
+     "without sides"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_e_48_38": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "tree": [
+     "felled by elephants, horses, fire, wind or water",
+     "nested by many birds, crows or owls",
+     "growing at cremation grounds, shrines, crossroads, confluences, roadsides or temples",
+     "dry-topped",
+     "creeper-bound",
+     "hollow"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_e_48_39": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "tree": [
+     "falls SW, S or W",
+     "thorny",
+     "kapittha",
+     "udumbara",
+     "ashvattha",
+     "shirisha",
+     "vata",
+     "champaka",
+     "kovidara",
+     "dhava",
+     "arishta",
+     "shleshmataka",
+     "vibhitaka",
+     "saptachhada",
+     "milky",
+     "fruit trees"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_e_48_40": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "vital_points_pressed_by": {
+     "door or walls": "poverty and loss of line",
+     "pillars": "owner's doom",
+     "beams": "woman's murder",
+     "store rooms": "loss of kin",
+     "flags": "daughter-in-law's death"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "lineage_break",
+     "tone": "-"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_e_48_41": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "vital_points_pressed_by": {
+     "trunks": "owner's body suffers",
+     "joint-guards": "allies' death",
+     "pegs": "trouble to house",
+     "snake-snares": "wealth loss",
+     "kapicchakas": "loss of servants",
+     "knotted bundles, cracks, lattices, openings": "great terror"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_e_48_42": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "door_middle_blocked_by": [
+     "poles",
+     "panel hollows",
+     "beams",
+     "coils",
+     "windows",
+     "pegs"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "note": "illness, wealth loss, family break, royal punishment, children tormented; six-knot centres same",
+   "advisable": false
+  },
+  "samarangana_e_48_43": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "couch": "pierced by projecting pegs, poles or vents"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    }
+   ],
+   "note": "danger from weapons or thieves",
+   "advisable": false
+  },
+  "samarangana_e_48_44": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "door_at": "centre of house"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "note": "destroys wealth and treasury; quarrels; wife's unchastity",
+   "advisable": false
+  },
+  "samarangana_e_48_45": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "broad_vital_points": "blocked by extra material"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "note": "total destruction or certain death",
+   "advisable": false
+  },
+  "samarangana_e_48_46": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "brickwork_faulty_at": [
+     "doors",
+     "poles",
+     "beams",
+     "verandahs"
+    ],
+    "or": "pegs set without the cord"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "house made desolate",
+   "advisable": true
+  },
+  "samarangana_e_48_47": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "building": [
+     "without dividing planks",
+     "superimposed spaces",
+     "yaksha and matrika devices"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "note": "death by disease",
+   "advisable": false
+  },
+  "samarangana_e_48_48": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "trees_at_house": [
+     "bitter",
+     "sour",
+     "thorny",
+     "foul-smelling"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_e_48_49": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "trees_at_house": "haunted by guhyakas and like spirits"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_e_48_50": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "trees_in_house": [
+     "jujube",
+     "plantain",
+     "pomegranate",
+     "citron"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "house does not flourish",
+   "advisable": true
+  },
+  "samarangana_e_48_51": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "excess": {
+     "material": "wealth destroyed",
+     "beyond limits": "line harmed",
+     "height, ornament or breadth": "progeny destroyed"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_e_48_52": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "damaged": [
+     "poles",
+     "walls",
+     "platforms",
+     "turrets",
+     "rooms",
+     "openings",
+     "arches",
+     "thatch",
+     "beams",
+     "latch tips"
+    ],
+    "state": "clashing, crumbling or ruined"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    }
+   ],
+   "note": "disease, poverty, grief, torment, even death",
+   "advisable": false
+  },
+  "samarangana_e_48_53": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "faults": [
+     "high thatch holed at centre",
+     "twisted",
+     "bulging opening",
+     "weak centre",
+     "lost cord-line",
+     "spiked",
+     "top-heavy",
+     "uneven ground",
+     "tangled beams",
+     "weak walls",
+     "decayed poles",
+     "dislocated rooms",
+     "no measures"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "remove these and build a happy house",
+   "advisable": true
+  },
+  "samarangana_e_48_54": {
+   "domain": "remedy",
+   "target": {
+    "condition": "faults in a house"
+   },
+   "steps": [
+    {
+     "text": "Faultless architects who care for their name should know these faults and remove them.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "advisable": true
+  }
+ }
+}

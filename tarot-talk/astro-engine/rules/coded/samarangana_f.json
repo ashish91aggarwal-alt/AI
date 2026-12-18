@@ -1,0 +1,1588 @@
+{
+ "file": "samarangana_f",
+ "coder": "wave 3",
+ "entries": {
+  "samarangana_f_21_1": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "three_wing_total": 72,
+    "families": [
+     "Hiranyanabha",
+     "Suksetra",
+     "Culli",
+     "Paksaghna"
+    ],
+    "types_each": 18
+   },
+   "note": "named by which of six mushas they carry",
+   "advisable": true
+  },
+  "samarangana_f_21_2": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "three_wing_missing_hall": {
+     "N": "Hiranyanabha (wealth)",
+     "E": "Suksetra (growing prosperity)",
+     "S": "Culli (costs wealth)",
+     "W": "Paksaghna (hatred, loss of line)"
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "mixed: Hiranyanabha and Suksetra good, Culli and Paksaghna bad",
+   "advisable": false
+  },
+  "samarangana_f_21_3": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "each family's 18 types from balcony joining, shortened diameters and choice of mushas 1-6",
+   "advisable": true
+  },
+  "samarangana_f_21_4": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "first four mushas on the outer part; Panchabhadra three-chamber house lacks mushas 1 and 2",
+   "advisable": true
+  },
+  "samarangana_f_21_5": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "family": "Hiranyanabha",
+    "musas": {
+     "Jambunada": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "Hiranya": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "Rukma": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "Hema": [
+      1,
+      3,
+      4,
+      5
+     ],
+     "Kanaka": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "Kanchana": [
+      1,
+      2,
+      3,
+      6
+     ]
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "note": "fortunate, auspicious, gold-giving",
+   "advisable": true
+  },
+  "samarangana_f_21_6": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "family": "Hiranyanabha",
+    "musas": {
+     "Svarna": [
+      1,
+      2,
+      4,
+      6
+     ],
+     "Suvarna": [
+      1,
+      3,
+      4,
+      6
+     ],
+     "Santapa": [
+      2,
+      3,
+      4,
+      6
+     ],
+     "Sara": [
+      1,
+      2,
+      5,
+      6
+     ],
+     "Charmikara": [
+      1,
+      3,
+      5,
+      6
+     ],
+     "Tapana": [
+      2,
+      3,
+      5,
+      6
+     ]
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "note": "Sara best, Charmikara excellent",
+   "advisable": true
+  },
+  "samarangana_f_21_7": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "family": "Hiranyanabha",
+    "musas": {
+     "Tapaniya": [
+      1,
+      4,
+      5,
+      6
+     ],
+     "Shatakumbha": [
+      2,
+      4,
+      5,
+      6
+     ],
+     "Hiranyanabha": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "Kalyana": [
+      1,
+      4,
+      5,
+      6
+     ],
+     "Bhushana": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "Bhutabhushana": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   },
+   "effect": "good",
+   "weight": 0.5,
+   "note": "Kalyana repeats Tapaniya in the text, a copying slip",
+   "advisable": true
+  },
+  "samarangana_f_21_8": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "family": "Suksetra",
+    "musas": {
+     "Naga": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "Suryaprabha": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "Mattavarana": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "Kesari": [
+      1,
+      3,
+      4,
+      5
+     ],
+     "Vasava": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "Indra": [
+      1,
+      2,
+      3,
+      6
+     ],
+     "Hari": [
+      1,
+      2,
+      4,
+      6
+     ]
+    }
+   },
+   "effect": "good",
+   "weight": 0.5,
+   "note": "no results given; Vasava reading uncertain",
+   "advisable": true
+  },
+  "samarangana_f_21_9": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "family": "Suksetra",
+    "musas": {
+     "Harsha": [
+      1,
+      3,
+      4,
+      6
+     ],
+     "Sarasa": [
+      2,
+      3,
+      4,
+      6
+     ],
+     "Kunjara": [
+      1,
+      2,
+      5,
+      6
+     ],
+     "Toyada": [
+      1,
+      3,
+      5,
+      6
+     ],
+     "Meghamala": [
+      2,
+      3,
+      5,
+      6
+     ],
+     "Dharadhara": [
+      1,
+      4,
+      5,
+      6
+     ],
+     "Mahodara": [
+      2,
+      4,
+      5,
+      6
+     ],
+     "Kardama": [
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   },
+   "effect": "good",
+   "weight": 0.5,
+   "note": "no results given",
+   "advisable": true
+  },
+  "samarangana_f_21_10": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "family": "Suksetra",
+    "musas": {
+     "Suksetra": [
+      1,
+      3,
+      4,
+      5,
+      6
+     ],
+     "Prakara": "starts 2,3,6; rest cut",
+     "Dhanyapuraka": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "note": "Suksetra bestows wealth; Prakara prosperity-giving; eighteen Suksetra types",
+   "advisable": true
+  },
+  "samarangana_f_21_11": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "family": "Culli",
+    "musas": {
+     "Bhujangama": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "Nirjiva": "1,3,5 plus a lost one",
+     "Vihangama": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "Nakula": "1,3,5 plus a lost one",
+     "Pannaga": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "Shatachchhidra": [
+      1,
+      2,
+      3,
+      6
+     ],
+     "Sarpa": [
+      1,
+      2,
+      4,
+      6
+     ],
+     "Kopa": [
+      1,
+      3,
+      4,
+      6
+     ]
+    }
+   },
+   "effect": "bad",
+   "weight": 0.5,
+   "note": "no results stated; family is the wealth-costing Culli",
+   "advisable": true
+  },
+  "samarangana_f_21_12": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "family": "Culli",
+    "musas": {
+     "Bhagandara": [
+      2,
+      3,
+      4,
+      6
+     ],
+     "Udvejana": [
+      1,
+      2,
+      5,
+      6
+     ],
+     "Sannyasa": [
+      1,
+      3,
+      5,
+      6
+     ],
+     "Nistoya": [
+      2,
+      3,
+      5,
+      6
+     ],
+     "Karunanana": [
+      2,
+      4,
+      5,
+      6
+     ],
+     "Varana": [
+      2,
+      4,
+      5,
+      6
+     ],
+     "Darana": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "Vittanashana": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "Kakuda": [
+      2,
+      4,
+      5,
+      6
+     ],
+     "Kandara": [
+      1,
+      2,
+      4,
+      5,
+      6
+     ]
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "note": "Sannyasa and Kandara inferior; Darana tears away fortune; repeats are text slips",
+   "advisable": false
+  },
+  "samarangana_f_21_13": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "family": "Paksaghna",
+    "musas": {
+     "Rakshasa": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "Dhvanta-samghata": [
+      1,
+      2,
+      3
+     ],
+     "Devari": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "Devadaruna": [
+      1,
+      3,
+      4,
+      5
+     ],
+     "Ghosana": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "Vyaghra": [
+      1,
+      2,
+      3,
+      6
+     ],
+     "Shardula": [
+      1,
+      2,
+      4,
+      6
+     ],
+     "Shoshana": [
+      1,
+      3,
+      4,
+      6
+     ],
+     "Visoshana": [
+      2,
+      3,
+      4,
+      6
+     ]
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "few_children",
+     "tone": "-"
+    }
+   ],
+   "note": "Shoshana said to thin out sons",
+   "advisable": false
+  },
+  "samarangana_f_21_14": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "family": "Paksaghna",
+    "musas": {
+     "Mattada": [
+      1,
+      2,
+      5,
+      6
+     ],
+     "Nirananda": [
+      1,
+      3,
+      5,
+      6
+     ],
+     "Shakuna": [
+      2,
+      3,
+      5,
+      6
+     ],
+     "Vighnavardhana": [
+      1,
+      4,
+      5,
+      6
+     ],
+     "Nirghrina": [
+      2,
+      4,
+      5,
+      6
+     ],
+     "Ripusamhata": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "Paksaghna": [
+      1,
+      3,
+      4,
+      5,
+      6
+     ],
+     "Sutaghna": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "Vairipurana": "lost"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "note": "Vighnavardhana grows obstacles; Nirghrina discomfort",
+   "advisable": false
+  },
+  "samarangana_f_21_15": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "total": 72
+   },
+   "note": "four families of eighteen make 72 three-chambered types; closes the three-chamber system",
+   "advisable": true
+  },
+  "samarangana_f_22_1": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "two_wing_total": 52,
+    "main_kinds": [
+     "Siddhartha",
+     "Yamasurya",
+     "Danda",
+     "Vata",
+     "Culli",
+     "Kaca"
+    ]
+   },
+   "advisable": true
+  },
+  "samarangana_f_22_2": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "two_wing_hall_pairs": {
+     "Siddhartha": "Hastini+Mahishi (wealth)",
+     "Yamasurya": "loss of buffaloes and cows",
+     "Danda": "Chagali+Gavi (fear, restraint)",
+     "Vata": "Hastini+Chagali (dismay)",
+     "Culli": "Mahishi+Aja (wealth loss)",
+     "Kaca": "Hastini+Gavi (breaks friendships)"
+    }
+   },
+   "effect": "bad",
+   "weight": 0.5,
+   "note": "mixed: only Siddhartha is good",
+   "advisable": false
+  },
+  "samarangana_f_22_3": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "house": "two-chambered",
+    "musas": "one or none"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_f_22_4": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "types": {
+     "Siddhartha": 11,
+     "Yamasurya": 11,
+     "Danda": 11,
+     "Vata": 11,
+     "Culli": 4,
+     "Kaca": 4
+    },
+    "total": 52
+   },
+   "note": "inverting Kaca and Culli gives subtypes by short expansion",
+   "advisable": true
+  },
+  "samarangana_f_22_5": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "Siddhartha_types": [
+     "Vasudhara",
+     "Siddharthaka",
+     "Kalyanaka",
+     "Shashvata",
+     "Shiva",
+     "Kamaprada",
+     "Strida",
+     "Shanta",
+     "Nishkalanka",
+     "Dhanadhisha",
+     "Kubera"
+    ]
+   },
+   "advisable": true
+  },
+  "samarangana_f_22_6": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "family": "Siddhartha",
+    "musas": {
+     "Vasudhara": [
+      1,
+      2
+     ],
+     "Siddharthaka": [
+      1,
+      3
+     ],
+     "[2,3]": "good, blissful",
+     "[2,4]": "good, blissful",
+     "[3,4]": "wishes granted",
+     "[1,2,3]": "gives a spouse",
+     "Shanta": [
+      1,
+      2,
+      4
+     ],
+     "[1,3,4]": "faultless",
+     "Dhanesha": [
+      2,
+      3,
+      4
+     ],
+     "Kubera": [
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "note": "wealth, success, wishes met",
+   "advisable": true
+  },
+  "samarangana_f_22_7": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "Yamasurya_types": [
+     "Samhara",
+     "Yamasuryaka",
+     "Kala",
+     "Vaivasvata",
+     "Yamalaya",
+     "Karala",
+     "Vikarala",
+     "Kabandha",
+     "Mritaka",
+     "Sava",
+     "Mahisha"
+    ]
+   },
+   "advisable": true
+  },
+  "samarangana_f_22_8": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "family": "Yamasurya",
+    "musas": {
+     "Samhara": [
+      1,
+      2
+     ],
+     "Yamasuryaka": [
+      1,
+      3
+     ],
+     "Kala": [
+      2,
+      3
+     ],
+     "Vaivasvata": [
+      1,
+      4
+     ],
+     "Yamalaya": [
+      2,
+      4
+     ],
+     "Karala": [
+      3,
+      4
+     ],
+     "Vikarala": [
+      1,
+      2,
+      3
+     ],
+     "Kabandha": [
+      1,
+      2,
+      4
+     ],
+     "Mritaka": [
+      1,
+      3,
+      4
+     ],
+     "Sava": [
+      2,
+      3,
+      4
+     ],
+     "Mahisha": [
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "note": "all said to cause death of owner or kin",
+   "advisable": false
+  },
+  "samarangana_f_22_9": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "Danda_types": [
+     "Prachanda",
+     "Chanda",
+     "Danda",
+     "Uddanda",
+     "Kanda",
+     "Kotara",
+     "Vigraha",
+     "Nigraha",
+     "Dhumra",
+     "Nirdhuma",
+     "Dantidaruna"
+    ]
+   },
+   "advisable": true
+  },
+  "samarangana_f_22_10": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "family": "Danda",
+    "musas": {
+     "Prachanda": [
+      1,
+      2
+     ],
+     "Chanda": [
+      1,
+      3
+     ],
+     "Daruna": [
+      2,
+      3
+     ],
+     "Uddanda": [
+      1,
+      4
+     ],
+     "Kanda": [
+      2,
+      4
+     ],
+     "Kotara": [
+      3,
+      4
+     ],
+     "Vigraha": [
+      1,
+      2,
+      3
+     ],
+     "Dhumra": [
+      1,
+      3,
+      4
+     ],
+     "Nirdhuma": [
+      2,
+      3,
+      4
+     ],
+     "Nigraha": "dispute"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "note": "king's danger, punishment, rift, dispute, killing and bondage, property loss",
+   "advisable": false
+  },
+  "samarangana_f_22_11": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "family": "Vata",
+    "musas": {
+     "Marut": [
+      1,
+      2
+     ],
+     "Pavana": [
+      1,
+      3
+     ],
+     "Vata": [
+      2,
+      3
+     ],
+     "Prabhanjana": [
+      2,
+      4
+     ],
+     "Ghanari": [
+      3,
+      4
+     ],
+     "Kalaha": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "Kaliculli": [
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "note": "quarrels, dismay, torment and exile, grief, wealth drained",
+   "advisable": false
+  },
+  "samarangana_f_22_12": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "family": "Culli",
+    "musas": {
+     "Roga": [
+      1,
+      2
+     ],
+     "Culli": [
+      2,
+      3
+     ],
+     "Anala": [
+      3,
+      4
+     ],
+     "Bhasma": [
+      1,
+      4
+     ]
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "note": "grief, wealth loss, keeps destroying owner's wealth",
+   "advisable": false
+  },
+  "samarangana_f_22_13": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "family": "Kaca",
+    "musa_direction": {
+     "Chala": "two N musas facing E",
+     "Kaca": "elegant",
+     "Kulaha": "two S musas",
+     "Virodha": "S and N facing W"
+    }
+   },
+   "effect": "bad",
+   "weight": 0.5,
+   "note": "Chala disrespect among kin; Kaca joy; Kulaha destroys three lineages; Virodha antipathy",
+   "advisable": false
+  },
+  "samarangana_f_22_14": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "two_wing_total": 52
+   },
+   "note": "summary: 52 types by musha variety and result; single-chambered houses next",
+   "advisable": true
+  },
+  "samarangana_f_23_1": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "definition: single-chambered houses allot four main classes giving sixteen types; names and results from alindas and verandas in front",
+   "advisable": true
+  },
+  "samarangana_f_23_2": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "rule: balconies in all smaller spots and at front with circumambulation path; their arrangement fixes name and result",
+   "advisable": true
+  },
+  "samarangana_f_23_3": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "types": [
+     "Dhruva",
+     "Dhanya",
+     "Jaya",
+     "Nanda",
+     "Khara",
+     "Kanta",
+     "Manorama",
+     "Sumukha",
+     "Durmukha",
+     "Krura",
+     "Supaksha",
+     "Dhanada",
+     "Kshaya",
+     "Akranda",
+     "Vipula",
+     "Vijaya"
+    ],
+    "best": [
+     "Vipula",
+     "Vijaya"
+    ]
+   },
+   "advisable": true
+  },
+  "samarangana_f_23_4": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "single_wing_type": {
+     "Dhanya": "crops abound",
+     "Jaya": "success over rivals",
+     "Nanda": "all affluence",
+     "Kanta": "glory",
+     "Manorama": "wellbeing, standing, prosperity, satisfaction",
+     "Sumukha": "honour",
+     "Dhanada": "gold, gems, cattle",
+     "Vipula": "fame",
+     "Vijaya": "all prosperity",
+     "Supaksha": "family growth"
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_f_23_5": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "single_wing_type": {
+     "Khara": "toil and trouble",
+     "Durmukha": "constant disputes",
+     "Krura": "trouble and danger",
+     "Kshaya": "ruin",
+     "Akranda": "death of kin"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_f_23_6": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "second_front_balcony_on": {
+     "Dhanya": "glory",
+     "Nanda": "glory",
+     "Kanta": "pleasing and beneficial",
+     "Sumukha": "Vardhamana, honour grows",
+     "Dhanada": "good for sons and cattle",
+     "Vijaya": "Samriddha, rich in merit"
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_f_23_7": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "second_front_balcony_on": {
+     "Krura": "Karala (ends owner)",
+     "Akranda": "Dhvanksha (despicable)"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_f_23_8": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "six_planks_front_types": [
+     "Sundara",
+     "Varada",
+     "Bhadra",
+     "Pramoda",
+     "Vimukha",
+     "Shiva",
+     "Sarvalabha",
+     "Vishala",
+     "Vilakshana",
+     "Ashubha",
+     "Dhvaja",
+     "Udyota",
+     "Bhishana",
+     "Shunya",
+     "Ajita",
+     "Kulanandana"
+    ]
+   },
+   "advisable": true
+  },
+  "samarangana_f_23_9": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "further_types": [
+     "Hamsa",
+     "Sulakshana",
+     "Saumya",
+     "Jayanta",
+     "Bhavya",
+     "Uttama",
+     "Ruchira",
+     "Sambhrita",
+     "Kshema",
+     "Sukrita",
+     "Vrisha",
+     "Ucchanna",
+     "Vyaya",
+     "Ananda",
+     "Sunanda"
+    ]
+   },
+   "note": "read merit from the name",
+   "advisable": true
+  },
+  "samarangana_f_23_10": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "central_planks_types": [
+     "Alankrita",
+     "Alankara",
+     "Ramana",
+     "Purna",
+     "Ambara",
+     "Punya",
+     "Sugarbha",
+     "Kalasha",
+     "Durgata",
+     "Rikta",
+     "Ipsita",
+     "Subhadra",
+     "Vandita",
+     "Dina",
+     "Vibhava",
+     "Sarvakamada"
+    ]
+   },
+   "note": "vedha obstructions kept clear",
+   "advisable": true
+  },
+  "samarangana_f_23_11": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "apavaraka_types": [
+     "Prabhava",
+     "Bhavika",
+     "Krida",
+     "Tilaka",
+     "Kridana",
+     "Sukha",
+     "Yashoda",
+     "Kumuda",
+     "Kala",
+     "Bhasma",
+     "Sarvabhasana",
+     "Vasudhara",
+     "Dhanahara",
+     "Kupita",
+     "Vittavriddhida",
+     "Kulodaya"
+    ]
+   },
+   "advisable": true
+  },
+  "samarangana_f_23_12": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "encircling_balcony_types": [
+     "Chudamani",
+     "Prabhadra",
+     "Kshema",
+     "Shekhara",
+     "Adbhuta",
+     "Vikasa",
+     "Bhutida",
+     "Hrishta",
+     "Virodha",
+     "Kalapashaka",
+     "Niramaya",
+     "Sushala",
+     "Raudra",
+     "Mogha",
+     "Manoratha",
+     "Subhadra"
+    ]
+   },
+   "advisable": true
+  },
+  "samarangana_f_23_13": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "single_wing_total": 104,
+    "hall_forms": [
+     "Hastini",
+     "Mahishi",
+     "Gavi",
+     "Chagali"
+    ]
+   },
+   "advisable": true
+  },
+  "samarangana_f_23_14": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "twin_house": [
+     "Dvihamsa",
+     "Dvichakra",
+     "Dvisarasa",
+     "Dvikokila"
+    ]
+   },
+   "effect": "good",
+   "weight": 0.5,
+   "note": "first three favour long life, cattle and grain; Dvikokila brings ruin",
+   "advisable": false
+  },
+  "samarangana_f_23_15": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "summary: single-chambered houses told by alinda, saddaru, apavarakas and dvarana with names and fruits by Hastini-faced and other chambers",
+   "advisable": true
+  },
+  "samarangana_f_28_1": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "gate_height": "house breadth in hastas + 7 angulas",
+    "gate_width": "half height",
+    "plain_gate_angulas": [
+     64,
+     32
+    ]
+   },
+   "note": "editor reads 48 by 24 inches",
+   "advisable": true
+  },
+  "samarangana_f_28_2": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "gate_height_angulas_per_hasta": [
+     60,
+     50
+    ],
+    "width": "half height",
+    "palace_gate_height": "building height less three portions, gate half of that"
+   },
+   "advisable": true
+  },
+  "samarangana_f_28_3": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "pedyapinda": "gate height in hastas as angulas + 4",
+    "width_portions": [
+     1.25,
+     1.5,
+     3,
+     2
+    ],
+    "sill": "half"
+   },
+   "advisable": true
+  },
+  "samarangana_f_28_4": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "lintel_and_sill_width": "half pedya",
+    "main_jamb": "pedya",
+    "rupashakha": "half",
+    "mandala_jamb": "rupashakha or half"
+   },
+   "advisable": true
+  },
+  "samarangana_f_28_5": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "jambs": [
+     "Devi",
+     "Nandini",
+     "Sundari",
+     "Bhadra"
+    ],
+    "count": 5
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "fourth name lost in the text; other jamb counts inauspicious",
+   "advisable": true
+  },
+  "samarangana_f_28_6": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "plinth_height": "width/16 + 4 hastas"
+   },
+   "advisable": true
+  },
+  "samarangana_f_28_7": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "hall_width_hastas": {
+     "large": 7,
+     "middle": 6,
+     "small": 5
+    },
+    "broad_hall_over": {
+     "big": 17,
+     "middle": 10,
+     "small": 5
+    }
+   },
+   "advisable": true
+  },
+  "samarangana_f_28_8": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "note": "lintel and sill thickness follow basement lining; Brihat Samhita footnote: side-frame thickness digits equal cubits of height, threshold 1.5 times",
+   "advisable": true
+  },
+  "samarangana_f_28_9": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "note": "pillar corners cut by a quarter of gate breadth; parapet pole proportions in digits",
+   "advisable": true
+  },
+  "samarangana_f_28_10": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "upper_block_height": "pillar girth",
+    "kumbhika_digits": 8
+   },
+   "advisable": true
+  },
+  "samarangana_f_28_11": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "definition: Padmaka lotus pillar, octagon marked by thread coiling, floral wreaths on pedestal",
+   "advisable": true
+  },
+  "samarangana_f_28_12": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "pillar": "Ghatapallava (pot-and-leaf)"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "very beneficial to the owner",
+   "advisable": true
+  },
+  "samarangana_f_28_13": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "Kubera": "sixteen angles on top, square shaft",
+    "Shridhara": "round",
+    "house_pillars": 4
+   },
+   "advisable": true
+  },
+  "samarangana_f_28_14": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "pedestal_breadth": "1/4 pillar breadth",
+    "thickness": "a quarter less",
+    "Hiragrahana": "equals pillar in section, 3x its length"
+   },
+   "advisable": true
+  },
+  "samarangana_f_28_15": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "Hiragrahana carving: width seven parts plus one; Trikanta, two half moons, hollow, hanging gourd, lotus-petal Kantaka",
+   "advisable": true
+  },
+  "samarangana_f_28_16": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "note": "beam equals talapatta breadth, projecting half a pattapinda at corner; Jayanti half; pratimoka half beam",
+   "advisable": true
+  },
+  "samarangana_f_28_17": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "column planks square and broad; basement fitted with net of planks; tank inside quadrangle covered",
+   "advisable": true
+  },
+  "samarangana_f_28_18": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "drains all around with makara-shaped outlets",
+   "advisable": true
+  },
+  "samarangana_f_28_19": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "store_rooms": [
+     "Bhuta",
+     "Tilaka",
+     "Mandala",
+     "Kumuda"
+    ],
+    "height_step": "1/18"
+   },
+   "note": "Avadharana thick brick wall version",
+   "advisable": true
+  },
+  "samarangana_f_28_20": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "note": "rafter length four fractions of area, hilt half, diameter a third; Bhuta covering square, level, strong, thick",
+   "advisable": true
+  },
+  "samarangana_f_28_21": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "ornaments_in_house": [
+     "Paksharaji",
+     "Dhvaja",
+     "Simhakarna",
+     "Kumara",
+     "Ghanta",
+     "Praskhalardha",
+     "pattra forms",
+     "Kapotali",
+     "Ardhapaksaga",
+     "Chatra"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  }
+ }
+}

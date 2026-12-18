@@ -1,6 +1,6 @@
 {
  "note": "Teachers are rotated one per day (next_teacher). Add handles freely. 'until' = cursor for older reels; empty = start from newest.",
- "next_teacher": 1,
+ "next_teacher": 0,
  "teachers": [
   {
    "handle": "officiallovegautam",
@@ -53,7 +53,7 @@
   },
   {
    "handle": null,
-   "name": "find: a nakshatra or KP teacher with worked charts (one web search, verify handle)",
+   "name": "find: a nakshatra or KP teacher with worked charts (one web search, verify handle) (18 Dec: one search found no verifiable handle; skipped, try again)",
    "until": "",
    "watched": [],
    "to_watch": []
@@ -133,7 +133,8 @@
    "kind": "check"
   },
   {
-   "topic": "Nakshatra classes: the work each suits (Brihat Samhita 98.4-9) into muhurta.py next to STAR_GROUP",
+   "topic": "Samarangana vol. I: three-wing house musha tables (ch 21-23) into vastu_layout as a house-type lookup",
+   "source": "rules/corpus/samarangana_f.json",
    "kind": "build"
   }
  ]

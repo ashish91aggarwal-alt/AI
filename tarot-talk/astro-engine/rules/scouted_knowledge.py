@@ -38,6 +38,8 @@ ADOPTED = [
  # 16 Dec 2026 daily run
  ("d9_seventh_partner_nature", "C", "Planet in the D9 7th hints the partner's temperament: Venus romantic/stylish, Mars energetic/protective, Rahu intense/clever, Ketu detached/spiritual",
   "single modern teacher; no classical verse (texts read the 7th lord's navamsha)", "@officiallovegautam DT9ZhIWk2Rn", "engine/nakshatra_lore.py d9_seventh_partner_nature"),
+ ("star_class_work", "A", "Each star class suits its own work: sthira lasting starts, laghu trade and learning, mridu friendship and clothes, chara travel; tikshna and ugra work held back",
+  "Brihat Samhita 98.6-11 (classes Kalaprakasika 21); BS 98.11 chara list has Hasta, not Punarvasu (kept as fallback)", "topic_queue build, 18 Dec 2026", "engine/nakshatra_lore.py star_class_work"),
 ]
 
 # Already in the engine before scouting (counted, nothing to add)

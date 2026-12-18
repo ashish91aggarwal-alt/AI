@@ -69,6 +69,15 @@ for r in ADOPTED:
     check(f"no guarantee {r[0]}", not any(w in r[2].lower() for w in ("100%", "guarantee", "definitely")), r)
 check("rejected listed", len(REJECTED) >= 5)
 
+# Star class work (BS 98.6-11): Rohini fixed -> lasting starts; Mula sharp -> held back; Hasta laghu + BS chara fallback
+r = L.star_class_work("Rohini")
+check("rohini sthira", r["classes"][0]["class"] == "sthira" and "lasting" in r["classes"][0]["work"] and r["tier"] == "A", r)
+r = L.star_class_work("Mula")
+check("mula held back", r["classes"][0]["held_back"] and r["classes"][0]["work"] is None, r)
+r = L.star_class_work("Hasta")
+check("hasta laghu + chara fallback", r["classes"][0]["class"] == "laghu" and r["fallback"]["class"] == "chara", r)
+check("every star has a class", all(L.star_class_work(n)["classes"] for n in NAKSHATRAS), None)
+
 import graha_shanti_texts as G
 check("naivedya 9 planets", set(G.NAIVEDYA) == set(G.MANDALA_SEAT) == set(G.VEDIC_MANTRA_OPENING))
 check("no meat offering", G.NAIVEDYA["Rahu"] is None and "Rahu" in G.NAIVEDYA_REJECTED)
