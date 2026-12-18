@@ -199,6 +199,58 @@ def sav_income_house(chart):
             "source": "single modern teacher (scouted); logic = 11th as gains from a house (bhavat bhavam, B)"}
 
 
+# Planet in the 7th house of the navamsha (D9) and the partner's temperament. Tier C: a single modern
+# teacher (scouted 16 Dec 2026); classical texts read the 7th lord and its navamsha instead. Traits only,
+# never fidelity, harm or a marriage verdict; wording softened from the reel ("obsessive" -> intense).
+D9_SEVENTH_NATURE = {
+    "Venus": "romantic, with an eye for style and beauty",
+    "Mars": "energetic and protective, can be quick-tempered",
+    "Rahu": "intense, clever and unconventional",
+    "Ketu": "detached, spiritual or inward-looking",
+}
+
+
+def d9_seventh_partner_nature(planets_in_d9_7th):
+    """Temperament hints for the partner from planets in the D9 7th house. Tier C."""
+    hits = {p: D9_SEVENTH_NATURE[p] for p in planets_in_d9_7th if p in D9_SEVENTH_NATURE}
+    return {"rule": "d9_seventh_partner_nature", "tier": "C", "traits": hits,
+            "source": "single modern teacher (@officiallovegautam DT9ZhIWk2Rn); not a classical verse"}
+
+
+# ------------------------------------------------------------------ Star class -> work it suits, tier A
+# Brihat Samhita 98.6-11 (rules/corpus/brihat_samhita_w5c.json); the class lists are muhurta.STAR_GROUP
+# (Kalaprakasika 21). BS 98.11 names Hasta (not Punarvasu) among the movable stars: kept as a fallback.
+STAR_CLASS_WORK = {
+    "sthira": ("Brihat Samhita 98.6", "lasting starts: coronation, expiation, tree planting, town building, public works, sowing"),
+    "laghu": ("Brihat Samhita 98.9", "trade and sales, learning, arts and crafts, wearing ornaments, buying vehicles"),
+    "mridu": ("Brihat Samhita 98.10", "friendship, buying clothes and ornaments, music, auspicious acts"),
+    "chara": ("Brihat Samhita 98.11", "movable works such as travel"),
+    "sadharana": ("Brihat Samhita 98.11", "mixed results (soft and sharp together)"),
+    # BS 98.7-8 give these classes harsh work only (punishment, confinement, deceit, weapons): held back
+    "tikshna": ("Brihat Samhita 98.7", None),
+    "ugra": ("Brihat Samhita 98.8", None),
+}
+BS_CHARA_VARIANT = {"Hasta"}          # BS 98.11 movable list adds Hasta; KP 21 has Punarvasu instead
+
+
+def star_class_work(name):
+    """Class of a nakshatra and the work Brihat Samhita says it suits. Harsh classes return work None (held back)."""
+    from muhurta import STAR_GROUP
+    _check(name)
+    out = []
+    for cls, members in STAR_GROUP.items():
+        if name in members:
+            ref, work = STAR_CLASS_WORK[cls]
+            out.append({"class": cls, "work": work, "source": ref, "held_back": work is None})
+    fallback = None
+    if name in BS_CHARA_VARIANT:
+        fallback = {"class": "chara", "work": STAR_CLASS_WORK["chara"][1], "source": "Brihat Samhita 98.11"}
+    if name == "Punarvasu":
+        fallback = {"class": None, "work": None, "source": "Brihat Samhita 98.11 leaves Punarvasu out of the movable list"}
+    return {"rule": "star class -> suited work", "nakshatra": name, "classes": out, "fallback": fallback,
+            "tier": "A", "source": "Brihat Samhita 98.6-11; classes Kalaprakasika 21"}
+
+
 def lore_for_chart(chart):
     moon = next(p for p in chart["planets"] if p["name"] == "Moon")
     j = moon["nakshatra_no"]

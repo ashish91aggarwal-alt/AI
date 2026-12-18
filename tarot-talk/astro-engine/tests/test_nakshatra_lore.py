@@ -57,12 +57,26 @@ check("sav total 337", sum(t.values()) == 337, t)
 inc = L.sav_income_house(c)
 check("income house is 11-back", (inc["income_house"] + 10 - 1) % 12 + 1 == inc["highest_sav_house"], inc)
 
+# D9 7th-house partner nature (C): reel example, Venus in D9 7th -> romantic and stylish
+d9 = L.d9_seventh_partner_nature(["Venus", "Sun"])
+check("d9 venus", d9["tier"] == "C" and list(d9["traits"]) == ["Venus"] and "romantic" in d9["traits"]["Venus"], d9)
+check("d9 no harsh words", not any(w in v for v in L.D9_SEVENTH_NATURE.values() for w in ("obsess", "cheat", "aggressive")))
+
 # Ledger: every adopted item has a tier and a source; nothing adopted carries a guarantee word
 for r in ADOPTED:
     check(f"tier {r[0]}", r[1] in WEIGHT, r)
     check(f"source {r[0]}", len(r[3]) > 5, r)
     check(f"no guarantee {r[0]}", not any(w in r[2].lower() for w in ("100%", "guarantee", "definitely")), r)
 check("rejected listed", len(REJECTED) >= 5)
+
+# Star class work (BS 98.6-11): Rohini fixed -> lasting starts; Mula sharp -> held back; Hasta laghu + BS chara fallback
+r = L.star_class_work("Rohini")
+check("rohini sthira", r["classes"][0]["class"] == "sthira" and "lasting" in r["classes"][0]["work"] and r["tier"] == "A", r)
+r = L.star_class_work("Mula")
+check("mula held back", r["classes"][0]["held_back"] and r["classes"][0]["work"] is None, r)
+r = L.star_class_work("Hasta")
+check("hasta laghu + chara fallback", r["classes"][0]["class"] == "laghu" and r["fallback"]["class"] == "chara", r)
+check("every star has a class", all(L.star_class_work(n)["classes"] for n in NAKSHATRAS), None)
 
 import graha_shanti_texts as G
 check("naivedya 9 planets", set(G.NAIVEDYA) == set(G.MANDALA_SEAT) == set(G.VEDIC_MANTRA_OPENING))
