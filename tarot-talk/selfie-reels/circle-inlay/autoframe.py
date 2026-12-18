@@ -4,7 +4,7 @@ usage: autoframe.py plan.json  (writes circ/cz/cdx/cdy into each clip shot, prin
 import sys, json, cv2, numpy as np
 P = json.load(open(sys.argv[1])); W, H = 1080, 1920
 det = cv2.FaceDetectorYN.create('face_yunet.onnx', '', (540, 960), 0.6)
-CAP = (60, 1380, 1020, 1640)                       # caption band
+CAP = (60, 1250, 1020, 1520)                       # caption band
 def heads(path, t0, dur):
     c = cv2.VideoCapture(path); fps = c.get(5); out = []
     for t in np.linspace(t0, t0 + dur, 7):
@@ -27,7 +27,7 @@ for sh in P['shots']:
             for dy in np.linspace(-rngy, rngy, 9):
                 tx, ty = W / 2 * (1 - z) + dx, H / 2 * (1 - z) + dy
                 T = [(x0 * z + tx, y0 * z + ty, x1 * z + tx, y1 * z + ty) for x0, y0, x1, y1 in hb]
-                for cxp, cyp in ((540, 330), (290, 330), (790, 330), (290, 1050), (790, 1050), (540, 1050)):
+                for cxp, cyp in ((540, 520), (300, 520), (740, 520), (300, 980), (740, 980), (540, 980)):
                     D = 500; C = (cxp - D / 2 - 40, cyp - D / 2 - 40, cxp + D / 2 + 40, cyp + D / 2 + 40)
                     bx0 = min(max(30, cxp - 250), W - 530); Bd = (bx0, cyp + D / 2 + 20, bx0 + 500, cyp + D / 2 + 150) if cyp < 900 else (bx0, cyp - D / 2 - 150, bx0 + 500, cyp - D / 2 - 20)
                     cost = (z - 1) * 300 + (abs(dx) + abs(dy)) * .02 + (0 if cxp == 540 else 40) + (0 if cyp < 900 else 120)
@@ -40,5 +40,5 @@ for sh in P['shots']:
         c, z, dx, dy, cxp, cyp = best; sh.update(cz=round(z, 2), cdx=round(float(dx)), cdy=round(float(dy)), circ=[cxp, cyp, 500])
         print(f"{sh['clip'].split('/')[-1]:22s} faces={len(hb):2d} -> circle ({cxp},{cyp}) zoom {z} shift ({dx:.0f},{dy:.0f}) residual cost {c:.0f}")
     else:
-        sh['circ'] = [540, 330, 500]; print(f"{sh['clip'].split('/')[-1]:22s} no faces -> centre circle")
+        sh['circ'] = [540, 520, 500]; print(f"{sh['clip'].split('/')[-1]:22s} no faces -> centre circle")
 json.dump(P, open(sys.argv[1], 'w'), indent=0)

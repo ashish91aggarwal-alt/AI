@@ -125,6 +125,8 @@ def over(img, rgba):
 
 fM, fS, fB, fH = F('Poppins-ExtraBold.ttf', 58), F('Poppins-SemiBold.ttf', 38), F('Poppins-Black.ttf', 128), F('Poppins-SemiBold.ttf', 48)
 YEL, WHT = (255, 212, 0, 255), (255, 255, 255, 255)
+TOPC = 0
+CXC = 505                                          # caption centre: keeps text clear of Instagram's right-side buttons
 def caption_items(s, y):
     ph = [p for p in P['phrases'] if p['w'][0][1] <= s]
     if not ph: return []
@@ -135,17 +137,24 @@ def caption_items(s, y):
         lines, line = [], []
         for i, (w, _) in enumerate(words):
             test = ' '.join(x for x, _ in line + [(w, 0)])
-            if line and d.textlength(test, font=fM) > 1000: lines.append(line); line = []
+            if line and d.textlength(test, font=fM) > 800: lines.append(line); line = []
             line.append((w, i))
         lines.append(line)
         yy = y - (len(lines) - 1) * 40
         for ln in lines:
-            tw = d.textlength(' '.join(w for w, _ in ln), font=fM); x = Wd / 2 - tw / 2
+            tw = d.textlength(' '.join(w for w, _ in ln), font=fM); x = CXC - tw / 2
             for w, i in ln:
                 d.text((x, yy), w, font=fM, fill=YEL if i == cur else WHT, anchor='lm', stroke_width=7, stroke_fill=(0, 0, 0, 255))
                 x += d.textlength(w + ' ', font=fM)
             yy += 80
-        d.text((Wd / 2, yy + 6), p['en'], font=fS, fill=(255, 255, 255, 235), anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0, 255))
+        en = [p['en']]
+        if d.textlength(p['en'], font=fS) > 820:           # long English line: two balanced lines
+            ws_ = p['en'].split(); k_ = min(range(1, len(ws_)), key=lambda i: abs(d.textlength(' '.join(ws_[:i]), font=fS) - d.textlength(' '.join(ws_[i:]), font=fS)))
+            en = [' '.join(ws_[:k_]), ' '.join(ws_[k_:])]
+        for j_, e_ in enumerate(en):
+            d.text((CXC, yy + 6 + 46 * j_), e_, font=fS, fill=(255, 255, 255, 235), anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0, 255))
+        return
+        d.text((CXC, yy + 6), p['en'], font=fS, fill=(255, 255, 255, 235), anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0, 255))
     return [draw]
 
 def badge_items(s, sh=None):
@@ -154,7 +163,7 @@ def badge_items(s, sh=None):
         if not (b['t0'] <= s <= b['t1']): continue
         k = min(1, (s - b['t0']) * 6); ease = 1 - (1 - k) ** 3
         bw = int(max(F('Poppins-ExtraBold.ttf', 36).getlength(b['title']), F('Poppins-SemiBold.ttf', 26).getlength(b['sub'])) + 136)
-        x0 = int(Wd - 40 - bw + (1 - ease) * (bw + 60)); y0 = 150
+        x0 = int(Wd - 60 - bw + (1 - ease) * (bw + 60)); y0 = 280
         if sh is not None and sh['mode'] == 'circle':
             cxc, cyc, Dc = sh.get('circ', [Wd // 2, 420, 560])
             bx = min(max(30, cxc - bw / 2), Wd - 30 - bw); x0 = int(bx + (1 - ease) * (Wd - bx + 40))
@@ -184,7 +193,7 @@ def chip_items(s):
         def draw(im, d, c=c, shown=shown):
             num = c.get('style') == 'num'; f = F('Poppins-Black.ttf', 78 if num else 40)
             ws = [(110 if num else d.textlength(x, font=f) + 60) for x, _ in shown]
-            gap = 26; tot = sum(ws) + gap * (len(ws) - 1); x = Wd / 2 - tot / 2; y = c.get('y', 330)
+            gap = 26; tot = sum(ws) + gap * (len(ws) - 1); x = Wd / 2 - tot / 2; y = (TOPC + 90 + max(0, c.get('y', 330) - 300)) if TOPC else max(330, c.get('y', 330))
             for (txt, t), w in zip(shown, ws):
                 k = min(1, (s - t) * 6); sc = 0.6 + 0.4 * (1 - (1 - k) ** 3); h = (110 if num else 84) * sc; ww = w * sc; cx = x + w / 2
                 box = (cx - ww / 2, y - h / 2, cx + ww / 2, y + h / 2)
@@ -216,7 +225,7 @@ def dive_layer(s):
             k = min(1, (s - w['t0']) * 5); sc = 1.25 - .25 * (1 - (1 - k) ** 3)
             fnt = F('DMSerifDisplay-Italic.ttf', int(w['size'] * sc))
             im = Image.new('RGBA', (Wd, Ht), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-            d.text((Wd / 2, w['y']), w['word'], font=fnt, fill=(255, 200, 40, int(255 * k)), anchor='mm', stroke_width=8 if P.get('dive_front') else 3, stroke_fill=(60, 20, 0, 255))
+            d.text((Wd / 2, TOPC + 110 if TOPC else max(390, w['y'])), w['word'], font=fnt, fill=(255, 200, 40, int(255 * k)), anchor='mm', stroke_width=8 if P.get('dive_front') else 3, stroke_fill=(60, 20, 0, 255))
             return np.array(im)
     return None
 
@@ -302,6 +311,8 @@ def circle_mask(D):
 def frame(t):
     s = o2s(t); f, a = src_frame(s); c = track(a)
     sh = [x for x in P['shots'] if x['t0'] <= s < x['t1']][0]; lt = s - sh['t0']; ln = sh['t1'] - sh['t0']
+    global TOPC
+    TOPC = (sh['circ'][1] + sh['circ'][2] // 2) if sh['mode'] == 'circle' and sh.get('circ', [0, 999])[1] < 900 else 0
     comp, bg = compose(f, a)
     if sh['mode'] == 'full':
         z = sh['z0'] + (sh['z1'] - sh['z0']) * lt / ln
@@ -312,7 +323,7 @@ def frame(t):
         if dv is not None and not P.get('dive_front'):                                # word behind her head
             base = over(bg.copy(), dv); a3 = cv2.merge([a, a, a]).astype(np.uint16)
             a3f = a3.astype(np.float32) / 255; comp = (comp * a3f + base * (1 - a3f)).astype(np.uint8)
-        img = zoom(comp, z, c, (Wd / 2, 760)); cap_y = P.get('cap_y_full', 1300)
+        img = zoom(comp, z, c, (Wd / 2, 760)); cap_y = P.get('cap_y_full', 1250)
         if dv is not None and P.get('dive_front'): img = over(img, dv)
     else:
         bgf = inlay(sh, lt)
@@ -331,7 +342,7 @@ def frame(t):
         reg = img[Y0:Y0 + Dk, X0:X0 + Dk]; m3 = cv2.merge([m, m, m]).astype(np.uint16)
         img[Y0:Y0 + Dk, X0:X0 + Dk] = ((crop.astype(np.uint16) * m3 + reg.astype(np.uint16) * (255 - m3)) // 255).astype(np.uint8)
         cv2.circle(img, (cx, cy), Dk // 2, (70, 185, 235), 9, cv2.LINE_AA); cv2.circle(img, (cx, cy), Dk // 2 + 5, (30, 110, 170), 2, cv2.LINE_AA)
-        cap_y = P.get('cap_y_circle', 1490)
+        cap_y = P.get('cap_y_circle', 1345)
     img = shake(img, s)
     for f in P.get('fx', []):
         if f['type'] == 'hearts': hearts(img, f, s)
@@ -339,7 +350,7 @@ def frame(t):
     items = caption_items(s, cap_y) + badge_items(s, sh) + chip_items(s) + cta_items(s)
     hk = P.get('hook')
     if hk and s <= hk['t1']:
-        items += [(hk['l1'], fB, (Wd / 2, 230), YEL, 9), (hk['l2'], fH, (Wd / 2, 350), WHT, 5)]
+        items += [(hk['l1'], fB, (Wd / 2, 340), YEL, 9), (hk['l2'], fH, (Wd / 2, 455), WHT, 5)]
     return over(img, text_layer(items))
 
 if __name__ == '__main__':
@@ -350,7 +361,12 @@ if __name__ == '__main__':
             face = None
             for s in SRC: s.cap.set(cv2.CAP_PROP_POS_FRAMES, 0); s.i = -1
             for w in np.arange(max(0, tt - .3), tt, 1 / FPS): track(src_frame(o2s(w))[1])
-            tiles.append(cv2.resize(frame(tt), (360, 640)))
+            fr = frame(tt)
+            if os.environ.get('SAFE'):           # Instagram UI zones: top bar, bottom caption/name, right buttons
+                ov_ = fr.copy()
+                for r in ((0, 0, Wd, 250), (0, 1560, Wd, Ht), (930, 1000, Wd, 1560)): cv2.rectangle(ov_, r[:2], r[2:], (0, 0, 255), -1)
+                fr = cv2.addWeighted(ov_, .35, fr, .65, 0)
+            tiles.append(cv2.resize(fr, (360, 640)))
         cv2.imwrite('tiles.jpg', np.hstack(tiles)); sys.exit()
     n = int(DUR / SP * FPS)
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{Wd}x{Ht}', '-r', str(FPS), '-i', '-',

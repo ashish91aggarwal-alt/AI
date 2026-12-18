@@ -21,3 +21,11 @@
 - The face circle is framed on her real face (YuNet, smoothed), not on the hair-top of the matte: big hair pushed her face to the bottom and left the top of the circle empty.
 - Crop half-size = 0.92 × face-box height; crop centre = face centre + 0.1 × face height, so the face sits at about 45% height and fills about 54% of the circle.
 - Falls back to the matte method only if no face is found.
+
+## Instagram safe layout (Dec 2026 fix)
+Instagram's UI covers the top ~250 px (Reels header), everything below y 1560 (caption, name, audio) and the right buttons (x > 930, y 1000-1560). Positions now:
+- hook at y 340/455; full-frame badges at y 280; CTA card y 300; big words y >= 390; chips y >= 330.
+- circles at y 520 (top) or 980 (bottom), x 300 / 540 / 740.
+- under a top circle, chips and big words move below the circle.
+- captions centred at x 505, wrapped at 800 px, at y 1250 (full) / 1345 (circle); long English sublines wrap to 2 lines.
+- check with `SAFE=1 TEST=t1,t2,... python3 circle_reel.py plan.json x` (TEST times are cut-timeline seconds, before the speed-up); the red bands mark the Instagram UI.
