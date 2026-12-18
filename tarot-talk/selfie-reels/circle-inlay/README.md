@@ -1,0 +1,7 @@
+# Circle-inlay selfie reel (yellow-saree reference format) — status: in test, not approved yet
+- Render: `python3 circle_reel.py plan.json out.mp4` (TEST=t1,t2 for a preview tile). Needs RVM alpha (tt-selfie-studio-reel matte.py).
+- **iPhone HDR source (HLG/BT.2020): always tone-map first** or the video looks washed out:
+  `ffmpeg -i in.mov -vf "zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p" ...`
+- Look: original light (no grade), room blurred only. Inlays = real stock clips (tarot-talk/assets/stock-video).
+- Stock: Pexels direct files work from the cloud workspace: https://videos.pexels.com/video-files/<id>/<id>-hd_1080_1920_<fps>fps.mp4 (find ids via the browser).
+- SFX: real recorded CC0 from freesound.org (tarot-talk/assets/audio/sfx-library/real, sources in SOURCES.md). Music ducked under voice, ends with fade + reverb tail (skillset/audio-rules.md).

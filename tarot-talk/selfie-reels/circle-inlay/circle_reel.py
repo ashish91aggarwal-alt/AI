@@ -1,0 +1,254 @@
+"""Circle-inlay reel renderer (reference: yellow-saree astrologer format).
+Layouts per shot: full (Sakshi, blurred room, punch zoom) | circle (face in gold ring over a full-bleed inlay).
+usage: python3 circle_reel.py plan.json out.mp4 [TEST=t1,t2 -> tiles.jpg]
+All plan times are SOURCE seconds; 'keep' lists the source ranges kept (pauses/fillers dropped)."""
+import json, sys, os, subprocess, numpy as np, cv2
+from PIL import Image, ImageDraw, ImageFont
+import inlays
+
+P = json.load(open(sys.argv[1])); OUT = sys.argv[2]; FPS = 30; Wd, Ht = 1080, 1920
+FONT = P['fonts']; F = lambda n, s: ImageFont.truetype(os.path.join(FONT, n), s)
+KEEP = P['keep']; DUR = sum(b - a for a, b in KEEP)
+
+def o2s(t):
+    for a, b in KEEP:
+        if t < b - a: return a + t
+        t -= b - a
+    return KEEP[-1][1] - 1e-3
+def s2o(s):
+    o = 0
+    for a, b in KEEP:
+        if s < b: return o + max(0, s - a)
+        o += b - a
+    return o
+
+# ---------- source frames + alpha (sequential readers) ----------
+class Src:
+    def __init__(s, path, adir, t0): s.cap = cv2.VideoCapture(path); s.i = -1; s.f = None; s.adir = adir; s.t0 = t0
+    def get(s, t):
+        k = max(0, int(round((t - s.t0) * FPS)))
+        while s.i < k:
+            ok, f = s.cap.read()
+            if not ok: break
+            s.f = f; s.i += 1
+        a = cv2.imread(f'{s.adir}/{min(s.i, len(os.listdir(s.adir)) - 1):04d}.png', 0)
+        return s.f, a
+SRC = [Src(x['video'], x['alpha'], x['t0']) for x in P['sources']]
+def src_frame(t):
+    for s, x in zip(SRC[::-1], P['sources'][::-1]):
+        if t >= x['t0']: return s.get(t)
+
+# studio grade: her source is phone-overexposed (46% of her pixels near white), so
+# exposure down + highlight shoulder, soft key from one side with fall-off, warm rim on the matte edge.
+_x = np.clip((np.arange(256) / 255.0 - 0.06) / 0.94, 0, 1)                 # dehaze: set black point
+_x = 0.65 * _x + 0.35 * _x * _x * (3 - 2 * _x)                             # mid contrast S-curve
+_k = 0.70; _sh = _k + 0.22 * (1 - np.exp(-(np.maximum(_x, _k) - _k) / 0.18)) / (1 - np.exp(-0.30 / 0.18))
+SHOULDER = (np.where(_x > _k, _sh, _x) * 255).astype(np.uint8)               # whites roll off to ~235, never clip
+_vy, _vx = np.mgrid[0:Ht, 0:Wd].astype(np.float32)
+VIG = (1 - 0.45 * np.clip((((_vx - Wd / 2) / Wd) ** 2 + ((_vy - Ht * .4) / Ht) ** 2) * 2.2, 0, 1))[..., None]
+KEY_SIDE = P.get('key_side', -1)          # -1 = light from left of frame, 1 = right
+def compose(f, a):
+    if P.get('grade') == 'none':                   # original look: only the room is blurred
+        sm = cv2.resize(f, (270, 480), interpolation=cv2.INTER_AREA)
+        bg = cv2.convertScaleAbs(cv2.resize(cv2.GaussianBlur(sm, (0, 0), 5), (Wd, Ht)), alpha=P.get('bg_dim', .9))
+        a3 = cv2.merge([a, a, a]).astype(np.uint16)
+        return ((f.astype(np.uint16) * a3 + bg.astype(np.uint16) * (255 - a3)) // 255).astype(np.uint8), bg
+    sm = cv2.resize(f, (270, 480), interpolation=cv2.INTER_AREA)
+    bg = cv2.resize(cv2.GaussianBlur(sm, (0, 0), 5), (Wd, Ht), interpolation=cv2.INTER_LINEAR)
+    bg = cv2.convertScaleAbs(cv2.LUT(bg, SHOULDER), alpha=P.get('bg_dim', .62))
+    her = cv2.LUT(f, SHOULDER).astype(np.float32)
+    c = face if face is not None else np.array([Wd / 2, 700.0])
+    xs = (np.arange(Wd, dtype=np.float32) - c[0]) / 420 * KEY_SIDE        # <0 on lamp side
+    key = np.clip(1.0 - 0.16 * xs, 0.74, 1.12)[None, :]
+    yy = (np.arange(Ht, dtype=np.float32)[:, None] - c[1]) / 520
+    falloff = np.clip(1.06 - 0.20 * np.clip(yy, 0, 3), 0.72, 1.06)         # face brightest, body falls off
+    her *= (key * falloff)[..., None]
+    gray = her.mean(2, keepdims=True); her = gray + (her - gray) * 1.12     # colour back after haze
+    her[..., 0] *= 0.94; her[..., 2] *= 1.04                               # warm key
+    af = a.astype(np.float32) / 255
+    sa = cv2.resize(af, (270, 480)); rim = np.clip(sa - cv2.GaussianBlur(sa, (0, 0), 3), 0, 1)
+    rim = cv2.resize(rim, (Wd, Ht)) * np.clip(-xs[None, :] * 0.8 + 0.4, 0, 1) * 2.2
+    her += rim[..., None] * np.array([60, 140, 230], np.float32)
+    out = her * af[..., None] + bg.astype(np.float32) * (1 - af[..., None]) * VIG
+    return np.clip(out, 0, 255).astype(np.uint8), bg
+
+face = None
+def track(a):
+    """Face centre from the matte: head top + head x, smoothed."""
+    global face
+    rows = np.where((a > 128).sum(1) > 40)[0]
+    if len(rows):
+        top = rows[0]; band = a[top:top + 160] > 128
+        xs = np.where(band.any(0))[0]; c = np.array([xs.mean(), top + 210.0])
+        face = c if face is None else face * .82 + c * .18
+    return face if face is not None else np.array([Wd / 2, 700.0])
+
+def zoom(img, z, c, aim=None):
+    aim = c if aim is None else aim
+    tx = min(0, max(Wd - z * Wd, aim[0] - z * c[0])); ty = min(0, max(Ht - z * Ht, aim[1] - z * c[1]))
+    M = np.float32([[z, 0, tx], [0, z, ty]])
+    return cv2.warpAffine(img, M, (Wd, Ht), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+
+# ---------- text ----------
+def text_layer(items):
+    """items: (text, font, xy_center, fill, stroke) -> RGBA numpy"""
+    im = Image.new('RGBA', (Wd, Ht), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    for it in items:
+        if callable(it): it(im, d); continue
+        txt, fnt, (cx, cy), fill, sw = it
+        d.text((cx, cy), txt, font=fnt, fill=fill, anchor='mm', stroke_width=sw, stroke_fill=(0, 0, 0, 255))
+    return np.array(im)
+def over(img, rgba):
+    a = rgba[..., 3:4].astype(np.uint16)
+    if not a.any(): return img
+    ys, xs = np.where(rgba[..., 3] > 0); y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
+    sub = img[y0:y1, x0:x1].astype(np.uint16); fg = rgba[y0:y1, x0:x1, 2::-1].astype(np.uint16); aa = a[y0:y1, x0:x1]
+    img[y0:y1, x0:x1] = ((fg * aa + sub * (255 - aa)) // 255).astype(np.uint8); return img
+
+fM, fS, fB, fH = F('Poppins-ExtraBold.ttf', 58), F('Poppins-SemiBold.ttf', 38), F('Poppins-Black.ttf', 128), F('Poppins-SemiBold.ttf', 48)
+YEL, WHT = (255, 212, 0, 255), (255, 255, 255, 255)
+def caption_items(s, y):
+    ph = [p for p in P['phrases'] if p['w'][0][1] <= s]
+    if not ph: return []
+    p = ph[-1]; nxt = [q for q in P['phrases'] if q['w'][0][1] > p['w'][0][1]]
+    if nxt and s >= nxt[0]['w'][0][1]: return []
+    words = p['w']; cur = max(i for i, w in enumerate(words) if w[1] <= s)
+    def draw(im, d):                       # word-by-word line, centred, wraps to 2 lines
+        lines, line = [], []
+        for i, (w, _) in enumerate(words):
+            test = ' '.join(x for x, _ in line + [(w, 0)])
+            if line and d.textlength(test, font=fM) > 1000: lines.append(line); line = []
+            line.append((w, i))
+        lines.append(line)
+        yy = y - (len(lines) - 1) * 40
+        for ln in lines:
+            tw = d.textlength(' '.join(w for w, _ in ln), font=fM); x = Wd / 2 - tw / 2
+            for w, i in ln:
+                d.text((x, yy), w, font=fM, fill=YEL if i == cur else WHT, anchor='lm', stroke_width=7, stroke_fill=(0, 0, 0, 255))
+                x += d.textlength(w + ' ', font=fM)
+            yy += 80
+        d.text((Wd / 2, yy + 6), p['en'], font=fS, fill=(255, 255, 255, 235), anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0, 255))
+    return [draw]
+
+def badge_items(s):
+    out = []
+    for b in P['badges']:
+        if not (b['t0'] <= s <= b['t1']): continue
+        k = min(1, (s - b['t0']) * 6); ease = 1 - (1 - k) ** 3
+        bw = int(max(F('Poppins-ExtraBold.ttf', 36).getlength(b['title']), F('Poppins-SemiBold.ttf', 26).getlength(b['sub'])) + 136)
+        x0 = int(Wd - 40 - bw + (1 - ease) * (bw + 60)); y0 = b.get('y', 150)
+        def draw(im, d, b=b, x0=x0, y0=y0, bw=bw):
+            d.rounded_rectangle((x0 + 4, y0 + 6, x0 + bw + 4, y0 + 116), 24, fill=(0, 0, 0, 90))
+            d.rounded_rectangle((x0, y0, x0 + bw, y0 + 110), 24, fill=(255, 255, 255, 245))
+            col = tuple(b['color']) + (255,); d.rounded_rectangle((x0 + 18, y0 + 20, x0 + 88, y0 + 90), 16, fill=col)
+            if b['icon'] == 'tick': d.line([(x0 + 34, y0 + 56), (x0 + 48, y0 + 72), (x0 + 74, y0 + 38)], fill=WHT, width=9, joint='curve')
+            else:                    # crescent
+                d.ellipse((x0 + 32, y0 + 34, x0 + 74, y0 + 76), fill=WHT); d.ellipse((x0 + 44, y0 + 28, x0 + 84, y0 + 68), fill=col)
+            d.text((x0 + 106, y0 + 40), b['title'], font=F('Poppins-ExtraBold.ttf', 36), fill=(20, 20, 30, 255), anchor='lm')
+            d.text((x0 + 106, y0 + 80), b['sub'], font=F('Poppins-SemiBold.ttf', 26), fill=(110, 110, 120, 255), anchor='lm')
+        out.append(draw)
+    return out
+
+def dive_layer(s):
+    for w in P.get('dive', []):
+        if w['t0'] <= s <= w['t1']:
+            k = min(1, (s - w['t0']) * 5); sc = 1.25 - .25 * (1 - (1 - k) ** 3)
+            fnt = F('DMSerifDisplay-Italic.ttf', int(w['size'] * sc))
+            im = Image.new('RGBA', (Wd, Ht), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+            d.text((Wd / 2, w['y']), w['word'], font=fnt, fill=(255, 200, 40, int(255 * k)), anchor='mm', stroke_width=3, stroke_fill=(120, 40, 0, 255))
+            return np.array(im)
+    return None
+
+class Clip:
+    def __init__(s, path): s.cap = cv2.VideoCapture(path); s.fps = s.cap.get(cv2.CAP_PROP_FPS); s.i = -1; s.f = None
+    def at(s, t):
+        k = int(t * s.fps)
+        if k < s.i: s.cap.set(cv2.CAP_PROP_POS_FRAMES, k); s.i = k - 1
+        while s.i < k:
+            ok, f = s.cap.read()
+            if not ok: break
+            s.f = f; s.i += 1
+        return s.f
+CLIPS = {}
+def inlay(sh, lt):
+    if 'clip' not in sh: return getattr(inlays, sh['inlay'] + '_frame')(lt)
+    c = CLIPS.setdefault(sh['clip'], Clip(sh['clip'])); f = cv2.resize(c.at(sh.get('in', 0) + lt), (Wd, Ht))
+    z = sh.get('cz', 1.0); dy = sh.get('cdy', 0)
+    M = np.float32([[z, 0, Wd / 2 * (1 - z)], [0, z, Ht / 2 * (1 - z) + dy]])
+    return cv2.warpAffine(f, M, (Wd, Ht), borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0))
+
+CIRC = {}
+def circle_mask(D):
+    if D not in CIRC:
+        m = np.zeros((D * 4, D * 4), np.uint8); cv2.circle(m, (D * 2, D * 2), D * 2 - 2, 255, -1)
+        CIRC[D] = cv2.resize(m, (D, D), interpolation=cv2.INTER_AREA)
+    return CIRC[D]
+
+def frame(t):
+    s = o2s(t); f, a = src_frame(s); c = track(a)
+    sh = [x for x in P['shots'] if x['t0'] <= s < x['t1']][0]; lt = s - sh['t0']; ln = sh['t1'] - sh['t0']
+    comp, bg = compose(f, a)
+    if sh['mode'] == 'full':
+        z = sh['z0'] + (sh['z1'] - sh['z0']) * lt / ln
+        z += .07 * max(0, 1 - lt * 8)                     # punch-in settle on every cut
+        dv = dive_layer(s)
+        if dv is not None:                                # word behind her head
+            base = over(bg.copy(), dv); a3 = cv2.merge([a, a, a]).astype(np.uint16)
+            a3f = a3.astype(np.float32) / 255; comp = (comp * a3f + base * (1 - a3f)).astype(np.uint8)
+        img = zoom(comp, z, c, (Wd / 2, 760)); cap_y = P.get('cap_y_full', 1300)
+    else:
+        bgf = inlay(sh, lt)
+        bgf = zoom(bgf, 1 + .04 * lt / ln, (Wd / 2, Ht / 2))
+        D = 560; R = int(D * .5 / .62); k = min(1, lt * 7); Dk = int(D * (.82 + .18 * (1 - (1 - k) ** 3)))
+        x0, y0 = int(c[0] - R), int(c[1] - R * .92)
+        pad = cv2.copyMakeBorder(comp, 2 * R, 2 * R, 2 * R, 2 * R, cv2.BORDER_REPLICATE)
+        crop = cv2.resize(pad[y0 + 2 * R:y0 + 4 * R, x0 + 2 * R:x0 + 4 * R], (Dk, Dk), interpolation=cv2.INTER_AREA)
+        m = circle_mask(Dk); cx, cy = Wd // 2, P.get('circle_y', 420)
+        img = bgf.copy(); X0, Y0 = cx - Dk // 2, cy - Dk // 2
+        cv2.circle(img, (cx, cy + 8), Dk // 2 + 14, (0, 0, 0), -1, cv2.LINE_AA); img = cv2.addWeighted(img, .55, bgf, .45, 0)
+        reg = img[Y0:Y0 + Dk, X0:X0 + Dk]; m3 = cv2.merge([m, m, m]).astype(np.uint16)
+        img[Y0:Y0 + Dk, X0:X0 + Dk] = ((crop.astype(np.uint16) * m3 + reg.astype(np.uint16) * (255 - m3)) // 255).astype(np.uint8)
+        cv2.circle(img, (cx, cy), Dk // 2, (70, 185, 235), 9, cv2.LINE_AA); cv2.circle(img, (cx, cy), Dk // 2 + 5, (30, 110, 170), 2, cv2.LINE_AA)
+        cap_y = P.get('cap_y_circle', 1490)
+    items = caption_items(s, cap_y) + badge_items(s)
+    hk = P.get('hook')
+    if hk and s <= hk['t1']:
+        items += [(hk['l1'], fB, (Wd / 2, 230), YEL, 9), (hk['l2'], fH, (Wd / 2, 350), WHT, 5)]
+    return over(img, text_layer(items))
+
+if __name__ == '__main__':
+    test = os.environ.get('TEST')
+    if test:
+        ts = [float(x) for x in test.split(',')]; tiles = []
+        for tt in ts:
+            face = None
+            for s in SRC: s.cap.set(cv2.CAP_PROP_POS_FRAMES, 0); s.i = -1
+            for w in np.arange(max(0, tt - .3), tt, 1 / FPS): track(src_frame(o2s(w))[1])
+            tiles.append(cv2.resize(frame(tt), (360, 640)))
+        cv2.imwrite('tiles.jpg', np.hstack(tiles)); sys.exit()
+    n = int(DUR * FPS)
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{Wd}x{Ht}', '-r', str(FPS), '-i', '-',
+                          '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', 'video_only.mp4'], stdin=subprocess.PIPE)
+    for k in range(n):
+        p.stdin.write(frame(k / FPS).tobytes())
+        if k % 60 == 0: print(k, n, flush=True)
+    p.stdin.close(); p.wait()
+    # ---------- sound: kept voice ranges + sfx, -14 LUFS ----------
+    ins, flt = ['-i', P['audio']], []
+    for i, (a, b) in enumerate(KEEP):
+        flt.append(f'[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.015,afade=t=out:st={b - a - 0.02:.3f}:d=0.02[v{i}]')
+    flt.append(''.join(f'[v{i}]' for i in range(len(KEEP))) + f'concat=n={len(KEEP)}:v=0:a=1,aformat=channel_layouts=stereo[voice]')
+    mix = ['[voice]']
+    for j, (name, st, g) in enumerate(P['sfx']):
+        ins += ['-i', name if '/' in name else os.path.join(P['sfx_dir'], name + '.wav')]; ms = int(s2o(st) * 1000)
+        flt.append(f'[{j + 1}:a]aformat=channel_layouts=stereo,volume={g},adelay={ms}|{ms}[s{j}]'); mix.append(f'[s{j}]')
+    m = P.get('music')
+    if m:
+        ins += ['-ss', str(m.get('in', 0)), '-i', m['file']]; j = ins.count('-i') - 1; fo = DUR - 1.6
+        flt.append(f'[{j}:a]aformat=channel_layouts=stereo,atrim=0:{DUR + 2},volume={m.get("gain", .2)},afade=t=in:d=0.8,afade=t=out:st={fo:.2f}:d=1.6,aecho=0.8:0.6:70|140:0.25|0.15[mus]')
+        flt.append('[voice]asplit=2[voice2][vkey];[mus][vkey]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[mduck]')
+        mix[0] = '[voice2]'; mix.append('[mduck]')
+    flt.append(''.join(mix) + f'amix=inputs={len(mix)}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[aout]')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', *ins, '-i', 'video_only.mp4', '-filter_complex', ';'.join(flt),
+                    '-map', f'{sum(1 for x in ins if x == "-i")}:v', '-map', '[aout]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', OUT], check=True)
+    print('done', OUT)
