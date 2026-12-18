@@ -2784,11 +2784,6 @@
 ],
 "sfx": [
 [
-"vsfx/whoosh-air-swish-compact-01.wav",
-1.37,
-0.35
-],
-[
 "vsfx/boom-sub-bass-drop-0171.wav",
 3.45,
 0.35
@@ -2801,7 +2796,7 @@
 [
 "vsfx/whoosh-paper-fan-transition-0120.wav",
 8.47,
-0.45
+0.4
 ],
 [
 "vsfx/click-checkbox-tick-0063.wav",
@@ -2814,23 +2809,8 @@
 0.4
 ],
 [
-"vsfx/whoosh-paper-fan-transition-0120.wav",
-16.1,
-0.45
-],
-[
-"vsfx/whoosh-paper-fan-transition-0120.wav",
-21.2,
-0.45
-],
-[
-"vsfx/pop-message-send-bubble-0059.wav",
+"vsfx/ding-personal-best-shimmer-1289.wav",
 22.0,
-0.4
-],
-[
-"vsfx/whoosh-air-swish-compact-01.wav",
-34.7,
 0.4
 ],
 [
@@ -2844,14 +2824,9 @@
 0.4
 ],
 [
-"vsfx/whoosh-paper-fan-transition-0120.wav",
-46.85,
-0.45
-],
-[
-"vsfx/click-checkbox-tick-0063.wav",
+"vsfx/ding-appearance-sparkle-0012.wav",
 48.3,
-0.4
+0.45
 ],
 [
 "vsfx/pop-liquid-text-plop-1014.wav",
@@ -2874,14 +2849,14 @@
 0.4
 ],
 [
-"vsfx/glitch-pixel-dissolve-0131.wav",
+"vsfx/ding-low-error-beep-0053.wav",
 59.4,
 0.35
 ],
 [
 "vsfx/whoosh-paper-fan-transition-0120.wav",
-63.35,
-0.45
+63.36,
+0.4
 ],
 [
 "vsfx/click-checkbox-tick-0063.wav",
@@ -2889,14 +2864,19 @@
 0.4
 ],
 [
+"vsfx/fun-level-complete-burst-0953.wav",
+64.6,
+0.35
+],
+[
 "vsfx/boom-short-clipped-texture-impact-1174.wav",
 79.85,
 0.4
 ],
 [
-"vsfx/whoosh-paper-fan-transition-0120.wav",
-87.27,
-0.45
+"vsfx/reaction-cheer-with-applause-small-studio-crowd-3329.wav",
+80.0,
+0.3
 ],
 [
 "vsfx/click-checkbox-tick-0063.wav",
@@ -2904,9 +2884,19 @@
 0.4
 ],
 [
+"vsfx/whoosh-descending-whistle-whoosh-1028.wav",
+89.7,
+0.3
+],
+[
 "vsfx/whoosh-paper-fan-transition-0120.wav",
-95.3,
-0.45
+95.32,
+0.4
+],
+[
+"vsfx/horror-tension-wire-pulsing-acceleration-3773.wav",
+96.0,
+0.25
 ],
 [
 "vsfx/boom-hollow-cinematic-tom-hit-1178.wav",
@@ -2929,14 +2919,19 @@
 0.35
 ],
 [
+"vsfx/ding-appearance-sparkle-0012.wav",
+111.5,
+0.4
+],
+[
 "vsfx/boom-sub-bass-drop-0171.wav",
 122.1,
 0.4
 ],
 [
-"vsfx/whoosh-paper-fan-transition-0120.wav",
-127.2,
-0.45
+"vsfx/fun-coins-into-jar-0439.wav",
+123.6,
+0.35
 ],
 [
 "vsfx/click-checkbox-tick-0063.wav",
@@ -2969,9 +2964,19 @@
 0.35
 ],
 [
+"vsfx/horror-dark-stinger-impact-01.wav",
+151.5,
+0.22
+],
+[
 "vsfx/boom-hollow-cinematic-tom-hit-1178.wav",
 153.2,
 0.45
+],
+[
+"vsfx/whoosh-descending-whistle-whoosh-1028.wav",
+156.6,
+0.3
 ],
 [
 "vsfx/glitch-pixel-dissolve-0131.wav",
@@ -2982,6 +2987,11 @@
 "vsfx/boom-short-clipped-texture-impact-1174.wav",
 168.9,
 0.4
+],
+[
+"vsfx/ding-appearance-sparkle-0012.wav",
+168.9,
+0.35
 ],
 [
 "vsfx/pop-liquid-text-plop-1014.wav",
@@ -3014,7 +3024,7 @@
 0.35
 ],
 [
-"vsfx/click-checkbox-tick-0063.wav",
+"vsfx/click-fact-checked-tick-and-chime-1200.wav",
 183.5,
 0.4
 ],
@@ -3194,5 +3204,116 @@
 "sub": "made only for your Mulank",
 "button": "LINK IN BIO",
 "y": 140
+},
+"fx": [
+{
+"type": "hearts",
+"t0": 21.9,
+"t1": 24.05,
+"at": [
+[
+540,
+470,
+95
+],
+[
+170,
+560,
+60
+],
+[
+910,
+600,
+60
+]
+]
+},
+{
+"type": "hearts",
+"t0": 48.25,
+"t1": 49.4,
+"at": [
+[
+240,
+880,
+85
+],
+[
+560,
+800,
+55
+]
+]
+},
+{
+"type": "confetti",
+"t0": 48.3,
+"dur": 2.2
+},
+{
+"type": "confetti",
+"t0": 64.6,
+"dur": 2.2,
+"n": 120
+},
+{
+"type": "confetti",
+"t0": 80.0,
+"dur": 2.4
+},
+{
+"type": "confetti",
+"t0": 111.5,
+"dur": 2.4
+},
+{
+"type": "confetti",
+"t0": 123.6,
+"dur": 2.6
+},
+{
+"type": "shake",
+"t0": 35.8
+},
+{
+"type": "shake",
+"t0": 59.4,
+"amp": 14
+},
+{
+"type": "shake",
+"t0": 96.4
+},
+{
+"type": "shake",
+"t0": 151.5
+},
+{
+"type": "shake",
+"t0": 156.6,
+"amp": 16
 }
+],
+"vfx": [
+{
+"type": "echo",
+"t0": 111.4,
+"t1": 112.38
+},
+{
+"type": "echo",
+"t0": 123.5,
+"t1": 124.1
+},
+{
+"type": "echo",
+"t0": 168.85,
+"t1": 169.5
+},
+{
+"type": "radio",
+"t0": 66.2,
+"t1": 69.49
+}
+]
 }

@@ -226,6 +226,60 @@ def inlay(sh, lt):
     M = np.float32([[z, 0, Wd / 2 * (1 - z) + dx], [0, z, Ht / 2 * (1 - z) + dy]])
     return cv2.warpAffine(f, M, (Wd, Ht), borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0))
 
+# ---------- fx: confetti, neon hearts, shake ----------
+PAL = [(40, 200, 255), (180, 105, 255), (255, 220, 90), (255, 255, 255), (120, 240, 140)]
+CONF = {}
+def confetti(img, f, s):
+    k = s - f['t0']
+    if not (0 <= k <= f.get('dur', 2.6)): return
+    if f['t0'] not in CONF:
+        r = np.random.default_rng(int(f['t0'] * 100)); n = f.get('n', 170)
+        CONF[f['t0']] = dict(x=r.uniform(-50, Wd + 50, n), y=r.uniform(-500, -20, n), vx=r.normal(0, 140, n), vy=r.uniform(250, 650, n),
+                             a=r.uniform(0, 6.28, n), w=r.uniform(4, 10, n), c=r.integers(0, len(PAL), n), sz=r.uniform(10, 22, n))
+    p = CONF[f['t0']]; x = p['x'] + p['vx'] * k; y = p['y'] + p['vy'] * k + 220 * k * k; ang = p['a'] + p['w'] * k
+    fade = min(1, (f.get('dur', 2.6) - k) * 2)
+    for i in range(len(x)):
+        if -30 < y[i] < Ht + 30:
+            L = p['sz'][i]; h = L * .45 * abs(np.cos(ang[i] * 1.7)) + 2
+            ca, sa = np.cos(ang[i]), np.sin(ang[i])
+            pts = np.array([[-L / 2, -h / 2], [L / 2, -h / 2], [L / 2, h / 2], [-L / 2, h / 2]]) @ np.array([[ca, sa], [-sa, ca]]) + [x[i], y[i]]
+            col = tuple(int(c * fade) for c in PAL[p['c'][i]]) if fade < 1 else PAL[p['c'][i]]
+            cv2.fillConvexPoly(img, pts.astype(np.int32), col, cv2.LINE_AA)
+
+_HT = np.linspace(0, 2 * np.pi, 90)
+HEART = np.stack([16 * np.sin(_HT) ** 3, -(13 * np.cos(_HT) - 5 * np.cos(2 * _HT) - 2 * np.cos(3 * _HT) - np.cos(4 * _HT))], 1) / 17
+def hearts(img, f, s):
+    k = s - f['t0']
+    if not (0 <= k <= f['t1'] - f['t0']): return
+    for j, (hx, hy, size) in enumerate(f['at']):
+        kk = k - j * .25
+        if kk < 0: continue
+        a = min(1, kk * 3) * min(1, (f['t1'] - f['t0'] - k) * 3)
+        sc = size * (1 + .08 * np.sin(kk * 7)) * (.6 + .4 * min(1, kk * 4))
+        cx, cy = hx, hy - 30 * kk
+        pts = (HEART * sc + [cx, cy]).astype(np.int32)
+        x0, y0 = int(cx - sc * 1.6), int(cy - sc * 1.6); x1, y1 = int(cx + sc * 1.6), int(cy + sc * 1.6)
+        x0, y0, x1, y1 = max(0, x0), max(0, y0), min(Wd, x1), min(Ht, y1)
+        if x1 <= x0 or y1 <= y0: continue
+        lay = np.zeros((y1 - y0, x1 - x0, 3), np.uint8); q = pts - [x0, y0]
+        cv2.polylines(lay, [q], True, (190, 60, 255), 22, cv2.LINE_AA); lay = cv2.GaussianBlur(lay, (0, 0), 10)
+        cv2.polylines(lay, [q], True, (220, 130, 255), 8, cv2.LINE_AA); cv2.polylines(lay, [q], True, (245, 225, 255), 3, cv2.LINE_AA)
+        for m in range(6):                                  # sparkles
+            ph = m * 1.05 + kk * 2.2; rr = sc * (1.15 + .1 * np.sin(ph * 3))
+            px, py = int(sc * 1.6 + rr * np.cos(ph)), int(sc * 1.6 + rr * np.sin(ph) * .9)
+            tw = max(0, np.sin(kk * 9 + m * 2)) * 10 + 3
+            if 0 < px < lay.shape[1] and 0 < py < lay.shape[0]:
+                cv2.line(lay, (int(px - tw), py), (int(px + tw), py), (255, 255, 255), 2, cv2.LINE_AA); cv2.line(lay, (px, int(py - tw)), (px, int(py + tw)), (255, 255, 255), 2, cv2.LINE_AA)
+        roi = img[y0:y1, x0:x1]; img[y0:y1, x0:x1] = cv2.addWeighted(roi, 1, lay, a, 0)
+
+def shake(img, s):
+    for f in P.get('fx', []):
+        if f['type'] == 'shake' and f['t0'] <= s <= f['t0'] + f.get('dur', .45):
+            k = s - f['t0']; amp = f.get('amp', 22) * np.exp(-k * 6)
+            M = np.float32([[1.04, 0, -Wd * .02 + amp * np.sin(k * 61)], [0, 1.04, -Ht * .02 + amp * np.cos(k * 47)]])
+            return cv2.warpAffine(img, M, (Wd, Ht), borderMode=cv2.BORDER_REFLECT)
+    return img
+
 CIRC = {}
 def circle_mask(D):
     if D not in CIRC:
@@ -261,6 +315,10 @@ def frame(t):
         img[Y0:Y0 + Dk, X0:X0 + Dk] = ((crop.astype(np.uint16) * m3 + reg.astype(np.uint16) * (255 - m3)) // 255).astype(np.uint8)
         cv2.circle(img, (cx, cy), Dk // 2, (70, 185, 235), 9, cv2.LINE_AA); cv2.circle(img, (cx, cy), Dk // 2 + 5, (30, 110, 170), 2, cv2.LINE_AA)
         cap_y = P.get('cap_y_circle', 1490)
+    img = shake(img, s)
+    for f in P.get('fx', []):
+        if f['type'] == 'hearts': hearts(img, f, s)
+        elif f['type'] == 'confetti': confetti(img, f, s)
     items = caption_items(s, cap_y) + badge_items(s, sh) + chip_items(s) + cta_items(s)
     hk = P.get('hook')
     if hk and s <= hk['t1']:
@@ -290,6 +348,14 @@ if __name__ == '__main__':
         flt.append(f'[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.015,afade=t=out:st={b - a - 0.02:.3f}:d=0.02[v{i}]')
     flt.append(''.join(f'[v{i}]' for i in range(len(KEEP))) + f'concat=n={len(KEEP)}:v=0:a=1,atempo={SP},aformat=channel_layouts=stereo[voice]')
     mix = ['[voice]']
+    vf = P.get('vfx', [])
+    if vf:
+        en = lambda typ: '+'.join(f'between(t,{s2o(a) / SP:.3f},{s2o(b) / SP:.3f})' for t_, a, b in [(v['type'], v['t0'], v['t1']) for v in vf] if t_ == typ) or '0'
+        flt[-1] = flt[-1].replace('[voice]', '[vraw]')
+        flt.append(f"[vraw]asplit=3[vd][ve][vr];[vd]volume=0:enable='{en('radio')}'[vdry];"
+                   f"[vr]highpass=f=450,lowpass=f=3200,volume=1.6,volume=0:enable='not({en('radio')})'[vrad];"
+                   f"[ve]volume=0:enable='not({en('echo')})',asplit=2[e1][e2];[e1]adelay=170|170,volume=0.38[d1];[e2]adelay=340|340,volume=0.2[d2];"
+                   f"[vdry][vrad][d1][d2]amix=inputs=4:normalize=0[voice]")
     for j, (name, st, g) in enumerate(P['sfx']):
         ins += ['-i', name if '/' in name else os.path.join(P['sfx_dir'], name + '.wav')]; ms = int(s2o(st) / SP * 1000)
         flt.append(f'[{j + 1}:a]aformat=channel_layouts=stereo,volume={g},adelay={ms}|{ms},apad[s{j}]')
