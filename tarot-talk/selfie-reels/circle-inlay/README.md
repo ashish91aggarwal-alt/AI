@@ -8,3 +8,4 @@
 - 60 s Mulank 2 reel (18 Dec 2026): plan60.json. Speed 1.25x (voice pitch kept); SFX + music ducked under voice.
 - Fast matting: matte_ranges.py (RVM mobilenetv3, half-res input) on kept ranges only (~5 fps on 2 CPU cores).
 - Pexels clip by id: pexget.sh <id> <name> (older ids work; newest ids use other file names).
+- Framing gate: autoframe.py (YuNet faces, model face_yunet.onnx from opencv_zoo via media.githubusercontent.com) moves the circle/clip so no stock face sits under the circle, badge or captions. Run it after writing shots, before rendering.

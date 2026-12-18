@@ -136,13 +136,17 @@ def caption_items(s, y):
         d.text((Wd / 2, yy + 6), p['en'], font=fS, fill=(255, 255, 255, 235), anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0, 255))
     return [draw]
 
-def badge_items(s):
+def badge_items(s, sh=None):
     out = []
     for b in P['badges']:
         if not (b['t0'] <= s <= b['t1']): continue
         k = min(1, (s - b['t0']) * 6); ease = 1 - (1 - k) ** 3
         bw = int(max(F('Poppins-ExtraBold.ttf', 36).getlength(b['title']), F('Poppins-SemiBold.ttf', 26).getlength(b['sub'])) + 136)
-        x0 = int(Wd - 40 - bw + (1 - ease) * (bw + 60)); y0 = b.get('y', 150)
+        x0 = int(Wd - 40 - bw + (1 - ease) * (bw + 60)); y0 = 150
+        if sh is not None and sh['mode'] == 'circle':
+            cxc, cyc, Dc = sh.get('circ', [Wd // 2, 420, 560])
+            bx = min(max(30, cxc - bw / 2), Wd - 30 - bw); x0 = int(bx + (1 - ease) * (Wd - bx + 40))
+            y0 = int(cyc + Dc / 2 + 24) if cyc < 900 else int(cyc - Dc / 2 - 134)
         def draw(im, d, b=b, x0=x0, y0=y0, bw=bw):
             d.rounded_rectangle((x0 + 4, y0 + 6, x0 + bw + 4, y0 + 116), 24, fill=(0, 0, 0, 90))
             d.rounded_rectangle((x0, y0, x0 + bw, y0 + 110), 24, fill=(255, 255, 255, 245))
@@ -203,8 +207,8 @@ CLIPS = {}
 def inlay(sh, lt):
     if 'clip' not in sh: return getattr(inlays, sh['inlay'] + '_frame')(lt)
     c = CLIPS.setdefault(sh['clip'], Clip(sh['clip'])); f = cv2.resize(c.at(sh.get('in', 0) + lt), (Wd, Ht))
-    z = sh.get('cz', 1.0); dy = sh.get('cdy', 0)
-    M = np.float32([[z, 0, Wd / 2 * (1 - z)], [0, z, Ht / 2 * (1 - z) + dy]])
+    z = sh.get('cz', 1.0); dy = sh.get('cdy', 0); dx = sh.get('cdx', 0)
+    M = np.float32([[z, 0, Wd / 2 * (1 - z) + dx], [0, z, Ht / 2 * (1 - z) + dy]])
     return cv2.warpAffine(f, M, (Wd, Ht), borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0))
 
 CIRC = {}
@@ -231,18 +235,18 @@ def frame(t):
     else:
         bgf = inlay(sh, lt)
         bgf = zoom(bgf, 1 + .04 * lt / ln, (Wd / 2, Ht / 2))
-        D = 560; R = int(D * .5 / .62); k = min(1, lt * 7); Dk = int(D * (.82 + .18 * (1 - (1 - k) ** 3)))
+        cxc, cyc, D = sh.get('circ', [Wd // 2, P.get('circle_y', 420), 560]); R = int(560 * .5 / .62); k = min(1, lt * 7); Dk = int(D * (.82 + .18 * (1 - (1 - k) ** 3)))
         x0, y0 = int(c[0] - R), int(c[1] - R * .92)
         pad = cv2.copyMakeBorder(comp, 2 * R, 2 * R, 2 * R, 2 * R, cv2.BORDER_REPLICATE)
         crop = cv2.resize(pad[y0 + 2 * R:y0 + 4 * R, x0 + 2 * R:x0 + 4 * R], (Dk, Dk), interpolation=cv2.INTER_AREA)
-        m = circle_mask(Dk); cx, cy = Wd // 2, P.get('circle_y', 420)
+        m = circle_mask(Dk); cx, cy = int(cxc), int(cyc)
         img = bgf.copy(); X0, Y0 = cx - Dk // 2, cy - Dk // 2
         cv2.circle(img, (cx, cy + 8), Dk // 2 + 14, (0, 0, 0), -1, cv2.LINE_AA); img = cv2.addWeighted(img, .55, bgf, .45, 0)
         reg = img[Y0:Y0 + Dk, X0:X0 + Dk]; m3 = cv2.merge([m, m, m]).astype(np.uint16)
         img[Y0:Y0 + Dk, X0:X0 + Dk] = ((crop.astype(np.uint16) * m3 + reg.astype(np.uint16) * (255 - m3)) // 255).astype(np.uint8)
         cv2.circle(img, (cx, cy), Dk // 2, (70, 185, 235), 9, cv2.LINE_AA); cv2.circle(img, (cx, cy), Dk // 2 + 5, (30, 110, 170), 2, cv2.LINE_AA)
         cap_y = P.get('cap_y_circle', 1490)
-    items = caption_items(s, cap_y) + badge_items(s) + chip_items(s)
+    items = caption_items(s, cap_y) + badge_items(s, sh) + chip_items(s)
     hk = P.get('hook')
     if hk and s <= hk['t1']:
         items += [(hk['l1'], fB, (Wd / 2, 230), YEL, 9), (hk['l2'], fH, (Wd / 2, 350), WHT, 5)]
