@@ -93,3 +93,13 @@
 - Sad animal face from a neutral photo: cv2.remap with small gaussian pushes (inner brows up, mouth corners down), then thin translucent tear lines and a drop that slides as a separate overlay.
 - A code-drawn phone or hand on a real photo reads as clip-art (overall score stuck at 3): use a photo cut-out for anything the subject holds.
 - colorbalance on a grey sky turns it purple; grade the upper sky and the lower clouds separately with a soft vertical mask.
+
+## Quality notes: watercolour doodle + arc quote (2026-12-18, preview Df05_I6g36_)
+- Paper: near-white #f7f6f2 with multi-scale noise (2/6/24/120 px) plus PIL EMBOSS at low strength; no beige vignette. Colour lives only in the figure (plus at most a faint uneven wash, never a solid disc).
+- Figure: ~75-80% of frame width, slightly above centre; dress built from many translucent radial strokes + crayon hatch + broken variable-width outline; face-up character (closed-eye smile), slow CCW spin 8-12 deg/s, no sway.
+- Text: light handwritten font (Caveat OFL via npm @fontsource/caveat .woff -> fontTools to .ttf), #444 lowercase, small, arc ~60% width just above the figure; CTA as a small plain line in the last 1.5 s, no boxed card.
+
+## Quality notes: slot-machine overlay (2026-12-18 preview DgkVOX_xy7d)
+- Machine as a top overlay (~58% frame width) under the hook box; leave the lower half for the person's take, as in the source.
+- Clip reel symbols to each window; payline as a tinted band behind symbols plus side arrows (a line over them cuts glyphs). Text reel ≥ 2x a glyph reel's width.
+- Result line in a solid pill so the celebration rays never cross text; keep rays flat (y×0.5) so they don't hit the hook box.

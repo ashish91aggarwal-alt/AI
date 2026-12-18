@@ -687,3 +687,5 @@ Preview: queued, needs ~10 free-licence animal photos (cloud run can't download 
 - DRq-OMpkh9r 'Screenshot lo — Mahadev' cards: preview ready 2026-12-14 (tarot-talk/previews/DRq-OMpkh9r), score 4/4/4/3/3/3/3.
 - DffQC5QTHjh 'Static devotional art + romantic song': preview ready 2026-12-15 (tarot-talk/previews/DffQC5QTHjh), score 5/3/5/4/3/3/2; a closer painting (1 AI image, 12 vidIQ credits) would lift it.
 - DdJXISIBBPa 'Deity cartoon with names appearing' (Vishnu version): preview ready 2026-12-15 (tarot-talk/previews/DdJXISIBBPa), score 5/3/4/4/5/4/4.
+- Df05_I6g36_ 'Watercolour doodle + one-line quote': preview ready 2026-12-18 (tarot-talk/previews/Df05_I6g36_), score 4/4/4/4/4/4/4; dress paler, paper grain faint.
+- DgkVOX_xy7d 'Body slot machine picks a pain' (rashi mood version): preview ready 2026-12-18 (tarot-talk/previews/DgkVOX_xy7d), overlay only, score 4/4/4/4/4/4/4; needs Sakshi's take under it.
