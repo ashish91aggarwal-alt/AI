@@ -251,6 +251,31 @@ def star_class_work(name):
             "tier": "A", "source": "Brihat Samhita 98.6-11; classes Kalaprakasika 21"}
 
 
+_BPHS24 = None
+
+
+def bhava_lord_verse(lord_of, in_house, include_held_back=False):
+    """BPHS 24: what Parashara says when the lord of house `lord_of` sits in house `in_house` (1-12).
+    Reads rules/corpus/bphs_24.json (read 19 Dec 2026). Held-back halves (spouse, health, harsh labels,
+    longevity) are left out unless include_held_back (private sacred reading only)."""
+    global _BPHS24
+    import json
+    if not (1 <= lord_of <= 12 and 1 <= in_house <= 12):
+        raise ValueError("houses are 1-12")
+    if _BPHS24 is None:
+        path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "rules", "corpus", "bphs_24.json")
+        _BPHS24 = json.load(open(path))["rules"]
+    n = (lord_of - 1) * 12 + in_house           # sloka order: lagna lord in 1..12, then 2nd lord ...
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "rules"))
+    from corpus_loader import gate_hits
+    hits = [(r, r["advise"] and not gate_hits(r)) for r in _BPHS24 if r["id"].rstrip("b") == f"bphs_24_{n}"]
+    # conditional verses (with benefic / malefic, strong / weak) come back as both branches; `when` says which
+    return {"rule": "lord of house in house (BPHS 24)", "lord_of": lord_of, "in_house": in_house,
+            "lines": [{"text": r["content"], "ref": r["ref"], "when": r.get("when"), "held_back": not ok}
+                      for r, ok in hits if ok or include_held_back],
+            "tier": "A", "source": f"BPHS 24.{n} (Santhanam)"}
+
+
 def lore_for_chart(chart):
     moon = next(p for p in chart["planets"] if p["name"] == "Moon")
     j = moon["nakshatra_no"]

@@ -40,6 +40,9 @@ ADOPTED = [
   "single modern teacher; no classical verse (texts read the 7th lord's navamsha)", "@officiallovegautam DT9ZhIWk2Rn", "engine/nakshatra_lore.py d9_seventh_partner_nature"),
  ("star_class_work", "A", "Each star class suits its own work: sthira lasting starts, laghu trade and learning, mridu friendship and clothes, chara travel; tikshna and ugra work held back",
   "Brihat Samhita 98.6-11 (classes Kalaprakasika 21); BS 98.11 chara list has Hasta, not Punarvasu (kept as fallback)", "topic_queue build, 18 Dec 2026", "engine/nakshatra_lore.py star_class_work"),
+ # 19 Dec 2026 daily run
+ ("bhava_lord_verse", "A", "What each house lord gives in each of the 12 houses (all 144 placements), e.g. 9th lord in 4th: home, vehicles, devoted to mother; 9th lord in 12th: loss of fortune, spends on good acts",
+  "BPHS 24.1-144 (Santhanam), rules/corpus/bphs_24.json, coded", "@officiallovegautam DcvLpK4TsFM (9th lord by house); text wins where they differ", "engine/nakshatra_lore.py bhava_lord_verse"),
 ]
 
 # Already in the engine before scouting (counted, nothing to add)
@@ -53,6 +56,8 @@ KNOWN = [
  ("panch_mahapurusha", "Ruchaka, Bhadra, Hamsa, Malavya, Shasha", "engine/yoga_registry.py"),
  ("vargottama", "Vargottama strength", "engine/vargas.py"),
  ("nakshatra_seven_classes", "Seven star classes (sthira, mridu, tikshna, chara, ugra, laghu, mishra = our sadharana); membership matches", "engine/muhurta.py STAR_GROUP (classes); work per class in rules/corpus/brihat_samhita_w5c.json BS 98.4-9 (BS chara list has Hasta, not Punarvasu)"),
+ ("ninth_lord_star_loop", "9th lord in 6th placed in a star whose lord sits in the 9th links 6th and 9th matters", "same as starlord_theory: engine/kp.py, relations.py"),
+ ("mahapurusha_effects", "Ruchaka/Bhadra/Hamsa/Malavya/Shasha natures (brave, clever speaker, respected, comforts, hardworking)", "rules/corpus/bphs_w5c.json (BPHS 75 traits); conditions engine/yoga_registry.py"),
  ("nakshatra_tree_table", "Tree of each nakshatra (Kuchila, Amla, Gular ... Mahua); the reel's list matches ours except Hasta (Reetha), Vishakha (Katran), Jyeshtha (Neem), P.Ashadha (Ashok): regional lists differ", "rules/trees.py NAK_TREE (Nakshatravana list; toxic ones swapped)"),
 ]
 
@@ -68,5 +73,8 @@ REJECTED = [
  ("sthira_lifetime_guarantee", "'Work begun in a sthira star will last a lifetime': guarantee; the texts only call these stars fit for lasting starts"),
  ("shani_tree_instant_relief", "'Worship the tree of Saturn's star and pain ends at once (Narada Purana)': verse not traced in 2 searches, and 'instant relief' is a guarantee; the tree care itself went to the remedy scout"),
  ("ugra_tikshna_modern_uses", "Litigation, police raids and debt recovery under ugra/tikshna stars: modern extensions; KP 21.18 even says money lent under them does not return, so not adopted"),
+ ("hamsa_advice_never_harms", "'Advice from someone with Hamsa yoga will never harm you': a guarantee, and about another person's chart"),
+ ("ninth_lord_12_foreign_luck", "9th lord in the 12th is not 'fortune through foreign travel' in BPHS 24.108: it gives loss of fortune and spending on good acts; text wins"),
+ ("luck_instant_trigger", "'Feed dogs and cows and luck starts at once (haatho-haath)': guarantee of instant result; the remedies went to the remedy scout"),
  ("medical_case_reading", "Disease reading from D1/D30 nakshatra loops: health diagnosis is outside what we give"),
 ]

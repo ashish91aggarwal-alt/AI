@@ -78,6 +78,18 @@ r = L.star_class_work("Hasta")
 check("hasta laghu + chara fallback", r["classes"][0]["class"] == "laghu" and r["fallback"]["class"] == "chara", r)
 check("every star has a class", all(L.star_class_work(n)["classes"] for n in NAKSHATRAS), None)
 
+# BPHS 24 house lords (read 19 Dec): 9th lord in 12th = loss of fortune, spends on good acts (sloka 108);
+# 9th lord in 7th = happiness after marriage (103); lagna lord in lagna is sloka 1
+r = L.bhava_lord_verse(9, 12)
+check("9L in 12 sloka 108", r["source"] == "BPHS 24.108 (Santhanam)" and r["lines"] and "spends" in r["lines"][0]["text"], r)
+r = L.bhava_lord_verse(9, 4)
+check("9L in 4 home and mother", "mother" in r["lines"][0]["text"] and r["tier"] == "A", r)
+check("9L in 7 marriage held back", not L.bhava_lord_verse(9, 7)["lines"] and L.bhava_lord_verse(9, 7, True)["lines"][0]["held_back"])
+check("9L in 6 enemies gated", not L.bhava_lord_verse(9, 6)["lines"])
+check("1L in 1 sloka 1", L.bhava_lord_verse(1, 1)["source"] == "BPHS 24.1 (Santhanam)")
+check("all 144 present", all(L.bhava_lord_verse(a, b, True)["lines"] for a in range(1, 13) for b in range(1, 13)))
+check("held back hidden", all(not l["held_back"] for a in range(1, 13) for b in range(1, 13) for l in L.bhava_lord_verse(a, b)["lines"]))
+
 import graha_shanti_texts as G
 check("naivedya 9 planets", set(G.NAIVEDYA) == set(G.MANDALA_SEAT) == set(G.VEDIC_MANTRA_OPENING))
 check("no meat offering", G.NAIVEDYA["Rahu"] is None and "Rahu" in G.NAIVEDYA_REJECTED)

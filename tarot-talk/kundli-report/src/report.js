@@ -69,6 +69,9 @@ function buildReport(input) {
   const given = {}; const cf = input.problems && input.problems.chart_faults;
   if (cf) for (const p in cf) given[p] = cf[p]; else for (const f of Qf) given[f.planet] = f.types.map((t, i) => [t, f.facts[i]]);
   const K = c.ref === "lagna" && input.pack ? input.pack : null;   // the deep model's chart pack (skill); null on the web page
+  // a period's "use it to ..." advice feeds its planet; leave it out when that planet works against this chart (18 Dec 2026)
+  const mdTxt = lord => { const t = MD_TXT[lord] || "", pl = K && K.strength && K.strength.planets[lord];
+    return pl && pl.E < 0 ? t.replace(/\s*Use it to [^.]*\./, "") : t; };
   if (K) { c.support = K.strength.helper; c.care = K.strength.pressure; }
   TR = K ? K.transit_rules : null;                                  // vedha and bindus only with the deep model
   const kStr = p => K && K.strength.planets[p];
@@ -227,7 +230,11 @@ function buildReport(input) {
         if (deep && deep.mode !== "scored") bits.push("Health is read for care only, never judged from the chart. See a doctor for anything medical.");
         else if (deep) bits.push("All factors together (" + deep.title.toLowerCase() + "): helped by " + deep.helps + "; watch " + deep.presses + ". How sure: " + deep.confidence + ".");
         else bits.push(tone === "good" ? "One of the stronger areas of your chart." : tone === "care" ? "Asks for patience and steady effort; rewards discipline." : "Balanced: good results with planning and effort.");
-        return { label, tone, line: bits.join(" "), tip: "What helps: " + tip, house };
+        // a tip that feeds the area's planet (e.g. "teach what you learn" for Jupiter) is dropped when that planet works
+        // against this chart (Jupiter rules the 3rd and 6th for Libra lagna): more of it is not a remedy (owner, 18 Dec 2026)
+        const against = K && K.strength && K.strength.planets[k] ? K.strength.planets[k].E < 0 : c.strength[k].score < 0;
+        const tip2 = against && house === 5 ? tip.replace(/\s*Teach someone what you learn\./, "") : tip;
+        return { label, tone, line: bits.join(" "), tip: "What helps: " + tip2, house };
       });
       if (prof.focus) items.sort((a, b) => (b.house === FOCUS_HOUSE[prof.focus]) - (a.house === FOCUS_HOUSE[prof.focus]));
       lifeItems = items;
@@ -254,7 +261,7 @@ function buildReport(input) {
   if (want("periods") && depth >= 2) {
     const nb = [];
     if (md) {
-      let x = MD_TXT[md.lord]; RP.once(x);
+      let x = mdTxt(md.lord); RP.once(x);
       if (depth === 4 && !V4) { const ruled = c.houses.filter(h => h.lord === md.lord).map(h => h.n); x += " In your chart " + md.lord + " sits in the " + ord(P[md.lord].house) + " house" + (ruled.length ? " and rules the " + ruled.map(ord).join(" and ") + (ruled.length > 1 ? " houses" : " house") : "") + ", so this period switches on: " + [P[md.lord].house].concat(ruled).filter((v, i, a) => a.indexOf(v) === i).map(h => HOUSE_KEY[h - 1]).join("; ") + "."; }
       const life = l => { const hs = [P[l].house].concat(c.houses.filter(h => h.lord === l).map(h => h.n)); return P[l] && P[l].house ? "Day to day: " + periodLife(hs) + "." : ""; };   // daylife.js, BPHS house meanings
       if (V4) x += " (How " + md.lord + " sits in your chart is on its card in Who you are.)";
@@ -264,7 +271,7 @@ function buildReport(input) {
       nb.push({ t: "cards", items: [{ h: "You are in " + pn(md.lord) + " mahadasha, " + fmtMonth(md.start) + " to " + fmtMonth(md.end), x },
         ad ? { h: "Sub-period now: " + md.lord + " – " + ad.lord + ", until " + fmtDate(ad.end), x: "The sub-period adds the flavour of " + ad.lord + ": " + PL_KEY[ad.lord] + "." + (depth === 4 ? " " + life(ad.lord) : "") } : null].filter(Boolean) });
       if (V4 && ad) { const pd = periodAt(subPeriods(ad), now); if (pd) nb.push({ t: "p", x: "Shortest period now (pratyantar): " + md.lord + " – " + ad.lord + " – " + pd.lord + ", until " + fmtDate(pd.end) + ". It colours these weeks with " + PL_KEY[pd.lord] + "." }); }
-      const nxt = c.dashas[c.dashas.indexOf(md) + 1]; if (nxt && !V4) nb.push({ t: "p", x: "Next mahadasha: " + pn(nxt.lord) + " from " + fmtMonth(nxt.start) + ". " + MD_TXT[nxt.lord] });
+      const nxt = c.dashas[c.dashas.indexOf(md) + 1]; if (nxt && !V4) nb.push({ t: "p", x: "Next mahadasha: " + pn(nxt.lord) + " from " + fmtMonth(nxt.start) + ". " + mdTxt(nxt.lord) });
     } else if (depth === 2) nb.push(lock("time of birth", "the period of life you are in now and your full dasha timeline"));
     if (sadeLine) nb.push({ t: "p", x: sadeLine });
     if (K && md && K.dasha_gists.lord === md.lord && K.dasha_gists.items.length) nb.push({ t: "p", x: (K.dasha_gists.positive ? "What classical texts say this period favours" : "Classical watch-points for this period") + " (Phaladeepika 20, as lord of your " + K.dasha_gists.items.map(x => ord(x.house)).join(" and ") + " house): " + K.dasha_gists.items.map(x => x.gist).join("; ") + "." + (K.dasha_gists.positive ? "" : " These are tendencies to handle with patience, not events that must happen.") });
@@ -360,7 +367,7 @@ function buildReport(input) {
     if (depth >= 3) {
       const segs = []; for (const M of c.dashas) for (const a of subPeriods(M)) if (a.end > Math.max(y0, inp.past ? 0 : now) && a.start < y1) segs.push([M.lord + " – " + a.lord, fmtDate(Math.max(a.start, y0)), fmtDate(Math.min(a.end, y1) - 1)]);
       bl.push({ t: "table", head: ["Dasha running in " + Y, "From", "To"], rows: segs });
-      const m0 = periodAt(c.dashas, (y0 + y1) / 2); if (m0 && !V4) bl.push({ t: "p", x: "Main period of the year: **" + pn(m0.lord) + "**. " + (RP.once(MD_TXT[m0.lord]) || "") });
+      const m0 = periodAt(c.dashas, (y0 + y1) / 2); if (m0 && !V4) bl.push({ t: "p", x: "Main period of the year: **" + pn(m0.lord) + "**. " + (RP.once(mdTxt(m0.lord)) || "") });
     }
     const ev = skyEvents(y0, y1, ["Jupiter", "Saturn", "Rahu"], ["Mercury", "Jupiter", "Saturn"]).concat(eclipses(y0, y1)).sort((a, b) => a.ms - b.ms);
     const evY = ev.filter(e => inp.past || e.ms >= now - DAY);
@@ -713,8 +720,9 @@ function buildReport(input) {
     if (K.story && !K.story.error) { const ST = K.story, sb = [];
       if (ST.past && ST.past.length) sb.push({ t: "p", x: "**What has happened, read from your chart.** The events you shared, each checked against what was running in your chart then and the rules for that kind of work." },
         { t: "cards", items: ST.past.map(e => ({ h: e.event.split("|").map(x => x.trim()).filter(Boolean).join(" · "), tag: e.period ? pn(e.period.split("–")[0]) + " / " + pn(e.period.split("–")[1] || "") : "", tone: e.explained ? "care" : "", x: e.explained ? e.why.map(w => w.charAt(0).toUpperCase() + w.slice(1) + ".").join("\n") : "The chart rules do not explain this one on their own; timing or outside factors may have played the larger part." })) });
-      if (ST.jobs && ST.jobs.pick && ST.jobs.pick.length) sb.push({ t: "p", x: "**Roles to look for now.** These are the lines of work your chart rates best, turned into roles you can apply for" + (ST.jobs.salaried_first ? " as a salaried person, since salaried or retainer work suits this period better than your own risk." : ".") },
-        { t: "list", items: ST.jobs.pick.map(j => j.line + ": " + j.roles.join("; ") + ".") });
+      if (ST.jobs && ST.jobs.pick && ST.jobs.pick.length) sb.push({ t: "p", x: "**Roles to look for now.** These are the lines of work your chart rates best, turned into roles" + (ST.jobs.salaried_first ? " as a salaried person, since salaried or retainer work suits this period better than your own risk." : ".") },
+        { t: "list", items: ST.jobs.pick.map(j => j.line + (j.roles.length ? ": " + j.roles.join("; ") : "") + ".") });
+      if (ST.jobs && ST.jobs.current && ST.jobs.current.length) sb.push({ t: "p", x: "**The work you already do.** " + ST.jobs.current.map(j => j.line + ": your chart rates it " + j.verdict + " (" + j.planets.join(", ") + ")").join("; ") + "." });
       if (ST.who) sb.push({ t: "p", x: "**Who tends to open the door, and how.** Tradition reads the person behind your next break as " + ST.who.who + ", because " + ST.who.why_who + ". It tends to come through " + ST.who.channel + " (" + ST.who.why_channel + ")" + (ST.who.sideways ? ", or sideways through " + ST.who.sideways + " (" + ST.who.why_sideways + ")" : "") + ". So let a few such people know what you are looking for." });
       if (sb.length) { sb.push({ t: "note", kind: "info", x: "Read from the chart's rules as tradition does; guidance, not a guarantee. Dates for each sub-period are in the table above." }); put("n_story", "N", "Your story, read from your chart", "आपकी कहानी, कुंडली से", sb); } }
     if (old.month) { const mb = old.month.blocks.filter(b => b.t !== "callout"); put("n_month", "N", old.month.title.replace(/^This month: /, "This month, "), old.month.hi, mb); }
@@ -813,7 +821,7 @@ function buildReport(input) {
       if (md) bl.push({ t: "table", head: ["Rest of " + md.lord + " mahadasha", "From", "To", "Areas it switches on"], rows: ads.filter(a => a.end > endY).map(a => [md.lord + " – " + a.lord, fmtDate(a.start), fmtDate(a.end), areasOf(a.lord)]) });
       const fut = c.dashas.filter(x => x.start > now && age(x.start) < 100);
       bl.push({ t: "cards", items: fut.map(x => { const hs = [P[x.lord].house].concat(c.houses.filter(h => h.lord === x.lord).map(h => h.n));
-        return { h: pn(x.lord) + " mahadasha, " + fmtMonth(x.start) + " to " + fmtMonth(x.end) + " (age " + age(x.start) + " to " + age(x.end) + ")", tone: ks[x.lord] ? (ks[x.lord].E >= 0.5 ? "good" : ks[x.lord].E <= -0.5 ? "care" : "mixed") : "", x: MD_TXT[x.lord] + " " + x.lord + " " + touchTxt(x.lord) + (ks[x.lord] ? "; it is " + ks[x.lord].word + " and " + ks[x.lord].role : "") + "." + ([md && md.lord, ad && ad.lord].includes(x.lord) ? " Its day-to-day feel is the one described for " + x.lord + " in Where you are now, at full length." : " Day to day: " + periodLife(hs) + ".") }; }) });
+        return { h: pn(x.lord) + " mahadasha, " + fmtMonth(x.start) + " to " + fmtMonth(x.end) + " (age " + age(x.start) + " to " + age(x.end) + ")", tone: ks[x.lord] ? (ks[x.lord].E >= 0.5 ? "good" : ks[x.lord].E <= -0.5 ? "care" : "mixed") : "", x: mdTxt(x.lord) + " " + x.lord + " " + touchTxt(x.lord) + (ks[x.lord] ? "; it is " + ks[x.lord].word + " and " + ks[x.lord].role : "") + "." + ([md && md.lord, ad && ad.lord].includes(x.lord) ? " Its day-to-day feel is the one described for " + x.lord + " in Where you are now, at full length." : " Day to day: " + periodLife(hs) + ".") }; }) });
       if (old.sadesati) bl.push(...old.sadesati.blocks);
       { const ssL = ssLines(ssSplit(V5.sade_sati)[1], "ss").concat(ssLines(ssSplit(V5.dhaiya)[1], "dhaiya"));
         if (ssL.length) bl.push({ t: "p", x: "**How each later Saturn stretch feels** (शनि का भार). Saturn's own points in each sign (0 to 8): 5 or more make a stretch lighter, 3 or fewer slower." }, { t: "list", items: ssL }); }

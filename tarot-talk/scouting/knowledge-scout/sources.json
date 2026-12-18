@@ -1,6 +1,6 @@
 {
  "note": "Teachers are rotated one per day (next_teacher). Add handles freely. 'until' = cursor for older reels; empty = start from newest.",
- "next_teacher": 0,
+ "next_teacher": 1,
  "teachers": [
   {
    "handle": "officiallovegautam",
@@ -31,12 +31,12 @@
     "DVLm8THEgs6",
     "DUcy7o6ExYU",
     "DT9ZhIWk2Rn",
-    "DUubvcjk8fl"
-   ],
-   "to_watch": [
+    "DUubvcjk8fl",
     "DW6657KExz_",
     "DVkuYfcE1ve",
-    "DcvLpK4TsFM",
+    "DcvLpK4TsFM"
+   ],
+   "to_watch": [
     "DY8-IfGT66K",
     "DZdLDgLze-4",
     "DY1n_IsT3mb",
@@ -87,6 +87,10 @@
   }
  ],
  "topic_queue": [
+  {
+   "topic": "BPHS audit: chapters 5-8, 11, 25-34, 39-45, 66-72 marked read but have no verse rules in rules/corpus; read the textual ones (e.g. 25 upagraha results, 32 karakas, 34 yoga karakas, 39-41 yogas) into bphs_*.json",
+   "kind": "read"
+  },
   {
    "topic": "Sarvatobhadra chakra: grid and vedha lines (front, left, right by motion), so transit_on_special can use real vedha",
    "source": "Phaladeepika 26.44-51",
