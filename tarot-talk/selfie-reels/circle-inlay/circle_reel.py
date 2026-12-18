@@ -8,7 +8,7 @@ import inlays
 
 P = json.load(open(sys.argv[1])); OUT = sys.argv[2]; FPS = 30; Wd, Ht = 1080, 1920
 FONT = P['fonts']; F = lambda n, s: ImageFont.truetype(os.path.join(FONT, n), s)
-KEEP = P['keep']; DUR = sum(b - a for a, b in KEEP)
+KEEP = P['keep']; SP = P.get('speed', 1.0); DUR = sum(b - a for a, b in KEEP)
 
 def o2s(t):
     for a, b in KEEP:
@@ -31,7 +31,13 @@ class Src:
             ok, f = s.cap.read()
             if not ok: break
             s.f = f; s.i += 1
-        a = cv2.imread(f'{s.adir}/{min(s.i, len(os.listdir(s.adir)) - 1):04d}.png', 0)
+        g = int(round(t * FPS))
+        a = cv2.imread(f'{s.adir}/{g:05d}.png', 0)
+        if a is None:
+            for d in (1, -1, 2, -2, 3, -3):
+                a = cv2.imread(f'{s.adir}/{g + d:05d}.png', 0)
+                if a is not None: break
+        if a.shape[:2] != s.f.shape[:2]: a = cv2.resize(a, (s.f.shape[1], s.f.shape[0]), interpolation=cv2.INTER_LINEAR)
         return s.f, a
 SRC = [Src(x['video'], x['alpha'], x['t0']) for x in P['sources']]
 def src_frame(t):
@@ -142,10 +148,34 @@ def badge_items(s):
             d.rounded_rectangle((x0, y0, x0 + bw, y0 + 110), 24, fill=(255, 255, 255, 245))
             col = tuple(b['color']) + (255,); d.rounded_rectangle((x0 + 18, y0 + 20, x0 + 88, y0 + 90), 16, fill=col)
             if b['icon'] == 'tick': d.line([(x0 + 34, y0 + 56), (x0 + 48, y0 + 72), (x0 + 74, y0 + 38)], fill=WHT, width=9, joint='curve')
+            elif b['icon'] == 'warn':
+                d.polygon([(x0 + 53, y0 + 30), (x0 + 80, y0 + 80), (x0 + 26, y0 + 80)], outline=WHT, width=6)
+                d.text((x0 + 53, y0 + 62), '!', font=F('Poppins-Black.ttf', 34), fill=WHT, anchor='mm')
+            elif b['icon'] == 'cross':
+                d.line([(x0 + 36, y0 + 38), (x0 + 70, y0 + 72)], fill=WHT, width=9); d.line([(x0 + 70, y0 + 38), (x0 + 36, y0 + 72)], fill=WHT, width=9)
             else:                    # crescent
                 d.ellipse((x0 + 32, y0 + 34, x0 + 74, y0 + 76), fill=WHT); d.ellipse((x0 + 44, y0 + 28, x0 + 84, y0 + 68), fill=col)
             d.text((x0 + 106, y0 + 40), b['title'], font=F('Poppins-ExtraBold.ttf', 36), fill=(20, 20, 30, 255), anchor='lm')
             d.text((x0 + 106, y0 + 80), b['sub'], font=F('Poppins-SemiBold.ttf', 26), fill=(110, 110, 120, 255), anchor='lm')
+        out.append(draw)
+    return out
+
+def chip_items(s):
+    out = []
+    for c in P.get('chips', []):
+        if not (c['t0'] <= s <= c['t1']): continue
+        shown = [(x, t) for x, t in c['items'] if t <= s]
+        def draw(im, d, c=c, shown=shown):
+            num = c.get('style') == 'num'; f = F('Poppins-Black.ttf', 78 if num else 40)
+            ws = [(110 if num else d.textlength(x, font=f) + 60) for x, _ in shown]
+            gap = 26; tot = sum(ws) + gap * (len(ws) - 1); x = Wd / 2 - tot / 2; y = c.get('y', 330)
+            for (txt, t), w in zip(shown, ws):
+                k = min(1, (s - t) * 6); sc = 0.6 + 0.4 * (1 - (1 - k) ** 3); h = (110 if num else 84) * sc; ww = w * sc; cx = x + w / 2
+                box = (cx - ww / 2, y - h / 2, cx + ww / 2, y + h / 2)
+                d.rounded_rectangle((box[0] + 4, box[1] + 6, box[2] + 4, box[3] + 6), int(h / 2), fill=(0, 0, 0, 110))
+                d.rounded_rectangle(box, int(h / 2), fill=(255, 205, 40, 255), outline=(255, 255, 255, 255), width=4)
+                d.text((cx, y + 2), txt, font=F('Poppins-Black.ttf', int((78 if num else 40) * sc)), fill=(40, 20, 0, 255), anchor='mm')
+                x += w + gap
         out.append(draw)
     return out
 
@@ -191,6 +221,8 @@ def frame(t):
     if sh['mode'] == 'full':
         z = sh['z0'] + (sh['z1'] - sh['z0']) * lt / ln
         z += .07 * max(0, 1 - lt * 8)                     # punch-in settle on every cut
+        k = int(lt / SP / P.get('jump_every', 2.2))
+        if k: z += .09 * (k % 2); z += .07 * max(0, 1 - (lt - k * P.get('jump_every', 2.2) * SP) * 8)
         dv = dive_layer(s)
         if dv is not None:                                # word behind her head
             base = over(bg.copy(), dv); a3 = cv2.merge([a, a, a]).astype(np.uint16)
@@ -210,7 +242,7 @@ def frame(t):
         img[Y0:Y0 + Dk, X0:X0 + Dk] = ((crop.astype(np.uint16) * m3 + reg.astype(np.uint16) * (255 - m3)) // 255).astype(np.uint8)
         cv2.circle(img, (cx, cy), Dk // 2, (70, 185, 235), 9, cv2.LINE_AA); cv2.circle(img, (cx, cy), Dk // 2 + 5, (30, 110, 170), 2, cv2.LINE_AA)
         cap_y = P.get('cap_y_circle', 1490)
-    items = caption_items(s, cap_y) + badge_items(s)
+    items = caption_items(s, cap_y) + badge_items(s) + chip_items(s)
     hk = P.get('hook')
     if hk and s <= hk['t1']:
         items += [(hk['l1'], fB, (Wd / 2, 230), YEL, 9), (hk['l2'], fH, (Wd / 2, 350), WHT, 5)]
@@ -226,28 +258,32 @@ if __name__ == '__main__':
             for w in np.arange(max(0, tt - .3), tt, 1 / FPS): track(src_frame(o2s(w))[1])
             tiles.append(cv2.resize(frame(tt), (360, 640)))
         cv2.imwrite('tiles.jpg', np.hstack(tiles)); sys.exit()
-    n = int(DUR * FPS)
+    n = int(DUR / SP * FPS)
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{Wd}x{Ht}', '-r', str(FPS), '-i', '-',
                           '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', 'video_only.mp4'], stdin=subprocess.PIPE)
     for k in range(n):
-        p.stdin.write(frame(k / FPS).tobytes())
+        p.stdin.write(frame(k / FPS * SP).tobytes())
         if k % 60 == 0: print(k, n, flush=True)
     p.stdin.close(); p.wait()
     # ---------- sound: kept voice ranges + sfx, -14 LUFS ----------
     ins, flt = ['-i', P['audio']], []
     for i, (a, b) in enumerate(KEEP):
         flt.append(f'[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.015,afade=t=out:st={b - a - 0.02:.3f}:d=0.02[v{i}]')
-    flt.append(''.join(f'[v{i}]' for i in range(len(KEEP))) + f'concat=n={len(KEEP)}:v=0:a=1,aformat=channel_layouts=stereo[voice]')
+    flt.append(''.join(f'[v{i}]' for i in range(len(KEEP))) + f'concat=n={len(KEEP)}:v=0:a=1,atempo={SP},aformat=channel_layouts=stereo[voice]')
     mix = ['[voice]']
     for j, (name, st, g) in enumerate(P['sfx']):
-        ins += ['-i', name if '/' in name else os.path.join(P['sfx_dir'], name + '.wav')]; ms = int(s2o(st) * 1000)
-        flt.append(f'[{j + 1}:a]aformat=channel_layouts=stereo,volume={g},adelay={ms}|{ms}[s{j}]'); mix.append(f'[s{j}]')
+        ins += ['-i', name if '/' in name else os.path.join(P['sfx_dir'], name + '.wav')]; ms = int(s2o(st) / SP * 1000)
+        flt.append(f'[{j + 1}:a]aformat=channel_layouts=stereo,volume={g},adelay={ms}|{ms},apad[s{j}]')
+    ns = len(P['sfx'])
+    if ns:
+        flt.append(''.join(f'[s{j}]' for j in range(ns)) + f'amix=inputs={ns}:normalize=0,atrim=0:{DUR / SP + 0.1:.2f}[sbus]')
     m = P.get('music')
     if m:
-        ins += ['-ss', str(m.get('in', 0)), '-i', m['file']]; j = ins.count('-i') - 1; fo = DUR - 1.6
-        flt.append(f'[{j}:a]aformat=channel_layouts=stereo,atrim=0:{DUR + 2},volume={m.get("gain", .2)},afade=t=in:d=0.8,afade=t=out:st={fo:.2f}:d=1.6,aecho=0.8:0.6:70|140:0.25|0.15[mus]')
-        flt.append('[voice]asplit=2[voice2][vkey];[mus][vkey]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[mduck]')
+        ins += ['-ss', str(m.get('in', 0)), '-i', m['file']]; j = ins.count('-i') - 1; D2 = DUR / SP; fo = D2 - 1.6
+        flt.append(f'[{j}:a]aformat=channel_layouts=stereo,atrim=0:{D2 + 2:.2f},volume={m.get("gain", .2)},afade=t=in:d=0.8,afade=t=out:st={fo:.2f}:d=1.6,aecho=0.8:0.6:70|140:0.25|0.15[mus]')
+        flt.append('[voice]asplit=3[voice2][vkey][vkey2];[mus][vkey]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[mduck]')
         mix[0] = '[voice2]'; mix.append('[mduck]')
+        if ns: flt.append('[sbus][vkey2]sidechaincompress=threshold=0.02:ratio=8:attack=5:release=250:makeup=1[sduck]'); mix.append('[sduck]')
     flt.append(''.join(mix) + f'amix=inputs={len(mix)}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[aout]')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', *ins, '-i', 'video_only.mp4', '-filter_complex', ';'.join(flt),
                     '-map', f'{sum(1 for x in ins if x == "-i")}:v', '-map', '[aout]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', OUT], check=True)

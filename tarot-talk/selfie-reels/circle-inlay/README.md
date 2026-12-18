@@ -5,3 +5,6 @@
 - Look: original light (no grade), room blurred only. Inlays = real stock clips (tarot-talk/assets/stock-video).
 - Stock: Pexels direct files work from the cloud workspace: https://videos.pexels.com/video-files/<id>/<id>-hd_1080_1920_<fps>fps.mp4 (find ids via the browser).
 - SFX: real recorded CC0 from freesound.org (tarot-talk/assets/audio/sfx-library/real, sources in SOURCES.md). Music ducked under voice, ends with fade + reverb tail (skillset/audio-rules.md).
+- 60 s Mulank 2 reel (18 Dec 2026): plan60.json. Speed 1.25x (voice pitch kept); SFX + music ducked under voice.
+- Fast matting: matte_ranges.py (RVM mobilenetv3, half-res input) on kept ranges only (~5 fps on 2 CPU cores).
+- Pexels clip by id: pexget.sh <id> <name> (older ids work; newest ids use other file names).
