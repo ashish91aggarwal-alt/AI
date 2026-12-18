@@ -12,3 +12,6 @@
 - Full Mulank 2 reel (109 s): planfull.json. Comment-CTA lines cut (link-only rule); CTA card 'LINK IN BIO' from the report line to the end. rupee_note = Pexels 19498134.
 - SFX: vidIQ free library (sfx-library/vidiq), reviewed by an independent agent (cut 67->49 cues: no cut-back whooshes, no cha-ching, no pop machine-guns). No bowls/chimes (owner: felt like a temple). Music: lo-fi piano (Freesound CC0 688675), not ragas.
 - v3 effects (owner asks): max ~3 whooshes per reel; confetti on boons (positive sfx: sparkle, level-complete, applause, coins); negative sfx + camera shake on warnings/losses (error beep, tension wire, dark stinger, descending whistle); neon sparkling hearts on wedding/partner clips; vocal fx: echo on payoff lines, phone filter on asides (plan keys: fx, vfx).
+- SFX source via git: github.com/wyzowl/sfx-kit (CC0, 320 video SFX with use_for/avoid_for/level data; clone it, pick by sounds.json). Used: money-notes (bill counting), celebration-popper/confetti, notification-success-*/failure-*, shimmers. Avoid meme-sound repos (ripped clips = copyright risk).
+- Bill counter machine: Freesound 178097 (CC0) -> sfx-library/real/bill-counter-machine.wav
+- Mulank 5 reel (IMG_2394): mulank5/plan5.json; 2 false-start takes + comment-CTA line cut.
