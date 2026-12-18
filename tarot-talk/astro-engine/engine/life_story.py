@@ -27,7 +27,7 @@ HOUSE_AREA = {1: "self", 2: "savings and family money", 3: "own effort, short tr
               5: "learning, past merit", 6: "service, loans and dues", 7: "partners and clients", 8: "sudden turns, others' money",
               9: "luck, teachers, elders", 10: "work and position", 11: "gains and network", 12: "outflow, far places"}
 # work keys reachable from a client's words for a line of work
-LINE_WORDS = [("apparel_stock", r"suit|apparel|garment|cloth|fashion|saree|kurti|boutique|textile"),
+LINE_WORDS = [("astro_tech", r"tarot|astrolog|akashic|occult|numerolog|healing|reiki"), ("apparel_stock", r"suit|apparel|garment|cloth|fashion|saree|kurti|boutique|textile"),
               ("luxury_goods", r"jewel|cosmetic|beauty|salon|luxury"), ("food", r"food|restaurant|dairy|cafe|sweet"),
               ("events", r"event|wedding|hotel|hospitality"), ("software", r"software|coding|developer|it company"),
               ("digital_marketing", r"marketing|content|social media|instagram"), ("accounts", r"account|gst|tax|bookkeep"),
@@ -113,14 +113,20 @@ def explain_past(b: BirthData, events: list, on: str) -> list:
     for e in events:
         md, ad, sub = _period_on(v, f"{e['from']}-07-01")
         why = []
-        bad = any(w in e["outcome"] for w in ("close", "fail", "loss", "debt", "bankrupt", "shut", "not good"))
-        key = next((k for k, rx in LINE_WORDS if e["line"] and re.search(rx, e["line"])), None)
-        if key and key in rows:
-            r = rows[key]
-            if r["verdict"] in ("avoid", "never"):
-                why.append(f"this line of work ({r['en'].lower()}) rests on {', '.join(r['planets'])}; in your chart: " + "; ".join(r["reasons"]))
-            elif bad:
-                why.append(f"the chart itself rates this line of work {r['verdict']}, so the cause lies more in timing or form than in the line")
+        bad = any(w in e["outcome"] for w in ("close", "fail", "loss", "debt", "bankrupt", "shut", "not good", "drop", "stop", "slow", "low"))
+        keys = [k for k, rx in LINE_WORDS if e["line"] and re.search(rx, e["line"])]
+        rs = [rows[k] for k in keys if k in rows]
+        no = [r for r in rs if r["verdict"] in ("avoid", "never")]
+        yes = [r for r in rs if r["verdict"] not in ("avoid", "never")]
+        for r in no:
+            why.append(f"this line of work ({r['en'].lower()}) rests on {', '.join(r['planets'])}; in your chart: " + "; ".join(r["reasons"]))
+        if yes:
+            names = " and ".join(f"{r['en'].lower()} ({r['verdict']})" for r in yes)
+            pls = sorted({p for r in yes for p in r["planets"]})
+            if bad:
+                why.append(f"the chart still rates {names}, so the fall came from timing or circumstance, not from the line itself")
+            else:
+                why.append(f"the chart rates {names}; {', '.join(pls)} support this work")
         if "partner" in e["what"] and "no_partner" in mode:
             why.append(mode["no_partner"]["en"])
         if bad and ad:
@@ -140,16 +146,23 @@ def _o(n):
     return "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
 
 
-def jobs(b: BirthData, on: str, debt: bool = False) -> dict:
+def jobs(b: BirthData, on: str, debt: bool = False, events: list | None = None) -> dict:
     cf = career_fit(b, on, debt)
+    rows = {r["key"]: r for r in cf["work"]}
+    own_keys = []
+    for e in events or []:
+        for k, rx in LINE_WORDS:
+            if e["line"] and re.search(rx, e["line"]) and k in rows and k not in own_keys:
+                own_keys.append(k)
+    current = [{"line": rows[k]["en"], "verdict": rows[k]["verdict"], "planets": list(rows[k]["planets"])} for k in own_keys]
     salaried = "job" in {n["code"] for n in cf["mode"]["notes"]} or debt
     good = [r for r in cf["work"] if r["verdict"] in ("good", "okay")][:4]
     pick = []
     for r in good:
-        job, own = ROLES.get(r["key"], ([r["en"]], []))
+        job, own = ROLES.get(r["key"], ([], []))
         pick.append({"line": r["en"], "verdict": r["verdict"], "planets": list(r["planets"]), "roles": job if salaried else (own or job)})
     avoid = [{"line": r["en"], "why": "; ".join(r["reasons"])} for r in cf["work"] if r["verdict"] == "avoid" and r["fail_main"]][:4]
-    return {"salaried_first": salaried, "mode_notes": [n["en"] for n in cf["mode"]["notes"]], "pick": pick, "avoid": avoid}
+    return {"current": current, "salaried_first": salaried, "mode_notes": [n["en"] for n in cf["mode"]["notes"]], "pick": pick, "avoid": avoid}
 
 
 def who_helps(b: BirthData, on: str) -> dict:
@@ -161,7 +174,7 @@ def who_helps(b: BirthData, on: str) -> dict:
     rahu = P["Rahu"]["house"]
     return {"who_planet": who, "who": PERSON[who], "why_who": (f"{who} sits in your 11th house (gains and network)" if in11 else f"{who} rules your 11th house (gains and network)"),
             "channel": CHANNEL[via], "why_channel": f"the running sub-period lord {ad or lord(11)} sits in your {via}{_o(via)} house",
-            "sideways": CHANNEL[rahu] if rahu in (3, 11, 7, 12) else None, "why_sideways": f"Rahu sits in your {rahu}{_o(rahu)} house"}
+            "sideways": CHANNEL[rahu] if rahu in (3, 11, 7, 12) and CHANNEL[rahu] != CHANNEL[via] else None, "why_sideways": f"Rahu sits in your {rahu}{_o(rahu)} house"}
 
 
 AREA_OF = {10: "work", 6: "jobs and settling dues", 2: "savings", 11: "income", 4: "home and property", 9: "luck and elders' help",
@@ -190,7 +203,7 @@ def dates(b: BirthData, on: str, years: int = 3) -> list:
 def read(b: BirthData, story_text: str = "", on: str | None = None, debt: bool = False) -> dict:
     on = on or date.today().isoformat()
     ev = parse_story(story_text) if story_text else []
-    return {"past": explain_past(b, ev, on) if ev else [], "jobs": jobs(b, on, debt), "who": who_helps(b, on),
+    return {"past": explain_past(b, ev, on) if ev else [], "jobs": jobs(b, on, debt, ev), "who": who_helps(b, on),
             "dates": dates(b, on), "note": "Traditional reading from the chart rules; guidance, not a guarantee."}
 
 
