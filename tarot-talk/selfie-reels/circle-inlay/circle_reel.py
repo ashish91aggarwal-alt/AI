@@ -369,12 +369,13 @@ if __name__ == '__main__':
             tiles.append(cv2.resize(fr, (360, 640)))
         cv2.imwrite('tiles.jpg', np.hstack(tiles)); sys.exit()
     n = int(DUR / SP * FPS)
-    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{Wd}x{Ht}', '-r', str(FPS), '-i', '-',
+    if os.environ.get('AUDIO_ONLY') and os.path.exists('video_only.mp4'): n = 0   # picture unchanged: remix sound only
+    if n: p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{Wd}x{Ht}', '-r', str(FPS), '-i', '-',
                           '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', 'video_only.mp4'], stdin=subprocess.PIPE)
     for k in range(n):
         p.stdin.write(frame(k / FPS * SP).tobytes())
         if k % 60 == 0: print(k, n, flush=True)
-    p.stdin.close(); p.wait()
+    if n: p.stdin.close(); p.wait()
     # ---------- sound: kept voice ranges + sfx, -14 LUFS ----------
     ins, flt = ['-i', P['audio']], []
     for i, (a, b) in enumerate(KEEP):
@@ -389,8 +390,9 @@ if __name__ == '__main__':
                    f"[vr]highpass=f=450,lowpass=f=3200,volume=1.6,volume=0:enable='not({en('radio')})'[vrad];"
                    f"[ve]volume=0:enable='not({en('echo')})',asplit=2[e1][e2];[e1]adelay=170|170,volume=0.38[d1];[e2]adelay=340|340,volume=0.2[d2];"
                    f"[vdry][vrad][d1][d2]amix=inputs=4:normalize=0[voice]")
-    for j, (name, st, g) in enumerate(P['sfx']):
-        ins += ['-i', name if '/' in name else os.path.join(P['sfx_dir'], name + '.wav')]; ms = int(s2o(st) / SP * 1000)
+    for j, cue in enumerate(P['sfx']):                  # [file, src_time, gain, pre]: pre = real seconds of sound before its anchor (riser peak, whoosh peak)
+        name, st, g = cue[:3]; pre = cue[3] if len(cue) > 3 else 0
+        ins += ['-i', name if '/' in name else os.path.join(P['sfx_dir'], name + '.wav')]; ms = max(0, int((s2o(st) / SP - pre) * 1000))
         flt.append(f'[{j + 1}:a]aformat=channel_layouts=stereo,volume={g},adelay={ms}|{ms},apad[s{j}]')
     ns = len(P['sfx'])
     if ns:
