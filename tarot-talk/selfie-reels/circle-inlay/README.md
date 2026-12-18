@@ -9,3 +9,4 @@
 - Fast matting: matte_ranges.py (RVM mobilenetv3, half-res input) on kept ranges only (~5 fps on 2 CPU cores).
 - Pexels clip by id: pexget.sh <id> <name> (older ids work; newest ids use other file names).
 - Framing gate: autoframe.py (YuNet faces, model face_yunet.onnx from opencv_zoo via media.githubusercontent.com) moves the circle/clip so no stock face sits under the circle, badge or captions. Run it after writing shots, before rendering.
+- Full Mulank 2 reel (109 s): planfull.json. Comment-CTA lines cut (link-only rule); CTA card 'LINK IN BIO' from the report line to the end. rupee_note = Pexels 19498134.

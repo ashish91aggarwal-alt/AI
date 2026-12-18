@@ -183,6 +183,21 @@ def chip_items(s):
         out.append(draw)
     return out
 
+def cta_items(s):
+    c = P.get('cta')
+    if not c or s < c['t0']: return []
+    k = min(1, (s - c['t0']) * 4); e = 1 - (1 - k) ** 3
+    def draw(im, d):
+        w, h = 900, 300; x0 = (Wd - w) / 2; y0 = c.get('y', 140) - (1 - e) * 120
+        d.rounded_rectangle((x0 + 6, y0 + 10, x0 + w + 6, y0 + h + 10), 36, fill=(0, 0, 0, 120))
+        d.rounded_rectangle((x0, y0, x0 + w, y0 + h), 36, fill=(255, 250, 238, 250), outline=(214, 160, 40, 255), width=6)
+        d.text((Wd / 2, y0 + 70), c['title'], font=F('Poppins-Black.ttf', 54), fill=(60, 30, 0, 255), anchor='mm')
+        d.text((Wd / 2, y0 + 130), c['sub'], font=F('Poppins-SemiBold.ttf', 34), fill=(110, 90, 60, 255), anchor='mm')
+        pulse = 1 + .04 * np.sin(s * 6); bw, bh = 520 * pulse, 86 * pulse
+        d.rounded_rectangle((Wd / 2 - bw / 2, y0 + 220 - bh / 2, Wd / 2 + bw / 2, y0 + 220 + bh / 2), int(bh / 2), fill=(214, 160, 40, 255))
+        d.text((Wd / 2, y0 + 222), c['button'], font=F('Poppins-Black.ttf', int(42 * pulse)), fill=(255, 255, 255, 255), anchor='mm')
+    return [draw]
+
 def dive_layer(s):
     for w in P.get('dive', []):
         if w['t0'] <= s <= w['t1']:
@@ -246,7 +261,7 @@ def frame(t):
         img[Y0:Y0 + Dk, X0:X0 + Dk] = ((crop.astype(np.uint16) * m3 + reg.astype(np.uint16) * (255 - m3)) // 255).astype(np.uint8)
         cv2.circle(img, (cx, cy), Dk // 2, (70, 185, 235), 9, cv2.LINE_AA); cv2.circle(img, (cx, cy), Dk // 2 + 5, (30, 110, 170), 2, cv2.LINE_AA)
         cap_y = P.get('cap_y_circle', 1490)
-    items = caption_items(s, cap_y) + badge_items(s, sh) + chip_items(s)
+    items = caption_items(s, cap_y) + badge_items(s, sh) + chip_items(s) + cta_items(s)
     hk = P.get('hook')
     if hk and s <= hk['t1']:
         items += [(hk['l1'], fB, (Wd / 2, 230), YEL, 9), (hk['l2'], fH, (Wd / 2, 350), WHT, 5)]
