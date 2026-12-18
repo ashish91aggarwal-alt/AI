@@ -15,3 +15,4 @@
 - SFX source via git: github.com/wyzowl/sfx-kit (CC0, 320 video SFX with use_for/avoid_for/level data; clone it, pick by sounds.json). Used: money-notes (bill counting), celebration-popper/confetti, notification-success-*/failure-*, shimmers. Avoid meme-sound repos (ripped clips = copyright risk).
 - Bill counter machine: Freesound 178097 (CC0) -> sfx-library/real/bill-counter-machine.wav
 - Mulank 5 reel (IMG_2394): mulank5/plan5.json; 2 false-start takes + comment-CTA line cut.
+- Mix fix (owner: SFX sounded low quality): SFX bus ducking gentle (2.5:1), all SFX from sfx-kit (vidIQ pops/whooshes are dull, <2 kHz), loudness = fixed gain to -14 LUFS + 2-stage limiter (no dynamic loudnorm pumping). Big words drawn IN FRONT of Sakshi (dive_front) — owner: words were hidden behind her head.

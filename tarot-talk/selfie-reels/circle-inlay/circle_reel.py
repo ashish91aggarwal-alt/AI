@@ -204,7 +204,7 @@ def dive_layer(s):
             k = min(1, (s - w['t0']) * 5); sc = 1.25 - .25 * (1 - (1 - k) ** 3)
             fnt = F('DMSerifDisplay-Italic.ttf', int(w['size'] * sc))
             im = Image.new('RGBA', (Wd, Ht), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-            d.text((Wd / 2, w['y']), w['word'], font=fnt, fill=(255, 200, 40, int(255 * k)), anchor='mm', stroke_width=3, stroke_fill=(120, 40, 0, 255))
+            d.text((Wd / 2, w['y']), w['word'], font=fnt, fill=(255, 200, 40, int(255 * k)), anchor='mm', stroke_width=8 if P.get('dive_front') else 3, stroke_fill=(60, 20, 0, 255))
             return np.array(im)
     return None
 
@@ -297,10 +297,11 @@ def frame(t):
         k = int(lt / SP / P.get('jump_every', 2.2))
         if k: z += .09 * (k % 2); z += .07 * max(0, 1 - (lt - k * P.get('jump_every', 2.2) * SP) * 8)
         dv = dive_layer(s)
-        if dv is not None:                                # word behind her head
+        if dv is not None and not P.get('dive_front'):                                # word behind her head
             base = over(bg.copy(), dv); a3 = cv2.merge([a, a, a]).astype(np.uint16)
             a3f = a3.astype(np.float32) / 255; comp = (comp * a3f + base * (1 - a3f)).astype(np.uint8)
         img = zoom(comp, z, c, (Wd / 2, 760)); cap_y = P.get('cap_y_full', 1300)
+        if dv is not None and P.get('dive_front'): img = over(img, dv)
     else:
         bgf = inlay(sh, lt)
         bgf = zoom(bgf, 1 + .04 * lt / ln, (Wd / 2, Ht / 2))
@@ -368,8 +369,13 @@ if __name__ == '__main__':
         flt.append(f'[{j}:a]aformat=channel_layouts=stereo,atrim=0:{D2 + 2:.2f},volume={m.get("gain", .2)},afade=t=in:d=0.8,afade=t=out:st={fo:.2f}:d=1.6,aecho=0.8:0.6:70|140:0.25|0.15[mus]')
         flt.append('[voice]asplit=3[voice2][vkey][vkey2];[mus][vkey]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[mduck]')
         mix[0] = '[voice2]'; mix.append('[mduck]')
-        if ns: flt.append('[sbus][vkey2]sidechaincompress=threshold=0.02:ratio=8:attack=5:release=250:makeup=1[sduck]'); mix.append('[sduck]')
-    flt.append(''.join(mix) + f'amix=inputs={len(mix)}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[aout]')
+        if ns: flt.append('[sbus][vkey2]sidechaincompress=threshold=0.06:ratio=2.5:attack=10:release=200:makeup=1[sduck]'); mix.append('[sduck]')
+    flt.append(''.join(mix) + f'amix=inputs={len(mix)}:normalize=0:duration=first[aout]')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', *ins, '-i', 'video_only.mp4', '-filter_complex', ';'.join(flt),
-                    '-map', f'{sum(1 for x in ins if x == "-i")}:v', '-map', '[aout]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', OUT], check=True)
+                    '-map', '[aout]', '-ar', '48000', '-c:a', 'pcm_s24le', 'mix_raw.wav'], check=True)
+    import re
+    meas = subprocess.run(['ffmpeg', '-hide_banner', '-i', 'mix_raw.wav', '-af', 'ebur128=framelog=quiet', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    I = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', meas)[-1]); g = -14.0 - I
+    ln = f"volume={g:.2f}dB,alimiter=limit=0.708:attack=2:release=80:level=false,aresample=192000,alimiter=limit=0.794:attack=1:release=50:level=false,aresample=48000"
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'video_only.mp4', '-i', 'mix_raw.wav', '-af', ln, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-shortest', OUT], check=True)
     print('done', OUT)
