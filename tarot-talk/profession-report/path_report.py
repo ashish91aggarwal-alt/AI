@@ -294,7 +294,7 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
         if r.get("property_months"):
             buy.append([str(y), ", ".join(MON[m - 1] for m in r["property_months"]), S("ENG.year_plan", "Buying months.")])
     band_row = next((x for x in pack["bands"] if x["key"] == LP_ALIAS.get(path, path)), {})
-    name = {"ops": "Operations", "property": "Property", "accounts": "Accounts"}.get(path, path)
+    name = {"ops": "Operations", "property": "Property", "accounts": "Accounts"}.get(path) or LP_PROF[LP_ALIAS.get(path, path)]["name"].split(",")[0]
     goods = sorted([x for x in ad_info if x[5] == "good"], key=lambda x: -avg(work, x[4]))[:3]
     hards = sorted([x for x in ad_info if x[5] == "hard"], key=lambda x: avg(work, x[4]))[:3]
     def per_line(x, care):

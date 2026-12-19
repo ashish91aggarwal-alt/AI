@@ -29,7 +29,7 @@ rule("earn.l10_dispositor", ["jataka_parijata_d_11_10", "jataka_parijata_d_11_35
      "dispositor of a bhava lord badly placed (6/8/12): bhava weak; exalted or own sign: bhava strong",
      "friendly-sign case not used (needs the friendship table per planet, kept for a later pass)")
 rule("earn.l11_dispositor", ["jataka_parijata_d_11_10", "jataka_parijata_d_11_35"], "as earn.l10_dispositor, for the 11th lord")
-rule("earn.hora_bj21", ["brihat_jataka_b_21_6", "brihat_jataka_b_21_8"],
+rule("earn.hora_bj21", ["brihat_jataka_b_21_6", "brihat_jataka_b_21_7", "brihat_jataka_b_21_8"],
      "malefics (Sun, Mars, Saturn) in the Sun's hora of odd signs: wealthy; malefics in the Moon's hora: the reverse")
 
 # ---------------- surplus

@@ -29,6 +29,12 @@ def fit(i):
 WD = None
 
 
+def verdicts(i):
+    rows = CF._lines(CF.planet_fitness(chart(i, seed=1), ON), False)
+    g = CF.top_group(rows, 1)
+    return {"top": {k: 1 / len(g) for k in g}, "verdict": {r["key"]: r["verdict"] for r in rows}}
+
+
 def struct(args):
     i, w = args
     c = ChartFacts(chart(i, seed=1), ON)
@@ -57,5 +63,18 @@ if __name__ == "__main__":
            "wealth": WD,
            "structure": {m: sorted(r[m] for r in SS) for m in CF.STRUCT}, "n": n, "on": ON, "seed": 1, "window_min": CF.TIME_WINDOW,
            "note": "random births 1940-2010 worldwide; see tools/random_charts.py", "planets": planets, "lines": lines}
+    json.dump(out, open(CF.BASELINE, "w"), indent=1)
+    # second pass, with the new baseline in force: how often each line comes first (ties shared), is 'good' or 'avoid'
+    # on random charts. Shown beside a client's result so a line's own base rate is never mistaken for the chart's
+    # message (review 2: the catalogue itself makes some lines top far more often than others).
+    CF._baseline.cache_clear()
+    with Pool(os.cpu_count()) as p:
+        VV = p.map(verdicts, range(n), chunksize=20)
+    rates = {}
+    for key, *_ in CF.WORK:
+        rates[key] = {"top": round(sum(v["top"].get(key, 0) for v in VV) / n, 4),
+                      "good": round(sum(v["verdict"][key] == "good" for v in VV) / n, 4),
+                      "avoid": round(sum(v["verdict"][key] == "avoid" for v in VV) / n, 4)}
+    out["line_rates"] = rates
     json.dump(out, open(CF.BASELINE, "w"), indent=1)
     print("planets", {q: (v["mean"], v["sd"]) for q, v in planets.items()})

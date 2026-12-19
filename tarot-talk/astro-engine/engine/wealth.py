@@ -38,7 +38,7 @@ DIMS = ("earning", "surplus", "protection", "debt_creation", "debt_recovery", "r
 UNKNOWN_DIMS = {"asset_appreciation": "no verse in our corpus speaks of assets rising in value; gains FROM land are read under earning sources",
                 "asset_access": "no verse in our corpus speaks of how easily assets can be sold or drawn on"}
 TIME_WINDOW = 5     # minutes either side, as in the review briefs
-WEALTH_VERSION = "2026-12-19.6"
+WEALTH_VERSION = "2026-12-19.7"
 
 
 def _dist():
@@ -278,13 +278,14 @@ def evidence(c: ChartFacts) -> list:
     # benefics in the Sun's hora -> the opposite. Each placement is classical; weighing them against each other when
     # both kinds are present (by count) is OUR step, so a mixed chart is labelled interpretation.
     MAL, BEN = ("Sun", "Mars", "Saturn"), ("Jupiter", "Venus")
-    up = [q for q in MAL if c.hora(q) == "Sun" and c.sign[q] % 2 == 0]
+    # BJ 21.4 second half (brihat_jataka_b_21_7): benefics in the Moon's hora of even signs -> fortunate (review 2)
+    up = [q for q in MAL if c.hora(q) == "Sun" and c.sign[q] % 2 == 0] + [q for q in BEN if c.hora(q) == "Moon" and c.sign[q] % 2 == 1]
     down = [q for q in MAL if c.hora(q) == "Moon"] + [q for q in BEN if c.hora(q) == "Sun"]
     if len(up) != len(down):
         sg = 1 if len(up) > len(down) else -1
         mixed = bool(up) and bool(down)
         E.append(ev("earn.hora_bj21", "earning", sg, 1, "interpretation" if mixed else "classical", "Brihat Jataka 21.4" if sg > 0 else "Brihat Jataka 21.5",
-                    f"malefics in the Sun's hora of odd signs: {', '.join(up) or 'none'}; malefics in the Moon's hora or benefics in the Sun's hora: {', '.join(down) or 'none'}"
+                    f"malefics in the Sun's hora of odd signs or benefics in the Moon's hora of even signs: {', '.join(up) or 'none'}; malefics in the Moon's hora or benefics in the Sun's hora: {', '.join(down) or 'none'}"
                     + (" (both present: weighed by count, our step)" if mixed else ""), fact="hora:malefics"))
 
     # one planet ruling two money houses: its placement/dignity is read once per house (see module note)
