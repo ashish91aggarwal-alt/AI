@@ -27,7 +27,8 @@ def dev_rows():
             continue
         d, t = r["DATE-UT"].split(" "); y, m, dd = map(int, d.split("-")); hh, mi = map(int, t.split(":")[:2])
         lat, lon = float(r["LAT"]), float(r["LG"])
-        loc_min = (r["DATE"].split(" ")[1] if " " in r["DATE"] else "")
+        lt = r["DATE"].split(" ")[1] if " " in r["DATE"].strip() else ""
+        loc_min = lt.split(":")[1] if lt.count(":") >= 1 else ""     # local clock minute; "" when the file has no local time
         out.append((BirthData(y, m, dd, hh, mi, 0.0, lat, fix(r, lat, lon)), PE.GROUP[r["OCCU"]], y, r["CY"], loc_min))
     return out
 
@@ -72,9 +73,10 @@ if __name__ == "__main__":
         R = [r for r in p.map(score, P, chunksize=50) if "err" not in r]
     res = {"half": "development (sha256(OGID)[0] in 0-7)", "people": len(R), "formula": CF.FORMULA_VERSION}
     # 1. suitability
-    mins = [r["lm"].split(":")[1] if ":" in r["lm"] else None for r in R]
-    res["local_time_on_the_hour"] = round(sum(m == "00" for m in mins) / len(R), 3)
-    res["local_time_on_the_half_hour"] = round(sum(m in ("00", "30") for m in mins) / len(R), 3)
+    mins = [r["lm"] for r in R if r["lm"]]
+    res["people_with_local_clock_time"] = len(mins)
+    res["local_time_on_the_hour"] = round(sum(m == "00" for m in mins) / len(mins), 3)
+    res["local_time_on_the_half_hour"] = round(sum(m in ("00", "30") for m in mins) / len(mins), 3)
     res["expected_if_exact"] = {"hour": round(1 / 60, 3), "half_hour": round(2 / 60, 3)}
     ys = sorted(r["y"] for r in R); res["birth_years"] = [ys[0], ys[len(ys) // 2], ys[-1]]
     res["groups"] = dict(collections.Counter(r["g"] for r in R))
@@ -117,7 +119,7 @@ if __name__ == "__main__":
         power[str(f)] = f"{hits}/100 detected (one-sided p<0.05)"
     res["power_planted_top3"] = power
     # 4. exact-looking times only (local minute not :00 or :30): the +-5 min gated factors mean little for rounded times
-    ex = [i for i, r in enumerate(R) if r["lm"][-2:] not in ("00", "30")]
+    ex = [i for i, r in enumerate(R) if r["lm"] and r["lm"] not in ("00", "30")]
     sub = [R[i] for i in ex]
     o = shuffle_test(sub, [r["g"] for r in sub], random.Random(2), n=300)
     res["engine_on_unrounded_times_dev"] = {"people": len(sub), "mean_rank": round(o[0], 4), "null": round(o[1], 4),

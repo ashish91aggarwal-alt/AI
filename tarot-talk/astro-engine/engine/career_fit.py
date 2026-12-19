@@ -221,16 +221,16 @@ def _raw(b: BirthData, on: str) -> dict:
             f.append((f"d10_house:{h10}", -.1, f"{_o(h10)} house of the career chart (-0.10)", True))
         k = set(sig.get(p, {}).get("strong", []))
         if k & {2, 10, 11, 6, 7}:
-            f.append((f"kp:{sorted(k & {2, 6, 7, 10, 11})}", .2, f"KP: connects to work and income houses {sorted(k & {2, 6, 7, 10, 11})} (+0.20)", True))
+            f.append((f"kp:{sorted(k & {2, 6, 7, 10, 11})}", .2, f"KP: connects to work and income houses {sorted(k & {2, 6, 7, 10, 11})} (+0.20; KP school, no verse in our corpus, convention)", True))
         if p == navl:
             # part 3, review 1: the verse names a KIND of work, so it is no longer a +0.40 lift to every line carrying
             # this planet; it is shown as a combination naming its own domain (profession_combos.LIVELIHOOD), unscored
             # like every other combination. Kept as a 0-weight factor so the birth-time check still gates it.
             f.append((f"livelihood:{ref}", 0.0, f"Brihat Jataka 10.1-3: livelihood planet (navamsa lord of the 10th lord, counted from the {ref}); names a kind of work, not scored", True))
         if p in in10:
-            f.append((f"in_10th_from:{ref}", .2, f"Brihat Jataka 10.1: sits in the 10th from the {ref}, so shapes livelihood (+0.20)", True))
+            f.append((f"in_10th_from:{ref}", .2, f"Hora Sara 22.1: sits in the 10th from the {ref}, so shapes livelihood (+0.20; the size of the lift is our convention)", True))
         if p == amk:
-            f.append(("amatyakaraka", .2, "Jaimini: your career indicator (Amatyakaraka) (+0.20)", True))
+            f.append(("amatyakaraka", .2, "Jaimini: your career indicator (Amatyakaraka) (+0.20; Jaimini school, no verse in our corpus, convention)", True))
         nb = d.get("neecha_bhanga") or []
         out["_planets"][p] = {"factors": f, "house": h, "role": d["role"], "F": F, "contested": contested,
                               "debilitated": d.get("dignity") == "debilitated" and len(nb) < NB_MIN, "nb": len(nb),

@@ -119,6 +119,17 @@ if __name__ == "__main__":
     check("a first choice is named only when it is the same at every time in the window", okstable)
     check("'good at every time' lines are rated good in the displayed reading too", oksub)
 
+    # ---- one birth-time check for both reports (review 2, part 3)
+    import life_path as LP
+    agree = 0
+    for b, _, _ in R[:6]:
+        lp = LP.run(b, {}, start=2027, years=5)
+        rr = CR.robust_recommendation(b, ON, uncertainty_min=15, step=5)
+        lp_first_stable = any(v == lp["robust"]["runs"] for v in lp["robust"]["wins"].values())
+        agree += lp_first_stable == bool(rr["first_choice"])
+    check("the 50-year report's birth-time check and the robust recommendation agree on a stable first choice", agree == 6, f"{agree}/6")
+    g = CR.robust_recommendation(R[0][0], ON, uncertainty_min=7, step=5)["times"]
+    check("the time grid always includes both ends of the window", -7 in g and 7 in g, g)
     # ---- adversarial: the catalogue's make-up must not change any line's own reading
     b = R[0][0]
     pf = CF.planet_fitness(b, ON)

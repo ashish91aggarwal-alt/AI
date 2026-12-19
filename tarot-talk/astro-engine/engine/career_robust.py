@@ -12,7 +12,7 @@ robust_recommendation() re-runs the reading over the stated birth-time uncertain
 It names a first choice ONLY when the first place (ties shared) is the same at every time; otherwise it gives the set
 of lines that are 'good' at every time, unordered, and says the order cannot be decided from this birth time.
 Nothing here adds a rule or a weight: it only re-reads career_fit at nearby times. The window should match how
-precise the client says the time is: an hour-rounded time (46% of the Gauquelin file) needs +-30 min or more.
+precise the client says the time is: an hour-rounded time (most Gauquelin times that carry a local clock time) needs +-30 min or more.
 """
 from __future__ import annotations
 
@@ -23,7 +23,7 @@ TIER = {"good": 0, "okay": 1, "not now": 2, "avoid": 3, "never": 4}
 
 def robust_recommendation(b, on: str, uncertainty_min: int = 15, step: int = 5, debt: bool = False) -> dict:
     import career_fit as CF
-    shifts = sorted({0, *range(-uncertainty_min, uncertainty_min + 1, step)}) if uncertainty_min else [0]
+    shifts = sorted({0, -uncertainty_min, uncertainty_min, *range(-uncertainty_min, uncertainty_min + 1, step)}) if uncertainty_min else [0]
     runs, notes = {}, []
     for m in shifts:
         bb = shift(b, m) if m else b

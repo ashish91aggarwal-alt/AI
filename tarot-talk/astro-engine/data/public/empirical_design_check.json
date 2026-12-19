@@ -2,8 +2,9 @@
  "half": "development (sha256(OGID)[0] in 0-7)",
  "people": 9939,
  "formula": "2026-12-19.10",
- "local_time_on_the_hour": 0.458,
- "local_time_on_the_half_hour": 0.548,
+ "people_with_local_clock_time": 6592,
+ "local_time_on_the_hour": 0.69,
+ "local_time_on_the_half_hour": 0.826,
  "expected_if_exact": {
   "hour": 0.017,
   "half_hour": 0.033
@@ -44,10 +45,10 @@
   "0.05": "100/100 detected (one-sided p<0.05)"
  },
  "engine_on_unrounded_times_dev": {
-  "people": 4491,
-  "mean_rank": 5.2995,
-  "null": 5.3066,
+  "people": 1146,
+  "mean_rank": 5.2845,
+  "null": 5.2978,
   "z": -0.18,
-  "p_one_sided": 0.4651
+  "p_one_sided": 0.4518
  }
 }
