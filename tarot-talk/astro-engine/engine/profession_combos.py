@@ -37,31 +37,38 @@ def __getattr__(name):   # DOMAIN_LINES / GAIN_LINES for older readers, built fr
     raise AttributeError(name)
 
 
-G15_68 = {"Jupiter": ["learning"], "Venus": ["luxury", "arts"], "Saturn": ["agriculture", "manual_work"]}
-G15_71 = {"Sun": ["state_service"], "Moon": ["state_service"], "Mars": ["state_service", "agriculture"], "Mercury": ["learning"],
-          "Jupiter": ["learning"], "Venus": ["luxury"], "Saturn": ["manual_work"]}
-# part 4 review: Saravali 34.61 (Mars) and 34.64 (Venus) both name "travel"; travel is not foreign lands, so neither maps
-# to the foreign domain (before, only Venus did)
-SAR34 = {"Sun": (["saravali_b_34_59"], ["state_service", "metals_weapons"]), "Moon": (["saravali_b_34_60"], ["luxury"]),
-         "Mars": (["saravali_b_34_61"], ["luxury", "metals_weapons"]), "Mercury": (["saravali_b_34_62"], ["writing_speech", "arts"]), "Jupiter": (["saravali_b_34_63"], ["state_service", "learning"]),
-         "Venus": (["saravali_b_34_64"], ["arts", "luxury"]), "Saturn": (["saravali_b_34_65"], ["metals_weapons", "manual_work"])}
+# part 5: every verse kind is mapped to the characteristics and subjects of rules/work_ontology.json, word by word
+# (the part 4 domains mixed industries, goods and activities). A word with no fitting characteristic maps to nothing.
+G15_68 = {"Jupiter": ["subj_scripture_learning", "subj_religious_rites"], "Venus": ["subj_people_households", "visual_art"],
+          "Saturn": ["subj_crops_farming"]}
+G15_71 = {"Sun": ["directed_service", "env_institution"], "Moon": ["directed_service", "env_institution"],
+          "Mars": ["advising_consulting", "subj_crops_farming"], "Mercury": ["learning_agility"],
+          "Jupiter": ["subj_religious_rites"], "Venus": ["subj_people_households", "subj_gems_jewellery", "subj_animals"],
+          "Saturn": []}          # "low occupation": too vague to name a characteristic
+# part 4 review: Saravali 34.61 (Mars) and 34.64 (Venus) both name "travel"; travel is not foreign lands
+SAR34 = {"Sun": (["saravali_b_34_59"], ["public_authority", "physical_danger", "env_outdoor", "subj_dairy_livestock"]),
+         "Moon": (["saravali_b_34_60"], ["subj_people_households", "subj_animals", "selling"]),
+         "Mars": (["saravali_b_34_61"], ["subj_precious_metals", "subj_gems_jewellery", "physical_danger", "subj_travel_movement", "subj_fire_fuel_energy", "subj_weapons_arms"]),
+         "Mercury": (["saravali_b_34_62"], ["written_expression", "visual_art", "literary_composition", "persuasion"]),
+         "Jupiter": (["saravali_b_34_63"], ["organisational_direction", "subj_religious_rites", "subj_precious_metals", "subj_animals"]),
+         "Venus": (["saravali_b_34_64"], ["subj_travel_movement", "subj_gems_jewellery", "subj_precious_metals"]),
+         "Saturn": (["saravali_b_34_65"], ["subj_metals_iron", "subj_animals", "subj_dairy_livestock"])}
 # the domains any gain verse can name (GAIN_LINES = the lines they map to; every other line: texts silent, never 'no')
 GAIN_DOMAINS = {d for v in G15_68.values() for d in v} | {d for v in G15_71.values() for d in v} | {d for _, v in SAR34.values() for d in v}
 STRENGTH_SRC = ["saravali_b_23_86"]
 # Brihat Jataka 10.2-3 / Jataka Parijata 15.44-50: the navamsa lord of the 10th lord (from the stronger of lagna and
-# Moon) names the KIND of livelihood. Added in part 3: before, the engine only raised that planet's fitness, which
-# lifted every line carrying the planet whether or not the verse's kind of work matches it.
-LIVELIHOOD = {
-    "Sun": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_44"], ["medicine", "luxury", "agriculture", "trade"],
-            "perfumes, gold, wool, medicines (BJ); grain, pearls, acting as go-between (JP)"),
-    "Moon": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_45"], ["agriculture", "luxury"], "farming, water products, cattle, clothes"),
-    "Mars": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_46"], ["metals_weapons"], "metals, fire, weapons, daring work"),
-    "Mercury": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_47"], ["writing_speech", "arts", "learning"],
-                "writing, accounts, poetry, crafts (BJ); doctrines, astrology, recitation (JP)"),
-    "Jupiter": (["brihat_jataka_a_10_3", "jataka_parijata_e_15_48"], ["learning", "mines"], "learning, religious acts, mines (BJ); not usury (JP)"),
-    "Venus": (["brihat_jataka_a_10_3", "jataka_parijata_e_15_49"], ["luxury", "trade", "agriculture"], "gems, silver, cattle, luxuries, food"),
-    "Saturn": (["brihat_jataka_a_10_3", "jataka_parijata_e_15_50"], ["manual_work"], "hard labour, carrying loads, woodcraft, carrying out punishments"),
+# Moon) names the KIND of livelihood. Word by word (verse words -> characteristic or subject); rules/work_evidence.json
+# takes its class-1 livelihood entries from here.
+LIVELIHOOD_WORDS = {
+    "Sun": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_44"], {"perfumes": "subj_perfume_cosmetics", "gold, gold work": "subj_precious_metals", "wool": "subj_textiles_clothing", "medicines": "subj_medicines", "grain": "subj_food_grain", "pearls": "subj_gems_jewellery", "water": "subj_water_marine", "acting as go-between": "brokering"}),
+    "Moon": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_45"], {"farming": "subj_crops_farming", "water products, conch, pearls": "subj_water_marine", "cattle": "subj_dairy_livestock", "through women": "subj_people_households", "clothes": "subj_textiles_clothing", "debates": "persuasion"}),
+    "Mars": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_46"], {"metals": "subj_metals_iron", "fire, fire tricks": "subj_fire_fuel_energy", "weapons, war": "subj_weapons_arms", "daring, daring acts": "physical_danger", "others' disputes": "conflict_handling"}),
+    "Mercury": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_47"], {"writing": "written_expression", "accounts": "bookkeeping_accounting", "poetry": "literary_composition", "crafts, arts": "craft_handwork", "traditional doctrines": "textual_interpretation", "astrology": "subj_astrology_divination", "reciting Vedas, japa for others": "recitation_ceremony"}),
+    "Jupiter": (["brihat_jataka_a_10_3", "jataka_parijata_e_15_48"], {"learning, scriptural observances": "subj_scripture_learning", "gods, religious acts": "subj_religious_rites", "mines": "subj_minerals_mining", "teaching": "teaching_instructing"}),
+    "Venus": (["brihat_jataka_a_10_3", "jataka_parijata_e_15_49"], {"gems, rubies": "subj_gems_jewellery", "silver, gold": "subj_precious_metals", "cows and buffaloes, cattle": "subj_dairy_livestock", "elephants, horses": "subj_animals", "cooked rice, salt, curd": "subj_food_grain", "trade in": "selling"}),
+    "Saturn": (["brihat_jataka_a_10_3", "jataka_parijata_e_15_50"], {"hard labour, carrying loads": "physical_exertion", "low or menial work": "directed_service", "woodcraft": "subj_wood_timber", "carrying out punishments": "adjudication_enforcement", "others' quarrels": "conflict_handling"}),
 }
+LIVELIHOOD = {p: (src, sorted(set(w.values())), "; ".join(w)) for p, (src, w) in LIVELIHOOD_WORDS.items()}
 
 
 def livelihood_item(c, planet: str, ref: str) -> dict | None:
@@ -96,11 +103,11 @@ def combinations(c: ChartFacts) -> dict:
                     "lines": sorted({l for d in domains for l in domain_lines(d)}), "strength": st, "weak": weak, "text": text})
 
     # Jataka Parijata 15.57 and 15.59: pairs in the 10th from the Moon
-    PAIRS = {("Mars", "Mercury"): (["science"], "living by science"),
-             ("Jupiter", "Mars"): (["leadership"], "leads common people"),
-             ("Mars", "Venus"): (["trade", "foreign"], "foreign trader"),
-             ("Jupiter", "Mercury"): (["state_service"], "royal favour and fame"),
-             ("Saturn", "Venus"): (["luxury", "medicine", "trade"], "cosmetics, medicine and trade")}
+    PAIRS = {("Mars", "Mercury"): (["research_investigation"], "living by science"),
+             ("Jupiter", "Mars"): (["organisational_direction", "people_supervision"], "leads common people"),
+             ("Mars", "Venus"): (["selling", "env_cross_border"], "foreign trader"),
+             ("Jupiter", "Mercury"): ([], "royal favour and fame (names no kind of work)"),
+             ("Saturn", "Venus"): (["subj_perfume_cosmetics", "materials_processing", "diagnosis_troubleshooting", "subj_medicines", "selling"], "cosmetics, medicine and trade")}
     for (a, b), (doms, txt) in PAIRS.items():
         if a in in_m10 and b in in_m10:
             src = ["jataka_parijata_e_15_59"] if (a, b) == ("Saturn", "Venus") else ["jataka_parijata_e_15_57"]
@@ -113,39 +120,39 @@ def combinations(c: ChartFacts) -> dict:
     # (review finding, 2026-12-19: touch(q, q) used to be trivially true)
     touch = lambda q, p: q != p and (S[q] == S[p] or c.aspects_sign(q, S[p]))
     if strong("Mars") and good("Mars") and good(l4) and touch("Venus", l10) and touch("Moon", l10):
-        add("jp15.66.farming", ["jataka_parijata_e_15_66"], ["Mars", l4, l10, "Venus", "Moon"], ["agriculture"],
+        add("jp15.66.farming", ["jataka_parijata_e_15_66"], ["Mars", l4, l10, "Venus", "Moon"], ["subj_crops_farming", "subj_dairy_livestock"],
             "strong Mars and the 4th lord well placed, the 10th lord touched by Venus and the Moon: farming wealth")
     s10 = c.sign_of_house(10)
     if c.house["Mercury"] == 10 or c.aspects_sign("Mercury", s10) or (l10 != "Mercury" and S["Mercury"] == S[l10]):
-        add("jp15.66.trade", ["jataka_parijata_e_15_66"], ["Mercury"], ["trade"], "Mercury linked to the 10th: trade")
+        add("jp15.66.trade", ["jataka_parijata_e_15_66"], ["Mercury"], ["selling"], "Mercury linked to the 10th: trade")
     # Brihat Jataka 14.2, 14.5: Moon's and Venus-Saturn conjunctions
-    for q, doms, txt in (("Mars", ["trade", "arts"], "trades in art goods and vessels"),
-                         ("Mercury", ["writing_speech"], "sweet speech, interpreter"),
-                         ("Venus", ["luxury"], "cloth work")):
+    for q, doms, txt in (("Mars", ["selling"], "trades in art goods and vessels"),
+                         ("Mercury", ["oral_expression", "languages_translation"], "sweet speech, interpreter"),
+                         ("Venus", ["subj_textiles_clothing", "craft_handwork"], "cloth work")):
         if S["Moon"] == S[q]:
             add(f"bj14.moon_{q.lower()}", ["brihat_jataka_a_14_2"], ["Moon", q], doms, f"Moon with {q}: {txt}")
     if S["Venus"] == S["Saturn"]:
-        add("bj14.venus_saturn", ["brihat_jataka_a_14_6"], ["Venus", "Saturn"], ["arts", "writing_speech"], "Venus with Saturn: writing and painting")
+        add("bj14.venus_saturn", ["brihat_jataka_a_14_6"], ["Venus", "Saturn"], ["written_expression", "visual_art"], "Venus with Saturn: writing and painting")
     # Brihat Jataka 19.1-2, Jataka Parijata 8.50: Moon in Gemini or Libra by aspecting planet
     asp_moon = [q for q in ("Mars", "Mercury", "Jupiter", "Venus", "Saturn") if c.aspects_sign(q, S["Moon"])]
     if S["Moon"] == 2:      # Gemini
-        for q, doms, txt in (("Mars", ["metals_weapons", "trade"], "trades in iron tools"), ("Mercury", ["state_service"], "a ruler"),
-                             ("Jupiter", ["learning"], "learned"), ("Saturn", ["manual_work", "luxury"], "a weaver")):
+        for q, doms, txt in (("Mars", ["selling", "subj_metals_iron"], "trades in iron tools"), ("Mercury", ["public_authority"], "a ruler"),
+                             ("Jupiter", ["learning_agility"], "learned"), ("Saturn", ["craft_handwork", "subj_textiles_clothing"], "a weaver")):
             if q in asp_moon:
                 add(f"bj19.gemini_{q.lower()}", ["brihat_jataka_b_19_3"], ["Moon", q], doms, f"Moon in Gemini aspected by {q}: {txt}")
     if S["Moon"] == 6:      # Libra
-        for q, doms, txt in (("Mercury", ["state_service"], "a ruler"), ("Jupiter", ["luxury"], "a goldsmith"), ("Venus", ["trade"], "a trader")):
+        for q, doms, txt in (("Mercury", ["public_authority"], "a ruler"), ("Jupiter", ["craft_handwork", "subj_precious_metals"], "a goldsmith"), ("Venus", ["selling"], "a trader")):
             if q in asp_moon:
                 add(f"bj19.libra_{q.lower()}", ["brihat_jataka_b_19_7", "jataka_parijata_c_8_131"], ["Moon", q], doms, f"Moon in Libra aspected by {q}: {txt}")
     # Brihat Jataka 23.6: Saturn in a kendra aspecting the sign of Mercury's drekkana: artist or sculptor
     if c.house["Saturn"] in KENDRA and c.aspects_sign("Saturn", _drekkana_sign(c, "Mercury")):
-        add("bj23.6.artist", ["brihat_jataka_b_23_13"], ["Saturn", "Mercury"], ["arts"], "Saturn in a kendra aspects the sign of Mercury's drekkana: artist or sculptor")
+        add("bj23.6.artist", ["brihat_jataka_b_23_13"], ["Saturn", "Mercury"], ["visual_art"], "Saturn in a kendra aspects the sign of Mercury's drekkana: artist or sculptor")
     # Hora Sara 24.30: lagna in Mercury's drekkana aspected by the Moon from a kendra: artisan (uses the lagna's drekkana)
     if hasattr(c, "lagna_lon"):
         d = int((c.lagna_lon % 30) // 10)
         dsign = (c.asc + 4 * d) % 12
         if c.SIGN_LORD[dsign] == "Mercury" and c.house["Moon"] in KENDRA and c.aspects_sign("Moon", c.asc):
-            add("hs24.30.artisan", ["hora_sara_b_24_30"], ["Moon", "Mercury"], ["manual_work", "arts"], "lagna in Mercury's drekkana aspected by the Moon from a kendra: artisan")
+            add("hs24.30.artisan", ["hora_sara_b_24_30"], ["Moon", "Mercury"], ["craft_handwork"], "lagna in Mercury's drekkana aspected by the Moon from a kendra: artisan")
 
     # ---------------- sources of gain (read by profession_money.py)
     occ11 = c.occupants(11)

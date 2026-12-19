@@ -66,13 +66,14 @@ def _catalogue():
     W, M = [], {}
     for k, o in ontology()["occupations"].items():
         sig = {}
-        for t in o["traits"]:
+        read = [t for t in o["traits"] if significators(t)]      # part 5: characteristics with no planet add nothing
+        for t in read:
             ps = significators(t)
             for p in ps:
-                sig[p] = sig.get(p, 0.0) + 1 / len(ps) / len(o["traits"])
+                sig[p] = sig.get(p, 0.0) + 1 / len(ps) / len(read)
         W.append((k, o["en"], o["hi"], {p: round(x, 3) for p, x in sorted(sig.items(), key=lambda kv: -kv[1])}, o["goods"], o["never"]))
         M[k] = {"function": o["function"], "industry": o["industry"], "environment": o["environment"], "traits": o["traits"],
-                "basis": "modern mapping onto traits"}
+                "basis": "occupational description (astrology-free) -> characteristics"}
     return W, M
 
 
@@ -329,7 +330,7 @@ def _lines(b, on, debt, window=TIME_WINDOW, cfg=None, catalogue=None, read=None)
         if verdict == "never":
             reasons.append("never advised (house rule, not astrology: no speculation or lending advice)")
         elif verdict == "not assessable":
-            reasons.append("no trait of this work has a significator under this configuration")
+            reasons.append(oc.get("why", "none of its core characteristics can be read from the chart"))
         else:
             for t in o["traits"]:
                 x = T[t]
@@ -343,7 +344,7 @@ def _lines(b, on, debt, window=TIME_WINDOW, cfg=None, catalogue=None, read=None)
         if any(T[t].get("all_through_failed") for t in o["traits"] if T[t]["z"] is not None):
             reasons.append("every planet behind " + ", ".join(t for t in o["traits"] if T[t].get("all_through_failed")) + " works against you for work (capped)")
         if oc.get("traits_not_assessable"):
-            reasons.append("read without " + ", ".join(oc["traits_not_assessable"]) + " (no significator under this configuration)")
+            reasons.append("read without " + ", ".join(oc["traits_not_assessable"]) + " (the corpus names no planet for these, or only modern convention does and it is off)")
         if oc.get("capped_by"):
             reasons.append("not rated above okay: part of this work runs through " + ", ".join(oc["capped_by"]) + ", which works against you for work")
         border = verdict in ("good", "okay", "avoid") and z is not None and (abs(z - .5) < .15 or abs(z + .5) < .15)
@@ -356,7 +357,9 @@ def _lines(b, on, debt, window=TIME_WINDOW, cfg=None, catalogue=None, read=None)
                      "same_planets_as": [k for k, x in cat.items() if k != key and sorted(x["traits"]) == sorted(o["traits"])],
                      "base_rate": {**((WP.base_rates(cfg).get(key) or {}) if catalogue is None else {}),
                                    "note": "measured on the 1,500 random charts of rules/work_profile_table.json; this occupation's own rate"},
-                     "function": o["function"], "industry": o["industry"], "environment": o["environment"], "basis": "modern mapping onto traits"})
+                     "function": o["function"], "industry": o["industry"], "environment": o["environment"],
+                     "isco08": o.get("isco08"), "core": o.get("core"), "core_not_assessable": oc.get("core_not_assessable", []),
+                     "basis": "occupational description (astrology-free) -> characteristics; characteristics -> planets per rules/work_evidence.json"})
     order = {"good": 0, "okay": 1, "not now": 2, "avoid": 3, "not assessable": 4, "never": 5}
     # No ranking ACROSS occupations is claimed: rows are listed by verdict, then placed score, then key; two rows with
     # the same verdict and score are tied. Pairwise order never depends on which other occupations exist.

@@ -35,9 +35,9 @@ import numpy as np
 
 import career_fit as CF
 from evidence import shift, ChartFacts
-from work_ontology import ontology, significators, PLANETS, canonical
+from work_ontology import ontology, significators, PLANETS, canonical, core, verses as _verses, evidence_class
 
-VERSION = "2026-12-19.p4.2"
+VERSION = "2026-12-19.p5.1"
 TABLE = os.path.join(os.path.dirname(__file__), "..", "rules", "work_profile_table.json")
 FAM = ("lord_work", "lord_func", "house", "capacity", "d10", "kp", "in10", "amk")
 DEBIL = len(FAM)                       # column holding the uncancelled-debilitation flag
@@ -46,9 +46,11 @@ LAYERS = {
     "kp": "KP links to the work and income houses (KP school; convention)",
     "amk": "Jaimini Amatyakaraka (no verse in our corpus; convention)",
     "in10": "planet in the 10th from the stronger of lagna, Moon and Sun (Hora Sara 22.1; the +0.20 size is convention)",
-    "modern_significators": "significators for traits no verse in our corpus covers (science, technology, leadership, ...; convention)",
+    "modern_significators": "class-3 significators: modern convention for characteristics no verse in our corpus covers (research, software, supervision, ...)",
 }
 DEFAULT_LAYERS = frozenset({"in10", "modern_significators"})   # verse-backed or needed to read modern work at all
+# house rule (not astrology): no speculation advice. The characteristic is still read, but never shown as supported.
+POLICY_TRAITS = frozenset({"speculation"})
 GOOD, AVOID = .5, -.5                  # placed score cut points: about the top and bottom 31% of random charts
 
 
@@ -234,8 +236,12 @@ def read(A, info, cfg: Config = DEFAULT, catalogue: dict | None = None) -> dict:
         sig = significators(t, "modern_significators" in cfg.layers)
         dist = _trait_dist(cfg, t)
         if dist is None:
-            traits[t] = {"label": td["label"], "verdict": "not assessable", "z": None, "significators": {},
-                         "why": "no significator under this configuration (only modern convention names one)"}
+            cls = evidence_class(t)
+            traits[t] = {"label": td["label"], "axis": td["axis"], "verdict": "not assessable", "z": None, "significators": {},
+                         "evidence_class": cls,
+                         "why": ("no planet is named for it in our corpus and no convention we hold (class 4: unknown)" if cls == 4 else
+                                 "only modern convention names a planet for it, and that layer is off" if cls == 3 else
+                                 "only verses with conditions speak of it; see verses_fired")}
             continue
         raw = float(_trait_raw(Zp, t, cfg))
         z = float(_place(raw, dist[0], dist[1]))
@@ -244,22 +250,31 @@ def read(A, info, cfg: Config = DEFAULT, catalogue: dict | None = None) -> dict:
         against = sorted(p for p in sig if planets[p]["failed"])
         v = _verdict(z, cfg)
         # consistency (owner's rule): work through a planet that works against the person is never called good
-        traits[t] = {"label": td["label"], "z": round(z, 3), "verdict": "okay" if v == "good" and against else v,
+        traits[t] = {"label": td["label"], "z": round(z, 3),
+                     "verdict": "never" if t in POLICY_TRAITS else "okay" if v == "good" and against else v,
+                     "chart_verdict": "okay" if v == "good" and against else v,
                      "capped_by": against if v == "good" and against else [], "through_failed": against,
                      "all_through_failed": bool(sig) and len(against) == len(sig),
                      "significators": {p: {"src": s, "planet": planets[p]["verdict"]} for p, s in sig.items()},
                      "split": bool(strong and weak), "strong_through": strong, "weak_through": weak,
-                     "_z": z,
-                     # review 1: the verses name these KINDS of work under conditions (the livelihood planet, a planet linked
-                     # to the 11th, gains) that are not applied here; the planet-kind link is taken from them as a signification
-                     "layer": ("interpretation: kinds named in verses, the verses' conditions not applied"
+                     "_z": z, "axis": td["axis"], "evidence_class": evidence_class(t),
+                     # part 5: class-2 signification lists (Phaladeepika 2 etc.) read as significators is our generalisation;
+                     # class-1 verses with conditions are tested separately (verses_fired, assess) and never scored
+                     "layer": ("classical interpretation: planet signification lists, no condition; reading them for work is ours"
                                if any(s != "modern convention" for v in sig.values() for s in v) else "convention (modern significators)")}
     occ = {}
     for k, o in (ontology()["occupations"] if catalogue is None else catalogue).items():
         usable = [t for t in o["traits"] if traits[t]["z"] is not None]
         dist = _occ_dist(cfg, tuple(o["traits"]))
-        if not usable or dist is None:
-            occ[k] = {"verdict": "not assessable", "z": None, "traits": o["traits"]}
+        cr = core(o)
+        core_usable = [t for t in cr if t in usable]
+        # part 5: an occupation is read only through at least one of its OWN functions; what it handles (subjects) and
+        # where it happens (environments) are shared across a field, so on their own they cannot tell a surgeon from a
+        # hospital manager and are not enough
+        if not usable or dist is None or not core_usable:
+            occ[k] = {"verdict": "not assessable", "z": None, "traits": o["traits"],
+                      "why": "none of its core characteristics can be read from the chart" if usable else "nothing in it can be read",
+                      "traits_not_assessable": [t for t in o["traits"] if t not in usable]}
             continue
         raw = float(_agg([traits[t]["_z"] for t in usable], cfg.occ_agg))
         z = float(_place(raw, dist[0], dist[1]))
@@ -271,6 +286,8 @@ def read(A, info, cfg: Config = DEFAULT, catalogue: dict | None = None) -> dict:
                   "traits": o["traits"], "split_traits": [t for t in usable if traits[t]["split"]],
                   "traits_not_assessable": [t for t in o["traits"] if t not in usable],
                   "convention_only_traits": [t for t in usable if traits[t]["layer"].startswith("convention")],
+                  "core_assessed": core_usable, "core_not_assessable": [t for t in cr if t not in usable],
+                  "assessed_share": round(len(usable) / len(o["traits"]), 3),
                   "capped_by": against if _verdict(z, cfg) == "good" and against else []}
     for x in traits.values():
         x.pop("_z", None)
@@ -297,7 +314,7 @@ def base_rates(cfg: Config = DEFAULT) -> dict:
     for k, o in ontology()["occupations"].items():
         us = [t for t in o["traits"] if t in tz]
         dist = _occ_dist(cfg, tuple(o["traits"]))
-        if not us or dist is None:
+        if not us or dist is None or not any(t in tz for t in core(o)):
             out[k] = {"good": None, "avoid": None}
             continue
         z = _place(_agg([tz[t] for t in us], cfg.occ_agg), dist[0], dist[1])
@@ -353,6 +370,16 @@ def assess(b, on: str, cfg: Config = DEFAULT, catalogue: dict | None = None, win
         x["why"] = [t for fam, ts in info[p]["why"].items() if fam in (None, "lordship", "house", "capacity", "livelihood")
                     or fam in cfg.layers for t in ts]
         x["not_used_layers"] = sorted({fam for fam in info[p]["why"] if fam in LAYERS and fam not in cfg.layers})
+    r["verses"] = verses_on_chart(b, on, info, window)
+    for t, vs in r["verses"].items():
+        if t in r["traits"]:
+            x = r["traits"][t]
+            x["verses_fired"] = vs
+            pos = [v for v in vs if v["polarity"] == "+" and v["time_stable"]]
+            neg = [v for v in vs if v["polarity"] == "-" and v["time_stable"]]
+            # shown, never scored: a verse that names the characteristic on this chart against a weak reading (or the
+            # reverse) is a disagreement the reader should see
+            x["verse_disagrees"] = bool((pos and x["verdict"] == "avoid") or (neg and x["verdict"] == "good"))
     r["characteristics"] = characteristics(r)
     r["notes"] = notes
     r["layers_on"] = sorted(cfg.layers)
@@ -362,19 +389,47 @@ def assess(b, on: str, cfg: Config = DEFAULT, catalogue: dict | None = None, win
 
 
 def characteristics(r: dict) -> dict:
-    """The person's work profile in words, before any occupation name: strengths, limitations, conflicting
-    tendencies, and the environments and responsibilities of the supported traits (glosses are ours)."""
-    T, O = r["traits"], ontology()["traits"]
-    good = [t for t, x in T.items() if x["verdict"] == "good"]
-    weak = [t for t, x in T.items() if x["verdict"] == "avoid"]
-    return {"supported": good, "limited": weak,
+    """The person's work profile in words, before any occupation name: supported and limited characteristics grouped by
+    axis, conflicting tendencies, the verses whose conditions this chart meets, and what cannot be read."""
+    T = r["traits"]
+    by_axis = lambda v: {a: sorted(t for t, x in T.items() if x.get("axis") == a and x["verdict"] == v)
+                         for a in dict.fromkeys(x.get("axis") for x in T.values()) if a}
+    sup, lim = by_axis("good"), by_axis("avoid")
+    return {"supported": [t for t, x in T.items() if x["verdict"] == "good"],
+            "limited": [t for t, x in T.items() if x["verdict"] == "avoid"],
+            "supported_by_axis": {a: v for a, v in sup.items() if v}, "limited_by_axis": {a: v for a, v in lim.items() if v},
             "strengths": [p for p, x in r["planets"].items() if x["verdict"] == "strong"],
             "limitations": [p for p, x in r["planets"].items() if x["verdict"] == "weak"],
             "conflicting": [{"trait": t, "strong_through": T[t]["strong_through"], "weak_through": T[t]["weak_through"]}
                             for t in T if T[t].get("split")],
-            "environments": sorted({e for t in good for e in O[t]["environment"]}),
-            "responsibilities": sorted({e for t in good for e in O[t]["responsibilities"]}),
+            "environments": sorted(t for t in sup.get("environment", [])),
+            "named_by_verses": sorted(t for t, vs in r.get("verses", {}).items() if any(v["polarity"] == "+" and v["time_stable"] for v in vs)),
+            "verse_disagreements": sorted(t for t, x in T.items() if x.get("verse_disagrees")),
             "not_assessable": [t for t, x in T.items() if x["verdict"] == "not assessable"]}
+
+
+def verses_on_chart(b, on: str, info: dict, window: int = CF.TIME_WINDOW) -> dict:
+    """Class-1 verses (work_evidence.json) whose conditions this chart meets. A verse is 'time_stable' when its
+    condition holds at the given time and at -window and +window minutes. Never scored (the texts give no weights)."""
+    from work_verses import fires
+    cs = [ChartFacts(b, on)] + ([ChartFacts(shift(b, m), on) for m in (-window, window)] if window else [])
+    out = {}
+    for t in ontology()["traits"]:
+        for v in _verses(t):
+            a = v["atoms"]
+            if a is None:
+                continue
+            if a and a[0] == "livelihood_planet":
+                hold = [bool(info[a[1]]["livelihood"])]          # families() keeps it only if time-stable
+                stable = hold[0]
+            else:
+                hold = [fires(c, a) for c in cs]
+                stable = all(hold)
+            if hold[0] or stable:
+                out.setdefault(t, []).append({"src": v["src"], "condition": v["condition"], "polarity": v["polarity"],
+                                              "relation": v["relation"], "words": v["words"], "time_stable": stable,
+                                              "layer": "class 1: direct classical rule, condition met on this chart"})
+    return out
 
 
 # ------------------------------------------------------------------ robustness
@@ -446,12 +501,15 @@ def _robust(b, on, uncertainty_min, step, catalogue, variants):
             ls = {L for e in les.values() for L, x in e.items() if k in x[kind]}
             if kind == "traits" and base0["traits"][k]["layer"].startswith("convention"):
                 ls.add("modern_significators")
-            if kind == "occupations" and (base0["occupations"][k].get("convention_only_traits") or base0["occupations"][k].get("traits_not_assessable")):
+            if kind == "occupations" and base0["occupations"][k].get("convention_only_traits"):
                 ls.add("modern_significators")
             if ls:
                 dep[k] = sorted(ls)
     rec["depends_on_layer"] = dep
     rec["occupations_supported_without_layer_dependence"] = [k for k in rec["occupations_supported"] if k not in dep]
+    # part 5: an occupation read through only part of what it needs says so (not a layer: the corpus is silent there)
+    rec["partly_unassessable"] = {k: base0["occupations"][k]["traits_not_assessable"] for k in rec["occupations_supported"]
+                                  if base0["occupations"][k].get("traits_not_assessable")}
     if not rec["traits_supported"] and not rec["occupations_supported"]:
         say = ("nothing about the kind of work holds across the birth-time window and the alternative readings: "
                "the chart cannot be relied on for a career choice")

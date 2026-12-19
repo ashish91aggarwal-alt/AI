@@ -52,7 +52,8 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
               "money_rank": None, "money": money[k],
               "tied_with": lp["life"][k].get("tied_with", []),
               # share of random charts where this line is 'good' (about the same for every line, by construction)
-              "base_good_pct": round(100 * ((cfrows.get(k) or {}).get("base_rate") or {}).get("good", 0), 1),
+              # None when the line cannot be read at all (part 5: none of its core characteristics has a planet)
+              "base_good_pct": (lambda g: None if g is None else round(100 * g, 1))(((cfrows.get(k) or {}).get("base_rate") or {}).get("good")),
               "held_pct": round(100 * lp["robust"]["held"].get(k, 0))} for k in order]
     domains = ("career", "money", "property", "family")
     cov = {d: coverage(b, d, start, start + years - 1) for d in domains}
@@ -97,6 +98,6 @@ if __name__ == "__main__":
     json.dump(out, open(x.out, "w"), indent=1, default=str)
     print("pack:", x.out)
     for r in out["bands"]:   # every occupation, by verdict then name (no top-N cut)
-        print(f"  {r['name']}{' (tied with ' + ', '.join(r['tied_with']) + ')' if r['tied_with'] else ''}: {r['verdict']}, {r['stability']} (same verdict in {r['held_pct']}% of times x readings); good on {r['base_good_pct']}% of random charts")
+        print(f"  {r['name']}{' (tied with ' + ', '.join(r['tied_with']) + ')' if r['tied_with'] else ''}: {r['verdict']}, {r['stability']} (same verdict in {r['held_pct']}% of times x readings); " + (f"good on {r['base_good_pct']}% of random charts" if r['base_good_pct'] is not None else "the corpus cannot read this line"))
     print("robust:", out["robust"]["say"])
     print("coverage items:", len(out["coverage"]), "| gates met:", out["gates"]["met"], "of", out["gates"]["of"])

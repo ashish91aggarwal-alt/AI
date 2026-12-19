@@ -30,7 +30,7 @@ CORPUS = {r["id"] for r in corpus_loader.load_all()}
 check("every occupation names known traits and known ways (validated on load)", True)
 srcs = {s for t in O["traits"] for v in WO.significators(t, False).values() for s in v}
 check("every classical significator cites a corpus id that exists", srcs <= CORPUS, srcs - CORPUS)
-check("every dimension vocabulary is non-empty", all(O["dimensions"][k] for k in O["dimensions"]))
+check("every axis has at least one characteristic", set(O["axes"]) == {x["axis"] for x in O["characteristics"].values()})
 check("every occupation has function, industry, environment, ways, goods and capital flags",
       all({"function", "industry", "environment", "ways", "goods", "capital_heavy"} <= set(o) for o in CAT.values()))
 bad = {"traits": ["nope"], "ways": ["salaried"]}
@@ -40,20 +40,24 @@ except ValueError:
     caught = True
 check("an occupation with an unknown trait is refused", caught)
 
-# ---- 2. independent rule verification: significators typed by hand from the verses (BJ 10.2-3, JP 15.44-50)
-# Exact sets, typed by hand from the verse tables (BJ 10.2-3 / JP 15.44-50 kinds, JP 15.68 / 15.71 gains, Saravali 34.59-65
-# gains); an extra or a missing planet fails (review 1: the old check was a subset test)
-HAND = {"agriculture": {"Sun", "Moon", "Venus", "Mars", "Saturn"}, "metals_weapons": {"Mars", "Sun", "Saturn"}, "manual_work": {"Saturn"},
-        "learning": {"Mercury", "Jupiter"}, "mines": {"Jupiter"}, "writing_speech": {"Mercury"}, "medicine": {"Sun"},
-        "trade": {"Sun", "Venus"}, "luxury": {"Sun", "Moon", "Mars", "Venus"}, "arts": {"Mercury", "Venus"},
-        "state_service": {"Sun", "Moon", "Mars", "Jupiter"}}
+# ---- 2. independent rule verification (part 5): class-2 significators typed by hand from the verse texts
+# (Phaladeepika 2.1-7, BJ 2.1, JP 2.2, Hora Sara 2.20-23, Phaladeepika 2.16, Uttara Kalamrita 5.22-32, Brihat Samhita 16)
+HAND = {"public_authority": {"Sun", "Moon", "Mars", "Jupiter", "Rahu"},       # PD 2.1, BJ 2.1, JP 2.2, UK 5.22/25/27/30, BS 16.2/6/9
+        "command_forces": {"Mars", "Moon"},                                      # PD 2.3, BJ 2.1, UK 5.25; BS 16.4 Moon 'generals'
+        "directed_service": {"Saturn"},                                         # PD 2.7, BJ 2.1, JP 2.2, UK 5.29
+        "teaching_instructing": {"Jupiter"},                                    # PD 2.5, UK 5.27
+        "selling": {"Mercury", "Venus"},                                        # UK 5.26 commerce, UK 5.28 trade in beauty goods, BS 16.10
+        "quantitative_reasoning": {"Mercury"},                                  # UK 5.26, BS 16.8
+        "speculation": {"Rahu"},                                                # UK 5.30 gambling
+        "subj_wood_timber": {"Saturn"},                                         # UK 5.29
+        "subj_land_property": {"Mars"},                                         # PD 2.3, JP 2.36, UK 5.25
+        "performance": {"Mercury", "Venus"}}                                    # PD 2.6, UK 5.28, BS 16.8
 got = {t: set(WO.significators(t, False)) for t in HAND}
-check("classical significators equal a hand-typed copy of the verse tables, exactly", got == HAND, {t: (HAND[t], got[t]) for t in HAND if HAND[t] != got[t]})
-check("Saravali 34.61 and 34.64 'travel' is not read as foreign lands (no classical significator for foreign)", not WO.significators("foreign", False))
-check("nodes have no classical significance for any trait (no verse names them)",
-      not any(p in ("Rahu", "Ketu") for t in O["traits"] for p in WO.significators(t, False)))
-check("with modern significators off, the interpretation-only traits are not assessable",
-      all(not WO.significators(t, False) for t in ("science", "technology", "leadership", "organising", "care", "land_property")))
+check("classical significators equal a hand-typed copy of the signification lists, exactly", got == HAND, {t: (HAND[t], got[t]) for t in HAND if HAND[t] != got[t]})
+check("nothing reads 'travel' (Saravali 34) as foreign lands: env_cross_border rests on 'foreign travel' / 'foreign lands' words only",
+      all("foreign" in x["words"] or "distant" in x["words"] for x in WO.evidence()["evidence"]["env_cross_border"]["class2"]))
+check("with modern significators off, the modern-only characteristics are not assessable",
+      all(not WO.significators(t, False) for t in ("research_investigation", "software_development", "people_supervision", "scheduling_coordination", "caring_assisting")))
 
 # ---- 3. catalogue independence on unseen charts and alternative catalogues
 rng = random.Random(4)
@@ -75,10 +79,10 @@ for i in range(12):
 check(f"planets, traits and every shared occupation are identical under {n_alt} alternative catalogues (12 unseen charts)", ok_all)
 b = chart(3, seed=99)
 A, info, _ = WP.families(b, ON)
-r1 = WP.read(A, info, catalogue={"x": {"traits": ["trade"], "ways": ["salaried"]}})
-r2 = WP.read(A, info, catalogue={"x": {"traits": ["trade"], "ways": ["salaried"]}, **{f"y{i}": {"traits": ["trade"], "ways": ["salaried"]} for i in range(30)}})
+r1 = WP.read(A, info, catalogue={"x": {"traits": ["selling"], "ways": ["salaried"]}})
+r2 = WP.read(A, info, catalogue={"x": {"traits": ["selling"], "ways": ["salaried"]}, **{f"y{i}": {"traits": ["selling"], "ways": ["salaried"]} for i in range(30)}})
 check("thirty copies of one occupation do not change it (no crowding)", r1["occupations"]["x"] == r2["occupations"]["x"])
-new = WP.read(A, info, catalogue={"drone_pilot": {"traits": ["technology", "metals_weapons"], "ways": ["salaried", "fee_practice"]}})
+new = WP.read(A, info, catalogue={"drone_pilot": {"core": ["vehicle_operation", "computer_use"], "traits": ["vehicle_operation", "computer_use", "subj_vehicles"], "ways": ["salaried", "fee_practice"]}})
 check("a brand-new occupation is assessed without rebuilding any baseline", new["occupations"]["drone_pilot"]["verdict"] in ("good", "okay", "avoid"))
 
 # ---- 4. switchable layers
@@ -174,7 +178,7 @@ except ValueError:
 check("a catalogue naming an unknown trait is refused with a clear error", ok_cat)
 Rm = WP.robust(b, ON, 15)
 conv = [k for k in Rm["recommendation"]["occupations_supported"]
-        if any(not WO.significators(t, False) for t in CAT[k]["traits"])]
+        if any(WO.significators(t, True) and not WO.significators(t, False) for t in CAT[k]["traits"])]
 check("every stated occupation read partly through modern significators is flagged with that layer",
       all("modern_significators" in Rm["recommendation"]["depends_on_layer"].get(k, []) for k in conv), conv)
 import life_path as LP  # noqa: E402
