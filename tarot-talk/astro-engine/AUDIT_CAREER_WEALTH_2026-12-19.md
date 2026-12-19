@@ -16,7 +16,7 @@ traditional reading for reflection, never as a forecast or a ranking of someone'
 | P1 | Planets that are functional malefics for the lagna were rated top for work | 85% of 300 random charts had a BPHS-34 malefic with work fitness >= 1.0; on average 2.3 lines per chart were "good" while led by a functional malefic (e.g. Venus, malefic for the sample lagna, at +1.49) | Lordship was read only as "what the owned houses mean for work"; BPHS 34 functional nature was never used, so the two classical readings disagreed silently |
 | P2 | Dignity counted twice | exalted/own +0.3-0.4 added on top of Shadbala | Shadbala already contains uchcha and saptavargaja bala |
 | P3 | Combustion counted twice (life_path) | -0.15 on top of the strength cut | `analysis` already multiplies S by 0.6 for combustion |
-| P4 | Built-in preference for some planets and lines | mean work fitness Mars 1.14, Saturn 1.12 vs Rahu 0.62, Ketu 0.63, Moon 0.77; one-planet "luxury goods" topped 23% of charts; 7 of 25 lines (all node-led tech/travel lines) never topped | Asymmetric placement bonuses (malefics +0.4 in 3/6/11, others +0.3), nodes at half lordship, hand-tuned shares (one line 100% Venus) and absolute thresholds (1.2 / 0.5) |
+| P4 | Built-in preference for some planets and lines | mean work fitness Mars 1.14, Saturn 1.12 vs Rahu 0.62, Ketu 0.63, Moon 0.77; one-planet "luxury goods" topped 23% of charts; 10 of 25 lines (including the node-led tech/travel lines) never topped | Asymmetric placement bonuses (malefics +0.4 in 3/6/11, others +0.3), nodes at half lordship, hand-tuned shares (one line 100% Venus) and absolute thresholds (1.2 / 0.5) |
 | P5 | Catalogue tailored and narrow | 25 lines, mostly apparel, GST/accounts, property, AI services, astrology-tech; no medicine, law, defence, sports, arts, media, science, religion, banking, management | Built from one client's history; per-line planet shares tuned by hand |
 | P6 | "Uncancelled debilitation" gate almost never fired | 224 of 235 debilitated planets (95%) had at least one neecha-bhanga condition | One condition (e.g. sign lord in a kendra from lagna OR Moon) was treated as full cancellation |
 | P7 | Birth-time-sensitive factors decided verdicts | D10 houses (the D10 lagna changes sign about every 12 minutes) and KP cusp links were scored; top choice changed at +-5 min in 27% of charts | No stability check |
@@ -104,15 +104,18 @@ kinds of work are a shortlist (P3, P11).
 
 ## 3. Before and after (300 random charts from `tools/audit_metrics.py`, births from random.Random(0..299); rerun after round 3)
 
+"Before" is the pre-audit engine with only the life_path pre-1960 crash patched. Rows from other sources: planet
+fitness spread and flat chart from `tests/test_career_wealth.py`; life_path from a 16/48-chart run of `life_path.run`.
+
 | Measure | Before | After |
 |---|---|---|
 | Charts with a BPHS-34 malefic at work fitness >= 1.0 | 85% | 10.3% |
 | "Good" lines per chart led by a functional malefic | 2.34 | 0.38 |
-| Spread of top line (entropy / max, in nats) | 2.24 / 3.22 (7 of 25 lines never top) | 3.25 / 3.71 (30 of 41 lines topped at least once in 300 charts) |
+| Spread of top line (entropy / max, in nats) | 2.24 / 3.22 (15 of 25 lines topped at least once) | 3.25 / 3.71 (30 of 41 lines topped at least once in 300 charts) |
 | Mean planet fitness, max - min | 0.52 (Mars 1.14 vs Rahu 0.62) | z: all within +-0.25 of 0 |
 | Flat chart (all planets equal): lines tied | yes | yes (within 0.05) |
 | Top line unchanged at +-5 min / +-15 min | 73% / 57% | 68% / 47% |
-| Top-3 set unchanged at +-5 min / +-15 min | see note | 48% / 32% |
+| Top-3 set unchanged at +-5 min / +-15 min | 57% / 35% | 48% / 32% (worse: more lines now compete closely, so the top 3 reshuffle more) |
 | Verdict mix (good / okay / avoid / never) | 22 / 56 / 14 / 8 % | 23 / 38 / 34 / 5 % |
 | Earning stronger than keeping / the reverse / same way / not judged | no such reading | 80 / 59 / 158 / 3 (round 1 had 125 / 23: a tilt, fixed in round 2) |
 | Wealth dimensions | none | 7, each sourced, banded, time-checked |
@@ -175,7 +178,20 @@ charts have none); new fidelity checks; Phal page now uses the structure reader 
 there is none; partner caution names only other planets; baseline requires both versions to match; the livelihood
 choice is noted in the code as commentary.
 
-**Round 3:** <<ROUND3>>
+**Round 3:** REVISE. Main points: a planet ruling two money houses is read in two dimensions; four labels did not meet their
+verses (UK 4.28, BR 13.13, BPHS 15.10-14, UK 4.11 vs 4.10); tests could pass while broken (rules A-D, snapshot,
+citation by ref string only); crash at polar latitudes; a wrong "baseline missing" message; section 3 not reproducible;
+absolute bands lopsided; one-sided employment mode and an interpretation at weight 2. Citations checked as correct:
+BPHS 13.3-13.5, 22.2, 22.11, JP 10.56, BR 2.5, 13.9, UK 4.22. Resolution: all fixed as listed under "Round 3" in
+section 2, except the dual-lord reading, which we keep as classical practice and now label (`dual_lord`), and corpus
+citation ids and lopsided bands, which stay as stated limitations (section 8).
+
+**Round 4: ACCEPT WITH NOTES.** The reviewer accepted the dual-lord position as defensible and honestly documented,
+confirmed the four relabels, the stricter tests (66 pass), the polar refusal and the section 3 numbers, and found no
+new bug. Notes, all resolved: fill the "before" top-3 stability (it got worse: 57/35% -> 48/32%, now stated); 10, not
+7, of 25 old lines never topped; name the source of rows not made by `audit_metrics.py`; tag `dual_lord` only when one
+placement really appears in two dimensions; the polar check now sits in `analyse()` so the kundli report is covered
+too; the "lead with relative" rule is stated as not yet enforced.
 
 ## 6. Empirical check (public data)
 
@@ -235,11 +251,13 @@ everywhere; it means no accuracy claim can be made for this engine.
 - The verse-condition test covers about a dozen of the ~25 classical rules; the rest rely on review.
 - **Absolute wealth bands are lopsided** (earning "Strong" in about half of charts, protection "Strong" in 1-2%),
   because some verses fire far more often than others. Any report must lead with `relative` (place among random
-  charts), with the band as detail. The Phal page uses only the structure reading; the profession pack carries both.
+  charts), with the band as detail. This is not yet enforced in the profession pack, which carries both; the Phal page
+  uses only the structure reading.
 - One placement of a planet ruling two money houses speaks in two dimensions (labelled `dual_lord`). Reviewer round 3
   called this double counting; we keep it because each lordship carries its own house's results, but it does create
   some correlation between dimensions for those lagnas (e.g. Leo and Aquarius: earning and retention).
-- Births beyond 66 degrees latitude are refused (Placidus undefined), not read.
+- Births beyond 66 degrees latitude are refused with a clear message (Placidus undefined) in `analyse()` and so in
+  every report built on it; other modules that call swisseph directly (daily.py, kp.py) are unchanged.
 - The Gauquelin sample is mostly European notables born before 1950; a null result there does not prove a null
   everywhere, and a positive result would not transfer automatically.
 

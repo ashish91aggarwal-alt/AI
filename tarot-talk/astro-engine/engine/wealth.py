@@ -224,15 +224,16 @@ def evidence(c: ChartFacts) -> list:
     if dus_in_4:
         E.append(ev("ast.dusthana_lord_in_4", "assets", -1, 1, "classical", "Uttara Kalamrita 4.14", f"{', '.join(dus_in_4)} sits in the 4th: assets harder to keep", fact="dusthana_lord_in_4"))
     # one planet ruling two money houses: its placement/dignity is read once per house (see module note)
-    roles = {}
-    for h in (2, 4, 6, 8, 10, 11, 12):
-        roles.setdefault(L(h), []).append(h)
+    lf = lambda i: (L(int(i["fact"][4:i["fact"].index("@")])), i["fact"].split("@")[1]) if i.get("fact", "").startswith("lord") and "@" in i["fact"] and i["fact"][4:i["fact"].index("@")].isdigit() else None
+    dims_of = {}
     for i in E:
-        f = i.get("fact", "")
-        if f.startswith("lord") and "@" in f and f[4:f.index("@")].isdigit():
-            hs = roles.get(L(int(f[4:f.index("@")])), [])
-            if len(hs) > 1:
-                i["dual_lord"] = f"{L(int(f[4:f.index('@')]))} rules houses {', '.join(map(str, hs))}; its placement is read once for each"
+        if lf(i):
+            dims_of.setdefault(lf(i), set()).add(i["dim"])
+    for i in E:
+        k = lf(i)
+        if k and len(dims_of[k]) > 1:
+            hs = [h for h in range(1, 13) if L(h) == k[0]]
+            i["dual_lord"] = f"{k[0]} rules houses {', '.join(map(str, hs))}; its {k[1]} is read once for each"
         if i["id"] == "earn.l11_place" and i["sign"] < 0 and H[l11] == 12:
             i["conflict"] = "Bhavartha Ratnakara 13.13 reads the 11th lord in the 12th as good; the texts disagree"
     return E
