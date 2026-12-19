@@ -21,6 +21,13 @@ from evidence import shift
 TIER = {"good": 0, "okay": 1, "not now": 2, "avoid": 3, "never": 4}
 
 
+def default_window(b) -> int:
+    """Birth-time window to check when the intake gives none (audit part 3, review 3).
+    A time on the hour is usually rounded (69% of Gauquelin times with a local time are on the hour), so check +-30 min;
+    any other time gets +-15. This is a practical default, not a rule from a text."""
+    return 30 if getattr(b, "minute", None) == 0 else 15
+
+
 def robust_recommendation(b, on: str, uncertainty_min: int = 15, step: int = 5, debt: bool = False) -> dict:
     import career_fit as CF
     shifts = sorted({0, -uncertainty_min, uncertainty_min, *range(-uncertainty_min, uncertainty_min + 1, step)}) if uncertainty_min else [0]

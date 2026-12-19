@@ -214,11 +214,11 @@ def _raw(b: BirthData, on: str) -> dict:
         s10 = SIGNS.index(va[p]["D10"]); h10 = (s10 - d10_asc) % 12 + 1
         dv, dw = _d10_dignity(p, s10)
         if dw:
-            f.append((f"d10_sign:{s10}", dv / 2, dw + f" ({dv / 2:+.2f})", True))
+            f.append((f"d10_sign:{s10}", dv / 2, dw + f" (no verse in our corpus, convention {dv / 2:+.2f})", True))
         if h10 in KENDRA | KONA | {11}:
-            f.append((f"d10_house:{h10}", .1, f"{_o(h10)} house of the career chart (+0.10)", True))
+            f.append((f"d10_house:{h10}", .1, f"{_o(h10)} house of the career chart (no verse in our corpus, convention +0.10)", True))
         elif h10 in (8, 12):
-            f.append((f"d10_house:{h10}", -.1, f"{_o(h10)} house of the career chart (-0.10)", True))
+            f.append((f"d10_house:{h10}", -.1, f"{_o(h10)} house of the career chart (no verse in our corpus, convention -0.10)", True))
         k = set(sig.get(p, {}).get("strong", []))
         if k & {2, 10, 11, 6, 7}:
             f.append((f"kp:{sorted(k & {2, 6, 7, 10, 11})}", .2, f"KP: connects to work and income houses {sorted(k & {2, 6, 7, 10, 11})} (+0.20; KP school, no verse in our corpus, convention)", True))

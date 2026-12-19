@@ -175,8 +175,9 @@ def run(b: BirthData, profile: dict, start=2027, years=50, runs=None, seed=None)
     Between lines, only the chart decides: each line's level is its career_fit place among random charts (`rel`), so no
     line starts ahead. Within a line, years differ by how strongly the running dasha lords (main, sub, sub-sub) carry
     that line's planets, measured against the same line's own 50-year average, so timing never moves one line above
-    another. Robustness is the birth-time check: the ranking is redone at -15..+15 minutes and each line's wins counted.
-    profile: exclude [keys], debt (bool), skills (kept for older callers; not scored: a skill is not in the chart).
+    another. Robustness is the birth-time check: the ranking is redone over the intake window (default -15..+15 min) and each line's wins counted.
+    profile: exclude [keys], debt (bool), time_uncertainty_min (default 15; the same window career_robust uses),
+    skills (kept for older callers; not scored: a skill is not in the chart).
     runs and seed are accepted for older callers and ignored."""
     on = f"{start - 1}-12-01"
     excl = {ALIAS.get(k, k) for k in profile.get("exclude", [])}
@@ -200,9 +201,11 @@ def run(b: BirthData, profile: dict, start=2027, years=50, runs=None, seed=None)
         life[k] = {"name": w["en"], "avg": round(sum(sc.values()) / len(sc), 1), "level": round(lvl, 1), "verdict": w["verdict"],
                    "money_index": None, "time_stable": w.get("time_stable"), "rank_key": [TIER[w["verdict"]], -round(w["rel"], 3), k], "tied_with": [t for t in w.get("tied_with", []) if t not in excl],
                    "by_decade": {d: round(sum(sc[y] for y in YEARS if d <= y < d + 10) / 10, 1) for d in range(start, start + years, 10)}}
-    # robustness: the same ranking with the birth time moved -15..+15 minutes
+    # robustness: the same ranking over the intake's birth-time window (same grid as career_robust)
     from evidence import shift
-    wins, top3, shifts = {}, {}, (-15, -10, -5, 0, 5, 10, 15)
+    u = int(profile.get("time_uncertainty_min", 15) or 0)
+    wins, top3 = {}, {}
+    shifts = sorted({0, -u, u, *range(-u, u + 1, 5)}) if u else [0]
     for m in shifts:
         # read each time exactly as the report reads the given time (default +-5 min check), like career_robust
         r = [w for w in career_fit(shift(b, m) if m else b, on, debt=debt)["work"] if w["key"] not in excl]
@@ -215,7 +218,7 @@ def run(b: BirthData, profile: dict, start=2027, years=50, runs=None, seed=None)
             top3[k] = top3.get(k, 0) + 1
     return {"fitness": {p: x.get("z", 0.0) for p, x in cf["planets"].items()}, "adjustments": [],
             "life": life, "years": out_years, "dashas": {y: CH[y] for y in YEARS},
-            "robust": {"runs": len(shifts), "wins": wins, "top3": top3, "how": "birth time moved -15..+15 min in 5-min steps"},
+            "robust": {"runs": len(shifts), "wins": wins, "top3": top3, "uncertainty_min": u, "how": f"birth time moved -{u}..+{u} min in 5-min steps (plus the ends)"},
             "weights": {"dasha_levels": DASHA_W},
             "assumptions": "levels between lines come only from career_fit's chart reading (neutral against random charts); timing "
                            "only moves years within a line; dasha level weights 0.5/0.3/0.2 are a convention; timing layers have not "
