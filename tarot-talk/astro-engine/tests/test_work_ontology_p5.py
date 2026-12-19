@@ -32,14 +32,15 @@ CORPUS = {r["id"]: r for r in corpus_loader.load_all()}
 check("rules/work_ontology.json is exactly what tools/build_work_ontology.py builds", RAW == json.loads(json.dumps(BO.build())))
 ASKED = ["cognitive", "analytical", "technical", "financial", "operational", "communication", "interpersonal", "decision", "leadership",
          "creativity", "commercial", "risk", "environment", "demands", "independence", "arrangement", "exposure"]
-check("the 17 axes the owner listed are all present, each with characteristics", list(O["axes"]) == ASKED
-      and all(any(x["axis"] == a for x in O["characteristics"].values()) for a in ASKED))
+check("the 17 axes the owner listed are all present (plus knowledge, added after review 1), each with characteristics",
+      [a for a in O["axes"] if a != "knowledge"] == ASKED and "knowledge" in O["axes"]
+      and all(any(x["axis"] == a for x in O["characteristics"].values()) for a in O["axes"]))
 astro = re.compile(r"\b(Sun|Moon|Mars|Mercury|Jupiter|Venus|Saturn|Rahu|Ketu|lagna|nakshatra|dasha|navamsa|zodiac|horoscope|planet\w*|"
                    r"Aries|Taurus|Gemini|Cancer|Leo|Virgo|Libra|Scorpio|Sagittarius|Capricorn|Aquarius|Pisces)\b")
 txt = json.dumps({k: RAW[k] for k in ("axes", "characteristics", "subjects", "industries", "occupations")}, ensure_ascii=False)
 check("no planet, sign or other astrological word appears in the occupational descriptions", not astro.search(txt), astro.findall(txt)[:5])
 check("each characteristic has one axis, one kind and at least one framework reference",
-      all(x["kind"] in ("ability", "activity", "context", "style", "arrangement", "exposure") and x["refs"] for x in O["characteristics"].values()))
+      all(x["kind"] in ("ability", "activity", "context", "style", "skill", "knowledge", "credential", "arrangement", "exposure") and x["refs"] for x in O["characteristics"].values()))
 check("subjects are kept apart from characteristics (no shared ids)", not set(O["subjects"]) & set(O["characteristics"]))
 check("every occupation carries an ISCO-08 code and an ISIC Rev. 5 section",
       all(re.fullmatch(r"\d{4}", o["isco08"]) and o["isic5"] in O["industries"] for o in O["occupations"].values()))
@@ -144,6 +145,64 @@ cov = {k: o for k, o in r["occupations"].items()}
 check("every assessed occupation reports which of its core characteristics could not be read",
       all("core_not_assessable" in o for o in cov.values() if o["verdict"] not in ("not assessable",)))
 check("trait readings carry their evidence class and axis", all("evidence_class" in x for x in r["traits"].values()))
+
+# --- review 1 additions
+import work_model as WM  # noqa: E402
+WMAP = O["way_map"]
+check("every way of working maps to ICSE-18 arrangement and exposure ids that exist, consistent with work_model.MODELS",
+      set(WMAP) == set(WM.MODELS) and all(all(a in O["characteristics"] for a in v) for v in WMAP.values())
+      and all(("exp_inventory" in WMAP[w]) == m["stock"] and ("exp_credit_given" in WMAP[w]) == m["gives_credit"]
+              and ("exp_no_capital" in WMAP[w]) == (m["capital"] == "none") and ("exp_shared_capital" in WMAP[w]) == (m["capital"] == "shared")
+              for w, m in WM.MODELS.items()))
+check("occupation descriptions are graded: core = importance 5, also = importance 3, no item twice",
+      all(all(o["importance"][c] == 5 for c in o["core"]) and all(o["importance"][c] == 3 for c in o["also"] if c not in o["core"])
+          and not set(o["core"]) & set(o["also"]) for o in O["occupations"].values()))
+check("knowledge areas and 'also' items are real ids and are not part of the scored traits",
+      all(set(o["knowledge"]) <= set(O["characteristics"]) and not set(o["knowledge"]) & set(o["traits"])
+          and not (set(o["also"]) - set(o["core"])) & set(o["traits"]) for o in O["occupations"].values()))
+check("broader links point to occupations in the catalogue and never to themselves",
+      all(o["broader"] in (None, *O["occupations"]) and o["broader"] != k for k, o in O["occupations"].items()))
+check("the function is the occupation itself, not its first characteristic", all(o["function"] == o["en"] for o in O["occupations"].values()))
+check("knowledge axis is present and astrology-free", sum(x["axis"] == "knowledge" for x in O["characteristics"].values()) >= 30)
+SP = O["occupations"]
+check("same industry, different functions: the new finance and IT functions have distinct cores",
+      len({tuple(sorted(SP[k]["core"])) for k in ("underwriter", "fund_manager", "debt_collector", "bank_teller", "insurance_agent", "financial_analyst")}) == 6
+      and len({tuple(sorted(SP[k]["core"])) for k in ("software", "qa_tester", "data_engineer", "devops_engineer", "network_engineer", "systems_admin")}) == 6)
+
+# --- review 2 (classical) additions
+EV = json.load(open(os.path.join(HERE, "..", "rules", "work_evidence.json"), encoding="utf-8"))["evidence"]
+APPLIED = [(t, c) for t, x in EV.items() for c in x["class1"] if c["atoms"] is not None and c["shape"] == "verse"]
+check("temperament words (brave, courageous, valour, intelligent, soft-spoken) never count as work evidence",
+      not [c for t, c in APPLIED if re.search(r"brave|courag|valou?r|intelligen|intellect|soft-spoken|sweet-spoken", c["matched"], re.I)])
+check("verses whose clause has its own condition before the colon, or whose results change by house, are not applied",
+      not [c for t, c in APPLIED if c["src"] in ("bhrigu_sutras_3_28", "hora_sara_b_23_9", "hora_sara_b_23_11")])
+check("'no warrior stands before him' is not read as a statement about the native's work",
+      not [c for t, c in APPLIED if c["src"] == "chamatkar_chintamani_7_6" and c["target"] == "physical_danger"])
+sig = WO.classical_significators()
+check("Brihat Samhita 16 (mundane) is shown but never a natal significator or class-2 support",
+      all(not x["class2"] or x["best_class"] != 2 or any(not y["mundane"] for y in x["class2"]) for x in EV.values())
+      and not any(src.startswith("brihat_samhita") for t in sig for p in sig[t] for src in sig[t][p]))
+check("livelihood words found only in Jataka Parijata cite Jataka Parijata",
+      all((c["src"].startswith("jataka_parijata")) == (c["words"] in PC.LIVELIHOOD_JP_ONLY)
+          for x in EV.values() for c in x["class1"] if c["shape"] == "livelihood verse"))
+
+# --- review 3 (architecture) additions
+TR = WO.ontology()["traits"]
+ids = set()
+for d in (PC.G15_68, PC.G15_71):
+    ids |= {x for v in d.values() for x in v}
+ids |= {x for _, v in PC.SAR34.values() for x in v} | {x for _, w in PC.LIVELIHOOD_WORDS.values() for x in w.values()} | set(WP.POLICY_TRAITS)
+check("every id named by hand in profession_combos and POLICY_TRAITS exists in the ontology (a rename cannot fail silently)",
+      ids <= set(TR), sorted(ids - set(TR)))
+check("evidence keys equal ontology characteristics + subjects (checked at load)",
+      set(WO.evidence()["evidence"]) == set(O["characteristics"]) | set(O["subjects"]))
+RB = WP.robust(chart(3, seed=7), "2026-12-19", 0)
+check("an occupation that cannot be read in any cell is never reported 'stable'",
+      all(not x["stable"] for x in RB["occupations"].values() if x["verdicts"] == ["not assessable"])
+      and set(RB["recommendation"]["occupations_not_assessable"]) == {k for k, x in RB["occupations"].items() if x["not_assessable"]})
+
+P4_NEVER = {"lending", "speculation"}    # part 4 house rule: no lending or speculation advice, kept
+check("part 4 'never' lines (lending, speculation) are still never advised", all(O["occupations"][k]["never"] for k in P4_NEVER))
 
 print(f"\nwork ontology part 5: {count[0] - len(fails)} of {count[0]} pass")
 sys.exit(1 if fails else 0)

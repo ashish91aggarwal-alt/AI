@@ -34,16 +34,17 @@ import work_verses as WV  # noqa: E402
 
 OUT = os.path.join(HERE, "..", "rules", "work_evidence.json")
 ONT = os.path.join(HERE, "..", "rules", "work_ontology.json")
-VERSION = "2026-12-19.p5.1"
+VERSION = "2026-12-19.p5.2"
 BOOKS = ("saravali", "brihat_jataka", "jataka_parijata", "hora_sara", "phaladeepika", "bphs", "uttara_kalamrita",
          "bhrigu_sutras", "chamatkar_chintamani", "bhavartha_ratnakara")
 
 # ---------------------------------------------------------------- class 2: planet signification lists
 # (planet, corpus id, the verse's own words, [targets])
 G = "our generalisation: the verse lists what the planet signifies; reading the characteristic from the planet's condition is ours"
+GN = ("our generalisation of a verse on the planet's own nature (Hora Sara 2: form and temperament, not a signification list); "
+      "reading it as a work characteristic of the native is ours")
 CLASS2 = [
-    ("Sun", "phaladeepika_a_2_1", "government service, power", ["public_authority", "env_institution"]),
-    ("Sun", "phaladeepika_a_2_1", "prowess, courage, victory", ["physical_danger"]),
+    ("Sun", "phaladeepika_a_2_1", "government service, power", ["public_authority", "env_public_office"]),
     ("Sun", "phaladeepika_a_2_1", "copper", ["subj_metals_iron"]),
     ("Sun", "phaladeepika_a_2_1", "gold", ["subj_precious_metals"]),
     ("Sun", "phaladeepika_a_2_1", "Shiva work, homa, temples", ["subj_religious_rites"]),
@@ -63,7 +64,7 @@ CLASS2 = [
     ("Moon", "hora_sara_a_2_20", "skilled in policy", ["judgement_decisions"]),
     ("Mars", "phaladeepika_a_2_3", "strength, energy", ["physical_exertion"]),
     ("Mars", "brihat_jataka_a_2_1", "Mars strength", ["physical_exertion"]),
-    ("Mars", "phaladeepika_a_2_3", "battle, daring, valour", ["physical_danger"]),
+    ("Mars", "phaladeepika_a_2_3", "battle", ["physical_danger"]),
     ("Mars", "phaladeepika_a_2_3", "command of army", ["command_forces"]),
     ("Mars", "brihat_jataka_a_2_1", "Mars commander", ["command_forces"]),
     ("Mars", "jataka_parijata_2_2", "Mars the commander", ["command_forces"]),
@@ -76,8 +77,7 @@ CLASS2 = [
     ("Mercury", "phaladeepika_a_2_4", "learning", ["learning_agility"]),
     ("Mercury", "phaladeepika_a_2_4", "eloquence, speech skill", ["oral_expression"]),
     ("Mercury", "brihat_jataka_a_2_1", "Mercury speech", ["oral_expression"]),
-    ("Mercury", "phaladeepika_a_2_4", "fine arts", ["visual_art", "craft_handwork"]),
-    ("Mercury", "phaladeepika_a_2_4", "intelligence", ["logical_reasoning"]),
+    ("Mercury", "phaladeepika_a_2_4", "fine arts", ["visual_art", "craft_handwork", "know_fine_arts"]),
     ("Mercury", "phaladeepika_a_2_4", "mechanical skill", ["craft_handwork", "repair_maintenance"]),
     ("Mercury", "phaladeepika_a_2_4", "recreation places", ["subj_entertainment_events"]),
     ("Mercury", "phaladeepika_a_2_4", "Vishnu rites", ["subj_religious_rites"]),
@@ -90,17 +90,17 @@ CLASS2 = [
     ("Jupiter", "brihat_jataka_a_2_1", "Jupiter and Venus ministers", ["advising_consulting"]),
     ("Jupiter", "jataka_parijata_2_2", "Jupiter and Venus counsellors", ["advising_consulting"]),
     ("Jupiter", "phaladeepika_a_2_5", "teaching", ["teaching_instructing"]),
-    ("Jupiter", "phaladeepika_a_2_5", "Veda and shastra", ["subj_scripture_learning", "textual_interpretation"]),
-    ("Jupiter", "phaladeepika_a_2_5", "sacrifice, reverence for gods", ["subj_religious_rites", "recitation_ceremony"]),
-    ("Jupiter", "phaladeepika_a_2_5", "treasury", ["subj_money_credit", "custody_integrity"]),
-    ("Jupiter", "phaladeepika_a_2_16", "treasury, temples", ["env_institution"]),
+    ("Jupiter", "phaladeepika_a_2_5", "Veda and shastra", ["subj_sacred_texts", "textual_interpretation", "know_philosophy_theology"]),
+    ("Jupiter", "phaladeepika_a_2_5", "sacrifice, reverence for gods", ["subj_religious_rites", "conducting_ceremonies"]),
+    ("Jupiter", "phaladeepika_a_2_5", "treasury", ["subj_money_credit", "custody_assets"]),
+    ("Jupiter", "phaladeepika_a_2_16", "treasury, temples", ["env_place_of_worship"]),
     ("Jupiter", "hora_sara_a_2_23", "very eloquent", ["oral_expression"]),
     ("Jupiter", "hora_sara_a_2_23", "skilled in policy", ["judgement_decisions"]),
     ("Venus", "phaladeepika_a_2_6", "vehicles", ["subj_vehicles"]),
     ("Venus", "phaladeepika_a_2_6", "clothes", ["subj_textiles_clothing"]),
     ("Venus", "phaladeepika_a_2_6", "ornaments", ["subj_gems_jewellery"]),
     ("Venus", "phaladeepika_a_2_6", "music and dance", ["performance"]),
-    ("Venus", "phaladeepika_a_2_16", "dance hall", ["env_stage_venue"]),
+    ("Venus", "phaladeepika_a_2_16", "dance hall", ["env_stage_studio"]),
     ("Venus", "phaladeepika_a_2_6", "scents, flowers", ["subj_perfume_cosmetics"]),
     ("Venus", "phaladeepika_a_2_6", "poetry", ["literary_composition"]),
     ("Venus", "phaladeepika_a_2_6", "ministership", ["advising_consulting"]),
@@ -121,49 +121,49 @@ CLASS2 = [
 
 # Uttara Kalamrita 5.22-32: planet signification lists (natal). Only the items our corpus text holds are used.
 UK = [
-    ("Sun", "uttara_kalamrita_5_22", "fire", ["subj_fire_fuel_energy"]), ("Sun", "uttara_kalamrita_5_22", "courage", ["physical_danger"]),
+    ("Sun", "uttara_kalamrita_5_22", "fire", ["subj_fire_fuel_energy"]),
     ("Sun", "uttara_kalamrita_5_22", "royal favour, kingdom", ["public_authority"]), ("Sun", "uttara_kalamrita_5_22", "copper", ["subj_metals_iron"]),
     ("Sun", "uttara_kalamrita_5_22", "ruby, coral", ["subj_gems_jewellery"]), ("Sun", "uttara_kalamrita_5_22", "Shiva worship", ["subj_religious_rites"]),
-    ("Moon", "uttara_kalamrita_5_23", "intelligence", ["logical_reasoning"]), ("Moon", "uttara_kalamrita_5_23", "flowers, perfume", ["subj_perfume_cosmetics"]),
+    ("Moon", "uttara_kalamrita_5_23", "flowers, perfume", ["subj_perfume_cosmetics"]),
     ("Moon", "uttara_kalamrita_5_23", "woman", ["subj_people_households"]), ("Moon", "uttara_kalamrita_5_23", "silver", ["subj_precious_metals"]),
     ("Moon", "uttara_kalamrita_5_23", "liquids, wells and tanks", ["subj_water_marine"]), ("Moon", "uttara_kalamrita_5_23", "pearls", ["subj_gems_jewellery"]),
     ("Moon", "uttara_kalamrita_5_24", "salt, honey, wheat", ["subj_food_grain"]), ("Moon", "uttara_kalamrita_5_24", "travel to distant places", ["env_cross_border", "subj_travel_movement"]),
     ("Moon", "uttara_kalamrita_5_24", "fish", ["subj_water_marine"]), ("Moon", "uttara_kalamrita_5_24", "crystals", ["subj_gems_jewellery"]),
     ("Moon", "uttara_kalamrita_5_24", "fine cloth", ["subj_textiles_clothing"]),
-    ("Mars", "uttara_kalamrita_5_25", "valour, battle", ["physical_danger"]), ("Mars", "uttara_kalamrita_5_25", "land", ["subj_land_property"]),
+    ("Mars", "uttara_kalamrita_5_25", "battle", ["physical_danger"]), ("Mars", "uttara_kalamrita_5_25", "land", ["subj_land_property"]),
     ("Mars", "uttara_kalamrita_5_25", "strength", ["physical_exertion"]), ("Mars", "uttara_kalamrita_5_25", "weapons, sword/spear", ["subj_weapons_arms"]),
     ("Mars", "uttara_kalamrita_5_25", "administration, king", ["public_authority"]), ("Mars", "uttara_kalamrita_5_25", "foreign travel", ["env_cross_border", "subj_travel_movement"]),
     ("Mars", "uttara_kalamrita_5_25", "fire", ["subj_fire_fuel_energy"]), ("Mars", "uttara_kalamrita_5_25", "minister", ["advising_consulting"]),
     ("Mars", "uttara_kalamrita_5_25", "gold", ["subj_precious_metals"]), ("Mars", "uttara_kalamrita_5_25", "army commander", ["command_forces"]),
     ("Mars", "uttara_kalamrita_5_25", "copper", ["subj_metals_iron"]),
     ("Mercury", "uttara_kalamrita_5_26", "education", ["learning_agility"]), ("Mercury", "uttara_kalamrita_5_26", "horses, birds", ["subj_animals"]),
-    ("Mercury", "uttara_kalamrita_5_26", "treasury", ["subj_money_credit", "custody_integrity"]), ("Mercury", "uttara_kalamrita_5_26", "mathematics", ["quantitative_reasoning"]),
+    ("Mercury", "uttara_kalamrita_5_26", "treasury", ["subj_money_credit", "custody_assets"]), ("Mercury", "uttara_kalamrita_5_26", "mathematics", ["quantitative_reasoning", "know_mathematics"]),
     ("Mercury", "uttara_kalamrita_5_26", "speech, soft speech", ["oral_expression"]), ("Mercury", "uttara_kalamrita_5_26", "writing", ["written_expression"]),
     ("Mercury", "uttara_kalamrita_5_26", "sculpture", ["visual_art", "craft_handwork"]), ("Mercury", "uttara_kalamrita_5_26", "astrology", ["subj_astrology_divination"]),
-    ("Mercury", "uttara_kalamrita_5_26", "commerce", ["selling", "buying_sourcing"]), ("Mercury", "uttara_kalamrita_5_26", "Vishnu worship, mantras", ["subj_religious_rites", "recitation_ceremony"]),
-    ("Mercury", "uttara_kalamrita_5_26", "grammar", ["verbal_comprehension"]), ("Mercury", "uttara_kalamrita_5_26", "gem testing", ["inspection_quality", "subj_gems_jewellery"]),
+    ("Mercury", "uttara_kalamrita_5_26", "commerce", ["selling", "buying_sourcing"]), ("Mercury", "uttara_kalamrita_5_26", "Vishnu worship, mantras", ["subj_religious_rites", "conducting_ceremonies"]),
+    ("Mercury", "uttara_kalamrita_5_26", "grammar", ["verbal_comprehension", "know_native_language"]), ("Mercury", "uttara_kalamrita_5_26", "gem testing", ["inspection_quality", "subj_gems_jewellery"]),
     ("Jupiter", "uttara_kalamrita_5_27", "teachers", ["teaching_instructing"]), ("Jupiter", "uttara_kalamrita_5_27", "dharma, Shiva worship", ["subj_religious_rites"]),
     ("Jupiter", "uttara_kalamrita_5_27", "cows", ["subj_dairy_livestock"]), ("Jupiter", "uttara_kalamrita_5_27", "treasure", ["subj_money_credit"]),
-    ("Jupiter", "uttara_kalamrita_5_27", "logic, intellect", ["logical_reasoning"]), ("Jupiter", "uttara_kalamrita_5_27", "astrology", ["subj_astrology_divination"]),
-    ("Jupiter", "uttara_kalamrita_5_27", "Vedanta", ["subj_scripture_learning", "textual_interpretation"]), ("Jupiter", "uttara_kalamrita_5_27", "eloquence", ["oral_expression"]),
-    ("Jupiter", "uttara_kalamrita_5_27", "mantra", ["recitation_ceremony"]), ("Jupiter", "uttara_kalamrita_5_27", "throne", ["public_authority"]),
+    ("Jupiter", "uttara_kalamrita_5_27", "logic", ["logical_reasoning"]), ("Jupiter", "uttara_kalamrita_5_27", "astrology", ["subj_astrology_divination"]),
+    ("Jupiter", "uttara_kalamrita_5_27", "Vedanta", ["subj_sacred_texts", "textual_interpretation", "know_philosophy_theology"]), ("Jupiter", "uttara_kalamrita_5_27", "eloquence", ["oral_expression"]),
+    ("Jupiter", "uttara_kalamrita_5_27", "mantra", ["conducting_ceremonies"]), ("Jupiter", "uttara_kalamrita_5_27", "throne", ["public_authority"]),
     ("Jupiter", "uttara_kalamrita_5_27", "gold", ["subj_precious_metals"]), ("Jupiter", "uttara_kalamrita_5_27", "yellow topaz", ["subj_gems_jewellery"]),
     ("Venus", "uttara_kalamrita_5_28", "clothes", ["subj_textiles_clothing"]), ("Venus", "uttara_kalamrita_5_28", "woman", ["subj_people_households"]),
     ("Venus", "uttara_kalamrita_5_28", "flowers", ["subj_perfume_cosmetics"]), ("Venus", "uttara_kalamrita_5_28", "conveyance", ["subj_vehicles"]),
     ("Venus", "uttara_kalamrita_5_28", "silver", ["subj_precious_metals"]), ("Venus", "uttara_kalamrita_5_28", "pearls", ["subj_gems_jewellery"]),
     ("Venus", "uttara_kalamrita_5_28", "beauty, trade in beauty goods", ["aesthetic_styling", "subj_perfume_cosmetics", "selling"]),
-    ("Venus", "uttara_kalamrita_5_28", "dance, music, theatre", ["performance", "env_stage_venue"]), ("Venus", "uttara_kalamrita_5_28", "fine arts", ["visual_art"]),
+    ("Venus", "uttara_kalamrita_5_28", "dance, music, theatre", ["performance", "env_stage_studio"]), ("Venus", "uttara_kalamrita_5_28", "fine arts", ["visual_art", "know_fine_arts"]),
     ("Venus", "uttara_kalamrita_5_28", "poetry", ["literary_composition"]),
     ("Saturn", "uttara_kalamrita_5_29", "servant's duty, maid-servant", ["directed_service"]), ("Saturn", "uttara_kalamrita_5_29", "iron", ["subj_metals_iron"]),
     ("Saturn", "uttara_kalamrita_5_29", "wood", ["subj_wood_timber"]), ("Saturn", "uttara_kalamrita_5_29", "agriculture", ["subj_crops_farming"]),
     ("Saturn", "uttara_kalamrita_5_29", "black grains", ["subj_food_grain"]), ("Saturn", "uttara_kalamrita_5_29", "asses, dogs", ["subj_animals"]),
     ("Rahu", "uttara_kalamrita_5_30", "kingdom", ["public_authority"]), ("Rahu", "uttara_kalamrita_5_30", "gambling", ["speculation"]),
     ("Rahu", "uttara_kalamrita_5_30", "foreign travel, travel", ["env_cross_border", "subj_travel_movement"]),
-    ("Rahu", "uttara_kalamrita_5_30", "dream interpretation", ["subj_astrology_divination"]), ("Rahu", "uttara_kalamrita_5_30", "Urdu/Persian writing", ["languages_translation", "written_expression"]),
+    ("Rahu", "uttara_kalamrita_5_30", "dream interpretation", ["subj_astrology_divination"]), ("Rahu", "uttara_kalamrita_5_30", "Urdu/Persian writing", ["languages_translation", "written_expression", "know_foreign_language"]),
     ("Rahu", "uttara_kalamrita_5_30", "emerald", ["subj_gems_jewellery"]), ("Rahu", "uttara_kalamrita_5_30", "serpents", ["subj_animals"]),
     ("Rahu", "uttara_kalamrita_5_30", "great forest", ["env_outdoor"]),
-    ("Ketu", "uttara_kalamrita_5_31", "doctor", ["diagnosis_troubleshooting", "subj_human_body_health"]), ("Ketu", "uttara_kalamrita_5_31", "mantra shastra", ["recitation_ceremony"]),
-    ("Ketu", "uttara_kalamrita_5_31", "dogs, cocks, vultures", ["subj_animals"]), ("Ketu", "uttara_kalamrita_5_32", "Vedanta", ["subj_scripture_learning"]),
+    ("Ketu", "uttara_kalamrita_5_31", "doctor", ["diagnosis_troubleshooting", "subj_human_body_health", "know_medicine_dentistry"]), ("Ketu", "uttara_kalamrita_5_31", "mantra shastra", ["conducting_ceremonies"]),
+    ("Ketu", "uttara_kalamrita_5_31", "dogs, cocks, vultures", ["subj_animals"]), ("Ketu", "uttara_kalamrita_5_32", "Vedanta", ["subj_sacred_texts", "know_philosophy_theology"]),
     ("Ketu", "uttara_kalamrita_5_32", "horned animals", ["subj_dairy_livestock"]),
 ]
 # Brihat Samhita 16.2-13: the people and things each planet rules in MUNDANE astrology (whose fortunes rise and fall with
@@ -173,7 +173,7 @@ BS = [
     ("Sun", "brihat_samhita_w5a_16_2", "shepherds", ["subj_dairy_livestock"]), ("Sun", "brihat_samhita_w5a_16_2", "seeds, pulses", ["subj_food_grain"]),
     ("Sun", "brihat_samhita_w5a_16_2", "gold", ["subj_precious_metals"]), ("Sun", "brihat_samhita_w5a_16_2", "fire", ["subj_fire_fuel_energy"]),
     ("Sun", "brihat_samhita_w5a_16_2", "poison", ["subj_chemicals"]), ("Sun", "brihat_samhita_w5a_16_2", "warriors", ["physical_danger"]),
-    ("Sun", "brihat_samhita_w5a_16_2", "medicines, physicians", ["subj_medicines", "diagnosis_troubleshooting"]),
+    ("Sun", "brihat_samhita_w5a_16_2", "medicines, physicians", ["subj_medicines", "diagnosis_troubleshooting", "know_medicine_dentistry"]),
     ("Sun", "brihat_samhita_w5a_16_2", "quadrupeds", ["subj_animals"]), ("Sun", "brihat_samhita_w5a_16_2", "farmers", ["subj_crops_farming"]),
     ("Sun", "brihat_samhita_w5a_16_2", "kings", ["public_authority"]), ("Sun", "brihat_samhita_w5a_16_2", "travellers", ["subj_travel_movement"]),
     ("Sun", "brihat_samhita_w5a_16_2", "forests", ["env_outdoor"]),
@@ -181,10 +181,10 @@ BS = [
     ("Moon", "brihat_samhita_w5a_16_4", "flowers, fruits, farmers", ["subj_crops_farming"]),
     ("Moon", "brihat_samhita_w5a_16_4", "water, conch, pearls, water creatures", ["subj_water_marine"]),
     ("Moon", "brihat_samhita_w5a_16_4", "gems, pearls", ["subj_gems_jewellery"]), ("Moon", "brihat_samhita_w5a_16_4", "herbs", ["subj_medicines"]),
-    ("Moon", "brihat_samhita_w5a_16_4", "Soma-priests", ["recitation_ceremony", "subj_religious_rites"]),
+    ("Moon", "brihat_samhita_w5a_16_4", "Soma-priests", ["conducting_ceremonies", "subj_religious_rites"]),
     ("Moon", "brihat_samhita_w5a_16_4", "generals", ["command_forces"]), ("Moon", "brihat_samhita_w5a_16_4", "clothes", ["subj_textiles_clothing"]),
     ("Moon", "brihat_samhita_w5a_16_4", "horned animals", ["subj_dairy_livestock"]), ("Moon", "brihat_samhita_w5a_16_4", "young women", ["subj_people_households"]),
-    ("Mars", "brihat_samhita_w5a_16_6", "farmers", ["subj_crops_farming"]), ("Mars", "brihat_samhita_w5a_16_6", "chemists", ["materials_processing", "subj_chemicals"]),
+    ("Mars", "brihat_samhita_w5a_16_6", "farmers", ["subj_crops_farming"]), ("Mars", "brihat_samhita_w5a_16_6", "chemists", ["materials_processing", "subj_chemicals", "know_chemistry"]),
     ("Mars", "brihat_samhita_w5a_16_6", "fire-workers", ["subj_fire_fuel_energy"]), ("Mars", "brihat_samhita_w5a_16_6", "soldiers", ["physical_danger"]),
     ("Mars", "brihat_samhita_w5a_16_6", "kings", ["public_authority"]), ("Mars", "brihat_samhita_w5a_16_6", "elephants", ["subj_animals"]),
     ("Mars", "brihat_samhita_w5a_16_6", "shepherds", ["subj_dairy_livestock"]), ("Mars", "brihat_samhita_w5a_16_6", "coral", ["subj_gems_jewellery"]),
@@ -192,13 +192,13 @@ BS = [
     ("Mercury", "brihat_samhita_w5a_16_8", "mechanics", ["repair_maintenance", "craft_handwork"]), ("Mercury", "brihat_samhita_w5a_16_8", "music, dancers", ["performance"]),
     ("Mercury", "brihat_samhita_w5a_16_8", "writing", ["written_expression"]), ("Mercury", "brihat_samhita_w5a_16_8", "gems", ["subj_gems_jewellery"]),
     ("Mercury", "brihat_samhita_w5a_16_8", "colours, painters, sculptors", ["visual_art"]), ("Mercury", "brihat_samhita_w5a_16_8", "perfumes", ["subj_perfume_cosmetics"]),
-    ("Mercury", "brihat_samhita_w5a_16_8", "grammarians", ["verbal_comprehension"]), ("Mercury", "brihat_samhita_w5a_16_8", "mathematicians", ["quantitative_reasoning"]),
-    ("Mercury", "brihat_samhita_w5a_16_8", "physicians", ["diagnosis_troubleshooting", "subj_medicines"]), ("Mercury", "brihat_samhita_w5a_16_8", "poets", ["literary_composition"]),
+    ("Mercury", "brihat_samhita_w5a_16_8", "grammarians", ["verbal_comprehension", "know_native_language"]), ("Mercury", "brihat_samhita_w5a_16_8", "mathematicians", ["quantitative_reasoning", "know_mathematics"]),
+    ("Mercury", "brihat_samhita_w5a_16_8", "physicians", ["diagnosis_troubleshooting", "subj_medicines", "know_medicine_dentistry"]), ("Mercury", "brihat_samhita_w5a_16_8", "poets", ["literary_composition"]),
     ("Mercury", "brihat_samhita_w5a_16_8", "messengers", ["representation"]), ("Mercury", "brihat_samhita_w5a_16_8", "ghee, seeds", ["subj_food_grain"]),
-    ("Jupiter", "brihat_samhita_w5a_16_9", "elephants, horses", ["subj_animals"]), ("Jupiter", "brihat_samhita_w5a_16_9", "priests", ["recitation_ceremony", "subj_religious_rites"]),
+    ("Jupiter", "brihat_samhita_w5a_16_9", "elephants, horses", ["subj_animals"]), ("Jupiter", "brihat_samhita_w5a_16_9", "priests", ["conducting_ceremonies", "subj_religious_rites"]),
     ("Jupiter", "brihat_samhita_w5a_16_9", "rulers, royal emblems", ["public_authority"]), ("Jupiter", "brihat_samhita_w5a_16_9", "ministers", ["advising_consulting"]),
-    ("Jupiter", "brihat_samhita_w5a_16_9", "learning, Vedic students", ["learning_agility", "subj_scripture_learning"]),
-    ("Jupiter", "brihat_samhita_w5a_16_9", "lawyers", ["textual_interpretation", "subj_law_documents"]), ("Jupiter", "brihat_samhita_w5a_16_9", "salt, beans", ["subj_food_grain"]),
+    ("Jupiter", "brihat_samhita_w5a_16_9", "learning, Vedic students", ["learning_agility", "subj_education_knowledge", "subj_sacred_texts"]),
+    ("Jupiter", "brihat_samhita_w5a_16_9", "lawyers", ["textual_interpretation", "subj_law_documents", "know_law_government"]), ("Jupiter", "brihat_samhita_w5a_16_9", "salt, beans", ["subj_food_grain"]),
     ("Venus", "brihat_samhita_w5a_16_10", "chariots", ["subj_vehicles"]), ("Venus", "brihat_samhita_w5a_16_10", "silver", ["subj_precious_metals"]),
     ("Venus", "brihat_samhita_w5a_16_10", "elephants, horses", ["subj_animals"]), ("Venus", "brihat_samhita_w5a_16_10", "perfumes, flowers, sandal", ["subj_perfume_cosmetics"]),
     ("Venus", "brihat_samhita_w5a_16_10", "gems, diamonds, ornaments", ["subj_gems_jewellery"]), ("Venus", "brihat_samhita_w5a_16_10", "gardens", ["subj_crops_farming"]),
@@ -229,22 +229,24 @@ CLASS3 = {
 # target: (relation, regex). Agent nouns and skills count alone; goods count only with a work or gain cue in the clause.
 NOUN = {
     "learning_agility": r"\blearned\b|\bscholar|\bversed in\b|\bmaster of (all )?(the )?(shastras|sciences|scriptures)|\bwell[- ]read\b",
-    "oral_expression": r"\beloquen|\borator\b|\bgood speaker\b|\bskilled in speech\b|\bclever (in|of) speech\b|\bsweet[- ]spoken\b|\bsoft[- ]spoken\b|\bwitty\b",
+    "oral_expression": r"\beloquen|\borator\b|\bgood speaker\b|\bskilled in speech\b|\bclever (in|of) speech\b|\bwitty\b",  # review 2: sweet/soft-spoken is manner, not a work ability
     "written_expression": r"\bwriter\b|\bwriting\b|\bscribe\b|\bclerk\b",
     "literary_composition": r"\bpoet|\bauthor\b|\bauthor of\b|\bcomposer\b",
     "quantitative_reasoning": r"\bmathemat|\bcalculat|\barithmetic",
     "bookkeeping_accounting": r"\baccountant\b|\baccounts\b",
-    "logical_reasoning": r"\blogic|\bdiscern|\bintelligent\b|\bintellect\b",
+    # review 2: "intelligent" / "intellect" is general intelligence, not reasoning skill
+    "logical_reasoning": r"\blogic|\bdiscern",
     "textual_interpretation": r"\bversed in (the )?(scriptures|shastras|vedas|law)|\bskilled in (the )?(scriptures|shastras)|\binterpreter\b|\bcommentator\b",
     "teaching_instructing": r"\bteacher\b|\bpreceptor\b|\bteaching\b|\binstructor\b|\bguru\b",
     "advising_consulting": r"\bminister\b|\bcounsellor\b|\badvis[eo]r\b",
-    "recitation_ceremony": r"\bpriest\b|\bperforms? (sacrifices|rites|yajna)|\brecitation\b|\bsacrificer\b|\bpurohit",
+    "conducting_ceremonies": r"\bpriest\b|\bperforms? (sacrifices|rites|yajna)|\brecitation\b|\bsacrificer\b|\bpurohit",
     "subj_astrology_divination": r"\bastrolog",
     "visual_art": r"\bpainter\b|\bpainting\b|\bsculpt",
     "performance": r"\bmusician\b|\bmusic\b|\bsinger\b|\bsinging\b|\bdancer\b|\bdancing\b|\bactor\b|\bdrama\b",
     "craft_handwork": r"\bartisan\b|\bcraftsman\b|\bcrafts?\b|\bskilled in (the )?arts\b|\bweaver\b|\bpotter\b|\bwoodcraft\b",
     "construction_fabrication": r"\bbuilder\b|\bmason\b|\bmechanic\b",
-    "physical_danger": r"\bbrave\b|\bvaliant\b|\bvalou?r|\bwarrior\b|\bfighter\b|\bsoldier\b|\bdaring\b|\bcourageous\b|\bheroic\b|\bfearless\b",
+    # review 2: brave / courageous / valour / daring / fearless are temperament, not work; only the work words stay
+    "physical_danger": r"\bwarrior\b|\bfighter\b|\bsoldier\b",
     "command_forces": r"\bcommander\b|\barmy head\b|\bhead of (an |the )?army\b|\bchief of (the )?army\b|\bgeneral of\b|\bleader of (an |the )?army\b",
     "physical_exertion": r"\blabou?rer\b|\bhard labou?r\b|\bporter\b|\bcarrying loads\b|\bmenial work\b",
     "directed_service": r"\bservant\b|\bserves others\b|\bserving others\b|\bin service\b|\bservice of others\b|\bdependent on others\b|\bmenial\b",
@@ -256,19 +258,20 @@ NOUN = {
     "brokering": r"\bgo-between\b|\bbroker\b|\bmiddleman\b|\bagent\b",
     "representation": r"\bmessenger\b|\benvoy\b|\bambassador\b",
     "credit_assessment": r"\bmoney[- ]?lend|\busur",
-    "custody_integrity": r"\btreasurer\b|\btreasury\b|\bkeeper of\b",
+    "custody_assets": r"\btreasurer\b|\btreasury\b|\bkeeper of\b",
     "diagnosis_troubleshooting": r"\bphysician\b|\bdoctor\b|\bhealer\b",
     "caring_assisting": r"\bnurse\b|\bcares? for the sick\b|\bserves the sick\b",
     "food_preparation": r"\bcook\b|\bcooking\b",
     "vehicle_operation": r"\bcharioteer\b|\bdriver\b|\bsailor\b|\bboatman\b",
-    "aesthetic_styling": r"\bbarber\b|\bwasherman\b|\bdecorat",
+    "aesthetic_styling": r"\bbarber\b|\bdecorat",
+    "cleaning_sanitation": r"\bwasherman\b|\bsweeper\b|\bscavenger\b",
     "subj_precious_metals": r"\bgoldsmith\b|\bmint master\b",
     "subj_metals_iron": r"\bblacksmith\b|\biron worker\b|\bironsmith\b",
     "subj_crops_farming": r"\bfarmer\b|\bfarming\b|\bagricultur|\bcultivat|\bploughman\b|\btillage\b",
     "subj_water_marine": r"\bfisherman\b|\bfishermen\b",
     "subj_dairy_livestock": r"\bherdsman\b|\bcowherd\b|\bshepherd\b",
     "subj_medicines": r"\bphysician\b|\bdoctor\b|\bmedicines?\b",
-    "subj_scripture_learning": r"\bscriptures\b|\bshastras\b|\bvedas\b",
+    "subj_sacred_texts": r"\bscriptures\b|\bshastras\b|\bvedas\b",
     "subj_religious_rites": r"\bpriest\b|\bsacrifices\b|\btemples?\b|\bworship\b",
 }
 CUE = r"\b(deals? in|dealer in|dealing in|trades? in|trading in|sells?|selling|merchant of|lives? by|living by|livelihood|earns?|earning|gains?|income|wealth (through|from|by)|work(s|ing)? (with|in)|maker of|making|skilled in|business in|through)\b"
@@ -297,7 +300,7 @@ GOODS = {
 }
 NEG = r"\b(no|not|un|devoid of|without|lacks?|lacking|little|poor in|bereft of|deprived of|never)\s+(\w+\s+){0,2}$"
 EXTRA_COND = re.compile(r"\b(Sun|Moon|Mars|Mercury|Jupiter|Venus|Saturn|Rahu|Ketu|lagna|lord|house|aspect\w*|joined|conjoined|"
-                        r"benefic|malefic|exalted|debilitated|navams\w*|if|when|unless|dasa|dasha|waxing|waning|full|weak|strong|retrograde|combust|day|night|born)\b|\b\d{1,2}(st|nd|rd|th)\b", re.I)
+                        r"benefic|malefic|exalted|debilitated|navams\w*|if|when|unless|dasa|dasha|waxing|waning|weak|strong|retrograde|combust)\b|\b\d{1,2}(st|nd|rd|th)\b", re.I)
 SKIP_FOR = re.compile(r"woman|dasa|dasha|bhukti|antardasha|pratyantar|transit|prashna|query|death|longevity|disease|illness", re.I)
 
 
@@ -323,6 +326,8 @@ def hits_in(clause):
             if OTHERS.search(before) or after.startswith(("'s", "s'")):
                 continue
             neg = bool(re.search(NEG, before[-40:])) or seg[max(0, m.start() - 2):m.start()] == "un"
+            if re.search(r"\bno\s+$", before):     # "no warrior stands before him" speaks of others, not of the native
+                continue
             rel = "ability" if tgt.endswith(("agility", "expression", "reasoning", "danger")) else "work"
             out.append((tgt, rel, m.group(0), neg))
         if re.search(CUE, seg) and not re.search(r"\b(rich in|wealthy in|owns?|possess\w*|has|have|comfort from|happiness from|fond of|likes?)\b", seg):
@@ -387,17 +392,22 @@ def harvest():
         if r["kind"] not in ("rule", "yoga") or SKIP_FOR.search(r["for"] or "") or SKIP_FOR.search(r["content"][:60]):
             continue
         atoms = WV.parse(r["for"] or "")
+        # review 2: a verse whose results change by house ("in the 3rd ...; elsewhere ...") is never applied on the bare condition
+        keyed = bool(re.search(r"\b(elsewhere|otherwise|in other houses|in other places)\b", r["content"], re.I))
         for cl in clauses(r["content"]):
+            cl = re.split(r"\bno fear (?:of|from)\b", cl, flags=re.I)[0]   # "no fear from enemies, ruler": the ruler is feared, not been
             hs = hits_in(cl)
             if not hs:
                 continue
             body = cl.split(":", 1)[1] if ":" in cl else cl
             pre = cl.split(":", 1)[0] if ":" in cl else ""
             qual = set(re.findall(r"\b(waxing|waning|strong|weak|retrograde|combust|benefic|malefic|aspected|exalted|debilitated|day|night|full)\b", pre.lower()))
-            extra = bool(EXTRA_COND.search(body)) or bool(qual - set((r["for"] or "").lower().split()))
+            fortoks = set(re.findall(r"\w+", (r["for"] or "").lower()))
+            pre_extra = [m.group(0) for m in EXTRA_COND.finditer(pre) if m.group(0).lower() not in fortoks]
+            extra = bool(EXTRA_COND.search(body)) or bool(qual - fortoks) or bool(pre_extra) or keyed
             a = None if (atoms is None or extra) else atoms
             why = None if a is not None else ("condition text not in a shape we read exactly" if atoms is None else
-                                              "the clause adds its own conditions (planets, houses, aspects, periods)")
+                                              "the clause adds its own conditions (planets, houses, aspects, periods, or results that change by house)")
             for tgt, rel, word, neg in hs:
                 found.append({"target": tgt, "src": r["id"], "ref": r["ref"], "condition": r["for"], "atoms": a,
                               "not_applied_because": why, "relation": rel, "polarity": "-" if neg else "+",
@@ -415,36 +425,52 @@ def build():
             assert src in ids, src
             for t in tg:
                 assert t in ev, t
-                ev[t]["class2"].append({"planet": p, "src": src, "words": words, "note": note, "mundane": lst is BS})
+                ev[t]["class2"].append({"planet": p, "src": src, "words": words,
+                                        "note": GN if src.startswith("hora_sara_a_2_") else note, "mundane": lst is BS})
     for t, ps in CLASS3.items():
         assert t in ev, t
         for p in ps:
-            ev[t]["class3"].append({"planet": p, "note": M})
+            dup = any(x["planet"] == p and not x["mundane"] for x in ev[t]["class2"])
+            ev[t]["class3"].append({"planet": p, "note": M if not dup else
+                                    "modern convention; the same planet is also in a classical list for this item (class 2)"})
     for h in harvest():
         assert h["target"] in ev, h["target"]
         ev[h["target"]]["class1"].append(h)
     # the livelihood verses (BJ 10.2-3, JP 15.44-50) and gain verses (Saravali 34.59-65): conditions are coded in
     # engine/profession_combos.py (livelihood planet; planet linked to the 11th). Their kinds of work, as subjects:
-    from profession_combos import LIVELIHOOD_WORDS as LIV
+    from profession_combos import LIVELIHOOD_WORDS as LIV, LIVELIHOOD_JP_ONLY as JPO, LIVELIHOOD_RULE as LRULE
     for p, (src, tg) in LIV.items():
+        bj = [x for x in src if x.startswith("brihat_jataka")]
+        jp = [x for x in src if x.startswith("jataka_parijata")]
         for words, t in tg.items():
-            ev[t]["class1"].append({"target": t, "src": src[0], "also": src[1:], "condition": f"{p} is the livelihood planet: navamsa lord of the 10th lord from the stronger of lagna and Moon",
+            own = jp if words in JPO else bj
+            ev[t]["class1"].append({"target": t, "src": own[0], "also": [x for x in src if x not in own], "condition": f"{p} is {LRULE}",
                                     "atoms": ["livelihood_planet", p], "relation": "livelihood", "polarity": "+",
                                     "words": words, "shape": "livelihood verse"})
     out = {}
     for k in keys:
         e = ev[k]
-        cls = 1 if any(x["atoms"] is not None for x in e["class1"]) else 2 if e["class2"] else 3 if e["class3"] else 4
+        natal2 = [x for x in e["class2"] if not x["mundane"]]
+        # review 2: Brihat Samhita 16 is a mundane list; it is shown but never makes an item classically supported
+        cls = 1 if any(x["atoms"] is not None for x in e["class1"]) else 2 if natal2 else 3 if e["class3"] else 4
         e["best_class"] = cls
+        e["mundane_only"] = bool(e["class2"]) and not natal2
         e["listed_class1_not_applied"] = sum(1 for x in e["class1"] if x["atoms"] is None)
-        e["significator_basis"] = ("classical interpretation" if e["class2"] else "modern convention" if e["class3"] else "none")
+        e["significator_basis"] = ("classical interpretation" if natal2 else "modern convention" if e["class3"] else "none")
         out[k] = e
     stats = Counter(v["best_class"] for v in out.values())
     return {"version": VERSION, "ontology_version": O["version"],
             "classes": {"1": "direct classical rule with applicable conditions", "2": "classical interpretation",
                         "3": "modern interpretation", "4": "unsupported or unknown"},
-            "notes": {"class2": G, "class3": M, "excluded": "varna (caste) verses; Lal Kitab; woman-only trimshamsha verses; dasha, transit and prashna verses"},
-            "summary": {str(c): stats.get(c, 0) for c in (1, 2, 3, 4)}, "evidence": out}
+            "notes": {"class2": G, "class2_nature": GN, "class2_mundane": GM + "; shown only, never a natal significator", "class3": M,
+                      "table_rows": ("Brihat Jataka 19 / Jataka Parijata 8 Moon tables give one result per single aspecting planet; "
+                                     "when several planets aspect the Moon every matching row is shown, which the verses do not address"),
+                      "ability_words": "an 'ability' entry reads the verse's description of the native as a work ability; the verse's own word is in 'matched'", "excluded": "varna (caste) verses; Lal Kitab; woman-only trimshamsha verses; dasha, transit and prashna verses"},
+            "summary": {str(c): stats.get(c, 0) for c in (1, 2, 3, 4)},
+            "class1_counts": {"listed": sum(len(v["class1"]) for v in out.values()),
+                              "applied": sum(1 for v in out.values() for x in v["class1"] if x["atoms"] is not None),
+                              "note": "a class-1 verse whose condition we cannot read exactly is listed but never applied"},
+            "evidence": out}
 
 
 if __name__ == "__main__":

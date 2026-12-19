@@ -39,14 +39,15 @@ def __getattr__(name):   # DOMAIN_LINES / GAIN_LINES for older readers, built fr
 
 # part 5: every verse kind is mapped to the characteristics and subjects of rules/work_ontology.json, word by word
 # (the part 4 domains mixed industries, goods and activities). A word with no fitting characteristic maps to nothing.
-G15_68 = {"Jupiter": ["subj_scripture_learning", "subj_religious_rites"], "Venus": ["subj_people_households", "visual_art"],
+G15_68 = {"Jupiter": ["subj_sacred_texts", "subj_education_knowledge", "subj_religious_rites"], "Venus": ["subj_people_households", "visual_art"],
           "Saturn": ["subj_crops_farming"]}
-G15_71 = {"Sun": ["directed_service", "env_institution"], "Moon": ["directed_service", "env_institution"],
-          "Mars": ["advising_consulting", "subj_crops_farming"], "Mercury": ["learning_agility"],
+G15_71 = {"Sun": ["directed_service", "env_public_office"], "Moon": ["directed_service", "env_public_office"],
+          "Mars": ["advising_consulting", "subj_crops_farming"], "Mercury": [],   # gain from scholars is not being learned (review 2)
           "Jupiter": ["subj_religious_rites"], "Venus": ["subj_people_households", "subj_gems_jewellery", "subj_animals"],
           "Saturn": []}          # "low occupation": too vague to name a characteristic
 # part 4 review: Saravali 34.61 (Mars) and 34.64 (Venus) both name "travel"; travel is not foreign lands
-SAR34 = {"Sun": (["saravali_b_34_59"], ["public_authority", "physical_danger", "env_outdoor", "subj_dairy_livestock"]),
+# review 2: "gains through rulers" names a source of gain, not the native's authority, so public_authority is not mapped
+SAR34 = {"Sun": (["saravali_b_34_59"], ["physical_danger", "env_outdoor", "subj_dairy_livestock"]),
          "Moon": (["saravali_b_34_60"], ["subj_people_households", "subj_animals", "selling"]),
          "Mars": (["saravali_b_34_61"], ["subj_precious_metals", "subj_gems_jewellery", "physical_danger", "subj_travel_movement", "subj_fire_fuel_energy", "subj_weapons_arms"]),
          "Mercury": (["saravali_b_34_62"], ["written_expression", "visual_art", "literary_composition", "persuasion"]),
@@ -63,11 +64,19 @@ LIVELIHOOD_WORDS = {
     "Sun": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_44"], {"perfumes": "subj_perfume_cosmetics", "gold, gold work": "subj_precious_metals", "wool": "subj_textiles_clothing", "medicines": "subj_medicines", "grain": "subj_food_grain", "pearls": "subj_gems_jewellery", "water": "subj_water_marine", "acting as go-between": "brokering"}),
     "Moon": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_45"], {"farming": "subj_crops_farming", "water products, conch, pearls": "subj_water_marine", "cattle": "subj_dairy_livestock", "through women": "subj_people_households", "clothes": "subj_textiles_clothing", "debates": "persuasion"}),
     "Mars": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_46"], {"metals": "subj_metals_iron", "fire, fire tricks": "subj_fire_fuel_energy", "weapons, war": "subj_weapons_arms", "daring, daring acts": "physical_danger", "others' disputes": "conflict_handling"}),
-    "Mercury": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_47"], {"writing": "written_expression", "accounts": "bookkeeping_accounting", "poetry": "literary_composition", "crafts, arts": "craft_handwork", "traditional doctrines": "textual_interpretation", "astrology": "subj_astrology_divination", "reciting Vedas, japa for others": "recitation_ceremony"}),
-    "Jupiter": (["brihat_jataka_a_10_3", "jataka_parijata_e_15_48"], {"learning, scriptural observances": "subj_scripture_learning", "gods, religious acts": "subj_religious_rites", "mines": "subj_minerals_mining", "teaching": "teaching_instructing"}),
+    "Mercury": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_47"], {"writing": "written_expression", "accounts": "bookkeeping_accounting", "poetry": "literary_composition", "crafts, arts": "craft_handwork", "traditional doctrines": "textual_interpretation", "astrology": "subj_astrology_divination", "reciting Vedas, japa for others": "conducting_ceremonies"}),
+    "Jupiter": (["brihat_jataka_a_10_3", "jataka_parijata_e_15_48"], {"learning": "subj_education_knowledge", "scriptural observances": "subj_sacred_texts", "gods, religious acts": "subj_religious_rites", "mines": "subj_minerals_mining", "teaching": "teaching_instructing"}),
     "Venus": (["brihat_jataka_a_10_3", "jataka_parijata_e_15_49"], {"gems, rubies": "subj_gems_jewellery", "silver, gold": "subj_precious_metals", "cows and buffaloes, cattle": "subj_dairy_livestock", "elephants, horses": "subj_animals", "cooked rice, salt, curd": "subj_food_grain", "trade in": "selling"}),
     "Saturn": (["brihat_jataka_a_10_3", "jataka_parijata_e_15_50"], {"hard labour, carrying loads": "physical_exertion", "low or menial work": "directed_service", "woodcraft": "subj_wood_timber", "carrying out punishments": "adjudication_enforcement", "others' quarrels": "conflict_handling"}),
 }
+# words found only in Jataka Parijata 15.44-50, not in Brihat Jataka 10.2-3 (classical review, part 5)
+LIVELIHOOD_JP_ONLY = {"grain", "pearls", "acting as go-between", "water", "clothes", "debates", "others' disputes",
+                      "traditional doctrines", "astrology", "reciting Vedas, japa for others", "scriptural observances", "teaching",
+                      "elephants, horses", "cooked rice, salt, curd", "trade in", "woodcraft", "carrying out punishments",
+                      "others' quarrels"}
+LIVELIHOOD_RULE = ("the livelihood planet: navamsa lord of the lord of the 10th counted from the strongest of lagna, Moon and Sun "
+                   "(Brihat Jataka 10.1; Jataka Parijata says the stronger of lagna and Moon). Choosing the strongest by the "
+                   "Shadbala ratio of lagna lord, Moon and Sun is a commentary convention: the verse does not say how")
 LIVELIHOOD = {p: (src, sorted(set(w.values())), "; ".join(w)) for p, (src, w) in LIVELIHOOD_WORDS.items()}
 
 
@@ -103,7 +112,7 @@ def combinations(c: ChartFacts) -> dict:
                     "lines": sorted({l for d in domains for l in domain_lines(d)}), "strength": st, "weak": weak, "text": text})
 
     # Jataka Parijata 15.57 and 15.59: pairs in the 10th from the Moon
-    PAIRS = {("Mars", "Mercury"): (["research_investigation"], "living by science"),
+    PAIRS = {("Mars", "Mercury"): (["research_investigation"], "living by science (the translation's word; reading it as research is ours)"),
              ("Jupiter", "Mars"): (["organisational_direction", "people_supervision"], "leads common people"),
              ("Mars", "Venus"): (["selling", "env_cross_border"], "foreign trader"),
              ("Jupiter", "Mercury"): ([], "royal favour and fame (names no kind of work)"),

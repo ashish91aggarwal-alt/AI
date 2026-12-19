@@ -153,7 +153,9 @@ if __name__ == "__main__":
     for b, lp, cmp_ in R:
         L = lp["life"]
         for k in L:
-            twins = {t for t in L if t != k and WTS[t] == WTS[k] and L[t]["verdict"] == L[k]["verdict"]}
+            # part 5: the planet shares are timing-only (career_fit.WORK note); the chart cannot separate two lines
+            # when they are read through the same characteristics, so those are the twins that must be named as tied
+            twins = {t for t in CF.TWINS.get(k, []) if t in L and L[t]["verdict"] == L[k]["verdict"]}
             tie_ok &= twins <= set(L[k]["tied_with"])
     check("lines the chart cannot separate are named as tied (catalogue order breaks no tie)", tie_ok)
     print(f"  info: twins with different win counts (verdict differs by a house rule): {twin_gap[:6]}")

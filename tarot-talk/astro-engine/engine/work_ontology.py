@@ -47,6 +47,11 @@ def evidence() -> dict:
     E = json.load(open(EVIDENCE, encoding="utf-8"))
     if E.get("ontology_version") != json.load(open(PATH, encoding="utf-8"))["version"]:
         raise RuntimeError("rules/work_evidence.json was built for another ontology version: run tools/build_work_evidence.py")
+    O = json.load(open(PATH, encoding="utf-8"))
+    want = set(O["characteristics"]) | set(O["subjects"])
+    if set(E["evidence"]) != want:      # review 3: never fall back silently on a missing or stale key
+        raise RuntimeError(f"work_evidence.json keys differ from the ontology: missing {sorted(want - set(E['evidence']))[:10]}, "
+                           f"extra {sorted(set(E['evidence']) - want)[:10]}; run tools/build_work_evidence.py")
     return E
 
 
@@ -60,6 +65,8 @@ def classical_significators() -> dict:
     out = {}
     for t, e in evidence()["evidence"].items():
         for x in e["class2"]:
+            if x.get("mundane"):      # Brihat Samhita 16 (mundane): shown, never used as a natal significator
+                continue
             out.setdefault(t, {}).setdefault(x["planet"], [])
             if x["src"] not in out[t][x["planet"]]:
                 out[t][x["planet"]].append(x["src"])
