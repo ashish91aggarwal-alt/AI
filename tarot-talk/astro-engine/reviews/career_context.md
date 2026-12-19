@@ -1,6 +1,18 @@
 # Claude review 2 — Challenge the profession recommendation with context
 
-Use the private birth data and work history supplied in chat. Identify missing information and avoid guessing. Review the same engine revision as the first request if possible (`f045d7d4ac580e03c951798330a55dbe5753502e`). Do not read earlier reports or ask for the blind result until you have recorded your own verdict.
+Use the private birth data and work history supplied in chat. Identify missing information and avoid guessing. Use the same engine code revision as the blind review if supplied, while keeping this updated brief. Do not read earlier reports or ask for the blind result until you have recorded your own verdict.
+
+## What the user wants from a profession
+
+Maximise sustainable earning power subject to the following requirements. Compare every serious option on all five dimensions in one table.
+
+1. **Earning capacity.** Which path offers the highest sustainable personal income and room to grow? Separate recurring earnings from turnover, exceptional years and headline pay.
+2. **Surplus after living well.** After taxes, work costs, existing obligations and all normal expenses, including family needs, travel and the desired standard of living, regular savings and asset purchases must still be possible. Hold that lifestyle constant across options. Do not recommend cutting family spending or travel.
+3. **Protect earned money.** Identify how unexpected expenses, income interruptions or personal liabilities could consume current income or past savings. Explain how the work arrangement affects exposure to new debt or forced asset sales.
+4. **Build assets.** Explain how the retained surplus could support repeated asset purchases and long-term growth in net wealth. Avoid counting borrowed funds as accumulated wealth.
+5. **Preserve assets for future use.** Could assets remain available for future family goals through a bad year, after liabilities and inflation? Consider any recurring need to pledge, sell or reinvest personal assets to keep earning.
+
+For the top two, compare an ordinary year with a plausible adverse year. Identify the strongest earning option and the best overall option separately if they differ. Explain the trade-off. Never invent household figures, pay, shock probabilities or returns. Where the chart or available evidence cannot establish an outcome, mark it unknown and name the missing evidence. A salary floor alone does not establish adequate surplus. Keep the answer focused on profession choice.
 
 ## Evidence standard
 
@@ -20,6 +32,14 @@ Compare the actual duties in these reference listings. Recheck employer sources,
 
 - [Yamaha GRC Analyst / Business Process Auditor](https://www.jobaaj.com/job/yamaha-motor-solutions-grc-analyst-business-process-auditor-faridabad-2-to-5-years-2311041)
 - [Monsoon CreditTech Risk Analytics](https://wellfound.com/jobs/4670267-analyst-sr-analyst-lead-analyst-principal-risk-analytics)
+
+## Independent review required before the final verdict
+
+Commission a separate reviewer in a fresh context. Give it this brief, the same private inputs and sources, but no blind result. Withhold your draft and rankings until it records its own provisional verdict. Then give it the draft to audit. Have it independently check the decisive calculations, rule citations, opposing evidence, all five wealth criteria, and whether the runner-up could be stronger. Ask for a reasoned verdict of agree, revise, reject or insufficient evidence.
+
+Report whether a separate reviewer actually ran, what it independently verified, its initial choice, strongest objection, verdict and reasons. State what you changed or retained and why. Preserve unresolved disagreements. If no separate reviewer is available, label the result **Not independently reviewed**, give a provisional assessment only and distinguish any self-check. Agreement cannot validate a financial forecast.
+
+Lead the final report with your verdict and a short explanation of why the chosen work beats the closest alternative, or why no winner is supportable. Include the reviewer's verdict alongside yours.
 
 ## Deliverable
 
