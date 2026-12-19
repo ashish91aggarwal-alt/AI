@@ -3,7 +3,9 @@
   python3 run.py --name "A B" --date 1990-03-15 --time 10:20 --lat 26.91 --lon 75.79 --tz 5.5 \
                  --intake intake.json --out /tmp/work/pack.json
 
-The pack holds: chart summary, career_fit (every kind of work, verdict and why), life_path (15 kinds of work scored
+The pack holds: chart summary, career_fit (every kind of work, verdict and why, plus work structure: job / own practice /
+partnership / own capital), wealth (earning, surplus, protection, debt creation and recovery, retention, assets: each its own
+band with sources, birth-time check and place among random charts), life_path (15 kinds of work scored
 for 50 years, money index, robustness), bands (top / near-equal / close behind / clearly behind, never decimals), year_plan
 (year-by-year actions and flags), coverage (every chart and situation fact the report must use or rule out),
 gates (job -> own work) and the birth-time check. Client data never goes into the repo: write --out outside it.
@@ -14,6 +16,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "astro-engine", "engine"))
 from chart import BirthData, vedic_chart
 from career_fit import career_fit
+from wealth import wealth
 from life_path import run as life_run, job_business_gates
 from year_plan import year_plan
 from coverage import coverage, situation_items
@@ -58,7 +61,7 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
     areas = {a: [pct(v, raw[a]) for v in raw[a]] for a in AREAS}
     return {"name": intake.get("name", ""), "today": today, "areas": areas, "start": start, "lagna": v["lagna"]["sign"],
             "planets": [{k: p[k] for k in ("name", "sign", "house", "nakshatra", "dignity") if k in p} for p in v["planets"]],
-            "dasha_now": now, "career_fit": cf, "life_path": lp, "bands": bands, "year_plan": yp,
+            "dasha_now": now, "career_fit": cf, "wealth": wealth(b, today), "life_path": lp, "bands": bands, "year_plan": yp,
             "gates": job_business_gates(intake.get("gates")), "coverage": items,
             "rules": ["Show bands, never decimals, when comparing paths.",
                       "Legal deadlines before astro dates.", "A weak planet rules out a way of working, not an industry.",

@@ -1,68 +1,114 @@
-"""Which kinds of work fit a chart, which to avoid, and why: one verdict per line of work, checked the same way for all.
+"""Which kinds of work fit a chart, which to avoid, how to work (job, own practice, partnership, own capital), and why.
 
-Every line of work is tied to the planets that signify it (Phaladeepika 5 and BPHS significations, modernised in
-classical.PROFESSION); the first planet listed is the main one. Each planet gets one work-fitness number, each fact
-counted once (independent review 2026-12-11):
+Rebuilt after the independent audit of 2026-12-19 (AUDIT_CAREER_WEALTH_2026-12-19.md). What changed and why:
+  * Lordship is read ONCE per planet, as the mean of two classical readings that used to disagree silently:
+      (a) what the houses it owns mean for work (1/5/9/10 good, 8/12 bad, 3/6 neutral), and
+      (b) its functional nature for the lagna (BPHS 34 tables, via analysis.functional_nature).
+    When (a) and (b) point opposite ways the planet is marked "contested" and cannot carry a "good" verdict alone.
+  * Dignity is no longer added on top of six-fold strength: Shadbala already holds exaltation and own-sign strength
+    (uchcha and saptavargaja bala). Capacity is pure strength (see _capacity), not analysis' S. Uncancelled
+    debilitation stays as a gate (rule A). Cancellation needs at least NB_MIN conditions: 95% of debilitated planets
+    met one condition in a 400-chart sample, so one condition alone cancelled almost everything.
+  * Birth-time check: every optional layer (D10 sign and house, KP links, livelihood planet per Brihat Jataka 10.1-3, Jaimini
+    Amatyakaraka) is used only if it is the same at -window, 0 and +window minutes. Unstable layers are listed, not used.
+  * Neutral ranking: each planet's fitness is compared with how that planet fares across 3,000 random charts
+    (rules/career_baseline.json), and each line of work with how that line fares. Before this, Mars and Saturn work
+    won a priori (Mars/Saturn averaged +1.1, nodes +0.6) and one-planet lines won by sheer spread.
+  * Every line of work has a function (what you do), an industry (where) and a basis (classical karakatva or our
+    modern mapping). Planet shares follow one fixed scheme by rank (0.6/0.4, 0.5/0.3/0.2), never tuned per line.
+  * Job vs own work is answered by evidence (work_structure), not by the running dasha.
 
-  1. the houses it rules, read for work (maraka status is about longevity and is left out)
-  2. the house it sits in (natural malefics do well in 3, 6, 11)
-  3. its sign: debilitated (cancelled or not), exalted, own
-  4. six-fold strength, at half weight
-  5. career chart D10 at half weight (birth-time sensitive; its 6th is service, not penalised)
-  6. KP: links to 2, 6, 7, 10, 11; the career cusp sub-lord is named
-  7. Phaladeepika 5 livelihood planet and the Jaimini Amatyakaraka get a lift
+Rules that hold for every line of work (the owner's demand: no advice that contradicts itself):
+  A. a planet "fails" when it is debilitated without cancellation or its work fitness is -0.5 or lower; a failed
+     planet carrying 0.3 or more of a line blocks that line in every form (job, commission, stock)
+  B. work that holds stock is avoided when a planet carrying 0.4 or more of it sits in the 12th (interpretation)
+  C. speculation and lending are never advised (POLICY, not astrology; their chart reading is still shown)
+  D. work that needs large capital is "not now" while the person reports clearing debts (PRACTICAL, from intake)
 
-Consistency rules (the owner's demand: no advice that contradicts itself):
-  A. a planet "fails" when it is debilitated without cancellation or its fitness is -0.5 or lower; if any planet
-     carrying 0.3 or more of a line of work fails, that work is avoided in every form: stock, commission, agency or job
-  B. work that holds stock is judged more strictly: if its goods planet sits in the 12th (outflow), stock leaks
-  C. speculation and lending are never advised (house rule), whatever the score
-  D. work that needs large capital is "not now" while the person is clearing debts
-
-The output is guidance for reflection, not a guarantee.
+Predictive accuracy is NOT established (see tools/profession_empirical.py). The output is guidance for reflection.
 """
 from __future__ import annotations
+
+import json
+import os
+from functools import lru_cache
 
 from analysis import analyse
 from chart import BirthData, vedic_chart, kp_chart
 from vargas import all_vargas
 import kp as KP
+from evidence import shift, ev, band, net, ChartFacts, KENDRA, KONA, DUSTHANA
+
+FORMULA_VERSION = "2026-12-19.4"
+TIME_WINDOW = 5       # minutes either side (the review briefs use 5)
+NB_MIN = 2            # neecha bhanga conditions needed to count a debilitation as cancelled (interpretation)
+BASELINE = os.path.join(os.path.dirname(__file__), "..", "rules", "career_baseline.json")
 
 SIGNS = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"]
 EXALT = {"Sun": 0, "Moon": 1, "Mars": 9, "Mercury": 5, "Jupiter": 3, "Venus": 11, "Saturn": 6}
 OWN = {"Sun": [4], "Moon": [3], "Mars": [0, 7], "Mercury": [2, 5], "Jupiter": [8, 11], "Venus": [1, 6], "Saturn": [9, 10]}
+SIGN_LORD = ["Mars", "Venus", "Mercury", "Moon", "Sun", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Saturn", "Jupiter"]
+SHARES = {1: (1.0,), 2: (.6, .4), 3: (.5, .3, .2), 4: (.4, .3, .2, .1)}
 
-# (key, English name, Hindi name, {planet: weight}, holds_stock, never_advise)
-WORK = [
-    ("apparel_stock", "Clothes or fashion trade with stock", "कपड़े या फ़ैशन का स्टॉक वाला व्यापार", {"Venus": .6, "Moon": .4}, True, False),
-    ("apparel_commission", "Clothes sourcing or commission agent", "कपड़ों की सोर्सिंग या कमीशन एजेंट", {"Venus": .6, "Mercury": .4}, False, False),
-    ("luxury_goods", "Cosmetics, jewellery, luxury goods", "कॉस्मेटिक, ज्वेलरी, लग्ज़री सामान", {"Venus": 1.0}, True, False),
-    ("events", "Events, weddings, hospitality", "इवेंट, शादी, हॉस्पिटैलिटी", {"Venus": .6, "Moon": .4}, False, False),
-    ("food", "Food, dairy, restaurant", "खाना, डेयरी, रेस्टोरेंट", {"Moon": .6, "Venus": .4}, True, False),
-    ("software", "Software development, coding", "सॉफ़्टवेयर, कोडिंग", {"Mercury": .5, "Ketu": .3, "Rahu": .2}, False, False),
-    ("ai_services", "AI, automation and tech services for businesses", "व्यापारियों के लिए AI, ऑटोमेशन और टेक सर्विस", {"Mercury": .4, "Saturn": .3, "Rahu": .3}, False, False),
-    ("digital_marketing", "Digital marketing, content, social media", "डिजिटल मार्केटिंग, कंटेंट, सोशल मीडिया", {"Mercury": .5, "Rahu": .3, "Moon": .2}, False, False),
-    ("accounts", "Accounts, bookkeeping, GST and tax filing", "हिसाब-किताब, बुककीपिंग, GST और टैक्स फ़ाइलिंग", {"Mercury": .6, "Saturn": .4}, False, False),
-    ("data_research", "Data analysis, research", "डेटा एनालिसिस, रिसर्च", {"Ketu": .4, "Mercury": .4, "Saturn": .2}, False, False),
-    ("astro_tech", "Astrology reports and guidance (tech-run)", "ज्योतिष रिपोर्ट और गाइडेंस (टेक से)", {"Ketu": .4, "Mercury": .3, "Jupiter": .3}, False, False),
-    ("teaching", "Teaching, coaching, training", "पढ़ाना, कोचिंग, ट्रेनिंग", {"Jupiter": .6, "Mercury": .4}, False, False),
-    ("operations", "Operations, process and systems management", "ऑपरेशन्स, प्रोसेस और सिस्टम मैनेजमेंट", {"Saturn": .6, "Mercury": .4}, False, False),
-    ("property_broker", "Property dealing or brokerage (no own stock)", "प्रॉपर्टी डीलिंग या ब्रोकरेज (अपना स्टॉक नहीं)", {"Saturn": .6, "Mars": .4}, False, False),
-    ("construction_stock", "Construction or building material with stock", "कंस्ट्रक्शन या बिल्डिंग मटेरियल (स्टॉक के साथ)", {"Mars": .6, "Saturn": .4}, True, False),
-    ("manufacturing", "Small manufacturing unit", "छोटी मैन्युफ़ैक्चरिंग यूनिट", {"Saturn": .7, "Mars": .3}, True, False),
-    ("logistics", "Logistics, transport, courier", "लॉजिस्टिक्स, ट्रांसपोर्ट, कूरियर", {"Saturn": .5, "Moon": .3, "Rahu": .2}, False, False),
-    ("travel", "Travel agency (online, commission)", "ट्रैवल एजेंसी (ऑनलाइन, कमीशन)", {"Moon": .5, "Rahu": .3, "Mercury": .2}, False, False),
-    ("import_export", "Import-export with stock", "इम्पोर्ट-एक्सपोर्ट (स्टॉक के साथ)", {"Rahu": .5, "Moon": .3, "Mercury": .2}, True, False),
-    ("engineering", "Engineering, machinery, hardware", "इंजीनियरिंग, मशीनरी, हार्डवेयर", {"Mars": .6, "Saturn": .4}, False, False),
-    ("government", "Government or administration job", "सरकारी या प्रशासनिक नौकरी", {"Sun": .6, "Saturn": .2, "Moon": .2}, False, False),
-    ("sales_job", "Sales or business development job", "सेल्स या बिज़नेस डेवलपमेंट की नौकरी", {"Mercury": .6, "Mars": .4}, False, False),
-    ("agriculture", "Agriculture, farm produce", "खेती, कृषि उपज", {"Moon": .5, "Saturn": .5}, True, False),
-    ("lending", "Lending money, finance on interest", "ब्याज पर पैसा देना, फ़ाइनेंस", {"Jupiter": .6, "Saturn": .4}, False, True),
-    ("speculation", "Share, crypto or commodity trading", "शेयर, क्रिप्टो या कमोडिटी ट्रेडिंग", {"Rahu": .5, "Jupiter": .5}, False, True),
+# key, English, Hindi, planets by rank, holds stock, never advise (policy), function, industry, basis
+# basis: "classical" = the main planet's work is named in Brihat Jataka 10.1-3 / Jataka Parijata 15.44+ / Uttara Kalamrita 5
+#        "modern"    = our mapping of a modern job onto planet significations (interpretation, not in the texts)
+_W = [
+    ("apparel_stock", "Clothes or fashion trade with stock", "कपड़े या फ़ैशन का स्टॉक वाला व्यापार", ["Venus", "Moon"], True, False, "trade", "fashion & retail", "classical"),
+    ("apparel_commission", "Clothes sourcing or commission agent", "कपड़ों की सोर्सिंग या कमीशन एजेंट", ["Venus", "Mercury"], False, False, "trade", "fashion & retail", "classical"),
+    ("luxury_goods", "Cosmetics, jewellery, luxury goods", "कॉस्मेटिक, ज्वेलरी, लग्ज़री सामान", ["Venus", "Moon"], True, False, "trade", "luxury & beauty", "classical"),
+    ("events", "Events, weddings, hospitality", "इवेंट, शादी, हॉस्पिटैलिटी", ["Venus", "Moon"], False, False, "service", "hospitality", "classical"),
+    ("food", "Food, dairy, restaurant", "खाना, डेयरी, रेस्टोरेंट", ["Moon", "Venus"], True, False, "production", "food", "classical"),
+    ("software", "Software development, coding", "सॉफ़्टवेयर, कोडिंग", ["Mercury", "Ketu", "Rahu"], False, False, "build & analyse", "technology", "modern"),
+    ("ai_services", "AI, automation and tech services for businesses", "व्यापारियों के लिए AI, ऑटोमेशन और टेक सर्विस", ["Mercury", "Rahu", "Saturn"], False, False, "build & analyse", "technology", "modern"),
+    ("digital_marketing", "Digital marketing, content, social media", "डिजिटल मार्केटिंग, कंटेंट, सोशल मीडिया", ["Mercury", "Rahu", "Moon"], False, False, "communicate", "media & marketing", "modern"),
+    ("accounts", "Accounts, bookkeeping, GST and tax filing", "हिसाब-किताब, बुककीपिंग, GST और टैक्स फ़ाइलिंग", ["Mercury", "Saturn"], False, False, "records & compliance", "finance", "classical"),
+    ("data_research", "Data analysis, research", "डेटा एनालिसिस, रिसर्च", ["Mercury", "Ketu", "Saturn"], False, False, "build & analyse", "research", "modern"),
+    ("astro_tech", "Astrology reports and guidance (tech-run)", "ज्योतिष रिपोर्ट और गाइडेंस (टेक से)", ["Ketu", "Mercury", "Jupiter"], False, False, "advise", "spiritual services", "modern"),
+    ("teaching", "Teaching, coaching, training", "पढ़ाना, कोचिंग, ट्रेनिंग", ["Jupiter", "Mercury"], False, False, "teach", "education", "classical"),
+    ("operations", "Operations, process and systems management", "ऑपरेशन्स, प्रोसेस और सिस्टम मैनेजमेंट", ["Saturn", "Mercury"], False, False, "organise", "any industry", "modern"),
+    ("property_broker", "Property dealing or brokerage (no own stock)", "प्रॉपर्टी डीलिंग या ब्रोकरेज (अपना स्टॉक नहीं)", ["Mars", "Saturn"], False, False, "trade", "real estate", "classical"),
+    ("construction_stock", "Construction or building material with stock", "कंस्ट्रक्शन या बिल्डिंग मटेरियल (स्टॉक के साथ)", ["Mars", "Saturn"], True, False, "build & make", "construction", "classical"),
+    ("manufacturing", "Small manufacturing unit", "छोटी मैन्युफ़ैक्चरिंग यूनिट", ["Saturn", "Mars"], True, False, "build & make", "manufacturing", "classical"),
+    ("logistics", "Logistics, transport, courier", "लॉजिस्टिक्स, ट्रांसपोर्ट, कूरियर", ["Saturn", "Moon", "Rahu"], False, False, "organise", "transport", "classical"),
+    ("travel", "Travel agency (online, commission)", "ट्रैवल एजेंसी (ऑनलाइन, कमीशन)", ["Moon", "Rahu", "Mercury"], False, False, "service", "travel", "modern"),
+    ("import_export", "Import-export with stock", "इम्पोर्ट-एक्सपोर्ट (स्टॉक के साथ)", ["Rahu", "Moon", "Mercury"], True, False, "trade", "foreign trade", "modern"),
+    ("engineering", "Engineering, machinery, hardware", "इंजीनियरिंग, मशीनरी, हार्डवेयर", ["Mars", "Saturn"], False, False, "build & make", "engineering", "classical"),
+    ("government", "Government or administration job", "सरकारी या प्रशासनिक नौकरी", ["Sun", "Saturn", "Moon"], False, False, "administer", "government", "classical"),
+    ("sales_job", "Sales or business development job", "सेल्स या बिज़नेस डेवलपमेंट की नौकरी", ["Mercury", "Mars"], False, False, "communicate", "any industry", "modern"),
+    ("agriculture", "Agriculture, farm produce", "खेती, कृषि उपज", ["Moon", "Saturn"], True, False, "production", "agriculture", "classical"),
+    ("lending", "Lending money, finance on interest", "ब्याज पर पैसा देना, फ़ाइनेंस", ["Jupiter", "Saturn"], False, True, "finance", "finance", "classical"),
+    ("speculation", "Share, crypto or commodity trading", "शेयर, क्रिप्टो या कमोडिटी ट्रेडिंग", ["Rahu", "Jupiter"], False, True, "finance", "finance", "modern"),
+    # added in the 2026-12-19 audit: the old list had no medicine, law, defence, arts, media, science, religion, finance jobs
+    ("medicine", "Medicine, surgery, healthcare", "चिकित्सा, सर्जरी, हेल्थकेयर", ["Sun", "Mars", "Ketu"], False, False, "heal & care", "healthcare", "classical"),
+    ("nursing_care", "Nursing, caregiving, counselling", "नर्सिंग, देखभाल, काउंसलिंग", ["Moon", "Jupiter"], False, False, "heal & care", "healthcare", "modern"),
+    ("law", "Law, judiciary, legal advice", "कानून, न्यायपालिका, कानूनी सलाह", ["Jupiter", "Saturn", "Mercury"], False, False, "advise", "legal", "modern"),
+    ("defence_police", "Army, police, security", "सेना, पुलिस, सुरक्षा", ["Mars", "Sun"], False, False, "protect", "defence & security", "classical"),
+    ("sports", "Sports, fitness, athletics", "खेल, फ़िटनेस, एथलेटिक्स", ["Mars", "Sun"], False, False, "perform", "sports", "modern"),
+    ("performing_arts", "Music, acting, dance", "संगीत, अभिनय, नृत्य", ["Venus", "Moon"], False, False, "perform", "entertainment", "classical"),
+    ("visual_arts", "Design, painting, architecture, photography", "डिज़ाइन, चित्रकला, आर्किटेक्चर, फ़ोटोग्राफ़ी", ["Venus", "Mercury", "Saturn"], False, False, "create", "design & arts", "modern"),
+    ("writing_media", "Writing, journalism, publishing", "लेखन, पत्रकारिता, प्रकाशन", ["Mercury", "Moon"], False, False, "communicate", "media", "classical"),
+    ("science", "Science, mathematics, laboratory research", "विज्ञान, गणित, प्रयोगशाला अनुसंधान", ["Mercury", "Saturn", "Ketu"], False, False, "build & analyse", "research", "modern"),
+    ("religious", "Priesthood, religious or spiritual work", "पुरोहित, धार्मिक या आध्यात्मिक कार्य", ["Jupiter", "Ketu"], False, False, "advise", "religion", "classical"),
+    ("banking_finance", "Banking, insurance, financial advice (salaried or fee)", "बैंकिंग, बीमा, वित्तीय सलाह (वेतन या फ़ीस)", ["Jupiter", "Mercury"], False, False, "finance", "finance", "classical"),
+    ("management", "Senior management, running an organisation", "वरिष्ठ प्रबंधन, संस्था चलाना", ["Sun", "Saturn"], False, False, "lead", "any industry", "modern"),
+    ("politics", "Politics, public leadership", "राजनीति, जन नेतृत्व", ["Sun", "Saturn", "Rahu"], False, False, "lead", "public life", "modern"),
+    ("mining_energy", "Mining, oil, metals, energy", "खनन, तेल, धातु, ऊर्जा", ["Saturn", "Mars"], False, False, "build & make", "energy & mining", "classical"),
+    ("chemicals_pharma", "Chemicals, pharma, research labs", "केमिकल, फ़ार्मा, रिसर्च लैब", ["Rahu", "Saturn", "Moon"], False, False, "build & make", "chemicals & pharma", "modern"),
+    ("aviation_shipping", "Aviation, shipping, foreign postings", "विमानन, शिपिंग, विदेश में नियुक्ति", ["Rahu", "Moon", "Saturn"], False, False, "operate", "transport", "modern"),
 ]
-
-
-CAPITAL = {"apparel_stock", "luxury_goods", "food", "construction_stock", "manufacturing", "import_export", "agriculture"}
+WORK = [(k, en, hi, dict(zip(pl, SHARES[len(pl)])), stock, never) for k, en, hi, pl, stock, never, *_ in _W]
+META = {k: {"function": f, "industry": ind, "basis": bas} for k, _en, _hi, _pl, _s, _n, f, ind, bas in _W}
+# lines with the same planet mix score the same on every chart: the chart cannot tell them apart (review objection 5)
+_MIX = {}
+for _k, _en, _hi, _w, *_r in WORK:
+    _MIX.setdefault(tuple(_w.items()), []).append(_k)
+TWINS = {k: [x for x in ks if x != k] for ks in _MIX.values() for k in ks}
+CAPITAL = {"apparel_stock", "luxury_goods", "food", "construction_stock", "manufacturing", "import_export", "agriculture", "mining_energy"}
+# what owning a house means for WORK (reading (a) above; maraka status is longevity and is left out)
+OWN_WORK = {1: .6, 5: .6, 9: .6, 10: .6, 4: .3, 7: .3, 2: .4, 11: .4, 3: 0, 6: 0, 8: -.4, 12: -.4}
+NODE_DEBIL = {"Rahu": 8, "Ketu": 2}   # one school's view (Sagittarius / Gemini); flagged, not scored
+NODES = ("Rahu", "Ketu")
 
 
 def _o(n):
@@ -70,7 +116,7 @@ def _o(n):
 
 
 def _d10_dignity(p, sign):
-    if p in ("Rahu", "Ketu"):
+    if p in NODES:
         return 0.0, ""
     if sign == EXALT[p]:
         return .3, "exalted in the career chart"
@@ -81,16 +127,38 @@ def _d10_dignity(p, sign):
     return 0.0, ""
 
 
-SIGN_LORD = ["Mars", "Venus", "Mercury", "Moon", "Sun", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Saturn", "Jupiter"]
-# what owning a house means for WORK (not longevity: maraka status is left out on purpose)
-OWN_WORK = {1: .6, 5: .6, 9: .6, 10: .6, 4: .3, 7: .3, 2: .4, 11: .4, 3: 0, 6: 0, 8: -.4, 12: -.4}
-NODE_DEBIL = {"Rahu": 8, "Ketu": 2}   # one school's view (Sagittarius / Gemini); flagged, not scored
+def _capacity(p, d, r, v, lons):
+    """Pure strength, free of functional nature (review 2026-12-19, objection 4): analysis' S divides strength for a
+    functional malefic when its debilitation is cancelled and its relation modifiers use F. Here: Shadbala ratio
+    (holds dignity), x combustion (not Venus/Saturn, Uttara Kalamrita 4.15), x marana karaka sthana, x pushkara,
+    x cancellation only upward and only with NB_MIN+ conditions. Nodes borrow their sign lord's capacity."""
+    import weights as WT
+    import notes_layer as NL
+    if p in NODES:
+        disp = SIGN_LORD[int(lons[p] // 30)]
+        Sd, _ = _capacity(disp, r["planets"][disp], r, v, lons)
+        return Sd * WT.STRENGTH["node_from_dispositor"], f"borrowed from {disp}"
+    P = next(x for x in v["planets"] if x["name"] == p)
+    S = min(WT.STRENGTH["ratio_max"], max(WT.STRENGTH["ratio_min"], d["shadbala_ratio"]))
+    why = [f"six-fold ratio {d['shadbala_ratio']:.2f}"]
+    if P.get("combust") and p not in ("Venus", "Saturn"):
+        S *= WT.STRENGTH["combust_factor"]; why.append("combust")
+    if NL.in_mks(p, d["house"]):
+        S *= WT.NOTES["mks"]; why.append("marana karaka sthana")
+    pk = NL.pushkara(P["longitude"])
+    if pk["pushkara_navamsa"] or pk["pushkara_bhaga"]:
+        S *= WT.NOTES["pushkara"]; why.append("pushkara")
+    nb = len(d.get("neecha_bhanga") or [])
+    if d.get("dignity") == "debilitated" and nb >= NB_MIN:
+        S *= min(WT.NOTES["nb_max"], 1 + WT.NOTES["nb_step"] * nb); why.append(f"debilitation cancelled x{nb}")
+    return min(WT.STRENGTH["ratio_max"], S), ", ".join(why)
 
 
-def planet_fitness(b: BirthData, on: str) -> dict:
-    """One work-fitness number per planet; each chart fact is counted once."""
+def _raw(b: BirthData, on: str) -> dict:
+    """Per-planet factor list at one birth time. Each factor: (id, value, text, optional). Optional factors are
+    dropped later if they are not identical at the neighbouring times."""
     r = analyse(b, on)
-    v = vedic_chart(b)
+    v = r["chart"]
     asc = SIGNS.index(v["lagna"]["sign"])
     lons = {p["name"]: p["longitude"] for p in v["planets"]}
     lons["Asc"] = v["lagna"]["longitude"]
@@ -98,117 +166,201 @@ def planet_fitness(b: BirthData, on: str) -> dict:
     d10_asc = SIGNS.index(va["Asc"]["D10"])
     kpc = kp_chart(b)
     sig = KP.significations(kpc)
-    sub10 = next(c["sub_lord"] for c in kpc["cusps"] if c["cusp"] == 10)
-    lord10 = SIGN_LORD[(asc + 9) % 12]
-    navl = SIGN_LORD[SIGNS.index(next(p for p in v["planets"] if p["name"] == lord10)["navamsa"])]   # Phaladeepika 5
+    # Brihat Jataka 10.1-3 / Hora Sara 22.1: count the 10th from the strongest of lagna, Moon and Sun (strongest by the
+    # Shadbala ratio of lagna lord, Moon and Sun: a commentary choice, the verse does not say how); planets in that
+    # 10th show livelihood; the navamsa lord of that 10th's lord gives its kind
+    refs = {"lagna": (asc, r["planets"][SIGN_LORD[asc]]["shadbala_ratio"]),
+            "Moon": (int(lons["Moon"] // 30), r["planets"]["Moon"]["shadbala_ratio"]),
+            "Sun": (int(lons["Sun"] // 30), r["planets"]["Sun"]["shadbala_ratio"])}
+    ref = max(refs, key=lambda k: refs[k][1])
+    tenth = (refs[ref][0] + 9) % 12
+    lord10 = SIGN_LORD[tenth]
+    navl = SIGN_LORD[SIGNS.index(next(p for p in v["planets"] if p["name"] == lord10)["navamsa"])]
+    in10 = {q for q in lons if q != "Asc" and int(lons[q] // 30) == tenth}
     from jaimini import chara_karakas
     amk = next(k["planet"] for k in chara_karakas({k: x for k, x in lons.items() if k not in ("Ketu", "Asc")}) if k["karaka"] == "Amatyakaraka")
-    out = {}
+    out = {"_lagna": v["lagna"]["sign"], "_planets": {}}
     for p, d in r["planets"].items():
-        why, h = [], d["house"]
-        if p in ("Rahu", "Ketu"):
+        f, h = [], d["house"]
+        F = d["F"]
+        if p in NODES:
             disp = SIGN_LORD[int(lons[p] // 30)]
             dh = [((i - asc) % 12) + 1 for i in range(12) if SIGN_LORD[i] == disp]
-            own = .5 * max(-.6, min(1.0, sum(OWN_WORK[x] for x in dh)))
-            why.append(f"node: acts through {disp}, the ruler of its sign ({own:+.2f})")
+            work = .5 * max(-.6, min(1.0, sum(OWN_WORK[x] for x in dh)))
+            wtxt = f"acts through {disp}, ruler of its sign"
         else:
-            own = max(-.6, min(1.0, sum(OWN_WORK[x] for x in d["owns"])))
-            why.append(f"rules your {', '.join(_o(x) for x in d['owns'])} house ({own:+.2f} for work)")
-        w = own
-        if p in ("Sun", "Mars", "Saturn", "Rahu", "Ketu") and h in (3, 6, 11):
-            w += .4; why.append(f"natural malefic in the {_o(h)} house, where it does well (+0.40)")
-        elif h in (1, 4, 7, 10, 5, 9, 11):
-            w += .3; why.append(f"sits in the {_o(h)} house, a strong house (+0.30)")
+            work = max(-.6, min(1.0, sum(OWN_WORK[x] for x in d["owns"])))
+            wtxt = f"rules your {', '.join(_o(x) for x in d['owns'])} house"
+        func = F / 1.5
+        lord = .5 * work + .5 * func
+        contested = (work > .15 and func < -.15) or (work < -.15 and func > .15)
+        f.append(("lordship", lord, f"{wtxt}: for work {work:+.2f}; functional nature for this lagna ({d['role']}, {d['source']}) {func:+.2f}; "
+                  f"read once as their mean ({lord:+.2f})" + ("; the two readings disagree (contested)" if contested else ""), False))
+        if p in ("Sun", "Mars", "Saturn") + NODES and h in (3, 6):
+            f.append((f"house:{h}", .3, f"natural malefic in the {_o(h)} house (upachaya), where it does well (+0.30)", False))
+        elif h in KENDRA | KONA | {11}:
+            f.append((f"house:{h}", .3, f"sits in the {_o(h)} house, a strong house (+0.30)", False))
         elif h == 2:
-            w += .2; why.append("sits in the 2nd house, money (+0.20)")
+            f.append((f"house:{h}", .2, "sits in the 2nd house, money (+0.20)", False))
         elif h in (8, 12):
-            w -= .3; why.append(f"sits in the {_o(h)} house, a hidden house (-0.30)")
-        dg = d.get("dignity")
-        if dg == "debilitated":
-            if d.get("neecha_bhanga"):
-                w -= .2; why.append("in its weakest sign, partly cancelled (-0.20)")
-            else:
-                w -= .5; why.append("in its weakest sign with no cancellation (-0.50)")
-        elif dg == "exalted":
-            w += .4; why.append("exalted (+0.40)")
-        elif dg == "own":
-            w += .3; why.append("in its own sign (+0.30)")
-        if p in NODE_DEBIL and int(lons[p] // 30) == NODE_DEBIL[p]:
-            why.append("one school counts this node weak in this sign (not scored)")
-        w += (d["S"] - 1) * .5
-        why.append(f"six-fold strength {d['S']:.2f} ({(d['S'] - 1) * .5:+.2f})")
+            f.append((f"house:{h}", -.3, f"sits in the {_o(h)} house, a hidden house (-0.30)", False))
+        Sx, swhy = _capacity(p, d, r, v, lons)
+        cap = (Sx - 1) * .5
+        f.append(("capacity", cap, f"strength {Sx:.2f} ({swhy}) ({cap:+.2f})", False))
         s10 = SIGNS.index(va[p]["D10"]); h10 = (s10 - d10_asc) % 12 + 1
         dv, dw = _d10_dignity(p, s10)
         if dw:
-            w += dv / 2; why.append(dw + f" ({dv / 2:+.2f}; D10 is birth-time sensitive)")
-        if h10 in (1, 4, 7, 10, 5, 9, 11):
-            w += .1; why.append(f"{_o(h10)} house of the career chart (+0.10)")
+            f.append((f"d10_sign:{s10}", dv / 2, dw + f" ({dv / 2:+.2f})", True))
+        if h10 in KENDRA | KONA | {11}:
+            f.append((f"d10_house:{h10}", .1, f"{_o(h10)} house of the career chart (+0.10)", True))
         elif h10 in (8, 12):
-            w -= .1; why.append(f"{_o(h10)} house of the career chart (-0.10)")
+            f.append((f"d10_house:{h10}", -.1, f"{_o(h10)} house of the career chart (-0.10)", True))
         k = set(sig.get(p, {}).get("strong", []))
         if k & {2, 10, 11, 6, 7}:
-            w += .2; why.append(f"KP: connects to work and income houses {sorted(k & {2, 6, 7, 10, 11})} (+0.20)")
-        if p == sub10:
-            why.append("KP: it is the sub-lord of your career cusp, so it shapes the kind of work")
+            f.append((f"kp:{sorted(k & {2, 6, 7, 10, 11})}", .2, f"KP: connects to work and income houses {sorted(k & {2, 6, 7, 10, 11})} (+0.20)", True))
         if p == navl:
-            w += .4; why.append("Phaladeepika: it is your livelihood planet (10th lord's navamsa ruler) (+0.40)")
+            f.append((f"livelihood:{ref}", .4, f"Brihat Jataka 10.1-3: livelihood planet (navamsa lord of the 10th lord, counted from the {ref}) (+0.40)", True))
+        if p in in10:
+            f.append((f"in_10th_from:{ref}", .2, f"Brihat Jataka 10.1: sits in the 10th from the {ref}, so shapes livelihood (+0.20)", True))
         if p == amk:
-            w += .2; why.append("Jaimini: your career indicator (Amatyakaraka) (+0.20)")
-        out[p] = {"fit": round(w, 2), "why": why, "house": h, "role": d["role"], "d10": va[p]["D10"], "d10_house": h10,
-                  "debilitated": dg == "debilitated" and not d.get("neecha_bhanga")}
+            f.append(("amatyakaraka", .2, "Jaimini: your career indicator (Amatyakaraka) (+0.20)", True))
+        nb = d.get("neecha_bhanga") or []
+        out["_planets"][p] = {"factors": f, "house": h, "role": d["role"], "F": F, "contested": contested,
+                              "debilitated": d.get("dignity") == "debilitated" and len(nb) < NB_MIN, "nb": len(nb),
+                              "dignity": d.get("dignity"), "d10": va[p]["D10"], "d10_house": h10, "sign": int(lons[p] // 30)}
     return out
+
+
+_RAW = {}
+
+
+def _raw_cached(b, on):
+    k = (b.year, b.month, b.day, b.hour, b.minute, b.second, b.tz_hours, b.lat, b.lon, b.true_node, on)
+    if k not in _RAW:
+        if len(_RAW) > 4096:
+            _RAW.clear()
+        _RAW[k] = _raw(b, on)
+    return _RAW[k]
+
+
+def _fitness(b, on, window):
+    """Factors kept only when stable across -window/0/+window. Returns (fitness per planet, chart notes)."""
+    mid = _raw_cached(b, on)
+    side = [_raw_cached(shift(b, m), on) for m in (-window, window)] if window else []
+    notes = []
+    if any(s["_lagna"] != mid["_lagna"] for s in side):
+        notes.append(f"the lagna changes within {window} minutes of the given time: every reading here depends on the exact birth time")
+    pf = {}
+    for p, d in mid["_planets"].items():
+        why, dropped, w = [], [], 0.0
+        for fid, val, txt, optional in d["factors"]:
+            same = all(any(x[0] == fid for x in s["_planets"][p]["factors"]) for s in side)
+            if optional and not same:
+                dropped.append(txt.split(" (")[0]); continue
+            w += val; why.append(txt)
+        if p in NODE_DEBIL and d["sign"] == NODE_DEBIL[p]:
+            why.append("one school counts this node weak in this sign (not scored)")
+        if dropped:
+            why.append(f"not used, changes within {window} min of the birth time: " + "; ".join(dropped))
+        if d["dignity"] == "debilitated":
+            why.append(f"debilitated, {d['nb']} cancellation condition(s); {NB_MIN} or more needed to count as cancelled")
+        pf[p] = {"fit": round(w, 2), "why": why, "house": d["house"], "role": d["role"], "d10": d["d10"], "d10_house": d["d10_house"],
+                 "debilitated": d["debilitated"], "contested": d["contested"], "dropped": dropped}
+    return pf, notes
+
+
+@lru_cache(maxsize=1)
+def _baseline():
+    try:
+        x = json.load(open(BASELINE))
+        from wealth import WEALTH_VERSION
+        return x if x.get("version") == FORMULA_VERSION and x.get("wealth_version") == WEALTH_VERSION else None
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def planet_fitness(b: BirthData, on: str, window: int = TIME_WINDOW) -> dict:
+    """One work-fitness number per planet ('fit', absolute) plus 'z' (against the same planet in random charts)."""
+    pf, _ = _fitness(b, on, window)
+    base = _baseline()
+    for p, x in pf.items():
+        m = base["planets"][p] if base else {"mean": 0.0, "sd": 1.0}
+        x["z"] = round((x["fit"] - m["mean"]) / m["sd"], 2)
+    return pf
 
 
 def _failed(f):
     return f["debilitated"] or f["fit"] <= -.5
 
 
-def career_fit(b: BirthData, on: str, debt: bool = False) -> dict:
-    pf = planet_fitness(b, on)
+def _lines(pf, debt):
+    base = _baseline()
     rows = []
     for key, en, hi, wts, stock, never in WORK:
         capital = key in CAPITAL
-        main = next(iter(wts))                      # the first planet listed is the main one, by design
+        main = next(iter(wts))
         score = sum(pf[p]["fit"] * x for p, x in wts.items())
-        reasons = []
-        verdict = "good" if score >= 1.2 else "okay" if score >= .5 else "avoid"
+        raw = sum(pf[p]["z"] * x for p, x in wts.items())
+        lm = base["lines"][key] if base else {"mean": 0.0, "sd": 1.0}
+        rel = (raw - lm["mean"]) / lm["sd"]
+        reasons, layer = [], "chart"
+        verdict = "good" if rel >= .5 else "okay" if rel >= -.5 else "avoid"
+        if verdict == "avoid":
+            reasons.append(f"weaker for this chart than for most charts (relative score {rel:+.2f})")
         failed = [p for p, x in wts.items() if x >= .3 and _failed(pf[p])]
         if never:
-            verdict = "never"; reasons.append("never advised (house rule: no speculation or lending advice)")
-        elif failed:                                 # rules A and A2: a failed planet with real weight blocks every form
+            verdict, layer = "never", "policy"; reasons.append("never advised (house rule, not astrology: no speculation or lending advice)")
+        elif failed:
             verdict = "avoid"
             for p in failed:
-                reasons.append(("main planet " if p == main else "planet ") + p + (" is in its weakest sign with no cancellation" if pf[p]["debilitated"] else " works clearly against you for work"))
+                reasons.append(("main planet " if p == main else "planet ") + p + (" is in its weakest sign without enough cancellation" if pf[p]["debilitated"] else " works clearly against you for work"))
         leak = [p for p, x in wts.items() if x >= .4 and pf[p]["house"] == 12]
-        if stock and leak and verdict != "never":    # rule B
-            verdict = "avoid"; reasons.append("needs stock while " + " and ".join(leak) + (" sit" if len(leak) > 1 else " sits") + " in the 12th (outflow)")
+        if stock and leak and verdict != "never":
+            verdict = "avoid"; reasons.append("needs stock while " + " and ".join(leak) + (" sit" if len(leak) > 1 else " sits") + " in the 12th (outflow; interpretation)")
         weak = [p for p, x in wts.items() if x >= .2 and pf[p]["fit"] < 0 and p not in failed]
         if weak and verdict == "good":
             verdict = "okay"
         if weak and verdict in ("okay", "avoid"):
             reasons.append("weak part: " + ", ".join(weak))
-        if capital and debt and verdict in ("good", "okay"):   # rule D
-            verdict = "not now"; reasons.append("needs large capital or loans; not while debts are being cleared")
-        if verdict == "avoid" and not reasons:
-            lo = min(wts, key=lambda p: pf[p]["fit"])
-            reasons.append(f"overall weak for work in this chart (score {score:.2f}); weakest part {lo}")
-        border = verdict in ("okay", "avoid") and not failed and not (stock and leak) and (abs(score - .5) < .1 or abs(score - 1.2) < .1)
+        if verdict == "good" and pf[main]["contested"]:
+            verdict = "okay"; reasons.append(f"main planet {main}: the two lordship readings disagree, so not rated above okay")
+        if capital and debt and verdict in ("good", "okay"):
+            verdict, layer = "not now", "practical"; reasons.append("needs large capital or loans; not while debts are being cleared (from what you told us, not the chart)")
+        border = verdict in ("good", "okay", "avoid") and not failed and not (stock and leak) and (abs(rel - .5) < .15 or abs(rel + .5) < .15)
         fail = ("debilitated" if pf[main]["debilitated"] else "against" if _failed(pf[main]) else None)
         rows.append({"key": key, "en": en, "hi": hi, "planets": wts, "main": main, "stock": stock, "borderline": border,
-                     "fail_main": fail, "failed": failed, "leak": leak if stock else [], "capital_block": verdict == "not now", "never": never, "weak_support": weak,
-                     "score": round(score, 2), "verdict": verdict, "reasons": reasons})
+                     "fail_main": fail, "failed": failed, "leak": leak if stock else [], "capital_block": verdict == "not now", "never": never,
+                     "weak_support": weak, "score": round(score, 2), "rel": round(rel, 2), "verdict": verdict, "layer": layer,
+                     "reasons": reasons, "same_planets_as": TWINS[key], **META[key]})
     order = {"good": 0, "okay": 1, "not now": 2, "avoid": 3, "never": 4}
-    rows.sort(key=lambda x: (order[x["verdict"]], -x["score"]))
-    return {"planets": pf, "work": rows, "mode": work_mode(b, on, pf),
-            "method": "per planet: houses it rules (for work), house, sign, six-fold strength, D10 (half weight), KP, Phaladeepika livelihood planet, Jaimini Amatyakaraka; rules A-D in career_fit.py",
-            "status": "guidance, not a guarantee"}
+    rows.sort(key=lambda x: (order[x["verdict"]], -x["rel"]))
+    return rows
+
+
+def career_fit(b: BirthData, on: str, debt: bool = False, window: int = TIME_WINDOW) -> dict:
+    pf = planet_fitness(b, on, window)
+    _, notes = _fitness(b, on, window)
+    rows = _lines(pf, debt)
+    if window:   # verdict check at both ends of the window (each end with its own neighbours)
+        ends = [{w["key"]: w["verdict"] for w in _lines(planet_fitness(shift(b, m), on, window), debt)} for m in (-window, window)]
+        for w in rows:
+            w["time_stable"] = all(e[w["key"]] == w["verdict"] for e in ends)
+    top = [w for w in rows if w["verdict"] in ("good", "okay")][:5]
+    gap = (top[0]["rel"] - top[1]["rel"]) if len(top) > 1 else None
+    return {"planets": pf, "work": rows, "mode": work_mode(b, on, pf), "structure": work_structure(b, on, window),
+            "notes": notes + ([f"the top two lines are only {gap:.2f} apart: treat them as equal"] if gap is not None and gap < .3 else []),
+            "baseline": "ok" if _baseline() else "missing or out of date: run tools/career_baseline.py (ranking not neutral)",
+            "formula": FORMULA_VERSION,
+            "method": "per planet: lordship (work meaning and BPHS 34 functional nature, read once), house, six-fold strength (holds dignity), "
+                      "and only if stable at +-window min: D10 sign/house, KP, livelihood planet, Amatyakaraka; ranked against random charts; rules A-D",
+            "status": "guidance, not a guarantee; predictive accuracy not established"}
 
 
 def work_mode(b: BirthData, on: str, pf: dict) -> dict:
-    """Job or own business, partnership or alone: from the 6th, 7th and 10th and the running mahadasha."""
+    """Kept for old callers: the running mahadasha (context only) and a partnership caution. See work_structure."""
     r = analyse(b, on)
     P = r["planets"]
-    lord = {h: p for p, d in P.items() if p not in ("Rahu", "Ketu") for h in d["owns"]}
+    lord = {h: p for p, d in P.items() if p not in NODES for h in d["owns"]}
     l7 = lord[7]
     with7 = [p for p, d in P.items() if d["house"] == P[l7]["house"] and p != l7]
     md = None
@@ -219,15 +371,84 @@ def work_mode(b: BirthData, on: str, pf: dict) -> dict:
         pass
     notes = []
     if md and 6 in P.get(md, {}).get("owns", []):
-        notes.append({"code": "job", "planet": md, "en": f"the running main period is of {md}, the ruler of your 6th house (service): salaried or retainer work pays more steadily now than your own risk"})
-    bad7 = [p for p in with7 if P[p].get("dignity") == "debilitated"] + ([l7] if P[l7]["house"] in (6, 8, 12) else [])
+        notes.append({"code": "job", "planet": md, "en": f"the running main period is of {md}, the ruler of your 6th house (service). Timing context only: "
+                      "no timing method in this engine has beaten chance on public data"})
+    bad7 = [f"{p} debilitated alongside" for p in with7 if P[p].get("dignity") == "debilitated" and len(P[p].get("neecha_bhanga") or []) < NB_MIN] \
+        + ([f"{l7} itself in house {P[l7]['house']}"] if P[l7]["house"] in (6, 8, 12) else [])
     if bad7:
-        notes.append({"code": "no_partner", "planet": l7, "with": bad7, "en": f"the ruler of your 7th house (partners), {l7}, sits with {', '.join(bad7)} in its weakest sign: avoid partnerships, or put every term in writing"})
+        notes.append({"code": "no_partner", "planet": l7, "with": bad7, "en": f"the ruler of your 7th house (partners), {l7}, is held back "
+                      f"({'; '.join(bad7)}): if you take partners, put every term in writing"})
     return {"mahadasha": md, "notes": notes}
 
 
+STRUCT = ("employment", "own_practice", "partnership", "capital_business")
+
+
+def structure_evidence(c: ChartFacts, w: dict | None = None) -> list:
+    """Evidence for HOW to work, separate from WHAT work. w = wealth ratings (for the capital test)."""
+    E, H, L = [], c.house, c.lord
+    l1, l3, l6, l7, l10 = L(1), L(3), L(6), L(7), L(10)
+    in10 = c.occupants(10)
+    serv = [q for q in in10 if q in ("Sun", "Saturn", "Mars") and not any(c.aspects_sign(x, c.sign_of_house(10)) for x in c.benefic)]
+    if serv:
+        E.append(ev("st.bj23_17", "employment", 1, 2, "classical", "Brihat Jataka 23.17", f"{', '.join(serv)} in the 10th without a benefic aspect: works in service", fact="occ10"))
+    if (H[l10] == 6 or H[l6] == 10) and l6 != l10:
+        E.append(ev("st.link_6_10", "employment", 1, 1, "interpretation", "Uttara Kalamrita 5 (house 10 list)", "10th and 6th houses linked by their lords: work through service", fact="link6_10"))
+    if H[l1] in KENDRA | KONA | {3, 11} and c.A[l1]["shadbala_ratio"] >= 1.0 and not c.uncancelled_debility(l1):
+        E.append(ev("st.l1_strong", "own_practice", 1, 2, "interpretation", "Uttara Kalamrita 4.11", f"lagna lord {l1} strong and well placed: the self (1st) flourishes, read here as carrying own enterprise", fact="lord1@place"))
+    elif H[l1] in DUSTHANA or c.uncancelled_debility(l1):
+        E.append(ev("st.l1_strong", "own_practice", -1, 2, "interpretation", "Uttara Kalamrita 4.10", f"lagna lord {l1} in house {H[l1]} or debilitated: the self is held back, read here as own enterprise being harder", fact="lord1@place"))
+    if (H[l10] == 1 or H[l1] == 10) and l1 != l10:
+        E.append(ev("st.l1_l10", "own_practice", 1, 1, "interpretation", "BPHS 21.22", "lagna lord and 10th lord linked through the 1st/10th (the text says to judge the 10th by this relation): work carries your own name", fact="link1_10"))
+    if H[l3] in KENDRA | KONA | {3, 11} and l3 != l1:
+        E.append(ev("st.l3", "own_practice", 1, 1, "interpretation", "Uttara Kalamrita 4.11", f"3rd lord (own effort) {l3} well placed", fact="lord3@place"))
+    ben7 = [q for q in c.benefic if q != l7 and (c.sign[q] == c.sign[l7] or c.aspects_sign(q, c.sign[l7]))]
+    if H[l7] in KENDRA | KONA | {11} and ben7 and not c.uncancelled_debility(l7) and not c.combust_eff(l7):
+        E.append(ev("st.l7", "partnership", 1, 1, "interpretation", "BPHS 18.4-5", f"7th lord {l7} well placed with benefic {', '.join(ben7)}: the text speaks of the spouse; read here for partners", fact="lord7@place"))
+    elif H[l7] in DUSTHANA or c.uncancelled_debility(l7) or c.combust_eff(l7):
+        E.append(ev("st.l7", "partnership", -1, 1, "interpretation", "BPHS 18.4-5", f"7th lord {l7} in house {H[l7]}, debilitated or combust: the text speaks of the spouse; read here for partners", fact="lord7@place"))
+    m7 = [q for q in c.occupants(7) if q in c.malefic]
+    if m7 and not [q for q in c.occupants(7) if q in c.benefic]:
+        E.append(ev("st.mal7", "partnership", -1, 1, "interpretation", "BPHS 18.16", f"{', '.join(m7)} in the 7th without a benefic (text: spouse; read for partners)", fact="occ7"))
+    if w and w.get("relative"):   # own capital puts savings at risk, so it borrows the wealth reading's PLACE among charts
+        for d in ("retention", "protection", "debt_creation"):
+            band_, _ = w["relative"][d]
+            if band_ in ("typical", "no indication"):
+                continue
+            good = (band_ == "above most charts") != (d == "debt_creation")
+            E.append(ev(f"st.cap_{d}", "capital_business", 1 if good else -1, 1, "interpretation", None,
+                        f"wealth reading: {d.replace('_', ' ')} is {band_} (own capital and stock put savings at risk; "
+                        f"this reuses the wealth evidence, it is not a new fact)", fact=f"wealth:{d}"))
+    if w is not None and H[l7] in KENDRA | KONA | {11} and H[L(2)] not in DUSTHANA:
+        E.append(ev("st.cap_trade", "capital_business", 1, 1, "interpretation", "Uttara Kalamrita 5 (house 7 list)", "7th lord (trade) and 2nd lord (capital) both clear of 6/8/12", fact="lord7+lord2@place"))
+    return E
+
+
+def work_structure(b: BirthData, on: str, window: int = TIME_WINDOW) -> dict:
+    from wealth import wealth
+    def one(bb):
+        c = ChartFacts(bb, on)
+        E = structure_evidence(c, wealth(bb, on, window=0))
+        return {m: band([i for i in E if i["dim"] == m], "Supported", "Mixed", "Against") for m in STRUCT}, E
+    rating, E = one(b)
+    ends = [one(shift(b, m))[0] for m in (-window, window)] if window else []
+    from wealth import relative
+    base = _baseline()
+    nets = {m: net([i for i in E if i["dim"] == m]) for m in STRUCT}
+    rel = {m: relative(nets[m], base["structure"][m]) for m in STRUCT} if base and "structure" in base else None
+    # order by position among random charts (each mode has a different number of rules, so raw nets are not comparable)
+    ranked = sorted(STRUCT, key=lambda m: -(rel[m][1] if rel else nets[m]))
+    # only a mode with net positive evidence can lead; absence of evidence is never a recommendation (review round 2)
+    order = [m for m in ranked if nets[m] > 0]
+    return {"ratings": rating, "relative": rel, "order": order, "all_ranked": ranked, "net": nets,
+            "lead": order[0] if order else None, "no_clear_preference": not order, "evidence": {m: [i for i in E if i["dim"] == m] for m in STRUCT},
+            "time_stable": {m: all(e[m] == rating[m] for e in ends) for m in STRUCT},
+            "note": "How you work (job, own practice, partnership, own capital) is read separately from what work. "
+                    "Real money gates (savings, debts, family consent, licences) decide any move; the chart does not."}
+
+
 if __name__ == "__main__":
-    import json, sys
+    import sys
     a = sys.argv[1:]
     y, m, d = map(int, a[0].split("-")); hh, mm = map(int, a[1].split(":"))
     b = BirthData(y, m, d, hh, mm, float(a[2]), float(a[3]), float(a[4]))
