@@ -302,6 +302,8 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
         fl = flags_in(a, z) if care else []
         return f"<b>{fmt(a)} to {fmt(z)}</b> ({md} / {ad}, {score5(avg(work, ii))} out of 5)" + (" " + careful_line(fl) if fl else "")
     lead = S("ENG.work_score", f"In the chart test, {PW} is {band_row.get('vs_top', '')} among {len(pack['bands'])} kinds of work.")
+    if band_row.get("base_top_pct") is not None:   # the line's own base rate, so it is not read as this chart's message
+        lead += " " + S("ENG.work_score", f"For comparison, this kind of work comes first in {band_row['base_top_pct']}% of random charts.")
     pages = [
         {"kick": "The answer", "title": f"{name}: your 50 years, period by period", "lead": lead,
          "blocks": [{"type": "table", "head": ["Main period", "Lord", "Job or own work (chart)", "First good month", "Best months"],

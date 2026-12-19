@@ -210,12 +210,12 @@ check("JP 11.10: 4th lord's dispositor in the 6th -> -", has(chart(Ta, **P, Merc
 # hora (BJ 21.4-5): degree 5 = first half; Aries (odd sign) first half = Sun's hora, Taurus (even) first half = Moon's
 D5 = {q: 5.0 for q in ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu")}
 P = dict(Moon=Ge, Mercury=Ge, Rahu=Ge)
-check("BJ 21.4: malefics in the Sun's hora of an odd sign, benefics not -> + classical",
-      has(chart(Ar, **P, Sun=Ar, Mars=Ar, Saturn=Ar, Jupiter=Ta, Venus=Ta, deg=D5), "earn.hora_bj21", sign=1))
+check("BJ 21.4: malefics in the Sun's hora of an odd sign, benefics not counted -> + classical",
+      has(chart(Ar, **P, Sun=Ar, Mars=Ar, Saturn=Ar, Jupiter=Ar, Venus=Ar, deg={**D5, "Jupiter": 20.0, "Venus": 20.0}), "earn.hora_bj21", sign=1))
 check("BJ 21.5: malefics in the Moon's hora -> - classical",
       has(chart(Ar, **P, Sun=Ta, Mars=Ta, Saturn=Ta, Jupiter=Ar, Venus=Ar, deg=D5), "earn.hora_bj21", sign=-1))
-check("BJ 21.4 (2nd half): benefics in the Moon's hora of an even sign count for wealth",
-      has(chart(Ar, **P, Sun=Cn, Mars=Cn, Saturn=Ta, Jupiter=Ta, Venus=Ta, deg={**D5, "Sun": 20.0, "Mars": 20.0, "Saturn": 20.0}), "earn.hora_bj21", sign=1))
+check("BJ 21.4 (2nd half): benefics in the Moon's hora of an even sign count for wealth (our reading of 'fortunate')",
+      has(chart(Ar, **P, Sun=Cn, Mars=Cn, Saturn=Ta, Jupiter=Ta, Venus=Ta, deg={**D5, "Sun": 20.0, "Mars": 20.0, "Saturn": 20.0}), "earn.hora_bj21", "interpretation", sign=1))
 c = chart(Ar, **P, Sun=Ar, Mars=Ar, Saturn=Ar, Jupiter=Ta, Venus=Ar, deg=D5)
 check("BJ 21.4-5: both kinds present -> weighed by count, labelled interpretation",
       has(c, "earn.hora_bj21", "interpretation", sign=1) and not has(c, "earn.hora_bj21"))

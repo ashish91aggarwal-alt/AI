@@ -181,7 +181,7 @@ if __name__ == "__main__":
                     continue
                 mtot += 1
                 mok += lag_sign(shift(b, sg * int(m - 1)), d) == lag_sign(b, d) and lag_sign(shift(b, sg * int(m + 2)), d) != lag_sign(b, d)
-    check("time margins match the real lagna change (within 2 minutes) in every case", mok == mtot, f"{mok}/{mtot}")
+    check("time margins match the real lagna change (whole-minute shifts: -1 keeps it, +2 changes it) in every case", mok == mtot, f"{mok}/{mtot}")
 
     # ---- bias of the combination layer: how often each line is named
     named = collections.Counter()
