@@ -86,10 +86,14 @@ rule("acr.l4_l9_in_lagna", ["bhavartha_ratnakara_4_1"], "4th and 9th lords combi
 rule("acr.l4_dispositor", ["jataka_parijata_d_11_10", "jataka_parijata_d_11_35"], "as earn.l10_dispositor, for the 4th lord")
 
 # ---------------- asset preservation
+# No verse we hold separates GETTING property from KEEPING it. Sorting 4th-lord rules into asset_creation and rules
+# about what touches the 4th house into asset_preservation is OUR split (each verse is still cited for its condition).
+ASSET_SPLIT_NOTE = "creation (4th lord) vs preservation (the 4th house itself) is our split; the verses do not make it"
 rule("apr.afflictor_on_4", ["uttara_kalamrita_4_14", "bhavartha_ratnakara_13_7", "bhavartha_ratnakara_4_9"],
      "a 6/8/12 lord occupying or aspecting a house spoils it; the house Saturn occupies or aspects is defective; Saturn in the 4th: old run-down houses")
 rule("apr.hemmed_4", ["bhavartha_ratnakara_13_11"], "a house, its lord or its karaka hemmed between malefics gives evil")
-rule("apr.benefic_on_4", ["uttara_kalamrita_4_11"], "a house aspected by benefics prospers")
+rule("apr.benefic_on_4", ["uttara_kalamrita_4_11"], "a house lord aspected by benefics: the house prospers",
+     "the verse speaks of the house LORD; applying it to benefics on the 4th house itself is our reading (layer interpretation)")
 
 # ---------------- work structure (career_fit.structure_evidence)
 rule("st.bj23_17", ["brihat_jataka_b_23_39"], "Sun, Saturn or Mars in the 10th without benefic aspect: works in service")

@@ -26,18 +26,18 @@ def heldout():
         d, t = r["DATE-UT"].split(" ")
         y, m, dd = map(int, d.split("-")); hh, mi = map(int, t.split(":")[:2])
         lat, lon = float(r["LAT"]), float(r["LG"])
-        out.append((BirthData(y, m, dd, hh, mi, 0.0, lat, fix(r, lat, lon)), PE.GROUP[r["OCCU"]], y))
+        out.append((BirthData(y, m, dd, hh, mi, 0.0, lat, fix(r, lat, lon)), PE.GROUP[r["OCCU"]], y, r["CY"]))
     return out
 
 
 def score(item):
-    b, g, y = item
+    b, g, y, cy = item
     try:
         pf = CF.planet_fitness(b, ON, WINDOW)
         rel = {w["key"]: w["rel"] for w in CF._lines(pf, False)}
         sc = PC.stable_combinations(b, ON, WINDOW)
         named = sorted({k for x in sc["combinations"] for k in x["lines"]} & set(PE.LINES))
-        return {"g": g, "y": y, "rel": {k: rel[k] for k in PE.LINES}, "named": named, "cancel": len(sc["cancellations"])}
+        return {"g": g, "y": y, "cy": cy, "rel": {k: rel[k] for k in PE.LINES}, "named": named, "cancel": len(sc["cancellations"])}
     except Exception as e:  # noqa: BLE001
         return {"err": str(e)[:80]}
 
@@ -53,21 +53,31 @@ def main():
     by_year = collections.defaultdict(list)
     for i, r in enumerate(R):
         by_year[r["y"]].append(i)
-    rnd = random.Random(20261219)
-    n1, n2, nl = [], [], collections.defaultdict(list)
-    for _ in range(SHUFFLES):
-        lab = [None] * len(R)
-        for idx in by_year.values():
-            g = [R[i]["g"] for i in idx]; rnd.shuffle(g)
-            for i, gg in zip(idx, g): lab[i] = gg
-        n1.append(statistics.mean(rank(r, lab[i]) for i, r in enumerate(R)))
-        n2.append(statistics.mean(lab[i] in r["named"] for i, r in enumerate(R)))
-        for k in PE.LINES:
-            mem = [i for i in range(len(R)) if lab[i] == k]
-            if mem:
-                nl[k].append(sum(k in R[i]["named"] for i in mem) / len(mem))
+    def null(cells, seed):
+        rnd = random.Random(seed)
+        a1, a2, al = [], [], collections.defaultdict(list)
+        for _ in range(SHUFFLES):
+            lab = [None] * len(R)
+            for idx in cells.values():
+                g = [R[i]["g"] for i in idx]; rnd.shuffle(g)
+                for i, gg in zip(idx, g): lab[i] = gg
+            a1.append(statistics.mean(rank(r, lab[i]) for i, r in enumerate(R)))
+            a2.append(statistics.mean(lab[i] in r["named"] for i, r in enumerate(R)))
+            for k in PE.LINES:
+                mem = [i for i in range(len(R)) if lab[i] == k]
+                if mem:
+                    al[k].append(sum(k in R[i]["named"] for i in mem) / len(mem))
+        return a1, a2, al
+    n1, n2, nl = null(by_year, 20261219)
+    by_cy = collections.defaultdict(list)                 # amendment 1: shuffle within (country, year)
+    for i, r in enumerate(R):
+        by_cy[(r["cy"], r["y"])].append(i)
+    m1, m2, _ = null(by_cy, 20261220)
     p1 = (1 + sum(x <= h1 for x in n1)) / (1 + SHUFFLES)     # lower rank is better
     p2 = (1 + sum(x >= h2 for x in n2)) / (1 + SHUFFLES)
+    p1b = (1 + sum(x <= h1 for x in m1)) / (1 + SHUFFLES)
+    p2b = (1 + sum(x >= h2 for x in m2)) / (1 + SHUFFLES)
+    z = lambda v, xs: round((v - statistics.mean(xs)) / (statistics.pstdev(xs) or 1e-9), 2)
     per = {}
     for k in PE.LINES:
         mem = [r for r in R if r["g"] == k]
@@ -83,11 +93,19 @@ def main():
            "H1_p_one_sided": round(p1, 4),
            "H2_share_named": round(h2, 4), "H2_null_mean": round(statistics.mean(n2), 4), "H2_null_sd": round(statistics.pstdev(n2), 4),
            "H2_p_one_sided": round(p2, 4),
+           "H1_z": z(h1, n1), "H1_direction": "worse than chance" if h1 > statistics.mean(n1) else "better than chance",
+           "H2_z": z(h2, n2),
+           "H1b_country_year_null_mean": round(statistics.mean(m1), 4), "H1b_z": z(h1, m1), "H1b_p_one_sided": round(p1b, 4),
+           "H2b_country_year_null_mean": round(statistics.mean(m2), 4), "H2b_z": z(h2, m2), "H2b_p_one_sided": round(p2b, 4),
            "H3_people_with_cancellation": sum(r["cancel"] > 0 for r in R),
            "share_with_any_named_study_line": round(statistics.mean(bool(r["named"]) for r in R), 4),
            "per_line": per,
            "wealth": "unknown: no public dataset links timed births to wealth"}
-    json.dump(res, open(os.path.join(PE.HERE, "profession_heldout.json"), "w"), indent=1)
+    out = os.path.join(PE.HERE, "profession_heldout.json")
+    runs = json.load(open(out)) if os.path.exists(out) else {}
+    runs = runs if "runs" in runs else {"runs": [runs] if runs else []}
+    runs["runs"].append(res)                            # every run is kept, never overwritten
+    json.dump(runs, open(out, "w"), indent=1)
     print(json.dumps(res, indent=1))
 
 

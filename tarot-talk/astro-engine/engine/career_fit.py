@@ -41,7 +41,7 @@ from vargas import all_vargas
 import kp as KP
 from evidence import shift, ev, band, net, ChartFacts, KENDRA, KONA, DUSTHANA, check_latitude
 
-FORMULA_VERSION = "2026-12-19.7"
+FORMULA_VERSION = "2026-12-19.8"
 TIME_WINDOW = 5       # minutes either side (the review briefs use 5)
 NB_MIN = 2            # neecha bhanga conditions needed to count a debilitation as cancelled (interpretation)
 BASELINE = os.path.join(os.path.dirname(__file__), "..", "rules", "career_baseline.json")
@@ -294,13 +294,22 @@ def planet_fitness(b: BirthData, on: str, window: int = TIME_WINDOW) -> dict:
 def _normal_score(raw, lm):
     """Place raw among the random charts by rank and report it on the normal scale (rank 69% -> +0.5, 31% -> -0.5).
     Before 2026-12-19.7 this was (raw - mean) / sd; lines with skewed spreads (nursing_care, apparel_commission) then
-    reached the top more often than their rank among random charts justified."""
+    reached the top more often than their rank among random charts justified. Between cut points the rank is
+    interpolated, and beyond the outermost cut points the line's own sd carries it on, so the score never flattens into
+    ties (review finding: a step function tied unrelated lines at the cap)."""
     q = lm.get("q")
     if not q:
         return (raw - lm["mean"]) / lm["sd"]
-    lo, hi = bisect.bisect_left(q, raw), bisect.bisect_right(q, raw)
-    pct = ((lo + hi) / 2 + 0.5) / (len(q) + 1)        # mid-rank among the cut points, kept inside (0, 1)
-    return NormalDist().inv_cdf(min(max(pct, 1 / 800), 1 - 1 / 800))
+    n = len(q) + 1                                   # q holds the cut points at j/n, j = 1..n-1
+    nd = NormalDist()
+    if raw <= q[0]:
+        return nd.inv_cdf(1 / n) - (q[0] - raw) / lm["sd"]
+    if raw >= q[-1]:
+        return nd.inv_cdf(1 - 1 / n) + (raw - q[-1]) / lm["sd"]
+    k = bisect.bisect_right(q, raw) - 1              # q[k] <= raw < q[k+1]
+    lo, hi = q[k], q[k + 1]
+    frac = (raw - lo) / (hi - lo) if hi > lo else 0.5
+    return nd.inv_cdf((k + 1 + frac) / n)
 
 
 def _failed(f):
@@ -347,13 +356,13 @@ def _lines(pf, debt):
                      "weak_support": weak, "score": round(score, 2), "rel": round(rel, 2), "verdict": verdict, "layer": layer,
                      "reasons": reasons, "same_planets_as": TWINS[key], **META[key]})
     order = {"good": 0, "okay": 1, "not now": 2, "avoid": 3, "never": 4}
-    # Lines with the same planets and the same verdict get the same reading: the chart cannot tell them apart. Before
+    # Lines with the same verdict and the same score (to two decimals) are tied: twins (same planets) always are. Before
     # 2026-12-19.7 the catalogue order broke the tie, so e.g. luxury_goods, events and performing_arts never came first
     # (apparel_stock, listed first, always did). Ties are now named ("tied_with") and listed by key, not catalogue order.
     rows.sort(key=lambda x: (order[x["verdict"]], -x["rel"], x["key"]))
     for x in rows:
-        x["tied_with"] = [y["key"] for y in rows if y is not x and y["verdict"] == x["verdict"] and y["rel"] == x["rel"]
-                          and y["planets"] == x["planets"]]
+        # any two lines with the same verdict and the same shown score are tied, same planets or not
+        x["tied_with"] = [y["key"] for y in rows if y is not x and y["verdict"] == x["verdict"] and y["rel"] == x["rel"]]
     return rows
 
 
@@ -406,15 +415,27 @@ def career_fit(b: BirthData, on: str, debt: bool = False, window: int = TIME_WIN
 def time_margins(b: BirthData) -> dict:
     """Minutes the birth time can move (earlier, later) before the lagna changes sign in D1, D2 (hora), D9 and D10.
     A factor that depends on a lagna with a margin under the check window is already dropped by the gate; this shows
-    how close the others are, so a report can flag charts whose reading hangs on a few minutes (audit part 2)."""
-    a0 = vedic_chart(b)["lagna"]["longitude"]
-    a1 = vedic_chart(shift(b, 1))["lagna"]["longitude"]
-    rate = ((a1 - a0) % 360) or 0.25          # degrees per minute (about 0.25)
+    how close the others are, so a report can flag charts whose reading hangs on a few minutes (audit part 2).
+    Display only: it gates nothing. Each margin is found by secant steps on the real lagna (review 1: a single
+    1-minute rate was off by minutes for D1 margins of an hour or more)."""
+    lag = lambda m: vedic_chart(shift(b, m) if m else b)["lagna"]["longitude"]
+    a0 = lag(0)
     out = {}
     for name, n in (("D1", 1), ("D2", 2), ("D9", 9), ("D10", 10)):
         span = 30.0 / n
         pos = a0 % span
-        out[name] = {"earlier_min": round(pos / rate, 1), "later_min": round((span - pos) / rate, 1)}
+        res = {}
+        for key, target, sgn in (("earlier_min", pos, -1), ("later_min", span - pos, 1)):
+            m, moved = 0.0, 0.0
+            for _ in range(4):                        # secant on how far the lagna has moved after m minutes
+                step = 1.0 if m == 0 else m
+                r = (((lag(sgn * step) - a0) * sgn) % 360) / step or 0.25
+                m = target / r
+                moved = ((lag(sgn * m) - a0) * sgn) % 360
+                if abs(moved - target) < 0.02:
+                    break
+            res[key] = round(m, 1)
+        out[name] = res
     return out
 
 
