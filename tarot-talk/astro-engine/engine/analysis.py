@@ -128,6 +128,9 @@ def functional_nature(planet, lagna_sign_name, houses):
 # ---------------------------------------------------------------- main
 def analyse(b: BirthData, on: str | None = None) -> dict:
     on = on or date.today().isoformat()
+    if abs(b.lat) > 66.0:   # Placidus (Shadbala, KP) is undefined beyond the polar circles (career/wealth audit, round 4)
+        raise ValueError(f"birth latitude {b.lat} is beyond 66.0 degrees: Placidus-based parts of the engine "
+                         "(Shadbala, KP) are undefined there, so this reading is not supported")
     v = vedic_chart(b)
     sb = shadbala(b)
     asc_sign = SIGNS.index(v["lagna"]["sign"])

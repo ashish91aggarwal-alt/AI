@@ -334,7 +334,7 @@ for b_, wl in zip(charts, WLs):
     for k, v in seen.items():
         if len({d for d, _ in v}) > 1 and not all(x for _, x in v):
             dual_bad.append(k)
-check("one placement read in two dimensions only for a dual lord, and labelled", not dual_bad, dual_bad[:5])
+check("a lord's placement read in two dimensions is labelled dual_lord", not dual_bad, dual_bad[:5])
 check("round-3 verse conditions: classical labels hold", not fid3, collections.Counter(fid3))
 try:
     CF.career_fit(BirthData(1980, 6, 1, 12, 0, 1.0, 69.6, 18.9), ON)
