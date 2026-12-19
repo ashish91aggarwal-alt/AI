@@ -178,5 +178,24 @@ check("24 modern occupations are in the catalogue with a 4-digit ISCO-08 code an
 check("adding them changed no other occupation's verdict on the fictional chart (snapshot diff is additions only)",
       all(k in r0["occupations"] for k in NEW))
 
+# ---- release fix: reported coverage equals runtime scoring eligibility ----------------------------------------------
+SC = WP.scorable_items()
+same, scopes_ok = True, True
+for bi in [b] + [chart(i, 99) for i in range(3)]:
+    Ai, ii, _ = WP.families(bi, ON)
+    ri = WP.read(Ai, ii)
+    same &= {t for t, x in ri["traits"].items() if x["z"] is not None} == SC
+    scopes_ok &= all(WP.occupation_scope(O["occupations"][k]) == ("none" if x["verdict"] == "not assessable" else x["scope"])
+                     for k, x in ri["occupations"].items())
+check("release: scorable items in reports = items the runtime scores (mundane-only lists excluded)", same)
+check("release: report scope = runtime scope for every occupation", scopes_ok)
+SUM = json.load(open(os.path.join(HERE, "..", "data", "public", "evidence_coverage_p6", "evidence_coverage_summary.json")))
+from collections import Counter  # noqa: E402
+rs = Counter(WP.occupation_scope(o) for o in O["occupations"].values())
+check("release: the published matrix matches the runtime (scorable items and occupation scopes)",
+      SUM["items_scored_per_chart_now"] == len(SC) and SUM["occupations_full_core_scoring"] == rs["full"]
+      and SUM["occupations_partial_core"] == rs["partial"] and SUM["occupations_thin_core"] == rs["thin"]
+      and SUM["occupations_no_core_scored"] == rs["none"], (SUM, dict(rs), len(SC)))
+
 print(f"\nevidence part 6: {count[0] - len(fails)} of {count[0]} pass")
 sys.exit(1 if fails else 0)

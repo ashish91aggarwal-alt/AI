@@ -32,8 +32,8 @@ summary JSON), rebuilt by `python3 tools/evidence_coverage_matrix.py <part5 evid
 | best class 1 / 2 / 3 / 4 (of 274) | 54 / 26 / 11 / 183 | 82 / 14 / 10 / 168 |
 | class-1 verses listed | 1,760 | 4,410 |
 | class-1 verses whose condition can be tested | 525 (30%) | 2,210 (50%) |
-| items scored per chart (class 2/3) | 90 | 90 (unchanged by design) |
-| occupations: full / partial / thin / none | n/a | 17 / 114 / 68 / 13 (of 212) |
+| items scored per chart (runtime eligibility) | 80 | 80 (unchanged by design) |
+| occupations: full / partial / thin / none | n/a | 13 / 112 / 73 / 14 (of 212) |
 | verses naming an occupation (testable) | n/a | 665 (360), 40 occupations |
 
 Where the class-1 verses come from (listed / testable / refused by the gate): texts on main before 1,589 / 840 / 141;
@@ -86,7 +86,7 @@ to the existing verdict, with verse conditions frozen first. No such data exists
 
 ## 4. Tests
 
-- New `tests/test_evidence_p6.py`: 53 checks, all pass. Covers birth facts, Unknown never turned into False,
+- New `tests/test_evidence_p6.py`: 56 checks, all pass. Covers birth facts, Unknown never turned into False,
   coded-vs-parser agreement, the gate, adversarial wording (relatives, 'judge' as a verb, 'do not judge', 'honoured by
   ministers', 'merchant family', 'consults an astrologer', translator notes, Guru Chandala, 'farming does not prosper',
   woman-only verses, 'usurps', caste clauses, 'leader of thieves', 'gem merchant', 'physician of horses', 'guards his
@@ -106,3 +106,44 @@ to the existing verdict, with verse conditions frozen first. No such data exists
 - Context items (danger, exertion, time pressure) make up half or more of the core of 24 accepted occupations.
 - 208 verses split per clause could be matched to their part by trait key (a new mapping; not done, Unknown kept).
 - Sayanadi avastha, arudha lagna and samvatsara are not computed; verses needing them stay Unknown.
+
+## 6. Release fix and freeze (owner, 19 Dec 2026 20:11 IST)
+
+**Discrepancy confirmed.** The first matrix counted an item as scorable when it had any class-2 or class-3 entry. The
+runtime (`work_ontology.significators`) skips mundane-only class-2 lists (Brihat Samhita 16). Ten items have only
+mundane class-2 entries: know_chemistry, know_law_government, materials_processing, representation, subj_chemicals,
+subj_education_knowledge, subj_law_documents, subj_medicines, subj_minerals_mining, vehicle_operation.
+Recounted with the runtime's own rule, checked against `read()` on the fictional chart and 3 random charts:
+- scorable items: **80**, not 90. Part 5's figure was also 80.
+- occupations full / partial / thin / none: **13 / 112 / 73 / 14**, not 17 / 114 / 68 / 13.
+No verdict changed: only the report was wrong.
+
+**Fix.** The matrix now takes eligibility from `work_profile.scorable_items()` and `work_profile.occupation_scope()`,
+the same rule `read()` applies, so it no longer keeps its own count. Three regression checks were added to
+`test_evidence_p6.py`:
+- the runtime's scored set equals `scorable_items()`;
+- every occupation's scope equals the runtime scope;
+- the published summary JSON equals the runtime counts. The old matrix would fail this check (90 vs 80).
+
+No planetary rule was changed.
+
+**Frozen.** Architecture and general career-wealth research stop here (owner).
+
+### Known limitations of the frozen version
+1. **No predictive validity.** The held-out Gauquelin test found the career ranking no better than chance. Wealth
+   validity is unknown because there is no dataset.
+2. **Most of the work vocabulary is unsupported.** 168 of 274 characteristics have no classical or conventional
+   evidence, and only 80 are scored per chart. Only 13 of 212 occupations are read on every defining characteristic.
+   14 cannot be read at all.
+3. **Class-1 verses are shown, never scored.** Their counts are compared only against random charts. About 21
+   occupations sit above the 95th percentile by chance on any chart.
+4. **Coded conditions are a project reading.** About 85% were faithful in a 100-item review before the gate was added.
+   The gate refuses partial readings but cannot catch a wrong reading that is complete. 2,210 verses are testable;
+   about 2,200 stay listed only.
+5. **Some inputs are not computed:** sayanadi avastha, arudha lagna, samvatsara and sex. The lunar month is Unknown
+   in the dark half and in leap months. Births beyond 66 degrees of latitude are refused.
+6. **Catalogue choices shape results.** Mapping an old occupation word to the nearest catalogue occupation is our
+   choice; for example, amatya is mapped to government. Context items fill half or more of the core of 24 occupations.
+7. **Robustness is poor for on-the-hour birth times.** The ±30 min window makes many verdicts "depends".
+8. **Open owner decisions:** whether verses about gaining something count as work; the 208 verses coded in
+   separate parts; the Amatyakaraka/KP/D10 lifts; and the owner-era catalogue lines.

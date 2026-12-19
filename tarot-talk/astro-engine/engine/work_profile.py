@@ -545,6 +545,21 @@ except Exception:       # pragma: no cover
     BR = None
 
 
+def scorable_items(cfg: Config = DEFAULT) -> set:
+    """The characteristics and subjects read() can score under this reading: those with at least one natal
+    significator (class 2 without mundane-only lists; class 3 only when the modern layer is on). Reports and the
+    coverage matrix must use this, never their own count (release fix, 19 Dec 2026)."""
+    from work_ontology import evidence
+    return {t for t in evidence()["evidence"] if significators(t, "modern_significators" in cfg.layers)}
+
+
+def occupation_scope(o: dict, cfg: Config = DEFAULT) -> str:
+    """full / partial / thin / none for an occupation from scorable_items(), the same rule read() applies."""
+    cr = core(o)
+    k = sum(1 for t in cr if t in scorable_items(cfg))
+    return "none" if k == 0 else "full" if k == len(cr) else "partial" if 2 * k >= len(cr) else "thin"
+
+
 # ------------------------------------------------------------------ robustness
 _ROBUST = {}
 
