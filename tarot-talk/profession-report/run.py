@@ -7,7 +7,8 @@ The pack holds: chart summary, career_fit (every kind of work, verdict and why, 
 partnership / own capital), wealth (earning, surplus, protection, debt creation and recovery, retention, assets: each its own
 band with sources, birth-time check and place among random charts), profession_compare (every line with industry,
 function, structure, ownership, money exposure and the wealth readings it leans on, kept apart), life_path (every line of
-the catalogue over 50 years: level from the chart, years from the dasha, robustness from birth-time shifts), bands (top / near-equal / close behind / clearly behind, never decimals), year_plan
+the catalogue over 50 years: level from the chart, years from the dasha, robustness from work_profile.robust), bands (each occupation's own verdict and whether it holds at every time and
+reading; no first choice, never decimals), arrangements (the eight ways of working, each on its own), year_plan
 (year-by-year actions and flags), coverage (every chart and situation fact the report must use or rule out),
 gates (job -> own work) and the birth-time check. Client data never goes into the repo: write --out outside it.
 """
@@ -26,10 +27,6 @@ from timeline import Person
 from datetime import datetime
 
 
-def band(gap: float) -> str:
-    return "top" if gap == 0 else "near-equal" if gap < 3 else "close behind" if gap < 8 else "clearly behind"
-
-
 def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
     start = int(today[:4]) + 1
     v = vedic_chart(b)
@@ -41,7 +38,6 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
     yp = year_plan(b, start, start + years - 1, intake)
     order = sorted(lp["life"], key=lambda k: lp["life"][k]["rank_key"])
     cfrows = {w["key"]: w for w in cf["work"]}
-    top = lp["life"][order[0]]["level"]
     from career_robust import robust_recommendation
     robust = robust_recommendation(b, today, uncertainty_min=intake["time_uncertainty_min"], debt=bool(intake.get("debt")))
     import work_profile as WP
@@ -80,7 +76,7 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
             "dasha_now": now, "career_fit": cf, "wealth": wealth(b, today), "profession_compare": cmp_, "robust": robust, "arrangements": arrangements, "life_path": lp, "bands": bands, "year_plan": yp,
             "gates": job_business_gates(intake.get("gates")), "coverage": items,
             "rules": ["Show bands, never decimals, when comparing paths.",
-                      "Legal deadlines before astro dates.", "A weak planet rules out a way of working, not an industry.",
+                      "Legal deadlines before astro dates.", "A way of working never changes an occupation's verdict; its cautions stay on that way.",
                       "Job -> own work only when every gate is met.", "No fear, no fate, no gems, no illness or death lines."]}
 
 
