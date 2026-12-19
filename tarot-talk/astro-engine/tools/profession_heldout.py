@@ -34,7 +34,7 @@ def score(item):
     b, g, y, cy = item
     try:
         pf = CF.planet_fitness(b, ON, WINDOW)
-        rel = {w["key"]: w["rel"] for w in CF._lines(pf, False)}
+        rel = {w["key"]: w["rel"] for w in CF._lines(b, ON, False, WINDOW)}   # part 4 signature
         sc = PC.stable_combinations(b, ON, WINDOW)
         named = sorted({k for x in sc["combinations"] for k in x["lines"]} & set(PE.LINES))
         return {"g": g, "y": y, "cy": cy, "rel": {k: rel[k] for k in PE.LINES}, "named": named, "cancel": len(sc["cancellations"])}

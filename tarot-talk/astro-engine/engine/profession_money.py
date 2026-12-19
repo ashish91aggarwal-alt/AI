@@ -30,35 +30,8 @@ from __future__ import annotations
 from profession_combos import GAIN_LINES
 import work_model as WM
 
-# capital: none / low / high; credit: sells on credit to others; income: salary / fees / margin / irregular
-# modes: structures the line can take (E employment, O own practice, P partnership, C own capital business)
-# LEGACY (part 2): one fixed exposure per line. Part 3 reads exposure per way of working (work_model.py); kept for
-# old callers only, nothing in the engine reads it now.
-EXPOSURE = {
-    "apparel_stock": ("high", True, "margin", "OPC"), "apparel_commission": ("low", False, "fees", "EOP"),
-    "luxury_goods": ("high", True, "margin", "OPC"), "events": ("low", False, "fees", "EOP"),
-    "food": ("high", False, "margin", "EOPC"), "software": ("low", False, "salary", "EOP"),
-    "ai_services": ("low", False, "fees", "EOP"), "digital_marketing": ("low", False, "fees", "EOP"),
-    "accounts": ("none", False, "fees", "EOP"), "data_research": ("none", False, "salary", "EO"),
-    "astro_tech": ("low", False, "fees", "O"), "teaching": ("none", False, "salary", "EO"),
-    "operations": ("none", False, "salary", "E"), "property_broker": ("low", False, "fees", "EOP"),
-    "construction_stock": ("high", True, "margin", "PC"), "manufacturing": ("high", True, "margin", "PC"),
-    "logistics": ("high", True, "fees", "EPC"), "travel": ("low", False, "fees", "EOP"),
-    "import_export": ("high", True, "margin", "PC"), "engineering": ("low", False, "salary", "EOP"),
-    "government": ("none", False, "salary", "E"), "sales_job": ("none", False, "salary", "E"),
-    "agriculture": ("high", False, "irregular", "OPC"), "lending": ("high", True, "margin", "C"),
-    "speculation": ("high", False, "irregular", "O"), "medicine": ("low", False, "fees", "EOP"),
-    "nursing_care": ("none", False, "salary", "EO"), "law": ("low", False, "fees", "EOP"),
-    "defence_police": ("none", False, "salary", "E"), "sports": ("none", False, "irregular", "EO"),
-    "performing_arts": ("none", False, "irregular", "EO"), "visual_arts": ("low", False, "fees", "EO"),
-    "writing_media": ("none", False, "fees", "EO"), "science": ("none", False, "salary", "E"),
-    "religious": ("none", False, "fees", "EO"), "banking_finance": ("none", False, "salary", "EO"),
-    "management": ("none", False, "salary", "E"), "politics": ("low", False, "irregular", "O"),
-    "mining_energy": ("high", False, "margin", "EC"), "chemicals_pharma": ("high", True, "margin", "EC"),
-    "aviation_shipping": ("none", False, "salary", "E"),
-}
-MODE = {"E": "employment", "O": "own_practice", "P": "partnership", "C": "capital_business"}
-PROPERTY_LINES = {"property_broker", "construction_stock", "agriculture"}
+# Part 4: the legacy one-exposure-per-line table (EXPOSURE, MODE, PROPERTY_LINES) is gone: it tied occupations to one
+# business model and no longer matched the ontology. Exposure is read per way of working (work_model.way).
 
 
 def exposure(key: str) -> dict:

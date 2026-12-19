@@ -1,0 +1,1192 @@
+{
+ "version": "2026-12-19.1",
+ "note": "Work characteristics first, occupations downstream. Traits with classical significators take them from the verses named in engine/profession_combos.py; 'modern_significators' are convention (switchable layer 'modern_significators'). Occupations are our mapping onto traits. Ways of working and their exposure are practical facts (engine/work_model.py).",
+ "dimensions": {
+  "functions": [
+   "administer",
+   "advise",
+   "build & analyse",
+   "build & make",
+   "communicate",
+   "create",
+   "finance",
+   "heal & care",
+   "lead",
+   "operate",
+   "organise",
+   "perform",
+   "production",
+   "protect",
+   "records & compliance",
+   "service",
+   "teach",
+   "trade"
+  ],
+  "industries": [
+   "agriculture",
+   "any industry",
+   "chemicals & pharma",
+   "construction",
+   "defence & security",
+   "design & arts",
+   "education",
+   "energy & mining",
+   "engineering",
+   "entertainment",
+   "fashion & retail",
+   "finance",
+   "food",
+   "foreign trade",
+   "government",
+   "healthcare",
+   "hospitality",
+   "legal",
+   "luxury & beauty",
+   "manufacturing",
+   "media",
+   "media & marketing",
+   "public life",
+   "real estate",
+   "religion",
+   "research",
+   "spiritual services",
+   "sports",
+   "technology",
+   "transport",
+   "travel"
+  ],
+  "environments": [
+   "clinics",
+   "courts",
+   "desks",
+   "extraction sites",
+   "factories",
+   "field",
+   "forces",
+   "government",
+   "hospitals",
+   "kitchens",
+   "laboratories",
+   "land",
+   "offices",
+   "online",
+   "organisations",
+   "ports",
+   "property market",
+   "public life",
+   "roads",
+   "schools",
+   "shops",
+   "sites",
+   "stages",
+   "studios",
+   "temples",
+   "travel",
+   "venues",
+   "workshops"
+  ],
+  "employment_structures": [
+   "employment",
+   "own_practice",
+   "partnership",
+   "capital_business"
+  ],
+  "ownership": [
+   "employee",
+   "owner",
+   "co-owner",
+   "self"
+  ],
+  "capital_exposure": [
+   "none",
+   "low",
+   "shared",
+   "high",
+   "high (shared)"
+  ],
+  "income_mechanisms": [
+   "salary",
+   "fees",
+   "commission",
+   "profit share",
+   "margin",
+   "irregular"
+  ]
+ },
+ "traits": {
+  "state_service": {
+   "label": "Service of the state or a ruler",
+   "gloss": "authority, administration, official duty",
+   "environment": [
+    "government",
+    "large institutions"
+   ],
+   "responsibilities": [
+    "administer",
+    "decide",
+    "enforce"
+   ]
+  },
+  "trade": {
+   "label": "Trade and acting as go-between",
+   "gloss": "buying, selling, brokering",
+   "environment": [
+    "markets",
+    "shops",
+    "offices"
+   ],
+   "responsibilities": [
+    "negotiate",
+    "buy and sell"
+   ]
+  },
+  "agriculture": {
+   "label": "Land, crops, cattle, water products",
+   "gloss": "growing, rearing, supplying produce",
+   "environment": [
+    "land",
+    "outdoors"
+   ],
+   "responsibilities": [
+    "grow",
+    "rear",
+    "supply"
+   ]
+  },
+  "learning": {
+   "label": "Learning, doctrine, religious acts",
+   "gloss": "study, teaching, advising, ritual",
+   "environment": [
+    "schools",
+    "temples",
+    "libraries"
+   ],
+   "responsibilities": [
+    "study",
+    "teach",
+    "advise"
+   ]
+  },
+  "arts": {
+   "label": "Arts, poetry, crafts",
+   "gloss": "making and performing",
+   "environment": [
+    "studios",
+    "stages"
+   ],
+   "responsibilities": [
+    "create",
+    "perform"
+   ]
+  },
+  "metals_weapons": {
+   "label": "Metals, fire, weapons, daring work",
+   "gloss": "physical courage, machines, force",
+   "environment": [
+    "workshops",
+    "field",
+    "forces"
+   ],
+   "responsibilities": [
+    "handle machines or fire",
+    "protect",
+    "compete"
+   ]
+  },
+  "medicine": {
+   "label": "Medicines",
+   "gloss": "remedies and treatment",
+   "environment": [
+    "clinics",
+    "laboratories"
+   ],
+   "responsibilities": [
+    "treat",
+    "prepare remedies"
+   ]
+  },
+  "luxury": {
+   "label": "Gems, perfumes, clothes, silver, luxuries",
+   "gloss": "fine goods and comfort",
+   "environment": [
+    "shops",
+    "showrooms",
+    "homes"
+   ],
+   "responsibilities": [
+    "source",
+    "adorn",
+    "please clients"
+   ]
+  },
+  "manual_work": {
+   "label": "Hard labour, carrying loads, woodcraft",
+   "gloss": "physical work and endurance",
+   "environment": [
+    "sites",
+    "roads",
+    "factories"
+   ],
+   "responsibilities": [
+    "carry",
+    "make",
+    "endure"
+   ]
+  },
+  "writing_speech": {
+   "label": "Writing, accounts, recitation, speech",
+   "gloss": "records, words, numbers",
+   "environment": [
+    "offices",
+    "desks"
+   ],
+   "responsibilities": [
+    "write",
+    "keep accounts",
+    "speak"
+   ]
+  },
+  "mines": {
+   "label": "Mines",
+   "gloss": "extraction from the earth",
+   "environment": [
+    "extraction sites"
+   ],
+   "responsibilities": [
+    "extract"
+   ]
+  },
+  "foreign": {
+   "label": "Foreign lands and goods",
+   "gloss": "distant places and their goods",
+   "environment": [
+    "travel",
+    "ports",
+    "abroad"
+   ],
+   "responsibilities": [
+    "move people or goods across borders"
+   ],
+   "modern_significators": [
+    "Rahu"
+   ]
+  },
+  "science": {
+   "label": "Calculation and investigation",
+   "gloss": "analysis, mathematics, research",
+   "environment": [
+    "laboratories",
+    "offices"
+   ],
+   "responsibilities": [
+    "analyse",
+    "test",
+    "calculate"
+   ],
+   "modern_significators": [
+    "Mercury",
+    "Saturn",
+    "Ketu"
+   ]
+  },
+  "technology": {
+   "label": "Technology and new methods",
+   "gloss": "machines of information, unconventional tools",
+   "environment": [
+    "offices",
+    "online"
+   ],
+   "responsibilities": [
+    "build systems",
+    "automate"
+   ],
+   "modern_significators": [
+    "Mercury",
+    "Rahu"
+   ]
+  },
+  "leadership": {
+   "label": "Leading people",
+   "gloss": "running an organisation or public life",
+   "environment": [
+    "organisations",
+    "public life"
+   ],
+   "responsibilities": [
+    "direct",
+    "decide",
+    "represent"
+   ],
+   "modern_significators": [
+    "Sun"
+   ]
+  },
+  "organising": {
+   "label": "Organising and process",
+   "gloss": "systems, discipline, routines",
+   "environment": [
+    "offices",
+    "operations floors"
+   ],
+   "responsibilities": [
+    "plan",
+    "schedule",
+    "maintain"
+   ],
+   "modern_significators": [
+    "Saturn",
+    "Mercury"
+   ]
+  },
+  "care": {
+   "label": "Care and nurture",
+   "gloss": "looking after people",
+   "environment": [
+    "homes",
+    "hospitals"
+   ],
+   "responsibilities": [
+    "care",
+    "counsel"
+   ],
+   "modern_significators": [
+    "Moon",
+    "Jupiter"
+   ]
+  },
+  "land_property": {
+   "label": "Land and buildings",
+   "gloss": "property, construction",
+   "environment": [
+    "sites",
+    "property market"
+   ],
+   "responsibilities": [
+    "acquire",
+    "build",
+    "deal in property"
+   ],
+   "modern_significators": [
+    "Mars",
+    "Saturn"
+   ]
+  }
+ },
+ "occupations": {
+  "apparel": {
+   "en": "Clothes or fashion trade",
+   "hi": "कपड़े या फ़ैशन का व्यापार",
+   "traits": [
+    "trade",
+    "luxury"
+   ],
+   "function": "trade",
+   "industry": "fashion & retail",
+   "environment": "shops",
+   "ways": [
+    "salaried",
+    "commission",
+    "stock_business",
+    "partnership"
+   ],
+   "goods": true,
+   "capital_heavy": true,
+   "never": false,
+   "aliases": [
+    "apparel_stock",
+    "apparel_commission"
+   ],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "luxury_goods": {
+   "en": "Cosmetics, jewellery, luxury goods",
+   "hi": "कॉस्मेटिक, ज्वेलरी, लग्ज़री सामान",
+   "traits": [
+    "luxury",
+    "trade"
+   ],
+   "function": "trade",
+   "industry": "luxury & beauty",
+   "environment": "shops",
+   "ways": [
+    "salaried",
+    "commission",
+    "stock_business",
+    "partnership"
+   ],
+   "goods": true,
+   "capital_heavy": true,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "events": {
+   "en": "Events, weddings, hospitality",
+   "hi": "इवेंट, शादी, हॉस्पिटैलिटी",
+   "traits": [
+    "arts",
+    "luxury"
+   ],
+   "function": "service",
+   "industry": "hospitality",
+   "environment": "venues",
+   "ways": [
+    "salaried",
+    "fee_practice",
+    "partnership"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "food": {
+   "en": "Food, dairy, restaurant",
+   "hi": "खाना, डेयरी, रेस्टोरेंट",
+   "traits": [
+    "agriculture",
+    "trade"
+   ],
+   "function": "production",
+   "industry": "food",
+   "environment": "kitchens",
+   "ways": [
+    "salaried",
+    "fee_practice",
+    "stock_business",
+    "partnership"
+   ],
+   "goods": true,
+   "capital_heavy": true,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "software": {
+   "en": "Software development, coding",
+   "hi": "सॉफ़्टवेयर, कोडिंग",
+   "traits": [
+    "technology",
+    "science"
+   ],
+   "function": "build & analyse",
+   "industry": "technology",
+   "environment": "offices",
+   "ways": [
+    "salaried",
+    "fee_practice",
+    "partnership"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "ai_services": {
+   "en": "AI, automation and tech services for businesses",
+   "hi": "व्यापारियों के लिए AI, ऑटोमेशन और टेक सर्विस",
+   "traits": [
+    "technology",
+    "science",
+    "trade"
+   ],
+   "function": "build & analyse",
+   "industry": "technology",
+   "environment": "offices",
+   "ways": [
+    "salaried",
+    "fee_practice",
+    "partnership"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "digital_marketing": {
+   "en": "Digital marketing, content, social media",
+   "hi": "डिजिटल मार्केटिंग, कंटेंट, सोशल मीडिया",
+   "traits": [
+    "writing_speech",
+    "technology"
+   ],
+   "function": "communicate",
+   "industry": "media & marketing",
+   "environment": "online",
+   "ways": [
+    "salaried",
+    "fee_practice",
+    "partnership"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "accounts": {
+   "en": "Accounts, bookkeeping, GST and tax filing",
+   "hi": "हिसाब-किताब, बुककीपिंग, GST और टैक्स फ़ाइलिंग",
+   "traits": [
+    "writing_speech"
+   ],
+   "function": "records & compliance",
+   "industry": "finance",
+   "environment": "offices",
+   "ways": [
+    "salaried",
+    "fee_practice",
+    "partnership"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "data_research": {
+   "en": "Data analysis, research",
+   "hi": "डेटा एनालिसिस, रिसर्च",
+   "traits": [
+    "science",
+    "learning"
+   ],
+   "function": "build & analyse",
+   "industry": "research",
+   "environment": "offices",
+   "ways": [
+    "salaried",
+    "fee_practice"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "astro_tech": {
+   "en": "Astrology reports and guidance (tech-run)",
+   "hi": "ज्योतिष रिपोर्ट और गाइडेंस (टेक से)",
+   "traits": [
+    "learning",
+    "technology"
+   ],
+   "function": "advise",
+   "industry": "spiritual services",
+   "environment": "online",
+   "ways": [
+    "fee_practice",
+    "salaried"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "teaching": {
+   "en": "Teaching, coaching, training",
+   "hi": "पढ़ाना, कोचिंग, ट्रेनिंग",
+   "traits": [
+    "learning"
+   ],
+   "function": "teach",
+   "industry": "education",
+   "environment": "schools",
+   "ways": [
+    "salaried",
+    "fee_practice"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "operations": {
+   "en": "Operations, process and systems management",
+   "hi": "ऑपरेशन्स, प्रोसेस और सिस्टम मैनेजमेंट",
+   "traits": [
+    "organising"
+   ],
+   "function": "organise",
+   "industry": "any industry",
+   "environment": "offices",
+   "ways": [
+    "salaried",
+    "fee_practice"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "real_estate": {
+   "en": "Property and real estate",
+   "hi": "प्रॉपर्टी और रियल एस्टेट",
+   "traits": [
+    "land_property",
+    "trade"
+   ],
+   "function": "trade",
+   "industry": "real estate",
+   "environment": "property market",
+   "ways": [
+    "commission",
+    "capital_project",
+    "salaried"
+   ],
+   "goods": false,
+   "capital_heavy": true,
+   "never": false,
+   "aliases": [
+    "property_broker"
+   ],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "construction": {
+   "en": "Construction and building material",
+   "hi": "कंस्ट्रक्शन और बिल्डिंग मटेरियल",
+   "traits": [
+    "land_property",
+    "manual_work"
+   ],
+   "function": "build & make",
+   "industry": "construction",
+   "environment": "sites",
+   "ways": [
+    "salaried",
+    "fee_practice",
+    "stock_business",
+    "capital_project"
+   ],
+   "goods": true,
+   "capital_heavy": true,
+   "never": false,
+   "aliases": [
+    "construction_stock"
+   ],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "manufacturing": {
+   "en": "Manufacturing",
+   "hi": "मैन्युफ़ैक्चरिंग",
+   "traits": [
+    "manual_work",
+    "metals_weapons"
+   ],
+   "function": "build & make",
+   "industry": "manufacturing",
+   "environment": "factories",
+   "ways": [
+    "salaried",
+    "stock_business",
+    "partnership"
+   ],
+   "goods": true,
+   "capital_heavy": true,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "logistics": {
+   "en": "Logistics, transport, courier",
+   "hi": "लॉजिस्टिक्स, ट्रांसपोर्ट, कूरियर",
+   "traits": [
+    "manual_work",
+    "organising"
+   ],
+   "function": "organise",
+   "industry": "transport",
+   "environment": "roads",
+   "ways": [
+    "salaried",
+    "partnership",
+    "capital_project"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "travel": {
+   "en": "Travel services",
+   "hi": "ट्रैवल सर्विस",
+   "traits": [
+    "foreign",
+    "trade"
+   ],
+   "function": "service",
+   "industry": "travel",
+   "environment": "online",
+   "ways": [
+    "salaried",
+    "commission",
+    "fee_practice"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "import_export": {
+   "en": "Import-export",
+   "hi": "इम्पोर्ट-एक्सपोर्ट",
+   "traits": [
+    "foreign",
+    "trade"
+   ],
+   "function": "trade",
+   "industry": "foreign trade",
+   "environment": "ports",
+   "ways": [
+    "salaried",
+    "commission",
+    "stock_business"
+   ],
+   "goods": true,
+   "capital_heavy": true,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "engineering": {
+   "en": "Engineering, machinery, hardware",
+   "hi": "इंजीनियरिंग, मशीनरी, हार्डवेयर",
+   "traits": [
+    "metals_weapons",
+    "science"
+   ],
+   "function": "build & make",
+   "industry": "engineering",
+   "environment": "workshops",
+   "ways": [
+    "salaried",
+    "fee_practice",
+    "partnership"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "government": {
+   "en": "Government or administration job",
+   "hi": "सरकारी या प्रशासनिक नौकरी",
+   "traits": [
+    "state_service"
+   ],
+   "function": "administer",
+   "industry": "government",
+   "environment": "government",
+   "ways": [
+    "salaried"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "sales": {
+   "en": "Sales or business development",
+   "hi": "सेल्स या बिज़नेस डेवलपमेंट",
+   "traits": [
+    "trade",
+    "writing_speech"
+   ],
+   "function": "communicate",
+   "industry": "any industry",
+   "environment": "field",
+   "ways": [
+    "salaried",
+    "commission"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [
+    "sales_job"
+   ],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "agriculture": {
+   "en": "Agriculture, farm produce",
+   "hi": "खेती, कृषि उपज",
+   "traits": [
+    "agriculture"
+   ],
+   "function": "production",
+   "industry": "agriculture",
+   "environment": "land",
+   "ways": [
+    "salaried",
+    "stock_business",
+    "capital_project"
+   ],
+   "goods": true,
+   "capital_heavy": true,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "lending": {
+   "en": "Lending money, finance on interest",
+   "hi": "ब्याज पर पैसा देना, फ़ाइनेंस",
+   "traits": [
+    "trade"
+   ],
+   "function": "finance",
+   "industry": "finance",
+   "environment": "offices",
+   "ways": [
+    "capital_project"
+   ],
+   "goods": false,
+   "capital_heavy": true,
+   "never": true,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "speculation": {
+   "en": "Share, crypto or commodity trading",
+   "hi": "शेयर, क्रिप्टो या कमोडिटी ट्रेडिंग",
+   "traits": [
+    "trade"
+   ],
+   "function": "finance",
+   "industry": "finance",
+   "environment": "online",
+   "ways": [
+    "own_trading"
+   ],
+   "goods": false,
+   "capital_heavy": true,
+   "never": true,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "medicine": {
+   "en": "Medicine, surgery, healthcare",
+   "hi": "चिकित्सा, सर्जरी, हेल्थकेयर",
+   "traits": [
+    "medicine"
+   ],
+   "function": "heal & care",
+   "industry": "healthcare",
+   "environment": "clinics",
+   "ways": [
+    "salaried",
+    "fee_practice",
+    "partnership"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "nursing_care": {
+   "en": "Nursing, caregiving, counselling",
+   "hi": "नर्सिंग, देखभाल, काउंसलिंग",
+   "traits": [
+    "care",
+    "medicine"
+   ],
+   "function": "heal & care",
+   "industry": "healthcare",
+   "environment": "hospitals",
+   "ways": [
+    "salaried",
+    "fee_practice"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "law": {
+   "en": "Law, judiciary, legal advice",
+   "hi": "कानून, न्यायपालिका, कानूनी सलाह",
+   "traits": [
+    "learning",
+    "writing_speech"
+   ],
+   "function": "advise",
+   "industry": "legal",
+   "environment": "courts",
+   "ways": [
+    "salaried",
+    "fee_practice",
+    "partnership"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "defence_police": {
+   "en": "Army, police, security",
+   "hi": "सेना, पुलिस, सुरक्षा",
+   "traits": [
+    "metals_weapons",
+    "state_service"
+   ],
+   "function": "protect",
+   "industry": "defence & security",
+   "environment": "forces",
+   "ways": [
+    "salaried"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "sports": {
+   "en": "Sports, fitness, athletics",
+   "hi": "खेल, फ़िटनेस, एथलेटिक्स",
+   "traits": [
+    "metals_weapons"
+   ],
+   "function": "perform",
+   "industry": "sports",
+   "environment": "field",
+   "ways": [
+    "salaried",
+    "performance"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "performing_arts": {
+   "en": "Music, acting, dance",
+   "hi": "संगीत, अभिनय, नृत्य",
+   "traits": [
+    "arts"
+   ],
+   "function": "perform",
+   "industry": "entertainment",
+   "environment": "stages",
+   "ways": [
+    "salaried",
+    "performance"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "visual_arts": {
+   "en": "Design, painting, architecture, photography",
+   "hi": "डिज़ाइन, चित्रकला, आर्किटेक्चर, फ़ोटोग्राफ़ी",
+   "traits": [
+    "arts"
+   ],
+   "function": "create",
+   "industry": "design & arts",
+   "environment": "studios",
+   "ways": [
+    "salaried",
+    "fee_practice",
+    "performance"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "writing_media": {
+   "en": "Writing, journalism, publishing",
+   "hi": "लेखन, पत्रकारिता, प्रकाशन",
+   "traits": [
+    "writing_speech",
+    "learning"
+   ],
+   "function": "communicate",
+   "industry": "media",
+   "environment": "desks",
+   "ways": [
+    "salaried",
+    "fee_practice",
+    "performance"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "science": {
+   "en": "Science, mathematics, laboratory research",
+   "hi": "विज्ञान, गणित, प्रयोगशाला अनुसंधान",
+   "traits": [
+    "science"
+   ],
+   "function": "build & analyse",
+   "industry": "research",
+   "environment": "laboratories",
+   "ways": [
+    "salaried"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "religious": {
+   "en": "Priesthood, religious or spiritual work",
+   "hi": "पुरोहित, धार्मिक या आध्यात्मिक कार्य",
+   "traits": [
+    "learning"
+   ],
+   "function": "advise",
+   "industry": "religion",
+   "environment": "temples",
+   "ways": [
+    "salaried",
+    "fee_practice"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "banking_finance": {
+   "en": "Banking, insurance, financial advice (salaried or fee)",
+   "hi": "बैंकिंग, बीमा, वित्तीय सलाह (वेतन या फ़ीस)",
+   "traits": [
+    "trade",
+    "writing_speech",
+    "organising"
+   ],
+   "function": "finance",
+   "industry": "finance",
+   "environment": "offices",
+   "ways": [
+    "salaried",
+    "fee_practice"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "management": {
+   "en": "Senior management, running an organisation",
+   "hi": "वरिष्ठ प्रबंधन, संस्था चलाना",
+   "traits": [
+    "leadership",
+    "organising"
+   ],
+   "function": "lead",
+   "industry": "any industry",
+   "environment": "organisations",
+   "ways": [
+    "salaried",
+    "partnership"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "politics": {
+   "en": "Politics, public leadership",
+   "hi": "राजनीति, जन नेतृत्व",
+   "traits": [
+    "leadership",
+    "state_service"
+   ],
+   "function": "lead",
+   "industry": "public life",
+   "environment": "public life",
+   "ways": [
+    "performance"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "mining_energy": {
+   "en": "Mining, oil, metals, energy",
+   "hi": "खनन, तेल, धातु, ऊर्जा",
+   "traits": [
+    "mines",
+    "metals_weapons"
+   ],
+   "function": "build & make",
+   "industry": "energy & mining",
+   "environment": "extraction sites",
+   "ways": [
+    "salaried",
+    "capital_project"
+   ],
+   "goods": false,
+   "capital_heavy": true,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "chemicals_pharma": {
+   "en": "Chemicals, pharma, research labs",
+   "hi": "केमिकल, फ़ार्मा, रिसर्च लैब",
+   "traits": [
+    "medicine",
+    "science"
+   ],
+   "function": "build & make",
+   "industry": "chemicals & pharma",
+   "environment": "laboratories",
+   "ways": [
+    "salaried",
+    "capital_project"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  },
+  "aviation_shipping": {
+   "en": "Aviation, shipping, foreign postings",
+   "hi": "विमानन, शिपिंग, विदेश में नियुक्ति",
+   "traits": [
+    "foreign",
+    "technology"
+   ],
+   "function": "operate",
+   "industry": "transport",
+   "environment": "travel",
+   "ways": [
+    "salaried"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "modern mapping (ours): occupation -> work characteristics"
+  }
+ }
+}

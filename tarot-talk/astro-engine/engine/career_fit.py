@@ -18,13 +18,16 @@ Rebuilt after the independent audit of 2026-12-19 (AUDIT_CAREER_WEALTH_2026-12-1
     modern mapping). Planet shares follow one fixed scheme by rank (0.6/0.4, 0.5/0.3/0.2), never tuned per line.
   * Job vs own work is answered by evidence (work_structure), not by the running dasha.
 
-Rules that hold for every line of work (the owner's demand: no advice that contradicts itself):
-  A. a planet "fails" when it is debilitated without cancellation or its work fitness is -0.5 or lower; a failed
-     planet carrying 0.3 or more of a line blocks that line in every form (job, commission, stock)
-  B. holding stock is avoided when a planet carrying 0.4 or more of the line sits in the 12th (interpretation); since
-     part 3 this demotes the line only when every way of doing it holds stock, otherwise it is a caution on those ways
+Part 4 (redesign, AUDIT_CAREER_WEALTH_PART4): this module still computes each planet's factors (_raw) and the work
+structure, but the assessment of work is work_profile's: planets -> work characteristics -> occupations, each read on
+its own. Rules that hold for every occupation (the owner's demand: no advice that contradicts itself):
+  A. a planet "fails" when it is debilitated without cancellation or its work fitness is -0.5 or lower; no trait or
+     occupation that runs through a failed planet is rated above "okay" (the reason names the planet)
+  B. holding stock while a planet behind the work sits in the 12th is a caution on the ways that hold stock; it never
+     changes the occupation's verdict (no occupation is penalised for one of its business models)
   C. speculation and lending are never advised (POLICY, not astrology; their chart reading is still shown)
-  D. work that needs large capital is "not now" while the person reports clearing debts (PRACTICAL, from intake)
+  D. ways of working that need large capital get a "not while clearing debts" caution (PRACTICAL, from intake);
+     the occupation's verdict is unchanged
 
 Predictive accuracy is NOT established (see tools/profession_empirical.py). The output is guidance for reflection.
 """
@@ -54,61 +57,31 @@ OWN = {"Sun": [4], "Moon": [3], "Mars": [0, 7], "Mercury": [2, 5], "Jupiter": [8
 SIGN_LORD = ["Mars", "Venus", "Mercury", "Moon", "Sun", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Saturn", "Jupiter"]
 SHARES = {1: (1.0,), 2: (.6, .4), 3: (.5, .3, .2), 4: (.4, .3, .2, .1)}
 
-# key, English, Hindi, planets by rank, holds stock, never advise (policy), function, industry, basis
-# basis: "classical" = the main planet's work is named in Brihat Jataka 10.1-3 / Jataka Parijata 15.44+ / Uttara Kalamrita 5
-#        "modern"    = our mapping of a modern job onto planet significations (interpretation, not in the texts)
-_W = [
-    ("apparel_stock", "Clothes or fashion trade with stock", "कपड़े या फ़ैशन का स्टॉक वाला व्यापार", ["Venus", "Moon"], True, False, "trade", "fashion & retail", "classical"),
-    ("apparel_commission", "Clothes sourcing or commission agent", "कपड़ों की सोर्सिंग या कमीशन एजेंट", ["Venus", "Mercury"], False, False, "trade", "fashion & retail", "classical"),
-    ("luxury_goods", "Cosmetics, jewellery, luxury goods", "कॉस्मेटिक, ज्वेलरी, लग्ज़री सामान", ["Venus", "Moon"], True, False, "trade", "luxury & beauty", "classical"),
-    ("events", "Events, weddings, hospitality", "इवेंट, शादी, हॉस्पिटैलिटी", ["Venus", "Moon"], False, False, "service", "hospitality", "classical"),
-    ("food", "Food, dairy, restaurant", "खाना, डेयरी, रेस्टोरेंट", ["Moon", "Venus"], True, False, "production", "food", "classical"),
-    ("software", "Software development, coding", "सॉफ़्टवेयर, कोडिंग", ["Mercury", "Ketu", "Rahu"], False, False, "build & analyse", "technology", "modern"),
-    ("ai_services", "AI, automation and tech services for businesses", "व्यापारियों के लिए AI, ऑटोमेशन और टेक सर्विस", ["Mercury", "Rahu", "Saturn"], False, False, "build & analyse", "technology", "modern"),
-    ("digital_marketing", "Digital marketing, content, social media", "डिजिटल मार्केटिंग, कंटेंट, सोशल मीडिया", ["Mercury", "Rahu", "Moon"], False, False, "communicate", "media & marketing", "modern"),
-    ("accounts", "Accounts, bookkeeping, GST and tax filing", "हिसाब-किताब, बुककीपिंग, GST और टैक्स फ़ाइलिंग", ["Mercury", "Saturn"], False, False, "records & compliance", "finance", "classical"),
-    ("data_research", "Data analysis, research", "डेटा एनालिसिस, रिसर्च", ["Mercury", "Ketu", "Saturn"], False, False, "build & analyse", "research", "modern"),
-    ("astro_tech", "Astrology reports and guidance (tech-run)", "ज्योतिष रिपोर्ट और गाइडेंस (टेक से)", ["Ketu", "Mercury", "Jupiter"], False, False, "advise", "spiritual services", "modern"),
-    ("teaching", "Teaching, coaching, training", "पढ़ाना, कोचिंग, ट्रेनिंग", ["Jupiter", "Mercury"], False, False, "teach", "education", "classical"),
-    ("operations", "Operations, process and systems management", "ऑपरेशन्स, प्रोसेस और सिस्टम मैनेजमेंट", ["Saturn", "Mercury"], False, False, "organise", "any industry", "modern"),
-    ("property_broker", "Property dealing or brokerage (no own stock)", "प्रॉपर्टी डीलिंग या ब्रोकरेज (अपना स्टॉक नहीं)", ["Mars", "Saturn"], False, False, "trade", "real estate", "classical"),
-    ("construction_stock", "Construction or building material with stock", "कंस्ट्रक्शन या बिल्डिंग मटेरियल (स्टॉक के साथ)", ["Mars", "Saturn"], True, False, "build & make", "construction", "classical"),
-    ("manufacturing", "Small manufacturing unit", "छोटी मैन्युफ़ैक्चरिंग यूनिट", ["Saturn", "Mars"], True, False, "build & make", "manufacturing", "classical"),
-    ("logistics", "Logistics, transport, courier", "लॉजिस्टिक्स, ट्रांसपोर्ट, कूरियर", ["Saturn", "Moon", "Rahu"], False, False, "organise", "transport", "classical"),
-    ("travel", "Travel agency (online, commission)", "ट्रैवल एजेंसी (ऑनलाइन, कमीशन)", ["Moon", "Rahu", "Mercury"], False, False, "service", "travel", "modern"),
-    ("import_export", "Import-export with stock", "इम्पोर्ट-एक्सपोर्ट (स्टॉक के साथ)", ["Rahu", "Moon", "Mercury"], True, False, "trade", "foreign trade", "modern"),
-    ("engineering", "Engineering, machinery, hardware", "इंजीनियरिंग, मशीनरी, हार्डवेयर", ["Mars", "Saturn"], False, False, "build & make", "engineering", "classical"),
-    ("government", "Government or administration job", "सरकारी या प्रशासनिक नौकरी", ["Sun", "Saturn", "Moon"], False, False, "administer", "government", "classical"),
-    ("sales_job", "Sales or business development job", "सेल्स या बिज़नेस डेवलपमेंट की नौकरी", ["Mercury", "Mars"], False, False, "communicate", "any industry", "modern"),
-    ("agriculture", "Agriculture, farm produce", "खेती, कृषि उपज", ["Moon", "Saturn"], True, False, "production", "agriculture", "classical"),
-    ("lending", "Lending money, finance on interest", "ब्याज पर पैसा देना, फ़ाइनेंस", ["Jupiter", "Saturn"], False, True, "finance", "finance", "classical"),
-    ("speculation", "Share, crypto or commodity trading", "शेयर, क्रिप्टो या कमोडिटी ट्रेडिंग", ["Rahu", "Jupiter"], False, True, "finance", "finance", "modern"),
-    # added in the 2026-12-19 audit: the old list had no medicine, law, defence, arts, media, science, religion, finance jobs
-    ("medicine", "Medicine, surgery, healthcare", "चिकित्सा, सर्जरी, हेल्थकेयर", ["Sun", "Mars", "Ketu"], False, False, "heal & care", "healthcare", "classical"),
-    ("nursing_care", "Nursing, caregiving, counselling", "नर्सिंग, देखभाल, काउंसलिंग", ["Moon", "Jupiter"], False, False, "heal & care", "healthcare", "modern"),
-    ("law", "Law, judiciary, legal advice", "कानून, न्यायपालिका, कानूनी सलाह", ["Jupiter", "Saturn", "Mercury"], False, False, "advise", "legal", "modern"),
-    ("defence_police", "Army, police, security", "सेना, पुलिस, सुरक्षा", ["Mars", "Sun"], False, False, "protect", "defence & security", "classical"),
-    ("sports", "Sports, fitness, athletics", "खेल, फ़िटनेस, एथलेटिक्स", ["Mars", "Sun"], False, False, "perform", "sports", "modern"),
-    ("performing_arts", "Music, acting, dance", "संगीत, अभिनय, नृत्य", ["Venus", "Moon"], False, False, "perform", "entertainment", "classical"),
-    ("visual_arts", "Design, painting, architecture, photography", "डिज़ाइन, चित्रकला, आर्किटेक्चर, फ़ोटोग्राफ़ी", ["Venus", "Mercury", "Saturn"], False, False, "create", "design & arts", "modern"),
-    ("writing_media", "Writing, journalism, publishing", "लेखन, पत्रकारिता, प्रकाशन", ["Mercury", "Moon"], False, False, "communicate", "media", "classical"),
-    ("science", "Science, mathematics, laboratory research", "विज्ञान, गणित, प्रयोगशाला अनुसंधान", ["Mercury", "Saturn", "Ketu"], False, False, "build & analyse", "research", "modern"),
-    ("religious", "Priesthood, religious or spiritual work", "पुरोहित, धार्मिक या आध्यात्मिक कार्य", ["Jupiter", "Ketu"], False, False, "advise", "religion", "classical"),
-    ("banking_finance", "Banking, insurance, financial advice (salaried or fee)", "बैंकिंग, बीमा, वित्तीय सलाह (वेतन या फ़ीस)", ["Jupiter", "Mercury"], False, False, "finance", "finance", "classical"),
-    ("management", "Senior management, running an organisation", "वरिष्ठ प्रबंधन, संस्था चलाना", ["Sun", "Saturn"], False, False, "lead", "any industry", "modern"),
-    ("politics", "Politics, public leadership", "राजनीति, जन नेतृत्व", ["Sun", "Saturn", "Rahu"], False, False, "lead", "public life", "modern"),
-    ("mining_energy", "Mining, oil, metals, energy", "खनन, तेल, धातु, ऊर्जा", ["Saturn", "Mars"], False, False, "build & make", "energy & mining", "classical"),
-    ("chemicals_pharma", "Chemicals, pharma, research labs", "केमिकल, फ़ार्मा, रिसर्च लैब", ["Rahu", "Saturn", "Moon"], False, False, "build & make", "chemicals & pharma", "modern"),
-    ("aviation_shipping", "Aviation, shipping, foreign postings", "विमानन, शिपिंग, विदेश में नियुक्ति", ["Rahu", "Moon", "Saturn"], False, False, "operate", "transport", "modern"),
-]
-WORK = [(k, en, hi, dict(zip(pl, SHARES[len(pl)])), stock, never) for k, en, hi, pl, stock, never, *_ in _W]
-META = {k: {"function": f, "industry": ind, "basis": bas} for k, _en, _hi, _pl, _s, _n, f, ind, bas in _W}
-# lines with the same planet mix score the same on every chart: the chart cannot tell them apart (review objection 5)
+# The catalogue now lives in rules/work_ontology.json (redesign, audit part 4): occupations are mapped onto work
+# characteristics (traits), and traits onto planets by the verses. WORK keeps the old tuple shape for older readers:
+# (key, English, Hindi, planet shares, deals in goods, never advised). The planet shares are NOT scoring weights any
+# more: they are the equal shares of the occupation's trait significators, used only by life_path's dasha timing.
+def _catalogue():
+    from work_ontology import ontology, significators
+    W, M = [], {}
+    for k, o in ontology()["occupations"].items():
+        sig = {}
+        for t in o["traits"]:
+            ps = significators(t)
+            for p in ps:
+                sig[p] = sig.get(p, 0.0) + 1 / len(ps) / len(o["traits"])
+        W.append((k, o["en"], o["hi"], {p: round(x, 3) for p, x in sorted(sig.items(), key=lambda kv: -kv[1])}, o["goods"], o["never"]))
+        M[k] = {"function": o["function"], "industry": o["industry"], "environment": o["environment"], "traits": o["traits"],
+                "basis": "modern mapping onto traits"}
+    return W, M
+
+
+WORK, META = _catalogue()
 _MIX = {}
-for _k, _en, _hi, _w, *_r in WORK:
-    _MIX.setdefault(tuple(_w.items()), []).append(_k)
-TWINS = {k: [x for x in ks if x != k] for ks in _MIX.values() for k in ks}
-CAPITAL = {"apparel_stock", "luxury_goods", "food", "construction_stock", "manufacturing", "import_export", "agriculture", "mining_energy"}   # = work_model.CAPITAL_LINES (tested)
+for _k in META:
+    _MIX.setdefault(tuple(sorted(META[_k]["traits"])), []).append(_k)
+TWINS = {k: [x for x in ks if x != k] for ks in _MIX.values() for k in ks}   # same traits: the chart cannot tell them apart
+CAPITAL = {k for k, m in META.items() if __import__("work_ontology").ontology()["occupations"][k]["capital_heavy"]}
 # what owning a house means for WORK (reading (a) above; maraka status is longevity and is left out)
 OWN_WORK = {1: .6, 5: .6, 9: .6, 10: .6, 4: .3, 7: .3, 2: .4, 11: .4, 3: 0, 6: 0, 8: -.4, 12: -.4}
 NODE_DEBIL = {"Rahu": 8, "Ketu": 2}   # one school's view (Sagittarius / Gemini); flagged, not scored
@@ -232,7 +205,7 @@ def _raw(b: BirthData, on: str) -> dict:
         if p == amk:
             f.append(("amatyakaraka", .2, "Jaimini: your career indicator (Amatyakaraka) (+0.20; Jaimini school, no verse in our corpus, convention)", True))
         nb = d.get("neecha_bhanga") or []
-        out["_planets"][p] = {"factors": f, "house": h, "role": d["role"], "F": F, "contested": contested,
+        out["_planets"][p] = {"factors": f, "lord_parts": (work, func), "house": h, "role": d["role"], "F": F, "contested": contested,
                               "debilitated": d.get("dignity") == "debilitated" and len(nb) < NB_MIN, "nb": len(nb),
                               "dignity": d.get("dignity"), "d10": va[p]["D10"], "d10_house": h10, "sign": int(lons[p] // 30)}
     return out
@@ -286,13 +259,19 @@ def _baseline():
         return None
 
 
-def planet_fitness(b: BirthData, on: str, window: int = TIME_WINDOW) -> dict:
-    """One work-fitness number per planet ('fit', absolute) plus 'z' (against the same planet in random charts)."""
+def planet_fitness(b: BirthData, on: str, window: int = TIME_WINDOW, cfg=None) -> dict:
+    """One work-fitness number per planet ('fit') plus 'z' (its rank among random charts on the normal scale), from
+    work_profile under the default configuration (convention layers D10, KP and Amatyakaraka off; see work_profile)."""
+    import work_profile as WP
+    cfg = cfg or WP.DEFAULT
     pf, _ = _fitness(b, on, window)
-    base = _baseline()
+    A, info, _ = WP.families(b, on, window)
+    r = WP.read(A, info, cfg)
     for p, x in pf.items():
-        m = base["planets"][p] if base else {"mean": 0.0, "sd": 1.0}
-        x["z"] = round(_normal_score(x["fit"], m), 2)    # rank among random charts on the normal scale (part 3)
+        x["fit"], x["z"] = r["planets"][p]["fit"], r["planets"][p]["z"]
+        x["why"] = [t for fam, ts in info[p]["why"].items() if fam in (None, "lordship", "house", "capacity", "livelihood") or fam in cfg.layers for t in ts] \
+            + [t for t in x["why"] if not any(t in ts for ts in info[p]["why"].values())]
+        x["verdict"] = r["planets"][p]["verdict"]
     return pf
 
 
@@ -321,67 +300,65 @@ def _failed(f):
     return f["debilitated"] or f["fit"] <= -.5
 
 
-def _lines(pf, debt):
-    base = _baseline()
+def _lines(b, on, debt, window=TIME_WINDOW, cfg=None, catalogue=None, read=None):
+    """Every occupation, each read on its own from its traits (work_profile). Ways of working and the intake never
+    change an occupation's verdict: they add cautions to the ways they concern (part 4, ask 9)."""
+    import work_profile as WP
+    from work_ontology import ontology
+    cfg = cfg or WP.DEFAULT
+    if read is None:
+        A, info, _ = WP.families(b, on, window)
+        read = WP.read(A, info, cfg, catalogue)
+        for p, x in read["planets"].items():
+            x["house"] = info[p]["house"]
+    cat = catalogue or ontology()["occupations"]
+    P, T = read["planets"], read["traits"]
     rows = []
-    for key, en, hi, wts, stock, never in WORK:
-        main = next(iter(wts))
-        score = sum(pf[p]["fit"] * x for p, x in wts.items())
-        raw = sum(pf[p]["z"] * x for p, x in wts.items())
-        lm = base["lines"][key] if base else {"mean": 0.0, "sd": 1.0}
-        rel = _normal_score(raw, lm)
-        reasons, layer = [], "chart"
-        verdict = "good" if rel >= .5 else "okay" if rel >= -.5 else "avoid"
-        if verdict == "avoid":
-            reasons.append(f"weaker for this chart than for most charts (relative score {rel:+.2f})")
-        failed = [p for p, x in wts.items() if x >= .3 and _failed(pf[p])]
-        if never:
-            verdict, layer = "never", "policy"; reasons.append("never advised (house rule, not astrology: no speculation or lending advice)")
-        elif failed:
-            verdict = "avoid"
-            for p in failed:
-                reasons.append(("main planet " if p == main else "planet ") + p + (" is in its weakest sign without enough cancellation" if pf[p]["debilitated"] else " works clearly against you for work"))
-        # Part 3: holding stock and needing capital belong to the WAY of working (work_model), not the occupation. They
-        # demote the line only when every way of doing it holds stock / needs capital; otherwise they are model cautions.
-        model_cautions = []
-        leak = [p for p, x in wts.items() if x >= .4 and pf[p]["house"] == 12]
-        stock_line = WM.only_stock(key)
-        if leak and verdict != "never" and any(WM.holds_stock(key, m) for m in WM.models(key)):
-            txt = "holding stock while " + " and ".join(leak) + (" sit" if len(leak) > 1 else " sits") + " in the 12th (outflow; interpretation)"
-            if stock_line:
-                verdict = "avoid"; reasons.append("needs " + txt[8:])
-            else:
-                model_cautions.append({"models": [m for m in WM.models(key) if WM.holds_stock(key, m)], "text": "avoid " + txt})
-        weak = [p for p, x in wts.items() if x >= .2 and pf[p]["fit"] < 0 and p not in failed]
-        if weak and verdict == "good":
-            verdict = "okay"
-        if weak and verdict in ("okay", "avoid"):
-            reasons.append("weak part: " + ", ".join(weak))
-        if verdict == "good" and pf[main]["contested"]:
-            verdict = "okay"; reasons.append(f"main planet {main}: the two lordship readings disagree, so not rated above okay")
-        if debt and any(WM.needs_capital(key, m) for m in WM.models(key)) and verdict in ("good", "okay"):
-            if WM.only_capital(key):
-                verdict, layer = "not now", "practical"; reasons.append("needs large capital or loans; not while debts are being cleared (from what you told us, not the chart)")
-            else:
-                model_cautions.append({"models": [m for m in WM.models(key) if WM.needs_capital(key, m)],
-                                       "text": "not with own capital while debts are being cleared (from what you told us, not the chart)"})
-        border = verdict in ("good", "okay", "avoid") and not failed and not (stock_line and leak) and (abs(rel - .5) < .15 or abs(rel + .5) < .15)
-        fail = ("debilitated" if pf[main]["debilitated"] else "against" if _failed(pf[main]) else None)
-        rows.append({"key": key, "en": en, "hi": hi, "planets": wts, "main": main, "stock": stock, "borderline": border,
-                     "fail_main": fail, "failed": failed, "leak": leak if stock_line else [], "capital_block": verdict == "not now", "never": never,
-                     "ways": WM.models(key), "model_fixed_by_title": WM.fixed_by_title(key), "model_cautions": model_cautions,
-                     "weak_support": weak, "score": round(score, 2), "rel": round(rel, 2), "verdict": verdict, "layer": layer,
-                     "reasons": reasons, "same_planets_as": TWINS[key],
-                     # how this line fares on random charts (first place shared on ties; good; avoid): the line's own
-                     # base rate, set by the catalogue and the rules, not by this chart
-                     "base_rate": (base or {}).get("line_rates", {}).get(key), **META[key]})
-    order = {"good": 0, "okay": 1, "not now": 2, "avoid": 3, "never": 4}
-    # Lines with the same verdict and the same score (to two decimals) are tied: twins (same planets) always are. Before
-    # 2026-12-19.7 the catalogue order broke the tie, so e.g. luxury_goods, events and performing_arts never came first
-    # (apparel_stock, listed first, always did). Ties are now named ("tied_with") and listed by key, not catalogue order.
+    for key, o in cat.items():
+        oc = read["occupations"][key]
+        sig = {}
+        for t in o["traits"]:
+            for q in T[t]["significators"]:
+                sig[q] = sig.get(q, 0.0) + 1 / len(T[t]["significators"]) / len(o["traits"])
+        main = max(sig, key=lambda q: (sig[q], q)) if sig else None
+        failed = sorted(q for q in sig if P[q]["failed"])
+        reasons = []
+        z = oc["z"]
+        verdict = oc["verdict"]
+        layer = "policy" if verdict == "never" else "chart"
+        if verdict == "never":
+            reasons.append("never advised (house rule, not astrology: no speculation or lending advice)")
+        elif verdict == "not assessable":
+            reasons.append("no trait of this work has a significator under this configuration")
+        else:
+            for t in o["traits"]:
+                x = T[t]
+                if x["z"] is None:
+                    continue
+                reasons.append(f"{x['label'].lower()} ({t}): {x['verdict']} (placed {x['z']:+.2f}" +
+                               (f"; strong through {', '.join(x['strong_through'])}" if x["strong_through"] else "") +
+                               (f"; weak through {', '.join(x['weak_through'])}" if x["weak_through"] else "") + ")")
+        ways = WP.occupation_ways(key, P, debt, catalogue)
+        cautions = [{"models": [w["model"]], "text": c} for w in ways for c in w["cautions"]]
+        if oc.get("capped_by"):
+            reasons.append("not rated above okay: part of this work runs through " + ", ".join(oc["capped_by"]) + ", which works against you for work")
+        border = verdict in ("good", "okay", "avoid") and z is not None and (abs(z - .5) < .15 or abs(z + .5) < .15)
+        rows.append({"key": key, "en": o["en"], "hi": o["hi"], "planets": {q: round(v, 3) for q, v in sig.items()}, "main": main,
+                     "stock": o["goods"], "borderline": border, "fail_main": None, "failed": failed, "leak": [],
+                     "capital_block": False, "never": o.get("never", False), "ways": o["ways"], "model_fixed_by_title": False,
+                     "model_cautions": cautions, "way_detail": ways, "weak_support": [], "score": oc.get("z"), "rel": z if z is not None else -9.0,
+                     "verdict": verdict, "chart_verdict": oc.get("chart_verdict"), "layer": layer, "reasons": reasons,
+                     "traits": o["traits"], "split_traits": oc.get("split_traits", []),
+                     "same_planets_as": [k for k, x in cat.items() if k != key and sorted(x["traits"]) == sorted(o["traits"])],
+                     "base_rate": {"good": round(1 - __import__("statistics").NormalDist().cdf(WP.GOOD), 3),
+                                   "avoid": round(__import__("statistics").NormalDist().cdf(WP.AVOID), 3),
+                                   "note": "each occupation is placed by rank among random charts, so every occupation is 'good' on about the same share of charts"},
+                     "function": o["function"], "industry": o["industry"], "environment": o["environment"], "basis": "modern mapping onto traits"})
+    order = {"good": 0, "okay": 1, "not now": 2, "avoid": 3, "not assessable": 4, "never": 5}
+    # No ranking ACROSS occupations is claimed: rows are listed by verdict, then placed score, then key; two rows with
+    # the same verdict and score are tied. Pairwise order never depends on which other occupations exist.
     rows.sort(key=lambda x: (order[x["verdict"]], -x["rel"], x["key"]))
     for x in rows:
-        # any two lines with the same verdict and the same shown score are tied, same planets or not
         x["tied_with"] = [y["key"] for y in rows if y is not x and y["verdict"] == x["verdict"] and y["rel"] == x["rel"]]
     return rows
 
@@ -399,17 +376,18 @@ def top_group(rows, n=1):
     return out
 
 
-def career_fit(b: BirthData, on: str, debt: bool = False, window: int = TIME_WINDOW) -> dict:
+def career_fit(b: BirthData, on: str, debt: bool = False, window: int = TIME_WINDOW, cfg=None) -> dict:
+    """Kept for every older reader; since part 4 the assessment is work_profile's (planets -> traits -> occupations)."""
+    import work_profile as WP
     check_latitude(b)
-    pf = planet_fitness(b, on, window)
+    pf = planet_fitness(b, on, window, cfg)
     _, notes = _fitness(b, on, window)
-    rows = _lines(pf, debt)
+    prof = WP.assess(b, on, cfg or WP.DEFAULT, window=window)
+    rows = _lines(b, on, debt, window, cfg)
     if window:   # verdict check at both ends of the window (each end with its own neighbours)
-        ends = [{w["key"]: w["verdict"] for w in _lines(planet_fitness(shift(b, m), on, window), debt)} for m in (-window, window)]
+        ends = [{w["key"]: w["verdict"] for w in _lines(shift(b, m), on, debt, window, cfg)} for m in (-window, window)]
         for w in rows:
             w["time_stable"] = all(e[w["key"]] == w["verdict"] for e in ends)
-    top = [w for w in rows if w["verdict"] in ("good", "okay")][:5]
-    gap = (top[0]["rel"] - top[1]["rel"]) if len(top) > 1 else None
     # multi-planet combinations from the texts (profession_combos.py): listed per line, never added to the score;
     # where a combination names a line the planet-by-planet reading rates "avoid", both are shown as a conflict
     from profession_combos import stable_combinations
@@ -435,13 +413,15 @@ def career_fit(b: BirthData, on: str, debt: bool = False, window: int = TIME_WIN
                                   "but its planets read weak one by one: the combination and the planet reading disagree")
         if w["verdict"] == "good" and named and all(x["strength"] == "weakened" for x in named):
             w["conflicts"].append("rated good, but the combination we map to it has a debilitated or combust member")
-    return {"planets": pf, "work": rows, "mode": work_mode(b, on, pf), "structure": work_structure(b, on, window),
+    return {"planets": pf, "work": rows, "profile": {k: prof[k] for k in ("traits", "characteristics", "interactions", "layers_on", "layers_available", "version")},
+            "mode": work_mode(b, on, pf), "structure": work_structure(b, on, window),
             "combinations": combo, "time_margins": time_margins(b),
-            "notes": notes + ([f"the top two lines are only {gap:.2f} apart: treat them as equal"] if gap is not None and gap < .3 else []),
-            "baseline": "ok" if _baseline() else "missing or out of date: run tools/career_baseline.py (ranking not neutral)",
+            "notes": notes + ["occupations are each read on their own; there is no first choice across the list (use work_profile.robust for what holds)"],
+            "baseline": "ok" if _baseline() else "missing or out of date: run tools/career_baseline.py (wealth and structure places)",
             "formula": FORMULA_VERSION,
-            "method": "per planet: lordship (work meaning and BPHS 34 functional nature, read once), house, six-fold strength (holds dignity), "
-                      "and only if stable at +-window min: D10 sign/house, KP, livelihood planet, Amatyakaraka; ranked against random charts; rules A-D",
+            "method": "planets (lordship read two ways, house, six-fold strength; switchable convention layers) -> work characteristics "
+                      "(significators from the verses) -> occupations (our mapping), each placed by rank among random charts on its own; "
+                      "no occupation is compared with another; ways of working never change an occupation's verdict",
             "status": "guidance, not a guarantee; predictive accuracy not established"}
 
 

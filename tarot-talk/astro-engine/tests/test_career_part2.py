@@ -108,7 +108,8 @@ if __name__ == "__main__":
     check("every combination src id exists in the corpus", srcs <= CORPUS, srcs - CORPUS)
 
     # ---- per-line money: no invented score, exposure for every line, silence is not 'no'
-    check("every catalogue line has a money exposure", set(PM.EXPOSURE) == set(keys), set(PM.EXPOSURE) ^ set(keys))
+    import work_model as WM
+    check("every occupation has an exposure for each of its ways of working", all(WM.way(k, m)["capital"] for k in keys for m in WM.models(k)))
     with Pool(os.cpu_count()) as p:
         R = p.map(one, range(N))
     bad_keys, bad_rel, bad_silent = [], [], []

@@ -1,0 +1,202 @@
+{
+ "n": 150,
+ "seed": 77,
+ "on": "2026-12-19",
+ "ablation": {
+  "d10": {
+   "planets": 0.079,
+   "traits": 0.105,
+   "occupations": 0.095
+  },
+  "kp": {
+   "planets": 0.121,
+   "traits": 0.123,
+   "occupations": 0.136
+  },
+  "amk": {
+   "planets": 0.04,
+   "traits": 0.067,
+   "occupations": 0.069
+  },
+  "in10": {
+   "planets": 0.034,
+   "traits": 0.039,
+   "occupations": 0.041
+  },
+  "modern_significators": {
+   "planets": 0.0,
+   "traits": 0.35,
+   "occupations": 0.215
+  }
+ },
+ "sensitivity": {
+  "lordship: functional nature only": {
+   "planets": 0.193,
+   "traits": 0.206,
+   "occupations": 0.198
+  },
+  "lordship: house meaning only": {
+   "planets": 0.351,
+   "traits": 0.285,
+   "occupations": 0.251
+  },
+  "traits: strongest significator": {
+   "planets": 0.0,
+   "traits": 0.223,
+   "occupations": 0.238
+  },
+  "lordship x0.5": {
+   "planets": 0.177,
+   "traits": 0.168,
+   "occupations": 0.154
+  },
+  "lordship x1.5": {
+   "planets": 0.062,
+   "traits": 0.07,
+   "occupations": 0.074
+  },
+  "house x0.5": {
+   "planets": 0.071,
+   "traits": 0.095,
+   "occupations": 0.098
+  },
+  "house x1.5": {
+   "planets": 0.079,
+   "traits": 0.08,
+   "occupations": 0.07
+  },
+  "capacity x0.5": {
+   "planets": 0.056,
+   "traits": 0.064,
+   "occupations": 0.06
+  },
+  "capacity x1.5": {
+   "planets": 0.064,
+   "traits": 0.06,
+   "occupations": 0.065
+  },
+  "in10 x0.5": {
+   "planets": 0.016,
+   "traits": 0.017,
+   "occupations": 0.018
+  },
+  "in10 x1.5": {
+   "planets": 0.016,
+   "traits": 0.018,
+   "occupations": 0.015
+  }
+ },
+ "stability": {
+  "5": {
+   "charts_with_a_supported_trait": 0.753,
+   "charts_with_a_supported_occupation": 0.693,
+   "median_supported_traits": 2.0,
+   "median_supported_occupations": 3.0,
+   "time_only_charts_with_a_supported_occupation": 0.92,
+   "time_only_median_supported_occupations": 9.0,
+   "charts_with_a_stable_work_planet": 0.833,
+   "occupation_verdict_stable_all_cells": 0.397,
+   "occupation_verdict_stable_over_time_only": 0.908,
+   "trait_verdict_stable_all_cells": 0.357
+  },
+  "15": {
+   "charts_with_a_supported_trait": 0.633,
+   "charts_with_a_supported_occupation": 0.593,
+   "median_supported_traits": 1.0,
+   "median_supported_occupations": 2.0,
+   "time_only_charts_with_a_supported_occupation": 0.847,
+   "time_only_median_supported_occupations": 7.0,
+   "charts_with_a_stable_work_planet": 0.727,
+   "occupation_verdict_stable_all_cells": 0.34,
+   "occupation_verdict_stable_over_time_only": 0.765,
+   "trait_verdict_stable_all_cells": 0.289
+  },
+  "30": {
+   "charts_with_a_supported_trait": 0.46,
+   "charts_with_a_supported_occupation": 0.447,
+   "median_supported_traits": 0.0,
+   "median_supported_occupations": 0.0,
+   "time_only_charts_with_a_supported_occupation": 0.753,
+   "time_only_median_supported_occupations": 3.0,
+   "charts_with_a_stable_work_planet": 0.54,
+   "occupation_verdict_stable_all_cells": 0.241,
+   "occupation_verdict_stable_over_time_only": 0.571,
+   "trait_verdict_stable_all_cells": 0.198
+  }
+ },
+ "trait_good_share": {
+  "agriculture": 0.233,
+  "arts": 0.327,
+  "care": 0.32,
+  "foreign": 0.327,
+  "land_property": 0.247,
+  "leadership": 0.273,
+  "learning": 0.26,
+  "luxury": 0.287,
+  "manual_work": 0.28,
+  "medicine": 0.273,
+  "metals_weapons": 0.247,
+  "mines": 0.313,
+  "organising": 0.327,
+  "science": 0.28,
+  "state_service": 0.3,
+  "technology": 0.26,
+  "trade": 0.307,
+  "writing_speech": 0.327
+ },
+ "occupation_good_share_range": [
+  0.233,
+  0.333
+ ],
+ "occupation_good_share": {
+  "apparel": 0.3,
+  "luxury_goods": 0.3,
+  "events": 0.26,
+  "food": 0.28,
+  "software": 0.28,
+  "ai_services": 0.273,
+  "digital_marketing": 0.273,
+  "accounts": 0.327,
+  "data_research": 0.253,
+  "astro_tech": 0.253,
+  "teaching": 0.26,
+  "operations": 0.327,
+  "real_estate": 0.3,
+  "construction": 0.247,
+  "manufacturing": 0.273,
+  "logistics": 0.307,
+  "travel": 0.333,
+  "import_export": 0.333,
+  "engineering": 0.26,
+  "government": 0.3,
+  "sales": 0.327,
+  "agriculture": 0.233,
+  "medicine": 0.273,
+  "nursing_care": 0.273,
+  "law": 0.267,
+  "defence_police": 0.233,
+  "sports": 0.247,
+  "performing_arts": 0.327,
+  "visual_arts": 0.327,
+  "writing_media": 0.267,
+  "science": 0.28,
+  "religious": 0.26,
+  "banking_finance": 0.3,
+  "management": 0.267,
+  "politics": 0.24,
+  "mining_energy": 0.253,
+  "chemicals_pharma": 0.26,
+  "aviation_shipping": 0.327
+ },
+ "top_planet": {
+  "Venus": 24,
+  "Sun": 19,
+  "Jupiter": 18,
+  "Mercury": 17,
+  "Saturn": 17,
+  "Rahu": 16,
+  "Mars": 15,
+  "Moon": 14,
+  "Ketu": 10
+ }
+}
