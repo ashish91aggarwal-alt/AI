@@ -200,8 +200,9 @@ def run(b: BirthData, profile: dict, start=2027, years=50, runs=None, seed=None)
         sc = {y: round(lvl + 10 * max(-2.0, min(2.0, (x - m) / sd)), 1) for y, x in zip(YEARS, L)}
         out_years[k] = [{"year": y, "score": sc[y]} for y in YEARS]
         life[k] = {"name": w["en"], "avg": round(sum(sc.values()) / len(sc), 1), "level": round(lvl, 1), "verdict": w["verdict"],
-                   "money_index": None, "time_stable": w.get("time_stable"), "rank_key": [TIER[w["verdict"]], -round(w["rel"], 3), k], "tied_with": [t for t in w.get("tied_with", []) if t not in excl],
+                   "money_index": None, "time_stable": w.get("time_stable"), "rank_key": [TIER[w["verdict"]], k], "tied_with": [t for t in w.get("tied_with", []) if t not in excl],
                    "by_decade": {d: round(sum(sc[y] for y in YEARS if d <= y < d + 10) / 10, 1) for d in range(start, start + years, 10)}}
+    # rank_key (part 4 review 2): by verdict, then name; never by score.
     # robustness (part 4): each occupation's own verdict over the intake's birth-time window and the alternative
     # readings (work_profile.robust, the same check as career_robust). No "wins": first place depends on the catalogue.
     import work_profile as WP
@@ -224,5 +225,5 @@ def run(b: BirthData, profile: dict, start=2027, years=50, runs=None, seed=None)
 if __name__ == "__main__":
     b = BirthData(1990, 3, 15, 10, 20, 5.5, 26.91, 75.79)  # fictional sample
     out = run(b, {})
-    for p, L in sorted(out["life"].items(), key=lambda kv: kv[1]["rank_key"])[:10]: print(L["level"], L["verdict"], L["name"])
+    for p, L in sorted(out["life"].items(), key=lambda kv: kv[1]["rank_key"]): print(L["level"], L["verdict"], L["name"])
     print(out["robust"])

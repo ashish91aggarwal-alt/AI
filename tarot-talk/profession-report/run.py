@@ -48,7 +48,7 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
     money = {x["key"]: x["money"] for x in cmp_["lines"]}
     bands = [{"key": k, "name": lp["life"][k]["name"], "verdict": lp["life"][k]["verdict"],
               # part 4: no comparison with the first line (that depends on which lines exist); the line's own stability
-              "vs_top": "holds at every time and reading" if lp["robust"]["stable"].get(k) else "depends on birth time or reading",
+              "stability": "holds at every time and reading" if lp["robust"]["stable"].get(k) else "depends on birth time or reading",
               "money_rank": None, "money": money[k],
               "tied_with": lp["life"][k].get("tied_with", []),
               # share of random charts where this line is 'good' (about the same for every line, by construction)
@@ -96,7 +96,7 @@ if __name__ == "__main__":
     os.makedirs(os.path.dirname(os.path.abspath(x.out)), exist_ok=True)
     json.dump(out, open(x.out, "w"), indent=1, default=str)
     print("pack:", x.out)
-    for r in out["bands"][:6]:
-        print(f"  {r['name']}{' (tied with ' + ', '.join(r['tied_with']) + ')' if r['tied_with'] else ''}: {r['verdict']}, {r['vs_top']} (same verdict in {r['held_pct']}% of times x readings); good on {r['base_good_pct']}% of random charts")
+    for r in out["bands"]:   # every occupation, by verdict then name (no top-N cut)
+        print(f"  {r['name']}{' (tied with ' + ', '.join(r['tied_with']) + ')' if r['tied_with'] else ''}: {r['verdict']}, {r['stability']} (same verdict in {r['held_pct']}% of times x readings); good on {r['base_good_pct']}% of random charts")
     print("robust:", out["robust"]["say"])
     print("coverage items:", len(out["coverage"]), "| gates met:", out["gates"]["met"], "of", out["gates"]["of"])

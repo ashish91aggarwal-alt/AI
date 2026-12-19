@@ -37,7 +37,7 @@ import career_fit as CF
 from evidence import shift, ChartFacts
 from work_ontology import ontology, significators, PLANETS, canonical
 
-VERSION = "2026-12-19.p4.1"
+VERSION = "2026-12-19.p4.2"
 TABLE = os.path.join(os.path.dirname(__file__), "..", "rules", "work_profile_table.json")
 FAM = ("lord_work", "lord_func", "house", "capacity", "d10", "kp", "in10", "amk")
 DEBIL = len(FAM)                       # column holding the uncancelled-debilitation flag
@@ -57,6 +57,7 @@ class Config:
     layers: frozenset = DEFAULT_LAYERS
     lord: tuple = (.5, .5)             # weight of (house meaning for work, BPHS 34 functional nature)
     agg: str = "mean"                  # how a trait combines its significators: mean (default) or max (alternative)
+    occ_agg: str = "mean"              # how an occupation combines its traits: mean (default), min or max (alternatives)
     mult: tuple = ()                   # ((family, factor), ...) weight changes for the sensitivity check
     cut: float = .5                    # placed-score cut point for good (+cut) and avoid (-cut); ours, varied in robust()
     fail: float = -.5                  # work fitness at or below which a planet "fails"; ours, varied in robust()
@@ -72,6 +73,8 @@ class Config:
             bits.append({(0.0, 1.0): "lordship: functional nature only", (1.0, 0.0): "lordship: house meaning only"}.get(tuple(map(float, self.lord)), f"lordship {self.lord}"))
         if self.agg != "mean":
             bits.append("traits: strongest significator")
+        if self.occ_agg != "mean":
+            bits.append({"min": "occupations: weakest trait", "max": "occupations: strongest trait"}[self.occ_agg])
         bits += [f"{f} x{k}" for f, k in self.mult]
         if self.cut != .5:
             bits.append(f"good/avoid cut +-{self.cut}")
@@ -81,7 +84,13 @@ class Config:
 
 
 DEFAULT = Config()
-INTERPRETATIONS = (Config(lord=(0.0, 1.0)), Config(lord=(1.0, 0.0)), Config(agg="max"))
+INTERPRETATIONS = (Config(lord=(0.0, 1.0)), Config(lord=(1.0, 0.0)), Config(agg="max"),
+                   Config(occ_agg="min"), Config(occ_agg="max"))   # review 2: the occupation-level mean is ours too
+
+
+def _agg(vals, how, axis=0):
+    v = np.asarray(vals, dtype=float)
+    return v.min(axis=axis) if how == "min" else v.max(axis=axis) if how == "max" else v.mean(axis=axis)
 WEIGHTS = tuple(Config(mult=((f, k),)) for f in ("lordship", "house", "capacity", "in10") for k in (.5, 1.5)) \
     + (Config(cut=.4), Config(cut=.6), Config(fail=-.4), Config(fail=-.6))   # cut points are ours too (review 1)
 
@@ -189,7 +198,7 @@ def _occ_dist(cfg: Config, traits: tuple):
     zs = [z[2] for z in zs if z is not None]
     if not zs:
         return None
-    raw = np.mean(zs, axis=0)
+    raw = _agg(zs, cfg.occ_agg)
     return np.sort(raw), raw.std()
 
 
@@ -198,10 +207,19 @@ def _verdict(z, cfg: Config = None):
     return "good" if z >= c else "avoid" if z <= -c else "okay"
 
 
+def o_has_traits(o):
+    return bool(o.get("traits"))
+
+
 # ------------------------------------------------------------------ 2-3. one reading under one configuration
 def read(A, info, cfg: Config = DEFAULT, catalogue: dict | None = None) -> dict:
     """Planets -> traits -> occupations for one chart under one configuration. catalogue defaults to the ontology's
     occupations; pass any other dict of the same shape to test or extend (only that occupation's own entry is read)."""
+    if catalogue is not None:
+        bad = {k: [t for t in o.get("traits", []) if t not in ontology()["traits"]] for k, o in catalogue.items()}
+        bad = {k: v for k, v in bad.items() if v or not o_has_traits(catalogue[k])}
+        if bad:
+            raise ValueError(f"catalogue names unknown or no traits: {bad}")
     srt, sd, _ = _planet_dist(cfg)
     F = fit(A, cfg)
     bad = failed(A, F, cfg)
@@ -228,6 +246,7 @@ def read(A, info, cfg: Config = DEFAULT, catalogue: dict | None = None) -> dict:
         # consistency (owner's rule): work through a planet that works against the person is never called good
         traits[t] = {"label": td["label"], "z": round(z, 3), "verdict": "okay" if v == "good" and against else v,
                      "capped_by": against if v == "good" and against else [], "through_failed": against,
+                     "all_through_failed": bool(sig) and len(against) == len(sig),
                      "significators": {p: {"src": s, "planet": planets[p]["verdict"]} for p, s in sig.items()},
                      "split": bool(strong and weak), "strong_through": strong, "weak_through": weak,
                      "_z": z,
@@ -242,7 +261,7 @@ def read(A, info, cfg: Config = DEFAULT, catalogue: dict | None = None) -> dict:
         if not usable or dist is None:
             occ[k] = {"verdict": "not assessable", "z": None, "traits": o["traits"]}
             continue
-        raw = float(np.mean([traits[t]["_z"] for t in usable]))
+        raw = float(_agg([traits[t]["_z"] for t in usable], cfg.occ_agg))
         z = float(_place(raw, dist[0], dist[1]))
         v = _verdict(z, cfg)
         against = sorted({p for t in usable for p in traits[t]["through_failed"]})
@@ -250,6 +269,8 @@ def read(A, info, cfg: Config = DEFAULT, catalogue: dict | None = None) -> dict:
             v = "okay"
         occ[k] = {"z": round(z, 3), "chart_verdict": v, "verdict": "never" if o.get("never") else v,
                   "traits": o["traits"], "split_traits": [t for t in usable if traits[t]["split"]],
+                  "traits_not_assessable": [t for t in o["traits"] if t not in usable],
+                  "convention_only_traits": [t for t in usable if traits[t]["layer"].startswith("convention")],
                   "capped_by": against if _verdict(z, cfg) == "good" and against else []}
     for x in traits.values():
         x.pop("_z", None)
@@ -279,7 +300,7 @@ def base_rates(cfg: Config = DEFAULT) -> dict:
         if not us or dist is None:
             out[k] = {"good": None, "avoid": None}
             continue
-        z = _place(np.mean([tz[t] for t in us], axis=0), dist[0], dist[1])
+        z = _place(_agg([tz[t] for t in us], cfg.occ_agg), dist[0], dist[1])
         capped = np.any([tfail[t] for t in us], axis=0)
         good = (z >= cfg.cut) & ~capped
         out[k] = {"good": 0.0 if o.get("never") else round(float(good.mean()), 3), "avoid": round(float((z <= -cfg.cut).mean()), 3),
@@ -322,8 +343,7 @@ def interactions(b, on: str, info: dict, planets: dict) -> dict:
 
 
 # ------------------------------------------------------------------ everything about one chart
-def assess(b, on: str, cfg: Config = DEFAULT, catalogue: dict | None = None, window: int = CF.TIME_WINDOW,
-           debt: bool = False) -> dict:
+def assess(b, on: str, cfg: Config = DEFAULT, catalogue: dict | None = None, window: int = CF.TIME_WINDOW) -> dict:
     CF.check_latitude(b)
     A, info, notes = families(b, on, window)
     r = read(A, info, cfg, catalogue)
@@ -380,8 +400,11 @@ def _robust(b, on, uncertainty_min, step, catalogue, variants):
     """A conclusion is stated only if it holds at every birth time in the window AND under every alternative reading
     and every +-50% weight change (variants). Convention layers are not part of this test: they are shown separately
     (layer_effects) because they are optional by design."""
-    u = int(uncertainty_min)
-    shifts = sorted({0, -u, u, *range(-u, u + 1, step)}) if u else [0]
+    u, step = int(uncertainty_min), int(step)
+    if u < 0 or step < 1:
+        raise ValueError("uncertainty_min must be >= 0 and step >= 1")
+    # symmetric grid: 0, +-step, +-2 step ... and both ends (review 2: an odd window gave an uneven grid)
+    shifts = sorted({0, -u, u, *(s * k * step for k in range(1, u // step + 1) for s in (-1, 1))}) if u else [0]
     V = (DEFAULT,) + (variants if variants is not None else INTERPRETATIONS + WEIGHTS)
     cells = {}
     for m in shifts:
@@ -412,13 +435,21 @@ def _robust(b, on, uncertainty_min, step, catalogue, variants):
            "work_planets": stable(P, "strong"), "weak_planets": stable(P, "weak")}
     # review 1: robustness does not vary the convention layers (they are optional by design), so every supported item
     # that changes when a layer is switched is flagged with that layer
-    le = layer_effects(b, on, catalogue)
+    # review 2: checked at EVERY time in the window, and an item read partly or wholly through modern significators
+    # (traits with no verse) is flagged with that layer even when its verdict does not change
+    les = {m: layer_effects(shift(b, m) if m else b, on, catalogue) for m in shifts}
+    le = les[0]
     dep = {}
+    base0 = cells[(0, DEFAULT)]
     for kind, keys in (("traits", rec["traits_supported"]), ("occupations", rec["occupations_supported"])):
         for k in keys:
-            ls = sorted(L for L, x in le.items() if k in x[kind])
+            ls = {L for e in les.values() for L, x in e.items() if k in x[kind]}
+            if kind == "traits" and base0["traits"][k]["layer"].startswith("convention"):
+                ls.add("modern_significators")
+            if kind == "occupations" and (base0["occupations"][k].get("convention_only_traits") or base0["occupations"][k].get("traits_not_assessable")):
+                ls.add("modern_significators")
             if ls:
-                dep[k] = ls
+                dep[k] = sorted(ls)
     rec["depends_on_layer"] = dep
     rec["occupations_supported_without_layer_dependence"] = [k for k in rec["occupations_supported"] if k not in dep]
     if not rec["traits_supported"] and not rec["occupations_supported"]:
@@ -450,6 +481,11 @@ def layer_effects(b, on: str, catalogue: dict | None = None) -> dict:
 
 
 # ------------------------------------------------------------------ ways of working (all eight, separately)
+def _needs_cap(c: str) -> bool:
+    """One predicate for both places (review 2): own capital ('high') or capital shared with partners."""
+    return c.startswith("high") or c == "shared"
+
+
 def arrangements(b, on: str, structure: dict, wealth_r: dict, debt: bool = False) -> dict:
     """Each of the eight ways of working on its own: the chart's structure reading, the money goals it strains more
     (with the chart's reading of them, the same for every occupation) and practical cautions. Never a verdict on any
@@ -460,8 +496,8 @@ def arrangements(b, on: str, structure: dict, wealth_r: dict, debt: bool = False
         st = structure.get("ratings", {}).get(x["structure"])
         strained = {d: wealth_r.get("ratings", {}).get(d) for d in WM.EMPHASIS[m]}
         cautions = []
-        if debt and x["capital"] in ("high", "shared"):
-            cautions.append("needs own capital: not while debts are being cleared (from the intake, not the chart)")
+        if debt and _needs_cap(x["capital"]):
+            cautions.append("needs own or shared capital: not while debts are being cleared (from the intake, not the chart)")
         if m == "own_trading":
             cautions.append("speculation is never advised (house policy)")
         out[m] = {**x, "chart_on_this_structure": st, "strains_more": strained, "cautions": cautions,
@@ -481,7 +517,7 @@ def occupation_ways(key: str, planets: dict, debt: bool = False, catalogue: dict
         c = []
         if x["stock"] and leak:
             c.append(f"holding stock while {', '.join(leak)} (behind this work) sit in the 12th: outflow (interpretation)")
-        if debt and x["capital"].startswith("high"):
-            c.append("needs own capital: not while debts are being cleared (from the intake, not the chart)")
+        if debt and _needs_cap(x["capital"]):
+            c.append("needs own or shared capital: not while debts are being cleared (from the intake, not the chart)")
         out.append({"model": m, **x, "cautions": c})
     return out

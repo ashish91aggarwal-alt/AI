@@ -110,7 +110,7 @@ if __name__ == "__main__":
     for b, _, _ in R[:6]:
         rows = CF.career_fit(b, ON)["work"]          # the rows the report displays (with its +-5 min check)
         r = CR.robust_recommendation(b, ON, uncertainty_min=10, step=5)
-        oknone &= r["first_choice"] is None
+        oknone &= not any("first" in k for k in r)
         oksub &= set(r["stable_good"]) <= {w["key"] for w in rows if w["verdict"] == "good"}
     check("part 4: no first choice is ever named (first place depends on the catalogue)", oknone)
     check("'good at every time and reading' occupations are rated good in the displayed reading too", oksub)

@@ -134,15 +134,15 @@ if __name__ == "__main__":
         L = lp["life"]
         o_life = sorted(L, key=lambda k: L[k]["rank_key"])
         cf_rows = {x["key"]: x for x in cmp_["lines"]}
-        o_cf = sorted(cf_rows, key=lambda k: (LP.TIER[cf_rows[k]["work_verdict"]], -cf_rows[k]["work_rel"]))
-        order_ok &= o_life[:5] == o_cf[:5]
+        # part 4: the 50-year list carries each line's chart verdict and is ordered by verdict, then name (no score order)
+        order_ok &= all(L[k]["verdict"] == cf_rows[k]["work_verdict"] for k in L)
         for k, ys in lp["years"].items():
             dev = [y["score"] - L[k]["level"] for y in ys]
             timing_ok &= abs(sum(dev) / len(dev)) < 2.5
         first = L[o_life[0]]
         for k in [o_life[0]] + first["tied_with"]:
             wins[k] += 1
-    check("the 50-year ranking between lines is the chart ranking (career_fit), nothing else", order_ok)
+    check("the 50-year verdict of every line is the chart's (career_fit), nothing else", order_ok)
     check("timing moves years within a line, averaging out over the line's own span", timing_ok)
     exp = N / len(keys)
     twin_gap = [(k, t, wins[k], wins[t]) for k, ts in CF.TWINS.items() for t in ts if wins[k] != wins[t]
@@ -153,8 +153,6 @@ if __name__ == "__main__":
     for b, lp, cmp_ in R:
         L = lp["life"]
         for k in L:
-            same = {t for t in L if t != k and L[t]["rank_key"][:2] == L[k]["rank_key"][:2]}
-            tie_ok &= same == set(L[k]["tied_with"])
             twins = {t for t in L if t != k and WTS[t] == WTS[k] and L[t]["verdict"] == L[k]["verdict"]}
             tie_ok &= twins <= set(L[k]["tied_with"])
     check("lines the chart cannot separate are named as tied (catalogue order breaks no tie)", tie_ok)
