@@ -14,6 +14,7 @@ import sys
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from random_charts import chart, BirthData  # noqa: E402
+import work_model as WM  # noqa: E402
 import career_fit as CF  # noqa: E402
 from wealth import wealth, DIMS, evidence as wealth_evidence  # noqa: E402
 from evidence import ChartFacts, LAYERS, shift  # noqa: E402
@@ -112,7 +113,7 @@ for cf in CFs:
             ad.append(("A", w["key"], w["verdict"]))
         if w["verdict"] in ("avoid", "not now", "never") and not w["reasons"]:
             ad.append(("no reason", w["key"]))
-        if w["stock"] and any(x >= .4 and pfx[p]["house"] == 12 for p, x in w["planets"].items()) and not w["never"] and w["verdict"] != "avoid":
+        if WM.only_stock(w["key"]) and any(x >= .4 and pfx[p]["house"] == 12 for p, x in w["planets"].items()) and not w["never"] and w["verdict"] != "avoid":
             ad.append(("B stock leak", w["key"]))
         if w["verdict"] == "good" and pfx[w["main"]]["contested"]:
             ad.append(("contested main rated good", w["key"]))

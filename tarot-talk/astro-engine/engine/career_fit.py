@@ -21,7 +21,8 @@ Rebuilt after the independent audit of 2026-12-19 (AUDIT_CAREER_WEALTH_2026-12-1
 Rules that hold for every line of work (the owner's demand: no advice that contradicts itself):
   A. a planet "fails" when it is debilitated without cancellation or its work fitness is -0.5 or lower; a failed
      planet carrying 0.3 or more of a line blocks that line in every form (job, commission, stock)
-  B. work that holds stock is avoided when a planet carrying 0.4 or more of it sits in the 12th (interpretation)
+  B. holding stock is avoided when a planet carrying 0.4 or more of the line sits in the 12th (interpretation); since
+     part 3 this demotes the line only when every way of doing it holds stock, otherwise it is a caution on those ways
   C. speculation and lending are never advised (POLICY, not astrology; their chart reading is still shown)
   D. work that needs large capital is "not now" while the person reports clearing debts (PRACTICAL, from intake)
 
@@ -39,9 +40,10 @@ from analysis import analyse
 from chart import BirthData, vedic_chart, kp_chart
 from vargas import all_vargas
 import kp as KP
+import work_model as WM
 from evidence import shift, ev, band, net, ChartFacts, KENDRA, KONA, DUSTHANA, check_latitude
 
-FORMULA_VERSION = "2026-12-19.9"
+FORMULA_VERSION = "2026-12-19.10"
 TIME_WINDOW = 5       # minutes either side (the review briefs use 5)
 NB_MIN = 2            # neecha bhanga conditions needed to count a debilitation as cancelled (interpretation)
 BASELINE = os.path.join(os.path.dirname(__file__), "..", "rules", "career_baseline.json")
@@ -287,7 +289,7 @@ def planet_fitness(b: BirthData, on: str, window: int = TIME_WINDOW) -> dict:
     base = _baseline()
     for p, x in pf.items():
         m = base["planets"][p] if base else {"mean": 0.0, "sd": 1.0}
-        x["z"] = round((x["fit"] - m["mean"]) / m["sd"], 2)
+        x["z"] = round(_normal_score(x["fit"], m), 2)    # rank among random charts on the normal scale (part 3)
     return pf
 
 
@@ -337,9 +339,17 @@ def _lines(pf, debt):
             verdict = "avoid"
             for p in failed:
                 reasons.append(("main planet " if p == main else "planet ") + p + (" is in its weakest sign without enough cancellation" if pf[p]["debilitated"] else " works clearly against you for work"))
+        # Part 3: holding stock and needing capital belong to the WAY of working (work_model), not the occupation. They
+        # demote the line only when every way of doing it holds stock / needs capital; otherwise they are model cautions.
+        model_cautions = []
         leak = [p for p, x in wts.items() if x >= .4 and pf[p]["house"] == 12]
-        if stock and leak and verdict != "never":
-            verdict = "avoid"; reasons.append("needs stock while " + " and ".join(leak) + (" sit" if len(leak) > 1 else " sits") + " in the 12th (outflow; interpretation)")
+        stock_line = WM.only_stock(key)
+        if leak and verdict != "never" and any(WM.MODELS[m]["stock"] for m in WM.models(key)):
+            txt = "holding stock while " + " and ".join(leak) + (" sit" if len(leak) > 1 else " sits") + " in the 12th (outflow; interpretation)"
+            if stock_line:
+                verdict = "avoid"; reasons.append("needs " + txt[8:])
+            else:
+                model_cautions.append({"models": [m for m in WM.models(key) if WM.MODELS[m]["stock"]], "text": "avoid " + txt})
         weak = [p for p, x in wts.items() if x >= .2 and pf[p]["fit"] < 0 and p not in failed]
         if weak and verdict == "good":
             verdict = "okay"
@@ -347,12 +357,17 @@ def _lines(pf, debt):
             reasons.append("weak part: " + ", ".join(weak))
         if verdict == "good" and pf[main]["contested"]:
             verdict = "okay"; reasons.append(f"main planet {main}: the two lordship readings disagree, so not rated above okay")
-        if capital and debt and verdict in ("good", "okay"):
-            verdict, layer = "not now", "practical"; reasons.append("needs large capital or loans; not while debts are being cleared (from what you told us, not the chart)")
-        border = verdict in ("good", "okay", "avoid") and not failed and not (stock and leak) and (abs(rel - .5) < .15 or abs(rel + .5) < .15)
+        if debt and any(m in WM.CAPITAL_MODELS for m in WM.models(key)) and verdict in ("good", "okay"):
+            if WM.only_capital(key):
+                verdict, layer = "not now", "practical"; reasons.append("needs large capital or loans; not while debts are being cleared (from what you told us, not the chart)")
+            else:
+                model_cautions.append({"models": [m for m in WM.models(key) if m in WM.CAPITAL_MODELS],
+                                       "text": "not with own capital while debts are being cleared (from what you told us, not the chart)"})
+        border = verdict in ("good", "okay", "avoid") and not failed and not (stock_line and leak) and (abs(rel - .5) < .15 or abs(rel + .5) < .15)
         fail = ("debilitated" if pf[main]["debilitated"] else "against" if _failed(pf[main]) else None)
         rows.append({"key": key, "en": en, "hi": hi, "planets": wts, "main": main, "stock": stock, "borderline": border,
-                     "fail_main": fail, "failed": failed, "leak": leak if stock else [], "capital_block": verdict == "not now", "never": never,
+                     "fail_main": fail, "failed": failed, "leak": leak if stock_line else [], "capital_block": verdict == "not now", "never": never,
+                     "ways": WM.models(key), "model_fixed_by_title": WM.fixed_by_title(key), "model_cautions": model_cautions,
                      "weak_support": weak, "score": round(score, 2), "rel": round(rel, 2), "verdict": verdict, "layer": layer,
                      "reasons": reasons, "same_planets_as": TWINS[key],
                      # how this line fares on random charts (first place shared on ties; good; avoid): the line's own
@@ -397,6 +412,16 @@ def career_fit(b: BirthData, on: str, debt: bool = False, window: int = TIME_WIN
     # where a combination names a line the planet-by-planet reading rates "avoid", both are shown as a conflict
     from profession_combos import stable_combinations
     combo = stable_combinations(b, on, window) if window else stable_combinations(b, on, 0)
+    # BJ 10.2-3 kind of livelihood: only when the livelihood factor survived the birth-time check (it uses the navamsa)
+    from profession_combos import livelihood_item
+    from evidence import ChartFacts
+    import re as _re
+    for p, x in pf.items():
+        hit = next((t for t in x["why"] if t.startswith("Brihat Jataka 10.1-3: livelihood planet")), None)
+        if hit:
+            it = livelihood_item(ChartFacts(b, on), p, _re.search(r"counted from the (\w+)", hit).group(1))
+            if it:
+                combo = {**combo, "combinations": combo["combinations"] + [it]}
     for w in rows:
         named = [x for x in combo["combinations"] if w["key"] in x["lines"]]
         w["combos"] = [{"id": x["id"], "strength": x["strength"], "src": x["src"], "domains": x["domains"],

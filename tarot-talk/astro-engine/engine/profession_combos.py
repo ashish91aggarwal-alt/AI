@@ -46,6 +46,29 @@ SAR34 = {"Sun": (["saravali_b_34_59"], ["state_service", "metals_weapons"]), "Mo
 # the domains any gain verse can name (GAIN_LINES = the lines they map to; every other line: texts silent, never 'no')
 GAIN_DOMAINS = {d for v in G15_68.values() for d in v} | {d for v in G15_71.values() for d in v} | {d for _, v in SAR34.values() for d in v}
 STRENGTH_SRC = ["saravali_b_23_86"]
+# Brihat Jataka 10.2-3 / Jataka Parijata 15.44-50: the navamsa lord of the 10th lord (from the stronger of lagna and
+# Moon) names the KIND of livelihood. Added in part 3: before, the engine only raised that planet's fitness, which
+# lifted every line carrying the planet whether or not the verse's kind of work matches it.
+LIVELIHOOD = {
+    "Sun": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_44"], ["medicine", "luxury", "trade"], "perfumes, gold, wool, medicines"),
+    "Moon": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_45"], ["agriculture", "trade", "luxury"], "farming, water products, cattle, clothes"),
+    "Mars": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_46"], ["metals_weapons"], "metals, fire, weapons, daring work"),
+    "Mercury": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_47"], ["arts", "learning", "writing_speech"], "arts, poetry, doctrines, astrology, recitation"),
+    "Jupiter": (["brihat_jataka_a_10_3", "jataka_parijata_e_15_48"], ["learning"], "teaching, religious and scriptural work"),
+    "Venus": (["brihat_jataka_a_10_3", "jataka_parijata_e_15_49"], ["luxury", "trade", "agriculture"], "gems, silver, cattle, luxuries, food"),
+    "Saturn": (["brihat_jataka_a_10_3", "jataka_parijata_e_15_50"], ["manual_work"], "hard labour, carrying loads, woodcraft"),
+}
+
+
+def livelihood_item(c, planet: str, ref: str) -> dict | None:
+    """The BJ 10.2-3 kind-of-work item for the livelihood planet (only call it when that planet is time-stable)."""
+    if planet not in LIVELIHOOD:
+        return None
+    src, doms, txt = LIVELIHOOD[planet]
+    st, weak = _strength(c, [planet])
+    return {"id": f"bj10.livelihood.{planet.lower()}", "src": src, "members": [planet], "domains": doms,
+            "lines": sorted({l for d in doms for l in DOMAIN_LINES[d]}), "strength": st, "weak": weak,
+            "text": f"{planet} is the livelihood planet (navamsa lord of the 10th lord, from the {ref}): {txt}"}
 GAIN_LINES = sorted({l for d in GAIN_DOMAINS for l in DOMAIN_LINES[d]})
 
 

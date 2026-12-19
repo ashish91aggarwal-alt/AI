@@ -40,6 +40,8 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
     order = sorted(lp["life"], key=lambda k: lp["life"][k]["rank_key"])
     cfrows = {w["key"]: w for w in cf["work"]}
     top = lp["life"][order[0]]["level"]
+    from career_robust import robust_recommendation
+    robust = robust_recommendation(b, today, uncertainty_min=int(intake.get("time_uncertainty_min", 15)), debt=bool(intake.get("debt")))
     from profession_money import profession_compare
     cmp_ = profession_compare(b, today, debt=bool(intake.get("debt")), cf=cf)
     money = {x["key"]: x["money"] for x in cmp_["lines"]}
@@ -70,7 +72,7 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
     areas = {a: [pct(v, raw[a]) for v in raw[a]] for a in AREAS}
     return {"name": intake.get("name", ""), "today": today, "areas": areas, "start": start, "lagna": v["lagna"]["sign"],
             "planets": [{k: p[k] for k in ("name", "sign", "house", "nakshatra", "dignity") if k in p} for p in v["planets"]],
-            "dasha_now": now, "career_fit": cf, "wealth": wealth(b, today), "profession_compare": cmp_, "life_path": lp, "bands": bands, "year_plan": yp,
+            "dasha_now": now, "career_fit": cf, "wealth": wealth(b, today), "profession_compare": cmp_, "robust": robust, "life_path": lp, "bands": bands, "year_plan": yp,
             "gates": job_business_gates(intake.get("gates")), "coverage": items,
             "rules": ["Show bands, never decimals, when comparing paths.",
                       "Legal deadlines before astro dates.", "A weak planet rules out a way of working, not an industry.",
@@ -95,4 +97,5 @@ if __name__ == "__main__":
     print("pack:", x.out)
     for r in out["bands"][:6]:
         print(f"  {r['name']}{' (tied with ' + ', '.join(r['tied_with']) + ')' if r['tied_with'] else ''}: {r['verdict']}, {r['vs_top']}, wins {r['wins_pct']}%, top-3 {r['top3_pct']}% (birth-time shifts); first in {r['base_top_pct']}% of random charts")
+    print("robust:", out["robust"]["say"])
     print("coverage items:", len(out["coverage"]), "| gates met:", out["gates"]["met"], "of", out["gates"]["of"])
