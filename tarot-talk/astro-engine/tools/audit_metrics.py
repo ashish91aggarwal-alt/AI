@@ -42,7 +42,8 @@ def one(i):
     t = [x["key"] for x in cf["work"][:3]]
     an = analyse(b, ON)["planets"]
     fit = {p: x.get("fit", 0) for p, x in cf["planets"].items()}
-    out = {"top": t, "contra": [p for p in fit if an[p]["F"] < 0 and fit[p] >= 1.0],
+    grp = CF.top_group(cf["work"], 1) if hasattr(CF, "top_group") else [t[0]]
+    out = {"top": t, "group": grp, "contra": [p for p in fit if an[p]["F"] < 0 and fit[p] >= 1.0],
            "gm": sum(1 for w in cf["work"] if w["verdict"] == "good" and an[w["main"]]["F"] < 0),
            "verd": dict(collections.Counter(x["verdict"] for x in cf["work"])),
            "mix": tuple(sorted(cf["work"][0]["planets"].items()))}
@@ -65,13 +66,16 @@ if __name__ == "__main__":
     with Pool(4) as p:
         R = p.map(one, range(N))
     c1 = collections.Counter(r["top"][0] for r in R)
+    cg = collections.Counter(k for r in R for k in r["group"])   # a tie is a shared win
+    never = [x[0] for x in CF.WORK if x[0] not in cg and not x[5]]
     H = -sum(v / N * math.log(v / N) for v in c1.values())
     V = collections.Counter()
     for r in R:
         V.update(r["verd"])
     tot = sum(V.values())
     res = {"engine": ENG, "n": N, "top1": c1.most_common(), "entropy_nats": round(H, 2), "entropy_max_nats": round(math.log(len(CF.WORK)), 2),
-           "distinct_top_lines": len(c1), "distinct_top_mixes": len({r["mix"] for r in R}),
+           "distinct_top_lines": len(c1),
+           "lines_never_first_when_ties_shared": never, "max_share_vs_uniform": round(max(cg.values()) / N * len(CF.WORK), 2), "distinct_top_mixes": len({r["mix"] for r in R}),
            "share_functional_malefic_fit_ge_1": round(sum(1 for r in R if r["contra"]) / N, 3),
            "good_lines_led_by_functional_malefic": round(sum(r["gm"] for r in R) / N, 2),
            "top1_stable": {m: round(sum(r["ts"][m][0] for r in R) / N, 3) for m in (5, 15)},

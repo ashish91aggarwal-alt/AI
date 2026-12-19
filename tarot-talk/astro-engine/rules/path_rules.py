@@ -33,6 +33,8 @@ RULES = {
                            says="In a Sankata year: no big purchase and no new loan."),
     "MONEY.channels": dict(kind="chart", source="BPHS: 2nd and 11th houses = earnings and gains; 6th, 8th, 12th = debt, sudden loss, expense; Rahu enlarges",
                            says="Money comes through the houses that the 2nd and 11th lords (and planets in 2 and 11) sit in; extra spending goes through the houses that the 6th, 8th and 12th lords, planets in 8 and 12, and Rahu sit in."),
+    "MONEY.wealth": dict(kind="chart", source="astro-engine/engine/wealth.py: earning (BPHS 21-22), keeping (BPHS 13), spending (Jataka Parijata 10.56, Bhavartha Ratnakara 2.5), sudden loss (Uttara Kalamrita 4.22), debts, building and keeping assets (BPHS 15, Uttara Kalamrita 4.10-14); each item names its verse",
+                         says="Earning, keeping, spending, sudden loss, debts and assets are read separately, each as a band and as a place among random charts; asset value growth and how easily assets can be sold are not in the texts and stay unknown."),
     "BODY.karaka": dict(kind="chart", source="BPHS ch. 3 (body parts of the planets); Kalapurusha (body parts of the signs)",
                         says="A period lord points to its own body parts and to the body part of the sign it sits in."),
     # ---- engine: computed

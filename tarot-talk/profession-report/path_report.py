@@ -34,6 +34,15 @@ AREA_W = {"ops": {"career_job": .5, "money_debt": .25, "business_loss": .25},
           "property": {"property_home": .4, "business_loss": .3, "money_debt": .3},
           "accounts": {"career_job": .5, "money_debt": .3, "business_loss": .2}}
 PATHWORD = {"ops": "operations work", "property": "property work", "accounts": "accounts work"}
+# any other line of the career_fit catalogue (audit part 2): the same houses and areas for every line, so no line is
+# favoured by its table (property lines add the 4th and the property area). A convention, not a classical rule.
+from life_path import ALIAS as LP_ALIAS, PROF as LP_PROF
+from profession_money import PROPERTY_LINES
+for _k in LP_PROF:
+    _prop = _k in PROPERTY_LINES
+    KEY_HOUSES.setdefault(_k, {10, 11, 2, 6, 7} | ({4} if _prop else set()))
+    AREA_W.setdefault(_k, {"career_job": .4, "money_debt": .3, "business_loss": .3} if not _prop else {"property_home": .4, "business_loss": .3, "money_debt": .3})
+    PATHWORD.setdefault(_k, LP_PROF[_k]["name"].split(",")[0].lower() + " work")
 # BPHS house significations, in plain words (rule BPHS.house)
 YOUR = {1: "you yourself: your health, energy and name", 2: "your earnings, savings and family money", 3: "your own effort, selling and short trips",
         4: "your home, property, land and vehicles", 5: "your plans, deals and children", 6: "debts, service jobs and competitors",
@@ -110,7 +119,8 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
     raw = {a: [per.score(a, datetime(y, m, 15))[1] for y, m in months] for a in areas}
     def pct(vals): s = sorted(vals); return [100 * sum(1 for x in s if x <= v_) / len(s) for v_ in vals]
     P_ = {a: pct(raw[a]) for a in areas}
-    lp = {r["year"]: r["score"] for r in pack["life_path"]["years"][path]}
+    lpk = LP_ALIAS.get(path, path)     # old path keys (ops, property) map to catalogue lines
+    lp = {r["year"]: r["score"] for r in pack["life_path"]["years"][lpk]}
     lp_m = pct([lp.get(y, 50) for y, m in months])
     combo = [0.5 * lp_m[i] + 0.5 * sum(w * P_[a][i] for a, w in AREA_W[path].items()) for i in range(len(months))]
     work = pct(combo)
@@ -283,7 +293,7 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
         r = yp.get(y) or {}
         if r.get("property_months"):
             buy.append([str(y), ", ".join(MON[m - 1] for m in r["property_months"]), S("ENG.year_plan", "Buying months.")])
-    band_row = next((x for x in pack["bands"] if x["key"] == path), {})
+    band_row = next((x for x in pack["bands"] if x["key"] == LP_ALIAS.get(path, path)), {})
     name = {"ops": "Operations", "property": "Property", "accounts": "Accounts"}.get(path, path)
     goods = sorted([x for x in ad_info if x[5] == "good"], key=lambda x: -avg(work, x[4]))[:3]
     hards = sorted([x for x in ad_info if x[5] == "hard"], key=lambda x: avg(work, x[4]))[:3]
@@ -291,7 +301,7 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
         md, ad, a, z, ii = x[:5]
         fl = flags_in(a, z) if care else []
         return f"<b>{fmt(a)} to {fmt(z)}</b> ({md} / {ad}, {score5(avg(work, ii))} out of 5)" + (" " + careful_line(fl) if fl else "")
-    lead = S("ENG.work_score", f"In the chart test, {PW} is {band_row.get('vs_top', '')} among 15 kinds of work and ranks #{band_row.get('money_rank', '-')} for money.")
+    lead = S("ENG.work_score", f"In the chart test, {PW} is {band_row.get('vs_top', '')} among {len(pack['bands'])} kinds of work.")
     pages = [
         {"kick": "The answer", "title": f"{name}: your 50 years, period by period", "lead": lead,
          "blocks": [{"type": "table", "head": ["Main period", "Lord", "Job or own work (chart)", "First good month", "Best months"],
@@ -314,7 +324,7 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
         pages.append({"kick": "Family", "title": "Family and child dates" + (" (cont.)" if k else ""),
                       "blocks": [{"type": "table", "head": ["When", "Who", "What"], "widths": [150, 80, None], "font": 8.6, "rows": fam[k:k + 24]}]})
     pages += money_pages(S=S, work=work, P=P, house=house, rules=rules, SHORT=SHORT, ad_info=ad_info, P_money=P_["money_debt"],
-                         score5=score5, fmt=fmt, join=joinand)
+                         score5=score5, fmt=fmt, join=joinand, wealth=pack.get("wealth"))
     ru_rows = []
     for l in ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"):
         dx = DEC.get(l); r = RU[l]; zc = PLANET_ZONE[l][0]; kp, av, col = ZONE_REMEDY[zc]

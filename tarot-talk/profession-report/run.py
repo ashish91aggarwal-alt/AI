@@ -5,8 +5,9 @@
 
 The pack holds: chart summary, career_fit (every kind of work, verdict and why, plus work structure: job / own practice /
 partnership / own capital), wealth (earning, surplus, protection, debt creation and recovery, retention, assets: each its own
-band with sources, birth-time check and place among random charts), life_path (15 kinds of work scored
-for 50 years, money index, robustness), bands (top / near-equal / close behind / clearly behind, never decimals), year_plan
+band with sources, birth-time check and place among random charts), profession_compare (every line with industry,
+function, structure, ownership, money exposure and the wealth readings it leans on, kept apart), life_path (every line of
+the catalogue over 50 years: level from the chart, years from the dasha, robustness from birth-time shifts), bands (top / near-equal / close behind / clearly behind, never decimals), year_plan
 (year-by-year actions and flags), coverage (every chart and situation fact the report must use or rule out),
 gates (job -> own work) and the birth-time check. Client data never goes into the repo: write --out outside it.
 """
@@ -36,10 +37,15 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
     cf = career_fit(b, today, debt=bool(intake.get("debt")))
     lp = life_run(b, intake, start=start, years=years, runs=intake.get("runs", 300))
     yp = year_plan(b, start, start + years - 1, intake)
-    order = sorted(lp["life"], key=lambda k: -lp["life"][k]["avg"])
-    top = lp["life"][order[0]]["avg"]
-    bands = [{"key": k, "name": lp["life"][k]["name"], "vs_top": band(top - lp["life"][k]["avg"]),
-              "money_rank": sorted(lp["life"], key=lambda x: -lp["life"][x]["money_index"]).index(k) + 1,
+    order = sorted(lp["life"], key=lambda k: lp["life"][k]["rank_key"])
+    top = lp["life"][order[0]]["level"]
+    from profession_money import profession_compare
+    cmp_ = profession_compare(b, today, debt=bool(intake.get("debt")), cf=cf)
+    money = {x["key"]: x["money"] for x in cmp_["lines"]}
+    bands = [{"key": k, "name": lp["life"][k]["name"], "verdict": lp["life"][k]["verdict"],
+              "vs_top": band(top - lp["life"][k]["level"]) if lp["life"][k]["verdict"] == lp["life"][order[0]]["verdict"] else "lower verdict",
+              "money_rank": None, "money": money[k],
+              "tied_with": lp["life"][k].get("tied_with", []),
               "wins_pct": round(100 * lp["robust"]["wins"].get(k, 0) / lp["robust"]["runs"]),
               "top3_pct": round(100 * lp["robust"]["top3"].get(k, 0) / lp["robust"]["runs"])} for k in order]
     domains = ("career", "money", "property", "family")
@@ -61,7 +67,7 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
     areas = {a: [pct(v, raw[a]) for v in raw[a]] for a in AREAS}
     return {"name": intake.get("name", ""), "today": today, "areas": areas, "start": start, "lagna": v["lagna"]["sign"],
             "planets": [{k: p[k] for k in ("name", "sign", "house", "nakshatra", "dignity") if k in p} for p in v["planets"]],
-            "dasha_now": now, "career_fit": cf, "wealth": wealth(b, today), "life_path": lp, "bands": bands, "year_plan": yp,
+            "dasha_now": now, "career_fit": cf, "wealth": wealth(b, today), "profession_compare": cmp_, "life_path": lp, "bands": bands, "year_plan": yp,
             "gates": job_business_gates(intake.get("gates")), "coverage": items,
             "rules": ["Show bands, never decimals, when comparing paths.",
                       "Legal deadlines before astro dates.", "A weak planet rules out a way of working, not an industry.",
@@ -85,5 +91,5 @@ if __name__ == "__main__":
     json.dump(out, open(x.out, "w"), indent=1, default=str)
     print("pack:", x.out)
     for r in out["bands"][:6]:
-        print(f"  {r['name']}: {r['vs_top']}, money rank {r['money_rank']}, wins {r['wins_pct']}%, top-3 {r['top3_pct']}%")
+        print(f"  {r['name']}{' (tied with ' + ', '.join(r['tied_with']) + ')' if r['tied_with'] else ''}: {r['verdict']}, {r['vs_top']}, wins {r['wins_pct']}%, top-3 {r['top3_pct']}% (birth-time shifts)")
     print("coverage items:", len(out["coverage"]), "| gates met:", out["gates"]["met"], "of", out["gates"]["of"])

@@ -88,7 +88,11 @@ pf = copy.deepcopy(CFs[0]["planets"])
 for x in pf.values():
     x.update(fit=1.0, z=0.0, debilitated=False, contested=False, house=1)
 flat = {w["key"]: w["rel"] for w in CF._lines(pf, False)}
-check("flat chart: all lines within 0.05 of each other", max(flat.values()) - min(flat.values()) < .05, flat)
+# Since 2026-12-19.7 lines are placed by RANK among random charts, so a chart with every planet exactly average sits at
+# each line's own median, not its mean: skewed lines move a little. The verdict band is +-0.5, so the check is that the
+# flat chart gets the same verdict on every line and no line moves more than a fifth of that band.
+check("flat chart: every line 'okay', all within 0.2 of each other (rank scoring)",
+      max(flat.values()) - min(flat.values()) < .2 and {w["verdict"] for w in CF._lines(pf, False) if not w["never"]} == {"okay"}, flat)
 
 # 5. conclusions follow chart differences: raising one planet raises exactly the lines that use it
 for p in ("Mercury", "Saturn", "Venus", "Rahu"):
@@ -138,7 +142,7 @@ check("every line carries a time_stable flag", all("time_stable" in w for cf in 
 ids_ok, dims_ok, ref_bad, layer_bad, nofact = True, True, set(), set(), set()
 for wl in WLs:
     items = [i for d in DIMS for i in wl["evidence"][d]]
-    ids_ok &= len({i["id"] for i in items}) == len(items)
+    ids_ok &= len({(i["id"], i["fact"]) for i in items}) == len(items)
     fd = collections.defaultdict(set)
     for i in items:
         if not i.get("fact"):
@@ -221,7 +225,13 @@ def expected_items(b, c_sav):
         out["ret.l2_place"] = 1 if h in (1, 2, 4, 5, 7, 9, 10) else -1 if h in (6, 8, 12) else None
     sv = lambda hh: c_sav[(asc + hh - 1) % 12]
     out["surp.sav_10_11_12"] = 1 if (sv(11) > sv(10) and sv(12) < sv(11) and sv(1) > sv(12)) else -1 if sv(12) > sv(11) else None
-    out["earn.l10_place"] = 1 if house(lord(10)) in (1, 4, 5, 7, 9, 10, 3, 11) else -1 if house(lord(10)) in (6, 8, 12) else None
+    lon = {p["name"]: p["longitude"] for p in vedic_chart(b)["planets"]}
+    mal = {"Sun", "Mars", "Saturn", "Rahu", "Ketu"}
+    ben = {"Jupiter", "Venus"} | ({"Mercury"} if not any(sg[q] == sg["Mercury"] for q in mal) else set()) \
+        | ({"Moon"} if 84 <= (lon["Moon"] - lon["Sun"]) % 360 <= 276 else set())
+    l10 = lord(10)
+    with_ben = any(q != l10 and sg[q] == sg[l10] for q in ben)
+    out["earn.l10_place"] = 1 if (house(l10) in (1, 4, 5, 7, 9, 10, 3, 11) or with_ben) else -1 if house(l10) in (6, 8, 12) else None
     lit = l2 != l11 and house(l2) == 11 and house(l11) == 2
     tog = l2 != l11 and sg[l2] == sg[l11] and house(l2) in (1, 4, 5, 7, 9, 10)
     out["dhana_classical"] = lit or tog

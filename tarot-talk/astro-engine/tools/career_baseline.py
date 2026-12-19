@@ -49,7 +49,10 @@ if __name__ == "__main__":
     lines = {}
     for key, _en, _hi, wts, *_ in CF.WORK:
         raw = [sum((r[q] - planets[q]["mean"]) / planets[q]["sd"] * x for q, x in wts.items()) for r in R]
-        lines[key] = {"mean": round(statistics.mean(raw), 4), "sd": round(statistics.pstdev(raw), 4)}
+        raw.sort()
+        lines[key] = {"mean": round(statistics.mean(raw), 4), "sd": round(statistics.pstdev(raw), 4),
+                      # 399 cut points (every 0.25%): career_fit places a chart by rank, not by mean/sd (skewed lines)
+                      "q": [round(raw[min(len(raw) - 1, int(len(raw) * j / 400))], 4) for j in range(1, 400)]}
     out = {"version": CF.FORMULA_VERSION, "wealth_version": WL.WEALTH_VERSION,
            "wealth": WD,
            "structure": {m: sorted(r[m] for r in SS) for m in CF.STRUCT}, "n": n, "on": ON, "seed": 1, "window_min": CF.TIME_WINDOW,
