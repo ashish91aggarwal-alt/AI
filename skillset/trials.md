@@ -128,6 +128,7 @@ Shoot: 20 min, two outfits. Cost: none
 
 ## 'My man has only 2 moods' film-clip meme → tarot-talk
 Source: https://www.instagram.com/reel/DXtVEqfiQKR/
+Preview: queued, waits for own Sakshi + Ashish couple footage (none in the repo).
 
 Your note: share-type CTA post. Film clips carry copyright risk, so use our own shots + our meme sound library.
 
@@ -193,6 +194,7 @@ Needs: one 10 s clip of Sakshi + video matting. Cost 0
 
 ## Cheeky prayer text over a bow at the mandir → tarot-talk
 Source: https://www.instagram.com/reel/DeW6BR6JZqI/
+Preview: queued, waits for a Sakshi mandir-bow clip (none in the repo).
 
 Your note: shareable CTA post. Clean the wording for our page.
 
