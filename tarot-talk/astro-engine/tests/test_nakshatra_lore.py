@@ -57,6 +57,11 @@ check("sav total 337", sum(t.values()) == 337, t)
 inc = L.sav_income_house(c)
 check("income house is 11-back", (inc["income_house"] + 10 - 1) % 12 + 1 == inc["highest_sav_house"], inc)
 
+# D9 7th-house partner nature (C): reel example, Venus in D9 7th -> romantic and stylish
+d9 = L.d9_seventh_partner_nature(["Venus", "Sun"])
+check("d9 venus", d9["tier"] == "C" and list(d9["traits"]) == ["Venus"] and "romantic" in d9["traits"]["Venus"], d9)
+check("d9 no harsh words", not any(w in v for v in L.D9_SEVENTH_NATURE.values() for w in ("obsess", "cheat", "aggressive")))
+
 # Ledger: every adopted item has a tier and a source; nothing adopted carries a guarantee word
 for r in ADOPTED:
     check(f"tier {r[0]}", r[1] in WEIGHT, r)
