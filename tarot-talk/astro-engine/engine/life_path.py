@@ -210,10 +210,11 @@ def run(b: BirthData, profile: dict, start=2027, years=50, runs=None, seed=None)
     R = WP.robust(b, on, u)
     held = {k: x["share_same"] for k, x in R["occupations"].items() if k not in excl}
     stable = {k: x["stable"] for k, x in R["occupations"].items() if k not in excl}
+    unreadable = sorted(k for k, x in R["occupations"].items() if k not in excl and x.get("not_assessable"))
     shifts = R["times"]
     return {"fitness": {p: x.get("z", 0.0) for p, x in cf["planets"].items()}, "adjustments": [],
             "life": life, "years": out_years, "dashas": {y: CH[y] for y in YEARS},
-            "robust": {"runs": R["cells"], "held": held, "stable": stable, "uncertainty_min": u, "times": shifts, "variants": R["variants"],
+            "robust": {"runs": R["cells"], "held": held, "stable": stable, "not_assessable": unreadable, "uncertainty_min": u, "times": shifts, "variants": R["variants"],
                        "how": f"birth time moved -{u}..+{u} min in 5-min steps (plus the ends) x {len(R['variants'])} readings"},
             "weights": {"dasha_levels": DASHA_W},
             "assumptions": "levels between lines come only from career_fit's chart reading (neutral against random charts); timing "

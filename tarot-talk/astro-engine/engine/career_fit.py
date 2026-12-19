@@ -365,7 +365,10 @@ def _lines(b, on, debt, window=TIME_WINDOW, cfg=None, catalogue=None, read=None)
     # the same verdict and score are tied. Pairwise order never depends on which other occupations exist.
     rows.sort(key=lambda x: (order[x["verdict"]], -x["rel"], x["key"]))
     for x in rows:
-        x["tied_with"] = [y["key"] for y in rows if y is not x and y["verdict"] == x["verdict"] and y["rel"] == x["rel"]]
+        if x["verdict"] == "not assessable":    # unreadable lines are not tied by score; only same-characteristic twins
+            x["tied_with"] = [y["key"] for y in rows if y is not x and y["verdict"] == x["verdict"] and sorted(y["traits"]) == sorted(x["traits"])]
+        else:
+            x["tied_with"] = [y["key"] for y in rows if y is not x and y["verdict"] == x["verdict"] and y["rel"] == x["rel"]]
     return rows
 
 

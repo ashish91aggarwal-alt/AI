@@ -48,7 +48,8 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
     money = {x["key"]: x["money"] for x in cmp_["lines"]}
     bands = [{"key": k, "name": lp["life"][k]["name"], "verdict": lp["life"][k]["verdict"],
               # part 4: no comparison with the first line (that depends on which lines exist); the line's own stability
-              "stability": "holds at every time and reading" if lp["robust"]["stable"].get(k) else "depends on birth time or reading",
+              "stability": ("cannot be read from this chart" if k in lp["robust"].get("not_assessable", [])
+                            else "holds at every time and reading" if lp["robust"]["stable"].get(k) else "depends on birth time or reading"),
               "money_rank": None, "money": money[k],
               "tied_with": lp["life"][k].get("tied_with", []),
               # share of random charts where this line is 'good' (about the same for every line, by construction)

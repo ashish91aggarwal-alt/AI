@@ -43,7 +43,7 @@ check("an occupation with an unknown trait is refused", caught)
 # ---- 2. independent rule verification (part 5): class-2 significators typed by hand from the verse texts
 # (Phaladeepika 2.1-7, BJ 2.1, JP 2.2, Hora Sara 2.20-23, Phaladeepika 2.16, Uttara Kalamrita 5.22-32, Brihat Samhita 16)
 HAND = {"public_authority": {"Sun", "Moon", "Mars", "Jupiter", "Rahu"},       # PD 2.1, BJ 2.1, JP 2.2, UK 5.22/25/27/30, BS 16.2/6/9
-        "command_forces": {"Mars", "Moon"},                                      # PD 2.3, BJ 2.1, UK 5.25; BS 16.4 Moon 'generals'
+        "command_forces": {"Mars"},                                              # PD 2.3, BJ 2.1, UK 5.25 (BS 16.4 Moon "generals" is mundane: not used)
         "directed_service": {"Saturn"},                                         # PD 2.7, BJ 2.1, JP 2.2, UK 5.29
         "teaching_instructing": {"Jupiter"},                                    # PD 2.5, UK 5.27
         "selling": {"Mercury", "Venus"},                                        # UK 5.26 commerce, UK 5.28 trade in beauty goods, BS 16.10
@@ -51,7 +51,7 @@ HAND = {"public_authority": {"Sun", "Moon", "Mars", "Jupiter", "Rahu"},       # 
         "speculation": {"Rahu"},                                                # UK 5.30 gambling
         "subj_wood_timber": {"Saturn"},                                         # UK 5.29
         "subj_land_property": {"Mars"},                                         # PD 2.3, JP 2.36, UK 5.25
-        "performance": {"Mercury", "Venus"}}                                    # PD 2.6, UK 5.28, BS 16.8
+        "performance": {"Venus"}}                                    # PD 2.6, UK 5.28 (BS 16.8 Mercury is mundane: not used)
 got = {t: set(WO.significators(t, False)) for t in HAND}
 check("classical significators equal a hand-typed copy of the signification lists, exactly", got == HAND, {t: (HAND[t], got[t]) for t in HAND if HAND[t] != got[t]})
 check("nothing reads 'travel' (Saravali 34) as foreign lands: env_cross_border rests on 'foreign travel' / 'foreign lands' words only",
@@ -143,7 +143,8 @@ check("every supported item that changes with an optional layer is flagged with 
               if any(k in x[kind] for x in R["layer_effects"].values())))
 check("the cut points are varied too", any(c.cut != .5 for c in WP.WEIGHTS) and any(c.fail != -.5 for c in WP.WEIGHTS))
 check("an empty catalogue is read as empty, not as the full list", WP.read(A, info, catalogue={})["occupations"] == {})
-check("every unstable conclusion says what breaks it", all(x["breaks_on"] for x in R["occupations"].values() if not x["stable"]))
+check("every unstable conclusion says what breaks it (unreadable lines are flagged instead)",
+      all(x["breaks_on"] for x in R["occupations"].values() if not x["stable"] and not x["not_assessable"]))
 
 # ---- 8. ways of working never change a verdict; interactions are not scored
 ways = WP.occupation_ways("apparel", WP.assess(b, ON)["planets"], debt=True)

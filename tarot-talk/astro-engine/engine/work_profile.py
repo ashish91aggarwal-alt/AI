@@ -37,7 +37,7 @@ import career_fit as CF
 from evidence import shift, ChartFacts
 from work_ontology import ontology, significators, PLANETS, canonical, core, verses as _verses, evidence_class
 
-VERSION = "2026-12-19.p5.1"
+VERSION = "2026-12-19.p5.2"
 TABLE = os.path.join(os.path.dirname(__file__), "..", "rules", "work_profile_table.json")
 FAM = ("lord_work", "lord_func", "house", "capacity", "d10", "kp", "in10", "amk")
 DEBIL = len(FAM)                       # column holding the uncancelled-debilitation flag
@@ -50,6 +50,8 @@ LAYERS = {
 }
 DEFAULT_LAYERS = frozenset({"in10", "modern_significators"})   # verse-backed or needed to read modern work at all
 # house rule (not astrology): no speculation advice. The characteristic is still read, but never shown as supported.
+# Only an occupation's core (importance 5), subjects and environments are read per chart, with equal weight; its
+# 'also' (importance 3) and 'knowledge' items describe it and are not scored (ontology part 5, review 1 / review 3).
 POLICY_TRAITS = frozenset({"speculation"})
 GOOD, AVOID = .5, -.5                  # placed score cut points: about the top and bottom 31% of random charts
 
@@ -476,7 +478,9 @@ def _robust(b, on, uncertainty_min, step, catalogue, variants):
             allv = set(vs.values())
             by_time = {vs[(m, DEFAULT)] for m in shifts}
             by_var = {vs[(0, c)] for c in V}
-            out[k] = {"verdict": base, "verdicts": sorted(allv), "stable": len(allv) == 1,
+            # review 3: an item that cannot be read in any cell is not "stable"; it is unreadable
+            na = allv == {"not assessable"}
+            out[k] = {"verdict": base, "verdicts": sorted(allv), "stable": len(allv) == 1 and not na, "not_assessable": na,
                       "share_same": round(sum(v == base for v in vs.values()) / len(vs), 3),
                       "breaks_on": [n for n, s in (("birth time", by_time), ("alternative reading or weights", by_var)) if len(s) > 1]
                       or (["birth time and reading together"] if len(allv) > 1 else []),
@@ -487,7 +491,12 @@ def _robust(b, on, uncertainty_min, step, catalogue, variants):
     rec = {"traits_supported": stable(T, "good"), "traits_limited": stable(T, "avoid"),
            "occupations_supported": stable(O, "good"), "occupations_against": stable(O, "avoid"),
            "occupations_depend": sorted(k for k, x in O.items() if not x["stable"] and "good" in x["verdicts"]),
-           "work_planets": stable(P, "strong"), "weak_planets": stable(P, "weak")}
+           "work_planets": stable(P, "strong"), "weak_planets": stable(P, "weak"),
+           "occupations_not_assessable": sorted(k for k, x in O.items() if x["not_assessable"]),
+           # review 3: supported occupations read through less than half of their characteristics are named
+           "occupations_supported_low_coverage": sorted(
+               k for k in stable(O, "good")
+               if (cells[(0, DEFAULT)]["occupations"][k].get("assessed_share") or 0) < 0.5)}
     # review 1: robustness does not vary the convention layers (they are optional by design), so every supported item
     # that changes when a layer is switched is flagged with that layer
     # review 2: checked at EVERY time in the window, and an item read partly or wholly through modern significators
