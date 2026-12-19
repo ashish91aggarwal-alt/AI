@@ -175,7 +175,7 @@ check("BR 4.1: 4th and 9th lords together in the lagna -> +", has(chart(Cn, **P3
 P = dict(Sun=Le, Moon=Le, Mars=Le, Mercury=Le, Jupiter=Le, Venus=Le, Rahu=Li)
 check("UK 4.14 / BR 13.7: Saturn aspecting the 4th -> -", has(chart(Le, **P, Saturn=Ta), "apr.afflictor_on_4", sign=-1))
 check("UK 4.14: 8th lord (Jupiter) in the 4th -> -", has(chart(Le, **{**P, "Jupiter": Sc}, Saturn=Le), "apr.afflictor_on_4", sign=-1))
-check("UK 4.11: benefic Venus in the 4th -> +", has(chart(Le, **{**P, "Venus": Sc}, Saturn=Le), "apr.benefic_on_4", sign=1))
+check("UK 4.11 (applied to the house, interpretation): benefic Venus in the 4th -> +", has(chart(Le, **{**P, "Venus": Sc}, Saturn=Le), "apr.benefic_on_4", "interpretation", sign=1))
 check("BR 13.12: 4th hemmed between malefics -> -", has(chart(Le, **{**P, "Mars": Li}, Saturn=Sg), "apr.hemmed_4"))
 check("BR 13.12: one side only -> nothing", not has(chart(Le, **{**P, "Mars": Li}, Saturn=Le), "apr.hemmed_4"))
 
@@ -183,6 +183,39 @@ check("BR 13.12: one side only -> nothing", not has(chart(Le, **{**P, "Mars": Li
 P = dict(Sun=Ar, Moon=Ar, Mars=Ar, Mercury=Ar, Venus=Ar, Rahu=Ge)
 check("BJ 23.17: Saturn in the 10th, no benefic aspect -> service", has(chart(Ar, **P, Jupiter=Ge, Saturn=Cp), "st.bj23_17"))
 check("BJ 23.17: Jupiter aspects the 10th -> nothing", not has(chart(Ar, **P, Jupiter=Cn, Saturn=Cp), "st.bj23_17"))
+
+# ---------- negative cases and condition breaks added after review 1 (2026-12-19, part 2)
+P = dict(Moon=Ar, Mars=Ar, Mercury=Ar, Rahu=Ge)
+c = chart(Ar, **P, Venus=Le, Saturn=Le, Sun=Aq, Jupiter=Le)    # 5th lord Sun only aspects the pair: not "combined"
+check("BR 2.3: 5th lord linked by aspect only -> interpretation, not classical",
+      has(c, "earn.dhana_trikona", "interpretation") and not has(c, "earn.dhana_trikona"))
+check("BR 13.9: Mars not joined with the 4th lord -> nothing",
+      not any(i["id"] == "acr.mars_with_l4" for i in items(chart(Ar, Sun=Ar, Mercury=Ar, Jupiter=Ar, Venus=Ar, Saturn=Ar, Rahu=Ge, Moon=Le, Mars=Vi))))
+P = dict(Sun=Le, Moon=Le, Mercury=Le, Jupiter=Le, Venus=Le, Saturn=Le, Rahu=Li)
+check("BR 4.6: Moon not linked with the 4th lord -> nothing", not any(i["id"] == "acr.moon_with_l4" for i in items(chart(Le, **P, Mars=Sg))))
+check("BPHS 15.10-14: no exchange -> nothing", not any(i["id"] == "acr.exchange_4_11" for i in items(chart(Le, **{**P, "Mercury": Ar}, Mars=Sg))))
+check("BR 4.10: no exchange -> nothing", not any(i["id"] == "acr.exchange_4_9" for i in items(chart(Cn, **P3, Venus=Sg, Jupiter=Cn))))
+P = dict(Sun=Le, Moon=Le, Mars=Le, Mercury=Le, Jupiter=Le, Venus=Le, Rahu=Li)
+check("UK 4.11 (applied to the house): no benefic on the 4th -> nothing",
+      not any(i["id"] == "apr.benefic_on_4" for i in items(chart(Le, **P, Saturn=Le))))
+# Taurus: 2nd lord Mercury, 4th lord Sun, 11th lord Jupiter
+P = dict(Moon=Ta, Mars=Ta, Venus=Ta, Rahu=Cn, Saturn=Cn)
+check("JP 11.10: 11th lord's dispositor in the 6th -> -", has(chart(Ta, **P, Sun=Ta, Jupiter=Ge, Mercury=Li), "earn.l11_dispositor", sign=-1))
+check("JP 11.10: 11th lord in own sign -> no item", not any(i["id"] == "earn.l11_dispositor" for i in items(chart(Ta, **P, Sun=Ta, Jupiter=Pi, Mercury=Li))))
+check("JP 11.10: 2nd lord's dispositor in the 6th -> -", has(chart(Ta, **P, Jupiter=Ta, Mercury=Le, Sun=Li), "ret.l2_dispositor", sign=-1))
+check("JP 11.10: 2nd lord's dispositor in own sign -> +", has(chart(Ta, **P, Jupiter=Ta, Mercury=Le, Sun=Le), "ret.l2_dispositor", sign=1))
+check("JP 11.10: 4th lord's dispositor exalted -> +", has(chart(Ta, **P, Mercury=Ta, Sun=Sg, Jupiter=Cn), "acr.l4_dispositor", sign=1))
+check("JP 11.10: 4th lord's dispositor in the 6th -> -", has(chart(Ta, **P, Mercury=Ta, Sun=Sg, Jupiter=Li), "acr.l4_dispositor", sign=-1))
+# hora (BJ 21.4-5): degree 5 = first half; Aries (odd sign) first half = Sun's hora, Taurus (even) first half = Moon's
+D5 = {q: 5.0 for q in ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu")}
+P = dict(Moon=Ge, Mercury=Ge, Rahu=Ge)
+check("BJ 21.4: malefics in the Sun's hora of an odd sign, benefics not -> + classical",
+      has(chart(Ar, **P, Sun=Ar, Mars=Ar, Saturn=Ar, Jupiter=Ta, Venus=Ta, deg=D5), "earn.hora_bj21", sign=1))
+check("BJ 21.5: malefics in the Moon's hora -> - classical",
+      has(chart(Ar, **P, Sun=Ta, Mars=Ta, Saturn=Ta, Jupiter=Ta, Venus=Ta, deg=D5), "earn.hora_bj21", sign=-1))
+c = chart(Ar, **P, Sun=Ar, Mars=Ar, Saturn=Ar, Jupiter=Ta, Venus=Ar, deg=D5)
+check("BJ 21.4-5: both kinds present -> weighed by count, labelled interpretation",
+      has(c, "earn.hora_bj21", "interpretation", sign=1) and not has(c, "earn.hora_bj21"))
 
 # ---------- registry: every classical rule has src ids that exist; refs of the ids agree with the item's ref book
 CORPUS = {r["id"]: r for r in corpus_loader.load_all()}

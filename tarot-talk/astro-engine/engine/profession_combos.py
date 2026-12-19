@@ -37,7 +37,16 @@ DOMAIN_LINES = {
     "leadership": ["politics", "management"],
     "writing_speech": ["writing_media", "digital_marketing", "accounts", "law"],
 }
+G15_68 = {"Jupiter": ["learning"], "Venus": ["luxury", "arts"], "Saturn": ["agriculture", "manual_work"]}
+G15_71 = {"Sun": ["state_service"], "Moon": ["state_service"], "Mars": ["state_service", "agriculture"], "Mercury": ["learning"],
+          "Jupiter": ["learning"], "Venus": ["luxury"], "Saturn": ["manual_work"]}
+SAR34 = {"Sun": (["saravali_b_34_59"], ["state_service", "metals_weapons"]), "Moon": (["saravali_b_34_60"], ["luxury"]),
+         "Mars": (["saravali_b_34_61"], ["luxury", "metals_weapons"]), "Mercury": (["saravali_b_34_62"], ["writing_speech", "arts"]), "Jupiter": (["saravali_b_34_63"], ["state_service", "learning"]),
+         "Venus": (["saravali_b_34_64"], ["arts", "luxury", "foreign"]), "Saturn": (["saravali_b_34_65"], ["metals_weapons", "manual_work"])}
+# the domains any gain verse can name (GAIN_LINES = the lines they map to; every other line: texts silent, never 'no')
+GAIN_DOMAINS = {d for v in G15_68.values() for d in v} | {d for v in G15_71.values() for d in v} | {d for _, v in SAR34.values() for d in v}
 STRENGTH_SRC = ["saravali_b_23_86"]
+GAIN_LINES = sorted({l for d in GAIN_DOMAINS for l in DOMAIN_LINES[d]})
 
 
 def _strength(c, members):
@@ -74,7 +83,9 @@ def combinations(c: ChartFacts) -> dict:
     l4, l10 = c.lord(4), c.lord(10)
     good = lambda p: c.house[p] in KENDRA | KONA | {11}
     strong = lambda p: not c.uncancelled_debility(p) and not c.combust_eff(p) and c.A[p]["shadbala_ratio"] >= 1.0
-    touch = lambda q, p: S[q] == S[p] or c.aspects_sign(q, S[p])
+    # a planet cannot join or aspect itself: if the 10th lord IS Venus or the Moon, the verse's condition is not met
+    # (review finding, 2026-12-19: touch(q, q) used to be trivially true)
+    touch = lambda q, p: q != p and (S[q] == S[p] or c.aspects_sign(q, S[p]))
     if strong("Mars") and good("Mars") and good(l4) and touch("Venus", l10) and touch("Moon", l10):
         add("jp15.66.farming", ["jataka_parijata_e_15_66"], ["Mars", l4, l10, "Venus", "Moon"], ["agriculture"],
             "strong Mars and the 4th lord well placed, the 10th lord touched by Venus and the Moon: farming wealth")
@@ -114,19 +125,13 @@ def combinations(c: ChartFacts) -> dict:
     occ11 = c.occupants(11)
     s11 = c.sign_of_house(11)
     l11 = c.lord(11)
-    G15_68 = {"Jupiter": ["learning"], "Venus": ["luxury", "arts"], "Saturn": ["agriculture", "manual_work"]}
     for q in occ11:
         if q in G15_68 and strong(q):
             gains.append({"id": f"jp15.68.{q.lower()}", "src": ["jataka_parijata_e_15_68"], "members": [q], "domains": G15_68[q],
                           "text": f"strong {q} in the 11th: gains through {', '.join(G15_68[q])}"})
-    G15_71 = {"Sun": ["state_service"], "Moon": ["state_service"], "Mars": ["state_service", "agriculture"], "Mercury": ["learning"],
-              "Jupiter": ["learning"], "Venus": ["luxury"], "Saturn": ["manual_work"]}
     if l11 in G15_71:
         gains.append({"id": f"jp15.71.{l11.lower()}", "src": ["jataka_parijata_e_15_71"], "members": [l11], "domains": G15_71[l11],
                       "text": f"11th lord {l11}: wealth through {', '.join(G15_71[l11])}"})
-    SAR34 = {"Sun": (["saravali_b_34_59"], ["state_service", "metals_weapons"]), "Moon": (["saravali_b_34_60"], ["luxury"]),
-             "Mars": (["saravali_b_34_61"], ["luxury", "metals_weapons"]), "Mercury": (["saravali_b_34_62"], ["writing_speech", "arts"]), "Jupiter": (["saravali_b_34_63"], ["state_service", "learning"]),
-             "Venus": (["saravali_b_34_64"], ["arts", "luxury", "foreign"]), "Saturn": (["saravali_b_34_65"], ["metals_weapons", "manual_work"])}
     for q, (src, doms) in SAR34.items():
         how = "in" if q in occ11 else "aspecting" if c.aspects_sign(q, s11) else "owning" if q == l11 else None
         if how:

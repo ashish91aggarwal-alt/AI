@@ -29,12 +29,8 @@ from path_rules import Trace, RULES
 
 FREE_TEXT_KEYS = ("headline", "flow", "readings_file", "stages", "readings")   # owner 14 Dec: no hand-written lines
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
-KEY_HOUSES = {"ops": {10, 6, 3, 11, 2}, "property": {4, 11, 2, 7, 3}, "accounts": {6, 10, 2, 11, 3}}
-AREA_W = {"ops": {"career_job": .5, "money_debt": .25, "business_loss": .25},
-          "property": {"property_home": .4, "business_loss": .3, "money_debt": .3},
-          "accounts": {"career_job": .5, "money_debt": .3, "business_loss": .2}}
-PATHWORD = {"ops": "operations work", "property": "property work", "accounts": "accounts work"}
-# any other line of the career_fit catalogue (audit part 2): the same houses and areas for every line, so no line is
+KEY_HOUSES, AREA_W, PATHWORD = {}, {}, {}
+# every line of the career_fit catalogue (audit part 2): the same houses and areas for every line, so no line is
 # favoured by its table (property lines add the 4th and the property area). A convention, not a classical rule.
 from life_path import ALIAS as LP_ALIAS, PROF as LP_PROF
 from profession_money import PROPERTY_LINES
@@ -43,6 +39,10 @@ for _k in LP_PROF:
     KEY_HOUSES.setdefault(_k, {10, 11, 2, 6, 7} | ({4} if _prop else set()))
     AREA_W.setdefault(_k, {"career_job": .4, "money_debt": .3, "business_loss": .3} if not _prop else {"property_home": .4, "business_loss": .3, "money_debt": .3})
     PATHWORD.setdefault(_k, LP_PROF[_k]["name"].split(",")[0].lower() + " work")
+# old plan keys (ops, property, accounts...) read exactly as the catalogue line they stand for: before audit part 2 they
+# carried hand-set houses and weights of their own (review finding), which favoured those lines' timing.
+for _old, _new in LP_ALIAS.items():
+    KEY_HOUSES[_old], AREA_W[_old], PATHWORD[_old] = KEY_HOUSES[_new], AREA_W[_new], PATHWORD[_new]
 # BPHS house significations, in plain words (rule BPHS.house)
 YOUR = {1: "you yourself: your health, energy and name", 2: "your earnings, savings and family money", 3: "your own effort, selling and short trips",
         4: "your home, property, land and vehicles", 5: "your plans, deals and children", 6: "debts, service jobs and competitors",

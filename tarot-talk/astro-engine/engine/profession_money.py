@@ -19,6 +19,8 @@ profession_compare() lays every line out with its parts kept apart: industry, jo
 """
 from __future__ import annotations
 
+from profession_combos import GAIN_LINES
+
 # capital: none / low / high; credit: sells on credit to others; income: salary / fees / margin / irregular
 # modes: structures the line can take (E employment, O own practice, P partnership, C own capital business)
 EXPOSURE = {
@@ -80,8 +82,14 @@ def line_money(key: str, w: dict, combos: dict) -> dict:
             "relevant": {d: {"band": w["ratings"][d], "relative": (rel.get(d) or ["unknown"])[0],
                              "time_stable": w["time_check"]["stable"].get(d)} for d in relevant_dims(key)},
             "relevant_layer": "interpretation (which readings a line leans on is our mapping from its money handling)",
-            "gain_source": ({"named": True, "by": [{"id": g["id"], "src": g["src"], "text": g["text"], "strength": g["strength"]} for g in named]}
-                            if named else {"named": False, "by": [], "say": "texts silent: no verse we hold names gains through this line's domain for this chart"}),
+            # gain verses name DOMAINS (royal service, ornaments...); reaching a line is our DOMAIN_LINES mapping. Some lines
+            # can never be reached by any gain verse we hold, others often are: that asymmetry is the mapping's, not the
+            # chart's, so it is labelled and never used to rank lines (review 2026-12-19).
+            "gain_source": ({"named": True, "layer": "interpretation (verse names a domain; domain -> line is our mapping)",
+                             "by": [{"id": g["id"], "src": g["src"], "text": g["text"], "domains": g["domains"], "strength": g["strength"]} for g in named]}
+                            if named else {"named": False, "by": [], "layer": "interpretation",
+                                           "say": ("texts silent: no gain verse we hold covers this kind of work at all" if key not in GAIN_LINES
+                                                   else "texts silent: the gain verses that cover this kind of work do not apply to this chart")}),
             "unknown": ["income amount", "margins", "market conditions", "capital available", "existing debts beyond the intake"]}
 
 
@@ -103,7 +111,10 @@ def profession_compare(b, on: str, debt: bool = False, cf: dict | None = None, w
             conflicts.append(f"the chart leans to {st['lead'].replace('_', ' ')}, which this line does not offer; it can still be done as "
                              + " or ".join(a.replace("_", " ") for a in allowed))
         if x["verdict"] == "good" and m["exposure"]["capital"] == "high" and st["ratings"].get("capital_business") == "Against":
-            conflicts.append("rated good as work, but the own-capital reading is against: do it without own capital, or not now")
+            conflicts.append("rated good as work, but the own-capital reading is against: " + (
+                "do it without own capital, or not now" if set(allowed) - {"capital_business"} else "this line needs own capital, so not now"))
+        if x["verdict"] == "good" and not fit_modes:
+            conflicts.append("rated good as work, but the chart shows no clear preference among the ways this line can be done")
         rows.append({"key": x["key"], "name": x["en"], "industry": x.get("industry"), "function": x.get("function"),
                      "work_verdict": x["verdict"], "work_rel": x.get("rel"), "time_stable": x.get("time_stable"),
                      "structures_allowed": allowed, "structures_the_chart_supports": fit_modes,

@@ -24,7 +24,13 @@ Predictive accuracy: NOT established. These rules have not been tested against r
 from __future__ import annotations
 
 from evidence import ev, band, net, shift, ChartFacts, KENDRA, KONA, DUSTHANA
-from rule_registry import src_of
+from rule_registry import src_of, ASSET_SPLIT_NOTE
+
+# chart.dignity returns "moolatrikona_sign" before "own" for a planet's moolatrikona sign (Sun in Leo, Mars in Aries,
+# Jupiter in Sagittarius, Venus in Libra, Saturn in Aquarius); that sign is also its own sign. Before part-2 review 1
+# these lords were read as having no dignity here.
+STRONG_DIG = ("exalted", "moolatrikona_sign", "own")
+DIG_WORD = {"moolatrikona_sign": "in its own (moolatrikona) sign"}
 
 GOOD = KENDRA | KONA
 DIMS = ("earning", "surplus", "protection", "debt_creation", "debt_recovery", "retention", "asset_creation", "asset_preservation")
@@ -32,7 +38,7 @@ DIMS = ("earning", "surplus", "protection", "debt_creation", "debt_recovery", "r
 UNKNOWN_DIMS = {"asset_appreciation": "no verse in our corpus speaks of assets rising in value; gains FROM land are read under earning sources",
                 "asset_access": "no verse in our corpus speaks of how easily assets can be sold or drawn on"}
 TIME_WINDOW = 5     # minutes either side, as in the review briefs
-WEALTH_VERSION = "2026-12-19.5"
+WEALTH_VERSION = "2026-12-19.6"
 
 
 def _dist():
@@ -73,8 +79,8 @@ def evidence(c: ChartFacts) -> list:
         E.append(ev("earn.l10_place", "earning", 1, 2, "classical", "BPHS 21.4", f"10th lord {l10} " + (f"in a good house ({H[l10]})" if H[l10] in GOOD | {3, 11} else f"with benefic {', '.join(ben10)}") + ": steady gains from work", fact="lord10@place"))
     elif H[l10] in DUSTHANA:
         E.append(ev("earn.l10_place", "earning", -1, 2, "classical", "BPHS 21.4", f"10th lord {l10} in house {H[l10]} (6/8/12): the reverse of steady gains", fact="lord10@place"))
-    if c.dignity(l10) in ("exalted", "own"):
-        E.append(ev("earn.l10_dignity", "earning", 1, 1, "classical", "Uttara Kalamrita 4.13", f"10th lord {l10} {c.dignity(l10)}", fact="lord10@dignity"))
+    if c.dignity(l10) in STRONG_DIG:
+        E.append(ev("earn.l10_dignity", "earning", 1, 1, "classical", "Uttara Kalamrita 4.13", f"10th lord {l10} {DIG_WORD.get(c.dignity(l10), c.dignity(l10))}", fact="lord10@dignity"))
     elif c.uncancelled_debility(l10):
         E.append(ev("earn.l10_dignity", "earning", -1, 1, "classical", "Uttara Kalamrita 4.10", f"10th lord {l10} debilitated without enough cancellation", fact="lord10@dignity"))
     mal11 = [q for q in c.with_(l11) if q in c.malefic]
@@ -104,8 +110,10 @@ def evidence(c: ChartFacts) -> list:
         tri = [q for q in (l5, l9) if q not in (l2, l11) and (c.linked(q, l2) or c.linked(q, l11))]
         both = l5 in tri and l9 in tri
         if tri:
-            E.append(ev("earn.dhana_trikona", "earning", 1, 1, "classical" if both else "interpretation", "Bhavartha Ratnakara 2.3",
-                        f"that link also joins the 5th/9th lord {', '.join(tri)}" + ("" if both else " (the verse asks for both)"), fact="link2_11+trikona"))
+            # the verse says "combined": classical only when all four lords share one sign (review 2026-12-19, part 2)
+            conj = both and len({c.sign[q] for q in (l2, l11, l5, l9)}) == 1
+            E.append(ev("earn.dhana_trikona", "earning", 1, 1, "classical" if conj else "interpretation", "Bhavartha Ratnakara 2.3",
+                        f"that link also joins the 5th/9th lord {', '.join(tri)}" + ("" if conj else " (the verse asks for both, combined in one sign)"), fact="link2_11+trikona"))
 
     # ---------------- surplus (income after normal outflow): 12th house, 12th lord, the Ashtakavarga 10-11-12 rule
     jp = sav(11) > sav(10) and sav(12) < sav(11) and sav(1) > sav(12)
@@ -204,11 +212,11 @@ def evidence(c: ChartFacts) -> list:
     if H[l4] == 3:
         E.append(ev("acr.l4_place.uk", "asset_creation", 1, 1, "classical", "Uttara Kalamrita 4.11", f"4th lord {l4} in the 3rd: a growth house for the house lord", contested="acr.l4_in_3", fact="lord4@place"))
         E.append(ev("acr.l4_place.bhrigu", "asset_creation", -1, 1, "interpretation", "Bhrigu Sutras 1.43-50", f"4th lord {l4} in the 3rd: Bhrigu (in the Sun-in-4th verse) lists the 3rd as bad for land", contested="acr.l4_in_3", fact="lord4@place"))
-    elif H[l4] in DUSTHANA and c.dignity(l4) in ("exalted", "own"):
-        E.append(ev("acr.l4_place.strong", "asset_creation", 1, 1, "classical", "Uttara Kalamrita 4.11", f"4th lord {l4} {c.dignity(l4)}: home and land flourish", contested="acr.l4_strong_in_dusthana", fact="lord4@place"))
+    elif H[l4] in DUSTHANA and c.dignity(l4) in STRONG_DIG:
+        E.append(ev("acr.l4_place.strong", "asset_creation", 1, 1, "classical", "Uttara Kalamrita 4.11", f"4th lord {l4} {DIG_WORD.get(c.dignity(l4), c.dignity(l4))}: home and land flourish", contested="acr.l4_strong_in_dusthana", fact="lord4@place"))
         E.append(ev("acr.l4_place.dusthana", "asset_creation", -1, 1, "classical", "Uttara Kalamrita 4.10", f"4th lord {l4} in house {H[l4]}: own land and home come with difficulty", contested="acr.l4_strong_in_dusthana", fact="lord4@place"))
-    elif H[l4] in GOOD | {11} or c.dignity(l4) in ("exalted", "own"):
-        E.append(ev("acr.l4_place", "asset_creation", 1, 2, "classical", "Uttara Kalamrita 4.11", f"4th lord {l4} in house {H[l4]}" + (f", {c.dignity(l4)}" if c.dignity(l4) in ("exalted", "own") else "") + ": home and land flourish", fact="lord4@place"))
+    elif H[l4] in GOOD | {11} or c.dignity(l4) in STRONG_DIG:
+        E.append(ev("acr.l4_place", "asset_creation", 1, 2, "classical", "Uttara Kalamrita 4.11", f"4th lord {l4} in house {H[l4]}" + (f", {DIG_WORD.get(c.dignity(l4), c.dignity(l4))}" if c.dignity(l4) in STRONG_DIG else "") + ": home and land flourish", fact="lord4@place"))
     elif H[l4] in DUSTHANA:
         E.append(ev("acr.l4_place", "asset_creation", -1, 2, "classical", "Uttara Kalamrita 4.10", f"4th lord {l4} in house {H[l4]}: own land and home come with difficulty", fact="lord4@place"))
     mal_with_4l = [q for q in c.with_(l4) if q in c.malefic]
@@ -244,7 +252,7 @@ def evidence(c: ChartFacts) -> list:
             E.append(ev("apr.afflictor_on_4", "asset_preservation", -1, 1, "classical", "Uttara Kalamrita 4.14",
                         f"{q} ({' and '.join(why)}) {how} the 4th: what is built there is harder to keep", fact=f"on4:{q}"))
         elif q in c.benefic:
-            E.append(ev("apr.benefic_on_4", "asset_preservation", 1, 1, "classical", "Uttara Kalamrita 4.11",
+            E.append(ev("apr.benefic_on_4", "asset_preservation", 1, 1, "interpretation", "Uttara Kalamrita 4.11",
                         f"benefic {q} {'in' if c.house[q] == 4 else 'aspecting'} the 4th: the house is protected", fact=f"on4:{q}"))
     side = lambda sg: [q for q in c.malefic if q not in ("Rahu", "Ketu") and c.sign[q] == sg % 12]
     a_, b_ = side(s4 - 1), side(s4 + 1)
@@ -262,16 +270,22 @@ def evidence(c: ChartFacts) -> list:
         pid = {10: "earn.l10_dispositor", 11: "earn.l11_dispositor", 2: "ret.l2_dispositor", 4: "acr.l4_dispositor"}[h]
         if H[d_] in DUSTHANA:
             E.append(ev(pid, dim, -1, 1, "classical", "Jataka Parijata 11.10", f"{h}th lord {lh} sits in {d_}'s sign, and {d_} is in house {H[d_]}: the {h}th is weakened", fact=f"lord{h}@dispositor"))
-        elif c.dignity(d_) in ("exalted", "own"):
-            E.append(ev(pid, dim, 1, 1, "classical", "Jataka Parijata 11.10", f"{h}th lord {lh} sits in {d_}'s sign, and {d_} is {c.dignity(d_)}: the {h}th is strengthened", fact=f"lord{h}@dispositor"))
+        elif c.dignity(d_) in STRONG_DIG:
+            E.append(ev(pid, dim, 1, 1, "classical", "Jataka Parijata 11.10", f"{h}th lord {lh} sits in {d_}'s sign, and {d_} is {DIG_WORD.get(c.dignity(d_), c.dignity(d_))}: the {h}th is strengthened", fact=f"lord{h}@dispositor"))
 
     # ---------------- hora (D2) of the malefics (Brihat Jataka 21.4-5); planet horas do not move with birth time
-    up = [q for q in ("Sun", "Mars", "Saturn") if c.hora(q) == "Sun" and c.sign[q] % 2 == 0]
-    down = [q for q in ("Sun", "Mars", "Saturn") if c.hora(q) == "Moon"]
+    # BJ 21.4: malefics in the Sun's hora of odd signs -> wealthy, strong. BJ 21.5: malefics in the Moon's hora and
+    # benefics in the Sun's hora -> the opposite. Each placement is classical; weighing them against each other when
+    # both kinds are present (by count) is OUR step, so a mixed chart is labelled interpretation.
+    MAL, BEN = ("Sun", "Mars", "Saturn"), ("Jupiter", "Venus")
+    up = [q for q in MAL if c.hora(q) == "Sun" and c.sign[q] % 2 == 0]
+    down = [q for q in MAL if c.hora(q) == "Moon"] + [q for q in BEN if c.hora(q) == "Sun"]
     if len(up) != len(down):
         sg = 1 if len(up) > len(down) else -1
-        E.append(ev("earn.hora_bj21", "earning", sg, 1, "classical", "Brihat Jataka 21.4",
-                    f"malefics in the Sun's hora of odd signs: {', '.join(up) or 'none'}; in the Moon's hora: {', '.join(down) or 'none'}", fact="hora:malefics"))
+        mixed = bool(up) and bool(down)
+        E.append(ev("earn.hora_bj21", "earning", sg, 1, "interpretation" if mixed else "classical", "Brihat Jataka 21.4" if sg > 0 else "Brihat Jataka 21.5",
+                    f"malefics in the Sun's hora of odd signs: {', '.join(up) or 'none'}; malefics in the Moon's hora or benefics in the Sun's hora: {', '.join(down) or 'none'}"
+                    + (" (both present: weighed by count, our step)" if mixed else ""), fact="hora:malefics"))
 
     # one planet ruling two money houses: its placement/dignity is read once per house (see module note)
     lf = lambda i: (L(int(i["fact"][4:i["fact"].index("@")])), i["fact"].split("@")[1]) if i.get("fact", "").startswith("lord") and "@" in i["fact"] and i["fact"][4:i["fact"].index("@")].isdigit() else None
@@ -329,7 +343,7 @@ def wealth(b, on: str, window: int = TIME_WINDOW) -> dict:
         contrast = "not judged: no earning or keeping rule applies to this chart"
     legacy = band(by["asset_creation"] + by["asset_preservation"])
     return {"ratings": {**rating, "assets": legacy, **{d: "Unknown" for d in UNKNOWN_DIMS}}, "relative": rel,
-            "unknown_dims": UNKNOWN_DIMS,
+            "unknown_dims": UNKNOWN_DIMS, "asset_split_note": ASSET_SPLIT_NOTE,
             "legacy": {"assets": "kept for older readers: one band over asset_creation and asset_preservation items (no item counted twice)"},
             "one_sided": {"debt_recovery": "has only helping rules: it can be Strong, Mixed or No indication, never Weak",
                           "debt_creation": "has only risk rules: it can be High, Medium or No indication"}, "evidence": by, "net": {d: net(by[d]) for d in DIMS},
