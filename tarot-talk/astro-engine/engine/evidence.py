@@ -77,15 +77,42 @@ class ChartFacts:
         self.A = r["planets"]
         self.sign = {n: SIGNS.index(p["sign"]) for n, p in self.P.items()}
         self.house = {n: p["house"] for n, p in self.P.items()}
+        self.lon = {n: p["longitude"] for n, p in self.P.items()}
         self.sav = r["ashtakavarga"]["sav"]
         self._asp = aspects_of
         sun, moon = self.P["Sun"]["longitude"], self.P["Moon"]["longitude"]
-        el = (moon - sun) % 360
+        self._set_benefics((moon - sun) % 360)
+
+    def _set_benefics(self, el):
         mates = {q for q in self.P if q != "Mercury" and self.sign[q] == self.sign["Mercury"]}
         # natural benefics (Phaladeepika 2 / BPHS 3 convention): Jupiter, Venus; Mercury unless joined by a malefic;
         # Moon when bright (from the 8th tithi of the bright half to the 8th of the dark half: 84-276 deg from the Sun)
         self.benefic = {"Jupiter", "Venus"} | ({"Mercury"} if not (mates & NAT_MALEFIC) else set()) | ({"Moon"} if 84 <= el <= 276 else set())
         self.malefic = set(self.P) - self.benefic
+
+    @classmethod
+    def synthetic(cls, asc: int, signs: dict, *, sav=None, shadbala=None, nb=None, combust=(), moon_elong=180.0,
+                  navamsa=None, deg=None):
+        """A hand-built chart for condition-level tests: asc and planet signs are sign indexes 0-11 (Aries = 0).
+        Planets not given are parked in the sign of the 3rd house, where no tested rule looks unless the test says so.
+        Dignity follows chart.dignity; Shadbala ratio defaults to 1.0; Ashtakavarga to 28 bindus in every sign."""
+        from analysis import aspects_of
+        from chart import SIGNS, SIGN_LORD, dignity
+        self = cls.__new__(cls)
+        self.SIGNS, self.SIGN_LORD, self._asp, self.asc = SIGNS, SIGN_LORD, aspects_of, asc
+        names = ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu")
+        park = (asc + 2) % 12
+        self.sign = {n: signs.get(n, park) for n in names}
+        if "Rahu" in signs and "Ketu" not in signs:
+            self.sign["Ketu"] = (signs["Rahu"] + 6) % 12
+        self.house = {n: (s - asc) % 12 + 1 for n, s in self.sign.items()}
+        self.lon = {n: s * 30 + (deg or {}).get(n, 10.0) for n, s in self.sign.items()}
+        self.sav = list(sav) if sav else [28] * 12
+        self.P = {n: {"name": n, "combust": n in combust, "navamsa": (navamsa or {}).get(n)} for n in names}
+        self.A = {n: {"dignity": dignity(n, self.sign[n]) if n not in ("Rahu", "Ketu") else "",
+                      "neecha_bhanga": ["x"] * (nb or {}).get(n, 0), "shadbala_ratio": (shadbala or {}).get(n, 1.0)} for n in names}
+        self._set_benefics(moon_elong)
+        return self
 
     def lord(self, h):
         return self.SIGN_LORD[(self.asc + h - 1) % 12]
@@ -133,6 +160,15 @@ class ChartFacts:
     def combust_eff(self, p):
         """Combust and actually weakened: Venus and Saturn keep strength when combust (Uttara Kalamrita 4.15)."""
         return self.combust(p) and p not in ("Venus", "Saturn")
+
+    def dispositor(self, p):
+        return self.SIGN_LORD[self.sign[p]]
+
+    def hora(self, p):
+        """Hora (D2) lord by Brihat Jataka 1.11: odd signs Sun then Moon, even signs Moon then Sun."""
+        first = (self.lon[p] % 30) < 15
+        odd = self.sign[p] % 2 == 0          # Aries (index 0) is the 1st, an odd sign
+        return "Sun" if first == odd else "Moon"
 
     def alone(self, p):
         """No other planet in its sign (the viparita verse asks for lords 'free from other planets')."""

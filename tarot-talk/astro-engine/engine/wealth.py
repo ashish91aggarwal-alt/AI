@@ -24,11 +24,15 @@ Predictive accuracy: NOT established. These rules have not been tested against r
 from __future__ import annotations
 
 from evidence import ev, band, net, shift, ChartFacts, KENDRA, KONA, DUSTHANA
+from rule_registry import src_of
 
 GOOD = KENDRA | KONA
-DIMS = ("earning", "surplus", "protection", "debt_creation", "debt_recovery", "retention", "assets")
+DIMS = ("earning", "surplus", "protection", "debt_creation", "debt_recovery", "retention", "asset_creation", "asset_preservation")
+# asked for, but no verse we hold speaks to them: always reported as unknown, never guessed (audit part 2)
+UNKNOWN_DIMS = {"asset_appreciation": "no verse in our corpus speaks of assets rising in value; gains FROM land are read under earning sources",
+                "asset_access": "no verse in our corpus speaks of how easily assets can be sold or drawn on"}
 TIME_WINDOW = 5     # minutes either side, as in the review briefs
-WEALTH_VERSION = "2026-12-19.4"
+WEALTH_VERSION = "2026-12-19.5"
 
 
 def _dist():
@@ -64,8 +68,9 @@ def evidence(c: ChartFacts) -> list:
     ben_touch = lambda p: [q for q in c.benefic if q != p and (c.sign[q] == c.sign[p] or c.aspects_sign(q, c.sign[p]))]
 
     # ---------------- earning (10th and 11th lords, the 2nd-11th dhana link)
-    if H[l10] in GOOD | {3, 11}:
-        E.append(ev("earn.l10_place", "earning", 1, 2, "classical", "BPHS 21.4", f"10th lord {l10} in a good house ({H[l10]}): steady gains from work", fact="lord10@place"))
+    ben10 = [q for q in c.with_(l10) if q in c.benefic]
+    if H[l10] in GOOD | {3, 11} or ben10:
+        E.append(ev("earn.l10_place", "earning", 1, 2, "classical", "BPHS 21.4", f"10th lord {l10} " + (f"in a good house ({H[l10]})" if H[l10] in GOOD | {3, 11} else f"with benefic {', '.join(ben10)}") + ": steady gains from work", fact="lord10@place"))
     elif H[l10] in DUSTHANA:
         E.append(ev("earn.l10_place", "earning", -1, 2, "classical", "BPHS 21.4", f"10th lord {l10} in house {H[l10]} (6/8/12): the reverse of steady gains", fact="lord10@place"))
     if c.dignity(l10) in ("exalted", "own"):
@@ -195,34 +200,79 @@ def evidence(c: ChartFacts) -> list:
     elif sav(2) <= 24:
         E.append(ev("ret.sav_2", "retention", -1, 1, "classical-gen", None, f"Ashtakavarga: 2nd has {sav(2)} bindus (well below the average of 28)", fact="sav2"))
 
-    # ---------------- assets: creation and preservation (4th lord and house)
+    # ---------------- asset creation: acquiring land, home and vehicles (4th lord and its links)
     if H[l4] == 3:
-        E.append(ev("ast.l4_place.uk", "assets", 1, 1, "classical", "Uttara Kalamrita 4.11", f"4th lord {l4} in the 3rd: a growth house for the house lord", contested="ast.l4_in_3", fact="lord4@place"))
-        E.append(ev("ast.l4_place.bhrigu", "assets", -1, 1, "interpretation", "Bhrigu Sutras 1.43-50", f"4th lord {l4} in the 3rd: Bhrigu (in the Sun-in-4th verse) lists the 3rd as bad for land", contested="ast.l4_in_3", fact="lord4@place"))
+        E.append(ev("acr.l4_place.uk", "asset_creation", 1, 1, "classical", "Uttara Kalamrita 4.11", f"4th lord {l4} in the 3rd: a growth house for the house lord", contested="acr.l4_in_3", fact="lord4@place"))
+        E.append(ev("acr.l4_place.bhrigu", "asset_creation", -1, 1, "interpretation", "Bhrigu Sutras 1.43-50", f"4th lord {l4} in the 3rd: Bhrigu (in the Sun-in-4th verse) lists the 3rd as bad for land", contested="acr.l4_in_3", fact="lord4@place"))
     elif H[l4] in DUSTHANA and c.dignity(l4) in ("exalted", "own"):
-        E.append(ev("ast.l4_place.strong", "assets", 1, 1, "classical", "Uttara Kalamrita 4.11", f"4th lord {l4} {c.dignity(l4)}: home and land flourish", contested="ast.l4_strong_in_dusthana", fact="lord4@place"))
-        E.append(ev("ast.l4_place.dusthana", "assets", -1, 1, "classical", "Uttara Kalamrita 4.10", f"4th lord {l4} in house {H[l4]}: own land and home come with difficulty", contested="ast.l4_strong_in_dusthana", fact="lord4@place"))
+        E.append(ev("acr.l4_place.strong", "asset_creation", 1, 1, "classical", "Uttara Kalamrita 4.11", f"4th lord {l4} {c.dignity(l4)}: home and land flourish", contested="acr.l4_strong_in_dusthana", fact="lord4@place"))
+        E.append(ev("acr.l4_place.dusthana", "asset_creation", -1, 1, "classical", "Uttara Kalamrita 4.10", f"4th lord {l4} in house {H[l4]}: own land and home come with difficulty", contested="acr.l4_strong_in_dusthana", fact="lord4@place"))
     elif H[l4] in GOOD | {11} or c.dignity(l4) in ("exalted", "own"):
-        E.append(ev("ast.l4_place", "assets", 1, 2, "classical", "Uttara Kalamrita 4.11", f"4th lord {l4} in house {H[l4]}" + (f", {c.dignity(l4)}" if c.dignity(l4) in ("exalted", "own") else "") + ": home and land flourish", fact="lord4@place"))
+        E.append(ev("acr.l4_place", "asset_creation", 1, 2, "classical", "Uttara Kalamrita 4.11", f"4th lord {l4} in house {H[l4]}" + (f", {c.dignity(l4)}" if c.dignity(l4) in ("exalted", "own") else "") + ": home and land flourish", fact="lord4@place"))
     elif H[l4] in DUSTHANA:
-        E.append(ev("ast.l4_place", "assets", -1, 2, "classical", "Uttara Kalamrita 4.10", f"4th lord {l4} in house {H[l4]}: own land and home come with difficulty", fact="lord4@place"))
+        E.append(ev("acr.l4_place", "asset_creation", -1, 2, "classical", "Uttara Kalamrita 4.10", f"4th lord {l4} in house {H[l4]}: own land and home come with difficulty", fact="lord4@place"))
     mal_with_4l = [q for q in c.with_(l4) if q in c.malefic]
     if mal_with_4l and not ben_touch(l4):
-        E.append(ev("ast.l4_afflicted", "assets", -1, 1, "interpretation", "Bhrigu Sutras 1.43-50", f"4th lord {l4} with {', '.join(mal_with_4l)} and no benefic help", fact="lord4@company"))
-    if "Mars" != l4 and c.sign["Mars"] == c.sign[l4]:
-        E.append(ev("ast.mars_with_l4", "assets", 1, 1, "classical", "Bhavartha Ratnakara 13.9", "Mars joined with the 4th lord: houses and lands", fact="lord4+mars"))
+        E.append(ev("acr.l4_malefic_company", "asset_creation", -1, 1, "interpretation", "Bhrigu Sutras 1.43-50", f"4th lord {l4} with {', '.join(mal_with_4l)} and no benefic help: own land harder to get", fact="lord4+malefics"))
+    if l4 != "Mars" and c.sign["Mars"] == c.sign[l4]:
+        E.append(ev("acr.mars_with_l4", "asset_creation", 1, 1, "classical", "Bhavartha Ratnakara 13.9", "Mars joined with the 4th lord: houses and lands", fact="lord4+mars"))
+    if l4 != "Moon" and c.linked(l4, "Moon"):
+        E.append(ev("acr.moon_with_l4", "asset_creation", 1, 1, "classical", "Bhavartha Ratnakara 4.6", f"4th lord {l4} linked with the Moon: fine vehicles", fact="lord4+moon"))
     occ4 = c.occupants(4)
     if (l4 in occ4 or l1 in occ4) and any(q in c.benefic for q in c.aspected_by(4)):
-        E.append(ev("ast.4th_own_lord", "assets", 1, 1, "classical", "BPHS 15.2", "4th house holds its own lord or the lagna lord, with a benefic aspect", fact="occ4.lord"))
-    ben4 = [q for q in occ4 + c.aspected_by(4) if q in c.benefic and q not in (l4, l1)]
-    mal4 = [q for q in occ4 + c.aspected_by(4) if q in c.malefic and q not in (l4, l1)]
-    if ben4 and not mal4:
-        E.append(ev("ast.4th_links", "assets", 1, 1, "interpretation", "BPHS 15.10-14", f"(the verse speaks of vehicles) only benefics ({', '.join(ben4)}) linked to the 4th", fact="occ4.others"))
-    elif mal4 and not ben4:
-        E.append(ev("ast.4th_links", "assets", -1, 1, "interpretation", "BPHS 15.10-14", f"(the verse speaks of vehicles) only malefics ({', '.join(mal4)}) linked to the 4th", fact="occ4.others"))
-    dus_in_4 = [f"{h}th lord {q}" for q, h in ((l8, 8), (l12, 12)) if H[q] == 4 and q not in (l4, l1)]
-    if dus_in_4:
-        E.append(ev("ast.dusthana_lord_in_4", "assets", -1, 1, "classical", "Uttara Kalamrita 4.14", f"{', '.join(dus_in_4)} sits in the 4th: assets harder to keep", fact="dusthana_lord_in_4"))
+        E.append(ev("acr.4th_own_lord", "asset_creation", 1, 1, "classical", "BPHS 15.2", "4th house holds its own lord or the lagna lord, with a benefic aspect: full residential comfort", fact="occ4.lord"))
+    if l10 != l4 and c.sign[l10] == c.sign[l4] and H[l4] in GOOD:
+        E.append(ev("acr.l10_with_l4", "asset_creation", 1, 1, "classical", "BPHS 15.4", f"10th lord {l10} with the 4th lord {l4} in house {H[l4]}: fine houses", fact="link4_10"))
+    if l4 != l11 and exch(l4, l11):
+        E.append(ev("acr.exchange_4_11", "asset_creation", 1, 1, "classical", "BPHS 15.10-14", f"4th lord {l4} and 11th lord {l11} exchange signs: vehicles", fact="link4_11"))
+    if l4 != l9 and exch(l4, l9):
+        E.append(ev("acr.exchange_4_9", "asset_creation", 1, 1, "classical", "Bhavartha Ratnakara 4.10", f"4th lord {l4} and 9th lord {l9} exchange signs: fortune and vehicles", fact="link4_9"))
+    elif l4 != l9 and H[l4] == 1 and H[l9] == 1:
+        E.append(ev("acr.l4_l9_in_lagna", "asset_creation", 1, 1, "classical", "Bhavartha Ratnakara 4.1", f"4th lord {l4} and 9th lord {l9} together in the lagna: fortune and vehicles", fact="link4_9"))
+
+    # ---------------- asset preservation: keeping what is built (what touches the 4th house itself)
+    s4 = c.sign_of_house(4)
+    dus_lords = {l6: 6, l8: 8, l12: 12}
+    for q in [x for x in c.P if x not in (l4, l1) and (c.house[x] == 4 or c.aspects_sign(x, s4))]:
+        why = []
+        if q in dus_lords and q not in (l4, l1):
+            why.append(f"{dus_lords[q]}th lord")
+        if q == "Saturn":
+            why.append("Saturn")
+        if why:
+            how = "sits in" if c.house[q] == 4 else "aspects"
+            E.append(ev("apr.afflictor_on_4", "asset_preservation", -1, 1, "classical", "Uttara Kalamrita 4.14",
+                        f"{q} ({' and '.join(why)}) {how} the 4th: what is built there is harder to keep", fact=f"on4:{q}"))
+        elif q in c.benefic:
+            E.append(ev("apr.benefic_on_4", "asset_preservation", 1, 1, "classical", "Uttara Kalamrita 4.11",
+                        f"benefic {q} {'in' if c.house[q] == 4 else 'aspecting'} the 4th: the house is protected", fact=f"on4:{q}"))
+    side = lambda sg: [q for q in c.malefic if q not in ("Rahu", "Ketu") and c.sign[q] == sg % 12]
+    a_, b_ = side(s4 - 1), side(s4 + 1)
+    if a_ and b_:
+        E.append(ev("apr.hemmed_4", "asset_preservation", -1, 1, "classical", "Bhavartha Ratnakara 13.12", f"the 4th is hemmed between malefics ({', '.join(a_)} / {', '.join(b_)})", fact="hem4"))
+
+    # ---------------- dispositors of the money and home lords (Jataka Parijata 11.10, 11.35)
+    for h, dim in ((10, "earning"), (11, "earning"), (2, "retention"), (4, "asset_creation")):
+        lh = L(h)
+        if h == 11 and l11 == l10:
+            continue
+        d_ = c.dispositor(lh)
+        if d_ == lh:
+            continue        # own sign: already read as the lord's dignity or placement
+        pid = {10: "earn.l10_dispositor", 11: "earn.l11_dispositor", 2: "ret.l2_dispositor", 4: "acr.l4_dispositor"}[h]
+        if H[d_] in DUSTHANA:
+            E.append(ev(pid, dim, -1, 1, "classical", "Jataka Parijata 11.10", f"{h}th lord {lh} sits in {d_}'s sign, and {d_} is in house {H[d_]}: the {h}th is weakened", fact=f"lord{h}@dispositor"))
+        elif c.dignity(d_) in ("exalted", "own"):
+            E.append(ev(pid, dim, 1, 1, "classical", "Jataka Parijata 11.10", f"{h}th lord {lh} sits in {d_}'s sign, and {d_} is {c.dignity(d_)}: the {h}th is strengthened", fact=f"lord{h}@dispositor"))
+
+    # ---------------- hora (D2) of the malefics (Brihat Jataka 21.4-5); planet horas do not move with birth time
+    up = [q for q in ("Sun", "Mars", "Saturn") if c.hora(q) == "Sun" and c.sign[q] % 2 == 0]
+    down = [q for q in ("Sun", "Mars", "Saturn") if c.hora(q) == "Moon"]
+    if len(up) != len(down):
+        sg = 1 if len(up) > len(down) else -1
+        E.append(ev("earn.hora_bj21", "earning", sg, 1, "classical", "Brihat Jataka 21.4",
+                    f"malefics in the Sun's hora of odd signs: {', '.join(up) or 'none'}; in the Moon's hora: {', '.join(down) or 'none'}", fact="hora:malefics"))
+
     # one planet ruling two money houses: its placement/dignity is read once per house (see module note)
     lf = lambda i: (L(int(i["fact"][4:i["fact"].index("@")])), i["fact"].split("@")[1]) if i.get("fact", "").startswith("lord") and "@" in i["fact"] and i["fact"][4:i["fact"].index("@")].isdigit() else None
     dims_of = {}
@@ -236,6 +286,7 @@ def evidence(c: ChartFacts) -> list:
             i["dual_lord"] = f"{k[0]} rules houses {', '.join(map(str, hs))}; its {k[1]} is read once for each"
         if i["id"] == "earn.l11_place" and i["sign"] < 0 and H[l11] == 12:
             i["conflict"] = "Bhavartha Ratnakara 13.13 reads the 11th lord in the 12th as good; the texts disagree"
+        i["src"] = src_of(i["id"])       # unique corpus ids (rule_registry.py); tests check every one
     return E
 
 
@@ -251,7 +302,8 @@ def _rate(E):
 
 
 def wealth(b, on: str, window: int = TIME_WINDOW) -> dict:
-    """Seven separate money ratings with their evidence, plus a birth-time check (+-window minutes)."""
+    """Separate money ratings with their evidence, plus a birth-time check (+-window minutes). Asset appreciation and
+    access are always "Unknown" (no verse); "assets" is the old combined view of creation and preservation."""
     c = ChartFacts(b, on)
     E = evidence(c)
     rating, by = _rate(E)
@@ -264,7 +316,7 @@ def wealth(b, on: str, window: int = TIME_WINDOW) -> dict:
     rel = {d: (relative(net(by[d]), D[d]) if by[d] else ("no indication", None)) for d in DIMS} if D else None
     # earning vs keeping is judged from each dimension's PLACE among random charts, not the absolute bands, because
     # the earning rules fire far more often than the asset rules (review 2026-12-19, objection 3)
-    kd = [rel[d][1] for d in ("surplus", "retention", "assets") if rel and rel[d][1] is not None]
+    kd = [rel[d][1] for d in ("surplus", "retention", "asset_creation", "asset_preservation") if rel and rel[d][1] is not None]
     if rel and rel["earning"][1] is not None and kd:
         keep = sum(kd) / len(kd)
         diff = rel["earning"][1] - keep
@@ -275,7 +327,10 @@ def wealth(b, on: str, window: int = TIME_WINDOW) -> dict:
         contrast = "unknown (baseline missing: run tools/career_baseline.py)"
     else:
         contrast = "not judged: no earning or keeping rule applies to this chart"
-    return {"ratings": rating, "relative": rel,
+    legacy = band(by["asset_creation"] + by["asset_preservation"])
+    return {"ratings": {**rating, "assets": legacy, **{d: "Unknown" for d in UNKNOWN_DIMS}}, "relative": rel,
+            "unknown_dims": UNKNOWN_DIMS,
+            "legacy": {"assets": "kept for older readers: one band over asset_creation and asset_preservation items (no item counted twice)"},
             "one_sided": {"debt_recovery": "has only helping rules: it can be Strong, Mixed or No indication, never Weak",
                           "debt_creation": "has only risk rules: it can be High, Medium or No indication"}, "evidence": by, "net": {d: net(by[d]) for d in DIMS},
             "time_check": {"window_min": window, "stable": stable, "at_minus": shifted[-window], "at_plus": shifted[window]},

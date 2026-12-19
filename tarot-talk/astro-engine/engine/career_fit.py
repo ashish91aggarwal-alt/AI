@@ -29,7 +29,9 @@ Predictive accuracy is NOT established (see tools/profession_empirical.py). The 
 """
 from __future__ import annotations
 
+import bisect
 import json
+from statistics import NormalDist
 import os
 from functools import lru_cache
 
@@ -39,7 +41,7 @@ from vargas import all_vargas
 import kp as KP
 from evidence import shift, ev, band, net, ChartFacts, KENDRA, KONA, DUSTHANA, check_latitude
 
-FORMULA_VERSION = "2026-12-19.5"
+FORMULA_VERSION = "2026-12-19.7"
 TIME_WINDOW = 5       # minutes either side (the review briefs use 5)
 NB_MIN = 2            # neecha bhanga conditions needed to count a debilitation as cancelled (interpretation)
 BASELINE = os.path.join(os.path.dirname(__file__), "..", "rules", "career_baseline.json")
@@ -289,6 +291,18 @@ def planet_fitness(b: BirthData, on: str, window: int = TIME_WINDOW) -> dict:
     return pf
 
 
+def _normal_score(raw, lm):
+    """Place raw among the random charts by rank and report it on the normal scale (rank 69% -> +0.5, 31% -> -0.5).
+    Before 2026-12-19.7 this was (raw - mean) / sd; lines with skewed spreads (nursing_care, apparel_commission) then
+    reached the top more often than their rank among random charts justified."""
+    q = lm.get("q")
+    if not q:
+        return (raw - lm["mean"]) / lm["sd"]
+    lo, hi = bisect.bisect_left(q, raw), bisect.bisect_right(q, raw)
+    pct = ((lo + hi) / 2 + 0.5) / (len(q) + 1)        # mid-rank among the cut points, kept inside (0, 1)
+    return NormalDist().inv_cdf(min(max(pct, 1 / 800), 1 - 1 / 800))
+
+
 def _failed(f):
     return f["debilitated"] or f["fit"] <= -.5
 
@@ -302,7 +316,7 @@ def _lines(pf, debt):
         score = sum(pf[p]["fit"] * x for p, x in wts.items())
         raw = sum(pf[p]["z"] * x for p, x in wts.items())
         lm = base["lines"][key] if base else {"mean": 0.0, "sd": 1.0}
-        rel = (raw - lm["mean"]) / lm["sd"]
+        rel = _normal_score(raw, lm)
         reasons, layer = [], "chart"
         verdict = "good" if rel >= .5 else "okay" if rel >= -.5 else "avoid"
         if verdict == "avoid":
@@ -333,8 +347,27 @@ def _lines(pf, debt):
                      "weak_support": weak, "score": round(score, 2), "rel": round(rel, 2), "verdict": verdict, "layer": layer,
                      "reasons": reasons, "same_planets_as": TWINS[key], **META[key]})
     order = {"good": 0, "okay": 1, "not now": 2, "avoid": 3, "never": 4}
-    rows.sort(key=lambda x: (order[x["verdict"]], -x["rel"]))
+    # Lines with the same planets and the same verdict get the same reading: the chart cannot tell them apart. Before
+    # 2026-12-19.7 the catalogue order broke the tie, so e.g. luxury_goods, events and performing_arts never came first
+    # (apparel_stock, listed first, always did). Ties are now named ("tied_with") and listed by key, not catalogue order.
+    rows.sort(key=lambda x: (order[x["verdict"]], -x["rel"], x["key"]))
+    for x in rows:
+        x["tied_with"] = [y["key"] for y in rows if y is not x and y["verdict"] == x["verdict"] and y["rel"] == x["rel"]
+                          and y["planets"] == x["planets"]]
     return rows
+
+
+def top_group(rows, n=1):
+    """Keys of the lines in the first n places, counting a tie as one place (the chart cannot separate tied lines)."""
+    out, places = [], 0
+    for x in rows:
+        if x["key"] in out:
+            continue
+        places += 1
+        if places > n:
+            break
+        out += [x["key"]] + x.get("tied_with", [])
+    return out
 
 
 def career_fit(b: BirthData, on: str, debt: bool = False, window: int = TIME_WINDOW) -> dict:
@@ -348,13 +381,41 @@ def career_fit(b: BirthData, on: str, debt: bool = False, window: int = TIME_WIN
             w["time_stable"] = all(e[w["key"]] == w["verdict"] for e in ends)
     top = [w for w in rows if w["verdict"] in ("good", "okay")][:5]
     gap = (top[0]["rel"] - top[1]["rel"]) if len(top) > 1 else None
+    # multi-planet combinations from the texts (profession_combos.py): listed per line, never added to the score;
+    # where a combination names a line the planet-by-planet reading rates "avoid", both are shown as a conflict
+    from profession_combos import stable_combinations
+    combo = stable_combinations(b, on, window) if window else stable_combinations(b, on, 0)
+    for w in rows:
+        named = [x for x in combo["combinations"] if w["key"] in x["lines"]]
+        w["combos"] = [{"id": x["id"], "strength": x["strength"], "src": x["src"]} for x in named]
+        w["conflicts"] = []
+        if w["verdict"] == "avoid" and any(x["strength"] == "full" for x in named):
+            w["conflicts"].append("a classical combination names this work, but its planets read weak one by one: the texts and the planet reading disagree")
+        if w["verdict"] == "good" and named and all(x["strength"] == "weakened" for x in named):
+            w["conflicts"].append("rated good, but the combination naming it has a debilitated or combust member")
     return {"planets": pf, "work": rows, "mode": work_mode(b, on, pf), "structure": work_structure(b, on, window),
+            "combinations": combo, "time_margins": time_margins(b),
             "notes": notes + ([f"the top two lines are only {gap:.2f} apart: treat them as equal"] if gap is not None and gap < .3 else []),
             "baseline": "ok" if _baseline() else "missing or out of date: run tools/career_baseline.py (ranking not neutral)",
             "formula": FORMULA_VERSION,
             "method": "per planet: lordship (work meaning and BPHS 34 functional nature, read once), house, six-fold strength (holds dignity), "
                       "and only if stable at +-window min: D10 sign/house, KP, livelihood planet, Amatyakaraka; ranked against random charts; rules A-D",
             "status": "guidance, not a guarantee; predictive accuracy not established"}
+
+
+def time_margins(b: BirthData) -> dict:
+    """Minutes the birth time can move (earlier, later) before the lagna changes sign in D1, D2 (hora), D9 and D10.
+    A factor that depends on a lagna with a margin under the check window is already dropped by the gate; this shows
+    how close the others are, so a report can flag charts whose reading hangs on a few minutes (audit part 2)."""
+    a0 = vedic_chart(b)["lagna"]["longitude"]
+    a1 = vedic_chart(shift(b, 1))["lagna"]["longitude"]
+    rate = ((a1 - a0) % 360) or 0.25          # degrees per minute (about 0.25)
+    out = {}
+    for name, n in (("D1", 1), ("D2", 2), ("D9", 9), ("D10", 10)):
+        span = 30.0 / n
+        pos = a0 % span
+        out[name] = {"earlier_min": round(pos / rate, 1), "later_min": round((span - pos) / rate, 1)}
+    return out
 
 
 def work_mode(b: BirthData, on: str, pf: dict) -> dict:
