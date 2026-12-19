@@ -68,13 +68,26 @@ if __name__ == "__main__":
             if w["leak"] and not WM.only_stock(k):
                 bad.append(("stock", k))
     check("capital and stock demote a line only when every way of doing it needs them", not bad, bad[:5])
+    # ---- what the work needs whoever owns it (review 1, part 3)
+    check("work_model's stock and capital lines are the catalogue's own", WM.STOCK_LINES == {w[0] for w in CF.WORK if w[4]} and WM.CAPITAL_LINES == CF.CAPITAL,
+          (WM.STOCK_LINES ^ {w[0] for w in CF.WORK if w[4]}, WM.CAPITAL_LINES ^ CF.CAPITAL))
+    check("a stock line holds stock in every owner way, partnership included",
+          all(WM.holds_stock(k, m) for k in WM.STOCK_LINES for m in WM.models(k) if m not in ("salaried", "commission", "fee_practice")))
+    check("a capital line needs capital in every owner way that runs the business", all(WM.needs_capital(k, m) for k in WM.CAPITAL_LINES for m in WM.models(k)
+          if m in ("stock_business", "partnership", "capital_project")))
+    check("speculation is modelled with own capital at risk", WM.needs_capital("speculation", WM.models("speculation")[0]))
+    # ---- report tables: the same houses and areas for every line
+    sys.path.insert(0, os.path.join(ROOT, "..", "profession-report"))
+    import path_report as PR
+    check("path report uses the same houses and area weights for every line of work",
+          len({tuple(sorted(v)) for v in PR.KEY_HOUSES.values()}) == 1 and len({tuple(sorted(v.items())) for v in PR.AREA_W.values()}) == 1)
     # ---- livelihood verses (BJ 10.2-3 / JP 15.44-50)
     srcs = {s for v in PC.LIVELIHOOD.values() for s in v[0]}
     check("every livelihood verse id exists", srcs <= CORPUS, srcs - CORPUS)
     c = ChartFacts.synthetic(0, {"Rahu": 4})
     it = PC.livelihood_item(c, "Moon", "lagna")
     check("BJ 10.2: Moon as livelihood planet names farming / water products / cloth domains",
-          it and set(it["domains"]) == {"agriculture", "trade", "luxury"} and "agriculture" in it["lines"])
+          it and set(it["domains"]) == {"agriculture", "luxury"} and "agriculture" in it["lines"])
     check("nodes have no livelihood verse (none in BJ 10.2-3)", PC.livelihood_item(c, "Rahu", "lagna") is None)
     gated = True
     for b, cmp_, _ in R[:15]:
@@ -83,6 +96,9 @@ if __name__ == "__main__":
         kept = [p for p, x in cf["planets"].items() if any(t.startswith("Brihat Jataka 10.1-3: livelihood planet") for t in x["why"])]
         gated &= len(liv) == len([p for p in kept if p in PC.LIVELIHOOD])
     check("the livelihood item appears only when the livelihood planet survives the birth-time check", gated)
+    raw = CF._raw(R[1][0], ON)
+    check("the livelihood verse is not scored (it names a kind of work; no lift to every line carrying the planet)",
+          all(val == 0.0 for d in raw["_planets"].values() for fid, val, *_ in d["factors"] if fid.startswith("livelihood:")))
     # ---- planets placed by rank
     zs = collections.defaultdict(list)
     for _, _, pf in R:
@@ -94,14 +110,14 @@ if __name__ == "__main__":
     ok0, okstable, oksub = True, True, True
     for b, _, _ in R[:8]:
         r0 = CR.robust_recommendation(b, ON, uncertainty_min=0)
-        rows = CF.career_fit(b, ON, window=0)["work"]
+        rows = CF.career_fit(b, ON)["work"]          # the rows the report displays (with its +-5 min check)
         ok0 &= r0["first_choice"] == sorted(CF.top_group(rows, 1))
         r = CR.robust_recommendation(b, ON, uncertainty_min=10, step=5)
-        okstable &= (r["first_choice"] is None) or all(sorted(CF.top_group(CF.career_fit(CF.shift(b, m) if m else b, ON, window=0)["work"], 1)) == r["first_choice"] for m in r["times"])
+        okstable &= (r["first_choice"] is None) or all(sorted(CF.top_group(CF.career_fit(CF.shift(b, m) if m else b, ON)["work"], 1)) == r["first_choice"] for m in r["times"])
         oksub &= set(r["stable_good"]) <= {w["key"] for w in rows if w["verdict"] == "good"}
-    check("with no uncertainty the robust first choice is the plain first place", ok0)
+    check("with no uncertainty the robust first choice is the displayed first place", ok0)
     check("a first choice is named only when it is the same at every time in the window", okstable)
-    check("'good at every time' lines are good at the given time too", oksub)
+    check("'good at every time' lines are rated good in the displayed reading too", oksub)
 
     # ---- adversarial: the catalogue's make-up must not change any line's own reading
     b = R[0][0]
@@ -129,6 +145,7 @@ if __name__ == "__main__":
         bl = CF._baseline(); bl["lines"].pop("zz_clone_of_teaching", None)
         CF.TWINS.pop("zz_clone_of_teaching", None); CF.META.pop("zz_clone_of_teaching", None); WM.LINES.pop("zz_clone_of_teaching", None)
     print("  info: what the catalogue DOES change is which line comes first and each line's base rate (see the audit doc)")
+    # the composition effect itself is measured by tools/catalogue_effect.py (it needs fresh baselines for new lines)
 
     # ---- adversarial: money never moves the career ranking
     import wealth as WL
@@ -138,7 +155,7 @@ if __name__ == "__main__":
         flipped = [x["work_verdict"] for x in PM.profession_compare(b, ON)["lines"]]
     finally:
         WL.wealth = real
-    check("changing every wealth reading leaves every work verdict as it was", flipped == [x["work_verdict"] for x in PM.profession_compare(b, ON)["lines"]])
+    check("wiring check: changing every wealth reading leaves every work verdict as it was", flipped == [x["work_verdict"] for x in PM.profession_compare(b, ON)["lines"]])
 
     print(f"\ncareer part 3: {count[0] - len(fails)} of {count[0]} pass")
     sys.exit(1 if fails else 0)

@@ -97,21 +97,30 @@ if __name__ == "__main__":
                                                "year_shuffle_null": round(statistics.mean(null), 4),
                                                "z": round((obs - statistics.mean(null)) / statistics.pstdev(null), 2),
                                                "p_one_sided": round((1 + sum(x >= obs for x in null)) / 1001, 4)}
-    # 3. power: plant f of people with the engine's top study line as their label
+    # 3. power. Review 1 (part 3): planting the engine's own TOP line is an upper bound. Here a planted person gets a
+    # line drawn at random from the engine's top 3 of the 10 study lines (a weaker, more realistic signal); 100 plants
+    # per level, each judged against one null built once from 300 within-year shuffles of the true labels.
     true = [r["g"] for r in R]
-    base = shuffle_test(R, true, random.Random(1))
+    base = shuffle_test(R, true, random.Random(1), n=300)
     res["engine_on_dev_half"] = {"mean_rank": round(base[0], 4), "null": round(base[1], 4), "z": round((base[0] - base[1]) / base[2], 2)}
+    top3 = [sorted(PE.LINES, key=lambda k: (PE.rank_of(r["rel"], k), k))[:3] for r in R]
     power = {}
-    for f in (0.01, 0.02, 0.03, 0.05):
+    for f in (0.005, 0.01, 0.02, 0.05):
         hits = 0
-        for rep in range(5):
-            rr = random.Random(100 * rep + int(f * 1000))
+        for rep in range(100):
+            rr = random.Random(1000 * rep + int(f * 1000))
             lab = list(true)
             for i in rr.sample(range(len(R)), int(f * len(R))):
-                lab[i] = min(PE.LINES, key=lambda k: (PE.rank_of(R[i]["rel"], k), k))
-            o, m, s, p = shuffle_test(R, lab, rr, n=200)
-            hits += p < 0.05
-        power[str(f)] = f"{hits}/5 detected at p<0.05"
-    res["power_planted_effect"] = power
+                lab[i] = rr.choice(top3[i])
+            o = statistics.mean(PE.rank_of(r["rel"], lab[i]) for i, r in enumerate(R))
+            hits += (o - base[1]) / base[2] < -1.645
+        power[str(f)] = f"{hits}/100 detected (one-sided p<0.05)"
+    res["power_planted_top3"] = power
+    # 4. exact-looking times only (local minute not :00 or :30): the +-5 min gated factors mean little for rounded times
+    ex = [i for i, r in enumerate(R) if r["lm"][-2:] not in ("00", "30")]
+    sub = [R[i] for i in ex]
+    o = shuffle_test(sub, [r["g"] for r in sub], random.Random(2), n=300)
+    res["engine_on_unrounded_times_dev"] = {"people": len(sub), "mean_rank": round(o[0], 4), "null": round(o[1], 4),
+                                            "z": round((o[0] - o[1]) / o[2], 2), "p_one_sided": round(o[3], 4)}
     json.dump(res, open(os.path.join(PE.HERE, "empirical_design_check.json"), "w"), indent=1)
     print(json.dumps(res, indent=1))

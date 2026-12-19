@@ -108,7 +108,7 @@ _MIX = {}
 for _k, _en, _hi, _w, *_r in WORK:
     _MIX.setdefault(tuple(_w.items()), []).append(_k)
 TWINS = {k: [x for x in ks if x != k] for ks in _MIX.values() for k in ks}
-CAPITAL = {"apparel_stock", "luxury_goods", "food", "construction_stock", "manufacturing", "import_export", "agriculture", "mining_energy"}
+CAPITAL = {"apparel_stock", "luxury_goods", "food", "construction_stock", "manufacturing", "import_export", "agriculture", "mining_energy"}   # = work_model.CAPITAL_LINES (tested)
 # what owning a house means for WORK (reading (a) above; maraka status is longevity and is left out)
 OWN_WORK = {1: .6, 5: .6, 9: .6, 10: .6, 4: .3, 7: .3, 2: .4, 11: .4, 3: 0, 6: 0, 8: -.4, 12: -.4}
 NODE_DEBIL = {"Rahu": 8, "Ketu": 2}   # one school's view (Sagittarius / Gemini); flagged, not scored
@@ -223,7 +223,10 @@ def _raw(b: BirthData, on: str) -> dict:
         if k & {2, 10, 11, 6, 7}:
             f.append((f"kp:{sorted(k & {2, 6, 7, 10, 11})}", .2, f"KP: connects to work and income houses {sorted(k & {2, 6, 7, 10, 11})} (+0.20)", True))
         if p == navl:
-            f.append((f"livelihood:{ref}", .4, f"Brihat Jataka 10.1-3: livelihood planet (navamsa lord of the 10th lord, counted from the {ref}) (+0.40)", True))
+            # part 3, review 1: the verse names a KIND of work, so it is no longer a +0.40 lift to every line carrying
+            # this planet; it is shown as a combination naming its own domain (profession_combos.LIVELIHOOD), unscored
+            # like every other combination. Kept as a 0-weight factor so the birth-time check still gates it.
+            f.append((f"livelihood:{ref}", 0.0, f"Brihat Jataka 10.1-3: livelihood planet (navamsa lord of the 10th lord, counted from the {ref}); names a kind of work, not scored", True))
         if p in in10:
             f.append((f"in_10th_from:{ref}", .2, f"Brihat Jataka 10.1: sits in the 10th from the {ref}, so shapes livelihood (+0.20)", True))
         if p == amk:
@@ -322,7 +325,6 @@ def _lines(pf, debt):
     base = _baseline()
     rows = []
     for key, en, hi, wts, stock, never in WORK:
-        capital = key in CAPITAL
         main = next(iter(wts))
         score = sum(pf[p]["fit"] * x for p, x in wts.items())
         raw = sum(pf[p]["z"] * x for p, x in wts.items())
@@ -344,12 +346,12 @@ def _lines(pf, debt):
         model_cautions = []
         leak = [p for p, x in wts.items() if x >= .4 and pf[p]["house"] == 12]
         stock_line = WM.only_stock(key)
-        if leak and verdict != "never" and any(WM.MODELS[m]["stock"] for m in WM.models(key)):
+        if leak and verdict != "never" and any(WM.holds_stock(key, m) for m in WM.models(key)):
             txt = "holding stock while " + " and ".join(leak) + (" sit" if len(leak) > 1 else " sits") + " in the 12th (outflow; interpretation)"
             if stock_line:
                 verdict = "avoid"; reasons.append("needs " + txt[8:])
             else:
-                model_cautions.append({"models": [m for m in WM.models(key) if WM.MODELS[m]["stock"]], "text": "avoid " + txt})
+                model_cautions.append({"models": [m for m in WM.models(key) if WM.holds_stock(key, m)], "text": "avoid " + txt})
         weak = [p for p, x in wts.items() if x >= .2 and pf[p]["fit"] < 0 and p not in failed]
         if weak and verdict == "good":
             verdict = "okay"
@@ -357,11 +359,11 @@ def _lines(pf, debt):
             reasons.append("weak part: " + ", ".join(weak))
         if verdict == "good" and pf[main]["contested"]:
             verdict = "okay"; reasons.append(f"main planet {main}: the two lordship readings disagree, so not rated above okay")
-        if debt and any(m in WM.CAPITAL_MODELS for m in WM.models(key)) and verdict in ("good", "okay"):
+        if debt and any(WM.needs_capital(key, m) for m in WM.models(key)) and verdict in ("good", "okay"):
             if WM.only_capital(key):
                 verdict, layer = "not now", "practical"; reasons.append("needs large capital or loans; not while debts are being cleared (from what you told us, not the chart)")
             else:
-                model_cautions.append({"models": [m for m in WM.models(key) if m in WM.CAPITAL_MODELS],
+                model_cautions.append({"models": [m for m in WM.models(key) if WM.needs_capital(key, m)],
                                        "text": "not with own capital while debts are being cleared (from what you told us, not the chart)"})
         border = verdict in ("good", "okay", "avoid") and not failed and not (stock_line and leak) and (abs(rel - .5) < .15 or abs(rel + .5) < .15)
         fail = ("debilitated" if pf[main]["debilitated"] else "against" if _failed(pf[main]) else None)

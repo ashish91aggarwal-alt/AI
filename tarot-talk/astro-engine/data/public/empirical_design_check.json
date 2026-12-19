@@ -33,14 +33,21 @@
   "p_one_sided": 0.002
  },
  "engine_on_dev_half": {
-  "mean_rank": 5.3006,
-  "null": 5.3073,
-  "z": -0.24
+  "mean_rank": 5.2961,
+  "null": 5.3062,
+  "z": -0.36
  },
- "power_planted_effect": {
-  "0.01": "4/5 detected at p<0.05",
-  "0.02": "5/5 detected at p<0.05",
-  "0.03": "5/5 detected at p<0.05",
-  "0.05": "5/5 detected at p<0.05"
+ "power_planted_top3": {
+  "0.005": "0/100 detected (one-sided p<0.05)",
+  "0.01": "23/100 detected (one-sided p<0.05)",
+  "0.02": "100/100 detected (one-sided p<0.05)",
+  "0.05": "100/100 detected (one-sided p<0.05)"
+ },
+ "engine_on_unrounded_times_dev": {
+  "people": 4491,
+  "mean_rank": 5.2995,
+  "null": 5.3066,
+  "z": -0.18,
+  "p_one_sided": 0.4651
  }
 }

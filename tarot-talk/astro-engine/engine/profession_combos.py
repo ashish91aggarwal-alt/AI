@@ -36,6 +36,7 @@ DOMAIN_LINES = {
     "foreign": ["import_export", "aviation_shipping", "travel"],
     "leadership": ["politics", "management"],
     "writing_speech": ["writing_media", "digital_marketing", "accounts", "law"],
+    "mines": ["mining_energy"],
 }
 G15_68 = {"Jupiter": ["learning"], "Venus": ["luxury", "arts"], "Saturn": ["agriculture", "manual_work"]}
 G15_71 = {"Sun": ["state_service"], "Moon": ["state_service"], "Mars": ["state_service", "agriculture"], "Mercury": ["learning"],
@@ -50,13 +51,15 @@ STRENGTH_SRC = ["saravali_b_23_86"]
 # Moon) names the KIND of livelihood. Added in part 3: before, the engine only raised that planet's fitness, which
 # lifted every line carrying the planet whether or not the verse's kind of work matches it.
 LIVELIHOOD = {
-    "Sun": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_44"], ["medicine", "luxury", "trade"], "perfumes, gold, wool, medicines"),
-    "Moon": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_45"], ["agriculture", "trade", "luxury"], "farming, water products, cattle, clothes"),
+    "Sun": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_44"], ["medicine", "luxury", "agriculture", "trade"],
+            "perfumes, gold, wool, medicines (BJ); grain, pearls, acting as go-between (JP)"),
+    "Moon": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_45"], ["agriculture", "luxury"], "farming, water products, cattle, clothes"),
     "Mars": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_46"], ["metals_weapons"], "metals, fire, weapons, daring work"),
-    "Mercury": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_47"], ["arts", "learning", "writing_speech"], "arts, poetry, doctrines, astrology, recitation"),
-    "Jupiter": (["brihat_jataka_a_10_3", "jataka_parijata_e_15_48"], ["learning"], "teaching, religious and scriptural work"),
+    "Mercury": (["brihat_jataka_a_10_2", "jataka_parijata_e_15_47"], ["writing_speech", "arts", "learning"],
+                "writing, accounts, poetry, crafts (BJ); doctrines, astrology, recitation (JP)"),
+    "Jupiter": (["brihat_jataka_a_10_3", "jataka_parijata_e_15_48"], ["learning", "mines"], "learning, religious acts, mines (BJ); not usury (JP)"),
     "Venus": (["brihat_jataka_a_10_3", "jataka_parijata_e_15_49"], ["luxury", "trade", "agriculture"], "gems, silver, cattle, luxuries, food"),
-    "Saturn": (["brihat_jataka_a_10_3", "jataka_parijata_e_15_50"], ["manual_work"], "hard labour, carrying loads, woodcraft"),
+    "Saturn": (["brihat_jataka_a_10_3", "jataka_parijata_e_15_50"], ["manual_work"], "hard labour, carrying loads, woodcraft, carrying out punishments"),
 }
 
 

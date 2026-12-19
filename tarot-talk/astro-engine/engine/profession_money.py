@@ -64,10 +64,8 @@ PROPERTY_LINES = {"property_broker", "construction_stock", "agriculture"}
 def exposure(key: str) -> dict:
     """Legacy (part 2) single exposure for a line: its first way of working. New callers use ways(key)."""
     m = WM.models(key)[0]
-    import career_fit as CF
-    stock = next(w[4] for w in CF.WORK if w[0] == key)
-    x = WM.MODELS[m]
-    return {"capital": x["capital"], "stock": x["stock"] or (stock and WM.only_stock(key)), "gives_credit": x["gives_credit"],
+    x = WM.way(key, m)
+    return {"capital": x["capital"], "stock": x["stock"], "gives_credit": x["gives_credit"],
             "income": x["income"], "structures": sorted({WM.MODELS[k]["structure"] for k in WM.models(key)}), "layer": "practical",
             "note": "legacy: the first way of working of this line; see 'ways' for all of them"}
 
@@ -88,7 +86,7 @@ def line_money(key: str, w: dict, combos: dict, structure: dict | None = None) -
     goals.update({d: {"band": "Unknown", "why": UNKNOWN_DIMS[d]} for d in UNKNOWN_DIMS})
     ways = []
     for m in WM.models(key):
-        x = WM.MODELS[m]
+        x = WM.way(key, m)
         r = (structure or {}).get("ratings", {}).get(x["structure"])
         ways.append({"model": m, **x, "chart_on_this_structure": r, "strains_more": WM.EMPHASIS[m],
                      "strained_goals_now": {d: goals[d]["band"] for d in WM.EMPHASIS[m]}})
@@ -130,7 +128,7 @@ def profession_compare(b, on: str, debt: bool = False, cf: dict | None = None, w
         if x["verdict"] == "good" and st["lead"] and st["lead"] not in allowed:
             conflicts.append(f"the chart leans to {st['lead'].replace('_', ' ')}, which this line does not offer; it can still be done as "
                              + " or ".join(a.replace("_", " ") for a in allowed))
-        cap_ways = [way["model"] for way in m["ways"] if way["model"] in WM.CAPITAL_MODELS]
+        cap_ways = [way["model"] for way in m["ways"] if WM.needs_capital(x["key"], way["model"])]
         if x["verdict"] == "good" and cap_ways and st["ratings"].get("capital_business") == "Against":
             conflicts.append("rated good as work, but the own-capital reading is against: " + (
                 "do it in a way that needs no own capital, or not now" if len(cap_ways) < len(m["ways"]) else "this line needs own capital, so not now"))
