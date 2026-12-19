@@ -1,0 +1,3831 @@
+{
+ "file": "jaimini_sutras_1",
+ "coder": "p6 new-corpus pass (grammar A atoms only)",
+ "entries": {
+  "jaimini_sutras_1_1_2_1": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "karakamsa consideration begins",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_2": {
+   "domain": "natal",
+   "cond": {
+    "karakamsa_sign": "Aries"
+   },
+   "traits": [
+    {
+     "key": "fear_of_animals",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_3": {
+   "domain": "natal",
+   "cond": {
+    "karakamsa_sign": "Taurus"
+   },
+   "traits": [
+    {
+     "key": "animal_work",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_4": {
+   "domain": "natal",
+   "cond": {
+    "karakamsa_sign": "Gemini"
+   },
+   "traits": [
+    {
+     "key": "skin_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_5": {
+   "domain": "natal",
+   "cond": {
+    "karakamsa_sign": "Cancer"
+   },
+   "traits": [
+    {
+     "key": "wary_of_water",
+     "tone": "-"
+    },
+    {
+     "key": "skin_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_6": {
+   "domain": "natal",
+   "cond": {
+    "karakamsa_sign": "Leo"
+   },
+   "traits": [
+    {
+     "key": "fear_of_animals",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_7": {
+   "domain": "natal",
+   "cond": {
+    "karakamsa_sign": "Virgo"
+   },
+   "traits": [
+    {
+     "key": "skin_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "fire_danger",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_8": {
+   "domain": "natal",
+   "cond": {
+    "karakamsa_sign": "Libra"
+   },
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "gains_through_trade",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_9": {
+   "domain": "natal",
+   "cond": {
+    "karakamsa_sign": "Scorpio"
+   },
+   "traits": [
+    {
+     "key": "fear_of_animals",
+     "tone": "-"
+    },
+    {
+     "key": "mother_wellbeing",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_10": {
+   "domain": "natal",
+   "cond": {
+    "karakamsa_sign": "Sagittarius"
+   },
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_11": {
+   "domain": "natal",
+   "cond": {
+    "karakamsa_sign": "Capricorn"
+   },
+   "traits": [
+    {
+     "key": "health_issue",
+     "tone": "-"
+    },
+    {
+     "key": "fear_of_animals",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_12": {
+   "domain": "natal",
+   "cond": {
+    "karakamsa_sign": "Aquarius"
+   },
+   "traits": [
+    {
+     "key": "builds_public_works",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_13": {
+   "domain": "natal",
+   "cond": {
+    "karakamsa_sign": "Pisces"
+   },
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    },
+    {
+     "key": "renunciation",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_14": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Sun",
+     1
+    ]
+   },
+   "traits": [
+    {
+     "key": "works_with_authority",
+     "tone": "+"
+    },
+    {
+     "key": "work_royal_service",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_15": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "house_from_karakamsa": [
+         "Moon",
+         1
+        ]
+       },
+       {
+        "tithi": 15
+       }
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Venus",
+       1
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "enjoys_pleasures",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "'Full-moon' coded literally as tithi 15",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_16": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Mars",
+     1
+    ]
+   },
+   "traits": [
+    {
+     "key": "alchemy_interest",
+     "tone": "+"
+    },
+    {
+     "key": "work_fighting",
+     "tone": "0"
+    },
+    {
+     "key": "fire_metal_work",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_17": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Mercury",
+     1
+    ]
+   },
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "craft_skills",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_18": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Jupiter",
+     1
+    ]
+   },
+   "traits": [
+    {
+     "key": "performs_rites",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "learned_scriptures",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_19_a": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Venus",
+     1
+    ]
+   },
+   "traits": [
+    {
+     "key": "public_service",
+     "tone": "+"
+    },
+    {
+     "key": "works_with_authority",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_pleasures",
+     "tone": "+"
+    },
+    {
+     "key": "craft_skills",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_19_b": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Venus",
+     1
+    ]
+   },
+   "traits": [
+    {
+     "key": "long_life",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_20": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Saturn",
+     1
+    ]
+   },
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_21_a": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Rahu",
+     1
+    ]
+   },
+   "traits": [
+    {
+     "key": "work_fighting",
+     "tone": "0"
+    },
+    {
+     "key": "healing_skill",
+     "tone": "+"
+    },
+    {
+     "key": "technical_work",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_21_b": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Rahu",
+     1
+    ]
+   },
+   "traits": [
+    {
+     "key": "theft_tendency",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_22_a": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Ketu",
+     1
+    ]
+   },
+   "traits": [
+    {
+     "key": "work_dairy_animals",
+     "tone": "0"
+    }
+   ],
+   "weight": 0.5,
+   "note": "One word of the OCR line is illegible; the BPHS parallel is used only as a pointer; weight 0.5",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_22_b": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Ketu",
+     1
+    ]
+   },
+   "traits": [
+    {
+     "key": "theft_tendency",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_23": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "house_from_karakamsa": [
+       "Sun",
+       1
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Rahu",
+       1
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "death_manner",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_24": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "aspect on the karakamsa sign/house has no atom (not_built)",
+   "traits": [
+    {
+     "key": "death_manner",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_25": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "'connected only with benefic planets' (aspect/conjunction on the karakamsa sign, with no malefic connection)",
+   "traits": [
+    {
+     "key": "healing_skill",
+     "tone": "+"
+    },
+    {
+     "key": "work_medicine",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_26": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "aspect on the karakamsa sign/house has no atom (not_built); 'alone'",
+   "traits": [
+    {
+     "key": "fire_danger",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_27": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "aspect on the karakamsa sign/house has no atom (not_built)",
+   "traits": [
+    {
+     "key": "fire_danger",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_28": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "aspect on the karakamsa sign/house has no atom (not_built)",
+   "traits": [
+    {
+     "key": "fire_danger",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_29": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "Gulika (upagraha) position",
+   "traits": [
+    {
+     "key": "poisoning_risk",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_30": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "aspect on the karakamsa sign/house has no atom (not_built)",
+   "traits": [
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_31": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "aspect on the karakamsa sign/house has no atom (not_built); 'alone'",
+   "traits": [
+    {
+     "key": "physical_trait",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_32": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "house_from_karakamsa": [
+       "Ketu",
+       1
+      ]
+     },
+     {
+      "any": [
+       {
+        "aspected_by": [
+         "Ketu",
+         "Sun"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Ketu",
+         "Mars"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Ketu",
+         "Saturn"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "ear_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Rasi aspect on Ketu; Rahu cannot aspect Ketu",
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_33": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "house_from_karakamsa": [
+       "Ketu",
+       1
+      ]
+     },
+     {
+      "aspected_by": [
+       "Ketu",
+       "Venus"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "performs_rites",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_34": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "house_from_karakamsa": [
+       "Ketu",
+       1
+      ]
+     },
+     {
+      "aspected_by": [
+       "Ketu",
+       "Mercury"
+      ]
+     },
+     {
+      "aspected_by": [
+       "Ketu",
+       "Saturn"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "low_virility",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_35": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "aspect on the karakamsa sign/house has no atom (not_built)",
+   "traits": [
+    {
+     "key": "birth_circumstances",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_36": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "house_from_karakamsa": [
+       "Ketu",
+       1
+      ]
+     },
+     {
+      "aspected_by": [
+       "Ketu",
+       "Saturn"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "renunciation",
+     "tone": "+"
+    },
+    {
+     "key": "works_for_others",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_37": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "aspect on the karakamsa sign/house has no atom (not_built); 'alone'",
+   "traits": [
+    {
+     "key": "deceitful",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_38": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "aspect on the karakamsa sign/house has no atom (not_built)",
+   "traits": [
+    {
+     "key": "works_with_authority",
+     "tone": "+"
+    },
+    {
+     "key": "political_skill",
+     "tone": "+"
+    },
+    {
+     "key": "public_service",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_39": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Mercury",
+     10
+    ]
+   },
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Occupation part only; Mercury's aspect on the 10th not built",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_40": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "aspect on the karakamsa sign/house has no atom (not_built)",
+   "traits": [
+    {
+     "key": "steady",
+     "tone": "+"
+    },
+    {
+     "key": "advisor",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_41": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "house_from_karakamsa": [
+       "Sun",
+       10
+      ]
+     },
+     {
+      "aspected_by": [
+       "Sun",
+       "Jupiter"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "self_disciplined",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "note": "'Only by Jupiter' (no other aspect) not tested; weight 0.5",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_42": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Moon",
+       4
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Venus",
+       4
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Occupation part only",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_43": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "house_from_karakamsa": [
+         "Sun",
+         4
+        ]
+       },
+       {
+        "dignity": [
+         "Sun",
+         "exalted"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "house_from_karakamsa": [
+         "Moon",
+         4
+        ]
+       },
+       {
+        "dignity": [
+         "Moon",
+         "exalted"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "house_from_karakamsa": [
+         "Mars",
+         4
+        ]
+       },
+       {
+        "dignity": [
+         "Mars",
+         "exalted"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "house_from_karakamsa": [
+         "Mercury",
+         4
+        ]
+       },
+       {
+        "dignity": [
+         "Mercury",
+         "exalted"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "house_from_karakamsa": [
+         "Jupiter",
+         4
+        ]
+       },
+       {
+        "dignity": [
+         "Jupiter",
+         "exalted"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "house_from_karakamsa": [
+         "Venus",
+         4
+        ]
+       },
+       {
+        "dignity": [
+         "Venus",
+         "exalted"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "house_from_karakamsa": [
+         "Saturn",
+         4
+        ]
+       },
+       {
+        "dignity": [
+         "Saturn",
+         "exalted"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_44": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Rahu",
+       4
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Saturn",
+       4
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "home_material_stone",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_45": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Mars",
+       4
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Ketu",
+       4
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "home_material_brick",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_46": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Jupiter",
+     4
+    ]
+   },
+   "traits": [
+    {
+     "key": "home_material_wood",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_47": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Sun",
+     4
+    ]
+   },
+   "traits": [
+    {
+     "key": "home_material_grass",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_48": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Jupiter",
+       9
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Venus",
+       9
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Mercury",
+       9
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Moon",
+       9
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "truthful",
+     "tone": "+"
+    },
+    {
+     "key": "respects_elders",
+     "tone": "+"
+    },
+    {
+     "key": "guided_by_teacher",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "note": "Benefic condition inferred from sutra 49 and BPHS 50-56; opening lost in OCR",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_49": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Sun",
+       9
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Mars",
+       9
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Saturn",
+       9
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Rahu",
+       9
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Ketu",
+       9
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "less_religious",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "note": "'Otherwise' than sutra 48 (not religious/truthful/devoted); the exact opposite wording is not given; occupation part only",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_50": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Saturn",
+       9
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Rahu",
+       9
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "friction_with_authority",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_51": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "house_from_karakamsa": [
+       "Sun",
+       9
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Jupiter",
+       9
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "friction_with_authority",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_52": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "house_from_karakamsa": [
+       "Venus",
+       9
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Mars",
+       9
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "infidelity_risk",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Only the navamsa-chart reading ('any one of the divisional charts') is coded",
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_53": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "occupation/aspect of the 9th across several divisional charts",
+   "traits": [
+    {
+     "key": "infidelity_risk",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_54": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Ketu",
+     9
+    ]
+   },
+   "traits": [
+    {
+     "key": "married",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Occupation part only",
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_55": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Jupiter",
+     9
+    ]
+   },
+   "traits": [
+    {
+     "key": "lustful",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Occupation part only",
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_56": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Rahu",
+     9
+    ]
+   },
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Occupation part only",
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_57": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Jupiter",
+       7
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Moon",
+       7
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "good_spouse",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Occupation part only",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_58": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Rahu",
+     7
+    ]
+   },
+   "traits": [
+    {
+     "key": "spouse_nature",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Occupation part only",
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_59": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Saturn",
+     7
+    ]
+   },
+   "traits": [
+    {
+     "key": "spouse_health",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Occupation part only",
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_60": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Mars",
+     7
+    ]
+   },
+   "traits": [
+    {
+     "key": "spouse_health",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Occupation part only",
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_61": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Sun",
+     7
+    ]
+   },
+   "traits": [
+    {
+     "key": "spouse_nature",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Occupation part only",
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_62": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Mercury",
+     7
+    ]
+   },
+   "traits": [
+    {
+     "key": "good_spouse",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Occupation part only",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_63": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "house_from_karakamsa": [
+       "Moon",
+       4
+      ]
+     },
+     {
+      "any": [
+       {
+        "house_from_karakamsa": [
+         "Sun",
+         7
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Mars",
+         7
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Saturn",
+         7
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Rahu",
+         7
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Ketu",
+         7
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Jupiter",
+         7
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Venus",
+         7
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Mercury",
+         7
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "married",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Planet-specific wife type is per sutras 57-62; the moonlight detail is the new element",
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_64": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Sun",
+       3
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Mars",
+       3
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Saturn",
+       3
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Rahu",
+       3
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Ketu",
+       3
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "courageous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Occupation part only",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_65": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Jupiter",
+       3
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Venus",
+       3
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Mercury",
+       3
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Moon",
+       3
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "timid",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Occupation part only",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_66": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "house_from_karakamsa": [
+         "Sun",
+         3
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Mars",
+         3
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Saturn",
+         3
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Rahu",
+         3
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Ketu",
+         3
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "house_from_karakamsa": [
+         "Sun",
+         6
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Mars",
+         6
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Saturn",
+         6
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Rahu",
+         6
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Ketu",
+         6
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "agriculture_work",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Occupation part only (a malefic in each of the 3rd and 6th)",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_67": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "house_from_karakamsa": [
+       "Jupiter",
+       9
+      ]
+     },
+     {
+      "any": [
+       {
+        "house_from_karakamsa": [
+         "Sun",
+         3
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Mars",
+         3
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Saturn",
+         3
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Rahu",
+         3
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Ketu",
+         3
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "house_from_karakamsa": [
+         "Sun",
+         6
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Mars",
+         6
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Saturn",
+         6
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Rahu",
+         6
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Ketu",
+         6
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "agriculture_work",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.5,
+   "note": "'Definitely' read as certainty; occupation part only",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_68": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Jupiter",
+       12
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Venus",
+       12
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Mercury",
+       12
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Moon",
+       12
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "good_afterlife",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_69": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Ketu",
+     12
+    ]
+   },
+   "traits": [
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    },
+    {
+     "key": "renunciation",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_70": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "reading of 'twelfth division or the fourth division' unclear in the translation (BPHS has Aries/Sagittarius)",
+   "traits": [
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    },
+    {
+     "key": "renunciation",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_71": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Sun",
+       12
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Mars",
+       12
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Saturn",
+       12
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Rahu",
+       12
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Ketu",
+       12
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "good_afterlife",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_72": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Sun",
+       12
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Ketu",
+       12
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "deity_affinity",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_73": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Moon",
+       12
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "deity_affinity",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_74": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Venus",
+       12
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "deity_affinity",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_75": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Mars",
+       12
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "deity_affinity",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_76": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Mercury",
+       12
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Saturn",
+       12
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "deity_affinity",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_77": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Jupiter",
+       12
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "deity_affinity",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_78": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Rahu",
+       12
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "deity_affinity",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_79": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Ketu",
+       12
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "deity_affinity",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_80": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Saturn",
+     12
+    ]
+   },
+   "traits": [
+    {
+     "key": "deity_affinity",
+     "tone": "0"
+    }
+   ],
+   "weight": 0.5,
+   "note": "'Owned by a malefic' not applied (sign of the 12th from karakamsa not tested); weight 0.5",
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_81": {
+   "domain": "natal",
+   "cond": {
+    "house_from_karakamsa": [
+     "Venus",
+     12
+    ]
+   },
+   "traits": [
+    {
+     "key": "deity_affinity",
+     "tone": "0"
+    }
+   ],
+   "weight": 0.5,
+   "note": "'Owned by a malefic' not applied; weight 0.5",
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_82": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "sixth from the division (same results)",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_83": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Sun",
+           5
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Mars",
+           5
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Sun",
+           5
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Saturn",
+           5
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Sun",
+           5
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Rahu",
+           5
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Sun",
+           5
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Ketu",
+           5
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Mars",
+           5
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Saturn",
+           5
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Mars",
+           5
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Rahu",
+           5
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Mars",
+           5
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Ketu",
+           5
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Saturn",
+           5
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Rahu",
+           5
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Saturn",
+           5
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Ketu",
+           5
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Rahu",
+           5
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Ketu",
+           5
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Sun",
+           9
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Mars",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Sun",
+           9
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Saturn",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Sun",
+           9
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Rahu",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Sun",
+           9
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Ketu",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Mars",
+           9
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Saturn",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Mars",
+           9
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Rahu",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Mars",
+           9
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Ketu",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Saturn",
+           9
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Rahu",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Saturn",
+           9
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Ketu",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Rahu",
+           9
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Ketu",
+           9
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "interest_in_astrology",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "note": "'Two malefics' coded as two malefics in the same navamsa sign in each of the 5th and 9th",
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_84": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "aspect on the karakamsa sign/house has no atom (not_built); aspect on a conjunction",
+   "traits": [
+    {
+     "key": "harmful_acts",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_85": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "aspect on the karakamsa sign/house has no atom (not_built); aspect on a conjunction",
+   "traits": [
+    {
+     "key": "helpful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_86": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "house_from_karakamsa": [
+       "Moon",
+       1
+      ]
+     },
+     {
+      "aspected_by": [
+       "Moon",
+       "Venus"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "alchemy_interest",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Rasi aspect on the Moon",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_87": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "house_from_karakamsa": [
+       "Moon",
+       1
+      ]
+     },
+     {
+      "aspected_by": [
+       "Moon",
+       "Mercury"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "healing_skill",
+     "tone": "+"
+    },
+    {
+     "key": "work_medicine",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Rasi aspect on the Moon",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_88": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "house_from_karakamsa": [
+       "Moon",
+       4
+      ]
+     },
+     {
+      "aspected_by": [
+       "Moon",
+       "Venus"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "skin_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_89": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "house_from_karakamsa": [
+       "Moon",
+       4
+      ]
+     },
+     {
+      "aspected_by": [
+       "Moon",
+       "Venus"
+      ]
+     },
+     {
+      "aspected_by": [
+       "Moon",
+       "Mars"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "skin_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_90": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "house_from_karakamsa": [
+       "Moon",
+       4
+      ]
+     },
+     {
+      "aspected_by": [
+       "Moon",
+       "Venus"
+      ]
+     },
+     {
+      "aspected_by": [
+       "Moon",
+       "Ketu"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "skin_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Ketu aspect counted as the 5th/9th/7th rasi aspect as the engine does",
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_91": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "house_from_karakamsa": [
+         "Mars",
+         4
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Rahu",
+         4
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "house_from_karakamsa": [
+         "Mars",
+         5
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Rahu",
+         5
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_issue",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_92": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Mars",
+           4
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Rahu",
+           4
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "house_from_karakamsa": [
+           "Mars",
+           5
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Rahu",
+           5
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "aspected_by": [
+       "Mars",
+       "Moon"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_issue",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Moon's rasi aspect on Mars",
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_93": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Mars",
+       4
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Mars",
+       5
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "skin_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_94": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Ketu",
+       4
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Ketu",
+       5
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_issue",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_95": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "Gulika (upagraha) position",
+   "traits": [
+    {
+     "key": "poisoning_risk",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_96": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Saturn",
+       2
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Saturn",
+       4
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "work_fighting",
+     "tone": "0"
+    }
+   ],
+   "weight": 0.5,
+   "note": "'Second or fourth' as printed; BPHS parallel says 4th or 5th; weight 0.5",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_97": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Ketu",
+       2
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Ketu",
+       4
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "technical_work",
+     "tone": "0"
+    },
+    {
+     "key": "interest_in_astrology",
+     "tone": "+"
+    },
+    {
+     "key": "work_astrology",
+     "tone": "0"
+    }
+   ],
+   "weight": 0.5,
+   "note": "Same house-reading caveat as sutra 96",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_98": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Mercury",
+       2
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Mercury",
+       4
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "ascetic",
+     "tone": "+"
+    },
+    {
+     "key": "renunciation",
+     "tone": "+"
+    },
+    {
+     "key": "may_stay_single",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "note": "Same house-reading caveat as sutra 96",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_99": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Rahu",
+       2
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Rahu",
+       4
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "technical_work",
+     "tone": "0"
+    }
+   ],
+   "weight": 0.5,
+   "note": "Same house-reading caveat as sutra 96",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_100": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Sun",
+       2
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Sun",
+       4
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "work_fighting",
+     "tone": "0"
+    }
+   ],
+   "weight": 0.5,
+   "note": "Same house-reading caveat as sutra 96",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_101": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Mars",
+       2
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Mars",
+       4
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "work_fighting",
+     "tone": "0"
+    }
+   ],
+   "weight": 0.5,
+   "note": "Same house-reading caveat as sutra 96",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_102": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "house_from_karakamsa": [
+         "Moon",
+         1
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Moon",
+         5
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "house_from_karakamsa": [
+         "Jupiter",
+         1
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Jupiter",
+         5
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    },
+    {
+     "key": "work_literary",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_103": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "house_from_karakamsa": [
+         "Venus",
+         1
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Venus",
+         5
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "house_from_karakamsa": [
+         "Moon",
+         1
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Moon",
+         5
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "note": "'Along with the Moon' is the translator's parenthesis; grade of reputation is relative",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_104": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "house_from_karakamsa": [
+         "Mercury",
+         1
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Mercury",
+         5
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "house_from_karakamsa": [
+         "Moon",
+         1
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Moon",
+         5
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "note": "Translator's parenthesis; relative grade",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_105": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Venus",
+       1
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Venus",
+       5
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    },
+    {
+     "key": "eloquent",
+     "tone": "+"
+    },
+    {
+     "key": "artistic",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_106": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Jupiter",
+       1
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Jupiter",
+       5
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_107": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Jupiter",
+       1
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Jupiter",
+       5
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "eloquent",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_108": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Jupiter",
+       1
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Jupiter",
+       5
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "learned_scriptures",
+     "tone": "+"
+    },
+    {
+     "key": "philosophy",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_109": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Saturn",
+       1
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Saturn",
+       5
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "limited_intellect",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "note": "'Poor figure in assemblies'",
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_110": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Mercury",
+       1
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Mercury",
+       5
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "philosophy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_111": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Mars",
+       1
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Mars",
+       5
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "logical_mind",
+     "tone": "+"
+    },
+    {
+     "key": "law_and_justice",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_112": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Moon",
+       1
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Moon",
+       5
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "philosophy",
+     "tone": "+"
+    },
+    {
+     "key": "eloquent",
+     "tone": "+"
+    },
+    {
+     "key": "musical",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_113": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Sun",
+       1
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Sun",
+       5
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "philosophy",
+     "tone": "+"
+    },
+    {
+     "key": "musical",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_114": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "house_from_karakamsa": [
+       "Ketu",
+       1
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Ketu",
+       5
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "logical_mind",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_115": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "house_from_karakamsa": [
+         "Jupiter",
+         1
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Jupiter",
+         5
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "any": [
+         {
+          "house_from_karakamsa": [
+           "Sun",
+           1
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Sun",
+           5
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "house_from_karakamsa": [
+           "Moon",
+           1
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Moon",
+           5
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "house_from_karakamsa": [
+           "Mars",
+           1
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Mars",
+           5
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "house_from_karakamsa": [
+           "Mercury",
+           1
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Mercury",
+           5
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "house_from_karakamsa": [
+           "Venus",
+           1
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Venus",
+           5
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "house_from_karakamsa": [
+           "Saturn",
+           1
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Saturn",
+           5
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "house_from_karakamsa": [
+           "Ketu",
+           1
+          ]
+         },
+         {
+          "house_from_karakamsa": [
+           "Ketu",
+           5
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "learned_scriptures",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_116": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "second house considered likewise",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_117": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "third house considered likewise (some)",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_118": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "house_from_karakamsa": [
+       "Ketu",
+       2
+      ]
+     },
+     {
+      "any": [
+       {
+        "aspected_by": [
+         "Ketu",
+         "Sun"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Ketu",
+         "Mars"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Ketu",
+         "Saturn"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "speech_defect",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jaimini_sutras_1_1_2_119": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "equal count of malefics in the 2nd and 8th from karakamsa/Lagna/Pada (arudha) lagna",
+   "traits": [
+    {
+     "key": "poverty",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_120": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "as 119 plus aspect",
+   "traits": [
+    {
+     "key": "poverty",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jaimini_sutras_1_1_2_121": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "needs": "as 119 for every house, with rasi-dasa timing",
+   "traits": [
+    {
+     "key": "poverty",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  }
+ },
+ "new_vocab": {
+  "animal_work": {
+   "theme": "career",
+   "tone": "~",
+   "client": false,
+   "en": "Classical: affected by quadruped animals",
+   "hi": ""
+  },
+  "work_royal_service": {
+   "theme": "career",
+   "tone": "0",
+   "client": false,
+   "en": "Livelihood through service under a king / rulers",
+   "hi": ""
+  },
+  "work_fighting": {
+   "theme": "career",
+   "tone": "0",
+   "client": false,
+   "en": "Livelihood by fighting / weapons / archery",
+   "hi": ""
+  },
+  "work_dairy_animals": {
+   "theme": "career",
+   "tone": "0",
+   "client": false,
+   "en": "Livelihood through animals (elephants, horses, cattle)",
+   "hi": ""
+  },
+  "work_medicine": {
+   "theme": "career",
+   "tone": "0",
+   "client": false,
+   "en": "Livelihood in medicine",
+   "hi": ""
+  },
+  "home_material_stone": {
+   "theme": "career",
+   "tone": "0",
+   "client": false,
+   "en": "Classical: house of stone",
+   "hi": ""
+  },
+  "home_material_brick": {
+   "theme": "career",
+   "tone": "0",
+   "client": false,
+   "en": "Classical: house of brick",
+   "hi": ""
+  },
+  "home_material_wood": {
+   "theme": "career",
+   "tone": "0",
+   "client": false,
+   "en": "Classical: house of wood",
+   "hi": ""
+  },
+  "home_material_grass": {
+   "theme": "career",
+   "tone": "0",
+   "client": false,
+   "en": "Classical: house of grass",
+   "hi": ""
+  },
+  "work_astrology": {
+   "theme": "career",
+   "tone": "0",
+   "client": false,
+   "en": "Livelihood through astrology",
+   "hi": ""
+  },
+  "work_literary": {
+   "theme": "career",
+   "tone": "0",
+   "client": false,
+   "en": "Livelihood by writing, composing, scripture study",
+   "hi": ""
+  }
+ }
+}

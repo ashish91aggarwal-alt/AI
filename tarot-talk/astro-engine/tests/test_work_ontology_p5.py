@@ -124,7 +124,13 @@ cs = [ChartFacts(b, ON), ChartFacts(WP.shift(b, -5), ON), ChartFacts(WP.shift(b,
 for t, vs in r["verses"].items():
     for v in vs:
         x = next(y for y in E[t]["class1"] if y["src"] == v["src"] and y["condition"] == v["condition"])
-        if x["atoms"][0] != "livelihood_planet":
+        if x["atoms"][0] in ("coded", "facts"):      # part 6: coded conditions, checked here with the evaluator directly
+            import coded_eval as CE, birth_facts as BF
+            e = CE.coded()[x["atoms"][1]]
+            fx = [BF.full_chart(y) for y in (b, WP.shift(b, -5), WP.shift(b, 5))]
+            rs = [CE.evaluate(e, chart=fc) if x["atoms"][0] == "coded" else BF.facts_match(e["cond"], F) for fc, F in fx]
+            fired_ok &= bool(rs[0]) and v["time_stable"] == all(y is True for y in rs)
+        elif x["atoms"][0] != "livelihood_planet":
             fired_ok &= WV.fires(cs[0], x["atoms"]) and v["time_stable"] == all(WV.fires(cc, x["atoms"]) for cc in cs)
 check("every verse listed as fired meets its condition on the chart, and 'time_stable' means it holds at -5/0/+5 min", fired_ok)
 A, info, _ = WP.families(b, ON)

@@ -290,6 +290,11 @@ def read(A, info, cfg: Config = DEFAULT, catalogue: dict | None = None) -> dict:
                   "convention_only_traits": [t for t in usable if traits[t]["layer"].startswith("convention")],
                   "core_assessed": core_usable, "core_not_assessable": [t for t in cr if t not in usable],
                   "assessed_share": round(len(usable) / len(o["traits"]), 3),
+                  # part 6 (ask 9): the verdict covers only the defining (core) characteristics that can be read; an
+                  # occupation read on part of them is 'partial' and every report says "read on k of n"
+                  # review 2 (part 6): under half of the core read is 'thin' (the same half as review 3's low-coverage list)
+                  "scope": "full" if len(core_usable) == len(cr) else "partial" if 2 * len(core_usable) >= len(cr) else "thin",
+                  "core_read": f"{len(core_usable)} of {len(cr)}",
                   "capped_by": against if _verdict(z, cfg) == "good" and against else []}
     for x in traits.values():
         x.pop("_z", None)
@@ -413,25 +418,131 @@ def characteristics(r: dict) -> dict:
 def verses_on_chart(b, on: str, info: dict, window: int = CF.TIME_WINDOW) -> dict:
     """Class-1 verses (work_evidence.json) whose conditions this chart meets. A verse is 'time_stable' when its
     condition holds at the given time and at -window and +window minutes. Never scored (the texts give no weights)."""
-    from work_verses import fires
-    cs = [ChartFacts(b, on)] + ([ChartFacts(shift(b, m), on) for m in (-window, window)] if window else [])
     out = {}
     for t in ontology()["traits"]:
         for v in _verses(t):
-            a = v["atoms"]
-            if a is None:
+            r = _verse_holds(b, on, info, window, v)
+            if r is None:
                 continue
-            if a and a[0] == "livelihood_planet":
-                hold = [bool(info[a[1]]["livelihood"])]          # families() keeps it only if time-stable
-                stable = hold[0]
-            else:
-                hold = [fires(c, a) for c in cs]
-                stable = all(hold)
-            if hold[0] or stable:
+            hold0, stable = r
+            if hold0 or stable:
                 out.setdefault(t, []).append({"src": v["src"], "condition": v["condition"], "polarity": v["polarity"],
                                               "relation": v["relation"], "words": v["words"], "time_stable": stable,
+                                              "condition_read_by": v.get("condition_read_by"),
                                               "layer": "class 1: direct classical rule, condition met on this chart"})
     return out
+
+
+_CTX = {}
+
+
+def _ctx(b, on, window):
+    """ChartFacts, coded FullChart and birth facts at -window, 0, +window (cached per birth)."""
+    key = (b.year, b.month, b.day, b.hour, b.minute, b.second, b.tz_hours, b.lat, b.lon, b.true_node, on, window)
+    if key not in _CTX:
+        import birth_facts as BF
+        CF.check_latitude(b)            # review 3: the same latitude limit as assess()
+        bs = [b] + ([shift(b, m) for m in (-window, window)] if window else [])
+        cf = [ChartFacts(x, on) for x in bs]
+        fc = [BF.full_chart(x) for x in bs]
+        if len(_CTX) > 32:
+            _CTX.clear()
+        _CTX[key] = (cf, [x[0] for x in fc], [x[1] for x in fc], {})
+    return _CTX[key]
+
+
+def _verse_holds(b, on, info, window, v):
+    """(holds at the given time, holds at every time in the window) for one class-1 verse; None when the condition
+    cannot be read on this chart (unparsed, or the coded condition needs an input we do not have)."""
+    a = v["atoms"]
+    if a is None:
+        return None
+    if a and a[0] == "livelihood_planet":
+        h = bool(info[a[1]]["livelihood"])                       # families() keeps it only if time-stable
+        return h, h
+    cf, fcs, facts, memo = _ctx(b, on, window)
+    if a and a[0] in ("coded", "facts"):
+        if a[1] not in memo:
+            import coded_eval as CE
+            import birth_facts as BF
+            e = CE.coded().get(a[1])
+            if a[0] == "coded":
+                rs = [CE.evaluate(e, chart=c) for c in fcs]
+            else:
+                rs = [BF.facts_match(e["cond"], F) for F in facts]
+            memo[a[1]] = None if rs[0] is None else (bool(rs[0]), all(x is True for x in rs))
+        return memo[a[1]]
+    from work_verses import fires
+    hold = [fires(c, a) for c in cf]
+    return hold[0], all(hold)
+
+
+def occupation_verses(b, on: str, info: dict, window: int = CF.TIME_WINDOW, catalogue: dict | None = None) -> dict:
+    """Part 6, separate evidence layer: per occupation, the direct classical verses met on this chart, never weighted
+    and never changing the verdict. Two kinds: verses that NAME the occupation (its old form: physician, scribe,
+    minister ...) and verses on its CORE characteristics. Each is counted, not scored; time-stable ones are marked."""
+    from work_ontology import evidence
+    OV = evidence().get("occupation_verses", {})
+    cat = catalogue if catalogue is not None else ontology()["occupations"]
+    tv = verses_on_chart(b, on, info, window)
+    out = {}
+    for k, o in cat.items():
+        named = []
+        for v in OV.get(k, []):
+            r = _verse_holds(b, on, info, window, v)
+            if r and (r[0] or r[1]):
+                named.append({"src": v["src"], "polarity": v["polarity"], "words": v["words"], "time_stable": r[1],
+                              "condition": v["condition"], "condition_read_by": v.get("condition_read_by")})
+        # review 3: a verse met under two core characteristics is counted once
+        cv, seen_v = [], set()
+        for t in core(o):
+            for x in tv.get(t, []):
+                if (x["src"], x["condition"], x["polarity"]) not in seen_v:
+                    seen_v.add((x["src"], x["condition"], x["polarity"]))
+                    cv.append({"trait": t, **x})
+        st = lambda xs, p: sum(1 for x in xs if x["time_stable"] and x["polarity"] == p)
+        nf, cf_ = st(named, "+"), st(cv, "+")
+        in_named = sum(1 for v in OV.get(k, []) if v.get("atoms"))
+        in_core = sum(1 for t in core(o) for v in _verses(t) if v.get("atoms"))
+        rb = (BR or {}).get(k) if window == CF.TIME_WINDOW else None
+        # review 4 (statistics): a bare count misleads (most charts meet some verse); each count is shown against the
+        # same occupation's random-chart distribution, and 'none in the corpus' is kept apart from 'none met'
+        if not in_named and not in_core:
+            say = "no direct verse in our corpus bears on this occupation"
+        elif rb is None:
+            say = "verses met counted; no random-chart comparison for this window"
+        else:
+            above = [w for w, x, p95 in (("naming it", nf, rb["p95_named"]), ("on its defining characteristics", cf_, rb["p95_core"])) if x > p95]
+            say = (("more verses met " + " and ".join(above) + " than on 95% of random charts")
+                   if above else "no more verses met than on a typical chart")
+        out[k] = {"named": named, "core": cv,
+                  "named_for": nf, "named_against": st(named, "-"),
+                  "core_for": cf_, "core_against": st(cv, "-"),
+                  "in_corpus": {"naming_it": in_named, "on_core": in_core},
+                  "random_charts": None if rb is None else {"median_named": rb["median_named_n"], "p95_named": rb["p95_named"],
+                                                            "median_core": rb["median_core_n"], "p95_core": rb["p95_core"]},
+                  "above_typical": None if rb is None else (nf > rb["p95_named"] or cf_ > rb["p95_core"]),
+                  "say": say,
+                  "note": "direct verses met on this chart at every time in the window; counted, never weighted, never "
+                          "ranked; the occupation's verdict does not change; verses within one occupation are not "
+                          "independent; no predictive validity is shown"}
+    return out
+
+
+def _verse_baserate():
+    """rules/verse_layer_baserate.json (tools/verse_layer_baserate.py), only if built for the current evidence."""
+    p = os.path.join(os.path.dirname(__file__), "..", "rules", "verse_layer_baserate.json")
+    if not os.path.exists(p):
+        return None
+    x = json.load(open(p))
+    from work_ontology import evidence
+    return x["occupations"] if x.get("evidence_version") == evidence()["version"] and x.get("window_min") == CF.TIME_WINDOW else None
+
+
+try:
+    BR = _verse_baserate()
+except Exception:       # pragma: no cover
+    BR = None
 
 
 # ------------------------------------------------------------------ robustness
@@ -517,6 +628,11 @@ def _robust(b, on, uncertainty_min, step, catalogue, variants):
     rec["depends_on_layer"] = dep
     rec["occupations_supported_without_layer_dependence"] = [k for k in rec["occupations_supported"] if k not in dep]
     # part 5: an occupation read through only part of what it needs says so (not a layer: the corpus is silent there)
+    # part 6 (ask 9): no comprehensive verdict for an occupation read on only part of its defining characteristics
+    rec["occupations_supported_full_scope"] = [k for k in rec["occupations_supported"] if base0["occupations"][k].get("scope") == "full"]
+    rec["occupations_supported_partial_scope"] = {k: {"read_on": base0["occupations"][k]["core_read"] + " defining characteristics",
+                                                      "not_readable": base0["occupations"][k]["core_not_assessable"]}
+                                                  for k in rec["occupations_supported"] if base0["occupations"][k].get("scope") in ("partial", "thin")}
     rec["partly_unassessable"] = {k: base0["occupations"][k]["traits_not_assessable"] for k in rec["occupations_supported"]
                                   if base0["occupations"][k].get("traits_not_assessable")}
     if not rec["traits_supported"] and not rec["occupations_supported"]:

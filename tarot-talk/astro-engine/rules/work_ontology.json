@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19.p5.2",
+ "version": "2026-12-19.p6.2",
  "note": "Occupational ontology written without astrology (audit part 5). Characteristics follow O*NET (content model, database 31.1), ESCO transversal skills, ISCO-08 / NCO-2015 skill levels and ILO ICSE-18; industries are ISIC Rev. 5 sections. Astrological evidence is in rules/work_evidence.json.",
  "axes": {
   "cognitive": "Cognitive abilities",
@@ -13799,6 +13799,1409 @@
    "never": false,
    "aliases": [],
    "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "product_manager": {
+   "en": "Product manager (digital products)",
+   "hi": "प्रोडक्ट मैनेजर",
+   "isco08": "1221",
+   "isic5": "K",
+   "industry": "Telecommunication, computer programming, consulting, computing infrastructure and other information service activities",
+   "core": [
+    "strategic_planning",
+    "cross_unit_coordination",
+    "market_research",
+    "judgement_decisions"
+   ],
+   "subjects": [
+    "subj_software_digital"
+   ],
+   "environments": [
+    "env_office",
+    "env_online"
+   ],
+   "traits": [
+    "strategic_planning",
+    "cross_unit_coordination",
+    "market_research",
+    "judgement_decisions",
+    "subj_software_digital",
+    "env_office",
+    "env_online"
+   ],
+   "function": "Product manager (digital products)",
+   "environment": "env_office",
+   "also": [],
+   "knowledge": [
+    "know_admin_management",
+    "know_sales_marketing",
+    "know_computers_electronics"
+   ],
+   "importance": {
+    "strategic_planning": 5,
+    "cross_unit_coordination": 5,
+    "market_research": 5,
+    "judgement_decisions": 5
+   },
+   "isco08_alt": [
+    "2421",
+    "1223"
+   ],
+   "broader": null,
+   "ways": [
+    "salaried"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "data_scientist": {
+   "en": "Data scientist",
+   "hi": "डेटा साइंटिस्ट",
+   "isco08": "2120",
+   "isic5": "K",
+   "industry": "Telecommunication, computer programming, consulting, computing infrastructure and other information service activities",
+   "core": [
+    "data_analysis",
+    "quantitative_reasoning",
+    "software_development",
+    "research_investigation"
+   ],
+   "subjects": [
+    "subj_information_data"
+   ],
+   "environments": [
+    "env_office",
+    "env_online"
+   ],
+   "traits": [
+    "data_analysis",
+    "quantitative_reasoning",
+    "software_development",
+    "research_investigation",
+    "subj_information_data",
+    "env_office",
+    "env_online"
+   ],
+   "function": "Data scientist",
+   "environment": "env_office",
+   "also": [],
+   "knowledge": [
+    "know_mathematics",
+    "know_computers_electronics"
+   ],
+   "importance": {
+    "data_analysis": 5,
+    "quantitative_reasoning": 5,
+    "software_development": 5,
+    "research_investigation": 5
+   },
+   "isco08_alt": [
+    "2511"
+   ],
+   "broader": "data_research",
+   "ways": [
+    "salaried"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "content_creator": {
+   "en": "Online content creator",
+   "hi": "ऑनलाइन कंटेंट क्रिएटर",
+   "isco08": "2656",
+   "isic5": "J",
+   "industry": "Publishing, broadcasting, and content production and distribution activities",
+   "core": [
+    "media_production",
+    "public_presentation",
+    "fluency_of_ideas",
+    "marketing_promotion"
+   ],
+   "subjects": [
+    "subj_entertainment_events",
+    "subj_information_data"
+   ],
+   "environments": [
+    "env_online",
+    "env_stage_studio"
+   ],
+   "traits": [
+    "media_production",
+    "public_presentation",
+    "fluency_of_ideas",
+    "marketing_promotion",
+    "subj_entertainment_events",
+    "subj_information_data",
+    "env_online",
+    "env_stage_studio"
+   ],
+   "function": "Online content creator",
+   "environment": "env_online",
+   "also": [],
+   "knowledge": [
+    "know_communications_media",
+    "know_sales_marketing",
+    "know_fine_arts"
+   ],
+   "importance": {
+    "media_production": 5,
+    "public_presentation": 5,
+    "fluency_of_ideas": 5,
+    "marketing_promotion": 5
+   },
+   "isco08_alt": [
+    "2642",
+    "2659"
+   ],
+   "broader": null,
+   "ways": [
+    "fee_practice"
+   ],
+   "arrangements": [
+    "arr_own_account"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "business_analyst": {
+   "en": "Business analyst",
+   "hi": "बिज़नेस एनालिस्ट",
+   "isco08": "2421",
+   "isic5": "N",
+   "industry": "Professional, scientific and technical activities",
+   "core": [
+    "getting_information",
+    "systems_thinking",
+    "advising_consulting",
+    "explaining_information"
+   ],
+   "subjects": [
+    "subj_information_data"
+   ],
+   "environments": [
+    "env_office"
+   ],
+   "traits": [
+    "getting_information",
+    "systems_thinking",
+    "advising_consulting",
+    "explaining_information",
+    "subj_information_data",
+    "env_office"
+   ],
+   "function": "Business analyst",
+   "environment": "env_office",
+   "also": [],
+   "knowledge": [
+    "know_admin_management",
+    "know_computers_electronics"
+   ],
+   "importance": {
+    "getting_information": 5,
+    "systems_thinking": 5,
+    "advising_consulting": 5,
+    "explaining_information": 5
+   },
+   "isco08_alt": [],
+   "broader": null,
+   "ways": [
+    "salaried",
+    "fee_practice"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "arr_own_account",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "compliance_officer": {
+   "en": "Compliance officer",
+   "hi": "कंप्लायंस ऑफ़िसर",
+   "isco08": "2422",
+   "isic5": "L",
+   "industry": "Financial and insurance activities",
+   "core": [
+    "financial_compliance",
+    "process_compliance",
+    "record_keeping",
+    "inspection_quality"
+   ],
+   "subjects": [
+    "subj_law_documents",
+    "subj_money_credit"
+   ],
+   "environments": [
+    "env_office"
+   ],
+   "traits": [
+    "financial_compliance",
+    "process_compliance",
+    "record_keeping",
+    "inspection_quality",
+    "subj_law_documents",
+    "subj_money_credit",
+    "env_office"
+   ],
+   "function": "Compliance officer",
+   "environment": "env_office",
+   "also": [],
+   "knowledge": [
+    "know_law_government",
+    "know_economics_accounting",
+    "know_clerical"
+   ],
+   "importance": {
+    "financial_compliance": 5,
+    "process_compliance": 5,
+    "record_keeping": 5,
+    "inspection_quality": 5
+   },
+   "isco08_alt": [
+    "3359"
+   ],
+   "broader": null,
+   "ways": [
+    "salaried"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "risk_manager": {
+   "en": "Risk manager or analyst",
+   "hi": "रिस्क मैनेजर",
+   "isco08": "2413",
+   "isic5": "L",
+   "industry": "Financial and insurance activities",
+   "core": [
+    "estimation_forecasting",
+    "judgement_decisions",
+    "data_analysis",
+    "problem_sensitivity"
+   ],
+   "subjects": [
+    "subj_money_credit",
+    "subj_financial_instruments"
+   ],
+   "environments": [
+    "env_office"
+   ],
+   "traits": [
+    "estimation_forecasting",
+    "judgement_decisions",
+    "data_analysis",
+    "problem_sensitivity",
+    "subj_money_credit",
+    "subj_financial_instruments",
+    "env_office"
+   ],
+   "function": "Risk manager or analyst",
+   "environment": "env_office",
+   "also": [],
+   "knowledge": [
+    "know_economics_accounting",
+    "know_mathematics"
+   ],
+   "importance": {
+    "estimation_forecasting": 5,
+    "judgement_decisions": 5,
+    "data_analysis": 5,
+    "problem_sensitivity": 5
+   },
+   "isco08_alt": [],
+   "broader": "financial_analyst",
+   "ways": [
+    "salaried"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "actuary": {
+   "en": "Actuary",
+   "hi": "एक्चुअरी",
+   "isco08": "2120",
+   "isic5": "L",
+   "industry": "Financial and insurance activities",
+   "core": [
+    "quantitative_reasoning",
+    "estimation_forecasting",
+    "underwriting"
+   ],
+   "subjects": [
+    "subj_money_credit",
+    "subj_financial_instruments"
+   ],
+   "environments": [
+    "env_office"
+   ],
+   "traits": [
+    "quantitative_reasoning",
+    "estimation_forecasting",
+    "underwriting",
+    "subj_money_credit",
+    "subj_financial_instruments",
+    "env_office"
+   ],
+   "function": "Actuary",
+   "environment": "env_office",
+   "also": [],
+   "knowledge": [
+    "know_mathematics",
+    "know_economics_accounting"
+   ],
+   "importance": {
+    "quantitative_reasoning": 5,
+    "estimation_forecasting": 5,
+    "underwriting": 5
+   },
+   "isco08_alt": [],
+   "broader": "statistician",
+   "ways": [
+    "salaried"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "supply_chain_analyst": {
+   "en": "Supply-chain planner or analyst",
+   "hi": "सप्लाई चेन एनालिस्ट",
+   "isco08": "2421",
+   "isic5": "H",
+   "industry": "Transportation and storage",
+   "core": [
+    "logistics_inventory",
+    "estimation_forecasting",
+    "data_analysis",
+    "cross_unit_coordination"
+   ],
+   "subjects": [
+    "subj_travel_movement"
+   ],
+   "environments": [
+    "env_office"
+   ],
+   "traits": [
+    "logistics_inventory",
+    "estimation_forecasting",
+    "data_analysis",
+    "cross_unit_coordination",
+    "subj_travel_movement",
+    "env_office"
+   ],
+   "function": "Supply-chain planner or analyst",
+   "environment": "env_office",
+   "also": [],
+   "knowledge": [
+    "know_transportation",
+    "know_production_processing",
+    "know_mathematics"
+   ],
+   "importance": {
+    "logistics_inventory": 5,
+    "estimation_forecasting": 5,
+    "data_analysis": 5,
+    "cross_unit_coordination": 5
+   },
+   "isco08_alt": [
+    "1324",
+    "3324"
+   ],
+   "broader": null,
+   "ways": [
+    "salaried"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "customer_success_manager": {
+   "en": "Customer success or account manager",
+   "hi": "कस्टमर सक्सेस मैनेजर",
+   "isco08": "2434",
+   "isic5": "K",
+   "industry": "Telecommunication, computer programming, consulting, computing infrastructure and other information service activities",
+   "core": [
+    "account_management",
+    "relationship_building",
+    "complaint_handling",
+    "explaining_information"
+   ],
+   "subjects": [
+    "subj_software_digital"
+   ],
+   "environments": [
+    "env_office",
+    "env_online"
+   ],
+   "traits": [
+    "account_management",
+    "relationship_building",
+    "complaint_handling",
+    "explaining_information",
+    "subj_software_digital",
+    "env_office",
+    "env_online"
+   ],
+   "function": "Customer success or account manager",
+   "environment": "env_office",
+   "also": [],
+   "knowledge": [
+    "know_customer_service",
+    "know_sales_marketing",
+    "know_computers_electronics"
+   ],
+   "importance": {
+    "account_management": 5,
+    "relationship_building": 5,
+    "complaint_handling": 5,
+    "explaining_information": 5
+   },
+   "isco08_alt": [
+    "1221"
+   ],
+   "broader": null,
+   "ways": [
+    "salaried"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "investment_banker": {
+   "en": "Investment banker (corporate finance)",
+   "hi": "इन्वेस्टमेंट बैंकर",
+   "isco08": "2412",
+   "isic5": "L",
+   "industry": "Financial and insurance activities",
+   "core": [
+    "valuation_investment",
+    "negotiation",
+    "pricing_dealmaking",
+    "business_development"
+   ],
+   "subjects": [
+    "subj_financial_instruments",
+    "subj_money_credit"
+   ],
+   "environments": [
+    "env_office"
+   ],
+   "traits": [
+    "valuation_investment",
+    "negotiation",
+    "pricing_dealmaking",
+    "business_development",
+    "subj_financial_instruments",
+    "subj_money_credit",
+    "env_office"
+   ],
+   "function": "Investment banker (corporate finance)",
+   "environment": "env_office",
+   "also": [],
+   "knowledge": [
+    "know_economics_accounting",
+    "know_law_government"
+   ],
+   "importance": {
+    "valuation_investment": 5,
+    "negotiation": 5,
+    "pricing_dealmaking": 5,
+    "business_development": 5
+   },
+   "isco08_alt": [
+    "2413"
+   ],
+   "broader": null,
+   "ways": [
+    "salaried"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "clinical_research_coordinator": {
+   "en": "Clinical research coordinator",
+   "hi": "क्लिनिकल रिसर्च कोऑर्डिनेटर",
+   "isco08": "3259",
+   "isic5": "R",
+   "industry": "Human health and social work activities",
+   "core": [
+    "scheduling_coordination",
+    "process_compliance",
+    "record_keeping",
+    "research_investigation"
+   ],
+   "subjects": [
+    "subj_human_body_health",
+    "subj_medicines"
+   ],
+   "environments": [
+    "env_clinical"
+   ],
+   "traits": [
+    "scheduling_coordination",
+    "process_compliance",
+    "record_keeping",
+    "research_investigation",
+    "subj_human_body_health",
+    "subj_medicines",
+    "env_clinical"
+   ],
+   "function": "Clinical research coordinator",
+   "environment": "env_clinical",
+   "also": [],
+   "knowledge": [
+    "know_medicine_dentistry",
+    "know_clerical",
+    "know_law_government"
+   ],
+   "importance": {
+    "scheduling_coordination": 5,
+    "process_compliance": 5,
+    "record_keeping": 5,
+    "research_investigation": 5
+   },
+   "isco08_alt": [],
+   "broader": null,
+   "ways": [
+    "salaried"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "medical_coder": {
+   "en": "Medical records or coding technician",
+   "hi": "मेडिकल कोडर",
+   "isco08": "3252",
+   "isic5": "R",
+   "industry": "Human health and social work activities",
+   "core": [
+    "record_keeping",
+    "information_ordering",
+    "attention_to_detail",
+    "computer_use"
+   ],
+   "subjects": [
+    "subj_human_body_health"
+   ],
+   "environments": [
+    "env_office"
+   ],
+   "traits": [
+    "record_keeping",
+    "information_ordering",
+    "attention_to_detail",
+    "computer_use",
+    "subj_human_body_health",
+    "env_office"
+   ],
+   "function": "Medical records or coding technician",
+   "environment": "env_office",
+   "also": [],
+   "knowledge": [
+    "know_medicine_dentistry",
+    "know_clerical",
+    "know_computers_electronics"
+   ],
+   "importance": {
+    "record_keeping": 5,
+    "information_ordering": 5,
+    "attention_to_detail": 5,
+    "computer_use": 5
+   },
+   "isco08_alt": [],
+   "broader": "clerk",
+   "ways": [
+    "salaried"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "genetic_counsellor": {
+   "en": "Genetic counsellor",
+   "hi": "जेनेटिक काउंसलर",
+   "isco08": "2269",
+   "isic5": "R",
+   "industry": "Human health and social work activities",
+   "core": [
+    "counselling_support",
+    "explaining_information",
+    "social_perceptiveness",
+    "estimation_forecasting"
+   ],
+   "subjects": [
+    "subj_human_body_health"
+   ],
+   "environments": [
+    "env_clinical"
+   ],
+   "traits": [
+    "counselling_support",
+    "explaining_information",
+    "social_perceptiveness",
+    "estimation_forecasting",
+    "subj_human_body_health",
+    "env_clinical"
+   ],
+   "function": "Genetic counsellor",
+   "environment": "env_clinical",
+   "also": [],
+   "knowledge": [
+    "know_biology",
+    "know_medicine_dentistry",
+    "know_therapy_counselling",
+    "know_psychology"
+   ],
+   "importance": {
+    "counselling_support": 5,
+    "explaining_information": 5,
+    "social_perceptiveness": 5,
+    "estimation_forecasting": 5
+   },
+   "isco08_alt": [],
+   "broader": null,
+   "ways": [
+    "salaried"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "sustainability_consultant": {
+   "en": "Environmental or sustainability consultant",
+   "hi": "सस्टेनेबिलिटी सलाहकार",
+   "isco08": "2133",
+   "isic5": "N",
+   "industry": "Professional, scientific and technical activities",
+   "core": [
+    "advising_consulting",
+    "research_investigation",
+    "systems_thinking",
+    "process_compliance"
+   ],
+   "subjects": [
+    "subj_fire_fuel_energy",
+    "subj_waste_recycling"
+   ],
+   "environments": [
+    "env_office",
+    "env_site"
+   ],
+   "traits": [
+    "advising_consulting",
+    "research_investigation",
+    "systems_thinking",
+    "process_compliance",
+    "subj_fire_fuel_energy",
+    "subj_waste_recycling",
+    "env_office",
+    "env_site"
+   ],
+   "function": "Environmental or sustainability consultant",
+   "environment": "env_office",
+   "also": [],
+   "knowledge": [
+    "know_biology",
+    "know_chemistry",
+    "know_law_government"
+   ],
+   "importance": {
+    "advising_consulting": 5,
+    "research_investigation": 5,
+    "systems_thinking": 5,
+    "process_compliance": 5
+   },
+   "isco08_alt": [
+    "2263"
+   ],
+   "broader": null,
+   "ways": [
+    "salaried",
+    "fee_practice"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "arr_own_account",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "solar_ev_technician": {
+   "en": "Solar or EV charging technician",
+   "hi": "सोलर / ईवी टेक्नीशियन",
+   "isco08": "7411",
+   "isic5": "F",
+   "industry": "Construction",
+   "core": [
+    "installation",
+    "repair_maintenance",
+    "diagnosis_troubleshooting",
+    "safety_monitoring"
+   ],
+   "subjects": [
+    "subj_electricity",
+    "subj_vehicles"
+   ],
+   "environments": [
+    "env_site",
+    "env_outdoor"
+   ],
+   "traits": [
+    "installation",
+    "repair_maintenance",
+    "diagnosis_troubleshooting",
+    "safety_monitoring",
+    "subj_electricity",
+    "subj_vehicles",
+    "env_site",
+    "env_outdoor"
+   ],
+   "function": "Solar or EV charging technician",
+   "environment": "env_site",
+   "also": [],
+   "knowledge": [
+    "know_mechanical",
+    "know_physics",
+    "know_public_safety"
+   ],
+   "importance": {
+    "installation": 5,
+    "repair_maintenance": 5,
+    "diagnosis_troubleshooting": 5,
+    "safety_monitoring": 5
+   },
+   "isco08_alt": [
+    "7412",
+    "7421"
+   ],
+   "broader": "electrician",
+   "ways": [
+    "salaried",
+    "fee_practice"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "arr_own_account",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "recruiter": {
+   "en": "Recruiter or talent acquisition specialist",
+   "hi": "रिक्रूटर",
+   "isco08": "2423",
+   "isic5": "O",
+   "industry": "Administrative and support service activities",
+   "core": [
+    "staffing",
+    "judging_qualities",
+    "relationship_building",
+    "negotiation"
+   ],
+   "subjects": [
+    "subj_people_households"
+   ],
+   "environments": [
+    "env_office",
+    "env_online"
+   ],
+   "traits": [
+    "staffing",
+    "judging_qualities",
+    "relationship_building",
+    "negotiation",
+    "subj_people_households",
+    "env_office",
+    "env_online"
+   ],
+   "function": "Recruiter or talent acquisition specialist",
+   "environment": "env_office",
+   "also": [],
+   "knowledge": [
+    "know_personnel_hr",
+    "know_customer_service",
+    "know_psychology"
+   ],
+   "importance": {
+    "staffing": 5,
+    "judging_qualities": 5,
+    "relationship_building": 5,
+    "negotiation": 5
+   },
+   "isco08_alt": [],
+   "broader": "hr_manager",
+   "ways": [
+    "salaried",
+    "commission"
+   ],
+   "arrangements": [
+    "arr_commission",
+    "arr_employee",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "midwife": {
+   "en": "Midwife",
+   "hi": "दाई / मिडवाइफ़",
+   "isco08": "2222",
+   "isic5": "R",
+   "industry": "Human health and social work activities",
+   "core": [
+    "clinical_treatment",
+    "caring_assisting",
+    "counselling_support",
+    "diagnosis_troubleshooting"
+   ],
+   "subjects": [
+    "subj_human_body_health",
+    "subj_children"
+   ],
+   "environments": [
+    "env_clinical",
+    "env_home"
+   ],
+   "traits": [
+    "clinical_treatment",
+    "caring_assisting",
+    "counselling_support",
+    "diagnosis_troubleshooting",
+    "subj_human_body_health",
+    "subj_children",
+    "env_clinical",
+    "env_home"
+   ],
+   "function": "Midwife",
+   "environment": "env_clinical",
+   "also": [],
+   "knowledge": [
+    "know_medicine_dentistry",
+    "know_therapy_counselling",
+    "know_psychology"
+   ],
+   "importance": {
+    "clinical_treatment": 5,
+    "caring_assisting": 5,
+    "counselling_support": 5,
+    "diagnosis_troubleshooting": 5
+   },
+   "isco08_alt": [],
+   "broader": "nursing_care",
+   "ways": [
+    "salaried",
+    "fee_practice"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "arr_own_account",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "radiographer": {
+   "en": "Radiographer or medical imaging technologist",
+   "hi": "रेडियोग्राफ़र",
+   "isco08": "3211",
+   "isic5": "R",
+   "industry": "Human health and social work activities",
+   "core": [
+    "machine_operation",
+    "perceptual_accuracy",
+    "safety_monitoring",
+    "caring_assisting"
+   ],
+   "subjects": [
+    "subj_human_body_health",
+    "subj_machines_electronics"
+   ],
+   "environments": [
+    "env_clinical"
+   ],
+   "traits": [
+    "machine_operation",
+    "perceptual_accuracy",
+    "safety_monitoring",
+    "caring_assisting",
+    "subj_human_body_health",
+    "subj_machines_electronics",
+    "env_clinical"
+   ],
+   "function": "Radiographer or medical imaging technologist",
+   "environment": "env_clinical",
+   "also": [],
+   "knowledge": [
+    "know_medicine_dentistry",
+    "know_physics",
+    "know_public_safety"
+   ],
+   "importance": {
+    "machine_operation": 5,
+    "perceptual_accuracy": 5,
+    "safety_monitoring": 5,
+    "caring_assisting": 5
+   },
+   "isco08_alt": [],
+   "broader": "lab_technologist",
+   "ways": [
+    "salaried"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "video_editor_animator": {
+   "en": "Video editor, animator or VFX artist",
+   "hi": "वीडियो एडिटर / एनिमेटर",
+   "isco08": "2166",
+   "isic5": "J",
+   "industry": "Publishing, broadcasting, and content production and distribution activities",
+   "core": [
+    "media_production",
+    "visual_art",
+    "computer_use",
+    "attention_to_detail"
+   ],
+   "subjects": [
+    "subj_entertainment_events",
+    "subj_software_digital"
+   ],
+   "environments": [
+    "env_stage_studio",
+    "env_office"
+   ],
+   "traits": [
+    "media_production",
+    "visual_art",
+    "computer_use",
+    "attention_to_detail",
+    "subj_entertainment_events",
+    "subj_software_digital",
+    "env_stage_studio",
+    "env_office"
+   ],
+   "function": "Video editor, animator or VFX artist",
+   "environment": "env_stage_studio",
+   "also": [],
+   "knowledge": [
+    "know_communications_media",
+    "know_fine_arts",
+    "know_computers_electronics"
+   ],
+   "importance": {
+    "media_production": 5,
+    "visual_art": 5,
+    "computer_use": 5,
+    "attention_to_detail": 5
+   },
+   "isco08_alt": [],
+   "broader": "graphic_designer",
+   "ways": [
+    "salaried",
+    "fee_practice"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "arr_own_account",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "ohs_officer": {
+   "en": "Occupational health and safety officer",
+   "hi": "व्यावसायिक सुरक्षा अधिकारी",
+   "isco08": "2263",
+   "isic5": "N",
+   "industry": "Professional, scientific and technical activities",
+   "core": [
+    "safety_monitoring",
+    "inspection_quality",
+    "process_compliance",
+    "explaining_information"
+   ],
+   "subjects": [
+    "subj_human_body_health"
+   ],
+   "environments": [
+    "env_site",
+    "env_factory_workshop"
+   ],
+   "traits": [
+    "safety_monitoring",
+    "inspection_quality",
+    "process_compliance",
+    "explaining_information",
+    "subj_human_body_health",
+    "env_site",
+    "env_factory_workshop"
+   ],
+   "function": "Occupational health and safety officer",
+   "environment": "env_site",
+   "also": [],
+   "knowledge": [
+    "know_public_safety",
+    "know_law_government",
+    "know_building_construction"
+   ],
+   "importance": {
+    "safety_monitoring": 5,
+    "inspection_quality": 5,
+    "process_compliance": 5,
+    "explaining_information": 5
+   },
+   "isco08_alt": [],
+   "broader": null,
+   "ways": [
+    "salaried"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "air_traffic_controller": {
+   "en": "Air traffic controller",
+   "hi": "एयर ट्रैफ़िक कंट्रोलर",
+   "isco08": "3154",
+   "isic5": "H",
+   "industry": "Transportation and storage",
+   "core": [
+    "process_monitoring",
+    "time_sharing",
+    "oral_expression",
+    "judgement_decisions"
+   ],
+   "subjects": [
+    "subj_travel_movement",
+    "subj_vehicles"
+   ],
+   "environments": [
+    "env_office"
+   ],
+   "traits": [
+    "process_monitoring",
+    "time_sharing",
+    "oral_expression",
+    "judgement_decisions",
+    "subj_travel_movement",
+    "subj_vehicles",
+    "env_office"
+   ],
+   "function": "Air traffic controller",
+   "environment": "env_office",
+   "also": [],
+   "knowledge": [
+    "know_transportation",
+    "know_geography",
+    "know_public_safety"
+   ],
+   "importance": {
+    "process_monitoring": 5,
+    "time_sharing": 5,
+    "oral_expression": 5,
+    "judgement_decisions": 5
+   },
+   "isco08_alt": [],
+   "broader": null,
+   "ways": [
+    "salaried"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "urban_planner": {
+   "en": "Urban or regional planner",
+   "hi": "नगर नियोजक",
+   "isco08": "2164",
+   "isic5": "P",
+   "industry": "Public administration and defence; compulsory social security",
+   "core": [
+    "strategic_planning",
+    "technical_design",
+    "research_investigation",
+    "explaining_information"
+   ],
+   "subjects": [
+    "subj_land_property",
+    "subj_buildings_materials"
+   ],
+   "environments": [
+    "env_office",
+    "env_public_office"
+   ],
+   "traits": [
+    "strategic_planning",
+    "technical_design",
+    "research_investigation",
+    "explaining_information",
+    "subj_land_property",
+    "subj_buildings_materials",
+    "env_office",
+    "env_public_office"
+   ],
+   "function": "Urban or regional planner",
+   "environment": "env_office",
+   "also": [],
+   "knowledge": [
+    "know_design",
+    "know_geography",
+    "know_law_government",
+    "know_building_construction"
+   ],
+   "importance": {
+    "strategic_planning": 5,
+    "technical_design": 5,
+    "research_investigation": 5,
+    "explaining_information": 5
+   },
+   "isco08_alt": [],
+   "broader": null,
+   "ways": [
+    "salaried"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "customs_officer": {
+   "en": "Customs or border officer",
+   "hi": "सीमा शुल्क अधिकारी",
+   "isco08": "3351",
+   "isic5": "P",
+   "industry": "Public administration and defence; compulsory social security",
+   "core": [
+    "inspection_quality",
+    "adjudication_enforcement",
+    "record_keeping",
+    "process_compliance"
+   ],
+   "subjects": [
+    "subj_travel_movement",
+    "subj_law_documents"
+   ],
+   "environments": [
+    "env_cross_border",
+    "env_public_office"
+   ],
+   "traits": [
+    "inspection_quality",
+    "adjudication_enforcement",
+    "record_keeping",
+    "process_compliance",
+    "subj_travel_movement",
+    "subj_law_documents",
+    "env_cross_border",
+    "env_public_office"
+   ],
+   "function": "Customs or border officer",
+   "environment": "env_cross_border",
+   "also": [],
+   "knowledge": [
+    "know_law_government",
+    "know_transportation",
+    "know_clerical"
+   ],
+   "importance": {
+    "inspection_quality": 5,
+    "adjudication_enforcement": 5,
+    "record_keeping": 5,
+    "process_compliance": 5
+   },
+   "isco08_alt": [],
+   "broader": null,
+   "ways": [
+    "salaried"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
+  },
+  "claims_adjuster": {
+   "en": "Insurance claims adjuster or loss assessor",
+   "hi": "क्लेम एडजस्टर",
+   "isco08": "3315",
+   "isic5": "L",
+   "industry": "Financial and insurance activities",
+   "core": [
+    "inspection_quality",
+    "negotiation",
+    "judgement_decisions",
+    "record_keeping"
+   ],
+   "subjects": [
+    "subj_money_credit",
+    "subj_financial_instruments"
+   ],
+   "environments": [
+    "env_office",
+    "env_site"
+   ],
+   "traits": [
+    "inspection_quality",
+    "negotiation",
+    "judgement_decisions",
+    "record_keeping",
+    "subj_money_credit",
+    "subj_financial_instruments",
+    "env_office",
+    "env_site"
+   ],
+   "function": "Insurance claims adjuster or loss assessor",
+   "environment": "env_office",
+   "also": [],
+   "knowledge": [
+    "know_economics_accounting",
+    "know_law_government",
+    "know_customer_service"
+   ],
+   "importance": {
+    "inspection_quality": 5,
+    "negotiation": 5,
+    "judgement_decisions": 5,
+    "record_keeping": 5
+   },
+   "isco08_alt": [],
+   "broader": "insurance_agent",
+   "ways": [
+    "salaried"
+   ],
+   "arrangements": [
+    "arr_employee",
+    "exp_no_capital"
+   ],
+   "goods": false,
+   "capital_heavy": false,
+   "never": false,
+   "aliases": [],
+   "mapping_layer": "occupational description (ours, astrology-free): occupation -> characteristics, subjects, environments"
   }
  },
  "audit_part4": {
@@ -14074,6 +15477,14 @@
   {
    "version": "2026-12-19.p5.2",
    "change": "review 1: knowledge axis (O*NET knowledge), ~65 characteristics, 8 ICSE-18 arrangements, split mixed environments and subjects, ISCO/ISIC fixes, 34 occupations added, graded description (core/also/knowledge), broader links, ISCO alternatives, way -> arrangement map"
+  },
+  {
+   "version": "2026-12-19.p6.1",
+   "change": "part 6 ask 10: 16 modern occupations whose duties differ from the broad ones (product manager, data scientist, content creator, business analyst, compliance, risk, actuary, supply-chain analyst, customer success, investment banker, clinical research coordinator, medical coder, genetic counsellor, sustainability consultant, solar/EV technician, recruiter)"
+  },
+  {
+   "version": "2026-12-19.p6.2",
+   "change": "part 6 review 2 (occupational classification): ISCO/ISIC fixes for 5 of the 16, functional cores for actuary, genetic counsellor, clinical research coordinator, business analyst, content creator; 8 more occupations (midwife, radiographer, video editor/animator, OHS officer, air traffic controller, urban planner, customs officer, claims adjuster)"
   }
  ]
 }

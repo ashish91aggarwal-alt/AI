@@ -131,7 +131,9 @@ def holds(c, a) -> bool:
     if k == "dignity":
         d = c.dignity(a[1])
         if a[2] == "own":
-            return d in ("own", "moolatrikona_sign", "moolatrikona")
+            # part 6 agreement check: "own sign" is the sign (Mercury in Virgo is in its own sign though also exalted),
+            # as the coded conditions read it
+            return d in ("own", "moolatrikona_sign", "moolatrikona") or c.sign[a[1]] in OWN.get(a[1], [])
         return d == a[2]
     raise ValueError(f"unknown atom {a}")
 

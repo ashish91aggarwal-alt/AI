@@ -1,0 +1,4362 @@
+{
+ "file": "uttara_kalamrita",
+ "coder": "seed from classical_placements",
+ "entries": {
+  "uttara_kalamrita_4_14": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "in_house": [
+         "Venus",
+         12
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Mercury",
+         8
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Jupiter",
+         6
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "contented",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "in_placements": true
+  },
+  "uttara_kalamrita_4_19": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Venus",
+       12
+      ]
+     },
+     {
+      "not_in_sign": [
+       "Venus",
+       "Capricorn"
+      ]
+     },
+     {
+      "not_in_sign": [
+       "Venus",
+       "Aquarius"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "in_placements": true
+  },
+  "uttara_kalamrita_4_7": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "lord_in": [
+         1,
+         1
+        ]
+       },
+       {
+        "lord_with": [
+         1,
+         "Venus"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "lord_in": [
+         1,
+         1
+        ]
+       },
+       {
+        "lord_with": [
+         1,
+         "Jupiter"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "lord_in": [
+         1,
+         1
+        ]
+       },
+       {
+        "lord_with": [
+         1,
+         "Mercury"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "lord_in": [
+         1,
+         1
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         1,
+         "Venus"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "lord_in": [
+         1,
+         1
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         1,
+         "Jupiter"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "lord_in": [
+         1,
+         1
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         1,
+         "Mercury"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "in_placements": true
+  },
+  "uttara_kalamrita_6_18": {
+   "domain": "period",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "dasha": "Rahu"
+       },
+       {
+        "lord_with": [
+         6,
+         "Rahu"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Rahu"
+       },
+       {
+        "lord_with": [
+         8,
+         "Rahu"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Rahu"
+       },
+       {
+        "lord_with": [
+         12,
+         "Rahu"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Ketu"
+       },
+       {
+        "lord_with": [
+         6,
+         "Ketu"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Ketu"
+       },
+       {
+        "lord_with": [
+         8,
+         "Ketu"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Ketu"
+       },
+       {
+        "lord_with": [
+         12,
+         "Ketu"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [],
+   "advisable": false,
+   "in_placements": true
+  },
+  "uttara_kalamrita_1_1": {
+   "advisable": true,
+   "auto": true,
+   "domain": "remedy",
+   "target": {
+    "condition": "fixing birth time"
+   },
+   "steps": [
+    {
+     "text": "Find birth time in ghatis from sunrise accurately (shadow/instrument), find day and night length, fix the lagna from the Sun's true position, compute planets by observed (drik) method, then bhava madhya and sandhis.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "when": null
+  },
+  "uttara_kalamrita_1_5": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "Mandi position",
+   "data": "Mandi: multiply day length by 26, 22, 18, 14, 10, 6, 2 for Sunday to Saturday, divide by 30; the lagna rising at that ghati is Mandi."
+  },
+  "uttara_kalamrita_1_6": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "Gulika position",
+   "data": "Divide day (or night) into 8 parts; parts ruled from the weekday lord (by night from the 5th lord from it); the 8th part is lordless; Saturn's part is Gulika."
+  },
+  "uttara_kalamrita_2_2": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "natural friendship",
+   "data": "Sun: friends Moon, Jupiter, Mars; enemies Venus, Saturn. Moon: friends Sun, Mercury; no enemy. Mars: friends Sun, Moon, Jupiter; enemy Mercury. Mercury: friends Venus, Sun; enemy Moon."
+  },
+  "uttara_kalamrita_2_3": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "natural friendship",
+   "data": "Jupiter: friends Sun, Moon, Mars; enemies Venus, Mercury. Venus: friends Mercury, Saturn; enemies Sun, Moon. Saturn: friends Venus, Mercury; enemies Sun, Moon, Mars. Others neutral; combine with temporary friendship."
+  },
+  "uttara_kalamrita_2_4": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "sign lords and vargas",
+   "data": "Aries to Pisces lords: Mars, Venus, Mercury, Moon, Sun, Mercury, Venus, Mars, Jupiter, Saturn, Saturn, Jupiter. Hora 1/2, drekkana 1/3, saptamsa 1/7, navamsa 1/9, dwadasamsa 1/12, trimsamsa 1/30 of a sign."
+  },
+  "uttara_kalamrita_2_5": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "moolatrikona and exaltation",
+   "data": "Moolatrikona Sun-Saturn: Leo, Taurus, Aries, Virgo, Sagittarius, Libra, Aquarius. Exaltation: Aries, Taurus, Capricorn, Virgo, Cancer, Pisces, Libra."
+  },
+  "uttara_kalamrita_2_6": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "sign strength",
+   "data": "Strength in rupas: exaltation 1, moolatrikona 3/4, own 1/2, great friend 3/4 (as printed), friend 1/4, neutral 1/8, enemy 1/16, great enemy 1/32."
+  },
+  "uttara_kalamrita_2_9": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "deep exaltation degrees",
+   "data": "Deep exaltation Sun-Saturn: 10, 3, 28, 15, 5, 27, 20 degrees of exaltation signs; deep debilitation at the same degree in the 7th sign."
+  },
+  "uttara_kalamrita_2_10": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "hora, drekkana, saptamsa",
+   "data": "Odd sign horas: Sun then Moon; even: Moon then Sun. Drekkanas: movable 1-5-9, fixed 9-1-5, dual 5-9-1 lords. Saptamsa: odd from the sign, even from the 7th."
+  },
+  "uttara_kalamrita_2_11": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "navamsa, dwadasamsa, trimsamsa",
+   "data": "Navamsas of fire signs begin from Aries; dwadasamsa from the sign itself. Trimsamsa odd: Mars 5, Saturn 5, Jupiter 8, Mercury 7, Venus 5; even: Venus 5, Mercury 7, Jupiter 8, Saturn 5, Mars 5."
+  },
+  "uttara_kalamrita_2_21": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "aspects",
+   "data": "Full aspect: all on 7th, Saturn on 3rd/10th, Jupiter on 5th/9th, Mars on 4th/8th; others 1/4 on 3rd/10th, 1/2 on 5th/9th, 3/4 on 4th/8th; no aspect on 2nd, 6th, 11th, 12th."
+  },
+  "uttara_kalamrita_2_23": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "naisargika bala",
+   "data": "Natural strength falls by 1/7 rupa in order Sun (1), Moon, Venus, Jupiter, Mercury, Mars, Saturn. Shadbala = sthana + dik + kala + naisargika + cheshta."
+  },
+  "uttara_kalamrita_4_23": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "chhadaka planets",
+   "data": "Full Moon, Jupiter, Saturn, Ketu are chhadakas (coverers) of the 2nd and 12th from them; Jupiter owning a dusthana covers only the 12th; others the 2nd. Lord-karaka links by aspect, conjunction or exchange are auspicious."
+  },
+  "uttara_kalamrita_4_24": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "chhadaka, vedhaka, bandhaka, maraka",
+   "data": "From any house: planet in 2nd chhadaka, 3rd vedhaka, 4th bandhaka, 8th pratibandhaka (judge rise and fall of the house from it); lords of 2nd and 7th from a house are its marakas."
+  },
+  "uttara_kalamrita_4_25": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "swadhina/paradhina vedha",
+   "data": "Aspect of a friendly malefic is swadhina vedha, of an inimical malefic paradhina vedha. Benefic results come early, malefic results late; luck and life follow the balance of good and bad planets."
+  },
+  "uttara_kalamrita_4_28": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "house groups",
+   "data": "Kendras 1,4,7,10; panapharas 2,5,8,11; apoklimas 3,6,9,12; trikonas 5,9; upachayas 3,6,10,11; Moon's sign is janma rasi, lagna the first house."
+  },
+  "uttara_kalamrita_4_29": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "planet natures",
+   "data": "Sun is Shiva, soul, father; Moon is Shakti, mother. Mars, Mercury, Jupiter, Venus, Saturn from the five elements; Jupiter, Venus, Mercury sattvic, Mars rajasic, Saturn tamasic."
+  },
+  "uttara_kalamrita_4_40": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "arudha pada",
+   "data": "Count from a house to its lord, and the same distance again from the lord: that is the house's pada. Pada of 12th from a house is upapada, of the 7th darapada; judge 8 padas this way."
+  },
+  "uttara_kalamrita_5_1": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 1st house",
+   "data": "The 1st house signifies: body, limbs, happiness and sorrow, old age, knowledge, birthplace, fame, dreams, strength, dignity, longevity, peace, hair, appearance, self-respect, livelihood, honour, skin, sleep, wisdom, wealth, health, renunciation, ability to work, defamation by kin (33 items)."
+  },
+  "uttara_kalamrita_5_2": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 2nd house",
+   "data": "The 2nd house signifies: speech, wealth, faith in scripture, supporting others, nails, enjoyment, truth/falsehood, tongue, eyes, clothes, gems, pearls, family, trade, soft speech, generosity, earning effort, friends, eloquence, learning, gold, silver, grain, nose, steady mind (34 items)."
+  },
+  "uttara_kalamrita_5_3": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 3rd house",
+   "data": "The 3rd house signifies: courage, brothers, war, ears, feet, road, mental instability, fitness, dreams, soldier, valour, near relatives, friends, wandering, throat, partition of inheritance, ornaments, education, hobby, servants, short journeys, pilgrimage, big undertakings, own religious duty (36 items)."
+  },
+  "uttara_kalamrita_5_4": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 4th house",
+   "data": "The 4th house signifies (part 1): education, government work, house, travel, small vehicles, oil bath, mother, relatives, friends, clothes, wells, milk, perfumes, good name, medicine, trust."
+  },
+  "uttara_kalamrita_5_5": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 4th house",
+   "data": "The 4th house signifies (part 2): false allegations, victory, agriculture, land, garden, tanks, maternal side, father, wife, savings, palace, new house, paternal property, cattle, crops, wealth (46 items)."
+  },
+  "uttara_kalamrita_5_6": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 5th house",
+   "data": "The 5th house signifies (part 1): children, father's merit, king, minister, character, sculpture, mind, education, pregnancy, discretion, umbrella, stories, documents, clothes."
+  },
+  "uttara_kalamrita_5_7": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 5th house",
+   "data": "The 5th house signifies (part 2): mantras, foresight, wealth via spouse, secrets, news, friendship, writing, stomach, worship, distributing food, discrimination, japa, wisdom, means of earning, scholarship (41 items)."
+  },
+  "uttara_kalamrita_5_8": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 6th house",
+   "data": "The 6th house signifies (part 1): disease, obstacles, war, maternal uncle, phlegm, tumour, cruel deeds, madness, pox, enemies, miserliness, debts, slander."
+  },
+  "uttara_kalamrita_5_9": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 6th house",
+   "data": "The 6th house signifies (part 2): wounds, worry, being disliked, eye trouble, poison, ulcer, fetters, guarding fame, urinary/bowel trouble, six tastes, reproach, theft, prison, quarrels with brothers (41-44 items)."
+  },
+  "uttara_kalamrita_5_10": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 7th house",
+   "data": "The 7th house signifies (part 1): marriage, loose conduct, success in love, straying, perfume/music/flowers, good food, betel, break in travel, curd, memory loss, clothes, semen."
+  },
+  "uttara_kalamrita_5_11": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 7th house",
+   "data": "The 7th house signifies (part 2): spouse's purity, two wives, genitals, trade, charity, victory over foes, money kept far, sexual union, adopted son, foreign place, spouse, secret affairs, theft (35-36 items)."
+  },
+  "uttara_kalamrita_5_12": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 8th house",
+   "data": "The 8th house signifies (part 1): longevity, happiness, defeat, money from a death or insurance, worry from death, idleness, fear of state punishment, money loss."
+  },
+  "uttara_kalamrita_5_13": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 8th house",
+   "data": "The 8th house signifies (part 2): debts, unearned money, long-awaited money, sin, loss of limb, severe sorrows, cruel acts, battle, great anguish (28-33 items)."
+  },
+  "uttara_kalamrita_5_14": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 9th house",
+   "data": "The 9th house signifies (part 1): charity, virtue, pilgrimage, penance, service to elders, purity of mind, worship, effort to learn, splendour, travel, fortune, polity."
+  },
+  "uttara_kalamrita_5_15": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 9th house",
+   "data": "The 9th house signifies (part 2): valour, good stories, Shiva abhisheka, good company, paternal property, children, eight kinds of wealth, horses/elephants, coronation, temple, Vedic rites, circulation of wealth (28-32 items)."
+  },
+  "uttara_kalamrita_5_16": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 10th house",
+   "data": "The 10th house signifies (part 1): commerce, honour from ruler, riding, wrestling, government work, service, agriculture, doctoring, fame, hidden treasure, sacrifices, eminence, teachers, yantras."
+  },
+  "uttara_kalamrita_5_17": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 10th house",
+   "data": "The 10th house signifies (part 2): mantras, mother, merit, medicine, thighs, gods, prosperity, adopted son, lordship, right path, honour, teaching, seal of authority, power to command (33-34 items)."
+  },
+  "uttara_kalamrita_5_18": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 11th house",
+   "data": "The 11th house signifies (part 1): gains of every kind, wrong desires, income, dependence, elder brother, paternal uncle, worship, education, skill in earning, ancestral property, knee."
+  },
+  "uttara_kalamrita_5_19": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 11th house",
+   "data": "The 11th house signifies (part 2): special position, ornaments, wisdom, ministership, wife's brother, rise of fortune, wish fulfilment, cooking, mother's longevity, ears, shanks, arts (30-33 items)."
+  },
+  "uttara_kalamrita_5_20": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 12th house",
+   "data": "The 12th house signifies (part 1): disturbed sleep, anguish, feet, fear of foes, imprisonment, relief from suffering and debts, elephants/horses, heaven, left eye, public dislike."
+  },
+  "uttara_kalamrita_5_21": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of the 12th house",
+   "data": "The 12th house signifies (part 2): crippled limb, loose conduct, marriage breakdown, loss of authority, mental imbalance, disputes, anger, death, migration, all expenses, loss of spouse (30-31 items)."
+  },
+  "uttara_kalamrita_5_22": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of Sun",
+   "data": "Sun signifies: soul, strength, fortress, heat, fire, Shiva worship, courage, royal favour, bitter taste, father, enlightenment, bone, belly, eye, bile, fever, eye/head disease, copper, ruby/blood-red gems, coral, kingdom, east, strong at noon, sattvic (70 items)."
+  },
+  "uttara_kalamrita_5_23": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of Moon",
+   "data": "Moon signifies (part 1): intelligence, flowers, perfume, phlegm, mind, heart, woman, sleep, happiness, liquids, silver, wells and tanks, mother, pearls."
+  },
+  "uttara_kalamrita_5_24": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of Moon",
+   "data": "Moon signifies (part 2): white, salt, autumn, Gauri worship, honey, wheat, beauty, strong at night, west, middle age, travel to distant places, fish, crystals, fine cloth (79-80 items)."
+  },
+  "uttara_kalamrita_5_25": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of Mars",
+   "data": "Mars signifies: valour, land, strength, weapons, administration, battle, enemies, red things, king, anger, foreign travel, fire, bile, wounds, sword/spear, minister, Subrahmanya worship, youth, pungent taste, gold, summer, south, army commander, brothers, Sama Veda, blood, copper, thief, wicked one (99 items)."
+  },
+  "uttara_kalamrita_5_26": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of Mercury",
+   "data": "Mercury signifies: education, horses, treasury, mathematics, speech, writing, green, sculpture, astrology, commerce, soft speech, maternal grandfather and uncle, skin, neck, child, humour, Vishnu worship, birds, younger siblings, Atharva Veda, grammar, gem testing, mantras, yantras, north-west, morning (77 items)."
+  },
+  "uttara_kalamrita_5_27": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of Jupiter",
+   "data": "Jupiter signifies: Brahmins, teachers, dharma, cows, treasure, logic, astrology, sons, grandsons, digestion, Vedanta, elders, elder brother, grandfather, health, charity, penance, north, yellow, eloquence, brain, mantra, knee, intellect, throne, gold, yellow topaz, Shiva worship (84-92 items)."
+  },
+  "uttara_kalamrita_5_28": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of Venus",
+   "data": "Venus signifies: white umbrella, clothes, marriage, income, woman, spouse, sexual happiness, flowers, fame, youth, conveyance, silver, south-east, pearls, Yajur Veda, beauty, trade in beauty goods, dance, music, servants, fortune, spring, eyes, fine arts, semen, theatre, Gauri/Lakshmi worship, poetry (89-94 items)."
+  },
+  "uttara_kalamrita_5_29": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of Saturn",
+   "data": "Saturn signifies: ill-health, obstruction, distress, disease, sorrow, death, maid-servant, asses, outcastes, eunuch, servant's duty, lies, longevity, old age, tendons, iron, black grains, oil, wood, lameness, west, agriculture, north-east, Yama worship, dogs, theft, hard-heartedness (94-97 items)."
+  },
+  "uttara_kalamrita_5_30": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of Rahu",
+   "data": "Rahu signifies: umbrella, chowrie, kingdom, faulty logic, harsh speech, outcaste, gambling, foreign travel, falsehood, emerald, south/south-west, great forest, serpents, dream interpretation, travel, maternal grandfather, air, wind/phlegm ailments, Vana-Durga worship, wickedness, Urdu/Persian writing (50-58 items)."
+  },
+  "uttara_kalamrita_5_31": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of Ketu",
+   "data": "Ketu signifies (part 1): worship of Chandi and Ganesha, doctor, dogs, cocks, vultures, final liberation, all prosperity, fevers, Ganga bath, great penance, wounds, mantra shastra."
+  },
+  "uttara_kalamrita_5_32": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "significations of Ketu",
+   "data": "Ketu signifies (part 2): unsteady mind, knowledge of Brahman, stomach/eye disease, thorn, observing silence, Vedanta, luxury, fortune, renunciation, paternal grandfather, hunger, horned animals (38-42 items)."
+  },
+  "uttara_kalamrita_6_1": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "nine avasthas",
+   "data": "Planet states: exalted deepta (blazing), own sign swastha/stimita, great friend mudita, friend shanta, neutral dina, enemy duhkhita, with malefic vikala, defeated in war khala, combust kopa."
+  },
+  "uttara_kalamrita_6_2": {
+   "advisable": true,
+   "auto": true,
+   "domain": "remedy",
+   "target": {
+    "condition": "purpose of dasa reading"
+   },
+   "steps": [
+    {
+     "text": "Dasas and bhuktis show the fruit of past good and bad karma; divide them and know their results so the native can do shanti for any evil and gain happiness.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "when": "before or in a bad period"
+  },
+  "uttara_kalamrita_6_3": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "vimshottari years",
+   "data": "Dasa order and years: Sun 6, Moon 10, Mars 7, Rahu 18, Jupiter 16, Saturn 19, Mercury 17, Ketu 7, Venus 20. Count from Krittika to birth star, divide by 9; remainder from Sun gives first dasa."
+  },
+  "uttara_kalamrita_6_23": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "dignities of Rahu/Ketu",
+   "data": "Rahu exalted in Taurus, Ketu in Scorpio; own signs Aquarius (Rahu) and Scorpio (Ketu); moolatrikona Gemini and Virgo; enemy Leo and Cancer; friendly Libra and Capricorn; neutral Aries, Sagittarius, Pisces."
+  },
+  "uttara_kalamrita_6_39": {
+   "advisable": true,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "annual dasa days",
+   "data": "Year-dasa days (365-day year): Sun 110, Moon 60, Mars 32, Mercury 40, Jupiter 48, Venus 56, Saturn 4, Rahu 5, Lagna 10; first-dasa balance from Moon's remaining part of her star; judge by strength, year lagna and aspects."
+  },
+  "uttara_kalamrita_7_2": {
+   "advisable": true,
+   "auto": true,
+   "domain": "remedy",
+   "target": {
+    "condition": "approaching the astrologer"
+   },
+   "steps": [
+    {
+     "text": "The querist comes with fruit and a fee and, when asked, names a number up to 108; the astrologer, after saluting his guru, predicts past, present and future from it.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "when": null
+  },
+  "uttara_kalamrita_1_2": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "birth nakshatra check: ishta ghatis x4 / 9 remainder counted from Ashwini, Magha or Mula",
+   "advisable": true
+  },
+  "uttara_kalamrita_1_3": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "sex of native from ishta palas / 225 remainder ranges",
+   "advisable": true
+  },
+  "uttara_kalamrita_1_4": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "birth lagna check: sign or navamsha of stronger of Moon and Mandi or 5th, 7th, 9th from it",
+   "advisable": true
+  },
+  "uttara_kalamrita_1_7": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "Gulika/Mandi spoil the house they occupy",
+   "advisable": false,
+   "needs": "Gulika/Mandi spoil the house they occupy"
+  },
+  "uttara_kalamrita_1_8": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "birth room direction by lagna sign (Cancer, Aries, Scorpio, Libra, Aquarius east; Leo, Capricorn south; Taurus west)",
+   "advisable": true
+  },
+  "uttara_kalamrita_1_9": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "father presence at birth: Moon not aspecting lagna and Sun in 8th or 9th by sign type",
+   "advisable": false,
+   "needs": "father presence at birth: Moon not aspecting lagna and Sun in 8th or 9th by sign type"
+  },
+  "uttara_kalamrita_1_10": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "with": [
+       "Moon",
+       "Mars"
+      ]
+     },
+     {
+      "with": [
+       "Moon",
+       "Saturn"
+      ]
+     },
+     {
+      "with": [
+       "Moon",
+       "Rahu"
+      ]
+     },
+     {
+      "with": [
+       "Moon",
+       "Ketu"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mother_wellbeing",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5,
+   "note": "Moon joined with malefics: mother suffers pain at delivery"
+  },
+  "uttara_kalamrita_1_11": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "planets between lagna and Moon show midwives inside; others show women outside",
+   "advisable": true
+  },
+  "uttara_kalamrita_1_12": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "lamp at birth: oil from Moon remaining degrees, wick from lagna unrisen part; door by strongest kendra planet",
+   "advisable": true
+  },
+  "uttara_kalamrita_2_1": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "first six signs right side, rest left; lagna soul, Moon sign body; judge from lagna and Moon",
+   "advisable": true
+  },
+  "uttara_kalamrita_2_7": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "partial",
+   "topic": "retrograde strength counts as exalted; retrograde in exaltation as debilitated",
+   "advisable": true
+  },
+  "uttara_kalamrita_2_8": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "partial",
+   "topic": "conjunction strength with exalted, debilitated, friendly malefics, inimical benefics",
+   "advisable": true
+  },
+  "uttara_kalamrita_2_12": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:saptavargaja",
+   "status": "built",
+   "topic": "saptavargaja bala tabulation",
+   "advisable": true
+  },
+  "uttara_kalamrita_2_13": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "topic": "uchcha bala = (longitude - debilitation point)/180; kendra 1, panaphara 1/2, apoklima 1/4",
+   "advisable": true
+  },
+  "uttara_kalamrita_2_14": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "topic": "oja-yugma and drekkana bala; five parts make sthana bala",
+   "advisable": true
+  },
+  "uttara_kalamrita_2_15": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "topic": "dig bala by house; nil in opposite house",
+   "advisable": true
+  },
+  "uttara_kalamrita_2_16": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "topic": "paksha and tribhaga bala",
+   "advisable": true
+  },
+  "uttara_kalamrita_2_17": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "topic": "natonnata bala from ghatis from midday/midnight",
+   "advisable": true
+  },
+  "uttara_kalamrita_2_18": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "topic": "year, month, day, hora lord bala 1/4, 1/2, 3/4, 1",
+   "advisable": true
+  },
+  "uttara_kalamrita_2_19": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "topic": "ayana and cheshta bala",
+   "advisable": true
+  },
+  "uttara_kalamrita_2_20": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "partial",
+   "topic": "planetary war: northern planet wins and takes loser strength",
+   "advisable": true
+  },
+  "uttara_kalamrita_2_22": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:drishti_value",
+   "status": "built",
+   "topic": "drig bala: aspect values net of benefic and malefic",
+   "advisable": true
+  },
+  "uttara_kalamrita_2_24": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "built",
+   "topic": "shadbala total with war adjustment; below 5 weak, 5-10 normal, above 10 full",
+   "advisable": true
+  },
+  "uttara_kalamrita_2_25": {
+   "domain": "method",
+   "maps_to": "engine/strength.py:shadbala",
+   "status": "partial",
+   "topic": "dasa by strength and direction toward exaltation or debilitation",
+   "advisable": true
+  },
+  "uttara_kalamrita_3_1": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "amsayurdaya: navamshas passed give years; add planets and lagna",
+   "advisable": true
+  },
+  "uttara_kalamrita_3_2": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "amsayu reductions for malefics in 12th to 7th, debilitation, enemy sign, combustion",
+   "advisable": true
+  },
+  "uttara_kalamrita_3_3": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "lagna years from rising-sign ghatis x9 / rising time; strong lagna uses sign number",
+   "advisable": false
+  },
+  "uttara_kalamrita_3_4": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "spiritual merit: 1/4 of saptavargaja bala of drekkana lords as punya; 4 minus as papa",
+   "advisable": true
+  },
+  "uttara_kalamrita_3_5": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "past, present and future life span from drekkana lords malefic strength x120/7",
+   "advisable": false
+  },
+  "uttara_kalamrita_3_6": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "any": [
+       {
+        "in_house": [
+         "Venus",
+         1
+        ]
+       },
+       {
+        "in_house": [
+         "Venus",
+         4
+        ]
+       },
+       {
+        "in_house": [
+         "Venus",
+         7
+        ]
+       },
+       {
+        "in_house": [
+         "Venus",
+         10
+        ]
+       },
+       {
+        "in_house": [
+         "Venus",
+         5
+        ]
+       },
+       {
+        "in_house": [
+         "Venus",
+         9
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "in_house": [
+         "Jupiter",
+         1
+        ]
+       },
+       {
+        "in_house": [
+         "Jupiter",
+         4
+        ]
+       },
+       {
+        "in_house": [
+         "Jupiter",
+         7
+        ]
+       },
+       {
+        "in_house": [
+         "Jupiter",
+         10
+        ]
+       },
+       {
+        "in_house": [
+         "Jupiter",
+         5
+        ]
+       },
+       {
+        "in_house": [
+         "Jupiter",
+         9
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "in_house": [
+         "Mercury",
+         1
+        ]
+       },
+       {
+        "in_house": [
+         "Mercury",
+         4
+        ]
+       },
+       {
+        "in_house": [
+         "Mercury",
+         7
+        ]
+       },
+       {
+        "in_house": [
+         "Mercury",
+         10
+        ]
+       },
+       {
+        "in_house": [
+         "Mercury",
+         5
+        ]
+       },
+       {
+        "in_house": [
+         "Mercury",
+         9
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "longevity",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5,
+   "note": "Venus, Jupiter, Mercury in kendras/trikonas: full life; 2,3,11 medium; 6,8,12 below"
+  },
+  "uttara_kalamrita_3_7": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "lord_kendra": 1
+     },
+     {
+      "not": {
+       "benefic_in": 1
+      }
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    },
+    {
+     "key": "child_wellbeing",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.3,
+   "note": "lagna lord unaspected by benefics in kendra/trikona and dispositor likewise: short life, no children, wife or wisdom"
+  },
+  "uttara_kalamrita_3_8": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "aspects_house": [
+         "Saturn",
+         8
+        ]
+       },
+       {
+        "aspects_house": [
+         "Mars",
+         8
+        ]
+       }
+      ]
+     },
+     {
+      "lord_aspected_by": [
+       8,
+       "Saturn"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.3,
+   "note": "8th lord aspecting lagna or Moon sign, or aspected by Saturn or Mars, no benefic aspect to lagna lord: half life"
+  },
+  "uttara_kalamrita_4_1": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "dignity": [
+       "Sun",
+       "exalted"
+      ]
+     },
+     {
+      "dignity": [
+       "Sun",
+       "own"
+      ]
+     },
+     {
+      "dignity": [
+       "Sun",
+       "friend"
+      ]
+     },
+     {
+      "dignity": [
+       "Moon",
+       "exalted"
+      ]
+     },
+     {
+      "dignity": [
+       "Moon",
+       "own"
+      ]
+     },
+     {
+      "dignity": [
+       "Moon",
+       "friend"
+      ]
+     },
+     {
+      "dignity": [
+       "Mars",
+       "exalted"
+      ]
+     },
+     {
+      "dignity": [
+       "Mars",
+       "own"
+      ]
+     },
+     {
+      "dignity": [
+       "Mars",
+       "friend"
+      ]
+     },
+     {
+      "dignity": [
+       "Mercury",
+       "exalted"
+      ]
+     },
+     {
+      "dignity": [
+       "Mercury",
+       "own"
+      ]
+     },
+     {
+      "dignity": [
+       "Mercury",
+       "friend"
+      ]
+     },
+     {
+      "dignity": [
+       "Jupiter",
+       "exalted"
+      ]
+     },
+     {
+      "dignity": [
+       "Jupiter",
+       "own"
+      ]
+     },
+     {
+      "dignity": [
+       "Jupiter",
+       "friend"
+      ]
+     },
+     {
+      "dignity": [
+       "Venus",
+       "exalted"
+      ]
+     },
+     {
+      "dignity": [
+       "Venus",
+       "own"
+      ]
+     },
+     {
+      "dignity": [
+       "Venus",
+       "friend"
+      ]
+     },
+     {
+      "dignity": [
+       "Saturn",
+       "exalted"
+      ]
+     },
+     {
+      "dignity": [
+       "Saturn",
+       "own"
+      ]
+     },
+     {
+      "dignity": [
+       "Saturn",
+       "friend"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "renowned",
+     "tone": "+"
+    },
+    {
+     "key": "status",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.3,
+   "note": "mutually related planets in exaltation, own, friend or trine sign, vargottama in kendra, with benefics"
+  },
+  "uttara_kalamrita_4_2": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "yoga cancellation by debilitation, war defeat, enemy sign, malefic aspect/conjunction/hemming, retrograde, combust, Rahu, bhava sandhi",
+   "advisable": true
+  },
+  "uttara_kalamrita_4_3": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "lords_exchange": [
+       9,
+       10
+      ]
+     },
+     {
+      "lords_together": [
+       9,
+       10
+      ]
+     },
+     {
+      "lord_in": [
+       9,
+       10
+      ]
+     },
+     {
+      "lord_in": [
+       10,
+       9
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "raja_yoga",
+     "tone": "+"
+    },
+    {
+     "key": "status",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0,
+   "note": "9th and 10th lords in own houses, together, exchanging; joined with 5, 7, 1, 4 lords: wealth and rank"
+  },
+  "uttara_kalamrita_4_4": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "grades of raja yoga: from lagna high, from 9th medium, from 10th lower",
+   "advisable": true
+  },
+  "uttara_kalamrita_4_5": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "paired lord yogas: Moon-sign and navamsha lords with lagna lord prosperity; 10th-9th vehicles; 5,3,4,7 progeny",
+   "advisable": true
+  },
+  "uttara_kalamrita_4_6": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "lord_in": [
+         1,
+         8
+        ]
+       },
+       {
+        "lord_in": [
+         1,
+         6
+        ]
+       },
+       {
+        "lord_in": [
+         1,
+         12
+        ]
+       }
+      ]
+     },
+     {
+      "not": {
+       "benefic_in": 1
+      }
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "house_destroyed",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.3,
+   "note": "house lord in 8th, combust, debilitated or enemy sign without benefic link: house results destroyed; lagna as example"
+  },
+  "uttara_kalamrita_4_8": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "strong": "Moon"
+       },
+       {
+        "any": [
+         {
+          "in_house": [
+           "Moon",
+           9
+          ]
+         },
+         {
+          "in_house": [
+           "Moon",
+           4
+          ]
+         },
+         {
+          "in_house": [
+           "Moon",
+           10
+          ]
+         },
+         {
+          "in_house": [
+           "Moon",
+           7
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Moon",
+           "Jupiter"
+          ]
+         },
+         {
+          "with": [
+           "Moon",
+           "Venus"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "strong": "Mars"
+       },
+       {
+        "strong": "Saturn"
+       },
+       {
+        "in_house": [
+         "Mars",
+         2
+        ]
+       },
+       {
+        "in_house": [
+         "Saturn",
+         10
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "encyclopedic",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5,
+   "note": "strong full Moon in 9,4,10,7 with Jupiter or Venus; or strong Mars and Saturn in 2nd and 10th with benefic aspect"
+  },
+  "uttara_kalamrita_4_9": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "any": [
+       {
+        "in_house": [
+         "Rahu",
+         7
+        ]
+       },
+       {
+        "in_house": [
+         "Rahu",
+         4
+        ]
+       },
+       {
+        "in_house": [
+         "Rahu",
+         8
+        ]
+       },
+       {
+        "in_house": [
+         "Rahu",
+         11
+        ]
+       },
+       {
+        "in_house": [
+         "Rahu",
+         10
+        ]
+       }
+      ]
+     },
+     {
+      "in_house": [
+       "Ketu",
+       3
+      ]
+     },
+     {
+      "in_house": [
+       "Venus",
+       6
+      ]
+     },
+     {
+      "in_house": [
+       "Jupiter",
+       8
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5,
+   "note": "Jupiter owning or in 8th gives everything; Venus good in 6th; Rahu in 7,4,8,11,10; Ketu best in 3rd"
+  },
+  "uttara_kalamrita_4_10": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "lord_dusthana": 1
+     },
+     {
+      "lord_dignity": [
+       1,
+       "debilitated"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "house_fruitless",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.3,
+   "note": "house lord in 6/8/12, debilitated, enemy, combust, unaspected by benefics: house fruitless; lagna as example"
+  },
+  "uttara_kalamrita_4_11": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "lord_kendra": 1
+     },
+     {
+      "lord_trikona": 1
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "house_flourishing",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.3,
+   "note": "house lord in trine, kendra, 3rd or 11th, friend/exaltation/own sign: prosperity; lagna as example"
+  },
+  "uttara_kalamrita_4_12": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "malefic_in": 1
+     },
+     {
+      "malefic_in": 4
+     },
+     {
+      "malefic_in": 5
+     },
+     {
+      "malefic_in": 8
+     },
+     {
+      "malefic_in": 12
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "house_destroyed",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.2,
+   "note": "house, lord and karaka hemmed by strong malefics; lagna as example"
+  },
+  "uttara_kalamrita_4_13": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "dignity raises results; benefic in own/exaltation/friend/moolatrikona/vargottama increases prosperity",
+   "advisable": true
+  },
+  "uttara_kalamrita_4_15": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "lord_dusthana": 6
+       },
+       {
+        "lord_dusthana": 8
+       },
+       {
+        "lord_dusthana": 12
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "lord_weak": 6
+       },
+       {
+        "lord_weak": 8
+       },
+       {
+        "lord_weak": 12
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "dusthana_benefic",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.3,
+   "note": "weak 6, 12, 8 lords make planets occupying those houses beneficial"
+  },
+  "uttara_kalamrita_4_16": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "aspect validity: first or last 6 degrees, combust or defeated do not aspect; benefics east, malefics west",
+   "advisable": true
+  },
+  "uttara_kalamrita_4_17": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "Saturn strong when direct; Venus and Saturn keep strength when combust; Mars strong in enemy sign",
+   "advisable": false
+  },
+  "uttara_kalamrita_4_18": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "benefics good in kendras, 3, 2, 11, 5, 9, 6; malefics in upachayas; Sun and Saturn good in 9th",
+   "advisable": true
+  },
+  "uttara_kalamrita_4_20": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "degrees of benefic: waning Moon, Mercury, Venus, full Moon, Jupiter by 1/4, 1/2, 3/4, 1",
+   "advisable": true
+  },
+  "uttara_kalamrita_4_21": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "Jupiter and Venus fully good in benefic sign with its lord; afflicted malefics graded",
+   "advisable": true
+  },
+  "uttara_kalamrita_4_22": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "karaka hostility: phala karaka, bhava karaka and lords naturally hostile: house results fail",
+   "advisable": false
+  },
+  "uttara_kalamrita_4_26": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "lord_in": [
+       8,
+       12
+      ]
+     },
+     {
+      "lord_in": [
+       8,
+       6
+      ]
+     },
+     {
+      "lord_in": [
+       6,
+       8
+      ]
+     },
+     {
+      "lord_in": [
+       6,
+       12
+      ]
+     },
+     {
+      "lord_in": [
+       12,
+       8
+      ]
+     },
+     {
+      "lord_in": [
+       12,
+       6
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "raja_yoga",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0,
+   "note": "viparita raja yoga: 6/8/12 lords in 6/8/12"
+  },
+  "uttara_kalamrita_4_27": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "dignity": [
+         "Sun",
+         "debilitated"
+        ]
+       },
+       {
+        "dignity": [
+         "Mars",
+         "debilitated"
+        ]
+       },
+       {
+        "dignity": [
+         "Saturn",
+         "debilitated"
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "benefic_in": 1
+       },
+       {
+        "benefic_in": 4
+       },
+       {
+        "benefic_in": 7
+       },
+       {
+        "benefic_in": 10
+       }
+      ]
+     },
+     {
+      "lords_together": [
+       9,
+       10
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "kingly",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "longevity",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5,
+   "note": "malefics debilitated, strong benefics in kendras/trikonas, 4/9/10 lords together in 9 or 10"
+  },
+  "uttara_kalamrita_4_30": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "Sun and Moon not marakas but harm much when owning 8th",
+   "advisable": false
+  },
+  "uttara_kalamrita_4_31": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "Adhi yoga: benefics in 6th, 7th, 8th from Moon without malefics",
+   "advisable": true,
+   "needs": "Adhi yoga: benefics in 6th, 7th, 8th from Moon without malefics"
+  },
+  "uttara_kalamrita_4_32": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "kala (rays) wealth yoga: rays Sun-Saturn 30,16,6,8,10,12,1; sum of 9th lords rays / 12",
+   "advisable": true
+  },
+  "uttara_kalamrita_4_33": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "lords_together": [
+       2,
+       5
+      ]
+     },
+     {
+      "lords_together": [
+       2,
+       9
+      ]
+     },
+     {
+      "lords_together": [
+       2,
+       11
+      ]
+     },
+     {
+      "lords_together": [
+       5,
+       9
+      ]
+     },
+     {
+      "lords_together": [
+       5,
+       11
+      ]
+     },
+     {
+      "lords_together": [
+       9,
+       11
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "dhana_yoga",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0,
+   "note": "two or more strong related lords of 2, 5, 11, 9: lakhs of wealth in their dasas"
+  },
+  "uttara_kalamrita_4_34": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "lords_together": [
+       2,
+       6
+      ]
+     },
+     {
+      "lords_together": [
+       2,
+       8
+      ]
+     },
+     {
+      "lords_together": [
+       2,
+       12
+      ]
+     },
+     {
+      "lords_together": [
+       11,
+       6
+      ]
+     },
+     {
+      "lords_together": [
+       11,
+       8
+      ]
+     },
+     {
+      "lords_together": [
+       11,
+       12
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "wealth_loss",
+     "tone": "-"
+    },
+    {
+     "key": "debt",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5,
+   "note": "6/8/12 lord joins the dhana link: wealth lost, debts"
+  },
+  "uttara_kalamrita_4_35": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "not": {
+       "any": [
+        {
+         "malefic_in": 3
+        },
+        {
+         "malefic_in": 6
+        },
+        {
+         "malefic_in": 9
+        },
+        {
+         "malefic_in": 12
+        }
+       ]
+      }
+     },
+     {
+      "not": {
+       "any": [
+        {
+         "benefic_in": 3
+        },
+        {
+         "benefic_in": 6
+        },
+        {
+         "benefic_in": 9
+        },
+        {
+         "benefic_in": 12
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "kingly",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.3,
+   "note": "all planets in kendras and panapharas, apoklimas empty: leader"
+  },
+  "uttara_kalamrita_4_36": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "birth about 2 ghatis after midnight or midday; exalted planet in 2nd aspected by exalted planet",
+   "advisable": true,
+   "needs": "birth about 2 ghatis after midnight or midday; exalted planet in 2nd aspected by exalted planet"
+  },
+  "uttara_kalamrita_4_37": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "sign and drekkana strength for yogas: fixed over movable, dual over fixed for aspects",
+   "advisable": true
+  },
+  "uttara_kalamrita_4_38": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "two-planet yoga works within 12 degrees, full at exact conjunction",
+   "advisable": true
+  },
+  "uttara_kalamrita_4_39": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "strong Moon applying aspect marks the yoga planet; not if Moon in 6/8/12",
+   "advisable": false
+  },
+  "uttara_kalamrita_4_41": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "lagna pada in benefic sign with benefic: comfort; benefics in kendra/trikona from it: king and learned",
+   "advisable": true,
+   "needs": "lagna pada in benefic sign with benefic: comfort; benefics in kendra/trikona from it: king and learned"
+  },
+  "uttara_kalamrita_4_42": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "children from 5th, 2nd, 9th padas (from lagna, Jupiter, lagna lord) and upapada",
+   "advisable": true,
+   "needs": "children from 5th, 2nd, 9th padas (from lagna, Jupiter, lagna lord) and upapada"
+  },
+  "uttara_kalamrita_4_43": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "Mercury, Saturn, Mars in children padas or Saturn with Jupiter: loss of children; adopted sons",
+   "advisable": false,
+   "needs": "Mercury, Saturn, Mars in children padas or Saturn with Jupiter: loss of children; adopted sons"
+  },
+  "uttara_kalamrita_4_44": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "first wife from 7th, second from 8th from it; malefics show loss of wives",
+   "advisable": false,
+   "needs": "first wife from 7th, second from 8th from it; malefics show loss of wives"
+  },
+  "uttara_kalamrita_4_45": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "benefics in upapada of 7th: beautiful long-lived noble wife; debilitated malefic: loss of two wives",
+   "advisable": true,
+   "needs": "benefics in upapada of 7th: beautiful long-lived noble wife; debilitated malefic: loss of two wives"
+  },
+  "uttara_kalamrita_4_46": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "darapada and its upapada: first wife; second from the 8th",
+   "advisable": false,
+   "needs": "darapada and its upapada: first wife; second from the 8th"
+  },
+  "uttara_kalamrita_4_47": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "siblings count: navamshas passed in 11th give elder, yet to rise in 3rd give younger",
+   "advisable": true
+  },
+  "uttara_kalamrita_4_48": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "adhika graha: planet with most degrees in its sign is senior; Sun adviser to king; full Moon or Venus very rich",
+   "advisable": true
+  },
+  "uttara_kalamrita_4_49": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "adhika graha Mars: bears arms, army commander or metal worker, wicked",
+   "advisable": false
+  },
+  "uttara_kalamrita_4_50": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "adhika graha Mercury sculptor/cloth, Jupiter Vedic priest, Venus sensual, Saturn many vocations",
+   "advisable": true
+  },
+  "uttara_kalamrita_4_51": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "adhika graha houses: Sun/Venus in or aspecting 2nd palace service; malefic 3rd valour; Moon 4th sailor",
+   "advisable": true
+  },
+  "uttara_kalamrita_4_52": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "Moon and Venus on 4th from senior planet pada: palatial house",
+   "advisable": true
+  },
+  "uttara_kalamrita_4_53": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "exalted planet in 4th from senior planet pada also brings leprosy",
+   "advisable": false
+  },
+  "uttara_kalamrita_4_54": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "judge from senior planet sign, navamsha, dwadasamsa; profession from next highest degrees",
+   "advisable": true
+  },
+  "uttara_kalamrita_6_4": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "balance of dasa from ghatis of birth star still to run",
+   "advisable": true
+  },
+  "uttara_kalamrita_6_5": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "bhukti months and antara ghatis arithmetic",
+   "advisable": true
+  },
+  "uttara_kalamrita_6_15": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "in_house": [
+         "Rahu",
+         5
+        ]
+       },
+       {
+        "in_house": [
+         "Rahu",
+         9
+        ]
+       },
+       {
+        "in_house": [
+         "Ketu",
+         5
+        ]
+       },
+       {
+        "in_house": [
+         "Ketu",
+         9
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "lord_with": [
+         2,
+         "Rahu"
+        ]
+       },
+       {
+        "lord_with": [
+         7,
+         "Rahu"
+        ]
+       },
+       {
+        "lord_with": [
+         2,
+         "Ketu"
+        ]
+       },
+       {
+        "lord_with": [
+         7,
+         "Ketu"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5,
+   "note": "Rahu/Ketu in 5th or 9th linked with 2nd or 7th lord cause death in their dasa"
+  },
+  "uttara_kalamrita_6_16": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Rahu",
+       2
+      ]
+     },
+     {
+      "in_house": [
+       "Rahu",
+       7
+      ]
+     },
+     {
+      "in_house": [
+       "Ketu",
+       2
+      ]
+     },
+     {
+      "in_house": [
+       "Ketu",
+       7
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "longevity",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.3,
+   "note": "nodes in 2nd/7th linked with 5th/9th lord: wealth and long life; with malefic joining 2nd/7th lord that dasa kills"
+  },
+  "uttara_kalamrita_6_17": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_sign": [
+       "Rahu",
+       "Gemini"
+      ]
+     },
+     {
+      "in_sign": [
+       "Rahu",
+       "Virgo"
+      ]
+     },
+     {
+      "in_sign": [
+       "Rahu",
+       "Sagittarius"
+      ]
+     },
+     {
+      "in_sign": [
+       "Rahu",
+       "Pisces"
+      ]
+     },
+     {
+      "in_sign": [
+       "Ketu",
+       "Gemini"
+      ]
+     },
+     {
+      "in_sign": [
+       "Ketu",
+       "Virgo"
+      ]
+     },
+     {
+      "in_sign": [
+       "Ketu",
+       "Sagittarius"
+      ]
+     },
+     {
+      "in_sign": [
+       "Ketu",
+       "Pisces"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "powerful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5,
+   "note": "nodes in dual signs joined with kendra/trikona lords: wealth and power in their dasa"
+  },
+  "uttara_kalamrita_6_19": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_sign": [
+       "Rahu",
+       "Aries"
+      ]
+     },
+     {
+      "in_sign": [
+       "Rahu",
+       "Taurus"
+      ]
+     },
+     {
+      "in_sign": [
+       "Rahu",
+       "Cancer"
+      ]
+     },
+     {
+      "in_sign": [
+       "Rahu",
+       "Leo"
+      ]
+     },
+     {
+      "in_sign": [
+       "Rahu",
+       "Scorpio"
+      ]
+     },
+     {
+      "in_sign": [
+       "Rahu",
+       "Libra"
+      ]
+     },
+     {
+      "in_sign": [
+       "Rahu",
+       "Capricorn"
+      ]
+     },
+     {
+      "in_sign": [
+       "Rahu",
+       "Aquarius"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.3,
+   "note": "nodes in fixed or movable signs with kendra/trikona lords give fortune in dasa if in good house"
+  },
+  "uttara_kalamrita_6_20": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Rahu",
+       6
+      ]
+     },
+     {
+      "in_house": [
+       "Rahu",
+       8
+      ]
+     },
+     {
+      "in_house": [
+       "Rahu",
+       12
+      ]
+     },
+     {
+      "in_house": [
+       "Ketu",
+       6
+      ]
+     },
+     {
+      "in_house": [
+       "Ketu",
+       8
+      ]
+     },
+     {
+      "in_house": [
+       "Ketu",
+       12
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5,
+   "note": "nodes in 6/8/12 linked with those lords harm in their dasa"
+  },
+  "uttara_kalamrita_6_21": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "in_house": [
+         "Rahu",
+         1
+        ]
+       },
+       {
+        "in_house": [
+         "Rahu",
+         3
+        ]
+       },
+       {
+        "in_house": [
+         "Rahu",
+         4
+        ]
+       },
+       {
+        "in_house": [
+         "Rahu",
+         7
+        ]
+       },
+       {
+        "in_house": [
+         "Rahu",
+         10
+        ]
+       },
+       {
+        "in_house": [
+         "Ketu",
+         1
+        ]
+       },
+       {
+        "in_house": [
+         "Ketu",
+         3
+        ]
+       },
+       {
+        "in_house": [
+         "Ketu",
+         4
+        ]
+       },
+       {
+        "in_house": [
+         "Ketu",
+         7
+        ]
+       },
+       {
+        "in_house": [
+         "Ketu",
+         10
+        ]
+       }
+      ]
+     },
+     {
+      "strong": "Jupiter"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "prosperous",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "child_wellbeing",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.3,
+   "note": "nodes with strong yogakaraka in 1,3,4,7,10; yogakaraka approximated by strong Jupiter"
+  },
+  "uttara_kalamrita_6_22": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "with": [
+         "Rahu",
+         "Saturn"
+        ]
+       },
+       {
+        "lord_with": [
+         7,
+         "Rahu"
+        ]
+       }
+      ]
+     },
+     {
+      "lord_with": [
+       2,
+       "Rahu"
+      ]
+     },
+     {
+      "lord_with": [
+       2,
+       "Ketu"
+      ]
+     },
+     {
+      "lord_with": [
+       7,
+       "Ketu"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "wealth_loss",
+     "tone": "-"
+    },
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5,
+   "note": "nodes joined with 7th and 2nd lords: total loss of wealth and death"
+  },
+  "uttara_kalamrita_6_24": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "strong nodes override: take strength of sign lord and give house results in their dasa",
+   "advisable": false
+  },
+  "uttara_kalamrita_6_25": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "dasa-bhukti lord relation: treat dasa lord house as lagna; bhukti not 6/8 is happy",
+   "advisable": true
+  },
+  "uttara_kalamrita_6_26": {
+   "domain": "period",
+   "cond": {
+    "any": [
+     {
+      "dasha_lord_of": 1
+     },
+     {
+      "dasha_lord_of": 4
+     },
+     {
+      "dasha_lord_of": 5
+     },
+     {
+      "dasha_lord_of": 7
+     },
+     {
+      "dasha_lord_of": 9
+     },
+     {
+      "dasha_lord_of": 10
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "dasha_good",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5,
+   "note": "dasas of kendra and trikona lords good; 2,3,11 medium; 6,8,12 adverse (#b)"
+  },
+  "uttara_kalamrita_6_26#b": {
+   "domain": "period",
+   "cond": {
+    "any": [
+     {
+      "dasha_lord_of": 6
+     },
+     {
+      "dasha_lord_of": 8
+     },
+     {
+      "dasha_lord_of": 12
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "dasha_bad",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "uttara_kalamrita_6_27": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "bhukti lord from dasa lord: 12,6,8 hostile; 11,2,3,4,5,9,10 very good; 7th or conjoined favourable",
+   "advisable": true
+  },
+  "uttara_kalamrita_6_28": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "bad dasa lord with good unconnected bhukti lord adverse; benefic bhukti joined mixed",
+   "advisable": true
+  },
+  "uttara_kalamrita_6_29": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "yogakaraka bhukti lord not joined to dasa lord troublesome; dasa lord giving yoga and death gives yoga first",
+   "advisable": false
+  },
+  "uttara_kalamrita_6_30": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "yogakaraka whole period good postpones death",
+   "advisable": false
+  },
+  "uttara_kalamrita_6_31": {
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Jupiter"
+     },
+     {
+      "bhukti": "Venus"
+     },
+     {
+      "strong": "Jupiter"
+     },
+     {
+      "strong": "Venus"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "ruler_favour",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "child_wellbeing",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5,
+   "note": "Jupiter-Venus mutual periods when strong"
+  },
+  "uttara_kalamrita_6_32": {
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Jupiter"
+     },
+     {
+      "bhukti": "Venus"
+     },
+     {
+      "weak": "Jupiter"
+     },
+     {
+      "weak": "Venus"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "spouse_separation",
+     "tone": "-"
+    },
+    {
+     "key": "child_wellbeing",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5,
+   "note": "Jupiter and Venus afflicted: separation from wife and sons"
+  },
+  "uttara_kalamrita_6_33": {
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Venus"
+     },
+     {
+      "bhukti": "Saturn"
+     },
+     {
+      "strong": "Venus"
+     },
+     {
+      "strong": "Saturn"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "wealth_loss",
+     "tone": "-"
+    },
+    {
+     "key": "status_fall",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5,
+   "note": "Venus and Saturn both strong in mutual periods make even a born king a beggar"
+  },
+  "uttara_kalamrita_6_34": {
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Venus"
+     },
+     {
+      "bhukti": "Saturn"
+     },
+     {
+      "weak": "Venus"
+     },
+     {
+      "weak": "Saturn"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.3,
+   "note": "both weak and in 6/8/12 from each other: wealth and happiness"
+  },
+  "uttara_kalamrita_6_35": {
+   "domain": "period",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "dasha": "Saturn"
+       },
+       {
+        "bhukti": "Sun"
+       },
+       {
+        "strong": "Sun"
+       },
+       {
+        "strong": "Saturn"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "dasha": "Sun"
+       },
+       {
+        "bhukti": "Saturn"
+       },
+       {
+        "strong": "Sun"
+       },
+       {
+        "strong": "Saturn"
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "ruler_favour",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5,
+   "note": "Sun and Saturn strong: royal favour and wealth in mutual periods"
+  },
+  "uttara_kalamrita_6_36": {
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Mars"
+     },
+     {
+      "bhukti": "Jupiter"
+     },
+     {
+      "strong": "Mars"
+     },
+     {
+      "strong": "Jupiter"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "raja_yoga",
+     "tone": "+"
+    },
+    {
+     "key": "joyful",
+     "tone": "+"
+    },
+    {
+     "key": "child_wellbeing",
+     "tone": "+"
+    },
+    {
+     "key": "marriage_timing",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5,
+   "note": "Mars-Jupiter mutual periods when strong"
+  },
+  "uttara_kalamrita_6_37": {
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Jupiter"
+     },
+     {
+      "bhukti": "Mercury"
+     },
+     {
+      "strong": "Jupiter"
+     },
+     {
+      "strong": "Mercury"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "skilled",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "child_wellbeing",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5,
+   "note": "strong Jupiter-Mercury; Venus-Mercury, Jupiter-Moon, Moon-Venus, Jupiter-Sun, Sun-Mars similar"
+  },
+  "uttara_kalamrita_6_38": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "solar return chart: cast chart for Sun returning to natal longitude each year",
+   "advisable": true
+  },
+  "uttara_kalamrita_6_40": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "combine year-dasa results with transits from natal Moon sign",
+   "advisable": true
+  },
+  "uttara_kalamrita_6_41": {
+   "domain": "annual",
+   "cond": {
+    "any": [
+     {
+      "strong": "Sun"
+     },
+     {
+      "strong": "Moon"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "ruler_favour",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.3,
+   "note": "annual dasa: strong Sun wealth, ornaments; weak more enemies; strong Moon royal favour, steady income"
+  },
+  "uttara_kalamrita_6_42": {
+   "domain": "annual",
+   "cond": {
+    "weak": "Sun"
+   },
+   "traits": [
+    {
+     "key": "sinful",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.3,
+   "note": "weak Sun in annual dasa makes the native more sinful"
+  },
+  "uttara_kalamrita_6_43": {
+   "domain": "annual",
+   "cond": {
+    "any": [
+     {
+      "strong": "Mars"
+     },
+     {
+      "strong": "Mercury"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "ruler_favour",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.3,
+   "note": "strong Mars royal favour, success; strong Mercury energy, gain; weak ruler displeasure"
+  },
+  "uttara_kalamrita_6_44": {
+   "domain": "annual",
+   "cond": {
+    "any": [
+     {
+      "strong": "Jupiter"
+     },
+     {
+      "strong": "Venus"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "generous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.3,
+   "note": "strong Jupiter vehicles, houses; strong Venus wealth, fame"
+  },
+  "uttara_kalamrita_6_45": {
+   "domain": "annual",
+   "cond": {
+    "any": [
+     {
+      "strong": "Saturn"
+     },
+     {
+      "strong": "Rahu"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "leader",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.3,
+   "note": "strong Saturn mansion, happiness; weak wealth lost; strong Rahu good income, promotion"
+  },
+  "uttara_kalamrita_6_46": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "annual lagna dasa good, medium or bad by drekkana occupied and lord relations",
+   "advisable": true
+  },
+  "uttara_kalamrita_7_1": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "reference",
+   "topic": "prashna replaces birth chart: judge from lagna rising at the time of question",
+   "advisable": true
+  },
+  "uttara_kalamrita_7_3": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "reference",
+   "topic": "number to lagna: divide by 9, quotient signs from Aries, remainder navamshas",
+   "advisable": true
+  },
+  "uttara_kalamrita_7_4": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "lost horoscope: flowers and coins x number /12 remainder from Aries is natal Jupiter sign",
+   "advisable": true
+  },
+  "uttara_kalamrita_7_5": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "lost horoscope: from solar month, weekday, ghatis derive Moon, tithi and birth chart",
+   "advisable": true
+  },
+  "uttara_kalamrita_7_6": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "reference",
+   "topic": "nature of query by number x2/3: 1 living being, 2 mineral, 0 plant; lagna Aries bipeds, Taurus quadrupeds, Gemini pregnancy, Cancer dispute, Leo government",
+   "advisable": true
+  },
+  "uttara_kalamrita_7_7": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "reference",
+   "topic": "query by lagna: Virgo other woman, Libra trade, Scorpio fear, Sagittarius lost wealth, Capricorn wrong deed, Aquarius rites, Pisces",
+   "advisable": true
+  },
+  "uttara_kalamrita_7_8": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "reference",
+   "topic": "query by planet in own sign: Sun ruler, Moon tanks, Mars fire, Mercury trade, Jupiter friends",
+   "advisable": true
+  },
+  "uttara_kalamrita_7_9": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "reference",
+   "topic": "prashna strength scaling: exalted doubles, debilitated nil, friend half, neutral very little",
+   "advisable": true
+  },
+  "uttara_kalamrita_7_10": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "reference",
+   "topic": "prashna timing: ruling planet exalted at once; own sign days; friend months; else years",
+   "advisable": true
+  },
+  "uttara_kalamrita_7_11": {
+   "domain": "prashna",
+   "cond": {
+    "any": [
+     {
+      "with": [
+       "Moon",
+       "Saturn"
+      ]
+     },
+     {
+      "with": [
+       "Moon",
+       "Mars"
+      ]
+     },
+     {
+      "with": [
+       "Moon",
+       "Rahu"
+      ]
+     },
+     {
+      "with": [
+       "Moon",
+       "Ketu"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "failure",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5,
+   "note": "malefic association on deciding planet: failure certain; deciding planet not specified"
+  },
+  "uttara_kalamrita_7_12": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "reference",
+   "topic": "directions of signs: Aries/Taurus east, Cancer/Leo south, Libra/Scorpio west, Capricorn/Aquarius north",
+   "advisable": true
+  },
+  "uttara_kalamrita_7_13": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "reference",
+   "topic": "arudha lagna in prashna: sign of direction where querist stands with fruit and flowers",
+   "advisable": true
+  },
+  "uttara_kalamrita_7_14": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "sukshma Moon: ghatis since sunrise x9/20; ephemeris Moon is sthula",
+   "advisable": true
+  },
+  "uttara_kalamrita_7_15": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "reference",
+   "topic": "object of query by sthula Moon aspected by sukshma Moon, Mercury, Jupiter: animal; Mars, Rahu, Saturn mineral; Venus, Sun plant",
+   "advisable": true
+  },
+  "uttara_kalamrita_7_17": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "reference",
+   "topic": "hidden object hand: movable garbha, fixed dwara, dual bahya; garbha and dwara right hand, bahya left",
+   "advisable": true
+  },
+  "uttara_kalamrita_7_18": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "reference",
+   "topic": "nature of hidden object from sign measure, navamsha shape, occupying planet",
+   "advisable": true
+  },
+  "uttara_kalamrita_7_19": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "time of fulfilment by number /5: ghatis, tithis, weekdays, months, years",
+   "advisable": true
+  },
+  "uttara_kalamrita_7_20": {
+   "domain": "prashna",
+   "cond": {
+    "all": [
+     {
+      "lord_kendra": 1
+     },
+     {
+      "any": [
+       {
+        "lords_together": [
+         1,
+         7
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "success",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5,
+   "note": "benefic lagna lord and matter lord in good houses with applying aspect within 12 degrees: success; matter lord not specified"
+  },
+  "uttara_kalamrita_6_6#a": {
+   "advisable": false,
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Sun"
+     },
+     {
+      "strong": "Sun"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    },
+    {
+     "key": "intelligent",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0
+  },
+  "uttara_kalamrita_6_6#b": {
+   "advisable": false,
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Sun"
+     },
+     {
+      "weak": "Sun"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "friction_with_authority",
+     "tone": "-"
+    },
+    {
+     "key": "father_wellbeing",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0
+  },
+  "uttara_kalamrita_6_7#a": {
+   "advisable": false,
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Moon"
+     },
+     {
+      "strong": "Moon"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mother_wellbeing",
+     "tone": "+"
+    },
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0
+  },
+  "uttara_kalamrita_6_7#b": {
+   "advisable": false,
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Moon"
+     },
+     {
+      "weak": "Moon"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "mother_wellbeing",
+     "tone": "-"
+    },
+    {
+     "key": "short_tempered",
+     "tone": "-"
+    },
+    {
+     "key": "well_liked",
+     "tone": "-"
+    },
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0
+  },
+  "uttara_kalamrita_6_8#a": {
+   "advisable": false,
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Mars"
+     },
+     {
+      "strong": "Mars"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "wishes_fulfilled",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    },
+    {
+     "key": "close_to_siblings",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0
+  },
+  "uttara_kalamrita_6_8#b": {
+   "advisable": false,
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Mars"
+     },
+     {
+      "weak": "Mars"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "friction_with_authority",
+     "tone": "-"
+    },
+    {
+     "key": "quarrelsome",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0
+  },
+  "uttara_kalamrita_6_9#a": {
+   "advisable": false,
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Mercury"
+     },
+     {
+      "strong": "Mercury"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "wishes_fulfilled",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0
+  },
+  "uttara_kalamrita_6_9#b": {
+   "advisable": false,
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Mercury"
+     },
+     {
+      "weak": "Mercury"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "lives_abroad",
+     "tone": "~"
+    },
+    {
+     "key": "short_tempered",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    },
+    {
+     "key": "quarrelsome",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0
+  },
+  "uttara_kalamrita_6_10#a": {
+   "advisable": false,
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Jupiter"
+     },
+     {
+      "strong": "Jupiter"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0
+  },
+  "uttara_kalamrita_6_10#b": {
+   "advisable": false,
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Jupiter"
+     },
+     {
+      "weak": "Jupiter"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "friction_with_authority",
+     "tone": "-"
+    },
+    {
+     "key": "worrier",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "parent_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0
+  },
+  "uttara_kalamrita_6_11#a": {
+   "advisable": false,
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Venus"
+     },
+     {
+      "strong": "Venus"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "musical",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_pleasures",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0
+  },
+  "uttara_kalamrita_6_11#b": {
+   "advisable": false,
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Venus"
+     },
+     {
+      "weak": "Venus"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "poor_conduct",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0
+  },
+  "uttara_kalamrita_6_12#a": {
+   "advisable": false,
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Saturn"
+     },
+     {
+      "strong": "Saturn"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "intelligent",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "enthusiastic",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0
+  },
+  "uttara_kalamrita_6_12#b": {
+   "advisable": false,
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Saturn"
+     },
+     {
+      "weak": "Saturn"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "friction_with_authority",
+     "tone": "-"
+    },
+    {
+     "key": "poor_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0
+  },
+  "uttara_kalamrita_6_13#a": {
+   "advisable": false,
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Rahu"
+     },
+     {
+      "strong": "Rahu"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "pilgrimage",
+     "tone": "+"
+    },
+    {
+     "key": "spiritual_study",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0
+  },
+  "uttara_kalamrita_6_13#b": {
+   "advisable": false,
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Rahu"
+     },
+     {
+      "weak": "Rahu"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0
+  },
+  "uttara_kalamrita_6_14#a": {
+   "advisable": false,
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Ketu"
+     },
+     {
+      "strong": "Ketu"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "artistic",
+     "tone": "+"
+    },
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0
+  },
+  "uttara_kalamrita_6_14#b": {
+   "advisable": false,
+   "domain": "period",
+   "cond": {
+    "all": [
+     {
+      "dasha": "Ketu"
+     },
+     {
+      "weak": "Ketu"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "low_status",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "quarrelsome",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0
+  },
+  "uttara_kalamrita_7_16#a": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "in_navamsa": [
+         "Moon",
+         "Libra"
+        ]
+       },
+       {
+        "in_navamsa": [
+         "Moon",
+         "Virgo"
+        ]
+       },
+       {
+        "in_navamsa": [
+         "Moon",
+         "Gemini"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "biped",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "uttara_kalamrita_7_16#b": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "in_navamsa": [
+         "Moon",
+         "Cancer"
+        ]
+       },
+       {
+        "in_navamsa": [
+         "Moon",
+         "Scorpio"
+        ]
+       },
+       {
+        "in_navamsa": [
+         "Moon",
+         "Pisces"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "many legs",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "uttara_kalamrita_7_16#c": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "in_navamsa": [
+         "Moon",
+         "Sagittarius"
+        ]
+       },
+       {
+        "in_navamsa": [
+         "Moon",
+         "Aquarius"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "legless",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "uttara_kalamrita_7_16#d": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "in_navamsa": [
+         "Moon",
+         "Aries"
+        ]
+       },
+       {
+        "in_navamsa": [
+         "Moon",
+         "Leo"
+        ]
+       },
+       {
+        "in_navamsa": [
+         "Moon",
+         "Capricorn"
+        ]
+       },
+       {
+        "in_navamsa": [
+         "Moon",
+         "Taurus"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "verdict": "key",
+   "value": "quadruped",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "uttara_kalamrita_7_16#e": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py:atom",
+   "status": "not_built",
+   "needs": "drekkana of a planet (1st child, 2nd young, 3rd old)",
+   "traits": [],
+   "weight": 1.0,
+   "qtype": "any",
+   "verdict": "key",
+   "advisable": true
+  }
+ },
+ "new_vocab": {
+  "enemy_trouble": {
+   "theme": "other",
+   "tone": "-",
+   "client": false,
+   "en": "enemy trouble",
+   "hi": "enemy trouble"
+  }
+ }
+}

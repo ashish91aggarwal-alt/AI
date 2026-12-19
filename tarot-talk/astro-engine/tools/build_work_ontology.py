@@ -30,7 +30,7 @@ from __future__ import annotations
 import json
 import os
 
-VERSION = "2026-12-19.p5.2"
+VERSION = "2026-12-19.p6.2"
 OUT = os.path.join(os.path.dirname(__file__), "..", "rules", "work_ontology.json")
 
 AXES = {
@@ -563,6 +563,31 @@ OCC = {
     "waste_worker": ("Waste collector or recycler", "कचरा संग्रह / रीसाइक्लिंग कर्मी", "9611", "E", ["physical_exertion", "cleaning_sanitation", "directed_service"], ["subj_waste_recycling"], ["env_outdoor", "env_hazardous"], "SK", False, False, False, []),
     "power_plant_operator": ("Power plant or grid operator", "बिजली संयंत्र / ग्रिड ऑपरेटर", "3131", "D", ["process_monitoring", "safety_monitoring", "consequence_of_error"], ["subj_electricity", "subj_fire_fuel_energy"], ["env_factory_workshop", "env_hazardous"], "S", False, False, False, []),
     "cleaner": ("Cleaner (offices, buildings)", "सफ़ाई कर्मी", "9112", "O", ["cleaning_sanitation", "physical_exertion", "directed_service"], [], ["env_office", "env_public_space"], "S", False, False, False, []),
+    # ---- part 6 (ask 10): modern occupations whose duties differ from the broad ones already listed ----------------
+    "product_manager": ("Product manager (digital products)", "प्रोडक्ट मैनेजर", "1221", "K", ["strategic_planning", "cross_unit_coordination", "market_research", "judgement_decisions"], ["subj_software_digital"], ["env_office", "env_online"], "S", False, False, False, []),
+    "data_scientist": ("Data scientist", "डेटा साइंटिस्ट", "2120", "K", ["data_analysis", "quantitative_reasoning", "software_development", "research_investigation"], ["subj_information_data"], ["env_office", "env_online"], "S", False, False, False, []),
+    "content_creator": ("Online content creator", "ऑनलाइन कंटेंट क्रिएटर", "2656", "J", ["media_production", "public_presentation", "fluency_of_ideas", "marketing_promotion"], ["subj_entertainment_events", "subj_information_data"], ["env_online", "env_stage_studio"], "F", False, False, False, []),
+    "business_analyst": ("Business analyst", "बिज़नेस एनालिस्ट", "2421", "N", ["getting_information", "systems_thinking", "advising_consulting", "explaining_information"], ["subj_information_data"], ["env_office"], "SF", False, False, False, []),
+    "compliance_officer": ("Compliance officer", "कंप्लायंस ऑफ़िसर", "2422", "L", ["financial_compliance", "process_compliance", "record_keeping", "inspection_quality"], ["subj_law_documents", "subj_money_credit"], ["env_office"], "S", False, False, False, []),
+    "risk_manager": ("Risk manager or analyst", "रिस्क मैनेजर", "2413", "L", ["estimation_forecasting", "judgement_decisions", "data_analysis", "problem_sensitivity"], ["subj_money_credit", "subj_financial_instruments"], ["env_office"], "S", False, False, False, []),
+    "actuary": ("Actuary", "एक्चुअरी", "2120", "L", ["quantitative_reasoning", "estimation_forecasting", "underwriting"], ["subj_money_credit", "subj_financial_instruments"], ["env_office"], "S", False, False, False, []),
+    "supply_chain_analyst": ("Supply-chain planner or analyst", "सप्लाई चेन एनालिस्ट", "2421", "H", ["logistics_inventory", "estimation_forecasting", "data_analysis", "cross_unit_coordination"], ["subj_travel_movement"], ["env_office"], "S", False, False, False, []),
+    "customer_success_manager": ("Customer success or account manager", "कस्टमर सक्सेस मैनेजर", "2434", "K", ["account_management", "relationship_building", "complaint_handling", "explaining_information"], ["subj_software_digital"], ["env_office", "env_online"], "S", False, False, False, []),
+    "investment_banker": ("Investment banker (corporate finance)", "इन्वेस्टमेंट बैंकर", "2412", "L", ["valuation_investment", "negotiation", "pricing_dealmaking", "business_development"], ["subj_financial_instruments", "subj_money_credit"], ["env_office"], "S", False, False, False, []),
+    "clinical_research_coordinator": ("Clinical research coordinator", "क्लिनिकल रिसर्च कोऑर्डिनेटर", "3259", "R", ["scheduling_coordination", "process_compliance", "record_keeping", "research_investigation"], ["subj_human_body_health", "subj_medicines"], ["env_clinical"], "S", False, False, False, []),
+    "medical_coder": ("Medical records or coding technician", "मेडिकल कोडर", "3252", "R", ["record_keeping", "information_ordering", "attention_to_detail", "computer_use"], ["subj_human_body_health"], ["env_office"], "S", False, False, False, []),
+    "genetic_counsellor": ("Genetic counsellor", "जेनेटिक काउंसलर", "2269", "R", ["counselling_support", "explaining_information", "social_perceptiveness", "estimation_forecasting"], ["subj_human_body_health"], ["env_clinical"], "S", False, False, False, []),
+    "sustainability_consultant": ("Environmental or sustainability consultant", "सस्टेनेबिलिटी सलाहकार", "2133", "N", ["advising_consulting", "research_investigation", "systems_thinking", "process_compliance"], ["subj_fire_fuel_energy", "subj_waste_recycling"], ["env_office", "env_site"], "SF", False, False, False, []),
+    "solar_ev_technician": ("Solar or EV charging technician", "सोलर / ईवी टेक्नीशियन", "7411", "F", ["installation", "repair_maintenance", "diagnosis_troubleshooting", "safety_monitoring"], ["subj_electricity", "subj_vehicles"], ["env_site", "env_outdoor"], "SF", False, False, False, []),
+    "recruiter": ("Recruiter or talent acquisition specialist", "रिक्रूटर", "2423", "O", ["staffing", "judging_qualities", "relationship_building", "negotiation"], ["subj_people_households"], ["env_office", "env_online"], "SC", False, False, False, []),
+    "midwife": ("Midwife", "दाई / मिडवाइफ़", "2222", "R", ["clinical_treatment", "caring_assisting", "counselling_support", "diagnosis_troubleshooting"], ["subj_human_body_health", "subj_children"], ["env_clinical", "env_home"], "SF", False, False, False, []),
+    "radiographer": ("Radiographer or medical imaging technologist", "रेडियोग्राफ़र", "3211", "R", ["machine_operation", "perceptual_accuracy", "safety_monitoring", "caring_assisting"], ["subj_human_body_health", "subj_machines_electronics"], ["env_clinical"], "S", False, False, False, []),
+    "video_editor_animator": ("Video editor, animator or VFX artist", "वीडियो एडिटर / एनिमेटर", "2166", "J", ["media_production", "visual_art", "computer_use", "attention_to_detail"], ["subj_entertainment_events", "subj_software_digital"], ["env_stage_studio", "env_office"], "SF", False, False, False, []),
+    "ohs_officer": ("Occupational health and safety officer", "व्यावसायिक सुरक्षा अधिकारी", "2263", "N", ["safety_monitoring", "inspection_quality", "process_compliance", "explaining_information"], ["subj_human_body_health"], ["env_site", "env_factory_workshop"], "S", False, False, False, []),
+    "air_traffic_controller": ("Air traffic controller", "एयर ट्रैफ़िक कंट्रोलर", "3154", "H", ["process_monitoring", "time_sharing", "oral_expression", "judgement_decisions"], ["subj_travel_movement", "subj_vehicles"], ["env_office"], "S", False, False, False, []),
+    "urban_planner": ("Urban or regional planner", "नगर नियोजक", "2164", "P", ["strategic_planning", "technical_design", "research_investigation", "explaining_information"], ["subj_land_property", "subj_buildings_materials"], ["env_office", "env_public_office"], "S", False, False, False, []),
+    "customs_officer": ("Customs or border officer", "सीमा शुल्क अधिकारी", "3351", "P", ["inspection_quality", "adjudication_enforcement", "record_keeping", "process_compliance"], ["subj_travel_movement", "subj_law_documents"], ["env_cross_border", "env_public_office"], "S", False, False, False, []),
+    "claims_adjuster": ("Insurance claims adjuster or loss assessor", "क्लेम एडजस्टर", "3315", "L", ["inspection_quality", "negotiation", "judgement_decisions", "record_keeping"], ["subj_money_credit", "subj_financial_instruments"], ["env_office", "env_site"], "S", False, False, False, []),
 }
 
 # ---- added after review 1 -------------------------------------------------------------------------------------------
@@ -779,11 +804,26 @@ KNOWLEDGE = {
     "printer": "production_processing", "glass_ceramic_worker": "production_processing chemistry", "leather_worker": "production_processing",
     "plastics_worker": "production_processing chemistry", "waste_worker": "public_safety", "power_plant_operator": "physics engineering_technology public_safety",
     "cleaner": "",
+    "product_manager": "admin_management sales_marketing computers_electronics", "data_scientist": "mathematics computers_electronics",
+    "content_creator": "communications_media sales_marketing fine_arts", "business_analyst": "admin_management computers_electronics",
+    "compliance_officer": "law_government economics_accounting clerical", "risk_manager": "economics_accounting mathematics",
+    "actuary": "mathematics economics_accounting", "supply_chain_analyst": "transportation production_processing mathematics",
+    "customer_success_manager": "customer_service sales_marketing computers_electronics", "investment_banker": "economics_accounting law_government",
+    "clinical_research_coordinator": "medicine_dentistry clerical law_government", "medical_coder": "medicine_dentistry clerical computers_electronics",
+    "genetic_counsellor": "biology medicine_dentistry therapy_counselling psychology", "sustainability_consultant": "biology chemistry law_government",
+    "solar_ev_technician": "mechanical physics public_safety", "recruiter": "personnel_hr customer_service psychology",
+    "midwife": "medicine_dentistry therapy_counselling psychology", "radiographer": "medicine_dentistry physics public_safety",
+    "video_editor_animator": "communications_media fine_arts computers_electronics", "ohs_officer": "public_safety law_government building_construction",
+    "air_traffic_controller": "transportation geography public_safety", "urban_planner": "design geography law_government building_construction",
+    "customs_officer": "law_government transportation clerical", "claims_adjuster": "economics_accounting law_government customer_service",
 }
 KNOWLEDGE = {k: ["know_" + x for x in v.split()] for k, v in KNOWLEDGE.items()}
 
 # alternative ISCO-08 unit groups where the label spans more than one
-ISCO_ALT = {"teaching": ["2341", "2342"], "driver": ["8331", "8332"], "sailor_fisher": ["8350"], "engineering": ["2141"],
+ISCO_ALT = {"product_manager": ["2421", "1223"], "data_scientist": ["2511"], "content_creator": ["2642", "2659"],
+            "compliance_officer": ["3359"], "customer_success_manager": ["1221"], "supply_chain_analyst": ["1324", "3324"], "investment_banker": ["2413"],
+            "clinical_research_coordinator": [], "sustainability_consultant": ["2263"], "solar_ev_technician": ["7412", "7421"],
+            "teaching": ["2341", "2342"], "driver": ["8331", "8332"], "sailor_fisher": ["8350"], "engineering": ["2141"],
             "mechanic": ["7233"], "ecommerce_seller": ["1420"], "medicine": ["2211", "2212"], "performing_arts": ["2652", "2653"],
             "writing_media": ["2642"], "science": ["2112", "2114"], "defence_police": ["0110", "5412"], "food": ["7512", "8160"]}
 
@@ -794,7 +834,10 @@ BROADER = {"journalist": "writing_media", "author": "writing_media", "editor": "
            "primary_teacher": "teaching", "special_needs_teacher": "teaching", "nursing_associate": "nursing_care",
            "pharmacy_technician": "pharmacist", "dental_assistant": "dentist", "kitchen_helper": "chef", "agri_labourer": "agriculture",
            "subsistence_farmer": "agriculture", "qa_tester": "software", "data_engineer": "software", "devops_engineer": "systems_admin",
-           "network_engineer": "systems_admin", "fund_manager": "financial_analyst", "underwriter": "insurance_agent"}
+           "network_engineer": "systems_admin", "fund_manager": "financial_analyst", "underwriter": "insurance_agent",
+           "data_scientist": "data_research", "actuary": "statistician", "risk_manager": "financial_analyst",
+           "medical_coder": "clerk", "solar_ev_technician": "electrician", "recruiter": "hr_manager",
+           "midwife": "nursing_care", "radiographer": "lab_technologist", "video_editor_animator": "graphic_designer", "claims_adjuster": "insurance_agent"}
 
 # work_model ways -> ILO ICSE-18 arrangement and financial exposure ids (tested against work_model.MODELS)
 WAY_MAP = {"salaried": ["arr_employee", "exp_no_capital"], "fee_practice": ["arr_own_account"], "commission": ["arr_commission"],
@@ -807,6 +850,14 @@ CHANGELOG = [
     {"version": "2026-12-19.p5.2", "change": "review 1: knowledge axis (O*NET knowledge), ~65 characteristics, 8 ICSE-18 arrangements, "
      "split mixed environments and subjects, ISCO/ISIC fixes, 34 occupations added, graded description (core/also/knowledge), "
      "broader links, ISCO alternatives, way -> arrangement map"},
+    {"version": "2026-12-19.p6.1", "change": "part 6 ask 10: 16 modern occupations whose duties differ from the broad ones "
+     "(product manager, data scientist, content creator, business analyst, compliance, risk, actuary, supply-chain analyst, "
+     "customer success, investment banker, clinical research coordinator, medical coder, genetic counsellor, sustainability "
+     "consultant, solar/EV technician, recruiter)"},
+    {"version": "2026-12-19.p6.2", "change": "part 6 review 2 (occupational classification): ISCO/ISIC fixes for 5 of the 16, "
+     "functional cores for actuary, genetic counsellor, clinical research coordinator, business analyst, content creator; "
+     "8 more occupations (midwife, radiographer, video editor/animator, OHS officer, air traffic controller, urban planner, "
+     "customs officer, claims adjuster)"},
 ]
 
 

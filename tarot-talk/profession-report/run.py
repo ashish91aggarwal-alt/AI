@@ -46,6 +46,11 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
     from profession_money import profession_compare
     cmp_ = profession_compare(b, today, debt=bool(intake.get("debt")), cf=cf)
     money = {x["key"]: x["money"] for x in cmp_["lines"]}
+    # part 6: how much of each occupation the chart can read (ask 9) and, kept apart, the direct classical verses met on
+    # this chart that name the occupation or bear on its defining characteristics (ask 7): counted, never weighted
+    A6, info6, _ = WP.families(b, today)
+    occ6 = WP.read(A6, info6)["occupations"]
+    ov6 = WP.occupation_verses(b, today, info6)       # default window: the one its random-chart table uses
     bands = [{"key": k, "name": lp["life"][k]["name"], "verdict": lp["life"][k]["verdict"],
               # part 4: no comparison with the first line (that depends on which lines exist); the line's own stability
               "stability": ("cannot be read from this chart" if k in lp["robust"].get("not_assessable", [])
@@ -55,7 +60,12 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
               # share of random charts where this line is 'good' (about the same for every line, by construction)
               # None when the line cannot be read at all (part 5: none of its core characteristics has a planet)
               "base_good_pct": (lambda g: None if g is None else round(100 * g, 1))(((cfrows.get(k) or {}).get("base_rate") or {}).get("good")),
-              "held_pct": round(100 * lp["robust"]["held"].get(k, 0))} for k in order]
+              "held_pct": round(100 * lp["robust"]["held"].get(k, 0)),
+              "scope": (occ6.get(k) or {}).get("scope", "none"),
+              "read_on": ((occ6.get(k) or {}).get("core_read") or "0 of %d" % len((WP.ontology()["occupations"].get(k) or {}).get("core", []))) + " defining characteristics",
+              "classical_verses": {**{x: (ov6.get(k) or {}).get(x, 0) for x in ("named_for", "named_against", "core_for", "core_against")},
+                                   "say": (ov6.get(k) or {}).get("say"), "random_charts": (ov6.get(k) or {}).get("random_charts")}}
+             for k in order]
     domains = ("career", "money", "property", "family")
     cov = {d: coverage(b, d, start, start + years - 1) for d in domains}
     seen, items = set(), []
@@ -76,9 +86,18 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
     return {"name": intake.get("name", ""), "today": today, "areas": areas, "start": start, "lagna": v["lagna"]["sign"],
             "planets": [{k: p[k] for k in ("name", "sign", "house", "nakshatra", "dignity") if k in p} for p in v["planets"]],
             "dasha_now": now, "career_fit": cf, "wealth": wealth(b, today), "profession_compare": cmp_, "robust": robust, "arrangements": arrangements, "life_path": lp, "bands": bands, "year_plan": yp,
+            "classical_verse_layer": {"note": "direct classical verses whose condition this chart meets at every time in the window; "
+                                      "shown beside each occupation against random charts, never weighted, never ranked, never "
+                                      "changing its verdict; a verse met is not a prediction (no tested predictive validity)",
+                                      "above_typical": sorted(k for k, x in ov6.items() if x.get("above_typical")),
+                                      "expected_by_chance": "with %d occupations and two counts each, about %d would sit above the "
+                                      "95th random-chart percentile by chance alone" % (len(ov6), round(len(ov6) * 2 * 0.05)),
+                                      "occupations": ov6},
             "gates": job_business_gates(intake.get("gates")), "coverage": items,
             "rules": ["Show bands, never decimals, when comparing paths.",
                       "Legal deadlines before astro dates.", "A way of working never changes an occupation's verdict; its cautions stay on that way.",
+                      "Say 'read on k of n defining characteristics' beside every occupation read only in part; never call it a full fit.",
+                      "Classical verses met are shown only against random charts ('no more than a typical chart' or 'above 95% of random charts'), never as support, a score or a reason to rank.",
                       "Job -> own work only when every gate is met.", "No fear, no fate, no gems, no illness or death lines."]}
 
 
@@ -99,6 +118,6 @@ if __name__ == "__main__":
     json.dump(out, open(x.out, "w"), indent=1, default=str)
     print("pack:", x.out)
     for r in out["bands"]:   # every occupation, by verdict then name (no top-N cut)
-        print(f"  {r['name']}{' (tied with ' + ', '.join(r['tied_with']) + ')' if r['tied_with'] else ''}: {r['verdict']}, {r['stability']} (same verdict in {r['held_pct']}% of times x readings); " + (f"good on {r['base_good_pct']}% of random charts" if r['base_good_pct'] is not None else "the corpus cannot read this line"))
+        print(f"  {r['name']}{' (tied with ' + ', '.join(r['tied_with']) + ')' if r['tied_with'] else ''}: {r['verdict']}{' (read on ' + r['read_on'] + ', not a full fit)' if r.get('scope') in ('partial', 'thin') else ''}, {r['stability']} (same verdict in {r['held_pct']}% of times x readings); " + (f"good on {r['base_good_pct']}% of random charts" if r['base_good_pct'] is not None else "the corpus cannot read this line") + (f"; classical verses: {r['classical_verses']['say']}" if r['classical_verses'].get('say') else ""))
     print("robust:", out["robust"]["say"])
     print("coverage items:", len(out["coverage"]), "| gates met:", out["gates"]["met"], "of", out["gates"]["of"])
