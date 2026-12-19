@@ -137,6 +137,9 @@ for i in range(5):
         check(f"v{i} {k} level in FIT_LEVELS", f["level"] in RA.FIT_LEVELS)
         check(f"v{i} {k} supported only with full coverage and stable",
               f["level"] != "supported" or (f["coverage_share"] == 1.0 and f["stable"] is True))
+        check(f"v{i} {k} a positive level needs a favourable essential duty",
+              f["level"] not in ("supported", "conditionally supported") or f["counts"]["favourable"] >= 1, f["counts"])
+        check(f"v{i} {k} 'supported' never with a split duty", f["level"] != "supported" or not f["counts"]["conflicting"])
         check(f"v{i} {k} below half read is withheld or excluded",
               f["coverage_share"] >= 0.5 or f["level"] in ("withheld", "excluded by policy"))
         check(f"v{i} {k} unknown duties carry no planets",
@@ -158,6 +161,37 @@ for k, r in X["roles"].items():
         per = v.get("by_characteristic") or {}
         if "conflicting" in per.values():
             check(f"suitability {k} {a} conflicting when a characteristic is split", v["state"] == "conflicting", (v["state"], per))
+
+# review fixes (independent review, 19 Dec 2026)
+c101 = chart(2, 101)
+f101 = RA.assess(c101, ON, ["software"], uncertainty_min=5)["roles"]["software"]["fit"]
+check("r1 no favourable essential duty -> not a positive level (subjects/environments never stand in)",
+      f101["level"] not in ("supported", "conditionally supported"), (f101["level"], f101["counts"]))
+side = {"name": "Side traits", "duties": ["oral_expression"], "subjects": ["subj_information_data", "subj_animals"],
+        "environments": ["env_outdoor", "env_public_office"]}
+fs = RA.assess(b, ON, [side], uncertainty_min=5, robust_check=False)["roles"]["custom:side_traits"]["fit"]
+check("r1 favourable subjects/environments cannot lift a split duty", fs["level"] not in ("supported", "conditionally supported"), (fs["level"], fs["counts"]))
+nr = RA.assess(b, ON, ["software"], uncertainty_min=5, robust_check=False)["roles"]["software"]["sensitivity"]
+check("r2 no robustness check -> says not checked, never 'nothing changes'",
+      any("not checked" in x for x in nr) and not any("no material conclusion" in x for x in nr), nr)
+check("r3 period dates carry their birth-time shift", R6["timing"]["date_shift_days"] is not None and "move by" in R6["timing"]["date_note"])
+check("r3 shifting period dates are flagged in sensitivity", R6["timing"]["date_shift_days"] == 0 or
+      all(any("period dates move" in x for x in r["sensitivity"]) for r in R6["roles"].values()))
+a1 = {"name": "Analyst", "duties": ["data_analysis"]}
+a2 = {"name": "Analyst", "duties": ["selling", "buying_sourcing"], "ways": ["stock_business"]}
+N1 = RA.assess(b, ON, [a1, a2], uncertainty_min=5, robust_check=False)
+N2 = RA.assess(b, ON, [a2, a1, a1], uncertainty_min=5, robust_check=False)
+check("r4 two different roles with one name are both kept", len(N1["roles"]) == 2 and N1["renamed"], list(N1["roles"]))
+check("r4 and the result does not depend on input order", json.dumps(N1["roles"], sort_keys=True) == json.dumps(N2["roles"], sort_keys=True))
+wm = RA.assess(b, ON, [{"name": "Word match", "duties": ["diagnose illness"]}], uncertainty_min=5, robust_check=False)
+dm = wm["roles"]["custom:word_match"]["role"]["duty_matches"]
+check("r5 the text-to-characteristic reading is kept in the output", dm and dm[0]["input"] == "diagnose illness")
+if dm and dm[0].get("id") and dm[0]["status"] == "matched_by_words":
+    check("r5 and shown in the report", "diagnose illness' read as" in RR.md(wm))
+lab = RA.describe_role({"name": "x", "duties": ["selling"], "ways": ["consultancy", "brokerage"]})
+check("r6 the owner's arrangement labels are accepted as ways", lab["ways"] == ["fee_practice", "commission"] and not lab["invalid_inputs"], lab["ways"])
+check("r6 catalogue names are case-insensitive", RA.resolve("SOFTWARE")["status"] == "listed")
+check("r6 confidence present and rule stated", f101.get("confidence") in ("high", "medium", "low", "not rated") and f101.get("confidence_rule"))
 
 # absent vs adverse are different things
 RA_ = RA.assess(b, ON, ["software", "no_such_role_zz"], uncertainty_min=5, robust_check=False)
