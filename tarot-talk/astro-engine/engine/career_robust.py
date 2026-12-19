@@ -29,8 +29,8 @@ def default_window(b) -> int:
 
 def robust_recommendation(b, on: str, uncertainty_min: int = 15, step: int = 5, debt: bool = False) -> dict:
     """Since part 4 a wrapper over work_profile.robust: a conclusion must hold at every birth time in the window AND
-    under every alternative reading and weight change. There is no first choice across occupations (first_choice is
-    always None): the first place depends on which occupations are listed, the chart does not."""
+    under every alternative reading and weight change. There is no first choice across occupations (no such key):
+    the first place depends on which occupations are listed, the chart does not."""
     import work_profile as WP
     R = WP.robust(b, on, uncertainty_min, step)
     rec = R["recommendation"]
@@ -48,7 +48,6 @@ def robust_recommendation(b, on: str, uncertainty_min: int = 15, step: int = 5, 
     else:
         say = R["say"]
     return {"uncertainty_min": uncertainty_min, "step_min": step, "times": R["times"],
-            "first_choice": None, "first_choice_stable": False,
             "stable_good": rec["occupations_supported"], "good_at_some_times_only": rec["occupations_depend"],
             "stable_avoid": sorted(set(rec["occupations_against"]) | {k for k, x in O.items() if x["stable"] and x["verdict"] == "never"}),
             "traits_supported": rec["traits_supported"], "traits_limited": rec["traits_limited"],

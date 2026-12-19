@@ -12,19 +12,21 @@ Short answer:
 - The redesign also showed something new: **the biggest uncertainty is not the catalogue but our own reading
   choices.** Reading lordship one way or the other changes 20-35% of planet verdicts.
 - Only conclusions that survive the birth-time window, the alternative readings and the weight changes are stated.
-  At ±15 min, 57% of charts get at least one such occupation. At ±30 min it is 41%, and the median chart gets none.
-- About a fifth of those stated occupations rest on an optional convention layer, and each one is flagged with it.
+  At ±15 min, 56% of charts get at least one such occupation. At ±30 min it is 41%, and the median chart gets none.
+- Half of those stated occupations rest at least partly on an optional convention layer, mostly the modern
+  significators, and each one is flagged with it. Only half of the charts have a stated occupation that rests on no
+  such layer.
 - Predictive validity is still not demonstrated.
 
 ## 0. Verdicts (each judged on its own; reviewers' verdicts in section 8)
 
 | Area | Verdict | Basis |
 |---|---|---|
-| **Computational correctness** | **Good** | All 6 suites pass: work profile 33/33, part 3 30/30, part 2 40/40, rule conditions 87/87, career_fit, and career_wealth (snapshot rewritten after review 1 traced each change). Every reading is reproducible from a seeded table. A reviewer re-read results independently at the window ends (test). |
+| **Computational correctness** | **Good** | All 6 suites pass: work profile 39/39, part 3 30/30, part 2 40/40, rule conditions 87/87, career_fit, and career_wealth (snapshot rewritten after review 1 traced each change). Every reading is reproducible from a seeded table. A reviewer re-read results independently at the window ends (test). |
 | **Classical fidelity** | **Weak to partial** | The planet-to-kind links come from verses in our corpus: BJ 10.2-3, JP 15.44-50, 15.68, 15.71 and Saravali 34.59-65. A test checks them exactly against a hand-typed copy. **But each verse has a condition, and that condition is not applied.** BJ 10 speaks of the livelihood planet only. Saravali 34 speaks of a planet linked to the 11th. JP 15.68 and 15.71 are gain verses. The engine uses them as general significations on every chart, and they are labelled "interpretation: kinds named in verses, conditions not applied" (review 1). Seven of the 18 traits (science, technology, leadership, organising, care, land/property, foreign) rest on modern convention only, which can be switched off. Every weight is ours, and so is the trait-to-occupation map. |
 | **Neutrality** | **Good inside the engine** | Catalogue independence holds by construction and is tested. Measured on the 1,500-chart table, each occupation is "good" on 26-31% of charts (before: 15-31%). The work planet's 10-24 tops out of 150 charts is consistent with chance (χ² about 7, df 8). |
 | **Completeness** | **Incomplete, and says so** | Section 6 lists what is missing. Appreciation, access to assets, earning ceiling, and "which occupation makes this person richer" cannot be answered. |
-| **Robustness** | **Honest, but little survives** | Section 5. The test now also varies our cut points. Times on the hour default to ±30 min, and at ±30 min the median chart has no stable occupation. Convention layers are not part of the robustness test, by design; any stated item that depends on one is flagged. |
+| **Robustness** | **Honest, but little survives** | Section 5. The test now also varies our cut points. Times on the hour default to ±30 min, and at ±30 min the median chart has no stable occupation. Convention layers are not part of the robustness test, by design. Any stated item that depends on one, at any time in the window or by resting on a trait with no verse, is flagged. |
 | **Demonstrated predictive validity** | **None** | The held-out test was run on older formulas and is no longer clean. The development-half check of this formula is in section 7. Aptitude, satisfaction and financial success have never been tested. |
 
 ## 1. Architecture before and after
@@ -48,7 +50,7 @@ chart -> planet factor FAMILIES (lordship read two ways, house, six-fold strengt
          each on its own; never ranked against one another
       -> ways of working (8, work_model): exposure and cautions per way; never change an occupation's verdict
       -> money goals (wealth.py): the same reading for every occupation
-robust(): every conclusion is re-read at each birth time in the window x 16 readings (default, 3 alternative readings,
+robust(): every conclusion is re-read at each birth time in the window x 18 readings (default, 5 alternative readings,
           8 weight changes, 4 cut-point changes); stated only if identical in every cell; convention layers shown with
           and without, and every stated item that changes with a layer is flagged with it
 ```
@@ -103,7 +105,8 @@ robust(): every conclusion is re-read at each birth time in the window x 16 read
   - its own conflicts: contested lordship, debilitation and cancellations, combustion;
   - combination cancellations (JP 15.6-7) still come from profession_combos.
 
-**Interactions are shown, not scored.** The texts give no weights for them. Scoring them would add exactly the
+**Interactions are shown, not scored: "investigated jointly" here means listed together, not weighed.** Only
+debilitation and its cancellation enter fitness; conjunctions and aspects never do. The texts give no weights for them. Scoring them would add exactly the
 unsupported complexity the brief rules out. A tested invariant confirms that no verdict reads them.
 
 ## 4. Catalogue independence (asks 3, 7)
@@ -121,7 +124,8 @@ unsupported complexity the brief rules out. A tested invariant confirms that no 
   - nothing is ranked, and there is no "first".
 - **Base rates are now nearly even.** Each occupation is "good" on 26-31% of the 1,500 table charts, measured and shown
   per occupation (before: 15-31%). The 23-33% seen on 150 unseen charts is within sampling noise. The small real spread
-  comes from the consistency rule.
+  is systematic: the consistency cap bites more often when an occupation runs through more planets. The correlation
+  between the number of planets and the good rate is -0.90, from ai_services at 26.3% to accounts at 30.6% (review 2).
 
 ## 5. Sensitivity and stability (asks 5, 8)
 
@@ -143,6 +147,7 @@ from its default):
 | lordship: functional nature only | 19.3% | 20.6% | 20.1% |
 | lordship: house meaning only | 35.1% | 28.7% | 25.2% |
 | traits: strongest significator, not mean | 0% | 20.6% | 23.4% |
+| occupations: weakest trait / strongest trait, not mean (review 2) | 0% / 0% | 0% / 0% | 15.0% / 14.2% |
 | lordship weight x0.5 / x1.5 | 17.7% / 6.2% | 17.0% / 7.0% | 15.7% / 7.6% |
 | house weight x0.5 / x1.5 | 7.1% / 7.9% | 9.3% / 7.9% | 10.0% / 7.1% |
 | strength weight x0.5 / x1.5 | 5.6% / 6.4% | 6.4% / 6.1% | 5.9% / 6.5% |
@@ -161,28 +166,31 @@ so the engine now states only what survives both.
 
 | Window | Charts with a supported occupation | Median supported occupations | Charts with a supported trait | Charts with some stable strong planet | Occupation keeps its verdict over time only |
 |---|---|---|---|---|---|
-| ±5 min | 67% | 3 | 77% | 83% | 91% |
-| ±15 min | 57% | 2 | 64% | 73% | 76% |
+| ±5 min | 66% | 2 | 77% | 83% | 91% |
+| ±15 min | 56% | 1.5 | 64% | 73% | 77% |
 | ±30 min | 41% | 0 | 47% | 54% | 57% |
 
-**Layer dependence.** On 40 of those charts at ±15 min, 31 of 143 stated occupations (22%) change when an optional
-layer is switched, mostly the modern significators. They are flagged in `depends_on_layer`. 55% of charts have at least
-one stated occupation that does not depend on any layer.
+**Layer dependence.** On 40 of those charts at ±15 min, 63 of 126 stated occupations (50%) depend on an optional layer
+and are flagged in `depends_on_layer`. A stated occupation counts as dependent if switching a layer changes it at any
+time in the window, or if any of its traits has no verse. 58 of the 63 depend on the modern significators. 50% of
+charts have at least one stated occupation that depends on no layer. With the verse-only traits and no convention, the
+engine can state a kind of work for about half of the charts at ±15 min.
 
 **Same charts, birth time only, old engine and new engine:**
 
 | Window | Old: charts with a line good at every time | New: charts with an occupation good at every time | Old: line keeps its verdict | New: occupation keeps its verdict | Old: first choice stable |
 |---|---|---|---|---|---|
 | ±5 | 95% (median 7) | 93% (median 9) | 84% | 91% | 67% |
-| ±15 | 87% (median 5) | 85% (median 7.5) | 68% | 76% | 40% |
+| ±15 | 87% (median 5) | 85% (median 7.5) | 68% | 77% | 40% |
 | ±30 | 71% (median 2) | 75% (median 3) | 49% | 57% | 18% |
 
 - The new engine is somewhat more stable over birth time.
 - Adding the alternative readings cuts what can be stated by about a third.
 - That cut is the honest price of not trusting our own weights.
 
-**Old against new.** On the same 150 charts, old and new verdicts agree on 54% of occupation-chart pairs, and 5.6%
-flip outright between good and avoid. Verdicts from this engine depend heavily on design choices the texts do not
+**Old against new** (`tools/part4_old_vs_new.py`, output `data/public/work_profile_old_vs_new.json`). On the same
+150 charts, old and new verdicts agree on 55% of occupation-chart pairs, and 5.4% flip outright between good and
+avoid. Verdicts from this engine depend heavily on design choices the texts do not
 make. That fits with the empirical null (section 7).
 
 Raw figures: `data/public/work_profile_metrics.json`, written by `tools/work_profile_metrics.py`.
@@ -276,11 +284,34 @@ one. The engine shows none. Visual and performing arts are now twins, so the tes
 | 9 low | Snapshot version check ignored the redesign | Now includes work_profile.VERSION |
 | 10 low | Saravali "travel" mapped to foreign for Venus only; environments outside the vocabulary; ways used modern significators with the layer off; scores from rounded values | Travel mapped to neither; vocabulary extended and validated; layer passed through; unrounded values used |
 
-- **Disagreements kept:** none on substance. Review 1 judged the robustness verdict honest but incomplete. With
-  findings 2 and 3 fixed it is now complete for our own choices, and it still does not test the convention layers. That
-  is a design choice, stated in the doc.
+- **Disagreements kept:** none on substance. Review 1 judged the robustness verdict honest but incomplete. Findings 2
+  and 3 are fixed, and convention layers are still not tested, by design (they are flagged instead).
 
-**Review 2:** see section 10.
+**Review 2** (a second fresh session): **accept with notes**.
+- Confirmed:
+  - all suites pass;
+  - every figure in the section 5 tables matches the metrics file;
+  - base rates 26.3-30.6% and χ² 6.96 are as stated;
+  - polar charts are refused, windows of 0, 7 and 30 work, and never-advised occupations never enter the stated list.
+
+| # | Finding | Done |
+|---|---|---|
+| 1 medium | Layer dependence was checked only at the exact birth time (about 5% missed) | Checked at every time in the window |
+| 2 medium | Averaging an occupation's traits is our choice and was not varied (about 23% sensitive) | "Weakest trait" and "strongest trait" added to the alternative readings; measured 15.0% and 14.2% |
+| 3 medium | The 50-year list and report still sorted by score, cut to the top 6 or 8, and used `vs_top` / `first_choice` | Ordered by verdict then name; all shown; the chart draws only occupations that hold everywhere; renamed `stability`; `first_choice` removed |
+| 4 low-medium | With modern significators off, occupations were read on fewer traits without saying so | `traits_not_assessable` and `convention_only_traits` per occupation; such items are flagged with the layer |
+| 5 low | A trait whose every planet fails read a plain "okay" | Marked `all_through_failed`, with a reason line |
+| 6 low | Partnership capital treated two ways | One predicate; text "own or shared capital" |
+| 7 low | step=0 crash, uneven odd grid, bare KeyError for unknown traits, unused `debt` argument | Refused with clear errors; symmetric grid; argument removed |
+| 8 low | Consistency cap makes some occupations slightly rarer, systematically | Stated in section 4 |
+| 9 info | "Investigated jointly" means listed, not weighed | Stated in section 3 |
+
+- **Disagreements kept:**
+  - Review 2 said robustness was "not complete for our own choices". With finding 2 fixed, the occupation average is
+    varied too. Other choices remain, including the 18-trait vocabulary itself, the 0.5 lordship mix and the random-chart
+    population; the doc no longer calls the robustness complete.
+  - Review 2 could not reproduce the old-against-new figures. They are now written by a committed tool, and the figures
+    changed slightly (55% / 5.4%).
 
 ## 9. Limitations on real-world use
 
@@ -294,6 +325,37 @@ one. The engine shows none. Visual and performing arts are now twins, so the tes
 - The interpretation-only traits (technology, science, ...) depend on modern convention. With that layer off, 39% of
   trait verdicts change.
 
-## 10. Reviews and commits
+## 10. Verified tests and commits
 
-(filled in after the reviews)
+**Tests** (run after every fix; all pass):
+
+| Suite | Result |
+|---|---|
+| tests/test_work_profile.py | 39/39 |
+| tests/test_career_part3.py | 30/30 |
+| tests/test_career_part2.py | 40/40 |
+| tests/test_rule_conditions.py | 87/87 |
+| tests/test_career_fit.py | pass |
+| tests/test_career_wealth.py | pass |
+
+The career_wealth snapshot was rewritten twice:
+- once after review 1 traced each of the 29 verdict changes on the fictional chart;
+- once for the version string only, with no verdict change.
+
+Passing tests do not make the engine complete: see sections 0, 6 and 9.
+
+**Commits** (on main, each `[tt:astro] audit part 4 ...`):
+- the redesign;
+- the review 1 fixes;
+- the review 2 fixes with this write-up.
+
+**Both reviewers' separate verdicts:**
+
+| Area | Review 1 | Review 2 | This doc |
+|---|---|---|---|
+| Computational correctness | good, minor bugs (fixed) | good (input checks fixed) | good |
+| Classical fidelity | weak to partial | weak to partial | weak to partial |
+| Neutrality | good | good in the engine, weakened in the report (fixed) | good |
+| Completeness | partial, honestly listed | incomplete, honestly stated | incomplete, says so |
+| Robustness | honest but incomplete (fixed) | honest but narrower than claimed (fixed) | honest; little survives at ±30 min |
+| Demonstrated predictive validity | none | none | none |

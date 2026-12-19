@@ -130,7 +130,7 @@ for k in rec["occupations_supported"]:
             ok &= WP.read(Ax, ix, c)["occupations"][k]["verdict"] == "good"
 check("an occupation called supported is good when re-read independently at the window ends and under every reading", ok)
 import career_robust as CR  # noqa: E402
-check("the robust recommendation never names a first choice", CR.robust_recommendation(b, ON, 10)["first_choice"] is None)
+check("the robust recommendation never names a first choice", not any("first" in k for k in CR.robust_recommendation(b, ON, 10)))
 R2 = WP.robust(b, ON, 10); R2["recommendation"]["occupations_supported"].append("zz_fake")
 check("robust results are copies: changing one does not change the next call", "zz_fake" not in WP.robust(b, ON, 10)["recommendation"]["occupations_supported"])
 check("every supported item that changes with an optional layer is flagged with it",
@@ -156,6 +156,32 @@ check("replacing every interaction with 'harmed' changes no verdict (interaction
 arr = WP.arrangements(b, ON, {"ratings": {}}, {"ratings": {}}, debt=True)
 import work_model as WM  # noqa: E402
 check("all eight ways of working are evaluated on their own", set(arr) == set(WM.MODELS) and len(arr) == 8)
+
+# ---- review 2
+check("occupation-level alternatives (weakest / strongest trait) are part of the robustness test",
+      {c.occ_agg for c in WP.INTERPRETATIONS} >= {"min", "max"})
+g7 = WP.robust(b, ON, 7)["times"]
+check("an odd window gives a symmetric grid", g7 == sorted(-x for x in g7), g7)
+try:
+    WP.robust(b, ON, 10, step=0); ok_step = False
+except ValueError:
+    ok_step = True
+check("a zero step is refused", ok_step)
+try:
+    WP.read(A, info, catalogue={"x": {"traits": ["no_such_trait"], "ways": ["salaried"]}}); ok_cat = False
+except ValueError:
+    ok_cat = True
+check("a catalogue naming an unknown trait is refused with a clear error", ok_cat)
+Rm = WP.robust(b, ON, 15)
+conv = [k for k in Rm["recommendation"]["occupations_supported"]
+        if any(not WO.significators(t, False) for t in CAT[k]["traits"])]
+check("every stated occupation read partly through modern significators is flagged with that layer",
+      all("modern_significators" in Rm["recommendation"]["depends_on_layer"].get(k, []) for k in conv), conv)
+import life_path as LP  # noqa: E402
+lp = LP.run(b, {"time_uncertainty_min": 5}, years=2)
+order = sorted(lp["life"], key=lambda k: lp["life"][k]["rank_key"])
+check("the 50-year list is ordered by verdict then name, never by score",
+      all(lp["life"][a]["rank_key"][1] < lp["life"][c]["rank_key"][1] for a, c in zip(order, order[1:]) if lp["life"][a]["rank_key"][0] == lp["life"][c]["rank_key"][0]))
 
 print(f"\nwork profile: {count[0] - len(fails)} of {count[0]} pass")
 sys.exit(1 if fails else 0)

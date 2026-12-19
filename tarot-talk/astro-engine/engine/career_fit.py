@@ -340,6 +340,10 @@ def _lines(b, on, debt, window=TIME_WINDOW, cfg=None, catalogue=None, read=None)
                                (f"; weak through {', '.join(x['weak_through'])}" if x["weak_through"] else "") + ")")
         ways = WP.occupation_ways(key, P, debt, catalogue, cfg.layers)
         cautions = [{"models": [w["model"]], "text": c} for w in ways for c in w["cautions"]]
+        if any(T[t].get("all_through_failed") for t in o["traits"] if T[t]["z"] is not None):
+            reasons.append("every planet behind " + ", ".join(t for t in o["traits"] if T[t].get("all_through_failed")) + " works against you for work (capped)")
+        if oc.get("traits_not_assessable"):
+            reasons.append("read without " + ", ".join(oc["traits_not_assessable"]) + " (no significator under this configuration)")
         if oc.get("capped_by"):
             reasons.append("not rated above okay: part of this work runs through " + ", ".join(oc["capped_by"]) + ", which works against you for work")
         border = verdict in ("good", "okay", "avoid") and z is not None and (abs(z - .5) < .15 or abs(z + .5) < .15)

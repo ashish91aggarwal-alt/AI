@@ -144,12 +144,12 @@ def year_strip(pack, w=640):
 
 
 def bands_chart(pack, w=640):
-    B = pack["bands"][:8]; o = [f'<svg viewBox="0 0 {w} {len(B)*26+10}" width="100%" xmlns="http://www.w3.org/2000/svg">']
+    B = [x for x in pack["bands"] if x["verdict"] == "good" and x.get("held_pct") == 100]; o = [f'<svg viewBox="0 0 {w} {len(B)*26+10}" width="100%" xmlns="http://www.w3.org/2000/svg">']
     for i, b in enumerate(B):
         y = 8 + i * 26; ww = (w - 330) * b.get("held_pct", 0) / 100
         o.append(f'<text x="0" y="{y+13}" font-size="10.5" fill="{C["ink"]}">{html.escape(b["name"][:34])}</text>'
                  f'<rect x="230" y="{y}" width="{w-330}" height="16" fill="{C["line"]}" rx="3"/><rect x="230" y="{y}" width="{ww:.1f}" height="16" fill="{SERIES[i%6]}" rx="3"/>'
-                 f'<text x="{w-92}" y="{y+13}" font-size="10" fill="{C["soft"]}">{html.escape(b["vs_top"])} · {b.get("held_pct", 0)}%</text>')
+                 f'<text x="{w-92}" y="{y+13}" font-size="10" fill="{C["soft"]}">{html.escape(b["stability"])} · {b.get("held_pct", 0)}%</text>')
     return "".join(o) + "</svg>"
 
 
