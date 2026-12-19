@@ -174,7 +174,7 @@ def describe_role(spec: dict) -> dict:
     subj = [s for s in spec.get("subjects", []) if s in O["subjects"]]
     env = [e for e in spec.get("environments", []) if e in O["characteristics"]]
     bad = [s for s in spec.get("subjects", []) if s not in O["subjects"]] + [e for e in spec.get("environments", []) if e not in O["characteristics"]]
-    wl = [ARRANGEMENTS.get(str(w).strip().lower(), w) for w in spec.get("ways", [])]   # owner's labels or model keys
+    wl = [ARRANGEMENTS.get(str(w).strip().lower(), str(w).strip().lower()) for w in spec.get("ways", [])]   # owner's labels or model keys
     ways = list(dict.fromkeys(w for w in wl if w in WM.MODELS))
     badw = [w for w, m in zip(spec.get("ways", []), wl) if m not in WM.MODELS]
     return {"key": "custom:" + re.sub(r"[^a-z0-9]+", "_", spec.get("name", "role").lower()).strip("_"),
@@ -470,7 +470,7 @@ def timing(b, on: str, CW: dict, R0: dict, roles: list, years: int = 20, uncerta
             rows.append({"maha": ch[0]["lord"], "antar": ch[1]["lord"], "start": str(max(ch[1]["start"], t0).date()), "end": str(ch[1]["end"].date())})
         t = ch[1]["end"] + timedelta(days=1)
     # birth-time sensitivity of the period dates: the same periods at -u and +u minutes
-    shift_days = 0
+    shift_days, order_changes = 0, False
     if uncertainty_min:
         for dm in (-uncertainty_min, uncertainty_min):
             b2 = shift(b, dm)
@@ -482,7 +482,7 @@ def timing(b, on: str, CW: dict, R0: dict, roles: list, years: int = 20, uncerta
                     e2 = ch2[1]["end"].date()
                     shift_days = max(shift_days, abs((e2 - datetime.fromisoformat(r["end"]).date()).days))
                 else:
-                    shift_days = max(shift_days, 9999)
+                    order_changes = True
     tr = CW["trace"]
     P = R0["planets"]
 
@@ -502,8 +502,10 @@ def timing(b, on: str, CW: dict, R0: dict, roles: list, years: int = 20, uncerta
         r["maha_links"] = links(r["maha"])
         r["antar_links"] = links(r["antar"])
     return {"periods": rows, "date_shift_days": (None if not uncertainty_min else shift_days),
-            "date_note": ("period dates are for the given birth time; within +-%d min they move by up to %s days"
-                          % (uncertainty_min, shift_days if shift_days < 9999 else "a whole period (order changes)")) if uncertainty_min else
+            "period_order_changes": (None if not uncertainty_min else order_changes),
+            "date_note": ("period dates are for the given birth time; within +-%d min their end dates move by up to %d days"
+                          % (uncertainty_min, shift_days) + ("; at the edges of the window some periods fall in a different order, "
+                          "so their dates are not reliable" if order_changes else "")) if uncertainty_min else
                          "period dates are for the given birth time; no birth-time window given",
             "natal_vs_period": "the natal reading (fit, wealth bands) never changes with the period; a period "
             "only shows which of those natal results its lord takes part in", "layer": "interpretation; not tested on outcomes"}
@@ -520,7 +522,8 @@ def assess(b, on: str, roles_in: list, uncertainty_min: int | None = None, years
     roles, seen, renamed = [], {}, []
     for x in sorted(roles_in, key=lambda z: _json.dumps(z, sort_keys=True) if isinstance(z, dict) else "0" + str(z)):
         r = resolve(x)
-        sig = _json.dumps(x, sort_keys=True) if isinstance(x, dict) else r["key"]
+        sig = (_json.dumps({**x, "name": " ".join(str(x.get("name", "")).lower().split())}, sort_keys=True)
+               if isinstance(x, dict) else r["key"])
         if r["key"] in seen:
             if isinstance(x, dict) and sig not in seen[r["key"]]:
                 # a different role under the same name: kept, under a numbered key, and reported
@@ -572,7 +575,8 @@ def assess(b, on: str, roles_in: list, uncertainty_min: int | None = None, years
                ([f"fit not checked over birth time or readings"] if f.get("stable") is None else []) + \
                [f"{d} band changes within +-{u} min" for d in W12 if not CW["stable_in_window"][d]] + \
                ([f"period dates move by up to {TM['date_shift_days']} days within +-{u} min of birth time"]
-                if TM.get("date_shift_days") else [])
+                if TM.get("date_shift_days") else []) + \
+               ([f"the order of periods changes within +-{u} min of birth time"] if TM.get("period_order_changes") else [])
         out[r["key"]] = {"role": {k: r.get(k) for k in ("key", "en", "status", "source", "industry", "core", "subjects", "environments",
                                                           "ways", "unresolved_duties", "invalid_inputs", "ways_assumed", "duty_matches")},
                          "fit": f, "suitability": suitability(r, R0, RB, TM), "arrangements": arrs, "wealth": wl,

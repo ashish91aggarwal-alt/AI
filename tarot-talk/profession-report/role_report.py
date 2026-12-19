@@ -56,7 +56,7 @@ def md(R: dict) -> str:
     L.append("")
     for k, x in R["roles"].items():
         r, f = x["role"], x["fit"]
-        L += [f"## {r['en']}", "", f"_{r['source']}._" + (f" Ways not given; salaried assumed." if r.get("ways_assumed") else ""), ""]
+        L += [f"## {r['en']}" + (f" ({r['key']})" if "#" in r["key"] else ""), "", f"_{r['source']}._" + (f" Ways not given; salaried assumed." if r.get("ways_assumed") else ""), ""]
         if r.get("unresolved_duties"):
             L += ["Unresolved duties (counted as unknown, never guessed): " + "; ".join(
                 f"'{u['input']}' ({u['status']}{': ' + ', '.join(u.get('candidates', [])) if u.get('candidates') else ''})" for u in r["unresolved_duties"]), ""]
