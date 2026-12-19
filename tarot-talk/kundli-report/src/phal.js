@@ -292,10 +292,18 @@ function phalReport(ctx, L) {
       ok.length ? { t: "p", x: T("Workable, with effort:", "मेहनत से चल सकते हैं:") } : null, ok.length ? { t: "list", items: ok.map(w => nm(w) + T("; planets: ", "; ग्रह: ") + pls(w) + (w.weak_support && w.weak_support.length ? T("; " + andList(w.weak_support, " and ") + " is weak here, so keep that part small", "; इसमें " + w.weak_support.map(PN).join(" और ") + " कमज़ोर है, इसलिए वह हिस्सा छोटा रखें") : "") + (w.borderline ? T("; borderline", "; सीमा पर") : "")) } : null,
       later.length ? { t: "p", x: T("Not now (they need large capital while debts are being cleared):", "अभी नहीं (इनमें बड़ी पूँजी लगती है, जबकि कर्ज़ चुक रहे हैं):") } : null, later.length ? { t: "list", items: later.map(nm) } : null,
       no.length ? { t: "p", x: T("Avoid:", "इनसे बचें:") } : null, no.length ? { t: "list", items: no.map(w => nm(w) + ": " + whyNo(w)) } : null);
-    const MD = (K.career_fit.mode || {}).notes || [];
-    if (MD.length) ab.push({ t: "p", x: T("Job or your own business:", "नौकरी या अपना व्यापार:") }, { t: "list", items: MD.map(n => n.code === "job"
-      ? T("Your running main period (mahadasha) is of " + n.planet + ", the ruler of your 6th house (service). Till it runs, salaried, retainer or fixed-fee service work pays more steadily than putting your own money at risk.", "अभी " + PN(n.planet) + " की महादशा है, जो आपके छठे भाव (सेवा, नौकरी) का मालिक है। जब तक यह चल रही है, नौकरी, रिटेनर या तय फ़ीस वाली सर्विस से पैसा ज़्यादा स्थिर आएगा, अपना पैसा दाँव पर लगाने से नहीं।")
-      : T("The ruler of your 7th house (partners), " + n.planet + ", sits with " + andList(n.with, " and ") + " in its weakest sign. Avoid partnerships; if you must, put every term in writing.", "आपके सातवें भाव (साझेदार) का मालिक " + PN(n.planet) + " अपनी सबसे कमज़ोर राशि वाले " + n.with.map(PN).join(" और ") + " के साथ बैठा है। साझेदारी से बचें; करनी ही पड़े तो हर शर्त लिखित में रखें।")) });
+    // how to work: from career_fit.structure (evidence per mode), not from the running dasha (audit 2026-12-19:
+    // timing has not beaten chance on public data, so a dasha is never turned into job-or-business advice)
+    const ST = K.career_fit.structure || {}, MN = { employment: T("a job or retainer", "नौकरी या रिटेनर"), own_practice: T("your own practice (fees, no stock)", "अपनी प्रैक्टिस (फ़ीस, बिना स्टॉक)"),
+      partnership: T("work with partners", "साझेदारी में काम"), capital_business: T("a business with your own capital or stock", "अपनी पूँजी या स्टॉक वाला व्यापार") };
+    const firstEv = m => ((ST.evidence || {})[m] || []).find(i => i.sign > 0);
+    const lead = (ST.order || []).filter(m => (ST.net || {})[m] > 0 && firstEv(m));
+    const MD = ((K.career_fit.mode || {}).notes || []).filter(n => n.code === "no_partner");
+    if (ST.order) {
+      ab.push({ t: "p", x: T("Job or your own work (read separately from the kind of work; real money gates decide any move):", "नौकरी या अपना काम (काम के प्रकार से अलग देखा गया; कोई भी बदलाव पैसे की असली शर्तें पूरी होने पर ही):") });
+      ab.push({ t: "list", items: lead.length ? lead.map(m => MN[m] + T(": " + firstEv(m).text, ": कुंडली में इसके पक्ष में प्रमाण है")) : [T("The chart shows no clear preference between a job, your own practice, partners or your own capital.", "कुंडली नौकरी, अपनी प्रैक्टिस, साझेदारी या अपनी पूँजी में से किसी की साफ़ बढ़त नहीं दिखाती।")] });
+    }
+    if (MD.length) ab.push({ t: "list", items: MD.map(n => T("The ruler of your 7th house (partners), " + n.planet + ", is held back (" + andList(n.with, " and ") + "). If you take partners, put every term in writing.", "आपके सातवें भाव (साझेदार) का मालिक " + PN(n.planet) + " दबा हुआ है। साझेदारी करें तो हर शर्त लिखित में रखें।")) });
   }
   // marriage
   ab.push({ t: "h4", x: T("Marriage", "विवाह") }, { t: "p", x: T(lvlWord(7, "Your marriage house is strong: the partner is a support.", "Your marriage house is average: the bond grows with care and time.", "Your marriage house needs care: patience and clear talk keep it strong.")

@@ -13,7 +13,9 @@ Rule-based natal layers (each with a fact id for coverage.py):
   nakshatra lord (quarter of the star lord's base fitness), lagna degree in a planet's star (+0.3 to that planet when it also
   holds 2+ of Sun/Mars/Moon), combustion and conjunction with a debilitated planet, D9 vargottama, engine yogas, KP Placidus
   occupation of 10/11 and cusp sub-lords of 2/10/11, Jaimini karakamsa, A10, AL, 10th from the Moon, aspects on 6/10/11,
-  numerology birth and destiny numbers.
+  numerology birth and destiny numbers (only if profile["numerology"]; it is not jyotish).
+Audit 2026-12-19: combustion is no longer subtracted twice; KP facts are used only when stable +-5 min; numerology off by
+default. The practical block (age, capital, regularity, scale) is made of unvalidated priors and is reported as such.
 """
 from __future__ import annotations
 import itertools, json, os, random, sys
@@ -77,10 +79,13 @@ def house_yogas(b, on) -> dict:
     return out
 
 
-def planet_fitness(b: BirthData, on: str) -> tuple[dict, list]:
+def planet_fitness(b: BirthData, on: str, numerology: bool = False) -> tuple[dict, list]:
     """career_fit fitness plus every rule-based layer; returns (fitness, adjustments with fact ids)."""
     cf = career_fit(b, on)
-    FIT = {p: x["fit"] for p, x in cf["planets"].items()}
+    # centred on each planet's mean over random charts, so no planet starts ahead (review 2026-12-19, objection 6)
+    from career_fit import _baseline
+    base = _baseline()
+    FIT = {p: x["fit"] - (base["planets"][p]["mean"] if base else 0.0) for p, x in cf["planets"].items()}
     BASE = dict(FIT)
     ADJ = []
     def adj(fid, p, v, why):
@@ -95,9 +100,9 @@ def planet_fitness(b: BirthData, on: str) -> tuple[dict, list]:
     lag_nl = v["lagna"].get("nak_lord") or P["Sun"]["nak_lord"]
     held = [p for p in ("Sun", "Moon", "Mars") if P[p]["nak_lord"] == lag_nl]
     if len(held) >= 2: adj("lagna.nakshatra", lag_nl, 0.30, f"lagna and {', '.join(held)} are in {lag_nl}'s star")
-    # combustion and conjunction with a debilitated planet
+    # conjunction with a debilitated planet. Combustion is NOT added here: it is already in the planet's strength S
+    # (analysis: S x combust_factor), which career_fit uses (double count removed in the 2026-12-19 audit)
     for p in PL9:
-        if "combust" in r["planets"][p].get("strength_notes", []): adj(f"{p}.conj", p, -0.15, f"{p} combust")
         deb = [q for q in PL9 if q != p and P[q]["house"] == P[p]["house"] and r["planets"][q].get("dignity") == "debilitated" and not r["planets"][q].get("neecha_bhanga")]
         if deb: adj(f"{p}.conj", p, -0.10, f"{p} sits with debilitated {', '.join(deb)}")
     # vargottama
@@ -121,14 +126,17 @@ def planet_fitness(b: BirthData, on: str) -> tuple[dict, list]:
     lord = {h: SIGN_LORD[(asc + h - 1) % 12] for h in range(1, 13)}
     if P[lord[2]]["house"] == P[lord[11]]["house"] and lord[2] != lord[11]:
         for p in (lord[2], lord[11]): adj("yoga.dhana_2_11", p, 0.10, "2nd and 11th lords together")
-    # KP
-    kp = kp_chart(b)
-    kph = {r["planet"]: r["house"] for r in kp["planets"]}
-    for p, h in kph.items():
-        if h == 10: adj("kp.placidus_houses", p, 0.15, f"KP: {p} occupies the 10th")
-        if h == 11: adj("kp.placidus_houses", p, 0.10, f"KP: {p} occupies the 11th")
-    for c in kp["cusps"]:
-        if c["cusp"] in (2, 10, 11): adj(f"kp.cusp{c['cusp']}", c["sub_lord"], 0.15 if c["cusp"] == 10 else 0.10, f"KP: {c['sub_lord']} is the {c['cusp']} cusp sub-lord")
+    # KP: Placidus cusps move fast with birth time, so a KP fact is used only if it is the same 5 minutes either side
+    from evidence import shift
+    def _kp(bb):
+        k = kp_chart(bb)
+        return ({(r["planet"], r["house"]) for r in k["planets"] if r["house"] in (10, 11)},
+                {(c["cusp"], c["sub_lord"]) for c in k["cusps"] if c["cusp"] in (2, 10, 11)})
+    k0, km, kp_ = _kp(b), _kp(shift(b, -5)), _kp(shift(b, 5))
+    for p, h in sorted(k0[0] & km[0] & kp_[0]):
+        adj("kp.placidus_houses", p, 0.15 if h == 10 else 0.10, f"KP: {p} occupies the {h}th")
+    for cu, sl in sorted(k0[1] & km[1] & kp_[1]):
+        adj(f"kp.cusp{cu}", sl, 0.15 if cu == 10 else 0.10, f"KP: {sl} is the {cu} cusp sub-lord")
     # Jaimini
     j = jaimini(v, b.utc(), on)
     for p, h in j["houses_from_karakamsa"].items():
@@ -148,10 +156,11 @@ def planet_fitness(b: BirthData, on: str) -> tuple[dict, list]:
         for p in PL9:
             if hs in aspects_of(p, int(lons[p] // 30)) and int(lons[p] // 30) != hs:
                 adj(f"H{h}.aspects", p, val * (1 if FIT[p] > 0 else -1), f"{p} aspects house {h}")
-    # numerology
-    mul, bha = _num(b.day, b.month, b.year)
-    adj("numerology.mulank", NUM_PLANET[mul], 0.05, f"birth number {mul}")
-    adj("numerology.bhagyank", NUM_PLANET[bha], 0.05, f"destiny number {bha}")
+    # numerology is another system, not jyotish: off unless the profile asks for it (audit 2026-12-19)
+    if numerology:
+        mul, bha = _num(b.day, b.month, b.year)
+        adj("numerology.mulank", NUM_PLANET[mul], 0.05, f"birth number {mul} (numerology, not jyotish)")
+        adj("numerology.bhagyank", NUM_PLANET[bha], 0.05, f"destiny number {bha} (numerology, not jyotish)")
     return FIT, ADJ
 
 
@@ -177,7 +186,7 @@ def job_business_gates(done: dict | None = None) -> dict:
 def run(b: BirthData, profile: dict, start=2027, years=50, runs=300, seed=11) -> dict:
     """profile: skills {prof_key: 0..1}, debt_until (year or 0), exclude [prof_keys]."""
     on = f"{start - 1}-12-01"
-    FIT, ADJ = planet_fitness(b, on)
+    FIT, ADJ = planet_fitness(b, on, numerology=bool(profile.get("numerology")))
     HY = house_yogas(b, on)
     per = Person(b, on); v = vedic_chart(b)
     asc = SIGNS.index(v["lagna"]["sign"])
@@ -189,7 +198,8 @@ def run(b: BirthData, profile: dict, start=2027, years=50, runs=300, seed=11) ->
     SKILL = {k: profile.get("skills", {}).get(k, 0.2) for k in profs}
     debt_until = profile.get("debt_until", 0)
     YEARS = list(range(start, start + years))
-    def yog(y): return next(p["lord"] for p in YOG if p["start"] <= f"{y}-07-01" < p["end"])
+    def yog(y):   # None past the end of the computed Yogini cycles (crashed for people born before ~1960; audit 2026-12-19)
+        return next((p["lord"] for p in YOG if p["start"] <= f"{y}-07-01" < p["end"]), None)
     def chara_h(y):
         d = f"{y}-07-01"; c = next((c for c in J["chara_dasha"] if c["start"] <= d < c["end"]), None)
         return (SIGNS.index(c["sign"]) - asc) % 12 + 1 if c else None
@@ -212,7 +222,7 @@ def run(b: BirthData, profile: dict, start=2027, years=50, runs=300, seed=11) ->
                 nat = sum(FITx[q] * w for q, w in pl.items()) + sum(HY.get(hh, 0) for hh in P_["houses"]) / len(P_["houses"]) \
                       + (sum(SAV[(asc + h - 1) % 12] for h in P_["houses"]) / len(P_["houses"]) - 28) / 14 \
                       + 0.5 * sum(FITx[lordh[h]] for h in P_["houses"]) / len(P_["houses"])
-                da = sum(lw * (pl.get(l, 0) * 2 + 0.3 * max(-1, min(1, FITx[l]))) for lw, l in zip((.45, .25, .15, .15), CH[y]))
+                da = sum(lw * (pl.get(l, 0) * 2 + 0.3 * max(-1, min(1, FITx[l]))) for lw, l in zip((.45, .25, .15, .15), CH[y]) if l)
                 ar = sum(A[y][a] for a in P_["areas"]) / len(P_["areas"]) + (mval if (mh in P_["houses"] or mh in (6, 8, 12)) else 0)
                 cv = 0.0 if ch is None else 1.0 if ch in P_["houses"] else -0.5 if ch in (6, 8, 12) else 0.3
                 a0, a1 = P_["age"]
@@ -254,7 +264,10 @@ def run(b: BirthData, profile: dict, start=2027, years=50, runs=300, seed=11) ->
     return {"fitness": FIT, "adjustments": ADJ, "life": {p: {"name": profs[p]["name"], "avg": round(LA[p], 1), "money_index": money_index(p),
             "by_decade": {d: round(sum(SC[p][y] for y in YEARS if d <= y < d + 10) / 10, 1) for d in range(start, start + years, 10)}} for p in profs},
             "years": {p: [{"year": y, "score": round(SC[p][y], 1)} for y in YEARS] for p in profs},
-            "dashas": {y: CH[y] for y in YEARS}, "gates": job_business_gates(profile.get("gates")), "robust": {"runs": runs, "wins": wins, "top3": top3}, "weights": W}
+            "dashas": {y: CH[y] for y in YEARS},
+            "assumptions": "PROF's capital need, regularity, growth ceiling, best ages and months to first income are unvalidated practical "
+                           "priors (not astrology, not data); the 15 kinds of work are a shortlist, not a neutral catalogue (see career_fit.WORK); "
+                           "timing layers (dasha, chara, area) have not beaten chance on public data (data/public/README.md)", "gates": job_business_gates(profile.get("gates")), "robust": {"runs": runs, "wins": wins, "top3": top3}, "weights": W}
 
 
 if __name__ == "__main__":
