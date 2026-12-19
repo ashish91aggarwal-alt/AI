@@ -43,46 +43,48 @@ EMPHASIS = {
     "own_trading": ["protection", "debt_creation", "retention", "surplus"],
 }
 
-# ---- each catalogue line: the ways it can be worked (practical), and whether its title FIXES one
+# ---- each occupation: the ways it can be worked, whether it deals in goods (stock when owned) and whether owning it
+# needs heavy capital. Since the redesign (2026-12-19, part 4) these live in rules/work_ontology.json; no occupation
+# title fixes a way of working any more (apparel_stock/apparel_commission are one occupation, "apparel", with both ways).
 S, F, C, P, K, J, R, T = "salaried", "fee_practice", "commission", "partnership", "stock_business", "capital_project", "performance", "own_trading"
-LINES = {
-    # title fixes the model
-    "apparel_stock": ([K], True), "apparel_commission": ([C], True), "construction_stock": ([K], True),
-    "import_export": ([K], True), "property_broker": ([C], True), "travel": ([C], True),
-    "sales_job": ([S], True), "government": ([S], True), "manufacturing": ([K, P], True),   # title is "Small manufacturing unit" (an owned unit); a factory job is engineering/operations
-    "lending": ([J], True), "speculation": ([T], True),
-    # title names the work only: every realistic way of doing it
-    "luxury_goods": ([S, C, K, P], False), "events": ([S, F, P], False), "food": ([S, F, K, P], False),
-    "software": ([S, F, P], False), "ai_services": ([S, F, P], False), "digital_marketing": ([S, F, P], False),
-    "accounts": ([S, F, P], False), "data_research": ([S, F], False), "teaching": ([S, F], False),
-    "logistics": ([S, P, J], False), "engineering": ([S, F, P], False), "agriculture": ([S, K, J], False),
-    "medicine": ([S, F, P], False), "nursing_care": ([S, F], False), "law": ([S, F, P], False),
-    "defence_police": ([S], False), "sports": ([S, R], False), "performing_arts": ([S, R], False),
-    "visual_arts": ([S, F, R], False), "writing_media": ([S, F, R], False), "science": ([S], False),
-    "religious": ([S, F], False), "banking_finance": ([S, F], False), "management": ([S, P], False),
-    "politics": ([R], False), "mining_energy": ([S, J], False), "chemicals_pharma": ([S, J], False),
-    # practical choices, no verse: politics = performance (elected, uncertain pay); science, defence, aviation = salaried
-    "aviation_shipping": ([S], False), "operations": ([S, F], False), "astro_tech": ([F, S], False),
-}
-CAPITAL_MODELS = {"stock_business", "capital_project", "own_trading"}
-# What the WORK itself needs whoever owns it (catalogue facts; career_fit's stock flags and CAPITAL set, tested equal):
-# a small factory holds stock and needs capital whether one owner or partners run it (review 1, part 3). Only a
-# salaried worker is free of them. Ownership (sole, partners) is a separate axis from these needs.
-STOCK_LINES = {"apparel_stock", "luxury_goods", "food", "construction_stock", "manufacturing", "import_export", "agriculture"}
-CAPITAL_LINES = {"apparel_stock", "luxury_goods", "food", "construction_stock", "manufacturing", "import_export", "agriculture", "mining_energy"}
+OWNED = ("stock_business", "partnership", "capital_project")
+
+
+def _ont():
+    from work_ontology import ontology
+    return ontology()
+
+
+def _k(key):
+    from work_ontology import canonical
+    return canonical(key)
+
+
+def __getattr__(name):   # STOCK_LINES / CAPITAL_LINES / LINES kept for older readers, built from the ontology
+    if name not in ("STOCK_LINES", "CAPITAL_LINES", "LINES"):
+        raise AttributeError(name)
+    O = _ont()["occupations"]
+    if name == "STOCK_LINES":
+        return {k for k, o in O.items() if o["goods"]}
+    if name == "CAPITAL_LINES":
+        return {k for k, o in O.items() if o["capital_heavy"]}
+    if name == "LINES":
+        return {k: (o["ways"], False) for k, o in O.items()}
+    raise AttributeError(name)
 
 
 def models(key: str) -> list:
-    return LINES[key][0]
+    return list(_ont()["occupations"][_k(key)]["ways"])
 
 
 def way(key: str, m: str) -> dict:
     """Exposure of one line done one way: the way's own exposure, plus what the work needs whoever owns it."""
     x = dict(MODELS[m])
-    if m != "salaried":
-        if key in STOCK_LINES and m in ("stock_business", "partnership", "capital_project"):
+    o = _ont()["occupations"][_k(key)]
+    if m in OWNED:
+        if o["goods"]:
             x["stock"] = True
-        if key in CAPITAL_LINES and m in ("stock_business", "partnership", "capital_project"):
+        if o["capital_heavy"]:
             x["capital"] = "high" if m != "partnership" else "high (shared)"
     return x
 
@@ -96,7 +98,8 @@ def needs_capital(key: str, m: str) -> bool:
 
 
 def fixed_by_title(key: str) -> bool:
-    return LINES[key][1]
+    """Always False since the redesign: no occupation's name fixes its way of working (kept for older callers)."""
+    return False
 
 
 def only_capital(key: str) -> bool:

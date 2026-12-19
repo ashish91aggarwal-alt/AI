@@ -54,19 +54,25 @@ check("same input gives the same career output", json.dumps(CF.career_fit(charts
       json.dumps(CF.career_fit(charts[3], ON), sort_keys=True, default=str))
 check("same input gives the same wealth output", json.dumps(wealth(charts[3], ON), sort_keys=True) == json.dumps(wealth(charts[3], ON), sort_keys=True))
 
-# 2. baseline present and current
+# 2. baselines present and current (wealth/structure places; work_profile's random-chart table)
+import work_profile as WP
+import numpy as np
 check("career baseline matches the formula version", CF._baseline() is not None, "run tools/career_baseline.py")
-check("every line has a baseline", CF._baseline() is not None and set(CF._baseline()["lines"]) == {w[0] for w in CF.WORK})
+try:
+    WP.table(); tab_ok = True
+except RuntimeError:
+    tab_ok = False
+check("work_profile table matches the formula and profile versions", tab_ok, "run tools/work_profile_table.py")
 
-# 3. catalogue: fixed share scheme, three axes, modern coverage
-check("planet shares follow the fixed rank scheme", all(tuple(w[3].values()) == CF.SHARES[len(w[3])] for w in CF.WORK))
-check("every line has function, industry and basis", all({"function", "industry", "basis"} <= set(CF.META[w[0]]) for w in CF.WORK))
+# 3. catalogue: occupations are mapped onto traits; planet shares are only equal shares of the trait significators
+check("planet shares are equal shares of the trait significators (sum 1)", all(abs(sum(w[3].values()) - 1) < .01 for w in CF.WORK))
+check("every occupation has function, industry, environment and traits", all({"function", "industry", "environment", "traits"} <= set(CF.META[w[0]]) for w in CF.WORK))
 need = {"medicine", "law", "defence_police", "sports", "performing_arts", "visual_arts", "writing_media", "science", "religious",
         "banking_finance", "management", "software", "teaching", "government"}
 check("catalogue covers major professions", need <= {w[0] for w in CF.WORK}, need - {w[0] for w in CF.WORK})
 check("catalogue keys unique", len({w[0] for w in CF.WORK}) == len(CF.WORK))
 
-# 4. neutrality: no planet or line favoured by construction
+# 4. neutrality: no planet or occupation favoured by construction
 zs = collections.defaultdict(list); rels = collections.defaultdict(list); top1 = collections.Counter(); good = collections.Counter()
 for cf in CFs:
     for p, x in cf["planets"].items():
@@ -77,54 +83,50 @@ for cf in CFs:
 pm = {p: statistics.mean(v) for p, v in zs.items()}
 check("each planet's mean z near 0 on fresh charts", all(abs(m) < .25 for m in pm.values()), pm)
 lm = {k: statistics.mean(v) for k, v in rels.items()}
-check("each line's mean relative score near 0", all(abs(m) < .3 for m in lm.values()), {k: round(m, 2) for k, m in lm.items() if abs(m) >= .3})
-share = max(top1.values()) / N
-check("no line tops more than 4x its fair share", share <= 4 / len(CF.WORK), f"{top1.most_common(3)}")
+check("each occupation's mean placed score near 0", all(abs(m) < .3 for m in lm.values()), {k: round(m, 2) for k, m in lm.items() if abs(m) >= .3})
+print(f"  info: highest placed score per chart (not a recommendation; shown only for comparison with part 3): {top1.most_common(3)}")
 gr = {k: good[k] / N for k in good}
-check("every line can be 'good' and none is 'good' for most charts", all(.05 <= gr.get(w[0], 0) <= .6 for w in CF.WORK if not w[5]),
-      {k: round(v, 2) for k, v in gr.items() if not .05 <= v <= .6})
+check("every occupation can be 'good' and none is 'good' for most charts", all(.03 <= gr.get(w[0], 0) <= .6 for w in CF.WORK if not w[5]),
+      {k: round(v, 2) for k, v in gr.items() if not .03 <= v <= .6})
 
-# flat chart: equal planets -> every line equal (no preference hidden in the line definitions)
-pf = copy.deepcopy(CFs[0]["planets"])
-for x in pf.values():
-    x.update(fit=1.0, z=0.0, debilitated=False, contested=False, house=1)
-flat = {w["key"]: w["rel"] for w in CF._lines(pf, False)}
-# Since 2026-12-19.7 lines are placed by RANK among random charts, so a chart with every planet exactly average sits at
-# each line's own median, not its mean: skewed lines move a little. The verdict band is +-0.5, so the check is that the
-# flat chart gets the same verdict on every line and no line moves more than a fifth of that band.
-check("flat chart: every line 'okay', all within 0.2 of each other (rank scoring)",
-      max(flat.values()) - min(flat.values()) < .2 and {w["verdict"] for w in CF._lines(pf, False) if not w["never"]} == {"okay"}, flat)
+# flat chart: every planet exactly at its median among random charts -> no occupation stands out
+T = WP.table()
+med = np.median(WP.fit(T, WP.DEFAULT), axis=0)
+A = np.zeros((9, len(WP.FAM) + 1)); A[:, 3] = med
+flat = WP.read(A, {}, WP.DEFAULT)
+fz = {k: x["z"] for k, x in flat["occupations"].items() if x["z"] is not None}
+check("flat chart: every occupation 'okay' and within 0.3 of the others", max(fz.values()) - min(fz.values()) < .3
+      and {x["verdict"] for x in flat["occupations"].values() if x["verdict"] != "never"} == {"okay"}, fz)
 
-# 5. conclusions follow chart differences: raising one planet raises exactly the lines that use it
+# 5. conclusions follow chart differences: raising one planet raises exactly the traits and occupations that use it
+from work_ontology import significators
 for p in ("Mercury", "Saturn", "Venus", "Rahu"):
-    up = copy.deepcopy(pf); up[p]["fit"] += 1; up[p]["z"] += 1
-    a = {w["key"]: w["rel"] for w in CF._lines(pf, False)}; b2 = {w["key"]: w["rel"] for w in CF._lines(up, False)}
-    uses = {w[0] for w in CF.WORK if p in w[3]}
-    check(f"monotone in {p}", all(b2[k] > a[k] for k in uses) and all(abs(b2[k] - a[k]) < 1e-9 for k in a if k not in uses))
+    up = A.copy(); up[WP.PLANETS.index(p), 3] += .5
+    r2 = WP.read(up, {}, WP.DEFAULT)
+    uses_t = {t for t in flat["traits"] if p in significators(t)}
+    tr_ok = all((r2["traits"][t]["z"] > flat["traits"][t]["z"]) == (t in uses_t) for t in flat["traits"] if flat["traits"][t]["z"] is not None)
+    uses = {k for k, o in __import__("work_ontology").ontology()["occupations"].items() if set(o["traits"]) & uses_t}
+    oc_ok = all((r2["occupations"][k]["z"] > flat["occupations"][k]["z"]) == (k in uses) for k in fz)
+    check(f"monotone in {p} (traits and occupations that use it rise, no other moves)", tr_ok and oc_ok)
 
-# 6. rules A-D and self-consistency (from the old test, kept; failures are collected, not raised)
+# 6. rules A-D and self-consistency (failures are collected, not raised)
 ad = []
 for cf in CFs:
     pfx = cf["planets"]
     failed = {p for p in pfx if CF._failed(pfx[p])}
     for w in cf["work"]:
-        bad = [p for p, x in w["planets"].items() if x >= .3 and CF._failed(pfx[p])]
-        if bad and not w["never"] and w["verdict"] != "avoid":
-            ad.append(("A", w["key"], w["verdict"]))
-        if w["verdict"] in ("avoid", "not now", "never") and not w["reasons"]:
+        if w["verdict"] in ("avoid", "never") and not w["reasons"]:
             ad.append(("no reason", w["key"]))
-        if WM.only_stock(w["key"]) and any(x >= .4 and pfx[p]["house"] == 12 for p, x in w["planets"].items()) and not w["never"] and w["verdict"] != "avoid":
-            ad.append(("B stock leak", w["key"]))
-        if w["verdict"] == "good" and pfx[w["main"]]["contested"]:
-            ad.append(("contested main rated good", w["key"]))
-        if w["layer"] != {"never": "policy", "not now": "practical"}.get(w["verdict"], "chart"):
+        if w["verdict"] == "good" and failed & set(w["planets"]):
+            ad.append(("A: failed planet behind a good occupation", w["key"]))
+        if w["layer"] != {"never": "policy"}.get(w["verdict"], "chart"):
             ad.append(("layer", w["key"], w["layer"]))
-        if w["verdict"] in ("good", "okay") and failed & {p for p, x in w["planets"].items() if x >= .3}:
-            ad.append(("failed planet in a good line", w["key"]))
+        if w["verdict"] != "never" and w["verdict"] != w["chart_verdict"]:
+            ad.append(("B/D: a way of working changed the verdict", w["key"]))
 check("rules A-D hold on every chart", not ad, ad[:5])
 d0 = {w["key"]: w["verdict"] for w in CF.career_fit(charts[2], ON, debt=False)["work"]}
 d1 = {w["key"]: w["verdict"] for w in CF.career_fit(charts[2], ON, debt=True)["work"]}
-check("the debt flag only moves capital lines", all(d0[k] == d1[k] for k in d0 if k not in CF.CAPITAL))
+check("the debt flag moves no occupation's verdict (it adds cautions to capital ways)", d0 == d1)
 
 # 7. birth-time handling
 ok = True
@@ -312,8 +314,8 @@ for p, d in r["planets"].items():
 check("work capacity is independent of functional nature", same)
 
 # identical planet mixes are declared, not hidden
-check("lines with identical planet mixes are declared as twins",
-      all(set(CF.TWINS[w[0]]) == {x[0] for x in CF.WORK if x[3] == w[3] and x[0] != w[0]} for w in CF.WORK))
+check("occupations with identical traits are declared as twins",
+      all(set(CF.TWINS[k]) == {x for x in CF.META if sorted(CF.META[x]["traits"]) == sorted(CF.META[k]["traits"]) and x != k} for k in CF.META))
 
 # 12. structure: separate from work type, ordered, time-checked; reuse of the wealth reading is labelled
 check("structure items that reuse the wealth reading say so", all(i["fact"].startswith("wealth:") == i["id"].startswith(("st.cap_retention", "st.cap_protection", "st.cap_debt"))

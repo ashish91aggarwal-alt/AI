@@ -21,23 +21,22 @@ from __future__ import annotations
 
 from evidence import ChartFacts, KENDRA, KONA, shift
 
-# classical domain -> modern lines of work in career_fit.WORK (our mapping, shown as such)
-DOMAIN_LINES = {
-    "state_service": ["government", "management", "politics", "defence_police"],
-    "trade": ["apparel_stock", "apparel_commission", "luxury_goods", "import_export", "sales_job", "food"],
-    "agriculture": ["agriculture", "food"],
-    "learning": ["teaching", "law", "writing_media", "religious", "astro_tech"],
-    "science": ["science", "data_research", "engineering", "software"],
-    "arts": ["performing_arts", "visual_arts", "writing_media", "events"],
-    "metals_weapons": ["defence_police", "engineering", "manufacturing", "mining_energy", "construction_stock"],
-    "medicine": ["medicine", "chemicals_pharma", "nursing_care"],
-    "luxury": ["luxury_goods", "apparel_stock", "apparel_commission", "events"],
-    "manual_work": ["logistics", "construction_stock", "manufacturing"],
-    "foreign": ["import_export", "aviation_shipping", "travel"],
-    "leadership": ["politics", "management"],
-    "writing_speech": ["writing_media", "digital_marketing", "accounts", "law"],
-    "mines": ["mining_energy"],
-}
+# classical domain -> occupations. Since the redesign (part 4) this is not a hand list: an occupation is reached by a
+# domain when the work ontology (rules/work_ontology.json) maps it to the trait of that name (our modern mapping).
+def domain_lines(d: str) -> list:
+    from work_ontology import ontology
+    return sorted(k for k, o in ontology()["occupations"].items() if d in o["traits"])
+
+
+def __getattr__(name):   # DOMAIN_LINES / GAIN_LINES for older readers, built from the ontology
+    if name == "DOMAIN_LINES":
+        from work_ontology import ontology
+        return {d: domain_lines(d) for d in ontology()["traits"]}
+    if name == "GAIN_LINES":
+        return sorted({l for d in GAIN_DOMAINS for l in domain_lines(d)})
+    raise AttributeError(name)
+
+
 G15_68 = {"Jupiter": ["learning"], "Venus": ["luxury", "arts"], "Saturn": ["agriculture", "manual_work"]}
 G15_71 = {"Sun": ["state_service"], "Moon": ["state_service"], "Mars": ["state_service", "agriculture"], "Mercury": ["learning"],
           "Jupiter": ["learning"], "Venus": ["luxury"], "Saturn": ["manual_work"]}
@@ -70,9 +69,8 @@ def livelihood_item(c, planet: str, ref: str) -> dict | None:
     src, doms, txt = LIVELIHOOD[planet]
     st, weak = _strength(c, [planet])
     return {"id": f"bj10.livelihood.{planet.lower()}", "src": src, "members": [planet], "domains": doms,
-            "lines": sorted({l for d in doms for l in DOMAIN_LINES[d]}), "strength": st, "weak": weak,
+            "lines": sorted({l for d in doms for l in domain_lines(d)}), "strength": st, "weak": weak,
             "text": f"{planet} is the livelihood planet (navamsa lord of the 10th lord, from the {ref}): {txt}"}
-GAIN_LINES = sorted({l for d in GAIN_DOMAINS for l in DOMAIN_LINES[d]})
 
 
 def _strength(c, members):
@@ -93,7 +91,7 @@ def combinations(c: ChartFacts) -> dict:
     def add(id_, src, members, domains, text):
         st, weak = _strength(c, members)
         out.append({"id": id_, "src": src, "members": sorted(members), "domains": domains,
-                    "lines": sorted({l for d in domains for l in DOMAIN_LINES[d]}), "strength": st, "weak": weak, "text": text})
+                    "lines": sorted({l for d in domains for l in domain_lines(d)}), "strength": st, "weak": weak, "text": text})
 
     # Jataka Parijata 15.57 and 15.59: pairs in the 10th from the Moon
     PAIRS = {("Mars", "Mercury"): (["science"], "living by science"),
@@ -164,7 +162,7 @@ def combinations(c: ChartFacts) -> dict:
             gains.append({"id": f"sar34.{q.lower()}", "src": src, "members": [q], "domains": doms,
                           "text": f"{q} {how} the 11th: gains through {', '.join(doms)}"})
     for g in gains:
-        g["lines"] = sorted({l for d in g["domains"] for l in DOMAIN_LINES[d]})
+        g["lines"] = sorted({l for d in g["domains"] for l in domain_lines(d)})
         g["strength"], g["weak"] = _strength(c, g["members"])
 
     # ---------------- cancellations of 10th-house results

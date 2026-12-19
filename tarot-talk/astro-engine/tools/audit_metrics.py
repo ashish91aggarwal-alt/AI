@@ -7,6 +7,10 @@ generator used to measure the engine before the audit, so old and new code are c
 Entropy is in nats (natural log); its maximum is ln(number of lines). Run it on an old checkout's engine/ to get the
 "before" column (old engines crash on some pre-1960 births in life_path only; career_fit is unaffected).
 """
+import sys as _sys
+if __name__ == "__main__":
+    _sys.exit("part 1-3 tool, obsolete since part 4: it measured which line comes FIRST, and part 4 no longer names a first choice. Use tools/work_profile_metrics.py.")
+
 import collections
 import json
 import math

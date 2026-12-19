@@ -34,9 +34,11 @@ NUM_PLANET = {1: "Sun", 2: "Moon", 3: "Jupiter", 4: "Rahu", 5: "Mercury", 6: "Ve
 from career_fit import WORK as _WORK
 PROF = {k: {"name": en, "pl": dict(w), "stock": stock, "never": never} for k, en, _hi, w, stock, never in _WORK}
 # old PROF keys still accepted in a profile (skills, exclude): mapped to the nearest catalogue line
-ALIAS = {"ops": "operations", "ecom": "digital_marketing", "aitech": "ai_services", "property": "property_broker",
-         "astrotech": "astro_tech", "sales": "sales_job", "creative": "visual_arts", "health": "nursing_care",
-         "construction": "construction_stock", "trade_stock": "import_export"}
+# part 4: plus the ontology's aliases (apparel_stock/apparel_commission -> apparel, property_broker -> real_estate, ...)
+from work_ontology import aliases as _onto_aliases
+ALIAS = {"ops": "operations", "ecom": "digital_marketing", "aitech": "ai_services", "property": "real_estate",
+         "astrotech": "astro_tech", "creative": "visual_arts", "health": "nursing_care", "trade_stock": "import_export",
+         **_onto_aliases()}
 TIER = {"good": 0, "okay": 1, "not now": 2, "avoid": 3, "never": 4}
 DASHA_W = (0.5, 0.3, 0.2)   # main, sub and sub-sub period: a convention (the main period rules the sub), stated as such
 
@@ -68,10 +70,8 @@ def house_yogas(b, on) -> dict:
 def planet_fitness(b: BirthData, on: str, numerology: bool = False) -> tuple[dict, list]:
     """career_fit fitness plus every rule-based layer; returns (fitness, adjustments with fact ids)."""
     cf = career_fit(b, on)
-    # centred on each planet's mean over random charts, so no planet starts ahead (review 2026-12-19, objection 6)
-    from career_fit import _baseline
-    base = _baseline()
-    FIT = {p: x["fit"] - (base["planets"][p]["mean"] if base else 0.0) for p, x in cf["planets"].items()}
+    # centred among random charts, so no planet starts ahead (part 4: the placed score z, from work_profile)
+    FIT = {p: x["z"] for p, x in cf["planets"].items()}
     BASE = dict(FIT)
     ADJ = []
     def adj(fid, p, v, why):
@@ -201,24 +201,18 @@ def run(b: BirthData, profile: dict, start=2027, years=50, runs=None, seed=None)
         life[k] = {"name": w["en"], "avg": round(sum(sc.values()) / len(sc), 1), "level": round(lvl, 1), "verdict": w["verdict"],
                    "money_index": None, "time_stable": w.get("time_stable"), "rank_key": [TIER[w["verdict"]], -round(w["rel"], 3), k], "tied_with": [t for t in w.get("tied_with", []) if t not in excl],
                    "by_decade": {d: round(sum(sc[y] for y in YEARS if d <= y < d + 10) / 10, 1) for d in range(start, start + years, 10)}}
-    # robustness: the same ranking over the intake's birth-time window (same grid as career_robust)
-    from evidence import shift
+    # robustness (part 4): each occupation's own verdict over the intake's birth-time window and the alternative
+    # readings (work_profile.robust, the same check as career_robust). No "wins": first place depends on the catalogue.
+    import work_profile as WP
     u = int(profile.get("time_uncertainty_min", 15) or 0)
-    wins, top3 = {}, {}
-    shifts = sorted({0, -u, u, *range(-u, u + 1, 5)}) if u else [0]
-    for m in shifts:
-        # read each time exactly as the report reads the given time (default +-5 min check), like career_robust
-        r = [w for w in career_fit(shift(b, m) if m else b, on, debt=debt)["work"] if w["key"] not in excl]
-        for w in r:
-            w["tied_with"] = [t for t in w.get("tied_with", []) if t not in excl]
-        from career_fit import top_group
-        for k in top_group(r, 1):   # a tie is a shared win: the chart cannot separate tied lines
-            wins[k] = wins.get(k, 0) + 1
-        for k in top_group(r, 3):
-            top3[k] = top3.get(k, 0) + 1
+    R = WP.robust(b, on, u)
+    held = {k: x["share_same"] for k, x in R["occupations"].items() if k not in excl}
+    stable = {k: x["stable"] for k, x in R["occupations"].items() if k not in excl}
+    shifts = R["times"]
     return {"fitness": {p: x.get("z", 0.0) for p, x in cf["planets"].items()}, "adjustments": [],
             "life": life, "years": out_years, "dashas": {y: CH[y] for y in YEARS},
-            "robust": {"runs": len(shifts), "wins": wins, "top3": top3, "uncertainty_min": u, "how": f"birth time moved -{u}..+{u} min in 5-min steps (plus the ends)"},
+            "robust": {"runs": R["cells"], "held": held, "stable": stable, "uncertainty_min": u, "times": shifts, "variants": R["variants"],
+                       "how": f"birth time moved -{u}..+{u} min in 5-min steps (plus the ends) x {len(R['variants'])} readings"},
             "weights": {"dasha_levels": DASHA_W},
             "assumptions": "levels between lines come only from career_fit's chart reading (neutral against random charts); timing "
                            "only moves years within a line; dasha level weights 0.5/0.3/0.2 are a convention; timing layers have not "

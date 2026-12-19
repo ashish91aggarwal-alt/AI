@@ -15,6 +15,7 @@ import profession_money as PM  # noqa: E402
 import profession_combos as PC  # noqa: E402
 import career_robust as CR  # noqa: E402
 import wealth as W  # noqa: E402
+from life_path import ALIAS as LP_ALIAS  # noqa: E402
 import corpus_loader  # noqa: E402
 
 ON = "2026-12-19"
@@ -39,10 +40,10 @@ if __name__ == "__main__":
     # ---- ways of working
     check("every line has its ways of working", set(WM.LINES) == set(keys), set(WM.LINES) ^ set(keys))
     check("every way of working is a known model", all(m in WM.MODELS for v, _ in WM.LINES.values() for m in v))
-    fixed = [k for k in keys if WM.fixed_by_title(k)]
-    check("only lines whose title names a way of working have a single fixed way",
-          all(WM.fixed_by_title(k) for k in keys if len(WM.models(k)) == 1 and k not in ("defence_police", "science", "politics", "aviation_shipping")))
-    print(f"  info: {len(fixed)} lines have their way of working fixed by their title: {fixed}")
+    check("part 4: no occupation's way of working is fixed by its name", not [k for k in keys if WM.fixed_by_title(k)])
+    check("part 4: the old way-named lines are one occupation each, reached by alias",
+          all(LP_ALIAS.get(a) == k for a, k in (("apparel_stock", "apparel"), ("apparel_commission", "apparel"), ("property_broker", "real_estate"),
+                                                  ("construction_stock", "construction"), ("sales_job", "sales"))))
     with Pool(os.cpu_count()) as p:
         R = p.map(one, range(40))
     same, allg, noscore = True, True, True
@@ -63,11 +64,9 @@ if __name__ == "__main__":
     for b, cmp_, _ in R:
         cf = {w["key"]: w for w in CF.career_fit(b, ON, debt=True)["work"]}
         for k, w in cf.items():
-            if w["verdict"] == "not now" and not WM.only_capital(k):
-                bad.append(("capital", k))
-            if w["leak"] and not WM.only_stock(k):
-                bad.append(("stock", k))
-    check("capital and stock demote a line only when every way of doing it needs them", not bad, bad[:5])
+            if w["verdict"] not in ("never",) and w["verdict"] != w["chart_verdict"]:
+                bad.append(("way changed verdict", k))
+    check("part 4: no way of working (capital, stock, debts) changes any occupation's verdict", not bad, bad[:5])
     # ---- what the work needs whoever owns it (review 1, part 3)
     check("work_model's stock and capital lines are the catalogue's own", WM.STOCK_LINES == {w[0] for w in CF.WORK if w[4]} and WM.CAPITAL_LINES == CF.CAPITAL,
           (WM.STOCK_LINES ^ {w[0] for w in CF.WORK if w[4]}, WM.CAPITAL_LINES ^ CF.CAPITAL))
@@ -107,56 +106,38 @@ if __name__ == "__main__":
     check("each planet's z is centred (|mean| < 0.4 on 40 fresh charts)", all(abs(statistics.mean(v)) < .4 for v in zs.values()),
           {p: round(statistics.mean(v), 2) for p, v in zs.items()})
     # ---- robust recommendation
-    ok0, okstable, oksub = True, True, True
-    for b, _, _ in R[:8]:
-        r0 = CR.robust_recommendation(b, ON, uncertainty_min=0)
-        rows = CF.career_fit(b, ON)["work"]          # the rows the report displays (with its +-5 min check)
-        ok0 &= r0["first_choice"] == sorted(CF.top_group(rows, 1))
-        r = CR.robust_recommendation(b, ON, uncertainty_min=10, step=5)
-        okstable &= (r["first_choice"] is None) or all(sorted(CF.top_group(CF.career_fit(CF.shift(b, m) if m else b, ON)["work"], 1)) == r["first_choice"] for m in r["times"])
-        oksub &= set(r["stable_good"]) <= {w["key"] for w in rows if w["verdict"] == "good"}
-    check("with no uncertainty the robust first choice is the displayed first place", ok0)
-    check("a first choice is named only when it is the same at every time in the window", okstable)
-    check("'good at every time' lines are rated good in the displayed reading too", oksub)
-
-    # ---- one birth-time check for both reports (review 2, part 3)
-    import life_path as LP
-    agree = 0
+    oknone, oksub = True, True
     for b, _, _ in R[:6]:
-        lp = LP.run(b, {}, start=2027, years=5)
-        rr = CR.robust_recommendation(b, ON, uncertainty_min=15, step=5)
-        lp_first_stable = any(v == lp["robust"]["runs"] for v in lp["robust"]["wins"].values())
-        agree += lp_first_stable == bool(rr["first_choice"])
-    check("the 50-year report's birth-time check and the robust recommendation agree on a stable first choice", agree == 6, f"{agree}/6")
+        rows = CF.career_fit(b, ON)["work"]          # the rows the report displays (with its +-5 min check)
+        r = CR.robust_recommendation(b, ON, uncertainty_min=10, step=5)
+        oknone &= r["first_choice"] is None
+        oksub &= set(r["stable_good"]) <= {w["key"] for w in rows if w["verdict"] == "good"}
+    check("part 4: no first choice is ever named (first place depends on the catalogue)", oknone)
+    check("'good at every time and reading' occupations are rated good in the displayed reading too", oksub)
+    import life_path as LP
+    agree = True
+    for b, _, _ in R[:3]:
+        lp = LP.run(b, {"time_uncertainty_min": 10}, start=2027, years=3)
+        rr = CR.robust_recommendation(b, ON, uncertainty_min=10, step=5)
+        agree &= all(lp["robust"]["stable"][k] == rr["lines"][k]["stable"] for k in lp["robust"]["stable"])
+    check("the 50-year report and the robust recommendation use the same stability check", agree)
     g = CR.robust_recommendation(R[0][0], ON, uncertainty_min=7, step=5)["times"]
     check("the time grid always includes both ends of the window", -7 in g and 7 in g, g)
-    # ---- adversarial: the catalogue's make-up must not change any line's own reading
+    # ---- adversarial: the catalogue's make-up (full set in tests/test_work_profile.py)
+    import work_profile as WP
+    from work_ontology import ontology
     b = R[0][0]
-    pf = CF.planet_fitness(b, ON)
-    base = {w["key"]: (w["verdict"], w["rel"]) for w in CF._lines(pf, False)}
-    saved = CF.WORK
-    try:
-        CF.WORK = list(reversed(saved))
-        rev = {w["key"]: (w["verdict"], w["rel"]) for w in CF._lines(pf, False)}
-        check("reversing the catalogue order changes no line's verdict or score", rev == base)
-        clone = ("zz_clone_of_teaching",) + tuple(next(w for w in saved if w[0] == "teaching")[1:])
-        bl = CF._baseline()
-        bl["lines"]["zz_clone_of_teaching"] = bl["lines"]["teaching"]
-        CF.TWINS["zz_clone_of_teaching"] = ["teaching"]; CF.META["zz_clone_of_teaching"] = CF.META["teaching"]
-        WM.LINES["zz_clone_of_teaching"] = WM.LINES["teaching"]
-        CF.WORK = list(saved) + [clone]
-        withc = {w["key"]: (w["verdict"], w["rel"]) for w in CF._lines(pf, False)}
-        check("adding a copy of a line changes no other line's verdict or score", all(withc[k] == base[k] for k in base))
-        check("the copy is reported as tied with its original", "teaching" in next(w for w in CF._lines(pf, False) if w["key"] == "zz_clone_of_teaching")["tied_with"])
-        CF.WORK = [w for w in saved if w[0] != "medicine"]
-        dropped = {w["key"]: (w["verdict"], w["rel"]) for w in CF._lines(pf, False)}
-        check("removing a line changes no other line's verdict or score", all(dropped[k] == base[k] for k in dropped))
-    finally:
-        CF.WORK = saved
-        bl = CF._baseline(); bl["lines"].pop("zz_clone_of_teaching", None)
-        CF.TWINS.pop("zz_clone_of_teaching", None); CF.META.pop("zz_clone_of_teaching", None); WM.LINES.pop("zz_clone_of_teaching", None)
-    print("  info: what the catalogue DOES change is which line comes first and each line's base rate (see the audit doc)")
-    # the composition effect itself is measured by tools/catalogue_effect.py (it needs fresh baselines for new lines)
+    A, info, _ = WP.families(b, ON)
+    base = WP.read(A, info)
+    cat = ontology()["occupations"]
+    rev = WP.read(A, info, catalogue=dict(reversed(list(cat.items()))))
+    check("reversing the catalogue order changes no occupation's verdict or score", rev["occupations"] == base["occupations"])
+    withc = WP.read(A, info, catalogue={**cat, "zz_clone_of_teaching": cat["teaching"]})
+    check("adding a copy changes no other occupation, and the copy reads as its original",
+          all(withc["occupations"][k] == base["occupations"][k] for k in cat) and withc["occupations"]["zz_clone_of_teaching"] == base["occupations"]["teaching"])
+    dropped = WP.read(A, info, catalogue={k: v for k, v in cat.items() if k != "medicine"})
+    check("removing an occupation changes no other occupation, trait or planet",
+          all(dropped["occupations"][k] == base["occupations"][k] for k in dropped["occupations"]) and dropped["traits"] == base["traits"] and dropped["planets"] == base["planets"])
 
     # ---- adversarial: money never moves the career ranking
     import wealth as WL
@@ -173,7 +154,7 @@ if __name__ == "__main__":
     from career_robust import default_window
     from chart import BirthData
     lp30 = LP2.run(b, {"time_uncertainty_min": 30}, years=2)["robust"]
-    check("50-year robustness uses the intake window (+-30 gives 13 grid times)", lp30["uncertainty_min"] == 30 and lp30["runs"] == 13, str(lp30["runs"]))
+    check("50-year robustness uses the intake window (+-30 gives 13 grid times)", lp30["uncertainty_min"] == 30 and len(lp30["times"]) == 13, str(lp30["times"]))
     check("default window: +-30 for a time on the hour, +-15 otherwise",
           default_window(BirthData(1990, 3, 15, 10, 0, 5.5, 26.91, 75.79)) == 30 and default_window(BirthData(1990, 3, 15, 10, 20, 5.5, 26.91, 75.79)) == 15)
 

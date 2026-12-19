@@ -6,6 +6,10 @@ other charts (seed 51) how often a Venus-led line comes first, and how often eac
 The work planet never reads the catalogue, so its share must not move; the first line's planet share does.
 Output: data/public/catalogue_effect.json
 """
+import sys as _sys
+if __name__ == "__main__":
+    _sys.exit("part 3 tool, obsolete since part 4: occupations are read one by one from traits, so the catalogue cannot shift any reading (tests/test_work_profile.py checks it on alternative catalogues). Its last output is kept in data/public/catalogue_effect.json.")
+
 import collections, json, os, sys
 from multiprocessing import Pool
 sys.path.insert(0, os.path.dirname(__file__))

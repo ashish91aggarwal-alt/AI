@@ -67,7 +67,7 @@ def score(item):
     b, g, y = item
     try:
         pf = CF.planet_fitness(b, "1990-01-01", WINDOW)
-        rel = {w["key"]: w["rel"] for w in CF._lines(pf, False)}
+        rel = {w["key"]: w["rel"] for w in CF._lines(b, "1990-01-01", False, WINDOW)}   # part 4 signature
         return {"g": g, "y": y, "rel": {k: rel[k] for k in LINES}}
     except Exception as e:  # noqa: BLE001
         return {"err": str(e)[:80]}

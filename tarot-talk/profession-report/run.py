@@ -44,17 +44,20 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
     top = lp["life"][order[0]]["level"]
     from career_robust import robust_recommendation
     robust = robust_recommendation(b, today, uncertainty_min=intake["time_uncertainty_min"], debt=bool(intake.get("debt")))
+    import work_profile as WP
+    from wealth import wealth as _wealth
+    arrangements = WP.arrangements(b, today, cf["structure"], _wealth(b, today), bool(intake.get("debt")))
     from profession_money import profession_compare
     cmp_ = profession_compare(b, today, debt=bool(intake.get("debt")), cf=cf)
     money = {x["key"]: x["money"] for x in cmp_["lines"]}
     bands = [{"key": k, "name": lp["life"][k]["name"], "verdict": lp["life"][k]["verdict"],
-              "vs_top": band(top - lp["life"][k]["level"]) if lp["life"][k]["verdict"] == lp["life"][order[0]]["verdict"] else "lower verdict",
+              # part 4: no comparison with the first line (that depends on which lines exist); the line's own stability
+              "vs_top": "holds at every time and reading" if lp["robust"]["stable"].get(k) else "depends on birth time or reading",
               "money_rank": None, "money": money[k],
               "tied_with": lp["life"][k].get("tied_with", []),
-              # share of 3,000 random charts where this line comes first: its base rate, not this chart's message
-              "base_top_pct": round(100 * ((cfrows.get(k) or {}).get("base_rate") or {}).get("top", 0), 1),
-              "wins_pct": round(100 * lp["robust"]["wins"].get(k, 0) / lp["robust"]["runs"]),
-              "top3_pct": round(100 * lp["robust"]["top3"].get(k, 0) / lp["robust"]["runs"])} for k in order]
+              # share of random charts where this line is 'good' (about the same for every line, by construction)
+              "base_good_pct": round(100 * ((cfrows.get(k) or {}).get("base_rate") or {}).get("good", 0), 1),
+              "held_pct": round(100 * lp["robust"]["held"].get(k, 0))} for k in order]
     domains = ("career", "money", "property", "family")
     cov = {d: coverage(b, d, start, start + years - 1) for d in domains}
     seen, items = set(), []
@@ -74,7 +77,7 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
     areas = {a: [pct(v, raw[a]) for v in raw[a]] for a in AREAS}
     return {"name": intake.get("name", ""), "today": today, "areas": areas, "start": start, "lagna": v["lagna"]["sign"],
             "planets": [{k: p[k] for k in ("name", "sign", "house", "nakshatra", "dignity") if k in p} for p in v["planets"]],
-            "dasha_now": now, "career_fit": cf, "wealth": wealth(b, today), "profession_compare": cmp_, "robust": robust, "life_path": lp, "bands": bands, "year_plan": yp,
+            "dasha_now": now, "career_fit": cf, "wealth": wealth(b, today), "profession_compare": cmp_, "robust": robust, "arrangements": arrangements, "life_path": lp, "bands": bands, "year_plan": yp,
             "gates": job_business_gates(intake.get("gates")), "coverage": items,
             "rules": ["Show bands, never decimals, when comparing paths.",
                       "Legal deadlines before astro dates.", "A weak planet rules out a way of working, not an industry.",
@@ -98,6 +101,6 @@ if __name__ == "__main__":
     json.dump(out, open(x.out, "w"), indent=1, default=str)
     print("pack:", x.out)
     for r in out["bands"][:6]:
-        print(f"  {r['name']}{' (tied with ' + ', '.join(r['tied_with']) + ')' if r['tied_with'] else ''}: {r['verdict']}, {r['vs_top']}, wins {r['wins_pct']}%, top-3 {r['top3_pct']}% (birth-time shifts); first in {r['base_top_pct']}% of random charts")
+        print(f"  {r['name']}{' (tied with ' + ', '.join(r['tied_with']) + ')' if r['tied_with'] else ''}: {r['verdict']}, {r['vs_top']} (same verdict in {r['held_pct']}% of times x readings); good on {r['base_good_pct']}% of random charts")
     print("robust:", out["robust"]["say"])
     print("coverage items:", len(out["coverage"]), "| gates met:", out["gates"]["met"], "of", out["gates"]["of"])

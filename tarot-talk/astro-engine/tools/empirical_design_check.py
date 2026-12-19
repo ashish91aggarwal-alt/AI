@@ -45,7 +45,7 @@ def score(item):
     b, g, y, cy, lm = item
     try:
         pf = CF.planet_fitness(b, ON, 5)
-        rel = {w["key"]: w["rel"] for w in CF._lines(pf, False)}
+        rel = {w["key"]: w["rel"] for w in CF._lines(b, ON, False, 5)}   # part 4 signature
         return {"g": g, "y": y, "rel": {k: rel[k] for k in PE.LINES}, "mars": mars_sector(b), "lm": lm}
     except Exception as e:  # noqa: BLE001
         return {"err": str(e)[:80]}
