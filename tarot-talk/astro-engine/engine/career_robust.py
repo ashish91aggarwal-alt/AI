@@ -11,7 +11,8 @@ robust_recommendation() re-runs the reading over the stated birth-time uncertain
 
 It names a first choice ONLY when the first place (ties shared) is the same at every time; otherwise it gives the set
 of lines that are 'good' at every time, unordered, and says the order cannot be decided from this birth time.
-Nothing here adds a rule or a weight: it only re-reads career_fit at nearby times.
+Nothing here adds a rule or a weight: it only re-reads career_fit at nearby times. The window should match how
+precise the client says the time is: an hour-rounded time (46% of the Gauquelin file) needs +-30 min or more.
 """
 from __future__ import annotations
 
@@ -23,11 +24,15 @@ TIER = {"good": 0, "okay": 1, "not now": 2, "avoid": 3, "never": 4}
 def robust_recommendation(b, on: str, uncertainty_min: int = 15, step: int = 5, debt: bool = False) -> dict:
     import career_fit as CF
     shifts = sorted({0, *range(-uncertainty_min, uncertainty_min + 1, step)}) if uncertainty_min else [0]
-    runs = {}
+    runs, notes = {}, []
     for m in shifts:
         bb = shift(b, m) if m else b
-        rows = CF.career_fit(bb, on, debt=debt, window=0)["work"]
-        pf = CF.planet_fitness(bb, on, 0)
+        # each time is read exactly as the report reads the given time (with its own +-TIME_WINDOW check), so the
+        # robust result can never contradict the displayed verdicts (review 1, part 3: window 0 used a different scale)
+        cf = CF.career_fit(bb, on, debt=debt)
+        rows = cf["work"]
+        pf = cf["planets"]
+        notes += [f"at {m:+d} min: {n}" for n in cf.get("notes", []) if "lagna" in n]
         runs[m] = {"verdict": {r["key"]: r["verdict"] for r in rows}, "top": sorted(CF.top_group(rows, 1)),
                    "top3": sorted(CF.top_group(rows, 3)), "planet": max(pf, key=lambda p: (pf[p]["z"], p))}
     keys = list(runs[0]["verdict"])
@@ -54,6 +59,7 @@ def robust_recommendation(b, on: str, uncertainty_min: int = 15, step: int = 5, 
             "stable_good": stable_good, "good_at_some_times_only": maybe_good, "stable_avoid": stable_avoid,
             "work_planet": next(iter(planets)) if len(planets) == 1 else None,
             "work_planet_candidates": sorted(planets),
-            "lines": lines, "say": say,
+            "lines": lines, "say": say, "lagna_notes": notes,
+            "grid": f"{len(shifts)} times, every {step} min: 'every time' means every grid point, not every minute",
             "method": "career_fit re-read at each time in the window (no smoothing, no new weights); a conclusion is "
                       "stated only if it is the same at every time"}

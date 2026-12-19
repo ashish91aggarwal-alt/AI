@@ -31,13 +31,13 @@ FREE_TEXT_KEYS = ("headline", "flow", "readings_file", "stages", "readings")   #
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 KEY_HOUSES, AREA_W, PATHWORD = {}, {}, {}
 # every line of the career_fit catalogue (audit part 2): the same houses and areas for every line, so no line is
-# favoured by its table (property lines add the 4th and the property area). A convention, not a classical rule.
+# favoured by its table. A convention, not a classical rule.
 from life_path import ALIAS as LP_ALIAS, PROF as LP_PROF
-from profession_money import PROPERTY_LINES
+# part 3: property lines no longer get the 4th house and a property weight of their own (that was an occupation-specific
+# asset reading); home and property are read for everyone in the money and property pages.
 for _k in LP_PROF:
-    _prop = _k in PROPERTY_LINES
-    KEY_HOUSES.setdefault(_k, {10, 11, 2, 6, 7} | ({4} if _prop else set()))
-    AREA_W.setdefault(_k, {"career_job": .4, "money_debt": .3, "business_loss": .3} if not _prop else {"property_home": .4, "business_loss": .3, "money_debt": .3})
+    KEY_HOUSES.setdefault(_k, {10, 11, 2, 6, 7})
+    AREA_W.setdefault(_k, {"career_job": .4, "money_debt": .3, "business_loss": .3})
     PATHWORD.setdefault(_k, LP_PROF[_k]["name"].split(",")[0].lower() + " work")
 # old plan keys (ops, property, accounts...) read exactly as the catalogue line they stand for: before audit part 2 they
 # carried hand-set houses and weights of their own (review finding), which favoured those lines' timing.

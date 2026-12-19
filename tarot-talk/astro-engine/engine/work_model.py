@@ -29,6 +29,7 @@ MODELS = {
     "stock_business": {"structure": "capital_business", "ownership": "owner",    "capital": "high", "stock": True,  "gives_credit": True,  "income": "margin"},
     "capital_project":{"structure": "capital_business", "ownership": "owner",    "capital": "high", "stock": False, "gives_credit": True,  "income": "margin"},
     "performance":    {"structure": "own_practice",     "ownership": "self",     "capital": "low",  "stock": False, "gives_credit": False, "income": "irregular"},
+    "own_trading":    {"structure": "capital_business", "ownership": "owner",    "capital": "high", "stock": False, "gives_credit": False, "income": "irregular"},
 }
 # which money goals a model strains MORE (shown as emphasis; every goal is always shown). Our practical mapping.
 EMPHASIS = {
@@ -39,16 +40,17 @@ EMPHASIS = {
     "stock_business": ["protection", "debt_creation", "debt_recovery", "retention"],
     "capital_project": ["protection", "debt_creation", "debt_recovery", "retention"],
     "performance": ["protection", "surplus"],
+    "own_trading": ["protection", "debt_creation", "retention", "surplus"],
 }
 
 # ---- each catalogue line: the ways it can be worked (practical), and whether its title FIXES one
-S, F, C, P, K, J, R = "salaried", "fee_practice", "commission", "partnership", "stock_business", "capital_project", "performance"
+S, F, C, P, K, J, R, T = "salaried", "fee_practice", "commission", "partnership", "stock_business", "capital_project", "performance", "own_trading"
 LINES = {
     # title fixes the model
     "apparel_stock": ([K], True), "apparel_commission": ([C], True), "construction_stock": ([K], True),
     "import_export": ([K], True), "property_broker": ([C], True), "travel": ([C, S], True),
     "sales_job": ([S], True), "government": ([S], True), "manufacturing": ([K, P], True),
-    "lending": ([J], True), "speculation": ([R], True), "operations": ([S], True), "astro_tech": ([F], True),
+    "lending": ([J], True), "speculation": ([T], True), "operations": ([S], True), "astro_tech": ([F], True),
     # title names the work only: every realistic way of doing it
     "luxury_goods": ([S, C, K, P], False), "events": ([S, F, P], False), "food": ([S, F, K, P], False),
     "software": ([S, F, P], False), "ai_services": ([S, F, P], False), "digital_marketing": ([S, F, P], False),
@@ -61,11 +63,35 @@ LINES = {
     "politics": ([R], False), "mining_energy": ([S, J], False), "chemicals_pharma": ([S, J], False),
     "aviation_shipping": ([S], False),
 }
-CAPITAL_MODELS = {"stock_business", "capital_project"}
+CAPITAL_MODELS = {"stock_business", "capital_project", "own_trading"}
+# What the WORK itself needs whoever owns it (catalogue facts; career_fit's stock flags and CAPITAL set, tested equal):
+# a small factory holds stock and needs capital whether one owner or partners run it (review 1, part 3). Only a
+# salaried worker is free of them. Ownership (sole, partners) is a separate axis from these needs.
+STOCK_LINES = {"apparel_stock", "luxury_goods", "food", "construction_stock", "manufacturing", "import_export", "agriculture"}
+CAPITAL_LINES = {"apparel_stock", "luxury_goods", "food", "construction_stock", "manufacturing", "import_export", "agriculture", "mining_energy"}
 
 
 def models(key: str) -> list:
     return LINES[key][0]
+
+
+def way(key: str, m: str) -> dict:
+    """Exposure of one line done one way: the way's own exposure, plus what the work needs whoever owns it."""
+    x = dict(MODELS[m])
+    if m != "salaried":
+        if key in STOCK_LINES and m in ("stock_business", "partnership", "capital_project"):
+            x["stock"] = True
+        if key in CAPITAL_LINES and m in ("stock_business", "partnership", "capital_project"):
+            x["capital"] = "high" if m != "partnership" else "high (shared)"
+    return x
+
+
+def holds_stock(key: str, m: str) -> bool:
+    return way(key, m)["stock"]
+
+
+def needs_capital(key: str, m: str) -> bool:
+    return way(key, m)["capital"].startswith("high")
 
 
 def fixed_by_title(key: str) -> bool:
@@ -74,15 +100,15 @@ def fixed_by_title(key: str) -> bool:
 
 def only_capital(key: str) -> bool:
     """True when every way of doing this line needs own capital (so a capital block applies to the line itself)."""
-    return all(m in CAPITAL_MODELS for m in models(key))
+    return all(needs_capital(key, m) for m in models(key))
 
 
 def only_stock(key: str) -> bool:
-    return all(MODELS[m]["stock"] for m in models(key))
+    return all(holds_stock(key, m) for m in models(key))
 
 
 def decompose(key: str, meta: dict) -> dict:
     """Occupation, industry, function, and each way of working with its own exposure; nothing here reads the chart."""
     return {"occupation": key, "industry": meta.get("industry"), "function": meta.get("function"),
-            "ways": [{"model": m, **MODELS[m], "strains_more": EMPHASIS[m]} for m in models(key)],
+            "ways": [{"model": m, **way(key, m), "strains_more": EMPHASIS[m]} for m in models(key)],
             "model_fixed_by_title": fixed_by_title(key), "layer": "practical"}
