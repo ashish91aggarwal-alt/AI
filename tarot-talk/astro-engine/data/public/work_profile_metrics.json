@@ -5,123 +5,143 @@
  "ablation": {
   "d10": {
    "planets": 0.079,
-   "traits": 0.105,
-   "occupations": 0.095
+   "traits": 0.1,
+   "occupations": 0.099
   },
   "kp": {
    "planets": 0.121,
-   "traits": 0.123,
-   "occupations": 0.136
+   "traits": 0.126,
+   "occupations": 0.138
   },
   "amk": {
    "planets": 0.04,
-   "traits": 0.067,
-   "occupations": 0.069
+   "traits": 0.065,
+   "occupations": 0.073
   },
   "in10": {
    "planets": 0.034,
-   "traits": 0.039,
-   "occupations": 0.041
+   "traits": 0.037,
+   "occupations": 0.042
   },
   "modern_significators": {
    "planets": 0.0,
-   "traits": 0.35,
-   "occupations": 0.215
+   "traits": 0.389,
+   "occupations": 0.24
   }
  },
  "sensitivity": {
   "lordship: functional nature only": {
    "planets": 0.193,
    "traits": 0.206,
-   "occupations": 0.198
+   "occupations": 0.201
   },
   "lordship: house meaning only": {
    "planets": 0.351,
-   "traits": 0.285,
-   "occupations": 0.251
+   "traits": 0.287,
+   "occupations": 0.252
   },
   "traits: strongest significator": {
    "planets": 0.0,
-   "traits": 0.223,
-   "occupations": 0.238
+   "traits": 0.206,
+   "occupations": 0.234
   },
   "lordship x0.5": {
    "planets": 0.177,
-   "traits": 0.168,
-   "occupations": 0.154
+   "traits": 0.17,
+   "occupations": 0.157
   },
   "lordship x1.5": {
    "planets": 0.062,
    "traits": 0.07,
-   "occupations": 0.074
+   "occupations": 0.076
   },
   "house x0.5": {
    "planets": 0.071,
-   "traits": 0.095,
-   "occupations": 0.098
+   "traits": 0.093,
+   "occupations": 0.1
   },
   "house x1.5": {
    "planets": 0.079,
-   "traits": 0.08,
-   "occupations": 0.07
+   "traits": 0.079,
+   "occupations": 0.071
   },
   "capacity x0.5": {
    "planets": 0.056,
    "traits": 0.064,
-   "occupations": 0.06
+   "occupations": 0.059
   },
   "capacity x1.5": {
    "planets": 0.064,
-   "traits": 0.06,
+   "traits": 0.061,
    "occupations": 0.065
   },
   "in10 x0.5": {
    "planets": 0.016,
    "traits": 0.017,
-   "occupations": 0.018
+   "occupations": 0.019
   },
   "in10 x1.5": {
    "planets": 0.016,
    "traits": 0.018,
-   "occupations": 0.015
+   "occupations": 0.016
+  },
+  "good/avoid cut +-0.4": {
+   "planets": 0.076,
+   "traits": 0.067,
+   "occupations": 0.06
+  },
+  "good/avoid cut +-0.6": {
+   "planets": 0.065,
+   "traits": 0.065,
+   "occupations": 0.056
+  },
+  "planet fails at -0.4": {
+   "planets": 0.0,
+   "traits": 0.0,
+   "occupations": 0.003
+  },
+  "planet fails at -0.6": {
+   "planets": 0.0,
+   "traits": 0.0,
+   "occupations": 0.002
   }
  },
  "stability": {
   "5": {
-   "charts_with_a_supported_trait": 0.753,
-   "charts_with_a_supported_occupation": 0.693,
+   "charts_with_a_supported_trait": 0.767,
+   "charts_with_a_supported_occupation": 0.667,
    "median_supported_traits": 2.0,
    "median_supported_occupations": 3.0,
-   "time_only_charts_with_a_supported_occupation": 0.92,
+   "time_only_charts_with_a_supported_occupation": 0.927,
    "time_only_median_supported_occupations": 9.0,
    "charts_with_a_stable_work_planet": 0.833,
-   "occupation_verdict_stable_all_cells": 0.397,
-   "occupation_verdict_stable_over_time_only": 0.908,
-   "trait_verdict_stable_all_cells": 0.357
+   "occupation_verdict_stable_all_cells": 0.392,
+   "occupation_verdict_stable_over_time_only": 0.906,
+   "trait_verdict_stable_all_cells": 0.356
   },
   "15": {
-   "charts_with_a_supported_trait": 0.633,
-   "charts_with_a_supported_occupation": 0.593,
+   "charts_with_a_supported_trait": 0.64,
+   "charts_with_a_supported_occupation": 0.567,
    "median_supported_traits": 1.0,
    "median_supported_occupations": 2.0,
-   "time_only_charts_with_a_supported_occupation": 0.847,
-   "time_only_median_supported_occupations": 7.0,
+   "time_only_charts_with_a_supported_occupation": 0.853,
+   "time_only_median_supported_occupations": 7.5,
    "charts_with_a_stable_work_planet": 0.727,
-   "occupation_verdict_stable_all_cells": 0.34,
-   "occupation_verdict_stable_over_time_only": 0.765,
-   "trait_verdict_stable_all_cells": 0.289
+   "occupation_verdict_stable_all_cells": 0.334,
+   "occupation_verdict_stable_over_time_only": 0.76,
+   "trait_verdict_stable_all_cells": 0.287
   },
   "30": {
-   "charts_with_a_supported_trait": 0.46,
-   "charts_with_a_supported_occupation": 0.447,
+   "charts_with_a_supported_trait": 0.467,
+   "charts_with_a_supported_occupation": 0.413,
    "median_supported_traits": 0.0,
    "median_supported_occupations": 0.0,
-   "time_only_charts_with_a_supported_occupation": 0.753,
+   "time_only_charts_with_a_supported_occupation": 0.747,
    "time_only_median_supported_occupations": 3.0,
    "charts_with_a_stable_work_planet": 0.54,
-   "occupation_verdict_stable_all_cells": 0.241,
-   "occupation_verdict_stable_over_time_only": 0.571,
-   "trait_verdict_stable_all_cells": 0.198
+   "occupation_verdict_stable_all_cells": 0.236,
+   "occupation_verdict_stable_over_time_only": 0.565,
+   "trait_verdict_stable_all_cells": 0.196
   }
  },
  "trait_good_share": {
@@ -146,7 +166,7 @@
  },
  "occupation_good_share_range": [
   0.233,
-  0.333
+  0.327
  ],
  "occupation_good_share": {
   "apparel": 0.3,
@@ -163,10 +183,10 @@
   "operations": 0.327,
   "real_estate": 0.3,
   "construction": 0.247,
-  "manufacturing": 0.273,
-  "logistics": 0.307,
-  "travel": 0.333,
-  "import_export": 0.333,
+  "manufacturing": 0.28,
+  "logistics": 0.3,
+  "travel": 0.327,
+  "import_export": 0.327,
   "engineering": 0.26,
   "government": 0.3,
   "sales": 0.327,
@@ -186,7 +206,7 @@
   "politics": 0.24,
   "mining_energy": 0.253,
   "chemicals_pharma": 0.26,
-  "aviation_shipping": 0.327
+  "aviation_shipping": 0.267
  },
  "top_planet": {
   "Venus": 24,

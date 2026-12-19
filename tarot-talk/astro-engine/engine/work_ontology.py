@@ -86,7 +86,10 @@ def validate(O: dict, occupations: dict | None = None) -> None:
             raise ValueError(f"occupation {k}: unknown or no traits {bad}")
         if not o["ways"] or any(w not in MODELS for w in o["ways"]):
             raise ValueError(f"occupation {k}: bad ways {o['ways']}")
+    env = set(O["dimensions"]["environments"])
     for t, x in T.items():
+        if set(x["environment"]) - env:
+            raise ValueError(f"trait {t}: environment outside the vocabulary {set(x['environment']) - env}")
         if not x.get("modern_significators") and t not in _classical_domains():
             raise ValueError(f"trait {t}: no significator at all")
         if any(p not in PLANETS for p in x.get("modern_significators", [])):

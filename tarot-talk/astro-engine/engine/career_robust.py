@@ -42,7 +42,9 @@ def robust_recommendation(b, on: str, uncertainty_min: int = 15, step: int = 5, 
     if rec["traits_supported"] or rec["occupations_supported"]:
         say = ("these hold at every birth time in +-%d min and under every alternative reading: work characteristics %s; "
                "occupations that express them %s (unordered, no first choice)"
-               % (uncertainty_min, ", ".join(rec["traits_supported"]) or "none", ", ".join(rec["occupations_supported"]) or "none"))
+               % (uncertainty_min, ", ".join(rec["traits_supported"]) or "none", ", ".join(rec["occupations_supported"]) or "none")) + (
+              "; these rest on an optional convention layer: " + ", ".join(f"{k} ({'/'.join(v)})" for k, v in rec["depends_on_layer"].items())
+              if rec["depends_on_layer"] else "")
     else:
         say = R["say"]
     return {"uncertainty_min": uncertainty_min, "step_min": step, "times": R["times"],
@@ -50,6 +52,7 @@ def robust_recommendation(b, on: str, uncertainty_min: int = 15, step: int = 5, 
             "stable_good": rec["occupations_supported"], "good_at_some_times_only": rec["occupations_depend"],
             "stable_avoid": sorted(set(rec["occupations_against"]) | {k for k, x in O.items() if x["stable"] and x["verdict"] == "never"}),
             "traits_supported": rec["traits_supported"], "traits_limited": rec["traits_limited"],
+            "depends_on_layer": rec["depends_on_layer"],
             "work_planet": wp[0] if len(wp) == 1 else None, "work_planet_candidates": wp,
             "lines": lines, "say": say, "lagna_notes": [], "variants": R["variants"], "layer_effects": R["layer_effects"],
             "grid": f"{len(R['times'])} times x {len(R['variants'])} readings, every {step} min: 'every time' means every grid point",

@@ -41,11 +41,15 @@ except ValueError:
 check("an occupation with an unknown trait is refused", caught)
 
 # ---- 2. independent rule verification: significators typed by hand from the verses (BJ 10.2-3, JP 15.44-50)
-HAND = {"agriculture": {"Moon", "Venus", "Sun"}, "metals_weapons": {"Mars"}, "manual_work": {"Saturn"}, "learning": {"Mercury", "Jupiter"},
-        "mines": {"Jupiter"}, "writing_speech": {"Mercury"}}
+# Exact sets, typed by hand from the verse tables (BJ 10.2-3 / JP 15.44-50 kinds, JP 15.68 / 15.71 gains, Saravali 34.59-65
+# gains); an extra or a missing planet fails (review 1: the old check was a subset test)
+HAND = {"agriculture": {"Sun", "Moon", "Venus", "Mars", "Saturn"}, "metals_weapons": {"Mars", "Sun", "Saturn"}, "manual_work": {"Saturn"},
+        "learning": {"Mercury", "Jupiter"}, "mines": {"Jupiter"}, "writing_speech": {"Mercury"}, "medicine": {"Sun"},
+        "trade": {"Sun", "Venus"}, "luxury": {"Sun", "Moon", "Mars", "Venus"}, "arts": {"Mercury", "Venus"},
+        "state_service": {"Sun", "Moon", "Mars", "Jupiter"}}
 got = {t: set(WO.significators(t, False)) for t in HAND}
-check("BJ 10 / JP 15 livelihood planets are significators of the kinds they name (hand-typed check)",
-      all(HAND[t] <= got[t] for t in HAND), {t: (HAND[t], got[t]) for t in HAND if not HAND[t] <= got[t]})
+check("classical significators equal a hand-typed copy of the verse tables, exactly", got == HAND, {t: (HAND[t], got[t]) for t in HAND if HAND[t] != got[t]})
+check("Saravali 34.61 and 34.64 'travel' is not read as foreign lands (no classical significator for foreign)", not WO.significators("foreign", False))
 check("nodes have no classical significance for any trait (no verse names them)",
       not any(p in ("Rahu", "Ketu") for t in O["traits"] for p in WO.significators(t, False)))
 check("with modern significators off, the interpretation-only traits are not assessable",
@@ -125,14 +129,30 @@ for k in rec["occupations_supported"]:
         for c in (WP.DEFAULT,) + WP.INTERPRETATIONS + WP.WEIGHTS:
             ok &= WP.read(Ax, ix, c)["occupations"][k]["verdict"] == "good"
 check("an occupation called supported is good when re-read independently at the window ends and under every reading", ok)
-check("the robust result never names a first choice", "first_choice" not in R and all("first" not in x for x in rec))
+import career_robust as CR  # noqa: E402
+check("the robust recommendation never names a first choice", CR.robust_recommendation(b, ON, 10)["first_choice"] is None)
+R2 = WP.robust(b, ON, 10); R2["recommendation"]["occupations_supported"].append("zz_fake")
+check("robust results are copies: changing one does not change the next call", "zz_fake" not in WP.robust(b, ON, 10)["recommendation"]["occupations_supported"])
+check("every supported item that changes with an optional layer is flagged with it",
+      all(set(v) <= set(WP.LAYERS) for v in rec["depends_on_layer"].values())
+      and all(k in rec["depends_on_layer"] for kind in ("traits", "occupations") for k in rec[kind + "_supported"]
+              if any(k in x[kind] for x in R["layer_effects"].values())))
+check("the cut points are varied too", any(c.cut != .5 for c in WP.WEIGHTS) and any(c.fail != -.5 for c in WP.WEIGHTS))
+check("an empty catalogue is read as empty, not as the full list", WP.read(A, info, catalogue={})["occupations"] == {})
 check("every unstable conclusion says what breaks it", all(x["breaks_on"] for x in R["occupations"].values() if not x["stable"]))
 
 # ---- 8. ways of working never change a verdict; interactions are not scored
 ways = WP.occupation_ways("apparel", WP.assess(b, ON)["planets"], debt=True)
 check("apparel is evaluated in each of its ways separately", [w["model"] for w in ways] == CAT["apparel"]["ways"])
-A2, i2, _ = WP.families(b, ON)
-check("interactions do not enter any verdict (read() never sees them)", WP.read(A2, i2)["occupations"] == WP.assess(b, ON)["occupations"])
+real = WP.interactions
+try:
+    WP.interactions = lambda *a, **k: {p: {"state": "harmed", "helpers": [], "harmers": list(WP.PLANETS)} for p in WP.PLANETS}
+    fake = WP.assess(b, ON)
+finally:
+    WP.interactions = real
+check("replacing every interaction with 'harmed' changes no verdict (interactions are not scored)",
+      {k: x["verdict"] for k, x in fake["occupations"].items()} == {k: x["verdict"] for k, x in WP.assess(b, ON)["occupations"].items()}
+      and {k: x["verdict"] for k, x in fake["traits"].items()} == {k: x["verdict"] for k, x in WP.assess(b, ON)["traits"].items()})
 arr = WP.arrangements(b, ON, {"ratings": {}}, {"ratings": {}}, debt=True)
 import work_model as WM  # noqa: E402
 check("all eight ways of working are evaluated on their own", set(arr) == set(WM.MODELS) and len(arr) == 8)

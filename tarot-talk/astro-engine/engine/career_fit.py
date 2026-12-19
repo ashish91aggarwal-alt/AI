@@ -311,7 +311,7 @@ def _lines(b, on, debt, window=TIME_WINDOW, cfg=None, catalogue=None, read=None)
         read = WP.read(A, info, cfg, catalogue)
         for p, x in read["planets"].items():
             x["house"] = info[p]["house"]
-    cat = catalogue or ontology()["occupations"]
+    cat = ontology()["occupations"] if catalogue is None else catalogue
     P, T = read["planets"], read["traits"]
     rows = []
     for key, o in cat.items():
@@ -338,7 +338,7 @@ def _lines(b, on, debt, window=TIME_WINDOW, cfg=None, catalogue=None, read=None)
                 reasons.append(f"{x['label'].lower()} ({t}): {x['verdict']} (placed {x['z']:+.2f}" +
                                (f"; strong through {', '.join(x['strong_through'])}" if x["strong_through"] else "") +
                                (f"; weak through {', '.join(x['weak_through'])}" if x["weak_through"] else "") + ")")
-        ways = WP.occupation_ways(key, P, debt, catalogue)
+        ways = WP.occupation_ways(key, P, debt, catalogue, cfg.layers)
         cautions = [{"models": [w["model"]], "text": c} for w in ways for c in w["cautions"]]
         if oc.get("capped_by"):
             reasons.append("not rated above okay: part of this work runs through " + ", ".join(oc["capped_by"]) + ", which works against you for work")
@@ -350,9 +350,8 @@ def _lines(b, on, debt, window=TIME_WINDOW, cfg=None, catalogue=None, read=None)
                      "verdict": verdict, "chart_verdict": oc.get("chart_verdict"), "layer": layer, "reasons": reasons,
                      "traits": o["traits"], "split_traits": oc.get("split_traits", []),
                      "same_planets_as": [k for k, x in cat.items() if k != key and sorted(x["traits"]) == sorted(o["traits"])],
-                     "base_rate": {"good": round(1 - __import__("statistics").NormalDist().cdf(WP.GOOD), 3),
-                                   "avoid": round(__import__("statistics").NormalDist().cdf(WP.AVOID), 3),
-                                   "note": "each occupation is placed by rank among random charts, so every occupation is 'good' on about the same share of charts"},
+                     "base_rate": {**((WP.base_rates(cfg).get(key) or {}) if catalogue is None else {}),
+                                   "note": "measured on the 1,500 random charts of rules/work_profile_table.json; this occupation's own rate"},
                      "function": o["function"], "industry": o["industry"], "environment": o["environment"], "basis": "modern mapping onto traits"})
     order = {"good": 0, "okay": 1, "not now": 2, "avoid": 3, "not assessable": 4, "never": 5}
     # No ranking ACROSS occupations is claimed: rows are listed by verdict, then placed score, then key; two rows with

@@ -4,7 +4,8 @@ run(): every line of the career_fit catalogue, with
   level   = the line's career_fit place among random charts (rel): the only thing that separates one line from another
   years   = the level, moved up or down within the line by how strongly the running main/sub/sub-sub dasha lords carry
             the line's planets, measured against that line's own 50-year average (timing never lifts one line above another)
-  robust  = how often each line tops the ranking when the birth time moves -15..+15 minutes
+  robust  = part 4: whether each occupation keeps its own verdict over the birth-time window and the alternative
+            readings (work_profile.robust); no "wins": first place depends on which occupations are listed
 There is no money score (see profession_money.py) and no practical prior (age windows, capital, regularity, growth
 ceilings were unsourced and made teaching, design and property win most random charts; removed).
 
@@ -175,7 +176,7 @@ def run(b: BirthData, profile: dict, start=2027, years=50, runs=None, seed=None)
     Between lines, only the chart decides: each line's level is its career_fit place among random charts (`rel`), so no
     line starts ahead. Within a line, years differ by how strongly the running dasha lords (main, sub, sub-sub) carry
     that line's planets, measured against the same line's own 50-year average, so timing never moves one line above
-    another. Robustness is the birth-time check: the ranking is redone over the intake window (default -15..+15 min) and each line's wins counted.
+    another. Robustness: each occupation's own verdict over the intake window (default +-15 min) and the alternative readings (work_profile.robust).
     profile: exclude [keys], debt (bool), time_uncertainty_min (default 15; the same window career_robust uses),
     skills (kept for older callers; not scored: a skill is not in the chart).
     runs and seed are accepted for older callers and ignored."""

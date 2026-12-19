@@ -40,9 +40,11 @@ def __getattr__(name):   # DOMAIN_LINES / GAIN_LINES for older readers, built fr
 G15_68 = {"Jupiter": ["learning"], "Venus": ["luxury", "arts"], "Saturn": ["agriculture", "manual_work"]}
 G15_71 = {"Sun": ["state_service"], "Moon": ["state_service"], "Mars": ["state_service", "agriculture"], "Mercury": ["learning"],
           "Jupiter": ["learning"], "Venus": ["luxury"], "Saturn": ["manual_work"]}
+# part 4 review: Saravali 34.61 (Mars) and 34.64 (Venus) both name "travel"; travel is not foreign lands, so neither maps
+# to the foreign domain (before, only Venus did)
 SAR34 = {"Sun": (["saravali_b_34_59"], ["state_service", "metals_weapons"]), "Moon": (["saravali_b_34_60"], ["luxury"]),
          "Mars": (["saravali_b_34_61"], ["luxury", "metals_weapons"]), "Mercury": (["saravali_b_34_62"], ["writing_speech", "arts"]), "Jupiter": (["saravali_b_34_63"], ["state_service", "learning"]),
-         "Venus": (["saravali_b_34_64"], ["arts", "luxury", "foreign"]), "Saturn": (["saravali_b_34_65"], ["metals_weapons", "manual_work"])}
+         "Venus": (["saravali_b_34_64"], ["arts", "luxury"]), "Saturn": (["saravali_b_34_65"], ["metals_weapons", "manual_work"])}
 # the domains any gain verse can name (GAIN_LINES = the lines they map to; every other line: texts silent, never 'no')
 GAIN_DOMAINS = {d for v in G15_68.values() for d in v} | {d for v in G15_71.values() for d in v} | {d for _, v in SAR34.values() for d in v}
 STRENGTH_SRC = ["saravali_b_23_86"]

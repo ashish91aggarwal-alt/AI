@@ -360,7 +360,7 @@ check("polar births are refused with a clear message, not a crash", polar)
 snap_path = os.path.join(ROOT, "tests", "data", "career_wealth_snapshot.json")
 b = BirthData(1990, 3, 15, 10, 20, 5.5, 26.91, 75.79)     # fictional sample used across the repo
 from wealth import WEALTH_VERSION  # noqa: E402
-cur = {"formula": CF.FORMULA_VERSION + "/" + WEALTH_VERSION,
+cur = {"formula": CF.FORMULA_VERSION + "/" + WEALTH_VERSION + "/" + WP.VERSION,
        "verdicts": {w["key"]: w["verdict"] for w in CF.career_fit(b, ON)["work"]},
        "wealth": wealth(b, ON)["ratings"], "structure": CF.work_structure(b, ON)["ratings"]}
 check("regression snapshot file exists (write it with CW_WRITE_SNAPSHOT=1 only after review)", os.path.exists(snap_path) or bool(os.environ.get("CW_WRITE_SNAPSHOT")))
