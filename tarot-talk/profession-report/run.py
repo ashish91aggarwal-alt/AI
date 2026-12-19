@@ -61,11 +61,17 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
               # None when the line cannot be read at all (part 5: none of its core characteristics has a planet)
               "base_good_pct": (lambda g: None if g is None else round(100 * g, 1))(((cfrows.get(k) or {}).get("base_rate") or {}).get("good")),
               "held_pct": round(100 * lp["robust"]["held"].get(k, 0)),
+              "fit_level": None,
               "scope": (occ6.get(k) or {}).get("scope", "none"),
               "read_on": ((occ6.get(k) or {}).get("core_read") or "0 of %d" % len((WP.ontology()["occupations"].get(k) or {}).get("core", []))) + " defining characteristics",
               "classical_verses": {**{x: (ov6.get(k) or {}).get(x, 0) for x in ("named_for", "named_against", "core_for", "core_against")},
                                    "say": (ov6.get(k) or {}).get("say"), "random_charts": (ov6.get(k) or {}).get("random_charts")}}
              for k in order]
+    # role assessment (19 Dec 2026): fit over essential duties with the coverage rule, 12 wealth dimensions with
+    # chart-wide evidence kept apart from role-specific evidence and arrangement exposure, timing and sensitivity
+    import role_assessment as RA
+    ra = RA.assess(b, today, intake.get("roles") or list(WP.ontology()["occupations"]) + list(intake.get("custom_roles", [])),
+                   uncertainty_min=intake["time_uncertainty_min"])
     domains = ("career", "money", "property", "family")
     cov = {d: coverage(b, d, start, start + years - 1) for d in domains}
     seen, items = set(), []
@@ -85,7 +91,7 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
     areas = {a: [pct(v, raw[a]) for v in raw[a]] for a in AREAS}
     return {"name": intake.get("name", ""), "today": today, "areas": areas, "start": start, "lagna": v["lagna"]["sign"],
             "planets": [{k: p[k] for k in ("name", "sign", "house", "nakshatra", "dignity") if k in p} for p in v["planets"]],
-            "dasha_now": now, "career_fit": cf, "wealth": wealth(b, today), "profession_compare": cmp_, "robust": robust, "arrangements": arrangements, "life_path": lp, "bands": bands, "year_plan": yp,
+            "dasha_now": now, "career_fit": cf, "wealth": wealth(b, today), "profession_compare": cmp_, "robust": robust, "arrangements": arrangements, "life_path": lp, "bands": [{**x, "fit_level": (ra["roles"].get(x["key"]) or {}).get("fit", {}).get("level")} for x in bands], "year_plan": yp, "role_assessment": ra,
             "classical_verse_layer": {"note": "direct classical verses whose condition this chart meets at every time in the window; "
                                       "shown beside each occupation against random charts, never weighted, never ranked, never "
                                       "changing its verdict; a verse met is not a prediction (no tested predictive validity)",
@@ -97,6 +103,7 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
             "rules": ["Show bands, never decimals, when comparing paths.",
                       "Legal deadlines before astro dates.", "A way of working never changes an occupation's verdict; its cautions stay on that way.",
                       "Say 'read on k of n defining characteristics' beside every occupation read only in part; never call it a full fit.",
+                      "Use role_assessment for fit levels and the 12 wealth dimensions; a chart-wide wealth reading is never comparative evidence between roles.",
                       "Classical verses met are shown only against random charts ('no more than a typical chart' or 'above 95% of random charts'), never as support, a score or a reason to rank.",
                       "Job -> own work only when every gate is met.", "No fear, no fate, no gems, no illness or death lines."]}
 
@@ -118,6 +125,10 @@ if __name__ == "__main__":
     json.dump(out, open(x.out, "w"), indent=1, default=str)
     print("pack:", x.out)
     for r in out["bands"]:   # every occupation, by verdict then name (no top-N cut)
-        print(f"  {r['name']}{' (tied with ' + ', '.join(r['tied_with']) + ')' if r['tied_with'] else ''}: {r['verdict']}{' (read on ' + r['read_on'] + ', not a full fit)' if r.get('scope') in ('partial', 'thin') else ''}, {r['stability']} (same verdict in {r['held_pct']}% of times x readings); " + (f"good on {r['base_good_pct']}% of random charts" if r['base_good_pct'] is not None else "the corpus cannot read this line") + (f"; classical verses: {r['classical_verses']['say']}" if r['classical_verses'].get('say') else ""))
+        print(f"  {r['name']}{' (tied with ' + ', '.join(r['tied_with']) + ')' if r['tied_with'] else ''}: {r['verdict']}{(' [fit: ' + r['fit_level'] + ']') if r.get('fit_level') else ''}{' (read on ' + r['read_on'] + ', not a full fit)' if r.get('scope') in ('partial', 'thin') else ''}, {r['stability']} (same verdict in {r['held_pct']}% of times x readings); " + (f"good on {r['base_good_pct']}% of random charts" if r['base_good_pct'] is not None else "the corpus cannot read this line") + (f"; classical verses: {r['classical_verses']['say']}" if r['classical_verses'].get('say') else ""))
+    from role_report import md as _role_md
+    rp = os.path.splitext(os.path.abspath(x.out))[0] + "_roles.md"
+    open(rp, "w").write(_role_md(out["role_assessment"]))
+    print("role comparison:", rp)
     print("robust:", out["robust"]["say"])
     print("coverage items:", len(out["coverage"]), "| gates met:", out["gates"]["met"], "of", out["gates"]["of"])
