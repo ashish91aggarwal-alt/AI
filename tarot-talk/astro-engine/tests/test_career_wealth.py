@@ -97,25 +97,26 @@ for p in ("Mercury", "Saturn", "Venus", "Rahu"):
     uses = {w[0] for w in CF.WORK if p in w[3]}
     check(f"monotone in {p}", all(b2[k] > a[k] for k in uses) and all(abs(b2[k] - a[k]) < 1e-9 for k in a if k not in uses))
 
-# 6. rules A-D and self-consistency (from the old test, kept)
+# 6. rules A-D and self-consistency (from the old test, kept; failures are collected, not raised)
+ad = []
 for cf in CFs:
     pfx = cf["planets"]
-    for w in cf["work"]:
-        bad = [p for p, x in w["planets"].items() if x >= .3 and CF._failed(pfx[p])]
-        if bad and not w["never"]:
-            assert w["verdict"] == "avoid", (w["key"], bad, w["verdict"])
-        if w["verdict"] in ("avoid", "not now", "never"):
-            assert w["reasons"], ("no reason", w["key"])
-        if w["stock"] and any(x >= .4 and pfx[p]["house"] == 12 for p, x in w["planets"].items()) and not w["never"]:
-            assert w["verdict"] == "avoid", ("stock leak", w["key"])
-        if w["verdict"] == "good":
-            assert not pfx[w["main"]]["contested"], ("contested main rated good", w["key"])
-        assert w["layer"] == {"never": "policy", "not now": "practical"}.get(w["verdict"], "chart"), (w["key"], w["layer"])
     failed = {p for p in pfx if CF._failed(pfx[p])}
     for w in cf["work"]:
-        if w["verdict"] in ("good", "okay"):
-            assert not (failed & {p for p, x in w["planets"].items() if x >= .3}), w["key"]
-check("rules A-D hold on every chart", True)
+        bad = [p for p, x in w["planets"].items() if x >= .3 and CF._failed(pfx[p])]
+        if bad and not w["never"] and w["verdict"] != "avoid":
+            ad.append(("A", w["key"], w["verdict"]))
+        if w["verdict"] in ("avoid", "not now", "never") and not w["reasons"]:
+            ad.append(("no reason", w["key"]))
+        if w["stock"] and any(x >= .4 and pfx[p]["house"] == 12 for p, x in w["planets"].items()) and not w["never"] and w["verdict"] != "avoid":
+            ad.append(("B stock leak", w["key"]))
+        if w["verdict"] == "good" and pfx[w["main"]]["contested"]:
+            ad.append(("contested main rated good", w["key"]))
+        if w["layer"] != {"never": "policy", "not now": "practical"}.get(w["verdict"], "chart"):
+            ad.append(("layer", w["key"], w["layer"]))
+        if w["verdict"] in ("good", "okay") and failed & {p for p, x in w["planets"].items() if x >= .3}:
+            ad.append(("failed planet in a good line", w["key"]))
+check("rules A-D hold on every chart", not ad, ad[:5])
 d0 = {w["key"]: w["verdict"] for w in CF.career_fit(charts[2], ON, debt=False)["work"]}
 d1 = {w["key"]: w["verdict"] for w in CF.career_fit(charts[2], ON, debt=True)["work"]}
 check("the debt flag only moves capital lines", all(d0[k] == d1[k] for k in d0 if k not in CF.CAPITAL))
@@ -311,6 +312,37 @@ sc = collections.Counter(cf["structure"]["lead"] or "none" for cf in CFs)
 check("no single mode wins for most charts", max(v for k, v in sc.items() if k != "none") / N < .6, sc)
 print(f"  info: first mode {dict(sc)}")
 
+# 12b. round 3: a planet ruling two money houses is read once per house, and says so; more verse-condition checks
+dual_bad, fid3 = [], []
+for b_, wl in zip(charts, WLs):
+    c = ChartFacts(b_, ON)
+    seen = collections.defaultdict(set)
+    for d in DIMS:
+        for i in wl["evidence"][d]:
+            f = i["fact"]
+            if f.startswith("lord") and "@" in f and f[4:f.index("@")].isdigit():
+                seen[(c.lord(int(f[4:f.index("@")])), f.split("@")[1])].add((d, bool(i.get("dual_lord"))))
+            if i["layer"] == "classical":
+                if i["id"] in ("debt.dhana_spoiled", "ast.4th_links"):
+                    fid3.append(i["id"])
+                if i["id"] == "surp.l11_l12":
+                    l11, l12 = c.lord(11), c.lord(12)
+                    if not (c.sign[l11] == c.sign[l12] or (c.aspects_sign(l11, c.sign[l12]) and c.aspects_sign(l12, c.sign[l11]))):
+                        fid3.append(i["id"])
+                if i["id"] == "ast.l4_place" and i["sign"] > 0 and c.house[c.lord(4)] in (6, 8, 12):
+                    fid3.append(i["id"])
+    for k, v in seen.items():
+        if len({d for d, _ in v}) > 1 and not all(x for _, x in v):
+            dual_bad.append(k)
+check("one placement read in two dimensions only for a dual lord, and labelled", not dual_bad, dual_bad[:5])
+check("round-3 verse conditions: classical labels hold", not fid3, collections.Counter(fid3))
+try:
+    CF.career_fit(BirthData(1980, 6, 1, 12, 0, 1.0, 69.6, 18.9), ON)
+    polar = False
+except ValueError:
+    polar = True
+check("polar births are refused with a clear message, not a crash", polar)
+
 # 13. regression snapshot for one fictional chart
 snap_path = os.path.join(ROOT, "tests", "data", "career_wealth_snapshot.json")
 b = BirthData(1990, 3, 15, 10, 20, 5.5, 26.91, 75.79)     # fictional sample used across the repo
@@ -318,11 +350,12 @@ from wealth import WEALTH_VERSION  # noqa: E402
 cur = {"formula": CF.FORMULA_VERSION + "/" + WEALTH_VERSION,
        "verdicts": {w["key"]: w["verdict"] for w in CF.career_fit(b, ON)["work"]},
        "wealth": wealth(b, ON)["ratings"], "structure": CF.work_structure(b, ON)["ratings"]}
-if os.environ.get("CW_WRITE_SNAPSHOT") or not os.path.exists(snap_path):
+check("regression snapshot file exists (write it with CW_WRITE_SNAPSHOT=1 only after review)", os.path.exists(snap_path) or bool(os.environ.get("CW_WRITE_SNAPSHOT")))
+if os.environ.get("CW_WRITE_SNAPSHOT"):
     os.makedirs(os.path.dirname(snap_path), exist_ok=True)
     json.dump(cur, open(snap_path, "w"), indent=1, sort_keys=True)
     print("  snapshot written")
-old = json.load(open(snap_path))
+old = json.load(open(snap_path)) if os.path.exists(snap_path) else {"formula": None}
 check("regression snapshot is for the current formula (re-write it with CW_WRITE_SNAPSHOT=1 only after review)", old["formula"] == cur["formula"], old["formula"])
 check("regression: fictional chart unchanged", old == cur, {k: (old["verdicts"].get(k), v) for k, v in cur["verdicts"].items() if old["verdicts"].get(k) != v})
 

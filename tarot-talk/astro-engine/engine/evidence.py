@@ -51,10 +51,22 @@ def shift(b, minutes: int):
     return dataclasses.replace(b, year=t.year, month=t.month, day=t.day, hour=t.hour, minute=t.minute)
 
 
+MAX_LAT = 66.0
+
+
+def check_latitude(b):
+    """Shadbala, KP and several engine modules use Placidus cusps, which do not exist beyond the polar circles.
+    Say so plainly instead of crashing deep inside swisseph (review round 3)."""
+    if abs(b.lat) > MAX_LAT:
+        raise ValueError(f"birth latitude {b.lat} is beyond {MAX_LAT} degrees: Placidus-based parts of the engine "
+                         "(Shadbala, KP) are undefined there, so this reading is not supported")
+
+
 class ChartFacts:
     """Small, explicit lookups on one chart (D1, whole-sign, Lahiri) used by the evidence rules."""
 
     def __init__(self, b, on: str):
+        check_latitude(b)
         from analysis import analyse, aspects_of
         from chart import SIGNS, SIGN_LORD
         self.r = r = analyse(b, on)

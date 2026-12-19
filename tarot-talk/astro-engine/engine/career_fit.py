@@ -37,9 +37,9 @@ from analysis import analyse
 from chart import BirthData, vedic_chart, kp_chart
 from vargas import all_vargas
 import kp as KP
-from evidence import shift, ev, band, net, ChartFacts, KENDRA, KONA, DUSTHANA
+from evidence import shift, ev, band, net, ChartFacts, KENDRA, KONA, DUSTHANA, check_latitude
 
-FORMULA_VERSION = "2026-12-19.4"
+FORMULA_VERSION = "2026-12-19.5"
 TIME_WINDOW = 5       # minutes either side (the review briefs use 5)
 NB_MIN = 2            # neecha bhanga conditions needed to count a debilitation as cancelled (interpretation)
 BASELINE = os.path.join(os.path.dirname(__file__), "..", "rules", "career_baseline.json")
@@ -338,6 +338,7 @@ def _lines(pf, debt):
 
 
 def career_fit(b: BirthData, on: str, debt: bool = False, window: int = TIME_WINDOW) -> dict:
+    check_latitude(b)
     pf = planet_fitness(b, on, window)
     _, notes = _fitness(b, on, window)
     rows = _lines(pf, debt)
@@ -395,9 +396,9 @@ def structure_evidence(c: ChartFacts, w: dict | None = None) -> list:
     if (H[l10] == 6 or H[l6] == 10) and l6 != l10:
         E.append(ev("st.link_6_10", "employment", 1, 1, "interpretation", "Uttara Kalamrita 5 (house 10 list)", "10th and 6th houses linked by their lords: work through service", fact="link6_10"))
     if H[l1] in KENDRA | KONA | {3, 11} and c.A[l1]["shadbala_ratio"] >= 1.0 and not c.uncancelled_debility(l1):
-        E.append(ev("st.l1_strong", "own_practice", 1, 2, "interpretation", "Uttara Kalamrita 4.11", f"lagna lord {l1} strong and well placed: the self (1st) flourishes, read here as carrying own enterprise", fact="lord1@place"))
+        E.append(ev("st.l1_strong", "own_practice", 1, 1, "interpretation", "Uttara Kalamrita 4.11", f"lagna lord {l1} strong and well placed: the self (1st) flourishes, read here as carrying own enterprise", fact="lord1@place"))
     elif H[l1] in DUSTHANA or c.uncancelled_debility(l1):
-        E.append(ev("st.l1_strong", "own_practice", -1, 2, "interpretation", "Uttara Kalamrita 4.10", f"lagna lord {l1} in house {H[l1]} or debilitated: the self is held back, read here as own enterprise being harder", fact="lord1@place"))
+        E.append(ev("st.l1_strong", "own_practice", -1, 1, "interpretation", "Uttara Kalamrita 4.10", f"lagna lord {l1} in house {H[l1]} or debilitated: the self is held back, read here as own enterprise being harder", fact="lord1@place"))
     if (H[l10] == 1 or H[l1] == 10) and l1 != l10:
         E.append(ev("st.l1_l10", "own_practice", 1, 1, "interpretation", "BPHS 21.22", "lagna lord and 10th lord linked through the 1st/10th (the text says to judge the 10th by this relation): work carries your own name", fact="link1_10"))
     if H[l3] in KENDRA | KONA | {3, 11} and l3 != l1:
@@ -425,6 +426,7 @@ def structure_evidence(c: ChartFacts, w: dict | None = None) -> list:
 
 
 def work_structure(b: BirthData, on: str, window: int = TIME_WINDOW) -> dict:
+    check_latitude(b)
     from wealth import wealth
     def one(bb):
         c = ChartFacts(bb, on)
@@ -443,6 +445,7 @@ def work_structure(b: BirthData, on: str, window: int = TIME_WINDOW) -> dict:
     return {"ratings": rating, "relative": rel, "order": order, "all_ranked": ranked, "net": nets,
             "lead": order[0] if order else None, "no_clear_preference": not order, "evidence": {m: [i for i in E if i["dim"] == m] for m in STRUCT},
             "time_stable": {m: all(e[m] == rating[m] for e in ends) for m in STRUCT},
+            "one_sided": {"employment": "has only rules in its favour: it can be Supported, Mixed or No indication, never Against"},
             "note": "How you work (job, own practice, partnership, own capital) is read separately from what work. "
                     "Real money gates (savings, debts, family consent, licences) decide any move; the chart does not."}
 

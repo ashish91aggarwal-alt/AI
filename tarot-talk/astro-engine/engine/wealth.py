@@ -12,7 +12,10 @@ never adds them into one wealth number:
   retention     holding and accumulating: 2nd lord placement, occupants of the 2nd, Jupiter as wealth karaka
   assets        creating and preserving land, home and vehicles: 4th lord, Mars with the 4th lord, 8th/12th lord in the 4th
 
-Each fact sits in exactly one dimension (no double counting). Each item says which text it comes from, or that it is
+Each fact sits in exactly one dimension (no double counting), with one stated exception: when one planet rules two
+of the money houses (e.g. Jupiter as 8th and 11th lord for Taurus), its placement is read once for each house it
+rules, because each lordship carries its own house's results (BPHS 34 judges a planet by every house it owns). Such
+items carry `dual_lord`, so a reader can see that one placement speaks in two dimensions. Each item says which text it comes from, or that it is
 our interpretation. Ratings are bands. A chart shows tendencies, not amounts: household figures, income, tax, costs
 and shocks are never known from a chart and are always reported as unknown.
 
@@ -25,7 +28,7 @@ from evidence import ev, band, net, shift, ChartFacts, KENDRA, KONA, DUSTHANA
 GOOD = KENDRA | KONA
 DIMS = ("earning", "surplus", "protection", "debt_creation", "debt_recovery", "retention", "assets")
 TIME_WINDOW = 5     # minutes either side, as in the review briefs
-WEALTH_VERSION = "2026-12-19.3"
+WEALTH_VERSION = "2026-12-19.4"
 
 
 def _dist():
@@ -108,7 +111,9 @@ def evidence(c: ChartFacts) -> list:
     if l12 not in (l2, l11) and c.sign[l2] == c.sign[l11] == c.sign[l12]:
         E.append(ev("surp.l12_with_money_lords", "surplus", -1, 2, "classical", "Bhavartha Ratnakara 2.5", f"12th lord {l12} joins both the 2nd and 11th lords: not much wealth stays", fact="lord12+lords2_11"))
     elif l12 != l11 and c.linked(l11, l12):
-        E.append(ev("surp.l11_l12", "surplus", 1, 1, "classical", "Bhavartha Ratnakara 13.13", f"11th lord {l11} and 12th lord {l12} linked: read as good in this text", fact="link11_12"))
+        direct = c.sign[l11] == c.sign[l12] or (c.aspects_sign(l11, c.sign[l12]) and c.aspects_sign(l12, c.sign[l11]))
+        E.append(ev("surp.l11_l12", "surplus", 1, 1, "classical" if direct else "interpretation", "Bhavartha Ratnakara 13.13",
+                    f"11th lord {l11} and 12th lord {l12} linked: read as good in this text" + ("" if direct else " (linked by sign exchange, which the verse does not name)"), fact="link11_12"))
     if H[l12] in (2, 11):
         E.append(ev("surp.l12_place", "surplus", -1, 1, "classical", "Uttara Kalamrita 4.14", f"12th lord {l12} sits in house {H[l12]}: a 6/8/12 lord spoils the house it occupies", fact="lord12@place"))
     elif H[l12] in (6, 8):
@@ -145,7 +150,7 @@ def evidence(c: ChartFacts) -> list:
     if c.linked(l2, l11):
         spoil = [q for q in {l6, l8, l12} - {l2, l11, l1} if c.linked(q, l2) or c.linked(q, l11)]
         if spoil:
-            E.append(ev("debt.dhana_spoiled", "debt_creation", 1, 2, "classical", "Uttara Kalamrita 4.28", f"a 6/8/12 lord ({', '.join(sorted(spoil))}) joins the 2nd-11th link: debts in those periods", fact="link2_11+dusthana"))
+            E.append(ev("debt.dhana_spoiled", "debt_creation", 1, 1, "interpretation", "Uttara Kalamrita 4.28", f"a 6/8/12 lord ({', '.join(sorted(spoil))}) joins the 2nd-11th link (the verse dates debts to those periods and asks for strong lords; read here as a standing tendency)", fact="link2_11+dusthana"))
     if l6 not in (l1, l2, l11) and (H[l6] in (2, 11) or c.linked(l6, l2) or c.linked(l6, l11)):
         E.append(ev("debt.l6_on_money", "debt_creation", 1, 1, "interpretation", "Uttara Kalamrita 5 (house 6 list)",
                     f"6th lord {l6} (debts) touches the self or money houses (in house {H[l6]})", fact="lord6@link"))
@@ -194,6 +199,9 @@ def evidence(c: ChartFacts) -> list:
     if H[l4] == 3:
         E.append(ev("ast.l4_place.uk", "assets", 1, 1, "classical", "Uttara Kalamrita 4.11", f"4th lord {l4} in the 3rd: a growth house for the house lord", contested="ast.l4_in_3", fact="lord4@place"))
         E.append(ev("ast.l4_place.bhrigu", "assets", -1, 1, "interpretation", "Bhrigu Sutras 1.43-50", f"4th lord {l4} in the 3rd: Bhrigu (in the Sun-in-4th verse) lists the 3rd as bad for land", contested="ast.l4_in_3", fact="lord4@place"))
+    elif H[l4] in DUSTHANA and c.dignity(l4) in ("exalted", "own"):
+        E.append(ev("ast.l4_place.strong", "assets", 1, 1, "classical", "Uttara Kalamrita 4.11", f"4th lord {l4} {c.dignity(l4)}: home and land flourish", contested="ast.l4_strong_in_dusthana", fact="lord4@place"))
+        E.append(ev("ast.l4_place.dusthana", "assets", -1, 1, "classical", "Uttara Kalamrita 4.10", f"4th lord {l4} in house {H[l4]}: own land and home come with difficulty", contested="ast.l4_strong_in_dusthana", fact="lord4@place"))
     elif H[l4] in GOOD | {11} or c.dignity(l4) in ("exalted", "own"):
         E.append(ev("ast.l4_place", "assets", 1, 2, "classical", "Uttara Kalamrita 4.11", f"4th lord {l4} in house {H[l4]}" + (f", {c.dignity(l4)}" if c.dignity(l4) in ("exalted", "own") else "") + ": home and land flourish", fact="lord4@place"))
     elif H[l4] in DUSTHANA:
@@ -209,12 +217,24 @@ def evidence(c: ChartFacts) -> list:
     ben4 = [q for q in occ4 + c.aspected_by(4) if q in c.benefic and q not in (l4, l1)]
     mal4 = [q for q in occ4 + c.aspected_by(4) if q in c.malefic and q not in (l4, l1)]
     if ben4 and not mal4:
-        E.append(ev("ast.4th_links", "assets", 1, 1, "classical", "BPHS 15.10-14", f"only benefics ({', '.join(ben4)}) linked to the 4th", fact="occ4.others"))
+        E.append(ev("ast.4th_links", "assets", 1, 1, "interpretation", "BPHS 15.10-14", f"(the verse speaks of vehicles) only benefics ({', '.join(ben4)}) linked to the 4th", fact="occ4.others"))
     elif mal4 and not ben4:
-        E.append(ev("ast.4th_links", "assets", -1, 1, "classical", "BPHS 15.10-14", f"only malefics ({', '.join(mal4)}) linked to the 4th", fact="occ4.others"))
+        E.append(ev("ast.4th_links", "assets", -1, 1, "interpretation", "BPHS 15.10-14", f"(the verse speaks of vehicles) only malefics ({', '.join(mal4)}) linked to the 4th", fact="occ4.others"))
     dus_in_4 = [f"{h}th lord {q}" for q, h in ((l8, 8), (l12, 12)) if H[q] == 4 and q not in (l4, l1)]
     if dus_in_4:
         E.append(ev("ast.dusthana_lord_in_4", "assets", -1, 1, "classical", "Uttara Kalamrita 4.14", f"{', '.join(dus_in_4)} sits in the 4th: assets harder to keep", fact="dusthana_lord_in_4"))
+    # one planet ruling two money houses: its placement/dignity is read once per house (see module note)
+    roles = {}
+    for h in (2, 4, 6, 8, 10, 11, 12):
+        roles.setdefault(L(h), []).append(h)
+    for i in E:
+        f = i.get("fact", "")
+        if f.startswith("lord") and "@" in f and f[4:f.index("@")].isdigit():
+            hs = roles.get(L(int(f[4:f.index("@")])), [])
+            if len(hs) > 1:
+                i["dual_lord"] = f"{L(int(f[4:f.index('@')]))} rules houses {', '.join(map(str, hs))}; its placement is read once for each"
+        if i["id"] == "earn.l11_place" and i["sign"] < 0 and H[l11] == 12:
+            i["conflict"] = "Bhavartha Ratnakara 13.13 reads the 11th lord in the 12th as good; the texts disagree"
     return E
 
 
@@ -250,8 +270,10 @@ def wealth(b, on: str, window: int = TIME_WINDOW) -> dict:
         contrast = ("earning looks stronger than keeping: income may come more easily than it stays" if diff >= .25 else
                     "keeping looks stronger than earning: modest income, but what comes tends to stay" if diff <= -.25 else
                     "earning and keeping point the same way")
-    else:
+    elif not rel:
         contrast = "unknown (baseline missing: run tools/career_baseline.py)"
+    else:
+        contrast = "not judged: no earning or keeping rule applies to this chart"
     return {"ratings": rating, "relative": rel,
             "one_sided": {"debt_recovery": "has only helping rules: it can be Strong, Mixed or No indication, never Weak",
                           "debt_creation": "has only risk rules: it can be High, Medium or No indication"}, "evidence": by, "net": {d: net(by[d]) for d in DIMS},
