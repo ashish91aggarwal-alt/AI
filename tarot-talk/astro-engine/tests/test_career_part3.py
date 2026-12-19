@@ -168,5 +168,14 @@ if __name__ == "__main__":
         WL.wealth = real
     check("wiring check: changing every wealth reading leaves every work verdict as it was", flipped == [x["work_verdict"] for x in PM.profession_compare(b, ON)["lines"]])
 
+    # ---- review 3: the 50-year report honours the intake's window; on-the-hour times default to +-30
+    import life_path as LP2
+    from career_robust import default_window
+    from chart import BirthData
+    lp30 = LP2.run(b, {"time_uncertainty_min": 30}, years=2)["robust"]
+    check("50-year robustness uses the intake window (+-30 gives 13 grid times)", lp30["uncertainty_min"] == 30 and lp30["runs"] == 13, str(lp30["runs"]))
+    check("default window: +-30 for a time on the hour, +-15 otherwise",
+          default_window(BirthData(1990, 3, 15, 10, 0, 5.5, 26.91, 75.79)) == 30 and default_window(BirthData(1990, 3, 15, 10, 20, 5.5, 26.91, 75.79)) == 15)
+
     print(f"\ncareer part 3: {count[0] - len(fails)} of {count[0]} pass")
     sys.exit(1 if fails else 0)

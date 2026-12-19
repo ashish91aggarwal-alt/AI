@@ -18,16 +18,16 @@ Data and versions:
 
 | Area | Verdict | Basis |
 |---|---|---|
-| **Computational correctness** | **Good, with known limits.** | 4 suites pass: part 3 (29 checks), part 2 (40), rule conditions (87), career_fit and career_wealth. The career_wealth snapshot was rewritten only after review 2 explained each verdict change on the sample chart. Two reviewers each found real defects, and all are fixed (section 6). Birth-time margins are accurate to ±1 min only. |
-| **Classical fidelity** | **Partial.** | Every wealth and structure rule cites a unique verse id and has condition-level tests. The livelihood verses BJ 10.2-3 / JP 15.44-50 now name kinds of work. Not faithful: three score lifts have no verse naming kinds of work (Amatyakaraka, KP and D10, each +0.2 or less; now labelled convention). The texts give no weights, so every weight is ours. Domain-to-line mapping is ours. |
+| **Computational correctness** | **Fair to good.** | 4 suites pass: part 3 (31 checks), part 2 (40), rule conditions (87), career_fit and career_wealth. The career_wealth snapshot was rewritten only after review 2 explained each verdict change on the sample chart. Three reviewers each found real defects, all fixed (section 8); the third found the 50-year report ignoring the stated time window (fixed). Birth-time margins are accurate to ±1 min only. |
+| **Classical fidelity** | **Partial.** | Every wealth and structure rule cites a unique verse id and has condition-level tests. The livelihood verses BJ 10.2-3 / JP 15.44-50 now name kinds of work. Not faithful: three score lifts have no verse naming kinds of work (Amatyakaraka and KP up to +0.2 each; D10 sign plus house up to +0.25; all now labelled convention in the reasons text). The texts give no weights, so every weight is ours. Domain-to-line mapping is ours. |
 | **Neutrality** | **Good inside the scoring; the catalogue still shapes the result.** | Per line, every score is placed by rank among random charts. List order, adding a copy of a line, or removing a line changes no other line's reading (tested). Planets are now also placed by rank. But which line comes first depends on what lines exist: adding 5 Venus lines raised the share of charts led by a Venus line from 12% to 17%. The base rate for coming first runs from 0.4% (science) to 6.7% (religious). Each result now carries its base rate, and the work planet, which does not read the catalogue, is reported beside it. |
 | **Completeness** | **Incomplete, and says so.** | Of the 9 money goals, 7 are read and 2 are "cannot be answered" (asset appreciation, future access). "Maximum sustainable earning" is not answerable either: the engine reads direction, not a ceiling or amount. "Which occupation makes this person richer" cannot be answered from the texts we hold. D10 and D4 have no verse here. |
-| **Robustness to birth time** | **Weak, now measured and handled.** | With the birth time moved ±15 min, a line keeps its verdict 67% of the time. The first choice holds in 38% of charts (62% at ±5 min). The new robust method states a first choice only when it holds at every time in the window. Otherwise it gives the lines that are "good" at every time, unordered, and for 16% of charts at ±15 min no line qualifies. |
-| **Demonstrated predictive validity** | **None demonstrated.** | Held-out Gauquelin test (10,022 people): no better than chance. The test can detect effects: on the other half of the data it finds Gauquelin's Mars effect (z 3.1) and a planted effect of 2%. So the null result is informative for *occupation among eminent people*. Aptitude, satisfaction and financial success were never tested, because no dataset exists. |
+| **Robustness to birth time** | **Poor for times given on the hour; fair for exact times.** | At ±15 min a line keeps its verdict 67% of the time and the first choice holds in 38% of charts (62% at ±5 min). At ±30 min, the realistic window for an on-the-hour time, the first choice holds in 18%, a line keeps its verdict 49% of the time, and for 29% of charts no line is good at every time. The robust method now states only what holds across the window, and a time on the hour defaults to ±30 min. For most such charts the honest answer is a short unordered list or "cannot be relied on". |
+| **Demonstrated predictive validity** | **None demonstrated.** | Held-out Gauquelin test (10,022 people): no better than chance. The test can detect effects: on the other half of the data it finds Gauquelin's Mars effect (z 3.1) and a planted effect of 2%. So the null result is informative for *occupation among eminent people*. Aptitude, satisfaction and financial success were never tested, because no dataset exists. The held-out test ran on formulas .7/.8; the current formula (.10) has been run only on the development half (at chance), so it is untested on held-out data. |
 
 ## 1. Do different professions get different wealth readings? (asks 1, 4, 9)
 
-**Measured** (150 random charts, `/tmp` script whose method is reproduced in `tests/test_career_part3.py`):
+**Measured** (150 random charts, a `/tmp` script; `tests/test_career_part3.py` checks that every line gets identical goals but does not recompute this table):
 - Before this audit, every line showed **the same band** for each money goal.
 - Lines only showed different **subsets** of that one reading: 5 subsets, picked by a fixed business model per line.
 - The only line-specific chart item is a gain verse that names a *domain* (JP 15.68/71, Saravali 34). Reaching a line
@@ -56,8 +56,8 @@ Can the engine tell the nine goals apart?
 | Asset preservation | Partly | 3 | 35% | Never reads Strong; read its relative place. |
 | Future access to assets | **Cannot be answered** | 0 | — | No verse. |
 
-The goals are statistically distinct: no two correlate beyond |0.28| over 150 charts. Distinct is not the same as
-valid.
+The goals are mostly distinct: pairwise correlations reach about 0.4 depending on the sample (|0.28| on seed 41, -0.41
+earning vs debt recovery on seed 0). Distinct is not the same as valid.
 
 ## 2. Occupation vs way of working (asks 2, 3)
 
@@ -112,7 +112,7 @@ planet-by-planet verdict, are listed and never resolved silently.
 **Divisional charts:**
 - D9 is used only for the livelihood verse, behind the time gate.
 - D2 (hora) is used for earning: planet horas, which are stable.
-- D10 has no verse.
+- D10 has no verse here, yet it is still scored (sign up to ±0.15, house ±0.10), labelled convention and gated by time.
 - D4 and D60 are not used.
 
 ## 4. Catalogue composition (ask 7)
@@ -125,8 +125,9 @@ planet-by-planet verdict, are listed and never resolved silently.
 - **Response:**
   - Each line carries its base rate, and the 50-year report says it.
   - The **work planet** (strongest planet for work) is reported. It never reads the catalogue.
-  - Planets are now placed by rank: top-planet spread was 1.9x, now 1.5x on 1,500 charts. Over 400 charts a reviewer
-    measured top-planet shares of 8.5-14.5%.
+  - Planets are now placed by rank: top-planet spread was 1.9x; now about 1.5-1.6x on 1,500 charts (review 3: 1.63x),
+    and 2.6x on the tool's 300-chart file (Ketu 5.3%, Mercury 13.7%). So the work planet is less catalogue-bound, not
+    neutral across planets.
 - The catalogue still contains owner-era lines (apparel_*, astro_tech, accounts). Changing it is an owner decision.
 
 ## 5. Birth-time stability and the robust method (ask 8)
@@ -144,11 +145,15 @@ On 150 random charts:
 |---|---|---|---|
 | ±5 min | 62% | 7% | 8 |
 | ±15 min | 38% | 16% | 5 |
+| ±30 min (review 3) | 18% | 29% | 2 |
 
-The work planet is stable at ±15 min in 49% of charts.
+The work planet is stable at ±15 min in 49% of charts. A line keeps its verdict 67% of the time at ±15 min and 49% at
+±30 min. Review 3 reran ±5 and ±15 on another seed and got 67%/5%/7 and 40%/13%/5.
 
 In the Gauquelin file, 69% of local clock times are on the hour, so real-world uncertainty is often ±30 min or more.
-The window comes from the intake (`time_uncertainty_min`). The 50-year report now uses the same check.
+The window comes from the intake (`time_uncertainty_min`); both the profession report and the 50-year report now use
+it (review 3 found the 50-year report hard-coded ±15; fixed and tested). When the intake gives no window, a time on the
+hour defaults to ±30 min and any other time to ±15 (`career_robust.default_window`, a practical default, not a verse).
 
 ## 6. The negative empirical result, examined (ask 10)
 
@@ -165,14 +170,16 @@ eminence and social access.
 touched again:
 - **Positive control.** Gauquelin's own claim, sports champions with Mars in his plus zones, shows in this file: 25.5%
   vs 22.8% under the year shuffle, z 3.1. So the data can carry a planet-position signal, at least at the resolution
-  of about 40 minutes.
+  of about 40 minutes. The sectors are Swiss Ephemeris 'G' sectors, close to but not identical with Gauquelin's. This
+  shows the method can detect a known pattern in this file, not that astrology is valid.
 - **Power.** People relabelled to a random line from the engine's own top 3: 1% planted gives 23/100 detected; 2% gives
   100/100. Caveat: the null comes from year shuffles, and the held-out result was already 2.9 SD *worse* than that
   null, so the shuffle does not capture every confounder. "2% would be detected" is optimistic.
 - **Rounded times.**
   - 69% of local times are on the hour; 83% are on the hour or half hour.
   - Factors gated at ±5 min are noise for those people.
-  - Restricted to the 1,146 people with unrounded times, the engine is still at chance (z -0.18).
+  - Restricted to the 1,146 people with times not on the hour or half hour, the engine is still at chance (z -0.18).
+    That subset still includes :15/:45 times, so some of it is rounded too.
 - **On the development half the engine is at chance (z -0.36).** The held-out "worse than chance" (z +2.9) did not
   replicate there. This supports reading it as noise or confounding, not an inverse effect.
 
@@ -190,7 +197,7 @@ for that.
 
 | Measure | Part 2 end | Part 3 |
 |---|---|---|
-| Entropy of the first line (max 3.66 for 39 lines) | 3.27 | 3.27 |
+| Entropy of the first line (max 3.71 for 41 lines) | 3.27 | 3.27 |
 | Distinct first lines | 31 | 31 |
 | Charts where a functional malefic still gets work fitness ≥ 1 | 10.3% | 4.0% |
 | First line unchanged at ±5 / ±15 min | 66% / 46% | 69% / 49% |
@@ -226,15 +233,37 @@ All are fixed in e8d882e.
 
 All are fixed. The robust checks remain partly true by construction (noted).
 
-**Review 3:** see section 10.
+**Review 3: accept with notes.** See section 10.
 
 ## 9. Open decisions for the owner
 
 - Whether to keep the Amatyakaraka, KP and D10 lifts (convention, no verse here).
 - Whether to recommend by work planet first, with lines as examples, so that the catalogue cannot steer the answer.
 - Whether to trim or rebalance the owner-era lines in the catalogue.
-- Whether to default the time window to ±30 min for times given on the hour.
+- The ±30 min default for on-the-hour times is now in place; the owner may change it.
 
 ## 10. Review 3 and commits
 
-(filled in after review 3)
+**Review 3 (fresh session, given commit 4a26375 and this write-up): accept with notes.** It reproduced the tests, the
+audit metrics, section 4 and section 6 figures, and section 5 on a new seed. Its findings and what was done:
+
+| # | Finding | Done |
+|---|---|---|
+| 1 | 50-year report hard-coded ±15 min, ignoring the intake window | Fixed: `life_path.run` reads `time_uncertainty_min`, same grid as `career_robust`; tested |
+| 2 | ±30 min, the realistic case, left out | Added to section 5; robustness verdict lowered; ±30 default for on-the-hour times |
+| 3 | Work-planet spread understated | Section 4 now says 1.5-1.6x (1,500 charts) and 2.6x (300 charts) |
+| 4 | Goal correlation claim seed-specific; test does not rebuild the table | Section 1 corrected |
+| 5 | D10 lift unlabelled; "each +0.2 or less" wrong | D10 reasons now say "no verse in our corpus, convention"; section 0 and 3 corrected |
+| 6 | Entropy max wrong | 3.71 for 41 lines |
+| 7 | manufacturing "fixed by title" too strong; politics/science choices | Kept: the line's title is "Small manufacturing unit", an owned unit (a factory job is engineering or operations); politics/science/defence/aviation marked as practical choices in `work_model.py` |
+| 8 | Current formula untested on held-out data | Added to the predictive-validity verdict |
+| 9 | Unrounded subset includes :15/:45; 'G' sectors approximate Gauquelin's | Added to section 6 |
+
+Review 3's own verdicts matched ours except robustness (it judged ours too generous; now lowered) and classical fidelity
+("partial", slightly generous). No formula or baseline change was needed: only reason texts, the time window and docs.
+
+**Tests after the fixes:** part 3 31/31, part 2 40/40, rule conditions 87/87, career_fit PASS, career_wealth PASS.
+Passing tests do not make the engine complete: see the verdicts in section 0 and the open decisions in section 9.
+
+**Commits** (on main, each `[tt:astro] audit part 3 ...`): ways of working and robust method; review 1 fixes; review 2
+fixes and write-up; review 3 notes.

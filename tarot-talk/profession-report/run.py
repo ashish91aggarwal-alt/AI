@@ -35,13 +35,15 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
     v = vedic_chart(b)
     per = Person(b, today)
     cf = career_fit(b, today, debt=bool(intake.get("debt")))
+    from career_robust import default_window
+    intake = {**intake, "time_uncertainty_min": int(intake["time_uncertainty_min"]) if intake.get("time_uncertainty_min") is not None else default_window(b)}
     lp = life_run(b, intake, start=start, years=years, runs=intake.get("runs", 300))
     yp = year_plan(b, start, start + years - 1, intake)
     order = sorted(lp["life"], key=lambda k: lp["life"][k]["rank_key"])
     cfrows = {w["key"]: w for w in cf["work"]}
     top = lp["life"][order[0]]["level"]
     from career_robust import robust_recommendation
-    robust = robust_recommendation(b, today, uncertainty_min=int(intake.get("time_uncertainty_min", 15)), debt=bool(intake.get("debt")))
+    robust = robust_recommendation(b, today, uncertainty_min=intake["time_uncertainty_min"], debt=bool(intake.get("debt")))
     from profession_money import profession_compare
     cmp_ = profession_compare(b, today, debt=bool(intake.get("debt")), cf=cf)
     money = {x["key"]: x["money"] for x in cmp_["lines"]}
