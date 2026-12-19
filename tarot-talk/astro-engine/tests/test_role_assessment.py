@@ -193,6 +193,15 @@ check("r6 the owner's arrangement labels are accepted as ways", lab["ways"] == [
 check("r6 catalogue names are case-insensitive", RA.resolve("SOFTWARE")["status"] == "listed")
 check("r6 confidence present and rule stated", f101.get("confidence") in ("high", "medium", "low", "not rated") and f101.get("confidence_rule"))
 
+tm = RA.assess(chart(3, 3), ON, ["software"], robust_check=False)
+txt = json.dumps(tm["roles"]["software"]["sensitivity"]) + tm["timing"]["date_note"]
+check("r7 no sentinel number leaks into the text", "9999" not in txt and "period) days" not in txt, txt)
+check("r7 a change of period order is stated when it happens", not tm["timing"]["period_order_changes"] or "order of periods changes" in txt)
+N3 = RA.assess(b, ON, [{**a1, "name": "ANALYST"}, a1], uncertainty_min=5, robust_check=False)
+check("r8 a name differing only in case is the same role", len(N3["roles"]) == 1 and not N3["renamed"], list(N3["roles"]))
+check("r8 model keys are case-insensitive", RA.describe_role({"name": "y", "duties": ["selling"], "ways": ["Fee_Practice"]})["ways"] == ["fee_practice"])
+check("r8 renamed roles are told apart in report headings", "(custom:analyst#2)" in RR.md(N1))
+
 # absent vs adverse are different things
 RA_ = RA.assess(b, ON, ["software", "no_such_role_zz"], uncertainty_min=5, robust_check=False)
 check("absent role kept apart from assessed roles", "no_such_role_zz" not in RA_["roles"] and RA_["absent"])
