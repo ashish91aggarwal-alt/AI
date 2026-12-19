@@ -39,15 +39,21 @@ def robust_recommendation(b, on: str, uncertainty_min: int = 15, step: int = 5, 
                  "worst": max(x["verdicts"], key=lambda v: TIER.get(v, 9)), "best": min(x["verdicts"], key=lambda v: TIER.get(v, 9)),
                  "breaks_on": x["breaks_on"], "share_same": x["share_same"]} for k, x in O.items()}
     wp = rec["work_planets"]
+    # role assessment coverage rule (19 Dec 2026): an occupation read on under half of its essential duties gets no
+    # verdict, however stable; it is named as withheld, not as supported
+    thin = sorted(k for k, x in rec.get("occupations_supported_partial_scope", {}).items()
+                  if (lambda a, n: 2 * a < n)(*map(int, x["read_on"].split()[0:3:2])))
+    shown = [k for k in rec["occupations_supported"] if k not in thin]
     if rec["traits_supported"] or rec["occupations_supported"]:
         say = ("these hold at every birth time in +-%d min and under every alternative reading: work characteristics %s; "
                "occupations that express them %s (unordered, no first choice)"
-               % (uncertainty_min, ", ".join(rec["traits_supported"]) or "none", ", ".join(rec["occupations_supported"]) or "none")) + (
+               % (uncertainty_min, ", ".join(rec["traits_supported"]) or "none", ", ".join(shown) or "none")) + (
               "; these rest on an optional convention layer: " + ", ".join(f"{k} ({'/'.join(v)})" for k, v in rec["depends_on_layer"].items())
               if rec["depends_on_layer"] else "") + (
               "; read only on part of their defining characteristics (not a full fit): " +
-              ", ".join(f"{k} ({x['read_on']})" for k, x in rec["occupations_supported_partial_scope"].items())
-              if rec.get("occupations_supported_partial_scope") else "")
+              ", ".join(f"{k} ({x['read_on']})" for k, x in rec["occupations_supported_partial_scope"].items() if k not in thin)
+              if [k for k in rec.get("occupations_supported_partial_scope", {}) if k not in thin] else "") + (
+              "; judgement withheld (under half of their essential duties can be read): " + ", ".join(thin) if thin else "")
     else:
         say = R["say"]
     return {"uncertainty_min": uncertainty_min, "step_min": step, "times": R["times"],
@@ -57,6 +63,7 @@ def robust_recommendation(b, on: str, uncertainty_min: int = 15, step: int = 5, 
             "depends_on_layer": rec["depends_on_layer"],
             "stable_good_full_scope": rec.get("occupations_supported_full_scope", []),
             "stable_good_partial_scope": rec.get("occupations_supported_partial_scope", {}),
+            "stable_good_withheld_for_coverage": thin,
             "work_planet": wp[0] if len(wp) == 1 else None, "work_planet_candidates": wp,
             "lines": lines, "say": say, "lagna_notes": [], "variants": R["variants"], "layer_effects": R["layer_effects"],
             "grid": f"{len(R['times'])} times x {len(R['variants'])} readings, every {step} min: 'every time' means every grid point",
