@@ -10,13 +10,13 @@ Classes: 1 direct verse with a condition (shown, never scored); 2 classical sign
 | class-1 verses listed | 1760 | 4410 |
 | class-1 verses whose condition we can test | 525 | 2210 |
 | items with at least one testable verse | 54 | 82 |
-| items scored per chart (class 2/3) | 90 | 90 |
+| items scored per chart (runtime: class 2 natal lists, class 3 with the modern layer) | 80 | 80 |
 
 - Items moved out of 'no evidence': 15; still unsupported: 168 of 274.
-- Occupations (212): every core item scored per chart 17; half or more of the core 114; under half 68; none of the core 13.
+- Occupations (212): every core item scored per chart 13; half or more of the core 112; under half 73; none of the core 14.
 - Verses naming an occupation outright: 665 (360 testable), for 40 occupations.
 - Testable share of listed verses: 0.298 before, 0.501 now; 628 verses refused because the coded condition reads only part of the verse.
-- Where the class-1 verses come from (listed / testable / refused by the gate): on main before: 1589 / 840 / 141; read this round: 165 / 9 / 4; already read, merged from the corpus branch: 2656 / 1361 / 483. Most of the rise is repository coverage (texts already read and coded on the corpus branch, merged now), not new reading.
+- Where the class-1 verses come from (listed / testable / refused by the gate): on main before: 4245 / 2201 / 624; read this round: 165 / 9 / 4. Most of the rise is repository coverage (texts already read and coded on the corpus branch, merged now), not new reading.
 - Items whose listed count fell (stricter word filters: verb 'judge', relatives, caste, editorial notes): adjudication_enforcement.
 - A condition that exists is not validated or predictive. Per-chart scoring is unchanged (classes 2/3 only).
 
@@ -138,7 +138,7 @@ Classes: 1 direct verse with a condition (shown, never scored); 2 classical sign
 | know_admin_management | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | know_biology | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | know_building_construction | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
-| know_chemistry | 4 -> 1 | 0 (0) | 12 (4) | 4 | 2 | yes | no | BPHS 24.46; Mansagari 2.Y5.14; Saravali 31.47; Saravali 37.8-10 |
+| know_chemistry | 4 -> 1 | 0 (0) | 12 (4) | 4 | 2 | no | no | BPHS 24.46; Mansagari 2.Y5.14; Saravali 31.47; Saravali 37.8-10 |
 | know_clerical | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | know_communications_media | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | know_computers_electronics | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
@@ -152,7 +152,7 @@ Classes: 1 direct verse with a condition (shown, never scored); 2 classical sign
 | know_foreign_language | 2 -> 1 | 0 (0) | 2 (1) | 1 | 1 | yes | no | Deva Keralam II.2785-2786 |
 | know_geography | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | know_history | 4 -> 1 | 0 (0) | 15 (5) | 5 | 4 | no | no | BNN Chart 368; Deva Keralam I.2397-2398.5; Deva Keralam I.927-930; Deva Keralam III (Venkatesa) 4627-4636 (a); Hora Ratnam 3.653b |
-| know_law_government | 4 -> 1 | 0 (0) | 7 (5) | 5 | 5 | yes | no | BNN Chart 409; Deva Keralam I.2397-2398.5; Deva Keralam I.861-866; Deva Keralam III (Venkatesa) 4627-4636 (a); Hora Ratnam 4.495a |
+| know_law_government | 4 -> 1 | 0 (0) | 7 (5) | 5 | 5 | no | no | BNN Chart 409; Deva Keralam I.2397-2398.5; Deva Keralam I.861-866; Deva Keralam III (Venkatesa) 4627-4636 (a); Hora Ratnam 4.495a |
 | know_mathematics | 2 -> 1 | 0 (0) | 29 (16) | 16 | 13 | yes | no | BNN Chart 368; BNN Chart 427; Bhrigu Sutras 4.1-17; Bhrigu Sutras 6.1-13; Brihat Jataka 18.2; Hora Ratnam 3.581c; Hora Ratnam 9zzk.23; Jataka Parijata 8.4; Jata |
 | know_mechanical | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | know_medicine_dentistry | 2 -> 1 | 0 (0) | 7 (3) | 3 | 3 | yes | no | BNN Chart 221; Chamatkar Chintamani 4.1; Jataka Parijata 8.3 |
@@ -182,7 +182,7 @@ Classes: 1 direct verse with a condition (shown, never scored); 2 classical sign
 | market_research | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | market_volatility | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | marketing_promotion | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
-| materials_processing | 4 -> 1 | 0 (0) | 9 (2) | 2 | 1 | yes | no | BPHS 24.46; Mansagari 2.Y5.14 |
+| materials_processing | 4 -> 1 | 0 (0) | 9 (2) | 2 | 1 | no | no | BPHS 24.46; Mansagari 2.Y5.14 |
 | media_production | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | memory | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | mentoring | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
@@ -214,7 +214,7 @@ Classes: 1 direct verse with a condition (shown, never scored); 2 classical sign
 | relationship_building | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | repair_maintenance | 2 -> 2 | 0 (0) | 0 (0) | 0 | 0 | yes | no |  |
 | repetitive_motion | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
-| representation | 1 -> 1 | 11 (5) | 18 (10) | 3 | 3 | yes | no | Hora Ratnam 3.581c; Hora Ratnam 3.623e; Mansagari 3.R1.3 |
+| representation | 1 -> 1 | 11 (5) | 18 (10) | 3 | 3 | no | no | Hora Ratnam 3.581c; Hora Ratnam 3.623e; Mansagari 3.R1.3 |
 | research_investigation | 3 -> 1 | 0 (0) | 1 (1) | 1 | 1 | yes | no | Sarvartha Chintamani 5.37 |
 | resource_control | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | responsibility_for_others | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
@@ -239,11 +239,11 @@ Classes: 1 direct verse with a condition (shown, never scored); 2 classical sign
 | subj_animals | 1 -> 1 | 2 (1) | 13 (5) | 4 | 3 | yes | no | Hora Ratnam 7zs.1; Hora Ratnam 7zzk.1; Hora Ratnam 9h11y3.26; Mansagari 3.R4.9 |
 | subj_astrology_divination | 1 -> 1 | 30 (10) | 64 (29) | 15 | 13 | yes | no | BNN Chart 263; Deva Keralam I.2399-2401; Deva Keralam I.853-855; Deva Keralam III (Venkatesa) 2145-2146; Hora Ratnam 3.495c; Hora Ratnam 3.517c; Hora Ratnam 3.5 |
 | subj_buildings_materials | 3 -> 3 | 0 (0) | 0 (0) | 0 | 0 | yes | no |  |
-| subj_chemicals | 4 -> 1 | 1 (0) | 13 (6) | 5 | 5 | yes | no | BNN Chart 253; BNN Chart 265; BNN Chart 68; BNN Chart 75; Hora Ratnam 3.30b |
+| subj_chemicals | 4 -> 1 | 1 (0) | 13 (6) | 5 | 5 | no | no | BNN Chart 253; BNN Chart 265; BNN Chart 68; BNN Chart 75; Hora Ratnam 3.30b |
 | subj_children | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | subj_crops_farming | 1 -> 1 | 39 (10) | 126 (58) | 47 | 32 | yes | no | BNN Chart 183; BNN Chart 316; BNN Chart 337; BNN Chart 438; BNN Chart 445; BNN Chart 448; BNN Chart 458; BNN Chart 460; Deva Keralam I.1523-1525; Deva Keralam I |
 | subj_dairy_livestock | 1 -> 1 | 10 (4) | 27 (16) | 10 | 11 | yes | no | Deva Keralam I.1908-1910; Deva Keralam II.2725-2731.5(b); Hora Ratnam 4.336; Hora Ratnam 7k.1; Jataka Tattva R.87; Mansagari 3.L6.12; Mansagari 3.R11.1; Mansaga |
-| subj_education_knowledge | 1 -> 1 | 1 (1) | 13 (5) | 4 | 4 | yes | no | BNN Chart 259; BNN Chart 260; BNN Chart 346; BNN Chart 489 |
+| subj_education_knowledge | 1 -> 1 | 1 (1) | 13 (5) | 4 | 4 | no | no | BNN Chart 259; BNN Chart 260; BNN Chart 346; BNN Chart 489 |
 | subj_elderly_disabled | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | subj_electricity | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | subj_entertainment_events | 2 -> 2 | 0 (0) | 0 (0) | 0 | 0 | yes | no |  |
@@ -255,12 +255,12 @@ Classes: 1 direct verse with a condition (shown, never scored); 2 classical sign
 | subj_human_body_health | 2 -> 2 | 0 (0) | 0 (0) | 0 | 0 | yes | no |  |
 | subj_information_data | 2 -> 2 | 0 (0) | 0 (0) | 0 | 0 | yes | no |  |
 | subj_land_property | 1 -> 1 | 12 (1) | 54 (25) | 21 | 22 | yes | no | BNN Chart 125; BNN Chart 206; BNN Chart 26; BNN Chart 424; BNN Chart 436; BNN Chart 44; BNN Chart 460; BNN Chart 79; Deva Keralam III (Venkatesa) 3054-3063; Hor |
-| subj_law_documents | 4 -> 1 | 0 (0) | 9 (1) | 1 | 1 | yes | no | Deva Keralam III (Venkatesa) 3098-3099 |
+| subj_law_documents | 4 -> 1 | 0 (0) | 9 (1) | 1 | 1 | no | no | Deva Keralam III (Venkatesa) 3098-3099 |
 | subj_leather_hides | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | subj_machines_electronics | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
-| subj_medicines | 1 -> 1 | 14 (3) | 50 (18) | 13 | 15 | yes | no | BNN Chart 125; BNN Chart 193; BNN Chart 210; BNN Chart 221; BNN Chart 240; BNN Chart 265; BNN Chart 376; BNN Chart 81; BPHS 24.19; Deva Keralam II.3102-3108.5(b |
+| subj_medicines | 1 -> 1 | 14 (3) | 50 (18) | 13 | 15 | no | no | BNN Chart 125; BNN Chart 193; BNN Chart 210; BNN Chart 221; BNN Chart 240; BNN Chart 265; BNN Chart 376; BNN Chart 81; BPHS 24.19; Deva Keralam II.3102-3108.5(b |
 | subj_metals_iron | 1 -> 1 | 3 (2) | 16 (10) | 8 | 6 | yes | no | BNN Chart 157; Deva Keralam I.1370-1371; Hora Ratnam 5.553-555; Hora Ratnam 7c.11; Hora Ratnam 7c.13; Hora Ratnam 9h5y2.6; Mansagari 2.Su2; Mansagari 2.Y2.12 |
-| subj_minerals_mining | 1 -> 1 | 1 (1) | 2 (1) | 0 | 0 | yes | no |  |
+| subj_minerals_mining | 1 -> 1 | 1 (1) | 2 (1) | 0 | 0 | no | no |  |
 | subj_money_credit | 2 -> 1 | 0 (0) | 2 (1) | 1 | 1 | yes | no | BNN Chart 310 |
 | subj_paper_print | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | subj_people_households | 1 -> 1 | 1 (1) | 1 (1) | 0 | 0 | yes | no |  |
@@ -292,7 +292,7 @@ Classes: 1 direct verse with a condition (shown, never scored); 2 classical sign
 | unstructured_work | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | updating_knowledge | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | valuation_investment | 4 -> 1 | 0 (0) | 2 (1) | 1 | 1 | no | no | Hora Ratnam 2.447 |
-| vehicle_operation | 4 -> 4 | 1 (0) | 1 (0) | 0 | 0 | yes | yes |  |
+| vehicle_operation | 4 -> 4 | 1 (0) | 1 (0) | 0 | 0 | no | yes |  |
 | verbal_comprehension | 2 -> 2 | 0 (0) | 0 (0) | 0 | 0 | yes | no |  |
 | violence_exposure | 4 -> 4 | 0 (0) | 0 (0) | 0 | 0 | no | yes |  |
 | visual_art | 1 -> 1 | 8 (1) | 13 (4) | 0 | 2 | yes | no |  |
@@ -316,7 +316,7 @@ Classes: 1 direct verse with a condition (shown, never scored); 2 classical sign
 | astro_tech | 5161 | partial | 3 of 4 | - | explaining_information | 0 (0) |
 | auditor | 2411 | partial | 2 of 4 | financial_compliance integrity | - | 0 (0) |
 | author | 2641 | partial | 2 of 4 | independent_work income_irregularity | - | 93 (50) |
-| aviation_shipping | 3153 | thin | 1 of 4 | vehicle_operation consequence_of_error time_pressure | safety_monitoring | 0 (0) |
+| aviation_shipping | 3153 | none | 0 of 4 | vehicle_operation consequence_of_error time_pressure | safety_monitoring | 0 (0) |
 | baker_confectioner | 7512 | thin | 1 of 3 | food_preparation irregular_hours | - | 0 (0) |
 | bank_teller | 4211 | thin | 1 of 4 | cash_handling perceptual_accuracy public_contact | - | 0 (0) |
 | banking_finance | 3312 | partial | 2 of 4 | credit_assessment | record_keeping | 0 (0) |
@@ -328,8 +328,9 @@ Classes: 1 direct verse with a condition (shown, never scored); 2 classical sign
 | carpenter | 7115 | thin | 1 of 3 | manual_dexterity spatial_reasoning | - | 1 (1) |
 | cashier | 5230 | none | 0 of 3 | cash_handling payments_processing public_contact | - | 0 (0) |
 | chef | 3434 | thin | 1 of 4 | food_preparation time_pressure sensory_acuity | - | 0 (0) |
-| chemical_engineer | 2145 | partial | 2 of 4 | - | technical_design safety_monitoring | 0 (0) |
-| chemicals_pharma | 3133 | partial | 3 of 4 | - | safety_monitoring | 0 (0) |
+| chemical_engineer | 2145 | thin | 1 of 4 | - | technical_design materials_processing safety_monitoring | 0 (0) |
+| chemicals_pharma | 3133 | partial | 2 of 4 | - | materials_processing safety_monitoring | 0 (0) |
+| chemist | 2113 | partial | 2 of 3 | - | materials_processing | 0 (0) |
 | childcare_worker | 5311 | partial | 2 of 3 | emotional_demand | - | 0 (0) |
 | civil_engineer | 2142 | thin | 1 of 4 | estimation_forecasting liability_exposure | technical_design | 0 (0) |
 | claims_adjuster | 3315 | partial | 2 of 4 | negotiation | record_keeping | 0 (0) |
@@ -354,9 +355,9 @@ Classes: 1 direct verse with a condition (shown, never scored); 2 classical sign
 | devops_engineer | 2529 | thin | 1 of 4 | ict_infrastructure process_monitoring irregular_hours | - | 0 (0) |
 | dietitian | 2265 | thin | 1 of 3 | - | explaining_information clinical_treatment | 0 (0) |
 | digital_marketing | 2431 | partial | 3 of 4 | marketing_promotion | - | 0 (0) |
-| diplomat | 1112 | partial | 3 of 4 | negotiation | - | 9 (7) |
+| diplomat | 1112 | partial | 2 of 4 | negotiation | representation | 9 (7) |
 | domestic_worker | 9111 | partial | 2 of 3 | service_orientation | - | 0 (0) |
-| driver | 8322 | partial | 2 of 4 | vehicle_operation sustained_attention irregular_hours | - | 0 (0) |
+| driver | 8322 | thin | 1 of 4 | vehicle_operation sustained_attention irregular_hours | - | 0 (0) |
 | ecommerce_seller | 5221 | partial | 2 of 4 | marketing_promotion logistics_inventory | - | 0 (0) |
 | economist | 2631 | partial | 3 of 4 | estimation_forecasting | - | 0 (0) |
 | editor | 2642 | partial | 2 of 3 | perceptual_accuracy | - | 0 (0) |
@@ -377,6 +378,7 @@ Classes: 1 direct verse with a condition (shown, never scored); 2 classical sign
 | fund_manager | 2413 | none | 0 of 4 | portfolio_management market_volatility responsibility_for_outcomes | valuation_investment | 0 (0) |
 | gem_dealer | 5221 | partial | 3 of 4 | perceptual_accuracy | - | 0 (0) |
 | genetic_counsellor | 2269 | thin | 1 of 4 | social_perceptiveness estimation_forecasting | explaining_information | 0 (0) |
+| glass_ceramic_worker | 7315 | partial | 2 of 3 | - | materials_processing | 0 (0) |
 | goldsmith | 7313 | partial | 2 of 4 | manual_dexterity perceptual_accuracy | - | 4 (4) |
 | government | 2422 | partial | 3 of 4 | - | record_keeping | 163 (91) |
 | graphic_designer | 2166 | partial | 2 of 3 | design_innovation | - | 0 (0) |
@@ -393,20 +395,21 @@ Classes: 1 direct verse with a condition (shown, never scored); 2 classical sign
 | journalist | 2642 | partial | 2 of 4 | time_pressure public_contact | - | 0 (0) |
 | judge | 2612 | partial | 3 of 4 | - | adjudication_enforcement | 13 (7) |
 | kitchen_helper | 9412 | thin | 1 of 3 | food_preparation | cleaning_sanitation | 0 (0) |
-| lab_technologist | 3212 | partial | 3 of 4 | perceptual_accuracy | - | 0 (0) |
+| lab_technologist | 3212 | partial | 2 of 4 | perceptual_accuracy | materials_processing | 0 (0) |
 | laundry_worker | 9121 | partial | 2 of 3 | - | cleaning_sanitation | 3 (1) |
 | law | 2611 | partial | 4 of 5 | - | persuasion | 0 (0) |
-| leather_worker | 7536 | partial | 2 of 3 | manual_dexterity | - | 0 (0) |
+| leather_worker | 7536 | thin | 1 of 3 | manual_dexterity | materials_processing | 0 (0) |
 | lending | 3312 | thin | 1 of 3 | credit_assessment cash_handling | - | 1 (0) |
 | librarian | 2622 | none | 0 of 3 | perceptual_accuracy service_orientation | record_keeping | 0 (0) |
 | logistics | 1324 | partial | 2 of 4 | logistics_inventory time_pressure | - | 0 (0) |
 | machine_operator | 8189 | partial | 2 of 4 | sustained_attention | machine_operation | 0 (0) |
+| management | 1120 | partial | 3 of 4 | - | representation | 0 (0) |
 | management_consultant | 2421 | partial | 2 of 4 | - | explaining_information persuasion | 0 (0) |
 | manufacturing | 1321 | partial | 2 of 4 | logistics_inventory | machine_operation | 0 (0) |
 | mechanic | 7231 | partial | 3 of 4 | manual_dexterity | - | 3 (3) |
 | medical_coder | 3252 | thin | 1 of 4 | information_ordering attention_to_detail | record_keeping | 0 (0) |
 | medical_rep | 2433 | thin | 1 of 4 | relationship_building | persuasion explaining_information | 0 (0) |
-| medical_researcher | 2131 | partial | 3 of 4 | uncertain_outcomes | - | 0 (0) |
+| medical_researcher | 2131 | partial | 2 of 4 | uncertain_outcomes | materials_processing | 0 (0) |
 | medicine | 2211 | partial | 3 of 5 | consequence_of_error liability_exposure | - | 17 (6) |
 | midwife | 2222 | partial | 3 of 4 | - | clinical_treatment | 0 (0) |
 | miner | 8111 | partial | 3 of 4 | - | machine_operation | 0 (0) |
@@ -414,7 +417,7 @@ Classes: 1 direct verse with a condition (shown, never scored); 2 classical sign
 | mining_engineer | 2146 | thin | 1 of 3 | - | technical_design safety_monitoring | 0 (0) |
 | musician | 2652 | thin | 1 of 4 | sensory_acuity memory income_irregularity | - | 15 (10) |
 | network_engineer | 2523 | thin | 1 of 3 | ict_infrastructure | technical_design | 0 (0) |
-| ngo_manager | 1439 | partial | 2 of 4 | relationship_building budgeting_cost_control | - | 0 (0) |
+| ngo_manager | 1439 | thin | 1 of 4 | relationship_building budgeting_cost_control | representation | 0 (0) |
 | nursing_associate | 3221 | partial | 2 of 4 | irregular_hours | clinical_treatment | 0 (0) |
 | nursing_care | 2221 | partial | 2 of 4 | emotional_demand irregular_hours | - | 2 (0) |
 | ohs_officer | 2263 | partial | 2 of 4 | - | safety_monitoring explaining_information | 0 (0) |
@@ -429,10 +432,10 @@ Classes: 1 direct verse with a condition (shown, never scored); 2 classical sign
 | physiotherapist | 2264 | partial | 3 of 4 | manual_dexterity | - | 0 (0) |
 | plastics_worker | 8142 | thin | 1 of 3 | repetitive_motion | machine_operation | 0 (0) |
 | police_constable | 5412 | partial | 2 of 4 | - | adjudication_enforcement conflict_handling | 0 (0) |
-| politics | 1111 | thin | 2 of 5 | public_presentation relationship_building | persuasion | 0 (0) |
+| politics | 1111 | thin | 1 of 5 | public_presentation relationship_building | persuasion representation | 0 (0) |
 | potter_artisan | 7314 | partial | 2 of 3 | manual_dexterity | - | 2 (1) |
 | power_plant_operator | 3131 | none | 0 of 3 | process_monitoring consequence_of_error | safety_monitoring | 0 (0) |
-| pr_specialist | 2432 | partial | 2 of 4 | relationship_building | persuasion | 0 (0) |
+| pr_specialist | 2432 | thin | 1 of 4 | relationship_building | persuasion representation | 0 (0) |
 | primary_teacher | 2341 | partial | 3 of 4 | - | explaining_information | 0 (0) |
 | printer | 7322 | thin | 1 of 3 | perceptual_accuracy | machine_operation | 0 (0) |
 | product_manager | 1221 | thin | 1 of 4 | strategic_planning cross_unit_coordination market_research | - | 0 (0) |
@@ -456,7 +459,7 @@ Classes: 1 direct verse with a condition (shown, never scored); 2 classical sign
 | science | 2111 | partial | 3 of 4 | uncertain_outcomes | - | 0 (0) |
 | secretary | 4120 | partial | 3 of 4 | - | record_keeping | 0 (0) |
 | security_guard | 5414 | thin | 1 of 3 | irregular_hours | safety_monitoring | 2 (1) |
-| ship_officer | 3152 | partial | 2 of 4 | vehicle_operation consequence_of_error | safety_monitoring | 0 (0) |
+| ship_officer | 3152 | thin | 1 of 4 | vehicle_operation consequence_of_error | safety_monitoring | 0 (0) |
 | shopkeeper | 5221 | thin | 1 of 5 | cash_handling logistics_inventory public_contact profit_responsibility | - | 0 (0) |
 | social_worker | 2635 | partial | 2 of 4 | emotional_demand | conflict_handling | 0 (0) |
 | software | 2512 | partial | 2 of 4 | sustained_attention | technical_design | 0 (0) |
@@ -483,6 +486,7 @@ Classes: 1 direct verse with a condition (shown, never scored); 2 classical sign
 | temple_administrator | 1439 | partial | 2 of 3 | budgeting_cost_control | - | 0 (0) |
 | tour_guide | 5113 | partial | 2 of 4 | public_contact | explaining_information | 0 (0) |
 | trade_broker | 3324 | none | 0 of 3 | negotiation market_volatility | brokering | 0 (0) |
+| traditional_medicine | 2230 | partial | 3 of 4 | - | materials_processing | 2 (1) |
 | travel | 4221 | partial | 2 of 4 | service_orientation public_contact | - | 0 (0) |
 | treasurer | 1211 | partial | 2 of 4 | budgeting_cost_control | valuation_investment | 6 (3) |
 | tutor | 2359 | thin | 1 of 3 | self_direction | explaining_information | 0 (0) |

@@ -14,7 +14,7 @@ astro_tech,Astrology services and software,5161,advising_consulting textual_inte
 astrologer,Astrologer,5161,advising_consulting textual_interpretation quantitative_reasoning counselling_support,4,4,full,,,,38,22
 auditor,Auditor,2411,financial_compliance inspection_quality integrity quantitative_reasoning,4,2,partial,financial_compliance integrity,,financial_compliance integrity,0,0
 author,Author or poet,2641,literary_composition written_expression independent_work income_irregularity,4,2,partial,independent_work income_irregularity,,independent_work income_irregularity,93,50
-aviation_shipping,Aircraft pilot,3153,vehicle_operation consequence_of_error time_pressure safety_monitoring,4,1,thin,vehicle_operation consequence_of_error time_pressure,safety_monitoring,consequence_of_error time_pressure safety_monitoring,0,0
+aviation_shipping,Aircraft pilot,3153,vehicle_operation consequence_of_error time_pressure safety_monitoring,4,0,none,vehicle_operation consequence_of_error time_pressure,safety_monitoring,vehicle_operation consequence_of_error time_pressure safety_monitoring,0,0
 baker_confectioner,Baker or sweet maker,7512,food_preparation craft_handwork irregular_hours,3,1,thin,food_preparation irregular_hours,,food_preparation irregular_hours,0,0
 bank_teller,Bank teller or cashier,4211,cash_handling perceptual_accuracy custody_assets public_contact,4,1,thin,cash_handling perceptual_accuracy public_contact,,cash_handling perceptual_accuracy public_contact,0,0
 banking_finance,Bank officer,3312,credit_assessment process_compliance custody_assets record_keeping,4,2,partial,credit_assessment,record_keeping,credit_assessment record_keeping,0,0
@@ -27,9 +27,9 @@ call_centre_agent,Contact centre agent,4222,active_listening complaint_handling 
 carpenter,Carpenter,7115,construction_fabrication manual_dexterity spatial_reasoning,3,1,thin,manual_dexterity spatial_reasoning,,manual_dexterity spatial_reasoning,1,1
 cashier,Cashier or ticket clerk,5230,cash_handling payments_processing public_contact,3,0,none,cash_handling payments_processing public_contact,,cash_handling payments_processing public_contact,0,0
 chef,Chef or cook,3434,food_preparation time_pressure sensory_acuity physical_exertion,4,1,thin,food_preparation time_pressure sensory_acuity,,food_preparation time_pressure sensory_acuity,0,0
-chemical_engineer,Chemical engineer,2145,technical_design materials_processing safety_monitoring quantitative_reasoning,4,2,partial,,technical_design safety_monitoring,technical_design safety_monitoring,0,0
-chemicals_pharma,Chemical or pharmaceutical production,3133,materials_processing process_compliance inspection_quality safety_monitoring,4,3,partial,,safety_monitoring,safety_monitoring,0,0
-chemist,Chemist,2113,research_investigation materials_processing quantitative_reasoning,3,3,full,,,,0,0
+chemical_engineer,Chemical engineer,2145,technical_design materials_processing safety_monitoring quantitative_reasoning,4,1,thin,,technical_design materials_processing safety_monitoring,technical_design materials_processing safety_monitoring,0,0
+chemicals_pharma,Chemical or pharmaceutical production,3133,materials_processing process_compliance inspection_quality safety_monitoring,4,2,partial,,materials_processing safety_monitoring,materials_processing safety_monitoring,0,0
+chemist,Chemist,2113,research_investigation materials_processing quantitative_reasoning,3,2,partial,,materials_processing,materials_processing,0,0
 childcare_worker,Childcare worker,5311,caring_assisting teaching_instructing emotional_demand,3,2,partial,emotional_demand,,emotional_demand,0,0
 civil_engineer,Civil engineer,2142,technical_design estimation_forecasting inspection_quality liability_exposure,4,1,thin,estimation_forecasting liability_exposure,technical_design,technical_design estimation_forecasting liability_exposure,0,0
 claims_adjuster,Insurance claims adjuster or loss assessor,3315,inspection_quality negotiation judgement_decisions record_keeping,4,2,partial,negotiation,record_keeping,negotiation record_keeping,0,0
@@ -56,9 +56,9 @@ dentist,Dentist,2261,manual_dexterity diagnosis_troubleshooting public_contact,3
 devops_engineer,DevOps or cloud engineer,2529,ict_infrastructure software_development process_monitoring irregular_hours,4,1,thin,ict_infrastructure process_monitoring irregular_hours,,ict_infrastructure process_monitoring irregular_hours,0,0
 dietitian,Dietitian or nutritionist,2265,advising_consulting explaining_information clinical_treatment,3,1,thin,,explaining_information clinical_treatment,explaining_information clinical_treatment,0,0
 digital_marketing,Digital marketing,2431,marketing_promotion written_expression computer_use data_analysis,4,3,partial,marketing_promotion,,marketing_promotion,0,0
-diplomat,Diplomat,1112,representation negotiation languages_translation public_authority,4,3,partial,negotiation,,negotiation,9,7
+diplomat,Diplomat,1112,representation negotiation languages_translation public_authority,4,2,partial,negotiation,representation,representation negotiation,9,7
 domestic_worker,Domestic worker,9111,service_orientation directed_service physical_exertion,3,2,partial,service_orientation,,service_orientation,0,0
-driver,"Driver (car, bus or truck)",8322,vehicle_operation sustained_attention directed_service irregular_hours,4,2,partial,vehicle_operation sustained_attention irregular_hours,,sustained_attention irregular_hours,0,0
+driver,"Driver (car, bus or truck)",8322,vehicle_operation sustained_attention directed_service irregular_hours,4,1,thin,vehicle_operation sustained_attention irregular_hours,,vehicle_operation sustained_attention irregular_hours,0,0
 ecommerce_seller,Online seller,5221,selling marketing_promotion logistics_inventory computer_use,4,2,partial,marketing_promotion logistics_inventory,,marketing_promotion logistics_inventory,0,0
 economist,Economist,2631,data_analysis estimation_forecasting quantitative_reasoning written_expression,4,3,partial,estimation_forecasting,,estimation_forecasting,0,0
 editor,Editor,2642,written_expression perceptual_accuracy judgement_decisions,3,2,partial,perceptual_accuracy,,perceptual_accuracy,0,0
@@ -81,7 +81,7 @@ fraud_investigator,Fraud investigator,3355,fraud_investigation research_investig
 fund_manager,Fund or portfolio manager,2413,portfolio_management valuation_investment market_volatility responsibility_for_outcomes,4,0,none,portfolio_management market_volatility responsibility_for_outcomes,valuation_investment,portfolio_management valuation_investment market_volatility responsibility_for_outcomes,0,0
 gem_dealer,Gem dealer,5221,buying_sourcing selling perceptual_accuracy custody_assets,4,3,partial,perceptual_accuracy,,perceptual_accuracy,0,0
 genetic_counsellor,Genetic counsellor,2269,counselling_support explaining_information social_perceptiveness estimation_forecasting,4,1,thin,social_perceptiveness estimation_forecasting,explaining_information,explaining_information social_perceptiveness estimation_forecasting,0,0
-glass_ceramic_worker,Glass or ceramics maker,7315,materials_processing craft_handwork physical_danger,3,3,full,,,,0,0
+glass_ceramic_worker,Glass or ceramics maker,7315,materials_processing craft_handwork physical_danger,3,2,partial,,materials_processing,materials_processing,0,0
 goldsmith,Goldsmith or jeweller (making),7313,craft_handwork manual_dexterity custody_assets perceptual_accuracy,4,2,partial,manual_dexterity perceptual_accuracy,,manual_dexterity perceptual_accuracy,4,4
 government,Civil service administrator,2422,public_authority process_compliance record_keeping judgement_decisions,4,3,partial,,record_keeping,record_keeping,163,91
 graphic_designer,Graphic designer,2166,visual_art design_innovation computer_use,3,2,partial,design_innovation,,design_innovation,0,0
@@ -98,24 +98,24 @@ it_support,IT support technician,3512,diagnosis_troubleshooting service_orientat
 journalist,Journalist or reporter,2642,research_investigation written_expression time_pressure public_contact,4,2,partial,time_pressure public_contact,,time_pressure public_contact,0,0
 judge,Judge,2612,adjudication_enforcement textual_interpretation judgement_decisions public_authority,4,3,partial,,adjudication_enforcement,adjudication_enforcement,13,7
 kitchen_helper,Kitchen helper or food preparation assistant,9412,food_preparation cleaning_sanitation directed_service,3,1,thin,food_preparation,cleaning_sanitation,food_preparation cleaning_sanitation,0,0
-lab_technologist,Medical laboratory technologist,3212,materials_processing inspection_quality perceptual_accuracy process_compliance,4,3,partial,perceptual_accuracy,,perceptual_accuracy,0,0
+lab_technologist,Medical laboratory technologist,3212,materials_processing inspection_quality perceptual_accuracy process_compliance,4,2,partial,perceptual_accuracy,materials_processing,materials_processing perceptual_accuracy,0,0
 labourer,"General labourer (loading, carrying)",9333,physical_exertion endurance_persistence directed_service,3,3,full,,,,1,1
 laundry_worker,Laundry or dry-cleaning worker,9121,physical_exertion cleaning_sanitation process_compliance,3,2,partial,,cleaning_sanitation,cleaning_sanitation,3,1
 law,Lawyer,2611,textual_interpretation oral_expression persuasion advising_consulting written_expression,5,4,partial,,persuasion,persuasion,0,0
-leather_worker,Leather or footwear worker,7536,craft_handwork manual_dexterity materials_processing,3,2,partial,manual_dexterity,,manual_dexterity,0,0
+leather_worker,Leather or footwear worker,7536,craft_handwork manual_dexterity materials_processing,3,1,thin,manual_dexterity,materials_processing,manual_dexterity materials_processing,0,0
 lending,Moneylender,3312,credit_assessment cash_handling custody_assets,3,1,thin,credit_assessment cash_handling,,credit_assessment cash_handling,1,0
 librarian,Librarian or archivist,2622,record_keeping perceptual_accuracy service_orientation,3,0,none,perceptual_accuracy service_orientation,record_keeping,record_keeping perceptual_accuracy service_orientation,0,0
 logistics,Logistics manager,1324,logistics_inventory scheduling_coordination process_compliance time_pressure,4,2,partial,logistics_inventory time_pressure,,logistics_inventory time_pressure,0,0
 luxury_goods,"Jewellery, perfume and luxury goods trade",5221,selling buying_sourcing aesthetic_styling custody_assets,4,4,full,,,,0,0
 machine_operator,Factory machine operator,8189,machine_operation directed_service sustained_attention physical_danger,4,2,partial,sustained_attention,machine_operation,machine_operation sustained_attention,0,0
-management,General manager or company head,1120,organisational_direction people_supervision judgement_decisions representation,4,4,full,,,,0,0
+management,General manager or company head,1120,organisational_direction people_supervision judgement_decisions representation,4,3,partial,,representation,representation,0,0
 management_consultant,Management consultant,2421,advising_consulting data_analysis explaining_information persuasion,4,2,partial,,explaining_information persuasion,explaining_information persuasion,0,0
 manufacturing,Manufacturing business or production manager,1321,machine_operation process_compliance people_supervision logistics_inventory,4,2,partial,logistics_inventory,machine_operation,machine_operation logistics_inventory,0,0
 mason,Mason or bricklayer,7112,construction_fabrication physical_exertion directed_service,3,3,full,,,,0,0
 mechanic,Vehicle or machine mechanic,7231,repair_maintenance diagnosis_troubleshooting manual_dexterity physical_exertion,4,3,partial,manual_dexterity,,manual_dexterity,3,3
 medical_coder,Medical records or coding technician,3252,record_keeping information_ordering attention_to_detail computer_use,4,1,thin,information_ordering attention_to_detail,record_keeping,record_keeping information_ordering attention_to_detail,0,0
 medical_rep,Pharmaceutical sales representative,2433,selling persuasion relationship_building explaining_information,4,1,thin,relationship_building,persuasion explaining_information,persuasion relationship_building explaining_information,0,0
-medical_researcher,Medical researcher,2131,research_investigation data_analysis materials_processing uncertain_outcomes,4,3,partial,uncertain_outcomes,,uncertain_outcomes,0,0
+medical_researcher,Medical researcher,2131,research_investigation data_analysis materials_processing uncertain_outcomes,4,2,partial,uncertain_outcomes,materials_processing,materials_processing uncertain_outcomes,0,0
 medicine,Physician,2211,diagnosis_troubleshooting judgement_decisions consequence_of_error learning_agility liability_exposure,5,3,partial,consequence_of_error liability_exposure,,consequence_of_error liability_exposure,17,6
 metalworker,Blacksmith or metalworker,7221,construction_fabrication physical_exertion physical_danger,3,3,full,,,,1,0
 midwife,Midwife,2222,clinical_treatment caring_assisting counselling_support diagnosis_troubleshooting,4,3,partial,,clinical_treatment,clinical_treatment,0,0
@@ -124,7 +124,7 @@ mining_energy,Mining or energy plant operations,3121,machine_operation safety_mo
 mining_engineer,Mining engineer or geologist,2146,technical_design research_investigation safety_monitoring,3,1,thin,,technical_design safety_monitoring,technical_design safety_monitoring,0,0
 musician,Musician or singer,2652,performance sensory_acuity memory income_irregularity,4,1,thin,sensory_acuity memory income_irregularity,,sensory_acuity memory income_irregularity,15,10
 network_engineer,Network professional,2523,ict_infrastructure diagnosis_troubleshooting technical_design,3,1,thin,ict_infrastructure,technical_design,ict_infrastructure technical_design,0,0
-ngo_manager,Non-profit manager,1439,organisational_direction relationship_building representation budgeting_cost_control,4,2,partial,relationship_building budgeting_cost_control,,relationship_building budgeting_cost_control,0,0
+ngo_manager,Non-profit manager,1439,organisational_direction relationship_building representation budgeting_cost_control,4,1,thin,relationship_building budgeting_cost_control,representation,relationship_building representation budgeting_cost_control,0,0
 nursing_associate,Nursing associate or auxiliary nurse,3221,caring_assisting clinical_treatment directed_service irregular_hours,4,2,partial,irregular_hours,clinical_treatment,clinical_treatment irregular_hours,0,0
 nursing_care,Nurse,2221,caring_assisting process_compliance emotional_demand irregular_hours,4,2,partial,emotional_demand irregular_hours,,emotional_demand irregular_hours,2,0
 ohs_officer,Occupational health and safety officer,2263,safety_monitoring inspection_quality process_compliance explaining_information,4,2,partial,,safety_monitoring explaining_information,safety_monitoring explaining_information,0,0
@@ -139,10 +139,10 @@ photographer,Photographer or videographer,3431,visual_art machine_operation medi
 physiotherapist,Physiotherapist,2264,caring_assisting manual_dexterity teaching_instructing physical_exertion,4,3,partial,manual_dexterity,,manual_dexterity,0,0
 plastics_worker,Plastics or rubber products operator,8142,machine_operation process_compliance repetitive_motion,3,1,thin,repetitive_motion,machine_operation,machine_operation repetitive_motion,0,0
 police_constable,Police constable,5412,adjudication_enforcement physical_danger conflict_handling directed_service,4,2,partial,,adjudication_enforcement conflict_handling,adjudication_enforcement conflict_handling,0,0
-politics,Politician or legislator,1111,public_authority public_presentation persuasion representation relationship_building,5,2,thin,public_presentation relationship_building,persuasion,public_presentation persuasion relationship_building,0,0
+politics,Politician or legislator,1111,public_authority public_presentation persuasion representation relationship_building,5,1,thin,public_presentation relationship_building,persuasion representation,public_presentation persuasion representation relationship_building,0,0
 potter_artisan,Potter or handicraft artisan,7314,craft_handwork manual_dexterity visual_art,3,2,partial,manual_dexterity,,manual_dexterity,2,1
 power_plant_operator,Power plant or grid operator,3131,process_monitoring safety_monitoring consequence_of_error,3,0,none,process_monitoring consequence_of_error,safety_monitoring,process_monitoring safety_monitoring consequence_of_error,0,0
-pr_specialist,Public relations specialist,2432,persuasion relationship_building written_expression representation,4,2,partial,relationship_building,persuasion,persuasion relationship_building,0,0
+pr_specialist,Public relations specialist,2432,persuasion relationship_building written_expression representation,4,1,thin,relationship_building,persuasion representation,persuasion relationship_building representation,0,0
 primary_teacher,Primary school teacher,2341,teaching_instructing caring_assisting oral_expression explaining_information,4,3,partial,,explaining_information,explaining_information,0,0
 printer,Printer or print finisher,7322,machine_operation perceptual_accuracy process_compliance,3,1,thin,perceptual_accuracy,machine_operation,machine_operation perceptual_accuracy,0,0
 product_manager,Product manager (digital products),1221,strategic_planning cross_unit_coordination market_research judgement_decisions,4,1,thin,strategic_planning cross_unit_coordination market_research,,strategic_planning cross_unit_coordination market_research,0,0
@@ -166,7 +166,7 @@ school_principal,School principal,1345,organisational_direction people_supervisi
 science,Physical or earth scientist,2111,research_investigation logical_reasoning quantitative_reasoning uncertain_outcomes,4,3,partial,uncertain_outcomes,,uncertain_outcomes,0,0
 secretary,Secretary or office assistant,4120,record_keeping scheduling_coordination written_expression directed_service,4,3,partial,,record_keeping,record_keeping,0,0
 security_guard,Security guard,5414,safety_monitoring directed_service irregular_hours,3,1,thin,irregular_hours,safety_monitoring,safety_monitoring irregular_hours,2,1
-ship_officer,Ship's deck officer or pilot,3152,vehicle_operation safety_monitoring people_supervision consequence_of_error,4,2,partial,vehicle_operation consequence_of_error,safety_monitoring,safety_monitoring consequence_of_error,0,0
+ship_officer,Ship's deck officer or pilot,3152,vehicle_operation safety_monitoring people_supervision consequence_of_error,4,1,thin,vehicle_operation consequence_of_error,safety_monitoring,vehicle_operation safety_monitoring consequence_of_error,0,0
 shopkeeper,Shopkeeper (own shop),5221,selling cash_handling logistics_inventory public_contact profit_responsibility,5,1,thin,cash_handling logistics_inventory public_contact profit_responsibility,,cash_handling logistics_inventory public_contact profit_responsibility,0,0
 social_worker,Social worker,2635,counselling_support caring_assisting emotional_demand conflict_handling,4,2,partial,emotional_demand,conflict_handling,emotional_demand conflict_handling,0,0
 software,Software development,2512,software_development logical_reasoning technical_design sustained_attention,4,2,partial,sustained_attention,technical_design,technical_design sustained_attention,0,0
@@ -193,7 +193,7 @@ tech_sales,Technology sales,2434,selling explaining_information relationship_bui
 temple_administrator,Temple or trust administrator,1439,organisational_direction custody_assets budgeting_cost_control,3,2,partial,budgeting_cost_control,,budgeting_cost_control,0,0
 tour_guide,Tour guide,5113,explaining_information public_contact languages_translation physical_exertion,4,2,partial,public_contact,explaining_information,explaining_information public_contact,0,0
 trade_broker,Commodity or trade broker,3324,brokering negotiation market_volatility,3,0,none,negotiation market_volatility,brokering,brokering negotiation market_volatility,0,0
-traditional_medicine,Traditional medicine practitioner (e.g. Ayurveda),2230,diagnosis_troubleshooting textual_interpretation materials_processing advising_consulting,4,4,full,,,,2,1
+traditional_medicine,Traditional medicine practitioner (e.g. Ayurveda),2230,diagnosis_troubleshooting textual_interpretation materials_processing advising_consulting,4,3,partial,,materials_processing,materials_processing,2,1
 translator,Translator or interpreter,2643,languages_translation written_expression oral_expression,3,3,full,,,,0,0
 travel,Travel agent or tour operator,4221,service_orientation scheduling_coordination selling public_contact,4,2,partial,service_orientation public_contact,,service_orientation public_contact,0,0
 treasurer,Treasurer or finance manager,1211,budgeting_cost_control custody_assets organisational_direction valuation_investment,4,2,partial,budgeting_cost_control,valuation_investment,budgeting_cost_control valuation_investment,6,3

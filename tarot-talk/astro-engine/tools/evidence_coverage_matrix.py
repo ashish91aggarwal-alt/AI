@@ -12,6 +12,9 @@ import csv, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [os.path.join(HERE, "..", "engine")]
 import work_ontology as WO
+import work_profile as WP
+SCORABLE = WP.scorable_items()        # release fix: the runtime's own eligibility (no mundane-only significators)
+MODERN = "modern_significators" in WP.DEFAULT.layers
 
 old = json.load(open(sys.argv[1]))
 new = json.load(open(os.path.join(HERE, "..", "rules", "work_evidence.json")))
@@ -32,8 +35,8 @@ for t in sorted(set(old["evidence"]) | set(new["evidence"])):
     fresh = [e for e in n["class1"] if key(e) not in ok]
     fresh_app = [e for e in fresh if e.get("atoms")]
     coded = [e for e in n["class1"] if e.get("atoms") and e["atoms"][0] in ("coded", "facts")]
-    sig_old = bool(o.get("class2") or o.get("class3"))
-    sig_new = bool(n["class2"] or n["class3"])
+    sig_old = bool([x for x in o.get("class2", []) if not x.get("mundane")] or (MODERN and o.get("class3")))
+    sig_new = t in SCORABLE
     pos = [e for e in n["class1"] if e.get("atoms") and e["polarity"] == "+"]
     rows.append({
         "item": t, "label": (O["characteristics"].get(t) or O["subjects"].get(t) or {}).get("en", t),
@@ -64,7 +67,7 @@ for k, o in sorted(O["occupations"].items()):
     named = new.get("occupation_verses", {}).get(k, [])
     occ.append({"occupation": k, "label": o["en"], "isco08": o["isco08"], "core": " ".join(core), "n_core": len(core),
                 "core_scored_per_chart": len(core) - len(noscore),
-                "scope_if_read": "full" if not noscore else "none" if len(noscore) == len(core) else "partial" if 2 * (len(core) - len(noscore)) >= len(core) else "thin",
+                "scope_if_read": WP.occupation_scope(o),
                 "core_no_evidence_at_all": " ".join(noev), "core_verse_layer_only": " ".join(vonly),
                 "core_not_scored": " ".join(noscore),
                 "verses_naming_it": len(named), "verses_naming_it_applicable": sum(1 for e in named if e.get("atoms"))})
@@ -128,7 +131,7 @@ md.append(f"| best class 1 / 2 / 3 / 4 | {'/'.join(str(old['summary'][c]) for c 
 for lab, p, n in (("class-1 verses listed", "class1_listed_prev", "class1_listed_now"),
                   ("class-1 verses whose condition we can test", "class1_applicable_prev", "class1_applicable_now"),
                   ("items with at least one testable verse", "items_with_applicable_verse_prev", "items_with_applicable_verse_now"),
-                  ("items scored per chart (class 2/3)", "items_scored_per_chart_prev", "items_scored_per_chart_now")):
+                  ("items scored per chart (runtime: class 2 natal lists, class 3 with the modern layer)", "items_scored_per_chart_prev", "items_scored_per_chart_now")):
     md.append(f"| {lab} | {summ[p]} | {summ[n]} |")
 md += ["", f"- Items moved out of 'no evidence': {summ['items_moved_out_of_class4']}; still unsupported: {summ['items_still_unsupported']} of {summ['items']}.",
        f"- Occupations ({summ['occupations']}): every core item scored per chart {summ['occupations_full_core_scoring']}; "
