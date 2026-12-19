@@ -45,6 +45,12 @@ PLANETS = ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu
 MIN_COVERAGE = {"withhold_below": 0.5, "full": 1.0,
                 "why": "a role is its essential duties; a minority of them describes another job, so no verdict below half; "
                        "the top level needs every essential duty read and the verdict stable over birth time and readings"}
+CONFIDENCE_RULE = ("high: every essential duty read, none split, verdict stable over birth time and readings; medium: one "
+                   "of those fails; low: duties missing and stability unknown or failing. Confidence in the reading, "
+                   "not in any outcome (predictive accuracy not established)")
+# A free-text duty matches a characteristic only if at least half of its meaningful words occur in that
+# characteristic's label or definition: below half, most of what the duty says is not in the characteristic.
+WORD_MATCH_MIN = 0.5
 FIT_LEVELS = ("supported", "conditionally supported", "neutral", "conflicting", "not supported", "withheld", "excluded by policy")
 
 # --------------------------------------------------------------------------------------------- suitability aspects
@@ -142,7 +148,7 @@ def match_duty(text: str) -> dict:
         if hit:
             sc.append((hit / len(q), k))
     sc.sort(key=lambda x: (-x[0], x[1]))
-    if not sc or sc[0][0] < 0.5:
+    if not sc or sc[0][0] < WORD_MATCH_MIN:
         return {"input": text, "status": "missing", "candidates": [k for _, k in sc[:3]]}
     top = [k for s, k in sc if s == sc[0][0]]
     if len(top) > 1:
@@ -168,8 +174,9 @@ def describe_role(spec: dict) -> dict:
     subj = [s for s in spec.get("subjects", []) if s in O["subjects"]]
     env = [e for e in spec.get("environments", []) if e in O["characteristics"]]
     bad = [s for s in spec.get("subjects", []) if s not in O["subjects"]] + [e for e in spec.get("environments", []) if e not in O["characteristics"]]
-    ways = [w for w in spec.get("ways", []) if w in WM.MODELS]
-    badw = [w for w in spec.get("ways", []) if w not in WM.MODELS]
+    wl = [ARRANGEMENTS.get(str(w).strip().lower(), w) for w in spec.get("ways", [])]   # owner's labels or model keys
+    ways = list(dict.fromkeys(w for w in wl if w in WM.MODELS))
+    badw = [w for w, m in zip(spec.get("ways", []), wl) if m not in WM.MODELS]
     return {"key": "custom:" + re.sub(r"[^a-z0-9]+", "_", spec.get("name", "role").lower()).strip("_"),
             "en": spec.get("name", "unnamed role"), "core": core, "subjects": subj, "environments": env,
             "traits": core + [s for s in subj if s not in core] + [e for e in env if e not in core],
@@ -187,7 +194,10 @@ def resolve(name_or_spec) -> dict:
         r["status"] = "described"
         return r
     try:
-        k = WO.canonical(name_or_spec)
+        try:
+            k = WO.canonical(name_or_spec)
+        except KeyError:
+            k = WO.canonical(str(name_or_spec).strip().lower())
     except KeyError:
         return {"key": str(name_or_spec), "status": "absent",
                 "say": "not in the catalogue: describe its duties, subjects, environments and ways of working to assess it; "
@@ -275,6 +285,10 @@ def chart_wide(b, on: str, window: int = 5) -> dict:
     return {"bands": bands, "state": states, "stable_in_window": stable, "window_min": window, "trace": trace,
             "sustainability_view": sustain,
             "houses": HOUSES, "question": DIM_QUESTION, "no_rule": NO_RULE, "interactions": inter,
+            "interaction_limits": ("planets are read from each item's text; %d of %d items name no planet (house or count rules) and "
+                                   "cannot show up as a shared planet; an item that lists planets as a class (for example the hora rule) "
+                                   "links every planet it lists" % (sum(1 for d in W12 for x in trace[d] if not x["planets"]),
+                                                                     sum(len(trace[d]) for d in W12))),
             "earning_vs_keeping": w["earning_vs_wealth"], "relative": w.get("relative"),
             "scope": "chart-wide: identical for every role and arrangement", "never_known": NEVER_KNOWN}
 
@@ -315,14 +329,27 @@ def fit(role: dict, R0: dict, RB: dict | None) -> dict:
     elif st["favourable"] and st["adverse"]:
         level = "conflicting"
         reasons.append(f"essential duties favourable: {st['favourable']}; adverse: {st['adverse']}")
+    elif v == "good" and not st["favourable"]:
+        # the engine's 'good' can come from subjects or environments; they never stand in for an essential duty
+        level = "neutral"
+        reasons.append("no essential duty is favourable (favourable %d, neutral %d, adverse %d, conflicting %d); the engine's "
+                       "'good' rests on subjects or environments, which never stand in for a duty"
+                       % (st["favourable"], st["neutral"], st["adverse"], st["conflicting"]))
+    elif v == "avoid" and not st["adverse"]:
+        level = "neutral"
+        reasons.append("no essential duty is adverse (favourable %d, neutral %d, adverse %d, conflicting %d); the engine's "
+                       "'avoid' rests on subjects or environments, which never stand in for a duty"
+                       % (st["favourable"], st["neutral"], st["adverse"], st["conflicting"]))
     elif v == "good":
-        if cov >= MIN_COVERAGE["full"] and stable:
+        if cov >= MIN_COVERAGE["full"] and stable and not st["conflicting"]:
             level = "supported"
             reasons.append("every essential duty read; verdict holds at every birth time and reading tried")
         else:
             level = "conditionally supported"
             if cov < 1:
                 reasons.append(f"{st['unknown']} of {n} essential duties unknown: capped below 'supported'")
+            if st["conflicting"]:
+                reasons.append(f"{st['conflicting']} essential duties have evidence both ways: capped below 'supported'")
             if not stable:
                 reasons.append("verdict changes with birth time or reading: " + ", ".join((rb or {}).get("breaks_on", []) or ["not checked"]))
     elif v == "avoid":
@@ -333,7 +360,11 @@ def fit(role: dict, R0: dict, RB: dict | None) -> dict:
         level = "neutral"
         reasons.append("the engine's verdict over the duties read is middling (favourable %d, neutral %d, adverse %d, conflicting %d)"
                        % (st["favourable"], st["neutral"], st["adverse"], st["conflicting"]))
-    return {"level": level, "engine_verdict": v, "coverage": f"{k} of {n} essential duties", "coverage_share": round(cov, 2),
+    conf = ("not rated" if level in ("withheld", "excluded by policy") else
+            "high" if cov >= 1 and stable and not st["conflicting"] else
+            "low" if cov < 1 and (rb is None or not stable) else "medium")
+    return {"level": level, "engine_verdict": v, "coverage": f"{k} of {n} essential duties",
+            "confidence": conf, "confidence_rule": CONFIDENCE_RULE, "coverage_share": round(cov, 2),
             "duties": duties, "counts": st, "stable": stable if rb else None,
             "breaks_on": (rb or {}).get("breaks_on", []), "share_same": (rb or {}).get("share_same"),
             "reasons": reasons, "rule": MIN_COVERAGE["why"]}
@@ -420,7 +451,7 @@ def role_specific_wealth(role: dict, combos: dict, structure: dict, model: str) 
 
 
 # --------------------------------------------------------------------------------------------------------- timing
-def timing(b, on: str, CW: dict, R0: dict, roles: list, years: int = 20) -> dict:
+def timing(b, on: str, CW: dict, R0: dict, roles: list, years: int = 20, uncertainty_min: int = 0) -> dict:
     """Maha/antar periods from `on` for `years`, each lord linked to the dimensions whose evidence names it and to the
     roles whose essential duties it signifies. Natal reading untouched; this is interpretation (a period brings out
     its lord's natal results, Vimshottari/BPHS); not tested on outcomes."""
@@ -438,6 +469,20 @@ def timing(b, on: str, CW: dict, R0: dict, roles: list, years: int = 20) -> dict
             seen.add(key)
             rows.append({"maha": ch[0]["lord"], "antar": ch[1]["lord"], "start": str(max(ch[1]["start"], t0).date()), "end": str(ch[1]["end"].date())})
         t = ch[1]["end"] + timedelta(days=1)
+    # birth-time sensitivity of the period dates: the same periods at -u and +u minutes
+    shift_days = 0
+    if uncertainty_min:
+        for dm in (-uncertainty_min, uncertainty_min):
+            b2 = shift(b, dm)
+            p2 = Person(b2, on)
+            for r in rows:
+                mid = datetime.fromisoformat(r["start"]) + (datetime.fromisoformat(r["end"]) - datetime.fromisoformat(r["start"])) / 2
+                ch2 = dasha_at(p2.moon_lon, b2.utc(), mid, 2)
+                if (ch2[0]["lord"], ch2[1]["lord"]) == (r["maha"], r["antar"]):
+                    e2 = ch2[1]["end"].date()
+                    shift_days = max(shift_days, abs((e2 - datetime.fromisoformat(r["end"]).date()).days))
+                else:
+                    shift_days = max(shift_days, 9999)
     tr = CW["trace"]
     P = R0["planets"]
 
@@ -456,7 +501,11 @@ def timing(b, on: str, CW: dict, R0: dict, roles: list, years: int = 20) -> dict
     for r in rows:
         r["maha_links"] = links(r["maha"])
         r["antar_links"] = links(r["antar"])
-    return {"periods": rows, "natal_vs_period": "the natal reading (fit, wealth bands) never changes with the period; a period "
+    return {"periods": rows, "date_shift_days": (None if not uncertainty_min else shift_days),
+            "date_note": ("period dates are for the given birth time; within +-%d min they move by up to %s days"
+                          % (uncertainty_min, shift_days if shift_days < 9999 else "a whole period (order changes)")) if uncertainty_min else
+                         "period dates are for the given birth time; no birth-time window given",
+            "natal_vs_period": "the natal reading (fit, wealth bands) never changes with the period; a period "
             "only shows which of those natal results its lord takes part in", "layer": "interpretation; not tested on outcomes"}
 
 
@@ -467,12 +516,22 @@ def assess(b, on: str, roles_in: list, uncertainty_min: int | None = None, years
     import profession_combos as PC
     from career_robust import default_window
     u = default_window(b) if uncertainty_min is None else uncertainty_min
-    roles, seen = [], set()
-    for x in roles_in:
+    import json as _json
+    roles, seen, renamed = [], {}, []
+    for x in sorted(roles_in, key=lambda z: _json.dumps(z, sort_keys=True) if isinstance(z, dict) else "0" + str(z)):
         r = resolve(x)
-        if r["key"] not in seen:            # duplicates ignored
-            seen.add(r["key"])
-            roles.append(r)
+        sig = _json.dumps(x, sort_keys=True) if isinstance(x, dict) else r["key"]
+        if r["key"] in seen:
+            if isinstance(x, dict) and sig not in seen[r["key"]]:
+                # a different role under the same name: kept, under a numbered key, and reported
+                seen[r["key"]].add(sig)
+                old = r["key"]
+                r["key"] = f"{old}#{len(seen[old])}"
+                renamed.append({"name": r["en"], "key": r["key"], "say": "another role with the same name but different duties; kept separately"})
+                roles.append(r)
+            continue                        # the same role again: ignored
+        seen[r["key"]] = {sig}
+        roles.append(r)
     roles.sort(key=lambda r: r["key"])
     absent = [r for r in roles if r["status"] == "absent"]
     live = [r for r in roles if r["status"] != "absent"]
@@ -483,7 +542,7 @@ def assess(b, on: str, roles_in: list, uncertainty_min: int | None = None, years
     CW = chart_wide(b, on, window=u)
     combos = PC.stable_combinations(b, on)
     st = CF.work_structure(b, on)
-    TM = timing(b, on, CW, R0, live, years)
+    TM = timing(b, on, CW, R0, live, years, uncertainty_min=u)
     out = {}
     for r in live:
         f = fit(r, R0, RB)
@@ -510,9 +569,12 @@ def assess(b, on: str, roles_in: list, uncertainty_min: int | None = None, years
                 for x in TM["periods"]]
         grow = [g for g in grow if g["lords_on_essential_duties"]]
         sens = ([f"fit changes with {', '.join(f['breaks_on'])}"] if f.get("stable") is False else []) + \
-               [f"{d} band changes within +-{u} min" for d in W12 if not CW["stable_in_window"][d]]
+               ([f"fit not checked over birth time or readings"] if f.get("stable") is None else []) + \
+               [f"{d} band changes within +-{u} min" for d in W12 if not CW["stable_in_window"][d]] + \
+               ([f"period dates move by up to {TM['date_shift_days']} days within +-{u} min of birth time"]
+                if TM.get("date_shift_days") else [])
         out[r["key"]] = {"role": {k: r.get(k) for k in ("key", "en", "status", "source", "industry", "core", "subjects", "environments",
-                                                          "ways", "unresolved_duties", "invalid_inputs", "ways_assumed")},
+                                                          "ways", "unresolved_duties", "invalid_inputs", "ways_assumed", "duty_matches")},
                          "fit": f, "suitability": suitability(r, R0, RB, TM), "arrangements": arrs, "wealth": wl,
                          "timing": {"periods_touching_essential_duties": grow,
                                     "say": ("no period lord in the next %d years signifies this role's essential duties" % years) if not grow else
@@ -520,7 +582,7 @@ def assess(b, on: str, roles_in: list, uncertainty_min: int | None = None, years
                          "sensitivity": sens or ["no material conclusion changes within the birth-time window or readings tried"]}
     cmp_ = compare(out, CW)
     return {"version": VERSION, "on": on, "uncertainty_min": u, "roles": out,
-            "absent": [{"key": r["key"], "say": r["say"]} for r in absent],
+            "absent": [{"key": r["key"], "say": r["say"]} for r in absent], "renamed": renamed,
             "chart_wide": CW, "timing": TM, "comparison": cmp_, "coverage_rule": MIN_COVERAGE,
             "never_known": NEVER_KNOWN,
             "status": "symbolic reading of tendencies; not a financial forecast; predictive accuracy not established; "

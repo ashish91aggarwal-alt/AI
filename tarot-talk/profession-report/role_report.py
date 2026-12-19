@@ -9,6 +9,7 @@ import argparse, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "astro-engine", "engine"))
 import role_assessment as RA  # noqa: E402
+ARR_MODEL = RA.ARRANGEMENTS
 
 SYM = {"favourable": "for", "adverse": "against", "neutral": "neutral", "conflicting": "conflicting", "unknown": "unknown",
        "no indication": "no indication", "excluded by policy": "excluded"}
@@ -29,6 +30,8 @@ def md(R: dict) -> str:
         L.append(f"| {x['role']['en']} | {x['fit']['level']} | {x['fit']['coverage']} | {rec['say']} | {'; '.join(rec['why'])} |")
     for a in R["absent"]:
         L.append(f"| {a['key']} | not assessed | - | absent from the catalogue | {a['say']} |")
+    for a in R.get("renamed", []):
+        L.append(f"| {a['name']} ({a['key']}) | see its section | - | - | {a['say']} |")
     L += ["", C["no_winner"] + ".", ""]
     if C["tradeoffs"]:
         L += ["**Trade-offs:** " + " ".join(C["tradeoffs"]), ""]
@@ -40,6 +43,7 @@ def md(R: dict) -> str:
         L.append(f"| {d} | {CW['question'][d]} | {CW['bands'][d]} | {CW['state'][d]} | {'yes' if CW['stable_in_window'][d] else 'NO'} | "
                  f"{', '.join(map(str, CW['houses'][d])) or '-'} | {ev} |")
     L += ["", f"Earning against keeping: {CW['earning_vs_keeping']}.", ""]
+    L += ["_" + CW["interaction_limits"] + "._", ""]
     if CW["interactions"]:
         L += ["**Same planet on both sides:** " + "; ".join(f"{i['planet']} supports earning and appears against {i['also_in']} "
                                                             f"({i['item']}, {i['rule']})" for i in CW["interactions"]), ""]
@@ -56,9 +60,13 @@ def md(R: dict) -> str:
         if r.get("unresolved_duties"):
             L += ["Unresolved duties (counted as unknown, never guessed): " + "; ".join(
                 f"'{u['input']}' ({u['status']}{': ' + ', '.join(u.get('candidates', [])) if u.get('candidates') else ''})" for u in r["unresolved_duties"]), ""]
+        wm = [m for m in (r.get("duty_matches") or []) if m.get("id") and m["status"] != "matched"]
+        if wm:
+            L += ["Duties read by word match (check them): " + "; ".join(
+                f"'{m['input']}' read as {m['id']} (share of its words found: {m.get('score')})" for m in wm), ""]
         if r.get("invalid_inputs"):
             L += ["Inputs not recognised: " + ", ".join(r["invalid_inputs"]), ""]
-        L += [f"**Fit: {f['level']}** ({f['coverage']}). " + " ".join(f["reasons"]), "",
+        L += [f"**Fit: {f['level']}** ({f['coverage']}; confidence in the reading: {f['confidence']}). " + " ".join(f["reasons"]), "",
               "| essential duty | evidence | planets |", "|---|---|---|"]
         for d in f["duties"]:
             L.append(f"| {d['label']} | {SYM.get(d['state'], d['state'])}{(' (' + d['why'] + ')') if d.get('why') else ''} | {', '.join(d.get('planets', [])) or '-'} |")
@@ -68,7 +76,11 @@ def md(R: dict) -> str:
             L.append(f"| {n} | {st} | {s.get('relevance', s.get('note', ''))} |")
         L += ["", "**Working arrangements** (exposure is practical, the same for every chart):", "",
               "| arrangement | chart reading of the arrangement | capital | income | delivery | operations | exposure |", "|---|---|---|---|---|---|---|"]
-        for lab, a in x["arrangements"].items():
+        grp = {}
+        for lab, a in x["arrangements"].items():      # labels that are the same arrangement share one row
+            grp.setdefault(ARR_MODEL.get(lab, lab), []).append(lab)
+        for labs in grp.values():
+            lab, a = " / ".join(labs), x["arrangements"][labs[0]]
             e, c = a["exposure"], a["chart"]["arrangement"]
             ex = "; ".join(v for vs in e["by_dimension"].values() for v in (vs if isinstance(vs, list) else [])) or "none beyond ordinary"
             L.append(f"| {lab} | {c['chart_reading']}{'' if c['stable'] in (None, True) else ' (changes with birth time)'} | {e['capital']} | "
@@ -78,7 +90,7 @@ def md(R: dict) -> str:
         L.append("- earning capacity: " + ("; ".join(f"{v['text']} ({v['rule']}; domain {', '.join(v['domains'])})" for v in g)
                                            if g else "no role-specific chart evidence; the chart-wide reading applies"))
         L.append("- all other dimensions: no role-specific chart evidence in the engine; only arrangement exposure differs (table above)")
-        L += ["", "**Timing:** " + x["timing"]["say"] + "."]
+        L += ["", "**Timing:** " + x["timing"]["say"] + ". " + R["timing"]["date_note"] + "."]
         for p in x["timing"]["periods_touching_essential_duties"][:8]:
             L.append(f"- {p['period']} ({p['start']} to {p['end']}): {', '.join(p['lords_on_essential_duties'])} signifies an essential duty; "
                      f"planet readings {p['lord_verdicts']}")
