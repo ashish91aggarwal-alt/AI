@@ -204,7 +204,8 @@ def run(b: BirthData, profile: dict, start=2027, years=50, runs=None, seed=None)
     from evidence import shift
     wins, top3, shifts = {}, {}, (-15, -10, -5, 0, 5, 10, 15)
     for m in shifts:
-        r = [w for w in career_fit(shift(b, m), on, debt=debt, window=0)["work"] if w["key"] not in excl]
+        # read each time exactly as the report reads the given time (default +-5 min check), like career_robust
+        r = [w for w in career_fit(shift(b, m) if m else b, on, debt=debt)["work"] if w["key"] not in excl]
         for w in r:
             w["tied_with"] = [t for t in w.get("tied_with", []) if t not in excl]
         from career_fit import top_group

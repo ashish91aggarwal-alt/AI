@@ -48,9 +48,9 @@ S, F, C, P, K, J, R, T = "salaried", "fee_practice", "commission", "partnership"
 LINES = {
     # title fixes the model
     "apparel_stock": ([K], True), "apparel_commission": ([C], True), "construction_stock": ([K], True),
-    "import_export": ([K], True), "property_broker": ([C], True), "travel": ([C, S], True),
+    "import_export": ([K], True), "property_broker": ([C], True), "travel": ([C], True),
     "sales_job": ([S], True), "government": ([S], True), "manufacturing": ([K, P], True),
-    "lending": ([J], True), "speculation": ([T], True), "operations": ([S], True), "astro_tech": ([F], True),
+    "lending": ([J], True), "speculation": ([T], True),
     # title names the work only: every realistic way of doing it
     "luxury_goods": ([S, C, K, P], False), "events": ([S, F, P], False), "food": ([S, F, K, P], False),
     "software": ([S, F, P], False), "ai_services": ([S, F, P], False), "digital_marketing": ([S, F, P], False),
@@ -61,7 +61,7 @@ LINES = {
     "visual_arts": ([S, F, R], False), "writing_media": ([S, F, R], False), "science": ([S], False),
     "religious": ([S, F], False), "banking_finance": ([S, F], False), "management": ([S, P], False),
     "politics": ([R], False), "mining_energy": ([S, J], False), "chemicals_pharma": ([S, J], False),
-    "aviation_shipping": ([S], False),
+    "aviation_shipping": ([S], False), "operations": ([S, F], False), "astro_tech": ([F, S], False),
 }
 CAPITAL_MODELS = {"stock_business", "capital_project", "own_trading"}
 # What the WORK itself needs whoever owns it (catalogue facts; career_fit's stock flags and CAPITAL set, tested equal):
