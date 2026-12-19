@@ -65,7 +65,8 @@ except RuntimeError:
 check("work_profile table matches the formula and profile versions", tab_ok, "run tools/work_profile_table.py")
 
 # 3. catalogue: occupations are mapped onto traits; planet shares are only equal shares of the trait significators
-check("planet shares are equal shares of the trait significators (sum 1)", all(abs(sum(w[3].values()) - 1) < .01 for w in CF.WORK))
+check("planet shares are equal shares of the trait significators (sum 1; 0 when nothing in the line names a planet)",
+      all(abs(sum(w[3].values()) - 1) < .01 or not w[3] for w in CF.WORK))
 check("every occupation has function, industry, environment and traits", all({"function", "industry", "environment", "traits"} <= set(CF.META[w[0]]) for w in CF.WORK))
 need = {"medicine", "law", "defence_police", "sports", "performing_arts", "visual_arts", "writing_media", "science", "religious",
         "banking_finance", "management", "software", "teaching", "government"}
@@ -78,7 +79,9 @@ for cf in CFs:
     for p, x in cf["planets"].items():
         zs[p].append(x["z"])
     for w in cf["work"]:
-        rels[w["key"]].append(w["rel"]); good[w["key"]] += w["verdict"] == "good"
+        if w["verdict"] != "not assessable":
+            rels[w["key"]].append(w["rel"])
+        good[w["key"]] += w["verdict"] == "good"
     top1[max(cf["work"], key=lambda w: w["rel"])["key"]] += 1
 pm = {p: statistics.mean(v) for p, v in zs.items()}
 check("each planet's mean z near 0 on fresh charts", all(abs(m) < .25 for m in pm.values()), pm)
@@ -86,7 +89,9 @@ lm = {k: statistics.mean(v) for k, v in rels.items()}
 check("each occupation's mean placed score near 0", all(abs(m) < .3 for m in lm.values()), {k: round(m, 2) for k, m in lm.items() if abs(m) >= .3})
 print(f"  info: highest placed score per chart (not a recommendation; shown only for comparison with part 3): {top1.most_common(3)}")
 gr = {k: good[k] / N for k in good}
-check("every occupation can be 'good' and none is 'good' for most charts", all(.03 <= gr.get(w[0], 0) <= .6 for w in CF.WORK if not w[5]),
+NA = {k for k, o in WP.read(*WP.families(chart(0, seed=1), ON)[:2])["occupations"].items() if o["verdict"] == "not assessable"}
+print(f"  info: occupations the corpus cannot read at all (no core characteristic with a planet): {sorted(NA)}")
+check("every assessable occupation can be 'good' and none is 'good' for most charts", all(.03 <= gr.get(w[0], 0) <= .6 for w in CF.WORK if not w[5] and w[0] not in NA),
       {k: round(v, 2) for k, v in gr.items() if not .03 <= v <= .6})
 
 # flat chart: every planet exactly at its median among random charts -> no occupation stands out
@@ -96,7 +101,7 @@ A = np.zeros((9, len(WP.FAM) + 1)); A[:, 3] = med
 flat = WP.read(A, {}, WP.DEFAULT)
 fz = {k: x["z"] for k, x in flat["occupations"].items() if x["z"] is not None}
 check("flat chart: every occupation 'okay' and within 0.3 of the others", max(fz.values()) - min(fz.values()) < .3
-      and {x["verdict"] for x in flat["occupations"].values() if x["verdict"] != "never"} == {"okay"}, fz)
+      and {x["verdict"] for x in flat["occupations"].values() if x["verdict"] not in ("never", "not assessable")} == {"okay"}, fz)
 
 # 5. conclusions follow chart differences: raising one planet raises exactly the traits and occupations that use it
 from work_ontology import significators
@@ -121,7 +126,7 @@ for cf in CFs:
             ad.append(("A: failed planet behind a good occupation", w["key"]))
         if w["layer"] != {"never": "policy"}.get(w["verdict"], "chart"):
             ad.append(("layer", w["key"], w["layer"]))
-        if w["verdict"] != "never" and w["verdict"] != w["chart_verdict"]:
+        if w["verdict"] not in ("never", "not assessable") and w["verdict"] != w["chart_verdict"]:
             ad.append(("B/D: a way of working changed the verdict", w["key"]))
 check("rules A-D hold on every chart", not ad, ad[:5])
 d0 = {w["key"]: w["verdict"] for w in CF.career_fit(charts[2], ON, debt=False)["work"]}

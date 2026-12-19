@@ -17,7 +17,7 @@ from __future__ import annotations
 
 from evidence import shift
 
-TIER = {"good": 0, "okay": 1, "not now": 2, "avoid": 3, "never": 4}
+TIER = {"good": 0, "okay": 1, "not now": 2, "avoid": 3, "never": 4, "not assessable": 5}
 
 
 def default_window(b) -> int:

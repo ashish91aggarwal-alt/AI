@@ -64,7 +64,7 @@ if __name__ == "__main__":
     for b, cmp_, _ in R:
         cf = {w["key"]: w for w in CF.career_fit(b, ON, debt=True)["work"]}
         for k, w in cf.items():
-            if w["verdict"] not in ("never",) and w["verdict"] != w["chart_verdict"]:
+            if w["verdict"] not in ("never", "not assessable") and w["verdict"] != w["chart_verdict"]:
                 bad.append(("way changed verdict", k))
     check("part 4: no way of working (capital, stock, debts) changes any occupation's verdict", not bad, bad[:5])
     # ---- what the work needs whoever owns it (review 1, part 3)
@@ -86,7 +86,8 @@ if __name__ == "__main__":
     c = ChartFacts.synthetic(0, {"Rahu": 4})
     it = PC.livelihood_item(c, "Moon", "lagna")
     check("BJ 10.2: Moon as livelihood planet names farming / water products / cloth domains",
-          it and set(it["domains"]) == {"agriculture", "luxury"} and "agriculture" in it["lines"])
+          it and set(it["domains"]) == {"subj_crops_farming", "subj_water_marine", "subj_dairy_livestock", "subj_people_households", "subj_textiles_clothing", "persuasion"}
+          and "agriculture" in it["lines"])
     check("nodes have no livelihood verse (none in BJ 10.2-3)", PC.livelihood_item(c, "Rahu", "lagna") is None)
     gated = True
     for b, cmp_, _ in R[:15]:

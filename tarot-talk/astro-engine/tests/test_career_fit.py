@@ -19,7 +19,9 @@ for i in range(15):
             assert w["reasons"], ("no reason", w["key"])
         # rules B and D: ways of working add cautions, they never change the verdict
         assert w["verdict"] in ("good", "okay", "avoid", "never", "not assessable"), w["verdict"]
-        assert w["verdict"] == "never" or w["verdict"] == w["chart_verdict"], (w["key"], w["verdict"], w["chart_verdict"])
+        assert w["verdict"] in ("never", "not assessable") or w["verdict"] == w["chart_verdict"], (w["key"], w["verdict"], w["chart_verdict"])
+        if w["verdict"] == "not assessable":
+            assert w["chart_verdict"] is None and w["reasons"], w["key"]
         leak = [p for p in w["planets"] if pf[p]["house"] == 12]
         if leak and any(x["stock"] for x in w["way_detail"]) and not w["never"]:
             assert any("stock" in c["text"] for c in w["model_cautions"]), ("stock caution missing", w["key"])

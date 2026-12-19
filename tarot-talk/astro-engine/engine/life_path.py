@@ -40,7 +40,7 @@ from work_ontology import aliases as _onto_aliases
 ALIAS = {"ops": "operations", "ecom": "digital_marketing", "aitech": "ai_services", "property": "real_estate",
          "astrotech": "astro_tech", "creative": "visual_arts", "health": "nursing_care", "trade_stock": "import_export",
          **_onto_aliases()}
-TIER = {"good": 0, "okay": 1, "not now": 2, "avoid": 3, "never": 4}
+TIER = {"good": 0, "okay": 1, "not now": 2, "avoid": 3, "never": 4, "not assessable": 5}
 DASHA_W = (0.5, 0.3, 0.2)   # main, sub and sub-sub period: a convention (the main period rules the sub), stated as such
 
 
