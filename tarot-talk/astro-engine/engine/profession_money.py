@@ -119,7 +119,7 @@ def profession_compare(b, on: str, debt: bool = False, cf: dict | None = None, w
                      "structures_allowed": allowed, "structures_the_chart_supports": fit_modes,
                      "ownership": "owner" if set(allowed) <= {"own_practice", "capital_business", "partnership"} else
                                   "employee" if allowed == ["employment"] else "either",
-                     "money": m, "combos": x.get("combos", []), "conflicts": conflicts, "notes": notes, "same_planets_as": x.get("same_planets_as")})
+                     "money": m, "combos": x.get("combos", []), "conflicts": conflicts, "notes": notes, "base_rate": x.get("base_rate"), "same_planets_as": x.get("same_planets_as")})
     return {"lines": rows, "structure": {"lead": st["lead"], "order": st["order"], "ratings": st["ratings"]},
             "wealth": {"ratings": w["ratings"], "relative": w["relative"], "earning_vs_wealth": w["earning_vs_wealth"]},
             "rule": "no money score per line: the texts give none; compare exposure and the readings it leans on",

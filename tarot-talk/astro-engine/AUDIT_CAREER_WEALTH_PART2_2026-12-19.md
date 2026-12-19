@@ -5,7 +5,7 @@ rules: do not make up occupation-specific wealth differences, return Unknown whe
 against validation data, and do not shape the engine around anyone's desired outcome. All charts used below are
 seeded random charts or public data. No client data was used.
 
-Versions: career_fit FORMULA_VERSION 2026-12-19.9, wealth WEALTH_VERSION 2026-12-19.7. The baseline
+Versions: career_fit FORMULA_VERSION 2026-12-19.9, wealth WEALTH_VERSION 2026-12-19.8. The baseline
 (rules/career_baseline.json) was rebuilt from 3,000 random charts.
 
 ## 1. What was asked, what was done, what stays open
@@ -17,7 +17,7 @@ Versions: career_fit FORMULA_VERSION 2026-12-19.9, wealth WEALTH_VERSION 2026-12
 | 3 | Combinations, dispositors, conflicts, cancellations | `engine/profession_combos.py` covers JP 15.57/59/66, BJ 14.2/14.5, BJ 19 + JP 8.50, BJ 23.6 and HS 24.30. Gain sources: JP 15.68/71 and Saravali 34.58-64. Cancellations: JP 15.6/15.7. Only combinations that hold at ±5 min are kept. Dispositor rules (JP 11.10) cover the 10th, 11th, 2nd and 4th lords. Conflicts with the planet-by-planet verdict are listed and never resolved silently. | Domain to modern line is our mapping (labelled per item). 13 of 41 lines can never be named by any combination we hold. Kalpadruma / BPHS 36 dispositor chains are not coded. |
 | 4 | Divisional charts, birth-time control | Hora (D2) is added via BJ 21.4-5, using planet horas, which do not move with birth time. D9 (BJ 10 livelihood) and D10 stay behind the ±5 min equality gate. `time_margins` gives the minutes until the lagna changes in D1/D2/D9/D10 (±1 min, display only). | No verse in our corpus uses D10 or D4 for work or property. D60 needs nadiamsa tables we lack. |
 | 5 | Rebuild the 50-year model | `life_path.run` now orders lines only by career_fit (verdict, then rank among random charts). The dasha only moves years *within* a line. Old profile keys still work through aliases. Robustness is checked with birth time moved ±15 min. | A lower line's single year can still score above a higher line's year. Lines are compared only by their overall level. |
-| 6 | Wealth into the money channel and comparison | `profession-report`: the money map has a page "Earning, keeping and building, read separately". The pack carries `profession_compare`. The bands show ties and each line's base rate. | Kundli JS report not touched (it does not use these Python modules). |
+| 6 | Wealth into the money channel and comparison | `profession-report`: the money map has a page "Earning, keeping and building, read separately". The pack carries `profession_compare`. The bands carry ties and each line's base rate; the 50-year report's opening page states the base rate. | Kundli JS report not touched (it does not use these Python modules). |
 | 7 | Industry / function / structure / ownership / exposure | `profession_compare` keeps each one as its own column, next to the chart's work-structure reading. | Industry and function labels are catalogue data, not astrology. |
 | 8 | Verse ids and condition tests | `engine/rule_registry.py` gives every wealth and structure rule its unique corpus ids. `tests/test_rule_conditions.py` has 87 cases: each verse condition met, then broken one at a time. It also checks that every id exists and that each item's book matches its id. `tests/test_career_part2.py` has 26 combination and gain cases. | `debt.malefic_in_6` and `ret.sav_2` have no single verse (labelled classical-gen). |
 | 9 | Bias, instability, contradictions | Found and fixed: catalogue order broke ties, so 9 lines could never come first; skewed lines were favoured by mean/sd scoring; moolatrikona-sign lords were read as having no dignity; JP 15.66 could fire on a planet "touching" itself; old hand-set timing tables for ops/property/accounts. The remaining unevenness is measured and shown to the reader as a base rate (section 3). | The catalogue itself makes some lines come first far more often (about 11x between extremes). Top line holds at ±5 min in 66% of charts. |
@@ -50,9 +50,9 @@ Versions: career_fit FORMULA_VERSION 2026-12-19.9, wealth WEALTH_VERSION 2026-12
 
 | Measure | Part 1 before | Part 1 after | Part 2 now |
 |---|---|---|---|
-| Entropy of the top line (nats, max 3.71) | 2.24 | 3.25 | 3.27 |
+| Entropy of the top line (nats; max ln 41 = 3.71, or 3.66 for the 39 advisable lines) | 2.24 | 3.25 | 3.27 |
 | Distinct top lines | 15 of 25 | 30 | 31 |
-| Lines that can never come first (ties shared) | — | 9 (list order) | 0 |
+| Advisable lines that can never come first (ties shared) | — | 9 of 39 (list order) | 0 of 39 |
 | Largest top-line share vs uniform | — | 3.1x (list order) | 3.3x (ties shared, so twins add up) |
 | Top line unchanged at ±5 / ±15 min | 73% / 57% | 68% / 47% | 66% / 46% |
 | Top-3 set unchanged at ±5 / ±15 min | 57% / 35% | 48% / 32% | 49% / 33% |
@@ -63,9 +63,10 @@ Versions: career_fit FORMULA_VERSION 2026-12-19.9, wealth WEALTH_VERSION 2026-12
   nursing_care 5.2% down to accounts 0.9% and science 0.6%.
 - Review 2 showed that ranking by score alone gives almost the same spread. So the cause is how many lines share each
   main planet (eight Mercury lines split Mercury's wins; Ketu has one line), not the scoring.
-- Wins per main planet are much more even (21 to 51 of 300).
-- We did not re-tune the scores to flatten this. That would mean fitting to a target. Instead, every result now shows
-  the line's own base rate beside it: "first in 4.4% of random charts".
+- Wins per main planet are more even but not flat (13 for Ketu, with one line, to 52 for the Sun, of 300).
+- We did not re-tune the scores to flatten this. That would mean fitting to a target. Instead, the line's own base rate now travels with
+  every result (career_fit rows, profession_compare rows, the pack's bands) and the 50-year report's opening page says
+  it: "this kind of work comes first in 4.4% of random charts". design.py's band chart does not draw it yet.
 - "Good" shares run from 18% (law, travel) to 30% (defence/sports). "Avoid" shares run from 33% to 43%.
 - The highest "avoid" lines (apparel_stock, luxury_goods, food, agriculture) are raised by the stock-in-the-12th rule
   (an interpretation) and by the weak-planet demotion. Both are labelled in each line's reasons.
@@ -101,6 +102,7 @@ File: `tools/profession_heldout_prereg.md`, then `tools/profession_heldout.py`, 
   - The first pre-registration was committed together with its first result.
   - The held-out half has now been scored twice, on two engine versions.
   - Nothing in the engine was changed because of these results.
+- Both runs used formula 2026-12-19.7/.8; version .9 adds only the base-rate field and wording, and changes no ranking.
 - **Wealth:** no public dataset, so its validity is unknown.
 
 ## 5. Tests (all pass)
@@ -151,4 +153,13 @@ File: `tools/profession_heldout_prereg.md`, then `tools/profession_heldout.py`, 
 - Asset preservation never reads Strong on random charts (its rules are mostly negative), so read its *relative* place.
 
 ## 8. Review 3 and commits
-(filled in after review 3)
+- **Review 3: accept with notes.** It re-ran the metrics, the held-out numbers and all tests, and everything matched.
+  It flagged five over-statements, now fixed:
+  - base rates were carried but not shown to readers; they are now on the 50-year report's opening page;
+  - wins per main planet are 13-52, not 21-51;
+  - BJ 21.4b ("fortunate") counted under earning is our reading, now labelled interpretation;
+  - the held-out runs used formula .7/.8;
+  - the never-first count and the entropy maximum now exclude the two policy lines.
+  It found no new bugs.
+- **Commits:** 65f710c (build), b537086 (review 1 fixes, amendment pre-registered), ab46db3 (review 2 fixes, write-up),
+  and the review 3 commit that adds this section. All are on main via `team.py sync`.
