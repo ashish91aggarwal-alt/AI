@@ -44,7 +44,10 @@ def robust_recommendation(b, on: str, uncertainty_min: int = 15, step: int = 5, 
                "occupations that express them %s (unordered, no first choice)"
                % (uncertainty_min, ", ".join(rec["traits_supported"]) or "none", ", ".join(rec["occupations_supported"]) or "none")) + (
               "; these rest on an optional convention layer: " + ", ".join(f"{k} ({'/'.join(v)})" for k, v in rec["depends_on_layer"].items())
-              if rec["depends_on_layer"] else "")
+              if rec["depends_on_layer"] else "") + (
+              "; read only on part of their defining characteristics (not a full fit): " +
+              ", ".join(f"{k} ({x['read_on']})" for k, x in rec["occupations_supported_partial_scope"].items())
+              if rec.get("occupations_supported_partial_scope") else "")
     else:
         say = R["say"]
     return {"uncertainty_min": uncertainty_min, "step_min": step, "times": R["times"],
@@ -52,6 +55,8 @@ def robust_recommendation(b, on: str, uncertainty_min: int = 15, step: int = 5, 
             "stable_avoid": sorted(set(rec["occupations_against"]) | {k for k, x in O.items() if x["stable"] and x["verdict"] == "never"}),
             "traits_supported": rec["traits_supported"], "traits_limited": rec["traits_limited"],
             "depends_on_layer": rec["depends_on_layer"],
+            "stable_good_full_scope": rec.get("occupations_supported_full_scope", []),
+            "stable_good_partial_scope": rec.get("occupations_supported_partial_scope", {}),
             "work_planet": wp[0] if len(wp) == 1 else None, "work_planet_candidates": wp,
             "lines": lines, "say": say, "lagna_notes": [], "variants": R["variants"], "layer_effects": R["layer_effects"],
             "grid": f"{len(R['times'])} times x {len(R['variants'])} readings, every {step} min: 'every time' means every grid point",

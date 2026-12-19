@@ -301,7 +301,7 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
         md, ad, a, z, ii = x[:5]
         fl = flags_in(a, z) if care else []
         return f"<b>{fmt(a)} to {fmt(z)}</b> ({md} / {ad}, {score5(avg(work, ii))} out of 5)" + (" " + careful_line(fl) if fl else "")
-    lead = S("ENG.work_score", f"In the chart test, {PW} is rated {band_row.get('verdict', '')}; this {band_row.get('stability', '')}.")
+    lead = S("ENG.work_score", f"In the chart test, {PW} is rated {band_row.get('verdict', '')}; this {band_row.get('stability', '')}." + (f" It is read on {band_row['read_on']} only, so this is not a full fit." if band_row.get("scope") in ("partial", "thin") else ""))
     if band_row.get("base_good_pct") is not None:   # the line's own base rate, so it is not read as this chart's message
         lead += " " + S("ENG.work_score", f"For comparison, this kind of work is rated good in {band_row['base_good_pct']}% of random charts.")
     pages = [

@@ -34,9 +34,14 @@ import work_verses as WV  # noqa: E402
 
 OUT = os.path.join(HERE, "..", "rules", "work_evidence.json")
 ONT = os.path.join(HERE, "..", "rules", "work_ontology.json")
-VERSION = "2026-12-19.p5.2"
+VERSION = "2026-12-19.p6.1"
 BOOKS = ("saravali", "brihat_jataka", "jataka_parijata", "hora_sara", "phaladeepika", "bphs", "uttara_kalamrita",
-         "bhrigu_sutras", "chamatkar_chintamani", "bhavartha_ratnakara")
+         "bhrigu_sutras", "chamatkar_chintamani", "bhavartha_ratnakara",
+         # part 6: natal texts already read for the project corpus (branch of 15-18 Dec) and the chapters read for part 6
+         "sarvartha_chintamani", "jaimini_sutras", "jataka_tattva", "mansagari", "hora_ratnam", "deva_keralam",
+         "laghu_parashari", "nadi")
+# Bhrigu Nandi Nadi entries are principles drawn from worked example charts (R. G. Rao); kept, labelled as such
+NADI_NOTE = "Bhrigu Nandi Nadi principle stated on a worked example chart (R. G. Rao), not a sutra"
 
 # ---------------------------------------------------------------- class 2: planet signification lists
 # (planet, corpus id, the verse's own words, [targets])
@@ -231,13 +236,13 @@ NOUN = {
     "learning_agility": r"\blearned\b|\bscholar|\bversed in\b|\bmaster of (all )?(the )?(shastras|sciences|scriptures)|\bwell[- ]read\b",
     "oral_expression": r"\beloquen|\borator\b|\bgood speaker\b|\bskilled in speech\b|\bclever (in|of) speech\b|\bwitty\b",  # review 2: sweet/soft-spoken is manner, not a work ability
     "written_expression": r"\bwriter\b|\bwriting\b|\bscribe\b|\bclerk\b",
-    "literary_composition": r"\bpoet|\bauthor\b|\bauthor of\b|\bcomposer\b",
+    "literary_composition": r"\bpoet|\bauthor\b(?! of (misery|sorrow|evil|trouble|mischief|crime|sin))|\bcomposer\b",
     "quantitative_reasoning": r"\bmathemat|\bcalculat|\barithmetic",
     "bookkeeping_accounting": r"\baccountant\b|\baccounts\b",
     # review 2: "intelligent" / "intellect" is general intelligence, not reasoning skill
     "logical_reasoning": r"\blogic|\bdiscern",
     "textual_interpretation": r"\bversed in (the )?(scriptures|shastras|vedas|law)|\bskilled in (the )?(scriptures|shastras)|\binterpreter\b|\bcommentator\b",
-    "teaching_instructing": r"\bteacher\b|\bpreceptor\b|\bteaching\b|\binstructor\b|\bguru\b",
+    "teaching_instructing": r"\bteacher\b|\bpreceptor\b|\bteaching\b|\binstructor\b|\bguru\b(?! ?chandala)",
     "advising_consulting": r"\bminister\b|\bcounsellor\b|\badvis[eo]r\b",
     "conducting_ceremonies": r"\bpriest\b|\bperforms? (sacrifices|rites|yajna)|\brecitation\b|\bsacrificer\b|\bpurohit",
     "subj_astrology_divination": r"\bastrolog",
@@ -257,7 +262,7 @@ NOUN = {
     "selling": r"\btrader\b|\bmerchant\b|\btrade\b|\btrading\b|\bshopkeeper\b|\bcommerce\b|\bsells?\b|\bdealer\b",
     "brokering": r"\bgo-between\b|\bbroker\b|\bmiddleman\b|\bagent\b",
     "representation": r"\bmessenger\b|\benvoy\b|\bambassador\b",
-    "credit_assessment": r"\bmoney[- ]?lend|\busur",
+    "credit_assessment": r"\bmoney[- ]?lend|\busury\b|\busurer",
     "custody_assets": r"\btreasurer\b|\btreasury\b|\bkeeper of\b",
     "diagnosis_troubleshooting": r"\bphysician\b|\bdoctor\b|\bhealer\b",
     "caring_assisting": r"\bnurse\b|\bcares? for the sick\b|\bserves the sick\b",
@@ -274,6 +279,82 @@ NOUN = {
     "subj_sacred_texts": r"\bscriptures\b|\bshastras\b|\bvedas\b",
     "subj_religious_rites": r"\bpriest\b|\bsacrifices\b|\btemples?\b|\bworship\b",
 }
+# part 6: words found by mining the corpus for work cues (lives by, earns by, skilled in, profession ...) and their
+# Sanskrit originals as the translators render them (niti -> policy, yantra -> machines, duta -> envoy, vaidya -> physician,
+# sthapati -> architect, ganaka -> accountant/astrologer, lekhaka -> scribe, shilpa -> crafts, dhatuvada -> alchemy).
+# Only words that name the activity itself; temperament words stay out (review 2 of part 5).
+NOUN.update({
+    "languages_translation": r"\b(many|several|foreign|other) languages\b|\bknows languages\b|\binterpreter of languages\b",
+    "know_foreign_language": r"\bforeign languages?\b|\bmleccha (language|speech|tongue)\b|\bpersian\b|\burdu\b",
+    "machine_operation": r"\bmachiner(y|ies)\b|\bmachines?\b|\byantras?\b|\bmechanical (work|devices?)\b",
+    "know_engineering_technology": r"\bengineer(s|ing)?\b",
+    "technical_design": r"\bengineer(s|ing)?\b|\barchitect\b|\bsthapati\b|\bdesigner of\b",
+    "judgement_decisions": r"\b(skilled|expert|versed|clever) in (state )?policy\b|\bstatecraft\b|\bniti\b",
+    "know_philosophy_theology": r"\bphilosoph|\bvedanta\b|\bmetaphysic|\btheolog",
+    "know_medicine_dentistry": r"\bmedical science\b|\bayurved|\bscience of medicine\b|\b(skilled|versed|expert) in medicine\b|\bknows medicine\b",
+    "know_mathematics": r"\bmathemat|\barithmetic|\bganita\b",
+    "know_fine_arts": r"\bfine arts\b|\bsixty-four arts\b|\b64 arts\b",
+    "know_history": r"\bpuranas?\b|\bhistor(y|ies)\b|\bitihasa",
+    "know_chemistry": r"\balchem|\bchemistry\b|\bmetallurg|\bdhatu ?vada|\brasa ?vada",
+    "know_law_government": r"\b(skilled|versed|expert|learned) in (the )?law\b|\bdharma ?shastra|\blaw[- ]?giver\b|\blawyer\b|\bpleader\b",
+    "conflict_handling": r"\bsettles? (disputes|quarrels)\b|\bpeacemaker\b|\bmediat|\barbitrat",
+    "persuasion": r"\bdebater\b|\bwins debates\b|\bskilled in debate\b|\bdisputant\b",
+    "negotiation": r"\bnegotiat|\bdiplomac|\bmakes (alliances|treaties)\b|\bpeace treat",
+    "getting_information": r"\bspy\b|\bspies\b|\bintelligence agent\b|\bnews[- ]?gather",
+    "research_investigation": r"\bresearch(er)?\b|\binvestigat(or|ion|es)\b|\bexplores? (the )?(sciences|truth)\b",
+    "record_keeping": r"\bscribe\b|\bclerk\b|\bkeeps? accounts\b|\brecord[- ]?keep|\bkeeper of records\b|\blekhaka\b",
+    "logistics_inventory": r"\bstorehouse\b|\bgranar(y|ies)\b|\bstore[- ]?keeper\b|\bwarehouse\b|\bin charge of (stores|provisions)\b",
+    "financial_compliance": r"\btax[- ]?collect|\bcollects? (taxes|revenue|tribute|tolls?)\b|\brevenue officer\b|\btoll[- ]?collect",
+    "people_supervision": r"\bsupervis|\boverseer\b|\bforeman\b|\bin charge of (servants|workers|men|labourers)\b",
+    "clinical_treatment": r"\bsurgeon\b|\bsurgery\b|\btreats? (the )?(sick|diseases?|patients)\b|\bcures? (the )?(sick|diseases?)\b|\bhealer\b|\bvaidya\b",
+    "cultivation_husbandry": r"\bgardener\b|\bgardening\b|\bfarmer\b|\bagricultur|\bcultivat|\bploughman\b|\btends? (cattle|cows|animals|gardens)\b",
+    "materials_processing": r"\bdyer\b|\boil[- ]?(presser|man|miller)\b|\bdistiller\b|\btanner\b|\bsmelt|\balchem",
+    "cash_handling": r"\bmoney[- ]?changer\b|\bbanker\b|\bcashier\b",
+    "valuation_investment": r"\bgem[- ]?test|\bappraiser\b|\bassay|\btests? (gems|jewels|gold)\b",
+    "explaining_information": r"\bexpounder\b|\bstory[- ]?teller\b|\bnarrator of\b|\breciter of (puranas|stories)\b|\bexplains (the )?(scriptures|shastras)\b",
+    "env_public_office": r"\b(king'?s|royal|government|state) service\b|\b(in|into) (the )?service of (the )?(king|ruler|government|state)\b|\bgovernment (job|employ|officer|official)\b|\bstate employ",
+    "subj_education_knowledge": r"\beducation(al)? (work|field|institutions?)\b|\bschool\b|\bcollege\b",
+    "caring_assisting": r"\bnurse\b|\bnursing\b|\bcares? for the sick\b|\bserves the sick\b|\bmidwife\b",
+    "security_watch": r"(?!)",
+})
+NOUN.pop("security_watch")
+NOUN["safety_monitoring"] = r"\bguard\b|\bwatchman\b|\bprotector of\b|\bdoor[- ]?keeper\b|\bsentry\b"
+NOUN["vehicle_operation"] = r"\bcharioteer\b|\bdriver\b|\bsailor\b|\bboatman\b|\bnavigator\b|\bpilot\b|\bcoachman\b|\bmahout\b"
+NOUN["diagnosis_troubleshooting"] = r"\bphysician\b|\bdoctor\b|\bhealer\b|\bvaidya\b"
+# environments named with a work cue in the same segment (where the work is done, not where one lives)
+CUED_ENV = {
+    "env_cross_border": r"\bforeign (lands?|countries|country|parts)\b|\bother countries\b|\babroad\b|\bmleccha (land|country)\b",
+    "env_water": r"\bon (the )?(sea|water|rivers?)\b|\bsea[- ]?voyages?\b|\bships?\b",
+    "env_outdoor": r"\bforests?\b|\bmountains?\b|\bwilds?\b",
+    "env_farm_rural": r"\bvillages?\b|\bfields\b",
+    "env_place_of_worship": r"\btemples?\b|\bshrines?\b",
+    "env_stage_studio": r"\bstage\b|\btheatre\b|\btheater\b",
+}
+# occupations named outright by a verse (direct naming; the modern equivalent chosen is ours and recorded)
+OCC_LEX = {
+    "medicine": r"\bphysician\b(?! of (animals|horses|elephants))|\bdoctor\b", "traditional_medicine": r"\bvaidya\b|\bayurvedic physician\b", "surgeon": r"\bsurgeon\b", "nursing_care": r"\bnurse\b",
+    "chef": r"(?<![a-z] )\bcook\b(?! \w)|\b(a|the|as) cook\b|\bcooks? for\b", "goldsmith": r"\bgoldsmith\b", "metalworker": r"\bblacksmith\b|\bironsmith\b|\biron[- ]?worker\b",
+    "carpenter": r"\bcarpenter\b", "weaver": r"\bweaver\b", "tailor": r"\btailor\b", "potter_artisan": r"\bpotter\b",
+    "barber_beautician": r"\bbarber\b", "laundry_worker": r"\bwasherman\b", "dancer": r"\bdancer\b",
+    "musician": r"\bmusician\b|\bsinger\b", "performing_arts": r"\bactor\b", "visual_arts": r"\bpainter\b|\bsculptor\b",
+    "author": r"\bpoet\b|\bauthor\b(?! of (misery|sorrow|evil|trouble|mischief|crime|sin))", "clerk": r"\bscribe\b|\bclerk\b|\blekhaka\b", "accounts": r"\baccountant\b",
+    "teaching": r"\bteacher\b|\binstructor\b", "religious": r"\bpriest\b|\bpurohit", "astrologer": r"\bastrologer\b|\bdaivajna\b|\bjyotishi\b|\bganaka\b",
+    "judge": r"\bjudge\b|\bmagistrate\b", "government": r"\bminister\b|\bamatya\b|\broyal officer\b|\bgovernment (officer|official)\b",
+    "defence_police": r"\bcommander\b|\barmy (head|chief)\b|\bhead of (an |the )?army\b|\bgeneral of\b|\bsenapati\b",
+    "soldier": r"\bsoldier\b|\bwarrior\b", "security_guard": r"\b(a|the|as) guard\b|\bguards? (at|of the) (gate|door|palace)\b|\bwatchman\b|\bdoor[- ]?keeper\b|\bsentry\b",
+    "agriculture": r"\bfarmer\b|\bcultivator\b|\bploughman\b", "dairy_farmer": r"\bcowherd\b|\bherdsman\b",
+    "sailor_fisher": r"\bfisherm[ae]n\b|\bsailor\b|\bboatman\b", "driver": r"\bcharioteer\b|\bdriver\b|\bcoachman\b",
+    "shopkeeper": r"\bshopkeeper\b", "wholesale_trader": r"\bmerchant\b|\btrader\b", "lending": r"\bmoney[- ]?lender\b|\busurer\b",
+    "treasurer": r"\btreasurer\b", "diplomat": r"\benvoy\b|\bambassador\b|\bduta\b", "miner": r"\bminer\b", "courier": r"\bmessenger\b",
+    "horticulturist": r"\bgardener\b", "luxury_goods": r"\bperfumer\b", "gem_dealer": r"\bjeweller\b|\bgem[- ]?(tester|dealer|merchant)\b",
+    "mechanic": r"\bmechanic\b", "engineering": r"\bengineer\b", "architect": r"\barchitect\b|\bsthapati\b",
+    "law": r"\blawyer\b|\bpleader\b|\b(a|an|the|as) advocate\b(?! of)", "banking_finance": r"\bbanker\b", "labourer": r"\blabou?rer\b|\bporter\b",
+    "butcher": r"\bbutcher\b", "veterinarian": r"\bveterinar|\bphysician of (animals|horses|elephants)\b",
+    "spy_none": r"(?!)",
+}
+OCC_LEX.pop("spy_none")
+OCC_NOTE = ("the verse names this occupation (its old form: physician, scribe, charioteer, minister ...); choosing the "
+            "nearest occupation in our catalogue is ours")
 CUE = r"\b(deals? in|dealer in|dealing in|trades? in|trading in|sells?|selling|merchant of|lives? by|living by|livelihood|earns?|earning|gains?|income|wealth (through|from|by)|work(s|ing)? (with|in)|maker of|making|skilled in|business in|through)\b"
 GOODS = {
     "subj_metals_iron": r"\biron\b|\bmetals?\b|\bcopper\b|\bsteel\b",
@@ -301,42 +382,71 @@ GOODS = {
 NEG = r"\b(no|not|un|devoid of|without|lacks?|lacking|little|poor in|bereft of|deprived of|never)\s+(\w+\s+){0,2}$"
 EXTRA_COND = re.compile(r"\b(Sun|Moon|Mars|Mercury|Jupiter|Venus|Saturn|Rahu|Ketu|lagna|lord|house|aspect\w*|joined|conjoined|"
                         r"benefic|malefic|exalted|debilitated|navams\w*|if|when|unless|dasa|dasha|waxing|waning|weak|strong|retrograde|combust)\b|\b\d{1,2}(st|nd|rd|th)\b", re.I)
-SKIP_FOR = re.compile(r"woman|dasa|dasha|bhukti|antardasha|pratyantar|transit|prashna|query|death|longevity|disease|illness", re.I)
+SKIP_FOR = re.compile(r"woman|\bshe\b|dasa|dasha|bhukti|antardasha|pratyantar|transit|prashna|query|death|longevity|disease|illness", re.I)
 
 
 def clauses(text):
     return [x.strip() for x in re.split(r"[;.]\s*", text) if x.strip()]
 
 
-OTHERS = re.compile(r"\b(by|from|to|of|serves?|serving|under|favourite of|dear to|like|looks like|the|with|against|fears?|for)\s+(an? |the |a great |great )?$")
+OTHERS = re.compile(r"\b(by|from|to|of|serves?|serving|under|favourite of|dear to|like|looks like|the|with|against|fears?|fear from|danger from|trouble from|loss through|loss from|for|hates?|hatred for|enmity with|opposed to|consults?|consulting|visits?|approach(?:es)?|asks?)\s+(an? |the |a great |great |his |her |their |own )?$")
+# part 6: a verse often speaks of a relative ("father a scholar and trader"); a work word after a relative is theirs
+RELATIVE = re.compile(r"\b(father|mother|brothers?|sisters?|sons?|daughters?|wife|husband|spouse|uncle|relatives?|kin|"
+                      r"grandfather|in-laws?|co-borns?|elder|younger|children|child|friends?|enemies|enemy)\b", re.I)
+
+
+CASTE = re.compile(r"\bcastes?\b|\bvarnas?\b", re.I)    # review 1 MUST 6: no clause that speaks of caste
+EDITORIAL = re.compile(r"^\s*(translator|text|note|editor|commentator|mundane|only one|one who|calculate|combine|compute|count|reckon|see|cf\.?)\b", re.I)
+POST_NEG = re.compile(r"^\s*(\w+\s+){0,2}(does not prosper|do not prosper|fails?|is ruined|are ruined|is lost|suffers|is destroyed)\b")
 
 
 def hits_in(clause):
     """Hits in one clause, judged comma-segment by comma-segment: the word must describe the native (not 'honoured by
     a ruler', 'the learned', "ruler's favourite"), and goods count only when a work or gain cue is in the same segment."""
     out = []
-    for seg in re.split(r",\s*|\s+and\s+(?=[a-z]+ (?:of|in|by)\b)", clause.lower()):
+    if EDITORIAL.match(clause) or CASTE.search(clause) or re.search(r"\bmaster and commander\b|-like\b|\bwill quote\b", clause, re.I):
+        return []       # a translator's or editor's note, or a calculation step, says nothing about the native
+    lowcl = clause.lower()
+    SPL = r",\s*|\s+and\s+(?=[a-z]+ (?:of|in|by)\b)"
+    starts = [0] + [x.end() for x in re.finditer(SPL, lowcl)]
+    for si, seg in enumerate(re.split(SPL, lowcl)):
         if re.match(r"(fond of|likes?|enjoys?|loves?|dislikes?|attached to|drawn to|hates?|devoted to|honours?|respects?)\b", seg):
             continue
-        for tgt, rx in NOUN.items():
-            m = re.search(rx, seg)
-            if not m:
-                continue
+        for tgt, rx in list(NOUN.items()) + [("occ:" + k, v) for k, v in OCC_LEX.items()]:
+          for m in re.finditer(rx, seg):    # review 3: a later match is tried when an earlier one is refused
             before, after = seg[:m.start()], seg[m.end():]
-            if OTHERS.search(before) or after.startswith(("'s", "s'")):
+            if OTHERS.search(before) or after.startswith(("'s", "s'", ":")):
                 continue
-            neg = bool(re.search(NEG, before[-40:])) or seg[max(0, m.start() - 2):m.start()] == "un"
+            if re.match(r"\s+(of )?(thieves|robbers|rogues|dacoits)\b", after):
+                continue        # "leader of thieves" is not organisational work
+            if re.match(r"\s+(family|families|clan|caste|lineage|community|household|line)\b", after):
+                continue        # "a merchant family": the family's trade, not the native's
+            # a relative named earlier in the clause owns the word, unless the native is named again after it
+            # (review 3: "born to a merchant family, he is a physician" keeps the physician)
+            upto = lowcl[:starts[si] + m.start()]
+            rels = [x.end() for x in RELATIVE.finditer(upto)]
+            if rels and not re.search(r"\b(he|she|the native|native|himself|the person|one)\b", upto[rels[-1]:]):
+                continue
+            if m.group(0) == "judge" and (not before.strip() or re.search(r"\b(from|in|by) the \w+\s*$", before) or re.search(r"\b(do not|not|to|should|must|can|may|one|sun|moon|mars|mercury|jupiter|venus|saturn|rahu|ketu|lord|lords|house|houses|then)\s+$|:\s*$", before) or re.match(r"\s+(the|from|by|of|whether|it|this|that|these|those|his|her|their|\w+ (by|from))\b", after)):
+                continue        # "judge" as a verb ("judge the spouse from ...")
+            neg = bool(re.search(NEG, before[-40:])) or seg[max(0, m.start() - 2):m.start()] == "un" or bool(POST_NEG.match(after))
             if re.search(r"\bno\s+$", before):     # "no warrior stands before him" speaks of others, not of the native
                 continue
-            rel = "ability" if tgt.endswith(("agility", "expression", "reasoning", "danger")) else "work"
-            out.append((tgt, rel, m.group(0), neg))
+            rel = "occupation" if tgt.startswith("occ:") else "ability" if tgt.endswith(("agility", "expression", "reasoning", "danger")) else "knowledge" if tgt.startswith("know_") else "work"
+            out.append((tgt, rel, m.group(0), neg, (si, m.start(), m.end())))
+            break
         if re.search(CUE, seg) and not re.search(r"\b(rich in|wealthy in|owns?|possess\w*|has|have|comfort from|happiness from|fond of|likes?)\b", seg):
             rel = "gain" if re.search(r"\b(gains?|earns?|earning|income|wealth)\b", seg) else "work"
-            for tgt, rx in GOODS.items():
+            for tgt, rx in list(GOODS.items()) + list(CUED_ENV.items()):
                 m = re.search(rx, seg)
                 if m:
                     neg = bool(re.search(NEG, seg[:m.start()][-40:]))
                     out.append((tgt, rel, m.group(0), neg))
+    # review 2: one verse word names one occupation ("gem merchant" is a gem dealer, not also a merchant)
+    occ_spans = [(h[0], h[4]) for h in out if h[0].startswith("occ:") and len(h) > 4]
+    out = [h for h in out if not (h[0].startswith("occ:") and len(h) > 4 and any(
+        o != h[0] and sp[0] == h[4][0] and sp[1] <= h[4][1] and h[4][2] <= sp[2] and (sp[2] - sp[1]) > (h[4][2] - h[4][1]) for o, sp in occ_spans))]
+    out = [h[:4] for h in out]
     seen, res = set(), []
     for h in out:
         if h[0] not in seen:
@@ -379,6 +489,89 @@ def split_tables(r):
     return out
 
 
+_CODED = None
+
+
+def coded_for(rid):
+    """The project's coded condition for a corpus rule (rules/coded, spec tools/code_all_rules.md): ('coded'|'facts', id)
+    when the verse has exactly one coded entry in an evaluable domain with a non-empty condition, else (None, reason)."""
+    global _CODED
+    if _CODED is None:
+        sys.path.insert(0, os.path.join(HERE, "..", "engine"))
+        import coded_eval
+        _CODED = coded_eval.coded()
+    e = _CODED.get(rid)
+    if e is None:
+        return None, ("its coded condition is split into several parts (one per clause)" if f"{rid}#a" in _CODED
+                      else "no coded condition")
+    if e.get("domain") == "natal" and e.get("cond"):
+        return "coded", None
+    if e.get("domain") == "nakshatra" and e.get("cond"):
+        return "facts", None
+    return None, f"coded as '{e.get('domain')}'" + (f" (needs {e.get('needs')})" if e.get("needs") else "")
+
+
+# part 6, classical review 1 (MUST 1, 2, 4, 5): a coded condition is used only when it reads the WHOLE verse condition.
+# It is refused when it is empty, needs an input we lack, carries a coder's note that something was left out or
+# approximated, or when a planet or qualifier named in the verse's condition is missing from it (or a planet appears in
+# it that the verse does not name). Refused verses stay listed, not applied: Unknown is preferable to a partial reading.
+NOTE_GAP = re.compile(r"not (fully )?(en)?coded|no atom|not in grammar|approximat|garbled|unclear|uncertain|\bneeds\b|"
+                      r"loosely|atom limit|\btoo\b|\balso\b|pick the row|\bonly\b|\bpartly\b|predominant|\bread as\b|"
+                      r"assumed|first half|second half|second round|transit|not built|ignored|dropped|context", re.I)
+PLAN = ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu")
+QUAL = [(r"\bonly\b|\balone\b|\blone\b|\bunaspected\b|\bnot aspected\b|\bwithout\b|\bno (malefic|benefic)\b|\bfree from\b|\bunless\b",
+         r'"(alone|not|not_with|not_in_sign|no_benefic_in|no_malefic_in|empty_from)"'),
+        (r"\b(three|four|five|two) or more\b|\bothers\b|\ball (planets|other)\b", r'"(house_occupants_count|planets_in_kendra|aspect_count)"'),
+        (r"\bor (from )?(the )?moon\b|\blagna or (the )?moon\b|\bwhichever (is )?strong", r'"(from_moon|moon_in|any)"'),
+        (r"\bavastha\b|\bstate\b", r"avastha|state"),
+        (r"\blord of\b|\bruling\b|\bruler of\b|\b\w+ lord\b", r'"lord|lagna_lord|"lord_'),
+        (r"\bwaxing\b|\bwaning\b|\bfull moon\b", r"paksha|waxing|waning|shukla|krishna|moon_phase"),
+        (r"\bnight\b|\bby day\b|\bday birth\b|\bborn by day\b", r"day_birth|night"),
+        (r"\bretrograde\b", r"retrograde"), (r"\bcombust\b", r"combust"),
+        (r"\bexalt\w*", r"exalted|exalt"), (r"\bdebilitat\w*|\bfallen\b", r"debilitated|debilit"),
+        (r"\bstrong\w*|\bpowerful\b", r"strong"), (r"\bweak\w*", r"weak"),
+        (r"\baspect\w*", r"aspect"),
+        (r"\byuga\b|\bsamvatsara\b|\bjovian\b|\b\w+ year\b", r"samvatsara|yuga|year")]
+
+
+def _empty(c):
+    if isinstance(c, dict):
+        if not c:
+            return True
+        if set(c) <= {"all", "any"}:
+            return all(_empty(v) for v in c.values())
+        return False
+    if isinstance(c, list):
+        return all(_empty(x) for x in c) if c else True
+    return False
+
+
+def faithful(rid, ctext, content=""):
+    """None when the coded condition reads the verse's whole condition text `ctext`, else the reason it is refused."""
+    e = _CODED.get(rid) or {}
+    c = e.get("cond")
+    if c is None or _empty(c):
+        return "its coded condition is empty (would hold on every chart)"
+    if re.search(r"garbled|illegible|corrupt|unclear|lacuna", content or "", re.I):
+        return "the source text is marked garbled or unclear here"
+    if e.get("needs"):
+        return f"its coded condition needs an input we do not compute ({e['needs']})"
+    if e.get("note") and NOTE_GAP.search(e["note"]):
+        return f"the coder noted the condition is incomplete or approximate ('{e['note'][:90]}')"
+    cj = json.dumps(c)
+    t = ctext
+    named = {p for p in PLAN if re.search(r"\b" + p + r"\b", t)}
+    if named - {p for p in PLAN if f'"{p}"' in cj}:
+        return "a planet named in the verse's condition is missing from the coded condition (" + ", ".join(sorted(named - {p for p in PLAN if f'"{p}"' in cj})) + ")"
+    extra = {p for p in PLAN if f'"{p}"' in cj} - named
+    if extra and not re.search(r"\b(lord|karaka|benefic|malefic|planet|yoga|ruler|dispositor|navamsa|hora|drekkana|own|exalt|debilit|strong|weak|ascendant|lagna)\w*", t, re.I):
+        return "the coded condition names a planet the verse's condition does not (" + ", ".join(sorted(extra)) + ")"
+    for tq, cq in QUAL:
+        if re.search(tq, t, re.I) and not re.search(cq, cj, re.I):
+            return "a qualifier in the verse's condition (" + re.search(tq, t, re.I).group(0) + ") has no counterpart in the coded condition"
+    return None
+
+
 def harvest():
     R = [r for r in load_all() if r["id"].startswith(BOOKS)]
     found = []
@@ -387,14 +580,16 @@ def harvest():
             for cond, atoms, text in split_tables(r):
                 for tgt, rel, word, neg in hits_in(text):
                     found.append({"target": tgt, "src": r["id"], "ref": r["ref"], "condition": cond, "atoms": atoms,
+                                  "condition_read_by": "table row (planet aspecting the Moon in a sign), exact parser (engine/work_verses.py)" if atoms else None,
                                   "relation": rel, "polarity": "-" if neg else "+", "words": text, "matched": word, "shape": "table row"})
             continue
         if r["kind"] not in ("rule", "yoga") or SKIP_FOR.search(r["for"] or "") or SKIP_FOR.search(r["content"][:60]):
             continue
-        atoms = WV.parse(r["for"] or "")
+        atoms = WV.parse(re.sub(r"\s+at birth$", "", r["for"] or ""))
+        coloned = sum(1 for c in clauses(r["content"]) if ":" in c)
         # review 2: a verse whose results change by house ("in the 3rd ...; elsewhere ...") is never applied on the bare condition
         keyed = bool(re.search(r"\b(elsewhere|otherwise|in other houses|in other places)\b", r["content"], re.I))
-        for cl in clauses(r["content"]):
+        for ci, cl in enumerate(clauses(r["content"])):
             cl = re.split(r"\bno fear (?:of|from)\b", cl, flags=re.I)[0]   # "no fear from enemies, ruler": the ruler is feared, not been
             hs = hits_in(cl)
             if not hs:
@@ -406,12 +601,40 @@ def harvest():
             pre_extra = [m.group(0) for m in EXTRA_COND.finditer(pre) if m.group(0).lower() not in fortoks]
             extra = bool(EXTRA_COND.search(body)) or bool(qual - fortoks) or bool(pre_extra) or keyed
             a = None if (atoms is None or extra) else atoms
+            if a is not None and r.get("condition"):
+                # part 6 agreement check: the record's own 'condition' field adds terms the 'for' words do not carry
+                # (lagna, navamsa, varga); the exact parser would read only part of the verse, so it is not used
+                a, extra = None, True
+            how = "verse words, exact parser (engine/work_verses.py)" if a is not None else None
             why = None if a is not None else ("condition text not in a shape we read exactly" if atoms is None else
                                               "the clause adds its own conditions (planets, houses, aspects, periods, or results that change by house)")
+            if a is None:
+                # part 6: the project's coded condition for the whole verse, used only when this clause carries no
+                # condition of its own beyond the verse's (one pre-colon condition at most, nothing in the result part)
+                own = keyed or bool(EXTRA_COND.search(body)) or coloned > 1 or (bool(pre) and ci > 0)
+                kind, why2 = coded_for(r["id"])
+                if kind == "facts" and not own and re.search(r"\b(Sun|Moon|Mars|Mercury|Jupiter|Venus|Saturn|Rahu|Ketu|lord|house|lagna)\b|\b\d{1,2}(st|nd|rd|th)\b", r["for"] or ""):
+                    kind, why2 = None, "its coded birth-fact condition leaves out the planet or house the verse also names"
+                    why = f"condition read only in part; {why2}"
+                if kind == "coded" and not own:
+                    g = faithful(r["id"], " ".join(x for x in (r["for"] or "", r.get("condition") or "", pre, body.split(":")[0] if ":" in body else "") if x), r["content"])
+                    if g:
+                        kind, why2, own = None, g, False
+                        why = f"condition read only in part; {g}"
+                if kind and not own:
+                    a, why = [kind, r["id"]], None
+                    how = ("coded condition (rules/coded, project coding pass; evaluator engine/coded_eval.py)" if kind == "coded"
+                           else "coded birth facts (nakshatra, pada, tithi, vara, yoga, karana; engine/coded_eval.py)")
+                elif kind and own:
+                    why = "the clause adds its own conditions (planets, houses, aspects, periods, or results that change by house)"
+                elif atoms is None and not (why or "").startswith("condition read only in part"):
+                    why = f"condition text not in a shape we read exactly; {why2}"
             for tgt, rel, word, neg in hs:
-                found.append({"target": tgt, "src": r["id"], "ref": r["ref"], "condition": r["for"], "atoms": a,
+                found.append({"target": tgt, "src": r["id"], "ref": r["ref"], "condition": r["for"] + (f" [{r['condition']}]" if r.get("condition") else ""),
+                              "atoms": a, "condition_read_by": how,
                               "not_applied_because": why, "relation": rel, "polarity": "-" if neg else "+",
-                              "words": cl[:240], "matched": word, "shape": "verse"})
+                              "words": cl[:240], "matched": word, "shape": "verse",
+                              **({"note": NADI_NOTE} if r["id"].startswith("nadi") else {})})
     return found
 
 
@@ -433,7 +656,13 @@ def build():
             dup = any(x["planet"] == p and not x["mundane"] for x in ev[t]["class2"])
             ev[t]["class3"].append({"planet": p, "note": M if not dup else
                                     "modern convention; the same planet is also in a classical list for this item (class 2)"})
+    occ_ev = {k: [] for k in O["occupations"]}
     for h in harvest():
+        if h["target"].startswith("occ:"):
+            k = h["target"][4:]
+            assert k in occ_ev, k
+            occ_ev[k].append({**h, "target": k, "occupation_note": OCC_NOTE})
+            continue
         assert h["target"] in ev, h["target"]
         ev[h["target"]]["class1"].append(h)
     # the livelihood verses (BJ 10.2-3, JP 15.44-50) and gain verses (Saravali 34.59-65): conditions are coded in
@@ -446,6 +675,7 @@ def build():
             own = jp if words in JPO else bj
             ev[t]["class1"].append({"target": t, "src": own[0], "also": [x for x in src if x not in own], "condition": f"{p} is {LRULE}",
                                     "atoms": ["livelihood_planet", p], "relation": "livelihood", "polarity": "+",
+                                    "condition_read_by": "livelihood rule (strongest of lagna/Moon/Sun, 10th lord's navamsa lord; engine/career_fit.py)",
                                     "words": words, "shape": "livelihood verse"})
     out = {}
     for k in keys:
@@ -465,12 +695,17 @@ def build():
             "notes": {"class2": G, "class2_nature": GN, "class2_mundane": GM + "; shown only, never a natal significator", "class3": M,
                       "table_rows": ("Brihat Jataka 19 / Jataka Parijata 8 Moon tables give one result per single aspecting planet; "
                                      "when several planets aspect the Moon every matching row is shown, which the verses do not address"),
-                      "ability_words": "an 'ability' entry reads the verse's description of the native as a work ability; the verse's own word is in 'matched'", "excluded": "varna (caste) verses; Lal Kitab; woman-only trimshamsha verses; dasha, transit and prashna verses"},
+                      "ability_words": "an 'ability' entry reads the verse's description of the native as a work ability; the verse's own word is in 'matched'", "karakamsa": "Jaimini 1.2 and BPHS 33: karakamsa is read as the Atmakaraka's NAVAMSA sign (the BPHS / Jataka Tattva reading); Abhyankar reads it as the rasi sign, a recorded variant not applied",
+                      "coded_gate": "part 6 review 1: a coded condition is used only if it reads the whole verse condition (no planet or qualifier dropped, not empty, no coder note of a gap, source not garbled); otherwise the verse is listed, not applied",
+                      "nadi_and_nadiamsa": "Nadi verses are worked examples read as single-chart conditions (approximate); nadiamsa (D150) conditions depend on the birth minute and count only when stable over the time window",
+                      "excluded": "varna (caste) verses and any clause that speaks of caste; Lal Kitab; woman-only trimshamsha verses; dasha, transit and prashna verses"},
             "summary": {str(c): stats.get(c, 0) for c in (1, 2, 3, 4)},
             "class1_counts": {"listed": sum(len(v["class1"]) for v in out.values()),
                               "applied": sum(1 for v in out.values() for x in v["class1"] if x["atoms"] is not None),
                               "note": "a class-1 verse whose condition we cannot read exactly is listed but never applied"},
-            "evidence": out}
+            "evidence": out,
+            # part 6: verses that name an occupation outright (direct naming), kept apart from characteristic evidence
+            "occupation_verses": {k: v for k, v in occ_ev.items() if v}}
 
 
 if __name__ == "__main__":
