@@ -113,14 +113,13 @@ def profession_compare(b, on: str, debt: bool = False, cf: dict | None = None, w
         if x["verdict"] == "good" and m["exposure"]["capital"] == "high" and st["ratings"].get("capital_business") == "Against":
             conflicts.append("rated good as work, but the own-capital reading is against: " + (
                 "do it without own capital, or not now" if set(allowed) - {"capital_business"} else "this line needs own capital, so not now"))
-        if x["verdict"] == "good" and not fit_modes:
-            conflicts.append("rated good as work, but the chart shows no clear preference among the ways this line can be done")
+        notes = ["the chart shows no clear preference among the ways this line can be done"] if not fit_modes else []
         rows.append({"key": x["key"], "name": x["en"], "industry": x.get("industry"), "function": x.get("function"),
                      "work_verdict": x["verdict"], "work_rel": x.get("rel"), "time_stable": x.get("time_stable"),
                      "structures_allowed": allowed, "structures_the_chart_supports": fit_modes,
                      "ownership": "owner" if set(allowed) <= {"own_practice", "capital_business", "partnership"} else
                                   "employee" if allowed == ["employment"] else "either",
-                     "money": m, "combos": x.get("combos", []), "conflicts": conflicts, "same_planets_as": x.get("same_planets_as")})
+                     "money": m, "combos": x.get("combos", []), "conflicts": conflicts, "notes": notes, "same_planets_as": x.get("same_planets_as")})
     return {"lines": rows, "structure": {"lead": st["lead"], "order": st["order"], "ratings": st["ratings"]},
             "wealth": {"ratings": w["ratings"], "relative": w["relative"], "earning_vs_wealth": w["earning_vs_wealth"]},
             "rule": "no money score per line: the texts give none; compare exposure and the readings it leans on",

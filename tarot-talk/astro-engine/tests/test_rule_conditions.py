@@ -98,10 +98,11 @@ check("JP 11.10: dispositor exalted -> +", has(chart(Ta, **P, Saturn=Ge, Mercury
 check("JP 11.10: 10th lord in own sign -> no dispositor item", not any(i["id"] == "earn.l10_dispositor" for i in items(chart(Ta, **P, Saturn=Aq, Mercury=Li))))
 
 # ---------- earn.hora_bj21 (Brihat Jataka 21.4-5)
-P = dict(Moon=Ta, Mercury=Ta, Jupiter=Ta, Venus=Ta, Rahu=Cn)
-check("BJ 21.4: Sun, Mars, Saturn early in odd signs (Sun's hora) -> +", has(chart(Ta, **P, Sun=Ar, Mars=Ge, Saturn=Li, deg={"Sun": 5, "Mars": 5, "Saturn": 5}), "earn.hora_bj21", sign=1))
-check("BJ 21.5: the same planets late in odd signs (Moon's hora) -> -", has(chart(Ta, **P, Sun=Ar, Mars=Ge, Saturn=Li, deg={"Sun": 20, "Mars": 20, "Saturn": 20}), "earn.hora_bj21", sign=-1))
-check("BJ 21.5: malefic early in an EVEN sign is in the Moon's hora -> -", has(chart(Ta, **P, Sun=Ta, Mars=Cn, Saturn=Vi, deg={"Sun": 5, "Mars": 5, "Saturn": 5}), "earn.hora_bj21", sign=-1))
+# benefics late in an odd sign (Aries 20 deg = Moon's hora of an odd sign: "middling", not counted)
+P = dict(Moon=Ta, Mercury=Ta, Jupiter=Ar, Venus=Ar, Rahu=Cn)
+check("BJ 21.4: Sun, Mars, Saturn early in odd signs (Sun's hora) -> +", has(chart(Ta, **P, Sun=Ar, Mars=Ge, Saturn=Li, deg={"Sun": 5, "Mars": 5, "Saturn": 5, "Jupiter": 20, "Venus": 20}), "earn.hora_bj21", sign=1))
+check("BJ 21.5: the same planets late in odd signs (Moon's hora) -> -", has(chart(Ta, **P, Sun=Ar, Mars=Ge, Saturn=Li, deg={"Sun": 20, "Mars": 20, "Saturn": 20, "Jupiter": 20, "Venus": 20}), "earn.hora_bj21", sign=-1))
+check("BJ 21.5: malefic early in an EVEN sign is in the Moon's hora -> -", has(chart(Ta, **P, Sun=Ta, Mars=Cn, Saturn=Vi, deg={"Sun": 5, "Mars": 5, "Saturn": 5, "Jupiter": 20, "Venus": 20}), "earn.hora_bj21", sign=-1))
 
 # ---------- surp.sav_10_11_12 (Jataka Parijata 10.56). Aries lagna: 10th = Cp(9), 11th = Aq(10), 12th = Pi(11).
 sav = [28] * 12
@@ -212,7 +213,9 @@ P = dict(Moon=Ge, Mercury=Ge, Rahu=Ge)
 check("BJ 21.4: malefics in the Sun's hora of an odd sign, benefics not -> + classical",
       has(chart(Ar, **P, Sun=Ar, Mars=Ar, Saturn=Ar, Jupiter=Ta, Venus=Ta, deg=D5), "earn.hora_bj21", sign=1))
 check("BJ 21.5: malefics in the Moon's hora -> - classical",
-      has(chart(Ar, **P, Sun=Ta, Mars=Ta, Saturn=Ta, Jupiter=Ta, Venus=Ta, deg=D5), "earn.hora_bj21", sign=-1))
+      has(chart(Ar, **P, Sun=Ta, Mars=Ta, Saturn=Ta, Jupiter=Ar, Venus=Ar, deg=D5), "earn.hora_bj21", sign=-1))
+check("BJ 21.4 (2nd half): benefics in the Moon's hora of an even sign count for wealth",
+      has(chart(Ar, **P, Sun=Cn, Mars=Cn, Saturn=Ta, Jupiter=Ta, Venus=Ta, deg={**D5, "Sun": 20.0, "Mars": 20.0, "Saturn": 20.0}), "earn.hora_bj21", sign=1))
 c = chart(Ar, **P, Sun=Ar, Mars=Ar, Saturn=Ar, Jupiter=Ta, Venus=Ar, deg=D5)
 check("BJ 21.4-5: both kinds present -> weighed by count, labelled interpretation",
       has(c, "earn.hora_bj21", "interpretation", sign=1) and not has(c, "earn.hora_bj21"))

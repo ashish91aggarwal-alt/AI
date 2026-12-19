@@ -38,6 +38,7 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
     lp = life_run(b, intake, start=start, years=years, runs=intake.get("runs", 300))
     yp = year_plan(b, start, start + years - 1, intake)
     order = sorted(lp["life"], key=lambda k: lp["life"][k]["rank_key"])
+    cfrows = {w["key"]: w for w in cf["work"]}
     top = lp["life"][order[0]]["level"]
     from profession_money import profession_compare
     cmp_ = profession_compare(b, today, debt=bool(intake.get("debt")), cf=cf)
@@ -46,6 +47,8 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
               "vs_top": band(top - lp["life"][k]["level"]) if lp["life"][k]["verdict"] == lp["life"][order[0]]["verdict"] else "lower verdict",
               "money_rank": None, "money": money[k],
               "tied_with": lp["life"][k].get("tied_with", []),
+              # share of 3,000 random charts where this line comes first: its base rate, not this chart's message
+              "base_top_pct": round(100 * ((cfrows.get(k) or {}).get("base_rate") or {}).get("top", 0), 1),
               "wins_pct": round(100 * lp["robust"]["wins"].get(k, 0) / lp["robust"]["runs"]),
               "top3_pct": round(100 * lp["robust"]["top3"].get(k, 0) / lp["robust"]["runs"])} for k in order]
     domains = ("career", "money", "property", "family")
@@ -91,5 +94,5 @@ if __name__ == "__main__":
     json.dump(out, open(x.out, "w"), indent=1, default=str)
     print("pack:", x.out)
     for r in out["bands"][:6]:
-        print(f"  {r['name']}{' (tied with ' + ', '.join(r['tied_with']) + ')' if r['tied_with'] else ''}: {r['verdict']}, {r['vs_top']}, wins {r['wins_pct']}%, top-3 {r['top3_pct']}% (birth-time shifts)")
+        print(f"  {r['name']}{' (tied with ' + ', '.join(r['tied_with']) + ')' if r['tied_with'] else ''}: {r['verdict']}, {r['vs_top']}, wins {r['wins_pct']}%, top-3 {r['top3_pct']}% (birth-time shifts); first in {r['base_top_pct']}% of random charts")
     print("coverage items:", len(out["coverage"]), "| gates met:", out["gates"]["met"], "of", out["gates"]["of"])

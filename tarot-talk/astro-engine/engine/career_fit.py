@@ -41,7 +41,7 @@ from vargas import all_vargas
 import kp as KP
 from evidence import shift, ev, band, net, ChartFacts, KENDRA, KONA, DUSTHANA, check_latitude
 
-FORMULA_VERSION = "2026-12-19.8"
+FORMULA_VERSION = "2026-12-19.9"
 TIME_WINDOW = 5       # minutes either side (the review briefs use 5)
 NB_MIN = 2            # neecha bhanga conditions needed to count a debilitation as cancelled (interpretation)
 BASELINE = os.path.join(os.path.dirname(__file__), "..", "rules", "career_baseline.json")
@@ -354,7 +354,10 @@ def _lines(pf, debt):
         rows.append({"key": key, "en": en, "hi": hi, "planets": wts, "main": main, "stock": stock, "borderline": border,
                      "fail_main": fail, "failed": failed, "leak": leak if stock else [], "capital_block": verdict == "not now", "never": never,
                      "weak_support": weak, "score": round(score, 2), "rel": round(rel, 2), "verdict": verdict, "layer": layer,
-                     "reasons": reasons, "same_planets_as": TWINS[key], **META[key]})
+                     "reasons": reasons, "same_planets_as": TWINS[key],
+                     # how this line fares on random charts (first place shared on ties; good; avoid): the line's own
+                     # base rate, set by the catalogue and the rules, not by this chart
+                     "base_rate": (base or {}).get("line_rates", {}).get(key), **META[key]})
     order = {"good": 0, "okay": 1, "not now": 2, "avoid": 3, "never": 4}
     # Lines with the same verdict and the same score (to two decimals) are tied: twins (same planets) always are. Before
     # 2026-12-19.7 the catalogue order broke the tie, so e.g. luxury_goods, events and performing_arts never came first
@@ -396,12 +399,15 @@ def career_fit(b: BirthData, on: str, debt: bool = False, window: int = TIME_WIN
     combo = stable_combinations(b, on, window) if window else stable_combinations(b, on, 0)
     for w in rows:
         named = [x for x in combo["combinations"] if w["key"] in x["lines"]]
-        w["combos"] = [{"id": x["id"], "strength": x["strength"], "src": x["src"]} for x in named]
+        w["combos"] = [{"id": x["id"], "strength": x["strength"], "src": x["src"], "domains": x["domains"],
+                        "layer": "verse condition classical; domain -> this line is our mapping (interpretation)"} for x in named]
         w["conflicts"] = []
         if w["verdict"] == "avoid" and any(x["strength"] == "full" for x in named):
-            w["conflicts"].append("a classical combination names this work, but its planets read weak one by one: the texts and the planet reading disagree")
+            doms = sorted({d for x in named if x["strength"] == "full" for d in x["domains"]})
+            w["conflicts"].append(f"a verse names {', '.join(d.replace('_', ' ') for d in doms)} for this chart and we map that to this work, "
+                                  "but its planets read weak one by one: the combination and the planet reading disagree")
         if w["verdict"] == "good" and named and all(x["strength"] == "weakened" for x in named):
-            w["conflicts"].append("rated good, but the combination naming it has a debilitated or combust member")
+            w["conflicts"].append("rated good, but the combination we map to it has a debilitated or combust member")
     return {"planets": pf, "work": rows, "mode": work_mode(b, on, pf), "structure": work_structure(b, on, window),
             "combinations": combo, "time_margins": time_margins(b),
             "notes": notes + ([f"the top two lines are only {gap:.2f} apart: treat them as equal"] if gap is not None and gap < .3 else []),
@@ -416,7 +422,7 @@ def time_margins(b: BirthData) -> dict:
     """Minutes the birth time can move (earlier, later) before the lagna changes sign in D1, D2 (hora), D9 and D10.
     A factor that depends on a lagna with a margin under the check window is already dropped by the gate; this shows
     how close the others are, so a report can flag charts whose reading hangs on a few minutes (audit part 2).
-    Display only: it gates nothing. Each margin is found by secant steps on the real lagna (review 1: a single
+    Display only: it gates nothing; accurate to about +-1 minute (shift() moves whole minutes). Each margin is found by secant steps on the real lagna (review 1: a single
     1-minute rate was off by minutes for D1 margins of an hour or more)."""
     lag = lambda m: vedic_chart(shift(b, m) if m else b)["lagna"]["longitude"]
     a0 = lag(0)
