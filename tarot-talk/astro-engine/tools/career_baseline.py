@@ -51,10 +51,15 @@ if __name__ == "__main__":
     WD = {d: sorted(r[1][d] for r in RR) for d in WL.DIMS}
     with Pool(os.cpu_count()) as p:
         SS = p.map(struct, [(i, RR[i][1]) for i in range(n)], chunksize=20)
-    planets = {q: {"mean": round(statistics.mean(r[q] for r in R), 4), "sd": round(statistics.pstdev(r[q] for r in R), 4)} for q in R[0]}
+    planets = {}
+    for q in R[0]:
+        xs = sorted(r[q] for r in R)
+        # part 3: planets are also placed by rank (Venus's long upper tail made it the top planet 1.9x as often as Rahu)
+        planets[q] = {"mean": round(statistics.mean(xs), 4), "sd": round(statistics.pstdev(xs), 4),
+                      "q": [round(xs[min(len(xs) - 1, int(len(xs) * j / 400))], 4) for j in range(1, 400)]}
     lines = {}
     for key, _en, _hi, wts, *_ in CF.WORK:
-        raw = [sum((r[q] - planets[q]["mean"]) / planets[q]["sd"] * x for q, x in wts.items()) for r in R]
+        raw = [sum(CF._normal_score(r[q], planets[q]) * x for q, x in wts.items()) for r in R]
         raw.sort()
         lines[key] = {"mean": round(statistics.mean(raw), 4), "sd": round(statistics.pstdev(raw), 4),
                       # 399 cut points (every 0.25%): career_fit places a chart by rank, not by mean/sd (skewed lines)

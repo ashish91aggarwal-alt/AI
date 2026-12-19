@@ -1,0 +1,46 @@
+{
+ "half": "development (sha256(OGID)[0] in 0-7)",
+ "people": 9939,
+ "formula": "2026-12-19.10",
+ "local_time_on_the_hour": 0.458,
+ "local_time_on_the_half_hour": 0.548,
+ "expected_if_exact": {
+  "hour": 0.017,
+  "half_hour": 0.033
+ },
+ "birth_years": [
+  1777,
+  1890,
+  1960
+ ],
+ "groups": {
+  "sports": 1391,
+  "performing_arts": 1311,
+  "defence_police": 1848,
+  "visual_arts": 843,
+  "medicine": 1649,
+  "politics": 771,
+  "science": 577,
+  "management": 277,
+  "writing_media": 1272
+ },
+ "positive_control_mars_plus_zones": {
+  "sports": 0.2545,
+  "others": 0.228,
+  "chance_8_of_36": 0.2222,
+  "year_shuffle_null": 0.2282,
+  "z": 3.08,
+  "p_one_sided": 0.002
+ },
+ "engine_on_dev_half": {
+  "mean_rank": 5.3006,
+  "null": 5.3073,
+  "z": -0.24
+ },
+ "power_planted_effect": {
+  "0.01": "4/5 detected at p<0.05",
+  "0.02": "5/5 detected at p<0.05",
+  "0.03": "5/5 detected at p<0.05",
+  "0.05": "5/5 detected at p<0.05"
+ }
+}
