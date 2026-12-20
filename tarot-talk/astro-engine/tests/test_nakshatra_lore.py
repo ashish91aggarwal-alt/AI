@@ -90,6 +90,21 @@ check("1L in 1 sloka 1", L.bhava_lord_verse(1, 1)["source"] == "BPHS 24.1 (Santh
 check("all 144 present", all(L.bhava_lord_verse(a, b, True)["lines"] for a in range(1, 13) for b in range(1, 13)))
 check("held back hidden", all(not l["held_back"] for a in range(1, 13) for b in range(1, 13) for l in L.bhava_lord_verse(a, b)["lines"]))
 
+# BPHS 25 upagrahas by house (read 20 Dec): Dhuma in 9th = sons, fortune, rich, religious (Santhanam 25.10);
+# Dhuma in 6th: "free from disease" half is health, held back; classical.py names map to BPHS names
+r = L.upagraha_house_verse("Dhuma", 9)
+check("dhuma 9 sloka 25.10", r["refs"] == ["BPHS 25.10"] and "fortune" in r["lines"][0]["text"], r)
+check("dhuma 6 body/health halves held back", len(L.upagraha_house_verse("Dhuma", 6)["lines"]) == 1 and
+      len(L.upagraha_house_verse("Dhuma", 6, True)["lines"]) == 3)
+check("no body words shown", not any(w in l["text"].lower() for n in ["Dhuma", "Vyatipata", "Paridhi", "Chapa", "Dhwaja",
+      "Gulika", "Pranapada"] for h in range(1, 13) for l in L.upagraha_house_verse(n, h)["lines"]
+      for w in ("strong body", "physically", "disease", "illness")))
+check("alias Parivesha->Paridhi", L.upagraha_house_verse("Parivesha", 1)["upagraha"] == "Paridhi")
+check("all 84 placements present", all(L.upagraha_house_verse(n, h, True)["refs"] for n in
+      ["Dhuma", "Vyatipata", "Paridhi", "Chapa", "Dhwaja", "Gulika", "Pranapada"] for h in range(1, 13)))
+check("upagraha held back hidden", all(not l["held_back"] for n in ["Gulika", "Dhuma", "Pranapada"]
+      for h in range(1, 13) for l in L.upagraha_house_verse(n, h)["lines"]))
+
 import graha_shanti_texts as G
 check("naivedya 9 planets", set(G.NAIVEDYA) == set(G.MANDALA_SEAT) == set(G.VEDIC_MANTRA_OPENING))
 check("no meat offering", G.NAIVEDYA["Rahu"] is None and "Rahu" in G.NAIVEDYA_REJECTED)

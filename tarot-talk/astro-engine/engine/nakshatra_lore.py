@@ -276,6 +276,41 @@ def bhava_lord_verse(lord_of, in_house, include_held_back=False):
             "tier": "A", "source": f"BPHS 24.{n} (Santhanam)"}
 
 
+_BPHS25 = None
+# engine/classical.py upagrahas() names -> BPHS 25 names
+# Mandi is not mapped: classical.py computes it at the middle of Saturn's part (Phaladeepika), BPHS 25 speaks of Gulika only
+UPAGRAHA_ALIAS = {"Parivesha": "Paridhi", "Indrachapa": "Chapa", "Upaketu": "Dhwaja", "Sikhi": "Dhwaja"}
+
+
+def upagraha_house_verse(name, house, include_held_back=False):
+    """BPHS 25: what Parashara says for an upagraha (Dhuma, Vyatipata, Paridhi, Chapa, Dhwaja, Gulika,
+    Pranapada) in house 1-12. Reads rules/corpus/bphs_25_31.json (read 20 Dec 2026). Held-back halves
+    (health, harsh labels, spouse, guarantees) are left out unless include_held_back (private reading only).
+    BPHS 25.86-87: weigh these with the depositor's strength before using them."""
+    global _BPHS25
+    import json, re
+    if not 1 <= house <= 12:
+        raise ValueError("houses are 1-12")
+    base = UPAGRAHA_ALIAS.get(name, name)
+    if base not in ("Dhuma", "Vyatipata", "Paridhi", "Chapa", "Dhwaja", "Gulika", "Pranapada"):
+        raise ValueError(f"unknown upagraha {name}")
+    if _BPHS25 is None:
+        path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "rules", "corpus", "bphs_25_31.json")
+        _BPHS25 = [r for r in json.load(open(path))["rules"] if r["ref"].startswith("BPHS 25.")]
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "rules"))
+    from corpus_loader import gate_hits
+    hits = []
+    for r in _BPHS25:
+        m = re.match(r"(\w+).* in (\d+)\w\w house", r["for"])
+        if m and m.group(1) == base and int(m.group(2)) == house:
+            hits.append((r, r["advise"] and not gate_hits(r)))
+    return {"rule": "upagraha in house (BPHS 25)", "upagraha": base, "house": house,
+            "lines": [{"text": r["content"], "ref": r["ref"], "held_back": not ok}
+                      for r, ok in hits if ok or include_held_back],
+            "refs": sorted({r["ref"] for r, _ in hits}),
+            "tier": "A", "source": "BPHS 25 (Santhanam); weigh with depositor per BPHS 25.86-87"}
+
+
 def lore_for_chart(chart):
     moon = next(p for p in chart["planets"] if p["name"] == "Moon")
     j = moon["nakshatra_no"]

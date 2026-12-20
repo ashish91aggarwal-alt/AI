@@ -43,10 +43,15 @@ ADOPTED = [
  # 19 Dec 2026 daily run
  ("bhava_lord_verse", "A", "What each house lord gives in each of the 12 houses (all 144 placements), e.g. 9th lord in 4th: home, vehicles, devoted to mother; 9th lord in 12th: loss of fortune, spends on good acts",
   "BPHS 24.1-144 (Santhanam), rules/corpus/bphs_24.json, coded", "@officiallovegautam DcvLpK4TsFM (9th lord by house); text wins where they differ", "engine/nakshatra_lore.py bhava_lord_verse"),
+ # 20 Dec 2026 daily run
+ ("upagraha_house_verse", "A", "What each upagraha (Dhuma, Vyatipata, Paridhi, Chapa, Dhwaja, Gulika, Pranapada) gives in each house, e.g. Dhuma in 9th: sons, fortune, religious; judge through its depositor",
+  "BPHS 25.2-87 (Santhanam), rules/corpus/bphs_25_31.json, coded", "BPHS read-list audit (topic_queue)", "engine/nakshatra_lore.py upagraha_house_verse"),
 ]
 
 # Already in the engine before scouting (counted, nothing to add)
 KNOWN = [
+ ("arudha_lagna_calc", "Arudha pada = as far from the lord as the lord is from the house; if that is the house itself it goes to the 10th from it, if the 7th it goes to the 4th (BPHS 29.1-5)", "engine/jaimini.py arudha (verses now cited in rules/corpus/bphs_25_31.json)"),
+ ("argala_places", "Argala from 2nd, 4th, 11th (and 5th), obstructed by 12th, 10th, 3rd (9th) (BPHS 31.3-8)", "engine/corroboration.py _argala, engine/jaimini_score.py"),
  ("nakshatra_devata", "Deity of each nakshatra", "rules/remedy_universe.py NAKSHATRA (Taittiriya Brahmana)"),
  ("nakshatra_tree", "Tree of each nakshatra", "rules/remedy_universe.py (C, lists disagree)"),
  ("navagraha_beej", "Navagraha beej mantras", "rules/remedy_universe.py"),

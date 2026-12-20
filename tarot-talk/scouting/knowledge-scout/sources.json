@@ -1,6 +1,6 @@
 {
  "note": "Teachers are rotated one per day (next_teacher). Add handles freely. 'until' = cursor for older reels; empty = start from newest.",
- "next_teacher": 1,
+ "next_teacher": 0,
  "teachers": [
   {
    "handle": "officiallovegautam",
@@ -88,8 +88,13 @@
  ],
  "topic_queue": [
   {
-   "topic": "BPHS audit: chapters 5-8, 11, 25-34, 39-45, 66-72 marked read but have no verse rules in rules/corpus; read the textual ones (e.g. 25 upagraha results, 32 karakas, 34 yoga karakas, 39-41 yogas) into bphs_*.json",
+   "topic": "BPHS audit: chapters 5-8, 11, 26-28, 32-34, 39-45, 66-72 marked read but have no verse rules in rules/corpus; read the textual ones (32 karakas, 33 karakamsa, 34 yoga karakas, 39-41 yogas) into bphs_*.json (25, 29-31 done 20 Dec)",
    "kind": "read"
+  },
+  {
+   "topic": "Arudha/upapada/argala/upagraha atoms for coded_eval (nth from AL/UL/A7, upagraha in_house, argala count with Rahu/Ketu reversed, graha arudha) so the 226 BPHS 25-31 method rules can be evaluated",
+   "source": "BPHS 25, 29-31; rules/coded/bphs_25_31.json needs fields",
+   "kind": "build"
   },
   {
    "topic": "Sarvatobhadra chakra: grid and vedha lines (front, left, right by motion), so transit_on_special can use real vedha",
