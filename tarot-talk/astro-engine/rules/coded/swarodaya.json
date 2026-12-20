@@ -1,0 +1,2141 @@
+{
+"file": "swarodaya",
+"coder": "wave 1",
+"entries": {
+"swarodaya_1_1": {
+"domain": "note",
+"reason": "invocation and title of the work",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_1_2": {
+"domain": "note",
+"reason": "list of source texts",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_1_3": {
+"domain": "swara",
+"cond": {
+"requires": "swara expert consulted"
+},
+"effect": "steady_victory",
+"weight": 0.5,
+"advisable": false
+},
+"swarodaya_1_4": {
+"domain": "swara",
+"cond": {
+"swara_strength": "strong vs weak"
+},
+"effect": "fight_only_when_swara_strong",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_1_5": {
+"domain": "note",
+"reason": "list of the five advisers of a king",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_1_6": {
+"domain": "note",
+"reason": "list of the six limbs of the science",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_1_7": {
+"domain": "method",
+"maps_to": "engine/swara.py:time_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "list of 20 swara chakras (8 name + 8 time + 4 others)",
+"advisable": true
+},
+"swarodaya_1_8": {
+"domain": "method",
+"maps_to": "engine/swara.py:chakras_84",
+"status": "not_built",
+"weight": 1.0,
+"note": "names of 84 chakras; Sarvatobhadra covered in engine",
+"advisable": false
+},
+"swarodaya_1_9": {
+"domain": "swara",
+"cond": {
+"name_swaras": "opponent >= own"
+},
+"effect": "use_bhu_balas",
+"weight": 0.5,
+"advisable": false
+},
+"swarodaya_1_10": {
+"domain": "remedy",
+"target": {
+"condition": "enemy stronger in war"
+},
+"steps": [
+{
+"text": "war consecration, kavacha, nyasa, armlet and herbal charms",
+"kind": "ritual",
+"cost": "costly"
+},
+{
+"text": "peace rites for one's own army",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"swarodaya_1_11": {
+"domain": "note",
+"reason": "topic list of the jyotisha limb",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_1_12": {
+"domain": "note",
+"reason": "list of five omen birds/animals",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_2_1": {
+"domain": "method",
+"maps_to": "engine/swara.py:name_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "five swaras a i u e o from vowels",
+"advisable": true
+},
+"swarodaya_2_2": {
+"domain": "note",
+"reason": "general statement of the scope of swara",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_2_3": {
+"domain": "method",
+"maps_to": "engine/swara.py:name_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "deity/kala/shakti table per swara",
+"advisable": true
+},
+"swarodaya_2_4": {
+"domain": "method",
+"maps_to": "engine/swara.py:name_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "shape/element/sense table per swara",
+"advisable": true
+},
+"swarodaya_2_5": {
+"domain": "method",
+"maps_to": "engine/swara.py:swara_avastha",
+"status": "not_built",
+"weight": 1.0,
+"note": "five avasthas bala..mrita",
+"advisable": true
+},
+"swarodaya_2_6": {
+"domain": "method",
+"maps_to": "engine/swara.py:name_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "eight name swaras; matra swara from first syllable vowel",
+"advisable": true
+},
+"swarodaya_2_7": {
+"domain": "method",
+"maps_to": "engine/swara.py:name_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "varna swara consonant grid",
+"advisable": true
+},
+"swarodaya_2_8": {
+"domain": "method",
+"maps_to": "engine/swara.py:name_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "varna swara letter exceptions",
+"advisable": true
+},
+"swarodaya_2_9": {
+"domain": "method",
+"maps_to": "engine/swara.py:swara_avastha",
+"status": "not_built",
+"weight": 1.0,
+"note": "avastha strength order",
+"advisable": true
+},
+"swarodaya_2_10": {
+"domain": "method",
+"maps_to": "engine/swara.py:time_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "antar-udaya measures (OCR doubtful)",
+"advisable": true
+},
+"swarodaya_2_11": {
+"domain": "method",
+"maps_to": "engine/swara.py:name_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "graha swara by sign lord",
+"advisable": true
+},
+"swarodaya_2_12": {
+"domain": "method",
+"maps_to": "engine/swara.py:name_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "jiva swara letter-number sum mod 5",
+"advisable": true
+},
+"swarodaya_2_13": {
+"domain": "method",
+"maps_to": "engine/swara.py:name_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "rashi swara by navamsa blocks",
+"advisable": true
+},
+"swarodaya_2_14": {
+"domain": "method",
+"maps_to": "engine/swara.py:name_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "nakshatra swara table",
+"advisable": true
+},
+"swarodaya_2_15": {
+"domain": "method",
+"maps_to": "engine/swara.py:name_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "pinda swara mod 5",
+"advisable": true
+},
+"swarodaya_2_16": {
+"domain": "method",
+"maps_to": "engine/swara.py:name_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "yoga swara mod 5",
+"advisable": true
+},
+"swarodaya_3_1": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:planet_dashas",
+"status": "partial",
+"weight": 1.0,
+"note": "twelve-year swara in 60-year cycle",
+"advisable": true
+},
+"swarodaya_3_2": {
+"domain": "method",
+"maps_to": "engine/swara.py:time_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "yearly swara",
+"advisable": true
+},
+"swarodaya_3_3": {
+"domain": "method",
+"maps_to": "engine/swara.py:time_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "ayana swara",
+"advisable": true
+},
+"swarodaya_3_4": {
+"domain": "method",
+"maps_to": "engine/swara.py:time_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "ritu swara",
+"advisable": true
+},
+"swarodaya_3_5": {
+"domain": "method",
+"maps_to": "engine/swara.py:time_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "month swara",
+"advisable": true
+},
+"swarodaya_3_6": {
+"domain": "method",
+"maps_to": "engine/swara.py:time_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "paksha swara",
+"advisable": true
+},
+"swarodaya_3_7": {
+"domain": "method",
+"maps_to": "engine/swara.py:time_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "day swara by tithi group",
+"advisable": true
+},
+"swarodaya_3_8": {
+"domain": "method",
+"maps_to": "engine/swara.py:time_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "ghati swara within tithi",
+"advisable": true
+},
+"swarodaya_3_9": {
+"domain": "method",
+"maps_to": "engine/swara.py:time_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "running swara from elapsed palas",
+"advisable": true
+},
+"swarodaya_3_10": {
+"domain": "swara",
+"cond": {
+"time_swara_avastha_from_name_swara": [
+"bala",
+"kumara",
+"yuva",
+"vriddha",
+"mrita"
+]
+},
+"effect": "bala:little_gain; kumara:half_success; yuva:full_success; vriddha:loss; mrita:destruction",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_11": {
+"domain": "swara",
+"cond": {
+"time_swara_avastha": "bala"
+},
+"effect": "bad_for_travel_war_dispute_lost_items_illness; good_for_marriage_happy_work",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_12": {
+"domain": "swara",
+"cond": {
+"time_swara_avastha": "kumara"
+},
+"effect": "success_auspicious_work_esp_journeys; victory_in_battle",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_13": {
+"domain": "swara",
+"cond": {
+"time_swara_avastha": "yuva"
+},
+"effect": "full_success_all_work_esp_travel_war",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_14": {
+"domain": "swara",
+"cond": {
+"time_swara_avastha": "vriddha"
+},
+"effect": "good_for_charity_worship_initiation_house_rites; defeat_in_battle; journey_fails",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_3_15": {
+"domain": "swara",
+"cond": {
+"time_swara_avastha": "mrita"
+},
+"effect": "avoid_marriage_auspicious_work_and_battle",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_3_16": {
+"domain": "method",
+"maps_to": "engine/swara.py:swara_avastha",
+"status": "not_built",
+"weight": 1.0,
+"note": "strength order mrita<bala<vriddha<kumara<yuva",
+"advisable": true
+},
+"swarodaya_3_17": {
+"domain": "swara",
+"cond": {
+"swara_from_own": [
+3,
+5
+]
+},
+"effect": "5th:death_giving; 3rd:full_success; others:middling",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_18": {
+"domain": "swara",
+"cond": {
+"compare": "avastha of two contenders"
+},
+"effect": "stronger_wins; equal_truce; 1_step:half; 2_steps:full; 4th:bondage",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_19": {
+"domain": "swara",
+"cond": {
+"opponent_swara": "mrita",
+"own_swara": "yuva"
+},
+"effect": "begin_battle_victory",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_20": {
+"domain": "method",
+"maps_to": "engine/swara.py:dina_phala",
+"status": "not_built",
+"weight": 1.0,
+"note": "pairing of name swaras with time swaras",
+"advisable": true
+},
+"swarodaya_3_21": {
+"domain": "swara",
+"cond": {
+"weigh_first": "varna swara"
+},
+"effect": "varna_swara_strength_dominant",
+"weight": 0.5,
+"advisable": true
+},
+"swarodaya_3_22": {
+"domain": "swara",
+"cond": {
+"strong": "matra swara"
+},
+"effect": "good_for_sadhana_yantra_travel_digging",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_3_23": {
+"domain": "swara",
+"cond": {
+"strong": "varna swara"
+},
+"effect": "all_work_esp_travel_battle",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_24": {
+"domain": "swara",
+"cond": {
+"strong": "graha swara"
+},
+"effect": "harsh_rites_disputes_attacks",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_25": {
+"domain": "swara",
+"cond": {
+"strong": "jiva swara"
+},
+"effect": "good_for_food_new_clothes_ornaments_study_marriage",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_3_26": {
+"domain": "swara",
+"cond": {
+"strong": "rashi swara"
+},
+"effect": "good_for_building_house_deity_installation_coronation",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_3_27": {
+"domain": "swara",
+"cond": {
+"strong": "nakshatra swara"
+},
+"effect": "good_for_peace_rites_travel_house_entry_sowing_marriage",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_3_28": {
+"domain": "swara",
+"cond": {
+"strong": "pinda swara"
+},
+"effect": "good_for_conquest_siege_appointing_officers",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_29": {
+"domain": "swara",
+"cond": {
+"strong": "yoga swara"
+},
+"effect": "good_for_yoga_siddhi_practice",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_3_30": {
+"domain": "swara",
+"cond": {
+"tithi_vara_nakshatra_swara_avastha_from_varna_swara": "mrita"
+},
+"effect": "avoid_day_for_own_work",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_3_31": {
+"domain": "swara",
+"cond": {
+"opponent_tithi_vara_nakshatra_swara": "mrita"
+},
+"effect": "harsh_rites_against_opponent",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_32": {
+"domain": "method",
+"maps_to": "engine/swara.py:swara_sub_states",
+"status": "not_built",
+"weight": 1.0,
+"note": "60 sub-states, 12 per avastha",
+"advisable": true
+},
+"swarodaya_3_33": {
+"domain": "swara",
+"cond": {
+"sub_state": "any of 60"
+},
+"effect": "result_as_sub_state_name",
+"weight": 0.5,
+"advisable": true
+},
+"swarodaya_3_34": {
+"domain": "method",
+"maps_to": "engine/swara.py:time_swaras",
+"status": "not_built",
+"weight": 1.0,
+"note": "direction swaras by tithi group",
+"advisable": true
+},
+"swarodaya_3_35": {
+"domain": "swara",
+"cond": {
+"direction": "5th from day swara direction (set)"
+},
+"effect": "avoid_direction_esp_journeys",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_3_36": {
+"domain": "swara",
+"cond": {
+"querent_facing": "set direction"
+},
+"effect": "loss_fear_defeat",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_37": {
+"domain": "method",
+"maps_to": "engine/swara.py:tatkalika_swara",
+"status": "not_built",
+"weight": 1.0,
+"note": "ghati swara at query = elapsed palas mod 327",
+"advisable": true
+},
+"swarodaya_3_38": {
+"domain": "swara",
+"cond": {
+"query_swara_avastha": "bala"
+},
+"effect": "small_gain; long_illness; travel_loss; battle_defeat",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_39": {
+"domain": "swara",
+"cond": {
+"query_swara_avastha": "kumara"
+},
+"effect": "ample_gain; illness_ends; victory; travel_succeeds",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_40": {
+"domain": "swara",
+"cond": {
+"query_swara_avastha": "yuva"
+},
+"effect": "kingdom; quick_recovery; foe_overcome; journey_fruitful",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_41": {
+"domain": "swara",
+"cond": {
+"query_swara_avastha": "vriddha"
+},
+"effect": "food_gain; more_trouble; battle_defeat; traveller_not_return",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_42": {
+"domain": "swara",
+"cond": {
+"query_swara_avastha": "mrita"
+},
+"effect": "all_lost; warrior_falls",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_43": {
+"domain": "method",
+"maps_to": "engine/swara.py:swara_avastha",
+"status": "not_built",
+"weight": 1.0,
+"note": "a,u,o male; i,e female",
+"advisable": true
+},
+"swarodaya_3_44": {
+"domain": "swara",
+"cond": {
+"query": "pregnancy",
+"rising_swara_sex": [
+"male",
+"female",
+"both",
+"set",
+"transition"
+]
+},
+"effect": "male:son; female:daughter; both:twins; set:loss; transition:danger_to_mother",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_45": {
+"domain": "method",
+"maps_to": "engine/swara.py:birth_swara",
+"status": "not_built",
+"weight": 1.0,
+"note": "birth ghati swara read from nakshatra-pada letter's varna swara",
+"advisable": true
+},
+"swarodaya_3_46": {
+"domain": "swara",
+"cond": {
+"birth_swara_avastha": "bala"
+},
+"effect": "restless_timid_miserly_talkative",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_47": {
+"domain": "swara",
+"cond": {
+"birth_swara_avastha": "kumara"
+},
+"effect": "enterprising_artistic_fortunate_long_lived_quarrelsome_brave",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_48": {
+"domain": "swara",
+"cond": {
+"birth_swara_avastha": "yuva"
+},
+"effect": "ruler_like_righteous_victorious",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_3_49": {
+"domain": "swara",
+"cond": {
+"birth_swara_avastha": "vriddha"
+},
+"effect": "wife_led_righteous_truthful_steady",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_3_50": {
+"domain": "swara",
+"cond": {
+"birth_swara_avastha": "mrita"
+},
+"effect": "suffering_envious_harsh_idle",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_51": {
+"domain": "swara",
+"cond": {
+"letter_group": "k..d and short vowels / rest",
+"paksha": "shukla / krishna"
+},
+"effect": "letter_strong_in_matching_paksha",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_3_52": {
+"domain": "swara",
+"cond": {
+"two_fighters_same_swara": true,
+"moment_swara": "yuva or kumara"
+},
+"effect": "attacker_wins; else_defender",
+"weight": 0.5,
+"advisable": false
+},
+"swarodaya_3_53": {
+"domain": "swara",
+"cond": {
+"name_letter_tithi": [
+"janma",
+"hani",
+"mriti"
+],
+"use": "travel"
+},
+"effect": "janma:fear; hani:illness; mriti:death",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_3_54": {
+"domain": "method",
+"maps_to": "engine/swara.py:dina_phala",
+"status": "not_built",
+"weight": 1.0,
+"note": "dina-phala layout of 8 name and 8 time swaras",
+"advisable": true
+},
+"swarodaya_3_55": {
+"domain": "method",
+"maps_to": "engine/swara.py:dina_phala",
+"status": "not_built",
+"weight": 1.0,
+"note": "state pairing for dina-phala",
+"advisable": true
+},
+"swarodaya_3_56": {
+"domain": "method",
+"maps_to": "engine/swara.py:dina_phala",
+"status": "not_built",
+"weight": 1.0,
+"note": "good minus bad lines",
+"advisable": true
+},
+"swarodaya_3_57": {
+"domain": "method",
+"maps_to": "engine/swara.py:dina_phala",
+"status": "not_built",
+"weight": 1.0,
+"note": "vimshopaka = diff*20/64",
+"advisable": true
+},
+"swarodaya_3_58": {
+"domain": "swara",
+"cond": {
+"dina_phala_result": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8
+]
+},
+"effect": "1:work; 2:body; 3:friends; 4:family; 5:own_wealth; 6:opponents; 7:master; 8:women",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_3_59": {
+"domain": "note",
+"reason": "conduct: to whom the science may be taught",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_hamsa_1": {
+"domain": "method",
+"maps_to": "engine/swara.py:hamsachara",
+"status": "not_built",
+"weight": 1.0,
+"note": "nadi anatomy",
+"advisable": true
+},
+"swarodaya_hamsa_2": {
+"domain": "method",
+"maps_to": "engine/swara.py:hamsachara",
+"status": "not_built",
+"weight": 1.0,
+"note": "ten nadis and airs",
+"advisable": true
+},
+"swarodaya_hamsa_3": {
+"domain": "method",
+"maps_to": "engine/swara.py:hamsachara",
+"status": "not_built",
+"weight": 1.0,
+"note": "Ida/Pingala/Sushumna breath",
+"advisable": true
+},
+"swarodaya_hamsa_4": {
+"domain": "method",
+"maps_to": "engine/swara.py:hamsachara",
+"status": "not_built",
+"weight": 1.0,
+"note": "tattva order in breath",
+"advisable": true
+},
+"swarodaya_hamsa_5": {
+"domain": "method",
+"maps_to": "engine/swara.py:hamsachara",
+"status": "not_built",
+"weight": 1.0,
+"note": "tattva planets by nostril",
+"advisable": true
+},
+"swarodaya_hamsa_6": {
+"domain": "method",
+"maps_to": "engine/swara.py:hamsachara",
+"status": "not_built",
+"weight": 1.0,
+"note": "tattva shifts per day",
+"advisable": true
+},
+"swarodaya_hamsa_7": {
+"domain": "method",
+"maps_to": "engine/swara.py:hamsachara",
+"status": "not_built",
+"weight": 1.0,
+"note": "nostril order by paksha",
+"advisable": true
+},
+"swarodaya_hamsa_8": {
+"domain": "swara",
+"cond": {
+"dawn_breath": "opposite of due nostril"
+},
+"effect": "day_of_loss_unease",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_hamsa_9": {
+"domain": "note",
+"reason": "breath practice conduct, no condition to compute",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_hamsa_10": {
+"domain": "swara",
+"cond": {
+"breath": "left (Moon)"
+},
+"effect": "good_for_journey_marriage_clothes_peace_house_entry",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_hamsa_11": {
+"domain": "swara",
+"cond": {
+"breath": "right (Sun)"
+},
+"effect": "suits_quarrel_gaming_bath_eating_trade_battle",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_hamsa_12": {
+"domain": "swara",
+"cond": {
+"breath": "left (Moon)"
+},
+"effect": "good_for_homa_medicine_study_steady_works",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_hamsa_13": {
+"domain": "swara",
+"cond": {
+"breath": [
+"left",
+"right"
+],
+"battle": "distant / close"
+},
+"effect": "distant:moon_breath_wins; close:sun_breath_wins",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_hamsa_14": {
+"domain": "remedy",
+"target": {
+"condition": "starting a journey"
+},
+"steps": [
+{
+"text": "step first with the foot on the flowing-nostril side; even steps with left breath, odd with right",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_hamsa_15": {
+"domain": "swara",
+"cond": {
+"tattva": [
+"earth",
+"water",
+"fire",
+"air",
+"ether"
+]
+},
+"effect": "earth_water:good; fire:mixed; air_ether:loss",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_hamsa_16": {
+"domain": "swara",
+"cond": {
+"query": "two warriors",
+"asker_side": "full / empty"
+},
+"effect": "full:first_named_wins; empty:second_wins",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_hamsa_17": {
+"domain": "swara",
+"cond": {
+"breath": [
+"left",
+"right"
+],
+"tattva": [
+"water",
+"fire",
+"air",
+"ether"
+]
+},
+"effect": "moon:defender_wins; sun:attacker_wins; water:truce; fire:victory; air:defeat; ether:death",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_hamsa_18": {
+"domain": "note",
+"reason": "sexual breath technique for subjugating a partner; not used",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_hamsa_19": {
+"domain": "note",
+"reason": "doctrinal statement on Sushumna",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_hamsa_20": {
+"domain": "remedy",
+"target": {
+"condition": "after meals"
+},
+"steps": [
+{
+"text": "lie so the right (Sun) breath flows",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"swarodaya_hamsa_21": {
+"domain": "remedy",
+"target": {
+"condition": "tired, grieving, feverish or fainted person"
+},
+"steps": [
+{
+"text": "make the left (Moon) breath flow",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"swarodaya_hamsa_22": {
+"domain": "swara",
+"cond": {
+"messenger_side": "full / empty"
+},
+"effect": "full:succeeds; empty:fails",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_hamsa_23": {
+"domain": "swara",
+"cond": {
+"tattva_at_query": [
+"earth",
+"water",
+"fire"
+]
+},
+"effect": "earth:a_day; water:a_month; fire:a_year",
+"weight": 0.5,
+"advisable": true
+},
+"swarodaya_hamsa_24": {
+"domain": "swara",
+"cond": {
+"messenger_speaks_on": "in-breath / out-breath"
+},
+"effect": "in:succeeds; out:fails",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_hamsa_25": {
+"domain": "swara",
+"cond": {
+"adversary_on": "full side"
+},
+"effect": "adversary_dangerous",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_hamsa_26": {
+"domain": "swara",
+"cond": {
+"letters": "odd with Sun breath / even with Moon breath"
+},
+"effect": "gain; otherwise_none",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_hamsa_27": {
+"domain": "swara",
+"cond": {
+"asker_moves": "empty to full side"
+},
+"effect": "all_aims_achieved",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_hamsa_28": {
+"domain": "swara",
+"cond": {
+"query": "pregnancy",
+"side": [
+"full",
+"empty",
+"both",
+"transition"
+]
+},
+"effect": "full:son; empty:daughter; both:twins; transition:pregnancy_loss",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_hamsa_29": {
+"domain": "swara",
+"cond": {
+"query": "traveller",
+"tattva": [
+"water",
+"earth",
+"air",
+"fire"
+]
+},
+"effect": "water:returns; earth:stays_happy; air:moved_on; fire:died",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_hamsa_30": {
+"domain": "swara",
+"cond": {
+"sunrise_breath": "left",
+"sunset_breath": "right"
+},
+"effect": "merits_multiply; reverse:obstacles",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_hamsa_31": {
+"domain": "swara",
+"cond": {
+"breath_order_broken_for_fortnights": [
+1,
+2,
+3
+]
+},
+"effect": "1:illness; 2:loss_of_dear_ones; 3:death",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_hamsa_32": {
+"domain": "method",
+"maps_to": "engine/swara.py:hamsachara",
+"status": "not_built",
+"weight": 1.0,
+"note": "breath length by tattva (OCR uncertain)",
+"advisable": true
+},
+"swarodaya_hamsa_33": {
+"domain": "method",
+"maps_to": "engine/swara.py:hamsachara",
+"status": "not_built",
+"weight": 1.0,
+"note": "tattva mandalas, colour/shape of hidden object",
+"advisable": true
+},
+"swarodaya_hamsa_34": {
+"domain": "swara",
+"cond": {
+"breath": "right (Sun)"
+},
+"effect": "harsh_rites",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_hamsa_35": {
+"domain": "swara",
+"cond": {
+"breath": "left (Moon)"
+},
+"effect": "peace_nourishing_rites_medicine_yoga",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_hamsa_36": {
+"domain": "note",
+"reason": "praise of breath practice",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_sbc_1": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:sarvatobhadra",
+"status": "built",
+"weight": 1.0,
+"note": "81-cell grid",
+"advisable": true
+},
+"swarodaya_sbc_2": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:sarvatobhadra",
+"status": "partial",
+"weight": 1.0,
+"note": "vowels in corners",
+"advisable": true
+},
+"swarodaya_sbc_3": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:sarvatobhadra",
+"status": "built",
+"weight": 1.0,
+"note": "28 nakshatras on rim",
+"advisable": true
+},
+"swarodaya_sbc_4": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:sarvatobhadra",
+"status": "built",
+"weight": 1.0,
+"note": "consonants",
+"advisable": true
+},
+"swarodaya_sbc_5": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:sarvatobhadra",
+"status": "built",
+"weight": 1.0,
+"note": "signs",
+"advisable": true
+},
+"swarodaya_sbc_6": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:sarvatobhadra",
+"status": "built",
+"weight": 1.0,
+"note": "tithis and weekdays",
+"advisable": true
+},
+"swarodaya_sbc_7": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:sarvatobhadra",
+"status": "partial",
+"weight": 1.0,
+"note": "planet gaze",
+"advisable": true
+},
+"swarodaya_sbc_8": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:sarvatobhadra",
+"status": "partial",
+"weight": 1.0,
+"note": "malefic list",
+"advisable": true
+},
+"swarodaya_sbc_9": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:sarvatobhadra",
+"status": "built",
+"weight": 1.0,
+"note": "three vedhas",
+"advisable": true
+},
+"swarodaya_sbc_11": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:sarvatobhadra",
+"status": "partial",
+"weight": 1.0,
+"note": "motion by distance from Sun",
+"advisable": true
+},
+"swarodaya_sbc_12": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:sarvatobhadra",
+"status": "partial",
+"weight": 1.0,
+"note": "nodes/luminaries cast all vedhas",
+"advisable": true
+},
+"swarodaya_sbc_14": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:sarvatobhadra",
+"status": "partial",
+"weight": 1.0,
+"note": "letter equivalence",
+"advisable": true
+},
+"swarodaya_sbc_15": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:sarvatobhadra",
+"status": "partial",
+"weight": 1.0,
+"note": "extra letters for 4 stars",
+"advisable": true
+},
+"swarodaya_sbc_16": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:sarvatobhadra",
+"status": "partial",
+"weight": 1.0,
+"note": "corner vedha",
+"advisable": true
+},
+"swarodaya_sbc_10": {
+"domain": "swara",
+"cond": {
+"nakshatra": "just left / will enter / occupied / pierced by a malefic"
+},
+"effect": "avoid_star_for_important_work",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_sbc_13": {
+"domain": "swara",
+"cond": {
+"planet": "retrograde",
+"nature": "malefic / benefic"
+},
+"effect": "malefic_very_harsh; benefic_very_good",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_sbc_17": {
+"domain": "swara",
+"cond": {
+"malefic_vedhas_on_name_items": [
+1,
+2,
+3,
+4,
+5
+]
+},
+"effect": "1:anxiety; 2:fear; 3:loss; 4:illness; 5:death",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_sbc_18": {
+"domain": "swara",
+"cond": {
+"malefic_vedha_on": [
+"nakshatra",
+"letter",
+"swara",
+"tithi",
+"rashi",
+"all five"
+]
+},
+"effect": "star:confusion; letter:loss; swara:sickness; tithi:fear; sign:obstacles; all:life_threat",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_sbc_19": {
+"domain": "swara",
+"cond": {
+"malefic_vedhas_in_war": [
+1,
+2,
+3,
+4
+]
+},
+"effect": "1:fear; 2:wealth_loss; 3:defeat; 4:death",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_sbc_20": {
+"domain": "swara",
+"cond": {
+"vedha": "benefic / benefic with malefic"
+},
+"effect": "benefic:good; mixed:bad",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_sbc_21": {
+"domain": "swara",
+"cond": {
+"vedha_by": [
+"Sun",
+"Mars",
+"Saturn",
+"Rahu",
+"Ketu",
+"Moon",
+"Venus",
+"Mercury",
+"Jupiter"
+]
+},
+"effect": "Sun:mental_heat; Mars:money_loss; Saturn:sickness; Rahu_Ketu:obstacles; Moon:mixed; Venus:pleasure; Mercury:intelligence; Jupiter:all_good",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_sbc_22": {
+"domain": "swara",
+"cond": {
+"vedha": "benefic+malefic on 23rd star from name star",
+"all_three": "vainashika, samudayika, sanghatika"
+},
+"effect": "sickness_loss; all_three:life_threat",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_sbc_23": {
+"domain": "swara",
+"cond": {
+"piercer_sign": [
+"own",
+"friend",
+"neutral",
+"enemy"
+]
+},
+"effect": "benefic:1,0.75,0.5,0.25; malefic:reversed",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_sbc_24": {
+"domain": "swara",
+"cond": {
+"piercer_state": [
+"retrograde",
+"exalted",
+"fast",
+"debilitated"
+]
+},
+"effect": "x2; x3; x1; x0",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_sbc_25": {
+"domain": "swara",
+"cond": {
+"pierced": "tithi / sign / amsha / star"
+},
+"effect": "avoid_good_work; marriage_joyless; traveller_not_return; sick_not_recover",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_sbc_26": {
+"domain": "swara",
+"cond": {
+"malefic_vedha_at_illness_onset": "retrograde / fast"
+},
+"effect": "suffering; retro:death; fast:lingering_illness",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_sbc_27": {
+"domain": "swara",
+"cond": {
+"direction": "pierced"
+},
+"effect": "fighting_there_routs; attack_where_enemy_star_pierced",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_sbc_28": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:sarvatobhadra",
+"status": "partial",
+"weight": 1.0,
+"note": "set (asta) side from Sun's three-month signs",
+"advisable": true
+},
+"swarodaya_sbc_29": {
+"domain": "swara",
+"cond": {
+"set_item": [
+"nakshatra",
+"letter",
+"swara",
+"rashi",
+"tithi",
+"all five"
+]
+},
+"effect": "star:illness; letter:loss; swara:grief; sign:obstacles; tithi:fear; all:death",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_sbc_30": {
+"domain": "swara",
+"cond": {
+"facing": "set direction"
+},
+"effect": "avoid_travel_fight_argue_door_building",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_sbc_31": {
+"domain": "swara",
+"cond": {
+"name_initial_on": "set side"
+},
+"effect": "struck_by_fate_this_period",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_sbc_32": {
+"domain": "swara",
+"cond": {
+"items": "set"
+},
+"effect": "avoid_fort_and_open_battle",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_sbc_33": {
+"domain": "swara",
+"cond": {
+"risen_item": [
+"nakshatra",
+"swara",
+"rashi",
+"tithi",
+"all five"
+]
+},
+"effect": "star:gain; swara:happiness; sign:victory; tithi:splendour; all:high_position",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_sbc_34": {
+"domain": "swara",
+"cond": {
+"query_lagna_vedha": [
+"malefic",
+"benefic",
+"both",
+"none"
+],
+"lagna_kind": "movable/fixed/dual"
+},
+"effect": "malefic:fails; benefic:succeeds; both:mixed; none:judge_by_lagna_kind",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_sbc_35": {
+"domain": "swara",
+"cond": {
+"all_five_items_pierced_by_malefics": "from both sides"
+},
+"effect": "death; places_destroyed",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_sbc_36": {
+"domain": "swara",
+"cond": {
+"malefic_vedha": "Krittika triads (Kurma chakra)"
+},
+"effect": "ruin_of_matching_regions",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_sbc_37": {
+"domain": "swara",
+"cond": {
+"vedha_on": [
+"Krittika",
+"Pushya",
+"Revati",
+"Punarvasu"
+]
+},
+"effect": "affects_four_varnas_in_turn",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_sbc_38": {
+"domain": "swara",
+"cond": {
+"malefic_vedha_on": "commodity name letter or star"
+},
+"effect": "commodity_price_rises",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_sbc_39": {
+"domain": "swara",
+"cond": {
+"malefic_vedha": true,
+"upagraha_on_star": true
+},
+"effect": "death_by_illness_or_battle",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_sbc_40": {
+"domain": "method",
+"maps_to": "engine/rare_more.py:sarvatobhadra",
+"status": "partial",
+"weight": 1.0,
+"note": "eight upagrahas counted from Sun's star",
+"advisable": true
+},
+"swarodaya_sbc_41": {
+"domain": "method",
+"maps_to": "engine/nakshatra_lore.py:navatara",
+"status": "partial",
+"weight": 1.0,
+"note": "nadi stars 1,10,16,18,19,23 (+3 for rulers)",
+"advisable": true
+},
+"swarodaya_sbc_42": {
+"domain": "swara",
+"cond": {
+"malefic_vedha_on_nadi_star": [
+"janma",
+"karma",
+"adhana",
+"vainashika",
+"samudayika",
+"sanghatika",
+"jati",
+"abhisheka",
+"desha"
+]
+},
+"effect": "janma:distress; karma:harm; adhana:going_abroad; vainashika:kin_quarrel; samudayika:ill_fortune; sanghatika:loss; jati:family_ruin; abhisheka:bondage; desha:land_ruin; benefic:good; with_upagraha:death",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_sbc_43": {
+"domain": "swara",
+"cond": {
+"malefics_on_nadi_stars_in_war": [
+1,
+2,
+3,
+4,
+5
+]
+},
+"effect": "1:fear; 2:flight; 3:wound; 4:death; 5:defeat",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_sbc_44": {
+"domain": "swara",
+"cond": {
+"moon_vedha_on": "own tithi, star, swara, sign, letter"
+},
+"effect": "that_day_result_comes",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_sbc_45": {
+"domain": "method",
+"maps_to": "engine/swara.py:argha",
+"status": "not_built",
+"weight": 1.0,
+"note": "price triads",
+"advisable": true
+},
+"swarodaya_sbc_46": {
+"domain": "method",
+"maps_to": "engine/swara.py:argha",
+"status": "not_built",
+"weight": 1.0,
+"note": "lords of triads (garbled)",
+"advisable": true
+},
+"swarodaya_sbc_47": {
+"domain": "method",
+"maps_to": "engine/swara.py:argha",
+"status": "not_built",
+"weight": 1.0,
+"note": "choosing triad lord",
+"advisable": true
+},
+"swarodaya_sbc_48": {
+"domain": "method",
+"maps_to": "engine/chart.py:dignity",
+"status": "built",
+"weight": 1.0,
+"note": "exaltation degrees",
+"advisable": true
+},
+"swarodaya_sbc_49": {
+"domain": "swara",
+"cond": {
+"piercer_relation_to_item_lord": [
+"friend",
+"neutral",
+"enemy"
+]
+},
+"effect": "full; three_quarter; half_or_quarter",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_sbc_50": {
+"domain": "swara",
+"cond": {
+"vedha_with_aspect": true,
+"paksha": "krishna halves"
+},
+"effect": "vedha_acts; without_aspect:nothing",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_sbc_51": {
+"domain": "swara",
+"cond": {
+"price_vimshopaka": "benefic 5/pada, malefic 4/pada"
+},
+"effect": "net_good:price_falls_or_rises_by_balance",
+"weight": 0.5,
+"advisable": true
+},
+"swarodaya_sbc_52": {
+"domain": "omen",
+"observe": "off-season flowering, creatures eating their own kind",
+"effect": "famine_harm_to_ruler",
+"cond": {
+"malefic_vedhas_on_region": "many"
+},
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_sbc_53": {
+"domain": "note",
+"reason": "conduct: worship before use, secrecy",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_shatapada_1": {
+"domain": "method",
+"maps_to": "engine/swara.py:shatapada",
+"status": "not_built",
+"weight": 1.0,
+"note": "100-cell grid",
+"advisable": true
+},
+"swarodaya_shatapada_2": {
+"domain": "method",
+"maps_to": "engine/swara.py:shatapada",
+"status": "not_built",
+"weight": 1.0,
+"note": "syllables",
+"advisable": true
+},
+"swarodaya_shatapada_3": {
+"domain": "method",
+"maps_to": "engine/swara.py:shatapada",
+"status": "not_built",
+"weight": 1.0,
+"note": "four pillars",
+"advisable": true
+},
+"swarodaya_shatapada_4": {
+"domain": "method",
+"maps_to": "engine/swara.py:shatapada",
+"status": "not_built",
+"weight": 1.0,
+"note": "112 padas",
+"advisable": true
+},
+"swarodaya_shatapada_5": {
+"domain": "swara",
+"cond": {
+"shatapada_vedha_on_name_syllable": [
+"benefic",
+"malefic",
+"mixed",
+"none"
+]
+},
+"effect": "good; bad; mixed; none",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_saptanadi_1": {
+"domain": "method",
+"maps_to": "engine/swara.py:saptanadi",
+"status": "not_built",
+"weight": 1.0,
+"note": "seven-nadi chakra",
+"advisable": true
+},
+"swarodaya_saptanadi_2": {
+"domain": "method",
+"maps_to": "engine/swara.py:saptanadi",
+"status": "not_built",
+"weight": 1.0,
+"note": "seven nadis",
+"advisable": true
+},
+"swarodaya_saptanadi_3": {
+"domain": "method",
+"maps_to": "engine/swara.py:saptanadi",
+"status": "not_built",
+"weight": 1.0,
+"note": "seven nadis contd.",
+"advisable": true
+},
+"swarodaya_saptanadi_4": {
+"domain": "swara",
+"cond": {
+"planets_in_nadi": [
+"Chanda",
+"Vayu",
+"Dahana",
+"Saumya",
+"Nira",
+"Jala",
+"Amrita"
+]
+},
+"effect": "gales; wind; heat; clouds; clouds; heavy_rain; heavy_rain",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_saptanadi_5": {
+"domain": "swara",
+"cond": {
+"moon_enters_nadi_with_planets": true
+},
+"effect": "rain_that_day; heavy_if_mixed",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_saptanadi_6": {
+"domain": "swara",
+"cond": {
+"moon_nadi": "Amrita/Nira with mixed planets; Moon+Mars; Mer,Ven+Jup+Moon; malefics yamya; Mars ahead of Sun"
+},
+"effect": "rain_for_days; floods; good_rain; drought; clouds_dry",
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_shanti_1": {
+"domain": "remedy",
+"target": {
+"condition": "malefic affliction before war"
+},
+"steps": [
+{
+"text": "perform graha-shanti before fighting",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_shanti_2": {
+"domain": "note",
+"reason": "general statement on planets' power",
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_shanti_3": {
+"domain": "remedy",
+"target": {
+"condition": "gandanta/Mula birth, bad birth yogas, bad transit or vedha"
+},
+"steps": [
+{
+"text": "graha-shanti: planet worship",
+"kind": "ritual",
+"cost": "costly"
+},
+{
+"text": "homa",
+"kind": "homa",
+"cost": "costly"
+},
+{
+"text": "herbal bath",
+"kind": "snana",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_shanti_4": {
+"domain": "remedy",
+"target": {
+"condition": "graha-shanti"
+},
+"steps": [
+{
+"text": "planet images of copper/gold/silver/iron or coloured flour, dressed with thread and cloth",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_shanti_5": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:book_remedies",
+"status": "not_built",
+"weight": 1.0,
+"note": "planet mandala layout (garbled)",
+"advisable": true
+},
+"swarodaya_shanti_6": {
+"domain": "remedy",
+"target": {
+"condition": "graha-shanti"
+},
+"steps": [
+{
+"text": "offer each planet fruits, flowers, bali, garlands and cloths of its colour with sandal, incense, lamp, rice",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_shanti_7": {
+"domain": "remedy",
+"target": {
+"planet": "Sun"
+},
+"steps": [
+{
+"text": "recite the Sun peace stotra (red as bandhuka)",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_shanti_8": {
+"domain": "remedy",
+"target": {
+"planet": "Moon"
+},
+"steps": [
+{
+"text": "recite the Moon peace stotra (white as conch)",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_shanti_9": {
+"domain": "remedy",
+"target": {
+"planet": "Mars"
+},
+"steps": [
+{
+"text": "recite the Mars peace stotra (son of Earth)",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_shanti_10": {
+"domain": "remedy",
+"target": {
+"planet": "Mercury"
+},
+"steps": [
+{
+"text": "recite the Mercury peace stotra (son of the Moon)",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_shanti_11": {
+"domain": "remedy",
+"target": {
+"planet": "Jupiter"
+},
+"steps": [
+{
+"text": "recite the Jupiter peace stotra (guru of the gods)",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_shanti_12": {
+"domain": "remedy",
+"target": {
+"planet": "Venus"
+},
+"steps": [
+{
+"text": "recite the Venus peace stotra (white-clad daitya minister)",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_shanti_13": {
+"domain": "remedy",
+"target": {
+"planet": "Saturn"
+},
+"steps": [
+{
+"text": "recite the Saturn peace stotra (dark as blue lotus)",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_shanti_14": {
+"domain": "remedy",
+"target": {
+"planet": "Rahu"
+},
+"steps": [
+{
+"text": "recite the Rahu peace stotra (troubler of Sun and Moon)",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_shanti_15": {
+"domain": "remedy",
+"target": {
+"planet": "Ketu"
+},
+"steps": [
+{
+"text": "recite the Ketu peace stotra (red as vermilion)",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"swarodaya_shanti_16": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:book_remedies",
+"status": "not_built",
+"weight": 1.0,
+"note": "homa woods per planet",
+"advisable": true
+},
+"swarodaya_shanti_17": {
+"domain": "remedy",
+"target": {
+"condition": "graha-shanti"
+},
+"steps": [
+{
+"text": "homa with honey, ghee, guggulu, sesame, white mustard and red flowers in an eight-petalled pit",
+"kind": "homa",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_shanti_18": {
+"domain": "remedy",
+"target": {
+"condition": "graha-shanti"
+},
+"steps": [
+{
+"text": "planet-mantra oblations by hundreds, thousands or up to nine lakh",
+"kind": "homa",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_shanti_19": {
+"domain": "remedy",
+"target": {
+"condition": "graha-shanti"
+},
+"steps": [
+{
+"text": "planet homa mantra '<bija> sah <planet>-aya svaha'",
+"kind": "mantra",
+"cost": "cheap"
+}
+],
+"weight": 0.5,
+"advisable": false
+},
+"swarodaya_shanti_20": {
+"domain": "remedy",
+"target": {
+"condition": "graha-shanti"
+},
+"steps": [
+{
+"text": "draw a four-door nine-lotus graha mandala with dikpalas and flags",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_shanti_21": {
+"domain": "remedy",
+"target": {
+"planet": "Sun"
+},
+"steps": [
+{
+"text": "bathe with water holding cardamom, manahshila, devadaru, padmaka, ushira, kumkuma, yashtimadhu, shataahva",
+"kind": "snana",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_shanti_22": {
+"domain": "remedy",
+"target": {
+"planet": "Moon"
+},
+"steps": [
+{
+"text": "bathe with water holding kumuda, elephant musth, panchagavya, shell, crystal",
+"kind": "snana",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_shanti_23": {
+"domain": "remedy",
+"target": {
+"planet": "Mars"
+},
+"steps": [
+{
+"text": "bathe with water holding phalini, sandal, bilva, red sandal, hingula, jatamansi, red flowers",
+"kind": "snana",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_shanti_24": {
+"domain": "remedy",
+"target": {
+"planet": "Mercury"
+},
+"steps": [
+{
+"text": "bathe with water holding gold, pearl-shell, roots, cow dung, honey, gorochana, fruit, rice",
+"kind": "snana",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"swarodaya_shanti_25": {
+"domain": "remedy",
+"target": {
+"planet": "Jupiter"
+},
+"steps": [
+{
+"text": "bathe with water holding fresh leaves, jasmine, white mustard, a little honey and ghee",
+"kind": "snana",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+}
+}
+}

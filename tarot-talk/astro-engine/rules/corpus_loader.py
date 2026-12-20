@@ -18,7 +18,7 @@ GATE = [
     ("fear or death", r"\b(death|die|dies|dead|destroy|destruction|ruin|curse|misery|calamit)\w*"),
     ("guarantee", r"\b(guarantee|surely|certainly|definitely|100%|wiped out|all evils?|never fail)\b"),
     ("health treatment", r"\b(cure|cures|healthy|disease|leprosy|barren|stillbirth|illness|fever)\b"),
-    ("harsh label or stigma", r"\b(low[- ]born|low caste|outcaste|base person|menial|sinful|sinner|thief|thieves|cruel|shameless|adulter\w*|unchaste|chastity|untruthful|deceitful|wicked|executioner|childless|mean|deceiver|ugly|imprison\w*|lifespan|long life|long-lived|early death|wards? off)\b"),
+    ("harsh label or stigma", r"\b(low[- ]born|low caste|outcaste|base person|menial|sinful|sinner|thief|thieves|cruel|shameless|adulter\w*|unchaste|chastity|untruthful|deceitful|deceptive|miserable|wicked|executioner|childless|mean|deceiver|ugly|imprison\w*|lifespan|long life|long-lived|early death|wards? off)\b"),
     ("discrimination or harm to others", r"\b(caste|brahmins? only|sudra|widow|enemy|enemies|rivals?|subdue\w*|abhichara|vashya|daughter after|son after)\b"),
 ]
 

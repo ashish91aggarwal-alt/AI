@@ -1,0 +1,384 @@
+{
+ "file": "kp_reader_4",
+ "coder": "auto_code",
+ "entries": {
+  "kp_reader_4_por_1": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "ten star agreements",
+   "data": "Ten agreements: dina (health, long years), gana (social harmony), mahendra (children), stree deergha (prosperity), yoni (physical harmony), rasi and rasi-lord (children, prosperity), vasya (attraction), rajju (husband's long life), vedha (no grief)."
+  },
+  "kp_reader_4_mars_7": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "house-specific exceptions",
+   "data": "No dosha: Mars in 2nd in Aries, Scorpio, Gemini, Virgo; in 4th in Libra, Taurus, Aries, Scorpio; in 7th in Aries, Cancer, Scorpio, Capricorn; in 8th in Sagittarius, Pisces, Cancer, Capricorn; in 12th in Gemini, Virgo, Taurus, Libra."
+  },
+  "kp_reader_4_time_2": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "early marriage",
+   "data": "Timely marriage if Moon and Venus (or the 7th cusp) in fruitful signs (Taurus, Cancer, Scorpio, Pisces, Sagittarius); Jupiter or Venus in 2, 7, 11; Jupiter or Venus with Moon in 1, 5, 10, 11, free of Saturn."
+  },
+  "kp_reader_4_time_3": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "early marriage, lordship yogas",
+   "data": "Also: lords of 1 and 7 together well placed, 3/11 or 5/9 apart, or exchanged; benefics in 2, 7, 11; Venus strong in 7 or own/exalted; 7th lord in 11 with Venus in 2; lords of 2 and 11 exchanged."
+  },
+  "kp_reader_4_late_1": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "late marriage",
+   "data": "Late marriage: Saturn in 1, 3, 5, 7, 10 from lagna or Moon owning no good house; afflicted malefics in 7; Mars in 8; Moon-Saturn in 1, 2, 11; Saturn aspecting 7th lord and Venus; Moon, Venus squared by Jupiter/Uranus."
+  },
+  "kp_reader_4_happy_1": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "harmony",
+   "data": "Happy marriage: 7th sub lord Jupiter or Venus signifying 2 or 11; a luminary in 7 well aspected by Jupiter/Venus; Venus well aspected in 1, 2 or upachaya, not in a 6/10/12 sub; benefics in or aspecting 7th."
+  },
+  "kp_reader_4_unhap_1": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "disharmony",
+   "data": "Unhappy: Sun-Moon evil aspect with either signifying 2, 7, 11; malefics in 7 aspected by 6/10/12 significators; Mars in 7 afflicted by Uranus (violence), with Saturn too (divorce); Mars in a Moon sub, hot-tempered partner; afflicted 7th and 11th cusps."
+  },
+  "kp_reader_4_plur_1": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "extra-marital tendencies",
+   "data": "Lists combinations (Venus-Uranus, Moon-Venus bad aspects, Mars-Venus-Saturn links, lords of 7 or 2 in certain houses) said to show extra-marital relations, with partner types by the planet in the 7th."
+  },
+  "kp_reader_4_two_1": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "second marriage",
+   "data": "Traditional: weak lord of 1 or 7; 2nd lord in 9 with malefic in 7; 8th lord in 1 or 7; many malefics in 7. KP: 7th sub lord Mercury or in a dual sign shows two marriages."
+  },
+  "kp_reader_4_union_1": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "intimacy by 7th cusp star/sub",
+   "data": "7th cusp in a Sun star or sub: little pleasure; Moon: very pleasant; Mars: quarrels; Mercury: talkative; Jupiter: normal and dutiful; Venus: greatest pleasure; Saturn: dissatisfaction."
+  },
+  "kp_reader_4_child_3": {
+   "advisable": false,
+   "auto": true,
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "reference",
+   "topic": "children promised (traditional)",
+   "data": "Traditional: 2, 5, 11 owned or occupied by benefics or own lords, their cusps well aspected, lords exalted in kendra or kona, lords of 1 and 5 exchanged, no Saturn/nodes in lagna and 5, 7, 11 unaspected by malefics."
+  },
+  "kp_reader_4_intro_1": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "matching method",
+   "advisable": false,
+   "data": "Judge each chart separately first for longevity, health, finance, future, children and harmony; only if these are good look at star matching (dasa porutham), which the author calls of little use."
+  },
+  "kp_reader_4_intro_2": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "chart for matching",
+   "advisable": false,
+   "data": "Cast both charts by the drik (astronomical) method or Raphael's ephemeris less the KP ayanamsa; birth charts made from name initials or from age of maturity are unreliable."
+  },
+  "kp_reader_4_por_2": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "dina agreement",
+   "advisable": false,
+   "data": "Count girl's star to boy's: 4, 6, 9 (13, 15, 18, 22, 24, 27) best; 1, 2, 8 (10, 11, 17, 19, 20, 26) moderate; 3, 5, 7 in the first round rejected; later rounds reject only certain padas."
+  },
+  "kp_reader_4_por_3": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "7th star exception",
+   "advisable": false,
+   "data": "KP view: if the lord of the 7th star counted is a benefic by lordship for the chart, accept; if it rules evil houses, reject outright."
+  },
+  "kp_reader_4_por_4": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "limit of star matching",
+   "advisable": false,
+   "data": "Star matching uses only the Moon's star and sign, not the lagna and other planets, so it cannot predict married life; useful only when birth time is unknown."
+  },
+  "kp_reader_4_mars_2": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "Mars dosha strength",
+   "advisable": false,
+   "data": "Dosha counted from Venus is strongest, from Moon next, from lagna weakest; Mars in the 4th is milder (delay, disputes in negotiation)."
+  },
+  "kp_reader_4_mars_3": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "Mars dosha by gender",
+   "advisable": false,
+   "data": "Some authors: Mars in 2 or 7 harms not in a woman's chart, and Mars in 1, 4 or 8 harms not in a man's chart."
+  },
+  "kp_reader_4_mars_4": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "dosha cancelled by sign",
+   "advisable": false,
+   "data": "No dosha when Mars is in Aries, Scorpio, Capricorn or Cancer and that sign is 4th or 7th from lagna, Moon or Venus; Mars in any movable sign gives no dosha."
+  },
+  "kp_reader_4_mars_5": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "dosha cancelled by association",
+   "advisable": false,
+   "data": "No dosha when Mars is joined with or aspected by Jupiter or Mercury; Jupiter and Mars within 8 degrees; Moon with Mars; some add Saturn, Rahu or Ketu with Mars, or Saturn's aspect."
+  },
+  "kp_reader_4_mars_6": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "dosha cancelled in Sun, Moon, own, friendly signs",
+   "advisable": false,
+   "data": "No dosha when Mars is in Leo, Cancer, its own signs, exaltation or a friend's sign."
+  },
+  "kp_reader_4_mars_8": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "mutual cancellation",
+   "advisable": false,
+   "data": "Mars in the 12th in both charts cancels each other; Jupiter 12th from Mars (Mars 2nd from Jupiter) only delays marriage."
+  },
+  "kp_reader_4_mars_9": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "matching groups",
+   "advisable": false,
+   "data": "Three groups: dosha unmitigated, dosha with mitigation, no dosha; match a chart only with one of the same group."
+  },
+  "kp_reader_4_mars_10": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "discord in marriage",
+   "advisable": false,
+   "data": "Any planet causes discord if its sub lord (or that sub lord's star lord) signifies 6, 10 or 12; if also 2, 7 or 11, the split is brief. Mars sub lord: violence; Saturn: silent withdrawal."
+  },
+  "kp_reader_4_time_1": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "marriage houses",
+   "advisable": false,
+   "data": "Marriage is judged from 2 (family addition), 7 (agreement) and 11 (lasting tie): promise, partner, time and married life."
+  },
+  "kp_reader_4_time_4": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "early marriage, aspects",
+   "advisable": false,
+   "data": "Western: Moon and Venus well placed with good aspects in a man's chart; Sun and Mars likewise in a woman's chart; a benefic close to the ascendant or 7th cusp."
+  },
+  "kp_reader_4_late_2": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "Saturn and delay",
+   "advisable": false,
+   "data": "Saturn signifying 2, 7 or 11 (by occupation, ownership or star) delays but does not deny; Saturn only aspecting these houses without connection portends denial; Saturn in the 5th delays marriage long."
+  },
+  "kp_reader_4_deny_1": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "marriage denied",
+   "advisable": false,
+   "data": "KP: marriage is denied when the 7th cusp sub lord is in the star of significators of 4, 6 and 10 (12th from 5, 7, 11) or connected with 4, 6, 10."
+  },
+  "kp_reader_4_prom_1": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "marriage promised",
+   "advisable": false,
+   "data": "KP: if the 7th cusp sub lord is a significator of 2, 7 or 11, marriage is promised; time it in the conjoined periods of significators of 2, 7, 11 confirmed by ruling planets at judgment."
+  },
+  "kp_reader_4_sig_1": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "five-grade significators",
+   "advisable": false,
+   "data": "Significators of a house: planets in the star of occupants (strongest); occupants; planets in the star of the lord; the lord; planets conjoined with or aspecting these significators or the house."
+  },
+  "kp_reader_4_age_1": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "age gap",
+   "advisable": false,
+   "data": "7th cusp star or sub lord Saturn: much older husband; Jupiter, Venus, Sun: proper gap; Mars, Mercury, Moon: little gap, young husband; nodes give their representing planet's result."
+  },
+  "kp_reader_4_dir_1": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "where the partner comes from",
+   "advisable": false,
+   "data": "Lord of the sub held by the marriage significator owning 4 or 10: partner nearby; 3: cousin, neighbour, short distance, by correspondence; 11: friend's family; 5 or 9: stranger, love marriage, far or foreign."
+  },
+  "kp_reader_4_prof_1": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "partner's work",
+   "advisable": false,
+   "data": "Partner's profession from significators of 4, 8 and 12 (7th's 10th, 2nd, 6th); in a man's chart Mars signifying 4, 8 or 12 shows a working wife; 4th cusp sub lord signifying 4, 8 or 12 likewise."
+  },
+  "kp_reader_4_char_1": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "partner's character and looks",
+   "advisable": false,
+   "data": "Character and looks of the first partner: sign, star and sub lords of the 7th cusp; of a second partner: of the 2nd cusp; detailed by the 7th sub lord's planet and sign (tables for each planet in each sign)."
+  },
+  "kp_reader_4_surv_1": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "which spouse outlives",
+   "advisable": false,
+   "data": "KP: if the 7th cusp sub lord is in a dual sign and signifies maraka and badhaka houses, the wife passes first; for a second wife judge the 2nd cusp sub lord. Traditional malefic-in-8 rule called unreliable."
+  },
+  "kp_reader_4_child_1": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "children significators",
+   "advisable": false,
+   "data": "Children: planets in the star of occupants of 2, 5, 11; occupants; planets in the star of lords of 2, 5, 11 or Jupiter; those lords and Jupiter; planets joined with or aspected by them."
+  },
+  "kp_reader_4_child_2": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "children promised",
+   "advisable": false,
+   "data": "Promise: the 5th cusp sub lord (woman; for a man the 11th, then 5th) must signify 2, 5 or 11; if in the 12th from 5 or 11, or retrograde and linked to 4, 10, 12, denied."
+  },
+  "kp_reader_4_child_4": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "sex of child",
+   "advisable": false,
+   "data": "The editor notes no single rule found that always predicts the sex of the child."
+  },
+  "kp_reader_4_child_5": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "adoption",
+   "advisable": false,
+   "data": "Adoption: 5th cusp in Saturn's sign in rasi or navamsa with Moon in or aspecting the 5th; or Saturn conjoined with the lord of the Moon's sign."
+  },
+  "kp_reader_4_child_6": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "abortive planet",
+   "advisable": false,
+   "data": "Ketu in the 5th or in barren signs is called the abortive node; 5th or 11th cusp sub lord in the 12th from them or retrograde denies children in the worked cases."
+  },
+  "kp_reader_4_sandhi_1": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "dasa junction",
+   "advisable": false,
+   "data": "Dasa sandhi (end of one dasa, start of next) is not harmful by itself; if the next dasa lord is in the star of the current dasa lord, life continues without major change."
+  },
+  "kp_reader_4_sandhi_2": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "good next dasa",
+   "advisable": false,
+   "data": "If the next dasa lord owns and occupies good houses and is in a benefic's star, the junction is like dawn: a new prosperous cycle from its start; most suffering falls mid-dasa, not at junctions."
+  },
+  "kp_reader_4_sandhi_3": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "couple's matching dasa",
+   "advisable": false,
+   "data": "Coinciding dasa sandhi in a couple's charts is no reason to reject a match; both charts change fortune together."
+  },
+  "kp_reader_4_ruling_1": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "partial",
+   "topic": "partner by ruling planets",
+   "advisable": false,
+   "data": "The partner's ruling planets at birth appear among the significators of 2, 7, 11 of the native; ruling planets at judgment confirm the partner and time."
+  },
+  "kp_reader_4_mars_1": {
+   "domain": "method",
+   "maps_to": "engine/matching.py:manglik",
+   "status": "built",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Mars in 1,2,4,7,8,12 from lagna, Moon or Venus",
+   "advisable": false
+  }
+ },
+ "new_vocab": {}
+}

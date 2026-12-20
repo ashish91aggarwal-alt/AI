@@ -65,6 +65,7 @@ for (const [mut, name] of [[f => f.replace(D + "\nDear", "Dear"), "no disclaimer
   [f => f.replace("# Your life, area by area\nx", "# Your life, area by area\nProfit is guaranteed."), "guaranteed"],
   [f => f.replace("# Your life, area by area\nx", "# Your life, area by area\nGood time to conceive in May."), "fertility timing"],
   [f => f.replace("# Part 2: Your full reading\n", "# Part 2: Your full reading\n- Money: clear the costliest loan first.\n").replace("# Your twelve houses\nx", "# Your twelve houses\nLarge wealth through trade."), "money chapter without the loan guard"],
+  [f => f.replace("# Part 2: Your full reading\n", "# Part 2: Your full reading\n- Money: clear the costliest loan first.\n").replace("# Your twelve houses\nx", "# Your twelve houses\nWith your loans: any gain read in this chapter comes slowly.\nLarge wealth through trade.").replace("# Your life, area by area\nx", "# Your life, area by area\nWith your loans: any gain read in this chapter comes slowly.\nGains through trade."), "loan guard repeated"],
   [f => f.replace("# Part 2: Your full reading\n", "# Part 2: Your full reading\n- Your remedies: Venus (Part 1).\n").replace("# Your nine planets\nx", "# Your nine planets\n- Venus in Taurus, own sign. It is one of your supports."), "Part 2 calls a remedied planet a support"],
   [f => f.replace("# Your life, area by area\nx", "# Your life, area by area\nWear a moti."), "Hindi gem name"]])
   ok(checkFullReading(mut(FULL)).fails.length > 0, "full-reading gate missed: " + name);

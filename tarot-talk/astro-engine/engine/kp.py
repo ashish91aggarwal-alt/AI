@@ -24,6 +24,17 @@ EVENTS = {  # main cusp, houses that give, houses that deny
     "loan_get": (6, {2, 6, 11}, {5, 8, 12}),
     "loan_repay": (12, {5, 8, 12}, {2, 6, 11}),
 }
+# Fallback house groups as KP Readers 3, 4 and 6 give them (rules/corpus/kp_reader_*.json). The engine's EVENTS stay first;
+# these are tried when the primary reading does not fit (owner, 16 Dec 2026: conflicts kept as fallbacks; rules/variants.py).
+EVENTS_READER = {
+    "marriage": (7, {2, 7, 11}, {4, 6, 10}),            # Reader 4, Marriage denial (4, 6, 10 = 12th from 5, 7, 11)
+    "children": (5, {2, 5, 11}, {4, 10, 12}),           # Reader 4, Child birth (12th from 5 and 11, plus 12)
+    "education": (4, {4, 9, 11}, {3, 5, 8}),            # Reader 3, Education (stops under 3, 5, 8)
+    "business_gain": (7, {2, 7, 10}, {5, 8, 12}),       # Reader 3, Business (judge 2, 7, 10)
+    "loan_repay": (12, {4, 5, 8, 12}, {2, 6, 11}),      # Reader 3, Free from debts (discharge 4, 5, 8, 12)
+    "job_career": (10, {2, 6, 10, 11}, {5, 8, 12}),     # Reader 6, X house (same groups; promotion adds 11)
+}
+
 EVENTS_HI = {"marriage": "विवाह", "job_career": "नौकरी/करियर", "children": "संतान",
              "property_home": "संपत्ति/घर", "foreign_travel_settle": "विदेश",
              "education": "शिक्षा", "recovery_from_illness": "रोग से सुधार",
@@ -50,8 +61,9 @@ def significations(kp: dict) -> dict:
     return sig
 
 
-def judge(kp: dict, event: str) -> dict:
-    cusp, good, bad = EVENTS[event]
+def judge(kp: dict, event: str, variant: str | None = None) -> dict:
+    """variant='kp_reader' uses EVENTS_READER (fallback) where it differs from the engine's EVENTS."""
+    cusp, good, bad = (EVENTS_READER if variant == "kp_reader" and event in EVENTS_READER else EVENTS)[event]
     sig = significations(kp)
     sub = kp["cusps"][cusp - 1]["sub_lord"]
     s = sig[sub]
@@ -67,7 +79,8 @@ def judge(kp: dict, event: str) -> dict:
             "good_houses": sorted(good), "deny_houses": sorted(bad),
             "score": score, "verdict": verdict,
             "timing_planets": timers,
-            "source": "KP readers (cusp sub-lord rule)", "status": "KP practice"}
+            "source": "KP readers (cusp sub-lord rule)", "status": "KP practice",
+            "variant": variant or "engine"}
 
 
 def judge_all(b: BirthData, on: str) -> dict:
@@ -78,6 +91,11 @@ def judge_all(b: BirthData, on: str) -> dict:
     for e in EVENTS:
         j = judge(kp, e)
         j["active_now"] = bool(set(chain) & set(j["timing_planets"]))
+        if e in EVENTS_READER and EVENTS_READER[e] != EVENTS[e]:
+            f = judge(kp, e, variant="kp_reader")
+            if f["verdict"] != j["verdict"]:
+                j["fallback"] = {"variant": "kp_reader", "verdict": f["verdict"], "score": f["score"],
+                                 "deny_houses": f["deny_houses"], "good_houses": f["good_houses"]}
         out[e] = j
     return {"events": out, "running_dasha": chain}
 

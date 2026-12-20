@@ -1,0 +1,3852 @@
+{
+"file": "remedy_leftovers",
+"coder": "wave rule-coder (hand)",
+"entries": {
+"remedy_leftovers_agni121_1": {
+"domain": "note",
+"reason": "definition of jyotisha as science of good and bad times",
+"advisable": true
+},
+"remedy_leftovers_agni121_2": {
+"domain": "muhurta",
+"event": "marriage",
+"weight": 1.0,
+"good": {
+"time": "twilight (godhuli)"
+},
+"bad": {
+"month": [
+"Chaitra",
+"Pausha"
+],
+"tithi": [
+4,
+9,
+14,
+30
+],
+"vara": [
+"Tuesday",
+"Sunday"
+],
+"period": "Vishnu sleeps (chaturmasya)"
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_3": {
+"domain": "muhurta",
+"event": "samskara",
+"weight": 1.0,
+"bad": {
+"nakshatra": [
+"viddha (pierced) nakshatra"
+]
+},
+"note": "marriage, ear piercing, vow, pumsavana, annaprashana, chudakarana",
+"advisable": true
+},
+"remedy_leftovers_agni121_4": {
+"domain": "muhurta",
+"event": "pumsavana",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Shravana",
+"Mula",
+"Pushya"
+],
+"vara": [
+"Sunday",
+"Tuesday",
+"Thursday"
+],
+"lagna": [
+"Aquarius",
+"Leo",
+"Pisces"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_5": {
+"domain": "muhurta",
+"event": "debt_repayment",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Hasta",
+"Mula",
+"Mrigashira",
+"Revati"
+],
+"vara": [
+"Wednesday",
+"Friday"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_6": {
+"domain": "muhurta",
+"event": "betel_rite",
+"weight": 1.0,
+"good": {
+"vara": [
+"Sunday",
+"Monday",
+"Thursday",
+"Friday"
+],
+"nakshatra": [
+"Mula"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_7": {
+"domain": "muhurta",
+"event": "annaprashana",
+"weight": 1.0,
+"good": {
+"vara": [
+"Friday",
+"Thursday"
+],
+"nakshatra": [
+"Mrigashira",
+"Hasta",
+"Chitra",
+"Swati",
+"Krittika",
+"Rohini"
+],
+"lagna": [
+"Pisces"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_8": {
+"domain": "muhurta",
+"event": "first_eating_new_harvest",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Ashwini",
+"Revati",
+"Pushya",
+"Hasta",
+"Jyeshtha",
+"Rohini",
+"Shravana"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_9": {
+"domain": "muhurta",
+"event": "start_medicine",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Swati",
+"Mrigashira",
+"Purva Phalguni",
+"Purva Ashadha",
+"Purva Bhadrapada",
+"Magha",
+"Bharani",
+"Shravana",
+"Dhanishtha",
+"Shatabhisha"
+]
+},
+"advisable": false
+},
+"remedy_leftovers_agni121_10": {
+"domain": "muhurta",
+"event": "first_bath_after_illness",
+"weight": 1.0,
+"good": {
+"vara": [
+"Tuesday",
+"Sunday",
+"Saturday"
+]
+},
+"advisable": false
+},
+"remedy_leftovers_agni121_11": {
+"domain": "remedy",
+"target": {
+"condition": "protection and neutralising opponents"
+},
+"steps": [
+{
+"text": "write Shrim Hrim with gorochana and saffron on birch bark, wrap in turmeric as an amulet",
+"kind": "ritual",
+"cost": "cheap"
+},
+{
+"text": "same written on a stone buried face-down against opponents",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_agni121_12": {
+"domain": "transit",
+"cond": {
+"transit": "Moon",
+"from_moon": [
+1,
+5,
+9,
+2,
+6,
+12
+]
+},
+"traits": [
+{
+"key": "contented",
+"tone": "+"
+},
+{
+"key": "happy",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"note": "counted from natal sign; 1/5/9 contentment, 2/6/12 welfare; planet unspecified, read as Moon",
+"advisable": true
+},
+"remedy_leftovers_agni121_13": {
+"domain": "transit",
+"cond": {
+"transit": "Moon",
+"from_moon": [
+3,
+7,
+11,
+4,
+8,
+12
+]
+},
+"traits": [
+{
+"key": "gains_through_friends",
+"tone": "~"
+},
+{
+"key": "relatives_friction",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"note": "3/7/11 gains; 4/8/12 enmity",
+"advisable": true
+},
+"remedy_leftovers_agni121_14": {
+"domain": "method",
+"maps_to": "engine/bhavat_bhavam.py:bhava_meaning",
+"status": "built",
+"data": [
+"body",
+"wealth",
+"siblings",
+"friends",
+"children",
+"enemies",
+"spouse",
+"death",
+"dharma",
+"work",
+"income",
+"expense"
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_agni121_15": {
+"domain": "muhurta",
+"event": "chudakarana",
+"weight": 1.0,
+"good": {
+"vara": [
+"Sunday",
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"month": [
+"Magha",
+"Phalguna",
+"Chaitra",
+"Vaishakha",
+"Jyeshtha",
+"Ashadha"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_16": {
+"domain": "muhurta",
+"event": "karnavedha",
+"weight": 1.0,
+"good": {
+"vara": [
+"Wednesday",
+"Thursday"
+],
+"nakshatra": [
+"Pushya",
+"Shravana",
+"Chitra"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_17": {
+"domain": "muhurta",
+"event": "vidyarambha",
+"weight": 1.0,
+"good": {
+"age": "fifth year",
+"worship": [
+"Hari",
+"Sarasvati",
+"Shri"
+]
+},
+"bad": {
+"tithi": [
+1,
+6,
+15,
+4,
+9,
+14
+],
+"vara": [
+"Tuesday"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_18": {
+"domain": "muhurta",
+"event": "upanayana",
+"weight": 1.0,
+"good": {
+"month": [
+"Magha",
+"Phalguna",
+"Chaitra",
+"Vaishakha",
+"Jyeshtha",
+"Ashadha"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_19": {
+"domain": "muhurta",
+"event": "chudakarana",
+"weight": 1.0,
+"bad": {
+"nakshatra": [
+"Shravana",
+"Dhanishtha",
+"Shatabhisha",
+"Purva Bhadrapada",
+"Uttara Bhadrapada",
+"Revati"
+]
+},
+"note": "Shravana and stars after it",
+"advisable": true
+},
+"remedy_leftovers_agni121_20": {
+"domain": "muhurta",
+"event": "samavartana",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"stars fit for shaving"
+],
+"lagna": [
+"rising (udaya) sign"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_21": {
+"domain": "muhurta",
+"event": "start_martial_training",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Ashwini",
+"Magha",
+"Chitra",
+"Swati",
+"Bharani",
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada",
+"Punarvasu",
+"Pushya"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_22": {
+"domain": "muhurta",
+"event": "wear_new_clothes",
+"weight": 1.0,
+"bad": {
+"nakshatra": [
+"Bharani",
+"Ardra",
+"Magha",
+"Ashlesha",
+"Krittika",
+"Uttara Phalguni"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_23": {
+"domain": "muhurta",
+"event": "wear_new_clothes",
+"weight": 1.0,
+"good": {
+"vara": [
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"occasion": [
+"marriage",
+"festival"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_24": {
+"domain": "muhurta",
+"event": "buying_selling",
+"weight": 1.0,
+"bad": {
+"nakshatra": [
+"Bharani",
+"Ashlesha",
+"Dhanishtha",
+"Purva Phalguni",
+"Purva Ashadha",
+"Purva Bhadrapada",
+"Shatabhisha"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_25": {
+"domain": "muhurta",
+"event": "buying",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Ashwini",
+"Swati",
+"Chitra",
+"Revati",
+"Shatabhisha"
+],
+"vara": [
+"Sunday"
+]
+},
+"note": "selling in these brings adversity",
+"advisable": true
+},
+"remedy_leftovers_agni121_26": {
+"domain": "muhurta",
+"event": "start_job",
+"weight": 1.0,
+"bad": {
+"nakshatra": [
+"Bharani",
+"Purva Phalguni",
+"Purva Ashadha",
+"Purva Bhadrapada",
+"Ardra",
+"Ashlesha",
+"Magha",
+"Swati",
+"Krittika",
+"Jyeshtha",
+"Vishakha"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_27": {
+"domain": "muhurta",
+"event": "deposit_lending",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada",
+"Shravana",
+"Jyeshtha"
+]
+},
+"note": "also coronation",
+"advisable": true
+},
+"remedy_leftovers_agni121_28": {
+"domain": "muhurta",
+"event": "griha_pravesh",
+"weight": 1.0,
+"bad": {
+"month": [
+"Chaitra",
+"Jyeshtha",
+"Bhadrapada",
+"Ashvina",
+"Pausha",
+"Magha"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_29": {
+"domain": "muhurta",
+"event": "house_construction",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Ashwini",
+"Rohini",
+"Mula",
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada",
+"Mrigashira",
+"Swati",
+"Hasta",
+"Anuradha"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_30": {
+"domain": "muhurta",
+"event": "construction",
+"weight": 1.0,
+"bad": {
+"vara": [
+"Sunday",
+"Tuesday"
+]
+},
+"note": "digging a tank or building a palace",
+"advisable": true
+},
+"remedy_leftovers_agni121_31#a": {
+"domain": "muhurta",
+"event": "gather_fodder",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Shravana",
+"Dhanishtha",
+"Shatabhisha",
+"Purva Bhadrapada",
+"Uttara Bhadrapada"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_31#b": {
+"domain": "muhurta",
+"event": "griha_pravesh",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Dhanishtha",
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada",
+"Shatabhisha"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_32#a": {
+"domain": "muhurta",
+"event": "boat_building",
+"weight": 1.0,
+"good": {
+"tithi": [
+2,
+3,
+5,
+7,
+13
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_32#b": {
+"domain": "muhurta",
+"event": "meet_authority",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Hasta",
+"Revati",
+"Ashwini"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_33": {
+"domain": "muhurta",
+"event": "travel",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada",
+"Dhanishtha",
+"Ardra",
+"Krittika",
+"Mrigashira",
+"Vishakha",
+"Ashlesha",
+"Ashwini"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_34#a": {
+"domain": "muhurta",
+"event": "send_cattle_grazing",
+"weight": 1.0,
+"bad": {
+"nakshatra": [
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada",
+"Rohini",
+"Shravana",
+"Hasta",
+"Chitra"
+],
+"tithi": [
+29
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_34#b": {
+"domain": "muhurta",
+"event": "enter_cow_pen",
+"weight": 1.0,
+"bad": {
+"nakshatra": [
+"Swati",
+"Uttara Phalguni",
+"Rohini",
+"Mrigashira",
+"Punarvasu",
+"Shravana",
+"Hasta"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_35": {
+"domain": "muhurta",
+"event": "agriculture_start",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Punarvasu",
+"Uttara Phalguni",
+"Swati",
+"Purva Phalguni",
+"Mula",
+"Purva Ashadha",
+"Shatabhisha"
+],
+"vara": [
+"Thursday",
+"Friday",
+"Monday",
+"Sunday"
+],
+"lagna": [
+"Taurus",
+"Virgo",
+"Gemini"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_36": {
+"domain": "muhurta",
+"event": "sowing",
+"weight": 1.0,
+"good": {
+"tithi": [
+2,
+3,
+5,
+7,
+10,
+13
+],
+"nakshatra": [
+"Revati",
+"Rohini",
+"Purva Ashadha",
+"Krittika",
+"Hasta",
+"Anuradha",
+"Uttara Phalguni"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_37": {
+"domain": "muhurta",
+"event": "harvest",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Revati",
+"Hasta",
+"Mula",
+"Shravana",
+"Purva Phalguni",
+"Anuradha",
+"Magha",
+"Mrigashira"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_38": {
+"domain": "muhurta",
+"event": "store_grain",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Mrigashira",
+"Hasta",
+"Chitra",
+"Punarvasu",
+"Swati",
+"Revati",
+"Shravana",
+"Dhanishtha",
+"Shatabhisha",
+"Bharani",
+"Magha",
+"Jyeshtha",
+"Uttara Phalguni"
+],
+"vara": [
+"Thursday",
+"Friday",
+"Wednesday"
+],
+"lagna": [
+"Taurus",
+"Leo",
+"Scorpio",
+"Aquarius"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_39": {
+"domain": "remedy",
+"target": {
+"condition": "grain and wealth increase"
+},
+"steps": [
+{
+"text": "write a short prayer to Kubera and Lakshmi for wealth in the new year and place the leaf in the grain heap in Purvas, Vishakha, Dhanishtha or Shatabhisha",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_agni121_40": {
+"domain": "muhurta",
+"event": "draw_stored_grain",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Purva Phalguni",
+"Purva Ashadha",
+"Purva Bhadrapada",
+"Vishakha",
+"Dhanishtha",
+"Shatabhisha"
+]
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_41": {
+"domain": "muhurta",
+"event": "any",
+"weight": 1.0,
+"good": {
+"chandrabala": true,
+"tarabala": true
+},
+"advisable": true
+},
+"remedy_leftovers_agni121_42": {
+"domain": "muhurta",
+"event": "any",
+"weight": 0.5,
+"good": {
+"paksha": "shukla",
+"count": [
+2,
+5,
+9
+]
+},
+"note": "translation does not say counted from what",
+"advisable": false
+},
+"remedy_leftovers_agni121_43": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:tarabala",
+"status": "built",
+"data": {
+"vipat": "loss of wealth",
+"pratyari": "danger",
+"naidhana": "danger"
+},
+"note": "text garbled on mitra",
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_agni121_44": {
+"domain": "muhurta",
+"event": "indra_dhvaja",
+"weight": 1.0,
+"good": {
+"nakshatra": [
+"Swati"
+]
+},
+"note": "lower it a week later in Ashwini with Leo",
+"advisable": true
+},
+"remedy_leftovers_garuda79_1": {
+"domain": "note",
+"reason": "myth: origin of sphatika from demon Bala's fat",
+"advisable": false
+},
+"remedy_leftovers_garuda79_2": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:gem_types",
+"status": "not_built",
+"data": [
+"akasha-shuddha",
+"tailakhya",
+"mrinala-shankha-dhavala"
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_garuda79_3": {
+"domain": "remedy",
+"target": {
+"condition": "removal of sin"
+},
+"steps": [
+{
+"text": "wear or keep well-cut sphatika (crystal)",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_wed_1": {
+"domain": "note",
+"reason": "myth: Budha's planet status from Shiva at Budheshvara",
+"advisable": true
+},
+"remedy_leftovers_vrata_wed_2": {
+"domain": "remedy",
+"target": {
+"planet": "Mercury"
+},
+"steps": [
+{
+"text": "worship Shiva as Budheshvara, especially on a Wednesday ashtami",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_wed_3": {
+"domain": "note",
+"reason": "phala-shruti: hearing the account leads to highest world",
+"advisable": true
+},
+"remedy_leftovers_vrata_wed_4": {
+"domain": "note",
+"reason": "myth: Budha married Ila on ashtami; origin of Budhashtami",
+"advisable": true
+},
+"remedy_leftovers_vrata_wed_5": {
+"domain": "note",
+"reason": "story of Shyamala transferring Budhashtami merit",
+"advisable": false
+},
+"remedy_leftovers_vrata_wed_6": {
+"domain": "remedy",
+"target": {
+"planet": "Mercury"
+},
+"steps": [
+{
+"text": "on Shukla ashtami falling on Wednesday eat one meal",
+"kind": "vrata",
+"cost": "free"
+},
+{
+"text": "forenoon river bath; set up a water-filled kalasha at home",
+"kind": "snana",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_vrata_wed_7": {
+"domain": "remedy",
+"target": {
+"planet": "Mercury"
+},
+"steps": [
+{
+"text": "keep eight Budhashtamis offering modak, apupa, vataka, kasara, sohalaka, fruit, flowers, pheni; eat after hearing the vrata story",
+"kind": "vrata",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_vrata_wed_8": {
+"domain": "remedy",
+"target": {
+"planet": "Mercury"
+},
+"steps": [
+{
+"text": "udyapana: gold in kalasha, food in bamboo vessel; gold Budha image with yellow cloth given to a Brahmin",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_wed_9": {
+"domain": "remedy",
+"target": {
+"planet": "Mercury"
+},
+"steps": [
+{
+"text": "worship Budha with names: om budhaya namah, somatmajaya, durbuddhi-nashanaya, subuddhi-pradaya, tarajataya, saumya-grahaya, sarva-saukhya-pradaya namah",
+"kind": "mantra",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_vrata_wed_10": {
+"domain": "remedy",
+"target": {
+"planet": "Mercury"
+},
+"steps": [
+{
+"text": "prayer to Budha, son of Tara and the Moon, to remove dull-minded faults",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_vrata_wed_11": {
+"domain": "note",
+"reason": "phala-shruti of Budhashtami: past-life memory, wealth, children, long life, heaven",
+"advisable": false
+},
+"remedy_leftovers_vrata_wed_12": {
+"domain": "remedy",
+"target": {
+"planet": "Mercury"
+},
+"steps": [
+{
+"text": "graha-nakshatra vrata: from a Wednesday with Vishakha, worship Budha and eat only at night for seven Wednesdays",
+"kind": "vrata",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_vrata_wed_13": {
+"domain": "remedy",
+"target": {
+"planet": "Mercury"
+},
+"steps": [
+{
+"text": "at close give a gold Budha image to a Brahmin",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_wed_14": {
+"domain": "remedy",
+"target": {
+"planet": "Mercury",
+"condition": "Mercury-born portents"
+},
+"steps": [
+{
+"text": "on Wednesday ten thousand oblations of curd, honey, ghee, apamarga, charu with udbudhyasva",
+"kind": "homa",
+"cost": "costly"
+},
+{
+"text": "gift gold Budha image and milch cow",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_thu_1": {
+"domain": "note",
+"reason": "myth: Brihaspati's planet status from Shiva",
+"advisable": true
+},
+"remedy_leftovers_vrata_thu_2": {
+"domain": "remedy",
+"target": {
+"planet": "Jupiter"
+},
+"steps": [
+{
+"text": "darshan of the Shiva linga set up by Brihaspati",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_vrata_thu_3": {
+"domain": "remedy",
+"target": {
+"planet": "Jupiter"
+},
+"steps": [
+{
+"text": "worship that linga on a Shukla chaturdashi falling on Thursday",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_vrata_thu_4": {
+"domain": "remedy",
+"target": {
+"planet": "Jupiter",
+"condition": "three debts (rina)"
+},
+"steps": [
+{
+"text": "bathe the deity with a thousand palas of panchamrita",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_thu_5": {
+"domain": "note",
+"reason": "phala-shruti: hearing pleases Guru",
+"advisable": true
+},
+"remedy_leftovers_vrata_thu_6": {
+"domain": "remedy",
+"target": {
+"planet": "Jupiter"
+},
+"steps": [
+{
+"text": "graha-nakshatra vrata: from a Thursday with Anuradha eat only at night for seven Thursdays",
+"kind": "vrata",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_vrata_thu_7": {
+"domain": "remedy",
+"target": {
+"planet": "Jupiter"
+},
+"steps": [
+{
+"text": "udyapana: gold Brihaspati image in gold vessel with yellow flowers and cloth, khand sugar, given to a Brahmin",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_thu_8": {
+"domain": "remedy",
+"target": {
+"planet": "Jupiter",
+"condition": "Jupiter-born portents"
+},
+"steps": [
+{
+"text": "shanti homa for Jupiter",
+"kind": "homa",
+"cost": "costly"
+},
+{
+"text": "gift milch cow and gold Brihaspati image",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_fri_1": {
+"domain": "note",
+"reason": "myth: Shukra's planet status and Sanjivani",
+"advisable": true
+},
+"remedy_leftovers_vrata_fri_2": {
+"domain": "remedy",
+"target": {
+"planet": "Venus"
+},
+"steps": [
+{
+"text": "worship Shukreshvara linga and repeat Mrityunjaya mantra one lakh times",
+"kind": "mantra",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_fri_3": {
+"domain": "note",
+"reason": "phala: seeing the linga clears sins, gains siddhis",
+"advisable": false
+},
+"remedy_leftovers_vrata_fri_4": {
+"domain": "remedy",
+"target": {
+"planet": "Venus"
+},
+"steps": [
+{
+"text": "bathe Shiva linga installed by Shukra with panchamrita; worship with fragrant flowers",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_vrata_fri_5": {
+"domain": "remedy",
+"target": {
+"planet": "Venus",
+"condition": "reproductive affliction (claimed)"
+},
+"steps": [
+{
+"text": "panchamrita worship of the Shukra-installed linga",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_fri_6": {
+"domain": "note",
+"reason": "phala-shruti: hearing removes fear from sins",
+"advisable": true
+},
+"remedy_leftovers_vrata_fri_7": {
+"domain": "remedy",
+"target": {
+"planet": "Venus"
+},
+"steps": [
+{
+"text": "graha-nakshatra vrata: from a Friday with Jyeshtha eat only at night for seven Fridays",
+"kind": "vrata",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_vrata_fri_8": {
+"domain": "remedy",
+"target": {
+"planet": "Venus"
+},
+"steps": [
+{
+"text": "udyapana: gold Shukra image in silver or bamboo vessel, white sandal and cloth, ghee and payasa, given to a Brahmin",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_fri_9": {
+"domain": "remedy",
+"target": {
+"planet": "Venus",
+"condition": "Venus-born portents"
+},
+"steps": [
+{
+"text": "on Friday homa with shami leaves in curd, honey, ghee",
+"kind": "homa",
+"cost": "costly"
+},
+{
+"text": "gift two white cloths, white milch cow, gold Shukra image",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_sat_1": {
+"domain": "note",
+"reason": "myth: Shani's planet status at Shanaishchareshvara",
+"advisable": true
+},
+"remedy_leftovers_vrata_sat_2": {
+"domain": "note",
+"reason": "statement: none is free from Saturn's affliction",
+"advisable": false
+},
+"remedy_leftovers_vrata_sat_3": {
+"domain": "remedy",
+"target": {
+"planet": "Saturn"
+},
+"steps": [
+{
+"text": "on Saturdays worship Shiva as Saurishvara with shami leaves and rice cooked with sesame, urad and jaggery; offer libations",
+"kind": "prayer",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_vrata_sat_4": {
+"domain": "remedy",
+"target": {
+"planet": "Saturn"
+},
+"steps": [
+{
+"text": "give a black bull to a Brahmin",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_sat_5": {
+"domain": "remedy",
+"target": {
+"planet": "Saturn"
+},
+"steps": [
+{
+"text": "praise with Puranic and Vedic hymns or Dasharatha's Shani stotra",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_vrata_sat_6": {
+"domain": "transit",
+"cond": {
+"transit": "Saturn",
+"nakshatra": "Rohini",
+"shakata_bheda": true
+},
+"traits": [
+{
+"key": "famine",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"note": "mundane: Saturn piercing Rohini forebodes 12-year famine",
+"advisable": true
+},
+"remedy_leftovers_vrata_sat_7": {
+"domain": "note",
+"reason": "content of Dasharatha's Shani stotra",
+"advisable": true
+},
+"remedy_leftovers_vrata_sat_8": {
+"domain": "note",
+"reason": "story: Shani cannot cease afflicting, offers another boon",
+"advisable": true
+},
+"remedy_leftovers_vrata_sat_9": {
+"domain": "remedy",
+"target": {
+"planet": "Saturn"
+},
+"steps": [
+{
+"text": "recite Dasharatha's Shani stotra once or twice daily with folded hands",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_sat_10": {
+"domain": "remedy",
+"target": {
+"planet": "Saturn"
+},
+"steps": [
+{
+"text": "rise early on Saturday and recite the Dasharatha stotra after worship",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_sat_11": {
+"domain": "remedy",
+"target": {
+"planet": "Saturn"
+},
+"steps": [
+{
+"text": "graha-nakshatra vrata: from a Saturday with Mula eat only at night for seven Saturdays",
+"kind": "vrata",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_vrata_sat_12": {
+"domain": "remedy",
+"target": {
+"planet": [
+"Saturn",
+"Rahu",
+"Ketu"
+]
+},
+"steps": [
+{
+"text": "homa of sesame and ghee with name-mantras, each planet's samidh 108 or 28 times",
+"kind": "homa",
+"cost": "costly"
+},
+{
+"text": "iron or gold images with krisara given to a Brahmin",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_sat_13": {
+"domain": "note",
+"reason": "story of Pippalada striking Saturn down",
+"advisable": true
+},
+"remedy_leftovers_vrata_sat_14": {
+"domain": "remedy",
+"target": {
+"planet": "Saturn"
+},
+"steps": [
+{
+"text": "worship Pippalada on Saturday or remember the name Pippalada",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_vrata_sat_15": {
+"domain": "remedy",
+"target": {
+"planet": "Saturn"
+},
+"steps": [
+{
+"text": "worship slow planets with bali, homa and namaskara",
+"kind": "prayer",
+"cost": "cheap"
+},
+{
+"text": "bathe after oil massage on Saturday",
+"kind": "conduct",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_sat_16": {
+"domain": "remedy",
+"target": {
+"planet": "Saturn"
+},
+"steps": [
+{
+"text": "massage with oil on Saturday",
+"kind": "conduct",
+"cost": "cheap"
+},
+{
+"text": "give oil to Brahmins for their massage",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_sat_17": {
+"domain": "remedy",
+"target": {
+"planet": "Saturn"
+},
+"steps": [
+{
+"text": "keep an iron Shani image in an iron vessel with oil, worship every Saturday for a year",
+"kind": "vrata",
+"cost": "cheap"
+},
+{
+"text": "then give black cow, black blanket, sesame oil and dakshina",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_sat_18": {
+"domain": "remedy",
+"target": {
+"planet": "Saturn"
+},
+"steps": [
+{
+"text": "use mantra sham no devir abhishtaya (Yajurveda 36.12) in Shani worship",
+"kind": "mantra",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_vrata_sat_19": {
+"domain": "remedy",
+"target": {
+"planet": "Saturn"
+},
+"steps": [
+{
+"text": "recite Nala's name-hymn to Shani (krodam nilanjana-prakhyam...)",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_sat_20": {
+"domain": "remedy",
+"target": {
+"planet": "Saturn"
+},
+"steps": [
+{
+"text": "Pippalada's prayer: Konastha, Pingala, Babhru, Krishna, Raudra, Antaka, Yama, Sauri, Shanaishchara, Manda",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_vrata_sat_21": {
+"domain": "remedy",
+"target": {
+"planet": "Saturn"
+},
+"steps": [
+{
+"text": "hear the Shani story",
+"kind": "prayer",
+"cost": "free"
+},
+{
+"text": "give a Brahmin an iron Shani image in an iron pot full of oil with dakshina",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_sat_22": {
+"domain": "remedy",
+"target": {
+"planet": "Saturn",
+"condition": "Saturn-born portents"
+},
+"steps": [
+{
+"text": "on Saturday ten thousand oblations with sham no devi",
+"kind": "homa",
+"cost": "costly"
+},
+{
+"text": "gift blue milch cow with calf, two cloths, gold, silver, Shani image",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_vrata_sat_23": {
+"domain": "remedy",
+"target": {
+"planet": "Rahu",
+"condition": "Rahu-born omens"
+},
+"steps": [
+{
+"text": "on Saturday ten thousand oblations for Shani",
+"kind": "homa",
+"cost": "costly"
+},
+{
+"text": "worship with arka flowers and a hundred charu oblations",
+"kind": "homa",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma1_1": {
+"domain": "remedy",
+"target": {
+"condition": "self-control"
+},
+"steps": [
+{
+"text": "restrain the five senses, five organs of action and the mind like reins",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma1_2": {
+"domain": "remedy",
+"target": {
+"condition": "self-control"
+},
+"steps": [
+{
+"text": "hold the senses fully in check",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma1_3": {
+"domain": "note",
+"reason": "statement: desire grows with enjoyment like fire fed with ghee",
+"advisable": true
+},
+"remedy_leftovers_dharma1_4": {
+"domain": "remedy",
+"target": {
+"condition": "craving"
+},
+"steps": [
+{
+"text": "give up pleasures; pursue knowledge steadily",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma1_5": {
+"domain": "remedy",
+"target": {
+"condition": "respect for teachers"
+},
+"steps": [
+{
+"text": "first greet with reverence the one from whom you receive knowledge",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma1_6": {
+"domain": "remedy",
+"target": {
+"condition": "respect for elders"
+},
+"steps": [
+{
+"text": "do not sit on a superior's seat; rise to meet and greet an elder",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma1_7": {
+"domain": "remedy",
+"target": {
+"condition": "respect for elders"
+},
+"steps": [
+{
+"text": "habitually greet and serve the aged",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma1_8": {
+"domain": "remedy",
+"target": {
+"condition": "long life (claimed)"
+},
+"steps": [
+{
+"text": "greet and serve elders",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma1_9": {
+"domain": "note",
+"reason": "order of titles to respect: wealth, kin, age, conduct, learning",
+"advisable": true
+},
+"remedy_leftovers_dharma1_10": {
+"domain": "note",
+"reason": "varna-based honour rule; not used",
+"advisable": false
+},
+"remedy_leftovers_dharma1_11": {
+"domain": "remedy",
+"target": {
+"condition": "courtesy"
+},
+"steps": [
+{
+"text": "make way for vehicles, the very old, sick, loaded, women, snataka, king, bridegroom",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma1_12": {
+"domain": "remedy",
+"target": {
+"planet": "Mercury",
+"condition": "speech"
+},
+"steps": [
+{
+"text": "instruct others for their good with sweet gentle speech",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma1_13": {
+"domain": "remedy",
+"target": {
+"planet": "Mercury",
+"condition": "speech and thought"
+},
+"steps": [
+{
+"text": "keep speech and thought pure and guarded",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma1_14": {
+"domain": "remedy",
+"target": {
+"planet": "Mercury",
+"condition": "speech, non-harm"
+},
+"steps": [
+{
+"text": "even when hurt speak no cutting words; harm none in thought or deed",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma1_15": {
+"domain": "remedy",
+"target": {
+"condition": "ego and insult"
+},
+"steps": [
+{
+"text": "shun praise, accept scorn calmly",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma1_16": {
+"domain": "remedy",
+"target": {
+"condition": "family respect"
+},
+"steps": [
+{
+"text": "never disrespect teacher, father, mother or elder brother, even when wronged",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma1_17": {
+"domain": "note",
+"reason": "statement: debt to parents cannot be repaid",
+"advisable": true
+},
+"remedy_leftovers_dharma1_18": {
+"domain": "remedy",
+"target": {
+"condition": "family respect"
+},
+"steps": [
+{
+"text": "do what pleases mother, father and teacher; act on merit-deeds with their consent",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma1_19": {
+"domain": "note",
+"reason": "statement: honouring mother, father, teacher wins the worlds",
+"advisable": true
+},
+"remedy_leftovers_dharma1_20": {
+"domain": "remedy",
+"target": {
+"condition": "family respect"
+},
+"steps": [
+{
+"text": "serve parents and teacher gladly while they live",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma2_1": {
+"domain": "note",
+"reason": "rationale for five daily offerings (household harm to small beings)",
+"advisable": true
+},
+"remedy_leftovers_dharma2_2": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:panchamahayajna",
+"status": "not_built",
+"data": [
+"study/teaching",
+"tarpana",
+"fire offering",
+"bali to beings",
+"honouring guests"
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma2_3": {
+"domain": "remedy",
+"target": {
+"condition": "household duty"
+},
+"steps": [
+{
+"text": "do the five daily offerings as far as able",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma2_4": {
+"domain": "remedy",
+"target": {
+"condition": "daily practice"
+},
+"steps": [
+{
+"text": "daily private recitation and offering to the gods",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma2_5": {
+"domain": "remedy",
+"target": {
+"condition": "feeding beings"
+},
+"steps": [
+{
+"text": "place some food on the ground daily for dogs, crows and insects",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma2_6": {
+"domain": "note",
+"reason": "verse names outcaste groups as afflicted for past sins; not used",
+"advisable": false
+},
+"remedy_leftovers_dharma2_7": {
+"domain": "remedy",
+"target": {
+"condition": "alms"
+},
+"steps": [
+{
+"text": "after bali feed the guest first; give alms to ascetic and student, even a little food or water",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma2_8": {
+"domain": "remedy",
+"target": {
+"condition": "hospitality"
+},
+"steps": [
+{
+"text": "offer a guest a seat, water and food as you can afford",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma2_9": {
+"domain": "note",
+"reason": "claim: unhonoured Brahmana guest takes host's merit",
+"advisable": false
+},
+"remedy_leftovers_dharma2_10": {
+"domain": "remedy",
+"target": {
+"condition": "hospitality"
+},
+"steps": [
+{
+"text": "offer at least a mat, rest, water and a kind word",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma2_11": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:atithi",
+"status": "not_built",
+"data": "guest stays one night; villager or social visitor not a guest",
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma2_12": {
+"domain": "note",
+"reason": "claim: living on others' food leads to rebirth as their cattle",
+"advisable": false
+},
+"remedy_leftovers_dharma2_13": {
+"domain": "remedy",
+"target": {
+"condition": "hospitality"
+},
+"steps": [
+{
+"text": "never turn away a guest arriving at sunset unfed",
+"kind": "conduct",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma2_14": {
+"domain": "remedy",
+"target": {
+"condition": "hospitality"
+},
+"steps": [
+{
+"text": "do not eat special food you do not also offer your guest",
+"kind": "conduct",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma2_15": {
+"domain": "remedy",
+"target": {
+"condition": "long life (claimed)"
+},
+"steps": [
+{
+"text": "practise hospitality to guests",
+"kind": "conduct",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma2_16": {
+"domain": "remedy",
+"target": {
+"condition": "hospitality"
+},
+"steps": [
+{
+"text": "give guests seats, rooms, beds, attention; see them off; best to most distinguished",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma2_17": {
+"domain": "remedy",
+"target": {
+"condition": "hospitality"
+},
+"steps": [
+{
+"text": "friends who come out of affection may be fed with the household",
+"kind": "conduct",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma2_18": {
+"domain": "remedy",
+"target": {
+"condition": "feeding order"
+},
+"steps": [
+{
+"text": "feed newly married girls, infants, sick and pregnant women before guests",
+"kind": "conduct",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma2_19": {
+"domain": "note",
+"reason": "claim: eating first without feeding them is punished after death",
+"advisable": false
+},
+"remedy_leftovers_dharma2_20": {
+"domain": "remedy",
+"target": {
+"condition": "feeding order"
+},
+"steps": [
+{
+"text": "householder and spouse eat last after guests, kin and servants, and after honouring gods and ancestors",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma2_21": {
+"domain": "remedy",
+"target": {
+"condition": "household duty"
+},
+"steps": [
+{
+"text": "do not cook only for yourself; eat what is left after offerings",
+"kind": "conduct",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_1": {
+"domain": "remedy",
+"target": {
+"condition": "livelihood"
+},
+"steps": [
+{
+"text": "earn in a way that causes little or no pain to others without overtaxing the body",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_2": {
+"domain": "remedy",
+"target": {
+"condition": "livelihood"
+},
+"steps": [
+{
+"text": "live a pure, straight, honest life; avoid crooked ways",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_3": {
+"domain": "remedy",
+"target": {
+"condition": "unhappiness"
+},
+"steps": [
+{
+"text": "cultivate contentment and self-control",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_4": {
+"domain": "remedy",
+"target": {
+"condition": "wealth and desire"
+},
+"steps": [
+{
+"text": "do not seek wealth by forbidden or obsessive means; reflect on pleasures to avoid attachment",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_5": {
+"domain": "remedy",
+"target": {
+"condition": "conduct"
+},
+"steps": [
+{
+"text": "keep dress, speech and thought suited to age, work, means, learning and family",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_6": {
+"domain": "remedy",
+"target": {
+"condition": "daily routine"
+},
+"steps": [
+{
+"text": "wake in brahma muhurta and reflect on dharma, wealth and scripture",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_7": {
+"domain": "remedy",
+"target": {
+"planet": "Sun",
+"condition": "daily sandhya"
+},
+"steps": [
+{
+"text": "morning and evening twilight prayer reciting the Gayatri at length",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_8": {
+"domain": "remedy",
+"target": {
+"condition": "long life and wisdom (claimed)"
+},
+"steps": [
+{
+"text": "prolong twilight prayers",
+"kind": "prayer",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma3_9": {
+"domain": "remedy",
+"target": {
+"planet": "Mercury",
+"condition": "speech"
+},
+"steps": [
+{
+"text": "speak the true and pleasant; avoid unpleasant truth and pleasant falsehood",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_10": {
+"domain": "remedy",
+"target": {
+"condition": "daily conduct"
+},
+"steps": [
+{
+"text": "keep auspicious customs, purity, sense control, japa and daily fire offering",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma3_11": {
+"domain": "remedy",
+"target": {
+"condition": "calamity avoidance (claimed)"
+},
+"steps": [
+{
+"text": "keep auspicious customs, good conduct, purity, japa and offerings",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma3_12": {
+"domain": "remedy",
+"target": {
+"condition": "conduct"
+},
+"steps": [
+{
+"text": "follow the conduct of good people set out in shruti and smriti",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_13": {
+"domain": "remedy",
+"target": {
+"condition": "inauspicious marks in a chart"
+},
+"steps": [
+{
+"text": "keep to virtuous conduct to cancel inauspicious marks, gain worthy children and lasting wealth",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma3_14": {
+"domain": "remedy",
+"target": {
+"condition": "long life (claimed)"
+},
+"steps": [
+{
+"text": "keep good conduct; bad conduct brings blame, misfortune, disease",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma3_15": {
+"domain": "remedy",
+"target": {
+"condition": "self-reliance"
+},
+"steps": [
+{
+"text": "avoid undertakings that depend on others",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_16": {
+"domain": "remedy",
+"target": {
+"condition": "choosing actions"
+},
+"steps": [
+{
+"text": "do what gladdens the inner self; avoid what does not",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_17": {
+"domain": "remedy",
+"target": {
+"condition": "respect"
+},
+"steps": [
+{
+"text": "never offend teachers, parents, elders, cows, Brahmanas or ascetics",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma3_18": {
+"domain": "remedy",
+"target": {
+"condition": "character faults"
+},
+"steps": [
+{
+"text": "avoid disbelief, contempt of scripture and gods, hatred, pride, anger and harshness",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_19": {
+"domain": "remedy",
+"target": {
+"planet": "Mars",
+"condition": "anger"
+},
+"steps": [
+{
+"text": "when angry, do not raise a stick or strike anyone",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_20": {
+"domain": "note",
+"reason": "verse permits beating a son or pupil; not used",
+"advisable": false
+},
+"remedy_leftovers_dharma3_21": {
+"domain": "remedy",
+"target": {
+"condition": "ethics"
+},
+"steps": [
+{
+"text": "never earn by lies or harm; do not turn to wrong even when suffering",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_22": {
+"domain": "note",
+"reason": "statement: unrighteousness prospers briefly then perishes",
+"advisable": true
+},
+"remedy_leftovers_dharma3_23": {
+"domain": "remedy",
+"target": {
+"condition": "ethics"
+},
+"steps": [
+{
+"text": "delight in truth and purity; control speech, arms and belly; avoid wealth against dharma",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_24": {
+"domain": "remedy",
+"target": {
+"condition": "restraint"
+},
+"steps": [
+{
+"text": "no fidgeting, crookedness, idle talk or harm even in thought",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_25": {
+"domain": "remedy",
+"target": {
+"condition": "family quarrels"
+},
+"steps": [
+{
+"text": "do not quarrel with priests, teachers, relatives, guests, dependants, old, sick, parents, siblings, spouse, children or servants",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma3_26": {
+"domain": "remedy",
+"target": {
+"condition": "patience"
+},
+"steps": [
+{
+"text": "bear with infants, aged, poor, sick; bear offence from servants and daughter without resentment",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_27": {
+"domain": "remedy",
+"target": {
+"condition": "accepting gifts"
+},
+"steps": [
+{
+"text": "do not get attached to accepting gifts",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_28": {
+"domain": "remedy",
+"target": {
+"condition": "charity rule"
+},
+"steps": [
+{
+"text": "give with faith, cheerfully, from lawful money to a worthy recipient",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma3_29": {
+"domain": "remedy",
+"target": {
+"condition": "charity rule"
+},
+"steps": [
+{
+"text": "when asked, always give something without grudging",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_30": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:daan_fruits",
+"status": "not_built",
+"data": {
+"water": "satisfaction",
+"food": "lasting happiness",
+"sesame": "offspring",
+"lamp": "eyesight"
+},
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_31": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:daan_fruits",
+"status": "not_built",
+"data": {
+"land": "land",
+"gold": "long life",
+"house": "mansions",
+"silver": "beauty",
+"cloth": "Moon's world"
+},
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma3_32": {
+"domain": "note",
+"reason": "statement: gift of sacred knowledge surpasses all gifts",
+"advisable": true
+},
+"remedy_leftovers_dharma3_33": {
+"domain": "note",
+"reason": "principle: a gift returns per its purpose; respect of giver and receiver matters",
+"advisable": true
+},
+"remedy_leftovers_dharma3_34": {
+"domain": "remedy",
+"target": {
+"condition": "charity and humility"
+},
+"steps": [
+{
+"text": "do not boast of gifts, be proud of austerity, or speak ill of the learned",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_35": {
+"domain": "remedy",
+"target": {
+"condition": "merit"
+},
+"steps": [
+{
+"text": "gather merit slowly, causing pain to no creature",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma3_36": {
+"domain": "remedy",
+"target": {
+"condition": "character"
+},
+"steps": [
+{
+"text": "be persevering, gentle, patient; avoid harsh company; harm none; give",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma4_1": {
+"domain": "remedy",
+"target": {
+"condition": "faults"
+},
+"steps": [
+{
+"text": "do prayaschitta for an omitted duty or blamed act",
+"kind": "ritual",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma4_2": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:prayaschitta",
+"status": "not_built",
+"data": "unintended faults: recitation; intended: specific penances",
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma4_3": {
+"domain": "note",
+"reason": "rule: avoid virtuous company until penance is done",
+"advisable": false
+},
+"remedy_leftovers_dharma4_4": {
+"domain": "remedy",
+"target": {
+"condition": "expiation"
+},
+"steps": [
+{
+"text": "Prajapatya krichchhra: 3 days mornings only, 3 evenings only, 3 unasked food, 3 days fast",
+"kind": "vrata",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma4_5": {
+"domain": "remedy",
+"target": {
+"condition": "expiation"
+},
+"steps": [
+{
+"text": "Santapana krichchhra: cow products and kusha decoction, then a day-night fast",
+"kind": "vrata",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma4_6": {
+"domain": "remedy",
+"target": {
+"condition": "expiation"
+},
+"steps": [
+{
+"text": "Atikrichchhra, taptakrichchhra or paraka (12-day fast)",
+"kind": "vrata",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma4_7": {
+"domain": "remedy",
+"target": {
+"planet": "Moon",
+"condition": "expiation"
+},
+"steps": [
+{
+"text": "Chandrayana: mouthfuls follow the Moon's waxing and waning",
+"kind": "vrata",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma4_8": {
+"domain": "remedy",
+"target": {
+"condition": "expiation"
+},
+"steps": [
+{
+"text": "during penance bathe thrice daily, stand by day, sit by night, stay chaste, worship elders and gods",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma4_9": {
+"domain": "remedy",
+"target": {
+"planet": "Sun",
+"condition": "expiation"
+},
+"steps": [
+{
+"text": "keep reciting Savitri (Gayatri) and purifying texts during penance",
+"kind": "mantra",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma4_10": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:prayaschitta",
+"status": "not_built",
+"data": "known faults: penances; unknown: recitation and fire offerings",
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma4_11": {
+"domain": "remedy",
+"target": {
+"condition": "faults and guilt"
+},
+"steps": [
+{
+"text": "confession, repentance, austerity and recitation",
+"kind": "conduct",
+"cost": "free"
+},
+{
+"text": "if none possible, give daan",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma4_12": {
+"domain": "remedy",
+"target": {
+"condition": "guilt"
+},
+"steps": [
+{
+"text": "openly admit the wrong",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma4_13": {
+"domain": "remedy",
+"target": {
+"condition": "guilt"
+},
+"steps": [
+{
+"text": "repent and resolve not to do it again",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma4_14": {
+"domain": "remedy",
+"target": {
+"condition": "faults"
+},
+"steps": [
+{
+"text": "reflect on results of deeds; be good in thought, speech and act; never repeat the wrong",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma4_15": {
+"domain": "remedy",
+"target": {
+"condition": "lingering guilt"
+},
+"steps": [
+{
+"text": "repeat the austerity until conscience is satisfied",
+"kind": "vrata",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma4_16": {
+"domain": "note",
+"reason": "varna-based austerity duties; not used",
+"advisable": false
+},
+"remedy_leftovers_dharma4_17": {
+"domain": "note",
+"reason": "praise of austerity",
+"advisable": false
+},
+"remedy_leftovers_dharma4_18": {
+"domain": "remedy",
+"target": {
+"condition": "faults"
+},
+"steps": [
+{
+"text": "well-performed austerity",
+"kind": "vrata",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma4_19": {
+"domain": "remedy",
+"target": {
+"condition": "faults"
+},
+"steps": [
+{
+"text": "daily study of sacred texts",
+"kind": "prayer",
+"cost": "free"
+},
+{
+"text": "great daily offerings as able",
+"kind": "ritual",
+"cost": "cheap"
+},
+{
+"text": "patience",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma4_20": {
+"domain": "note",
+"reason": "statement: knowledge burns away fault",
+"advisable": true
+},
+"remedy_leftovers_dharma4_21": {
+"domain": "remedy",
+"target": {
+"condition": "secret faults"
+},
+"steps": [
+{
+"text": "sixteen pranayamas daily with vyahritis and Om for a month",
+"kind": "mantra",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma4_22": {
+"domain": "remedy",
+"target": {
+"condition": "secret faults"
+},
+"steps": [
+{
+"text": "recite Rigveda 1.97, 7.80, 10.185 and Shuddhavati verses 8.84.7-9",
+"kind": "mantra",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma4_23": {
+"domain": "remedy",
+"target": {
+"condition": "grave faults"
+},
+"steps": [
+{
+"text": "three paraka penances then recite a Veda samhita three times in a forest",
+"kind": "vrata",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma4_24": {
+"domain": "remedy",
+"target": {
+"condition": "grave faults"
+},
+"steps": [
+{
+"text": "fast three days",
+"kind": "vrata",
+"cost": "free"
+},
+{
+"text": "bathe thrice daily and recite Aghamarshana hymn in water",
+"kind": "snana",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma4_25": {
+"domain": "remedy",
+"target": {
+"condition": "faults"
+},
+"steps": [
+{
+"text": "recite the Rig, Yajur or Sama samhita three times with focus",
+"kind": "mantra",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_1": {
+"domain": "remedy",
+"target": {
+"condition": "daily routine"
+},
+"steps": [
+{
+"text": "after bodily needs, purify, clean teeth, then morning prayer",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_2": {
+"domain": "remedy",
+"target": {
+"condition": "daily snana"
+},
+"steps": [
+{
+"text": "bathe, then offer water to gods and ancestors",
+"kind": "snana",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_3": {
+"domain": "remedy",
+"target": {
+"condition": "feeding beings"
+},
+"steps": [
+{
+"text": "make bhuta-bali; put food on the ground for dogs and crows",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma5_4": {
+"domain": "remedy",
+"target": {
+"condition": "household duty"
+},
+"steps": [
+{
+"text": "daily give food and water to ancestors and people; study daily; do not cook only for yourself",
+"kind": "conduct",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_5": {
+"domain": "remedy",
+"target": {
+"condition": "feeding order"
+},
+"steps": [
+{
+"text": "feed children, new bride, aged, pregnant, sick, unmarried girls, guests, servants first; couple eat last",
+"kind": "conduct",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_6": {
+"domain": "remedy",
+"target": {
+"condition": "hospitality"
+},
+"steps": [
+{
+"text": "never refuse a guest; at least a kind word, room, mat and water",
+"kind": "conduct",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_7": {
+"domain": "remedy",
+"target": {
+"condition": "alms"
+},
+"steps": [
+{
+"text": "give alms respectfully to mendicants and those under vows; feed arriving friends and relatives",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_8": {
+"domain": "remedy",
+"target": {
+"condition": "hospitality"
+},
+"steps": [
+{
+"text": "give a learned guest good care, first place, sweet food and kind speech",
+"kind": "conduct",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_9": {
+"domain": "note",
+"reason": "verse prescribes setting out a bull or goat for a guest; not used",
+"advisable": false
+},
+"remedy_leftovers_dharma5_10": {
+"domain": "remedy",
+"target": {
+"condition": "honouring"
+},
+"steps": [
+{
+"text": "yearly arghya to snataka, teacher, ruler, friend, son-in-law",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_11": {
+"domain": "remedy",
+"target": {
+"condition": "hospitality and company"
+},
+"steps": [
+{
+"text": "see a learned guest off to the village edge; spend the day with learned people, friends and kin",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_12": {
+"domain": "remedy",
+"target": {
+"condition": "daily routine"
+},
+"steps": [
+{
+"text": "after evening prayer and fire offering dine moderately, then retire",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma5_13": {
+"domain": "remedy",
+"target": {
+"condition": "whom to honour"
+},
+"steps": [
+{
+"text": "honour by learning, deeds, age, kinship, wealth; respect all the old",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_14": {
+"domain": "remedy",
+"target": {
+"condition": "courtesy"
+},
+"steps": [
+{
+"text": "give way to the aged, load-bearer, ruler, snataka, woman, sick, bridegroom, cart",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_15": {
+"domain": "note",
+"reason": "varna duties; not used",
+"advisable": false
+},
+"remedy_leftovers_dharma5_16": {
+"domain": "remedy",
+"target": {
+"condition": "household duty"
+},
+"steps": [
+{
+"text": "love your spouse, stay pure, support dependants, keep ancestral rites and five daily offerings",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_17": {
+"domain": "remedy",
+"target": {
+"condition": "universal ethics"
+},
+"steps": [
+{
+"text": "non-harm, truth, not stealing, purity, sense control, giving, self-restraint, compassion, forgiveness",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_18": {
+"domain": "note",
+"reason": "caste-based rebirth claim; not used",
+"advisable": false
+},
+"remedy_leftovers_dharma5_19": {
+"domain": "remedy",
+"target": {
+"condition": "livelihood"
+},
+"steps": [
+{
+"text": "do not seek wealth that hinders study or by wrong work; be content",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_20": {
+"domain": "remedy",
+"target": {
+"condition": "personal upkeep"
+},
+"steps": [
+{
+"text": "wear clean white clothes, keep hair, beard, nails trimmed, stay clean",
+"kind": "conduct",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_21": {
+"domain": "remedy",
+"target": {
+"planet": "Mercury",
+"condition": "speech and money ethics"
+},
+"steps": [
+{
+"text": "take no rash risk; never speak hurtful or untrue words; do not steal or lend at usury",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_22": {
+"domain": "remedy",
+"target": {
+"condition": "respect"
+},
+"steps": [
+{
+"text": "keep gods, earth, cow, learned Brahmana and trees on your right when passing",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma5_23": {
+"domain": "remedy",
+"target": {
+"condition": "hygiene"
+},
+"steps": [
+{
+"text": "do not relieve yourself in river, shade, road, cattle shed, water, or facing fire, sun, moon",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma5_24": {
+"domain": "remedy",
+"target": {
+"condition": "hygiene and respect for fire"
+},
+"steps": [
+{
+"text": "keep water clean of bodily waste; do not warm feet at fire or step over it",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_25": {
+"domain": "remedy",
+"target": {
+"condition": "daily conduct"
+},
+"steps": [
+{
+"text": "do not drink from joined palms, wake sleepers, gamble with dice, linger in pyre smoke",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_26": {
+"domain": "remedy",
+"target": {
+"condition": "hygiene"
+},
+"steps": [
+{
+"text": "put leftovers, excreta and foot-washing water far away",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_27": {
+"domain": "remedy",
+"target": {
+"condition": "respect and non-harm"
+},
+"steps": [
+{
+"text": "do not touch cow, fire or food while unclean or with feet; never revile or strike anyone",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma5_28": {
+"domain": "note",
+"reason": "verse permits striking son or pupil; not used",
+"advisable": false
+},
+"remedy_leftovers_dharma5_29": {
+"domain": "remedy",
+"target": {
+"condition": "ethics"
+},
+"steps": [
+{
+"text": "follow dharma in deed, mind and speech; skip lawful acts that offend people",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_30": {
+"domain": "remedy",
+"target": {
+"condition": "family quarrels"
+},
+"steps": [
+{
+"text": "avoid disputes with parents, guests, siblings, relatives, old, young, sick, teacher, spouse, children, servants",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma5_31": {
+"domain": "remedy",
+"target": {
+"condition": "snana rule"
+},
+"steps": [
+{
+"text": "bathe in rivers, natural ponds, lakes, springs; lift out five lumps of mud before bathing in another's water",
+"kind": "snana",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_32": {
+"domain": "remedy",
+"target": {
+"condition": "others' property"
+},
+"steps": [
+{
+"text": "do not use another's couch, seat, garden, house or vehicle unless given",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_33": {
+"domain": "note",
+"reason": "caste/occupation-based food acceptance lists; not used",
+"advisable": false
+},
+"remedy_leftovers_dharma5_34": {
+"domain": "note",
+"reason": "food prohibitions with caste and meat rules; not used",
+"advisable": false
+},
+"remedy_leftovers_dharma5_35": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:purity_rules",
+"status": "not_built",
+"data": {
+"vessels": "water",
+"ladles": "hot water",
+"wood": "planing",
+"wool_silk": "alkaline earth, water, cow urine",
+"linen": "mustard paste",
+"clay": "re-firing"
+},
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma5_36": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:purity_rules",
+"status": "not_built",
+"data": "artisan's hand, goods for sale, begged food are pure",
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_37": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:purity_rules",
+"status": "not_built",
+"data": "ground: sweeping, burning, time, cows, sprinkling, scraping, smearing; house: sweeping and smearing",
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_38": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:purity_rules",
+"status": "not_built",
+"data": "food smelt by cow or soiled: sprinkle water, ash or earth",
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma5_39": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:purity_rules",
+"status": "not_built",
+"data": "tin/lead/copper: alkali, acid, water; brass/iron: ash, water; soiled things: earth and water till smell goes",
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma5_40": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:purity_rules",
+"status": "not_built",
+"data": "water enough for a cow's thirst in natural state is pure",
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma5_41": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:purity_rules",
+"status": "not_built",
+"data": "sun rays, fire, dust, shade, cow, horse, earth, wind, water drops, flies pure to touch",
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_42": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:purity_rules",
+"status": "not_built",
+"data": "road mud and water purified by wind",
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma5_43": {
+"domain": "note",
+"reason": "principle: worthy recipient needs conduct with learning",
+"advisable": true
+},
+"remedy_leftovers_dharma5_44": {
+"domain": "remedy",
+"target": {
+"condition": "charity rule"
+},
+"steps": [
+{
+"text": "give with honour to a worthy recipient, not the unworthy",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_45": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:daan_items",
+"status": "not_built",
+"data": [
+"cow",
+"land",
+"sesame",
+"gold"
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma5_46": {
+"domain": "note",
+"reason": "rule on who may accept gifts",
+"advisable": true
+},
+"remedy_leftovers_dharma5_47": {
+"domain": "remedy",
+"target": {
+"condition": "charity rule"
+},
+"steps": [
+{
+"text": "give something to a worthy person daily, more on special occasions",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_48": {
+"domain": "remedy",
+"target": {
+"condition": "godaan"
+},
+"steps": [
+{
+"text": "gift of a milch cow with gilded horns, silvered hooves, cloth, bell-metal pail and dakshina",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma5_49": {
+"domain": "remedy",
+"target": {
+"condition": "charity substitute"
+},
+"steps": [
+{
+"text": "relieve the weary, nurse the sick, worship gods, wash guests' feet",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_50": {
+"domain": "remedy",
+"target": {
+"condition": "small gifts"
+},
+"steps": [
+{
+"text": "give grain, protection, shoes, umbrella, garland, ointment, a tree or something wished for",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_51": {
+"domain": "remedy",
+"target": {
+"condition": "large gifts"
+},
+"steps": [
+{
+"text": "give a house, vehicle or bed",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma5_52": {
+"domain": "note",
+"reason": "statement: gift of sacred knowledge excels all",
+"advisable": true
+},
+"remedy_leftovers_dharma5_53": {
+"domain": "remedy",
+"target": {
+"condition": "accepting gifts"
+},
+"steps": [
+{
+"text": "decline gifts though entitled",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma5_54": {
+"domain": "note",
+"reason": "list of unasked gifts not to refuse, with caste/occupation exceptions",
+"advisable": false
+},
+"remedy_leftovers_dharma5_55": {
+"domain": "remedy",
+"target": {
+"condition": "accepting gifts"
+},
+"steps": [
+{
+"text": "accept gifts only to honour gods and guests, support elders and dependants, or own upkeep",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma6_1": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:purity_rules",
+"status": "not_built",
+"data": [
+"knowledge",
+"austerity",
+"fire",
+"holy food",
+"earth",
+"mind restraint",
+"water",
+"cowdung smearing",
+"wind",
+"rites",
+"sun",
+"time"
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma6_2": {
+"domain": "remedy",
+"target": {
+"condition": "money ethics"
+},
+"steps": [
+{
+"text": "earn with clean hands",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma6_3": {
+"domain": "remedy",
+"target": {
+"condition": "faults and purity"
+},
+"steps": [
+{
+"text": "forgiveness (for the learned)",
+"kind": "conduct",
+"cost": "free"
+},
+{
+"text": "giving (for wrongdoers)",
+"kind": "daan",
+"cost": "cheap"
+},
+{
+"text": "japa for secret faults",
+"kind": "mantra",
+"cost": "free"
+},
+{
+"text": "austerity",
+"kind": "vrata",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma6_4": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:purity_rules",
+"status": "not_built",
+"data": "things by earth and water; river by its current",
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma6_5": {
+"domain": "note",
+"reason": "verse on women's and Brahmana's purity; not used",
+"advisable": false
+},
+"remedy_leftovers_dharma6_6": {
+"domain": "remedy",
+"target": {
+"condition": "inner purity"
+},
+"steps": [
+{
+"text": "water for body",
+"kind": "snana",
+"cost": "free"
+},
+{
+"text": "truthfulness for mind",
+"kind": "conduct",
+"cost": "free"
+},
+{
+"text": "learning and austerity for self",
+"kind": "conduct",
+"cost": "free"
+},
+{
+"text": "knowledge for intellect",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma6_7": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:purity_rules",
+"status": "not_built",
+"data": "pure: untainted, washed, or declared pure",
+"weight": 1.0,
+"advisable": false
+},
+"remedy_leftovers_dharma6_8": {
+"domain": "method",
+"maps_to": "engine/remedy_texts.py:purity_rules",
+"status": "not_built",
+"data": "water enough for a cow, right smell/colour/taste, clean ground",
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma6_9": {
+"domain": "remedy",
+"target": {
+"condition": "hygiene"
+},
+"steps": [
+{
+"text": "after voiding clean with earth as stated",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma6_10": {
+"domain": "remedy",
+"target": {
+"condition": "achamana"
+},
+"steps": [
+{
+"text": "after voiding, before study and before eating sip water and touch sense openings",
+"kind": "ritual",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma6_11": {
+"domain": "remedy",
+"target": {
+"condition": "achamana"
+},
+"steps": [
+{
+"text": "sip water three times, wipe mouth twice",
+"kind": "ritual",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"remedy_leftovers_dharma6_12": {
+"domain": "note",
+"reason": "verse varies achamana by gender and caste; not used",
+"advisable": false
+},
+"remedy_leftovers_dharma6_13": {
+"domain": "remedy",
+"target": {
+"condition": "achamana"
+},
+"steps": [
+{
+"text": "sip water after sleeping, sneezing, eating, spitting, telling untruths, drinking, and before study",
+"kind": "ritual",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+}
+},
+"new_vocab": {
+"famine": {
+"theme": "other",
+"tone": "-",
+"client": false,
+"en": "famine portent (mundane)",
+"hi": "अकाल का संकेत"
+}
+}
+}

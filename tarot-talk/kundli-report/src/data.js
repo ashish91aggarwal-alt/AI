@@ -173,3 +173,28 @@ const AREA_DEF = [
   lines:{_:["Thinking is clear. Good for learning, decisions and new commitments.","Take advice before big decisions. Keep learning one thing.","Delay big commitments if you can. Use the time for prayer, reading and reflection."]}}];
 const FOCUS_HOUSE = {love:7,work:10,money:2,health:6,family:4,growth:9};
 const PROFILE_WORD = {single:"Single",committed:"In a relationship",married:"Married",student:"Student",job:"Job",business:"Business",homemaker:"Homemaker",notworking:"Looking for work"};
+// --- what each technical word means, with its source (owner, 15 Dec 2026: no keyword without its meaning, effect, remedy and expected result)
+const TERMS = {
+  exalted: { name: "Exalted (uchcha)", means: "the sign where a planet is at its strongest, so its good results come easily", src: "BPHS 3" },
+  own: { name: "Own sign (swakshetra)", means: "a planet in a sign it rules is at home: steady and sure of itself", src: "BPHS 3" },
+  debilitated: { name: "Debilitated (neecha)", means: "the sign where a planet is at its weakest, like a person working where they do not fit; its results come only with effort", src: "BPHS 3" },
+  retrograde: { name: "Retrograde (vakri)", means: "seen from Earth the planet seems to move backwards; the texts give it extra motional strength (cheshta bala), and its matters come back for a second round", src: "BPHS 27" },
+  combust: { name: "Combust (asta)", means: "the planet is so close to the Sun that the Sun's glare hides it, so its matters work under another's shadow", src: "BPHS 3, Surya Siddhanta 9" },
+  vargottama: { name: "Vargottama", means: "the planet is in the same sign in the birth chart and in the navamsa (the D9 chart of inner strength), which steadies it like its own sign", src: "Saravali 3" },
+  pushkara: { name: "Pushkara (lucky degree)", means: "a set of degrees the texts call nourishing; a planet there gets extra support", src: "Jataka Parijata 1" },
+  neecha_bhanga: { name: "Neecha bhanga", means: "the fall of a debilitated planet is cancelled by other planets, so early struggle turns into a rise later", src: "Phaladeepika 7" },
+  shubha_kartari: { name: "Shubha kartari", means: "good planets sit on both sides of it, like guards, and protect what it gives", src: "BPHS / Jaimini (kartari)" },
+  papa_kartari: { name: "Papa kartari (hemmed in)", means: "hard planets sit on both sides of it, like scissors, and squeeze what it gives", src: "BPHS / Jaimini (kartari)" },
+  afflicted: { name: "Afflicted (pidit)", means: "a hard planet sits with it or looks at it, so its matters meet friction", src: "BPHS 26" },
+  hidden_house: { name: "Hidden house (dusthana)", means: "the 6th, 8th and 12th houses are the hard, hidden houses; a planet there works behind the scenes or through strain", src: "BPHS 34" },
+  hard_lord: { name: "Lord of a hard house", means: "the planet rules the 6th, 8th or 12th house, so it carries that house's strain (debts, sudden turns, expenses) into what it touches", src: "BPHS 34" },
+  weak: { name: "Weak (low strength)", means: "the planet scores low on the classical strength measures, so it gives less on its own", src: "BPHS 27" },
+  overbright: { name: "Too strong (overbright)", means: "the planet is so strong that its traits run to excess", src: "remedy rulebook" },
+  pakka_ghar: { name: "Pakka ghar (Lal Kitab)", means: "the house Lal Kitab treats as the planet's permanent home; there it stays settled and dependable", src: "Lal Kitab 1952" },
+  sleeping: { name: "Sleeping planet (Lal Kitab)", means: "Lal Kitab calls a planet asleep when its sight falls on an empty house, so it gives little until it is woken", src: "Lal Kitab 1952" }
+};
+// Tajika year-chart yogas, as the year engine defines them (astro-engine/engine/annual.py, Tajika Neelakanthi)
+const TAJ_DEF = { Ithasala: "a faster planet is closing in on a slower one, so the two join up", Ishrafa: "the faster planet has just passed the slower one, so the link is fading", Kuttha: "both planets of the link are strong",
+  "Duhphali-kuttha": "the stronger of the two planets carries the link", Nakta: "a faster third planet carries the link between two planets that do not meet on their own", Yamaya: "a slower third planet gathers the link between two planets that do not meet on their own",
+  "Dutthottha-davira": "both planets of the matter are weak, but a strong third planet steps in to help", Tambira: "the link forms only after a planet changes sign", Radda: "the link exists but one planet is weak",
+  Manau: "Mars or Saturn blocks the link", Durupha: "both planets are weak and do not link", Kamboola: "the Moon joins the link and helps it along", Khallasara: "the Moon links to no planet", "Gairi-kamboola": "the Moon links only after it changes sign" };
