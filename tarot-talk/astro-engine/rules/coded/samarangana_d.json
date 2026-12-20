@@ -1,0 +1,1958 @@
+{
+ "file": "samarangana_d",
+ "coder": "wave 3",
+ "entries": {
+  "samarangana_d_37_1": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "peg_wood": [
+     "khadira",
+     "udumbara",
+     "ashvattha",
+     "sal",
+     "teak",
+     "dhava",
+     "arjuna",
+     "anjana",
+     "kadara",
+     "ashoka",
+     "tinisha",
+     "red sandal",
+     "shirisha",
+     "sarja",
+     "banyan",
+     "bamboo"
+    ],
+    "tree_name_gender": "masculine"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "feminine-named trees avoided",
+   "advisable": true
+  },
+  "samarangana_d_37_2": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "peg_wood_by_class": {
+     "brahmin": [
+      "banyan",
+      "khadira"
+     ],
+     "kshatriya": [
+      "red sandal",
+      "bamboo"
+     ],
+     "vassal chief": [
+      "teak",
+      "khadira"
+     ],
+     "vaishya": [
+      "sal",
+      "shirisha",
+      "ashoka"
+     ],
+     "shudra": [
+      "tinisha",
+      "dhava",
+      "arjuna"
+     ]
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_d_37_3": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "peg_wood_by_occupation": {
+     "merchant": [
+      "banyan"
+     ],
+     "chief officer or horse doctor": [
+      "sarja",
+      "arjuna"
+     ]
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_d_37_4": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "peg_wood": "prescribed for a lower class used by a higher class"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "reverse order not to be used by anyone wanting prosperity",
+   "advisable": false
+  },
+  "samarangana_d_37_5": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "peg_length_angulas": {
+     "brahmin": 32,
+     "kshatriya": 28,
+     "vaishya": 24,
+     "shudra": 20
+    }
+   },
+   "advisable": false
+  },
+  "samarangana_d_37_6": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "peg_girth_angulas": 6
+   },
+   "advisable": true
+  },
+  "samarangana_d_37_7": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "peg_shape": {
+     "three higher classes": "octagonal",
+     "shudra": "hexagonal"
+    }
+   },
+   "advisable": false
+  },
+  "samarangana_d_37_8": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "cord": {
+     "brahmin": "darbha",
+     "kshatriya": "munja",
+     "vaishya": "wool",
+     "shudra": "cotton"
+    }
+   },
+   "advisable": false
+  },
+  "samarangana_d_37_9": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "note": "cord well twisted, stout, about half a coin thick; another cord if prescribed kind unavailable",
+   "advisable": true
+  },
+  "samarangana_d_37_10": {
+   "domain": "muhurta",
+   "event": "house_construction",
+   "weight": 1.0,
+   "good": {
+    "paksha": "shukla"
+   },
+   "note": "layout rite start: owner gathers materials; architect bathed in white clothes watches omens",
+   "advisable": true
+  },
+  "samarangana_d_37_11": {
+   "domain": "remedy",
+   "target": {
+    "condition": "layout rite at the site"
+   },
+   "steps": [
+    {
+     "text": "Make the site deities of flowers and unhusked rice, find the peg points all round, worship each by rule, and sprinkle the centre (Brahma's place).",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_37_12": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "altar: square four-doored platform plastered with cow dung and strewn with unhusked rice",
+   "advisable": false
+  },
+  "samarangana_d_37_13": {
+   "domain": "remedy",
+   "target": {
+    "condition": "central pitcher at the layout rite"
+   },
+   "steps": [
+    {
+     "text": "Set a whole, water-filled pitcher of gold (else silver, copper, clay) in the centre with gems, coral, gold, silver, flowers, fruit, rice, white sandal, milky-tree leaf and white cloth.",
+     "kind": "ritual",
+     "cost": "costly"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_d_37_14": {
+   "domain": "remedy",
+   "target": {
+    "condition": "worship of the eight nails"
+   },
+   "steps": [
+    {
+     "text": "North of the pitcher set the eight nails in order, paint with white sandal, add white flowers, lac and incense, wind three-coloured wool thread, and smear tips with honey, ghee, curd and milk.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_37_15": {
+   "domain": "remedy",
+   "target": {
+    "condition": "worship of tools"
+   },
+   "steps": [
+    {
+     "text": "Worship the axe, the cord and the measuring rod with incense, flowers and unhusked rice.",
+     "kind": "ritual",
+     "cost": "free"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_37_16": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "zone": "NE",
+    "use": "fire place for the layout offering",
+    "spot": "plastered, kusha mat"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_d_37_17": {
+   "domain": "muhurta",
+   "event": "house_construction",
+   "weight": 1.0,
+   "good": {
+    "lagna": "chosen by astrologer with gnomon by day, stars by night"
+   },
+   "note": "priest performs fire offering and peace rites; astrologer fixes moment and rising sign",
+   "advisable": true
+  },
+  "samarangana_d_37_18": {
+   "domain": "remedy",
+   "target": {
+    "condition": "layout rite"
+   },
+   "steps": [
+    {
+     "text": "Honour the priest first (Brahma), then the astrologer (Brihaspati), then the architect (Vishvakarma), since the work's good or ill depends on him.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_37_19": {
+   "domain": "remedy",
+   "target": {
+    "condition": "layout rite"
+   },
+   "steps": [
+    {
+     "text": "Honour the measuring tools and workmen as means allow, with gold, clothes or at least kind words, so all work with one mind.",
+     "kind": "conduct",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_d_37_20": {
+   "domain": "remedy",
+   "target": {
+    "condition": "layout rite offerings"
+   },
+   "steps": [
+    {
+     "text": "Offer white, yellow, red and black charu separately; kheer, krisara, rice balls, tulsi, curd, cleaned grain, sesame sweets, cakes and curd-rice with sesame and ghee to the gods and fire.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_37_21": {
+   "domain": "remedy",
+   "target": {
+    "condition": "layout rite offerings"
+   },
+   "steps": [
+    {
+     "text": "Offer kheer with curd first to Brahma, then to the other gods in due order.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_37_22": {
+   "domain": "remedy",
+   "target": {
+    "condition": "layout rite blessing"
+   },
+   "steps": [
+    {
+     "text": "Honour learned Brahmanas of one's own branch with flowers; with Om, svasti-vachana, punyaha hymns, song and music give rice in a pitcher and go to the south-east with the reciters.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_37_23": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "driving the first peg: architect in clean clothes on a mat facing east, spike in right hand, strike with axe while chanting",
+   "advisable": true
+  },
+  "samarangana_d_37_24": {
+   "domain": "remedy",
+   "target": {
+    "condition": "driving the first peg"
+   },
+   "steps": [
+    {
+     "text": "Pray that the nagas and elephants below go to the nether world and the world guardians keep the house, which then gives strength and long life.",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_d_37_25": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "give the peg head eight strong strokes and watch omens",
+   "advisable": true
+  },
+  "samarangana_d_37_26": {
+   "domain": "omen",
+   "observe": "cows, brahmanas, elephants, chariots, maidens, kings, conches, drums, flutes or song seen or heard while striking the peg",
+   "effect": "owner lives in lasting happiness, peace and eminence",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_d_37_27": {
+   "domain": "omen",
+   "observe": "shattered or crushed nail or cord, or hostile-sect people seen while striking the peg",
+   "effect": "bad sign",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_d_37_28": {
+   "domain": "omen",
+   "observe": "peg sinks gradually after good omens",
+   "effect": "work succeeds and house becomes rich",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_d_37_29": {
+   "domain": "omen",
+   "observe": "peg will not enter when struck",
+   "effect": "work fails, aim missed, labour wasted",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_d_37_30": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "peg_hammer": [
+     "round stone",
+     "iron"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "never wooden",
+   "advisable": true
+  },
+  "samarangana_d_37_31": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "peg_hammer": [
+     "wood",
+     "stone"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "wood brings fire faults; stone disease; text also allowed a round stone above",
+   "advisable": false
+  },
+  "samarangana_d_37_32": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "peg_leans": {
+     "E": "wealth and fame",
+     "N": "pleasant house",
+     "straight up": "prosperity, sons and grandsons, glory, wealth, grain"
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_37_33": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "peg_leans": {
+     "SE": "great fear of fire",
+     "S": "king's death, danger from demons",
+     "W": "loss of wealth",
+     "NW": "disease or epidemic"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_d_37_34": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "peg": [
+     "bursts under force",
+     "breaks at the exposed part"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "note": "eldest son's wife may die; owner may be murdered",
+   "advisable": false
+  },
+  "samarangana_d_37_35": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "peg_slips_from_hand": true,
+    "hammer_stone_falls": true
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    }
+   ],
+   "note": "architect falls; he may become poor",
+   "advisable": false
+  },
+  "samarangana_d_37_36": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "if peg does not sit properly, strike it eight more times",
+   "advisable": true
+  },
+  "samarangana_d_37_37": {
+   "domain": "remedy",
+   "target": {
+    "condition": "consecrating the pegs"
+   },
+   "steps": [
+    {
+     "text": "Do not sprinkle pegs with garlands, scents or incense; scholar chants the triple hymn while sprinkling, then goes to the SW and drives that peg.",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_37_38": {
+   "domain": "remedy",
+   "target": {
+    "condition": "consecrating the pegs"
+   },
+   "steps": [
+    {
+     "text": "Bathe the next peg with the Urnayu saman and a woollen blanket amid chants, then drive it in the NW.",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_37_39": {
+   "domain": "remedy",
+   "target": {
+    "condition": "consecrating the pegs"
+   },
+   "steps": [
+    {
+     "text": "Bathe the next peg with the Maharatna hymn and drive it in the NE; the next is bathed with the Bhadra hymn the same way.",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_37_40": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "stretching the cord: doubled over left shoulder, tied clockwise round pegs in the order driven",
+   "advisable": true
+  },
+  "samarangana_d_37_41": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "cord": [
+     "slips off a peg while tied",
+     "snaps"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "note": "son may be killed; landlord dies; keep four sides unbroken",
+   "advisable": false
+  },
+  "samarangana_d_37_42": {
+   "domain": "remedy",
+   "target": {
+    "condition": "offerings at the pegs"
+   },
+   "steps": [
+    {
+     "text": "After stretching the cord place the cooked charu at each peg; white charu with a mantra in the SE to the Maruts, gods and men.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_37_43": {
+   "domain": "remedy",
+   "target": {
+    "condition": "offerings at the pegs"
+   },
+   "steps": [
+    {
+     "text": "Facing SW offer red cooked rice to the lord of Nairrita and rakshasas.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_37_44": {
+   "domain": "remedy",
+   "target": {
+    "condition": "offerings at the pegs"
+   },
+   "steps": [
+    {
+     "text": "In the NW offer black cooked rice to the king of the nagas and followers, with obeisance.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_37_45": {
+   "domain": "remedy",
+   "target": {
+    "condition": "offerings at the pegs"
+   },
+   "steps": [
+    {
+     "text": "In the NE offer turmeric-coloured rice to the Rudras and their dependants.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_37_46": {
+   "domain": "remedy",
+   "target": {
+    "condition": "after the cord is stretched"
+   },
+   "steps": [
+    {
+     "text": "Consecrate water in the pitcher with the Vamadevya chant and sprinkle the house for one watch (three hours).",
+     "kind": "snana",
+     "cost": "free"
+    }
+   ],
+   "when": "one watch, three hours",
+   "advisable": true
+  },
+  "samarangana_d_38_1": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "data": {
+    "shapes": [
+     "square",
+     "level",
+     "long",
+     "round",
+     "shell",
+     "cart-axle",
+     "bhaga",
+     "mirror",
+     "vajra",
+     "cut-ear",
+     "vikarna",
+     "conch",
+     "razor",
+     "missile",
+     "tortoise-back",
+     "tongs",
+     "fan",
+     "cup",
+     "svastika",
+     "mridanga",
+     "panava",
+     "torso",
+     "barley-middle",
+     "axe",
+     "ditch",
+     "Shrivriksha",
+     "Vardhamana",
+     "doe-foot",
+     "man-foot"
+    ],
+    "count": 40
+   },
+   "advisable": true
+  },
+  "samarangana_d_38_2": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "site_shape_by_occupant": {
+     "king": "square",
+     "chaplain": "conch",
+     "princes": "long",
+     "army chief": "broad round"
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_d_38_3": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "site_shape_by_use": {
+     "vehicles": "shell",
+     "queens' quarters": "level or square",
+     "traders": "cart",
+     "goldsmiths": "mirror",
+     "council members": "vajra"
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_d_38_4": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "site_shape_by_occupant": {
+     "courtesans": "bhaga"
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_d_38_5": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "site shape for those wanting children lost in OCR",
+   "advisable": false
+  },
+  "samarangana_d_38_6": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "site_shape_by_occupant": {
+     "hunters": "vikarna",
+     "philosophers": "couch",
+     "guild heads": "razor",
+     "cattle-shed heads": "missile-mouth",
+     "gardeners": "tortoise-back"
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "shape for chief officers or elephant keepers partly lost",
+   "advisable": true
+  },
+  "samarangana_d_38_7": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "site_shape_by_occupant": {
+     "tailors": "tongs",
+     "horse breeders": "fan",
+     "carpenters and architects": "cup",
+     "bards": "svastika",
+     "wind instrument players": "gravel-free site",
+     "charioteers": "torso"
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_d_38_8": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "site_shape_by_occupant": {
+     "chandalas and grain-and-pulse livers": "barley-middle"
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_d_38_9": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "site_shape_by_occupant": {
+     "wandering mendicants": "lap",
+     "jailers": "axe"
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "elephant riders' shape lost in OCR",
+   "advisable": true
+  },
+  "samarangana_d_38_10": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "site_shape_by_occupant": {
+     "liquor distillers and tavern keepers": "flooding low wet site"
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_d_38_11": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "site_shape_by_occupant": {
+     "labourers": "pit"
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_d_38_12": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "site_shape_by_occupant": {
+     "barbers": "pair",
+     "treasury keepers": "safest sites",
+     "those living by fire": [
+      "Trikrishta",
+      "Panchakrishta"
+     ],
+     "measurers and shrine keepers": "Dik-svastika"
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_d_38_13": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "site_shape_by_use": {
+     "groves of trees and sacrificial pavilions": [
+      "Shrivriksha",
+      "Vardhamana-mouthed"
+     ]
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_d_38_14": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "site_shape_by_occupant": {
+     "courtesans and thieves": "doe-foot (Enipada)",
+     "another group": "man-foot (Narapada)"
+    }
+   },
+   "effect": "good",
+   "weight": 0.5,
+   "note": "OCR line runs the groups together",
+   "advisable": false
+  },
+  "samarangana_d_38_15": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "site_shape": "matched to occupation, known by the architect"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "comfortable homes; honour to the architect",
+   "advisable": true
+  },
+  "samarangana_d_40_1": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "pedestal_height_parts": {
+     "lowest": 1,
+     "middle": 1.5,
+     "best": 2
+    }
+   },
+   "advisable": true
+  },
+  "samarangana_d_40_2": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "pedestal_height": "full (2 parts)",
+    "deity": [
+     "Shiva",
+     "Vishnu",
+     "Brahma"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "other gods shaped as the deity requires",
+   "advisable": true
+  },
+  "samarangana_d_40_3": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "where Brahma may be installed Vishnu may be too; Shiva may be installed anywhere without fault",
+   "advisable": true
+  },
+  "samarangana_d_40_4": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "gods_placed": "above (on raised pedestal)",
+    "pedestal_module": "house or temple measure from same subdivision"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "note": "prosperity; men's house plinths may equal gods'",
+   "advisable": true
+  },
+  "samarangana_d_40_5": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "town plan: Brahma's four-faced temple at town centre, visible to all, larger than other temples and the royal palace",
+   "advisable": true
+  },
+  "samarangana_d_40_6": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "royal palace larger than other temples because the king is the fifth guardian of the quarters",
+   "advisable": true
+  },
+  "samarangana_d_40_7": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "plinth_height_angulas": {
+     "brahmin": 36,
+     "kshatriya": 32,
+     "vaishya": 28,
+     "shudra": 24
+    }
+   },
+   "advisable": false
+  },
+  "samarangana_d_40_8": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "plinths_usable": {
+     "brahmin": 4,
+     "kshatriya": 3,
+     "vaishya": 2,
+     "shudra": 1
+    }
+   },
+   "note": "number of classes' plinths and houses each class may use",
+   "advisable": false
+  },
+  "samarangana_d_40_9": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "pedestal": "fixed in proper measure by the architect"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "benefit to builder and king's prosperity; gods become fit for worship",
+   "advisable": true
+  },
+  "samarangana_d_41_1": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "data": {
+    "merits": [
+     "square",
+     "level",
+     "evenly spread",
+     "steady",
+     "well plastered",
+     "lasting",
+     "undamaged",
+     "not too high",
+     "not humped or pressed in",
+     "equal parts",
+     "true corners",
+     "firm flanks",
+     "tight joints",
+     "well set",
+     "not oblique"
+    ],
+    "faults": "opposites (twenty)"
+   },
+   "advisable": true
+  },
+  "samarangana_d_41_2": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "foundation_wall": "S",
+    "bulging": "outward"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "note": "disease and capital punishment",
+   "advisable": false
+  },
+  "samarangana_d_41_3": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "foundation_wall": "W",
+    "bulging": "outward"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "note": "danger from robbers",
+   "advisable": false
+  },
+  "samarangana_d_41_4": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "foundation_wall": "N",
+    "bulging": "outward"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "calamity to architect and owner",
+   "advisable": false
+  },
+  "samarangana_d_41_5": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "foundation_wall": "E",
+    "bulging": "outward"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "danger from the royal side",
+   "advisable": false
+  },
+  "samarangana_d_41_6": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "foundation_corner": "SE",
+    "bulging": "outward"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "terrible danger of fire",
+   "advisable": false
+  },
+  "samarangana_d_41_7": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "foundation_corner": "SW",
+    "bulging": "outward"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "spouse_health",
+     "tone": "-"
+    }
+   ],
+   "note": "disputes, turmoil, risk to spouse",
+   "advisable": false
+  },
+  "samarangana_d_41_8": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "foundation_corner": "NW",
+    "bulging": "outward"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "risk to cattle, vehicles and sons",
+   "advisable": false
+  },
+  "samarangana_d_41_9": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "foundation_corner": "NE",
+    "bulging": "outward"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "risk to elders, cows and bulls",
+   "advisable": false
+  },
+  "samarangana_d_41_10": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "foundation_courses": "spreading on all sides (pericarp, shuttle, lamp stand or pot shape)"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    }
+   ],
+   "note": "expenses exceed income",
+   "advisable": false
+  },
+  "samarangana_d_41_11": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "foundation": "faulty or contracted plan"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "householder weakened, crippled or fugitive; Brahma calamity on realm",
+   "advisable": false
+  },
+  "samarangana_d_41_12": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "foundation_courses": "narrow middle, full outside (Tanumadhya)"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "danger of hunger",
+   "advisable": false
+  },
+  "samarangana_d_41_13": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "foundation_courses": "raised sides, hollow middle (Nirnata)"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    }
+   ],
+   "note": "danger from thieves",
+   "advisable": false
+  },
+  "samarangana_d_41_14": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "foundation_courses": "hollow corners, raised middle (Kurmonnata)",
+    "or": "uneven bulging corners"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "note": "every danger; loss of property",
+   "advisable": false
+  },
+  "samarangana_d_41_15": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "foundation_courses": "level, well smoothed (Prajyannapana)"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "plenty of food and drink",
+   "advisable": true
+  },
+  "samarangana_d_41_16": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "levelling method: use water, first make a circle of water",
+   "advisable": true
+  },
+  "samarangana_d_41_17": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "setting out courses: doubled cord, two metal nails at corners, knots marked, arm's sweep for each side",
+   "advisable": true
+  },
+  "samarangana_d_41_18": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "brickwork": [
+     "too much mud mortar",
+     "bricks broken needlessly"
+    ]
+   },
+   "effect": "bad",
+   "weight": 0.5,
+   "note": "trim uneven bricks equal with axe or chisel",
+   "advisable": true
+  },
+  "samarangana_d_41_19": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "lay bricks clear of the cord; sight along the wall at start, middle and corner",
+   "advisable": true
+  },
+  "samarangana_d_41_20": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "brickwork": "well-laid courses, bed opened and paved, no overloaded lining"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "note": "fame to builder, prosperity to owner",
+   "advisable": true
+  },
+  "samarangana_d_42_1": {
+   "domain": "remedy",
+   "target": {
+    "condition": "defects of corner members"
+   },
+   "steps": [
+    {
+     "text": "After worship and bali, bathe the karnikas with pitchers and gold, clothe and garland them, smear honey at the root and dig there to remove defects.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_d_42_2": {
+   "domain": "remedy",
+   "target": {
+    "condition": "defects of corner members"
+   },
+   "steps": [
+    {
+     "text": "Worship a honey pot, arishta and shaivala; Brahmanas chant punyaha; then the architect sets all karnikas firm and clean.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_42_3": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "karnika": "pulled out and set again"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "note": "owner ruined",
+   "advisable": false
+  },
+  "samarangana_d_42_4": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "timber": "dug out, cut and struck in again"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "note": "loss of wealth, grain and the master",
+   "advisable": false
+  },
+  "samarangana_d_42_5": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "timber": "set in the opening still entangled in creepers"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "fear of venomous snakes and turmoil",
+   "advisable": false
+  },
+  "samarangana_d_42_6": {
+   "domain": "omen",
+   "observe": "deer, snakes or rodents appearing at a fresh work",
+   "effect": "ill omen; guard the karnika from all creatures",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_d_42_7": {
+   "domain": "omen",
+   "observe": "crow sitting on karnika",
+   "effect": "master's exile and want of food and drink",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_d_42_8": {
+   "domain": "omen",
+   "observe": "peacock sitting on karnika",
+   "effect": "king takes the house after five years",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_d_42_9": {
+   "domain": "omen",
+   "observe": "cuckoo on the varanga or raven (kakola) on karnika",
+   "effect": "cuckoo disease after two years; raven great danger for three years",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_d_42_10": {
+   "domain": "omen",
+   "observe": "parrot or cock on karnika",
+   "effect": "parrot: quarrels, house never finished; cock: fire and danger from king",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_d_42_11": {
+   "domain": "omen",
+   "observe": "starling on karnika",
+   "effect": "misconduct of the women and the householder",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_d_42_12": {
+   "domain": "omen",
+   "observe": "snake at the work as obstacle",
+   "effect": "house never gets a firm base",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_d_42_13": {
+   "domain": "omen",
+   "observe": "sparrow or pigeon on karnika",
+   "effect": "sparrow: ill tendencies in men and women; pigeon: defiling elders' bed",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_d_42_14": {
+   "domain": "omen",
+   "observe": "tom cat at the work",
+   "effect": "family and servants suffer disease; fire, water or elephant destroys house",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_d_42_15": {
+   "domain": "omen",
+   "observe": "forest birds swarming at the work",
+   "effect": "within a year the young die or wealth lost to drink",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_d_42_16": {
+   "domain": "omen",
+   "observe": "owl on karnika",
+   "effect": "bad dreams and death of children; king takes empty house if occupant flees",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_d_42_17": {
+   "domain": "omen",
+   "observe": "camel seen on or crossing the flanks of the work",
+   "effect": "fire or lightning soon burns the house",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_d_42_18": {
+   "domain": "remedy",
+   "target": {
+    "condition": "vulture sitting on the house"
+   },
+   "steps": [
+    {
+     "text": "Have a Brahmana walk the ground, plough it with hundreds of ploughs, sow seed, milk cows there, do peace rites, and build again after good rain.",
+     "kind": "ritual",
+     "cost": "costly"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_d_42_19": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "part_of_house": "where bees gather honey"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "cut that part away; trouble expected at start",
+   "advisable": false
+  },
+  "samarangana_d_42_20": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "foundation": "birds hovering over it"
+   },
+   "effect": "bad",
+   "weight": 0.5,
+   "note": "set finials on pinnacle tips until good results appear; guard carefully",
+   "advisable": true
+  },
+  "samarangana_d_42_21": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "broken_timber": [
+     "ropes",
+     "balconies",
+     "beams",
+     "architraves",
+     "terrace",
+     "flank guards"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "note": "said to kill the owner; peace offering required",
+   "advisable": false
+  },
+  "samarangana_d_42_22": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "broken_timber": [
+     "vents",
+     "recesses",
+     "lower projections",
+     "rafters",
+     "mallakas",
+     "kumarakas",
+     "thatch frames",
+     "latches",
+     "door leaves"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "note": "vents, recesses, lower projections: housewife; rafters through door leaves: a brother",
+   "advisable": false
+  },
+  "samarangana_d_42_23": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "broken_timber": [
+     "lower base",
+     "pegs and supports",
+     "pledge piece",
+     "clay faults",
+     "wedge or joint row"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "harm to the lowest; defeat of aims; sister or attendants; a woman; loss of a friend",
+   "advisable": false
+  },
+  "samarangana_d_42_24": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "member_gender": "neuter",
+    "male_members": "for men",
+    "female_members": "for women"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "note": "neuter members bring loss of riches",
+   "advisable": false
+  },
+  "samarangana_d_42_25": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "timber": [
+     "new wood in a new building",
+     "old timber that splits or tears apart"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "same faults; old timber bodily harm",
+   "advisable": false
+  },
+  "samarangana_d_42_26": {
+   "domain": "remedy",
+   "target": {
+    "condition": "faulty timbers"
+   },
+   "steps": [
+    {
+     "text": "Give the house to a Brahmana, set gems in the other one, wrap it in new cloth, and have the cuts made again.",
+     "kind": "ritual",
+     "cost": "costly"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_d_42_27": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "timber": [
+     "burnt",
+     "split",
+     "shaken",
+     "bent",
+     "sunk",
+     "struck by lightning",
+     "overgrown",
+     "broken"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "-"
+    }
+   ],
+   "note": "owner's repute fades",
+   "advisable": false
+  },
+  "samarangana_d_42_28": {
+   "domain": "remedy",
+   "target": {
+    "condition": "damaged timber"
+   },
+   "steps": [
+    {
+     "text": "Do peace rites with herbs and many oblations, have Brahmanas say svasti, make offerings to Sun and Moon, and replace with the same kind of tree.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_d_42_29": {
+   "domain": "remedy",
+   "target": {
+    "condition": "broken lamp vessel (mallaka)"
+   },
+   "steps": [
+    {
+     "text": "Do atonement to the favourable planet and make a new vessel.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_42_30": {
+   "domain": "remedy",
+   "target": {
+    "condition": "owner's back reed bound or broken"
+   },
+   "steps": [
+    {
+     "text": "Offer to Kubera (Rajaraja) and do atonement.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_42_31": {
+   "domain": "remedy",
+   "target": {
+    "condition": "all these timber-fault rites"
+   },
+   "steps": [
+    {
+     "text": "Give unhusked rice to Brahmanas and have them proclaim svasti.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_42_32": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "broken": [
+     "arch ornament",
+     "grill"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "troubles the eldest son",
+   "advisable": false
+  },
+  "samarangana_d_42_33": {
+   "domain": "remedy",
+   "target": {
+    "condition": "broken arch ornament or grill"
+   },
+   "steps": [
+    {
+     "text": "Offer to Prithvidhara, do atonement, bring the same kind of tree and worship it.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_42_34": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "store room",
+    "collapse": true
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "troubles the eldest of the household",
+   "advisable": false
+  },
+  "samarangana_d_42_35": {
+   "domain": "remedy",
+   "target": {
+    "condition": "collapsed store room"
+   },
+   "steps": [
+    {
+     "text": "Offer to the ancestors and gods and do atonement.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_42_36": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "broken": "pole"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "troubles the son",
+   "advisable": false
+  },
+  "samarangana_d_42_37": {
+   "domain": "remedy",
+   "target": {
+    "condition": "broken pole"
+   },
+   "steps": [
+    {
+     "text": "Offer to the gods, do atonement, bring the same kind of tree and set it at the pole.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_42_38": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "broken": "enclosure (felloe part)"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "a minister's downfall",
+   "advisable": false
+  },
+  "samarangana_d_42_39": {
+   "domain": "remedy",
+   "target": {
+    "condition": "broken enclosure"
+   },
+   "steps": [
+    {
+     "text": "Offer to Indra (Vasava), do atonement and prop it with the same kind of timber.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_42_40": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "damaged": [
+     "frame (body)",
+     "office frame"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "attendants or subordinates suffer",
+   "advisable": false
+  },
+  "samarangana_d_42_41": {
+   "domain": "remedy",
+   "target": {
+    "condition": "damaged frame"
+   },
+   "steps": [
+    {
+     "text": "Offer to the Yaksha god, do atonement and set the same kind of timber to the frame.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_42_42": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "damaged": "beam"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "note": "owner's wife in distress",
+   "advisable": false
+  },
+  "samarangana_d_42_43": {
+   "domain": "remedy",
+   "target": {
+    "condition": "damaged beam"
+   },
+   "steps": [
+    {
+     "text": "Offer to the Earth, do atonement, bring the same kind of tree, dress the new beam like a bride in fresh cloth and veil, have Brahmanas say svasti and fix it.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_42_44": {
+   "domain": "remedy",
+   "target": {
+    "condition": "shattered karnika pole or wreath square"
+   },
+   "steps": [
+    {
+     "text": "Call a learned architect and offer to the god of that part of the grid.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_42_45": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "obstructed": "yoke beam"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "troubles the cattle",
+   "advisable": false
+  },
+  "samarangana_d_42_46": {
+   "domain": "remedy",
+   "target": {
+    "condition": "obstructed yoke"
+   },
+   "steps": [
+    {
+     "text": "Offer to Ishana (Shiva), do atonement and make the yoke again of the same wood.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_42_47": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "broken": [
+     "beams",
+     "front yoke",
+     "base"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "note": "loss of age",
+   "advisable": false
+  },
+  "samarangana_d_42_48": {
+   "domain": "remedy",
+   "target": {
+    "condition": "broken beams, front yoke or base"
+   },
+   "steps": [
+    {
+     "text": "Propitiate Baladeva, do atonement and fix the beam again.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_42_49": {
+   "domain": "remedy",
+   "target": {
+    "condition": "door leaf damaged at a new work"
+   },
+   "steps": [
+    {
+     "text": "Offer to Indra if at Mahendra, Yama at Grihakshata, Varuna at Pushpadanta, Soma at Bhallata, with atonement.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_42_50": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "main_pole_tip_bends": {
+     "S": "body bruised every year",
+     "W": "long grief",
+     "N": "loss of wealth",
+     "E": "royal punishment"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_d_42_51": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "main_pole": "straight and upright"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_d_42_52": {
+   "domain": "remedy",
+   "target": {
+    "condition": "damaged frame limbs (beam, backbone, dharani, uttarambara)"
+   },
+   "steps": [
+    {
+     "text": "Make the prescribed offerings and atonement; the house becomes auspicious and gives strength and growth to progeny.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_d_42_53": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "omens_watched_and_each_peace_rite_done": true
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "note": "repute, happiness, long life",
+   "advisable": false
+  }
+ }
+}
