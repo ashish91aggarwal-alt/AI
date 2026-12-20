@@ -72,6 +72,49 @@ Wave 6 took ~25 min wall clock for 8 parallel readers + 6 min checker.
   Saturn differ from BPHS tables in engine/strength.py; Prashna Marga badhaka counted from arudha (engine from lagna).
 - Earlier: gandanta windows, tithi gandanta missing, Krishna Chaturdashi 6 parts, Mercury/Ketu japa conflicts.
 
+## Book rules in reports (15 Dec 2026, batch 1)
+Owner asked for the corpus rules to reach reports "the way professionals do". Done for birth-chart placement
+rules: `astro-engine/tools/classical_placements.md` (method), `rules/classical_placements.json` (1,489 conditions),
+`engine/classical_match.py`, kundli report section "What the classical books agree on" (`w_books`).
+Next batches: house-lord rules, navamsa, yogas with benefic/malefic groups, dasha results, Hindi lines.
+
+## Overnight 15-16 Dec 2026 (PR 6, branch claude/project-thread-7fm83h)
+- Wave 7 corpus: sarvartha_chintamani, jataka_tattva, laghu_parashari, hora_ratnam, mansagari, jaimini_sutras, nadi,
+  muhurta_chintamani_c, kalaprakashika, tajika_neelakanthi, swarodaya, mayamata, ayurveda_links (all advise false: health),
+  numerology (Cheiro, tier C). Coverage 72% (638/881). Checker: 49/50 match, 146 unsafe held back, 19 known-tags fixed.
+- Chart checks batch 4 (reviews/2026-12-classical-batch4.md): 1,308 new, from_planet atom. Period lines need two books unless BPHS.
+- Knowledge map: `python3 engine/knowledge_map.py` -> knowledge-map/engine_map.json + ENGINE_MAP.md.
+- Question engine: engine/ask.py (CLI: `python3 engine/ask.py "question" --date --time --lat --lon`), tests/test_ask.py,
+  reviews/2026-12-ask.md (open items listed there).
+- Reader differences not applied to the engine: Tajika Asha/Mitra saham formulas; Muhurta Chintamani griha pravesh (Krishna
+  paksha to Dashami, no Chaitra, no movable lagna); BPHS 4.4 body map vs classical.py BODY (Cancer/Leo); Cheiro 4=Uranus 7=Neptune;
+  Mayamata Vastu Purusha head east, Soma north; Laghu Parashari maraka exceptions vs bphs34.py; Hora Ratnam vs Saravali 4 values;
+  swarodaya varna swara uses first consonant (engine uses first vowel).
+- Next reads: Hora Ratnam ch.1/3/4 (Book11.HoraRatnam10NoOCR), Kalaprakasika 13+ (kalaprakasika), BNN charts 60+ (bhrigu-nandi-nadi),
+  Deva Keralam II-III (deva-keralam-2/3-chandrakala-nadi_202309), Manasara, Samarangana residential chapters.
+
+## 16 Dec 2026 "complete the engine" (PR 6, same branch)
+- Owner rule (16 Dec 02:40 IST): text conflicts are kept as fallbacks; engine rule first, other text next. rules/variants.py
+  now holds 39 (muhurta, Tajika sahams, KP Reader house groups via kp.judge(variant='kp_reader'), vastu ayadi/doors/toilet, etc.).
+- Read and checked: KP Readers 1-6, BNN complete, Deva Keralam Book I (59-2718) and Book II Achyuta part (2719-3407,
+  page 68 missing), Mayamata householder chapters (mayamata_b, Dagens OCR via tesseract). Corpus 32,053 rules.
+  Later the same day: Deva Keralam Books II-III complete (nadi branch fully read) and Hora Ratnam part 2 ch.6-10 read from
+  Hindi page scans (tesseract hin+san; checked, health/children wording swept to held back). Corpus 38,280 rules, 81% of mapped
+  chapters. What stays unread is out of scope (temple/town/sculpture vastu, Narapati war chakras), held back (ayurveda), or
+  has no free source (Lal Kitab 1952 pp.235+ and the 120-yr table, a classical Lo Shu text, modern numerology books).
+- New engine parts (each with a test): muhurta 10 more events + lagna_windows + loan_avoid_days; prashna types/direction/
+  timing; matching porutham/cancellations/verdict; summary_engine sade sati spans, pratyantar stretch, bindus, vedha,
+  agreement (+Jaimini votes); birth_shanti.py; rules/numbers_more.py (Lo Shu etc.); chart_facts.py; remedy_texts.py
+  (book remedies + private sacred_reading, Hindi in rules/remedy_texts_hi.json); bhavat_bhavam.py (relatives);
+  panchang_today.py; kp_timing.py; tajika_more.py (month charts, tri-pataki, patyayini); jaimini_score.py; av_reduced.py;
+  vastu_layout.py (ayadi, 32 door padas, plot, rooms).
+- ask.py routes all of these; two independent reviews (173 tricky questions), every leak is now a test in test_ask.py (~8 min).
+- Open, needs owner: (a) marriage with birth details still gets a no-date verdict ("likely, with steady effort");
+  (b) lucky colour/day rule is ours (lagna lord colour), not a book rule; (c) tri-pataki steps are one common reading,
+  unverified; (d) Lal Kitab 1952 farman pp.235+ and the 120-yr varshphal table have no free copy;
+  (e) Dagens vs Pandey Mayamata differences (house star from width; deposit left) kept as fallbacks.
+- Out of scope by choice: temple/town/sculpture chapters of vastu texts, Narapati war chakras, ayurveda (health).
+
 ## Next steps (in order)
 1. Owner merges PR 4. Then decide which open issues above to apply to the engine (batch, with tests).
 2. Still unread or partial: Lal Kitab 1952 farman pp.235+ and 120-yr varshphal table (no free readable copy;

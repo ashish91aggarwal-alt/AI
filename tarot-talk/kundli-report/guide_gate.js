@@ -88,8 +88,15 @@ function checkFullReading(full) {
   { const m = fr.match(/works against you|hard struggles|large gains|pleasures fulfilled|say yes/i); if (m) bad("fear or debt-unsafe wording in Part 2: '" + m[0] + "'"); }
   { const m = fr.match(/\b(disease|illness|surgery|operation|pregnan\w*|conceiv\w*|miscarr\w*|hospital)\b/i); if (m) bad("health or fertility wording in Part 2: '" + m[0] + "'"); }
   { const m = fr.split("\n").filter(l => !/^- (\*\*)?LEFT OUT(\*\*)? · Gem \(/.test(l)).join("\n").match(/\b(manik|moti|lehsunia|cat's eye|ratna)\b|हीरा|पुखराज|नीलम|मोती|पन्ना|गोमेद|मूंगा|माणिक्य|रत्न/i); if (m) bad("gem word in Part 2: '" + m[0] + "'"); }
-  // debt guard: a client with loans gets the guard note in every chapter that reads money positively
-  if (/clear the costliest loan first/.test(fr)) for (const ch of fr.split("\n# ").slice(1)) if (/\b(gains?|wealth|prosperit\w*|livelihood|money-making|riches)\b/i.test(ch) && !/With your loans:/.test(ch) && !/^Part 2/.test(ch)) bad("chapter '" + ch.split("\n")[0] + "' reads money positively without the loan guard");
+  // debt guard (owner no-repeat rule, 16 Dec 2026): a client with loans gets the guard note ONCE, at or before the first
+  // chapter that reads money positively, and never again
+  if (/clear the costliest loan first/.test(fr)) {
+    const chs = fr.split("\n# ").slice(1), POS = /\b(gains?|wealth|prosperit\w*|livelihood|money-making|riches)\b/i;
+    const first = chs.findIndex(ch => POS.test(ch) && !/^Part 2/.test(ch)), guard = chs.findIndex(ch => /With your loans:/.test(ch));
+    const n = (fr.match(/With your loans:/g) || []).length;
+    if (first >= 0 && (guard < 0 || guard > first)) bad("chapter '" + chs[first].split("\n")[0] + "' reads money positively without the loan guard");
+    if (n > 1) bad("the loan guard repeats (" + n + " times; once per report)");
+  }
   // one verdict: a planet with a remedy in Part 1 is never called a plain support in Part 2
   { const rm = (fr.match(/Your remedies: ([^\n]*?) \(Part 1\)/) || [])[1] || ""; for (const p of rm.split(/,\s*|\s+and\s+/).filter(Boolean)) if (new RegExp("^- \\*{0,2}" + p + "\\*{0,2} in [^\\n]*(is one of your supports|is your strongest support)", "m").test(fr)) bad("Part 2 calls " + p + " a support though its remedy is in Part 1"); }
   if (/\n(Month|Area)[^\n]*\|[^\n]*Health/i.test(fr)) bad("a month table with a health column (health timing is banned)");

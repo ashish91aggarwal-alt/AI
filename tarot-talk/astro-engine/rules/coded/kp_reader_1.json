@@ -1,0 +1,327 @@
+{
+"file": "kp_reader_1",
+"coder": "auto_code",
+"entries": {
+"kp_reader_1_intro_1": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "sub (sub-division of a star)",
+"data": "Each 13 deg 20 min star is split into nine unequal subs in Vimshottari order starting from the star lord, each sub proportional to its lord's dasa years out of 120."
+},
+"kp_reader_1_ayan_1": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "ayanamsa",
+"data": "KP ayanamsa: tropical and sidereal zodiacs taken as coinciding in 291 AD, precession at Newcomb's rate (about 50.2388 seconds a year); its value is close to Lahiri's."
+},
+"kp_reader_1_rp_1": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "ruling planets",
+"data": "Ruling planets at the moment of judgment: lord of the weekday, lord of the Moon's sign, lord of the Moon's star, lord of the rising sign, lord of the rising star."
+},
+"kp_reader_1_asp_3": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "conjunction",
+"data": "Per Uttara Kalamrita quoted here, planets are in conjunction only within 12 degrees of each other, not merely in the same sign."
+},
+"kp_reader_1_asp_6": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "aspect quality",
+"data": "Conjunction: by the planets' nature and lordship (benefic with malefic dilutes both); parallel of declination like conjunction; opposition adverse; trine very good; square evil; sextile like trine; semi-square moderately evil; semi-sextile slightly good; quincunx 150 adverse."
+},
+"kp_reader_1_asp_7": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "aspect quality",
+"data": "Quintile 72 good; biquintile 144 as good as trine; sesquiquadrate 135 like semi-square; vigintile 18 and quindecile 24 slightly good; decile 36 moderately good; tredecile 108 favourable; 54 and 162 slightly good; 126 benign like trine."
+},
+"kp_reader_1_asp_9": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "orbs",
+"data": "Conjunction orbs: Sun 12 deg applying and 17 separating; Moon 8 applying, 12 separating; other planets 6 applying, 3 separating; to a house cusp a uniform 8 degrees."
+},
+"kp_reader_1_asp_10": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "aspect ranges",
+"data": "Aspect ranges (applying/exact/separating): opposition 172/180/186; trine 114/120/126; square 84/90/96; sextile 54/60/66; biquintile 141/144/147; quincunx 148/150/153; sesquiquadrate 132/135/138; tredecile 105/108/110; 54: 52-56; semi-square 43-47; decile 34-38; semi-sextile 28-32; vigintile 16-20."
+},
+"kp_reader_1_asp_13": {
+"advisable": true,
+"auto": true,
+"domain": "method",
+"maps_to": "unmapped",
+"status": "reference",
+"topic": "order of speed",
+"data": "Order of speed for applying: Moon, Mercury, Venus, Sun (check daily motions, these vary), Mars, Jupiter, Saturn, Uranus, Neptune; a slower planet applies to a faster one only if that one is retrograde. Sun and Moon never retrograde; nodes always."
+},
+"kp_reader_1_intro_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "horary by number",
+"advisable": true,
+"data": "A querent's number below 250 (1-249) fixes the ascendant for a horary chart; significators are then selected and checked against the ruling planets of the moment."
+},
+"kp_reader_1_ayan_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "choice of ayanamsa",
+"advisable": true,
+"data": "Only the KP ayanamsa is to be used when predicting by KP; other, widely varying ayanamsas make the KP method fail."
+},
+"kp_reader_1_dasa_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "dasa balance at birth",
+"advisable": true,
+"data": "Balance of the first dasa = (arc the Moon still has to cover in its star / 800 minutes) x the star lord's dasa years."
+},
+"kp_reader_1_steps_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "chart casting",
+"advisable": true,
+"data": "Convert standard time to local (LMT) clock time at 4 minutes per degree of longitude from the standard meridian (82 deg 30 E for IST); then derive local sidereal time from the ephemeris with longitude and interval corrections."
+},
+"kp_reader_1_steps_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "house cusps",
+"advisable": true,
+"data": "House cusps are read from Raphael's tables of houses (Placidus) for the birth latitude and sidereal time, interpolated, then reduced by the KP ayanamsa."
+},
+"kp_reader_1_steps_3": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "planet positions",
+"advisable": true,
+"data": "Planet longitudes are interpolated from the ephemeris (noon-to-noon at 5:30 pm IST) and tabulated with sign, star lord and sub lord; cusps are tabulated the same way."
+},
+"kp_reader_1_steps_4": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "war time",
+"advisable": true,
+"data": "Births in India during 1942-45 may be recorded in war time, one hour ahead of standard time; check which is meant before casting."
+},
+"kp_reader_1_sig_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "house significators",
+"advisable": true,
+"data": "Significators of a house in four grades: planets in the star of its occupants; the occupants; planets in the star of the house lord; the house lord."
+},
+"kp_reader_1_sig_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "node significations",
+"advisable": true,
+"data": "Rahu or Ketu signifies first the planets conjoined with it, then the lord of the star it occupies, then planets aspecting it, and last the lord of the sign it occupies."
+},
+"kp_reader_1_sig_3": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "job / entry into service",
+"advisable": true,
+"data": "For entering service judge houses 2, 6, 10 and 11; the planet signifying all four (strongly) gives the job in its dasa, bhukti and antara, confirmed by transit over significator stars and subs."
+},
+"kp_reader_1_rp_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "birth-time rectification",
+"advisable": true,
+"data": "Rectify birth time with the ruling planets of the moment of judgment: the birth lagna sign lord, its star lord and its sub lord must be among them; a ruling planet repeated twice is the stronger and takes the sub."
+},
+"kp_reader_1_rp_3": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "checking a given birth time",
+"advisable": true,
+"data": "If the lord of the given lagna is not among the ruling planets, the time is doubted; the lagna is moved into the sign and star of ruling planets (e.g. war time one hour earlier)."
+},
+"kp_reader_1_asp_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "Hindu aspects",
+"advisable": true,
+"data": "Hindu aspects count sign to sign: all planets fully aspect the 7th; Mars also 4th and 8th, Jupiter 5th and 9th, Saturn 3rd and 10th, these special aspects stronger than their 7th."
+},
+"kp_reader_1_asp_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "partial Hindu aspects",
+"advisable": true,
+"data": "Other planets cast a quarter glance on the 3rd and 10th and three-quarter on the 4th and 8th; no aspect falls on the 2nd, 6th and 11th (Uttara Kalamrita)."
+},
+"kp_reader_1_asp_4": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "using aspects",
+"advisable": true,
+"data": "KP prefers exact Western angular aspects over sign-based Hindu aspects: the same two planets in the same signs give opposite results at different distances."
+},
+"kp_reader_1_asp_5": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "aspect with dasa lord",
+"advisable": true,
+"data": "A planet in good aspect to the dasa lord helps it give its promised result in that planet's bhukti; a planet in evil aspect blocks or spoils the dasa lord's good in its own bhukti only."
+},
+"kp_reader_1_asp_8": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "aspect families",
+"advisable": true,
+"data": "All multiples of 22.5 degrees are evil; multiples of 18 (except 90) and of 30 (except 150) are beneficial. Conjunction and parallel strongest; opposition, trine, quincunx, biquintile, sesquiquadrate, square, sextile, quintile next; others moderate."
+},
+"kp_reader_1_asp_11": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "applying aspect",
+"advisable": true,
+"data": "The faster planet behind a slower one applies; influence grows to the exact aspect, then slowly fades while separating and ends outside the orb. Applying aspects are stronger and bring new experience; closer is stronger."
+},
+"kp_reader_1_asp_12": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "mutual application",
+"advisable": true,
+"data": "When one of two planets in orb is retrograde and they move toward each other, it is mutual application, stronger than ordinary application."
+},
+"kp_reader_1_asp_14": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "retrograde planets",
+"advisable": true,
+"data": "Western view quoted: retrograde benefics lose power, retrograde malefics double their harm. Hindu view quoted: a retrograde planet gains strength like exaltation (Uttara Kalamrita, Phaladeepika); the book reports both."
+},
+"kp_reader_1_asp_15": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "combustion",
+"advisable": true,
+"data": "A planet in the same degree as the Sun is eclipsed and powerless; within 5 degrees combust; around 10 degrees ordinary combustion; beyond 15 degrees none. Mercury is an exception."
+},
+"kp_reader_1_asp_16": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "translation of light",
+"advisable": true,
+"data": "A third, faster planet in aspect to two planets not in aspect links them (translation of light), a strong testimony good or bad by the aspect and the planets' nature and lordship."
+},
+"kp_reader_1_asp_17": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "aspect table",
+"advisable": true,
+"data": "Tabulate exact distances between every pair of planets, each planet and the twelve cusps, and each planet and Fortuna; then mark aspects within orbs."
+},
+"kp_reader_1_judg_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "judging an aspect",
+"advisable": true,
+"data": "Judge an aspect by strength (trine above decile, square above semi-square), quality (good or evil), and exactness: if wide, whether it is forming or dissolving."
+},
+"kp_reader_1_judg_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "star lord predominance",
+"advisable": true,
+"data": "Connection with lords of 6, 8 or 12 (by conjunction or by occupying their stars) spoils; the star a planet occupies matters most, since results of the star lord by ownership predominate."
+},
+"kp_reader_1_judg_3": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "benefic by lordship",
+"advisable": true,
+"data": "Lordship and occupation outweigh natural nature: Jupiter owning evil houses turns evil, Saturn owning good houses turns good; the star lord's houses modify it most."
+},
+"kp_reader_1_judg_4": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "lord placed 6/8/12 from own house",
+"advisable": true,
+"data": "Use exact distance from the cusp, not sign count (a lord sign-wise 6th may be trine its cusp). A lord 6, 8 or 12 from one house it owns hurts that house, helps its other house."
+},
+"kp_reader_1_judg_5": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "dignity order",
+"advisable": true,
+"data": "Order of dignity: exalted strongest, then vargottama, then moolatrikona, then own sign, then friend's sign; debilitated, in a hostile sign or joined with malefics is weak."
+},
+"kp_reader_1_judg_6": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "house strength by angle",
+"advisable": true,
+"data": "Planets in kendras 1, 4, 7, 10 are accidentally dignified and act fully; in panaphara 2, 5, 8, 11 moderately; in apoklima 3, 6, 9, 12 weakly. Also note the sign quality (movable, fixed, common; element; fruitful or not)."
+},
+"kp_reader_1_judg_7": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"topic": "natural benefics",
+"advisable": true,
+"data": "Natural benefics: Jupiter, Venus, unafflicted Mercury, waxing Moon; natural malefics: Sun, Mars, Saturn, Uranus, Neptune, Rahu, Ketu. Give less weight to nature than to lordship."
+}
+}
+}

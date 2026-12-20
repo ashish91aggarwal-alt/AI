@@ -1,0 +1,43 @@
+{
+"file": "lal_kitab_original",
+"coder": "wave rule-coder",
+"entries": {
+"lal_kitab_original_g_1": {
+"domain": "lal_kitab",
+"upay": [
+"Choose very cheap, simple remedies rather than expensive rites"
+],
+"effect": {
+"key": "remedy_principle",
+"tone": "~"
+},
+"weight": 0.5,
+"advisable": true,
+"note": "general principle; read from garbled-OCR summary"
+},
+"lal_kitab_original_g_2": {
+"domain": "method",
+"maps_to": "engine/lal_kitab_rules.py:analyse_teva",
+"status": "partial",
+"advisable": true,
+"note": "sleeping house/planet built; age table not recovered; sleeping-planet test wording disputed"
+},
+"lal_kitab_original_g_3": {
+"domain": "method",
+"maps_to": "rules/links.py:LK_PAKKA_GHAR",
+"status": "built",
+"data": {
+"Mars": [
+3
+],
+"Mercury": [
+7
+],
+"Venus": [
+7
+]
+},
+"advisable": true
+}
+}
+}

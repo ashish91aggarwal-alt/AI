@@ -1,0 +1,7705 @@
+{
+"file": "brihat_samhita_w5b",
+"coder": "wave 5 rule-coder (hand)",
+"entries": {
+"brihat_samhita_w5b_36_1": {
+"domain": "omen",
+"observe": "gandharvanagara (sky-city mirage) and its direction",
+"effect": "sky_city_group_trouble",
+"cond": {
+"north": "priests",
+"east": "rulers",
+"south": "army chiefs",
+"west": "crown prince"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_36_2": {
+"domain": "omen",
+"observe": "gandharvanagara colour",
+"effect": "sky_city_class_trouble",
+"cond": {
+"white": "Brahmanas",
+"red": "Kshatriyas",
+"yellow": "Vaishyas",
+"black": "Shudras"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_36_3": {
+"domain": "omen",
+"observe": "gandharvanagara direction",
+"effect": "sky_city_direction",
+"cond": {
+"north": "citizens and rulers suffer",
+"corners": "mixed communities suffer",
+"opposite_sun": "rulers win war"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_36_4": {
+"domain": "omen",
+"observe": "gandharvanagara seen on all sides for long; smoke/fire/rainbow coloured",
+"effect": "sky_city_lasting",
+"cond": {
+"all_sides_long": "princes and countries suffer",
+"smoke_fire_rainbow": "robbers and forest-dwellers suffer"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_36_5": {
+"domain": "omen",
+"observe": "gandharvanagara slightly white, or its side relative to the Sun",
+"effect": "sky_city_position",
+"cond": {
+"slightly_white": "thunderbolts, storms",
+"toward_sun": "chief ruler falls",
+"left": "fear of foes",
+"right": "success in war"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_36_6": {
+"domain": "omen",
+"observe": "many-hued gandharvanagara shaped like flag, banner or arch",
+"effect": "bloody_wars",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_37_1": {
+"domain": "omen",
+"observe": "mock sun (parhelion) of seasonal colour, glossy, cat's-eye or clear white",
+"effect": "land_prospers",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_37_2": {
+"domain": "omen",
+"observe": "mock sun yellow, red or forming a garland",
+"effect": "mock_sun_bad_colour",
+"cond": {
+"yellow": "disease",
+"red": "war",
+"garland": "robbers, ruler falls"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_37_3": {
+"domain": "omen",
+"observe": "mock sun position relative to the Sun",
+"effect": "mock_sun_position",
+"cond": {
+"north": "rain",
+"south": "winds",
+"both": "flood fear",
+"above": "rulers fall",
+"below": "deaths"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_38_1": {
+"domain": "omen",
+"observe": "black dense dust-storm hiding hills, towns, trees",
+"effect": "ruler_death",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_38_2": {
+"domain": "omen",
+"observe": "smoke-coloured dust-storm",
+"effect": "lands_of_start_or_end_suffer",
+"weight": 1.0,
+"note": "within seven days",
+"advisable": false
+},
+"brihat_samhita_w5b_38_3": {
+"domain": "omen",
+"observe": "dust-storm like white clouds",
+"effect": "ministers_people_suffer_war",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_38_4": {
+"domain": "omen",
+"observe": "dust hides the sky at sunrise for 1-2 days",
+"effect": "public_fear",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_38_5": {
+"domain": "omen",
+"observe": "dense dust-storm through a night",
+"effect": "chief_ruler_falls_others_prosper",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_38_6": {
+"domain": "omen",
+"observe": "dust-storm lasting two days in a country",
+"effect": "enemy_army_overruns",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_38_7": {
+"domain": "omen",
+"observe": "dust-storm lasting 3-5 days",
+"effect": "dust_storm_long",
+"cond": {
+"3-4_days": "scarcity, crops harmed",
+"5_days": "armies clash"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_38_8": {
+"domain": "omen",
+"observe": "bad dust-storm without other portents",
+"effect": "full_effect_except_shishira",
+"cond": {
+"season_not": "Shishira"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_39_1": {
+"domain": "note",
+"reason": "definition of nirghata (thunderbolt from colliding winds); birds crying toward Sun then mean trouble",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_39_2": {
+"domain": "omen",
+"observe": "thunderbolt (nirghata) at sunrise or first three hours",
+"effect": "thunderbolt_morning",
+"cond": {
+"sunrise": "officials, kings, rich, soldiers, women, merchants suffer",
+"first_watch": "sheep, Shudras, citizens suffer"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_39_3": {
+"domain": "omen",
+"observe": "thunderbolt before noon / after noon / before sunset",
+"effect": "thunderbolt_day",
+"cond": {
+"forenoon": "royal servants, Brahmanas",
+"afternoon": "Vaishyas, clouds",
+"before_sunset": "robbers"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_39_4": {
+"domain": "omen",
+"observe": "thunderbolt at sunset or night",
+"effect": "thunderbolt_evening",
+"cond": {
+"sunset": "lowly people",
+"night_first_watch": "crops",
+"before_midnight": "ghosts"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_39_5": {
+"domain": "omen",
+"observe": "thunderbolt after midnight or before dawn",
+"effect": "thunderbolt_late_night",
+"cond": {
+"after_midnight": "horses, elephants perish",
+"before_sunrise": "travellers suffer"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_40_1": {
+"domain": "method",
+"maps_to": "engine/transits.py:ingress_and_stations",
+"status": "not_built",
+"needs": "Sun ingress chart for Scorpio and Taurus (sasya-jataka)",
+"note": "crop yield judged from planets at Sun's Scorpio (summer crop) and Taurus (autumn crop) ingress",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_40_2": {
+"domain": "omen",
+"observe": "planet positions at the Sun's Scorpio ingress (sasya-jataka, mundane)",
+"effect": "summer_crop_thrives",
+"cond": {
+"sun_ingress": "Scorpio",
+"benefics_in_or_aspecting": [
+"Scorpio",
+"Aquarius",
+"Taurus",
+"Leo"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_40_3": {
+"domain": "omen",
+"observe": "planet positions at the Sun's Scorpio ingress (sasya-jataka, mundane)",
+"effect": "summer_crop_thrives",
+"cond": {
+"sun_ingress": "Scorpio",
+"Jupiter": "Aquarius",
+"Moon": "Leo",
+"or_reverse": true
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_40_4": {
+"domain": "omen",
+"observe": "planet positions at the Sun's Scorpio ingress (sasya-jataka, mundane)",
+"effect": "summer_crop_thrives",
+"cond": {
+"sun_ingress": "Scorpio",
+"Venus_or_Mercury_in": [
+"Sagittarius",
+"Libra"
+],
+"jupiter_aspects_that_sign": "great abundance"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_40_5": {
+"domain": "omen",
+"observe": "planet positions at the Sun's Scorpio ingress (sasya-jataka, mundane)",
+"effect": "excellent_crop",
+"cond": {
+"sun_ingress": "Scorpio",
+"Sun_hemmed_by_benefics": true,
+"Jupiter": "Taurus",
+"Moon": "Taurus",
+"Jupiter_in_Sagittarius": "half yield"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_40_6": {
+"domain": "omen",
+"observe": "planet positions at the Sun's Scorpio ingress (sasya-jataka, mundane)",
+"effect": "abundant_summer_crop",
+"cond": {
+"from_Scorpio": {
+"Venus": 11,
+"Moon": 4,
+"Mercury": 2,
+"Jupiter": 10
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_40_7": {
+"domain": "omen",
+"observe": "planet positions at the Sun's Scorpio ingress (sasya-jataka, mundane)",
+"effect": "crops_thrive_invasion_disease_fear",
+"cond": {
+"Jupiter": "Aquarius",
+"Moon": "Taurus",
+"Mars": "Capricorn",
+"Saturn": "Capricorn"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_40_8": {
+"domain": "omen",
+"observe": "planet positions at the Sun's Scorpio ingress (sasya-jataka, mundane)",
+"effect": "crop_loss_blight",
+"cond": {
+"malefics_flank_sun": true,
+"malefic_in": "Taurus"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_40_9": {
+"domain": "omen",
+"observe": "planet positions at the Sun's Scorpio ingress (sasya-jataka, mundane)",
+"effect": "first_crop_suffers_later_thrives",
+"cond": {
+"malefics_in": "Sagittarius",
+"benefic_aspect": false
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_40_10": {
+"domain": "omen",
+"observe": "planet positions at the Sun's Scorpio ingress (sasya-jataka, mundane)",
+"effect": "crops_harmed_patchy_if_benefic_aspect",
+"cond": {
+"two_malefics_in": "Taurus"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_40_11": {
+"domain": "omen",
+"observe": "planet positions at the Sun's Scorpio ingress (sasya-jataka, mundane)",
+"effect": "crops_thrive_prices_fall",
+"cond": {
+"from_Scorpio": {
+"malefics": [
+7,
+6
+]
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_40_12": {
+"domain": "omen",
+"observe": "planet positions at the Sun's Taurus ingress",
+"effect": "autumn_crop_same_rules",
+"cond": {
+"sun_ingress": "Taurus",
+"from": "Taurus"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_40_13": {
+"domain": "omen",
+"observe": "Sun in Aries-Gemini with or aspected by benefics",
+"effect": "summer_crops_flourish_prices_moderate",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_40_14": {
+"domain": "omen",
+"observe": "Sun in Sagittarius-Aquarius with benefics or malefics",
+"effect": "autumn_crop_prices",
+"cond": {
+"benefics": "crops flourish, prices moderate or up",
+"malefics_at_harvest": "prices fluctuate or fall"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_41_1": {
+"domain": "note",
+"reason": "purpose of the zodiacal commodity list; definition",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_41_2": {
+"domain": "method",
+"maps_to": "engine/transits.py:ingress_and_stations",
+"status": "not_built",
+"needs": "mundane commodity-by-sign table",
+"data": {
+"Aries": "cotton and wool cloth, goat-hair cloth, beans, wheat, resin, barley, dry crops, gold"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_41_3": {
+"domain": "method",
+"maps_to": "engine/transits.py:ingress_and_stations",
+"status": "not_built",
+"needs": "mundane commodity-by-sign table",
+"data": {
+"Taurus": "clothes, flowers, wheat, rice, barley, buffaloes, cows",
+"Gemini": "autumn crops, creepers, lily root, cotton"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_41_4": {
+"domain": "method",
+"maps_to": "engine/transits.py:ingress_and_stations",
+"status": "not_built",
+"needs": "mundane commodity-by-sign table",
+"data": {
+"Cancer": "kodrava, plantains, durva, fruits, roots, leaves, bark",
+"Leo": "grains, juices, skins, jaggery"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_41_5": {
+"domain": "method",
+"maps_to": "engine/transits.py:ingress_and_stations",
+"status": "not_built",
+"needs": "mundane commodity-by-sign table",
+"data": {
+"Virgo": "flax, barley, horse gram, wheat, kidney beans, nishpava",
+"Libra": "black gram, barley, wheat, mustard"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_41_6": {
+"domain": "method",
+"maps_to": "engine/transits.py:ingress_and_stations",
+"status": "not_built",
+"needs": "mundane commodity-by-sign table",
+"data": {
+"Scorpio": "sugarcane, wet grains, metals, woollens",
+"Sagittarius": "horses, salt, cloth, weapons, sesame, roots"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_41_7": {
+"domain": "method",
+"maps_to": "engine/transits.py:ingress_and_stations",
+"status": "not_built",
+"needs": "mundane commodity-by-sign table",
+"data": {
+"Capricorn": "trees, bushes, wet grains, sugarcane, gold, lead",
+"Aquarius": "water fruits and flowers, gems, varied articles"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_41_8": {
+"domain": "method",
+"maps_to": "engine/transits.py:ingress_and_stations",
+"status": "not_built",
+"needs": "mundane commodity-by-sign table",
+"data": {
+"Pisces": "pearls, shells, water products, diamonds, oils, fish"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_41_9": {
+"domain": "omen",
+"observe": "transit houses counted from a commodity sign",
+"effect": "commodity_goods_by_planet_house",
+"cond": {
+"suffer": {
+"Jupiter": [
+4,
+10,
+2,
+11,
+7,
+9,
+5
+],
+"Mercury": [
+2,
+11,
+10,
+5,
+8
+],
+"Venus": [
+6,
+7
+]
+},
+"flourish_malefics": [
+3,
+6,
+10,
+11
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_41_10": {
+"domain": "omen",
+"observe": "strong malefics outside 3/6/10/11 from a commodity sign",
+"effect": "commodity_scarce_dear",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_41_11": {
+"domain": "omen",
+"observe": "strong benefics in good houses from a commodity sign",
+"effect": "commodity_plentiful",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_41_12": {
+"domain": "omen",
+"observe": "aspects on a commodity sign",
+"effect": "commodity_aspect",
+"cond": {
+"benefic_aspect": "little harm",
+"strong_malefic_aspect": "goods spoil"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_42_1": {
+"domain": "omen",
+"observe": "heavy rain, meteors, halos, eclipse or mock sun on new/full moon",
+"effect": "prices_rise_or_rulers_fight",
+"cond": {
+"new_or_full_moon": "prices rise",
+"other_days": "rulers fight"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_42_2": {
+"domain": "omen",
+"observe": "portents while Sun in Aries or Taurus",
+"effect": "trade_store_and_sell",
+"cond": {
+"Aries": "buy autumn produce",
+"Taurus": "store wild roots and fruits, sell in 4th month"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_42_3": {
+"domain": "omen",
+"observe": "portents while Sun in Gemini",
+"effect": "trade_store_and_sell",
+"cond": {
+"Gemini": "store juicy goods and grain, sell 6th month"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_42_4": {
+"domain": "omen",
+"observe": "portents while Sun in Cancer",
+"effect": "trade_store_and_sell",
+"cond": {
+"Cancer": "honey, perfume, oil, ghee, sugar; sell 2nd month"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_42_5": {
+"domain": "omen",
+"observe": "portents while Sun in Leo",
+"effect": "trade_store_and_sell",
+"cond": {
+"Leo": "gold, gems, leather, armour, weapons, pearls, silver; sell 5th month"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_42_6": {
+"domain": "omen",
+"observe": "portents while Sun in Virgo",
+"effect": "trade_store_and_sell",
+"cond": {
+"Virgo": "chowries, donkeys, camels, horses; sell 6th month"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_42_7": {
+"domain": "omen",
+"observe": "portents while Sun in Libra",
+"effect": "trade_store_and_sell",
+"cond": {
+"Libra": "yarn goods, crystal, golden flowers, grain; sell 6th month"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_42_8": {
+"domain": "omen",
+"observe": "portents while Sun in Scorpio",
+"effect": "trade_store_and_sell",
+"cond": {
+"Scorpio": "lasting fruits, roots, precious stones; sell after two years"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_42_9": {
+"domain": "omen",
+"observe": "portents while Sun in Sagittarius",
+"effect": "trade_store_and_sell",
+"cond": {
+"Sagittarius": "conch, coral, crystal, pearls; sell 6th month"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_42_10": {
+"domain": "omen",
+"observe": "portents while Sun in Capricorn or Aquarius",
+"effect": "trade_store_and_sell",
+"cond": {
+"Capricorn_Aquarius": "iron, metals, vessels, grains; sell after a month"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_42_11": {
+"domain": "omen",
+"observe": "portents while Sun in Pisces",
+"effect": "trade_store_and_sell",
+"cond": {
+"Pisces": "roots, fruits, vessels, precious stones; sell 6th month"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_42_12": {
+"domain": "omen",
+"observe": "Sun or Moon in one sign with an atimitra (very friendly) planet",
+"effect": "trade_that_signs_goods",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_42_13": {
+"domain": "omen",
+"observe": "new or full moon conjunction/aspect by benefics or malefics",
+"effect": "prices_move",
+"cond": {
+"benefics": "prices rise",
+"malefics_on_sun": "prices fall"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_1": {
+"domain": "note",
+"reason": "myth of Indra's banner origin",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_2": {
+"domain": "note",
+"reason": "myth: Vishnu gives Indra the jewelled banner",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_3": {
+"domain": "remedy",
+"target": {
+"condition": "king seeking strength and victory"
+},
+"steps": [
+{
+"text": "Worship the Indra banner yearly like Vasu of Chedi",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_43_4": {
+"domain": "remedy",
+"target": {
+"condition": "choosing the Indra banner tree"
+},
+"steps": [
+{
+"text": "Go to the forest on an auspicious day; reject trees in gardens, temples, cremation grounds, roads, stunted, dry, thorny or creeper-covered",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_5": {
+"domain": "remedy",
+"target": {
+"condition": "choosing the Indra banner tree"
+},
+"steps": [
+{
+"text": "Reject trees with bird-filled hollows, wind or fire damage, or feminine names",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_6": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "banner-tree selection table",
+"data": [
+"Arjuna",
+"Ashvakarna",
+"Priyaka",
+"Dhava",
+"Udumbara"
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_7": {
+"domain": "remedy",
+"target": {
+"condition": "before cutting a tree"
+},
+"steps": [
+{
+"text": "Salute the beings in the tree, offer a gift, ask them to move",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_8": {
+"domain": "omen",
+"observe": "sound of the axe when felling the banner tree",
+"effect": "axe_sound",
+"cond": {
+"rough_creaking": "bad",
+"soft_deep": "good"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_9": {
+"domain": "omen",
+"observe": "fall of the banner tree",
+"effect": "tree_fall",
+"cond": {
+"whole_unbent_tip_east_or_north": "victory",
+"otherwise": "abandon tree"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_10": {
+"domain": "remedy",
+"target": {
+"condition": "preparing the banner trunk"
+},
+"steps": [
+{
+"text": "Trim 4 digits at top and 8 at bottom, soak in water, bring to city gate",
+"kind": "conduct",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_11": {
+"domain": "omen",
+"observe": "cart breaking while carrying the banner trunk",
+"effect": "cart_break",
+"cond": {
+"spokes": "army revolt",
+"rim": "army destroyed",
+"axle": "king's wealth lost",
+"axle_pin": "carpenter harmed"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_43_12": {
+"domain": "remedy",
+"target": {
+"condition": "bringing Indra's banner into town (Bhadrapada shukla 8)"
+},
+"steps": [
+{
+"text": "Bring the banner in festive procession wrapped in new cloth with garlands and music",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_43_13": {
+"domain": "remedy",
+"target": {
+"condition": "decorating the town for the banner"
+},
+"steps": [
+{
+"text": "Decorate with flags, arches, garlands; purify streets; Punyaha chant",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_43_14": {
+"domain": "omen",
+"observe": "colour of flags in the capital",
+"effect": "flag_colour",
+"cond": {
+"white": "victory",
+"yellow": "disease",
+"variegated": "success",
+"red": "clash of arms"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_43_15": {
+"domain": "omen",
+"observe": "events while bringing the banner",
+"effect": "banner_procession",
+"cond": {
+"animals_drop_it": "danger",
+"boys_clap_or_animals_fight": "fighting ahead"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_43_16": {
+"domain": "remedy",
+"target": {
+"condition": "Indra banner vigil (Bhadrapada shukla 11)"
+},
+"steps": [
+{
+"text": "King keeps night vigil; priest offers homa with Indra and Vishnu hymns",
+"kind": "homa",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_43_17": {
+"domain": "omen",
+"observe": "appearance of the sacred fire",
+"effect": "fire_reading",
+"cond": {
+"fragrant_glossy_full": "good",
+"opposite": "bad"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_18": {
+"domain": "omen",
+"observe": "fire at purnahuti blazing by itself, flames turning right",
+"effect": "king_rules_earth",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_19": {
+"domain": "omen",
+"observe": "sacred fire coloured gold, ashoka, lotus, beryl or blue lily",
+"effect": "wealth_and_victory",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_20": {
+"domain": "omen",
+"observe": "sacred fire sounding like chariots, sea, clouds, drums",
+"effect": "powerful_march",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_21": {
+"domain": "omen",
+"observe": "sacred fire shaped like banner, pot, horse, elephant, mountain",
+"effect": "dominion",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_22": {
+"domain": "omen",
+"observe": "sacred fire smelling of ichor, earth, lotus, fried grain, ghee, honey",
+"effect": "others_bow",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_23": {
+"domain": "note",
+"reason": "fire omens apply also at births, yajnas, graha-shanti, journeys, weddings; scope statement",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_24": {
+"domain": "remedy",
+"target": {
+"condition": "raising Indra's banner (shukla 12, Shravana)"
+},
+"steps": [
+{
+"text": "Feed Brahmanas jaggery, sweets, milk-rice and give dakshina, then raise the banner",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_43_25": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "banner pole proportions",
+"data": {
+"Nanda": "3/4",
+"Upananda": "1/2",
+"Vasundhara": "+1/16",
+"Indra_mother": "+1/8 of Vasundhara"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_26": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "banner ornament table",
+"data": {
+"ornaments": 13
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_27": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "banner ornament sizes",
+"data": {
+"first_girth": "1/3 banner",
+"each_next": "1/8 smaller"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_28": {
+"domain": "remedy",
+"target": {
+"condition": "adorning the banner (shukla 15)"
+},
+"steps": [
+{
+"text": "Chant Manu's hymn inviting the banner to accept ornaments",
+"kind": "mantra",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_43_29": {
+"domain": "remedy",
+"target": {
+"condition": "each stage of the banner rite"
+},
+"steps": [
+{
+"text": "Fasting king recites the banner hymns",
+"kind": "mantra",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_43_30": {
+"domain": "remedy",
+"target": {
+"condition": "erecting the banner"
+},
+"steps": [
+{
+"text": "Adorn with umbrellas, flags, mirrors, fruits, garlands; fix with ropes and minor poles",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_43_31": {
+"domain": "remedy",
+"target": {
+"condition": "raising the banner"
+},
+"steps": [
+{
+"text": "Raise amid shouts, drums, conches and Vedic chants",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_43_32": {
+"domain": "remedy",
+"target": {
+"condition": "aiming the banner at enemies"
+},
+"steps": [
+{
+"text": "Point the tip toward the enemy city with offerings of fruits, curd, ghee, honey",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_43_33": {
+"domain": "omen",
+"observe": "manner of raising the banner",
+"effect": "banner_raising",
+"cond": {
+"steady_intact": "auspicious",
+"otherwise": "evil; priest's expiation"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_43_34": {
+"domain": "omen",
+"observe": "birds, falls, meteors, breakage or smoke on the banner",
+"effect": "banner_portents",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_43_35": {
+"domain": "remedy",
+"target": {
+"condition": "ending the banner rite"
+},
+"steps": [
+{
+"text": "Worship the raised banner four days, discard on the fifth (Krishna 1)",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_43_36": {
+"domain": "note",
+"reason": "benefit of yearly banner vow for kings; praise",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_44_1": {
+"domain": "remedy",
+"target": {
+"condition": "army lustration (nirajana) after Vishnu wakes"
+},
+"steps": [
+{
+"text": "Perform lustration for horses, elephants and warriors",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_44_2": {
+"domain": "muhurta",
+"event": "nirajana",
+"good": {
+"month": [
+"Kartika",
+"Ashvina"
+],
+"paksha": "shukla",
+"tithi": [
+8,
+12,
+15
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_44_3": {
+"domain": "remedy",
+"target": {
+"condition": "lustration arch and shanti-house"
+},
+"steps": [
+{
+"text": "Raise a 16x10 cubit arch and shanti-house in the town's north-east",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_44_4": {
+"domain": "remedy",
+"target": {
+"condition": "prosperity of horses"
+},
+"steps": [
+{
+"text": "Tie marking-nut, rice, costus and white mustard on saffron thread round the horses' necks",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_44_5": {
+"domain": "remedy",
+"target": {
+"condition": "shanti for horses"
+},
+"steps": [
+{
+"text": "Seven days of shanti with Vedic hymns to Surya, Varuna and others",
+"kind": "mantra",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_44_6": {
+"domain": "remedy",
+"target": {
+"condition": "worshipped horses"
+},
+"steps": [
+{
+"text": "Do not speak harshly to or beat the horses; calm them with hymns and music",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_44_7": {
+"domain": "remedy",
+"target": {
+"condition": "lustration altar"
+},
+"steps": [
+{
+"text": "On the 8th day build a hermitage south of the arch with fire altar",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_44_8": {
+"domain": "remedy",
+"target": {
+"condition": "lustration materials"
+},
+"steps": [
+{
+"text": "Herbs in full pots; bali of honey, milk-rice and barley",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_44_9": {
+"domain": "remedy",
+"target": {
+"condition": "lustration samidh"
+},
+"steps": [
+{
+"text": "Use khadira, palasha, banyan, kashmari, ashvattha samidh; gold or silver ladle for prosperity",
+"kind": "homa",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_44_10": {
+"domain": "remedy",
+"target": {
+"condition": "king's seat at lustration"
+},
+"steps": [
+{
+"text": "King sits east-facing on tiger skin with horse-doctor and astrologer",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_44_11": {
+"domain": "remedy",
+"target": {
+"condition": "leading the horse and elephant"
+},
+"steps": [
+{
+"text": "Lead well-marked, bathed, honoured horse and elephant gently under the arch",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_44_12": {
+"domain": "omen",
+"observe": "led horse stands with left foreleg raised at lustration",
+"effect": "king_wins",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_44_13": {
+"domain": "omen",
+"observe": "led horse frightened at lustration",
+"effect": "king_suffers",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_44_14": {
+"domain": "omen",
+"observe": "horse smells or eats the priest's rice ball",
+"effect": "horse_rice_ball",
+"cond": {
+"eats": "victory",
+"refuses": "defeat"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_44_15": {
+"domain": "remedy",
+"target": {
+"condition": "lustration sprinkling"
+},
+"steps": [
+{
+"text": "Priest strokes horses, army, elephants and king with udumbara twig dipped in water",
+"kind": "mantra",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_44_16": {
+"domain": "note",
+"reason": "abhichara rite against an enemy image; not coded as a prescription",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_44_17": {
+"domain": "remedy",
+"target": {
+"condition": "mounting after lustration"
+},
+"steps": [
+{
+"text": "King mounts after priest places the bit, marches north",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_44_18": {
+"domain": "omen",
+"observe": "king's adorned march after lustration",
+"effect": "easy_conquest",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_45_1": {
+"domain": "note",
+"reason": "introduction: wagtail (khanjana) first-sighting omens",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_45_2": {
+"domain": "omen",
+"observe": "first sighting of wagtail type Bhadra (long black neck) or Sampurna",
+"effect": "wagtail_good",
+"cond": {
+"Bhadra": "good luck",
+"Sampurna": "success"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_45_3": {
+"domain": "omen",
+"observe": "first sighting of wagtail type Rikta or Gopita",
+"effect": "wagtail_bad",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_45_4": {
+"domain": "omen",
+"observe": "wagtail first seen in auspicious places (fruit trees, holy water, temples, cows, gold, lotuses, grain)",
+"effect": "prosperity",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_45_5": {
+"domain": "omen",
+"observe": "wagtail first seen on marsh, cow-dung, green turf or chariot",
+"effect": "wagtail_place",
+"cond": {
+"marsh": "fine meals",
+"cow_dung": "milk and curd",
+"turf": "good clothes",
+"chariot": "king leaves kingdom"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_45_6": {
+"domain": "omen",
+"observe": "wagtail first seen on housetop, snare, filth or sheep's back",
+"effect": "wagtail_place_2",
+"cond": {
+"housetop": "loss of wealth",
+"snare": "imprisonment",
+"filth": "disease",
+"sheep": "wish soon fulfilled"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_45_7": {
+"domain": "omen",
+"observe": "wagtail first seen on buffalo, camel, donkey, bones, cremation ground, ash or hair",
+"effect": "deaths_disease_fear",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_45_8": {
+"domain": "omen",
+"observe": "wagtail actions and time of sighting",
+"effect": "wagtail_action",
+"cond": {
+"shaking_wings": "distress",
+"drinking_at_river": "prosperity",
+"sunrise": "prosperity",
+"sunset": "distress"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_45_9": {
+"domain": "omen",
+"observe": "direction the wagtail flies right after lustration",
+"effect": "march_that_way_wins",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_45_10": {
+"domain": "omen",
+"observe": "spot where wagtail mates, vomits or voids",
+"effect": "buried_things",
+"cond": {
+"mates": "treasure",
+"vomits": "crystal",
+"voids": "charcoal"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_45_11": {
+"domain": "omen",
+"observe": "wagtail dead, injured, entering nest or in flight",
+"effect": "wagtail_state",
+"cond": {
+"dead": "king dies",
+"injured": "king suffers",
+"nest": "wealth",
+"flight": "relatives visit"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_45_12": {
+"domain": "remedy",
+"target": {
+"condition": "good wagtail sighting"
+},
+"steps": [
+{
+"text": "Worship the ground there with sandal paste, flowers and incense",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_45_13": {
+"domain": "remedy",
+"target": {
+"condition": "ill-omened wagtail sighting"
+},
+"steps": [
+{
+"text": "Honour Brahmanas, teachers, yogis and gods",
+"kind": "daan",
+"cost": "cheap"
+},
+{
+"text": "Fast seven days",
+"kind": "vrata",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_45_14": {
+"domain": "note",
+"reason": "timing of wagtail effects: within a year; second sighting same day; method note",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_46_1": {
+"domain": "note",
+"reason": "source of portent laws (Garga to Atri)",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_46_2": {
+"domain": "note",
+"reason": "cause of portents: people's misdeeds; doctrine",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_3": {
+"domain": "note",
+"reason": "portents as divine displeasure; king should expiate; doctrine",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_4": {
+"domain": "note",
+"reason": "definition: divya and antariksha portents",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_46_5": {
+"domain": "note",
+"reason": "definition: bhauma portents; expiation doctrine",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_46_6": {
+"domain": "remedy",
+"target": {
+"condition": "celestial portents"
+},
+"steps": [
+{
+"text": "Large gifts of gold, food, cows and land",
+"kind": "daan",
+"cost": "costly"
+},
+{
+"text": "Crore homa offerings",
+"kind": "homa",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_7": {
+"domain": "note",
+"reason": "doctrine: king's past-life sins bring affliction",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_8": {
+"domain": "omen",
+"observe": "temple idols or lingas breaking, moving, sweating, weeping or speaking",
+"effect": "king_land_suffers",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_9": {
+"domain": "omen",
+"observe": "festival chariot, axle, wheel, yoke or flag breaking or sticking",
+"effect": "king_country_suffer",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_10": {
+"domain": "omen",
+"observe": "portent in idols of rishis, Yama, pitris, Brahma, Rudra, dikpalas",
+"effect": "idol_portent_group",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_11": {
+"domain": "omen",
+"observe": "portent in idols of Jupiter/Venus/Saturn, Vishnu, Skanda",
+"effect": "idol_portent_group",
+"cond": {
+"Jupiter_Venus_Saturn": "family priest",
+"Vishnu": "mankind",
+"Skanda": "provincial rulers"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_46_12": {
+"domain": "omen",
+"observe": "portent in idols of Vedavyasa, Vinayaka, Dhata",
+"effect": "idol_portent_group",
+"cond": {
+"Vedavyasa": "ministers",
+"Vinayaka": "army chiefs",
+"Dhata": "destruction"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_13": {
+"domain": "omen",
+"observe": "portent in idols of divine families or spirits",
+"effect": "king_family_affected",
+"weight": 1.0,
+"note": "within eight months",
+"advisable": true
+},
+"brihat_samhita_w5b_46_14": {
+"domain": "remedy",
+"target": {
+"condition": "portents in temple idols"
+},
+"steps": [
+{
+"text": "Priests bathe and fast three days; bathe and adorn the idols",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_15": {
+"domain": "remedy",
+"target": {
+"condition": "portents in temple idols"
+},
+"steps": [
+{
+"text": "Offer madhuparka, sweets, cooked rice; rice oblations with each god's mantra",
+"kind": "homa",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_46_16": {
+"domain": "remedy",
+"target": {
+"condition": "expiation for the king"
+},
+"steps": [
+{
+"text": "Seven days of homa, feeding Brahmanas, music and gifts",
+"kind": "homa",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_17": {
+"domain": "omen",
+"observe": "fire without fuel or not burning when fed",
+"effect": "prince_kingdom_suffer",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_18": {
+"domain": "omen",
+"observe": "wet things or weapons burning",
+"effect": "fire_wet_weapons",
+"cond": {
+"wet": "king suffers",
+"weapons": "war"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_19": {
+"domain": "omen",
+"observe": "temples, palaces, gates or flagstaffs catching fire or struck by lightning",
+"effect": "invasion_within_6_months",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_20": {
+"domain": "omen",
+"observe": "smoke without fire, daytime darkness, stars hidden or seen by day",
+"effect": "many_fears",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_21": {
+"domain": "omen",
+"observe": "causeless fire; beds, clothes or hair smoking or sparking",
+"effect": "fire_causeless",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_22": {
+"domain": "omen",
+"observe": "weapons blazing, sounding or leaving sheath",
+"effect": "fearful_wars",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_23": {
+"domain": "remedy",
+"target": {
+"condition": "fire portents"
+},
+"steps": [
+{
+"text": "Homa of milky-tree twigs, mustard and ghee",
+"kind": "homa",
+"cost": "cheap"
+},
+{
+"text": "Give gold to Brahmanas",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_24": {
+"domain": "omen",
+"observe": "tree branches falling without cause, trees heard laughing or weeping",
+"effect": "tree_portent",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_25": {
+"domain": "omen",
+"observe": "untimely flowering or fruiting; sap oozing",
+"effect": "tree_untimely",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_26": {
+"domain": "omen",
+"observe": "trees oozing wine, blood, honey, oil or water",
+"effect": "tree_oozing",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_27": {
+"domain": "omen",
+"observe": "dead tree sprouting, living tree dying, fallen tree rising",
+"effect": "tree_reversal",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_28": {
+"domain": "omen",
+"observe": "superior trees bearing untimely, burning or smoking",
+"effect": "kings_killed",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_29": {
+"domain": "omen",
+"observe": "trees growing like snakes",
+"effect": "deaths",
+"weight": 1.0,
+"note": "tree portents start after ten months",
+"advisable": false
+},
+"brihat_samhita_w5b_46_30": {
+"domain": "remedy",
+"target": {
+"condition": "tree portents"
+},
+"steps": [
+{
+"text": "Honour the tree with flowers, sandal, incense, cloth, umbrella",
+"kind": "ritual",
+"cost": "cheap"
+},
+{
+"text": "Place a Shiva linga at its foot, Rudra japa, six ahutis",
+"kind": "mantra",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_46_31": {
+"domain": "remedy",
+"target": {
+"condition": "tree portents"
+},
+"steps": [
+{
+"text": "Feed Brahmanas milk-rice with honey and ghee; give land",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_32": {
+"domain": "omen",
+"observe": "forked lotus or barley stems, double fruit or flower",
+"effect": "landowner_dies",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_33": {
+"domain": "omen",
+"observe": "over-luxuriant crops or one tree with varied fruits",
+"effect": "enemy_invasion",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_34": {
+"domain": "omen",
+"observe": "sesame with double or no oil, flavourless rice",
+"effect": "great_fear",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_35": {
+"domain": "remedy",
+"target": {
+"condition": "crop portents"
+},
+"steps": [
+{
+"text": "Remove ominous flowers or fruits beyond the village; rice homa to Soma",
+"kind": "homa",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_36": {
+"domain": "remedy",
+"target": {
+"condition": "crop portents"
+},
+"steps": [
+{
+"text": "Give the crop and land to Brahmanas; rice homa to Earth in that field",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_37": {
+"domain": "omen",
+"observe": "drought, excess, untimely rain or rain from clear sky",
+"effect": "rain_portent",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_38": {
+"domain": "omen",
+"observe": "heat in cold season or cold in hot season",
+"effect": "kingdom_danger_disease",
+"weight": 1.0,
+"note": "within six months",
+"advisable": false
+},
+"brihat_samhita_w5b_46_39": {
+"domain": "omen",
+"observe": "seven days of untimely rain; blood, flesh or bone showers",
+"effect": "shower_portent",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_40": {
+"domain": "omen",
+"observe": "showers of grain, gold, skin, fruit, flowers, charcoal or dust",
+"effect": "shower_portent_2",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_41": {
+"domain": "omen",
+"observe": "showers of stones or odd creatures from a clear sky",
+"effect": "crops_harmed",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_46_42": {
+"domain": "omen",
+"observe": "showers of milk, ghee, honey, curd, warm water or blood",
+"effect": "country_ruined",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_43": {
+"domain": "omen",
+"observe": "objects casting no or wrong shadows in bright sun",
+"effect": "country_fears",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_44": {
+"domain": "omen",
+"observe": "rainbow in a cloudless sky",
+"effect": "great_famine",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_45": {
+"domain": "remedy",
+"target": {
+"condition": "rain portents"
+},
+"steps": [
+{
+"text": "Homa to the Sun, cloud and wind deities",
+"kind": "homa",
+"cost": "cheap"
+},
+{
+"text": "Give grain, rice, cows and gold to Brahmanas",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_46": {
+"domain": "omen",
+"observe": "river moving away from a town or lakes drying",
+"effect": "town_deserted",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_47": {
+"domain": "omen",
+"observe": "rivers carrying oil, blood, flesh, very muddy or flowing backward",
+"effect": "invasion_after_6_months",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_48": {
+"domain": "omen",
+"observe": "wells blazing, smoking, boiling, weeping or gushing",
+"effect": "plague_or_pox",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_49": {
+"domain": "omen",
+"observe": "water springing from undug ground or changing smell/taste",
+"effect": "great_fear",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_50": {
+"domain": "remedy",
+"target": {
+"condition": "water portents"
+},
+"steps": [
+{
+"text": "Homa to Varuna with his mantras",
+"kind": "homa",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_46_51": {
+"domain": "omen",
+"observe": "triplets or more; babies with missing or extra organs",
+"effect": "country_family_suffer",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_52": {
+"domain": "omen",
+"observe": "mare, she-camel, buffalo or cow bearing twins",
+"effect": "these_animals_perish",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_53": {
+"domain": "note",
+"reason": "expiation that banishes a woman after an unusual birth; harmful, not coded as a prescription",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_54": {
+"domain": "remedy",
+"target": {
+"condition": "animal birth portents"
+},
+"steps": [
+{
+"text": "Separate such animals and send them away",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_55": {
+"domain": "omen",
+"observe": "cross-species mating with offspring; animals suckling other species",
+"effect": "invasion_in_3_months",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_56": {
+"domain": "remedy",
+"target": {
+"condition": "quadruped portents"
+},
+"steps": [
+{
+"text": "Give away the animals; gifts to Brahmanas; japa and homa",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_57": {
+"domain": "note",
+"reason": "expiation with animal sacrifice; not coded as a prescription",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_58": {
+"domain": "omen",
+"observe": "carts moving unyoked or not moving when drawn",
+"effect": "army_perishes",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_59": {
+"domain": "omen",
+"observe": "instruments sounding by themselves or wrongly",
+"effect": "invasion_or_ruler_perishes",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_60": {
+"domain": "omen",
+"observe": "music heard in the sky; fixed things moving",
+"effect": "ruler_danger",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_61": {
+"domain": "omen",
+"observe": "monkeys mating, utensils sounding oddly, jackal howls",
+"effect": "armed_wars",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_62": {
+"domain": "remedy",
+"target": {
+"condition": "wind portents"
+},
+"steps": [
+{
+"text": "Worship a barley-flour image of Vayu; five 'Avayo' mantras",
+"kind": "mantra",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_63": {
+"domain": "remedy",
+"target": {
+"condition": "wind portents"
+},
+"steps": [
+{
+"text": "Feed Brahmanas milk-rice, give money, homa",
+"kind": "daan",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_64": {
+"domain": "omen",
+"observe": "village birds in woods, wild birds in towns, day birds at night",
+"effect": "country_suffers",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_65": {
+"domain": "omen",
+"observe": "dogs weeping at doors, jackals howling at Sun, owl in palace, cock crowing after sunset",
+"effect": "misery",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_66": {
+"domain": "omen",
+"observe": "swarms, hives or anthills forming at houses, temples or gates",
+"effect": "misery",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_67": {
+"domain": "omen",
+"observe": "dogs bringing corpse parts home; animals or weapons speaking",
+"effect": "dogs_bones_speaking",
+"cond": {
+"bones": "plague",
+"speaking": "king dies"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_68": {
+"domain": "remedy",
+"target": {
+"condition": "bird and animal portents"
+},
+"steps": [
+{
+"text": "Homa; five Brahmanas recite 'Devah kapota'",
+"kind": "mantra",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_69": {
+"domain": "remedy",
+"target": {
+"condition": "bird and animal portents"
+},
+"steps": [
+{
+"text": "Give cows with the 'Sudeva' mantra; Shakuna hymns, Upanishads, Shivasankalpa",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_70": {
+"domain": "omen",
+"observe": "banner, pillars, gates, towers or flagstaffs breaking or falling",
+"effect": "king_dies",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_71": {
+"domain": "omen",
+"observe": "sky ablaze at dawn/dusk, forest smoke without fire, new pits, earthquakes",
+"effect": "misery",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_72": {
+"domain": "remedy",
+"target": {
+"condition": "ruler's conduct"
+},
+"steps": [
+{
+"text": "Honour the holy, avoid anger and quarrels with the people",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_73": {
+"domain": "omen",
+"observe": "children playing at violence shouting kill, cut, break",
+"effect": "land_suffers",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_74": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"walls": "dead men or the master drawn in charcoal or red chalk"
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_75": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"house": "keep free of cobwebs, swept, flowers morning and evening, no constant quarrels"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_46_76": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"house": "mistress always unclean"
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_77": {
+"domain": "omen",
+"observe": "goblins seen",
+"effect": "plague_follows",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_78": {
+"domain": "remedy",
+"target": {
+"condition": "miscellaneous portents"
+},
+"steps": [
+{
+"text": "Eighteen Atharva-veda Mahashantis",
+"kind": "homa",
+"cost": "costly"
+},
+{
+"text": "Monthly bali to Indra and Indrani",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_79": {
+"domain": "remedy",
+"target": {
+"condition": "miscellaneous portents"
+},
+"steps": [
+{
+"text": "Worship Indra and Indrani each month with a food offering",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_46_80": {
+"domain": "note",
+"reason": "rule for when portents lose effect (king dies, comet, seasonal); method",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_81": {
+"domain": "note",
+"reason": "definition: events natural to a season are not portents",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_46_82": {
+"domain": "omen",
+"observe": "in Vasanta: thunder, quake, halo, red Sun, trees yielding juice",
+"effect": "seasonal_normal_prosperity",
+"cond": {
+"season": "Vasanta"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_46_83": {
+"domain": "omen",
+"observe": "in Grishma: meteors, brown Sun/Moon, dust, wind, rivers shrinking",
+"effect": "seasonal_normal_prosperity",
+"cond": {
+"season": "Grishma"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_46_84": {
+"domain": "omen",
+"observe": "in the rainy season: rainbow, halo, lightning, quakes, floods",
+"effect": "seasonal_no_fear",
+"cond": {
+"season": "Varsha"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_46_85": {
+"domain": "omen",
+"observe": "in Sharad: beings in sky, planets seen by day, music in hills",
+"effect": "seasonal_no_fear",
+"cond": {
+"season": "Sharad"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_46_86": {
+"domain": "omen",
+"observe": "in Hemanta: cold winds, snow, voices in sky, smoky horizon",
+"effect": "seasonal_normal_prosperity",
+"cond": {
+"season": "Hemanta"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_46_87": {
+"domain": "omen",
+"observe": "in Shishira: snow, wind, black sky, meteors, unusual births",
+"effect": "seasonal_normal_prosperity",
+"cond": {
+"season": "Shishira"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_46_88": {
+"domain": "omen",
+"observe": "season-natural events in another season",
+"effect": "out_of_season_trouble",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_46_89": {
+"domain": "omen",
+"observe": "songs of the mad, words of children and women",
+"effect": "chance_words_true",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_90": {
+"domain": "note",
+"reason": "doctrine: truth from gods enters human speech",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_46_91": {
+"domain": "note",
+"reason": "praise of portent lore",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_47_1": {
+"domain": "note",
+"reason": "recap chapter introduction",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_47_2": {
+"domain": "omen",
+"observe": "five planets bright on northern path vs dim on southern",
+"effect": "planets_path",
+"cond": {
+"north_bright": "prosperity",
+"south_dim": "famine, deaths, robbers"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_47_3": {
+"domain": "omen",
+"observe": "Venus in Magha while Jupiter in Pushya (mundane)",
+"effect": "peace_and_health",
+"cond": {
+"Venus": "Magha",
+"Jupiter": "Pushya"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_47_4": {
+"domain": "omen",
+"observe": "Moon and planets oppressing Krittika, Magha, Rohini, Shravana, Jyeshtha",
+"effect": "western_famine",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_47_5": {
+"domain": "omen",
+"observe": "planets in a flagstaff line in east at evening / ugly in mid-sky",
+"effect": "rulers_fight",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_47_6": {
+"domain": "omen",
+"observe": "planets seen in southern sky",
+"effect": "southern_planets",
+"cond": {
+"small_ugly": "rulers fight",
+"large_bright": "prosperity"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_47_7": {
+"domain": "omen",
+"observe": "planets in northern sky",
+"effect": "northern_planets",
+"cond": {
+"bright": "northern rulers safe",
+"small_ashy": "rulers suffer"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_47_8": {
+"domain": "omen",
+"observe": "stars and planets seeming to smoke, burn or lose light",
+"effect": "rulers_perish",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_47_9": {
+"domain": "omen",
+"observe": "two Moons or multiple Suns seen",
+"effect": "multiple_luminaries",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_47_10": {
+"domain": "omen",
+"observe": "comet touching Saptarishi, Abhijit, Pole star, Jyeshtha or Ashlesha",
+"effect": "comet_drought_migration",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_47_11": {
+"domain": "omen",
+"observe": "Saturn retrograde through Krittika to Magha",
+"effect": "famine_drought",
+"cond": {
+"planet": "Saturn",
+"retrograde": true,
+"nakshatras": [
+"Krittika",
+"Rohini",
+"Mrigashira",
+"Ardra",
+"Punarvasu",
+"Pushya",
+"Ashlesha"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_47_12": {
+"domain": "omen",
+"observe": "Saturn, Mars or comet passing through Rohini's cart",
+"effect": "world_misery",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_47_13": {
+"domain": "omen",
+"observe": "long-visible comet crossing all nakshatras",
+"effect": "all_beings_suffer",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_47_14": {
+"domain": "omen",
+"observe": "bow-shaped blood-red Moon; horn pointing down; Moon smoking",
+"effect": "moon_shape_bad",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_47_15": {
+"domain": "omen",
+"observe": "bright large Moon with equal raised horns north of Naga-vithi, benefic-aspected",
+"effect": "people_happy",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_47_16": {
+"domain": "omen",
+"observe": "Moon passing south vs north of Magha, Anuradha, Jyeshtha, Vishakha, Chitra",
+"effect": "moon_path",
+"cond": {
+"south": "misery",
+"middle_or_north": "prosperity"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_47_17": {
+"domain": "note",
+"reason": "definitions: parigha, paridhi, danda, amogha, airavata, sandhya",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_47_18": {
+"domain": "omen",
+"observe": "parigha etc. at twilight",
+"effect": "twilight_sky_signs",
+"cond": {
+"seen": "prosperity",
+"glossy": "rain at once",
+"ugly": "wars"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_47_19": {
+"domain": "omen",
+"observe": "unbroken parigha, blue rays, white rainbow, NE lightning, evening Sun hidden by clouds",
+"effect": "rain_at_once",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_47_20": {
+"domain": "omen",
+"observe": "Sun looking broken, black, small or with crow-shaped spots",
+"effect": "anarchy",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_47_21": {
+"domain": "omen",
+"observe": "birds of prey following or leading a marching army",
+"effect": "army_birds",
+"cond": {
+"following": "defeat",
+"ahead": "victory"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_47_22": {
+"domain": "omen",
+"observe": "cloud armies hiding the Sun at sunrise or sunset",
+"effect": "fearful_war",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_47_23": {
+"domain": "omen",
+"observe": "twilight colour and animal cries",
+"effect": "twilight",
+"cond": {
+"bright_breezy": "prosperity",
+"dusty_blood": "misery"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_47_24": {
+"domain": "note",
+"reason": "chapter close; no condition",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_49_1": {
+"domain": "note",
+"reason": "introduction to the patta (royal headband)",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_49_2": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "royal patta width table (digits)",
+"data": {
+"king": 8,
+"queen": 7,
+"prince": 6,
+"commander": 4,
+"favour": 2
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_49_3": {
+"domain": "note",
+"reason": "patta shape rule for a king's gold headband; no chart condition",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_49_4": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "patta crest table",
+"data": {
+"king": 5,
+"queen": 3,
+"prince": 3,
+"commander": 1,
+"favour": 0
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_49_5": {
+"domain": "omen",
+"observe": "gold plate spreading easily when beaten for the patta",
+"effect": "king_prospers",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_49_6": {
+"domain": "omen",
+"observe": "patta plate cracking or breaking while made",
+"effect": "plate_crack_bad",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_49_7": {
+"domain": "omen",
+"observe": "omens while the patta is being made",
+"effect": "patta_omens",
+"cond": {
+"bad": "expiation for king",
+"good": "territory grows"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_1": {
+"domain": "omen",
+"observe": "sword length in digits",
+"effect": "sword_length",
+"cond": {
+"50": "good",
+"25": "bad",
+"marks_odd_digits": "evil"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_2": {
+"domain": "omen",
+"observe": "marks on sword back shaped like bilva, umbrella, linga, lotus, banner",
+"effect": "sword_prosperity",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_3": {
+"domain": "omen",
+"observe": "marks on sword like lizard, crow, heron, hawk, scorpion",
+"effect": "sword_evil",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_4": {
+"domain": "omen",
+"observe": "sword broken, short, blunt, back-split, soundless",
+"effect": "sword_evil",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_5": {
+"domain": "omen",
+"observe": "sword humming, leaving sheath, moving, shining",
+"effect": "sword_behaviour",
+"cond": {
+"humming": "king dies",
+"leaves_sheath": "defeat",
+"moves_forward": "war",
+"shines": "victory"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_6": {
+"domain": "remedy",
+"target": {
+"condition": "handling a sword"
+},
+"steps": [
+{
+"text": "Do not draw it needlessly, look at its edge, tell its price or let the impure touch it",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_7": {
+"domain": "omen",
+"observe": "sword shaped like cow's tongue, lotus petal, bamboo leaf",
+"effect": "sword_good",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_8": {
+"domain": "omen",
+"observe": "sword breaking on whetstone near hilt or tip",
+"effect": "sword_break",
+"cond": {
+"near_hilt": "owner dies",
+"near_tip": "mother dies"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_9": {
+"domain": "note",
+"reason": "analogy: hilt mark implies blade mark; no usable condition",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_10": {
+"domain": "note",
+"reason": "method: find sword marks from body part the swordsman touches",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_11": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "sword-mark touch table",
+"data": {
+"head": 1,
+"forehead": 2,
+"brows": 3,
+"eye": 4,
+"nose_to_armpit": "5-13",
+"nipple_to_genitals": "14-21",
+"thighs_to_shanks": "22-25"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_12": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "sword-mark digit result table 1-5",
+"data": [
+"son's death",
+"wealth",
+"loss",
+"prosperity",
+"confinement"
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_13": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "sword-mark digit results 6-13",
+"data": [
+"son's birth",
+"discord",
+"elephant",
+"son's death",
+"wealth",
+"loss",
+"wife",
+"grief"
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_14": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "sword-mark digit results 14-21",
+"data": [
+"gain",
+"loss",
+"wife",
+"torture",
+"growth",
+"death",
+"joy",
+"loss of wealth"
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_15": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "sword-mark digit results 22-30",
+"data": [
+"wealth",
+"ill health",
+"wealth",
+"death",
+"wealth",
+"poverty",
+"wealth",
+"death",
+"sovereignty"
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_16": {
+"domain": "omen",
+"observe": "sword marks beyond 30 digits",
+"effect": "sword_marks_parity",
+"cond": {
+"odd": "evil",
+"even": "good"
+},
+"weight": 0.5,
+"advisable": false
+},
+"brihat_samhita_w5b_50_17": {
+"domain": "omen",
+"observe": "sword smell and lustre",
+"effect": "sword_lustre",
+"cond": {
+"tortoise_blood_salt_smell": "fear",
+"beryl_gold_lightning": "success"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_18": {
+"domain": "note",
+"reason": "blade tempering recipe (Shukra); craft method, no condition",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_19": {
+"domain": "note",
+"reason": "blade tempering in animal fluids; craft method",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_20": {
+"domain": "note",
+"reason": "blade tempering paste; craft method",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_50_21": {
+"domain": "note",
+"reason": "blade tempering in salted plantain juice; craft method",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_51_1": {
+"domain": "note",
+"reason": "definition: anga-vidya (prashna by gesture)",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_2": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): place with shady fruiting trees, temples, fragrant flowers, clean water",
+"effect": "query_place_good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_3": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): place with cut, burnt, thorny or bare trees",
+"effect": "query_place_bad",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_4": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): place at cremation ground, saline ground, ashes, potsherds",
+"effect": "query_place_bad",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_5": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): spot with renunciate, enemy, prison, butchers, gamblers, sick, liquor",
+"effect": "query_place_bad",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_51_6": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): querent's direction and time",
+"effect": "query_direction_time",
+"cond": {
+"good_dirs": [
+"E",
+"N",
+"NE"
+],
+"good_time": "forenoon",
+"bad_time": "night, twilights, afternoon"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_7": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): things seen, brought or held by querent",
+"effect": "read_by_yatra_omens",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_8": {
+"domain": "method",
+"maps_to": "engine/prashna.py:classify",
+"status": "not_built",
+"needs": "anga-vidya body-part gender table",
+"data": {
+"male": "thighs, lips, nipples, feet, teeth, arms, hands, ...",
+"female": "brows, nose, buttocks, hips, fingers, tongue, neck, ..."
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_9": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): neuter, wounded or broken part touched",
+"effect": "query_no_success",
+"cond": {
+"head_forehead": "neuter",
+"face": "delay"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_10": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): big toe, other toes or head touched",
+"effect": "query_touch",
+"cond": {
+"big_toe": "sore eyes",
+"toes": "grief over daughter",
+"head_struck": "fear from rulers"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_51_11": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): breast struck, torn clothes pulled, clothes catching feet",
+"effect": "query_clothes",
+"cond": {
+"breast": "couple separates",
+"torn_clothes": "poverty",
+"catch_feet": "wish fulfilled"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_12": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): drawing with big toe or scratching feet",
+"effect": "query_topic",
+"cond": {
+"toe_lines": "land",
+"scratch_feet": "maidservant"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_13": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): palm, bark, cloth, rope or net seen",
+"effect": "query_topic_2",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_51_14": {
+"domain": "method",
+"maps_to": "engine/prashna.py:classify",
+"status": "not_built",
+"needs": "anga-vidya spice table",
+"data": {
+"long_pepper": "woman",
+"pepper": "man",
+"dry_ginger": "offender",
+"water": "son",
+"cumin": "wealth",
+"tagara": "land"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_15": {
+"domain": "method",
+"maps_to": "engine/prashna.py:classify",
+"status": "not_built",
+"needs": "anga-vidya fruit table",
+"data": {
+"banyan": "wealth",
+"madhuka": "gold",
+"tinduka": "armour",
+"jamun": "metal",
+"plaksha": "cloth",
+"mango": "silver",
+"badari": "copper"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_16": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): full vessel or dung seen",
+"effect": "query_vessel_dung",
+"cond": {
+"full_vessel": "family grows",
+"dung": "stolen goods, gold, friends"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_17": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): cow, elephant, buffalo, lotus, silver, tiger seen",
+"effect": "query_big_gain",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_18": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): old man, Bauddha, ascetic or sannyasi seen",
+"effect": "query_topic_person",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_19": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): Bauddha, teacher, naked ascetic, fisherman seen",
+"effect": "query_topic_person_2",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_51_20": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): hermit, spirits-seller, grain-gleaner seen",
+"effect": "query_topic_person_3",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_21": {
+"domain": "method",
+"maps_to": "engine/prashna.py:classify",
+"status": "not_built",
+"needs": "anga-vidya opening-words table",
+"data": {
+"I'd like to ask": "woman",
+"say": "family",
+"I want to see": "gain",
+"order": "wealth",
+"inform": "success"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_22": {
+"domain": "method",
+"maps_to": "engine/prashna.py:classify",
+"status": "not_built",
+"needs": "anga-vidya gesture-to-person table",
+"data": {
+"inner": "own people",
+"outer": "others",
+"navel": "younger sister",
+"heart": "wife",
+"belly": "mother",
+"head": "teacher"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_23": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): touching outer after inner parts; dropping something",
+"effect": "query_about_theft",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_51_24": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): bent hidden body, empty vessel, words like lost/stolen",
+"effect": "property_not_recovered",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_51_25": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): husk, bones, poison seen; moaning or sneezing heard",
+"effect": "sick_person_query_bad",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_51_26": {
+"domain": "method",
+"maps_to": "engine/prashna.py:classify",
+"status": "not_built",
+"needs": "anga-vidya food table",
+"data": {
+"forehead": "shali rice",
+"breast": "shashtika rice",
+"neck": "barley",
+"lick_lips": "sweet",
+"wry_face": "sour"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_27": {
+"domain": "method",
+"maps_to": "engine/prashna.py:classify",
+"status": "not_built",
+"needs": "anga-vidya meat table",
+"note": "gesture to meat eaten",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_51_28": {
+"domain": "omen",
+"observe": "querent at a question (anga-vidya): pregnancy query gestures",
+"effect": "pregnancy_query",
+"cond": {
+"hand_on_belly_honey_ghee_gold": "pregnant",
+"belly_pulled_hands_crossed": "not pregnant"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_51_29": {
+"domain": "method",
+"maps_to": "engine/prashna.py:classify",
+"status": "not_built",
+"needs": "anga-vidya delivery-months table",
+"data": {
+"right_nostril": 1,
+"left_nostril": 2,
+"right_ear": 2,
+"left_ear": 4,
+"right_nipple": 4,
+"left_nipple": 8
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_51_30": {
+"domain": "method",
+"maps_to": "engine/prashna.py:classify",
+"status": "not_built",
+"needs": "anga-vidya children-count table",
+"data": {
+"hair_knot": "3 sons",
+"ears": "2 daughters",
+"hands": "5 sons",
+"heels": "a daughter"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_51_31": {
+"domain": "method",
+"maps_to": "engine/prashna.py:classify",
+"status": "not_built",
+"needs": "nakshatra-on-body table",
+"data": {
+"from": "Krittika",
+"order": [
+"head",
+"forehead",
+"brows",
+"ears",
+"cheek",
+"jaw",
+"teeth",
+"neck",
+"right shoulder",
+"left shoulder",
+"hand",
+"chin",
+"windpipe",
+"breast",
+"nipples",
+"heart",
+"sides",
+"belly",
+"hip",
+"buttocks",
+"anus",
+"genitals",
+"thighs",
+"knees",
+"ankles",
+"feet"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_51_32": {
+"domain": "note",
+"reason": "praise of anga-vidya",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_52_1": {
+"domain": "note",
+"reason": "pitaka colour by varna; caste rule, no usable condition",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_52_2": {
+"domain": "omen",
+"observe": "eruption, mole or mark on body part (pitaka)",
+"effect": "pitaka_head",
+"cond": {
+"head": "wealth",
+"crown": "fortune",
+"brows": "bad luck, friends",
+"between_brows": "loss of character",
+"temples": "hermit"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_52_3": {
+"domain": "omen",
+"observe": "eruption, mole or mark on body part (pitaka)",
+"effect": "pitaka_face",
+"cond": {
+"nose": "new cloth",
+"cheek": "a son",
+"lips": "good food",
+"forehead": "wealth",
+"throat": "ornaments",
+"ears": "ornaments"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_52_4": {
+"domain": "omen",
+"observe": "eruption, mole or mark on body part (pitaka)",
+"effect": "pitaka_trunk",
+"cond": {
+"neck": "a blow",
+"heart_nipples": "sons",
+"sides": "gain",
+"shoulders": "wandering",
+"armpits": "wealth"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_52_5": {
+"domain": "omen",
+"observe": "eruption, mole or mark on body part (pitaka)",
+"effect": "pitaka_arms",
+"cond": {
+"back": "grief",
+"upper_arms": "enemy perishes",
+"wrists": "imprisonment",
+"forearms": "ornaments"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_52_6": {
+"domain": "omen",
+"observe": "eruption, mole or mark on body part (pitaka)",
+"effect": "pitaka_hands_belly",
+"cond": {
+"hands": "wealth",
+"fingers": "luck",
+"belly": "grief",
+"navel": "good food",
+"below_navel": "theft",
+"anus": "wealth"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_52_7": {
+"domain": "omen",
+"observe": "eruption, mole or mark on body part (pitaka)",
+"effect": "pitaka_legs",
+"cond": {
+"thighs": "carriage and woman",
+"knees": "injury from enemies",
+"shanks": "weapon wound",
+"ankles": "hardship"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_52_8": {
+"domain": "omen",
+"observe": "eruption, mole or mark on body part (pitaka)",
+"effect": "pitaka_feet",
+"cond": {
+"buttocks": "loss of wealth",
+"heels": "adultery",
+"soles": "walking hardship",
+"toes": "imprisonment",
+"big_toe": "gifts from kin"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_52_9": {
+"domain": "omen",
+"observe": "side of body with eruption, by sex",
+"effect": "pitaka_side",
+"cond": {
+"male": "right brings wealth",
+"female": "left brings wealth"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_52_10": {
+"domain": "note",
+"reason": "extension: same results for wounds, moles, hair whorls; method",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_1": {
+"domain": "note",
+"reason": "definition: dakargala, underground water veins",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_2": {
+"domain": "note",
+"reason": "principle: water takes the soil's colour and taste",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_3": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "water-vein direction table",
+"data": [
+"Indra",
+"Agni",
+"Yama",
+"Nirriti",
+"Varuna",
+"Vayu",
+"Soma",
+"Ishana",
+"Mahashira (centre)"
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_4": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"vein_from_centre_to": {
+"good": [
+"E",
+"S",
+"W",
+"N"
+],
+"bad": [
+"NE",
+"SE",
+"SW",
+"NW"
+]
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_5": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "vetasa (cane) on dry land",
+"dig_at": "3 cubits west",
+"depth_men": 1.5,
+"strata": "white frog, yellow soil, stone, good water"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_6": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "jamun tree",
+"dig_at": "3 cubits north",
+"depth_men": 2,
+"strata": "white metallic soil, frog"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_7": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "anthill east of jamun",
+"dig_at": "south of anthill",
+"depth_men": 2,
+"strata": "fish, dove-coloured stone, black soil"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_8": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "udumbara",
+"dig_at": "3 cubits west",
+"depth_men": 2.5,
+"strata": "white snake, black stone"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_9": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "anthill north of arjuna",
+"dig_at": "3 cubits west",
+"depth_men": 3.5,
+"strata": "white creature, black soil, yellow-white soil"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_10": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "nirgundi on anthill",
+"dig_at": "3 cubits south",
+"depth_men": 2.25,
+"strata": "red fish, yellow, white, pebbly soil"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_11": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "anthill east of badari",
+"dig_at": "west",
+"depth_men": 3,
+"strata": "white house lizard"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_12": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "palasha with badari",
+"dig_at": "west",
+"depth_men": 3.25,
+"strata": "frog"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_13": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "bilva with udumbara",
+"dig_at": "3 cubits south",
+"depth_men": 3,
+"strata": "black frog"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_14": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "anthill at kakodumbari foot",
+"dig_at": "there",
+"depth_men": 3.5,
+"strata": "yellow-white soil, milk-white stone, white rat"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_15": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "champilla on dry land",
+"dig_at": "3 cubits east",
+"strata": "blue-grey soil, fish",
+"water": "a little, salty"
+},
+"effect": "good",
+"weight": 0.5,
+"advisable": true
+},
+"brihat_samhita_w5b_54_16": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "shonaka tree",
+"dig_at": "2 cubits north-west",
+"depth_men": 3
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_17": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "anthill south of vibhitaka",
+"dig_at": "east of anthill",
+"depth_men": 1.5
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_18": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "anthill west of vibhitaka",
+"dig_at": "1 cubit west",
+"depth_men": 4.5,
+"strata": "white creature, crimson stone; western vein dries in 3 years"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_19": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "kusha-covered anthill NE of kovidara",
+"dig_at": "between tree and anthill",
+"depth_men": 4.5,
+"strata": "lotus-coloured snake, red soil, kuruvinda stone"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_20": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "anthill round saptaparna",
+"dig_at": "north of tree",
+"depth_men": 5,
+"strata": "green frog, yellow soil, cloud-coloured stone"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_21": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "frog under a tree",
+"dig_at": "1 cubit away",
+"depth_men": 4.5,
+"strata": "mongoose, black-yellow-white soil"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_22": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "snake hole south of karanja",
+"dig_at": "2 cubits south",
+"depth_men": 3.5,
+"strata": "tortoise, green stone"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_23": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "snake hole north of madhuka",
+"dig_at": "5 cubits west",
+"depth_men": 7.5,
+"strata": "cobra, red-black soil, stone, eastward stream"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_24": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "anthill with kusha and durva south of tilaka",
+"dig_at": "west of anthill",
+"depth_men": 5
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_25": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "snake hole west of kadamba",
+"dig_at": "3 cubits south",
+"depth_men": 5.75,
+"strata": "yellow soil, golden frog"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_26": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "anthill at palm or coconut foot",
+"dig_at": "6 cubits west",
+"depth_men": 4
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_27": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "snake hole south of kapittha",
+"dig_at": "7 cubits north",
+"depth_men": 5,
+"strata": "snake, black soil, stone, white soil"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_28": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "badari or snake hole north of ashmantaka",
+"dig_at": "6 cubits south",
+"depth_men": 3.5,
+"strata": "tortoise, dusty stone, sand-mud"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_29": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "anthill north of haridra",
+"dig_at": "3 cubits east",
+"depth_men": 5.75,
+"strata": "black snake, green stone, black soil"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_30": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "wet-land plants, virana or lush durva in dry land",
+"dig_at": "right there",
+"depth_men": 1
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_31": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "bhargi, trivrita, danti, lakshmana, navamallika",
+"dig_at": "2 cubits south",
+"depth_men": 3
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_32": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "lush trees with low branches vs holed stiff-leaved trees"
+},
+"effect": "good",
+"weight": 1.0,
+"note": "lush: water near; unsightly: no water",
+"advisable": true
+},
+"brihat_samhita_w5b_54_33": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "lush tilaka, bilva, shirisha etc. ringed by anthills",
+"dig_at": "3 cubits north",
+"depth_men": 4.5
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_34": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "grass in usually bare spot (water) / bare spot amid grass (treasure)"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_35": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "thorny plant without thorns",
+"dig_at": "3 cubits west",
+"depth_men": 3.75,
+"strata": "thornless plant with thorns: treasure"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_36": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "ground booming when stamped",
+"dig_at": "there",
+"depth_men": 3.5
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_37": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "low or white branch",
+"dig_at": "directly under",
+"depth_men": 3
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_38": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "tree with over-luxuriant fruit or flowers",
+"dig_at": "3 cubits east",
+"depth_men": 4,
+"strata": "stones, yellow soil"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_39": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "thornless or white kantakari",
+"dig_at": "there",
+"depth_men": 3.5
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_40": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "two-branched date palm in arid land",
+"dig_at": "west",
+"depth_men": 3
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_41": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "white-flowered karnikara or palasha",
+"dig_at": "2 cubits north",
+"depth_men": 3
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_42": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "heat or vapour rising from ground",
+"dig_at": "there",
+"depth_men": 2
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_43": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "crops withering, over-lush or very white",
+"dig_at": "there",
+"depth_men": 2
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_44": {
+"domain": "note",
+"reason": "desert veins shaped like a camel's neck; description",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_45": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "anthill NE of pilu (desert)",
+"dig_at": "west of anthill",
+"depth_men": 5,
+"strata": "green-yellow soil, stone"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_46": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "anthill east of pilu (desert)",
+"dig_at": "4.5 cubits south",
+"depth_men": 7,
+"water": "salty vein to south"
+},
+"effect": "good",
+"weight": 0.5,
+"advisable": true
+},
+"brihat_samhita_w5b_54_47": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "snake hole north of karira (desert)",
+"dig_at": "south",
+"depth_men": 10,
+"strata": "yellow frog"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_48": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "snake hole west of rohitaka (desert)",
+"dig_at": "3 cubits south",
+"depth_men": 12
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_49": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "anthill east of indrataru (desert)",
+"dig_at": "1 cubit west",
+"depth_men": 14
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_50": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "snake hole north of suvarna tree (desert)",
+"dig_at": "2 cubits south",
+"depth_men": 15,
+"water": "saltish"
+},
+"effect": "good",
+"weight": 0.5,
+"advisable": true
+},
+"brihat_samhita_w5b_54_51": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "badari with rohita (desert)",
+"dig_at": "3 cubits west",
+"depth_men": 16,
+"strata": "scorpion, white soil"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_52": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "badari with karira (desert)",
+"dig_at": "3 cubits west",
+"depth_men": 18
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_53": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "pilu with badari (desert)",
+"dig_at": "3 cubits east",
+"depth_men": 20,
+"water": "plentiful salt"
+},
+"effect": "good",
+"weight": 0.5,
+"advisable": true
+},
+"brihat_samhita_w5b_54_54": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "kakubha with bamboo or bilva (desert)",
+"dig_at": "2 cubits west",
+"depth_men": 25
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_55": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "white durva or kusha on anthills (desert)",
+"dig_at": "there",
+"depth_men": 21
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_56": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "kadamba or durva-covered anthills (desert)",
+"dig_at": "3 cubits west",
+"depth_men": 25
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_57": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "rohitaka amid three anthills and three trees",
+"dig_at": "4 cubits 16 digits north",
+"depth_men": 40
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_58": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "knotty shami with anthill north",
+"dig_at": "5 cubits west of anthill",
+"depth_men": 50
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_59": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "white central anthill among several",
+"dig_at": "there",
+"depth_men": 55
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_60": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "palasha with shami (desert)",
+"dig_at": "west",
+"depth_men": 60,
+"strata": "snake, yellow sandy soil"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_61": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "white rohitaka ringed by anthills",
+"dig_at": "1 cubit west",
+"depth_men": 70
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_62": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "white thorny shami",
+"dig_at": "south",
+"depth_men": 75
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_63": {
+"domain": "note",
+"reason": "rule: do not apply desert signs to fertile land; double depth for jamun/vetasa in desert; method",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_64": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "listed herbs by snake holes",
+"dig_at": "3 cubits north",
+"depth_men": {
+"wet": 3.5,
+"dry_fertile": 5,
+"desert": 7
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_65": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "wet, hollow, sandy or resounding spot on bare level land",
+"dig_at": "there",
+"depth_men": "4.5-5"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_66": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "lush trees",
+"dig_at": "south",
+"depth_men": 4
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_67": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "ground yielding underfoot; many worms far from houses",
+"dig_at": "there",
+"depth_men": 1.5
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_68": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "ground both hot and cold; rainbow, fish or anthill seen",
+"dig_at": "4 cubits away",
+"depth_men": 3.5
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_69": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "tallest of several anthills; cropless patch",
+"dig_at": "under it",
+"depth_men": "unstated"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_70": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "banyan, palasha, udumbara together; banyan with pipal",
+"dig_at": "under them / north of banyan-pipal",
+"depth_men": "unstated"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_71": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"zone": "SE",
+"of": "village or town"
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_54_72": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"zone_effects": {
+"SW": "children perish",
+"NW": "women suffer",
+"NE": "prosperity"
+}
+},
+"effect": "bad",
+"weight": 1.0,
+"note": "SW/NW bad; NE good",
+"advisable": false
+},
+"brihat_samhita_w5b_54_73": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"zone": "NE",
+"of": "village or town"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_74": {
+"domain": "note",
+"reason": "chapter source note (Sarasvata, Manu)",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_75": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "lush glossy plants; padma, kshura, ushira, kusha, kasha",
+"dig_at": "below",
+"depth_men": "unstated"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_76": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "date, jamun, arjuna, vetasa, milky plants, nipa, naktamala; vibhitaka or stacked rocks",
+"dig_at": "below",
+"depth_men": 3
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_77": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "munja, reeds, kusha, black pebbly, black or red soil",
+"water": "much sweet"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_78": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "soil colour to water taste table",
+"data": {
+"red_pebbly": "astringent",
+"brown": "saline",
+"white": "saltish",
+"black": "sweet"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_79": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"sign": "shaka, ashvakarna, bilva, dhava, shimshapa or holed forbidding plants"
+},
+"effect": "bad",
+"weight": 1.0,
+"note": "no water near",
+"advisable": true
+},
+"brihat_samhita_w5b_54_80": {
+"domain": "vastu",
+"element": "soil",
+"cond": {
+"colour": "sun, fire, ash, camel, donkey",
+"exception": "red-shooting karira or red soil: water under stones"
+},
+"effect": "bad",
+"weight": 1.0,
+"note": "no water",
+"advisable": true
+},
+"brihat_samhita_w5b_54_81": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"stone_colours": "beryl, cloud, collyrium, honey, ghee, white silk"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_82": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"stone_colours": "red, spotted, ash, camel, sun or fire"
+},
+"effect": "bad",
+"weight": 1.0,
+"note": "no water",
+"advisable": true
+},
+"brihat_samhita_w5b_54_83": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"stone": "like moonlight, crystal, pearl, gold, vermilion, rising sun"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_84": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"stones": "unbreakable lucky stones present"
+},
+"effect": "good",
+"weight": 1.0,
+"note": "never drought",
+"advisable": false
+},
+"brihat_samhita_w5b_54_85": {
+"domain": "note",
+"reason": "craft method: softening hard rock",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_54_86": {
+"domain": "note",
+"reason": "craft method: tempering stone chisels",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_54_87": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"bank": "east-west banks at hill foot hold water, not north-south"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_88": {
+"domain": "vastu",
+"element": "tree",
+"cond": {
+"pond_banks": [
+"kakubha",
+"banyan",
+"mango",
+"plaksha",
+"kadamba",
+"nichula",
+"jamun",
+"vetasa",
+"nipa",
+"kurabaka",
+"palm",
+"ashoka",
+"madhuka",
+"bakula"
+]
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_89": {
+"domain": "note",
+"reason": "engineering method: tank outlet construction",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_90": {
+"domain": "remedy",
+"target": {
+"condition": "muddy, bitter or smelly well water"
+},
+"steps": [
+{
+"text": "Put anjana, musta, ushira, rajakoshataka, amalaka powder and kataka into the well",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_54_91": {
+"domain": "muhurta",
+"event": "well_digging",
+"good": {
+"nakshatra": [
+"Magha",
+"Anuradha",
+"Pushya",
+"Dhanishtha",
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada",
+"Rohini",
+"Shatabhisha"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_92": {
+"domain": "remedy",
+"target": {
+"condition": "starting a well"
+},
+"steps": [
+{
+"text": "Worship Varuna; drive a worshipped banyan or vetasa peg above the vein",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_54_93": {
+"domain": "note",
+"reason": "chapter close",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_56_1": {
+"domain": "remedy",
+"target": {
+"condition": "building a temple"
+},
+"steps": [
+{
+"text": "Build temples where water and gardens are secured",
+"kind": "conduct",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_56_2": {
+"domain": "note",
+"reason": "merit of temple building; praise",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_56_3": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"use": "temple",
+"has": "water and gardens"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_56_4": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"use": "temple",
+"has": "lotus tanks, shady banks, rivers with birds and flowering trees"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_56_5": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"use": "temple",
+"has": "gardens, streams, hills, torrents"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_56_6": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"use": "temple",
+"same_as": "house sites by varna"
+},
+"effect": "good",
+"weight": 1.0,
+"note": "caste-graded site rule",
+"advisable": false
+},
+"brihat_samhita_w5b_56_7": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "temple plan grid",
+"data": {
+"grid": 64,
+"door": "middle of a wall",
+"walls": "cardinal"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_56_8": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "temple proportions",
+"data": {
+"height": "2x breadth",
+"kati": "1/3 height"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_56_9": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "garbhagriha proportions",
+"data": {
+"sanctum": "1/2 breadth",
+"door_width": "1/4 room",
+"door_height": "2x width"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_56_10": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "door frame proportions",
+"data": {
+"frame": "1/4 door height",
+"jamb": "1/4 door breadth",
+"jambs": [
+3,
+5,
+7,
+9
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_56_11": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"use": "temple",
+"carvings": "birds, trees, pots, figures, creepers"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_56_12": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "idol height",
+"data": {
+"idol_with_pedestal": "7/8 door height",
+"idol": "2x pedestal"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_56_13": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "twenty temple types",
+"data": [
+"Meru",
+"Mandara",
+"Kailasa",
+"Vimanachhanda",
+"Nandana",
+"Samudga",
+"Padma",
+"Garuda",
+"Nandivardhana",
+"Kunjara",
+"Guharaja",
+"Vrisha",
+"Hamsa",
+"Sarvatobhadra",
+"Ghata",
+"Simha",
+"Vritta",
+"Chatushkona",
+"Shodashashri",
+"Ashtashri"
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_56_14": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "temple type dimensions",
+"data": {
+"Meru": "12 storeys, 32 cubits",
+"Mandara": "10 storeys, 30",
+"Kailasa": "8 storeys, 20",
+"Vimana": "21",
+"Nandana": "6 storeys, 32"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_56_15": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "temple type dimensions",
+"data": {
+"Padma": "8 cubits",
+"Nandivardhana": "24, 7 storeys",
+"Kunjara": "16",
+"Guharaja": "16, 3 storeys",
+"Vrisha": "12",
+"Ghata": "8"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_56_16": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "temple type dimensions",
+"data": {
+"Sarvatobhadra": "4 doors, 5 storeys, 26 cubits",
+"Simha": "12-sided, 8 cubits"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_56_17": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "storey height",
+"data": {
+"storey_digits": 108,
+"cubits": 3.5
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_56_18": {
+"domain": "vastu",
+"element": "shape",
+"cond": {
+"use": "temple",
+"pigeon_holes": true
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_56_19": {
+"domain": "note",
+"reason": "chapter sources",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_57_1": {
+"domain": "note",
+"reason": "craft recipe: vajralepa cement 1",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_57_2": {
+"domain": "note",
+"reason": "claim: vajralepa makes structures last; craft method",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_57_3": {
+"domain": "note",
+"reason": "craft recipe: vajralepa 2",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_57_4": {
+"domain": "note",
+"reason": "craft recipe: animal cement",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_57_5": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "metal cement recipe",
+"data": {
+"lead": 8,
+"bronze": 2,
+"brass": 1
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_1": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "measure units",
+"data": {
+"atom": 1,
+"hair_tip": 8,
+"nit": 64,
+"louse": 512,
+"barley": 4096,
+"angula": "8 barley"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_2": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "idol and pedestal height",
+"data": {
+"pedestal": "1/3 of 7/8 door height",
+"idol": "2x pedestal"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_3": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "idol face proportions",
+"data": {
+"face": "12x12 digits",
+"nose_forehead_chin_neck_ear": 4
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_4": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "idol head proportions",
+"data": {
+"head_round": 32,
+"head_across": 14,
+"neck_wide": 10,
+"neck_round": 21
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_5": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "idol body lengths",
+"data": {
+"neck_heart": 12,
+"heart_navel": 12,
+"navel_genitals": 12,
+"thighs": 24,
+"shanks": 24,
+"knee": 4,
+"feet_high": 4
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_6": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "idol feet proportions",
+"data": {
+"feet": "12x6",
+"big_toe": 3
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_7": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "idol girths",
+"data": {
+"knee_round": 24,
+"thigh_round": 28,
+"hip_round": 44,
+"navel_body": 42
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_8": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "idol arm proportions",
+"data": {
+"shoulder": 8,
+"upper_arm": 12,
+"forearm": 6,
+"palm": "6x7",
+"middle_finger": 5
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_9": {
+"domain": "note",
+"reason": "installing images brings prosperity; praise",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_10": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "idol heights by rank",
+"data": {
+"Rama_Bali": 120,
+"middle_gods": 108,
+"lesser_gods": 96
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_11": {
+"domain": "note",
+"reason": "iconography of Vishnu image",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_12": {
+"domain": "note",
+"reason": "iconography of Baladeva",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_13": {
+"domain": "note",
+"reason": "iconography of Ekanamsha",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_14": {
+"domain": "note",
+"reason": "iconography of Samba and Pradyumna",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_15": {
+"domain": "note",
+"reason": "iconography of Brahma and Skanda",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_16": {
+"domain": "note",
+"reason": "iconography of Indra",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_17": {
+"domain": "note",
+"reason": "iconography of Shiva",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_18": {
+"domain": "note",
+"reason": "iconography of Buddha",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_19": {
+"domain": "note",
+"reason": "iconography of Jina",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_20": {
+"domain": "note",
+"reason": "iconography of Surya",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_21": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"idol_height_cubits": {
+"1": "good",
+"2": "wealth",
+"3-4": "plenty"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_22": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"idol_defect": {
+"extra_limb": "trouble from kings",
+"missing_limb": "disease",
+"sunken_belly": "hunger",
+"thin": "loss of wealth"
+}
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_58_23": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"idol_defect": {
+"wounded": "death by weapons",
+"bent_left": "wife suffers",
+"bent_right": "owner dies early"
+}
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_58_24": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"idol_eyes": {
+"up": "blindness",
+"down": "anxiety"
+}
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_58_25": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "linga proportions",
+"data": {
+"height": "=girth",
+"thirds": [
+"square",
+"octagonal",
+"round"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_26": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"linga_defect": {
+"thin_tall": "country perishes",
+"defective_side": "towns perish",
+"wound_on_top": "suffering"
+}
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_58_27": {
+"domain": "note",
+"reason": "iconography of Matrikas and Revanta",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_28": {
+"domain": "note",
+"reason": "iconography of Yama, Varuna, Kubera",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_58_29": {
+"domain": "note",
+"reason": "iconography of Ganesha",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_59_1": {
+"domain": "remedy",
+"target": {
+"condition": "going to the forest for idol wood"
+},
+"steps": [
+{
+"text": "Leave on an astrologer-chosen day with good omens",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_59_2": {
+"domain": "vastu",
+"element": "tree",
+"cond": {
+"do_not_cut": "trees on cremation grounds, roads, temples, anthills, gardens, hermitages, river junctions, planted"
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_59_3": {
+"domain": "vastu",
+"element": "tree",
+"cond": {
+"do_not_cut": "bent, creeper-covered, lightning-struck, fallen, dry, burnt, beehive trees"
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_59_4": {
+"domain": "vastu",
+"element": "tree",
+"cond": {
+"choose": "glossy leaves, flowers, fruit"
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_59_5": {
+"domain": "note",
+"reason": "wood by varna of patron; caste table",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_59_6": {
+"domain": "remedy",
+"target": {
+"condition": "felling idol wood"
+},
+"steps": [
+{
+"text": "Mark the tree's sides, bottom and top before cutting",
+"kind": "conduct",
+"cost": "free"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_59_7": {
+"domain": "remedy",
+"target": {
+"condition": "tree before cutting"
+},
+"steps": [
+{
+"text": "Worship with milk-rice, sweets, curd, flowers, incense, sandal",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_59_8": {
+"domain": "remedy",
+"target": {
+"condition": "night before cutting"
+},
+"steps": [
+{
+"text": "Worship spirits; touch the tree and ask them to move",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_59_9": {
+"domain": "remedy",
+"target": {
+"condition": "cutting the tree at dawn"
+},
+"steps": [
+{
+"text": "Pour water at the root, smear axe with honey and ghee, cut from north-east clockwise",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_59_10": {
+"domain": "omen",
+"observe": "direction the felled tree falls",
+"effect": "tree_fall_direction",
+"cond": {
+"E_NE_N": "prosperity",
+"SE": "fire",
+"S": "hunger",
+"SW_W": "disease",
+"NW": "horses die"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_59_11": {
+"domain": "note",
+"reason": "cross-reference to banner and house chapters for felling signs",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_60_1": {
+"domain": "remedy",
+"target": {
+"condition": "idol installation"
+},
+"steps": [
+{
+"text": "Build a pavilion north or east of the temple with arches and festoons",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_60_2": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "pavilion flag colours",
+"data": {
+"E": "many colours",
+"SE": "red",
+"S": "black",
+"SW": "black",
+"W": "white",
+"NW": "white-red",
+"N": "bright",
+"NE": "yellow"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_60_3": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"idol": {
+"wood_clay": "long life, wealth",
+"gem": "world benefits",
+"gold": "health"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_60_4": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"idol": {
+"silver": "fame",
+"copper": "family grows",
+"stone": "land"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_60_5": {
+"domain": "vastu",
+"element": "material",
+"cond": {
+"idol": "spike or holes found"
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_60_6": {
+"domain": "remedy",
+"target": {
+"condition": "placing the idol"
+},
+"steps": [
+{
+"text": "Wash platform with cow-dung, spread sand and kusha, seat idol in bhadrasana",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_60_7": {
+"domain": "remedy",
+"target": {
+"condition": "idol installation bath"
+},
+"steps": [
+{
+"text": "Bathe the idol with sap of milky trees and kusha water",
+"kind": "snana",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_60_8": {
+"domain": "remedy",
+"target": {
+"condition": "idol installation"
+},
+"steps": [
+{
+"text": "Rub with sacred earths; bathe with holy waters and panchagavya",
+"kind": "snana",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_60_9": {
+"domain": "remedy",
+"target": {
+"condition": "idol installation"
+},
+"steps": [
+{
+"text": "Bathe east-facing with scented water from jars holding gold and gems",
+"kind": "snana",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_60_10": {
+"domain": "remedy",
+"target": {
+"condition": "idol installation"
+},
+"steps": [
+{
+"text": "Brahmanas chant Indra and Agni mantras; patron honours them",
+"kind": "mantra",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_60_11": {
+"domain": "remedy",
+"target": {
+"condition": "idol installation"
+},
+"steps": [
+{
+"text": "Ahutis with the deity's hymns; read the fire",
+"kind": "homa",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_60_12": {
+"domain": "omen",
+"observe": "installation homa fire smoky, sparking, leftward; priest misreciting",
+"effect": "installation_evil",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_60_13": {
+"domain": "remedy",
+"target": {
+"condition": "adhivasa night vigil"
+},
+"steps": [
+{
+"text": "Dress idol, lay on couch, keep awake with music; fix at astrologer's hour",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_60_14": {
+"domain": "remedy",
+"target": {
+"condition": "installation day"
+},
+"steps": [
+{
+"text": "Re-adorn the idol and take it round the temple",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_60_15": {
+"domain": "remedy",
+"target": {
+"condition": "installation offerings"
+},
+"steps": [
+{
+"text": "Offer cooked rice, honour Brahmanas, drop gold into pedestal pit",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_60_16": {
+"domain": "note",
+"reason": "honour officiants; praise",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_60_17": {
+"domain": "note",
+"reason": "who installs which deity; sectarian table, no condition",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_60_18#a": {
+"domain": "muhurta",
+"event": "idol_installation",
+"good": {
+"paksha": "shukla",
+"vara": [
+"Sunday",
+"Monday",
+"Wednesday",
+"Thursday",
+"Friday",
+"Saturday"
+],
+"lagna": [
+"Taurus",
+"Leo",
+"Scorpio",
+"Aquarius"
+],
+"nakshatra": [
+"Rohini",
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada",
+"Mrigashira",
+"Chitra",
+"Anuradha",
+"Revati",
+"Shravana",
+"Pushya",
+"Swati"
+]
+},
+"bad": {
+"vara": [
+"Tuesday"
+]
+},
+"weight": 1.0,
+"note": "fixed and soft nakshatras plus Shravana, Pushya, Svati; uttarayana",
+"advisable": true
+},
+"brihat_samhita_w5b_60_18#b": {
+"domain": "muhurta",
+"event": "idol_installation",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Jupiter",
+4
+],
+[
+"Jupiter",
+7
+],
+[
+"Jupiter",
+10
+],
+[
+"Venus",
+5
+],
+[
+"Mercury",
+9
+]
+]
+},
+"weight": 1.0,
+"note": "benefics in kendra/trikona, malefics in 3/6/11; Moon in Jupiter's sign; illustrative placements",
+"advisable": true
+},
+"brihat_samhita_w5b_60_19": {
+"domain": "note",
+"reason": "chapter close",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_61_1": {
+"domain": "note",
+"reason": "source note on cow and bull features",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_61_2": {
+"domain": "omen",
+"observe": "animal features: cow with dull teary eyes, loose horns, rough donkey-coloured body",
+"effect": "cow_bad",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_61_3": {
+"domain": "omen",
+"observe": "animal features: cow with 10, 7 or 4 teeth, bent back, broken hooves, thin, missing or extra parts",
+"effect": "cow_bad",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_61_4": {
+"domain": "omen",
+"observe": "animal features: bull with hanging testes, muscle-covered chest, sinewy cheek",
+"effect": "bull_bad",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_61_5": {
+"domain": "omen",
+"observe": "animal features: cat-eyed brown rough bull with black lips",
+"effect": "bull_unfit",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_61_6": {
+"domain": "omen",
+"observe": "animal features: bull with big dung lumps, ungrown horns, white belly, deer-coloured",
+"effect": "bull_reject",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_61_7": {
+"domain": "omen",
+"observe": "animal features: black, ash or sun-coloured cat-eyed bull",
+"effect": "bull_unfit",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_61_8": {
+"domain": "omen",
+"observe": "animal features: ox lifting leg as from mud, thin-necked, fearful-eyed",
+"effect": "ox_weak",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_61_9": {
+"domain": "omen",
+"observe": "animal features: bull with soft red lips, small ears, big hump, small red horns, lion shoulders",
+"effect": "bull_excellent",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_61_10": {
+"domain": "omen",
+"observe": "animal features: bull hair whorls left side right-to-left and right side left-to-right",
+"effect": "bull_excellent",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_61_11": {
+"domain": "omen",
+"observe": "animal features: bull eyes like beryl or jasmine, thick lids, close hooves",
+"effect": "bull_excellent",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_61_12": {
+"domain": "omen",
+"observe": "animal features: bull with wrinkled nose tip, cat face, white right side, fine tail",
+"effect": "bull_prosperity",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_61_13": {
+"domain": "omen",
+"observe": "animal features: Hamsa bull: white, brown eyes, red horns, large face",
+"effect": "bull_prosperity",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_61_14": {
+"domain": "omen",
+"observe": "animal features: bull with tail touching ground, red buttocks and eyes, fine hump",
+"effect": "owner_wealthy_at_once",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_61_15": {
+"domain": "omen",
+"observe": "animal features: bull with one white leg",
+"effect": "bull_good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_62_1": {
+"domain": "omen",
+"observe": "animal features: male dog with 5 nails hind, 3 left fore, 6 right fore, red lips, bushy tail",
+"effect": "owner_rich",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_62_2": {
+"domain": "omen",
+"observe": "animal features: female dog with 5 hind nails, 6 left fore, 5 right fore, curled tail",
+"effect": "protects_master",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_63_1": {
+"domain": "omen",
+"observe": "animal features: cock with straight wings, red beak and comb, white body, sweet dawn crow",
+"effect": "prosperity",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_63_2": {
+"domain": "omen",
+"observe": "animal features: fighting cock features",
+"effect": "cock_fighting_quality",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_63_3": {
+"domain": "omen",
+"observe": "animal features: soft-crowing glossy hen with beautiful face",
+"effect": "prosperity",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_64_1": {
+"domain": "omen",
+"observe": "animal features: crystal or silver-coloured turtle with black lines kept in the house",
+"effect": "prosperity",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_64_2": {
+"domain": "omen",
+"observe": "animal features: black turtle with fine spots, whole limbs, snake-like head",
+"effect": "territory_grows",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_64_3": {
+"domain": "omen",
+"observe": "animal features: beryl-coloured, large-necked, smooth turtle",
+"effect": "prosperity",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_65_1": {
+"domain": "omen",
+"observe": "animal features: goat teeth count",
+"effect": "goat_teeth",
+"cond": {
+"8-10": "wealth",
+"7": "reject"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_65_2": {
+"domain": "omen",
+"observe": "animal features: white goat with black whorl on right, or black-red goat with white whorl",
+"effect": "prosperity",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_65_3": {
+"domain": "omen",
+"observe": "animal features: goat wattles on the neck",
+"effect": "goat_wattles",
+"cond": {
+"1": "prosperity",
+"2-3": "wealth"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_65_4": {
+"domain": "omen",
+"observe": "animal features: woolless or two-tone goat",
+"effect": "goat_wealth",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_65_5": {
+"domain": "omen",
+"observe": "animal features: goat leading the herd or entering water first, or white-headed",
+"effect": "goat_good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_65_6": {
+"domain": "omen",
+"observe": "animal features: goat whorl on neck or head, sesame colour, red eyes, contrasting legs",
+"effect": "prosperity",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_65_7": {
+"domain": "omen",
+"observe": "animal features: white goat with black testes, waist ring, noisy walk",
+"effect": "prosperity",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_65_8": {
+"domain": "omen",
+"observe": "animal features: goat with antelope-like horns and legs, or white front black hind",
+"effect": "prosperity",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_65_9": {
+"domain": "omen",
+"observe": "animal features: Kuttaka, Kutila, Jatila, Vamana goats",
+"effect": "goat_lakshmi_wealth",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_65_10": {
+"domain": "omen",
+"observe": "animal features: goat with donkey bleat, deformed nails, cut ears, black mouth",
+"effect": "no_prosperity",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_65_11": {
+"domain": "omen",
+"observe": "animal features: goat with good colour, fine mane, woolless, red eyes",
+"effect": "health_fame_wealth",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_66_1": {
+"domain": "omen",
+"observe": "animal features: horse with long neck, broad chest, red lips, short ears, white even teeth",
+"effect": "horse_excellent",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_66_2": {
+"domain": "omen",
+"observe": "animal features: horse hair whorls under eyes, chin, cheek, heart, buttocks, navel, feet etc.",
+"effect": "horse_whorl_evil",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_66_3": {
+"domain": "omen",
+"observe": "animal features: horse hair whorls on upper lip, neck, ears, back, forehead etc.",
+"effect": "horse_whorl_prosperity",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_66_4": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "horse age-by-teeth table",
+"data": {
+"foal": "six white teeth",
+"2": "brown",
+"3-5": "renewed teeth",
+"6-23": "tooth colour lines",
+"24-60": "hollows, loose teeth"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_67_1": {
+"domain": "note",
+"reason": "definition: Bhadra elephant type",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_67_2": {
+"domain": "note",
+"reason": "definition: Manda elephant type",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_67_3": {
+"domain": "note",
+"reason": "definition: Mriga and Sankirna elephant types",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_67_4": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "elephant size table",
+"data": {
+"Mriga": {
+"high": 5,
+"long": 7,
+"girth": 8
+},
+"Manda": "+1",
+"Bhadra": "+2"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_67_5": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "elephant colour table",
+"data": {
+"Bhadra": "greenish",
+"Manda": "yellowish",
+"Mriga": "black",
+"Sankirna": "mixed"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_67_6": {
+"domain": "omen",
+"observe": "animal features: elephant with red lips, up-curved tusks, 18-20 nails, sweet ichor",
+"effect": "owner_wealth",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_67_7": {
+"domain": "omen",
+"observe": "animal features: elephant with long tail, red trunk, cloud-like roar",
+"effect": "king_wealth",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_67_8": {
+"domain": "omen",
+"observe": "animal features: non-rutting, deformed, tuskless or impotent elephants",
+"effect": "elephant_send_away",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_1": {
+"domain": "note",
+"reason": "definition: twelve factors of purusha-lakshana",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_2": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): dry soft lotus-coloured feet, close toes, red nails, turtle arch",
+"effect": "royal_status",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_3": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): winnow-like, crooked, dry feet with gapped toes",
+"effect": "poverty",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_4": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): brown feet, clay-coloured or yellow soles",
+"effect": "feet_colour_harsh",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_5": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): round shanks, trunk-like thighs, large knees vs dog-like shanks",
+"effect": "shanks_thighs",
+"cond": {
+"good": "king",
+"dog_jackal": "poor"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_6": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): hairs per pore",
+"effect": "hairs_per_pore",
+"cond": {
+"1": "king",
+"2": "learned",
+"3+": "poor"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_7": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): knee shape",
+"effect": "knee_shape",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_8": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): penis shape",
+"effect": "genital_shape",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_9": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): testicles",
+"effect": "testicle_shape",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_10": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): glans colour and urine stream",
+"effect": "glans_stream",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_11": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): urine stream and glans shape",
+"effect": "glans_shape",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_12": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): semen smell",
+"effect": "semen_smell",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_13": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): duration of intercourse",
+"effect": "intercourse_duration",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_14": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): buttocks",
+"effect": "buttock_shape",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_15": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): loins and abdomen",
+"effect": "loins_abdomen",
+"cond": {
+"lion_loins": "king",
+"pot_belly": "poor"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_16": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): sides and belly",
+"effect": "sides_belly",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_17": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): navel depth and turn",
+"effect": "navel_shape",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_18": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): navel direction and colour",
+"effect": "navel_direction",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_19": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): number of belly folds",
+"effect": "belly_folds",
+"cond": {
+"0": "king",
+"1": "dies by weapon",
+"2": "enjoys women",
+"3": "teacher",
+"4": "learned"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_20": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): belly folds crooked or straight",
+"effect": "belly_fold_line",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_21": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): fleshy sides with right-turning hair",
+"effect": "royal_status",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_22": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): nipples",
+"effect": "nipple_shape",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_23": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): chest shape",
+"effect": "chest_shape",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_24": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): collar bones",
+"effect": "collarbone_shape",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_25": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): neck and back",
+"effect": "neck_back",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_26": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): armpits",
+"effect": "armpit",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_27": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): shoulders",
+"effect": "shoulder_shape",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_28": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): arms reaching the knees vs short hairy arms",
+"effect": "arm_length",
+"cond": {
+"knee_length": "king",
+"short_hairy": "meanest"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_29": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): fingers and hand type",
+"effect": "finger_shape",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_30": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): wrists",
+"effect": "wrist_shape",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_31": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): palm hollow",
+"effect": "palm_hollow",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_32": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): palm colour",
+"effect": "palm_colour",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_33": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): nails",
+"effect": "nail_shape",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_34": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): barley mark on thumb; long finger joints",
+"effect": "thumb_barley",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_35": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): palm line depth; finger gaps",
+"effect": "palm_lines",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_36": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): three wrist lines to mid-palm; two fish marks",
+"effect": "palm_royal_lines",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_37": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): palm signs: vajra, fish tail, conch, umbrella, lotus",
+"effect": "palm_signs_royal",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_38": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): palm signs: pot, lotus stalk, flag, goad, rope lines",
+"effect": "palm_signs_treasure",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_39": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): palm signs: discus, sword, axe, bow; mortar",
+"effect": "palm_signs_commander",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_40": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): palm signs: crocodile, flag, cowshed; altar",
+"effect": "palm_signs_rich",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_41": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): palm signs: tank, temple; lines under thumb",
+"effect": "palm_signs_children",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_42": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): life line length to index root",
+"effect": "life_line_span",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_43": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): chin and lower lip",
+"effect": "chin_lip",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_44": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): lips and teeth",
+"effect": "lips_teeth",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_45": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): tongue and mouth corners",
+"effect": "tongue",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_46": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): face beauty and size",
+"effect": "face_shape",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_47": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): face shapes",
+"effect": "face_shape_harsh",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_48": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): beard hair",
+"effect": "beard",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_49": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): ears",
+"effect": "ear_shape",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_50": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): cheeks and nose",
+"effect": "cheek_nose",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_51": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): nose shapes",
+"effect": "nose_shape",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_52": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): manner of sneezing",
+"effect": "sneeze",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_53": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): eye shapes",
+"effect": "eye_shape",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_54": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): eye quality",
+"effect": "eye_quality",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_55": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): eyebrows",
+"effect": "eyebrows",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_56": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): temples and forehead shape",
+"effect": "forehead_shape",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_57": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): forehead type",
+"effect": "forehead_type",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_58": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): manner of weeping",
+"effect": "weeping",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_59": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): manner of laughing",
+"effect": "laughing",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_60": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "samudrika forehead-line lifespan table",
+"data": {
+"3_long": 100,
+"4": 95,
+"0": 90,
+"near_hairline": 80,
+"5": 70,
+"equal": 60,
+"many": 50,
+"bent": 40,
+"touch_brows": 30,
+"bent_left": 20
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_61": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): head shape",
+"effect": "head_shape",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_62": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): single glossy black soft hair",
+"effect": "royal_comfort",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_63": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): clustered, brown, split, dull hair",
+"effect": "poverty",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_64": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): unpleasant fleshless sinewy limbs",
+"effect": "limbs",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_65": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "samudrika royal-marks table",
+"data": {
+"broad": [
+"chest",
+"forehead",
+"face"
+],
+"deep": [
+"navel",
+"voice",
+"strength"
+],
+"short": [
+"penis",
+"back",
+"neck",
+"shanks"
+],
+"soft": [
+"teeth",
+"fingers",
+"hair",
+"skin",
+"nails"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_66": {
+"domain": "note",
+"reason": "definition: mrija (complexion/aura)",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_67": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): earth complexion (teeth, skin, nails, fragrant)",
+"effect": "complexion_earth",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_68": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): water complexion (glossy, white, clear)",
+"effect": "complexion_water",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_69": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): fire complexion (gold, lotus, fire coloured)",
+"effect": "complexion_fire",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_70": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): air complexion (dirty, dull, black)",
+"effect": "complexion_air",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_71": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): ether complexion (crystal-clear, noble)",
+"effect": "complexion_ether",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_72": {
+"domain": "note",
+"reason": "definition: other complexions (Sun, Vishnu, Indra, Yama, Moon)",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_73": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): voice like elephant, bull, drum, lion vs hoarse",
+"effect": "voice",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_74": {
+"domain": "note",
+"reason": "definition: seven essences (sara)",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_75": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): red mouth, lips, gums, hands, feet (blood essence)",
+"effect": "essence_blood",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_76": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): skin, marrow, lymph essence",
+"effect": "essence_skin",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_77": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): bone and semen essence",
+"effect": "essence_bone",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_78": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): muscle essence and close joints",
+"effect": "essence_muscle",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_79": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): gloss of mouth, tongue, teeth, eyes, nails",
+"effect": "gloss",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_80": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): bodily colour brightness and uniformity",
+"effect": "colour",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_81": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): face likeness to animals",
+"effect": "face_likeness",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_82": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "samudrika height in own digits",
+"data": {
+"superior": 108,
+"average": 96,
+"inferior": 84
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_83": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "samudrika weight table",
+"data": {
+"half_bhara": "comfort",
+"one_bhara": "rich",
+"one_and_half": "emperor"
+},
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_84": {
+"domain": "note",
+"reason": "method: measure height and weight at 20 (women) or 25 (men)",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_85": {
+"domain": "note",
+"reason": "definition: ten nature (prakriti) types",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_86": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): earth and water natures",
+"effect": "nature_earth_water",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_87": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): fire and wind natures",
+"effect": "nature_fire_wind",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_88": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): ether, deva, human natures",
+"effect": "nature_ether_deva_human",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_89": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): demonic, devilish, animal natures",
+"effect": "nature_demonic",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_90": {
+"domain": "omen",
+"observe": "body feature (samudrika, man): gait",
+"effect": "gait",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_68_91": {
+"domain": "omen",
+"observe": "gets a ride when tired, food when hungry, help in danger",
+"effect": "highly_blessed",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_69_1": {
+"domain": "note",
+"reason": "definition of pancha mahapurusha yoga; coded per planet in 69_2",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_69_2#a": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Jupiter"
+},
+{
+"any": [
+{
+"dignity": [
+"Jupiter",
+"own"
+]
+},
+{
+"dignity": [
+"Jupiter",
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "hamsa_yoga",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_69_2#b": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Saturn"
+},
+{
+"any": [
+{
+"dignity": [
+"Saturn",
+"own"
+]
+},
+{
+"dignity": [
+"Saturn",
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "shasha_yoga",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_69_2#c": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Mars"
+},
+{
+"any": [
+{
+"dignity": [
+"Mars",
+"own"
+]
+},
+{
+"dignity": [
+"Mars",
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "ruchaka_yoga",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_69_2#d": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Mercury"
+},
+{
+"any": [
+{
+"dignity": [
+"Mercury",
+"own"
+]
+},
+{
+"dignity": [
+"Mercury",
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "bhadra_yoga",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_69_2#e": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Venus"
+},
+{
+"any": [
+{
+"dignity": [
+"Venus",
+"own"
+]
+},
+{
+"dignity": [
+"Venus",
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "malavya_yoga",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_69_3#a": {
+"domain": "natal",
+"cond": [
+{
+"strong": "Sun"
+}
+],
+"traits": [
+{
+"key": "courageous",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_69_3#b": {
+"domain": "natal",
+"cond": [
+{
+"strong": "Moon"
+}
+],
+"traits": [
+{
+"key": "impressive_presence",
+"tone": "+"
+},
+{
+"key": "calm",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_69_3#c": {
+"domain": "method",
+"maps_to": "engine/vargas.py:d10",
+"status": "not_built",
+"needs": "traits from lords of hora, drekkana, navamsha, dvadashamsha, trimshamsha of luminaries",
+"note": "weak luminaries give mixed traits",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_69_4": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "not_built",
+"needs": "planet-to-bodily-quality from strength",
+"data": {
+"Mars": "valour",
+"Mercury": "bulk",
+"Jupiter": "voice",
+"Venus": "gloss",
+"Saturn": "complexion"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_69_5": {
+"domain": "period",
+"cond": [
+{
+"any": [
+{
+"all": [
+{
+"dasha": "Mars"
+},
+{
+"kendra": "Mars"
+},
+{
+"any": [
+{
+"dignity": [
+"Mars",
+"own"
+]
+},
+{
+"dignity": [
+"Mars",
+"exalted"
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"dasha": "Mercury"
+},
+{
+"kendra": "Mercury"
+},
+{
+"any": [
+{
+"dignity": [
+"Mercury",
+"own"
+]
+},
+{
+"dignity": [
+"Mercury",
+"exalted"
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"dasha": "Jupiter"
+},
+{
+"kendra": "Jupiter"
+},
+{
+"any": [
+{
+"dignity": [
+"Jupiter",
+"own"
+]
+},
+{
+"dignity": [
+"Jupiter",
+"exalted"
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"dasha": "Venus"
+},
+{
+"kendra": "Venus"
+},
+{
+"any": [
+{
+"dignity": [
+"Venus",
+"own"
+]
+},
+{
+"dignity": [
+"Venus",
+"exalted"
+]
+}
+]
+}
+]
+},
+{
+"all": [
+{
+"dasha": "Saturn"
+},
+{
+"kendra": "Saturn"
+},
+{
+"any": [
+{
+"dignity": [
+"Saturn",
+"own"
+]
+},
+{
+"dignity": [
+"Saturn",
+"exalted"
+]
+}
+]
+}
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "successful",
+"tone": "+"
+}
+],
+"weight": 0.5,
+"note": "mixed mahapurusha: happy in yoga planet's dasha, not kingship; malefic-aspect mixing not encoded",
+"advisable": true
+},
+"brihat_samhita_w5b_69_6": {
+"domain": "method",
+"maps_to": "engine/yoga_catalogue.py:load",
+"status": "not_built",
+"needs": "mahapurusha height table (digits)",
+"data": {
+"Hamsa": 96,
+"Shasha": 99,
+"Ruchaka": 102,
+"Bhadra": 105,
+"Malavya": 108
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_69_7": {
+"domain": "note",
+"reason": "sattva/rajas/tamas temperament types; no chart condition",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_69_8": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Venus"
+},
+{
+"any": [
+{
+"dignity": [
+"Venus",
+"own"
+]
+},
+{
+"dignity": [
+"Venus",
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "body_build",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_69_9": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Venus"
+},
+{
+"any": [
+{
+"dignity": [
+"Venus",
+"own"
+]
+},
+{
+"dignity": [
+"Venus",
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "wealthy",
+"tone": "+"
+},
+{
+"key": "artistic",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"note": "regional kingship stated",
+"advisable": true
+},
+"brihat_samhita_w5b_69_10": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Venus"
+},
+{
+"any": [
+{
+"dignity": [
+"Venus",
+"own"
+]
+},
+{
+"dignity": [
+"Venus",
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "long_life",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"note": "lives 70, dies at holy place",
+"advisable": false
+},
+"brihat_samhita_w5b_69_11": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Mercury"
+},
+{
+"any": [
+{
+"dignity": [
+"Mercury",
+"own"
+]
+},
+{
+"dignity": [
+"Mercury",
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "learned",
+"tone": "+"
+},
+{
+"key": "intelligent",
+"tone": "+"
+},
+{
+"key": "artistic",
+"tone": "+"
+},
+{
+"key": "forgiving",
+"tone": "+"
+},
+{
+"key": "grateful",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_69_12": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Mercury"
+},
+{
+"any": [
+{
+"dignity": [
+"Mercury",
+"own"
+]
+},
+{
+"dignity": [
+"Mercury",
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "independent",
+"tone": "+"
+},
+{
+"key": "generous",
+"tone": "+"
+},
+{
+"key": "relatives_friction",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_69_13": {
+"domain": "method",
+"maps_to": "engine/yoga_catalogue.py:load",
+"status": "not_built",
+"needs": "body measures for Bhadra",
+"data": {
+"84_digits": "rules middle country",
+"105_digits": "emperor"
+},
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_69_14": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Mercury"
+},
+{
+"any": [
+{
+"dignity": [
+"Mercury",
+"own"
+]
+},
+{
+"dignity": [
+"Mercury",
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "long_life",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"note": "lives 80",
+"advisable": false
+},
+"brihat_samhita_w5b_69_15": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Saturn"
+},
+{
+"any": [
+{
+"dignity": [
+"Saturn",
+"own"
+]
+},
+{
+"dignity": [
+"Saturn",
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "leadership",
+"tone": "+"
+},
+{
+"key": "business_minded",
+"tone": "+"
+},
+{
+"key": "fickle_minded",
+"tone": "-"
+},
+{
+"key": "many_relationships",
+"tone": "-"
+},
+{
+"key": "loves_nature",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_69_16": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Saturn"
+},
+{
+"any": [
+{
+"dignity": [
+"Saturn",
+"own"
+]
+},
+{
+"dignity": [
+"Saturn",
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "perceptive",
+"tone": "+"
+},
+{
+"key": "body_build",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_69_17": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Saturn"
+},
+{
+"any": [
+{
+"dignity": [
+"Saturn",
+"own"
+]
+},
+{
+"dignity": [
+"Saturn",
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "dies at 70",
+"advisable": false
+},
+"brihat_samhita_w5b_69_18": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Jupiter"
+},
+{
+"any": [
+{
+"dignity": [
+"Jupiter",
+"own"
+]
+},
+{
+"dignity": [
+"Jupiter",
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "attractive",
+"tone": "+"
+},
+{
+"key": "sweet_speech",
+"tone": "+"
+},
+{
+"key": "body_build",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_69_19": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Jupiter"
+},
+{
+"any": [
+{
+"dignity": [
+"Jupiter",
+"own"
+]
+},
+{
+"dignity": [
+"Jupiter",
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "long_life",
+"tone": "~"
+}
+],
+"weight": 1.0,
+"note": "reigns till 90",
+"advisable": false
+},
+"brihat_samhita_w5b_69_20": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Mars"
+},
+{
+"any": [
+{
+"dignity": [
+"Mars",
+"own"
+]
+},
+{
+"dignity": [
+"Mars",
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "courageous",
+"tone": "+"
+},
+{
+"key": "leadership",
+"tone": "+"
+},
+{
+"key": "hardworking",
+"tone": "+"
+},
+{
+"key": "hard_hearted",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_69_21": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Mars"
+},
+{
+"any": [
+{
+"dignity": [
+"Mars",
+"own"
+]
+},
+{
+"dignity": [
+"Mars",
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "overcomes_rivals",
+"tone": "+"
+},
+{
+"key": "respects_elders",
+"tone": "+"
+},
+{
+"key": "religious",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_69_22": {
+"domain": "natal",
+"cond": [
+{
+"kendra": "Mars"
+},
+{
+"any": [
+{
+"dignity": [
+"Mars",
+"own"
+]
+},
+{
+"dignity": [
+"Mars",
+"exalted"
+]
+}
+]
+}
+],
+"traits": [
+{
+"key": "high_position",
+"tone": "+"
+},
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "dies at 70 by weapon or fire",
+"advisable": false
+},
+"brihat_samhita_w5b_69_23": {
+"domain": "note",
+"reason": "definition: five attendant types",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_69_24": {
+"domain": "note",
+"reason": "Vamanaka attendant type; body description, no computable condition",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_69_25": {
+"domain": "note",
+"reason": "Jaghanya attendant type; body description",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_69_26": {
+"domain": "note",
+"reason": "Kubja attendant type; body description",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_69_27": {
+"domain": "note",
+"reason": "Mandalaka attendant type; body description",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_69_28": {
+"domain": "note",
+"reason": "Sachin attendant type; body description",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_69_29": {
+"domain": "note",
+"reason": "praise of the chapter",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_70_1": {
+"domain": "omen",
+"observe": "body feature (samudrika, woman): glossy red toenails, fine ankles, close toes, lotus soles",
+"effect": "kanya_feet_good",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_70_2": {
+"domain": "omen",
+"observe": "body feature (samudrika, woman): fish, goad, lotus lines on feet; round hairless shanks",
+"effect": "happy_woman",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_70_3": {
+"domain": "omen",
+"observe": "body feature (samudrika, woman): trunk-like thighs, broad hips, deep right-turning navel",
+"effect": "wealthy_happy_woman",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_70_4": {
+"domain": "omen",
+"observe": "body feature (samudrika, woman): red full lip, jasmine teeth, sweet voice, lotus eyes, black hair",
+"effect": "happy_married_life",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_70_5": {
+"domain": "omen",
+"observe": "body feature (samudrika, woman): palm/foot lines like pitcher, horse, elephant, flag, conch, lotus",
+"effect": "becomes_queen",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_70_6": {
+"domain": "omen",
+"observe": "body feature (samudrika, woman): hidden wrists, soft lotus hands, long finger joints",
+"effect": "queen_hands",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_70_7": {
+"domain": "omen",
+"observe": "body feature (samudrika, woman): line from wrist to middle finger",
+"effect": "she_or_husband_royal",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_70_8": {
+"domain": "omen",
+"observe": "body feature (samudrika, woman): life line from below little finger to between index and middle",
+"effect": "life_line_women",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_70_9": {
+"domain": "omen",
+"observe": "body feature (samudrika, woman): lines under the thumb",
+"effect": "children_lines_women",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_70_10": {
+"domain": "note",
+"reason": "definition: bad features are the reverse of the good",
+"weight": 1.0,
+"advisable": true
+},
+"brihat_samhita_w5b_70_11": {
+"domain": "omen",
+"observe": "body feature (samudrika, woman): little/fourth toe not touching ground or second toe longer",
+"effect": "toes_harsh",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_70_12": {
+"domain": "omen",
+"observe": "body feature (samudrika, woman): calves widening, sinewy or hairy shanks, pot belly",
+"effect": "grief",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_70_13": {
+"domain": "omen",
+"observe": "body feature (samudrika, woman): neck length and thickness",
+"effect": "neck_women",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_70_14": {
+"domain": "omen",
+"observe": "body feature (samudrika, woman): wild yellow or wandering eyes, laughing dimples",
+"effect": "eyes_harsh",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_70_15": {
+"domain": "omen",
+"observe": "body feature (samudrika, woman): low forehead, hanging belly, hanging buttocks, hairy lip",
+"effect": "in_law_harm",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_70_16": {
+"domain": "omen",
+"observe": "body feature (samudrika, woman): hairy or over-large bosom, unequal ears, uneven teeth",
+"effect": "grief",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_70_17": {
+"domain": "omen",
+"observe": "body feature (samudrika, woman): hand lines like hawk, crow, snake, owl; dry sinewy hands",
+"effect": "poverty",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_70_18": {
+"domain": "omen",
+"observe": "body feature (samudrika, woman): raised upper lip, ugly forelock",
+"effect": "quarrelsome",
+"weight": 1.0,
+"advisable": false
+},
+"brihat_samhita_w5b_70_19": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:plot_check",
+"status": "not_built",
+"needs": "body-zone to life-period table",
+"data": {
+"zones": 10,
+"years_each": 12,
+"span": 120
+},
+"weight": 1.0,
+"advisable": false
+}
+},
+"new_vocab": {
+"hamsa_yoga": {
+"theme": "status",
+"tone": "+",
+"client": false,
+"en": "Hamsa yoga (pancha mahapurusha)",
+"hi": "Hamsa योग"
+},
+"shasha_yoga": {
+"theme": "status",
+"tone": "+",
+"client": false,
+"en": "Shasha yoga (pancha mahapurusha)",
+"hi": "Shasha योग"
+},
+"ruchaka_yoga": {
+"theme": "status",
+"tone": "+",
+"client": false,
+"en": "Ruchaka yoga (pancha mahapurusha)",
+"hi": "Ruchaka योग"
+},
+"bhadra_yoga": {
+"theme": "status",
+"tone": "+",
+"client": false,
+"en": "Bhadra yoga (pancha mahapurusha)",
+"hi": "Bhadra योग"
+},
+"malavya_yoga": {
+"theme": "status",
+"tone": "+",
+"client": false,
+"en": "Malavya yoga (pancha mahapurusha)",
+"hi": "Malavya योग"
+}
+}
+}

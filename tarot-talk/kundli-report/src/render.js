@@ -2,7 +2,8 @@
 // Theme rules (from reading research): dark text on a light ground, body 17px with 1.6 line height,
 // lines kept near 65 characters, every text colour at 4.5:1 contrast or better, warm kumkum-and-haldi accents.
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
-const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");          // **key words** in bold
+const rich0 = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+const rich = s => /\n/.test(String(s)) ? String(s).split("\n").filter(l => l.trim()).map(l => '<span class="kr-l">' + rich0(l) + "</span>").join("") : rich0(s);   // owner, 15 Dec 2026: each new inference on its own line          // **key words** in bold
 
 // one planet, told as a story in four steps: who it is, how it behaves in this chart, strategy, what to do
 const FAULT_NAME = { debilitated: "Uncomfortable sign", combust: "Too close to the Sun", afflicted: "Pressed by another planet",
@@ -177,12 +178,14 @@ const REPORT_CSS = `
 @media print{.kr-fault,.kr-q,.kr-pcol{break-inside:auto}.kr-fh,.kr-qh,.kr-meta,.kr-sec>h3,.kr-h4,.kr-pcol h4,.kr-cap{break-after:avoid-page}
  .kr-fh{break-inside:avoid}.kr-fault .kr-fb>*:first-child,.kr-q>*:nth-child(2){break-before:avoid-page}.kr-rem li,.kr-dl dd,.kr-callout,.kr-ladder>li,.kr-sides,.kr-check li,.kr-calw,.kr-todo li,.kr-flt li,.kr-two{break-inside:avoid}.kr-pst h5{break-after:avoid-page}
  .kr-ladder{border-left-color:transparent}.kr-ladder>li{border-left:3px solid var(--line);margin-left:-21px;padding-left:32px}.kr-ladder>li:before{left:-14px}}
+.kr-marks{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px}.kr-marks h4{break-after:avoid;page-break-after:avoid;font-size:15px;color:var(--goldtx);font-weight:700;margin:0 0 6px}.kr-mark{margin:0 0 10px;break-inside:avoid}.kr-mark b{display:block;font-size:16px;color:var(--red2)}.kr-mark dl{display:grid;grid-template-columns:118px 1fr;gap:2px 10px;margin:4px 0 0;font-size:15.5px}.kr-mark dt{color:var(--mute);font-weight:600}.kr-mark dd{margin:0}
+.kr-l{display:block}.kr-l+.kr-l{margin-top:6px}
 .kr-num{font-style:normal;font-size:14px;font-weight:700;color:#fff;background:var(--gold);border-radius:6px;padding:1px 7px;margin-right:9px;vertical-align:2px}
 .kr-trad{font-size:15.5px;background:#fbf3e2;border-left:3px solid var(--gold);border-radius:6px;padding:6px 10px}
 .kr-astro{font-size:14px;color:var(--mute);background:var(--sand);border-radius:8px;padding:6px 10px}.kr-astro b{color:var(--goldtx)}
 .kr-zero{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--mute)}
 @media(max-width:480px){.kr-head h1{font-size:31px}.kr-months{grid-template-columns:repeat(4,1fr)}.kr-chap{padding:26px 16px 2px}.kr-head,.kr-foot,.kr-top,.kr-toc{padding-left:16px;padding-right:16px}.kr-chhead>h2{font-size:25px}}
-@media print{.kr{max-width:none}.kr-toc{display:none}.kr-card,.kr-tone,.kr-tile,.kr-kundli,.kr-bar,.kr-note,.kr-depth,tr,.kr-months,.kr-cal,.kr-tw,.kr-tw table{break-inside:avoid;page-break-inside:avoid}.kr-chap>h2,.kr-sec>h3{break-after:avoid}}
+@media print{.kr{max-width:none;zoom:1.44}.kr-chap{padding-bottom:0!important}.kr-sec:last-child{padding-bottom:0}.kr-sec:last-child>*:last-child,.kr-sec:last-child>*:last-child>*:last-child{margin-bottom:0!important}.kr-card.kr-long{break-inside:auto!important;page-break-inside:auto!important}.kr-toc{display:none}.kr-tw table{table-layout:fixed}.kr td,.kr th{overflow-wrap:break-word;hyphens:auto}.kr th{white-space:normal!important}.kr-cards{grid-template-columns:1fr}.kr-glance{grid-template-columns:1fr 1fr}.kr-bars{break-inside:avoid}.kr-card,.kr-tone,.kr-tile,.kr-kundli,.kr-bar,.kr-note,.kr-depth,tr,.kr-months,.kr-cal,.kr-tw,.kr-tw table{break-inside:avoid;page-break-inside:avoid}.kr-chap>h2,.kr-sec>h3{break-after:avoid}}
 `;
 const HPOS = [[150, 78], [75, 34], [34, 78], [75, 152], [34, 228], [75, 272], [150, 228], [225, 272], [266, 228], [225, 152], [266, 78], [225, 34]];
 const NPOS = [[150, 132], [75, 64], [60, 78], [132, 154], [60, 228], [75, 244], [150, 176], [225, 244], [240, 228], [168, 154], [240, 78], [225, 64]];
@@ -233,9 +236,9 @@ function blockHTML(b) {
     case "plan": return '<div class="kr-b kr-plan">' + b.cols.filter(c => c.items.length).map(c => '<div class="kr-pcol"><h4>' + esc(c.h) + (c.sub ? "<small>" + esc(c.sub) + "</small>" : "") + '</h4><ul class="kr-check">' + c.items.map(x => "<li>" + esc(x).replace(/\(([A-Z][a-z]+ card)\)$/, "<em>$1</em>") + "</li>").join("") + "</ul></div>").join("") + "</div>";
     case "ladder": return '<ol class="kr-b kr-ladder">' + b.items.map((st, i) => '<li data-n="' + (i + 1) + '"><h5>' + esc(st.when) + "</h5><ul>" + st.do.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul></li>").join("") + "</ol>";
     case "glance": return '<div class="kr-b kr-glance">' + b.items.map(g => '<div class="kr-tile ' + (g.tone || "") + (g.wide ? " wide" : "") + '"><span>' + esc(g.k) + "</span><b>" + esc(g.v) + "</b>" + (g.x ? "<small>" + esc(g.x) + "</small>" : "") + "</div>").join("") + "</div>";
-    case "kv": return '<div class="kr-b kr-kv">' + b.rows.map(r => '<div class="k">' + esc(r[0]) + "</div><div>" + esc(r[1]) + "</div>").join("") + "</div>";
-    case "table": return '<div class="kr-b kr-tw"><table><thead><tr>' + b.head.map(h => "<th>" + esc(h) + "</th>").join("") + "</tr></thead><tbody>" + b.rows.map(r => "<tr>" + r.map(x => "<td>" + esc(x) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
-    case "cards": return '<div class="kr-b kr-cards">' + b.items.map(c => '<div class="kr-card ' + (c.tone || "") + '"><h3>' + esc(c.h) + "</h3><p>" + esc(c.x) + "</p></div>").join("") + "</div>";
+    case "kv": return '<div class="kr-b kr-kv">' + b.rows.map(r => '<div class="k">' + esc(r[0]) + "</div><div>" + rich(r[1]) + "</div>").join("") + "</div>";
+    case "table": return '<div class="kr-b kr-tw"><table><thead><tr>' + b.head.map(h => "<th>" + esc(h) + "</th>").join("") + "</tr></thead><tbody>" + b.rows.map(r => "<tr>" + r.map(x => "<td>" + rich(x) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
+    case "cards": return '<div class="kr-b kr-cards">' + b.items.map(c => '<div class="kr-card ' + (c.tone || "") + (String(c.x || "").length > 700 || c.marks ? " kr-long" : "") + '"><h3>' + esc(c.h) + "</h3><p>" + rich(c.x) + "</p>" + (c.marks ? '<div class="kr-marks"><h4>Marks in this chart, explained</h4>' + c.marks.map(m => '<div class="kr-mark"><b>' + esc(m.term) + '</b><dl><dt>Means</dt><dd>' + rich(m.means) + '</dd><dt>How it affects you</dt><dd>' + rich(m.affects) + '</dd><dt>What we do</dt><dd>' + rich(m.act) + '</dd><dt>What to expect</dt><dd>' + rich(m.expect) + "</dd></dl></div>").join("") + "</div>" : "") + "</div>").join("") + "</div>";
     case "note": return '<div class="kr-b kr-note ' + b.kind + '"><b>' + esc(b.label || { lock: "Locked", warn: "Please check", info: "Note", safety: "Important" }[b.kind]) + "</b>" + rich(b.x) + "</div>";
     case "list": return '<ul class="kr-b kr-list">' + b.items.map(x => "<li>" + rich(x) + "</li>").join("") + "</ul>";
     case "depth": return '<div class="kr-b kr-depth"><p class="kr-cap" style="text-align:left;margin-bottom:6px">Details you gave (filled = given)</p><div class="kr-steps">' + b.labels.map((l, i) => '<div class="kr-step' + (i < b.level ? " on" : "") + '">' + l + "</div>").join("") + "</div><p><b>Depth " + b.level + " of 4.</b> This report covers: " + esc(b.gives) + ".</p>" + (b.next ? '<p class="next">' + esc(b.next) + "</p>" : "") + "</div>";
@@ -247,7 +250,7 @@ function blockHTML(b) {
     case "grid": return '<div class="kr-b"><p class="kr-cap" style="margin-bottom:8px;text-align:left">' + esc(b.title) + '</p><div class="kr-tw"><table class="kr-grid"><thead><tr><th></th>' + b.cols.map(x => "<th>" + esc(x) + "</th>").join("") + "</tr></thead><tbody>" + b.rows.map(r => "<tr><td>" + r.label + "</td>" + r.cells.map(t => '<td class="' + t + '">' + { good: "Good", mixed: "Mix", care: "Slow" }[t] + "</td>").join("") + "</tr>").join("") + "</tbody></table></div><p class=\"kr-cap\" style=\"margin-top:6px;text-align:left\">Good: supportive. Mix: mixed. Slow: go steady.</p></div>";
     case "months": return '<div class="kr-b kr-months">' + b.items.map(m => '<div class="kr-mon ' + m.tone + '"><b>' + m.label + "</b><span>" + TONE_WORD[m.tone] + "</span></div>").join("") + "</div>";
     case "cal": return '<div class="kr-b kr-calw"><p class="kr-cap" style="margin-bottom:8px;text-align:left">' + esc(b.title) + '</p><div class="kr-cal">' + ["S", "M", "T", "W", "T", "F", "S"].map(d => "<i>" + d + "</i>").join("") + "<span></span>".repeat(b.startDow) + b.days.map(d => '<div class="kr-day ' + d.kind + '">' + d.d + (d.mark ? "<sup>" + d.mark + "</sup>" : "") + "</div>").join("") + "</div></div>";
-    case "tones": return '<div class="kr-b kr-tones">' + b.items.map(t => '<div class="kr-tone"><h3>' + esc(t.label) + '</h3><span class="kr-pill ' + t.tone + '">' + TONE_WORD[t.tone] + "</span><p>" + esc(t.line) + "</p>" + (t.tip ? '<p class="tip">' + esc(t.tip) + "</p>" : "") + "</div>").join("") + "</div>";
+    case "tones": return '<div class="kr-b kr-tones">' + b.items.map(t => '<div class="kr-tone"><h3>' + esc(t.label) + '</h3><span class="kr-pill ' + t.tone + '">' + TONE_WORD[t.tone] + "</span><p>" + rich(t.line) + "</p>" + (t.tip ? '<p class="tip">' + rich(t.tip) + "</p>" : "") + "</div>").join("") + "</div>";
   }
   return "";
 }
@@ -262,7 +265,7 @@ function renderHTML(R) {
   G.forEach((g, gi) => {
     const lead = (typeof CHAPTER_LEAD !== "undefined" && CHAPTER_LEAD[g.ch]) || "";
     h += '<section class="kr-chap' + (/^Part 3/.test(g.items[0].eyebrow || "") ? " kr-calc" : "") + '" id="krc-' + g.ch + '"' + (g.items[0].newPage ? ' style="break-before:page;page-break-before:always"' : "") + '><header class="kr-chhead"><div class="kr-eyebrow">' + esc(g.items[0].eyebrow || "Part " + (gi + 1)) + "</div><h2>" + esc(g.title[0]) + "<span>" + esc(g.title[1]) + "</span></h2>" + (lead ? '<p class="kr-lead">' + esc(lead) + "</p>" : "") + "</header>";
-    g.items.forEach((s, si) => { h += '<div class="kr-sec" id="kr-' + s.id + '">' + (g.items.length > 1 ? '<h3><i class="kr-num">' + (gi + 1) + "." + (si + 1) + "</i>" + esc(s.title) + "<span>" + esc(s.hi) + "</span></h3>" : "") + s.blocks.map(blockHTML).join("") + "</div>"; });
+    g.items.forEach((s, si) => { h += '<div class="kr-sec" id="kr-' + s.id + '"' + (si > 0 && s.newPage ? ' style="break-before:page;page-break-before:always"' : "") + '>' + (g.items.length > 1 ? '<h3><i class="kr-num">' + (gi + 1) + "." + (si + 1) + "</i>" + esc(s.title) + "<span>" + esc(s.hi) + "</span></h3>" : "") + s.blocks.map(blockHTML).join("") + "</div>"; });
     h += "</section>";
   });
   h += '<div class="kr-foot"><div class="kr-cta"><strong>' + esc((m.ui && m.ui.ctaHead) || "Talk it through with Sakshi") + '</strong>' + esc((m.ui && m.ui.cta) || m.cta.line) + ' WhatsApp <a href="' + m.cta.url + '" target="_blank" rel="noopener">' + m.cta.phone + '</a>.</div><p class="kr-small">' + esc((m.ui && m.ui.foot) || "Traditional guidance for reflection, not a prediction.") + ' Report engine v' + R.version + ".</p></div></article>";
@@ -290,7 +293,7 @@ function blockText(b) {
     case "glance": return b.items.map(g => "- " + g.k + ": " + g.v + (g.x ? " (" + g.x + ")" : "")).join("\n");
     case "kv": return b.rows.map(r => "- " + r[0] + ": " + r[1]).join("\n");
     case "table": return b.head.join(" | ") + "\n" + b.rows.map(r => r.join(" | ")).join("\n");
-    case "cards": return b.items.map(c => "- " + c.h + "\n  " + c.x).join("\n");
+    case "cards": return b.items.map(c => "- " + c.h + "\n  " + c.x + (c.marks ? c.marks.map(m => "\n  * " + m.term + ". Means: " + m.means + " How it affects you: " + m.affects + " What we do: " + m.act + " What to expect: " + m.expect).join("") : "")).join("\n");
     case "note": return "(" + (b.label || { lock: "Locked", warn: "Please check", info: "Note", safety: "Important" }[b.kind]) + ") " + plain(b.x);
     case "list": return b.items.map(x => "- " + plain(x)).join("\n");
     case "depth": return "Depth " + b.level + " of 4. Covers: " + b.gives + "." + (b.next ? "\n" + b.next : "");

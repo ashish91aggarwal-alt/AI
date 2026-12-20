@@ -1,0 +1,548 @@
+{
+"file": "kp_reader_5",
+"coder": "wave 5 rule-coder",
+"entries": {
+"kp_reader_5_hin_1": {
+"domain": "method",
+"maps_to": "engine/summary_engine.py:_gochara",
+"status": "not_built",
+"needs": "position of transit within the sign (entering/middle/leaving) per planet",
+"data": {
+"Sun": "entering",
+"Mars": "entering",
+"Jupiter": "middle",
+"Venus": "middle",
+"Saturn": "leaving",
+"Moon": "throughout",
+"Mercury": "throughout"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_hin_2": {
+"domain": "method",
+"maps_to": "engine/summary_engine.py:_gochara",
+"status": "partial",
+"note": "dignity in transit scales extent only, not sign of result",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_hin_3": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:kp_windows",
+"status": "partial",
+"note": "transit fixes moment inside running dasa-bhukti-antara",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_hin_4": {
+"domain": "method",
+"maps_to": "engine/daily.py:personal_day",
+"status": "built",
+"data": {
+"Sun": [
+3,
+6,
+10,
+11
+],
+"Moon": [
+1,
+3,
+6,
+7,
+10,
+11
+],
+"Mars": [
+3,
+6,
+11
+],
+"Saturn": [
+3,
+6,
+11
+],
+"Mercury": [
+2,
+4,
+6,
+8,
+11
+],
+"Jupiter": [
+2,
+5,
+7,
+9,
+11
+],
+"Venus": [
+1,
+2,
+3,
+4,
+5,
+8,
+9,
+11,
+12
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_hin_5": {
+"domain": "method",
+"maps_to": "engine/daily.py:personal_day",
+"status": "built",
+"data": {
+"Sun": {
+"3": 9,
+"6": 12,
+"10": 4,
+"11": 5
+},
+"Moon": {
+"1": 5,
+"3": 9,
+"6": 12,
+"7": 2,
+"10": 4,
+"11": 8
+},
+"Mars/Saturn": {
+"3": 12,
+"6": 9,
+"11": 5
+},
+"Jupiter": {
+"2": 12,
+"5": 4,
+"7": 3,
+"9": 10,
+"11": 8
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_hin_6": {
+"domain": "method",
+"maps_to": "engine/daily.py:personal_day",
+"status": "built",
+"data": {
+"Mercury": {
+"2": 5,
+"4": 3,
+"6": 9,
+"8": 1,
+"11": 12
+},
+"Venus": {
+"1": 8,
+"2": 7,
+"3": 1,
+"4": 10,
+"5": 9,
+"8": 5,
+"9": 11,
+"11": 6,
+"12": 3
+},
+"no_vedha": [
+[
+"Sun",
+"Saturn"
+],
+[
+"Moon",
+"Mercury"
+]
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_hin_7#a": {
+"domain": "transit",
+"cond": {
+"transit": "Sun",
+"from_moon": [
+3,
+6,
+10,
+11
+]
+},
+"traits": [
+{
+"key": "steady_income",
+"tone": "+"
+},
+{
+"key": "successful",
+"tone": "+"
+},
+{
+"key": "respected",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"kp_reader_5_hin_7#b": {
+"domain": "transit",
+"cond": {
+"transit": "Sun",
+"from_moon": [
+1,
+2,
+4,
+5,
+7,
+8,
+9,
+12
+]
+},
+"traits": [
+{
+"key": "obstacles",
+"tone": "-"
+},
+{
+"key": "high_expenses",
+"tone": "-"
+},
+{
+"key": "worrier",
+"tone": "-"
+},
+{
+"key": "health_watch",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"kp_reader_5_hin_8#a": {
+"domain": "transit",
+"cond": {
+"transit": "Moon",
+"from_moon": [
+1,
+3,
+6,
+7,
+10,
+11
+]
+},
+"traits": [
+{
+"key": "happy",
+"tone": "+"
+},
+{
+"key": "wishes_fulfilled",
+"tone": "+"
+},
+{
+"key": "many_friends",
+"tone": "+"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"kp_reader_5_hin_8#b": {
+"domain": "transit",
+"cond": {
+"transit": "Moon",
+"from_moon": [
+2,
+4,
+5,
+8,
+9,
+12
+]
+},
+"traits": [
+{
+"key": "high_expenses",
+"tone": "-"
+},
+{
+"key": "worrier",
+"tone": "-"
+},
+{
+"key": "quarrelsome",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"kp_reader_5_hin_9": {
+"domain": "method",
+"maps_to": "engine/daily.py:personal_day",
+"status": "built",
+"note": "sign-by-sign lists for Mars..nodes follow the favourable-house table (hin_4); lists themselves not given in corpus",
+"weight": 1.0,
+"advisable": false
+},
+"kp_reader_5_wes_1": {
+"domain": "method",
+"maps_to": "engine/transits.py:over_natal",
+"status": "partial",
+"needs": "western aspects 60/90/120/150 and secondary progressions",
+"data": {
+"aspects": [
+0,
+60,
+90,
+120,
+150
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_wes_2": {
+"domain": "method",
+"maps_to": "engine/transits.py:over_natal",
+"status": "not_built",
+"needs": "western aspect to ascendant/Sun/Moon judged by lordship",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_kp_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "built",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_kp_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "built",
+"data": [
+"planets in stars of occupants",
+"occupants",
+"planets in stars of owners",
+"owners",
+"conjoined/aspecting (very weak)"
+],
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_kp_3": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "partial",
+"needs": "deputy rule: lord with no planet in its stars gives own results",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_kp_4": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:kp_windows",
+"status": "not_built",
+"needs": "transit through star of a natal significator lord",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_kp_5": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:kp_windows",
+"status": "not_built",
+"needs": "transit planet/star lord/sub lord triad judgment",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_kp_6": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:kp_windows",
+"status": "not_built",
+"needs": "transit sub and sub-sub of significator",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_kp_7": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:kp_windows",
+"status": "not_built",
+"needs": "result duration by transiting planet speed",
+"data": {
+"long": [
+"Saturn",
+"Jupiter",
+"Ketu"
+],
+"short": [
+"Sun"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_kp_8": {
+"domain": "method",
+"maps_to": "engine/bhavat_bhavam.py:derived_house",
+"status": "partial",
+"note": "derived houses: spouse read from 7th (native 4,11,7,8 = spouse 10,5,1,2)",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_dba_1": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:kp_windows",
+"status": "not_built",
+"needs": "zodiac points whose sign/star/sub lords are the dasa/bhukti/antara lords, and their transit by asc/Sun/Moon",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_dba_2": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:rp_check",
+"status": "partial",
+"note": "use current residence for transiting ascendant",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_dba_3": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:kp_windows",
+"status": "not_built",
+"needs": "weekday of node agent (conjunct planet, else star lord, else sign lord); Rahu kalam",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_rp_1": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:ruling_planets",
+"status": "partial",
+"needs": "earliest rising point whose sign/star/sub lords are ruling planets",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_rp_2": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:ruling_planets",
+"status": "partial",
+"needs": "node in a ruling planet sign added to RPs",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_luck_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:sub_table",
+"status": "not_built",
+"needs": "Moon sub timetable: star crossing hours/120 x dasa years",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_luck_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:sub_table",
+"status": "not_built",
+"needs": "diary of wins/losses vs Moon sub lords (gambling)",
+"weight": 1.0,
+"advisable": false
+},
+"kp_reader_5_luck_3": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:ruling_planets",
+"status": "not_built",
+"needs": "electional use of ruling planets and subs (tender, film, treatment)",
+"weight": 1.0,
+"advisable": false
+},
+"kp_reader_5_chandra_1": {
+"domain": "transit",
+"cond": {
+"transit": "Moon",
+"from_moon": 8
+},
+"traits": [
+{
+"key": "ups_and_downs",
+"tone": "~"
+}
+],
+"weight": 0.5,
+"note": "chandrashtama; KP: judge by exact star and sub, not bad for all",
+"advisable": true
+},
+"kp_reader_5_chandra_2": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:kp_windows",
+"status": "not_built",
+"needs": "transit in star/sub of significators of 1,2,3,6,10,11 for competition, election, litigation",
+"data": {
+"success_houses": [
+1,
+2,
+3,
+6,
+10,
+11
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_sade_1": {
+"domain": "method",
+"maps_to": "engine/summary_engine.py:sade_sati",
+"status": "built",
+"data": {
+"Saturn_from_moon": [
+12,
+1,
+2
+],
+"years": 7.5
+},
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_sade_2": {
+"domain": "method",
+"maps_to": "engine/summary_engine.py:sade_sati",
+"status": "not_built",
+"needs": "Saturn transit star and sub lords judged by houses they signify",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_sade_3": {
+"domain": "method",
+"maps_to": "engine/summary_engine.py:sade_sati",
+"status": "not_built",
+"needs": "Saturn transiting own star (Pushya, Anuradha, Uttara Bhadrapada) and owning good houses; sub lord check",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_sat_1": {
+"domain": "method",
+"maps_to": "engine/summary_engine.py:sade_sati",
+"status": "not_built",
+"needs": "Saturn transit per star of each sign read by star lords' houses and sub",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_5_theory_1": {
+"domain": "note",
+"reason": "cross-reference: repeats KP Reader 3 star/sub theory, coded there",
+"weight": 1.0,
+"advisable": true
+}
+}
+}
