@@ -29,7 +29,9 @@ There are three steps. Only step 2 is written by you.
      - daan or prayer for a planet whose balance says no;
      - a third prayer at the same time (B7);
      - a strength number that is not the engine's;
-   - an engine finding is neither covered nor dropped with a reason. Findings are every fault, every shown book trait, every wealth rating, and every yoga.
+   - an engine finding is neither covered nor dropped with a reason. Findings are every fault, every shown book trait, every wealth rating, and every yoga;
+   - an item names a personal fact that was not declared (tarot, clients, reels, wife and similar words, plus the `words` of each context entry);
+   - a `TODO` from the template is left.
 
    `render` refuses to write the report until the check passes.
 
@@ -57,16 +59,20 @@ There are three steps. Only step 2 is written by you.
    - `problem_reading.start_with` and `faults`: the conduct steps the engine already picked.
    - Print the checklist of findings you must cover:
      `python -c "import json,sys;sys.path.insert(0,'tarot-talk/padmini');import padmini_build as B;[print(k,'|',v) for k,v in B.coverage_targets(json.load(open('/tmp/padmini_<name>.json'))).items()]"`
-4. **Write CHAINS.json.** Follow the format and writing rules below. Copy the structure of the worked example: `/mnt/project-files/padmini/examples/ashish_2026-12-20.chains.json`, with its rendered `.md` beside it. It is a real client's chart, so it stays in the private project files and never goes in this public repo.
-5. **Gate:** `python tarot-talk/padmini/padmini_build.py check /tmp/padmini_<name>.json CHAINS.json`. Fix every FAIL by changing the text or dropping the item with a reason. Never edit the data or the gate to get a pass.
-6. **Render:** `python tarot-talk/padmini/padmini_build.py render DATA CHAINS OUT.md`. Then make a Claude Doc from OUT.md. The person reads a Doc, not a file. Keep the doc and the chains file in the private project files (`/mnt/project-files/padmini/<name>/`), never in the repo.
-7. **Independent review.** Before sending, have a separate helper read the doc against the data file. It answers two questions: does any claim lack a source in the data, and does any item read as a bare point?
+4. **Start from the template:** `python tarot-talk/padmini/padmini_build.py scaffold /tmp/padmini_<name>.json CHAINS.json`.
+   This writes the skeleton described in `TEMPLATE.md`: planets in the engine's order, with one TODO item for every finding. It holds no reading and no verse; you fill each TODO from the data. Findings the scaffold could not place (wealth ratings, pattern yogas) are listed under `_place_me`. Put each one into an item, `yogas` or `dropped`, then delete `_place_me` and `_facts`.
+   **Facts about the person** that are not in the chart (their work, marriage, family, platform) go in `context` with their source, for example: intake form, earlier chat, or what you know from this project. Every item that uses one gets `"uses_context": true`. The report then shows them openly in a "What this report knew about you" box. If you have no such facts, write neutral examples.
+5. **Write CHAINS.json.** Follow the format and writing rules below. Copy the structure of the worked example: `/mnt/project-files/padmini/examples/ashish_2026-12-20.chains.json`, with its rendered `.md` beside it. It is a real client's chart, so it stays in the private project files and never goes in this public repo.
+6. **Gate:** `python tarot-talk/padmini/padmini_build.py check /tmp/padmini_<name>.json CHAINS.json`. Fix every FAIL by changing the text or dropping the item with a reason. Never edit the data or the gate to get a pass.
+7. **Render:** `python tarot-talk/padmini/padmini_build.py render DATA CHAINS OUT.md`. Then make a Claude Doc from OUT.md. The person reads a Doc, not a file. Keep the doc and the chains file in the private project files (`/mnt/project-files/padmini/<name>/`), never in the repo.
+8. **Independent review.** Before sending, have a separate helper read the doc against the data file. It answers two questions: does any claim lack a source in the data, and does any item read as a bare point?
 
 ## CHAINS.json format
 
 ```json
 {
  "title": "<Name>: every planet, good and bad side, from the engine",
+ "context": [{"fact": "what you know about the person that is not in the chart", "source": "intake form / earlier chat / the person said so", "words": ["optional extra words the gate should watch for"]}],
  "intro": "Birth line + one sentence on what the doc is",
  "planets": [
   {"planet": "Saturn", "title": "your strongest helper", "summary": "where it sits, what it rules, S, for/against",
@@ -82,7 +88,8 @@ There are three steps. Only step 2 is written by you.
      "covers":  ["fault:Saturn:afflicted", "trait:hard_hearted", "wealth:surplus", "yoga:<name>|<members>"],
      "acts":    [{"type": "conduct|money|care|prayer|daan|gem|puja|lal_kitab|vastu", "name": "...",
                   "when": "now|next|later|never", "planet": "(if not this section's)", "instead_of": "(alternative, not an extra prayer)"}],
-     "refs":    ["cards.Saturn.balance", "classical.traits_shown", "wealth.ratings"]},
+     "refs":    ["cards.Saturn.balance", "classical.traits_shown", "wealth.ratings"],
+     "uses_context": false},
     {"kind": "plan", "title": "Why no <gem>, daan or puja for <planet>", "cause": "...", "rule": "...", "so": "...", "acts": [], "refs": []}
    ]}
  ],
@@ -125,5 +132,6 @@ There are three steps. Only step 2 is written by you.
 | File | What it does |
 |---|---|
 | `padmini_data.py` | Engine to one deterministic JSON |
-| `padmini_build.py` | `check` (the gate) and `render` (Markdown in a fixed layout) |
+| `padmini_build.py` | `scaffold` (the template as a TODO skeleton), `check` (the gate) and `render` (Markdown in a fixed layout) |
+| `TEMPLATE.md` | The report's fixed shape and the rules for filling it (no readings or verses in it) |
 | `test_padmini.py` | Gate tests. They need the private example, and skip without it: `PADMINI_EXAMPLE=... python -m pytest tarot-talk/padmini/test_padmini.py` |

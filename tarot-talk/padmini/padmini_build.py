@@ -3,6 +3,7 @@
 
   check : python padmini_build.py check  DATA.json CHAINS.json      -> exit 1 on any failure
   render: python padmini_build.py render DATA.json CHAINS.json OUT.md (runs check first; refuses on failure)
+  scaffold: python padmini_build.py scaffold DATA.json CHAINS.json   (the template: a skeleton with TODOs, no readings)
 
 DATA.json comes from padmini_data.py (engine output, never edited by hand).
 CHAINS.json is written by the agent; its format is in SKILL.md and examples/.
@@ -18,6 +19,10 @@ LABEL = {"notice": "What you notice", "cause": "Cause in your chart", "rule": "R
 ACT_TYPES = {"conduct", "money", "care", "prayer", "daan", "gem", "puja", "lal_kitab", "vastu"}
 WHEN = {"now", "next", "later", "never"}
 MIN_WORDS = 5
+# words that can only come from knowing the person (their work, platform, life), not from the chart
+PERSONAL = ["tarot", "jyotish", "astrolog\\w*", "reels?", "clients?", "instagram", "youtube", "followers", "consultations?", "readings",
+            "reading for people", "a reading", "wife", "husband"]
+ACTION_ORDER = {"protect": 0, "strengthen": 1, "channel": 2, "calm": 3}
 # a rule must name where it comes from: a book with a chapter, or an engine rule/system
 SOURCE = re.compile(r"(BPHS|Brihat Parashara|Saravali|Jataka Parijata|Phaladeepika|Uttara Kalamrita|Bhrigu Sutras|Bhavartha Ratnakara|"
                     r"Hora Sara|Mansagari|Jataka Tattva|Hora Ratnam|Brihat Jataka|Lal Kitab|Vastu|balance [A-Z]\d|rule [BP]\d|\([BP]\d\)|fault rule|"
@@ -110,6 +115,23 @@ def check(data, ch):
         for m in STRENGTH_NUM.finditer(text):
             if abs(float(m.group(1)) - (card.get("S") or 0)) > 0.005:
                 err.append(f"{p}: text says strength {m.group(1)}, engine S is {card.get('S')}")
+    # facts about the person that are not in the chart (work, family, situation) must be declared, never slipped in
+    ctx = ch.get("context", [])
+    for c in ctx:
+        if not c.get("fact") or not c.get("source"):
+            err.append(f"context entry needs 'fact' and 'source' (where it came from): {c}")
+    words = PERSONAL + [w.lower() for c in ctx for w in c.get("words", [])]
+    for s in ch.get("planets", []):
+        for n, it in enumerate(s["items"], 1):
+            txt = " ".join(str(v) for v in it.values() if isinstance(v, str)).replace("Tarot Talk", "")
+            hit = sorted({w for w in words if re.search(r"\b" + w + r"\b", txt, re.I)})
+            if hit and not it.get("uses_context"):
+                err.append(f"{s['planet']} item {n}: mentions {hit} (not from the chart); declare it in 'context' and set uses_context")
+            if it.get("uses_context") and not ctx:
+                err.append(f"{s['planet']} item {n}: uses_context but the 'context' list is empty")
+    blob = json.dumps(ch, ensure_ascii=False)
+    if "TODO" in blob:
+        err.append(f"{blob.count('TODO')} TODO placeholders left from the scaffold")
     if len(prayers_now) > 2:
         err.append(f"more than two prayers now (balance B7 cap): {prayers_now}")
     for y in ch.get("yogas", []):
@@ -132,6 +154,9 @@ def render(data, ch):
     cards = data["cards"]; m = data["meta"]
     o = [f"# {ch.get('title') or m['name'] + ': every planet, good and bad side, from the engine'}", ""]
     if ch.get("intro"): o += [ch["intro"], ""]
+    if ch.get("context"):
+        o += ["**What this report knew about you besides your chart.** These facts did not come from the chart or the engine; they were used only to pick examples, and items that use them are marked *(uses what we know about you)*:", ""]
+        o += [f"- {c['fact']} (source: {c['source']})" for c in ch["context"]] + [""]
     now_pr = {}
     for s in ch["planets"]:
         for it in s["items"]:
@@ -156,7 +181,7 @@ def render(data, ch):
         for it in s["items"]:
             if it["kind"] in cnt:
                 cnt[it["kind"]] += 1
-                o += [f"### {it['kind'].title()} {cnt[it['kind']]}: {it['title']}", ""]
+                o += [f"### {it['kind'].title()} {cnt[it['kind']]}: {it['title']}" + (" *(uses what we know about you)*" if it.get("uses_context") else ""), ""]
                 o += [f"- **{LABEL[f]}:** {it[f]}" for f in CHAIN]
             else:
                 o += [f"### {it['title']}", ""]
@@ -176,8 +201,58 @@ def render(data, ch):
     return "\n".join(o) + "\n"
 
 
+def scaffold(data):
+    """A CHAINS.json skeleton built from the data: sections in the engine's order, each finding placed as a TODO item.
+    It holds no reading and no verse: every text field is a TODO that says what must go there."""
+    cards = data["cards"]; targets = coverage_targets(data)
+    why = {x["planet"]: x for x in data["problem_reading"]["why_not"].get("planets", [])}
+    order = sorted(PLANETS, key=lambda p: (ACTION_ORDER.get((cards[p]["balance"] or {}).get("action"), 9), -(cards[p].get("S") or 0)))
+    home = {}
+    for k in targets:
+        kind = k.split(":")[0]
+        if kind == "fault":
+            home.setdefault(k.split(":")[1], []).append(k)
+        elif kind == "trait":
+            tr = next(t for t in data["classical"]["traits_shown"] if t["key"] == k[6:])
+            pl = sorted((p for p in tr["planets"] if p in PLANETS), key=lambda p: -max(r["weight"] for r in tr["planets"][p]))
+            home.setdefault(pl[0] if pl else "_place_me", []).append(k)
+        elif kind == "yoga":
+            mem = k.split("|")[1].split("+")
+            home.setdefault(mem[0] if mem[0] else "_place_me", []).append(k)
+        else:
+            home.setdefault("_place_me", []).append(k)
+    T = {"notice": "TODO what the person sees in daily life, no astrology words",
+         "cause": "TODO the placement/lordship/aspect in THIS chart (from cards, pack.mechanism)",
+         "rule": "TODO the rule linking cause to effect + its book and verse, or engine rule id, exactly as the data gives it",
+         "solution": "TODO concrete steps from start_with / faults[].remedies / catalog / allowed prayer; mark 'Optional (...)' if not in start_with",
+         "helps": "TODO the mechanism: why this step answers this cause",
+         "chosen": "TODO which engine layer picked it (balance, fault rule, catalog, wealth, book layer, Lal Kitab) and why other remedies were not allowed"}
+    secs = []
+    for p in order:
+        c = cards[p]; b = c["balance"] or {}
+        items = [dict(kind="TODO problem or strength", title=f"TODO plain-words name for {k}", **T, covers=[k],
+                      acts=[{"type": "TODO conduct|prayer|lal_kitab|vastu|...", "name": "TODO", "when": "TODO now|next|later|never"}],
+                      refs=[f"cards.{p}.balance"]) for k in home.get(p, [])]
+        w = why.get(p)
+        if w or b.get("prayer_ok") is False or not b.get("daan_ok"):
+            items.append({"kind": "plan", "title": f"TODO 'Why no ...' for {p}" + (f" (common: {w['gem']}; daan: {w['daan_items']})" if w else ""),
+                          "cause": "TODO its balance in plain words", "rule": "TODO balance rule (P1/B2/B4/B7/check) from balance.why",
+                          "so": "TODO now / next / later / not at all, from why_not and start_with.fallback", "acts": [], "refs": [f"cards.{p}.balance", "problem_reading.why_not"]})
+        secs.append({"planet": p, "title": "TODO short title", "_facts": {k: c.get(k) for k in ("sign", "house", "dignity", "owns", "joined", "S", "E", "role")} | {
+                     "action": b.get("action"), "dose": b.get("dose"), "prayer_ok": b.get("prayer_ok"), "daan_ok": b.get("daan_ok"), "borderline": b.get("borderline")},
+                     "summary": "TODO where it sits, what it rules, strength, for/against, in plain words", "items": items})
+    return {"title": f"{data['meta']['name']}: every planet, good and bad side, from the engine",
+            "intro": "TODO birth line, lagna, Moon sign, current period, and the start plan (start_with) in one paragraph",
+            "context": [], "_place_me": home.get("_place_me", []), "planets": secs, "yogas": [], "dropped": [],
+            "yoga_intro": "TODO", "yoga_note": "TODO", "left_out_intro": "TODO", "left_out": [], "sources_intro": "TODO", "limits": ["TODO"]}
+
+
 def main(a):
-    if len(a) < 3 or a[0] not in ("check", "render"):
+    if len(a) == 3 and a[0] == "scaffold":
+        json.dump(scaffold(json.load(open(a[1]))), open(a[2], "w"), indent=1, ensure_ascii=False)
+        print("wrote", a[2], "- fill every TODO, move each _place_me finding into an item, yogas or dropped, then delete _place_me and _facts")
+        return 0
+    if len(a) < 3 or a[0] not in ("check", "render", "scaffold"):
         sys.exit(__doc__)
     data = json.load(open(a[1])); ch = json.load(open(a[2]))
     err, warn, pn = check(data, ch)

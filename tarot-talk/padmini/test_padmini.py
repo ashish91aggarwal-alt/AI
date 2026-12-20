@@ -73,3 +73,23 @@ def test_wrong_strength_number_fails(data, ch):
 def test_missing_planet_fails(data, ch):
     ch["planets"] = [s for s in ch["planets"] if s["planet"] != "Rahu"]
     assert any(e.startswith("Rahu: no section") for e in B.check(data, ch)[0])
+
+
+def test_undeclared_personal_fact_fails(data, ch):
+    _sec(ch, "Mercury")["items"][0]["solution"] += " Do one tarot reading a day."
+    _sec(ch, "Mercury")["items"][0].pop("uses_context", None)
+    assert any("not from the chart" in e for e in B.check(data, ch)[0])
+
+
+def test_context_without_source_fails(data, ch):
+    ch["context"] = [{"fact": "runs a business"}]
+    assert any("needs 'fact' and 'source'" in e for e in B.check(data, ch)[0])
+
+
+def test_scaffold_places_every_finding_and_blocks_until_filled(data):
+    sk = B.scaffold(data)
+    placed = {c for s in sk["planets"] for it in s["items"] for c in it.get("covers", [])} | set(sk["_place_me"])
+    assert placed == set(B.coverage_targets(data))
+    assert [s["planet"] for s in sk["planets"]] and len(sk["planets"]) == 9
+    assert "TODO" not in json.dumps({k: v for k, v in sk.items() if k == "context"})
+    assert any("TODO placeholders" in e for e in B.check(data, sk)[0])
