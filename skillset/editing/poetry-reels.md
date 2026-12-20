@@ -11,3 +11,6 @@ Status: trial (tarot-talk) · For: tarot-talk, ambient · Sources: https://www.i
 - Variant: single serene shot for the whole poem (ghat at sunset), lines changing every 3–4 s.
 
 **Daily poetry plan (pending spend ok):** original 4-couplet Hindi poem per day; voices: 1 male + 1 female ElevenLabs alternating couplets, or the trending sung track in-app at zero cost; free-licence slow-mo b-roll.
+
+## Quality notes
+- 2026-12-20: daytime stills scored 1/5 on grade vs the golden-night ref; a darker grade alone doesn't fix it. Use real night clips (one per line), framed through an arch.

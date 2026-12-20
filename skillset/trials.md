@@ -220,6 +220,7 @@ Shoot: 1 take. Cost 0
 ```
 
 ## 'Mata Rani, sher chhod dena' aarti text → tarot-talk
+Preview: ready (2026-12-20, 10 s, diya still + text; gap: needs real aarti footage). tarot-talk/previews/Dej_GhPKrkm/
 Source: https://www.instagram.com/reel/Dej_GhPKrkm/
 
 Your note: use for any mulank/rashi for 2027. Tie to rashis facing hard 2027 transits.
@@ -691,3 +692,6 @@ Preview: queued, needs ~10 free-licence animal photos (cloud run can't download 
 - DdJXISIBBPa 'Deity cartoon with names appearing' (Vishnu version): preview ready 2026-12-15 (tarot-talk/previews/DdJXISIBBPa), score 5/3/4/4/5/4/4.
 - Df05_I6g36_ 'Watercolour doodle + one-line quote': preview ready 2026-12-18 (tarot-talk/previews/Df05_I6g36_), score 4/4/4/4/4/4/4; dress paler, paper grain faint.
 - DgkVOX_xy7d 'Body slot machine picks a pain' (rashi mood version): preview ready 2026-12-18 (tarot-talk/previews/DgkVOX_xy7d), overlay only, score 4/4/4/4/4/4/4; needs Sakshi's take under it.
+
+## Poem line per shot: Kashi at night → tarot-talk
+Preview: ready (2026-12-20, first 15 s from stills; gap: needs night temple clips). tarot-talk/previews/Df3B81PyAE-/
