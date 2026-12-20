@@ -21,7 +21,7 @@ MIN_WORDS = 5
 # a rule must name where it comes from: a book with a chapter, or an engine rule/system
 SOURCE = re.compile(r"(BPHS|Brihat Parashara|Saravali|Jataka Parijata|Phaladeepika|Uttara Kalamrita|Bhrigu Sutras|Bhavartha Ratnakara|"
                     r"Hora Sara|Mansagari|Jataka Tattva|Hora Ratnam|Brihat Jataka|Lal Kitab|Vastu|balance [A-Z]\d|rule [BP]\d|\([BP]\d\)|fault rule|"
-                    r"catalog|pressure check|domain model|wealth (layer|check)|functional roles)", re.I)
+                    r"catalog|pressure check|domain model|balance check|yoga layer|wealth (layer|check)|functional roles)", re.I)
 ENGINE_LAYER = re.compile(r"(balance|fault rule|catalog|wealth|Lal Kitab|yoga|book|why-not|engine|Vastu)", re.I)
 STRENGTH_NUM = re.compile(r"strength[^.()]{0,25}?\(?(\d\.\d\d)\)?", re.I)
 
@@ -132,15 +132,22 @@ def render(data, ch):
     cards = data["cards"]; m = data["meta"]
     o = [f"# {ch.get('title') or m['name'] + ': every planet, good and bad side, from the engine'}", ""]
     if ch.get("intro"): o += [ch["intro"], ""]
-    o += ["## At a glance", "", "| Planet | Where it sits | Houses it rules | For or against you | Strength (S) | What the engine does | Prayer now? | Daan? |",
-          "|---|---|---|---|---|---|---|---|"]
-    act = {"protect": "Protect: conduct only", "strengthen": "Build gently: conduct only", "calm": "Calm: conduct + prayer"}
+    now_pr = {}
+    for s in ch["planets"]:
+        for it in s["items"]:
+            for a in it.get("acts", []):
+                if a.get("type") in ("prayer", "puja") and a.get("when") == "now" and not a.get("instead_of"):
+                    now_pr.setdefault(a.get("planet", s["planet"]), []).append(a.get("name"))
+    o += ["## At a glance", "", "| Planet | Where it sits | Houses it rules | For or against you | Strength (S) | What the engine does | Prayer allowed? | Prayer in your plan now | Daan? |",
+          "|---|---|---|---|---|---|---|---|---|"]
+    verb = {"protect": "Protect", "strengthen": "Build gently", "calm": "Calm", "channel": "Use well (channel)"}
     for s in ch["planets"]:
         c = cards[s["planet"]]; b = c["balance"] or {}
-        pray = "Yes" if b.get("prayer_ok") else ("No (birth-time check first)" if b.get("borderline") else "Not needed")
+        how = "conduct + prayer" if s["planet"] in now_pr else "conduct only"
+        allowed = "Yes" if b.get("prayer_ok") else ("No (birth-time check first)" if b.get("borderline") else "No")
         o.append(f"| {s['planet']} | {c['sign']}, house {c['house']}{', ' + c['dignity'].replace('_', ' ') if c.get('dignity') and c['dignity'] not in ('neutral', 'friend', 'enemy', 'great_friend', 'great_enemy') else ''} | "
                  f"{', '.join(map(str, c.get('owns') or [])) or 'none'} | {c.get('role')} | {c.get('S')}{' (at the enough line)' if b.get('borderline') else ''} | "
-                 f"{act.get(b.get('action'), b.get('action'))} | {pray} | {'Yes' if b.get('daan_ok') else 'No'} |")
+                 f"{verb.get(b.get('action'), b.get('action'))}: {how} | {allowed} | {'; '.join(now_pr.get(s['planet'], [])) or 'none'} | {'Yes' if b.get('daan_ok') else 'No'} |")
     o += ["", ch.get("how_to_read", "Every item below is one full chain: what you notice, the cause in your chart, the rule that links the two, "
                                      "the solution, how it helps, and how the engine chose it. Items whose chain the engine cannot complete are left out."), ""]
     for s in ch["planets"]:
