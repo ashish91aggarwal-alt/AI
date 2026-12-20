@@ -45,7 +45,23 @@ IGNORED = {  # not remedies: descriptions, effects, evidence notes, safety patte
     "remedy_systems.SYSTEMS": "registry of systems", "remedy_checklist.CHECKLIST": "reference checklist",
     "vastu16.ZONES": "zone names and meanings", "vastu16.ZONE_TIER": "source note", "vastu16.AVOID": "what we never advise",
     "vastu16.HOW_TO_MEASURE": "how to read a compass", "vastu16.ELEMENT": "element map", "vastu16.MAIN": "labels",
-    "vastu_layout.ROOMS": "room placement rules with verse refs (layout check, not remedies)", "vastu_layout.ROOM_ALIAS": "labels"}
+    "vastu_layout.ROOMS": "room placement rules with verse refs (layout check, not remedies)", "vastu_layout.ROOM_ALIAS": "labels",
+    # registered 20 Dec 2026 after the PR 6 + scout merge (each checked by hand: no remedy text the bank lacks)
+    "corpus_loader.GATE": "regex filters that hold risky book lines back", "graha_shanti_texts.NAIVEDYA_REJECTED": "an offering we never advise (harm to animals)",
+    "numbers_more.CYCLE": "personal-year themes", "scouted_knowledge.ADOPTED": "scout ledger of reading rules", "scouted_knowledge.KNOWN": "scout ledger: already in the engine",
+    "scouted_knowledge.REJECTED": "scout ledger: rejected claims", "variants.BY_ID": "book-vs-engine alternatives for reading rules (vastu layout, KP, muhurta), not remedies",
+    "variants.VARIANTS": "book-vs-engine alternatives for reading rules (vastu layout, KP, muhurta), not remedies",
+    "ask.DAAN_HI": "Hindi names of daan items already in the bank", "ask.DAAN_PLANET": "parser map", "ask.DAAN_Q": "regex", "ask.DEITY_HI": "Hindi deity names",
+    "ask.EVENT_EN": "event labels", "ask.GEM_HI": "gem names (gems never advised)", "ask.GEM_PLANET": "parser map (gems never advised)", "ask.GUARD": "questions never given a verdict",
+    "ask.LAYOUT_DISCLAIMER": "disclaimer", "ask.MANTRA_Q": "regex", "ask.REMEDY_AFTER": "kinds held back", "ask.REMEDY_Q": "regex", "ask.TREE_HI": "Hindi names of planet trees (in bank via trees.PLANET_TREE)",
+    "ask.VASTU16_HI": "Hindi copy of vastu16.PLANET_ZONE (in bank)", "ask.VASTU_ZONE_HI": "zone names", "bhavat_bhavam.CARE_LINES": "care wording for relatives' health and children",
+    "birth_shanti.NAK_DEITY": "star deities (in bank via remedy_universe.NAK_MANTRA)", "career_fit.CAPITAL": "occupation keys", "career_fit.META": "occupation descriptions",
+    "career_fit.WORK": "occupation list", "life_story.ROLES": "job role titles", "muhurta.SOURCES": "verse references", "nakshatra_lore.MUKHA_USE": "kinds of work per star class",
+    "nakshatra_lore.STAR_CLASS_WORK": "kinds of work per star class", "prashna.SPOT": "where a lost thing may be", "prashna.TYPES": "question parser",
+    "profession_combos.LIVELIHOOD": "livelihood verses", "profession_combos.LIVELIHOOD_JP_ONLY": "livelihood words", "profession_money.GAIN_LINES": "occupation keys",
+    "remedy_path.HOUSE": "who and what each house stands for (channels)", "remedy_path.PERSONA": "import of rules/planet_persona.json (in bank via fault_funnel)",
+    "remedy_texts.DAAN": "regex", "remedy_texts.DAAN_PLANET": "parser map", "remedy_texts.GEM": "regex (gems never advised)", "remedy_texts.HI_NAMES": "Hindi names of stotras already in the bank",
+    "role_assessment.ARRANGEMENTS": "ways of working", "rule_registry.R": "registry of wealth reading rules"}
 
 
 def scan():

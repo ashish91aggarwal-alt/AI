@@ -114,6 +114,14 @@ SOURCES = {   # module.CONST -> category label, who sees it
     "remedy_universe.JAIMINI_DEITY": ("Jaimini ishta devata per planet", "Sakshi copy"),
     "remedy_universe.ECLIPSE_PRACTICE": ("Eclipse-day practice (free) and what is left out", "yes"),
     "remedy_universe.EXTRA_PRACTICE": ("Extra free practices (Surya namaskar, Pipal, Sundarkand, Navagraha Kavach)", "yes"),
+    "graha_shanti_texts.GENERAL": ("Graha shanti (Garuda Purana 101, Yajnavalkya 1.295)", "Sakshi copy"),
+    "graha_shanti_texts.VEDIC_MANTRA_OPENING": ("Vedic graha mantra opening (priest only)", "Sakshi copy"),
+    "birth_shanti.FAMILY_DEITY": ("Birth shanti (BPHS 88-90)", "yes"),
+    "birth_shanti.FEED": ("Birth shanti (BPHS 88-90)", "yes"),
+    "birth_shanti.MRITYUNJAYA": ("Birth shanti (BPHS 88-90)", "yes"),
+    "birth_shanti.SHIVA_LAMP": ("Birth shanti (BPHS 88-90)", "yes"),
+    "remedy_path.BUILD_ACT": ("Remedy path step (build up a planet through its people)", "yes"),
+    "remedy_path.SETTLE_ACT": ("Remedy path step (settle a planet through its people)", "yes"),
 }
 
 
@@ -139,6 +147,9 @@ FIELDS = {   # only these fields of a mixed table are remedies; the rest describ
     "planet_persona.PERSONA": r"worship|remedies|your_part",
     "ontology_planets.P": r"deity_worship|grain|cloth|deity_bphs|remed|mantra|daan|gem",
     "problems.PROBLEMS": r"domain|practical",
+    "birth_shanti.FAMILY_DEITY": r"^text$",
+    "birth_shanti.MRITYUNJAYA": r"^text$",
+    "birth_shanti.SHIVA_LAMP": r"^text$",
 }
 import importlib  # noqa: E402
 import re as _re  # noqa: E402
