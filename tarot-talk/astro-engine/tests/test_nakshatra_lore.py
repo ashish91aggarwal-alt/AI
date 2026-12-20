@@ -57,12 +57,53 @@ check("sav total 337", sum(t.values()) == 337, t)
 inc = L.sav_income_house(c)
 check("income house is 11-back", (inc["income_house"] + 10 - 1) % 12 + 1 == inc["highest_sav_house"], inc)
 
+# D9 7th-house partner nature (C): reel example, Venus in D9 7th -> romantic and stylish
+d9 = L.d9_seventh_partner_nature(["Venus", "Sun"])
+check("d9 venus", d9["tier"] == "C" and list(d9["traits"]) == ["Venus"] and "romantic" in d9["traits"]["Venus"], d9)
+check("d9 no harsh words", not any(w in v for v in L.D9_SEVENTH_NATURE.values() for w in ("obsess", "cheat", "aggressive")))
+
 # Ledger: every adopted item has a tier and a source; nothing adopted carries a guarantee word
 for r in ADOPTED:
     check(f"tier {r[0]}", r[1] in WEIGHT, r)
     check(f"source {r[0]}", len(r[3]) > 5, r)
     check(f"no guarantee {r[0]}", not any(w in r[2].lower() for w in ("100%", "guarantee", "definitely")), r)
 check("rejected listed", len(REJECTED) >= 5)
+
+# Star class work (BS 98.6-11): Rohini fixed -> lasting starts; Mula sharp -> held back; Hasta laghu + BS chara fallback
+r = L.star_class_work("Rohini")
+check("rohini sthira", r["classes"][0]["class"] == "sthira" and "lasting" in r["classes"][0]["work"] and r["tier"] == "A", r)
+r = L.star_class_work("Mula")
+check("mula held back", r["classes"][0]["held_back"] and r["classes"][0]["work"] is None, r)
+r = L.star_class_work("Hasta")
+check("hasta laghu + chara fallback", r["classes"][0]["class"] == "laghu" and r["fallback"]["class"] == "chara", r)
+check("every star has a class", all(L.star_class_work(n)["classes"] for n in NAKSHATRAS), None)
+
+# BPHS 24 house lords (read 19 Dec): 9th lord in 12th = loss of fortune, spends on good acts (sloka 108);
+# 9th lord in 7th = happiness after marriage (103); lagna lord in lagna is sloka 1
+r = L.bhava_lord_verse(9, 12)
+check("9L in 12 sloka 108", r["source"] == "BPHS 24.108 (Santhanam)" and r["lines"] and "spends" in r["lines"][0]["text"], r)
+r = L.bhava_lord_verse(9, 4)
+check("9L in 4 home and mother", "mother" in r["lines"][0]["text"] and r["tier"] == "A", r)
+check("9L in 7 marriage held back", not L.bhava_lord_verse(9, 7)["lines"] and L.bhava_lord_verse(9, 7, True)["lines"][0]["held_back"])
+check("9L in 6 enemies gated", not L.bhava_lord_verse(9, 6)["lines"])
+check("1L in 1 sloka 1", L.bhava_lord_verse(1, 1)["source"] == "BPHS 24.1 (Santhanam)")
+check("all 144 present", all(L.bhava_lord_verse(a, b, True)["lines"] for a in range(1, 13) for b in range(1, 13)))
+check("held back hidden", all(not l["held_back"] for a in range(1, 13) for b in range(1, 13) for l in L.bhava_lord_verse(a, b)["lines"]))
+
+# BPHS 25 upagrahas by house (read 20 Dec): Dhuma in 9th = sons, fortune, rich, religious (Santhanam 25.10);
+# Dhuma in 6th: "free from disease" half is health, held back; classical.py names map to BPHS names
+r = L.upagraha_house_verse("Dhuma", 9)
+check("dhuma 9 sloka 25.10", r["refs"] == ["BPHS 25.10"] and "fortune" in r["lines"][0]["text"], r)
+check("dhuma 6 body/health halves held back", len(L.upagraha_house_verse("Dhuma", 6)["lines"]) == 1 and
+      len(L.upagraha_house_verse("Dhuma", 6, True)["lines"]) == 3)
+check("no body words shown", not any(w in l["text"].lower() for n in ["Dhuma", "Vyatipata", "Paridhi", "Chapa", "Dhwaja",
+      "Gulika", "Pranapada"] for h in range(1, 13) for l in L.upagraha_house_verse(n, h)["lines"]
+      for w in ("strong body", "physically", "disease", "illness")))
+check("alias Parivesha->Paridhi", L.upagraha_house_verse("Parivesha", 1)["upagraha"] == "Paridhi")
+check("all 84 placements present", all(L.upagraha_house_verse(n, h, True)["refs"] for n in
+      ["Dhuma", "Vyatipata", "Paridhi", "Chapa", "Dhwaja", "Gulika", "Pranapada"] for h in range(1, 13)))
+check("upagraha held back hidden", all(not l["held_back"] for n in ["Gulika", "Dhuma", "Pranapada"]
+      for h in range(1, 13) for l in L.upagraha_house_verse(n, h)["lines"]))
 
 import graha_shanti_texts as G
 check("naivedya 9 planets", set(G.NAIVEDYA) == set(G.MANDALA_SEAT) == set(G.VEDIC_MANTRA_OPENING))
