@@ -1,0 +1,156 @@
+#!/usr/bin/env python3
+"""Padmini data dump: every engine layer the planet-by-planet report needs, in one JSON.
+
+The report text is written from this file only. Same engine commit + same inputs + same --today
+=> byte-identical JSON (keys sorted, no clock reads except --today).
+
+Usage (repo root = ai/):
+  python tarot-talk/padmini/padmini_data.py --name "Sample" --date 1990-03-15 --time 10:20 \
+      --lat 26.91 --lon 75.79 --tz 5.5 --gender male --today 2026-12-20 \
+      --problems "money, debt, career, business, marriage, health, mental peace, property" \
+      --out /tmp/padmini_sample.json
+"""
+import argparse, contextlib, hashlib, io, json, os, subprocess, sys
+from datetime import datetime
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ENGINE = os.path.normpath(os.path.join(HERE, "..", "astro-engine"))
+sys.path.insert(0, os.path.join(ENGINE, "engine")); sys.path.insert(0, os.path.join(ENGINE, "rules"))
+
+from chart import BirthData, SIGNS            # noqa: E402
+from analysis import analyse                  # noqa: E402
+import classical_match as CM                  # noqa: E402
+import fault_funnel as FF                     # noqa: E402
+import wealth as W                            # noqa: E402
+import report_pack as RP                      # noqa: E402
+import problem_reading as PR                  # noqa: E402
+
+PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
+VERSION = "padmini-data 1"
+
+
+def _git(*a):
+    try:
+        return subprocess.check_output(["git", "-C", ENGINE, *a], text=True, stderr=subprocess.DEVNULL).strip()
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def _quiet(fn, *a, **k):
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        rc = fn(*a, **k)
+    return rc, buf.getvalue()
+
+
+def classical(r):
+    c = CM.Chart.from_analysis(r)
+    m = CM.match(c)
+    byid = {x["id"]: x for x in m}
+    vocab = CM.data()["vocab"]
+    rules_by_planet = {p: [] for p in PLANETS}
+    for x in m:
+        for p in CM.planets_in(x["cond"], c):
+            if p in rules_by_planet:
+                rules_by_planet[p].append({"id": x["id"], "book": x["book"], "ref": x.get("ref"), "text": x.get("rule"),
+                                           "traits": [[t["key"], t["tone"]] for t in x["traits"]]})
+    shown = []
+    for e in CM.read(c, max_per_theme=99, max_total=999)["all"]:
+        if e.get("held") not in (None, "past the cap"):
+            continue                      # only traits that pass the engine's gates (2+ books, above base rate, no contradiction)
+        pls = {}
+        for rr in e["rules"]:
+            for p in CM.planets_in(byid[rr["id"]]["cond"], c):
+                pls.setdefault(p, []).append({"ref": rr["ref"], "weight": rr["weight"]})
+        shown.append({"key": e["key"], "tone": e["tone"], "en": vocab[e["key"]]["en"], "theme": e["theme"],
+                      "score": round(e["score"], 3), "above_base": e["above_base"], "books": e["books"], "planets": pls})
+    shown.sort(key=lambda t: (-t["score"], t["key"]))
+    return {"traits_shown": shown, "rules_matched_by_planet": rules_by_planet}
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--name", required=True); ap.add_argument("--date", required=True); ap.add_argument("--time", required=True)
+    ap.add_argument("--lat", type=float, required=True); ap.add_argument("--lon", type=float, required=True)
+    ap.add_argument("--tz", type=float, default=5.5); ap.add_argument("--gender")
+    ap.add_argument("--today", required=True, help="YYYY-MM-DD; required so two runs give the same file")
+    ap.add_argument("--problems", default="money, debt, career, business, marriage, health, mental peace, property")
+    ap.add_argument("--relation"); ap.add_argument("--debt", choices=["yes", "no"])
+    ap.add_argument("--preference", default="both", choices=["both", "secular", "devotional"])
+    ap.add_argument("--out", required=True)
+    a = ap.parse_args(argv)
+
+    y, mo, d = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
+    b = BirthData(y, mo, d, hh, mm, a.tz, a.lat, a.lon)
+    today = datetime.fromisoformat(a.today).replace(hour=12)
+    birth_args = ["--date", a.date, "--time", a.time, "--lat", str(a.lat), "--lon", str(a.lon), "--tz", str(a.tz), "--today", a.today]
+
+    # 1. problem reading: balance, faults, why_not, start_with, traditions (the remedy decisions)
+    pr_args = birth_args + ["--problems", a.problems, "--json", "--preference", a.preference]
+    if a.gender: pr_args += ["--gender", a.gender]
+    if a.relation: pr_args += ["--relation", a.relation]
+    if a.debt: pr_args += ["--debt", a.debt]
+    rc, txt = _quiet(PR.main, pr_args)
+    if rc:
+        sys.exit(f"problem_reading failed ({rc}): {txt[:400]}")
+    pr = json.loads(txt)
+
+    # 2. report pack: strength, yogas, house lords, mechanism, Lal Kitab, remedy start days
+    pk = RP.pack(b, today, a.relation, a.gender, None, a.debt == "yes", deep=False)
+    pk = json.loads(json.dumps(pk, default=str))
+
+    # 3. wealth dimensions with verse evidence and birth-time stability
+    wl = json.loads(json.dumps(W.wealth(b, a.today), default=str))
+
+    # 4. classical books (gated traits) and fault detector per planet
+    r = analyse(b, a.today)
+    ctx = {"P": r["planets"], "r": r, "sign_of": {p: SIGNS.index(v["sign"]) for p, v in r["planets"].items()}}
+    faults = {}
+    for p in PLANETS:
+        try:
+            faults[p] = FF.detect(p, ctx)
+        except Exception as e:  # noqa: BLE001
+            faults[p] = [["ERROR", f"{type(e).__name__}: {e}"]]
+    cl = classical(r)
+
+    # 5. one card per planet: the facts every chain must cite
+    st = pk["strength"]["planets"]; mech = pk["mechanism"]["planets"]; bal = pr["balance"]
+    cards = {}
+    for p in PLANETS:
+        cards[p] = {
+            "sign": mech.get(p, {}).get("sign"), "house": mech.get(p, {}).get("house"), "dignity": mech.get(p, {}).get("dignity"),
+            "owns": mech.get(p, {}).get("owns"), "joined": mech.get(p, {}).get("joined"),
+            "S": st.get(p, {}).get("S"), "E": st.get(p, {}).get("E"), "role": st.get(p, {}).get("role"),
+            "strength_why": st.get(p, {}).get("why"),
+            "balance": bal.get(p), "chart_faults": pr.get("chart_faults", {}).get(p), "fault_funnel": faults[p],
+            "yogas": [y["name"] for y in pk.get("yogas", []) if p in (y.get("members") or [])],
+            "traits": [t["key"] for t in cl["traits_shown"] if p in t["planets"]],
+            "lal_kitab": (pk.get("lal_kitab") or {}).get("effects", {}).get(p),
+            "remedy_start": (pk.get("remedy_start") or {}).get(p),
+        }
+
+    out = {
+        "meta": {"tool": VERSION, "name": a.name, "inputs": {k: v for k, v in vars(a).items() if k != "out"}, "engine_commit": _git("rev-parse", "HEAD"),
+                 "engine_dirty": bool(_git("status", "--porcelain", "--", ".")), "lagna": r.get("lagna", {}).get("sign") if isinstance(r.get("lagna"), dict) else r.get("lagna")},
+        "cards": cards,
+        "problem_reading": {k: pr.get(k) for k in ["balance", "faults", "why_not", "start_with", "traditions", "chart_faults",
+                                                   "period_lords", "period", "areas", "must", "life_plan", "version"]},
+        "pack": {k: pk.get(k) for k in ["_meta", "strength", "yogas", "house_lords", "conjunctions", "mechanism", "lal_kitab",
+                                        "remedy_start", "dasha_gists", "care", "lal_kitab_rin"]},
+        "wealth": wl,
+        "classical": cl,
+    }
+    blob = json.dumps(out, ensure_ascii=False, sort_keys=True, indent=1, default=str)
+    out_hash = hashlib.sha256(blob.encode()).hexdigest()[:16]
+    with open(a.out, "w") as f:
+        f.write(blob)
+    print(f"wrote {a.out}  sha256:{out_hash}  engine {out['meta']['engine_commit']}{' (dirty)' if out['meta']['engine_dirty'] else ''}")
+    for p in PLANETS:
+        c = cards[p]; bp = c["balance"] or {}
+        print(f"  {p:8} H{c['house']} {c['sign']:<11} S {c['S']}  {bp.get('action')}/{bp.get('dose')} prayer_ok={bp.get('prayer_ok')} "
+              f"daan_ok={bp.get('daan_ok')} borderline={bp.get('borderline')}  traits={len(c['traits'])} yogas={len(c['yogas'])}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

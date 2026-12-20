@@ -1,0 +1,129 @@
+---
+name: padmini
+description: Use when asked for a "padmini" report, or for every planet's good and bad side with dos, don'ts and remedies explained as full inference chains (problem, cause in the chart, rule, solution, how it helps, how the engine chose it) from a person's birth details, for Tarot Talk By Sakshi.
+---
+
+# Padmini: every planet, good and bad side, as inference chains
+
+A planet-by-planet report. For each of the nine planets it gives the strengths to keep and the problems to reduce. Every item is one **end-to-end chain**. Remedies come only from engine rules. Gems, daan and prayer appear only where the balance check allows them.
+
+The owner's rules behind it (Ashish, Dec 2026):
+- Nothing goes in that an engine rule does not give.
+- No one-line points. Every item explains what the problem is, what in the chart causes it, the rule linking the two, the solution, how it helps, and how that solution was derived.
+- Items without a full chain are dropped.
+- Every planet, house and finding is covered, even if nobody asked about it.
+
+## What makes two runs agree
+
+There are three steps. Only step 2 is written by you.
+
+1. `padmini_data.py` dumps every engine layer to one JSON file. The same engine commit, inputs and `--today` always give a byte-identical file. **Never edit it, and never write a number that is not in it.**
+2. You write `CHAINS.json` (format below) from that file only.
+3. `padmini_build.py check` is the gate. It fails if:
+   - a planet has no section;
+   - a chain field is missing or under 5 words;
+   - a rule names no book or engine rule;
+   - a ref does not exist in the data;
+   - any of these appear:
+     - a gem that is not marked never;
+     - daan or prayer for a planet whose balance says no;
+     - a third prayer at the same time (B7);
+     - a strength number that is not the engine's;
+   - an engine finding is neither covered nor dropped with a reason. Findings are every fault, every shown book trait, every wealth rating, and every yoga.
+
+   `render` refuses to write the report until the check passes.
+
+## Steps
+
+1. **Environment.** System Python 3.13 cannot build pyswisseph. Use a venv:
+   ```bash
+   python3 -m venv /tmp/venv && /tmp/venv/bin/pip install pyswisseph numpy scipy pandas scikit-learn pytest
+   cd <repo> && git pull
+   ```
+2. **Data.** Take the name, date, time, place (lat, lon, tz) and gender. Ask once for anything missing. A guessed birth time is not allowed: without a time, stop and say so. Pin `--today` to the day you run.
+   ```bash
+   /tmp/venv/bin/python tarot-talk/padmini/padmini_data.py --name "<Name>" --date YYYY-MM-DD --time HH:MM \
+     --lat <lat> --lon <lon> --tz 5.5 --gender <male|female> --today YYYY-MM-DD \
+     [--problems "money, debt, career, ..."] [--relation married] [--debt yes] [--preference secular] \
+     --out /tmp/padmini_<name>.json
+   ```
+   It prints a one-line card per planet: house, sign, S, balance action and dose, and whether prayer and daan are allowed. Keep the sha256 and engine commit it prints.
+3. **Read before writing:**
+   - `cards.<Planet>`: the facts for each planet.
+   - `problem_reading.balance` and `problem_reading.why_not`: what is allowed.
+   - `classical.traits_shown`: book traits that passed the gates, with their verse refs.
+   - `wealth.ratings` and `wealth.evidence`: the money dimensions, with their verses.
+   - `pack.yogas`, `pack.mechanism`, `pack.lal_kitab`.
+   - `problem_reading.start_with` and `faults`: the conduct steps the engine already picked.
+   - Print the checklist of findings you must cover:
+     `python -c "import json,sys;sys.path.insert(0,'tarot-talk/padmini');import padmini_build as B;[print(k,'|',v) for k,v in B.coverage_targets(json.load(open('/tmp/padmini_<name>.json'))).items()]"`
+4. **Write CHAINS.json.** Follow the format and writing rules below. Copy the structure of the worked example: `/mnt/project-files/padmini/examples/ashish_2026-12-20.chains.json`, with its rendered `.md` beside it. It is a real client's chart, so it stays in the private project files and never goes in this public repo.
+5. **Gate:** `python tarot-talk/padmini/padmini_build.py check /tmp/padmini_<name>.json CHAINS.json`. Fix every FAIL by changing the text or dropping the item with a reason. Never edit the data or the gate to get a pass.
+6. **Render:** `python tarot-talk/padmini/padmini_build.py render DATA CHAINS OUT.md`. Then make a Claude Doc from OUT.md. The person reads a Doc, not a file. Keep the doc and the chains file in the private project files (`/mnt/project-files/padmini/<name>/`), never in the repo.
+7. **Independent review.** Before sending, have a separate helper read the doc against the data file. It answers two questions: does any claim lack a source in the data, and does any item read as a bare point?
+
+## CHAINS.json format
+
+```json
+{
+ "title": "<Name>: every planet, good and bad side, from the engine",
+ "intro": "Birth line + one sentence on what the doc is",
+ "planets": [
+  {"planet": "Saturn", "title": "your strongest helper", "summary": "where it sits, what it rules, S, for/against",
+   "items": [
+    {"kind": "problem|strength",
+     "title": "plain-words name of the problem or strength",
+     "notice":  "what the person sees in life (no astrology words)",
+     "cause":   "what in the chart causes it (placement, lordship, aspect, combustion...)",
+     "rule":    "the rule linking cause to effect, with its book + verse or engine rule id",
+     "solution":"the steps, concrete: what, when, how often, how long",
+     "helps":   "the mechanism: why this step answers this cause",
+     "chosen":  "which engine layer picked it, and why other remedies were not allowed",
+     "covers":  ["fault:Saturn:afflicted", "trait:hard_hearted", "wealth:surplus", "yoga:<name>|<members>"],
+     "acts":    [{"type": "conduct|money|care|prayer|daan|gem|puja|lal_kitab|vastu", "name": "...",
+                  "when": "now|next|later|never", "planet": "(if not this section's)", "instead_of": "(alternative, not an extra prayer)"}],
+     "refs":    ["cards.Saturn.balance", "classical.traits_shown", "wealth.ratings"]},
+    {"kind": "plan", "title": "Why no <gem>, daan or puja for <planet>", "cause": "...", "rule": "...", "so": "...", "acts": [], "refs": []}
+   ]}
+ ],
+ "yogas": [{"name": "...", "cause": "...", "rule": "...", "promise": "...", "steps": "which items activate it", "covers": ["yoga:..."]}],
+ "yoga_intro": "...", "yoga_note": "...",
+ "dropped": [{"covers": ["yoga:Paasha|"], "why": "the reason the engine cannot complete a chain for it"}],
+ "left_out_intro": "...", "left_out": [{"title": "Gemstones, all nine", "text": "why, per planet, from why_not"}],
+ "sources_intro": "...", "limits": ["..."]
+}
+```
+
+## Writing rules (the gate cannot check these, so check them yourself)
+
+- Order the sections protect first, then strengthen, then calm. Within each, highest S first.
+- Every strength or problem needs a cause in this chart. Don't add generic planet lore.
+- The cause names a planet, house, sign or lordship that is in `cards`. The rule names its book and verse, or the engine rule (balance P1, B2, B4 or B7, a fault rule, the catalog, wealth, a Lal Kitab house).
+- Solutions come only from:
+  - the engine's conduct and fault steps (`start_with`, `faults`);
+  - the remedy catalog;
+  - allowed prayers (`prayer_ok`);
+  - Lal Kitab or Vastu remedies the engine lists for that house.
+- Never add a remedy because it is popular. Cinnamon on Shiva, for example, is in no rule.
+- Balance decides what kind of remedy is allowed:
+  - **protect** means conduct only;
+  - **strengthen** with a borderline planet means conduct only, and no prayer until the birth time is checked;
+  - **calm** for the planet that rules what is asked for (B4) means prayer, never daan;
+  - at most two prayers run at a time (B7). Others go to "later", or "instead of" for an alternative.
+- Each planet with a gem, daan or puja that people commonly suggest gets a "Why no ..." plan item, written from `why_not` and `balance.why`.
+- Plain words. Explain each astrology term once. One inference per sentence.
+- No dates or timing promises beyond what the engine gives.
+- Limits section, always:
+  - predictive accuracy is not established;
+  - list the planets that need a birth-time check;
+  - the engine cannot say how much money will come or when;
+  - review after 30 days;
+  - no step replaces a doctor, lawyer or financial adviser.
+
+## Files
+
+| File | What it does |
+|---|---|
+| `padmini_data.py` | Engine to one deterministic JSON |
+| `padmini_build.py` | `check` (the gate) and `render` (Markdown in a fixed layout) |
+| `test_padmini.py` | Gate tests. They need the private example, and skip without it: `PADMINI_EXAMPLE=... python -m pytest tarot-talk/padmini/test_padmini.py` |
