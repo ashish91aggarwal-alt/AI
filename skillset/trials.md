@@ -142,6 +142,7 @@ Cost 0
 
 ## Wedding-ritual dialogue text meme → tarot-talk
 Source: https://www.instagram.com/reel/Dc8aycwJzJU/
+Preview: ready (2026-12-21, Pexels couple clip; gap: face-covering moment ~5 s, needs seated thread-tying clip for 5/5). tarot-talk/previews/Dc8aycwJzJU/
 
 Your note: CTA post. Twist the reply into a kundli-milan CTA.
 
@@ -154,6 +155,7 @@ Needs: couple footage (own or free-licence). Cost 0
 
 ## 'What is your life without my drama' text reel → tarot-talk
 Source: https://www.instagram.com/reel/DdEijkPp3eN/
+Preview: queued (waits for a 10 s Sakshi walk-sit-hair-flip clip).
 
 Your note: CTA post. Tie it to fire rashis.
 
