@@ -89,7 +89,17 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
             raw[a].append(sum(per.score(a, datetime(y, m, 15))[1] for m in (2, 5, 8, 11)) / 4)
     def pct(v, arr): return round(100 * sum(1 for x in arr if x <= v) / len(arr))
     areas = {a: [pct(v, raw[a]) for v in raw[a]] for a in AREAS}
-    return {"name": intake.get("name", ""), "today": today, "areas": areas, "start": start, "lagna": v["lagna"]["sign"],
+    # connected layer (owner, 21 Dec 2026: connect everything): scout lore, remedy paths, and the weighed book rules
+    import connected as CN, report_pack as RPK
+    conn = {"lore": CN.lore(b, today, v), "remedy_paths": CN.remedy_paths(b, today)}
+    try:   # start dates for work and money steps (Muhurta Chintamani lists + the person's tarabala/chandrabala), next 90 days
+        conn["muhurta"] = {e: x for e, x in CN.muhurta_dates(b, today).items() if e in ("job_start", "business_start", "property_purchase")}
+    except Exception as e:  # noqa: BLE001
+        conn["muhurta_error"] = f"{type(e).__name__}: {e}"
+    books = RPK._safe_coded(v, intake.get("gender"), True, None)
+    books = {"client": [x for x in books.get("client", []) if x["axis"] in ("money", "status", "property", "spending", "fortune", "courage")],
+             "error": books.get("error")}
+    return {"name": intake.get("name", ""), "today": today, "areas": areas, "connected": conn, "books_weighed": books, "start": start, "lagna": v["lagna"]["sign"],
             "planets": [{k: p[k] for k in ("name", "sign", "house", "nakshatra", "dignity") if k in p} for p in v["planets"]],
             "dasha_now": now, "career_fit": cf, "wealth": wealth(b, today), "profession_compare": cmp_, "robust": robust, "arrangements": arrangements, "life_path": lp, "bands": [{**x, "fit_level": (ra["roles"].get(x["key"]) or {}).get("fit", {}).get("level")} for x in bands], "year_plan": yp, "role_assessment": ra,
             "classical_verse_layer": {"note": "direct classical verses whose condition this chart meets at every time in the window; "

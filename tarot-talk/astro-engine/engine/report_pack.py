@@ -519,6 +519,8 @@ def _v5_rest(b, today, debt, live):
             mu["repay"] = [{"date": x["date"], "vara": x["vara"], "window": x["window"], "kind": x["kind"]} for x in dr["dates"]]
             la = MU.loan_avoid_days(today, 60, lat, lon, tz)
             mu["loan_avoid"] = la["avoid_days"]
+        import connected as CN
+        mu["starts"] = CN.muhurta_dates(b, today.date().isoformat(), 90, 3, lat, lon, tz)   # owner, 21 Dec 2026: connect everything
         out["muhurta"] = mu
     except Exception as e:  # noqa: BLE001
         out["muhurta_error"] = str(e)
@@ -594,6 +596,21 @@ def v5_collect(h, b, today, debt=False, live=None) -> dict:
             res[name + "_error"] = str(e)
     ex.shutdown()
     return res
+
+
+def _connected(b, on, lagna_ok=True):
+    """Scout-adopted readings (engine/nakshatra_lore.py) and remedy paths (engine/remedy_path.py) via engine/connected.py
+    (owner, 21 Dec 2026: connect everything with the kundli, padmini and 50-year reports). Lagna-based parts are left out
+    when the birth time is not exact enough for the lagna."""
+    try:
+        import connected as CN
+        lore = CN.lore(b, on)
+        if not lagna_ok:
+            for k in ("house_lord_verses", "upagraha_verses", "d9_seventh", "paya", "sav_income_house"):
+                lore.pop(k, None)
+        return {"lore": lore, "remedy_paths": CN.remedy_paths(b, on), "lagna_ok": lagna_ok}
+    except Exception as e:  # noqa: BLE001
+        return {"error": f"{type(e).__name__}: {e}"}
 
 
 def v5_deep(b, today, debt=False, live=None, parallel=True) -> dict:
@@ -825,6 +842,7 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
         "trees": tree_remedy(birth_nak, PL),
         "classical": _classical(r, bts["lagna_stable"], "D9" not in bts["unstable_vargas"]),
         "coded": coded,
+        "connected": _connected(b, on, bts["lagna_stable"]),
         "festivals": fest,
         "lal_kitab": {"effects": {p_: __import__("lal_kitab").EFFECT[p_][P[p_]["house"]] for p_ in PL},
                       "sleeping_houses": lk["sleeping_houses"], "nabalig": lk["nabalig"], "dharmi": lk["dharmi"], "andha": lk["andha"],

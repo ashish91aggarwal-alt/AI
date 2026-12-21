@@ -114,6 +114,15 @@ SOURCES = {   # module.CONST -> category label, who sees it
     "remedy_universe.JAIMINI_DEITY": ("Jaimini ishta devata per planet", "Sakshi copy"),
     "remedy_universe.ECLIPSE_PRACTICE": ("Eclipse-day practice (free) and what is left out", "yes"),
     "remedy_universe.EXTRA_PRACTICE": ("Extra free practices (Surya namaskar, Pipal, Sundarkand, Navagraha Kavach)", "yes"),
+    "birth_shanti.FAMILY_DEITY": ("Birth shanti (BPHS 88-90)", "yes"),
+    "birth_shanti.FEED": ("Birth shanti (BPHS 88-90)", "yes"),
+    "birth_shanti.MRITYUNJAYA": ("Birth shanti (BPHS 88-90)", "yes"),
+    "birth_shanti.SHIVA_LAMP": ("Birth shanti (BPHS 88-90)", "yes"),
+    "birth_shanti.NAK_DEITY": ("Birth shanti: deity of the birth star", "yes"),
+    "remedy_path.BUILD_ACT": ("Remedy path (build the planet's channel)", "yes"),
+    "remedy_path.SETTLE_ACT": ("Remedy path (settle the planet's channel)", "yes"),
+    "graha_shanti_texts.GENERAL": ("Graha shanti (Garuda Purana, Yajnavalkya)", "Sakshi copy"),
+    "graha_shanti_texts.VEDIC_MANTRA_OPENING": ("Vedic graha mantra opening (teacher only)", "no (only with a teacher)"),
 }
 
 

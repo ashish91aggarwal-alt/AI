@@ -16,7 +16,7 @@ Owner's rules for this report:
 plan.json (client file, outside the repo): {"path": "ops", "name": "..", "details": "Born .., .., .. · Libra lagna"}
 """
 from __future__ import annotations
-import argparse, json, os, sys
+import argparse, json, os, re, sys
 from datetime import datetime, timedelta
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
@@ -73,6 +73,7 @@ STARS = {1: "one of the hardest times of your life for this work", 2: "a slow ti
          4: "a good time for this work", 5: "one of the best times of your life for this work"}
 
 
+def ORDW(n): return f"{n}" + ("th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th"))
 def joinand(xs): return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
 def d(s): return datetime.fromisoformat(s[:10])
 def fmt(t): return f"{t.day} {MON[t.month - 1]} {t.year}"
@@ -350,6 +351,50 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
                       "blocks": [{"type": "table", "head": ["Planet", "What to do", "Left out, and why", "Home zone (Vastu, compass)"],
                                   "widths": [70, None, None, 150], "font": 8.2, "rows": ru_rows[k_:k_ + 5]},
                                  {"type": "note", "text": S("SAFETY.remedy", "Safety: no fasting if pregnant, diabetic, on medicine, elderly or unwell; some trees (Aak, Kuchla) have poisonous parts, so keep them from children and pets. Remedies are tradition, not treatment.")}]})
+    # connected layer (owner, 21 Dec 2026): remedy paths for money and the periods ahead, BPHS 24 lords of the work and money
+    # houses, the birth star's class, and the weighed book rules for work and money; every line made by a named rule
+    cn = pack.get("connected") or {}
+    def hs(t):
+        t = re.sub(r"\b(\d{1,2}(?:st|nd|rd|th)) \(([a-z ,]+)\) house\b", r"\1 house (the house of \2)", str(t))
+        return hs2(t)
+    def hs2(t): return re.sub(r"\brules your (\d{1,2}(?:st|nd|rd|th))(?! house)", r"rules your \1 house", re.sub(r"\band (\d{1,2}(?:st|nd|rd|th))\b(?! house)", r"and \1 house", str(t)))
+    def path_card(x):
+        st = "<br>".join(S("REMEDY.path", hs(q["text"]).rstrip(".") + "." + (f" ({q['day']})" if q.get("day") else "")) for q in x.get("steps", []))
+        body = [S("REMEDY.path", hs(x.get("chart") or x.get("lead") or "")), S("REMEDY.path", hs(x.get("mechanism", ""))),
+                S("REMEDY.path", hs(x.get("why_mode", "")).rstrip(".") + ".") if x.get("why_mode") else "", st,
+                S("REMEDY.path", "What to expect: " + x["expect"].rstrip(".") + ".") if x.get("expect") else "",
+                S("REMEDY.path", x["check"]) if x.get("check") else "", S("REMEDY.path", x["fallback"]) if x.get("fallback") else ""]
+        return {"h": f"{x['planet']}: {x.get('goal', '')}", "color": "bad" if x.get("mode") == "settle" else "green", "body": "<br>".join(b_ for b_ in body if b_)}
+    rp = cn.get("remedy_paths") or {}
+    pcards = [path_card(x) for x in (rp.get("wealth") or []) + (rp.get("foresee") or [])]
+    for k_ in range(0, len(pcards), 4):
+        pages.append({"kick": "Remedies", "title": "Remedy paths: money and the periods ahead" + (" (cont.)" if k_ else ""),
+                      "lead": "" if k_ else S("REMEDY.path", "A remedy path starts from a goal, finds the planet that carries it in your chart, and works through the people that planet and its house stand for."),
+                      "blocks": [{"type": "cards", "cols": 2, "items": pcards[k_:k_ + 4]}]})
+    lore_ = cn.get("lore") or {}
+    lrows = [[S("BPHS.lord_verse", f"Lord of the {ORDW(x['lord_of'])} house ({x['planet']}) in the {ORDW(x['in_house'])} house."),
+              S("BPHS.lord_verse", " ".join(l_["text"] for l_ in x["lines"]))]
+             for x in lore_.get("house_lord_verses") or [] if x["lord_of"] in (2, 6, 7, 10, 11)]
+    bk = [[S("BOOKS.weighed", f"{x['name']}:"), S("BOOKS.weighed", " ".join(x["en"]) + ((" If this does not match your life, the other reading is: " + " ".join(x["fallback_en"])) if x.get("fallback_en") else ""))]
+          for x in (pack.get("books_weighed") or {}).get("client") or []]
+    scl = ((lore_.get("star_class_work") or {}).get("classes") or [])
+    blocks_ = []
+    if lrows: blocks_.append({"type": "table", "head": ["Work and money houses", "What BPHS 24 says"], "widths": [170, None], "font": 8.6, "rows": lrows})
+    if bk: blocks_.append({"type": "table", "head": ["Part of life", "Where the books lean for your chart"], "widths": [120, None], "font": 8.6, "rows": bk})
+    if scl and scl[0].get("work"): blocks_.append({"type": "note", "text": S("BS.star_class", f"Your birth star {lore_.get('birth_star')} is a {scl[0]['class']} star; {scl[0]['source']} says such stars suit {scl[0]['work']}.")})
+    ISSUE = {"chandrabala": "the Moon's sign counted from yours", "tarabala": "the star counted from yours", "weekday": "the weekday", "yoga": "the yoga of the day"}
+    def mdate(y): return datetime.strptime(y["date"], "%Y-%m-%d").strftime("%a %d %b %Y") + (f", {y['window'].split(' ')[0]}" if y.get("window") else "")
+    mrows = []
+    for e, x in (cn.get("muhurta") or {}).items():
+        if x.get("dates"):
+            mrows.append([S("MUHURTA.start", x["en"].capitalize()), S("MUHURTA.start", "; ".join(mdate(y) for y in x["dates"]) + ".")])
+        elif x.get("second"):
+            mrows.append([S("MUHURTA.start", x["en"].capitalize()), S("MUHURTA.start", f"No day in the next {x['days']} days passes every check. Nearest days that miss one smaller check: " +
+                                                               "; ".join(f"{mdate(y)} ({ISSUE.get(y['only_issue'], y['only_issue'])} is weak)" for y in x["second"]) + ".")])
+    if mrows: blocks_.append({"type": "table", "head": ["To", "Good start dates, next 90 days"], "widths": [150, None], "font": 8.6, "rows": mrows})
+    if blocks_:
+        pages.append({"kick": "From the books", "title": "What the classical books say about your work and money",
+                      "lead": S("REPORT.explain", "These lines are what the books say for your chart; they are tendencies, not dates."), "blocks": blocks_})
     pages.append({"kick": "Health", "title": "The body areas to watch, each once",
                   "lead": S("ENG.health", "These are the periods the engine marks for more care.") + " " + S("OWNER.health_test", "This is not a forecast of illness: it names the body area and the test to keep up to date.") + " " + S("SAFETY.remedy", "See a doctor for any symptom, whatever the period says."),
                   "blocks": [{"type": "table", "head": ["Planet", "Body area", "Tests", "Periods that start in"], "widths": [60, None, 170, 150], "font": 9, "rows": hrows or [["-", "-", "-", "-"]]}]})
