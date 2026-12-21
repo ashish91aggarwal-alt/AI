@@ -75,6 +75,8 @@ class FullChart(Chart):
         self.lon, self.lagna_lon = dict(lon or {}), lagna_lon
         self.female, self.day_birth, self.vara = female, day_birth, vara
         self.yogas = None          # names of yogas the engine detects (nabhasa, Moon/Sun yogas)
+        self.avastha = None        # Bhava Kutuhalam states; only bk_avastha.attach fills it (second reading, so the
+                                   # weighed reading of every other report is unchanged until the owner switches it on)
 
     @classmethod
     def from_vedic(cls, v: dict, female=None, day_birth=None, vara=None, md=None, ad=None):
@@ -151,6 +153,11 @@ def atom(c: FullChart, a: dict):
         name = {"pasha": "paasha", "veena": "vallaki"}.get(str(v).split("(")[0].split("/")[0].strip().lower(), str(v).split("(")[0].split("/")[0].strip().lower())
         if name not in YOGA_KNOWN: raise Unknown("yoga " + name + " not detected by the engine")
         return name in c.yogas
+    if k == "avastha":                   # [system, planet, state], Bhava Kutuhalam second reading
+        sysm, p, st = v
+        if not c.avastha or sysm not in c.avastha or p not in c.avastha[sysm]:
+            raise Unknown("avastha " + sysm)
+        return st in c.avastha[sysm][p]
     if k == "female":
         if c.female is None: raise Unknown("sex")
         return c.female == bool(v)
@@ -275,11 +282,17 @@ def _safe(f):
         return False
 
 
-@lru_cache(maxsize=1)
-def coded():
+@lru_cache(maxsize=2)
+def coded(include_held: bool = False):
+    """All coded entries. A file whose header says "live": false (a second reading not yet approved for
+    reports, e.g. the Drive bundle batches of 21 Dec 2026) is left out unless include_held=True or the
+    environment sets ASTRO_CODED_ALL=1, so adding such a file never changes a live report."""
+    include_held = include_held or os.environ.get("ASTRO_CODED_ALL") == "1"
     out = {}
     for f in sorted(glob.glob(os.path.join(CODED, "*.json"))):
         d = json.load(open(f))
+        if d.get("live") is False and not include_held:
+            continue
         for i, e in d["entries"].items():
             out[i] = dict(e, file=d["file"])
     return out
@@ -312,10 +325,10 @@ def evaluate(e: dict, chart: FullChart = None, facts: dict = None, transits: dic
     return None                      # remedy, method, note: not conditions; they are looked up, not evaluated
 
 
-def run(chart: FullChart = None, facts: dict = None, transits: dict = None, domains=None):
+def run(chart: FullChart = None, facts: dict = None, transits: dict = None, domains=None, include_held=False):
     """Every coded entry of the given domains -> {"true": [ids], "false": n, "unknown": n}."""
     res = {"true": [], "false": 0, "unknown": 0}
-    for i, e in coded().items():
+    for i, e in coded(include_held).items():
         if domains and e.get("domain") not in domains:
             continue
         r = evaluate(e, chart, facts, transits)

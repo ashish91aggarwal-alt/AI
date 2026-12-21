@@ -1,0 +1,996 @@
+{
+ "file": "sugam_vivah",
+ "live": true,
+ "live_note": "Switched on by Ashish 22 Dec 2026 03:05 IST",
+ "coder": "drive batch 2",
+ "new_vocab": {},
+ "entries": {
+  "sugam_vivah_1": {
+   "domain": "muhurta",
+   "event": "marriage_oil_rite",
+   "weight": 1.0,
+   "bad": {
+    "days_before_wedding": [
+     3,
+     6,
+     9
+    ]
+   },
+   "note": "haldi/oil ceremony not on the 3rd, 6th or 9th day before the wedding; hold it under a suitable nakshatra or on an auspicious day",
+   "needs": "wedding date",
+   "advisable": true
+  },
+  "sugam_vivah_2": {
+   "domain": "muhurta",
+   "event": "marriage",
+   "weight": 1.0,
+   "good": {
+    "nakshatra": [
+     "Rohini",
+     "Uttara Phalguni",
+     "Uttara Ashadha",
+     "Uttara Bhadrapada",
+     "Revati",
+     "Mula",
+     "Swati",
+     "Mrigashira",
+     "Magha",
+     "Anuradha",
+     "Hasta"
+    ]
+   },
+   "note": "stars that give marriage good results (Muhurta Prakasha)",
+   "advisable": true
+  },
+  "sugam_vivah_3": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage",
+    "condition": "before the wedding"
+   },
+   "steps": [
+    {
+     "text": "Do the nandi shraddha ten days before the wedding (21 days for a big sacrifice; 3 or 6 days for tonsure and thread ceremony)",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_4": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "structure": "wedding canopy with four doors"
+   },
+   "effect": "good",
+   "note": "ten hands (small), twelve (middling) or sixteen (best); inner altar a one-hand square, slightly lower in the east, decorated with turmeric and flour",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_5#a": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "sun_sign": [
+     "Virgo",
+     "Leo",
+     "Libra"
+    ],
+    "first_peg_of_fire_altar": "NE"
+   },
+   "effect": "good",
+   "note": "fix the first peg of the fire-altar in the NE when the Sun is in Virgo, Leo, Libra",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_5#b": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "sun_sign": [
+     "Scorpio",
+     "Sagittarius",
+     "Capricorn"
+    ],
+    "first_peg_of_fire_altar": "NW"
+   },
+   "effect": "good",
+   "note": "fix the first peg of the fire-altar in the NW when the Sun is in Scorpio, Sagittarius, Capricorn",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_5#c": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "sun_sign": [
+     "Pisces",
+     "Aries",
+     "Aquarius"
+    ],
+    "first_peg_of_fire_altar": "SW"
+   },
+   "effect": "good",
+   "note": "fix the first peg of the fire-altar in the SW when the Sun is in Pisces, Aries, Aquarius",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_5#d": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "sun_sign": [
+     "Taurus",
+     "Gemini",
+     "Cancer"
+    ],
+    "first_peg_of_fire_altar": "SE"
+   },
+   "effect": "good",
+   "note": "fix the first peg of the fire-altar in the SE when the Sun is in Taurus, Gemini, Cancer",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_6": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "The bride-giver sits facing north, the receiving groom faces east and the priest north; the groom's seat is in front of the giver",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_7": {
+   "domain": "muhurta",
+   "event": "marriage",
+   "weight": 0.5,
+   "good": {
+    "moon_house_from_rashi": [
+     4,
+     12
+    ]
+   },
+   "note": "Moon in the 4th or 12th from the relevant sign is acceptable for a wedding",
+   "needs": "birth Moon sign of the couple",
+   "advisable": true
+  },
+  "sugam_vivah_8#a": {
+   "domain": "muhurta",
+   "event": "marriage",
+   "weight": 1.0,
+   "bad": {
+    "tithi": [
+     1,
+     6,
+     8,
+     10,
+     21,
+     23,
+     25,
+     4,
+     9,
+     14,
+     19,
+     24,
+     29,
+     26,
+     27,
+     28,
+     30
+    ]
+   },
+   "note": "avoid the 6th, 8th, 10th, the Rikta tithis, the last five of the dark half and bright pratipada; other tithis are good",
+   "advisable": true
+  },
+  "sugam_vivah_8#b": {
+   "domain": "muhurta",
+   "event": "marriage",
+   "weight": 0.5,
+   "good": {
+    "tithi": [
+     4,
+     9,
+     14,
+     19,
+     24,
+     29
+    ],
+    "vara": [
+     "Saturday"
+    ]
+   },
+   "note": "Ratna-kosha: a marriage on Saturday with a Rikta tithi is said to be fine",
+   "advisable": true
+  },
+  "sugam_vivah_9#a": {
+   "domain": "muhurta",
+   "event": "marriage",
+   "weight": 1.0,
+   "bad": {
+    "tithi": [
+     4,
+     9,
+     14,
+     19,
+     24,
+     29,
+     30
+    ]
+   },
+   "note": "a girl married on a Rikta tithi, even a new moon, becomes a widow (warning)",
+   "advisable": false
+  },
+  "sugam_vivah_9#b": {
+   "domain": "muhurta",
+   "event": "marriage",
+   "weight": 0.5,
+   "good": {
+    "tithi": [
+     4,
+     9,
+     14,
+     19,
+     24,
+     29
+    ],
+    "vara": [
+     "Saturday"
+    ]
+   },
+   "note": "Saturday exception favours husband and children",
+   "advisable": false
+  },
+  "sugam_vivah_10": {
+   "domain": "muhurta",
+   "event": "marriage",
+   "weight": 1.0,
+   "bad": {
+    "sibling_wedding_within_year": true
+   },
+   "note": "weddings of full brothers or sisters within one year are not auspicious; may be held in different years or in an emergency",
+   "needs": "family wedding dates",
+   "advisable": true
+  },
+  "sugam_vivah_11#a": {
+   "domain": "muhurta",
+   "event": "marriage",
+   "weight": 1.0,
+   "bad": {
+    "two_rites_at_same_time": true
+   },
+   "note": "two girls may be married at one time but not at the same moment; do not hold two auspicious rites together",
+   "needs": "family wedding dates",
+   "advisable": true
+  },
+  "sugam_vivah_11#b": {
+   "domain": "muhurta",
+   "event": "marriage",
+   "weight": 1.0,
+   "bad": {
+    "daughter_wedding_within_months_after_son_wedding": 6
+   },
+   "note": "after a son's wedding a daughter's must wait six months (the reverse order is allowed)",
+   "needs": "family wedding dates",
+   "advisable": true
+  },
+  "sugam_vivah_12": {
+   "domain": "muhurta",
+   "event": "marriage",
+   "weight": 1.5,
+   "bad": {
+    "same_gotra_and_pravara": true
+   },
+   "note": "marriage with a bride of the same gotra and the same pravara is forbidden",
+   "needs": "gotra and pravara of both families",
+   "advisable": true
+  },
+  "sugam_vivah_13": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage",
+    "condition": "for one year after the wedding"
+   },
+   "steps": [
+    {
+     "text": "For a year avoid ancestor offerings, clay-baths, sesame water offerings, pilgrimage, head shaving and following a funeral",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_14": {
+   "domain": "omen",
+   "observe": "sneeze or accidental touch at the wedding",
+   "effect": "no_fault",
+   "weight": 1.0,
+   "text": "a sneeze at a wedding is no fault; accidental touch in a crowd, at a pilgrimage, battle or festival is no fault",
+   "advisable": true
+  },
+  "sugam_vivah_15": {
+   "domain": "remedy",
+   "target": {
+    "condition": "birth or death impurity likely or striking near the wedding"
+   },
+   "steps": [
+    {
+     "text": "Do the nandi shraddha ten days early; after it the couple and parents are free of impurity",
+     "kind": "ritual",
+     "cost": "cheap"
+    },
+    {
+     "text": "If it strikes earlier, expiate with a kushmanda homa",
+     "kind": "homa",
+     "cost": "cheap"
+    },
+    {
+     "text": "Gift of a cow and panchagavya (as the text adds)",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "sugam_vivah_16": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bride starts her period before or during the wedding homa"
+   },
+   "steps": [
+    {
+     "text": "Bathe her, make the 'yunjana' oblation and complete the remaining rite",
+     "kind": "snana",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_17": {
+   "domain": "remedy",
+   "target": {
+    "condition": "mother of the bride or groom may have her period at the wedding"
+   },
+   "steps": [
+    {
+     "text": "Hold the nandi shraddha ten days early; after it no such fault applies",
+     "kind": "ritual",
+     "cost": "cheap"
+    },
+    {
+     "text": "If the period comes first, do a Shri-shanti worship of Lakshmi and let the wedding go on",
+     "kind": "prayer",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_18": {
+   "domain": "remedy",
+   "target": {
+    "condition": "impurity might fall during the wedding"
+   },
+   "steps": [
+    {
+     "text": "Pledge the food beforehand so both sides may eat it, served by non-kin; tie the couple's knot before the kanyadan, not after",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_19": {
+   "domain": "remedy",
+   "target": {
+    "event": "kanyadan"
+   },
+   "steps": [
+    {
+     "text": "Order of those who may give the bride away: father, grandfather, brother, kinsman, mother; the next only if the earlier cannot",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_20": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "The wife sits at the husband's right in weddings, vows, gifts, feasts and sacrifices; at his left in sindoor-daan, consecration and similar rites",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_21": {
+   "domain": "remedy",
+   "target": {
+    "event": "any rite"
+   },
+   "steps": [
+    {
+     "text": "Do not hold flowers in the hand, put sandalwood in a copper vessel or Ganga water in a leather vessel",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_22": {
+   "domain": "remedy",
+   "target": {
+    "event": "stone-stepping in the wedding"
+   },
+   "steps": [
+    {
+     "text": "The groom lifts the bride's right foot at the stone-stepping (the text threatens widowhood if the thumb or left foot is wrongly used)",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "sugam_vivah_23": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Following the Grihya-sutras, do not make the final full-offering (purnahuti) in a wedding homa",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_24": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Sun",
+    "condition": "Sun badly placed for the wedding (transit from the couple's sign on the wedding day)"
+   },
+   "steps": [
+    {
+     "text": "Give a saffron-coloured cloth, jaggery, gold, copper, ruby, wheat, a lotus and a cow with a calf, given to a Brahmin with a vow",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "sugam_vivah_25": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Jupiter",
+    "condition": "Jupiter badly placed for the wedding (transit from the couple's sign on the wedding day)"
+   },
+   "steps": [
+    {
+     "text": "Give a horse's price, gold, honey, yellow cloth and grain, salt, flowers and sugar, given to a Brahmin",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "sugam_vivah_26": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Moon",
+    "condition": "Moon badly placed for the wedding (transit from the couple's sign on the wedding day)"
+   },
+   "steps": [
+    {
+     "text": "Give a pot of ghee, white cloth, curd, conch, pearl, gold and silver, given soon after",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "sugam_vivah_27": {
+   "domain": "remedy",
+   "target": {
+    "planet": [
+     "Sun",
+     "Jupiter",
+     "Moon"
+    ],
+    "condition": "fault of the Sun, Jupiter or Moon in the wedding chart"
+   },
+   "steps": [
+    {
+     "text": "The groom pledges the gifts, with rice in hand, to a Brahmin, for good fruit, health and long life",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "sugam_vivah_28": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Groom's seven steps: first for food, second for strength, third for wealth (prayers to Vishnu)",
+     "kind": "ritual",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_29": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Fourth step for comfort, fifth for cattle, sixth for the seasons, seventh for lasting friendship; the bride is invited to be a seven-step friend",
+     "kind": "ritual",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_30": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "The bride asks that her husband join her in pilgrimage and vows, honour gods and ancestors, protect family and cattle, manage income and spending, build temples and wells, and trade honestly",
+     "kind": "ritual",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_31": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "The bride's seventh request: the husband never takes another's wife and keeps a one-wife vow",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "sugam_vivah_32": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "The groom's seven conditions: the bride not to roam alone in gardens or drinking places, not to joke with other men, to serve his parents, run the household and follow his wishes",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "sugam_vivah_33": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Invocation of Ganesha and a peace-chant open the wedding",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_34": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "The host pledges an atonement for any lapse, then the main wedding pledge",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_35": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Worship the kalasha (water pot) and a lamp and do a Ganesha yaga",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_36": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Worship Ganesha and recite the blessing verses (swasti punyaha-vachana)",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_37": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Invoke the sixteen mother-goddesses first (skipping them brings their displeasure)",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_38": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Worship the Sun and planets; install a kalasha with five gems (pancharatna; gold may be substituted), cloth and a green coconut with Varuna's invocation",
+     "kind": "ritual",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "sugam_vivah_39": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Tie a protection thread before the wedding rite proper",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_40": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Receive the groom with the honey-and-curd welcome, release the cow, install the fire with a Brahma priest on its south",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_41": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Give the couple new garments",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_42": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "The bride is given by her father (kanyadan) with a long pledge naming time, place and family",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_43": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "The couple look at each other; the priests are chosen with a pledge",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_44": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Prepare the fire in the fixed order, then an all-purpose atonement homa",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_45": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Offerings for the country, victory and the quarters, with five oblations, to strengthen the couple's household",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_46": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Offer parched rice thrice; the groom lifts the bride's hand and she steps on a stone, then they circle the fire",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_47": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "The seven steps (see the separate rules on the groom's steps, the bride's requests and the groom's conditions)",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_48": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Sprinkle the couple with water; by day they see the Sun, by evening the pole star (Dhruva); the groom touches her heart with a verse",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_49": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "The groom applies vermilion to the bride's parting while seated, with a verse",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_50": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Make the final ghee oblation and give a full vessel with fee to the Brahma priest",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_51": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Outer oblations; three-fold marks from the sacred-fire residue on forehead, neck, arm and heart; give the fees (bhuyasi dakshina)",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_52": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Dismiss the deities and the fire; the couple go to the household deities",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_53": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "A homa on the fourth night, said to remove the faults of the bride's body, with a pledge for the rite",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "sugam_vivah_54": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Recite eight auspicious verses and local traditional lines; lines for the family tree and gotra naming close the rite",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "sugam_vivah_55": {
+   "domain": "method",
+   "maps_to": "engine/matching.py:ashtakoota",
+   "status": "not_built",
+   "topic": "gotra, pravara and shasan lists of Gaud Brahmin families",
+   "traits": [],
+   "weight": 1.0,
+   "data": "reference lists of gotra and pravara",
+   "needs": "gotra and pravara tables",
+   "advisable": false
+  },
+  "sugam_vivah_56": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage",
+    "condition": "first three nights after the wedding"
+   },
+   "steps": [
+    {
+     "text": "Eat without salt or alkali food (milk, ghee, grain, moong, sesame, barley allowed), keep celibacy and sleep on the floor on a blanket; the text allows up to a year, or twelve or six nights",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "sugam_vivah_57": {
+   "domain": "note",
+   "reason": "purpose of the fourth-night rite (repairs the faults of the bride's body, brings wealth and grain; footnote claims barrenness if skipped): explanation of rule 53, no separate condition",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "sugam_vivah_58": {
+   "domain": "remedy",
+   "target": {
+    "event": "marriage rite"
+   },
+   "steps": [
+    {
+     "text": "Gather the wedding items: roli, thread, betel, jaggery, rice, saffron, sandal, incense, flowers, ghee, curd, honey, cloth, sesame, five gems (pancharatna), a kalasha, a conch",
+     "kind": "ritual",
+     "cost": "cheap"
+    },
+    {
+     "text": "A cow, gold or silver gift is optional",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  }
+ }
+}

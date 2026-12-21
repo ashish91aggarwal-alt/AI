@@ -1,0 +1,1090 @@
+{
+ "file": "prashna_prakash",
+ "coder": "drive batch 1",
+ "live": true,
+ "live_note": "Switched on by Ashish 21 Dec 2026 (decision card)",
+ "entries": {
+  "prashna_prakash_t1": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "topic": "Abjad letter values for the querent's name",
+   "data": "Chakra 1 is the Arabic/Urdu abjad: 1,2,3,4,5,6,7,8,9, then 10,20,30,40,50,60,70,80,90, then 100,200,300,400,500,600,700,800,900,1000. Name numbers sum letter values; final letters are Urdu zal, zad, zoy.",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true,
+   "needs": "name-letter tables (Hindi/Urdu name letters of querent)"
+  },
+  "prashna_prakash_t2": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "reference",
+   "topic": "Weekday numbers",
+   "data": {
+    "Sun": 608,
+    "Mon": 313,
+    "Tue": 140,
+    "Wed": 11,
+    "Thu": 269,
+    "Fri": 280,
+    "Sat": 323
+   },
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "prashna_prakash_t3": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "topic": "Devanagari letter values (second name scheme)",
+   "data": "Chakra 3 gives each Devanagari letter a number: a12 aa12 i11 ii18 u15 uu22 e18 ai32 o25 au19 am25; ka13 kha11 ga21 gha30 ca15 ja23 Ta10 ta14 da17 na35 pa28 ba26 ma86(as printed) ya16 ra13 la13 va35 sha36 sa38 ha12; full list on the page image.",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true,
+   "needs": "name-letter tables (Hindi/Urdu name letters of querent)"
+  },
+  "prashna_prakash_t4": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "reference",
+   "topic": "Planet and weekday numbers",
+   "data": {
+    "Sun": 5,
+    "Moon": 12,
+    "Mars": 14,
+    "Mercury": 9,
+    "Jupiter": 8,
+    "Venus": 3,
+    "Saturn": 11
+   },
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "prashna_prakash_t5": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "topic": "Name syllable to nakshatra and rashi",
+   "data": "Chakra 5 maps the name's first syllable to a nakshatra (Chu Che Cho La = Ashwini, and so on, 4 syllables each, with Abhijit) and a second table maps syllables to the 12 rashis (Chu-Che-Cho-La-Li-Lu-Le-Lo-A Aries ... Da-Di-Du-Tha-Jha-Da-De-Do-Cha-Chi Pisces), standard name-letter system.",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true,
+   "needs": "name-letter tables (Hindi/Urdu name letters of querent)"
+  },
+  "prashna_prakash_t7": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "reference",
+   "topic": "Rashi numbers",
+   "data": {
+    "Aries": 3,
+    "Taurus": 22,
+    "Gemini": 33,
+    "Cancer": 25,
+    "Leo": 19,
+    "Virgo": 17,
+    "Libra": 22,
+    "Scorpio": 12,
+    "Sagittarius": 16,
+    "Capricorn": 19,
+    "Aquarius": 33,
+    "Pisces": 25
+   },
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "prashna_prakash_t8": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "reference",
+   "topic": "Nakshatra numbers",
+   "data": "28 nakshatras numbered Ashwini 1 .. Uttarashadha 21, Abhijit 22, Shravana 23, Dhanishta 24, Shatabhisha 25, Purvabhadra 26, Uttarabhadra 27, Revati 28",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "prashna_prakash_t9": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "reference",
+   "topic": "Yoga numbers",
+   "data": "Chakra 9 numbers the 27 yogas in order, Vishkumbha 1 to Vaidhriti 27.",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "prashna_prakash_t10": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "reference",
+   "topic": "Tithi numbers",
+   "data": "tithi 1-14 as is, purnima 15, amavasya 30",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "prashna_prakash_t11": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "reference",
+   "topic": "Name varga (animal class by first letter)",
+   "data": {
+    "Garuda": "a i u e o",
+    "Cat": "ka-group",
+    "Lion": "ca-group",
+    "Dog": "Ta-group",
+    "Snake": "ta-group",
+    "Mouse": "pa-group",
+    "Elephant": "ya ra la va",
+    "Ram": "sha Sha sa ha"
+   },
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "prashna_prakash_q1": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: querent name letters, Moon rashi, weekday)",
+   "traits": [],
+   "data": {
+    "recipe": "Name letters + Moon rashi number (ch.7) + weekday number (ch.4) + 12, divide by 7. Remainder 1,3,5 worry and travel; 2,4 bad days pass and wishes succeed; 6 delusion; 0 fortune blocked."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q2": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: querent name letters, name nakshatra)",
+   "traits": [],
+   "data": {
+    "recipe": "Name values (ch.3) plus name-nakshatra number (ch.8), times 7, divide by 9. Remainders give the source of comfort: 1 childhood, 2 bodily trouble, 3 worry, 4 parents' wealth, 5 children, 6 constant worry, 7 women, 8 none, 9 restless."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q3": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: querent name letters, weekday)",
+   "traits": [],
+   "data": {
+    "recipe": "Name (ch.1) plus weekday (ch.2), times 3, divide by 4. 1 comfortable with wealth and children; 2 worry about saving money; 3 trouble from rivals but the querent prevails; 4 spending and worry, be content."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q4": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: querent rashi, Moon and Mars signs, day nakshatra and tithi)",
+   "traits": [],
+   "data": {
+    "recipe": "Rashi, Moon sign, Mars sign (ch.7), day nakshatra (ch.8), tithi (ch.10), doubled, divide by 8. Remainders give temperament and health type (bile, good health, itching, digestion, good health, over-indulgence, toxic, blood trouble)."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q5": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: flower name from querent, querent rashi lord, Sun sign)",
+   "traits": [],
+   "data": {
+    "recipe": "Flower letters + querent rashi-lord number (ch.4) + Sun sign (ch.7), divide by 2. 1: luck weak, better to go abroad; 2: luck good, comfort at home soon."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q6": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: querent name letters, nakshatra letters, Sun and Moon signs)",
+   "traits": [],
+   "data": {
+    "recipe": "Count of nakshatra letters, Sun and Moon sign numbers and name values, divide by 8; each remainder names a manner of death (worry, fever, pain, crushing, separation, boil, loss, enemy or self-harm)."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q7": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: nakshatra tithi yoga, Moon sign)",
+   "traits": [],
+   "data": {
+    "recipe": "Nakshatra, yoga, tithi (ch.8-10) plus Moon sign (ch.7), tripled, divide by 4. 1 worry ends soon; 2 the one you worry about is well, news ends it; 3 after one month; 4 it is a fixed fear, strengthen the heart."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q8": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: Jupiter sign, nakshatra tithi weekday, querent name letters)",
+   "traits": [],
+   "data": {
+    "recipe": "Jupiter sign (ch.7), nakshatra, tithi, weekday (ch.4) and name letters, divide by 7. 1 service; 2 trade; 3 kindness to brothers; 4 farming; 5 pleasure; 6 helping others; 7 restless search for livelihood."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q9": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: querent name letters, weekday)",
+   "traits": [],
+   "data": {
+    "recipe": "Name (ch.1) plus weekday (ch.2) plus 2, divide by 4. 1 bad time over, good soon; 2 same for four months; 3 improvement after eight months through a friend; 4 life swings between good and bad."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q10": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: weekday, nakshatra, tithi)",
+   "traits": [],
+   "data": {
+    "recipe": "Weekday, nakshatra, tithi numbers, times 3, plus 2, divide by 9. Remainder 1: 15 days; 2: 1 month; 3: 2 months; 4: 6 months; 5: 1 day; 6: 12 hours; 7: one prahar; 8: one ghadi; 9: this very moment."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q11": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: nakshatra yoga tithi)",
+   "traits": [],
+   "data": {
+    "recipe": "Nakshatra, yoga, tithi numbers doubled, plus 3, divide by 12. Twelve states: 1 sitting at ease, 2 exercising, 3 thinking, 4 washing, 5 eating, 6 strolling, 7 in embrace, 8 worried, 9 doing good, 10 visiting an elder, 11 planning gain, 12 sexual indulgence."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q12": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: helper name letters, querent name letters, weekday)",
+   "traits": [],
+   "data": {
+    "recipe": "Helper's name (ch.1) plus querent's name plus weekday (ch.2), divide by 4. 1 he will give money; 2 he will refuse; 3 he will put off with promises; 4 he will ask for a pledge or surety."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q13": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: querent name letters, Sun sign, Mars nakshatra, Moon sign)",
+   "traits": [],
+   "data": {
+    "recipe": "Name letters + Sun sign + Mars nakshatra + 2, divide by 4; add Moon sign number to the quotient and divide by 3. 1 soon repaid; 2 late and hard; 3 not repaid in life."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q14": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: querent name letters, thing name, weekday)",
+   "traits": [],
+   "data": {
+    "recipe": "Letters of querent and item (ch.1) plus weekday (ch.2), divide by 4. 1 selling gains, buying loses; 2 selling loses, buying gains; 3 both lose; 4 both gain."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q15": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: nakshatra tithi, querent name letters)",
+   "traits": [],
+   "data": {
+    "recipe": "Nakshatra, tithi numbers and name letters, doubled, divide by 3. 1 loss; 2 profit; 3 equal profit and loss."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q16": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: querent name letters, borrower name letters, ishta ghadi, weekday)",
+   "traits": [],
+   "data": {
+    "recipe": "Letters of both names plus ishta ghadi plus weekday (ch.4), divide by 3. 1 he will pay; 2 he will not; 3 he keeps delaying or gives a little."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q17": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: brother name letters, nakshatra tithi yoga)",
+   "traits": [],
+   "data": {
+    "recipe": "Brother's name letters plus nakshatra, tithi, yoga counts, doubled, divide by 4. 1 happy; 2 a little sad; 3 worry or bodily trouble; 4 his luck is poor and he suffers."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q18": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: first letters of names, nakshatra tithi yoga)",
+   "traits": [],
+   "data": {
+    "recipe": "Method one: find the chakra 11 varga of the querent's and brothers' first letters and judge friendship, enmity or neutrality (table from a panchang). Method two: nakshatra+tithi+yoga divide by 3: 1 kind; 2 not; 3 only for their purpose."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q19": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: Sun and Moon signs, Hindi month days elapsed, tithi)",
+   "traits": [],
+   "data": {
+    "recipe": "Sun and Moon sign numbers plus days gone in the Hindi month plus tithi, divide by 4. 1 happy in every way; 2 not well; 3 worry and grief; 4 they will soon leave the world."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q20": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: querent name letters, weekday)",
+   "traits": [],
+   "data": {
+    "recipe": "Name (ch.1) plus weekday (ch.2) plus 4, divide by 3. 1 you get a share; 2 not the full share; 3 a quarrel over property arises."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q21": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: tithi nakshatra yoga weekday, Moon sign)",
+   "traits": [],
+   "data": {
+    "recipe": "Sum tithi, nakshatra, yoga, weekday, Moon sign, divide by 3: 1 wealth in the ground; 2 already taken; 3 you are mistaken. Then divide quotients by 4 for the direction: 1 east, 2 west, 3 north, 4 south."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q22": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: weekday nakshatra yoga tithi, querent name letters)",
+   "traits": [],
+   "data": {
+    "recipe": "Weekday, nakshatra, yoga, tithi plus name (ch.3), divide by 4. 1 you will buy a house; 2 difficult; 3 you will buy and sell; 4 you will borrow to build and be unable to repay."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q23": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: fruit name from querent, weekday, ishta ghadi)",
+   "traits": [],
+   "data": {
+    "recipe": "Fruit name (ch.3) plus weekday (ch.4) plus ishta ghadi, divide by 3. 1 gain; 2 loss; 3 neither gain nor loss."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q24": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: querent name letters, weekday)",
+   "traits": [],
+   "data": {
+    "recipe": "Name (ch.1) plus weekday (ch.2), times 3, divide by 4. 1 good and will prosper; 2 money trouble in it; 3 bodily trouble there; 4 never live there, an inauspicious house."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q25": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: ghadis of day elapsed)",
+   "traits": [],
+   "data": {
+    "recipe": "Ghadis elapsed since sunrise times 3, divide by 4. 1 you will meet; 2 two trips needed; 3 never; 4 he meets you only to tell his own troubles."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q26": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: querent name letters, nakshatra, querent rashi lord)",
+   "traits": [],
+   "data": {
+    "recipe": "Name letters plus nakshatra, minus rashi-lord number (ch.4), times 7, divide by 9. Nine causes from fate, spirit influence, a shadow, womb or semen weakness, repeated miscarriage and weakness from vice."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q27": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: weekday tithi nakshatra yoga, querent name letters)",
+   "traits": [],
+   "data": {
+    "recipe": "Weekday, tithi, nakshatra, yoga numbers plus name letters, divide by 3. 1 son; 2 daughter; 3 miscarriage or loss."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q28": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: son name, weekday)",
+   "traits": [],
+   "data": {
+    "recipe": "Son's name (ch.1) plus weekday (ch.2), divide by 4. 1 quick recovery; 2 slow; 3 serious illness; 4 fear of death."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q29": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: flower name, son's age, nakshatra)",
+   "traits": [],
+   "data": {
+    "recipe": "Flower letters plus son's age, times 3, plus day nakshatra, divide by 4. 1 soon fixed; 2 one proposal ripening, news in a month; 3 talks but slander delays; 4 after a year if at all."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q30": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: weekday count, nakshatra, querent name letters)",
+   "traits": [],
+   "data": {
+    "recipe": "Weekday count times nakshatra number, minus son's name letters, divide by 5. 1 fortunate; 2 earns by trade; 3 idle and aimless; 4 loses earnings in bad habits; 5 lives in comfort."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q31": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: father and son name letters, Moon sign)",
+   "traits": [],
+   "data": {
+    "recipe": "Name letters of both plus Moon sign (ch.7), divide by 3. 1 will not heed; 2 will obey; 3 will never care."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q32": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: querent name letters, her name, weekday)",
+   "traits": [],
+   "data": {
+    "recipe": "Both names (ch.1) plus weekday (ch.2), divide by 3. 1 she bears enmity; 2 she loves you; 3 she does not care."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q33": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: weekday nakshatra yoga)",
+   "traits": [],
+   "data": {
+    "recipe": "Weekday, nakshatra, yoga numbers plus 11, divide by 3. 1 sees you a foe, shows friendship; 2 outwardly foe, inwardly friend; 3 neither, only flatters."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q34": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: querent name letters, name nakshatra, Sun sign)",
+   "traits": [],
+   "data": {
+    "recipe": "Name letters plus name-nakshatra plus Sun sign number, divide by 7. 1 very soon; 2 late; 3 one month; 4 three months; 5 a letter arrives soon; 6 long delay, be patient; 7 on and off."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q35": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: tithi weekday nakshatra yoga, Venus sign)",
+   "traits": [],
+   "data": {
+    "recipe": "Tithi, weekday, nakshatra, yoga numbers plus Venus sign number, divide by 4. 1 wishes to meet; 2 wants to talk through a go-between; 3 will come soon; 4 never, or only to deceive."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q36": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: querent name letters, weekday)",
+   "traits": [],
+   "data": {
+    "recipe": "Name (ch.1) plus weekday (ch.2) plus 8, minus 16, divide by 12. Remainders 1,5,9 someone set him against you; 2,6,10 a money matter; 3,7,11 imagined, he is not angry; 4,8,12 a woman is the cause."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q37": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: weekday count, nakshatra)",
+   "traits": [],
+   "data": {
+    "recipe": "Weekday count from Sunday times 3, plus nakshatra (ch.8), divide by 4. 1 not pregnant; 2 pregnant; 3 doubtful, trouble possible; 4 signs present but doubtful whether it will hold."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q38": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: name nakshatra, rashi lord, weekday, Sun sign)",
+   "traits": [],
+   "data": {
+    "recipe": "Name nakshatra, rashi lord, weekday count, Sun sign, divide by 4. 1 no gain, give up hope; 2 gain; 3 partial gain, a rival interferes; 4 reaching the ruler is hard and gain unlikely."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q39": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: weekday count, Sun sign)",
+   "traits": [],
+   "data": {
+    "recipe": "Weekday count times 4, plus 10, plus Sun sign number, divide by 3. 1 difficult; 2 restored soon; 3 a ready job is spoiled by someone."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q40": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: weekday count, name nakshatra yoga, Venus sign)",
+   "traits": [],
+   "data": {
+    "recipe": "Add nakshatra, yoga and Venus-sign numbers to weekday count, multiply by weekday count, divide by 7. 1 hot-tempered wife; 2 sweet-spoken; 3 clever and greedy; 4 plain; 5 pleasant and handsome; 6 sickly; 7 faithless and selfish."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q41": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: querent name letters, Moon sign)",
+   "traits": [],
+   "data": {
+    "recipe": "Name letters plus Moon sign number plus 4, divide by 3. 1 you will visit great tirthas; 2 money shortage stops you; 3 you set out but turn back on the way."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q42": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: tithi weekday nakshatra yoga, ishta ghadi)",
+   "traits": [],
+   "data": {
+    "recipe": "Sum tithi, weekday, nakshatra, yoga and ishta ghadis, divide by 4. 1 not found; 2 found; 3 the thief is identified; 4 the thief has fled with it."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_thief1": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "ishta time / child's grid pick (not computable from chart); ishta kala, suspects in a row",
+   "traits": [],
+   "data": {
+    "recipe": "Convert ishta time to ghadi-pala, multiply by 10, add 12, multiply by 5, add 16, divide by 15, triple the quotient and halve. Before noon count the suspects from the east side, afternoon from left to right; where the count ends is the thief."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_thief2": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "reference",
+   "topic": "Direction of stolen goods from a 7x7 number grid",
+   "data": "A child or woman puts a finger on a number of a 7x7 grid; square it and divide by 8: 1 east, 2 south-east, 3 south, 4 south-west, 5 west, 6 north-west, 7 north, 8 north-east. The goods are sought that way.",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "prashna_prakash_thief2g": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "reference",
+   "topic": "7x7 symmetric number grid for the direction method",
+   "data": [
+    [
+     1,
+     8,
+     14,
+     19,
+     23,
+     26,
+     28
+    ],
+    [
+     8,
+     2,
+     9,
+     15,
+     20,
+     24,
+     27
+    ],
+    [
+     14,
+     9,
+     3,
+     10,
+     16,
+     21,
+     25
+    ],
+    [
+     19,
+     15,
+     10,
+     4,
+     11,
+     17,
+     22
+    ],
+    [
+     23,
+     20,
+     16,
+     11,
+     5,
+     12,
+     18
+    ],
+    [
+     26,
+     24,
+     21,
+     17,
+     12,
+     6,
+     13
+    ],
+    [
+     28,
+     27,
+     25,
+     22,
+     18,
+     13,
+     7
+    ]
+   ],
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "prashna_prakash_thief3": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "ishta time / child's grid pick (not computable from chart); grid quotient",
+   "traits": [],
+   "data": {
+    "recipe": "Halve the quotient: odd means goods not recovered, even recovered. Even: a woman involved; odd: a man. Divide by 9 for age (1-3 young, 4-6 strong youth, 7-9 old); by 4 for distance (1 same town to 4 far away); by 28 for the thief's initial."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_thief4": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "reference",
+   "topic": "Abjad-order letters for the thief's name initial",
+   "data": "a b t s j h kh d z r z s sh s z t z a gh f q k l m n w h y (28 in order)",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "prashna_prakash_q43": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: runaway name, weekday)",
+   "traits": [],
+   "data": {
+    "recipe": "Fled person's name (ch.1) plus weekday (ch.2), times 4, divide by 3. 1 gone far, not found; 2 found by searching; 3 news after many days."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q44": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: sick person name nakshatra, query nakshatra, tithi, Sun nakshatra)",
+   "traits": [],
+   "data": {
+    "recipe": "Count from the patient's name star to the query star, add tithi, times 4, divide by 3: 1 will die, 2 slow recovery, 3 quick. Second method: count name star to Sun star on a snake drawing; mouth means death, near mouth hard, elsewhere recovery."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q45": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: weekday nakshatra tithi, both name letters)",
+   "traits": [],
+   "data": {
+    "recipe": "Sum weekday, nakshatra, tithi and both names' letters, divide by 8: 1 bile, 2 liver heat, 3 phlegm, 4 dry cough, 5 worry, 6-7 sorcery or spirit, 8 anxiety. Divide quotient by 3 to learn who cast it: 1 woman, 2 man, 3 both."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q46": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: both name letters)",
+   "traits": [],
+   "data": {
+    "recipe": "Add the abjad values of both names (ch.1) and divide by 2: 1 wife dies first, 2 husband."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q47": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: servant name nakshatra, querent name nakshatra)",
+   "traits": [],
+   "data": {
+    "recipe": "Count servant's name star to querent's and lay the count on a man figure with 28 slots (head 3, face 3, chest 5, feet 6, waist 2, navel 4, groin 2, hands 1 each). Head, chest, waist, right hand give gain; face, feet, navel, groin, left hand give loss."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q48": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: nakshatra yoga tithi, Moon sign)",
+   "traits": [],
+   "data": {
+    "recipe": "Sum nakshatra, yoga, tithi and Moon sign number, divide by 7. Remainder 1 start on Sunday, 2 Monday, and so on to 7 Saturday."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q49": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: Sun nakshatra, Moon nakshatra, patient name nakshatra)",
+   "traits": [],
+   "data": {
+    "recipe": "If the Sun star, Moon star and the patient's name star fall in one column of a 3-row nakshatra grid (Ardra-Punarvasu-Pushya, Purvaphalguni-Magha-Ashlesha, etc.) he dies soon; if in different columns he lives."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q49grid": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "reference",
+   "topic": "Three-row nakshatra grid for the survival rule",
+   "data": [
+    [
+     "Ardra",
+     "Punarvasu",
+     "Pushya"
+    ],
+    [
+     "P.Phalguni",
+     "Magha",
+     "Ashlesha"
+    ],
+    [
+     "U.Phalguni",
+     "Hasta",
+     "Chitra"
+    ],
+    [
+     "Anuradha",
+     "Vishakha",
+     "Swati"
+    ],
+    [
+     "Jyeshtha",
+     "Mula",
+     "P.Ashadha"
+    ],
+    [
+     "Dhanishta",
+     "Shravana",
+     "U.Ashadha"
+    ],
+    [
+     "Shatabhisha",
+     "P.Bhadra",
+     "U.Bhadra"
+    ],
+    [
+     "Bharani",
+     "Ashwini",
+     "Revati"
+    ],
+    [
+     "Krittika",
+     "Rohini",
+     "Mrigashira"
+    ]
+   ],
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "prashna_prakash_q50": {
+   "domain": "omen",
+   "data": {
+    "recipe": "Querent names any weekday: Sunday or Wednesday he returns soon; Thursday or Friday about to arrive; Saturday delay; Tuesday he is unwell; Monday late. Direction from name and weekday divided by 4: 1 east, 2 west, 3 north, 4 south."
+   },
+   "weight": 1.0,
+   "advisable": false,
+   "observe": "weekday named by the querent about a traveller's return",
+   "effect": "return_by_named_weekday"
+  },
+  "prashna_prakash_q51": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: querent name letters, weekday)",
+   "traits": [],
+   "data": {
+    "recipe": "Name plus weekday (ch.2), divide by 4. 1 no rain; 2 cool breeze; 3 rain; 4 dust storm with some cloud, and if the Moon is in Cancer clouds with light rain."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q52": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: nakshatra count, weekday count, Moon sign)",
+   "traits": [],
+   "data": {
+    "recipe": "Nakshatra count plus weekday count, doubled, plus Moon sign (ch.7), divide by 3. 1 boy; 2 girl; 3 risk of miscarriage, if it holds a girl."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q53": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: both name nakshatras, weekday)",
+   "traits": [],
+   "data": {
+    "recipe": "Both name nakshatras plus weekday (ch.2) plus 7, divide by 4. 1 partnership breaks very soon; 2 profit; 3 mutual doubt; 4 loss."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q54": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: nakshatra yoga tithi, querent name letters)",
+   "traits": [],
+   "data": {
+    "recipe": "Nakshatra, yoga, tithi, times 4, minus 7, plus name letters, divide by 4. 1 profit going east; 2 south; 3 north; 4 west."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q55": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: dream day, query day, Saturn sign)",
+   "traits": [],
+   "data": {
+    "recipe": "Weekday number of dream day (ch.4) plus query weekday count plus Saturn sign number, divide by 4. 1 gain; 2 wish fulfilled; 3 loss; 4 the dream is fruitless."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q56": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: tithi nakshatra weekday yoga, Sun sign, Jupiter sign)",
+   "traits": [],
+   "data": {
+    "recipe": "Sum tithi, nakshatra, weekday, yoga and Sun sign, times 3, plus Jupiter sign, divide by 3. 1 prices high; 2 cheap; 3 famine. Same method per month."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q57": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: fruit name, name letters, tithi nakshatra yoga)",
+   "traits": [],
+   "data": {
+    "recipe": "Fruit name letters times 7, plus name letters, plus tithi, nakshatra, yoga numbers, divide by 2. 1 pass; 2 fail."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q58": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: nakshatra yoga, Moon and Mars signs, Sun sign)",
+   "traits": [],
+   "data": {
+    "recipe": "Nakshatra and yoga numbers plus Moon and Mars sign numbers, minus Sun sign number, divide by 4. 1 quick release; 2 only after spending money; 3 late; 4 stays in hard trouble."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q59": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: both name letters, Mars sign, tithi nakshatra yoga)",
+   "traits": [],
+   "data": {
+    "recipe": "For each side take name letters times 7, add tithi, nakshatra, yoga and Mars sign, divide by 9. The side with an odd remainder (1,3,5...) wins; even loses; if both are alike, the younger is stronger."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q60": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: querent name letters, weekday, Mars sign)",
+   "traits": [],
+   "data": {
+    "recipe": "Name (ch.1), weekday (ch.2), Mars sign (ch.7), divide by 2. 1 you will be weak; 2 you will win."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q61": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: person name letters, weekday count)",
+   "traits": [],
+   "data": {
+    "recipe": "Name letters plus weekday count plus 12, divide by 4. 1 clever and shrewd; 2 selfish; 3 good and decent; 4 bad, do not trust."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q62": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: nakshatra weekday, Sun sign)",
+   "traits": [],
+   "data": {
+    "recipe": "Nakshatra count plus weekday plus 15 plus Sun sign, times 4, divide by 8. 1 people's views stay sound; 2 much lying; 3 phlegm diseases; 4 quarrels; 5 evil deeds; 6 theft; 7 men-women discord; 8 war."
+   },
+   "weight": 0.5,
+   "advisable": false
+  },
+  "prashna_prakash_q63": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name-letter/number-sum oracle (inputs: nakshatra yoga, querent name letters)",
+   "traits": [],
+   "data": {
+    "recipe": "Nakshatra and yoga counts plus name letters, divide by 3. 1 you win; 2 you lose; 3 a mediator brings a settlement."
+   },
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prashna_prakash_q64": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py:prashna",
+   "status": "not_built",
+   "needs": "name nakshatra plus trident-circle drawing; day nakshatra, name nakshatra",
+   "traits": [],
+   "data": {
+    "recipe": "Each morning place today's nakshatra at the square marked 1 and the rest in order on the trident-circle drawing; if your name star falls inside the circle the day is auspicious; outside, half the day is good; on the trident, an anxious day."
+   },
+   "weight": 0.5,
+   "advisable": true
+  }
+ },
+ "new_vocab": {}
+}

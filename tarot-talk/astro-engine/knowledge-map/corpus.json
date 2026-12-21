@@ -1279,6 +1279,210 @@
    "where": "wisdomlib",
    "note": "16 Dec: Charaka Su 5,6, Sushruta Su 6, Chi 24 full (ayurveda_links.json); all advise false (health)",
    "toc_confirmed": false
+  },
+  {
+   "text": "Bhava Kutuhalam (Jivanatha Sharma)",
+   "branch": "hora",
+   "tier": "A",
+   "chapters": 17,
+   "read": [
+    11,
+    12,
+    17
+   ],
+   "priority": 2,
+   "where": "Ashish's Drive ebook bundle (Hindi Utsahavardhini tika scan), tesseract OCR",
+   "note": "21 Dec 2026: ch.11-12 (Shayanadi state results) in bhava_kutuhalam_a.json, ch.17 (Garvitadi moods) in bhava_kutuhalam_b.json; second reading via engine/bk_avastha.py, not wired into the weighed reports. Other chapters (1-10, 13-16: houses, yogas, samudrika, stri jataka, maraka, dasha results) unread.",
+   "toc_confirmed": true
+  },
+  {
+   "text": "Janma Samudra Jataka (Narachandra Upadhyaya, Jain, 1266 CE)",
+   "branch": "hora",
+   "tier": "B",
+   "chapters": 8,
+   "read": [
+    5
+   ],
+   "priority": 3,
+   "where": "Ashish's Drive ebook bundle (Jain e-library rescan, Bhagwandas Jain Hindi)",
+   "note": "21 Dec 2026: only kallola 5 livelihood verses (janma_samudra.json); mostly Brihat Jataka 10 and Saravali 33 again. Rest is birth scene, arishta, death manner (blocked topics). Partial: 'read' counts the whole kallola 5 though only its livelihood verses were taken.",
+   "toc_confirmed": false
+  },
+  {
+   "text": "Prashna Prakash (Pt. Rajaram Jyotishi, Farrukhabad; Navalkishore/Tejkumar, Lucknow)",
+   "branch": "prashna",
+   "tier": "B",
+   "chapters": 1,
+   "read": [
+    1
+   ],
+   "priority": 3,
+   "where": "Ashish's Drive ebook bundle (21 Dec 2026 batch 1, tesseract hin+san OCR)",
+   "note": "Whole book (27 scan pp). prashna_prakash.json: 80 rules, mostly name-number oracles (method not_built). Coded file live:false.",
+   "toc_confirmed": true
+  },
+  {
+   "text": "Samudrik Shastra / Bhagya Pariksha (Jain Sahitya Mandir, Sagar, old print)",
+   "branch": "samudrika",
+   "tier": "B",
+   "chapters": 5,
+   "read": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "priority": 3,
+   "where": "Ashish's Drive ebook bundle (21 Dec 2026 batch 1, tesseract hin+san OCR)",
+   "note": "Whole book. samudrik_bhagya.json: 211 rules (palm, mounts, moles, forehead, feet), omen domain; no engine input for palm/moles yet. live:false.",
+   "toc_confirmed": true
+  },
+  {
+   "text": "Jyotish Sarva Sangrah (Ramswaroop Sharma, Hari Har Press Meerut, VS 1963 = 1906)",
+   "branch": "hora",
+   "tier": "B",
+   "chapters": 4,
+   "read": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "priority": 3,
+   "where": "Ashish's Drive ebook bundle (21 Dec 2026 batch 1, tesseract hin+san OCR); Drive also has 2 more copies (#127/#185)",
+   "note": "Jataka, vivah, muhurta, prashna parts all read. jyotish_sarva_sangrah.json: 378 rules. live:false.",
+   "toc_confirmed": true
+  },
+  {
+   "text": "Jyotishsar (Hindi tika Pt. Keshavprasad Dwivedi, ed. Radhakrishna Mishra; Venkateshwar, 1968 reprint of c.1879 tika)",
+   "branch": "muhurta",
+   "tier": "B",
+   "chapters": 1,
+   "read": [
+    1
+   ],
+   "priority": 3,
+   "where": "Ashish's Drive ebook bundle (21 Dec 2026 batch 1, tesseract hin+san OCR)",
+   "note": "All 194 pp; a few tables unreadable (pp.96,104-105,159-165,188-190) held for page-image pass. jyotishsar.json: 523 rules. live:false.",
+   "toc_confirmed": true
+  },
+  {
+   "text": "Atharvana Jyotisham (Punjab Sanskrit Series, Lahore, ed. Bhagavad Datta)",
+   "branch": "muhurta",
+   "tier": "B",
+   "chapters": 1,
+   "read": [
+    1
+   ],
+   "priority": 3,
+   "where": "Ashish's Drive ebook bundle (21 Dec 2026 batch 2, tesseract hin+san OCR)",
+   "note": "atharvana_jyotisha.json, 91 rules, all 14 adhyayas. Coded live:false until switched on.",
+   "toc_confirmed": true
+  },
+  {
+   "text": "Hanuman Jyotish Prashnavali",
+   "branch": "prashna",
+   "tier": "C",
+   "chapters": 1,
+   "read": [
+    1
+   ],
+   "priority": 3,
+   "where": "Ashish's Drive ebook bundle (21 Dec 2026 batch 2, tesseract hin+san OCR)",
+   "note": "hanuman_prashnavali.json, 72 rules; scan misses many alternate pages. Coded live:false until switched on.",
+   "toc_confirmed": true
+  },
+  {
+   "text": "Sugam Vivah Paddhati (Chaturthilal Gaud, Khemraj new ed.)",
+   "branch": "muhurta",
+   "tier": "C",
+   "chapters": 1,
+   "read": [
+    1
+   ],
+   "priority": 3,
+   "where": "Ashish's Drive ebook bundle (21 Dec 2026 batch 2, tesseract hin+san OCR)",
+   "note": "sugam_vivah.json, 58 rules, own words; mantras skipped. Coded live:false until switched on.",
+   "toc_confirmed": true
+  },
+  {
+   "text": "Vastu Shanti Paddhati (Dr. Durgadatt Mishra tika)",
+   "branch": "vastu",
+   "tier": "C",
+   "chapters": 1,
+   "read": [
+    1
+   ],
+   "priority": 3,
+   "where": "Ashish's Drive ebook bundle (21 Dec 2026 batch 2, tesseract hin+san OCR)",
+   "note": "vastu_shanti_paddhati.json, 40 rules, own words. Coded live:false until switched on.",
+   "toc_confirmed": true
+  },
+  {
+   "text": "Griha Pravesha Prayoga Sangraha (comp. Kodmannu Raghavendra)",
+   "branch": "vastu",
+   "tier": "C",
+   "chapters": 1,
+   "read": [
+    1
+   ],
+   "priority": 3,
+   "where": "Ashish's Drive ebook bundle (21 Dec 2026 batch 2, tesseract hin+san OCR)",
+   "note": "griha_pravesha_sangraha.json, 38 rules. Coded live:false until switched on.",
+   "toc_confirmed": true
+  },
+  {
+   "text": "Bhrigu Samhita Paddhati (Hindi, edition unknown)",
+   "branch": "hora",
+   "tier": "C",
+   "chapters": 1,
+   "read": [
+    1
+   ],
+   "priority": 3,
+   "where": "Ashish's Drive ebook bundle (21 Dec 2026 batch 2, tesseract hin+san OCR)",
+   "note": "bhrigu_paddhati_a/_b/_c.json: lagna x planet x house, 1,194 of 1,296 results; scan ends at Pisces Sun H6 (pp.710-714 blank). Coded live:false until switched on.",
+   "toc_confirmed": true
+  },
+  {
+   "text": "1001 Jyotish Yoga / Sahasra Jyotish Yoga (Hindi compilation, author not printed)",
+   "branch": "hora",
+   "tier": "C",
+   "chapters": 1,
+   "read": [
+    1
+   ],
+   "priority": 4,
+   "where": "Ashish's Drive ebook bundle, modern batch M1 (21 Dec 2026; rules only, own words, tier C)",
+   "note": "sahasra_jyotish_yoga.json, 907 rules. live:false.",
+   "toc_confirmed": true
+  },
+  {
+   "text": "Jyotish Kaumudi part 1, Nakshatra Vichar (Pt. Durgaprasad Shukla, Megh Prakashan 2004)",
+   "branch": "hora",
+   "tier": "C",
+   "chapters": 1,
+   "read": [
+    1
+   ],
+   "priority": 4,
+   "where": "Ashish's Drive ebook bundle, modern batch M1 (21 Dec 2026; rules only, own words, tier C)",
+   "note": "jyotish_kaumudi_nakshatra.json, 2207 rules (planet in nakshatra pada, aspects). live:false.",
+   "toc_confirmed": true
+  },
+  {
+   "text": "Graha Vichar / Daiv Vichar Mala (H.N. Katwe, Nagpur Prakashan 1975-77)",
+   "branch": "hora",
+   "tier": "C",
+   "chapters": 1,
+   "read": [
+    1
+   ],
+   "priority": 4,
+   "where": "Ashish's Drive ebook bundle, modern batch M1 (21 Dec 2026; rules only, own words, tier C)",
+   "note": "katwe_graha_vichar.json, 682 rules; Mercury/Jupiter volumes not in scan. live:false.",
+   "toc_confirmed": true
   }
  ]
 }

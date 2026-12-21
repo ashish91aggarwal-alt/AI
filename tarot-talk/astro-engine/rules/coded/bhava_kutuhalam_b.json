@@ -1,0 +1,2914 @@
+{
+ "file": "bhava_kutuhalam_b",
+ "coder": "bk wave",
+ "new_vocab": {
+  "mood_house_harmed": {
+   "theme": "other",
+   "tone": "-",
+   "client": false,
+   "en": "A planet in a troubled mood weakens the house it sits in",
+   "hi": "अशांत अवस्था का ग्रह अपने भाव को कमजोर करता है"
+  },
+  "mood_house_helped": {
+   "theme": "other",
+   "tone": "+",
+   "client": false,
+   "en": "A planet in a glad or proud mood strengthens the house it sits in",
+   "hi": "मुदित या गर्वित ग्रह अपने भाव को बढ़ाता है"
+  },
+  "poverty": {
+   "theme": "money",
+   "tone": "-",
+   "client": false,
+   "en": "The text speaks of poverty",
+   "hi": "ग्रंथ दरिद्रता बताता है"
+  },
+  "spouse_loss": {
+   "theme": "marriage",
+   "tone": "-",
+   "client": false,
+   "en": "Classical text speaks of loss of spouse",
+   "hi": "ग्रंथ जीवनसाथी की हानि बताता है"
+  },
+  "child_loss": {
+   "theme": "children",
+   "tone": "-",
+   "client": false,
+   "en": "Classical text speaks of loss of a child",
+   "hi": "ग्रंथ संतान की हानि बताता है"
+  },
+  "new_home_gains": {
+   "theme": "home",
+   "tone": "+",
+   "client": false,
+   "en": "Period of a new home, gains and growth in trade",
+   "hi": "नया घर, लाभ और व्यापार में वृद्धि का समय"
+  },
+  "comfort_learning": {
+   "theme": "home",
+   "tone": "+",
+   "client": false,
+   "en": "Period of a fine home, comfort, and growth in learning",
+   "hi": "अच्छा घर, सुख और विद्या में वृद्धि का समय"
+  },
+  "confused_quarrels": {
+   "theme": "mind",
+   "tone": "-",
+   "client": false,
+   "en": "Period of confused thinking, quarrels and wasted travel",
+   "hi": "भ्रम, झगड़े और व्यर्थ यात्रा का समय"
+  },
+  "losses_hardship": {
+   "theme": "money",
+   "tone": "-",
+   "client": false,
+   "en": "Period of hardship, losses and blocked gains",
+   "hi": "कष्ट, हानि और रुके लाभ का समय"
+  },
+  "grief_worry": {
+   "theme": "mind",
+   "tone": "-",
+   "client": false,
+   "en": "Period of grief, worry and losses",
+   "hi": "शोक, चिंता और हानि का समय"
+  },
+  "respect_loss": {
+   "theme": "status",
+   "tone": "-",
+   "client": false,
+   "en": "Period of family disputes, money loss and loss of respect",
+   "hi": "पारिवारिक विवाद, धन हानि और मान हानि का समय"
+  }
+ },
+ "entries": {
+  "bhava_kutuhalam_b_17_1": {
+   "domain": "method",
+   "maps_to": "engine/bk_avastha.py:garvitadi_core",
+   "status": "built",
+   "weight": 1.0,
+   "note": "second reading; engine/classical.py lajjitadi kept as is",
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_2": {
+   "domain": "method",
+   "maps_to": "engine/bk_avastha.py:garvitadi_core",
+   "status": "built",
+   "weight": 1.0,
+   "note": "second reading; engine/classical.py lajjitadi kept as is",
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_3#sun_harm": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Sun",
+       "Kshudhita"
+      ]
+     },
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Sun",
+       "Kshobhita"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mood_house_harmed",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Sun: house it occupies is weakened",
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_3#sun_help": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Sun",
+       "Mudita"
+      ]
+     },
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Sun",
+       "Garvita"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mood_house_helped",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Sun: house it occupies grows",
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_4#sun": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Sun",
+        "Lajjita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Sun",
+        "Trishita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Sun",
+        "Kshobhita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Sun",
+        "Kshudhita"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "poverty",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_5a#sun": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      5
+     ]
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Sun",
+      "Lajjita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "child_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_5b#sun": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Sun",
+        "Kshobhita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Sun",
+        "Trishita"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "spouse_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_6#sun": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Sun"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Sun",
+      "Garvita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "new_home_gains",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_7#sun": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Sun"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Sun",
+      "Mudita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "comfort_learning",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_8#sun": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Sun"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Sun",
+      "Lajjita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "confused_quarrels",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_9#sun": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Sun"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Sun",
+      "Kshobhita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "losses_hardship",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_10#sun": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Sun"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Sun",
+      "Kshudhita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "grief_worry",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_11#sun": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Sun"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Sun",
+      "Trishita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "respect_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_3#moon_harm": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Moon",
+       "Kshudhita"
+      ]
+     },
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Moon",
+       "Kshobhita"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mood_house_harmed",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Moon: house it occupies is weakened",
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_3#moon_help": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Moon",
+       "Mudita"
+      ]
+     },
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Moon",
+       "Garvita"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mood_house_helped",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Moon: house it occupies grows",
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_4#moon": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Moon",
+        "Lajjita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Moon",
+        "Trishita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Moon",
+        "Kshobhita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Moon",
+        "Kshudhita"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "poverty",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_5a#moon": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      5
+     ]
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Moon",
+      "Lajjita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "child_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_5b#moon": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Moon",
+        "Kshobhita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Moon",
+        "Trishita"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "spouse_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_6#moon": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Moon"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Moon",
+      "Garvita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "new_home_gains",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_7#moon": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Moon"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Moon",
+      "Mudita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "comfort_learning",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_8#moon": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Moon"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Moon",
+      "Lajjita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "confused_quarrels",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_9#moon": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Moon"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Moon",
+      "Kshobhita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "losses_hardship",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_10#moon": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Moon"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Moon",
+      "Kshudhita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "grief_worry",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_11#moon": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Moon"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Moon",
+      "Trishita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "respect_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_3#mars_harm": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Mars",
+       "Kshudhita"
+      ]
+     },
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Mars",
+       "Kshobhita"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mood_house_harmed",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Mars: house it occupies is weakened",
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_3#mars_help": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Mars",
+       "Mudita"
+      ]
+     },
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Mars",
+       "Garvita"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mood_house_helped",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Mars: house it occupies grows",
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_4#mars": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Mars",
+        "Lajjita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Mars",
+        "Trishita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Mars",
+        "Kshobhita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Mars",
+        "Kshudhita"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "poverty",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_5a#mars": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      5
+     ]
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Mars",
+      "Lajjita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "child_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_5b#mars": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Mars",
+        "Kshobhita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Mars",
+        "Trishita"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "spouse_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_6#mars": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mars"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Mars",
+      "Garvita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "new_home_gains",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_7#mars": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mars"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Mars",
+      "Mudita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "comfort_learning",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_8#mars": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mars"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Mars",
+      "Lajjita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "confused_quarrels",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_9#mars": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mars"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Mars",
+      "Kshobhita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "losses_hardship",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_10#mars": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mars"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Mars",
+      "Kshudhita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "grief_worry",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_11#mars": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mars"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Mars",
+      "Trishita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "respect_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_3#mercury_harm": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Mercury",
+       "Kshudhita"
+      ]
+     },
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Mercury",
+       "Kshobhita"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mood_house_harmed",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Mercury: house it occupies is weakened",
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_3#mercury_help": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Mercury",
+       "Mudita"
+      ]
+     },
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Mercury",
+       "Garvita"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mood_house_helped",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Mercury: house it occupies grows",
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_4#mercury": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Mercury",
+        "Lajjita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Mercury",
+        "Trishita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Mercury",
+        "Kshobhita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Mercury",
+        "Kshudhita"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "poverty",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_5a#mercury": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      5
+     ]
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Mercury",
+      "Lajjita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "child_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_5b#mercury": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Mercury",
+        "Kshobhita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Mercury",
+        "Trishita"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "spouse_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_6#mercury": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mercury"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Mercury",
+      "Garvita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "new_home_gains",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_7#mercury": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mercury"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Mercury",
+      "Mudita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "comfort_learning",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_8#mercury": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mercury"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Mercury",
+      "Lajjita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "confused_quarrels",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_9#mercury": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mercury"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Mercury",
+      "Kshobhita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "losses_hardship",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_10#mercury": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mercury"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Mercury",
+      "Kshudhita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "grief_worry",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_11#mercury": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mercury"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Mercury",
+      "Trishita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "respect_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_3#jupiter_harm": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Jupiter",
+       "Kshudhita"
+      ]
+     },
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Jupiter",
+       "Kshobhita"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mood_house_harmed",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Jupiter: house it occupies is weakened",
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_3#jupiter_help": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Jupiter",
+       "Mudita"
+      ]
+     },
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Jupiter",
+       "Garvita"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mood_house_helped",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Jupiter: house it occupies grows",
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_4#jupiter": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Jupiter",
+        "Lajjita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Jupiter",
+        "Trishita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Jupiter",
+        "Kshobhita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Jupiter",
+        "Kshudhita"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "poverty",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_5a#jupiter": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      5
+     ]
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Jupiter",
+      "Lajjita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "child_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_5b#jupiter": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Jupiter",
+        "Kshobhita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Jupiter",
+        "Trishita"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "spouse_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_6#jupiter": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Jupiter"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Jupiter",
+      "Garvita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "new_home_gains",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_7#jupiter": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Jupiter"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Jupiter",
+      "Mudita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "comfort_learning",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_8#jupiter": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Jupiter"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Jupiter",
+      "Lajjita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "confused_quarrels",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_9#jupiter": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Jupiter"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Jupiter",
+      "Kshobhita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "losses_hardship",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_10#jupiter": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Jupiter"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Jupiter",
+      "Kshudhita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "grief_worry",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_11#jupiter": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Jupiter"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Jupiter",
+      "Trishita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "respect_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_3#venus_harm": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Venus",
+       "Kshudhita"
+      ]
+     },
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Venus",
+       "Kshobhita"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mood_house_harmed",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Venus: house it occupies is weakened",
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_3#venus_help": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Venus",
+       "Mudita"
+      ]
+     },
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Venus",
+       "Garvita"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mood_house_helped",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Venus: house it occupies grows",
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_4#venus": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Venus",
+        "Lajjita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Venus",
+        "Trishita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Venus",
+        "Kshobhita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Venus",
+        "Kshudhita"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "poverty",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_5a#venus": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      5
+     ]
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Venus",
+      "Lajjita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "child_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_5b#venus": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Venus",
+        "Kshobhita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Venus",
+        "Trishita"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "spouse_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_6#venus": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Venus"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Venus",
+      "Garvita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "new_home_gains",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_7#venus": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Venus"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Venus",
+      "Mudita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "comfort_learning",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_8#venus": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Venus"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Venus",
+      "Lajjita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "confused_quarrels",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_9#venus": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Venus"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Venus",
+      "Kshobhita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "losses_hardship",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_10#venus": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Venus"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Venus",
+      "Kshudhita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "grief_worry",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_11#venus": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Venus"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Venus",
+      "Trishita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "respect_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_3#saturn_harm": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Saturn",
+       "Kshudhita"
+      ]
+     },
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Saturn",
+       "Kshobhita"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mood_house_harmed",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Saturn: house it occupies is weakened",
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_3#saturn_help": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Saturn",
+       "Mudita"
+      ]
+     },
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Saturn",
+       "Garvita"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mood_house_helped",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Saturn: house it occupies grows",
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_4#saturn": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Saturn",
+        "Lajjita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Saturn",
+        "Trishita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Saturn",
+        "Kshobhita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Saturn",
+        "Kshudhita"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "poverty",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_5a#saturn": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      5
+     ]
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Saturn",
+      "Lajjita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "child_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_5b#saturn": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Saturn",
+        "Kshobhita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Saturn",
+        "Trishita"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "spouse_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_6#saturn": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Saturn"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Saturn",
+      "Garvita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "new_home_gains",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_7#saturn": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Saturn"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Saturn",
+      "Mudita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "comfort_learning",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_8#saturn": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Saturn"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Saturn",
+      "Lajjita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "confused_quarrels",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_9#saturn": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Saturn"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Saturn",
+      "Kshobhita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "losses_hardship",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_10#saturn": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Saturn"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Saturn",
+      "Kshudhita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "grief_worry",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_11#saturn": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Saturn"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Saturn",
+      "Trishita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "respect_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_3#rahu_harm": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Rahu",
+       "Kshudhita"
+      ]
+     },
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Rahu",
+       "Kshobhita"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mood_house_harmed",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Rahu: house it occupies is weakened",
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_3#rahu_help": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Rahu",
+       "Mudita"
+      ]
+     },
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Rahu",
+       "Garvita"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mood_house_helped",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Rahu: house it occupies grows",
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_4#rahu": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Rahu",
+        "Lajjita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Rahu",
+        "Trishita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Rahu",
+        "Kshobhita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Rahu",
+        "Kshudhita"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "poverty",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_5a#rahu": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      5
+     ]
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Rahu",
+      "Lajjita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "child_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_5b#rahu": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Rahu",
+        "Kshobhita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Rahu",
+        "Trishita"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "spouse_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_6#rahu": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Rahu"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Rahu",
+      "Garvita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "new_home_gains",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_7#rahu": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Rahu"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Rahu",
+      "Mudita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "comfort_learning",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_8#rahu": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Rahu"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Rahu",
+      "Lajjita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "confused_quarrels",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_9#rahu": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Rahu"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Rahu",
+      "Kshobhita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "losses_hardship",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_10#rahu": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Rahu"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Rahu",
+      "Kshudhita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "grief_worry",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_11#rahu": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Rahu"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Rahu",
+      "Trishita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "respect_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_3#ketu_harm": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Ketu",
+       "Kshudhita"
+      ]
+     },
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Ketu",
+       "Kshobhita"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mood_house_harmed",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Ketu: house it occupies is weakened",
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_3#ketu_help": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Ketu",
+       "Mudita"
+      ]
+     },
+     {
+      "avastha": [
+       "garvitadi_bk",
+       "Ketu",
+       "Garvita"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mood_house_helped",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Ketu: house it occupies grows",
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_4#ketu": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Ketu",
+        "Lajjita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Ketu",
+        "Trishita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Ketu",
+        "Kshobhita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Ketu",
+        "Kshudhita"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "poverty",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_5a#ketu": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      5
+     ]
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Ketu",
+      "Lajjita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "child_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_5b#ketu": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Ketu",
+        "Kshobhita"
+       ]
+      },
+      {
+       "avastha": [
+        "garvitadi_bk",
+        "Ketu",
+        "Trishita"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "spouse_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_6#ketu": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Ketu"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Ketu",
+      "Garvita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "new_home_gains",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_7#ketu": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Ketu"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Ketu",
+      "Mudita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "comfort_learning",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bhava_kutuhalam_b_17_8#ketu": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Ketu"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Ketu",
+      "Lajjita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "confused_quarrels",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_9#ketu": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Ketu"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Ketu",
+      "Kshobhita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "losses_hardship",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_10#ketu": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Ketu"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Ketu",
+      "Kshudhita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "grief_worry",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_11#ketu": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Ketu"
+    },
+    {
+     "avastha": [
+      "garvitadi_bk",
+      "Ketu",
+      "Trishita"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "respect_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bhava_kutuhalam_b_17_12": {
+   "domain": "note",
+   "reason": "author colophon",
+   "advisable": true
+  }
+ }
+}
