@@ -109,3 +109,6 @@
 - **"15 second shaant hokar padhiye" text card** (Source: https://www.instagram.com/reel/Dg87NEFNeM_/, 657K; https://www.instagram.com/reel/DhB3kNFy2jK/, 1.3M): hook line asking for 15 s of calm reading, then one block of prayer/plea text over a warm still, flute music. Status: candidate. For: tarot-talk.
 - **Handwritten bhajan on a notebook page** (Source: https://www.instagram.com/reel/Dg82iguJrJP/, 1.2M; https://www.instagram.com/reel/DhFulcfoNrS/, 948K): static photo of a handwritten bhajan/poem, the bhajan plays; reads as personal and devotional. Status: candidate. For: tarot-talk.
 - **Animated AI still + parallax + synced lyric** (Source: https://www.instagram.com/reel/DhCFTkPhcBs/, 11.6M): extends "static deity + lyrics" with a subtle parallax loop on one AI deity. Status: candidate. For: tarot-talk.
+
+## Quality notes: wedding-ritual dialogue text (2026-12-21 preview Dc8aycwJzJU)
+- Wide stock couple footage: crop ~1.25x biased to the top (scale 1350x2400, crop y≈120) so faces and hands fill the frame and the table/foreground is ≤20% of the height; put each speaker's line on their own clothes at chest height, never over the table.
