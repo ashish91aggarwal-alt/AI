@@ -1,0 +1,212 @@
+{
+ "file": "yogini_dasha_book",
+ "coder": "modern batch",
+ "live": false,
+ "live_note": "Drive modern batch, held until checked",
+ "new_vocab": {
+  "period_delivers": {
+   "theme": "other",
+   "tone": "~",
+   "client": false,
+   "en": "The period delivers its promise",
+   "hi": "दशा का फल मिलता है"
+  },
+  "important_phase": {
+   "theme": "other",
+   "tone": "~",
+   "client": false,
+   "en": "An important phase",
+   "hi": "महत्वपूर्ण समय"
+  },
+  "lasting_events": {
+   "theme": "other",
+   "tone": "~",
+   "client": false,
+   "en": "Events with lifelong effect",
+   "hi": "जीवन भर असर वाली घटनाएँ"
+  }
+ },
+ "entries": {
+  "yogini_dasha_book_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:yogini_dasha",
+   "status": "partial",
+   "topic": "Yogini dasha start, balance, order, years",
+   "traits": [],
+   "needs": "yogini sub-periods (engine returns main periods only)",
+   "data": "(birth star number + 3) mod 8; Mangala 1 to Sankata 8 years; 36-year cycle; sub-period days = years x years x 10",
+   "note": "main periods built (engine uses 365.25-day years); sub-periods not computed",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "yogini_dasha_book_2": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "Yogini-nakshatra pairing over three cycles",
+   "traits": [],
+   "needs": "nakshatra assigned to each yogini period",
+   "data": {
+    "order": "next nakshatra from birth star for each next period",
+    "shared": {
+     "Ashwini": "Purva Bhadrapada",
+     "Bharani": "Uttara Bhadrapada",
+     "Krittika": "Revati"
+    },
+    "after_Revati": "Rohini"
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "yogini_dasha_book_3": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "Progressed ascendant of a yogini period",
+   "traits": [],
+   "needs": "yogini dasha atom; progressed ascendant from the period's nakshatra",
+   "data": "sign of the period's nakshatra; two-sign nakshatra splits the period in proportion to degrees in each sign",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "yogini_dasha_book_4": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "Judging a yogini period by its star lord",
+   "traits": [],
+   "needs": "yogini dasha atom; progressed ascendant from the period's nakshatra",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "yogini_dasha_book_5": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "Star lord's sub-period delivers",
+   "traits": [
+    {
+     "key": "period_delivers",
+     "tone": "~"
+    }
+   ],
+   "needs": "yogini dasha atom; progressed ascendant from the period's nakshatra; yogini sub-periods",
+   "weight": 0.5,
+   "advisable": true
+  },
+  "yogini_dasha_book_6": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "Planet influenced by both lords",
+   "traits": [
+    {
+     "key": "period_delivers",
+     "tone": "~"
+    }
+   ],
+   "needs": "yogini dasha atom; progressed ascendant from the period's nakshatra; yogini sub-periods",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "yogini_dasha_book_7": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "Planet influencing both lords overrides",
+   "traits": [],
+   "needs": "yogini dasha atom; progressed ascendant from the period's nakshatra",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "yogini_dasha_book_8": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "Eleventh-house emphasis in a period",
+   "traits": [
+    {
+     "key": "important_phase",
+     "tone": "~"
+    }
+   ],
+   "needs": "yogini dasha atom; progressed ascendant from the period's nakshatra",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "yogini_dasha_book_9": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "Birth ascendant's house in progressed chart",
+   "traits": [],
+   "needs": "yogini dasha atom; progressed ascendant from the period's nakshatra",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "yogini_dasha_book_10": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "Dhanya-Pushya period",
+   "traits": [
+    {
+     "key": "lasting_events",
+     "tone": "~"
+    }
+   ],
+   "needs": "yogini dasha atom with its paired nakshatra (Dhanya/Pushya)",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "yogini_dasha_book_11": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "Yogini progression in divisional charts",
+   "traits": [],
+   "needs": "yogini dasha atom; progressed ascendant from the period's nakshatra; varga re-read from progressed sign",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "yogini_dasha_book_12": {
+   "domain": "method",
+   "maps_to": "engine/transits.py:double_transit",
+   "status": "partial",
+   "topic": "Transit from progressed ascendant and star lord",
+   "traits": [],
+   "needs": "yogini dasha atom; progressed ascendant from the period's nakshatra",
+   "note": "engine double transit does not take the progressed ascendant or star lord as reference",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "yogini_dasha_book_13": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "Saturn and Jupiter timing window",
+   "traits": [],
+   "needs": "yogini dasha atom; progressed ascendant from the period's nakshatra; transit window search",
+   "data": {
+    "Saturn_months": 12,
+    "Jupiter_months": 6
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "yogini_dasha_book_14": {
+   "domain": "method",
+   "maps_to": "unmapped",
+   "status": "not_built",
+   "topic": "Sun and Moon fine timing",
+   "traits": [],
+   "needs": "yogini dasha atom; progressed ascendant from the period's nakshatra; transit window search",
+   "data": {
+    "Sun_days": 30,
+    "Moon_days": 3
+   },
+   "weight": 0.5,
+   "advisable": true
+  }
+ }
+}
