@@ -1,0 +1,1612 @@
+{
+ "text": "Atharvana Jyotisham (Atharva-veda Jyotisha, Shaunaka shakha), Punjab Sanskrit Series, Lahore 1924(?), ed. Bhagavad Datta; Kashyapa-Brahma dialogue in 14 adhyayas: muhurta (1-3), karana (4-5), tithi (6-7), vara (8), nakshatra (9-11), garbhadhana (12-14)",
+ "translation_used": "Sanskrit verse from OCR (tesseract), own English summaries; verse lines were cleaned by eye and may carry OCR errors",
+ "chapters_done": "all 14 adhyayas, pp.10-18 (pp.1-9 are the English and Hindi preface, contents, errata)",
+ "chapters_not_found": "none; shadow-length numbers of ch.1 and some verse halves (6.2-5, 6.7, 6.13, 7.9-10, 11.2-7) are OCR-unclear and noted",
+ "rules": [
+  {
+   "id": "atharvana_jyotisha_1",
+   "ref": "Atharvana Jyotisha 1.1-4 (p.10)",
+   "tier": "B",
+   "kind": "definition",
+   "planet": null,
+   "for": "muhurta: time unit",
+   "inputs": [
+    "date and time"
+   ],
+   "verse": "किं प्रमाणं मुहूर्तानां रात्रौ वा यदि वा दिवा",
+   "content": "Kashyapa asks Brahma how long muhurtas are by day and night; the answer starts from small units (nimesha, lava, kala) building up to the ghati and muhurta.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_2",
+   "ref": "Atharvana Jyotisha 1.5-11 (p.10-11)",
+   "tier": "B",
+   "kind": "table",
+   "planet": null,
+   "for": "fifteen day muhurtas by shadow of a 12-angula gnomon",
+   "inputs": [
+    "sunrise-sunset time",
+    "gnomon shadow"
+   ],
+   "verse": "एते मुहूर्ता व्याख्याता दश द्वौ च तथा त्रयः",
+   "content": "Day has 15 muhurtas, told by the shadow of a 12-finger rod: Raudra at dawn, then Shveta, Maitra, Sarabhata, Savitra, Vairaja, Vishvavasu, Abhijit at noon, Rohina, Bala, Vijaya, Nairrita, Varuna, Saumya, Bhaga; night has the same fifteen.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:jyotishsar.json (Jyotishsar p.35)",
+   "note": "Jyotishsar p.35 lists a different set of 15 muhurta names (Shiva, Bhujaga, Mitra, Pitris...). Shadow-angula figures in the OCR are unreadable, so only the names and order are recorded."
+  },
+  {
+   "id": "atharvana_jyotisha_3",
+   "ref": "Atharvana Jyotisha 2.1-2",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Raudra muhurta (first, dawn)",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "रौद्रे रौद्राणि कुर्वीत रुद्रकार्याणि नित्यशः",
+   "content": "Do fierce, rudra-natured tasks in Raudra muhurta; sleeping arrangements, dress, bathing, village and garden work, farming and fresh starts are said to go well in it.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_4",
+   "ref": "Atharvana Jyotisha 2.3",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Maitra muhurta",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "मैत्राणि कुर्वीत मित्रकार्याणि नित्यशः",
+   "content": "Do friendly tasks and anything for a friend in Maitra muhurta.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_5",
+   "ref": "Atharvana Jyotisha 2.4",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Sarabhata muhurta (hostile rites)",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "अभिचारं तु कुर्वीत सारभटेन तु",
+   "content": "Sarabhata muhurta is named for hostile rites against opponents, said to destroy them.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "harm to others (abhichara, enemies)",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_6",
+   "ref": "Atharvana Jyotisha 2.5",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Savitra muhurta",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "सावित्रेण मुहूर्तेन देवकार्याणि कारयेत्",
+   "content": "Savitra muhurta suits worship of gods, yajna, marriage, tonsure and thread ceremonies.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_7",
+   "ref": "Atharvana Jyotisha 2.6a",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Vairaja muhurta (royal work, gifts)",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "वैराजेन मुहूर्तेन राजपौरुषमारभेत्",
+   "content": "Vairaja muhurta is for starting royal or official work and for giving gifts.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_8",
+   "ref": "Atharvana Jyotisha 2.6b",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Vairaja muhurta (hostile work)",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "content": "The same verse also gives Vairaja muhurta for hostile action against opponents.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "harm to others (enemies)",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_9",
+   "ref": "Atharvana Jyotisha 2.7",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Vishvavasu muhurta",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "विश्वावसौ तु सर्वार्थानारम्भांश्चात्र कारयेत्",
+   "content": "Vishvavasu muhurta is for every kind of undertaking, and for Vedic study.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_10",
+   "ref": "Atharvana Jyotisha 2.8-9",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Abhijit muhurta (midday)",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "अभिजित् सर्वकामाय सर्वकार्यार्थसाधनः",
+   "content": "Abhijit, the noon muhurta, serves every aim and every task; good for gathering wealth and for setting out on a journey.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_11",
+   "ref": "Atharvana Jyotisha 2.10",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Rohina muhurta (planting)",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "रौहिणे वापिता वृक्षा बिल्वगुल्मलतास्तथा",
+   "content": "Bilva shrubs and creepers planted in Rohina muhurta are said to grow free of disease, flower and fruit always.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "gate: disease wording (arogah = free of disease)"
+  },
+  {
+   "id": "atharvana_jyotisha_12",
+   "ref": "Atharvana Jyotisha 2.11",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Bala muhurta (army)",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "बलेन तु बलं राजा स्वयमारुह्य योजयेत्",
+   "content": "Bala muhurta is for a ruler to mobilise and join forces; the verse promises victory over a rough field.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "war and enemies",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_13",
+   "ref": "Atharvana Jyotisha 3.1",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Vijaya muhurta (travel)",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "विजयेन प्रयातस्य विजयो नात्र संशयः",
+   "content": "Setting out in Vijaya muhurta is said to give victory; do blessing rites, shanti and svastyayana first.",
+   "when": null,
+   "claimed_result": "success on the journey",
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_14",
+   "ref": "Atharvana Jyotisha 3.2",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Nairrita muhurta (army)",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "नैर्ऋते द्योतयेत्सेनां",
+   "content": "Nairrita muhurta is for sending out an army to frighten an opposing ruler.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "war and enemies",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_15",
+   "ref": "Atharvana Jyotisha 3.3",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Varuna muhurta (sowing)",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "वारुणेन मुहूर्तेन वारुणानि प्रवापयेत्",
+   "content": "Sow wheat, barley, rice and water plants in Varuna muhurta.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_16",
+   "ref": "Atharvana Jyotisha 3.4",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Saumya muhurta",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "सौम्ये सौम्यानि कुर्वीत सोमकार्याणि नित्यशः",
+   "content": "Do gentle, Soma-natured tasks in Saumya muhurta.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_17",
+   "ref": "Atharvana Jyotisha 3.5",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Bhaga muhurta (women, marriage)",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "सर्वासामेव नारीणां कन्यानां च विशेषतः",
+   "content": "Bhaga muhurta is praised for all women and especially for girls' marriage matters.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_18",
+   "ref": "Atharvana Jyotisha 3.6",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Bhaga muhurta (fidelity claim)",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "content": "The verse adds that a girl chosen in Bhaga muhurta will not stray to another man.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "chastity / fidelity claim",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_19",
+   "ref": "Atharvana Jyotisha 4.1-2 (p.12)",
+   "tier": "B",
+   "kind": "definition",
+   "planet": null,
+   "for": "where the karana cycle starts",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "शुक्लप्रतिपदिरात्रौ दिवि पञ्चम्यां तथाष्टमी रात्रौ",
+   "content": "Starting points of the karana cycle are given by tithi and half-day: the first karana of a fortnight begins on the bright first tithi (night half), the next after five, eight and twelve; the full moon night-half is Bava.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_20",
+   "ref": "Atharvana Jyotisha 4.4-5",
+   "tier": "B",
+   "kind": "definition",
+   "planet": null,
+   "for": "eleven karanas",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "बवं च बालवं चैव कौलवं तैतिलं तथा",
+   "content": "Eleven karanas: seven moving (Bava, Balava, Kaulava, Taitila, Gara, Vanija, Vishti) and four fixed (Shakuni, Chatushpada, Naga and the first, Kaustubha/Kimstughna).",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "known:jyotish_sarva_sangrah.json (Jyotish Sarva Sangrah p.8)"
+  },
+  {
+   "id": "atharvana_jyotisha_21",
+   "ref": "Atharvana Jyotisha 4.6-12",
+   "tier": "B",
+   "kind": "table",
+   "planet": null,
+   "for": "fixed karanas and where they fall",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "कृष्णपक्षचतुर्दशी रात्रौ",
+   "content": "Kaustubha falls on the bright first day-half; Shakuni on dark 14 night; Chatushpada dark 15 day; Naga dark 15 night; the other seven repeat in order from bright 1 night.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "known:brihat_samhita_w5c.json (Brihat Samhita 99.5)",
+   "note": "Same four fixed karanas; Atharvana names the first as Kaustubha. OCR of the exact half-days is partly unclear."
+  },
+  {
+   "id": "atharvana_jyotisha_22",
+   "ref": "Atharvana Jyotisha 5.1",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Kaustubha karana",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "वैश्वदेवमिति ख्यातं प्रशस्तं सर्वकर्मसु",
+   "content": "Kaustubha (called Vaishvadeva) is praised for every kind of work.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_23",
+   "ref": "Atharvana Jyotisha 5.2",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Bava karana",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "बवेन शुभकर्माणि",
+   "content": "Bava suits auspicious works, starting a journey and entering a place; it helps one's own aims.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_24",
+   "ref": "Atharvana Jyotisha 5.3",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Balava karana",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "बालवं ब्राह्मणानां तु सर्वारम्भेषु शोभनम्",
+   "content": "Balava is good for scholars' undertakings, tonsure, thread ceremony, yajna, marriage and works for prosperity.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_25",
+   "ref": "Atharvana Jyotisha 5.5",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Kaulava karana",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "मैत्रयुक्तं तु यत्कर्म यच्च स्थाद्धिकारकम्",
+   "content": "Kaulava suits friendly matters and stable (fixed) works.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_26",
+   "ref": "Atharvana Jyotisha 5.6-7",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Taitila karana",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "राजद्वारिकमारम्भं कारयेत्तैतिले दिने",
+   "content": "Taitila suits starting work connected with the ruler's gate or court, ornaments, fine clothes and gifts.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_27",
+   "ref": "Atharvana Jyotisha 5.8-9",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Gara karana",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "गृहप्रवेशं बलाया रोपणानि च",
+   "content": "Gara suits household affairs, rearing animals, buying and selling, entering a house, planting and above all ploughing.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:brihat_samhita_w5c.json (Brihat Samhita 99.7)",
+   "note": "Brihat Samhita 99.7: Gara for ploughing, sowing, building, so partly agrees; Atharvana adds house entry and trade of animals."
+  },
+  {
+   "id": "atharvana_jyotisha_28",
+   "ref": "Atharvana Jyotisha 5.10",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Vanija karana",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "वणिजं वणिजानां तु सर्वपण्येषु शोभनम्",
+   "content": "Vanija is good for traders and for every kind of sale or purchase; the buyer is not harmed.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:brihat_samhita_w5c.json (Brihat Samhita 99.7)",
+   "note": "Brihat Samhita 99.7: Vanija for lasting works and trade; broadly the same."
+  },
+  {
+   "id": "atharvana_jyotisha_29",
+   "ref": "Atharvana Jyotisha 5.11-14",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Vishti (Bhadra) karana",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "विष्टिना करणे कर्म न कुर्यान्न च कारयेत्",
+   "content": "Do not start or get work done in Vishti: it spoils work, gives little fruit, and a thing succeeding in it is rare. Its first part loses wealth, middle part is life-taking and to be shunned, only the tail part gives success.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "variant:brihat_samhita_w5c.json (Brihat Samhita 99.7)",
+   "note": "Brihat Samhita 99.7 also bars auspicious work in Vishti; Atharvana's head/middle/tail split (5, ?, 8, 3 ghatis in the OCR) is unclear.",
+   "why": "gate: life-taking (death) wording in the middle part"
+  },
+  {
+   "id": "atharvana_jyotisha_30",
+   "ref": "Atharvana Jyotisha 5.15-17",
+   "tier": "B",
+   "kind": "table",
+   "planet": null,
+   "for": "lords of the karanas",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "बवस्य देवता विष्णुर्बालवस्य प्रजापतिः",
+   "content": "Lords given here: Shakuni - Garutman; Chatushpada - the bull; Naga - serpents; Kaustubha - Kubera; Bava - Vishnu; Balava - Prajapati; Kaulava - Soma; Taitila - Indra; Vishti - Mrityu. Gara and Vanija unclear in OCR.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:brihat_samhita_w5c.json (Brihat Samhita 99.4)",
+   "note": "Brihat Samhita 99.4 gives different lords (Bava Indra, Balava Brahma, Kaulava Mitra, Taitila Aryaman). Vishti lord named as Death: recorded only as a name."
+  },
+  {
+   "id": "atharvana_jyotisha_31",
+   "ref": "Atharvana Jyotisha 5.4-8 (Shakuni)",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Shakuni karana",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "भृत्यानामथ योधानां पिण्डं गृहपोषणे",
+   "content": "Shakuni is for supporting servants, soldiers' provisions and the household, and also for treatment of illness and fighting.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "health treatment and war in one verse",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_32",
+   "ref": "Atharvana Jyotisha 5.9-10 (Chatushpada)",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Chatushpada karana",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "भूततन्त्रं बलिं दद्याच्छत्रूणां प्रघातकम्",
+   "content": "Chatushpada is for offerings to spirits and for striking down opponents; it suits things that benefit four-footed animals.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "harm to others (enemies), spirit rites",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_33",
+   "ref": "Atharvana Jyotisha 5.11-13 (Naga)",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "Naga karana",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "सोदकानि च कार्याणि सर्वाण्येतानि कारयेत्",
+   "content": "Naga is for forceful works and works with water; these are said to succeed and bear fruit when done in Naga.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "forceful or harmful works included",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_34",
+   "ref": "Atharvana Jyotisha 6.1",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "journey on the first two tithis",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "आदौ वर्जयेद्धीरः प्रस्थाने प्रथमां तिथिम्",
+   "content": "Do not set out on a journey on the first tithi (pratipada); success from setting out on the second is not to be promised either.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_35",
+   "ref": "Atharvana Jyotisha 6.2-5",
+   "tier": "B",
+   "kind": "table",
+   "planet": null,
+   "for": "journey by tithi",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "पञ्चमी विजया श्रेष्ठा सा वै सर्वार्थसाधकी",
+   "content": "Setting out: 3rd health, 5th best for every aim, 6th a son, 7th food, 10th land, 11th praised, 12th and 13th lose wealth, 14th for festivities; 4th carries fear of death and 8th illness.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "mixes in death-fear (4th) and disease (8th) verdicts; recorded whole",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_36",
+   "ref": "Atharvana Jyotisha 6.6",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "journey on full and new moon",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "अमावास्यां न यात्रा स्यात् पौर्णमास्यां तथा दिवा",
+   "content": "Do not start a journey on the new moon, nor by day on the full moon day; no success follows.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_37",
+   "ref": "Atharvana Jyotisha 6.7",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "avoid chhidra tithis and chaturdashi",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "अपि नक्षत्रसम्पन्नां वर्जयेच्च चतुर्दशीम्",
+   "content": "Avoid the tithis called chhidra (the list in the OCR is unclear) and avoid the 14th even when the star is good.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_38",
+   "ref": "Atharvana Jyotisha 6.8-11",
+   "tier": "B",
+   "kind": "table",
+   "planet": null,
+   "for": "five tithi groups",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "नन्दा भद्रा जया रिक्ता पूर्णा पञ्चमी",
+   "content": "Nanda 1, 6, 11; Bhadra 2, 7, 12; Jaya 3, 8, 13; Rikta 4, 9, 14; Purna 5, 10, 15, on both sides of the month.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "known:brihat_samhita_w5c.json (Brihat Samhita 99.2)"
+  },
+  {
+   "id": "atharvana_jyotisha_39",
+   "ref": "Atharvana Jyotisha 6.12",
+   "tier": "B",
+   "kind": "table",
+   "planet": null,
+   "for": "siddha pairs of tithi group and weekday",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "नन्दां भृगौ सोमसुते च भद्रां भौमे जयां द्युसुते च रिक्ताम् । पूर्णां गुरौ",
+   "content": "Nanda on Friday, Bhadra on Wednesday, Jaya on Tuesday, Rikta on Saturday, Purna on Thursday are the five victory-giving combinations.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "known:kalaprakashika_b.json (Kalaprakasika 35, Siddha yoga)"
+  },
+  {
+   "id": "atharvana_jyotisha_40",
+   "ref": "Atharvana Jyotisha 6.13 / 7.1 (p.14)",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "tithis to avoid for any beginning",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "सर्वं युग्मं छिद्रमाहुस्तिथिज्ञाः",
+   "content": "Even tithis are called flaws by tithi experts; avoid all starts on the new moon and on Navami; the text also lists the 2nd and 10th (OCR unclear).",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:kalaprakashika_b.json (Kalaprakasika 19, entering the land)",
+   "note": "Kalaprakasika 19: odd tithis except Navami good, even tithis except 2nd and 10th avoided (roughly the reverse on 2nd and 10th). Atharvana OCR unclear here."
+  },
+  {
+   "id": "atharvana_jyotisha_41",
+   "ref": "Atharvana Jyotisha 7.1",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "use of Nanda tithi",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "नन्दायां भक्ष्यभोज्यानि भूषणानि वरस्त्रियः",
+   "content": "Nanda tithis suit food, ornaments, fine clothes and things dear to the heart.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_42",
+   "ref": "Atharvana Jyotisha 7.2",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "use of Bhadra tithi",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "भद्रायां भद्रवास्तूनि यानानि योगासनानि च",
+   "content": "Bhadra tithis suit auspicious dwelling and seating, vehicles and blessing ceremonies.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_43",
+   "ref": "Atharvana Jyotisha 7.3",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "use of Jaya tithi",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "जयायां योजयेत् सेनां वणिजः",
+   "content": "Jaya is for sending out forces and for trade; it suits tasks needing victory.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "army / opposing forces",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_44",
+   "ref": "Atharvana Jyotisha 7.5",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "use of Purna tithi",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "पूर्णायां सेतुबन्धांश्च कोष्ठान् कोशांश्च कारयेत्",
+   "content": "Purna tithis suit building dams and bridges, granaries and treasuries, and starting vehicles and chariots.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_45",
+   "ref": "Atharvana Jyotisha 7.7",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "avoid travel at junctions of time",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "ऋतुक्षये चन्द्रमसः क्षये च पक्षक्षये ज्योतिषि सग्रहे च",
+   "content": "Experts advise against setting out at the end of a season, month or fortnight, when the Moon is weak, or when stars are under affliction.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_46",
+   "ref": "Atharvana Jyotisha 7.11-13",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "four helpers of an undertaking",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "नक्षत्रे तिथिः स्यादर्थसाधकी करणे कार्यनिष्पत्तिः",
+   "content": "Tithi gives gain of wealth, nakshatra self-protection, karana completion and muhurta profit; work begun with all four favourable is said to succeed.",
+   "when": null,
+   "claimed_result": "work succeeds when all four agree",
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_47",
+   "ref": "Atharvana Jyotisha 7.14-16",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "substitute when one limb is far",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "तिथेरपि च दूरत्वात् त्रिभिः कर्म समारभेत्",
+   "content": "If the tithi or nakshatra is unfavourable, rely on the other limbs; if the muhurta is unavailable and the matter is urgent, work done with Brahmins' blessing is said to bring all prosperity.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_48",
+   "ref": "Atharvana Jyotisha 7.17-18",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "omens override limbs",
+   "inputs": [
+    "panchang at the time of the event",
+    "omens at the time"
+   ],
+   "verse": "चतुर्विधस्य ज्ञानस्य शकुनो दण्डनायकः",
+   "content": "Of the four limbs, the omen is the commander: good omens, wind, a calm mind and favourable companions point to success.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_49",
+   "ref": "Atharvana Jyotisha 7.19-20",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "tara strength with the Moon",
+   "inputs": [
+    "panchang at the time of the event",
+    "birth nakshatra"
+   ],
+   "verse": "न तत्र बलवती तारा यत्रेन्दुर्बलवत्तरः",
+   "content": "Where the Moon is strong a weak tara does not harm; the star's strength is judged mainly in the dark half when the Moon is weaker.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:muhurta_chintamani_b.json (Muhurta Chintamani 4.12, tarabala)",
+   "note": "Muhurta Chintamani 4.12 gives the nine taras but not this rule that a strong Moon outweighs the tara."
+  },
+  {
+   "id": "atharvana_jyotisha_50",
+   "ref": "Atharvana Jyotisha 7.21-23",
+   "tier": "B",
+   "kind": "table",
+   "planet": null,
+   "for": "relative weights of panchang limbs",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "तिथेरेकगुणः श्रेष्ठो नक्षत्रं च चतुर्गुणम् । वारस्त्वष्टगुणः प्रोक्तः",
+   "content": "Tithi counts once, nakshatra four times, weekday eight, karana sixteen, yoga thirty-two, and the Moon a hundred; so judge the Moon's strength first.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:kalaprakashika_b.json (Kalaprakasika 31, weights of panchanga limbs)",
+   "note": "Kalaprakasika 31: star 4x tithi, karana 6x, weekday 8x; Jyotishsar p.50: tithi 1, star 4, weekday 6. Atharvana's karana 16, yoga 32, Moon 100 differ."
+  },
+  {
+   "id": "atharvana_jyotisha_51",
+   "ref": "Atharvana Jyotisha 8.1",
+   "tier": "B",
+   "kind": "definition",
+   "planet": null,
+   "for": "weekday lords",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "आदित्यः सोमो भौमश्च तथा बुधबृहस्पती",
+   "content": "The seven day-lords are Sun, Moon, Mars, Mercury, Jupiter, Venus and Saturn.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_52",
+   "ref": "Atharvana Jyotisha 8.2",
+   "tier": "B",
+   "kind": "rule",
+   "planet": "Sun",
+   "for": "Sunday works",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "जपाभिषेकं नृपतिप्रयाणं",
+   "content": "Sunday suits ceremonial bathing, a ruler's departure, meeting a ruler, and any task not otherwise specified.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_53",
+   "ref": "Atharvana Jyotisha 8.3",
+   "tier": "B",
+   "kind": "rule",
+   "planet": "Moon",
+   "for": "Monday works",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "पानं रसानां मधुसोमपानं सौभाग्यकर्माण्यनुलेपनानि",
+   "content": "Monday suits drinking nectar-like drinks, flavours, honey, beauty rites, ointments and sowing seed.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_54",
+   "ref": "Atharvana Jyotisha 8.4",
+   "tier": "B",
+   "kind": "rule",
+   "planet": "Mars",
+   "for": "Tuesday works",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "भेदाभिघातो नगरे पुरे वा सेनापतित्वं च",
+   "content": "Tuesday suits attacks on forts, command of an army, exercise and weapons practice, and theft.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "harm to others, theft",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_55",
+   "ref": "Atharvana Jyotisha 8.5",
+   "tier": "B",
+   "kind": "rule",
+   "planet": "Mercury",
+   "for": "Wednesday works",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "दूतप्रवेशो रणकारणार्थे",
+   "content": "Wednesday suits sending envoys, making peace and treaties, and quick settlement of broken matters.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "mixes diplomacy with war and enemies; recorded whole",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_56",
+   "ref": "Atharvana Jyotisha 8.6",
+   "tier": "B",
+   "kind": "rule",
+   "planet": "Jupiter",
+   "for": "Thursday works",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "स्वाध्यायदेवार्चनवेश्मकार्यं",
+   "content": "Thursday suits study, worship, house work, sacraments, initiation of ascetics, clothes, spouse and dear ornaments.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_57",
+   "ref": "Atharvana Jyotisha 8.7",
+   "tier": "B",
+   "kind": "rule",
+   "planet": "Venus",
+   "for": "Friday works",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "अश्वप्रवाह्यं प्रथमं प्रशस्तम्",
+   "content": "Friday suits first riding on horse or elephant, yoga practice, giving a girl in marriage, and buying and selling.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_58",
+   "ref": "Atharvana Jyotisha 8.8",
+   "tier": "B",
+   "kind": "rule",
+   "planet": "Saturn",
+   "for": "Saturday works",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "स्थाप्यं च कर्मक्रतुभिश्च यूपो गृहप्रवेशो गजबन्धने च",
+   "content": "Saturday suits setting up posts and sacrificial beams, house entry, tying an elephant and living in a village or city.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "known:jyotishsar.json (Jyotishsar p.28 v.64: house entry, taming elephants, fixed works)"
+  },
+  {
+   "id": "atharvana_jyotisha_59",
+   "ref": "Atharvana Jyotisha 9.1-4",
+   "tier": "B",
+   "kind": "definition",
+   "planet": null,
+   "for": "nine star-groups from birth star",
+   "inputs": [
+    "birth nakshatra"
+   ],
+   "verse": "जन्मसम्पद्विपत्क्षेम्यः प्रत्वरः साधकस्तथा",
+   "content": "Count from the birth star in nine groups: janma, sampat, vipat, kshema, pratyari, sadhaka, naidhana, mitra, parama-mitra; the cycle repeats three times over the 27 stars.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "known:jyotish_sarva_sangrah.json (Jyotish Sarva Sangrah p.47)"
+  },
+  {
+   "id": "atharvana_jyotisha_60",
+   "ref": "Atharvana Jyotisha 9.5",
+   "tier": "B",
+   "kind": "definition",
+   "planet": null,
+   "for": "karma and adhana stars",
+   "inputs": [
+    "birth nakshatra"
+   ],
+   "verse": "दशमं जन्मनक्षत्रात् कर्मनक्षत्रमुच्यते। एकोनविंशति चैव गर्भाधानमुच्यते",
+   "content": "The 10th star from the birth star is the karma star; the 19th is the adhana (conception) star.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "known:deva_keralam_j.json (Deva Keralam III 2614: 10th Karma, 19th Adhana)"
+  },
+  {
+   "id": "atharvana_jyotisha_61",
+   "ref": "Atharvana Jyotisha 9.6-9",
+   "tier": "B",
+   "kind": "table",
+   "planet": null,
+   "for": "position of each tara in the three rounds",
+   "inputs": [
+    "birth nakshatra"
+   ],
+   "verse": "द्वितीयमेकादशं विंशमेष सम्पत्करो गणः",
+   "content": "Janma 1, 10, 19; sampat 2, 11, 20; vipat 3, 12, 21; kshema 4, 13, 22; pratyari 5, 14, 23; sadhaka 6, 15, 24; naidhana 7, 16, 25; mitra 8, 17, 26; parama-mitra 9, 18, 27.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "known:muhurta_chintamani_b.json (Muhurta Chintamani 4.12, remainder of nine)"
+  },
+  {
+   "id": "atharvana_jyotisha_62",
+   "ref": "Atharvana Jyotisha 9.10",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "which taras to avoid",
+   "inputs": [
+    "birth nakshatra",
+    "panchang at the time of the event"
+   ],
+   "verse": "नवनक्षत्रके वर्गे प्रथमं तृतीयं तु । पञ्चमं सप्तमं चैव शेषैः कार्याणि कारयेत्",
+   "content": "In each group of nine, do not use the 1st, 3rd, 5th and 7th (janma, vipat, pratyari, naidhana); do tasks in the others.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:jyotish_sarva_sangrah.json (Jyotish Sarva Sangrah p.47)",
+   "note": "Jyotish Sarva Sangrah p.47 counts janma as good and bars vipat, pratyari, vadha; Atharvana also bars janma."
+  },
+  {
+   "id": "atharvana_jyotisha_63",
+   "ref": "Atharvana Jyotisha 10.1-3",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "janma / adhana / naidhana tara days",
+   "inputs": [
+    "birth nakshatra",
+    "panchang at the time of the event"
+   ],
+   "verse": "आधाने जन्मनक्षत्रे नैधने प्रत्वरेषु च । प्रवासे प्राणसन्देहे क्रूरकर्म विवर्जयेत्",
+   "content": "Avoid fierce tasks on the janma, adhana and naidhana stars, in journeys and in doubtful times; keep to blessing rites, shanti and svastyayana, and avoid quarrels, defeat and housebuilding.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_64",
+   "ref": "Atharvana Jyotisha 10.4",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "sampat tara",
+   "inputs": [
+    "birth nakshatra",
+    "panchang at the time of the event"
+   ],
+   "verse": "विद्यारम्भं तपो दानं मार्जनं भेषजं क्रियाम्",
+   "content": "On the sampat star start study, penance, giving, cleansing, medicine and tasks for servants.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_65",
+   "ref": "Atharvana Jyotisha 10.5",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "vipat tara",
+   "inputs": [
+    "birth nakshatra",
+    "panchang at the time of the event"
+   ],
+   "verse": "अनृतमधर्मसंयुक्तं शत्रूणां चाभिचारकम्",
+   "content": "The vipat star is used for falsehood, unrighteous action and hostile rites against opponents.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "falsehood, harm to enemies",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_66",
+   "ref": "Atharvana Jyotisha 10.6",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "kshema tara",
+   "inputs": [
+    "birth nakshatra",
+    "panchang at the time of the event"
+   ],
+   "verse": "क्षेम्येऽध्वानं प्रपद्येत गोप्यार्थान् गोपयेत्",
+   "content": "On the kshema star travel, keep hidden matters secret, tend vehicles and pursue many ends.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_67",
+   "ref": "Atharvana Jyotisha 10.7",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "pratyari tara",
+   "inputs": [
+    "birth nakshatra",
+    "panchang at the time of the event"
+   ],
+   "verse": "प्रत्वरे तु न कर्तव्याः सर्वारम्भाः कदाचन",
+   "content": "Never begin any undertaking on the pratyari star and do not enter a fortress.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_68",
+   "ref": "Atharvana Jyotisha 10.8",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "sadhaka tara",
+   "inputs": [
+    "birth nakshatra",
+    "panchang at the time of the event"
+   ],
+   "verse": "असाध्यान्यपि कार्याणि साधयेत्साधके गणे",
+   "content": "On the sadhaka star even hard tasks can be brought to completion; all aims are said to be reached.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_69",
+   "ref": "Atharvana Jyotisha 10.9",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "naidhana tara (conduct)",
+   "inputs": [
+    "birth nakshatra",
+    "panchang at the time of the event"
+   ],
+   "verse": "जघने तु न गन्तव्यं येषु जाताश्च शत्रवः",
+   "content": "On the naidhana star do not go where one has opponents; guard oneself and put no excess trust in others.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "enemy wording",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_70",
+   "ref": "Atharvana Jyotisha 10.10-11",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "mitra and parama-mitra taras",
+   "inputs": [
+    "birth nakshatra",
+    "panchang at the time of the event"
+   ],
+   "verse": "मित्रे विवाहानद्वाहैश्चूडोपनयनानि च । परममित्रे तु यत्र नरः फलमभिलषेत्",
+   "content": "On the mitra star do marriage, tonsure and thread ceremony; on the parama-mitra star one gains what one seeks and wealth.",
+   "when": null,
+   "claimed_result": "gain of what is sought",
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_71",
+   "ref": "Atharvana Jyotisha 11.1",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "bad effects of a struck janma star",
+   "inputs": [
+    "birth nakshatra",
+    "transit/eclipse hit on the star"
+   ],
+   "verse": "आधाने विद्रवन्त्यर्था व्याधयो जन्मनि ध्रुवम्",
+   "content": "If the adhana star is struck by a malefic, wealth leaves; if the janma star is struck, illnesses arise.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "disease and loss claims",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_72",
+   "ref": "Atharvana Jyotisha 11.2",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "kshema and sampat stars struck",
+   "inputs": [
+    "birth nakshatra",
+    "transit/eclipse hit on the star"
+   ],
+   "verse": "संपत्करे हते हानिर्वृद्धिश्च विपत्करे",
+   "content": "Work never succeeds if the kshema star is struck; harm results when sampat is struck, and gain when vipat is struck.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_73",
+   "ref": "Atharvana Jyotisha 11.3-4",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "sadhaka and naidhana stars struck",
+   "inputs": [
+    "birth nakshatra",
+    "transit/eclipse hit on the star"
+   ],
+   "verse": "नैधने तु हते विद्यान् महानर्थवधो भवेत्",
+   "content": "If sadhaka is struck one cannot achieve; if pratyari is struck stay put; a struck naidhana star brings great harm and killing.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "grief and killing wording",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_74",
+   "ref": "Atharvana Jyotisha 11.5-7",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "mitra and parama-mitra struck",
+   "inputs": [
+    "birth nakshatra",
+    "transit/eclipse hit on the star"
+   ],
+   "verse": "मित्रवर्गश्च मैत्रे न भवन्ति यथा पुरा",
+   "content": "Struck mitra star: friends are no longer as before; struck parama-mitra star: the mind is never at ease. Whichever star is struck, avoid its kind of work then.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_75",
+   "ref": "Atharvana Jyotisha 12.1-2",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "days of menstrual impurity by caste",
+   "inputs": [
+    "menstruation dates"
+   ],
+   "verse": "ब्राह्मणी त्रयोदशाहं सा पुष्पमधारयत्",
+   "content": "Days of observance after menses are given by caste: Brahmin 13, Kshatriya 12, Vaishya 11, Shudra 10.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "caste wording, women's restrictions",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_76",
+   "ref": "Atharvana Jyotisha 12.3-7",
+   "tier": "B",
+   "kind": "conduct",
+   "planet": null,
+   "for": "conduct of a woman in menses",
+   "inputs": [
+    "menstruation dates"
+   ],
+   "verse": "भूमौ स्तीर्णेषु दर्भेषु नियता ब्रह्मचारिणी",
+   "content": "For three days she sleeps on the floor on kusha grass, keeps celibacy, wears no ornaments, eats from leaf or hands and does not meet other men or relatives.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "restrictions on women; sexual conduct",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_77",
+   "ref": "Atharvana Jyotisha 12.8-9",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "union during menses",
+   "inputs": [
+    "menstruation dates"
+   ],
+   "verse": "रजसा विप्लुतां नारीं द्विजस्योपसेविनः",
+   "content": "Union with a woman in menses is said to reduce the man's intellect, glow, strength, eyesight and life.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "sexual conduct; lifespan and health claims",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_78",
+   "ref": "Atharvana Jyotisha 12.10-11",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "signs of conception",
+   "inputs": [
+    "body signs"
+   ],
+   "verse": "तृप्तिस्तु बीजग्रहणे",
+   "content": "Signs of conception include heaviness, drowsiness, a pleasant feeling at conception and a seat of satisfaction; the child's eyes are said to form in the sixth month.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "body and pregnancy signs, health",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_79",
+   "ref": "Atharvana Jyotisha 13.1-2",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "nights of the woman's season",
+   "inputs": [
+    "menstruation dates"
+   ],
+   "verse": "ऋतुः स्वाभाविकः स्त्रीणां रात्रयः षोडश स्मृताः",
+   "content": "A woman's natural fertile season is sixteen nights; the first four, the eleventh and the thirteenth are discouraged; the other ten are praised.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "sexual conduct and conception timing",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_80",
+   "ref": "Atharvana Jyotisha 13.3",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "sex of child by night",
+   "inputs": [
+    "menstruation dates"
+   ],
+   "verse": "युग्मासु पुत्रा जायन्ते स्त्रियोऽयुग्मासु रात्रिषु",
+   "content": "Even nights give sons, odd nights daughters; so one wanting a son should unite on even nights.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "sex selection; sexual conduct",
+   "engine": "known:brihat_samhita_w5c.json (Brihat Samhita 78.23)"
+  },
+  {
+   "id": "atharvana_jyotisha_81",
+   "ref": "Atharvana Jyotisha 13.4",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "sex of child by seed",
+   "inputs": [
+    "body signs"
+   ],
+   "verse": "पुमान्पुंसोऽधिके शुक्रे स्त्री भवत्यधिके स्त्रियः",
+   "content": "If the man's seed is greater a boy is born, if the woman's is greater a girl; equal gives a neuter child.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "sex of child, body claims",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_82",
+   "ref": "Atharvana Jyotisha 13.5",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "conception on the 4th night",
+   "inputs": [
+    "menstruation dates"
+   ],
+   "verse": "चतुर्थ्यां जायते पुत्रोऽल्पायुर्गुणवर्जितः",
+   "content": "A child conceived on the 4th night is said to be short-lived, lacking qualities, poor and troubled.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "lifespan and poverty verdict on a child",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_83",
+   "ref": "Atharvana Jyotisha 13.6-7",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "conception on the 5th to 8th nights",
+   "inputs": [
+    "menstruation dates"
+   ],
+   "verse": "पञ्चम्यां पुत्रिणी नारी षष्ठ्यां ततस्तु पुत्रवान्",
+   "content": "5th: a mother of sons; 6th: a son; 7th: an eldest daughter; 8th: a lord-like son.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "child-sex and child-outcome claims",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_84",
+   "ref": "Atharvana Jyotisha 13.8-9",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "conception on the 9th to 12th nights",
+   "inputs": [
+    "menstruation dates"
+   ],
+   "verse": "नवम्यां सुभगा नारी दशम्यां प्रवरः सुतः",
+   "content": "9th: a fortunate woman; 10th: an excellent son; 11th: an inferior woman; 12th: the best of men.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "child-sex and harsh-label claims",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_85",
+   "ref": "Atharvana Jyotisha 13.10",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "conception on the 13th night",
+   "inputs": [
+    "menstruation dates"
+   ],
+   "verse": "त्रयोदश्यां स्त्री पापा",
+   "content": "A child conceived on the 13th night is called sinful and a family-ruiner; sorrow and fear follow.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "harsh label, fear wording",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_86",
+   "ref": "Atharvana Jyotisha 13.11-12",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "conception on the 14th to 16th nights",
+   "inputs": [
+    "menstruation dates"
+   ],
+   "verse": "विद्यालक्षणसम्पन्नः सत्यवादी जितेन्द्रियः",
+   "content": "14th: a self-controlled knowing son; 15th: a queen-like daughter faithful to her husband; 16th: a learned, truthful, self-controlled son who supports all.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "chastity wording, child-sex claims",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_87",
+   "ref": "Atharvana Jyotisha 14.1-4",
+   "tier": "B",
+   "kind": "definition",
+   "planet": null,
+   "for": "continuity of the line",
+   "inputs": [
+    "family"
+   ],
+   "verse": "अङ्गादङ्गात् सम्भूतः",
+   "content": "The child comes from the father's limbs and the father is reborn in him; a daughter who creates obstacles at union is said to be reborn without male strength.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "sexual conduct, harsh claim",
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_88",
+   "ref": "Atharvana Jyotisha 14.5-6",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "yoga for dharma, artha and kama tasks",
+   "inputs": [
+    "panchang at the time of the event"
+   ],
+   "verse": "धर्मार्थकामयुक्तानि क्रूराणि च मृदूनि च",
+   "content": "In the star-yogas, dharma, artha and kama works, both gentle and fierce, get done; the fruit of every work is seen.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_89",
+   "ref": "Atharvana Jyotisha 14.8-9",
+   "tier": "B",
+   "kind": "remedy",
+   "planet": null,
+   "for": "faults born of planets and stars",
+   "inputs": [
+    "birth chart"
+   ],
+   "verse": "उपवासैर्गवां दानैस्तर्पणैश्च मनीषिणाम् । ग्रहनक्षत्रजा दोषाः प्रशाम्यन्तीह देहिनाम्",
+   "content": "People who worship the Supreme with proper pacifying rites and fasts calm all troubles; fasts, gifts of cows and offerings to learned people pacify faults born of planets and stars.",
+   "when": null,
+   "claimed_result": "faults from planets and stars calm down",
+   "advise": false,
+   "engine": "new",
+   "why": "cow gifts are costly; the fasting and worship part is recorded as the cheap alternative: use fasting and worship only"
+  },
+  {
+   "id": "atharvana_jyotisha_90",
+   "ref": "Atharvana Jyotisha 14.10a",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "honouring stars, planets, gods, ancestors, teachers",
+   "inputs": [
+    "birth chart"
+   ],
+   "verse": "नक्षत्राणि ग्रहाश्चैव देवताः पितरो द्विजाः । पूजिताः प्रतिपूज्यन्ते",
+   "content": "Stars, planets, deities, ancestors and learned people honour in return those who honour them.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "atharvana_jyotisha_91",
+   "ref": "Atharvana Jyotisha 14.10b",
+   "tier": "B",
+   "kind": "rule",
+   "planet": null,
+   "for": "insulting stars, planets, gods",
+   "inputs": [
+    "birth chart"
+   ],
+   "verse": "निर्दहन्त्यपमानिताः",
+   "content": "The second half of the verse says they burn those who insult them; fear wording, recorded for completeness.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "fear or curse wording",
+   "engine": "new"
+  }
+ ]
+}
