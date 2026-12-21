@@ -1,0 +1,106 @@
+"""Connected layer (owner, 21 Dec 2026: "connect everything with kundli, padmini and the 50-year report").
+
+The engine map of 21 Dec found three groups of engine work that no client report used:
+  1. what the daily knowledge scout adopts (engine/nakshatra_lore.py: star class, BPHS 24 house-lord verses,
+     BPHS 25 upagraha verses, eight chara karakas, D9 7th-house partner nature, dasha-lord tara, paya, mukha,
+     special stars, Ashtakavarga trikona/wealth/income);
+  2. remedy paths (engine/remedy_path.py: goal -> chart -> channel -> steps);
+  3. the v5 deep layer (book remedies, birth shanti, numerology, Tajika year) for padmini and the 50-year plan.
+
+`extras(b, on)` returns all of it as plain data, every item with its rule, tier and source, so the rule-only
+gates of the three reports can cite it. Deterministic: same inputs and `on` give the same output.
+Nothing here is a dated prediction (README: timing methods did not beat chance). Held-back verse halves
+(spouse, health, longevity, harsh labels) never leave this module.
+"""
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, "..", "rules"))
+
+from chart import BirthData, vedic_chart, SIGNS   # noqa: E402
+import nakshatra_lore as NL                       # noqa: E402
+
+PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
+VERSION = "connected 1"
+
+
+def _md_now(v, on):
+    return next((m for m in v["vimshottari"]["mahadashas"] if m["start"] <= on < m["end"]), None)
+
+
+def lore(b: BirthData, on: str, v: dict | None = None) -> dict:
+    """Every scout-adopted reading for this chart (client-safe parts only)."""
+    import classical as C
+    v = v or vedic_chart(b)
+    P = {p["name"]: p for p in v["planets"]}
+    moon = P["Moon"]
+    base = NL.lore_for_chart(v)
+    out = {"version": VERSION, "birth_star": moon["nakshatra"],
+           "navatara": base["navatara"], "special_stars": base["special"], "paya": base["paya"],
+           "mukha": base["mukha_of_birth_star"], "sav_trikona": base["sav_trikona"],
+           "sav_wealth_balance": base["sav_wealth_balance"], "sav_income_house": base["sav_income_house"]}
+    sc = NL.star_class_work(moon["nakshatra"])
+    sc["classes"] = [c for c in sc["classes"] if not c["held_back"]]
+    out["star_class_work"] = sc
+    # BPHS 24: the lord of every house in the house it occupies
+    asc = SIGNS.index(v["lagna"]["sign"])
+    lords = []
+    for h in v["houses"]:
+        lp = h["lord"]
+        if lp not in P:
+            continue
+        x = NL.bhava_lord_verse(h["house"], P[lp]["house"])
+        if x["lines"]:
+            lords.append({"lord_of": h["house"], "planet": lp, "in_house": P[lp]["house"], "lines": x["lines"],
+                          "rule": x["rule"], "tier": x["tier"], "source": x["source"]})
+    out["house_lord_verses"] = lords
+    # BPHS 25: upagrahas (Mandi left out: BPHS 25 reads Gulika only)
+    up = []
+    for name, u in C.upagrahas(b, v).items():
+        if name == "Mandi":
+            continue
+        x = NL.upagraha_house_verse(name, u["house"])
+        if x["lines"]:
+            up.append({"upagraha": x["upagraha"], "house": u["house"], "lines": x["lines"], "refs": x["refs"],
+                       "tier": x["tier"], "source": x["source"]})
+    out["upagraha_verses"] = up
+    out["chara_karakas_8"] = NL.chara_karakas_8({p: P[p]["longitude"] for p in PLANETS if p in P})
+    # D9: planets in the 7th sign from the navamsa lagna (lagna's own navamsa sign)
+    nl = v["lagna"].get("navamsa")
+    if nl in SIGNS:
+        s7 = SIGNS[(SIGNS.index(nl) + 6) % 12]
+        out["d9_seventh"] = {**NL.d9_seventh_partner_nature([p for p in PLANETS if P.get(p, {}).get("navamsa") == s7]),
+                             "d9_lagna": nl, "d9_seventh_sign": s7}
+    md = _md_now(v, on)
+    if md and md["lord"] in P:
+        out["dasha_lord_tara"] = {"md_lord": md["lord"], "md_end": md["end"][:10],
+                                  **NL.dasha_lord_tara(moon["nakshatra_no"], P[md["lord"]]["nakshatra_no"])}
+    return out
+
+
+def remedy_paths(b: BirthData, on: str) -> dict:
+    import remedy_path as RPATH
+    return RPATH.build(b, on)
+
+
+def extras(b: BirthData, on: str, deep: bool = True, debt: bool = False) -> dict:
+    """lore + remedy paths (+ the v5 deep layer when deep: book remedies, birth shanti, numerology, Tajika year...)."""
+    from datetime import datetime
+    v = vedic_chart(b)
+    out = {"version": VERSION, "lore": lore(b, on, v), "remedy_paths": remedy_paths(b, on)}
+    if deep:
+        import report_pack as RP
+        out["deep"] = RP.v5_deep(b, datetime.fromisoformat(on).replace(hour=12), debt=debt, parallel=False)
+    return out
+
+
+if __name__ == "__main__":
+    import argparse, json
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--date", required=True); ap.add_argument("--time", required=True)
+    ap.add_argument("--lat", type=float, required=True); ap.add_argument("--lon", type=float, required=True)
+    ap.add_argument("--tz", type=float, default=5.5); ap.add_argument("--today", required=True)
+    ap.add_argument("--no-deep", action="store_true")
+    a = ap.parse_args()
+    y, mo, d = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
+    print(json.dumps(extras(BirthData(y, mo, d, hh, mm, a.tz, a.lat, a.lon), a.today, deep=not a.no_deep),
+                     ensure_ascii=False, indent=1, default=str, sort_keys=True))

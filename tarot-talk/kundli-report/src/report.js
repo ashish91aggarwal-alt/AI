@@ -677,6 +677,15 @@ function buildReport(input) {
         { t: "p", x: "Every rule the engine has read from the classical books was checked against your chart. Where the books disagree, the reading with more weight (stronger book, more books agreeing, a more exact match) comes first, and the other reading is kept below it. A part of life is shown only where your chart leans clearly away from most charts." },
         { t: "cards", items: CD.map(l => ({ h: l.name, tag: "", tone: l.tone === "+" ? "good" : "care", x: l.en.join("\n") + (l.fallback_en.length ? "\nIf this does not match your life, the other reading is: " + l.fallback_en.join(" ") : "") })) },
         { t: "note", kind: "info", x: "Each line is a tendency the texts describe, not a verdict. Health, looks, marriage, children and family are not read here." }]); }
+    // scout-adopted readings (engine/connected.py, 21 Dec 2026): BPHS 24 house-lord verses, Brihat Samhita star class, nakshatra mukha
+    { const LO = (K.connected && K.connected.lore) || null;
+      if (LO) { const wb = [], HL = (LO.house_lord_verses || []).filter(x => x.lines.length);
+        if (HL.length) wb.push({ t: "p", x: "**Your house lords, in Parashara's words** (BPHS 24). For each house, the planet that rules it and the house it sits in, and what the book says of that placement." },
+          { t: "table", head: ["Lord of", "Sits in", "What BPHS 24 says"], rows: HL.map(x => [ord(x.lord_of) + " house (" + pn(x.planet) + ")", ord(x.in_house) + " house", x.lines.map(l => l.text.replace(/\.?$/, ".") + (l.when ? " (" + l.when + ")" : "")).join(" ")]) });
+        const SC = LO.star_class_work && LO.star_class_work.classes && LO.star_class_work.classes[0];
+        if (SC && SC.work) wb.push({ t: "p", x: "**Your birth star's class.** " + LO.birth_star + " is a " + SC.class + " star. " + SC.source + " says such stars suit " + SC.work + "." });
+        if (LO.mukha && LO.mukha.use) wb.push({ t: "p", x: "**Which way your birth star faces.** " + LO.birth_star + " is " + LO.mukha.mukha.toLowerCase() + "-facing (" + LO.mukha.mukha + " mukha), which the muhurta texts keep for " + LO.mukha.use + "." });
+        if (wb.length) { wb.push({ t: "note", kind: "info", x: "Book readings for your chart, not verdicts. Parts about spouse, health or length of life are held back." }); put("w_parashara", "W", "More from the books: house lords and birth star", "भावेश और जन्म नक्षत्र, ग्रंथों से", wb); } } }
     const kundliB = old.chart ? old.chart.blocks.find(b => b.t === "kundli") : null, posT = old.chart ? old.chart.blocks.find(b => b.t === "table") : null;
     let R4rows = null, R4focus = [];
     const pcards = PL.map(p => {
@@ -911,6 +920,21 @@ function buildReport(input) {
         { t: "p", x: "**Left out for every planet, and why:**\n\u2022 Gemstones: a gem strengthens a planet blindly, good and bad sides alike, and costs money; it needs a personal reading.\n\u2022 Fasting on the planet's day: not needed, and never with a medical condition.\n\u2022 Rudraksha, costly puja, shanti or yantra: they cost money and add nothing over steady steps. Never borrow for a remedy." }, { t: "cards", items: wcards },
         rest.length ? { t: "p", x: "**Planets with no steps of their own now:** " + rest.map(p => p + " (" + (chartFaults(c, p, given).length ? "its marks matter only if they show up in your life; see its card" : "steady, so best left as it is") + ")").join("; ") + "." } : null]);
 
+      // remedy paths (engine/remedy_path.py via engine/connected.py, 21 Dec 2026): goal -> chart -> channel -> steps -> check
+      { const RPX = K.connected && K.connected.remedy_paths, mY = s => { const [y, m] = String(s).slice(0, 7).split("-"); return ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][Number(m) - 1] + " " + y; };
+        const SEEN_W = new Set(NEW.filter(z => z.ch === "W").flatMap(z => z.blocks).flatMap(b => b.t === "cards" ? b.items.flatMap(i => String(i.x).split(/(?<=[.;:!?])\s+/)) : []).map(z => String(z).toLowerCase().replace(/[^a-z ]/g, "").trim()));
+        const nrm = t => String(t).toLowerCase().replace(/[^a-z ]/g, "").trim(), RK = NEW.find(z => z.id === "r_kinds"),
+          have = new Set(RK ? RK.blocks.filter(b => b.t === "table").flatMap(b => b.rows.map(r => nrm(r[0]))) : []);
+        const stepsOf = x => { const st = (x.steps || []).filter(q => !have.has(nrm(cap1(q.text).replace(/\.?$/, "."))) && ![...have].some(h => h.length > 20 && h.includes(nrm(q.text))));
+          return st.length ? "**Steps:**\n" + st.map(q => "\u2022 " + cap1(q.text).replace(/\.?$/, ".") + (q.day ? " (" + q.day + ")" : "")).join("\n") : "**Steps:** the steps for " + x.planet + " are already in your plan above."; };
+        const card = (x, grp) => ({ h: pn(x.planet) + ": " + grp + (x.goal ? ", " + x.goal : ""), tag: x.mode === "settle" ? "settle" : x.care_only ? "care" : "build", tone: x.mode === "settle" ? "care" : "good",
+          x: [(x.chart || x.lead || "").split(/(?<=[.;:!?])\s+/).filter(z => !have.has(nrm(z)) && !SEEN_W.has(nrm(z)) && !/ is joined by | is retrograde| is combust/.test(z)).join(" "), cap1(x.mechanism || ""), x.why_mode ? cap1(x.why_mode).replace(/\.?$/, ".") : null, stepsOf(x),
+            x.window && x.window.to ? "**When:** start now; it matters most until " + mY(x.window.to) + "." : null, x.expect ? "**What to expect:** " + cap1(x.expect).replace(/\.?$/, ".") : null,
+            x.check ? "**Check:** " + x.check : null, x.fallback || null].filter(Boolean).join("\n") });
+        if (RPX && !RPX.error) { const it = [].concat((RPX.foresee || []).map(x => card(x, "what lies ahead")), (RPX.wealth || []).map(x => card(x, "wealth")), (RPX.health || []).map(x => card(x, "energy and routine")));
+          if (it.length) put("r_paths", "R", "Remedy paths: where each step works", "उपाय का रास्ता", [{ t: "p", x: "A remedy path starts from a goal, finds the planet in your chart that carries it, and works through the people that planet and its house stand for. Each path says what to do, when, what to expect, and what to try next if nothing moves in 30 days." },
+            { t: "cards", items: it }, { t: "note", kind: "info", x: "Traditional guidance, not a guarantee. The energy and routine path is care only: see a doctor for any concern." }]); } }
+
       // owner, 15 Dec 2026: preparation guide from now to the end of next year
       { const endY = localToUTC(nY + 1, 1, 1, 0, 0, 5.5), ev = [], lineP = p => { const st = [...new Set(stepsFor(p).map(x => KN2[x[0]]))]; return st.length ? " Lean on " + p + "'s steps." : ""; };
         for (const e of skyEvents(now, endY, ["Jupiter", "Saturn", "Rahu"], [])) { const ts2 = transitSigns(e.ms + 5 * DAY), g = gocharOne(e.p, ts2, moonS), hl = houseFrom(e.sign, c.asc.sign);
@@ -1051,6 +1075,15 @@ function buildReport(input) {
       if (V5.variants && V5.variants.length) AX.push(["Text variants that apply to this chart", V5.variants.map(x => x.id.replace(/_/g, " ") + ": engine uses " + x.primary.charAt(0).toLowerCase() + x.primary.slice(1) + "; fallback " + x.fallback.charAt(0).toLowerCase() + x.fallback.slice(1)).join("; ")]);
       const shS = (V5.shanti || []).filter(x => x.sensitive);
       if (shS.length) AX.push(["Birth conditions (shanti), for the astrologer to word gently", shS.map(x => x.condition + (x.free.length ? ": " + x.free.join(" ") : "")).join("; ")]);
+      { const LO = (K.connected && K.connected.lore) || null;
+        if (LO) { if (LO.upagraha_verses && LO.upagraha_verses.length) AX.push(["Upagrahas in houses (BPHS 25)", LO.upagraha_verses.map(u => u.lines.map(l => l.text).join(" ") + " (" + u.refs.join(", ") + ")").join(" ") + " Weigh with the depositor (BPHS 25.86-87)"]);
+          if (LO.chara_karakas_8) AX.push(["Eight chara karakas (BPHS 32, variant)", LO.chara_karakas_8.karakas.map(k => k.karaka + " " + k.planet).join(", ") + (LO.chara_karakas_8.ties.length ? "; ties " + LO.chara_karakas_8.ties.map(t => t.join("=")).join(", ") : "")]);
+          if (LO.navatara) AX.push(["Navatara from the birth star", LO.navatara.rows.map(r => r.tara + (r.good ? " (good)" : "") + ": " + r.nakshatras.join(", ")).join("; ")]);
+          if (LO.special_stars) AX.push(["Special stars (Phaladeepika 26)", LO.special_stars.rows.map(r => r.name + " " + r.nakshatra + " (" + r.matter + ")").join("; ")]);
+          if (LO.dasha_lord_tara) AX.push(["Dasha lord's tara (modern, tier C)", LO.dasha_lord_tara.md_lord + " main period: " + LO.dasha_lord_tara.tara + (LO.dasha_lord_tara.good ? " (good)" : " (not a good tara)")]);
+          if (LO.d9_seventh && Object.keys(LO.d9_seventh.traits).length) AX.push(["D9 7th house planets (single teacher, tier C)", Object.entries(LO.d9_seventh.traits).map(([p, t]) => p + ": " + t).join("; ") + ". Traits only, never a verdict"]);
+          if (LO.paya) AX.push(["Janma paya (panchang practice, tier C)", LO.paya.paya + ": " + LO.paya.reading]);
+          if (LO.sav_trikona) AX.push(["SAV by trikona (modern, tier C)", Object.entries(LO.sav_trikona.totals).map(([k, v]) => k + " " + v).join(", ") + "; lead " + LO.sav_trikona.lead + (LO.sav_wealth_balance ? "; wealth balance (2+11-12) " + LO.sav_wealth_balance.value : "") + (LO.sav_income_house ? "; highest-SAV house " + LO.sav_income_house.highest_sav_house : "")]); } }
       if (V5.saturn_pinda) AX.push(["Saturn's pindas (Sade Sati load data)", "rashi " + V5.saturn_pinda.rashi_pinda + ", graha " + V5.saturn_pinda.graha_pinda + ", shodhya " + V5.saturn_pinda.shodhya_pinda]);
       put("x_astro", "X", old.astro.title, old.astro.hi, old.astro.blocks.map(b => b.t === "kv" ? Object.assign({}, b, { rows: b.rows.map(r => CALC_DEF[r[0]] ? [r[0], r[1] + ". " + CALC_DEF[r[0]]] : r) }) : b).concat(AX.length ? [{ t: "kv", rows: AX }] : [])); }
     if (old.about) put("x_about", "H", old.about.title, old.about.hi, old.about.blocks);
