@@ -282,11 +282,17 @@ def _safe(f):
         return False
 
 
-@lru_cache(maxsize=1)
-def coded():
+@lru_cache(maxsize=2)
+def coded(include_held: bool = False):
+    """All coded entries. A file whose header says "live": false (a second reading not yet approved for
+    reports, e.g. the Drive bundle batches of 21 Dec 2026) is left out unless include_held=True or the
+    environment sets ASTRO_CODED_ALL=1, so adding such a file never changes a live report."""
+    include_held = include_held or os.environ.get("ASTRO_CODED_ALL") == "1"
     out = {}
     for f in sorted(glob.glob(os.path.join(CODED, "*.json"))):
         d = json.load(open(f))
+        if d.get("live") is False and not include_held:
+            continue
         for i, e in d["entries"].items():
             out[i] = dict(e, file=d["file"])
     return out
@@ -319,10 +325,10 @@ def evaluate(e: dict, chart: FullChart = None, facts: dict = None, transits: dic
     return None                      # remedy, method, note: not conditions; they are looked up, not evaluated
 
 
-def run(chart: FullChart = None, facts: dict = None, transits: dict = None, domains=None):
+def run(chart: FullChart = None, facts: dict = None, transits: dict = None, domains=None, include_held=False):
     """Every coded entry of the given domains -> {"true": [ids], "false": n, "unknown": n}."""
     res = {"true": [], "false": 0, "unknown": 0}
-    for i, e in coded().items():
+    for i, e in coded(include_held).items():
         if domains and e.get("domain") not in domains:
             continue
         r = evaluate(e, chart, facts, transits)

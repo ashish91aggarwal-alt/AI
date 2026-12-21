@@ -36,7 +36,7 @@ except ce.Unknown:
 
 # 4. every chart rule gives True / False / None without crashing, and most are evaluable
 n = unk = 0
-for i, e in ce.coded().items():
+for i, e in ce.coded(include_held=True).items():
     if e["domain"] in ce.CHART_DOMAINS:
         n += 1
         r = ce.evaluate(e, c)
