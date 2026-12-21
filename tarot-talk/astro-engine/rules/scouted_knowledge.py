@@ -46,6 +46,11 @@ ADOPTED = [
  # 20 Dec 2026 daily run
  ("upagraha_house_verse", "A", "What each upagraha (Dhuma, Vyatipata, Paridhi, Chapa, Dhwaja, Gulika, Pranapada) gives in each house, e.g. Dhuma in 9th: sons, fortune, religious; judge through its depositor",
   "BPHS 25.2-87 (Santhanam), rules/corpus/bphs_25_31.json, coded", "BPHS read-list audit (topic_queue)", "engine/nakshatra_lore.py upagraha_house_verse"),
+ # 21 Dec 2026 daily run
+ ("chara_karakas_8", "A", "Eight-karaka variant: Sun to Saturn plus Rahu (Rahu counted as 30 minus his degrees), highest degree is Atmakaraka, then Amatya, Bhratru, Matru, Pitru, Putra, Gnati, Dara; same degree shares a karaka",
+  "BPHS 32.3-8, 32.13-17 (Santhanam), rules/corpus/bphs_32_34_39_40.json, coded", "BPHS read-list audit (topic_queue)", "engine/nakshatra_lore.py chara_karakas_8"),
+ ("ashwini_healing_theme", "C", "Ashwini's deities are the Ashvini Kumaras, physicians of the gods; it is a swift (laghu) star, so its themes are healing, help and quick starts",
+  "Deity: Taittiriya Brahmana (rules/remedy_universe.py); laghu class: engine/muhurta.py; healing link in several modern authorities", "officiallovegautam DY1n_IsT3mb", "theme only, no health claim; deity (A) and laghu class (A) are facts, the healing theme joins them (C); 'their presence heals others' not adopted"),
 ]
 
 # Already in the engine before scouting (counted, nothing to add)
@@ -64,6 +69,8 @@ KNOWN = [
  ("ninth_lord_star_loop", "9th lord in 6th placed in a star whose lord sits in the 9th links 6th and 9th matters", "same as starlord_theory: engine/kp.py, relations.py"),
  ("mahapurusha_effects", "Ruchaka/Bhadra/Hamsa/Malavya/Shasha natures (brave, clever speaker, respected, comforts, hardworking)", "rules/corpus/bphs_w5c.json (BPHS 75 traits); conditions engine/yoga_registry.py"),
  ("nakshatra_tree_table", "Tree of each nakshatra (Kuchila, Amla, Gular ... Mahua); the reel's list matches ours except Hasta (Reetha), Vishakha (Katran), Jyeshtha (Neem), P.Ashadha (Ashok): regional lists differ", "rules/trees.py NAK_TREE (Nakshatravana list; toxic ones swapped)"),
+ ("sade_sati_12_1_2", "Sade Sati = Saturn transiting the 12th, 1st and 2nd sign from the natal Moon, in three phases; the reel's ingress table matches Lahiri (Saturn to Pisces 29 Mar 2025, to Aries 3 Jun 2027, to Taurus 8 Aug 2029, checked with swisseph; first ingresses only: Saturn is back in Pisces 20 Oct 2027 to 23 Feb 2028 and re-enters Aries 5 Oct 2029)", "engine/summary_engine.py sade_sati (officiallovegautam DY8-IfGT66K)"),
+ ("ashwini_basics", "Ashwini is the 1st star, in Aries (Mars), lord Ketu", "engine/chart.py NAKSHATRAS, rules/remedy_universe.py (officiallovegautam DY1n_IsT3mb)"),
 ]
 
 # Not adopted, with the reason (so the daily run does not pick them up again)
@@ -82,4 +89,6 @@ REJECTED = [
  ("ninth_lord_12_foreign_luck", "9th lord in the 12th is not 'fortune through foreign travel' in BPHS 24.108: it gives loss of fortune and spending on good acts; text wins"),
  ("luck_instant_trigger", "'Feed dogs and cows and luck starts at once (haatho-haath)': guarantee of instant result; the remedies went to the remedy scout"),
  ("medical_case_reading", "Disease reading from D1/D30 nakshatra loops: health diagnosis is outside what we give"),
+ ("trik_mahadasha_upheaval", "'Any 6th/8th/12th mahadasha brings major upheaval': blanket fear claim; BPHS judges a dasha by its lord's placement, strength and yogas (dusthana lords can even give Viparita results). The seva remedies went to the remedy scout"),
+ ("ashwini_presence_heals", "'Just being near an Ashwini native heals people' and 'medicine daan on Tuesday will surely speed life like a rocket (yakeen maniye)': unproven claim and a guarantee; the daan went to the remedy scout"),
 ]

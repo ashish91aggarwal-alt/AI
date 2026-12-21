@@ -113,5 +113,18 @@ C = json.load(open(os.path.join(ROOT, "knowledge-map", "corpus.json")))
 for t in C["texts"]:
     check("corpus read in range " + t["text"], all(t.get("first", 1) <= c < t.get("first", 1) + t["chapters"] for c in t["read"] + t.get("order", [])), t["read"])
 
+# 21 Dec: eight chara karakas (BPHS 32), worked example
+lons = {"Sun": 25.5, "Moon": 40.2, "Mars": 72.9, "Mercury": 113.0, "Jupiter": 158.1,
+        "Venus": 200.7, "Saturn": 281.3, "Rahu": 333.0}   # Rahu 3 deg in sign -> 27
+k = L.chara_karakas_8(lons)
+names = [x["planet"] for x in k["karakas"]]
+check("ck8 order", names == ["Rahu", "Sun", "Mercury", "Venus", "Mars", "Saturn", "Moon", "Jupiter"], names)
+check("ck8 rahu reversed", k["karakas"][0]["degrees"] == 27.0, k["karakas"][0])
+check("ck8 pitri fifth", k["karakas"][4] == {"karaka": "Pitrikaraka", "planet": "Mars", "degrees": 12.9})
+check("ck8 no ties", k["ties"] == [], k["ties"])
+k2 = L.chara_karakas_8(dict(lons, Moon=55.5))   # Moon 25.5 = Sun 25.5: same longitude in sign
+check("ck8 tie flagged", ("Sun", "Moon") in k2["ties"] or ("Moon", "Sun") in k2["ties"], k2["ties"])
+check("ck8 same whole degree is not a tie", L.chara_karakas_8(dict(lons, Moon=55.9))["ties"] == [])
+
 print("FAIL\n" + "\n".join(fails) if fails else f"nakshatra lore: all checks passed")
 sys.exit(1 if fails else 0)

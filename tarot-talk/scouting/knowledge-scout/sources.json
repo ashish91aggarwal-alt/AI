@@ -1,6 +1,6 @@
 {
  "note": "Teachers are rotated one per day (next_teacher). Add handles freely. 'until' = cursor for older reels; empty = start from newest.",
- "next_teacher": 0,
+ "next_teacher": 1,
  "teachers": [
   {
    "handle": "officiallovegautam",
@@ -34,12 +34,12 @@
     "DUubvcjk8fl",
     "DW6657KExz_",
     "DVkuYfcE1ve",
-    "DcvLpK4TsFM"
-   ],
-   "to_watch": [
+    "DcvLpK4TsFM",
     "DY8-IfGT66K",
     "DZdLDgLze-4",
-    "DY1n_IsT3mb",
+    "DY1n_IsT3mb"
+   ],
+   "to_watch": [
     "DZmYdkDTPQW",
     "DYkEo5gTKdl",
     "DWzED2UkyWp",
@@ -88,12 +88,17 @@
  ],
  "topic_queue": [
   {
-   "topic": "BPHS audit: chapters 5-8, 11, 26-28, 32-34, 39-45, 66-72 marked read but have no verse rules in rules/corpus; read the textual ones (32 karakas, 33 karakamsa, 34 yoga karakas, 39-41 yogas) into bphs_*.json (25, 29-31 done 20 Dec)",
+   "topic": "BPHS audit: chapters 5-8, 11, 26-28, 41-45, 66-72 marked read but have no verse rules in rules/corpus; read the textual ones (41 dhana, 42 daridra, 43-45 longevity/maraka) into bphs_*.json (25, 29-31 done 20 Dec; 32, 34, 39, 40 done 21 Dec; 33 was already in bphs_karakamsa.json)",
    "kind": "read"
   },
   {
    "topic": "Arudha/upapada/argala/upagraha atoms for coded_eval (nth from AL/UL/A7, upagraha in_house, argala count with Rahu/Ketu reversed, graha arudha) so the 226 BPHS 25-31 method rules can be evaluated",
    "source": "BPHS 25, 29-31; rules/coded/bphs_25_31.json needs fields",
+   "kind": "build"
+  },
+  {
+   "topic": "Karaka-relative and lord-aspect atoms for coded_eval: AK/AmK dispositor, AK with a benefic, benefics counted from AK, house lord aspecting a house or another lord, count of exalted planets, so ~60 BPHS 39-40 raja yoga rules can be evaluated",
+   "source": "BPHS 39-40; rules/coded/bphs_32_34_39_40.json not_built needs",
    "kind": "build"
   },
   {

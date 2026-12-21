@@ -311,6 +311,29 @@ def upagraha_house_verse(name, house, include_held_back=False):
             "tier": "A", "source": "BPHS 25 (Santhanam); weigh with depositor per BPHS 25.86-87"}
 
 
+KARAKA8 = ["Atmakaraka", "Amatyakaraka", "Bhratrikaraka", "Matrikaraka", "Pitrikaraka",
+           "Putrakaraka", "Gnatikaraka", "Darakaraka"]
+
+
+def chara_karakas_8(lons):
+    """BPHS 32.3-8, 13-17: the eight-karaka scheme. Sun..Saturn and Rahu ranked by degrees
+    travelled in the sign, highest first; Rahu counts as 30 minus his degrees in the sign.
+    The engine's default is the seven-karaka list (engine/jaimini.py); this is the variant.
+    Equal degrees are split by minutes, then seconds (32.3-8); only planets at the same
+    longitude to the arc-second share a karaka (32.13-17): flagged in 'ties' so the sthira
+    karaka can be used for the missing relative."""
+    eight = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu"]
+    deg = {p: (30 - lons[p] % 30) if p == "Rahu" else lons[p] % 30 for p in eight}
+    order = sorted(eight, key=lambda p: -deg[p])
+    ties = [(a, b) for i, a in enumerate(order) for b in order[i + 1:]
+            if abs(deg[a] - deg[b]) < 1 / 3600]
+    return {"rule": "eight chara karakas (BPHS 32)",
+            "karakas": [{"karaka": KARAKA8[i], "planet": p, "degrees": round(deg[p], 4)}
+                        for i, p in enumerate(order)],
+            "ties": ties, "tier": "A",
+            "source": "BPHS 32.3-8, 32.13-17 (Santhanam); rules/corpus/bphs_32_34_39_40.json"}
+
+
 def lore_for_chart(chart):
     moon = next(p for p in chart["planets"] if p["name"] == "Moon")
     j = moon["nakshatra_no"]
