@@ -1,0 +1,622 @@
+{
+ "file": "janma_samudra",
+ "coder": "bk wave",
+ "new_vocab": {
+  "earnings_from_father": {
+   "theme": "money",
+   "tone": "+",
+   "client": false,
+   "en": "Earnings come through father in this planet's period",
+   "hi": "इस ग्रह की दशा में पिता से धन"
+  },
+  "earnings_from_fathers_followers": {
+   "theme": "money",
+   "tone": "+",
+   "client": false,
+   "en": "Earnings come through father’s followers in this planet's period",
+   "hi": "इस ग्रह की दशा में पिता के सेवकों से धन"
+  },
+  "earnings_from_opponents": {
+   "theme": "money",
+   "tone": "+",
+   "client": false,
+   "en": "Earnings come through opponents in this planet's period",
+   "hi": "इस ग्रह की दशा में विरोधियों से धन"
+  },
+  "earnings_from_friends": {
+   "theme": "money",
+   "tone": "+",
+   "client": false,
+   "en": "Earnings come through friends in this planet's period",
+   "hi": "इस ग्रह की दशा में मित्रों से धन"
+  },
+  "earnings_from_brothers": {
+   "theme": "money",
+   "tone": "+",
+   "client": false,
+   "en": "Earnings come through brothers in this planet's period",
+   "hi": "इस ग्रह की दशा में भाइयों से धन"
+  },
+  "earnings_from_wife": {
+   "theme": "money",
+   "tone": "+",
+   "client": false,
+   "en": "Earnings come through wife in this planet's period",
+   "hi": "इस ग्रह की दशा में पत्नी से धन"
+  },
+  "earnings_from_servants": {
+   "theme": "money",
+   "tone": "+",
+   "client": false,
+   "en": "Earnings come through servants in this planet's period",
+   "hi": "इस ग्रह की दशा में सेवकों से धन"
+  }
+ },
+ "entries": {
+  "janma_samudra_5_2": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:livelihood",
+   "status": "partial",
+   "weight": 1.0,
+   "note": "weak-10th clause (income only for food) not built",
+   "advisable": true
+  },
+  "janma_samudra_5_s1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Cancer"
+    }
+   ],
+   "traits": [
+    {
+     "key": "agriculture_work",
+     "tone": "~"
+    },
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "service_work",
+     "tone": "~"
+    },
+    {
+     "key": "communication_work",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Aries on 10th from lagna (text allows the stronger of lagna/Moon); same traits as Saravali 33.66-80",
+   "advisable": true
+  },
+  "janma_samudra_5_s2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Leo"
+    }
+   ],
+   "traits": [
+    {
+     "key": "cattle_wealth",
+     "tone": "+"
+    },
+    {
+     "key": "agriculture_work",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Taurus on 10th from lagna (text allows the stronger of lagna/Moon); same traits as Saravali 33.66-80",
+   "advisable": true
+  },
+  "janma_samudra_5_s3": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Virgo"
+    }
+   ],
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    },
+    {
+     "key": "finance_work",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Gemini on 10th from lagna (text allows the stronger of lagna/Moon); same traits as Saravali 33.66-80",
+   "advisable": true
+  },
+  "janma_samudra_5_s4": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Libra"
+    }
+   ],
+   "traits": [
+    {
+     "key": "craft_skills",
+     "tone": "~"
+    },
+    {
+     "key": "protective_work",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Cancer on 10th from lagna (text allows the stronger of lagna/Moon); same traits as Saravali 33.66-80",
+   "advisable": true
+  },
+  "janma_samudra_5_s5": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Scorpio"
+    }
+   ],
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "land_and_water_work",
+     "tone": "~"
+    },
+    {
+     "key": "agriculture_work",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Leo on 10th from lagna (text allows the stronger of lagna/Moon); same traits as Saravali 33.66-80",
+   "advisable": true
+  },
+  "janma_samudra_5_s6": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Sagittarius"
+    }
+   ],
+   "traits": [
+    {
+     "key": "beauty_luxury_work",
+     "tone": "~"
+    },
+    {
+     "key": "musical",
+     "tone": "+"
+    },
+    {
+     "key": "artistic",
+     "tone": "+"
+    },
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Virgo on 10th from lagna (text allows the stronger of lagna/Moon); same traits as Saravali 33.66-80",
+   "advisable": true
+  },
+  "janma_samudra_5_s7": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Capricorn"
+    }
+   ],
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "agriculture_work",
+     "tone": "~"
+    },
+    {
+     "key": "artistic",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Libra on 10th from lagna (text allows the stronger of lagna/Moon); same traits as Saravali 33.66-80",
+   "advisable": true
+  },
+  "janma_samudra_5_s8": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Aquarius"
+    }
+   ],
+   "traits": [
+    {
+     "key": "agriculture_work",
+     "tone": "~"
+    },
+    {
+     "key": "works_with_authority",
+     "tone": "~"
+    },
+    {
+     "key": "healing_skill",
+     "tone": "~"
+    },
+    {
+     "key": "questionable_means",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Scorpio on 10th from lagna (text allows the stronger of lagna/Moon); same traits as Saravali 33.66-80",
+   "advisable": false
+  },
+  "janma_samudra_5_s9": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Pisces"
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "protective_work",
+     "tone": "~"
+    },
+    {
+     "key": "technical_work",
+     "tone": "~"
+    },
+    {
+     "key": "healing_skill",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Sagittarius on 10th from lagna (text allows the stronger of lagna/Moon); same traits as Saravali 33.66-80",
+   "advisable": true
+  },
+  "janma_samudra_5_s10": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Aries"
+    }
+   ],
+   "traits": [
+    {
+     "key": "land_and_water_work",
+     "tone": "~"
+    },
+    {
+     "key": "business_minded",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Capricorn on 10th from lagna (text allows the stronger of lagna/Moon); same traits as Saravali 33.66-80",
+   "advisable": true
+  },
+  "janma_samudra_5_s11": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Taurus"
+    }
+   ],
+   "traits": [
+    {
+     "key": "protective_work",
+     "tone": "~"
+    },
+    {
+     "key": "questionable_means",
+     "tone": "-"
+    },
+    {
+     "key": "hardworking",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Aquarius on 10th from lagna (text allows the stronger of lagna/Moon); same traits as Saravali 33.66-80",
+   "advisable": false
+  },
+  "janma_samudra_5_s12": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Gemini"
+    }
+   ],
+   "traits": [
+    {
+     "key": "protective_work",
+     "tone": "~"
+    },
+    {
+     "key": "land_and_water_work",
+     "tone": "~"
+    },
+    {
+     "key": "business_minded",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Pisces on 10th from lagna (text allows the stronger of lagna/Moon); same traits as Saravali 33.66-80",
+   "advisable": true
+  },
+  "janma_samudra_5_3#sun": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Sun"
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        10
+       ]
+      },
+      {
+       "from_moon": [
+        "Sun",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "earnings_from_father",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "janma_samudra_5_3#moon": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Moon"
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Moon",
+        10
+       ]
+      },
+      {
+       "from_moon": [
+        "Moon",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "earnings_from_fathers_followers",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "janma_samudra_5_3#mars": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mars"
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        10
+       ]
+      },
+      {
+       "from_moon": [
+        "Mars",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "earnings_from_opponents",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "janma_samudra_5_3#mercury": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mercury"
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        10
+       ]
+      },
+      {
+       "from_moon": [
+        "Mercury",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "earnings_from_friends",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "janma_samudra_5_3#jupiter": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Jupiter"
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        10
+       ]
+      },
+      {
+       "from_moon": [
+        "Jupiter",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "earnings_from_brothers",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "janma_samudra_5_3#venus": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Venus"
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Venus",
+        10
+       ]
+      },
+      {
+       "from_moon": [
+        "Venus",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "earnings_from_wife",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "janma_samudra_5_3#saturn": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Saturn"
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        10
+       ]
+      },
+      {
+       "from_moon": [
+        "Saturn",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "earnings_from_servants",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "janma_samudra_5_4": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:livelihood",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "janma_samudra_5_5": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:livelihood",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "janma_samudra_5_1": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:livelihood",
+   "status": "not_built",
+   "weight": 1.0,
+   "note": "needs 'friend of the 9th lord joins/aspects 9th' (no atom); home vs abroad earning",
+   "advisable": true
+  },
+  "janma_samudra_5_6": {
+   "domain": "method",
+   "maps_to": "engine/classical.py:livelihood",
+   "status": "built",
+   "weight": 1.0,
+   "advisable": false
+  }
+ }
+}

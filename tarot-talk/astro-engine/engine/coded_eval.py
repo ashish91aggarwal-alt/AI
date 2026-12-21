@@ -75,6 +75,8 @@ class FullChart(Chart):
         self.lon, self.lagna_lon = dict(lon or {}), lagna_lon
         self.female, self.day_birth, self.vara = female, day_birth, vara
         self.yogas = None          # names of yogas the engine detects (nabhasa, Moon/Sun yogas)
+        self.avastha = None        # Bhava Kutuhalam states; only bk_avastha.attach fills it (second reading, so the
+                                   # weighed reading of every other report is unchanged until the owner switches it on)
 
     @classmethod
     def from_vedic(cls, v: dict, female=None, day_birth=None, vara=None, md=None, ad=None):
@@ -151,6 +153,11 @@ def atom(c: FullChart, a: dict):
         name = {"pasha": "paasha", "veena": "vallaki"}.get(str(v).split("(")[0].split("/")[0].strip().lower(), str(v).split("(")[0].split("/")[0].strip().lower())
         if name not in YOGA_KNOWN: raise Unknown("yoga " + name + " not detected by the engine")
         return name in c.yogas
+    if k == "avastha":                   # [system, planet, state], Bhava Kutuhalam second reading
+        sysm, p, st = v
+        if not c.avastha or sysm not in c.avastha or p not in c.avastha[sysm]:
+            raise Unknown("avastha " + sysm)
+        return st in c.avastha[sysm][p]
     if k == "female":
         if c.female is None: raise Unknown("sex")
         return c.female == bool(v)
