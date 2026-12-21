@@ -1,0 +1,95 @@
+"""Gate tests: python -m pytest tarot-talk/padmini/test_padmini.py (needs pyswisseph; builds the data once)."""
+import copy, json, os, subprocess, sys, tempfile
+import pytest
+
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import padmini_build as B  # noqa: E402
+
+# The worked example is a real client's chart, so it lives in the private project files, not in this public repo.
+EX = os.environ.get("PADMINI_EXAMPLE", "/mnt/project-files/padmini/examples/ashish_2026-12-20.chains.json")
+if not os.path.exists(EX):
+    pytest.skip("private worked example not available (set PADMINI_EXAMPLE)", allow_module_level=True)
+ARGS = json.load(open(EX))["meta"]["data_args"]
+
+
+@pytest.fixture(scope="module")
+def data():
+    out = os.path.join(tempfile.mkdtemp(), "d.json")
+    subprocess.check_call([sys.executable, os.path.join(HERE, "padmini_data.py"), *ARGS, "--out", out], stdout=subprocess.DEVNULL)
+    return json.load(open(out))
+
+
+@pytest.fixture
+def ch():
+    return json.load(open(EX))
+
+
+def _sec(ch, p):
+    return next(s for s in ch["planets"] if s["planet"] == p)
+
+
+def test_example_passes(data, ch):
+    assert B.check(data, ch)[0] == []
+
+
+def test_data_is_deterministic(data):
+    out = os.path.join(tempfile.mkdtemp(), "d2.json")
+    subprocess.check_call([sys.executable, os.path.join(HERE, "padmini_data.py"), *ARGS, "--out", out], stdout=subprocess.DEVNULL)
+    assert json.load(open(out)) == data
+
+
+def test_prayer_for_borderline_planet_fails(data, ch):
+    _sec(ch, "Venus")["items"][0]["acts"].append({"type": "prayer", "name": "Sri Suktam", "when": "now"})
+    assert any("prayer_ok=false" in e for e in B.check(data, ch)[0])
+
+
+def test_third_prayer_fails(data, ch):
+    _sec(ch, "Jupiter")["items"][0]["acts"].append({"type": "prayer", "name": "Guru mantra", "when": "now"})
+    assert any("B7" in e for e in B.check(data, ch)[0])
+
+
+def test_gem_and_daan_fail(data, ch):
+    _sec(ch, "Saturn")["items"][0]["acts"] += [{"type": "gem", "name": "blue sapphire", "when": "now"},
+                                               {"type": "daan", "name": "mustard oil", "when": "now"}]
+    errs = B.check(data, ch)[0]
+    assert any("gem offered" in e for e in errs) and any("daan for Saturn" in e for e in errs)
+
+
+def test_short_chain_fails(data, ch):
+    _sec(ch, "Mercury")["items"][0]["helps"] = "it helps"
+    assert any("How it helps" in e for e in B.check(data, ch)[0])
+
+
+def test_missing_finding_fails(data, ch):
+    s = _sec(ch, "Mercury"); s["items"] = [it for it in s["items"] if "wealth:retention" not in it.get("covers", [])]
+    assert any("wealth:retention" in e for e in B.check(data, ch)[0])
+
+
+def test_wrong_strength_number_fails(data, ch):
+    s = _sec(ch, "Saturn"); s["summary"] = s["summary"].replace("1.58", "1.85")
+    assert any("engine S is 1.58" in e for e in B.check(data, ch)[0])
+
+
+def test_missing_planet_fails(data, ch):
+    ch["planets"] = [s for s in ch["planets"] if s["planet"] != "Rahu"]
+    assert any(e.startswith("Rahu: no section") for e in B.check(data, ch)[0])
+
+
+def test_undeclared_personal_fact_fails(data, ch):
+    _sec(ch, "Mercury")["items"][0]["solution"] += " Do one tarot reading a day."
+    _sec(ch, "Mercury")["items"][0].pop("uses_context", None)
+    assert any("not from the chart" in e for e in B.check(data, ch)[0])
+
+
+def test_context_without_source_fails(data, ch):
+    ch["context"] = [{"fact": "runs a business"}]
+    assert any("needs 'fact' and 'source'" in e for e in B.check(data, ch)[0])
+
+
+def test_scaffold_places_every_finding_and_blocks_until_filled(data):
+    sk = B.scaffold(data)
+    placed = {c for s in sk["planets"] for it in s["items"] for c in it.get("covers", [])} | set(sk["_place_me"])
+    assert placed == set(B.coverage_targets(data))
+    assert [s["planet"] for s in sk["planets"]] and len(sk["planets"]) == 9
+    assert "TODO" not in json.dumps({k: v for k, v in sk.items() if k == "context"})
+    assert any("TODO placeholders" in e for e in B.check(data, sk)[0])
