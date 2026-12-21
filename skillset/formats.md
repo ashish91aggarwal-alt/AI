@@ -103,3 +103,9 @@
 - Machine as a top overlay (~58% frame width) under the hook box; leave the lower half for the person's take, as in the source.
 - Clip reel symbols to each window; payline as a tinted band behind symbols plus side arrows (a line over them cuts glyphs). Text reel ≥ 2x a glyph reel's width.
 - Result line in a solid pill so the celebration rays never cross text; keep rays flat (y×0.5) so they don't hit the hook box.
+
+## Added 2026-12-21 (weekly trends, candidates)
+- **Rashi/name best-match chart** (Source: https://www.instagram.com/reel/Dg4wIyUxpNV/, 2.2M; https://www.instagram.com/reel/Dg-XklihapD/, 1.6M): "Ladke ki best jodi kis naam ki ladki se banegi?" one static chart + romantic song; viewers find themselves and comment. Status: candidate. For: tarot-talk.
+- **"15 second shaant hokar padhiye" text card** (Source: https://www.instagram.com/reel/Dg87NEFNeM_/, 657K; https://www.instagram.com/reel/DhB3kNFy2jK/, 1.3M): hook line asking for 15 s of calm reading, then one block of prayer/plea text over a warm still, flute music. Status: candidate. For: tarot-talk.
+- **Handwritten bhajan on a notebook page** (Source: https://www.instagram.com/reel/Dg82iguJrJP/, 1.2M; https://www.instagram.com/reel/DhFulcfoNrS/, 948K): static photo of a handwritten bhajan/poem, the bhajan plays; reads as personal and devotional. Status: candidate. For: tarot-talk.
+- **Animated AI still + parallax + synced lyric** (Source: https://www.instagram.com/reel/DhCFTkPhcBs/, 11.6M): extends "static deity + lyrics" with a subtle parallax loop on one AI deity. Status: candidate. For: tarot-talk.
