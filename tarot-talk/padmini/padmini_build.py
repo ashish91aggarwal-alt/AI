@@ -29,7 +29,7 @@ SOURCE = re.compile(r"(BPHS|Brihat Parashara|Saravali|Jataka Parijata|Phaladeepi
                     r"catalog|pressure check|domain model|balance check|yoga layer|wealth (layer|check)|functional roles|"
                     r"remedy path|Brihat Samhita|Deva Keralam|Garuda Purana|Agni Purana|Mantra Mahodadhi|Yajnavalkya|Muhurta Chintamani|"
                     r"scout(ed)? (lore|ledger)|nakshatra lore|Tajika|Lo Shu)", re.I)
-ENGINE_LAYER = re.compile(r"(balance|fault rule|catalog|wealth|Lal Kitab|yoga|book|why-not|engine|Vastu|remedy path|connected layer|scout)", re.I)
+ENGINE_LAYER = re.compile(r"(balance|fault rule|catalog|wealth|Lal Kitab|yoga|book|why-not|engine|Vastu|remedy path|connected layer|scout|muhurta)", re.I)
 STRENGTH_NUM = re.compile(r"strength[^.()]{0,25}?\(?(\d\.\d\d)\)?", re.I)
 
 
@@ -69,6 +69,13 @@ def coverage_targets(data, ch=None):
         for x in (cn.get("deep") or {}).get("shanti") or []:
             if not x.get("sensitive") and x.get("free"):
                 t[f"shanti:{x['condition']}"] = " ".join(x["free"])
+        for p in PLANETS:                 # home Vastu direction per planet (owner, 21 Dec 2026: connect everything)
+            v = data["cards"][p].get("vastu")
+            if v:
+                t[f"vastu:{p}"] = f"{v['zone']} ({v['degrees']}): {v['step']}"
+        for e, x in (((cn.get("deep") or {}).get("muhurta") or {}).get("starts") or {}).items():
+            if x.get("dates") or x.get("second"):
+                t[f"muhurta:{e}"] = f"dates to {x['en']}: " + ", ".join(d["date"] for d in (x.get("dates") or x.get("second")))
     return t
 
 
@@ -241,6 +248,8 @@ def scaffold(data):
             home.setdefault(mem[0] if mem[0] else "_place_me", []).append(k)
         elif kind == "path":                      # remedy path: its own planet
             home.setdefault(k.split(":")[2], []).append(k)
+        elif kind == "vastu":                     # home direction: the planet's own section
+            home.setdefault(k.split(":")[1], []).append(k)
         elif kind == "lordverse":                 # BPHS 24 verse: the lord's section
             x = next(v for v in data["connected"]["lore"]["house_lord_verses"] if str(v["lord_of"]) == k.split(":")[1])
             home.setdefault(x["planet"], []).append(k)

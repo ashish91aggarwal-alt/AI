@@ -519,6 +519,8 @@ def _v5_rest(b, today, debt, live):
             mu["repay"] = [{"date": x["date"], "vara": x["vara"], "window": x["window"], "kind": x["kind"]} for x in dr["dates"]]
             la = MU.loan_avoid_days(today, 60, lat, lon, tz)
             mu["loan_avoid"] = la["avoid_days"]
+        import connected as CN
+        mu["starts"] = CN.muhurta_dates(b, today.date().isoformat(), 90, 3, lat, lon, tz)   # owner, 21 Dec 2026: connect everything
         out["muhurta"] = mu
     except Exception as e:  # noqa: BLE001
         out["muhurta_error"] = str(e)

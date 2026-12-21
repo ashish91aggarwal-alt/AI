@@ -89,6 +89,33 @@ def remedy_paths(b: BirthData, on: str) -> dict:
     return RPATH.build(b, on)
 
 
+# owner, 21 Dec 2026 ("connect everything"): start dates from the person's own chart for the events a birth report can plan.
+# Marriage, engagement, naming, mundan, annaprashan and loan taking are left out (owner rules: no marriage or child verdicts,
+# no loan push); prashna needs a question asked at a moment and milan a second chart, so neither runs from birth details.
+START_EVENTS = ("job_start", "business_start", "property_purchase", "griha_pravesh", "vehicle_purchase", "study_start")
+START_EN = {"job_start": "join a new job", "business_start": "start a business or open a shop", "property_purchase": "buy or register property",
+            "griha_pravesh": "move into a new home", "vehicle_purchase": "buy a vehicle", "study_start": "start a course or study"}
+
+
+def muhurta_dates(b: BirthData, on: str, days: int = 90, limit: int = 3, lat=None, lon=None, tz=None) -> dict:
+    """find_muhurta (Muhurta Chintamani lists + the person's tarabala/chandrabala) for START_EVENTS. When no day passes every
+    check, the nearest days that miss only one minor check are given as 'second' with that check named."""
+    from datetime import datetime
+    import muhurta as MU
+    lat, lon, tz = lat if lat is not None else b.lat, lon if lon is not None else b.lon, tz if tz is not None else b.tz_hours
+    start = datetime.fromisoformat(on).replace(hour=12)
+    out = {}
+    for e in START_EVENTS:
+        r = MU.find_muhurta(e, [b], start, days, lat, lon, tz, limit=limit)
+        out[e] = {"en": START_EN[e], "hi": MU.EVENT_HI.get(e, ""), "days": days,
+                  "dates": [{"date": x["date"], "vara": x["vara"], "nakshatra": x["nakshatra"], "window": (x.get("windows") or [None])[0]}
+                            for x in r["dates"]],
+                  "second": [] if r["dates"] else [{"date": x["date"], "vara": x["vara"], "nakshatra": x["nakshatra"], "only_issue": x["only_issue"]}
+                                                   for x in (r.get("second_best_dates") or [])[:2]],
+                  "source": r.get("source")}
+    return out
+
+
 def extras(b: BirthData, on: str, deep: bool = True, debt: bool = False) -> dict:
     """lore + remedy paths (+ the v5 deep layer when deep: book remedies, birth shanti, numerology, Tajika year...)."""
     from datetime import datetime

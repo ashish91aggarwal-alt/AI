@@ -42,6 +42,8 @@ RULES = {
     "BS.star_class": dict(kind="chart", source="Brihat Samhita 98.6-11; star classes from Kalaprakasika 21",
                           says="The class of the birth star and the kind of work the text says such stars suit."),
     # ---- engine: computed
+    "MUHURTA.start": dict(kind="engine", source="astro-engine/engine/muhurta.py find_muhurta via connected.muhurta_dates (Muhurta Chintamani star lists, tithi, Kharmas, the person's tarabala and chandrabala)",
+                          says="good days in the next 90 days to start a job, a business or a property purchase; when none passes every check, the nearest days that miss one smaller check, with that check named"),
     "REMEDY.path": dict(kind="engine", source="astro-engine/engine/remedy_path.py (owner, 18 Dec 2026): goal -> planet in the chart -> its channel (the planet's people where they meet the house's people) -> steps",
                         says="For a goal (money, a coming period, energy), the planet that carries it, whether to build it up or settle it, the people to work through, the steps, when, what to expect, the day-30 check and the next channel to try."),
     "BOOKS.weighed": dict(kind="engine", source="astro-engine/engine/coded_eval.py + coded_weigh.py: every coded classical rule run on the chart, weighed (book tier, books agreeing, exactness), against 300 random charts",

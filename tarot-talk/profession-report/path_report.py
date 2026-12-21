@@ -382,6 +382,16 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
     if lrows: blocks_.append({"type": "table", "head": ["Work and money houses", "What BPHS 24 says"], "widths": [170, None], "font": 8.6, "rows": lrows})
     if bk: blocks_.append({"type": "table", "head": ["Part of life", "Where the books lean for your chart"], "widths": [120, None], "font": 8.6, "rows": bk})
     if scl and scl[0].get("work"): blocks_.append({"type": "note", "text": S("BS.star_class", f"Your birth star {lore_.get('birth_star')} is a {scl[0]['class']} star; {scl[0]['source']} says such stars suit {scl[0]['work']}.")})
+    ISSUE = {"chandrabala": "the Moon's sign counted from yours", "tarabala": "the star counted from yours", "weekday": "the weekday", "yoga": "the yoga of the day"}
+    def mdate(y): return datetime.strptime(y["date"], "%Y-%m-%d").strftime("%a %d %b %Y") + (f", {y['window'].split(' ')[0]}" if y.get("window") else "")
+    mrows = []
+    for e, x in (cn.get("muhurta") or {}).items():
+        if x.get("dates"):
+            mrows.append([S("MUHURTA.start", x["en"].capitalize()), S("MUHURTA.start", "; ".join(mdate(y) for y in x["dates"]) + ".")])
+        elif x.get("second"):
+            mrows.append([S("MUHURTA.start", x["en"].capitalize()), S("MUHURTA.start", f"No day in the next {x['days']} days passes every check. Nearest days that miss one smaller check: " +
+                                                               "; ".join(f"{mdate(y)} ({ISSUE.get(y['only_issue'], y['only_issue'])} is weak)" for y in x["second"]) + ".")])
+    if mrows: blocks_.append({"type": "table", "head": ["To", "Good start dates, next 90 days"], "widths": [150, None], "font": 8.6, "rows": mrows})
     if blocks_:
         pages.append({"kick": "From the books", "title": "What the classical books say about your work and money",
                       "lead": S("REPORT.explain", "These lines are what the books say for your chart; they are tendencies, not dates."), "blocks": blocks_})

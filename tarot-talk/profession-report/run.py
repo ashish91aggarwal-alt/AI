@@ -92,6 +92,10 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
     # connected layer (owner, 21 Dec 2026: connect everything): scout lore, remedy paths, and the weighed book rules
     import connected as CN, report_pack as RPK
     conn = {"lore": CN.lore(b, today, v), "remedy_paths": CN.remedy_paths(b, today)}
+    try:   # start dates for work and money steps (Muhurta Chintamani lists + the person's tarabala/chandrabala), next 90 days
+        conn["muhurta"] = {e: x for e, x in CN.muhurta_dates(b, today).items() if e in ("job_start", "business_start", "property_purchase")}
+    except Exception as e:  # noqa: BLE001
+        conn["muhurta_error"] = f"{type(e).__name__}: {e}"
     books = RPK._safe_coded(v, intake.get("gender"), True, None)
     books = {"client": [x for x in books.get("client", []) if x["axis"] in ("money", "status", "property", "spending", "fortune", "courage")],
              "error": books.get("error")}

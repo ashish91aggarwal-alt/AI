@@ -948,6 +948,11 @@ function buildReport(input) {
           { t: "table", head: ["Date", "What changes", "What to do"], rows: ev.map(e => [fmtDate(e[0]), e[1], e[2]]) }];
         { const MU = V5.muhurta || {}, dd = x => x.vara.slice(0, 3) + " " + fmtDate(Date.parse(x.date + "T06:30:00Z")) + (x.window ? ", " + x.window.replace(/\s*\(?([A-Za-z]+)( hour)?\)?$/, "").trim() : ""), L8 = [];
           if (MU.property && MU.property.length) L8.push("**Good dates to buy or register property** (शुभ तिथि, next 60 days): " + MU.property.map(dd).join("; ") + ".");
+          // owner, 21 Dec 2026 (connect everything): start dates for the other events a birth chart can plan (engine/connected.py muhurta_dates)
+          for (const [ev, x] of Object.entries(MU.starts || {})) { if (ev === "property_purchase" && MU.property && MU.property.length) continue;
+            if (x.dates && x.dates.length) L8.push("**Good dates to " + x.en + "** (" + x.hi + ", next " + x.days + " days): " + x.dates.map(dd).join("; ") + ".");
+            else if (x.second && x.second.length) L8.push("**To " + x.en + "** (" + x.hi + "): no day in the next " + x.days + " days passes every check; the nearest days that miss only one smaller check are " +
+              x.second.map(y => dd(y) + " (weak point: " + ({ chandrabala: "the Moon's sign counted from yours", tarabala: "the star counted from yours", weekday: "the weekday", yoga: "the yoga of the day" }[y.only_issue] || y.only_issue) + ")").join(" and ") + "."); }
           if (inp.profile.debt && MU.repay && MU.repay.length) L8.push("**Good dates to repay a loan or pay extra on it** (ऋण चुकाना): " + MU.repay.map(dd).join("; ") + ".");
           if (inp.profile.debt && MU.loan_avoid && MU.loan_avoid.length) { const byM = {}; MU.loan_avoid.forEach(x => { const d = new Date(Date.parse(x.date + "T06:30:00Z")); (byM[MONTHS[d.getUTCMonth()] + " " + d.getUTCFullYear()] = byM[MONTHS[d.getUTCMonth()] + " " + d.getUTCFullYear()] || []).push(d.getUTCDate()); });
             L8.push("**Days not to take a new loan** (ऋण न लें, next 60 days): " + Object.entries(byM).map(([m, ds]) => m + ": " + ds.join(", ")).join("; ") + ". Tradition bars Tuesdays, Sankranti, Vriddhi and Vyatipata yoga, rikta tithis, eclipse days and a few stars for borrowing."); }

@@ -73,11 +73,20 @@ Owner: "connect everything with kundli, padmini and the 50-year report". `padmin
 (from `astro-engine/engine/connected.py`):
 - `connected.remedy_paths[]`: goal -> planet -> channel -> steps -> when -> check -> fallback (remedy_path.py). Each card lists its paths in `cards.<P>.remedy_paths` (indexes).
 - `connected.lore`: what the daily knowledge scout adopted: BPHS 24 house-lord verses (`house_lord_verses`, indexed per planet in `cards.<P>.lord_verses`), BPHS 25 upagraha verses, Brihat Samhita star class, nakshatra mukha, eight chara karakas, navatara, special stars; tier C items (paya, dasha-lord tara, D9 7th partner nature, SAV trikona) are labelled tier C and are never a verdict.
-- `connected.deep`: book remedies (`cards.<P>.book_remedies` too), birth shanti, numerology, Tajika year, masa, Sade Sati detail.
+- `connected.deep`: book remedies (`cards.<P>.book_remedies` too), birth shanti, numerology, Tajika year, masa, Sade Sati detail,
+  and `muhurta` (property dates, and `starts`: good dates in the next 90 days to join a job, start a business, buy property,
+  move home, buy a vehicle, start a course, from the person's own tarabala/chandrabala; when no day passes every check, the
+  nearest days missing one small check are in `second` with that check named).
+- `cards.<P>.vastu`: the planet's home direction (rules/vastu16.py, tier C steps). `mode: add` only when the balance says to build
+  the planet up; otherwise `keep_clean` (keep that corner clean, add nothing), the same B1 rule as the kundli's home chapter.
+
+Not in padmini on purpose: house-layout Vastu (needs plot size, facing, door and rooms: ask.py / vastu_layout.py run it when
+those are given), prashna (needs a question asked at a moment), milan (needs a second chart; marriage verdicts are barred for clients).
 
 New scaffolds are stamped `meta.data_version: 2`, and the gate then also requires every remedy path (`path:<i>:<planet>`),
-every BPHS 24 lord verse (`lordverse:<house>`) and every non-sensitive birth-shanti condition (`shanti:<condition>`) to be
-covered or dropped with a reason. Remedy-path steps go in as `conduct`/`money`/`care` acts; book remedies keep the same
+every BPHS 24 lord verse (`lordverse:<house>`), every non-sensitive birth-shanti condition (`shanti:<condition>`), each
+planet's home direction (`vastu:<planet>`, a `vastu` act) and each start-date list (`muhurta:<event>`) to be covered or
+dropped with a reason. Remedy-path steps go in as `conduct`/`money`/`care` acts; book remedies keep the same
 balance rules as every other prayer or daan (prayer_ok, daan_ok, two-prayer cap). Chains written before this (no
 `data_version`) still pass with a warning.
 

@@ -27,7 +27,7 @@ import problem_reading as PR                  # noqa: E402
 import connected as CN                        # noqa: E402
 
 PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
-VERSION = "padmini-data 2"   # 2 (21 Dec 2026): + connected layer (scout lore, remedy paths, book remedies, birth shanti, numbers, Tajika year)
+VERSION = "padmini-data 2"   # + 21 Dec late: home Vastu per planet, muhurta start dates; 2 (21 Dec 2026): + connected layer (scout lore, remedy paths, book remedies, birth shanti, numbers, Tajika year)
 
 
 def _git(*a):
@@ -67,6 +67,20 @@ def classical(r):
                       "score": round(e["score"], 3), "above_base": e["above_base"], "books": e["books"], "planets": pls})
     shown.sort(key=lambda t: (-t["score"], t["key"]))
     return {"traits_shown": shown, "rules_matched_by_planet": rules_by_planet}
+
+
+def _vastu(p, bp):
+    """home direction for the planet (rules/vastu16.py, tier C steps; direction classical). Same rule as the kundli's home
+    chapter (B1): an object is added only for a planet the balance says to build up; otherwise the corner is only kept clean."""
+    from vastu16 import PLANET_ZONE, MAIN, degrees
+    if p not in PLANET_ZONE:
+        return None
+    code, step = PLANET_ZONE[p]
+    bp = bp or {}
+    add = bp.get("action") == "strengthen" and not bp.get("excess")
+    return {"zone": MAIN.get(code, code), "degrees": degrees(code), "mode": "add" if add else "keep_clean",
+            "step": step if add else "Keep this corner clean and uncluttered; add nothing new to it for now.",
+            "rule": "vastu16 PLANET_ZONE + balance B1 (add only for a planet to build up)", "tier": "C"}
 
 
 def main(argv=None):
@@ -136,6 +150,7 @@ def main(argv=None):
             "remedy_paths": [i for i, x in enumerate(paths_all) if x["planet"] == p],
             "book_remedies": ((deep.get("book_remedies") or {}).get("planets") or {}).get(p) or [],
             "lord_verses": [i for i, x in enumerate(cn["lore"].get("house_lord_verses") or []) if x["planet"] == p],
+            "vastu": _vastu(p, bal.get(p)),
         }
 
     out = {
@@ -150,7 +165,7 @@ def main(argv=None):
         "classical": cl,
         "connected": {"version": cn["version"], "lore": cn["lore"], "remedy_paths": paths_all,
                       "deep": {k: deep.get(k) for k in ("book_remedies", "shanti", "numbers", "tajika_astro", "masa", "av_reduced",
-                                                         "jaimini_votes", "variants", "sade_sati", "dhaiya", "caveat")}},
+                                                         "jaimini_votes", "variants", "sade_sati", "dhaiya", "caveat", "muhurta")}},
     }
     blob = json.dumps(out, ensure_ascii=False, sort_keys=True, indent=1, default=str)
     out_hash = hashlib.sha256(blob.encode()).hexdigest()[:16]
