@@ -19,6 +19,11 @@ sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, "..", "rules"))
 from chart import BirthData, vedic_chart, SIGNS   # noqa: E402
 import nakshatra_lore as NL                       # noqa: E402
 
+# harsh labels the never-advise list keeps out of client text (rules/corpus/BRIEF.md "harsh labels"); a verse half that
+# carries one is held back here even when the corpus gate let it through
+HARSH = __import__("re").compile(r"\b(angry|unhappy|wicked|sinful|thie(f|ves|ving)|cruel|miserable|mean[- ]minded|deceitful|"
+                                 r"wretched|foolish|fool|dull|lazy|base|vile|evil|crooked|quarrelsome|cheat\w*|poor|poverty|"
+                                 r"diseased|sick|short[- ]lived|enemy of|hated|despised|addicted)\b", __import__("re").I)
 PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
 VERSION = "connected 1"
 
@@ -49,6 +54,7 @@ def lore(b: BirthData, on: str, v: dict | None = None) -> dict:
         if lp not in P:
             continue
         x = NL.bhava_lord_verse(h["house"], P[lp]["house"])
+        x["lines"] = [l for l in x["lines"] if not HARSH.search(l["text"])]
         if x["lines"]:
             lords.append({"lord_of": h["house"], "planet": lp, "in_house": P[lp]["house"], "lines": x["lines"],
                           "rule": x["rule"], "tier": x["tier"], "source": x["source"]})
@@ -59,6 +65,7 @@ def lore(b: BirthData, on: str, v: dict | None = None) -> dict:
         if name == "Mandi":
             continue
         x = NL.upagraha_house_verse(name, u["house"])
+        x["lines"] = [l for l in x["lines"] if not HARSH.search(l["text"])]
         if x["lines"]:
             up.append({"upagraha": x["upagraha"], "house": u["house"], "lines": x["lines"], "refs": x["refs"],
                        "tier": x["tier"], "source": x["source"]})

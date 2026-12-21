@@ -69,6 +69,13 @@ readings, money "how to grow / how to block" tips, the build-up steps (insurance
 year-plan "college fund" line. Job vs own work per period now comes from rule `SIG.service_trade` (6th vs 7th house links).
 To add any new kind of line: add a rule with its source to `path_rules.py` first.
 
+**Connected layer (owner, 21 Dec 2026: "connect everything"):** `run.py` puts `connected` (scout lore from
+`engine/nakshatra_lore.py` via `engine/connected.py`, and remedy paths from `engine/remedy_path.py`) and `books_weighed`
+(the coded classical rules, weighed, for money, standing, property, spending, luck and drive) into the pack. The path report
+prints them on "Remedy paths: money and the periods ahead" (rule `REMEDY.path`) and "What the classical books say about your
+work and money" (rules `BPHS.lord_verse`, `BOOKS.weighed`, `BS.star_class`). Harsh-label verse halves are held back in
+`connected.py`. The profession analysis can use the same pack keys.
+
 Timeline (default style): one row per sub-period with what is running (dasha, Saturn/Jupiter/Rahu, careful transits),
 what to expect (work and money out of 5, the period lord's houses), do (engine band; job or own work rule), don't (careful transit,
 loss-house link), and a remedy from the balance engine. The old "detailed" style was removed.
