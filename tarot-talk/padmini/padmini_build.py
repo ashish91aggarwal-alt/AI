@@ -26,8 +26,10 @@ ACTION_ORDER = {"protect": 0, "strengthen": 1, "channel": 2, "calm": 3}
 # a rule must name where it comes from: a book with a chapter, or an engine rule/system
 SOURCE = re.compile(r"(BPHS|Brihat Parashara|Saravali|Jataka Parijata|Phaladeepika|Uttara Kalamrita|Bhrigu Sutras|Bhavartha Ratnakara|"
                     r"Hora Sara|Mansagari|Jataka Tattva|Hora Ratnam|Brihat Jataka|Lal Kitab|Vastu|balance [A-Z]\d|rule [BP]\d|\([BP]\d\)|fault rule|"
-                    r"catalog|pressure check|domain model|balance check|yoga layer|wealth (layer|check)|functional roles)", re.I)
-ENGINE_LAYER = re.compile(r"(balance|fault rule|catalog|wealth|Lal Kitab|yoga|book|why-not|engine|Vastu)", re.I)
+                    r"catalog|pressure check|domain model|balance check|yoga layer|wealth (layer|check)|functional roles|"
+                    r"remedy path|Brihat Samhita|Deva Keralam|Garuda Purana|Agni Purana|Mantra Mahodadhi|Yajnavalkya|Muhurta Chintamani|"
+                    r"scout(ed)? (lore|ledger)|nakshatra lore|Tajika|Lo Shu)", re.I)
+ENGINE_LAYER = re.compile(r"(balance|fault rule|catalog|wealth|Lal Kitab|yoga|book|why-not|engine|Vastu|remedy path|connected layer|scout)", re.I)
 STRENGTH_NUM = re.compile(r"strength[^.()]{0,25}?\(?(\d\.\d\d)\)?", re.I)
 
 
@@ -39,8 +41,14 @@ def _get(d, path):
     return d
 
 
-def coverage_targets(data):
-    """Everything the engine found that a report must either explain or drop with a reason."""
+def chains_version(ch):
+    """Data version the chains were written for (scaffold stamps it; files from before 21 Dec 2026 have none = 1)."""
+    return int(((ch or {}).get("meta") or {}).get("data_version") or 1)
+
+
+def coverage_targets(data, ch=None):
+    """Everything the engine found that a report must either explain or drop with a reason.
+    The connected layer (padmini-data 2) is required for chains written for data version 2 (every new scaffold)."""
     t = {}
     for p in PLANETS:
         for f in (data["cards"][p].get("chart_faults") or []):
@@ -52,6 +60,15 @@ def coverage_targets(data):
             t[f"wealth:{dim}"] = v
     for y in data["pack"]["yogas"]:
         t[f"yoga:{y['name']}|{'+'.join(y.get('members') or [])}"] = y.get("level")
+    cn = data.get("connected")          # padmini-data 2 (21 Dec 2026): the connected layer is part of what must be covered
+    if cn and (ch is None or chains_version(ch) >= 2):
+        for i, x in enumerate(cn.get("remedy_paths") or []):
+            t[f"path:{i}:{x['planet']}"] = f"remedy path ({x['group']}): {x.get('goal')}"
+        for x in (cn.get("lore") or {}).get("house_lord_verses") or []:
+            t[f"lordverse:{x['lord_of']}"] = " ".join(l["text"] for l in x["lines"])
+        for x in (cn.get("deep") or {}).get("shanti") or []:
+            if not x.get("sensitive") and x.get("free"):
+                t[f"shanti:{x['condition']}"] = " ".join(x["free"])
     return t
 
 
@@ -141,7 +158,10 @@ def check(data, ch):
         if len(d.get("why", "").split()) < MIN_WORDS:
             err.append(f"dropped {d.get('covers')}: give the reason")
         covered.update(d.get("covers", []))
-    targets = coverage_targets(data)
+    targets = coverage_targets(data, ch)
+    if data.get("connected") and chains_version(ch) < 2:
+        warn.append("chains were written for data version 1: the connected layer (remedy paths, BPHS 24 lord verses, birth shanti) "
+                    "is not checked; re-scaffold to cover it")
     for k, v in targets.items():
         if k not in covered:
             err.append(f"not covered and not dropped: {k} ({v})")
@@ -219,14 +239,19 @@ def scaffold(data):
         elif kind == "yoga":
             mem = k.split("|")[1].split("+")
             home.setdefault(mem[0] if mem[0] else "_place_me", []).append(k)
+        elif kind == "path":                      # remedy path: its own planet
+            home.setdefault(k.split(":")[2], []).append(k)
+        elif kind == "lordverse":                 # BPHS 24 verse: the lord's section
+            x = next(v for v in data["connected"]["lore"]["house_lord_verses"] if str(v["lord_of"]) == k.split(":")[1])
+            home.setdefault(x["planet"], []).append(k)
         else:
             home.setdefault("_place_me", []).append(k)
     T = {"notice": "TODO what the person sees in daily life, no astrology words",
          "cause": "TODO the placement/lordship/aspect in THIS chart (from cards, pack.mechanism)",
          "rule": "TODO the rule linking cause to effect + its book and verse, or engine rule id, exactly as the data gives it",
-         "solution": "TODO concrete steps from start_with / faults[].remedies / catalog / allowed prayer; mark 'Optional (...)' if not in start_with",
+         "solution": "TODO concrete steps from start_with / faults[].remedies / catalog / connected.remedy_paths steps / cards.<P>.book_remedies / allowed prayer; mark 'Optional (...)' if not in start_with",
          "helps": "TODO the mechanism: why this step answers this cause",
-         "chosen": "TODO which engine layer picked it (balance, fault rule, catalog, wealth, book layer, Lal Kitab) and why other remedies were not allowed"}
+         "chosen": "TODO which engine layer picked it (balance, fault rule, catalog, wealth, book layer, Lal Kitab, remedy path, scout lore) and why other remedies were not allowed"}
     secs = []
     for p in order:
         c = cards[p]; b = c["balance"] or {}
@@ -241,7 +266,8 @@ def scaffold(data):
         secs.append({"planet": p, "title": "TODO short title", "_facts": {k: c.get(k) for k in ("sign", "house", "dignity", "owns", "joined", "S", "E", "role")} | {
                      "action": b.get("action"), "dose": b.get("dose"), "prayer_ok": b.get("prayer_ok"), "daan_ok": b.get("daan_ok"), "borderline": b.get("borderline")},
                      "summary": "TODO where it sits, what it rules, strength, for/against, in plain words", "items": items})
-    return {"title": f"{data['meta']['name']}: every planet, good and bad side, from the engine",
+    return {"meta": {"data_version": 2 if data.get("connected") else 1},
+            "title": f"{data['meta']['name']}: every planet, good and bad side, from the engine",
             "intro": "TODO birth line, lagna, Moon sign, current period, and the start plan (start_with) in one paragraph",
             "context": [], "_place_me": home.get("_place_me", []), "planets": secs, "yogas": [], "dropped": [],
             "yoga_intro": "TODO", "yoga_note": "TODO", "left_out_intro": "TODO", "left_out": [], "sources_intro": "TODO", "limits": ["TODO"]}

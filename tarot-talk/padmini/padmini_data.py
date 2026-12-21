@@ -24,9 +24,10 @@ import fault_funnel as FF                     # noqa: E402
 import wealth as W                            # noqa: E402
 import report_pack as RP                      # noqa: E402
 import problem_reading as PR                  # noqa: E402
+import connected as CN                        # noqa: E402
 
 PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
-VERSION = "padmini-data 1"
+VERSION = "padmini-data 2"   # 2 (21 Dec 2026): + connected layer (scout lore, remedy paths, book remedies, birth shanti, numbers, Tajika year)
 
 
 def _git(*a):
@@ -113,6 +114,11 @@ def main(argv=None):
             faults[p] = [["ERROR", f"{type(e).__name__}: {e}"]]
     cl = classical(r)
 
+    # 4b. connected layer (owner, 21 Dec 2026: connect everything): scout lore, remedy paths, v5 deep layer
+    cn = json.loads(json.dumps(CN.extras(b, a.today, deep=True, debt=a.debt == "yes"), default=str))
+    deep = cn.get("deep") or {}
+    paths_all = [dict(x, group=g) for g in ("foresee", "wealth", "health") for x in (cn["remedy_paths"].get(g) or [])]
+
     # 5. one card per planet: the facts every chain must cite
     st = pk["strength"]["planets"]; mech = pk["mechanism"]["planets"]; bal = pr["balance"]
     cards = {}
@@ -127,6 +133,9 @@ def main(argv=None):
             "traits": [t["key"] for t in cl["traits_shown"] if p in t["planets"]],
             "lal_kitab": (pk.get("lal_kitab") or {}).get("effects", {}).get(p),
             "remedy_start": (pk.get("remedy_start") or {}).get(p),
+            "remedy_paths": [i for i, x in enumerate(paths_all) if x["planet"] == p],
+            "book_remedies": ((deep.get("book_remedies") or {}).get("planets") or {}).get(p) or [],
+            "lord_verses": [i for i, x in enumerate(cn["lore"].get("house_lord_verses") or []) if x["planet"] == p],
         }
 
     out = {
@@ -139,6 +148,9 @@ def main(argv=None):
                                         "remedy_start", "dasha_gists", "care", "lal_kitab_rin"]},
         "wealth": wl,
         "classical": cl,
+        "connected": {"version": cn["version"], "lore": cn["lore"], "remedy_paths": paths_all,
+                      "deep": {k: deep.get(k) for k in ("book_remedies", "shanti", "numbers", "tajika_astro", "masa", "av_reduced",
+                                                         "jaimini_votes", "variants", "sade_sati", "dhaiya", "caveat")}},
     }
     blob = json.dumps(out, ensure_ascii=False, sort_keys=True, indent=1, default=str)
     out_hash = hashlib.sha256(blob.encode()).hexdigest()[:16]

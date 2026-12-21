@@ -67,6 +67,20 @@ There are three steps. Only step 2 is written by you.
 7. **Render:** `python tarot-talk/padmini/padmini_build.py render DATA CHAINS OUT.md`. Then make a Claude Doc from OUT.md. The person reads a Doc, not a file. Keep the doc and the chains file in the private project files (`/mnt/project-files/padmini/<name>/`), never in the repo.
 8. **Independent review.** Before sending, have a separate helper read the doc against the data file. It answers two questions: does any claim lack a source in the data, and does any item read as a bare point?
 
+## The connected layer (data version 2, 21 Dec 2026)
+
+Owner: "connect everything with kundli, padmini and the 50-year report". `padmini_data.py` now also writes `connected`
+(from `astro-engine/engine/connected.py`):
+- `connected.remedy_paths[]`: goal -> planet -> channel -> steps -> when -> check -> fallback (remedy_path.py). Each card lists its paths in `cards.<P>.remedy_paths` (indexes).
+- `connected.lore`: what the daily knowledge scout adopted: BPHS 24 house-lord verses (`house_lord_verses`, indexed per planet in `cards.<P>.lord_verses`), BPHS 25 upagraha verses, Brihat Samhita star class, nakshatra mukha, eight chara karakas, navatara, special stars; tier C items (paya, dasha-lord tara, D9 7th partner nature, SAV trikona) are labelled tier C and are never a verdict.
+- `connected.deep`: book remedies (`cards.<P>.book_remedies` too), birth shanti, numerology, Tajika year, masa, Sade Sati detail.
+
+New scaffolds are stamped `meta.data_version: 2`, and the gate then also requires every remedy path (`path:<i>:<planet>`),
+every BPHS 24 lord verse (`lordverse:<house>`) and every non-sensitive birth-shanti condition (`shanti:<condition>`) to be
+covered or dropped with a reason. Remedy-path steps go in as `conduct`/`money`/`care` acts; book remedies keep the same
+balance rules as every other prayer or daan (prayer_ok, daan_ok, two-prayer cap). Chains written before this (no
+`data_version`) still pass with a warning.
+
 ## CHAINS.json format
 
 ```json
