@@ -606,7 +606,7 @@ def _connected(b, on, lagna_ok=True):
         import connected as CN
         lore = CN.lore(b, on)
         if not lagna_ok:
-            for k in ("house_lord_verses", "upagraha_verses", "d9_seventh", "paya", "sav_income_house"):
+            for k in ("house_lord_verses", "upagraha_verses", "d9_seventh", "paya", "sav_income_house", "bk_second_reading"):
                 lore.pop(k, None)
         return {"lore": lore, "remedy_paths": CN.remedy_paths(b, on), "lagna_ok": lagna_ok}
     except Exception as e:  # noqa: BLE001
