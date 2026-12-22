@@ -1,0 +1,1005 @@
+{
+ "file": "manglik_dosh",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R11, checked and switched on 22 Dec 2026",
+ "new_vocab": {
+  "manglik_cancelled": {
+   "theme": "marriage",
+   "tone": "+",
+   "client": false,
+   "en": "Mars dosha cancelled",
+   "hi": "मंगल दोष भंग"
+  }
+ },
+ "entries": {
+  "manglik_dosh_1": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "partner's chart: Mars in the same house",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "manglik_dosh_2": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "partner's chart: Saturn/Rahu/Ketu/Sun in the house of one's Mars",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "manglik_dosh_3": {
+   "domain": "method",
+   "maps_to": "engine/matching.py:manglik_match",
+   "status": "partial",
+   "needs": "pair rule for partly cancelled dosha",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "manglik_dosh_4#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      1
+     ]
+    },
+    {
+     "in_sign": [
+      "Mars",
+      "Aries"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "manglik_cancelled",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Mangal dosha cancelled",
+   "advisable": true
+  },
+  "manglik_dosh_4#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      12
+     ]
+    },
+    {
+     "in_sign": [
+      "Mars",
+      "Sagittarius"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "manglik_cancelled",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Mangal dosha cancelled",
+   "advisable": true
+  },
+  "manglik_dosh_4#c": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      4
+     ]
+    },
+    {
+     "in_sign": [
+      "Mars",
+      "Scorpio"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "manglik_cancelled",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Mangal dosha cancelled",
+   "advisable": true
+  },
+  "manglik_dosh_4#d": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      7
+     ]
+    },
+    {
+     "in_sign": [
+      "Mars",
+      "Taurus"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "manglik_cancelled",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Mangal dosha cancelled",
+   "advisable": true
+  },
+  "manglik_dosh_4#e": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      8
+     ]
+    },
+    {
+     "in_sign": [
+      "Mars",
+      "Aquarius"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "manglik_cancelled",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Mangal dosha cancelled",
+   "advisable": true
+  },
+  "manglik_dosh_5#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      1
+     ]
+    },
+    {
+     "in_sign": [
+      "Mars",
+      "Capricorn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "manglik_cancelled",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Mangal dosha cancelled",
+   "advisable": true
+  },
+  "manglik_dosh_5#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      7
+     ]
+    },
+    {
+     "in_sign": [
+      "Mars",
+      "Capricorn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "manglik_cancelled",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Mangal dosha cancelled",
+   "advisable": true
+  },
+  "manglik_dosh_5#c": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      8
+     ]
+    },
+    {
+     "in_sign": [
+      "Mars",
+      "Pisces"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "manglik_cancelled",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Mangal dosha cancelled",
+   "advisable": true
+  },
+  "manglik_dosh_6#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      12
+     ]
+    },
+    {
+     "in_sign": [
+      "Mars",
+      "Aries"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "manglik_cancelled",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Mangal dosha cancelled",
+   "advisable": true
+  },
+  "manglik_dosh_6#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      12
+     ]
+    },
+    {
+     "in_sign": [
+      "Mars",
+      "Cancer"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "manglik_cancelled",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Mangal dosha cancelled",
+   "advisable": true
+  },
+  "manglik_dosh_7": {
+   "domain": "method",
+   "maps_to": "engine/matching.py:match",
+   "status": "not_built",
+   "needs": "ashtakoota total of the pair >= 27",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "manglik_dosh_8": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "partner's chart: Rahu/Mars/Saturn in 3, 6 or 11",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "manglik_dosh_9": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "no age-based cancellation",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "manglik_dosh_10": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      1
+     ]
+    },
+    {
+     "dignity": [
+      "Mars",
+      "enemy"
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mars",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Mars",
+        "Rahu"
+       ]
+      },
+      {
+       "all": [
+        {
+         "with": [
+          "Mars",
+          "Moon"
+         ]
+        },
+        {
+         "paksha": "krishna"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "manglik_dosh_11": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "note": "the book says a harmful (ashubh) Mars without defining it; hedged",
+   "advisable": false
+  },
+  "manglik_dosh_12": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mars",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Mars",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Mars",
+        "Ketu"
+       ]
+      },
+      {
+       "with": [
+        "Mars",
+        "Sun"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "manglik_dosh_13#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      8
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "note": "the book says a harmful (ashubh) Mars without defining it; hedged",
+   "advisable": false
+  },
+  "manglik_dosh_13#b": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "maraka influence on Mars in the 8th",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "manglik_dosh_14": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      12
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "note": "the book says a harmful (ashubh) Mars without defining it; hedged",
+   "advisable": false
+  },
+  "manglik_dosh_15": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mars",
+        "Jupiter"
+       ]
+      },
+      {
+       "with": [
+        "Mars",
+        "Saturn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "manglik_dosh_16": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "manglik_dosh_17": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "manglik_dosh_18": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      10
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "manglik_dosh_19": {
+   "domain": "natal",
+   "cond": [
+    {
+     "navamsa_dignity": [
+      "Saturn",
+      "debilitated"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    },
+    {
+     "key": "may_stay_single",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "manglik_dosh_20": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "A Manglik girl reads the Mangal Chandika stotra 7 to 21 times a day for 108 days.",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "manglik_dosh_21": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "Keep the Vat Savitri fast when a woman's chart shows a widowhood yoga.",
+     "kind": "vrata",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "manglik_dosh_22": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "Observe the Mangala Gauri fast to lessen the dosha and support married life.",
+     "kind": "vrata",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "manglik_dosh_23": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "Recite the Argala stotra from the Durga Saptashati.",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "manglik_dosh_24": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "A girl whose marriage is delayed chants one mala daily of the Katyayani mantra asking the goddess for a husband.",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "manglik_dosh_25": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "A man whose marriage is delayed lights lamp and incense before the Devi and chants one mala daily of the 'patnim manoramam' verse.",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "manglik_dosh_26": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "On Tuesdays and Fridays fill vermilion five times into the parting of Mother Parvati's image.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "manglik_dosh_27": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "For a delayed marriage, worship Gauri with Shiva and chant the Gauri mantra asking for a fitting husband.",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "manglik_dosh_28": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "Manglik women read the Parvati Panchakam every morning.",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "manglik_dosh_29": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "Worship Lord Kartikeya.",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "manglik_dosh_30": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "Keep sixteen Monday fasts, offering milk on the Shivling and worshipping Shiva.",
+     "kind": "vrata",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "manglik_dosh_31": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "Keep sixteen Friday fasts, avoid sour food and give girls sweets of milk or rice.",
+     "kind": "vrata",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "manglik_dosh_32": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "Fast on Tuesdays, worship Hanuman with vermilion and read the Hanuman Chalisa, keeping up Hanuman worship lifelong.",
+     "kind": "vrata",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "manglik_dosh_33": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "Work on your own temper first: Mars makes one quarrelsome and excitable, so cultivate gentleness in the marriage.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "manglik_dosh_34": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "Chant the Mahamrityunjaya mantra to calm Mars and clear obstacles in married life.",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "manglik_dosh_35": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "Worship a Mangal yantra daily and chant the Mars mantra on a coral rosary.",
+     "kind": "mantra",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "manglik_dosh_36": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "Recite Hanuman Pancharatnam, Sankat Mochan and Bajrang Baan before the Mangal yantra; claimed to remove the dosha completely.",
+     "kind": "prayer",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "manglik_dosh_37": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "Before the real wedding, perform a secret symbolic marriage with a pot, peepal, banana, tulsi or shami plant, or Vishnu image to divert the dosha.",
+     "kind": "ritual",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "manglik_dosh_38": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "For a severe case, marry the girl first to a 56-gram gold image of Vishnu.",
+     "kind": "ritual",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "manglik_dosh_39": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "Wear an 8-ratti coral when Mars is yogakaraka, or an opal for Venus and the yogakaraka's gem.",
+     "kind": "ritual",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "manglik_dosh_40": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "Float red cloth holding masoor dal, red sandal, flowers and sweets in a river.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "manglik_dosh_41": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "Have bhat puja and other Mangal rites performed at Angareshwar or Mangalnath temple in Ujjain.",
+     "kind": "ritual",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "manglik_dosh_42": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "Household charms for early marriage: yellowed thread round Shiva-Gauri, ratti seeds into a dry well, or a bundle of betel nuts and turmeric.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "manglik_dosh_43": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Manglik"
+   },
+   "steps": [
+    {
+     "text": "Chant the folk (Shabar) marriage mantra that invokes Shiva's trident against any delay.",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  }
+ }
+}
