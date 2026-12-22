@@ -24,3 +24,22 @@ Mistakes found while the book was written and read, and what was done.
 
 ## Known difference from the engine
 `engine/jaimini.py` finds the direction of the chara dasha from the rising sign. This course uses the ninth sign, as in Brihat Parashara Hora Shastra 46.167. The engine was not changed.
+
+## Hinglish edition
+
+Mistakes found and corrected:
+- Planet names inside 14 chapters' charts and in the 35 year bar (Chapter 20) were still in English while the text used Surya, Chandra and Mangal. All are now the same.
+- "Kaunsa" was changed to "kaun sa", and "mazboot" to "strong", so that one word has one spelling.
+- Two table cells in Chapter 25 were not full sentences and were shortened.
+- One line said "Book ka matlab", which makes the book speak. It now says "Touch ka matlab".
+- The practice answers of Chapter 38 were cut off from their questions. They now share one page.
+
+How it was checked:
+- A script compared every number, chapter by chapter, with the English edition. The few differences are numbers written as words, or the reverse.
+- A second script compared planets, signs, nakshatras, karakas and directions line by line with the English edition, for Chapters 1 to 40 and 42. No fact was different.
+- All pages were looked at as small pictures, and twelve of them at reading size.
+- The shared checker reports no messages for spelling, unfinished sentences or unexplained words.
+
+What was not checked:
+- Chapters 2, 7 and 12 were read again in full after writing. The other chapters were compared by script and not read a second time.
+- No Hinglish reader other than the writer has read it yet.
