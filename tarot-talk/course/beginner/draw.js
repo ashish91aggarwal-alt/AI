@@ -16,7 +16,9 @@ function kundli(size, o) {
   for (let h=1;h<=12;h++) s += `<polygon points="${P(POLY[h])}" fill="none" stroke="${line}" stroke-width="${sw}" stroke-linejoin="round"/>`;
   s += `<rect x="0" y="0" width="${size}" height="${size}" fill="none" stroke="${line}" stroke-width="${sw*1.8}"/>`;
   for (const h in nums) { const [x,y]=NUM[h], numFont=[1,4,7,10].includes(+h)?o.numFont||13:Math.min(o.numFont||13,size/20); s += `<text x="${x*size}" y="${y*size+numFont*.36}" text-anchor="middle" font-size="${numFont}" fill="${numInk}" font-weight="600">${nums[h]}</text>`; }
-  for (const h in text) { const L=[].concat(text[h]), [x,y]=MID[h], lh=font*1.2;
+  for (const h in text) { let L=[].concat(text[h]);const [x,y]=MID[h], lh=font*1.2;
+    // three or more names in a top or bottom triangle: the wide row takes two or three of them
+    if([2,6,8,12].includes(+h)&&L.length>2&&L.every(t=>typeof t==="string")){const n=L.length>4?3:2,up=+h===2||+h===12;L=up?[L.slice(0,n).join(" "),L.slice(n).join(" ")]:[L.slice(0,L.length-n).join(" "),L.slice(-n).join(" ")];}
     L.forEach((t,i)=>{ const it = typeof t==="string"?{t}:t; s += `<text x="${x*size}" y="${y*size+font*.36+(i-(L.length-1)/2)*lh}" text-anchor="middle" font-size="${it.f||(L.length&&[3,5,9,11].includes(+h)&&font<16?Math.min(font-1.5,size/22.5):font)}" fill="${it.c||ink}" font-weight="${it.w||600}">${it.t}</text>`; }); }
   return s + extra + "</svg>";
 }

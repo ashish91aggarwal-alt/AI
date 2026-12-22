@@ -1,23 +1,35 @@
-// Builds a book from <dir>/*.txt. Usage: node make.js [from-to] [outname] [dir: ch full course | chq quick guide | chs source list]
+// Builds a book from <dir>/*.txt. Usage: node make.js [from-to] [outname] [dir: ch full course | chq quick guide | chs source list | chl mistake ledger]
 const fs=require("fs"),path=require("path"),{chromium}=require("playwright");
 const K=require("./comps");
 const LV=[["#7A1F2B","Shuruaat"],["#22379a","Pehchaan"],["#2f6b4f","Jodna"],["#8a6a14","Tolna"],["#7A1F2B","Padhna"],["#b0431e","Consultation"],["#6b3f86","Client ke saath"],["#3d6f8a","Practice"]];
-const LEX=require("./lexicon");
+const LEX=require("./lexicon"),M=require("./master"),STYLE=JSON.parse(fs.readFileSync("style.json"));
 const args=process.argv.slice(2);const range=(args[0]||"0-99").split("-").map(Number),out=args[1]||"course",dir=args[2]||"ch";
-const COVER={ch:["Jyotish Course","Zero se consultation tak","Aapko jyotish ka ek bhi shabd nahi aata? Yeh book aapke liye hai."],chq:["Quick Guide","Jyotish Course: ek nazar mein","Client ke saamne kholiye. Har page ek kaam ka."],chs:["Kitaabon ki list","Jyotish Course ke srot","Kaun sa niyam kis kitaab se aaya."]}[dir];
+const COVER={ch:["Jyotish Course","Zero se consultation tak","Aapko jyotish ka ek bhi shabd nahi aata? Yeh book aapke liye hai."],chq:["Quick Guide","Jyotish Course: ek nazar mein","Client ke saamne kholiye. Har page ek kaam ka."],chs:["Kitaabon ki list","Jyotish Course ke srot","Kaun sa niyam kis kitaab se aaya."],chl:["Galtiyon ka ledger","Jyotish Course: kya tha, kya hua","Har galti ek line mein, aur woh dobara kaise nahi hogi."]}[dir];
 if(fs.existsSync("charts.json"))Object.assign(K.charts,JSON.parse(fs.readFileSync("charts.json")));
+const NOLINT=dir==="chs"||dir==="chl";
 const files=fs.readdirSync(dir).filter(f=>f.endsWith(".txt")).sort();
 const blocks=[],terms=[],toc=[],stream=[];let level=0,ch=null,where="";
 const esc=s=>s;
 function fmt(s,note=true){return esc(s).replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g,(_,t,d)=>{if(note)terms.push({t,d,ch:ch?ch.n:0});stream.push({def:t,where});return `<b class="term" data-term="${t}">${t}</b> (${d})`;}).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\{p(\d+)\}/g,(_,n)=>`<a class="pr" data-ref="ch${n}" href="#ch${n}">page 000</a>`);}
 const plain=s=>s.replace(/<style[\s\S]*?<\/style>/g," ").replace(/<[^>]+>/g," ");
 function push(html,o={}){[].concat(html).forEach((h,i)=>blocks.push({html:h,level,run:ch?`${ch.n?`Chapter ${ch.n}: `:""}${ch.t}`:LV[level][1],...o,keep:o.keep||false}));}
-const NAMES={rule:"Rule",example:"Example",caution:"Caution",remedy:"Remedy",remember:"Remember",samjho:"Aise samjhiye"};
-let quiz=[];
-function flush(){if(!quiz.length)return;const q=quiz;quiz=[];
-  push(`<h2 class="qz">Khud ko parkhiye</h2>`,{keep:true});push(`<ol class="q">${q.map(x=>`<li>${fmt(x[0])}</li>`).join("")}</ol>`);
-  push(`<div class="ans"><b>Jawab:</b> ${q.map((x,i)=>`<b>${i+1}.</b> ${fmt(x[1])}`).join(" ")}</div>`);}
-function parse(txt,file){const L=txt.split("\n");let i=0;
+const NAMES={rule:"Rule",tip:"Tip",example:"Example",caution:"Caution",remedy:"Remedy",remember:"Remember",samjho:"Aise samjhiye"};
+let quiz=[],qfrom=1;const style=[];
+function flush(){if(!quiz.length)return;const q=quiz,n0=qfrom;quiz=[];qfrom=1;
+  push(`<h2 class="qz">Khud ko parkhiye</h2>`,{keep:true});push(`<ol class="q" start="${n0}">${q.map(x=>`<li>${fmt(x[0])}</li>`).join("")}</ol>`);
+  push(`<div class="ans"><b>Jawab:</b> ${q.map((x,i)=>`<b>${i+n0}.</b> ${fmt(x[1])}`).join(" ")}</div>`);}
+// master facts and style gate: same names, spellings and facts on every page
+const expand=t=>t.replace(/^%data (\w+)$/gm,(_,k)=>{if(!M.DATA[k])throw Error("no data "+k);return M.DATA[k]().join("\n");});
+const SPELL=new Map(Object.entries(STYLE.spelling).filter(([a,b])=>a!==b.toLowerCase())),BAN=STYLE.banned.map(([re,why])=>[new RegExp(re),why]);
+function lint(txt,file){txt.split("\n").forEach((l,i)=>{const w=file+":"+(i+1);if(l.startsWith("%%"))return;
+  for(const x of l.match(/(?<![\w\/#])[A-Za-z]+(?![\w=])/g)||[]){const v=SPELL.get(x.toLowerCase());if(v)style.push(`${w} spelling ${x} -> ${v}`);}
+  for(const [re,why] of BAN){const m=l.match(re)||l.match(new RegExp(re.source,"i"));if(m)style.push(`${w} "${m[0]}": ${why}`);}
+  let m;if((m=l.match(/^%rashi (\d+) \| (.+)$/))&&m[2].trim()!==M.RASHI[m[1]-1])style.push(`${w} rashi ka naam master se alag: ${m[2]}`);
+  if((m=l.match(/^%ghar (\d+) \| (.+?) \| (.+)$/))&&(m[2].trim()!==M.GHAR[m[1]-1][0]))style.push(`${w} ghar ka naam master se alag: ${m[2]}`);
+  if((m=l.match(/hl=([\w,]+)/))&&!/^(0[0-6]|12|40)/.test(file))m[1].split(",").forEach(x=>{const n=parseInt(x),c=x.replace(/\d+/,"");if(!"np".includes(c)&&c!==M.COL(n))style.push(`${w} ghar ${n} ka rang ${c}, hona chahiye ${M.COL(n)}`);});
+  if(/^%kundli/.test(l)&&/\blagna=(\d+)/.test(l)&&!(+RegExp.$1>=1&&+RegExp.$1<=12))style.push(w+" lagna 1-12 nahi");
+ });}
+function parse(txt,file){txt=expand(txt);if(!NOLINT)lint(txt,file);const L=txt.split("\n");let i=0;
   const inr=()=>ch?(ch.n||0)>=range[0]&&(ch.n||0)<=range[1]:true;
   while(i<L.length){let l=L[i].trimEnd();where=file+":"+(i+1);const i0=i;i++;
     if(!l||l.startsWith("%%"))continue;
@@ -32,10 +44,11 @@ function parse(txt,file){const L=txt.split("\n");let i=0;
     else if(l.startsWith("## "))push(`<h2>${fmt(l.slice(3))}</h2>`,{keep:true});
     else if(l.startsWith(">> "))push(`<p class="lead">${fmt(l.slice(3))}</p>`);
     else if(l.startsWith("^ "))push(`<p class="src">Srot: ${fmt(l.slice(2))}</p>`);
-    else if(m=l.match(/^!(\w+) (.+)$/)){let b=m[2],src="",weak="";const k=m[1];if(!NAMES[k])throw Error(where+" box "+k);const c=b.indexOf("::");if(c>0){src=b.slice(0,c).trim();b=b.slice(c+2).trim();}const w=b.indexOf("~~");if(w>0){weak=b.slice(w+2).trim();b=b.slice(0,w).trim();}
-      push(`<div class="box ${k}"><h4>${NAMES[k]}</h4><p>${b.split("//").map(x=>fmt(x.trim())).join("</p><p>")}</p>${weak?`<p class="wk"><b>Kab kamzor:</b> ${fmt(weak)}</p>`:""}${src?`<cite>${fmt(src)}</cite>`:""}</div>`);}
+    else if(m=l.match(/^!(\w+) (.+)$/)){let b=m[2],src="",weak="";const k=m[1];if(!NAMES[k])throw Error(where+" box "+k);const c=b.indexOf("::");if(c>0){src=b.slice(0,c).trim();b=b.slice(c+2).trim();}const w=b.search(/~[~+!n]/);let wl="Kab kamzor";if(w>0){wl={"~~":"Kab kamzor","~+":"Kab behtar","~!":"Dhyan rakhiye","~n":"Note"}[b.substr(w,2)];weak=b.slice(w+2).trim();if(wl==="Kab kamzor"&&!/\b(ho|hon|hue|hua|bina|mile|bacha|rahe|lage|dekhe|jaye|badle|baithe)\b/.test(weak))style.push(where+" 'Kab kamzor' mein shart nahi: "+weak.slice(0,70));b=b.slice(0,w).trim();}
+      push(`<div class="box ${k}"><h4>${NAMES[k]}</h4><p>${b.split("//").map(x=>fmt(x.trim())).join("</p><p>")}</p>${weak?`<p class="wk"><b>${wl}:</b> ${fmt(weak)}</p>`:""}${src?`<cite>${fmt(src)}</cite>`:""}</div>`);}
     else if(m=l.match(/^\?\? (.+?) :: (.+)$/))quiz.push([m[1],m[2]]);
     else if(m=l.match(/^%(\w+)\s*(.*)$/)){let a=m[2];while(i<L.length&&/^\s*\|\|/.test(L[i])){a+=" "+L[i].trim();i++;}
+      if(m[1]==="quizfrom"){qfrom=+a;continue;}
       if(m[1]==="glossary"){glossary();continue;}
       if(m[1]==="toc"){push("",{toc:true});continue;}
       if(!K.C[m[1]])throw Error(where+" component "+m[1]);push(K.C[m[1]](a,fmt));}
@@ -52,13 +65,13 @@ function glossary(){const seen={};terms.forEach(t=>{const k=t.t.toLowerCase();if
 for(const f of files){const n=+f.slice(0,2);if(n&&(n<range[0]||n>range[1]))continue;parse(fs.readFileSync(dir+"/"+f,"utf8"),f);}
 // gate: no astrology word before its explanation. stream keeps reading order (definitions are logged just before their line's text)
 const defd=new Set(),errs=[];const G={};
-if(dir!=="chs")stream.forEach((s,ix)=>{if(s.def){for(const [k,re] of LEX)if(new RegExp(`^(${re})$`,"i").test(s.def))defd.add(k);defd.add(s.def.toLowerCase());return;}
+if(!NOLINT)stream.forEach((s,ix)=>{if(s.def){for(const [k,re] of LEX)if(new RegExp(`^(${re})$`,"i").test(s.def))defd.add(k);defd.add(s.def.toLowerCase());return;}
   const soft=/^(@can|#)/.test(s.txt);const soon=(re)=>soft&&stream.slice(ix,ix+26).some(z=>z.def&&new RegExp(`^(${re})$`,"i").test(z.def));
   const t=s.txt.replace(/^%\w+/,"").replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g," $2 ");for(const [k,re] of LEX){if(defd.has(k)||G[k])continue;if(new RegExp(`\\b(${re})\\b`,"i").test(t)&&!soon(re)){G[k]=1;errs.push(`${s.where} uses "${k}" before it is explained: ${t.slice(0,90)}`);}}});
 const fdir=path.join(__dirname,"../node_modules/@fontsource");
 const face=(fam,pkg,w,sub="latin",st="normal")=>`@font-face{font-family:"${fam}";font-weight:${w};font-style:${st};src:url(data:font/woff2;base64,${fs.readFileSync(`${fdir}/${pkg}/files/${pkg}-${sub}-${w}-${st}.woff2`).toString("base64")})}`;
 const fonts=[face("Cinzel","cinzel",600),face("Cinzel","cinzel",700),...[400,500,600,700].map(w=>face("Poppins","poppins",w)),face("Noto Sans Symbols","noto-sans-symbols",500,"symbols")].join("\n");
-const css=fs.readFileSync("book.css","utf8");
+const css=fs.readFileSync("book.css","utf8")+(dir==="chl"?".gt.n3 td{overflow-wrap:anywhere}.gt.n3 tbody th{width:7%}.gt.n3 td{width:46%}":"");
 const cover=K.wheel(235,{gold:"#d9b45a",pale:"#f6e7bf"});
 (async()=>{
  const b=await chromium.launch(),p=await b.newPage({viewport:{width:794,height:1123}});
@@ -110,9 +123,11 @@ const cover=K.wheel(235,{gold:"#d9b45a",pale:"#f6e7bf"});
    n.querySelectorAll("*").forEach(e=>{if(e.closest("svg"))return;const r=e.getBoundingClientRect();if(r.width&&(r.right>b.right+2||r.left<b.left-2))wide.push(i+1+":"+e.tagName+"."+e.className+":"+e.textContent.slice(0,30));if(["P","LI","TD","DD"].includes(e.tagName)&&!e.classList.contains("src")&&parseFloat(getComputedStyle(e).fontSize)<16)small.add(e.tagName+"."+e.className+":"+e.textContent.slice(0,30));});});
   return {n:pages.length,tall,wide:wide.slice(0,20),small:[...small].slice(0,10),fill,starts:toc.filter(x=>x.ch).map(x=>{const t=document.getElementById("ch"+x.ch);return x.ch+":"+(t?at(t):"-")}).join(" ")};
  },{blocks,toc,LV,cover,mini:K.kundli(150,{line:"#d9b45a",bg:"#4a1019",sw:1.6}),full:range[0]===0,COVER});
- fs.mkdirSync("../out",{recursive:true});fs.writeFileSync(`../out/${out}.html`,await p.content());
- await p.pdf({path:`../out/${out}.pdf`,format:"A4",printBackground:true,preferCSSPageSize:true,outline:true,tagged:true,timeout:300000});await b.close();
+ // a book with any mistake found by the checks is only written as a draft, never as the real PDF
+ const name=out+(rep.tall.length||rep.wide.length||rep.small.length||errs.length||style.length?"-draft":"");
+ fs.mkdirSync("../out",{recursive:true});fs.writeFileSync(`../out/${name}.html`,await p.content());
+ await p.pdf({path:`../out/${name}.pdf`,format:"A4",printBackground:true,preferCSSPageSize:true,outline:true,tagged:true,timeout:300000});await b.close();
  console.log("pages",rep.n,"| chapters start",rep.starts);console.log("low fill:",rep.fill.filter(x=>x[1]<55).map(x=>x.join("=")).join(" "));
- if(rep.tall.length)console.log("TOO TALL",rep.tall);if(rep.wide.length)console.log("WIDE",rep.wide);if(rep.small.length)console.log("SMALL",rep.small);if(errs.length)console.log("TERMS\n"+errs.join("\n"));
- if(rep.tall.length||rep.wide.length||rep.small.length||errs.length)process.exitCode=1;
+ if(rep.tall.length)console.log("TOO TALL",rep.tall);if(rep.wide.length)console.log("WIDE",rep.wide);if(rep.small.length)console.log("SMALL",rep.small);if(errs.length)console.log("TERMS\n"+errs.join("\n"));if(style.length)console.log("STYLE "+style.length+"\n"+style.join("\n"));
+ if(rep.tall.length||rep.wide.length||rep.small.length||errs.length||style.length)process.exitCode=1;
 })();
