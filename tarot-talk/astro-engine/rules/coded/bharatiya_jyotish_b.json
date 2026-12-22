@@ -1,0 +1,3956 @@
+{
+ "file": "bharatiya_jyotish_b",
+ "coder": "modern batch, second pass",
+ "live": true,
+ "live_note": "Drive modern run R15, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "bharatiya_jyotish_b_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      1
+     ]
+    },
+    {
+     "not_in_sign": [
+      "Jupiter",
+      "Capricorn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_2": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "seven placements together, above the six-atom limit",
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_3": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Moon",
+      "Taurus"
+     ]
+    },
+    {
+     "paksha": "krishna"
+    }
+   ],
+   "traits": [
+    {
+     "key": "political_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_4": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Moon",
+      "Taurus"
+     ]
+    },
+    {
+     "from_sun": [
+      "Moon",
+      7
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_5": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Jupiter",
+      "Cancer"
+     ]
+    },
+    {
+     "in_sign": [
+      "Venus",
+      "Pisces"
+     ]
+    },
+    {
+     "any": [
+      {
+       "lagna": "Cancer"
+      },
+      {
+       "lagna": "Gemini"
+      },
+      {
+       "lagna": "Virgo"
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "public_service",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_6": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "directional and positional strength and no malefic aspect on each benefic",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_7": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "seven placements together, above the six-atom limit",
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "political_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_8": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "three aspects plus three movable-sign tests, above the six-atom limit",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_9": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Virgo"
+    },
+    {
+     "in_house": [
+      "Mercury",
+      1
+     ]
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      7
+     ]
+    },
+    {
+     "in_house": [
+      "Mars",
+      3
+     ]
+    },
+    {
+     "in_house": [
+      "Saturn",
+      6
+     ]
+    },
+    {
+     "in_house": [
+      "Venus",
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "political_skill",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_10": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Capricorn"
+    },
+    {
+     "in_house": [
+      "Saturn",
+      1
+     ]
+    },
+    {
+     "in_house": [
+      "Moon",
+      7
+     ]
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      7
+     ]
+    },
+    {
+     "in_sign": [
+      "Mercury",
+      "Virgo"
+     ]
+    },
+    {
+     "in_sign": [
+      "Venus",
+      "Virgo"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_11": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "three planets each in any of 3/6/11, Jupiter in Leo 11th and a benefic aspect",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_12": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "counts from Jupiter for all seven planets; reference of 'rest in 11th' unclear",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_13": {
+   "domain": "natal",
+   "cond": [
+    {
+     "combust": "Mercury"
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Mercury",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Virgo"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_14": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      4
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      4
+     ]
+    },
+    {
+     "in_house": [
+      "Saturn",
+      10
+     ]
+    },
+    {
+     "in_house": [
+      "Moon",
+      10
+     ]
+    },
+    {
+     "in_house": [
+      "Mars",
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_15": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Leo"
+    },
+    {
+     "in_house": [
+      "Sun",
+      1
+     ]
+    },
+    {
+     "in_sign": [
+      "Mercury",
+      "Virgo"
+     ]
+    },
+    {
+     "not": {
+      "in_navamsa": [
+       "Sun",
+       "Taurus"
+      ]
+     }
+    },
+    {
+     "not": {
+      "in_navamsa": [
+       "Sun",
+       "Libra"
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "influential",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_16": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Moon",
+        "Sagittarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Pisces"
+       ]
+      }
+     ]
+    },
+    {
+     "from_sun": [
+      "Moon",
+      7
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_17": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "aspect on the lagna lord by a natural friend",
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_18": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Moon",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "strong": "Moon"
+    },
+    {
+     "aspected_by": [
+      "Moon",
+      "Jupiter"
+     ]
+    },
+    {
+     "aspected_by": [
+      "Moon",
+      "Venus"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_19": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "lagna lord alone and not in an enemy sign",
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_20": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      5
+     ]
+    },
+    {
+     "in_house": [
+      "Moon",
+      3
+     ]
+    },
+    {
+     "in_house": [
+      "Sun",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_21": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Sagittarius"
+    },
+    {
+     "strong": "Sun"
+    },
+    {
+     "in_house": [
+      "Moon",
+      10
+     ]
+    },
+    {
+     "in_house": [
+      "Mars",
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Venus",
+        11
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "influential",
+     "tone": "+"
+    },
+    {
+     "key": "courageous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_22": {
+   "domain": "natal",
+   "cond": [
+    {
+     "malefic_in": 3
+    },
+    {
+     "malefic_in": 6
+    },
+    {
+     "malefic_in": 11
+    },
+    {
+     "any": [
+      {
+       "lord_aspected_by": [
+        1,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Venus"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Mercury"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_23": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      5
+     ]
+    },
+    {
+     "in_house": [
+      "Rahu",
+      5
+     ]
+    },
+    {
+     "not": {
+      "house_aspected_by_benefic": 5
+     }
+    },
+    {
+     "any": [
+      {
+       "lord_aspected_by": [
+        5,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        5,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        5,
+        "Sun"
+       ]
+      }
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      12
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "limited_intellect",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_24": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      11,
+      11
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_25": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Aries"
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_26": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Gemini"
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_27": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Cancer"
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_28": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Leo"
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_29": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Virgo"
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_30": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Libra"
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_31": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Scorpio"
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_32": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Sagittarius"
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_33": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Capricorn"
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_34": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Aquarius"
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_35": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Pisces"
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_36": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Aries"
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_37": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_moon": [
+      "Mars",
+      4
+     ]
+    },
+    {
+     "from_moon": [
+      "Jupiter",
+      10
+     ]
+    },
+    {
+     "from_moon": [
+      "Venus",
+      11
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "leadership",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_38": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_moon": [
+      "Mercury",
+      4
+     ]
+    },
+    {
+     "from_moon": [
+      "Venus",
+      5
+     ]
+    },
+    {
+     "from_moon": [
+      "Jupiter",
+      9
+     ]
+    },
+    {
+     "from_moon": [
+      "Mars",
+      10
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_39": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Rahu"
+    },
+    {
+     "in_sign": [
+      "Rahu",
+      "Gemini"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "slow_start",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_40": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Rahu"
+    },
+    {
+     "in_sign": [
+      "Rahu",
+      "Leo"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_41": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Rahu"
+    },
+    {
+     "in_sign": [
+      "Rahu",
+      "Libra"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "ups_and_downs",
+     "tone": "~"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_42": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Rahu"
+    },
+    {
+     "in_sign": [
+      "Rahu",
+      "Capricorn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_43": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Rahu"
+    },
+    {
+     "in_sign": [
+      "Rahu",
+      "Aquarius"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_44": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Rahu"
+    },
+    {
+     "in_sign": [
+      "Rahu",
+      "Pisces"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "quarrelsome",
+     "tone": "-"
+    },
+    {
+     "key": "ordinary_period",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_45": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Ketu"
+    },
+    {
+     "in_sign": [
+      "Ketu",
+      "Aries"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_46": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Ketu"
+    },
+    {
+     "in_sign": [
+      "Ketu",
+      "Taurus"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_47": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Ketu"
+    },
+    {
+     "in_sign": [
+      "Ketu",
+      "Gemini"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_48": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Ketu"
+    },
+    {
+     "in_sign": [
+      "Ketu",
+      "Cancer"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "has_support",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_49": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Ketu"
+    },
+    {
+     "in_sign": [
+      "Ketu",
+      "Leo"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "modest_comforts",
+     "tone": "~"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_50": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Ketu"
+    },
+    {
+     "in_sign": [
+      "Ketu",
+      "Virgo"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_51": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Ketu"
+    },
+    {
+     "in_sign": [
+      "Ketu",
+      "Libra"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_52": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Ketu"
+    },
+    {
+     "in_sign": [
+      "Ketu",
+      "Scorpio"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_53": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Ketu"
+    },
+    {
+     "in_sign": [
+      "Ketu",
+      "Sagittarius"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "quarrelsome",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_54": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Ketu"
+    },
+    {
+     "in_sign": [
+      "Ketu",
+      "Capricorn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_55": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Ketu"
+    },
+    {
+     "in_sign": [
+      "Ketu",
+      "Aquarius"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_56": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Ketu"
+    },
+    {
+     "in_sign": [
+      "Ketu",
+      "Pisces"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_57": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 4
+    },
+    {
+     "lord_strong": 4
+    },
+    {
+     "any": [
+      {
+       "lord_aspected_by": [
+        4,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        4,
+        "Venus"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        4,
+        "Mercury"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_58#a": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 4
+    },
+    {
+     "any": [
+      {
+       "lord_in": [
+        4,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        4,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_in": [
+        11,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        11,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_58#b": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 11
+    },
+    {
+     "any": [
+      {
+       "lord_in": [
+        4,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        4,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_in": [
+        11,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        11,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_59": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 5
+    }
+   ],
+   "traits": [
+    {
+     "key": "parent_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_60": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 5
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_61": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 8
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_62": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 10
+    }
+   ],
+   "traits": [
+    {
+     "key": "parent_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_63": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 11
+    }
+   ],
+   "traits": [
+    {
+     "key": "parent_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_64#mars": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mars"
+    },
+    {
+     "not": {
+      "retrograde": "Mars"
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_64#mercury": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mercury"
+    },
+    {
+     "not": {
+      "retrograde": "Mercury"
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_64#jupiter": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Jupiter"
+    },
+    {
+     "not": {
+      "retrograde": "Jupiter"
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_64#venus": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Venus"
+    },
+    {
+     "not": {
+      "retrograde": "Venus"
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_64#saturn": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Saturn"
+    },
+    {
+     "not": {
+      "retrograde": "Saturn"
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "bharatiya_jyotish_b_65#mars": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mars"
+    },
+    {
+     "not": {
+      "retrograde": "Mars"
+     }
+    },
+    {
+     "dusthana": "Mars"
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_65#mercury": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mercury"
+    },
+    {
+     "not": {
+      "retrograde": "Mercury"
+     }
+    },
+    {
+     "dusthana": "Mercury"
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_65#jupiter": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Jupiter"
+    },
+    {
+     "not": {
+      "retrograde": "Jupiter"
+     }
+    },
+    {
+     "dusthana": "Jupiter"
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_65#venus": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Venus"
+    },
+    {
+     "not": {
+      "retrograde": "Venus"
+     }
+    },
+    {
+     "dusthana": "Venus"
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_65#saturn": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Saturn"
+    },
+    {
+     "not": {
+      "retrograde": "Saturn"
+     }
+    },
+    {
+     "dusthana": "Saturn"
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_66": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "wording unclear whether the 7th lord's period is major or sub under the Moon",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_67#a": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Saturn"
+    },
+    {
+     "bhukti": "Moon"
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_67#b": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Moon"
+    },
+    {
+     "bhukti": "Saturn"
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_68#a": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Jupiter"
+    },
+    {
+     "bhukti": "Saturn"
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_68#b": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Saturn"
+    },
+    {
+     "bhukti": "Jupiter"
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_69#a": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mars"
+    },
+    {
+     "bhukti": "Saturn"
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_69#b": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Saturn"
+    },
+    {
+     "bhukti": "Mars"
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_70#a": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Saturn"
+    },
+    {
+     "bhukti": "Sun"
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_70#b": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Sun"
+    },
+    {
+     "bhukti": "Saturn"
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_71": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Rahu"
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Rahu",
+        3
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        11
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_72": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "muntha lord and natal lagna lord inside the annual chart",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_73": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "trirashi lord, muntha lord and year lord",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_74": {
+   "domain": "annual",
+   "chart": "varsha",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "lord_strong": 8
+        },
+        {
+         "any": [
+          {
+           "lord_in": [
+            8,
+            4
+           ]
+          },
+          {
+           "lord_in": [
+            8,
+            7
+           ]
+          },
+          {
+           "lord_in": [
+            8,
+            10
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "lord_in": [
+        8,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_aspected_by": [
+        8,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        8,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        8,
+        "Sun"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_75": {
+   "domain": "annual",
+   "chart": "varsha",
+   "cond": [
+    {
+     "any": [
+      {
+       "dignity": [
+        "Venus",
+        "debilitated"
+       ]
+      },
+      {
+       "all": [
+        {
+         "combust": "Mercury"
+        },
+        {
+         "combust": "Venus"
+        },
+        {
+         "dignity": [
+          "Moon",
+          "debilitated"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_76": {
+   "domain": "annual",
+   "chart": "varsha",
+   "cond": [
+    {
+     "lord_in": [
+      1,
+      8
+     ]
+    },
+    {
+     "lagna": "Virgo"
+    },
+    {
+     "lord_aspected_by": [
+      1,
+      "Mars"
+     ]
+    },
+    {
+     "combust": "Venus"
+    },
+    {
+     "combust": "Mercury"
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_77": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "year lord",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_78": {
+   "domain": "annual",
+   "chart": "varsha",
+   "cond": [
+    {
+     "with": [
+      "Sun",
+      "Moon"
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Sun",
+        9
+       ]
+      },
+      {
+       "in_house": [
+        "Sun",
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_79": {
+   "domain": "annual",
+   "chart": "varsha",
+   "cond": [
+    {
+     "lord_in": [
+      1,
+      8
+     ]
+    },
+    {
+     "lord_with": [
+      1,
+      "Moon"
+     ]
+    },
+    {
+     "lord_in": [
+      8,
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_80": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "retrograde test on house lords",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_81": {
+   "domain": "annual",
+   "chart": "varsha",
+   "cond": [
+    {
+     "any": [
+      {
+       "lagna": "Capricorn"
+      },
+      {
+       "lagna": "Aquarius"
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        3
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Saturn",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Saturn",
+        "Sun"
+       ]
+      },
+      {
+       "with": [
+        "Saturn",
+        "Rahu"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Saturn",
+        "Mars"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Saturn",
+        "Sun"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_82": {
+   "domain": "annual",
+   "chart": "varsha",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      8
+     ]
+    },
+    {
+     "in_house": [
+      "Mars",
+      8
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_83": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "natal placement alongside the annual chart",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_84": {
+   "domain": "annual",
+   "chart": "varsha",
+   "cond": [
+    {
+     "lord_in": [
+      7,
+      1
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        7,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        7,
+        "Jupiter"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "has_support",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_85": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "trirashi lord",
+   "traits": [
+    {
+     "key": "has_support",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_86": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "year lord",
+   "traits": [
+    {
+     "key": "has_support",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_87": {
+   "domain": "annual",
+   "chart": "varsha",
+   "cond": [
+    {
+     "lord_in": [
+      4,
+      4
+     ]
+    },
+    {
+     "lord_strong": 4
+    },
+    {
+     "benefic_in": 4
+    }
+   ],
+   "traits": [
+    {
+     "key": "has_support",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_88": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "natal house lordship and Tajika applying aspect",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_89": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "dhana saham position",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_90": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "Tajika applying and separating aspects",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_91": {
+   "domain": "annual",
+   "chart": "varsha",
+   "cond": [
+    {
+     "lord_strong": 2
+    },
+    {
+     "any": [
+      {
+       "lord_in": [
+        2,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        5
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        7
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        11
+       ]
+      }
+     ]
+    },
+    {
+     "lords_together": [
+      1,
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_92": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "natal lagna lord alongside the annual chart",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_93": {
+   "domain": "annual",
+   "chart": "varsha",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_dignity": [
+        1,
+        "exalted"
+       ]
+      },
+      {
+       "lord_dignity": [
+        1,
+        "moolatrikona"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_94": {
+   "domain": "method",
+   "maps_to": "engine/milan.py",
+   "status": "not_built",
+   "needs": "two birth charts compared",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_95": {
+   "domain": "method",
+   "maps_to": "engine/milan.py",
+   "status": "not_built",
+   "needs": "two birth charts compared",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_96": {
+   "domain": "method",
+   "maps_to": "engine/milan.py",
+   "status": "not_built",
+   "needs": "two birth charts compared",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_97": {
+   "domain": "method",
+   "maps_to": "engine/milan.py",
+   "status": "not_built",
+   "needs": "two birth charts compared",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_98": {
+   "domain": "method",
+   "maps_to": "engine/milan.py",
+   "status": "not_built",
+   "needs": "two birth charts compared",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_99": {
+   "domain": "method",
+   "maps_to": "engine/milan.py",
+   "status": "not_built",
+   "needs": "two birth charts compared",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_100": {
+   "domain": "method",
+   "maps_to": "engine/milan.py",
+   "status": "not_built",
+   "needs": "two birth charts compared",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_101": {
+   "domain": "method",
+   "maps_to": "engine/milan.py",
+   "status": "not_built",
+   "needs": "two birth charts compared",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_102": {
+   "domain": "method",
+   "maps_to": "engine/milan.py",
+   "status": "not_built",
+   "needs": "two birth charts compared",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_103": {
+   "domain": "muhurta",
+   "event": "business_start",
+   "good": {
+    "nakshatra": [
+     "Hasta",
+     "Pushya",
+     "Uttara Phalguni",
+     "Uttara Bhadrapada",
+     "Uttara Ashadha",
+     "Chitra"
+    ],
+    "vara": [
+     "Wednesday",
+     "Thursday",
+     "Friday"
+    ],
+    "tithi": [
+     2,
+     3,
+     5,
+     7,
+     11,
+     13
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_104": {
+   "domain": "muhurta",
+   "event": "filing_lawsuit",
+   "good": {
+    "nakshatra": [
+     "Jyeshtha",
+     "Ardra",
+     "Bharani",
+     "Purva Ashadha",
+     "Purva Bhadrapada",
+     "Purva Phalguni",
+     "Mula",
+     "Ashlesha",
+     "Magha"
+    ],
+    "vara": [
+     "Sunday",
+     "Wednesday",
+     "Thursday",
+     "Friday"
+    ],
+    "tithi": [
+     3,
+     5,
+     8,
+     10,
+     13,
+     15
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_105": {
+   "domain": "muhurta",
+   "event": "filing_lawsuit",
+   "good": {
+    "lagna": [
+     "Gemini",
+     "Virgo",
+     "Libra",
+     "Scorpio",
+     "Aquarius"
+    ],
+    "benefics_in": [
+     1,
+     4,
+     7,
+     10
+    ],
+    "malefics_in": [
+     3,
+     6,
+     11
+    ],
+    "house_empty": [
+     8
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_106": {
+   "domain": "prashna",
+   "qtype": "business_deal",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      1
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        11
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        11
+       ]
+      }
+     ]
+    },
+    {
+     "house_aspected_by_benefic": 11
+    }
+   ],
+   "verdict": "yes",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_107": {
+   "domain": "prashna",
+   "qtype": "business_deal",
+   "cond": [
+    {
+     "lord_in": [
+      1,
+      11
+     ]
+    },
+    {
+     "lord_aspected_by": [
+      1,
+      "Moon"
+     ]
+    }
+   ],
+   "verdict": "yes",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_108": {
+   "domain": "prashna",
+   "qtype": "business_deal",
+   "cond": [
+    {
+     "lords_together": [
+      11,
+      8
+     ]
+    }
+   ],
+   "verdict": "no",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_109": {
+   "domain": "prashna",
+   "qtype": "business_deal",
+   "cond": [
+    {
+     "aspects_house": [
+      "Moon",
+      8
+     ]
+    }
+   ],
+   "verdict": "no",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_110": {
+   "domain": "prashna",
+   "qtype": "business_deal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        1,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        8
+       ]
+      }
+     ]
+    }
+   ],
+   "verdict": "no",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_111": {
+   "domain": "prashna",
+   "qtype": "business_deal",
+   "cond": [
+    {
+     "lord_in": [
+      1,
+      12
+     ]
+    }
+   ],
+   "verdict": "no",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_112": {
+   "domain": "prashna",
+   "qtype": "court_case",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          7
+         ]
+        },
+        {
+         "dignity": [
+          "Sun",
+          "debilitated"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Moon",
+          7
+         ]
+        },
+        {
+         "dignity": [
+          "Moon",
+          "debilitated"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mars",
+          7
+         ]
+        },
+        {
+         "dignity": [
+          "Mars",
+          "debilitated"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mercury",
+          7
+         ]
+        },
+        {
+         "dignity": [
+          "Mercury",
+          "debilitated"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Jupiter",
+          7
+         ]
+        },
+        {
+         "dignity": [
+          "Jupiter",
+          "debilitated"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Venus",
+          7
+         ]
+        },
+        {
+         "dignity": [
+          "Venus",
+          "debilitated"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          7
+         ]
+        },
+        {
+         "dignity": [
+          "Saturn",
+          "debilitated"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "verdict": "no",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_113": {
+   "domain": "prashna",
+   "qtype": "court_case",
+   "cond": [
+    {
+     "lord_in": [
+      1,
+      6
+     ]
+    },
+    {
+     "lord_in": [
+      7,
+      6
+     ]
+    },
+    {
+     "lord_in": [
+      6,
+      6
+     ]
+    }
+   ],
+   "verdict": "delay",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_114": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "Tajika applying aspect (itthasal)",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_115": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "not_built",
+   "needs": "flower name and querent name letters",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_116": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "not_built",
+   "needs": "querent name letters",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_117": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "not_built",
+   "needs": "querent number, name letters, prahar; variant readings given in the text",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_118": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "not_built",
+   "needs": "observed posture of the querent",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_119": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": [
+    {
+     "any": [
+      {
+       "lagna": "Aries"
+      },
+      {
+       "lagna": "Gemini"
+      },
+      {
+       "lagna": "Virgo"
+      },
+      {
+       "lagna": "Pisces"
+      }
+     ]
+    }
+   ],
+   "verdict": "yes",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_120": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": [
+    {
+     "any": [
+      {
+       "lagna": "Taurus"
+      },
+      {
+       "lagna": "Cancer"
+      },
+      {
+       "lagna": "Leo"
+      },
+      {
+       "lagna": "Libra"
+      }
+     ]
+    }
+   ],
+   "verdict": "delay",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_121": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": [
+    {
+     "any": [
+      {
+       "lagna": "Scorpio"
+      },
+      {
+       "lagna": "Sagittarius"
+      },
+      {
+       "lagna": "Capricorn"
+      },
+      {
+       "lagna": "Aquarius"
+      }
+     ]
+    }
+   ],
+   "verdict": "no",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_122": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        1,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        5
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "verdict": "yes",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_123": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mars",
+          10
+         ]
+        },
+        {
+         "dignity": [
+          "Mars",
+          "exalted"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          10
+         ]
+        },
+        {
+         "dignity": [
+          "Sun",
+          "exalted"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "verdict": "yes",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_124": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      1
+     ]
+    },
+    {
+     "aspected_by": [
+      "Mars",
+      "Jupiter"
+     ]
+    }
+   ],
+   "verdict": "yes",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_125": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": [
+    {
+     "any": [
+      {
+       "navamsa_lagna": "Capricorn"
+      },
+      {
+       "navamsa_lagna": "Aquarius"
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Rahu",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "verdict": "no",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_126": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": [
+    {
+     "lord_in": [
+      5,
+      10
+     ]
+    },
+    {
+     "lord_in": [
+      4,
+      10
+     ]
+    }
+   ],
+   "verdict": "yes",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_127": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "not_built",
+   "needs": "retrograde test on house lords",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_128": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": [
+    {
+     "any": [
+      {
+       "malefic_in": 10
+      },
+      {
+       "house_aspected_by_malefic": 10
+      }
+     ]
+    }
+   ],
+   "verdict": "no",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_129": {
+   "domain": "method",
+   "maps_to": "engine/prashna.py",
+   "status": "not_built",
+   "needs": "tithi, weekday, star, name letters or querent gesture",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_130": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      1
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "a journey or a rival",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_131": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      2
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "land, money or food",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_132": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      3
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "travel away from home",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_133": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      4
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "house and mother",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_134": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      5
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "children",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_135": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      6
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "illness",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_136": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      7
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "a woman",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_137": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      8
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "death",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_138": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      9
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "a journey",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_139": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      10
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "fields or getting work done",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_140": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      11
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "gaining clothes",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_141": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      12
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "recovering stolen goods",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_142": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "dignity": [
+      "Sun",
+      "own"
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "king, government, self or father",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_143": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "dignity": [
+      "Moon",
+      "own"
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "water, fields, buried wealth or mother",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_144": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "dignity": [
+      "Mars",
+      "own"
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "fear of rivals or authority, land",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_145": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "dignity": [
+      "Mercury",
+      "own"
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "fields, tools, uncle or employer",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_146": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "dignity": [
+      "Jupiter",
+      "own"
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "dharma, friends, study, teacher or government",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_147": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "dignity": [
+      "Venus",
+      "own"
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "good and pleasant matters",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_148": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "dignity": [
+      "Saturn",
+      "own"
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "house and land",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_149": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "strong": "Mars"
+    }
+   ],
+   "verdict": "key",
+   "value": "oneself",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_150": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "strong": "Jupiter"
+    }
+   ],
+   "verdict": "key",
+   "value": "a wife",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_151": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "strong": "Moon"
+    }
+   ],
+   "verdict": "key",
+   "value": "mother",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_152": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "strong": "Venus"
+    }
+   ],
+   "verdict": "key",
+   "value": "family line",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_153": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "strong": "Saturn"
+    }
+   ],
+   "verdict": "key",
+   "value": "a rival",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "bharatiya_jyotish_b_154": {
+   "domain": "prashna",
+   "qtype": "general",
+   "cond": [
+    {
+     "strong": "Sun"
+    }
+   ],
+   "verdict": "key",
+   "value": "father",
+   "advisable": true,
+   "weight": 1.0
+  }
+ }
+}

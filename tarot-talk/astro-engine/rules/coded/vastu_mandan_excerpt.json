@@ -1,0 +1,80 @@
+{
+ "file": "vastu_mandan_excerpt",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R12, checked and switched on 22 Dec 2026",
+ "entries": {
+  "vastu_mandan_excerpt_1": {
+   "domain": "remedy",
+   "target": {
+    "condition": "graha or vastu shanti worship"
+   },
+   "steps": [
+    {
+     "text": "Install the planets facing: Sun and Venus east, Jupiter and Mercury north, Saturn and Moon west; the others face south.",
+     "kind": "ritual",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vastu_mandan_excerpt_2": {
+   "domain": "remedy",
+   "target": {
+    "condition": "graha or vastu shanti worship"
+   },
+   "steps": [
+    {
+     "text": "Alternative method: set all planets with their presiding and co-presiding deities facing the Sun, never turned away from it.",
+     "kind": "ritual",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vastu_mandan_excerpt_3": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "ritual mandala layout (reference data)",
+   "data": "Seat shapes: Moon square, Mars triangle, Mercury arrow, Jupiter oblong, Venus five-pointed star, Saturn bow, Rahu winnow-like, Ketu flag; the Sun sits at the centre.",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vastu_mandan_excerpt_4": {
+   "domain": "remedy",
+   "target": {
+    "condition": "graha or vastu shanti worship"
+   },
+   "steps": [
+    {
+     "text": "Sit facing the planet being installed; place its presiding and co-presiding deities, separately or together, and then worship the planet.",
+     "kind": "ritual",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vastu_mandan_excerpt_5": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "ritual mandala layout (reference data)",
+   "data": "Parishishta order leaves out Ashvins, Akasha, Vayu, Kshetrapala and Durga; the Matsya order invokes Vastoshpati, Kshetrapala, Ashvins, Akasha, Vayu and Durga.",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vastu_mandan_excerpt_6": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "ritual mandala layout (reference data)",
+   "data": "Punyahavachana setting: two Varuna pots in the south half, Ganapati in the south-west corner, Matrika dots in the north half; coconut, cloth, betel rolls, fruit, jaggery and dry coconut beside them; pot set on rice.",
+   "advisable": true,
+   "weight": 1.0
+  }
+ }
+}

@@ -1,0 +1,532 @@
+{
+ "file": "saral_jyotish_hindi",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R15, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "saral_jyotish_hindi_1": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sade sati phase with natal Moon bright, benefic-aspected and in kendra/trine",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_2": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "Saturn transit house 6/8/12 with malefic link",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_3": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sade sati with malefic in or aspecting 2nd/12th from natal Moon",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_4": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sade sati with weak natal Moon in bad house",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_5": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sade sati with benefic in 2nd/12th from natal Moon and benefic aspect",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_6": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sade sati with natal Moon-Saturn conjunction and no Mars aspect",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_7": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sade sati cycle number 1",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "saral_jyotish_hindi_8": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sade sati cycle number 2",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "saral_jyotish_hindi_9": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sade sati cycle number 3",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_10": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "Saturn 8th from Moon and sarvashtakavarga of the sign above 28",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_11": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "ingress tithi, weekday, star and birth star sum",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "data": {
+    "1": "donkey: loss",
+    "2": "horse: victory",
+    "3": "elephant: comfort",
+    "4": "buffalo: middling",
+    "5": "lion: enemies destroyed",
+    "6": "jackal: grief",
+    "7": "crow: strife",
+    "8": "peacock: gain",
+    "9": "swan: comfort"
+   },
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_12": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sapta-shalaka birth star vedha by the transiting Sun",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_13": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sapta-shalaka 19th star vedha by the transiting Sun",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_14": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sapta-shalaka 10th star vedha by the transiting Sun",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_15": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "malefic transit star count 1/10/19 from birth star",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_16": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "transit Sun star count from birth star",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "data": {
+    "good": "2,4,8,9,11,13,24",
+    "bad": "1,14,16,19,23"
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_17": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "transit Moon star count from birth star",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "data": {
+    "good": "4,6,8,9,11,13,15,26,27",
+    "bad": "1,3,5,7,12,14,19,21"
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_18": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "transit Mars star count from birth star",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "data": {
+    "good": "9,11,17,22,24",
+    "bad": "1,3,5,7,12,14,19,21"
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_19": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "transit Mercury star count from birth star",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "data": {
+    "good": "4,6,13,15,17,20,22,24,26,27",
+    "bad": null
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_20": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "transit Jupiter star count from birth star",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "data": {
+    "good": "1,3,7,10,12,19",
+    "bad": null
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_21": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "transit Venus star count from birth star",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "data": {
+    "good": "1,3,7,10,12,19",
+    "bad": null
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_22": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "transit Saturn star count from birth star",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "data": {
+    "good": "2,4,6,8,13,15,17,18,20",
+    "bad": null
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_23": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "transit Rahu star count from birth star",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "data": {
+    "good": "22,24",
+    "bad": null
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_24": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "transit Ketu star count from birth star",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "data": {
+    "good": "22,24",
+    "bad": null
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_25": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "benefic transit house from lagna plus tara",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_26": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "malefic transit 8/12 from lagna plus tara",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_27": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "transit house from lagna plus tara",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_28": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "transit Moon house from natal Moon at a benefic's ingress",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_29": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "transit Moon house from natal Moon at a malefic's ingress",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_30": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "two charts: groom placement against bride's sign",
+   "traits": [
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_31": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "two charts: groom placement against bride's sign",
+   "traits": [
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_32": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "two charts: groom placement against bride's sign",
+   "traits": [
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_33": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "two charts: groom placement against bride's sign",
+   "traits": [
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saral_jyotish_hindi_34": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "two charts: groom placement against bride's sign",
+   "traits": [
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  }
+ }
+}

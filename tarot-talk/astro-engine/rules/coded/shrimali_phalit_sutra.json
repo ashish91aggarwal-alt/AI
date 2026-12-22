@@ -1,0 +1,705 @@
+{
+ "file": "shrimali_phalit_sutra",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R10, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "shrimali_phalit_sutra_1": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "strength penalty by house with luminary exemption",
+   "traits": [],
+   "weight": 1.0,
+   "data": {
+    "weak_in_8th": [
+     "Mars",
+     "Mercury",
+     "Jupiter",
+     "Venus",
+     "Saturn"
+    ],
+    "exempt": [
+     "Sun",
+     "Moon"
+    ]
+   },
+   "advisable": true
+  },
+  "shrimali_phalit_sutra_2": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "karaka-in-own-house modifier on house results",
+   "traits": [],
+   "weight": 1.0,
+   "data": {
+    "Sun": [
+     1,
+     9
+    ],
+    "Moon": [
+     4
+    ],
+    "Mars": [
+     3,
+     6
+    ],
+    "Mercury": [
+     4,
+     10
+    ],
+    "Jupiter": [
+     2,
+     5,
+     9,
+     10,
+     11
+    ],
+    "Venus": [
+     7
+    ],
+    "Saturn": [
+     6,
+     8,
+     10,
+     12
+    ]
+   },
+   "advisable": true
+  },
+  "shrimali_phalit_sutra_3": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "house strength boost from a retrograde lord",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "shrimali_phalit_sutra_4": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "benefic_in": 3
+      },
+      {
+       "benefic_in": 6
+      },
+      {
+       "benefic_in": 11
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "intelligent",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "shrimali_phalit_sutra_5": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "dasha": "Sun"
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            3
+           ]
+          },
+          {
+           "in_house": [
+            "Sun",
+            6
+           ]
+          },
+          {
+           "in_house": [
+            "Sun",
+            11
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "dasha": "Mars"
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Mars",
+            3
+           ]
+          },
+          {
+           "in_house": [
+            "Mars",
+            6
+           ]
+          },
+          {
+           "in_house": [
+            "Mars",
+            11
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "dasha": "Saturn"
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            3
+           ]
+          },
+          {
+           "in_house": [
+            "Saturn",
+            6
+           ]
+          },
+          {
+           "in_house": [
+            "Saturn",
+            11
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "dasha": "Rahu"
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            3
+           ]
+          },
+          {
+           "in_house": [
+            "Rahu",
+            6
+           ]
+          },
+          {
+           "in_house": [
+            "Rahu",
+            11
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "dasha": "Ketu"
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Ketu",
+            3
+           ]
+          },
+          {
+           "in_house": [
+            "Ketu",
+            6
+           ]
+          },
+          {
+           "in_house": [
+            "Ketu",
+            11
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "shrimali_phalit_sutra_6": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        1,
+        5
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        5,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        5,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        5
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "shrimali_phalit_sutra_7": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      5,
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "shrimali_phalit_sutra_8": {
+   "domain": "method",
+   "maps_to": "engine/chart.py:vedic_chart",
+   "status": "not_built",
+   "needs": "alternate combustion orbs; engine/chart.py uses Mercury 14, Venus 10",
+   "traits": [],
+   "weight": 1.0,
+   "data": {
+    "Moon": 12,
+    "Mars": 17,
+    "Mercury": 13,
+    "Jupiter": 11,
+    "Venus": 9,
+    "Saturn": 15
+   },
+   "advisable": true
+  },
+  "shrimali_phalit_sutra_9": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      12
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "shrimali_phalit_sutra_10": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "damage modifier on the house occupied by the 10th lord",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "shrimali_phalit_sutra_11": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    },
+    {
+     "key": "father_hardship",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "shrimali_phalit_sutra_12": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "aspect-over-occupant weighting",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "shrimali_phalit_sutra_13": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "separative effect of Saturn plus Rahu on any house",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "shrimali_phalit_sutra_14": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      5
+     ]
+    },
+    {
+     "in_house": [
+      "Rahu",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "shrimali_phalit_sutra_15": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "conjunction strength multiplier for the planet with Ketu",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "shrimali_phalit_sutra_16": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "functional benefic by trine placement",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "shrimali_phalit_sutra_17": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        3,
+        3
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        11,
+        11
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "shrimali_phalit_sutra_18": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "grade of kendra-trikona link by placement of the linking planet",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "shrimali_phalit_sutra_19": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        1,
+        4
+       ]
+      },
+      {
+       "lords_together": [
+        1,
+        7
+       ]
+      },
+      {
+       "lords_together": [
+        1,
+        10
+       ]
+      },
+      {
+       "lords_together": [
+        4,
+        7
+       ]
+      },
+      {
+       "lords_together": [
+        4,
+        10
+       ]
+      },
+      {
+       "lords_together": [
+        7,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "shrimali_phalit_sutra_20": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        1,
+        5
+       ]
+      },
+      {
+       "lords_together": [
+        1,
+        9
+       ]
+      },
+      {
+       "lords_together": [
+        5,
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "shrimali_phalit_sutra_21": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      11
+     ]
+    },
+    {
+     "in_sign": [
+      "Sun",
+      "Aries"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "influential",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.5,
+   "advisable": true
+  },
+  "shrimali_phalit_sutra_22": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sambandha test between dasha and bhukti lords",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "shrimali_phalit_sutra_23": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      9,
+      9
+     ]
+    },
+    {
+     "lord_aspected_by": [
+      9,
+      "Jupiter"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.5,
+   "advisable": true
+  },
+  "shrimali_phalit_sutra_24": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_with": [
+      1,
+      "Sun"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  }
+ }
+}

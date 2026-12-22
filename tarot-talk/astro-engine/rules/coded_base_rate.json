@@ -3,15 +3,245 @@
 "seed": 1617,
 "note": "coded_weigh.build_base over random charts (natal + Lal Kitab).",
 "base": {
+"marriage_strain": {
+"share": 1.0,
+"p50": 29.18,
+"p80": 40.485
+},
+"spiritual_seeker": {
+"share": 1.0,
+"p50": 7.64,
+"p80": 10.91
+},
+"pilgrimage": {
+"share": 1.0,
+"p50": 10.3,
+"p80": 13.04
+},
+"speaks_little": {
+"share": 0.767,
+"p50": 1.0,
+"p80": 1.48
+},
+"enjoys_solitude": {
+"share": 0.777,
+"p50": 0.72,
+"p80": 1.3
+},
+"proud": {
+"share": 1.0,
+"p50": 11.48,
+"p80": 13.83
+},
+"self_made": {
+"share": 1.0,
+"p50": 8.145,
+"p80": 11.6
+},
+"helpful": {
+"share": 1.0,
+"p50": 13.7,
+"p80": 15.9
+},
+"spiritual_guide": {
+"share": 0.957,
+"p50": 1.65,
+"p80": 2.6
+},
+"simple_tastes": {
+"share": 1.0,
+"p50": 2.225,
+"p80": 3.1
+},
+"acquisitive": {
+"share": 1.0,
+"p50": 7.84,
+"p80": 9.46
+},
+"spiritual_study": {
+"share": 1.0,
+"p50": 7.88,
+"p80": 10.85
+},
+"determined": {
+"share": 1.0,
+"p50": 6.96,
+"p80": 8.78
+},
+"self_disciplined": {
+"share": 1.0,
+"p50": 5.16,
+"p80": 6.95
+},
+"contented": {
+"share": 1.0,
+"p50": 7.19,
+"p80": 9.45
+},
+"kind": {
+"share": 1.0,
+"p50": 14.18,
+"p80": 17.1
+},
+"mother_worries": {
+"share": 1.0,
+"p50": 6.6,
+"p80": 8.94
+},
+"many_friends": {
+"share": 1.0,
+"p50": 15.0,
+"p80": 18.35
+},
+"may_stay_single": {
+"share": 1.0,
+"p50": 4.2,
+"p80": 5.195
+},
+"work_law": {
+"share": 0.827,
+"p50": 0.6,
+"p80": 0.93
+},
+"work_medicine": {
+"share": 0.997,
+"p50": 0.6,
+"p80": 0.93
+},
+"low_status": {
+"share": 1.0,
+"p50": 26.1,
+"p80": 29.98
+},
+"limited_wealth": {
+"share": 1.0,
+"p50": 66.43,
+"p80": 74.89
+},
+"work_self_employed": {
+"share": 0.993,
+"p50": 0.6,
+"p80": 0.9
+},
+"career_setback": {
+"share": 0.893,
+"p50": 0.15,
+"p80": 1.15
+},
+"technical_skill": {
+"share": 1.0,
+"p50": 0.15,
+"p80": 0.45
+},
+"work_engineering": {
+"share": 0.65,
+"p50": 0.3,
+"p80": 0.33
+},
+"work_administration": {
+"share": 0.877,
+"p50": 0.45,
+"p80": 0.75
+},
+"high_position": {
+"share": 1.0,
+"p50": 66.28,
+"p80": 80.38
+},
+"career_rise": {
+"share": 0.283,
+"p50": 0.0,
+"p80": 0.3
+},
+"writing_skill": {
+"share": 1.0,
+"p50": 18.0,
+"p80": 21.96
+},
+"work_literary": {
+"share": 0.607,
+"p50": 0.3,
+"p80": 0.3
+},
+"work_journalism": {
+"share": 0.743,
+"p50": 0.3,
+"p80": 0.63
+},
+"work_salaried": {
+"share": 0.44,
+"p50": 0.0,
+"p80": 0.72
+},
+"work_media_screen": {
+"share": 0.977,
+"p50": 0.75,
+"p80": 1.05
+},
+"work_fashion_design": {
+"share": 0.91,
+"p50": 0.6,
+"p80": 0.63
+},
+"work_computers": {
+"share": 0.753,
+"p50": 0.3,
+"p80": 0.6
+},
+"teaching": {
+"share": 0.617,
+"p50": 0.3,
+"p80": 0.3
+},
+"animal_work": {
+"share": 0.33,
+"p50": 0.0,
+"p80": 0.5
+},
+"work_performing_arts": {
+"share": 0.297,
+"p50": 0.0,
+"p80": 0.3
+},
+"wealthy": {
+"share": 1.0,
+"p50": 206.164,
+"p80": 229.14
+},
+"gains_through_spouse": {
+"share": 1.0,
+"p50": 5.28,
+"p80": 7.74
+},
+"business_minded": {
+"share": 1.0,
+"p50": 18.78,
+"p80": 23.3
+},
+"owns_property": {
+"share": 1.0,
+"p50": 19.905,
+"p80": 25.35
+},
+"adopted_child": {
+"share": 1.0,
+"p50": 2.6,
+"p80": 3.2
+},
+"fortunate": {
+"share": 1.0,
+"p50": 47.052,
+"p80": 55.945
+},
 "more_daughters": {
-"share": 0.99,
-"p50": 3.78,
-"p80": 5.83
+"share": 1.0,
+"p50": 5.03,
+"p80": 6.75
 },
 "health_issue": {
 "share": 1.0,
-"p50": 28.1,
-"p80": 31.6
+"p50": 73.1,
+"p80": 76.6
 },
 "illicit_relations": {
 "share": 0.51,
@@ -25,128 +255,98 @@
 },
 "stretches_truth": {
 "share": 1.0,
-"p50": 6.25,
-"p80": 8.2
+"p50": 9.85,
+"p80": 11.8
 },
 "poor_conduct": {
 "share": 1.0,
-"p50": 46.54,
-"p80": 51.95
-},
-"high_position": {
-"share": 1.0,
-"p50": 43.23,
-"p80": 56.77
-},
-"wealthy": {
-"share": 1.0,
-"p50": 155.88,
-"p80": 178.405
+"p50": 61.46,
+"p80": 67.15
 },
 "children_concerns": {
 "share": 1.0,
-"p50": 29.76,
-"p80": 47.45
-},
-"marriage_strain": {
-"share": 1.0,
-"p50": 21.36,
-"p80": 30.95
+"p50": 48.61,
+"p80": 66.82
 },
 "few_friends": {
 "share": 1.0,
-"p50": 5.0,
-"p80": 6.3
+"p50": 5.75,
+"p80": 7.15
 },
 "virtuous": {
 "share": 1.0,
-"p50": 54.87,
-"p80": 64.16
+"p50": 75.88,
+"p80": 85.46
 },
 "advisor": {
-"share": 0.97,
-"p50": 3.1,
-"p80": 4.65
+"share": 1.0,
+"p50": 4.0,
+"p80": 5.6
 },
 "deity_affinity": {
 "share": 0.97,
-"p50": 3.3,
-"p80": 4.5
+"p50": 3.1,
+"p80": 4.1
 },
 "courageous": {
 "share": 1.0,
-"p50": 50.545,
-"p80": 57.615
-},
-"many_friends": {
-"share": 1.0,
-"p50": 11.1,
-"p80": 14.33
+"p50": 58.31,
+"p80": 65.12
 },
 "happy_family": {
-"share": 0.99,
-"p50": 5.46,
-"p80": 7.6
+"share": 1.0,
+"p50": 7.36,
+"p80": 9.6
 },
 "learned": {
 "share": 1.0,
-"p50": 57.57,
-"p80": 68.23
-},
-"spiritual_study": {
-"share": 0.993,
-"p50": 6.6,
-"p80": 9.2
+"p50": 78.32,
+"p80": 89.97
 },
 "favoured_by_authority": {
 "share": 1.0,
-"p50": 37.78,
-"p80": 45.85
+"p50": 45.12,
+"p80": 53.08
 },
 "overcomes_rivals": {
 "share": 1.0,
-"p50": 30.145,
-"p80": 38.2
+"p50": 36.095,
+"p80": 44.105
 },
 "owns_vehicles": {
 "share": 1.0,
-"p50": 13.23,
-"p80": 18.55
+"p50": 20.1,
+"p80": 25.45
 },
 "hard_childhood": {
-"share": 0.977,
-"p50": 3.0,
-"p80": 4.38
+"share": 0.99,
+"p50": 3.08,
+"p80": 4.55
 },
 "late_bloomer": {
 "share": 1.0,
-"p50": 6.74,
-"p80": 9.325
+"p50": 7.88,
+"p80": 10.3
 },
 "happy_later_life": {
-"share": 0.913,
-"p50": 2.15,
-"p80": 3.7
+"share": 0.973,
+"p50": 2.8,
+"p80": 4.3
 },
 "tight_with_money": {
 "share": 1.0,
-"p50": 10.5,
-"p80": 12.84
+"p50": 17.8,
+"p80": 20.3
 },
 "talkative": {
-"share": 0.99,
-"p50": 2.75,
-"p80": 3.96
-},
-"proud": {
 "share": 1.0,
-"p50": 10.07,
-"p80": 12.38
+"p50": 6.51,
+"p80": 7.75
 },
 "questionable_conduct": {
 "share": 1.0,
-"p50": 22.288,
-"p80": 25.45
+"p50": 33.11,
+"p80": 36.8
 },
 "mood_house_harmed": {
 "share": 1.0,
@@ -160,298 +360,258 @@
 },
 "spouse_loss": {
 "share": 1.0,
-"p50": 10.65,
-"p80": 15.95
+"p50": 13.35,
+"p80": 18.65
 },
 "modest_comforts": {
 "share": 0.993,
 "p50": 2.5,
-"p80": 3.61
+"p80": 3.8
 },
 "hard_hearted": {
 "share": 1.0,
-"p50": 12.905,
-"p80": 15.6
+"p50": 18.6,
+"p80": 21.235
 },
 "close_to_siblings": {
 "share": 1.0,
-"p50": 7.84,
-"p80": 12.22
+"p50": 9.18,
+"p80": 14.01
 },
 "obstacles": {
 "share": 1.0,
-"p50": 25.2,
-"p80": 30.64
+"p50": 33.158,
+"p80": 38.648
 },
 "famous": {
 "share": 1.0,
-"p50": 60.19,
-"p80": 72.02
+"p50": 78.08,
+"p80": 89.51
 },
 "sibling_friction": {
 "share": 1.0,
-"p50": 5.15,
-"p80": 7.87
+"p50": 7.36,
+"p80": 10.56
 },
 "less_religious": {
 "share": 1.0,
-"p50": 10.16,
-"p80": 12.935
+"p50": 12.1,
+"p80": 14.935
 },
 "siblings_struggle": {
 "share": 1.0,
-"p50": 6.36,
-"p80": 9.31
+"p50": 6.61,
+"p80": 9.585
 },
 "multiple_marriages": {
 "share": 1.0,
-"p50": 6.56,
-"p80": 8.34
+"p50": 11.45,
+"p80": 13.45
 },
 "long_life": {
 "share": 1.0,
-"p50": 28.95,
-"p80": 37.94
+"p50": 29.7,
+"p80": 38.03
 },
 "mother_wellbeing": {
 "share": 1.0,
-"p50": 6.504,
-"p80": 9.04
+"p50": 6.75,
+"p80": 9.41
 },
 "influential": {
 "share": 1.0,
-"p50": 7.48,
-"p80": 10.56
+"p50": 8.96,
+"p80": 11.92
 },
 "high_expenses": {
 "share": 1.0,
-"p50": 10.96,
-"p80": 14.88
-},
-"determined": {
-"share": 1.0,
-"p50": 6.06,
-"p80": 7.8
+"p50": 13.26,
+"p80": 17.11
 },
 "ambitious": {
-"share": 0.917,
-"p50": 1.98,
-"p80": 3.08
+"share": 0.973,
+"p50": 2.165,
+"p80": 3.49
 },
 "children_blessed": {
 "share": 1.0,
-"p50": 37.03,
-"p80": 48.625
+"p50": 42.345,
+"p80": 54.615
 },
 "happy": {
 "share": 1.0,
-"p50": 50.112,
-"p80": 58.362
+"p50": 60.952,
+"p80": 68.95
 },
 "witty": {
-"share": 0.89,
-"p50": 2.0,
-"p80": 6.0
+"share": 1.0,
+"p50": 2.96,
+"p80": 6.9
 },
 "playful": {
-"share": 0.9,
-"p50": 2.0,
-"p80": 3.1
+"share": 0.99,
+"p50": 2.66,
+"p80": 3.76
 },
 "mother_happy": {
-"share": 0.763,
+"share": 0.767,
 "p50": 1.0,
 "p80": 2.14
 },
-"owns_property": {
-"share": 1.0,
-"p50": 13.14,
-"p80": 17.35
-},
 "close_to_parents": {
 "share": 0.997,
-"p50": 5.3,
-"p80": 8.5
+"p50": 6.15,
+"p80": 9.35
 },
 "successful": {
 "share": 1.0,
-"p50": 10.46,
-"p80": 13.13
-},
-"business_minded": {
-"share": 1.0,
-"p50": 14.84,
-"p80": 19.37
+"p50": 15.53,
+"p80": 19.29
 },
 "fluctuating_wealth": {
 "share": 1.0,
-"p50": 4.66,
-"p80": 6.1
+"p50": 5.76,
+"p80": 7.52
 },
 "hardworking": {
 "share": 1.0,
-"p50": 11.73,
-"p80": 14.5
+"p50": 12.74,
+"p80": 15.41
 },
 "gains_from_travel": {
-"share": 0.863,
+"share": 0.89,
 "p50": 2.0,
-"p80": 3.4
+"p80": 3.5
 },
 "good_spouse": {
 "share": 1.0,
-"p50": 22.4,
-"p80": 28.75
+"p50": 25.73,
+"p80": 32.8
 },
 "relatives_friction": {
 "share": 1.0,
-"p50": 23.62,
-"p80": 28.2
+"p50": 32.59,
+"p80": 37.24
 },
 "skilful": {
 "share": 1.0,
-"p50": 17.12,
-"p80": 21.45
+"p50": 23.84,
+"p80": 28.26
 },
 "enjoys_pleasures": {
 "share": 1.0,
-"p50": 13.44,
-"p80": 16.41
+"p50": 19.96,
+"p80": 22.94
 },
 "health_watch": {
 "share": 1.0,
-"p50": 67.902,
-"p80": 81.832
+"p50": 100.111,
+"p80": 115.848
 },
 "restless": {
 "share": 1.0,
-"p50": 9.8,
-"p80": 12.91
+"p50": 13.01,
+"p80": 16.28
 },
 "works_for_others": {
 "share": 1.0,
-"p50": 5.85,
-"p80": 7.95
+"p50": 9.25,
+"p80": 11.25
 },
 "parent_friction": {
 "share": 1.0,
-"p50": 9.24,
-"p80": 12.9
+"p50": 10.36,
+"p80": 14.22
 },
 "money_making_skill": {
-"share": 0.74,
-"p50": 0.8,
-"p80": 1.66
+"share": 0.78,
+"p50": 0.96,
+"p80": 1.8
 },
 "independent": {
 "share": 1.0,
-"p50": 3.5,
-"p80": 5.26
+"p50": 5.095,
+"p80": 6.83
 },
 "respected": {
 "share": 1.0,
-"p50": 31.89,
-"p80": 38.495
+"p50": 41.39,
+"p80": 48.175
 },
 "little_inheritance": {
-"share": 0.773,
-"p50": 1.0,
-"p80": 1.88
+"share": 0.893,
+"p50": 1.48,
+"p80": 2.56
 },
 "low_energy": {
 "share": 1.0,
-"p50": 13.26,
-"p80": 16.21
+"p50": 15.68,
+"p80": 18.75
 },
 "strategic": {
 "share": 1.0,
-"p50": 4.4,
-"p80": 5.68
+"p50": 5.33,
+"p80": 6.6
 },
 "home_needs_care": {
-"share": 0.917,
-"p50": 1.7,
-"p80": 2.84
-},
-"contented": {
-"share": 0.993,
-"p50": 4.1,
-"p80": 6.3
+"share": 0.97,
+"p50": 2.06,
+"p80": 3.5
 },
 "property_loss": {
 "share": 1.0,
-"p50": 5.5,
-"p80": 7.7
+"p50": 6.39,
+"p80": 9.12
 },
 "questionable_means": {
 "share": 1.0,
-"p50": 8.01,
-"p80": 10.39
+"p50": 8.25,
+"p80": 10.97
 },
 "secretive": {
 "share": 1.0,
-"p50": 2.82,
-"p80": 4.2
+"p50": 3.16,
+"p80": 4.64
 },
 "patient": {
-"share": 0.97,
-"p50": 2.66,
-"p80": 3.88
-},
-"low_status": {
 "share": 1.0,
-"p50": 18.35,
-"p80": 21.9
-},
-"acquisitive": {
-"share": 1.0,
-"p50": 6.0,
-"p80": 7.6
+"p50": 9.16,
+"p80": 10.48
 },
 "worrier": {
 "share": 1.0,
-"p50": 8.46,
-"p80": 10.86
+"p50": 9.92,
+"p80": 12.16
 },
 "happy_marriage": {
 "share": 1.0,
-"p50": 10.1,
-"p80": 15.9
-},
-"limited_wealth": {
-"share": 1.0,
-"p50": 50.88,
-"p80": 59.1
+"p50": 11.46,
+"p80": 17.013
 },
 "adventurous": {
-"share": 0.91,
-"p50": 1.5,
-"p80": 2.83
+"share": 1.0,
+"p50": 2.11,
+"p80": 3.45
 },
 "family_fortune": {
 "share": 1.0,
-"p50": 5.24,
-"p80": 7.06
-},
-"speaks_little": {
-"share": 0.617,
-"p50": 1.0,
-"p80": 1.1
+"p50": 7.24,
+"p80": 9.23
 },
 "intelligent": {
 "share": 1.0,
-"p50": 34.53,
-"p80": 42.43
+"p50": 39.17,
+"p80": 46.8
 },
 "teacher": {
-"share": 0.983,
-"p50": 2.9,
-"p80": 4.46
+"share": 1.0,
+"p50": 3.81,
+"p80": 5.6
 },
 "friendly": {
 "share": 1.0,
-"p50": 4.1,
-"p80": 5.6
+"p50": 5.1,
+"p80": 6.6
 },
 "modest_wealth": {
 "share": 1.0,
@@ -459,29 +619,24 @@
 "p80": 3.2
 },
 "wary_of_water": {
-"share": 0.763,
-"p50": 1.0,
-"p80": 2.1
+"share": 1.0,
+"p50": 1.9,
+"p80": 2.9
 },
 "generous": {
 "share": 1.0,
-"p50": 36.4,
-"p80": 41.96
+"p50": 55.84,
+"p80": 61.25
 },
 "gains_from_property": {
-"share": 0.99,
-"p50": 2.8,
-"p80": 4.0
-},
-"pilgrimage": {
-"share": 1.0,
-"p50": 7.35,
-"p80": 9.8
+"share": 0.997,
+"p50": 3.16,
+"p80": 4.6
 },
 "leadership": {
 "share": 1.0,
-"p50": 23.84,
-"p80": 30.04
+"p50": 28.71,
+"p80": 35.12
 },
 "builds_public_works": {
 "share": 0.313,
@@ -489,119 +644,114 @@
 "p80": 1.0
 },
 "married": {
-"share": 0.993,
-"p50": 3.5,
-"p80": 5.4
+"share": 1.0,
+"p50": 5.61,
+"p80": 7.66
 },
 "limited_intellect": {
 "share": 1.0,
-"p50": 12.6,
-"p80": 15.55
+"p50": 22.8,
+"p80": 25.65
 },
 "steady_income": {
 "share": 1.0,
-"p50": 4.8,
-"p80": 7.32
+"p50": 5.58,
+"p80": 8.06
 },
 "wise": {
 "share": 1.0,
-"p50": 7.4,
-"p80": 10.1
+"p50": 8.82,
+"p80": 11.4
 },
 "strong_constitution": {
 "share": 1.0,
-"p50": 24.81,
-"p80": 30.175
+"p50": 31.36,
+"p80": 36.955
 },
 "longevity_concerns": {
 "share": 1.0,
-"p50": 25.67,
-"p80": 34.868
+"p50": 27.78,
+"p80": 37.69
 },
 "birth_circumstances": {
 "share": 1.0,
-"p50": 3.66,
-"p80": 4.71
+"p50": 3.71,
+"p80": 4.725
 },
 "father_wellbeing": {
 "share": 1.0,
-"p50": 7.39,
-"p80": 10.05
-},
-"fortunate": {
-"share": 1.0,
-"p50": 39.412,
-"p80": 48.22
+"p50": 7.41,
+"p80": 10.45
 },
 "money_losses": {
 "share": 1.0,
-"p50": 13.16,
-"p80": 16.2
+"p50": 22.56,
+"p80": 27.05
 },
 "few_children": {
 "share": 1.0,
-"p50": 7.13,
-"p80": 10.03
+"p50": 7.17,
+"p80": 10.325
 },
 "impressive_presence": {
 "share": 1.0,
-"p50": 10.2,
-"p80": 12.7
+"p50": 13.05,
+"p80": 15.55
 },
 "religious": {
 "share": 1.0,
-"p50": 42.485,
-"p80": 50.58
+"p50": 52.938,
+"p80": 60.91
 },
 "attractive": {
 "share": 1.0,
-"p50": 27.12,
-"p80": 37.08
+"p50": 33.62,
+"p80": 43.72
 },
 "harsh_speech": {
 "share": 1.0,
-"p50": 9.6,
-"p80": 12.7
+"p50": 10.2,
+"p80": 13.66
 },
 "finance_work": {
-"share": 0.813,
-"p50": 1.0,
-"p80": 2.1
+"share": 1.0,
+"p50": 3.4,
+"p80": 4.5
 },
 "step_parent": {
-"share": 0.603,
-"p50": 0.5,
-"p80": 1.0
+"share": 0.643,
+"p50": 0.6,
+"p80": 1.05
 },
 "perceptive": {
-"share": 0.963,
-"p50": 2.55,
-"p80": 3.88
+"share": 0.99,
+"p50": 3.5,
+"p80": 4.8
 },
 "risk_taker": {
-"share": 0.88,
-"p50": 1.5,
-"p80": 2.05
+"share": 0.92,
+"p50": 1.55,
+"p80": 2.3
 },
 "artistic": {
 "share": 1.0,
-"p50": 13.97,
-"p80": 17.44
+"p50": 16.99,
+"p80": 20.56
 },
 "enjoys_comforts": {
 "share": 1.0,
-"p50": 15.36,
-"p80": 19.91
+"p50": 17.76,
+"p80": 21.86
 },
 "forgiving": {
-"share": 0.953,
-"p50": 3.0,
+"share": 0.967,
+"p50": 3.1,
 "p80": 4.8
 },
 "inventive": {
-"share": 0.357,
+"share": 0.49,
 "p50": 0.0,
-"p80": 0.66
+"p80": 0.8
 },
 "gains_through_women": {
 "share": 0.837,
@@ -610,43 +760,43 @@
 },
 "law_and_justice": {
 "share": 1.0,
-"p50": 7.0,
-"p80": 9.52
+"p50": 9.55,
+"p80": 11.95
 },
 "timid": {
 "share": 1.0,
-"p50": 12.85,
-"p80": 16.5
+"p50": 14.8,
+"p80": 18.54
 },
 "eloquent": {
 "share": 1.0,
-"p50": 21.73,
-"p80": 27.28
+"p50": 25.9,
+"p80": 31.58
 },
 "gentle": {
 "share": 1.0,
-"p50": 6.95,
-"p80": 9.09
+"p50": 10.55,
+"p80": 12.71
 },
 "sweet_speech": {
 "share": 1.0,
-"p50": 13.76,
-"p80": 17.55
+"p50": 18.45,
+"p80": 22.06
 },
 "plain_looks": {
 "share": 1.0,
-"p50": 11.0,
-"p80": 13.76
+"p50": 14.3,
+"p80": 16.71
 },
 "discontented": {
 "share": 1.0,
-"p50": 11.3,
-"p80": 13.8
+"p50": 11.7,
+"p80": 14.53
 },
 "craft_skills": {
 "share": 1.0,
-"p50": 7.5,
-"p80": 10.775
+"p50": 10.2,
+"p80": 13.475
 },
 "death_manner": {
 "share": 1.0,
@@ -659,24 +809,24 @@
 "p80": 0.0
 },
 "grateful": {
-"share": 0.82,
-"p50": 1.6,
-"p80": 3.0
+"share": 1.0,
+"p50": 2.5,
+"p80": 3.9
 },
 "enthusiastic": {
-"share": 0.993,
-"p50": 5.86,
-"p80": 7.96
+"share": 1.0,
+"p50": 12.5,
+"p80": 14.8
 },
 "fickle_minded": {
 "share": 1.0,
-"p50": 8.3,
-"p80": 10.925
+"p50": 9.835,
+"p80": 12.65
 },
 "tiring_travel": {
-"share": 0.977,
-"p50": 2.0,
-"p80": 2.5
+"share": 0.993,
+"p50": 2.2,
+"p80": 3.1
 },
 "enemy_trouble": {
 "share": 1.0,
@@ -685,18 +835,18 @@
 },
 "quarrelsome": {
 "share": 1.0,
-"p50": 11.32,
-"p80": 14.4
+"p50": 16.7,
+"p80": 19.9
 },
 "inheritance": {
-"share": 0.987,
-"p50": 3.2,
-"p80": 5.19
+"share": 1.0,
+"p50": 6.66,
+"p80": 8.88
 },
 "well_liked": {
 "share": 1.0,
-"p50": 10.2,
-"p80": 13.85
+"p50": 14.8,
+"p80": 18.6
 },
 "obstacles_removed": {
 "share": 0.397,
@@ -704,9 +854,9 @@
 "p80": 1.0
 },
 "critical": {
-"share": 0.91,
-"p50": 2.0,
-"p80": 2.7
+"share": 1.0,
+"p50": 2.9,
+"p80": 3.6
 },
 "half_siblings": {
 "share": 0.613,
@@ -719,14 +869,14 @@
 "p80": 1.0
 },
 "complexion": {
-"share": 0.82,
-"p50": 1.24,
-"p80": 2.74
+"share": 1.0,
+"p50": 0.92,
+"p80": 1.8
 },
 "siblings_count": {
 "share": 1.0,
-"p50": 2.9,
-"p80": 3.87
+"p50": 3.04,
+"p80": 4.1
 },
 "extended_family": {
 "share": 0.823,
@@ -734,34 +884,34 @@
 "p80": 1.32
 },
 "prominent_sibling": {
-"share": 0.867,
-"p50": 1.55,
-"p80": 2.55
+"share": 0.883,
+"p50": 1.6,
+"p80": 2.6
 },
 "father_fortunate": {
-"share": 0.753,
+"share": 0.763,
 "p50": 0.8,
-"p80": 2.08
+"p80": 2.2
 },
 "father_hardship": {
 "share": 1.0,
-"p50": 4.724,
-"p80": 7.06
+"p50": 5.604,
+"p80": 8.084
 },
 "marriage_timing": {
-"share": 0.983,
-"p50": 1.85,
-"p80": 2.8
+"share": 1.0,
+"p50": 3.22,
+"p80": 4.18
 },
 "unsteady_friendships": {
 "share": 1.0,
-"p50": 4.66,
-"p80": 6.1
+"p50": 5.78,
+"p80": 7.3
 },
 "hard_life": {
 "share": 1.0,
-"p50": 10.1,
-"p80": 12.16
+"p50": 17.14,
+"p80": 19.3
 },
 "difficult_period": {
 "share": 0.067,
@@ -785,18 +935,13 @@
 },
 "honest_earnings": {
 "share": 0.973,
-"p50": 1.5,
-"p80": 3.5
-},
-"writing_skill": {
-"share": 1.0,
-"p50": 13.42,
-"p80": 17.56
+"p50": 1.96,
+"p80": 3.82
 },
 "fortunate_father": {
 "share": 0.78,
 "p50": 1.0,
-"p80": 2.1
+"p80": 2.3
 },
 "death_timing": {
 "share": 0.157,
@@ -815,33 +960,28 @@
 },
 "passionate": {
 "share": 1.0,
-"p50": 6.16,
-"p80": 8.602
+"p50": 6.7,
+"p80": 8.93
 },
 "charming": {
-"share": 0.99,
-"p50": 5.6,
-"p80": 8.0
+"share": 1.0,
+"p50": 7.58,
+"p80": 9.8
 },
 "body_build": {
 "share": 1.0,
-"p50": 8.7,
-"p80": 11.0
-},
-"mother_worries": {
-"share": 1.0,
-"p50": 5.52,
-"p80": 7.8
+"p50": 7.9,
+"p80": 11.85
 },
 "short_tempered": {
 "share": 1.0,
-"p50": 14.2,
-"p80": 18.3
+"p50": 20.72,
+"p80": 25.05
 },
 "loyal_friend": {
 "share": 1.0,
-"p50": 5.4,
-"p80": 8.05
+"p50": 7.2,
+"p80": 9.85
 },
 "spouse_conduct": {
 "share": 0.43,
@@ -850,8 +990,8 @@
 },
 "works_with_authority": {
 "share": 1.0,
-"p50": 9.7,
-"p80": 13.05
+"p50": 14.0,
+"p80": 17.24
 },
 "sibling_detail": {
 "share": 0.4,
@@ -880,13 +1020,13 @@
 },
 "good_saver": {
 "share": 1.0,
-"p50": 3.66,
-"p80": 5.425
+"p50": 3.99,
+"p80": 6.0
 },
 "has_support": {
 "share": 1.0,
-"p50": 4.5,
-"p80": 6.6
+"p50": 5.46,
+"p80": 7.35
 },
 "balarishta": {
 "share": 1.0,
@@ -895,8 +1035,8 @@
 },
 "steady": {
 "share": 1.0,
-"p50": 6.3,
-"p80": 8.46
+"p50": 7.5,
+"p80": 9.55
 },
 "raja_yoga_cancelled": {
 "share": 0.733,
@@ -904,9 +1044,9 @@
 "p80": 2.4
 },
 "land_and_water_work": {
-"share": 0.99,
-"p50": 3.6,
-"p80": 5.225
+"share": 1.0,
+"p50": 4.95,
+"p80": 6.6
 },
 "jealous": {
 "share": 0.88,
@@ -914,79 +1054,69 @@
 "p80": 3.2
 },
 "blames_others": {
-"share": 0.897,
-"p50": 2.0,
-"p80": 3.0
-},
-"helpful": {
 "share": 1.0,
-"p50": 9.81,
-"p80": 12.14
+"p50": 3.8,
+"p80": 4.8
 },
 "calm": {
 "share": 1.0,
-"p50": 6.2,
-"p80": 8.0
+"p50": 7.52,
+"p80": 9.39
 },
 "respects_elders": {
-"share": 0.993,
-"p50": 5.0,
-"p80": 7.1
+"share": 1.0,
+"p50": 6.8,
+"p80": 9.1
 },
 "musical": {
 "share": 1.0,
-"p50": 13.5,
-"p80": 17.85
+"p50": 15.7,
+"p80": 19.95
 },
 "stays_home": {
-"share": 0.583,
+"share": 0.613,
 "p50": 1.0,
-"p80": 1.2
-},
-"self_disciplined": {
-"share": 0.997,
-"p50": 4.0,
-"p80": 5.8
+"p80": 1.38
 },
 "protective": {
 "share": 1.0,
-"p50": 7.75,
-"p80": 10.3
+"p50": 8.66,
+"p80": 11.2
 },
 "modest": {
 "share": 1.0,
-"p50": 12.0,
-"p80": 15.3
+"p50": 17.4,
+"p80": 20.76
 },
 "truthful": {
 "share": 1.0,
-"p50": 14.8,
-"p80": 18.94
+"p50": 15.92,
+"p80": 20.05
 },
 "respected_in_family": {
 "share": 1.0,
-"p50": 6.5,
-"p80": 8.7
+"p50": 8.3,
+"p80": 10.5
 },
 "enjoys_good_food": {
 "share": 1.0,
-"p50": 9.1,
-"p80": 11.45
+"p50": 10.9,
+"p80": 13.25
 },
 "dutiful": {
-"share": 0.987,
-"p50": 4.1,
-"p80": 6.02
+"share": 1.0,
+"p50": 5.2,
+"p80": 7.05
 },
 "intense": {
 "share": 1.0,
-"p50": 4.54,
-"p80": 5.88
+"p50": 5.01,
+"p80": 6.7
 },
 "low_mood": {
 "share": 1.0,
-"p50": 22.4,
-"p80": 27.0
+"p50": 47.235,
+"p80": 51.855
 },
 "conception_note": {
 "share": 1.0,
@@ -1000,63 +1130,118 @@
 },
 "eye_trouble": {
 "share": 1.0,
-"p50": 11.36,
-"p80": 14.9
-},
-"gossip": {
-"share": 0.997,
-"p50": 4.46,
-"p80": 6.05
+"p50": 15.86,
+"p80": 19.4
 },
 "lives_abroad": {
 "share": 1.0,
-"p50": 8.61,
-"p80": 10.94
+"p50": 14.25,
+"p80": 16.44
+},
+"infidelity": {
+"share": 1.0,
+"p50": 9.15,
+"p80": 10.6
+},
+"food_habits": {
+"share": 1.0,
+"p50": 3.9,
+"p80": 4.7
+},
+"gossip": {
+"share": 1.0,
+"p50": 5.4,
+"p80": 6.95
+},
+"close_to_family": {
+"share": 1.0,
+"p50": 13.06,
+"p80": 15.9
+},
+"harmful_acts": {
+"share": 1.0,
+"p50": 9.9,
+"p80": 11.0
+},
+"many_children": {
+"share": 1.0,
+"p50": 16.56,
+"p80": 19.83
+},
+"physical_trait": {
+"share": 1.0,
+"p50": 5.0,
+"p80": 6.2
 },
 "physical_defect": {
 "share": 0.393,
 "p50": 0.0,
 "p80": 1.0
 },
-"harmful_acts": {
+"spouse_influence": {
 "share": 1.0,
-"p50": 6.3,
-"p80": 7.4
+"p50": 3.65,
+"p80": 4.9
 },
-"many_children": {
+"sexual_health": {
 "share": 1.0,
-"p50": 8.0,
-"p80": 11.09
+"p50": 1.4,
+"p80": 2.4
+},
+"argumentative": {
+"share": 1.0,
+"p50": 8.76,
+"p80": 10.58
+},
+"parent_danger": {
+"share": 1.0,
+"p50": 2.8,
+"p80": 3.8
+},
+"authority_friction": {
+"share": 1.0,
+"p50": 5.96,
+"p80": 7.1
+},
+"gender_nature": {
+"share": 1.0,
+"p50": 1.9,
+"p80": 2.9
 },
 "good_host": {
 "share": 1.0,
-"p50": 4.65,
-"p80": 6.65
+"p50": 6.45,
+"p80": 8.5
 },
-"close_to_family": {
+"depends_on_others": {
 "share": 1.0,
-"p50": 10.0,
-"p80": 12.6
+"p50": 5.41,
+"p80": 7.31
 },
-"may_stay_single": {
-"share": 0.997,
-"p50": 2.825,
-"p80": 3.55
-},
-"infidelity": {
+"reserved_in_romance": {
 "share": 1.0,
-"p50": 5.55,
-"p80": 7.0
+"p50": 0.9,
+"p80": 1.05
+},
+"fond_of_finery": {
+"share": 1.0,
+"p50": 9.6,
+"p80": 12.02
+},
+"aloof": {
+"share": 1.0,
+"p50": 2.8,
+"p80": 3.8
+},
+"debts_gambling": {
+"share": 1.0,
+"p50": 3.7,
+"p80": 4.7
 },
 "liked_by_women": {
 "share": 1.0,
 "p50": 7.0,
-"p80": 9.04
-},
-"authority_friction": {
-"share": 1.0,
-"p50": 5.0,
-"p80": 6.0
+"p80": 9.1
 },
 "ascetic_rites": {
 "share": 0.533,
@@ -1064,39 +1249,49 @@
 "p80": 1.0
 },
 "debts": {
-"share": 0.993,
-"p50": 2.94,
-"p80": 4.14
-},
-"argumentative": {
 "share": 1.0,
-"p50": 5.1,
-"p80": 6.88
+"p50": 3.46,
+"p80": 4.86
+},
+"polite": {
+"share": 1.0,
+"p50": 3.0,
+"p80": 4.4
+},
+"unreliable_helpers": {
+"share": 1.0,
+"p50": 1.9,
+"p80": 2.66
 },
 "deep_thinker": {
-"share": 0.823,
-"p50": 1.0,
-"p80": 1.99
+"share": 1.0,
+"p50": 2.8,
+"p80": 3.76
 },
 "captivity": {
-"share": 0.987,
-"p50": 2.0,
-"p80": 3.0
-},
-"depends_on_others": {
 "share": 1.0,
-"p50": 4.95,
-"p80": 6.72
+"p50": 2.9,
+"p80": 3.9
 },
-"debts_gambling": {
-"share": 0.957,
-"p50": 1.0,
-"p80": 2.0
-},
-"fond_of_finery": {
+"fond_of_travel": {
 "share": 1.0,
-"p50": 6.0,
-"p80": 8.11
+"p50": 7.53,
+"p80": 10.1
+},
+"protective_work": {
+"share": 1.0,
+"p50": 3.33,
+"p80": 4.125
+},
+"multiple_income": {
+"share": 1.0,
+"p50": 5.19,
+"p80": 7.06
+},
+"gains_through_friends": {
+"share": 1.0,
+"p50": 1.9,
+"p80": 2.9
 },
 "trustworthy": {
 "share": 0.987,
@@ -1113,25 +1308,15 @@
 "p50": 1.0,
 "p80": 2.0
 },
-"kind": {
-"share": 1.0,
-"p50": 12.24,
-"p80": 15.21
-},
 "rented_home": {
-"share": 0.71,
-"p50": 1.0,
-"p80": 1.66
-},
-"loves_nature": {
-"share": 0.513,
-"p50": 0.6,
+"share": 0.857,
+"p50": 1.3,
 "p80": 2.1
 },
-"spouse_influence": {
-"share": 0.997,
-"p50": 3.8,
-"p80": 5.48
+"loves_nature": {
+"share": 0.623,
+"p50": 0.6,
+"p80": 2.7
 },
 "child_timing": {
 "share": 0.987,
@@ -1139,9 +1324,9 @@
 "p80": 2.66
 },
 "many_relationships": {
-"share": 0.997,
-"p50": 3.92,
-"p80": 5.42
+"share": 1.0,
+"p50": 4.18,
+"p80": 5.94
 },
 "sinful_tendency": {
 "share": 0.787,
@@ -1153,11 +1338,6 @@
 "p50": 0.0,
 "p80": 0.0
 },
-"gains_through_friends": {
-"share": 0.707,
-"p50": 1.0,
-"p80": 2.0
-},
 "charitable": {
 "share": 0.943,
 "p50": 1.42,
@@ -1167,11 +1347,6 @@
 "share": 1.0,
 "p50": 7.25,
 "p80": 9.58
-},
-"simple_tastes": {
-"share": 0.983,
-"p50": 1.65,
-"p80": 2.5
 },
 "ungrateful": {
 "share": 0.41,
@@ -1189,9 +1364,9 @@
 "p80": 1.1
 },
 "enjoys_fine_things": {
-"share": 0.983,
-"p50": 3.7,
-"p80": 5.5
+"share": 0.99,
+"p50": 3.76,
+"p80": 5.59
 },
 "lean_body": {
 "share": 0.89,
@@ -1238,11 +1413,6 @@
 "p50": 1.0,
 "p80": 1.1
 },
-"spiritual_guide": {
-"share": 0.873,
-"p50": 1.3,
-"p80": 2.1
-},
 "manner_of_death": {
 "share": 0.817,
 "p50": 1.0,
@@ -1253,20 +1423,15 @@
 "p50": 1.0,
 "p80": 2.0
 },
-"protective_work": {
-"share": 0.663,
-"p50": 1.1,
-"p80": 2.25
-},
 "technical_work": {
-"share": 0.967,
-"p50": 1.6,
-"p80": 2.5
+"share": 0.993,
+"p50": 2.955,
+"p80": 4.16
 },
 "healing_skill": {
-"share": 0.95,
-"p50": 2.58,
-"p80": 4.06
+"share": 0.997,
+"p50": 3.62,
+"p80": 5.4
 },
 "fruitless_planet": {
 "share": 0.403,
@@ -1283,30 +1448,20 @@
 "p50": 0.3,
 "p80": 1.0
 },
-"gains_through_spouse": {
-"share": 0.983,
-"p50": 4.2,
-"p80": 6.42
-},
-"unreliable_helpers": {
-"share": 0.71,
-"p50": 0.66,
-"p80": 1.5
-},
 "service_work": {
-"share": 0.953,
-"p50": 1.5,
-"p80": 2.2
+"share": 0.977,
+"p50": 1.65,
+"p80": 2.525
 },
 "romantic": {
-"share": 0.79,
-"p50": 1.0,
-"p80": 2.0
+"share": 1.0,
+"p50": 2.64,
+"p80": 3.68
 },
 "easily_confused": {
-"share": 0.917,
-"p50": 1.6,
-"p80": 2.7
+"share": 0.973,
+"p50": 2.1,
+"p80": 3.25
 },
 "strong_libido": {
 "share": 0.36,
@@ -1358,20 +1513,15 @@
 "p50": 1.0,
 "p80": 2.0
 },
-"multiple_income": {
-"share": 0.987,
-"p50": 3.5,
-"p80": 5.38
-},
 "curious": {
 "share": 0.847,
 "p50": 1.0,
 "p80": 2.0
 },
 "public_service": {
-"share": 0.997,
-"p50": 4.1,
-"p80": 5.89
+"share": 1.0,
+"p50": 5.25,
+"p80": 7.15
 },
 "father_away_at_birth": {
 "share": 0.93,
@@ -1469,9 +1619,9 @@
 "p80": 1.6
 },
 "danger_risk": {
-"share": 0.943,
+"share": 0.95,
 "p50": 2.5,
-"p80": 4.15
+"p80": 4.2
 },
 "skin_trouble": {
 "share": 0.987,
@@ -1554,34 +1704,44 @@
 "p80": 0.5
 },
 "away_from_family": {
-"share": 0.957,
+"share": 0.977,
 "p50": 2.0,
-"p80": 2.0
+"p80": 2.6
 },
 "raja_yoga": {
 "share": 0.983,
 "p50": 2.55,
 "p80": 3.7
 },
-"spiritual_seeker": {
-"share": 0.993,
-"p50": 4.56,
-"p80": 7.33
-},
 "stubborn": {
-"share": 0.93,
-"p50": 1.46,
-"p80": 2.36
+"share": 0.963,
+"p50": 2.06,
+"p80": 3.2
 },
 "beauty_luxury_work": {
-"share": 0.717,
-"p50": 0.3,
-"p80": 1.0
+"share": 0.91,
+"p50": 0.9,
+"p80": 1.4
 },
 "ordinary_period": {
-"share": 0.76,
+"share": 0.787,
 "p50": 0.6,
 "p80": 1.2
+},
+"showy": {
+"share": 0.077,
+"p50": 0.0,
+"p80": 0.0
+},
+"dies_in_holy_place": {
+"share": 0.617,
+"p50": 0.6,
+"p80": 0.96
+},
+"confinement": {
+"share": 0.217,
+"p50": 0.0,
+"p80": 0.33
 },
 "easy_birth": {
 "share": 0.443,
@@ -1604,14 +1764,19 @@
 "p80": 0.8
 },
 "manglik": {
-"share": 0.433,
-"p50": 0.0,
+"share": 0.76,
+"p50": 0.8,
 "p80": 2.0
 },
 "manglik_cancelled": {
-"share": 0.243,
+"share": 0.267,
 "p50": 0.0,
 "p80": 0.88
+},
+"career_changes": {
+"share": 1.0,
+"p50": 2.2,
+"p80": 3.16
 },
 "inauspicious_birth": {
 "share": 0.37,
@@ -1650,18 +1815,13 @@
 },
 "study_obstacles": {
 "share": 1.0,
-"p50": 4.92,
-"p80": 7.8
+"p50": 5.4,
+"p80": 8.53
 },
 "ups_and_downs": {
-"share": 0.903,
-"p50": 0.9,
-"p80": 1.46
-},
-"self_made": {
-"share": 1.0,
-"p50": 7.5,
-"p80": 11.08
+"share": 0.963,
+"p50": 1.2,
+"p80": 1.7
 },
 "honest": {
 "share": 0.153,
@@ -1670,6 +1830,16 @@
 },
 "stability": {
 "share": 0.52,
+"p50": 0.3,
+"p80": 0.3
+},
+"career_fields_by_lagna": {
+"share": 1.0,
+"p50": 0.3,
+"p80": 0.3
+},
+"lucky_lagna_details": {
+"share": 1.0,
 "p50": 0.3,
 "p80": 0.3
 },
@@ -1694,14 +1864,14 @@
 "p80": 0.0
 },
 "children_trouble": {
-"share": 0.27,
-"p50": 0.0,
-"p80": 0.8
+"share": 0.663,
+"p50": 0.4,
+"p80": 1.2
 },
 "upay": {
 "share": 1.0,
-"p50": 9.6,
-"p80": 12.8
+"p50": 12.0,
+"p80": 14.4
 },
 "father_early_loss": {
 "share": 0.137,
@@ -1719,14 +1889,19 @@
 "p80": 0.0
 },
 "father_suffers": {
-"share": 0.16,
-"p50": 0.0,
-"p80": 0.0
+"share": 0.843,
+"p50": 0.4,
+"p80": 0.8
+},
+"sleeping_planet": {
+"share": 0.72,
+"p50": 0.8,
+"p80": 0.8
 },
 "good_childhood": {
-"share": 0.043,
-"p50": 0.0,
-"p80": 0.0
+"share": 0.53,
+"p50": 0.8,
+"p80": 0.8
 },
 "cow_choice": {
 "share": 0.307,
@@ -1734,14 +1909,29 @@
 "p80": 0.8
 },
 "lk_house_signification": {
-"share": 0.753,
+"share": 0.997,
+"p50": 2.8,
+"p80": 4.0
+},
+"children_timing": {
+"share": 1.0,
+"p50": 2.35,
+"p80": 3.215
+},
+"raj_yoga_lk": {
+"share": 0.507,
 "p50": 0.8,
-"p80": 1.6
+"p80": 0.8
 },
 "lasting_wealth": {
 "share": 0.987,
-"p50": 4.2,
-"p80": 6.0
+"p50": 4.66,
+"p80": 6.72
+},
+"fish_line": {
+"share": 0.313,
+"p50": 0.0,
+"p80": 0.88
 },
 "ancestral_debt": {
 "share": 0.027,
@@ -1828,10 +2018,15 @@
 "p50": 0.4,
 "p80": 0.4
 },
+"emotional": {
+"share": 0.703,
+"p50": 0.3,
+"p80": 0.6
+},
 "logical_mind": {
-"share": 0.873,
-"p50": 2.0,
-"p80": 4.75
+"share": 0.967,
+"p50": 2.7,
+"p80": 5.25
 },
 "wealth_gain": {
 "share": 0.623,
@@ -1852,6 +2047,11 @@
 "share": 0.777,
 "p50": 1.0,
 "p80": 1.9
+},
+"long_journeys": {
+"share": 0.99,
+"p50": 2.55,
+"p80": 3.99
 },
 "firstborn": {
 "share": 0.637,
@@ -1889,14 +2089,14 @@
 "p80": 0.24
 },
 "prominent_father": {
-"share": 0.97,
-"p50": 1.8,
-"p80": 2.8
+"share": 0.977,
+"p50": 2.08,
+"p80": 3.14
 },
 "political_skill": {
-"share": 0.977,
-"p50": 2.31,
-"p80": 3.5
+"share": 0.993,
+"p50": 3.64,
+"p80": 5.05
 },
 "handsome": {
 "share": 0.41,
@@ -2013,35 +2213,60 @@
 "p50": 0.0,
 "p80": 1.0
 },
+"children_after_remedy": {
+"share": 1.0,
+"p50": 2.7,
+"p80": 2.7
+},
 "family_line_ends": {
 "share": 0.54,
 "p50": 0.5,
 "p80": 1.2
 },
-"adopted_child": {
-"share": 0.517,
-"p50": 0.5,
-"p80": 0.6
-},
-"children_timing": {
-"share": 0.887,
-"p50": 1.5,
-"p80": 2.0
-},
-"spouse_longevity": {
-"share": 0.883,
-"p50": 2.0,
-"p80": 3.65
+"child_father_bond": {
+"share": 1.0,
+"p50": 1.45,
+"p80": 1.45
 },
 "spouse_character": {
-"share": 0.963,
-"p50": 2.0,
-"p80": 3.05
+"share": 1.0,
+"p50": 2.9,
+"p80": 3.95
+},
+"spouse_longevity": {
+"share": 1.0,
+"p50": 4.7,
+"p80": 6.35
 },
 "spouse_family_status": {
-"share": 0.787,
-"p50": 1.0,
-"p80": 2.0
+"share": 1.0,
+"p50": 1.45,
+"p80": 2.45
+},
+"speech_quality": {
+"share": 1.0,
+"p50": 1.8,
+"p80": 1.8
+},
+"reserved": {
+"share": 0.45,
+"p50": 0.0,
+"p80": 0.6
+},
+"gains_from_religious_work": {
+"share": 0.28,
+"p50": 0.0,
+"p80": 0.6
+},
+"early_earner": {
+"share": 0.427,
+"p50": 0.0,
+"p80": 1.0
+},
+"detached_from_family": {
+"share": 0.983,
+"p50": 2.0,
+"p80": 3.0
 },
 "poor": {
 "share": 0.25,
@@ -2103,25 +2328,25 @@
 "p50": 0.0,
 "p80": 0.0
 },
+"impulsive": {
+"share": 0.897,
+"p50": 1.1,
+"p80": 2.0
+},
+"unclear_speech": {
+"share": 0.803,
+"p50": 0.765,
+"p80": 1.92
+},
 "ear_defects": {
 "share": 0.97,
 "p50": 0.5,
 "p80": 0.5
 },
-"physical_trait": {
-"share": 0.953,
-"p50": 3.2,
-"p80": 4.4
-},
 "death_away_from_home": {
 "share": 0.883,
 "p50": 1.0,
 "p80": 2.0
-},
-"polite": {
-"share": 0.95,
-"p50": 2.1,
-"p80": 3.44
 },
 "cattle_wealth": {
 "share": 0.473,
@@ -2138,11 +2363,6 @@
 "p50": 0.0,
 "p80": 1.0
 },
-"food_habits": {
-"share": 1.0,
-"p50": 2.85,
-"p80": 3.6
-},
 "fear_of_theft": {
 "share": 0.807,
 "p50": 0.55,
@@ -2157,11 +2377,6 @@
 "share": 0.807,
 "p50": 1.0,
 "p80": 1.0
-},
-"sexual_health": {
-"share": 0.72,
-"p50": 0.5,
-"p80": 1.5
 },
 "violent_death_risk": {
 "share": 0.63,
@@ -2184,7 +2399,7 @@
 "p80": 2.5
 },
 "losses_through_authority": {
-"share": 0.903,
+"share": 0.907,
 "p50": 2.5,
 "p80": 4.0
 },
@@ -2218,6 +2433,11 @@
 "p50": 0.55,
 "p80": 1.65
 },
+"friction_with_authority": {
+"share": 0.853,
+"p50": 1.0,
+"p80": 1.66
+},
 "renowned": {
 "share": 0.99,
 "p50": 0.3,
@@ -2248,53 +2468,38 @@
 "p50": 1.0,
 "p80": 1.0
 },
+"guided_by_teacher": {
+"share": 0.703,
+"p50": 1.0,
+"p80": 2.1
+},
+"work_accounts": {
+"share": 0.753,
+"p50": 0.3,
+"p80": 0.3
+},
 "holy_death": {
 "share": 0.1,
 "p50": 0.0,
 "p80": 0.0
 },
 "interest_in_astrology": {
-"share": 0.923,
-"p50": 2.3,
-"p80": 4.5
-},
-"impulsive": {
-"share": 0.74,
-"p50": 1.0,
-"p80": 1.83
+"share": 0.993,
+"p50": 3.68,
+"p80": 6.1
 },
 "fire_danger": {
 "share": 0.15,
 "p50": 0.0,
 "p80": 0.0
 },
-"career_setback": {
-"share": 0.317,
-"p50": 0.0,
-"p80": 1.0
-},
 "ascetic": {
 "share": 0.26,
 "p50": 0.0,
 "p80": 1.3
 },
-"detached_from_family": {
-"share": 0.933,
-"p50": 1.6,
-"p80": 2.65
-},
-"long_journeys": {
-"share": 0.563,
-"p50": 0.6,
-"p80": 1.2
-},
-"fond_of_travel": {
-"share": 0.997,
-"p50": 6.28,
-"p80": 8.85
-},
 "ornament_style": {
-"share": 0.667,
+"share": 0.683,
 "p50": 1.0,
 "p80": 1.6
 },
@@ -2323,11 +2528,6 @@
 "p50": 0.0,
 "p80": 0.0
 },
-"friction_with_authority": {
-"share": 0.547,
-"p50": 0.4,
-"p80": 1.2
-},
 "mother_long_life": {
 "share": 0.073,
 "p50": 0.0,
@@ -2347,21 +2547,6 @@
 "share": 0.51,
 "p50": 0.8,
 "p80": 1.1
-},
-"parent_danger": {
-"share": 0.557,
-"p50": 1.0,
-"p80": 2.0
-},
-"career_changes": {
-"share": 0.89,
-"p50": 1.3,
-"p80": 1.8
-},
-"gender_nature": {
-"share": 0.733,
-"p50": 1.0,
-"p80": 2.0
 },
 "confinement_risk": {
 "share": 0.493,
@@ -2398,11 +2583,6 @@
 "p50": 1.0,
 "p80": 1.0
 },
-"guided_by_teacher": {
-"share": 0.673,
-"p50": 1.0,
-"p80": 2.0
-},
 "agriculture_work": {
 "share": 0.677,
 "p50": 1.1,
@@ -2412,11 +2592,6 @@
 "share": 0.107,
 "p50": 0.0,
 "p80": 0.0
-},
-"animal_work": {
-"share": 0.263,
-"p50": 0.0,
-"p80": 0.5
 },
 "eats_quickly": {
 "share": 0.517,
@@ -2449,9 +2624,9 @@
 "p80": 0.0
 },
 "judge": {
-"share": 0.11,
+"share": 0.237,
 "p50": 0.0,
-"p80": 0.0
+"p80": 0.3
 },
 "maternal_uncle_fortune": {
 "share": 0.357,
@@ -2463,15 +2638,20 @@
 "p50": 0.0,
 "p80": 0.4
 },
+"routine_irregular": {
+"share": 0.367,
+"p50": 0.0,
+"p80": 0.6
+},
 "royal_favour": {
 "share": 0.61,
 "p50": 0.5,
 "p80": 0.5
 },
 "slow_start": {
-"share": 0.327,
-"p50": 0.0,
-"p80": 0.6
+"share": 0.637,
+"p50": 0.6,
+"p80": 0.93
 },
 "auspicious": {
 "share": 0.557,
@@ -2488,10 +2668,15 @@
 "p50": 0.0,
 "p80": 0.0
 },
-"family_growth": {
-"share": 0.337,
+"short_lived_relative": {
+"share": 0.173,
 "p50": 0.0,
-"p80": 1.32
+"p80": 0.0
+},
+"family_growth": {
+"share": 0.613,
+"p50": 0.8,
+"p80": 1.6
 },
 "palm_sign": {
 "share": 0.917,
@@ -2519,8 +2704,8 @@
 "p80": 1.55
 },
 "open_to_other_faiths": {
-"share": 0.457,
-"p50": 0.0,
+"share": 0.523,
+"p50": 0.5,
 "p80": 1.1
 },
 "widowhood": {
@@ -2568,15 +2753,15 @@
 "p50": 1.0,
 "p80": 1.55
 },
-"child_father_bond": {
-"share": 0.5,
-"p50": 1.0,
-"p80": 1.0
+"open_to_advice": {
+"share": 0.253,
+"p50": 0.0,
+"p80": 0.6
 },
 "communication_work": {
-"share": 0.82,
-"p50": 0.5,
-"p80": 1.3
+"share": 0.973,
+"p50": 1.3,
+"p80": 2.0
 },
 "vehicles": {
 "share": 0.24,
@@ -2658,6 +2843,16 @@
 "p50": 0.0,
 "p80": 0.5
 },
+"work_hospitality": {
+"share": 0.773,
+"p50": 0.15,
+"p80": 0.33
+},
+"loss_of_position": {
+"share": 0.433,
+"p50": 0.0,
+"p80": 1.0
+},
 "mother_loss": {
 "share": 0.133,
 "p50": 0.0,
@@ -2693,20 +2888,10 @@
 "p50": 0.0,
 "p80": 0.0
 },
-"technical_skill": {
-"share": 0.083,
-"p50": 0.0,
-"p80": 0.0
-},
 "birthmark": {
 "share": 0.293,
 "p50": 0.0,
 "p80": 1.0
-},
-"open_to_advice": {
-"share": 0.177,
-"p50": 0.0,
-"p80": 0.0
 },
 "caste_fall": {
 "share": 0.237,
@@ -2722,11 +2907,6 @@
 "share": 0.593,
 "p50": 0.5,
 "p80": 1.2
-},
-"early_earner": {
-"share": 0.307,
-"p50": 0.0,
-"p80": 0.6
 },
 "extramarital": {
 "share": 0.647,
@@ -2758,6 +2938,11 @@
 "p50": 0.0,
 "p80": 0.0
 },
+"accident_prone": {
+"share": 0.157,
+"p50": 0.0,
+"p80": 0.0
+},
 "father_absent_at_birth": {
 "share": 0.147,
 "p50": 0.0,
@@ -2767,11 +2952,6 @@
 "share": 0.207,
 "p50": 0.0,
 "p80": 0.4
-},
-"reserved": {
-"share": 0.217,
-"p50": 0.0,
-"p80": 0.6
 },
 "mars_made_good": {
 "share": 0.09,
@@ -2807,11 +2987,6 @@
 "share": 0.423,
 "p50": 0.0,
 "p80": 0.5
-},
-"unclear_speech": {
-"share": 0.49,
-"p50": 0.0,
-"p80": 1.36
 },
 "genital_trouble": {
 "share": 0.09,
@@ -2898,10 +3073,15 @@
 "p50": 0.0,
 "p80": 0.3
 },
-"aloof": {
-"share": 0.647,
-"p50": 1.0,
-"p80": 2.0
+"work_agriculture": {
+"share": 0.157,
+"p50": 0.0,
+"p80": 0.0
+},
+"work_fighting": {
+"share": 0.213,
+"p50": 0.0,
+"p80": 0.3
 },
 "good_middle_life": {
 "share": 0.15,
@@ -2983,10 +3163,15 @@
 "p50": 1.0,
 "p80": 1.1
 },
-"emotional": {
-"share": 0.137,
+"mental_strain": {
+"share": 0.63,
+"p50": 0.66,
+"p80": 1.26
+},
+"unlucky": {
+"share": 0.44,
 "p50": 0.0,
-"p80": 0.0
+"p80": 1.1
 },
 "skin_disease": {
 "share": 0.26,
@@ -3013,20 +3198,10 @@
 "p50": 0.0,
 "p80": 0.0
 },
-"short_lived_relative": {
-"share": 0.12,
-"p50": 0.0,
-"p80": 0.0
-},
 "fortune_after_marriage": {
 "share": 0.213,
 "p50": 0.0,
 "p80": 0.8
-},
-"fish_line": {
-"share": 0.03,
-"p50": 0.0,
-"p80": 0.0
 },
 "health_trouble": {
 "share": 0.01,
@@ -3093,15 +3268,15 @@
 "p50": 0.0,
 "p80": 0.33
 },
+"work_manual_labour": {
+"share": 0.077,
+"p50": 0.0,
+"p80": 0.0
+},
 "spouse_travels": {
 "share": 0.393,
 "p50": 0.0,
 "p80": 1.65
-},
-"reserved_in_romance": {
-"share": 0.107,
-"p50": 0.0,
-"p80": 0.0
 },
 "caste_label": {
 "share": 0.153,
@@ -3168,6 +3343,16 @@
 "p50": 0.0,
 "p80": 0.0
 },
+"public_disgrace": {
+"share": 0.163,
+"p50": 0.0,
+"p80": 0.0
+},
+"routine_regular": {
+"share": 0.137,
+"p50": 0.0,
+"p80": 0.0
+},
 "early_widowhood": {
 "share": 0.393,
 "p50": 0.0,
@@ -3199,9 +3384,9 @@
 "p80": 0.8
 },
 "longs_for_son": {
-"share": 0.027,
-"p50": 0.0,
-"p80": 0.0
+"share": 0.537,
+"p50": 0.8,
+"p80": 0.8
 },
 "wife_brings_luck": {
 "share": 0.08,
@@ -3213,11 +3398,6 @@
 "p50": 0.0,
 "p80": 0.0
 },
-"raj_yoga_lk": {
-"share": 0.063,
-"p50": 0.0,
-"p80": 0.0
-},
 "children_late": {
 "share": 0.213,
 "p50": 0.0,
@@ -3225,11 +3405,6 @@
 },
 "chronic_illness": {
 "share": 0.28,
-"p50": 0.0,
-"p80": 1.0
-},
-"loss_of_position": {
-"share": 0.343,
 "p50": 0.0,
 "p80": 1.0
 },
@@ -3258,8 +3433,8 @@
 "p50": 0.0,
 "p80": 0.0
 },
-"speech_quality": {
-"share": 0.083,
+"meddlesome": {
+"share": 0.11,
 "p50": 0.0,
 "p80": 0.0
 },
@@ -3303,11 +3478,6 @@
 "p50": 0.0,
 "p80": 0.0
 },
-"enjoys_solitude": {
-"share": 0.263,
-"p50": 0.0,
-"p80": 0.8
-},
 "long_lived_children": {
 "share": 0.087,
 "p50": 0.0,
@@ -3343,13 +3513,23 @@
 "p50": 0.0,
 "p80": 0.6
 },
+"poor_judgement": {
+"share": 0.323,
+"p50": 0.0,
+"p80": 0.6
+},
 "extra_fingers": {
 "share": 0.24,
 "p50": 0.0,
 "p80": 0.4
 },
-"cowardly": {
+"cannot_save_others": {
 "share": 0.08,
+"p50": 0.0,
+"p80": 0.0
+},
+"cowardly": {
+"share": 0.15,
 "p50": 0.0,
 "p80": 0.0
 },
@@ -3387,6 +3567,11 @@
 "share": 0.09,
 "p50": 0.0,
 "p80": 0.0
+},
+"work_sales_management": {
+"share": 0.293,
+"p50": 0.0,
+"p80": 0.3
 },
 "foreign_friends": {
 "share": 0.133,
@@ -3434,7 +3619,7 @@
 "p80": 0.0
 },
 "harsh_duties": {
-"share": 0.367,
+"share": 0.38,
 "p50": 0.0,
 "p80": 1.0
 },
@@ -3454,9 +3639,9 @@
 "p80": 0.0
 },
 "family_friction": {
-"share": 0.167,
+"share": 0.29,
 "p50": 0.0,
-"p80": 0.0
+"p80": 0.36
 },
 "bereavement": {
 "share": 0.277,
@@ -3469,9 +3654,9 @@
 "p80": 0.0
 },
 "legal_trouble": {
-"share": 0.203,
+"share": 0.463,
 "p50": 0.0,
-"p80": 0.33
+"p80": 0.93
 },
 "independent_thinker": {
 "share": 0.09,
@@ -3504,7 +3689,7 @@
 "p80": 0.0
 },
 "accident_safe": {
-"share": 0.027,
+"share": 0.16,
 "p50": 0.0,
 "p80": 0.0
 },
@@ -3518,11 +3703,6 @@
 "p50": 0.0,
 "p80": 0.0
 },
-"gains_from_religious_work": {
-"share": 0.2,
-"p50": 0.0,
-"p80": 0.6
-},
 "house_door_direction": {
 "share": 0.073,
 "p50": 0.0,
@@ -3533,8 +3713,18 @@
 "p50": 0.0,
 "p80": 0.0
 },
+"relative_harm": {
+"share": 0.09,
+"p50": 0.0,
+"p80": 0.0
+},
 "reformer": {
 "share": 0.07,
+"p50": 0.0,
+"p80": 0.0
+},
+"sons_suffer": {
+"share": 0.073,
 "p50": 0.0,
 "p80": 0.0
 },
@@ -3568,6 +3758,11 @@
 "p50": 0.0,
 "p80": 0.0
 },
+"work_royal_service": {
+"share": 0.087,
+"p50": 0.0,
+"p80": 0.0
+},
 "father_detail": {
 "share": 0.39,
 "p50": 0.0,
@@ -3583,18 +3778,13 @@
 "p50": 0.0,
 "p80": 0.55
 },
-"unlucky": {
-"share": 0.373,
-"p50": 0.0,
-"p80": 1.1
-},
 "masculine_ways": {
 "share": 0.157,
 "p50": 0.0,
 "p80": 0.0
 },
 "short_lived_joys": {
-"share": 0.113,
+"share": 0.12,
 "p50": 0.0,
 "p80": 0.0
 },
@@ -3607,6 +3797,11 @@
 "share": 0.277,
 "p50": 0.0,
 "p80": 1.2
+},
+"dies_on_road": {
+"share": 0.143,
+"p50": 0.0,
+"p80": 0.0
 },
 "short_life": {
 "share": 0.057,
@@ -3668,11 +3863,6 @@
 "p50": 0.0,
 "p80": 0.0
 },
-"meddlesome": {
-"share": 0.023,
-"p50": 0.0,
-"p80": 0.0
-},
 "sudden_treasure": {
 "share": 0.07,
 "p50": 0.0,
@@ -3723,6 +3913,11 @@
 "p50": 0.0,
 "p80": 0.0
 },
+"dies_abroad": {
+"share": 0.007,
+"p50": 0.0,
+"p80": 0.0
+},
 "income": {
 "share": 0.047,
 "p50": 0.0,
@@ -3733,13 +3928,18 @@
 "p50": 0.0,
 "p80": 0.0
 },
+"wife_health_risk": {
+"share": 0.083,
+"p50": 0.0,
+"p80": 0.0
+},
 "wood_work": {
 "share": 0.057,
 "p50": 0.0,
 "p80": 0.0
 },
 "harsh_nature": {
-"share": 0.09,
+"share": 0.093,
 "p50": 0.0,
 "p80": 0.0
 },
@@ -3768,6 +3968,11 @@
 "p50": 0.0,
 "p80": 0.0
 },
+"two_households": {
+"share": 0.067,
+"p50": 0.0,
+"p80": 0.0
+},
 "helps_others_rise": {
 "share": 0.097,
 "p50": 0.0,
@@ -3777,6 +3982,21 @@
 "share": 0.387,
 "p50": 0.0,
 "p80": 1.0
+},
+"work_religious_teaching": {
+"share": 0.097,
+"p50": 0.0,
+"p80": 0.0
+},
+"work_family_trade": {
+"share": 0.17,
+"p50": 0.0,
+"p80": 0.0
+},
+"work_metals": {
+"share": 0.177,
+"p50": 0.0,
+"p80": 0.0
 },
 "malicious": {
 "share": 0.017,
@@ -3797,6 +4017,16 @@
 "share": 0.177,
 "p50": 0.0,
 "p80": 0.0
+},
+"work_water_products": {
+"share": 0.097,
+"p50": 0.0,
+"p80": 0.0
+},
+"work_luxury_goods": {
+"share": 0.217,
+"p50": 0.0,
+"p80": 0.3
 },
 "afterlife_blocked": {
 "share": 0.13,
@@ -3843,6 +4073,11 @@
 "p50": 0.0,
 "p80": 0.0
 },
+"lung_wasting": {
+"share": 0.03,
+"p50": 0.0,
+"p80": 0.0
+},
 "husband_death": {
 "share": 0.057,
 "p50": 0.0,
@@ -3873,8 +4108,8 @@
 "p50": 0.0,
 "p80": 0.0
 },
-"sleeping_planet": {
-"share": 0.05,
+"half_blind_chart": {
+"share": 0.143,
 "p50": 0.0,
 "p80": 0.0
 },
@@ -3943,6 +4178,11 @@
 "p50": 0.0,
 "p80": 0.0
 },
+"work_priest": {
+"share": 0.08,
+"p50": 0.0,
+"p80": 0.0
+},
 "untimely_death": {
 "share": 0.107,
 "p50": 0.0,
@@ -3998,6 +4238,11 @@
 "p50": 0.0,
 "p80": 0.0
 },
+"work_research": {
+"share": 0.157,
+"p50": 0.0,
+"p80": 0.0
+},
 "moon_takes_sun_result": {
 "share": 0.093,
 "p50": 0.0,
@@ -4030,6 +4275,11 @@
 },
 "mother_conduct_doubt": {
 "share": 0.027,
+"p50": 0.0,
+"p80": 0.0
+},
+"work_spying": {
+"share": 0.093,
 "p50": 0.0,
 "p80": 0.0
 },
@@ -4088,8 +4338,23 @@
 "p50": 0.0,
 "p80": 0.0
 },
+"violence_in_family": {
+"share": 0.02,
+"p50": 0.0,
+"p80": 0.0
+},
 "loneliness": {
 "share": 0.05,
+"p50": 0.0,
+"p80": 0.0
+},
+"low_recognition": {
+"share": 0.047,
+"p50": 0.0,
+"p80": 0.0
+},
+"selfless": {
+"share": 0.09,
 "p50": 0.0,
 "p80": 0.0
 },
@@ -4183,6 +4448,16 @@
 "p50": 0.0,
 "p80": 0.0
 },
+"earns_away_from_home": {
+"share": 0.073,
+"p50": 0.0,
+"p80": 0.0
+},
+"addiction_risk": {
+"share": 0.097,
+"p50": 0.0,
+"p80": 0.0
+},
 "grief_worry": {
 "share": 0.083,
 "p50": 0.0,
@@ -4190,6 +4465,11 @@
 },
 "multiple_marriages_risk": {
 "share": 0.06,
+"p50": 0.0,
+"p80": 0.0
+},
+"mental_health_concern": {
+"share": 0.017,
 "p50": 0.0,
 "p80": 0.0
 },
@@ -4250,11 +4530,6 @@
 },
 "spouse_poor": {
 "share": 0.017,
-"p50": 0.0,
-"p80": 0.0
-},
-"teaching": {
-"share": 0.033,
 "p50": 0.0,
 "p80": 0.0
 },
@@ -4338,11 +4613,6 @@
 "p50": 0.0,
 "p80": 0.0
 },
-"cannot_save_others": {
-"share": 0.007,
-"p50": 0.0,
-"p80": 0.0
-},
 "praised": {
 "share": 0.01,
 "p50": 0.0,
@@ -4354,7 +4624,7 @@
 "p80": 0.0
 },
 "family_harm": {
-"share": 0.033,
+"share": 0.04,
 "p50": 0.0,
 "p80": 0.0
 },
@@ -4365,6 +4635,16 @@
 },
 "breathing_trouble": {
 "share": 0.04,
+"p50": 0.0,
+"p80": 0.0
+},
+"legal_disputes": {
+"share": 0.02,
+"p50": 0.0,
+"p80": 0.0
+},
+"relatives_concerns": {
+"share": 0.007,
 "p50": 0.0,
 "p80": 0.0
 },
@@ -4458,6 +4738,11 @@
 "p50": 0.0,
 "p80": 0.0
 },
+"ascetic_leaning": {
+"share": 0.017,
+"p50": 0.0,
+"p80": 0.0
+},
 "toxicology": {
 "share": 0.01,
 "p50": 0.0,
@@ -4465,6 +4750,11 @@
 },
 "stage_fright": {
 "share": 0.02,
+"p50": 0.0,
+"p80": 0.0
+},
+"anxious": {
+"share": 0.047,
 "p50": 0.0,
 "p80": 0.0
 },
@@ -4483,11 +4773,6 @@
 "p50": 0.0,
 "p80": 0.0
 },
-"addiction_risk": {
-"share": 0.017,
-"p50": 0.0,
-"p80": 0.0
-},
 "foreign_settled_child": {
 "share": 0.007,
 "p50": 0.0,
@@ -4498,7 +4783,7 @@
 "p50": 0.0,
 "p80": 0.0
 },
-"two_households": {
+"resourceful": {
 "share": 0.007,
 "p50": 0.0,
 "p80": 0.0
@@ -4543,11 +4828,6 @@
 "p50": 0.0,
 "p80": 0.0
 },
-"wife_health_risk": {
-"share": 0.003,
-"p50": 0.0,
-"p80": 0.0
-},
 "water_sources": {
 "share": 0.003,
 "p50": 0.0,
@@ -4563,17 +4843,17 @@
 "p50": 0.0,
 "p80": 0.0
 },
+"peaceful_end_at_home": {
+"share": 0.007,
+"p50": 0.0,
+"p80": 0.0
+},
 "laborious_work": {
 "share": 0.007,
 "p50": 0.0,
 "p80": 0.0
 },
 "birth_gandanta": {
-"share": 0.003,
-"p50": 0.0,
-"p80": 0.0
-},
-"half_blind_chart": {
 "share": 0.003,
 "p50": 0.0,
 "p80": 0.0
@@ -4588,12 +4868,17 @@
 "p50": 0.0,
 "p80": 0.0
 },
-"father_died_before_birth": {
+"sudden_death": {
 "share": 0.003,
 "p50": 0.0,
 "p80": 0.0
 },
-"sons_suffer": {
+"kin_absent_at_death": {
+"share": 0.003,
+"p50": 0.0,
+"p80": 0.0
+},
+"father_died_before_birth": {
 "share": 0.003,
 "p50": 0.0,
 "p80": 0.0
@@ -4611,879 +4896,1433 @@
 },
 "axes": {
 "money": {
-"p20": 54.465,
-"p50": 86.46,
-"p80": 114.125
+"p20": 77.555,
+"p50": 111.725,
+"p80": 140.575
 },
 "status": {
-"p20": 151.31,
-"p50": 183.355,
-"p80": 218.135
+"p20": 203.69,
+"p50": 238.39,
+"p80": 273.46
 },
 "fortune": {
-"p20": 43.46,
-"p50": 58.419,
-"p80": 74.574
+"p20": 54.796,
+"p50": 69.989,
+"p80": 87.152
 },
 "conduct": {
-"p20": -15.478,
-"p50": 2.885,
-"p80": 20.925
+"p20": -16.798,
+"p50": 1.09,
+"p80": 19.025
 },
 "mind": {
-"p20": 67.552,
-"p50": 81.616,
-"p80": 98.46
+"p20": 83.32,
+"p50": 98.49,
+"p80": 114.69
 },
 "temper": {
-"p20": -36.24,
-"p50": -27.34,
-"p80": -19.62
+"p20": -49.84,
+"p50": -40.68,
+"p80": -32.52
 },
 "mood": {
-"p20": 13.932,
-"p50": 23.63,
-"p80": 34.322
+"p20": 0.965,
+"p50": 11.455,
+"p80": 21.952
 },
 "courage": {
-"p20": 20.41,
-"p50": 30.59,
-"p80": 39.36
+"p20": 30.19,
+"p50": 40.31,
+"p80": 49.78
 },
 "rivals": {
-"p20": 20.71,
-"p50": 25.785,
-"p80": 34.045
+"p20": 26.71,
+"p50": 31.74,
+"p80": 39.55
 },
 "faith": {
-"p20": 41.445,
-"p50": 51.86,
-"p80": 61.775
+"p20": 57.105,
+"p50": 67.185,
+"p80": 78.975
 },
 "speech": {
-"p20": 19.62,
-"p50": 25.88,
-"p80": 32.53
+"p20": 27.59,
+"p50": 33.79,
+"p80": 40.83
 },
 "property": {
-"p20": 14.43,
-"p50": 20.85,
-"p80": 28.39
+"p20": 26.48,
+"p50": 33.54,
+"p80": 41.26
 },
 "spending": {
-"p20": 12.72,
-"p50": 20.05,
-"p80": 26.6
+"p20": 22.63,
+"p50": 30.09,
+"p80": 37.05
 },
 "friends": {
-"p20": 4.99,
-"p50": 12.92,
-"p80": 20.39
+"p20": 8.82,
+"p50": 17.01,
+"p80": 24.7
 },
 "family": {
-"p20": -8.24,
-"p50": -1.65,
-"p80": 5.1
+"p20": -10.57,
+"p50": -4.11,
+"p80": 3.12
 },
 "siblings": {
-"p20": -12.41,
-"p50": -5.89,
-"p80": -0.8
+"p20": -13.54,
+"p50": -6.775,
+"p80": -1.62
 },
 "parents": {
-"p20": -7.3,
-"p50": -3.76,
-"p80": 0.6
+"p20": -7.87,
+"p50": -4.37,
+"p80": 0.2
 },
 "father": {
-"p20": -13.05,
-"p50": -8.774,
-"p80": -5.428
+"p20": -13.694,
+"p50": -9.8,
+"p80": -5.98
 },
 "mother": {
-"p20": -15.74,
-"p50": -11.66,
-"p80": -6.56
+"p20": -17.23,
+"p50": -13.17,
+"p80": -8.1
 },
 "marriage": {
-"p20": -13.49,
-"p50": -0.47,
-"p80": 12.7
+"p20": -20.42,
+"p50": -6.96,
+"p80": 7.73
 },
 "children": {
-"p20": -11.83,
-"p50": 1.66,
-"p80": 14.87
+"p20": -16.965,
+"p50": -2.92,
+"p80": 11.08
 },
 "health": {
-"p20": -104.9,
-"p50": -77.922,
-"p80": -54.574
+"p20": -184.682,
+"p50": -155.569,
+"p80": -130.202
 },
 "independence": {
-"p20": -1.16,
-"p50": 2.44,
-"p80": 6.57
+"p20": -0.835,
+"p50": 2.535,
+"p80": 6.85
 },
 "looks": {
-"p20": 22.7,
-"p50": 31.47,
-"p80": 44.31
+"p20": 30.55,
+"p50": 39.87,
+"p80": 52.68
 }
 },
 "planet_tilt": {
 "Sun": {
-"mean": 31.202,
-"sd": 45.452
+"mean": 30.175,
+"sd": 48.236
 },
 "Moon": {
-"mean": 85.374,
-"sd": 62.192
+"mean": 87.438,
+"sd": 64.317
 },
 "Mars": {
-"mean": 16.064,
-"sd": 51.686
+"mean": 14.641,
+"sd": 54.229
 },
 "Mercury": {
-"mean": 120.004,
-"sd": 77.384
+"mean": 124.51,
+"sd": 80.422
 },
 "Jupiter": {
-"mean": 183.218,
-"sd": 92.61
+"mean": 192.169,
+"sd": 96.29
 },
 "Venus": {
-"mean": 126.532,
-"sd": 77.446
+"mean": 132.284,
+"sd": 81.375
 },
 "Saturn": {
-"mean": 11.222,
-"sd": 48.584
+"mean": 11.674,
+"sd": 50.806
 },
 "Rahu": {
-"mean": -23.641,
-"sd": 13.465
+"mean": -30.49,
+"sd": 16.097
 },
 "Ketu": {
-"mean": -17.141,
-"sd": 10.477
+"mean": -19.289,
+"sd": 11.499
 }
 },
 "path_axes": {
-"parashari": {
+"modern": {
 "money": [
--1.05,
-15.85,
-27.0,
-32.84,
-38.53,
-44.35,
-48.95,
-55.05,
-58.9,
-61.25,
-63.98,
-68.125,
-72.85,
-76.65,
-80.55,
-84.15,
-87.75,
-94.05,
-102.875,
-112.95,
-129.85
+-8.755,
+-4.18,
+-2.58,
+-1.165,
+-0.05,
+0.385,
+1.18,
+2.02,
+2.435,
+2.89,
+3.345,
+4.03,
+4.405,
+4.8,
+5.5,
+6.29,
+7.31,
+8.275,
+9.68,
+10.815,
+14.635
 ],
 "status": [
-68.55,
-95.725,
-107.68,
-112.625,
-117.85,
-123.98,
-128.6,
-134.25,
-141.4,
-145.055,
-149.23,
-151.175,
-155.805,
-160.655,
-166.575,
-172.405,
-177.58,
-187.65,
-194.75,
-205.455,
-259.38
+1.62,
+5.0,
+7.19,
+8.66,
+9.6,
+10.17,
+10.95,
+11.61,
+12.06,
+12.72,
+13.44,
+14.43,
+14.85,
+15.63,
+16.29,
+17.34,
+18.78,
+20.07,
+21.3,
+24.45,
+30.57
 ],
 "fortune": [
-3.35,
-19.25,
-23.2,
-27.0,
-30.8,
-32.9,
-36.3,
-38.8,
-41.36,
-43.65,
-45.28,
-48.46,
-50.18,
-52.105,
-53.83,
-57.285,
-59.8,
-63.48,
-67.23,
-74.355,
-85.58
+-5.408,
+-0.93,
+0.102,
+0.894,
+1.36,
+1.86,
+2.202,
+2.612,
+3.054,
+3.306,
+3.764,
+4.124,
+4.4,
+4.734,
+5.106,
+5.502,
+5.88,
+6.576,
+7.192,
+8.3,
+14.384
 ],
 "conduct": [
--52.15,
--33.48,
--29.145,
--24.495,
--20.15,
--15.325,
--12.325,
--10.895,
--8.855,
--6.35,
--4.2,
--1.65,
-2.375,
-4.61,
-6.88,
-9.175,
-12.75,
-17.205,
-22.245,
-26.855,
-46.005
+-3.444,
+-1.74,
+-1.32,
+-0.94,
+-0.6,
+-0.27,
+-0.064,
+0.39,
+0.786,
+1.02,
+1.24,
+1.47,
+1.68,
+1.89,
+2.13,
+2.402,
+2.82,
+3.232,
+3.69,
+4.38,
+8.66
 ],
 "mind": [
-31.0,
-39.8,
-45.05,
-47.8,
-50.65,
-52.85,
-55.45,
-57.5,
-58.8,
-60.75,
-63.35,
-65.3,
-66.15,
-68.5,
-70.15,
-71.7,
-74.3,
-78.35,
-82.6,
-86.9,
-116.355
+0.18,
+2.1,
+2.88,
+3.36,
+3.76,
+4.14,
+4.41,
+4.62,
+5.06,
+5.32,
+5.5,
+5.85,
+6.32,
+6.72,
+6.924,
+7.2,
+7.62,
+8.04,
+8.7,
+9.77,
+18.89
 ],
 "temper": [
--56.6,
--36.1,
--33.05,
--30.15,
--28.0,
--26.65,
--26.0,
--24.95,
--24.0,
--23.15,
--21.7,
--20.1,
--19.0,
--18.1,
--17.3,
--16.05,
--14.9,
--13.8,
--12.45,
--10.0,
--2.15
+-3.33,
+-2.25,
+-1.8,
+-1.5,
+-1.2,
+-1.02,
+-0.7,
+-0.6,
+-0.42,
+-0.24,
+-0.03,
+0.06,
+0.36,
+0.6,
+0.66,
+0.92,
+1.2,
+1.32,
+1.68,
+2.03,
+3.66
 ],
 "mood": [
--8.2,
-3.9,
-7.3,
-9.15,
-11.1,
-12.28,
-12.9,
-14.2,
-15.48,
-16.5,
-17.95,
-20.2,
-21.65,
-23.23,
-24.93,
-26.5,
-27.7,
-30.45,
-32.9,
-37.98,
-49.55
+-1.78,
+-0.418,
+0.0,
+0.462,
+0.66,
+0.882,
+1.02,
+1.202,
+1.34,
+1.64,
+1.8,
+1.93,
+2.112,
+2.34,
+2.62,
+2.82,
+3.062,
+3.522,
+3.84,
+4.37,
+6.582
 ],
 "courage": [
--6.3,
-6.2,
-10.9,
-14.5,
-15.7,
-17.55,
-18.9,
-20.25,
-21.75,
-23.6,
-24.75,
-25.75,
-26.55,
-28.0,
-29.7,
-31.5,
-32.75,
-34.9,
-38.65,
-42.3,
-55.15
+-1.32,
+-0.72,
+-0.42,
+-0.12,
+0.0,
+0.2,
+0.48,
+0.54,
+0.6,
+0.8,
+0.9,
+0.98,
+1.08,
+1.23,
+1.48,
+1.64,
+1.86,
+2.16,
+2.4,
+2.9,
+5.02
 ],
 "rivals": [
-6.2,
-11.95,
-14.425,
-15.25,
-16.45,
-17.35,
-18.675,
-19.3,
-19.75,
-20.35,
-20.9,
-21.65,
-22.7,
-23.525,
-24.825,
-26.5,
-27.45,
-29.125,
-32.425,
-35.375,
-47.075
+0.24,
+0.3,
+0.6,
+0.6,
+0.6,
+0.9,
+0.9,
+0.9,
+0.9,
+1.2,
+1.2,
+1.32,
+1.4,
+1.46,
+1.5,
+1.5,
+1.7,
+1.8,
+2.06,
+2.36,
+2.96
 ],
 "faith": [
-6.3,
-19.5,
-23.7,
-25.6,
-27.2,
-28.7,
-30.5,
-31.75,
-32.75,
-34.3,
-35.9,
-37.5,
-38.75,
-39.85,
-41.05,
-42.65,
-44.65,
-46.45,
-48.65,
-51.75,
-59.95
+0.45,
+1.29,
+1.8,
+2.3,
+2.72,
+2.97,
+3.42,
+3.63,
+3.93,
+4.34,
+4.7,
+4.89,
+5.15,
+5.61,
+5.96,
+6.29,
+6.62,
+6.99,
+7.67,
+8.87,
+11.07
 ],
 "speech": [
-0.3,
-8.65,
-10.85,
-12.7,
-14.45,
-15.55,
-16.6,
-17.7,
-18.35,
-19.2,
-19.95,
-20.75,
-21.975,
-23.1,
-23.7,
-25.05,
-26.25,
-27.54,
-29.05,
-31.6,
-41.7
+-1.23,
+0.0,
+0.48,
+0.66,
+0.93,
+1.2,
+1.32,
+1.5,
+1.65,
+1.83,
+1.92,
+2.1,
+2.16,
+2.28,
+2.43,
+2.58,
+2.82,
+3.06,
+3.3,
+3.72,
+5.19
 ],
 "property": [
--1.2,
-4.7,
-6.15,
-7.65,
-8.8,
-9.7,
-10.75,
-11.95,
-12.9,
-13.93,
-14.6,
-15.25,
-16.2,
-17.3,
-17.95,
-20.05,
-21.35,
-23.2,
-25.55,
-28.58,
-41.55
+-1.56,
+0.6,
+1.2,
+1.29,
+1.65,
+1.86,
+2.055,
+2.28,
+2.46,
+2.685,
+2.79,
+2.985,
+3.165,
+3.405,
+3.585,
+3.795,
+4.41,
+4.755,
+5.28,
+6.27,
+10.045
 ],
 "spending": [
--4.5,
-2.0,
-4.35,
-6.8,
-8.3,
-9.55,
-10.45,
-11.4,
-11.95,
-12.8,
-13.85,
-14.55,
-15.7,
-16.8,
-17.85,
-18.65,
-19.4,
-20.6,
-23.15,
-27.0,
-38.8
+-0.66,
+0.06,
+0.6,
+0.93,
+1.14,
+1.2,
+1.26,
+1.59,
+1.8,
+1.86,
+1.92,
+2.13,
+2.4,
+2.46,
+2.52,
+2.88,
+3.12,
+3.18,
+3.48,
+3.9,
+6.36
 ],
 "friends": [
--15.2,
--4.25,
--0.05,
-1.85,
-3.6,
-4.95,
-6.1,
-7.25,
-8.35,
-9.65,
-11.0,
-12.09,
-12.9,
-13.85,
-15.15,
-16.4,
-17.95,
-19.2,
-21.35,
-24.25,
-30.3
+-3.0,
+-1.5,
+-0.9,
+-0.6,
+-0.48,
+-0.06,
+0.0,
+0.06,
+0.24,
+0.48,
+0.6,
+0.66,
+0.9,
+1.2,
+1.26,
+1.32,
+1.62,
+1.86,
+2.16,
+2.52,
+5.04
 ],
 "family": [
--21.2,
--13.85,
--10.9,
--9.65,
--8.0,
--7.2,
--6.2,
--4.65,
--3.45,
--2.7,
--1.55,
--0.4,
-0.15,
-1.05,
-1.95,
-3.1,
-4.35,
-5.3,
-8.0,
-10.0,
-17.2
+-3.12,
+-2.4,
+-1.83,
+-1.74,
+-1.26,
+-1.2,
+-1.2,
+-1.02,
+-0.66,
+-0.6,
+-0.6,
+-0.6,
+-0.24,
+0.0,
+0.0,
+0.12,
+0.54,
+0.6,
+0.66,
+0.96,
+2.43
 ],
 "siblings": [
--20.65,
--14.2,
--11.6,
--10.15,
--9.1,
--8.1,
--7.05,
--6.3,
--5.5,
--4.7,
--4.0,
--3.3,
--2.6,
--2.0,
+-4.36,
+-2.5,
+-1.92,
+-1.7,
+-1.4,
 -1.1,
+-0.9,
 -0.6,
+-0.4,
+-0.3,
 0.0,
-0.7,
-2.05,
-3.6,
-10.2
+0.2,
+0.4,
+0.5,
+0.8,
+0.86,
+1.06,
+1.32,
+1.6,
+2.0,
+4.14
 ],
 "parents": [
--17.3,
--10.45,
--9.05,
--7.9,
--6.75,
--6.1,
--5.6,
--5.0,
+-1.86,
+-1.26,
+-1.26,
+-0.93,
+-0.66,
+-0.6,
+-0.6,
+-0.6,
+-0.6,
+-0.6,
+-0.6,
+-0.6,
+-0.6,
+-0.33,
+0.06,
+0.66,
+0.66,
+0.66,
+0.66,
+0.66,
+0.72
+],
+"father": [
 -4.5,
--4.1,
--3.5,
+-2.8,
+-2.33,
+-2.06,
+-1.88,
+-1.64,
+-1.46,
+-1.4,
+-1.2,
+-1.13,
+-0.87,
+-0.8,
+-0.8,
+-0.67,
+-0.6,
+-0.4,
+-0.4,
+0.0,
+0.07,
+0.47,
+1.26
+],
+"mother": [
+-4.16,
+-3.2,
+-2.76,
+-2.54,
+-2.3,
+-2.16,
+-1.96,
+-1.86,
+-1.6,
+-1.5,
+-1.5,
+-1.2,
+-1.2,
+-1.1,
+-0.9,
+-0.78,
+-0.7,
+-0.4,
+-0.3,
+0.02,
+0.82
+],
+"marriage": [
+-6.835,
+-4.495,
+-3.91,
+-3.31,
+-2.99,
+-2.59,
+-2.32,
+-2.02,
+-1.83,
+-1.58,
+-1.235,
+-0.915,
+-0.69,
+-0.4,
+-0.18,
+0.15,
+0.62,
+1.01,
+1.61,
+2.59,
+6.35
+],
+"children": [
+-8.18,
+-4.615,
+-3.755,
+-3.235,
+-2.675,
+-2.44,
+-2.29,
+-1.93,
+-1.57,
+-1.37,
+-1.08,
+-0.85,
+-0.62,
+-0.43,
+-0.14,
+0.02,
+0.25,
+0.6,
+1.06,
+1.74,
+3.63
+],
+"health": [
+-43.347,
+-31.252,
+-28.35,
+-27.344,
+-26.274,
+-25.432,
+-24.842,
+-24.292,
+-23.367,
+-22.776,
+-22.27,
+-21.459,
+-20.85,
+-20.382,
+-19.95,
+-19.312,
+-18.46,
+-17.892,
+-17.1,
+-14.99,
+-8.636
+],
+"independence": [
+-1.26,
+-0.93,
+-0.66,
+-0.495,
+-0.3,
+-0.135,
+-0.03,
+0.105,
+0.165,
+0.33,
+0.465,
+0.6,
+0.765,
+0.765,
+0.93,
+1.095,
+1.26,
+1.425,
+1.665,
+2.025,
+3.51
+],
+"looks": [
+-0.86,
+-0.2,
+-0.06,
+0.6,
+0.6,
+0.6,
+0.66,
+0.8,
+1.2,
+1.2,
+1.32,
+1.4,
+1.52,
+1.86,
+1.98,
+2.06,
+2.14,
+2.58,
+3.06,
+3.44,
+5.3
+]
+},
+"parashari": {
+"money": [
+19.63,
+37.46,
+50.01,
+56.44,
+61.83,
+67.075,
+73.34,
+78.635,
+82.255,
+84.53,
+87.77,
+91.055,
+96.375,
+101.88,
+104.52,
+108.425,
+112.11,
+117.64,
+126.53,
+137.995,
+157.3
+],
+"status": [
+114.45,
+145.59,
+157.435,
+161.935,
+168.46,
+173.49,
+178.935,
+184.025,
+191.365,
+195.355,
+198.35,
+202.465,
+206.05,
+210.045,
+216.005,
+222.79,
+227.84,
+237.96,
+246.18,
+256.435,
+312.84
+],
+"fortune": [
+16.37,
+30.95,
+35.77,
+40.79,
+42.795,
+45.26,
+49.295,
+51.82,
+54.03,
+56.82,
+59.295,
+61.595,
+63.555,
+65.225,
+67.56,
+70.81,
+73.05,
+76.935,
+80.71,
+87.585,
+101.0
+],
+"conduct": [
+-51.97,
+-33.78,
+-29.41,
+-25.33,
+-20.76,
+-15.4,
+-12.645,
+-10.81,
+-9.07,
+-6.61,
+-4.26,
+-2.505,
+1.58,
+5.145,
+7.38,
+9.745,
+12.57,
+16.925,
+23.025,
+26.475,
+45.885
+],
+"mind": [
+46.31,
+53.91,
+59.05,
+62.78,
+65.93,
+67.25,
+70.01,
+72.5,
+73.89,
+76.26,
+78.78,
+80.15,
+81.74,
+83.62,
+86.01,
+87.46,
+89.58,
+93.91,
+98.55,
+101.7,
+130.155
+],
+"temper": [
+-68.69,
+-47.89,
+-44.49,
+-41.57,
+-39.74,
+-38.36,
+-37.6,
+-36.77,
+-35.5,
+-34.615,
+-33.2,
+-31.95,
+-30.41,
+-29.66,
+-28.92,
+-27.7,
+-26.15,
+-25.15,
+-23.86,
+-21.3,
+-12.5
+],
+"mood": [
+-20.275,
+-8.875,
+-5.67,
+-3.415,
+-1.465,
+0.245,
+1.05,
+1.845,
+3.415,
+4.565,
+5.975,
+8.53,
+9.96,
+11.475,
+12.985,
+14.655,
+16.18,
+18.095,
+20.935,
+25.7,
+38.825
+],
+"courage": [
+4.8,
+16.63,
+20.7,
+24.25,
+26.05,
+27.82,
+29.07,
+30.65,
+31.95,
+33.8,
+35.1,
+35.96,
+37.0,
+38.42,
+40.0,
+42.1,
+43.4,
+45.4,
+48.8,
+53.84,
+66.97
+],
+"rivals": [
+11.6,
+17.4,
+20.2,
+21.15,
+22.1,
+23.15,
+24.275,
+24.9,
+25.675,
+26.35,
+26.7,
+27.575,
+28.3,
+29.45,
+30.7,
+32.125,
+33.225,
+34.775,
+37.825,
+41.525,
+54.395
+],
+"faith": [
+16.035,
+30.35,
+33.39,
+35.995,
+37.785,
+39.4,
+40.55,
+42.15,
+44.225,
+45.365,
+46.955,
+48.585,
+49.9,
+50.845,
+52.225,
+54.4,
+55.92,
+57.59,
+60.99,
+64.165,
+73.41
+],
+"speech": [
+9.6,
+16.95,
+19.61,
+21.3,
+23.05,
+24.3,
+25.06,
+26.1,
+26.8,
+27.8,
+28.51,
+29.35,
+30.4,
+31.5,
+32.35,
+33.75,
+34.8,
+36.225,
+37.7,
+40.1,
+49.8
+],
+"property": [
+6.3,
+12.9,
+14.2,
+15.96,
+17.61,
+18.49,
+19.82,
+20.56,
+21.93,
+22.9,
+23.32,
+23.78,
+24.85,
+25.89,
+27.37,
+28.94,
+30.3,
+32.5,
+34.76,
+37.97,
+49.07
+],
+"spending": [
+4.77,
+12.58,
+14.165,
+16.82,
+18.075,
+19.05,
+20.2,
+20.91,
+21.66,
+22.96,
+23.695,
+24.535,
+25.55,
+26.7,
+27.66,
+28.61,
+29.56,
+30.97,
+32.94,
+37.8,
+50.2
+],
+"friends": [
+-10.88,
+-0.75,
+4.0,
+5.66,
+7.41,
+8.59,
+9.95,
+11.45,
+12.55,
+14.0,
+15.05,
+16.18,
+17.01,
+17.81,
+19.1,
+20.7,
+21.71,
+23.08,
+25.2,
+27.75,
+34.35
+],
+"family": [
+-24.56,
+-16.4,
+-13.25,
+-11.04,
+-10.4,
+-9.3,
+-8.33,
+-7.3,
+-6.03,
+-4.84,
+-3.85,
+-2.75,
+-2.22,
+-1.41,
+-0.82,
+0.45,
+1.84,
+3.82,
+5.72,
+8.29,
+15.25
+],
+"siblings": [
+-23.41,
+-14.9,
+-12.3,
+-11.03,
+-9.8,
+-9.0,
+-8.0,
+-7.23,
+-6.04,
+-5.4,
+-4.6,
+-3.9,
 -3.1,
 -2.5,
--1.7,
--1.0,
--0.15,
-0.6,
-2.1,
-3.0,
-5.2,
+-1.6,
+-1.14,
+-0.54,
+0.2,
+1.5,
+3.2,
+9.9
+],
+"parents": [
+-18.68,
+-10.7,
+-9.2,
+-8.2,
+-7.19,
+-6.4,
+-5.8,
+-5.5,
+-4.85,
+-4.35,
+-3.85,
+-3.25,
+-2.75,
+-1.85,
+-1.25,
+-0.6,
+0.35,
+1.49,
+2.68,
+5.36,
 8.35
 ],
 "father": [
--23.75,
--14.1,
--12.45,
--11.45,
--10.6,
--10.15,
--9.25,
--8.65,
--8.05,
--7.8,
--7.4,
--6.85,
--6.45,
--6.0,
--5.65,
--5.15,
--4.65,
--3.7,
--2.1,
-2.65,
-8.7
+-25.07,
+-14.61,
+-13.35,
+-12.27,
+-11.35,
+-10.61,
+-9.61,
+-9.2,
+-8.72,
+-8.4,
+-7.86,
+-7.31,
+-6.81,
+-6.31,
+-5.82,
+-5.6,
+-5.0,
+-3.65,
+0.09,
+2.99,
+8.94
 ],
 "mother": [
--17.5,
--14.35,
--12.0,
--11.4,
--10.4,
--9.65,
--9.15,
--8.75,
--8.3,
--7.8,
--7.25,
+-20.32,
+-15.95,
+-13.51,
+-12.66,
+-11.88,
+-11.1,
+-10.45,
+-10.0,
+-9.5,
+-9.0,
+-8.6,
+-7.7,
+-7.2,
 -6.7,
--6.15,
--5.53,
--4.55,
--3.7,
-0.5,
-1.75,
-3.3,
-4.8,
-9.05
+-5.95,
+-5.05,
+-1.35,
+0.7,
+1.8,
+3.85,
+7.49
 ],
 "marriage": [
--48.83,
--27.5,
--20.417,
--16.5,
--14.1,
--12.53,
--9.75,
--7.9,
--5.95,
--4.7,
--2.887,
--1.8,
--0.63,
-0.97,
-3.45,
-5.23,
-8.1,
-10.22,
-12.6,
-16.22,
-52.333
+-56.615,
+-34.195,
+-26.55,
+-22.52,
+-19.77,
+-17.48,
+-14.91,
+-12.86,
+-11.175,
+-9.37,
+-8.08,
+-6.62,
+-5.25,
+-3.16,
+-0.81,
+1.1,
+3.71,
+6.11,
+7.75,
+13.53,
+50.953
 ],
 "children": [
--42.4,
--27.38,
--17.425,
--15.03,
--12.03,
--9.48,
--7.5,
--5.3,
--3.6,
--2.0,
-0.92,
-1.95,
-3.9,
-5.95,
-8.25,
-9.7,
-11.35,
-14.25,
-16.4,
-20.55,
-51.85
+-45.01,
+-30.45,
+-20.89,
+-18.2,
+-15.32,
+-12.415,
+-10.4,
+-8.36,
+-6.15,
+-5.05,
+-2.28,
+-0.85,
+1.05,
+3.17,
+4.95,
+6.52,
+8.745,
+11.01,
+13.215,
+18.19,
+48.7
 ],
 "health": [
--151.9,
--114.435,
--104.925,
--97.255,
--92.8,
--86.935,
--82.705,
--77.955,
--74.075,
--71.735,
--68.38,
--64.925,
--60.08,
--57.76,
--54.975,
--50.775,
--47.175,
--42.5,
--36.405,
--28.605,
--0.98
+-203.08,
+-163.365,
+-154.295,
+-146.03,
+-140.325,
+-135.415,
+-131.225,
+-126.67,
+-122.35,
+-119.21,
+-115.815,
+-112.865,
+-107.77,
+-105.51,
+-101.85,
+-98.83,
+-95.595,
+-89.725,
+-85.975,
+-75.925,
+-49.43
 ],
 "independence": [
--8.1,
--4.5,
--3.5,
--2.4,
--1.6,
--1.5,
--1.0,
--0.5,
-0.2,
-1.0,
-1.5,
-1.9,
-2.25,
-2.7,
-3.5,
-3.9,
-4.7,
-5.4,
-6.6,
-7.7,
-14.6
+-8.55,
+-4.35,
+-3.49,
+-2.45,
+-1.95,
+-1.45,
+-0.95,
+-0.25,
+0.05,
+0.75,
+1.25,
+1.65,
+2.05,
+2.85,
+3.35,
+3.75,
+4.45,
+5.38,
+6.39,
+7.75,
+15.4
 ],
 "looks": [
--0.3,
-11.55,
-14.05,
-15.7,
-17.2,
-18.55,
-19.6,
-20.85,
-22.275,
-23.2,
-25.0,
-26.7,
-28.1,
-29.1,
-31.2,
-33.5,
-35.55,
-39.05,
-42.5,
-47.65,
-71.05
+7.8,
+19.65,
+22.15,
+23.95,
+25.3,
+26.73,
+27.96,
+29.05,
+30.45,
+31.3,
+33.15,
+34.85,
+36.2,
+37.5,
+39.3,
+41.65,
+44.56,
+47.36,
+50.9,
+55.75,
+79.81
 ]
 },
 "nadi": {
 "money": [
--4.92,
-0.74,
-2.02,
-2.8,
-3.42,
-3.88,
-4.41,
+-3.72,
+1.3,
+2.34,
+2.94,
+3.71,
+4.26,
 5.0,
-5.34,
-5.894,
-6.24,
-6.6,
-7.24,
-7.54,
-8.3,
+5.21,
+5.76,
+6.15,
+6.7,
+6.94,
+7.7,
+8.14,
 8.74,
-9.68,
-10.16,
-11.23,
-13.18,
-16.82
+9.24,
+9.99,
+10.76,
+11.5,
+13.37,
+18.02
 ],
 "status": [
-1.94,
-6.66,
-7.98,
-8.63,
-9.22,
-9.62,
-10.06,
-10.62,
-11.14,
-11.72,
-12.24,
-13.074,
-13.68,
-14.13,
-15.08,
-15.62,
-16.42,
-17.044,
+2.54,
+7.0,
+8.36,
+9.02,
+9.52,
+10.02,
+10.38,
+11.08,
+11.54,
+12.16,
+12.68,
+13.5,
+13.94,
+14.52,
+15.34,
+15.98,
+16.9,
+17.76,
 18.86,
-21.07,
-25.23
+21.604,
+26.43
 ],
 "fortune": [
--4.61,
--2.63,
--1.42,
--0.56,
--0.02,
-0.554,
-0.86,
-1.3,
-1.64,
-1.92,
-2.32,
-2.68,
-3.06,
-3.47,
-3.8,
-4.38,
-4.8,
-5.24,
-5.94,
-6.93,
-10.79
+-5.58,
+-3.52,
+-2.6,
+-1.58,
+-0.86,
+-0.46,
+0.04,
+0.4,
+0.78,
+1.0,
+1.32,
+1.72,
+2.16,
+2.42,
+2.76,
+3.49,
+3.92,
+4.36,
+5.03,
+6.17,
+8.17
 ],
 "conduct": [
 -6.12,
--2.94,
--2.0,
--1.24,
--0.66,
--0.4,
--0.1,
-0.18,
+-3.54,
+-2.74,
+-1.98,
+-1.54,
+-1.16,
+-0.8,
+-0.5,
+-0.18,
+0.1,
 0.42,
 0.8,
 1.07,
-1.32,
+1.36,
 1.62,
-2.08,
-2.34,
+2.19,
 2.6,
 2.98,
-3.74,
-4.44,
-5.2,
-7.5
+3.68,
+4.8,
+7.35
 ],
 "mind": [
--6.28,
-0.58,
-1.8,
-2.64,
-3.36,
-3.93,
-4.46,
-4.98,
-5.54,
-5.94,
-6.46,
-7.06,
-7.72,
-8.4,
-8.92,
-9.7,
-10.76,
-11.68,
-13.08,
-15.42,
-22.52
+-5.62,
+1.24,
+2.46,
+3.18,
+3.96,
+4.5,
+5.0,
+5.56,
+6.04,
+6.6,
+7.1,
+7.48,
+8.28,
+9.03,
+9.46,
+10.24,
+11.28,
+12.34,
+13.57,
+16.08,
+22.58
 ],
 "temper": [
--7.86,
--5.62,
--4.92,
--4.4,
--4.08,
--3.66,
--3.22,
--2.92,
--2.6,
--2.384,
--2.26,
--2.02,
--1.76,
--1.5,
--1.39,
--1.1,
--0.8,
--0.58,
--0.24,
-0.4,
-1.68
+-9.18,
+-6.1,
+-5.6,
+-5.32,
+-4.94,
+-4.26,
+-3.92,
+-3.62,
+-3.36,
+-3.06,
+-2.94,
+-2.78,
+-2.56,
+-2.34,
+-2.04,
+-1.72,
+-1.36,
+-1.16,
+-0.9,
+-0.34,
+1.02
 ],
 "mood": [
--4.54,
--2.28,
--1.78,
--1.26,
--1.0,
--0.76,
--0.56,
--0.26,
-0.04,
-0.26,
+-5.14,
+-2.68,
+-2.18,
+-1.66,
+-1.41,
+-1.16,
+-0.92,
+-0.58,
+-0.34,
+-0.1,
+0.08,
+0.3,
 0.5,
-0.71,
-0.96,
-1.28,
-1.78,
-2.2,
-2.48,
-3.16,
-4.26,
-5.78,
+0.84,
+1.3,
+1.68,
+2.12,
+2.82,
+3.8,
+5.58,
 11.78
 ],
 "courage": [
@@ -5534,49 +6373,72 @@
 ],
 "faith": [
 0.32,
-2.77,
-3.72,
-4.33,
-4.92,
-5.34,
-5.75,
-6.24,
-6.58,
-6.96,
-7.468,
-7.8,
-8.07,
-8.53,
-8.88,
-9.52,
-10.24,
-10.66,
-11.26,
-11.94,
-16.22
+4.41,
+5.06,
+5.88,
+6.6,
+7.03,
+7.66,
+8.59,
+9.46,
+10.02,
+10.648,
+11.02,
+11.44,
+11.9,
+12.58,
+12.96,
+13.58,
+14.4,
+15.24,
+16.95,
+23.49
+],
+"speech": [
+-0.72,
+-0.06,
+0.0,
+0.6,
+0.6,
+0.6,
+0.66,
+0.88,
+1.0,
+1.26,
+1.4,
+1.48,
+1.6,
+1.74,
+1.92,
+2.06,
+2.26,
+2.4,
+2.72,
+3.2,
+4.18
 ],
 "property": [
--1.6,
-1.02,
-1.46,
-1.68,
-2.06,
-2.48,
-2.66,
-2.96,
-3.26,
-3.52,
-3.62,
-3.86,
-4.21,
+-1.0,
+1.94,
+2.62,
+2.94,
+3.29,
+3.6,
+3.88,
+4.14,
 4.46,
 4.76,
-4.96,
-5.28,
-5.74,
-6.48,
-7.2,
-11.58
+5.06,
+5.32,
+5.59,
+5.86,
+6.14,
+6.54,
+6.92,
+7.34,
+8.165,
+9.2,
+13.68
 ],
 "spending": [
 -3.12,
@@ -5602,115 +6464,115 @@
 4.66
 ],
 "friends": [
--3.58,
--2.43,
--2.04,
--1.694,
--1.3,
--1.05,
--0.86,
--0.68,
--0.54,
--0.2,
--0.004,
-0.22,
-0.56,
-0.72,
-0.87,
-1.04,
-1.22,
-1.48,
-1.7,
-2.18,
-3.32
-],
-"family": [
--4.7,
--2.56,
--2.2,
--1.984,
--1.66,
--1.34,
--1.12,
--0.88,
--0.74,
--0.6,
--0.4,
--0.34,
--0.12,
-0.0,
-0.32,
-0.56,
-0.74,
-1.0,
-1.34,
-1.8,
-3.13
-],
-"siblings": [
--9.74,
--6.71,
--5.4,
--4.66,
--4.26,
--3.66,
--3.28,
--2.97,
--2.57,
--2.28,
--2.03,
--1.776,
--1.6,
--1.39,
--1.22,
--0.92,
--0.44,
+-3.18,
+-2.18,
+-1.76,
+-1.4,
+-1.084,
+-0.82,
+-0.664,
+-0.46,
 -0.22,
 0.0,
-0.44,
-1.88
+0.34,
+0.6,
+0.8,
+0.98,
+1.26,
+1.44,
+1.68,
+1.94,
+2.16,
+2.58,
+3.88
 ],
-"parents": [
--3.26,
--2.23,
--1.75,
--1.75,
--1.24,
--0.92,
--0.88,
--0.8,
--0.8,
--0.66,
--0.66,
--0.44,
--0.38,
--0.24,
-0,
-0.14,
-0.43,
-0.44,
+"family": [
+-3.5,
+-2.14,
+-1.66,
+-1.46,
+-1.04,
+-0.7,
+-0.46,
+-0.32,
+-0.104,
+0.06,
+0.2,
+0.46,
+0.6,
 0.8,
 1.0,
-1.64
+1.2,
+1.52,
+1.86,
+2.2,
+2.54,
+4.33
+],
+"siblings": [
+-10.34,
+-7.16,
+-5.92,
+-5.06,
+-4.53,
+-3.94,
+-3.56,
+-3.26,
+-2.96,
+-2.64,
+-2.34,
+-2.12,
+-1.86,
+-1.66,
+-1.46,
+-0.95,
+-0.6,
+-0.33,
+-0.08,
+0.54,
+1.67
+],
+"parents": [
+-4.64,
+-2.29,
+-1.75,
+-1.46,
+-1.24,
+-1.1,
+-0.88,
+-0.76,
+-0.66,
+-0.6,
+-0.6,
+-0.33,
+-0.2,
+0.0,
+0.0,
+0.14,
+0.54,
+0.6,
+0.76,
+1.04,
+2.24
 ],
 "father": [
--6.248,
--3.9,
+-6.908,
+-4.068,
 -2.864,
 -2.404,
--2.0,
--1.664,
--1.384,
--1.124,
--0.78,
--0.62,
--0.42,
+-2.084,
+-1.724,
+-1.424,
+-1.144,
+-0.824,
+-0.664,
+-0.424,
 -0.124,
 0.106,
-0.46,
-0.72,
-1.116,
-1.412,
+0.44,
+0.7,
+1.1,
+1.336,
 1.68,
 2.056,
 2.782,
@@ -5740,119 +6602,96 @@
 3.8
 ],
 "marriage": [
--8.8,
--4.21,
--3.49,
--2.92,
--2.32,
--2.06,
--1.57,
--1.32,
--1.03,
--0.75,
--0.5,
--0.36,
--0.15,
-0.18,
-0.53,
-0.8,
-1.4,
-1.84,
-2.24,
-2.93,
-8.46
+-6.88,
+-3.41,
+-2.68,
+-2.14,
+-1.52,
+-1.264,
+-0.8,
+-0.52,
+-0.06,
+0.21,
+0.6,
+0.89,
+1.21,
+1.55,
+1.876,
+2.26,
+2.84,
+3.4,
+4.1,
+5.03,
+8.43
 ],
 "children": [
--4.92,
--2.0,
--1.34,
--0.98,
--0.61,
--0.26,
--0.06,
-0.18,
-0.46,
-0.68,
-0.93,
-1.27,
-1.55,
-1.98,
-2.26,
-2.62,
-3.05,
-3.36,
-3.86,
-4.79,
-6.89
+-6.05,
+-3.24,
+-2.18,
+-1.71,
+-1.4,
+-1.09,
+-0.66,
+-0.5,
+-0.25,
+0.14,
+0.32,
+0.8,
+1.1,
+1.4,
+1.63,
+1.88,
+2.15,
+2.98,
+3.4,
+3.93,
+6.5
 ],
 "health": [
--18.95,
--14.42,
--10.89,
--9.48,
--8.21,
--7.78,
--7.104,
--6.68,
--6.25,
--5.74,
--5.204,
--4.87,
--4.4,
--4.08,
--3.8,
--3.34,
--2.92,
--1.92,
--1.44,
--0.7,
-3.11
+-28.67,
+-22.52,
+-20.46,
+-17.96,
+-17.114,
+-16.29,
+-15.75,
+-15.2,
+-14.79,
+-14.34,
+-14.08,
+-13.52,
+-13.03,
+-12.748,
+-12.15,
+-11.52,
+-10.84,
+-10.17,
+-9.36,
+-8.24,
+-4.75
 ],
 "looks": [
--2.12,
--0.46,
-0.26,
-0.66,
-0.66,
-0.8,
-0.88,
-1.0,
-1.2,
-1.32,
-1.46,
-1.66,
-1.84,
-2.0,
-2.2,
-2.4,
-2.62,
-3.08,
-3.38,
-4.08,
-5.88
-],
-"speech": [
--1.32,
--0.66,
-0.0,
-0.01,
-0.44,
-0.66,
-0.66,
-0.8,
-0.88,
-0.96,
-1.1,
-1.32,
+-1.84,
+-0.6,
+-0.3,
+0.06,
+0.3,
+0.36,
+0.58,
+0.69,
+0.87,
+1.03,
+1.26,
 1.44,
 1.54,
-1.66,
-1.8,
-1.9,
-2.12,
-2.32,
-2.78,
-3.92
+1.74,
+1.98,
+2.26,
+2.47,
+2.71,
+3.34,
+3.85,
+6.03
 ],
 "independence": [
 -2.28,
@@ -5886,42 +6725,42 @@
 1.8,
 2.38,
 2.7,
-3.06,
-3.26,
-3.84,
-4.1,
-4.46,
-4.8,
-5.3,
+3.1,
+3.4,
+3.9,
+4.16,
+4.5,
+4.92,
+5.36,
 5.76,
-6.36,
-6.8,
-7.96,
-9.02,
-9.8,
-11.54,
+6.44,
+7.06,
+8.06,
+9.14,
+10.0,
+11.6,
 13.8
 ],
 "status": [
 1.0,
-2.26,
-2.6,
-2.92,
-3.3,
+2.56,
+2.8,
+3.0,
+3.42,
 3.92,
 4.26,
-4.54,
-4.8,
-5.19,
-5.52,
-5.86,
-6.22,
-6.48,
-6.78,
-7.24,
-7.65,
-8.12,
-8.86,
+4.66,
+5.0,
+5.36,
+5.76,
+6.0,
+6.42,
+6.7,
+7.02,
+7.46,
+7.9,
+8.4,
+9.38,
 10.55,
 15.58
 ],
@@ -5929,89 +6768,89 @@
 -1.3,
 0.34,
 0.76,
-1.24,
-1.6,
+1.5,
+1.66,
 2.0,
 2.2,
-2.4,
+2.46,
 2.8,
 3.0,
-3.34,
+3.4,
 3.8,
 4.2,
 4.56,
 4.9,
-5.42,
-5.82,
+5.46,
+6.0,
 7.2,
 8.25,
 11.1,
-15.96
+15.36
 ],
 "conduct": [
--14.2,
--9.7,
+-14.3,
+-10.3,
 -6.6,
 -4.6,
--3.56,
+-3.6,
 -2.6,
 -1.84,
 -1.06,
 -0.56,
 0.1,
 0.42,
-0.94,
-1.4,
+0.92,
+1.34,
 2.0,
 2.6,
 3.26,
-4.2,
-5.12,
+4.0,
+5.1,
 7.0,
 10.8,
 16.55
 ],
 "mind": [
 -1.4,
-0.6,
-1.46,
+0.66,
+1.5,
 1.86,
-2.2,
-2.52,
-2.86,
+2.26,
+2.58,
+2.9,
 3.2,
-3.4,
-3.72,
-4.18,
+3.42,
+3.84,
+4.2,
 4.4,
-4.7,
-5.32,
-5.62,
-6.49,
-7.06,
-8.3,
-9.7,
-12.26,
-14.36
+4.86,
+5.4,
+6.02,
+6.52,
+7.3,
+8.6,
+10.1,
+12.8,
+14.96
 ],
 "temper": [
--12.5,
--9.04,
--7.8,
+-11.9,
+-9.0,
+-7.7,
 -6.5,
 -5.5,
--4.86,
+-4.85,
 -4.44,
--3.76,
--3.3,
+-4.0,
+-3.4,
 -3.0,
 -2.66,
 -2.2,
--1.86,
--1.6,
--1.1,
--0.94,
--0.5,
+-1.8,
+-1.54,
+-1.0,
+-0.9,
+-0.4,
 0.0,
 0.4,
 1.56,
@@ -6020,13 +6859,13 @@
 "mood": [
 -4.5,
 -2.0,
--1.2,
+-1.24,
 -0.86,
 -0.5,
 0.0,
 0.34,
 0.6,
-0.88,
+0.7,
 1.0,
 1.0,
 1.26,
@@ -6034,7 +6873,7 @@
 1.7,
 2.26,
 2.66,
-3.34,
+3.26,
 4.1,
 5.1,
 7.2,
@@ -6042,21 +6881,21 @@
 ],
 "courage": [
 -3.0,
--1.34,
+-1.3,
 -1.0,
 -0.4,
--0.3,
+-0.1,
 0.0,
 0.0,
-0.4,
 0.6,
+0.66,
 1.0,
 1.0,
-1.0,
-1.4,
+1.1,
 1.6,
+1.66,
 2.0,
-2.0,
+2.26,
 2.6,
 3.26,
 4.0,
@@ -6066,21 +6905,21 @@
 "faith": [
 -1.0,
 0.0,
-0.2,
 0.6,
-0.9,
+0.6,
 1.0,
-1.3,
+1.0,
+1.46,
 1.6,
 2.0,
 2.2,
-2.5,
+2.6,
 2.66,
 3.0,
 3.2,
 3.6,
 3.7,
-4.1,
+4.2,
 4.6,
 5.0,
 5.9,
@@ -6095,12 +6934,12 @@
 1.0,
 1.0,
 1.0,
-1.06,
+1.0,
 1.6,
 1.6,
-1.66,
+1.6,
 2.0,
-2.2,
+2.0,
 2.6,
 2.6,
 3.26,
@@ -6137,20 +6976,20 @@
 -1.24,
 -1.0,
 -0.34,
-0.0,
+0.26,
 0.66,
 1.0,
 1.0,
 1.5,
 1.6,
 2.0,
-2.03,
+2.1,
 2.26,
 2.6,
-2.86,
-3.1,
+2.92,
+3.2,
 3.5,
-3.66,
+3.7,
 4.5,
 6.0,
 14.1
@@ -6158,24 +6997,24 @@
 "friends": [
 -3.26,
 -1.26,
--1.0,
+-0.94,
 -0.6,
--0.4,
--0.14,
-0.0,
-0.3,
+-0.36,
+-0.06,
+0.06,
+0.36,
 0.6,
-0.7,
+0.72,
 1.0,
-1.06,
+1.26,
 1.4,
 1.6,
 1.9,
-2.0,
-2.6,
-3.26,
+2.26,
+2.66,
+3.2,
 3.5,
-4.16,
+4.3,
 6.76
 ],
 "marriage": [
@@ -6190,13 +7029,13 @@
 0.34,
 0.54,
 0.6,
-0.72,
-0.9,
-1.06,
-1.26,
-1.56,
-1.84,
-2.2,
+0.8,
+0.94,
+1.2,
+1.3,
+1.58,
+1.86,
+2.4,
 3.8,
 7.1,
 10.7
@@ -6227,23 +7066,23 @@
 "health": [
 -6.72,
 -3.6,
--2.8,
--2.2,
--1.76,
--1.36,
+-2.72,
+-2.0,
+-1.6,
+-1.33,
 -1.2,
--0.9,
--0.62,
--0.46,
+-0.86,
+-0.6,
+-0.4,
 -0.2,
--0.1,
-0.14,
+-0.03,
+0.2,
 0.4,
-0.74,
+0.7,
 1.0,
-1.4,
-1.74,
-2.5,
+1.2,
+1.6,
+2.0,
 3.6,
 7.82
 ],
@@ -6253,15 +7092,15 @@
 1.0,
 1.6,
 1.6,
-1.66,
-1.93,
-2.2,
+1.8,
+2.0,
+2.26,
 2.5,
 2.6,
 3.0,
-3.1,
+3.16,
 3.6,
-3.7,
+3.76,
 4.1,
 4.5,
 5.1,
@@ -6271,8 +7110,8 @@
 8.76
 ],
 "rivals": [
-0.33,
 0.6,
+0.9,
 1.0,
 1.0,
 1.0,
@@ -6282,9 +7121,9 @@
 1.0,
 1.0,
 1.0,
-1.0,
+1.26,
 1.6,
-1.96,
+2.0,
 2.0,
 2.0,
 2.5,
@@ -6410,7 +7249,6 @@
 ],
 "siblings": [
 -1.76,
--1.76,
 -1.1,
 -1.1,
 -0.66,
@@ -6418,14 +7256,15 @@
 -0.6,
 -0.6,
 -0.6,
--0.6,
--0.6,
 -0.33,
 -0.3,
--0.3,
 0.6,
-1.0,
-1.0,
+0.6,
+0.6,
+0.6,
+0.6,
+0.6,
+0.6,
 1.0,
 1.0,
 1.0,
@@ -6756,629 +7595,75 @@
 1.1
 ]
 },
-"modern": {
-"money": [
--9.91,
--4.13,
--2.32,
--1.45,
--0.38,
-0.52,
-1.09,
-1.54,
-1.86,
-2.27,
-2.79,
-3.33,
-3.98,
-4.37,
-4.92,
-5.41,
-6.17,
-7.09,
-7.86,
-9.0,
-12.89
-],
-"status": [
--1.14,
-3.21,
-4.74,
-6.0,
-6.96,
-7.77,
-8.52,
-9.33,
-9.9,
-10.44,
-10.86,
-11.31,
-12.03,
-12.96,
-13.68,
-14.43,
-15.27,
-16.83,
-18.33,
-20.97,
-27.33
-],
-"fortune": [
--2.18,
--0.48,
-0.5,
-0.98,
-1.62,
-2.0,
-2.4,
-2.68,
-3.204,
-3.5,
-3.8,
-4.04,
-4.284,
-4.62,
-4.88,
-5.18,
-5.524,
-5.86,
-6.344,
-7.664,
-10.664
-],
-"conduct": [
--1.878,
--0.198,
-0.16,
-0.57,
-0.8,
-1.2,
-1.45,
-1.71,
-1.86,
-2.1,
-2.31,
-2.64,
-2.88,
-3.12,
-3.28,
-3.482,
-3.78,
-4.26,
-4.912,
-5.442,
-9.62
-],
-"mind": [
-0.06,
-1.86,
-2.58,
-2.88,
-3.24,
-3.43,
-3.81,
-4.12,
-4.32,
-4.58,
-4.92,
-5.16,
-5.52,
-5.82,
-6.11,
-6.36,
-6.84,
-7.2,
-7.86,
-9.18,
-17.96
-],
-"temper": [
--2.06,
--1.22,
--0.8,
--0.6,
--0.4,
--0.12,
-0.0,
-0.16,
-0.4,
-0.6,
-0.6,
-0.66,
-0.93,
-1.2,
-1.2,
-1.26,
-1.5,
-1.8,
-2.0,
-2.6,
-4.32
-],
-"mood": [
--1.48,
--0.22,
-0.2,
-0.58,
-0.762,
-0.98,
-1.16,
-1.26,
-1.422,
-1.62,
-1.8,
-1.92,
-2.18,
-2.342,
-2.52,
-2.742,
-2.94,
-3.18,
-3.582,
-4.2,
-5.742
-],
-"courage": [
--0.6,
--0.1,
-0.3,
-0.36,
-0.6,
-0.6,
-0.72,
-0.9,
-0.96,
-1.2,
-1.2,
-1.26,
-1.5,
-1.56,
-1.7,
-1.86,
-2.1,
-2.22,
-2.64,
-3.08,
-5.06
-],
-"rivals": [
-0.3,
-0.6,
-0.6,
-0.6,
-0.6,
-0.9,
-0.9,
-0.9,
-0.9,
-1.2,
-1.2,
-1.32,
-1.4,
-1.46,
-1.5,
-1.5,
-1.7,
-1.8,
-2.06,
-2.36,
-2.96
-],
-"faith": [
--0.3,
-0.6,
-0.9,
-1.18,
-1.37,
-1.56,
-1.8,
-2.04,
-2.28,
-2.42,
-2.64,
-2.88,
-3.1,
-3.34,
-3.6,
-3.9,
-4.2,
-4.56,
-5.0,
-5.54,
-8.76
-],
-"speech": [
-0.0,
-0.93,
-1.2,
-1.62,
-1.8,
-1.86,
-2.1,
-2.13,
-2.25,
-2.4,
-2.46,
-2.55,
-2.7,
-2.79,
-3.0,
-3.12,
-3.3,
-3.48,
-3.78,
-4.08,
-5.19
-],
-"property": [
--0.66,
--0.66,
--0.66,
-0.0,
-0.6,
-0.6,
-0.6,
-0.66,
-0.66,
-0.66,
-0.66,
-0.66,
-0.8,
-1.2,
-1.26,
-1.32,
-1.48,
-1.86,
-1.98,
-2.46,
-4.44
-],
-"spending": [
--0.66,
-0.21,
-0.6,
-0.72,
-1.2,
-1.2,
-1.26,
-1.59,
-1.74,
-1.86,
-1.92,
-1.98,
-2.28,
-2.46,
-2.52,
-2.82,
-3.06,
-3.18,
-3.48,
-3.84,
-5.1
-],
-"friends": [
--1.2,
--0.6,
-0.0,
-0.0,
-0.0,
-0.18,
-0.6,
-0.6,
-0.6,
-0.66,
-0.72,
-1.2,
-1.2,
-1.26,
-1.26,
-1.59,
-1.8,
-1.86,
-1.98,
-2.52,
-4.38
-],
-"family": [
--1.8,
--1.2,
--0.6,
--0.6,
--0.6,
--0.6,
--0.6,
--0.6,
-0.0,
-0.0,
-0.0,
-0.06,
-0.6,
-0.6,
-0.6,
-0.6,
-0.66,
-0.72,
-1.2,
-1.32,
-2.1
-],
-"siblings": [
--3.46,
--1.86,
--1.6,
--1.36,
--1.06,
--0.8,
--0.66,
--0.6,
--0.2,
-0.0,
-0.06,
-0.2,
-0.4,
-0.4,
-0.8,
-0.8,
-0.86,
-1.2,
-1.6,
-1.66,
-3.78
-],
-"parents": [
--1.86,
--1.26,
--1.26,
--1.26,
--1.2,
--0.66,
--0.6,
--0.6,
--0.6,
--0.6,
--0.6,
--0.6,
--0.6,
--0.6,
--0.6,
--0.6,
--0.6,
--0.6,
--0.6,
-0.72,
-0.72
-],
-"father": [
--4.08,
--2.26,
--1.86,
--1.6,
--1.46,
--1.2,
--1.2,
--0.84,
--0.8,
--0.8,
--0.8,
--0.8,
--0.54,
--0.4,
--0.4,
--0.4,
-0.0,
-0.4,
-0.4,
-0.8,
-1.86
-],
-"mother": [
--3.36,
--2.7,
--2.3,
--2.26,
--2.1,
--1.9,
--1.66,
--1.5,
--1.5,
--1.36,
--1.2,
--1.2,
--1.1,
--0.84,
--0.78,
--0.7,
--0.4,
--0.4,
--0.3,
-0.02,
-0.82
-],
-"marriage": [
--3.46,
--1.72,
--0.67,
--0.4,
--0.07,
-0.2,
-0.4,
-0.66,
-0.8,
-0.93,
-1.14,
-1.22,
-1.46,
-1.65,
-2.0,
-2.12,
-2.42,
-2.94,
-3.52,
-4.04,
-6.62
-],
-"children": [
--4.165,
--2.625,
--2.06,
--1.6,
--1.34,
--1.04,
--0.8,
--0.66,
--0.46,
--0.28,
--0.14,
-0.08,
-0.36,
-0.48,
-0.72,
-0.92,
-1.12,
-1.28,
-1.62,
-2.15,
-3.9
-],
-"health": [
--8.176,
--5.948,
--5.107,
--4.452,
--3.962,
--3.626,
--3.402,
--3.062,
--2.844,
--2.54,
--2.364,
--2.22,
--1.944,
--1.822,
--1.564,
--1.304,
--0.96,
--0.522,
-0.0,
-0.514,
-2.06
-],
-"independence": [
--1.56,
--1.26,
--0.93,
--0.66,
--0.66,
--0.36,
--0.3,
--0.06,
-0.0,
-0.21,
-0.3,
-0.33,
-0.6,
-0.6,
-0.6,
-0.9,
-0.93,
-1.2,
-1.53,
-1.86,
-3.51
-],
-"looks": [
--0.86,
--0.2,
--0.06,
-0.54,
-0.6,
-0.6,
-0.6,
-0.66,
-1.06,
-1.2,
-1.26,
-1.4,
-1.46,
-1.8,
-1.86,
-2.0,
-2.12,
-2.46,
-2.72,
-3.18,
-4.58
-]
-},
 "lal_kitab": {
 "money": [
--5.92,
--1.52,
+-6.72,
+-2.4,
 -0.8,
-0.08,
-0.8,
-1.2,
-1.6,
-1.88,
-2.4,
-3.12,
-3.36,
-3.72,
-4.16,
-4.52,
-5.12,
-5.6,
-6.0,
-6.64,
-8.04,
-9.36,
-15.4
-],
-"status": [
--0.96,
-0.8,
-0.8,
-0.8,
-0.88,
-1.2,
-1.6,
-1.6,
-1.6,
-1.6,
-2.0,
-2.12,
-2.4,
-2.48,
-2.64,
-3.12,
-3.36,
-3.84,
-5.2,
-6.0,
-10.56
-],
-"fortune": [
--4.88,
--1.6,
--0.88,
 -0.4,
-0.0,
-0.4,
 0.48,
-0.8,
-1.2,
-1.6,
+1.12,
 1.6,
 2.0,
 2.4,
 2.8,
-3.2,
-3.76,
-4.24,
-5.04,
-6.08,
-7.36,
-16.8
+3.36,
+3.92,
+4.12,
+4.8,
+5.12,
+5.76,
+6.16,
+6.64,
+8.88,
+9.76,
+15.76
+],
+"status": [
+-0.96,
+0.8,
+0.88,
+1.2,
+1.2,
+1.6,
+1.92,
+2.0,
+2.08,
+2.4,
+2.8,
+2.8,
+2.88,
+3.28,
+3.6,
+3.6,
+4.0,
+4.56,
+5.28,
+6.4,
+10.64
+],
+"fortune": [
+-4.88,
+-2.4,
+-1.76,
+-1.2,
+-0.8,
+-0.4,
+-0.32,
+0.0,
+0.4,
+0.72,
+1.12,
+1.52,
+1.76,
+2.0,
+2.48,
+2.88,
+3.6,
+4.16,
+5.2,
+6.56,
+15.6
 ],
 "conduct": [
 -3.76,
@@ -7426,6 +7711,29 @@
 3.2,
 4.96
 ],
+"temper": [
+-3.32,
+-2.4,
+-2.0,
+-1.6,
+-1.6,
+-1.2,
+-1.2,
+-0.8,
+-0.4,
+-0.4,
+-0.4,
+-0.4,
+-0.4,
+-0.4,
+-0.4,
+-0.4,
+-0.4,
+-0.4,
+0.0,
+0.4,
+0.8
+],
 "courage": [
 -1.6,
 -0.8,
@@ -7453,21 +7761,21 @@
 0.4,
 0.4,
 0.4,
-0.4,
-0.4,
 0.8,
 0.8,
+0.8,
 1.2,
 1.2,
 1.2,
 1.6,
 1.6,
 1.6,
-2.0,
 2.0,
 2.0,
 2.0,
 2.4,
+2.8,
+2.8,
 2.8,
 3.2,
 4.8
@@ -7480,12 +7788,12 @@
 0.8,
 0.8,
 0.8,
-0.88,
 1.6,
 1.6,
 1.6,
 1.6,
-1.68,
+1.6,
+1.76,
 2.4,
 2.4,
 2.4,
@@ -7496,10 +7804,11 @@
 6.64
 ],
 "property": [
--0.8,
+-1.6,
 -0.8,
 -0.4,
 0.4,
+0.8,
 0.8,
 0.8,
 0.8,
@@ -7508,14 +7817,13 @@
 1.6,
 1.6,
 1.6,
-1.6,
 1.68,
 2.0,
 2.4,
-2.4,
+2.48,
 2.8,
-2.92,
-3.68,
+3.2,
+3.72,
 6.08
 ],
 "friends": [
@@ -7612,56 +7920,58 @@
 ],
 "marriage": [
 -5.92,
--2.96,
--2.16,
+-3.2,
+-2.56,
+-2.0,
 -1.6,
--1.44,
+-1.2,
 -0.8,
 -0.4,
 0.0,
+0.16,
 0.4,
-0.4,
-0.72,
+0.56,
 0.8,
 0.96,
 1.2,
 1.6,
-1.6,
-1.84,
-2.4,
-2.8,
-3.6,
+1.76,
+2.0,
+2.56,
+3.36,
 6.48
 ],
 "children": [
 -7.28,
--4.0,
--3.2,
--2.88,
--2.48,
+-3.68,
+-2.96,
+-2.8,
 -2.08,
 -1.68,
--1.6,
+-1.36,
 -1.2,
 -0.88,
--0.8,
 -0.8,
 -0.48,
 -0.4,
 -0.16,
 0.0,
 0.4,
-0.4,
+0.64,
 0.8,
-1.6,
-3.52
+1.2,
+1.52,
+2.4,
+5.12
 ],
 "health": [
--6.0,
+-6.8,
+-4.08,
 -3.6,
--3.2,
+-2.96,
 -2.48,
 -2.4,
+-2.0,
 -2.0,
 -1.6,
 -1.6,
@@ -7670,14 +7980,12 @@
 -0.8,
 -0.8,
 -0.4,
--0.24,
 0.0,
 0.4,
-0.8,
-0.8,
+0.4,
+0.96,
 1.36,
-2.0,
-2.96
+2.56
 ],
 "independence": [
 0,
@@ -7702,36 +8010,11 @@
 2.4,
 3.2
 ],
-"temper": [
--2.88,
--2.08,
--1.6,
--1.6,
--1.2,
--1.2,
--0.88,
--0.8,
--0.8,
--0.8,
--0.8,
--0.4,
--0.4,
--0.4,
-0.0,
-0.4,
-0.8,
-0.8,
-0.8,
-0.8,
-1.6
-],
 "siblings": [
 -4.88,
--2.4,
 -1.68,
 -1.6,
 -1.6,
--1.36,
 -0.88,
 -0.8,
 -0.8,
@@ -7739,14 +8022,16 @@
 -0.8,
 -0.8,
 -0.8,
--0.8,
--0.8,
--0.8,
--0.08,
+-0.48,
+-0.4,
 0.0,
+0.4,
+0.4,
+0.4,
 0.8,
 0.8,
-1.6
+1.2,
+2.0
 ],
 "mood": [
 -2.56,
@@ -7778,7 +8063,7 @@
 -1.6,
 -1.6,
 -1.6,
--1.2,
+-1.28,
 -0.8,
 -0.8,
 -0.8,

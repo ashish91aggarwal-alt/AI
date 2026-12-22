@@ -1,0 +1,94 @@
+{
+ "text": "Prathamik Nakshatriya Jyotish Shiksha, Bhaag-1 (KP primer), Shalini Dwivedi, The Astrology Online (c. 2014), in copyright: rules only, in our own words",
+ "translation_used": "Hindi original",
+ "chapters_done": [
+  "pp.1-10"
+ ],
+ "chapters_not_found": [],
+ "rules": [
+  {
+   "id": "kp_seekhen_1",
+   "ref": "KP Jyotish Paddhati Seekhen (Shalini Dwivedi) p.9",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "vehicle purchase",
+   "content": "For buying a vehicle, houses 4 and 11 support the matter; houses 12, 3 and 8 work against it.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:kp_kundli_hindi (rules 233: 4,11,12 help; 3,8 oppose)",
+   "inputs": "birth chart"
+  },
+  {
+   "id": "kp_seekhen_2",
+   "ref": "KP Jyotish Paddhati Seekhen (Shalini Dwivedi) p.9",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "house purchase",
+   "content": "For buying a house, houses 4 and 11 support the matter; houses 12, 3 and 8 work against it.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:kp_kundli_hindi (rule 234)",
+   "inputs": "birth chart"
+  },
+  {
+   "id": "kp_seekhen_3",
+   "ref": "KP Jyotish Paddhati Seekhen (Shalini Dwivedi) p.5",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "horary number",
+   "content": "Horary 1-249: the number's sub lord being lagna or Moon star lord gives success; being lagna or Moon sign lord is doubtful, so take another number; absent from ruling planets means no.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new",
+   "inputs": "horary number, ruling planets"
+  },
+  {
+   "id": "kp_seekhen_4",
+   "ref": "KP Jyotish Paddhati Seekhen (Shalini Dwivedi) p.5",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "speed of result",
+   "content": "If the lagna sub lord is a fast-moving planet the matter comes quickly; if a slow one, it comes with delay.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:kp_kundli_hindi (340: fast or slow sub lord)",
+   "inputs": "birth chart"
+  },
+  {
+   "id": "kp_seekhen_5",
+   "ref": "KP Jyotish Paddhati Seekhen (Shalini Dwivedi) p.5-6",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "timing by transit",
+   "content": "Time an event when a transiting point reaches the ruling planets: rising degree within a day, Moon within a month, Sun within a year, Jupiter for longer spans.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:kp_reader_6 (lagna transit only); variant:kp_astro_secrets",
+   "inputs": "ruling planets, transits"
+  },
+  {
+   "id": "kp_seekhen_6",
+   "ref": "KP Jyotish Paddhati Seekhen (Shalini Dwivedi) p.10",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "transit judgement",
+   "content": "KP reads each transit from lagna through star and sub lords; sade sati, ashtakavarga, Jupiter strength and Moon in the 8th carry no weight, only Punarphoo yoga matters.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:kp_reader_5 (uses Moon-based transits); variant:kp_astro_secrets (11: transit from lagna)",
+   "inputs": "birth chart"
+  }
+ ]
+}
