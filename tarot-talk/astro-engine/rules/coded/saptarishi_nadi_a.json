@@ -1,0 +1,3464 @@
+{
+ "file": "saptarishi_nadi_a",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R4, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "saptarishi_nadi_a_1": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "planet aspecting own sign, per planet",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_2": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "net malefic influence count (conjunction, aspect, flanking, sign lord)",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_3": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "occupant-of-own-sign transfer (dispositor takes occupant's nature)",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0,
+   "note": "page 15 and 21"
+  },
+  "saptarishi_nadi_a_4": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "relative-from-Moon factor check",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_5": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "female-influence count",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_6": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "node proxy by associate, including node aspects",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_7#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Sun",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Sun",
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_7#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_7#c": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_8": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        1,
+        7
+       ]
+      },
+      {
+       "lords_together": [
+        3,
+        7
+       ]
+      },
+      {
+       "lords_together": [
+        7,
+        10
+       ]
+      },
+      {
+       "lords_together": [
+        7,
+        11
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "romantic",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_9": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "deliberate-self influence on 1st and 8th",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_10": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            2
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            2
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            2
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            2
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            2
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            2
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "detached_from_family",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_11": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            4
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            4
+           ]
+          },
+          {
+           "lord_with": [
+            4,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            4,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            4
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            4
+           ]
+          },
+          {
+           "lord_with": [
+            4,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            4,
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            4
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            4
+           ]
+          },
+          {
+           "lord_with": [
+            4,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            4,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            4
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            4
+           ]
+          },
+          {
+           "lord_with": [
+            4,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            4,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            4
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            4
+           ]
+          },
+          {
+           "lord_with": [
+            4,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            4,
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            4
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            4
+           ]
+          },
+          {
+           "lord_with": [
+            4,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            4,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "lives_abroad",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_12": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            7
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            7
+           ]
+          },
+          {
+           "lord_with": [
+            7,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            7,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            7
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            7
+           ]
+          },
+          {
+           "lord_with": [
+            7,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            7,
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            7
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            7
+           ]
+          },
+          {
+           "lord_with": [
+            7,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            7,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            7
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            7
+           ]
+          },
+          {
+           "lord_with": [
+            7,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            7,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            7
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            7
+           ]
+          },
+          {
+           "lord_with": [
+            7,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            7,
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            7
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            7
+           ]
+          },
+          {
+           "lord_with": [
+            7,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            7,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_13": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "Sun-Moon separation threshold 72 degrees",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_14": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        2
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        2
+       ]
+      },
+      {
+       "lord_with": [
+        2,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        2,
+        "Saturn"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Rahu",
+        2
+       ]
+      },
+      {
+       "aspects_house": [
+        "Rahu",
+        2
+       ]
+      },
+      {
+       "lord_with": [
+        2,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        2,
+        "Rahu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "debts",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_15": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        2
+       ]
+      },
+      {
+       "aspects_house": [
+        "Jupiter",
+        2
+       ]
+      },
+      {
+       "lord_with": [
+        2,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        2,
+        "Jupiter"
+       ]
+      }
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "any": [
+         {
+          "in_house": [
+           "Saturn",
+           2
+          ]
+         },
+         {
+          "aspects_house": [
+           "Saturn",
+           2
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "in_house": [
+           "Rahu",
+           2
+          ]
+         },
+         {
+          "aspects_house": [
+           "Rahu",
+           2
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "good_saver",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_16": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            2
+           ]
+          },
+          {
+           "lord_with": [
+            2,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            2,
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            2
+           ]
+          },
+          {
+           "lord_with": [
+            2,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            2,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "lords_together": [
+        2,
+        6
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_17": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            2
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            2
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "all": [
+          {
+           "from_planet": [
+            "Saturn",
+            "Mercury",
+            2
+           ]
+          },
+          {
+           "from_planet": [
+            "Rahu",
+            "Mercury",
+            12
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "from_planet": [
+            "Saturn",
+            "Mercury",
+            12
+           ]
+          },
+          {
+           "from_planet": [
+            "Rahu",
+            "Mercury",
+            2
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_18": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Rahu"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Rahu"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "in_house": [
+          "Moon",
+          1
+         ]
+        },
+        {
+         "aspects_house": [
+          "Moon",
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "in_house": [
+          "Moon",
+          2
+         ]
+        },
+        {
+         "aspects_house": [
+          "Moon",
+          2
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_19": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "profession scoring from lagna and Moon-lagna influences",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_20#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        2
+       ]
+      },
+      {
+       "aspects_house": [
+        "Sun",
+        2
+       ]
+      },
+      {
+       "lord_with": [
+        2,
+        "Sun"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        2,
+        "Sun"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        2
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        2
+       ]
+      },
+      {
+       "lord_with": [
+        2,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        2,
+        "Saturn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "healing_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_20#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "in_house": [
+          "Sun",
+          2
+         ]
+        },
+        {
+         "aspects_house": [
+          "Sun",
+          2
+         ]
+        },
+        {
+         "lord_with": [
+          2,
+          "Sun"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          2,
+          "Sun"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "in_house": [
+          "Saturn",
+          2
+         ]
+        },
+        {
+         "aspects_house": [
+          "Saturn",
+          2
+         ]
+        },
+        {
+         "lord_with": [
+          2,
+          "Saturn"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          2,
+          "Saturn"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "in_house": [
+          "Rahu",
+          2
+         ]
+        },
+        {
+         "aspects_house": [
+          "Rahu",
+          2
+         ]
+        },
+        {
+         "lord_with": [
+          2,
+          "Rahu"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          2,
+          "Rahu"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            1
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            1
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            1
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            1
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            1
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            1
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            1
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            1
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            1
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            1
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            1
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            1
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "healing_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_21": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            2
+           ]
+          },
+          {
+           "lord_with": [
+            2,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            2,
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Mars",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Mars",
+            2
+           ]
+          },
+          {
+           "lord_with": [
+            2,
+            "Mars"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            2,
+            "Mars"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            1
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            1
+           ]
+          },
+          {
+           "lord_with": [
+            1,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            1,
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Mars",
+            1
+           ]
+          },
+          {
+           "aspects_house": [
+            "Mars",
+            1
+           ]
+          },
+          {
+           "lord_with": [
+            1,
+            "Mars"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            1,
+            "Mars"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "technical_work",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_22": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        2
+       ]
+      },
+      {
+       "aspects_house": [
+        "Jupiter",
+        2
+       ]
+      },
+      {
+       "lord_with": [
+        2,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        2,
+        "Jupiter"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Venus",
+        2
+       ]
+      },
+      {
+       "aspects_house": [
+        "Venus",
+        2
+       ]
+      },
+      {
+       "lord_with": [
+        2,
+        "Venus"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        2,
+        "Venus"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "in_house": [
+          "Jupiter",
+          1
+         ]
+        },
+        {
+         "aspects_house": [
+          "Jupiter",
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "in_house": [
+          "Venus",
+          1
+         ]
+        },
+        {
+         "aspects_house": [
+          "Venus",
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "in_house": [
+          "Jupiter",
+          10
+         ]
+        },
+        {
+         "aspects_house": [
+          "Jupiter",
+          10
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "in_house": [
+          "Venus",
+          10
+         ]
+        },
+        {
+         "aspects_house": [
+          "Venus",
+          10
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "law_and_justice",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_23": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "in_house": [
+          "Sun",
+          1
+         ]
+        },
+        {
+         "aspects_house": [
+          "Sun",
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "in_house": [
+          "Mars",
+          1
+         ]
+        },
+        {
+         "aspects_house": [
+          "Mars",
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "in_house": [
+          "Jupiter",
+          1
+         ]
+        },
+        {
+         "aspects_house": [
+          "Jupiter",
+          1
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lords_together": [
+        1,
+        9
+       ]
+      },
+      {
+       "lords_together": [
+        1,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "works_with_authority",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_24": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        1
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        1
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Saturn"
+       ]
+      }
+     ]
+    },
+    {
+     "lords_together": [
+      1,
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "land_and_water_work",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_25": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        1
+       ]
+      },
+      {
+       "aspects_house": [
+        "Jupiter",
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_in": [
+        1,
+        2
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        11
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "finance_work",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_26": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        1
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mars",
+        1
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Mars"
+       ]
+      }
+     ]
+    },
+    {
+     "lords_together": [
+      1,
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_27": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        1,
+        4
+       ]
+      },
+      {
+       "lords_together": [
+        1,
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        1
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mercury",
+        1
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Mercury"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Mercury"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "interest_in_astrology",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0,
+   "note": "approximate: one of 4th/9th lords"
+  },
+  "saptarishi_nadi_a_28": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "strength comparison of lagna and 9th-as-lagna",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_29": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Mars",
+            1
+           ]
+          },
+          {
+           "aspects_house": [
+            "Mars",
+            1
+           ]
+          },
+          {
+           "lord_with": [
+            1,
+            "Mars"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            1,
+            "Mars"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            1
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            1
+           ]
+          },
+          {
+           "lord_with": [
+            1,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            1,
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Moon",
+            "Mars"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Moon",
+            "Mars"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Moon",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Moon",
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "short_tempered",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_30": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Mars"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Mars"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Ketu"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "courageous",
+     "tone": "~"
+    },
+    {
+     "key": "intense",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_31": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        4
+       ]
+      },
+      {
+       "aspects_house": [
+        "Jupiter",
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        4,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        4,
+        "Jupiter"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "calm",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_32": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "in_house": [
+          "Mars",
+          4
+         ]
+        },
+        {
+         "aspects_house": [
+          "Mars",
+          4
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "lord_with": [
+          4,
+          "Mars"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          4,
+          "Mars"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Mars"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Mars"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "logical_mind",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_33": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        5
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mars",
+        5
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        5,
+        "Mars"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "intelligent",
+     "tone": "+"
+    },
+    {
+     "key": "logical_mind",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_34": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "lagna": "Leo"
+        },
+        {
+         "aspected_by": [
+          "Sun",
+          "Jupiter"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Scorpio"
+        },
+        {
+         "aspected_by": [
+          "Mars",
+          "Jupiter"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "perceptive",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_35": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        2,
+        6
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            2
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Mercury",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mercury",
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "communication_work",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_36": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "6th-lord reducing influence",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_37": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Rahu",
+        12
+       ]
+      },
+      {
+       "aspects_house": [
+        "Rahu",
+        12
+       ]
+      },
+      {
+       "lord_with": [
+        12,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        12,
+        "Rahu"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        12
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        12
+       ]
+      },
+      {
+       "lord_with": [
+        12,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        12,
+        "Saturn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "tight_with_money",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_38": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        4
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mars",
+        4
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        4,
+        "Mars"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        4
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        4
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        4,
+        "Saturn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_39": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        6
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mars",
+        6
+       ]
+      },
+      {
+       "lord_with": [
+        6,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        6,
+        "Mars"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        6
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mercury",
+        6
+       ]
+      },
+      {
+       "lord_with": [
+        6,
+        "Mercury"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        6,
+        "Mercury"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "quarrelsome",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_40": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "aggressor/relative affliction pairing",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_41": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "weak two-sign lord linking two relatives",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_42": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      5,
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "close_to_family",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_43": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      7,
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "good_spouse",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_44": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        8
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "lord_with": [
+          8,
+          "Saturn"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          8,
+          "Saturn"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "lord_with": [
+          8,
+          "Mars"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          8,
+          "Mars"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "lord_with": [
+          8,
+          "Rahu"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          8,
+          "Rahu"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "lives_abroad",
+     "tone": "~"
+    },
+    {
+     "key": "long_journeys",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_45": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      7,
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_46": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        7,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        7,
+        2
+       ]
+      },
+      {
+       "lord_in": [
+        7,
+        3
+       ]
+      },
+      {
+       "lord_in": [
+        7,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_in": [
+        10,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        2
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        3
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        4
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_47": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "marriage-causing planet tracked forward",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_48": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "house-to-body-part mole reading via Rahu",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_49": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "limb scar reading via Mars and Ketu",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_50": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "multi-factor affliction count",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_51": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "caste assignment",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_52": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "complexion from node and Saturn",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_53": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "female-planet dominance on lagna",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_54": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "son promise with retrograde Jupiter and 10th",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_55": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "male-birth denial by female influence",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_56": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        7
+       ]
+      },
+      {
+       "aspects_house": [
+        "Jupiter",
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        2
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_57": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Ketu",
+            9
+           ]
+          },
+          {
+           "aspects_house": [
+            "Ketu",
+            9
+           ]
+          },
+          {
+           "lord_with": [
+            9,
+            "Ketu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            9,
+            "Ketu"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Mars",
+            4
+           ]
+          },
+          {
+           "aspects_house": [
+            "Mars",
+            4
+           ]
+          },
+          {
+           "lord_with": [
+            4,
+            "Mars"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            4,
+            "Mars"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Mars",
+            9
+           ]
+          },
+          {
+           "aspects_house": [
+            "Mars",
+            9
+           ]
+          },
+          {
+           "lord_with": [
+            9,
+            "Mars"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            9,
+            "Mars"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Ketu",
+            4
+           ]
+          },
+          {
+           "aspects_house": [
+            "Ketu",
+            4
+           ]
+          },
+          {
+           "lord_with": [
+            4,
+            "Ketu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            4,
+            "Ketu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "father_hardship",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_58": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        2
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mars",
+        2
+       ]
+      },
+      {
+       "lord_with": [
+        2,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        2,
+        "Mars"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        2
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        2
+       ]
+      },
+      {
+       "lord_with": [
+        2,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        2,
+        "Saturn"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Rahu",
+        2
+       ]
+      },
+      {
+       "aspects_house": [
+        "Rahu",
+        2
+       ]
+      },
+      {
+       "lord_with": [
+        2,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        2,
+        "Rahu"
+       ]
+      }
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "in_house": [
+         "Jupiter",
+         2
+        ]
+       },
+       {
+        "aspects_house": [
+         "Jupiter",
+         2
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "multiple_marriages",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_59": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "relative's successive spouse houses",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_60": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "relative's 8th-lord dasha",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_61": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "dominant planet on 1st/8th to solar month",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_62": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "bhukti-on-dasha influence regardless of placement",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_63": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "common afflicted house of dasha and bhukti lords",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_64": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "dasha and bhukti lords enemy to lagna lord",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_65": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "malefic dasha in dusthana triad",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_66": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "separative transfer to dasha lord",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_67": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "bhukti lord covering all factors of a matter",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_68#a": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Saturn"
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        4
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        4
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        4,
+        "Saturn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_68#b": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mars"
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        4
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mars",
+        4
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        4,
+        "Mars"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_69": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "planet aspects own sign and receives benefic aspect",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_70": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "relative's yogakaraka dasha from two lagnas",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "saptarishi_nadi_a_71": {
+   "domain": "method",
+   "maps_to": "engine/classical_match.py",
+   "status": "not_built",
+   "needs": "stature scoring",
+   "traits": [
+    {
+     "key": "body_build",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  }
+ }
+}
