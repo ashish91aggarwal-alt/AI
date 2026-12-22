@@ -37,12 +37,12 @@ SCHOOL_W = {"parashari": 1.0, "nadi": 0.8, "jaimini": 0.8, "lal_kitab": 0.7, "na
 SCHOOL_EN = {"parashari": "Parashari classics (BPHS, Phaladeepika, Saravali...)", "nadi": "Nadi texts (Deva Keralam, Bhrigu)",
              "jaimini": "Jaimini Sutras", "lal_kitab": "Lal Kitab", "nakshatra": "Birth-star texts",
              "modern": "Modern Hindi compendia", "engine": "Engine's own wealth calculation"}
-NADI = {"Nadi", "deva_keralam", "bhrigu_paddhati", "Bhrigu Sutras", "saptarishi_nadi_a", "secrets_of_nadi"}
+NADI = {"Nadi", "deva_keralam", "bhrigu_paddhati", "Bhrigu Sutras", "saptarishi_nadi_a", "secrets_of_nadi", "prachin_nadi_jyotish", "santan_nadi"}
 JAIMINI = {"Jaimini Sutras"}
 MODERN = {"sahasra_jyotish_yoga", "katwe_graha_vichar", "phalit_rajendra", "jyotish_navneet", "vyavaharik_jyotish_sarvasvam",
           "jyotish_sarva_sangrah", "jyotishsar", "yogini_dasha_book",
           "astrology_of_professions", "raman_htjh_1", "raman_htjh_2", "kn_rao_mundane",
-          "jataka_navaneetam", "saxena_married_life", "adhana_kundli", "velayudhan_science", "natarajan_matching", "kp_astro_secrets", "lessons_on_vedic_astrology_2", "marvel_blind_chart", "saptarishi_nadi_b", "saptarishi_nadi_c", "saral_jyotish_1", "saral_jyotish_2", "saral_jyotish_3", "saral_jyotish_4", "saral_jyotish_5", "saral_jyotish_6", "timing_of_marriage", "kp_astro_book_1", "kp_astro_book_2", "medical_astrology", "adhyatma_jyotish_vichar", "kaalsarp_dosh", "aao_jyotish_seekhen", "kp_paddhati_hindi", "kp_kundli_hindi", "ghar_baithe_jyotishi", "jyotish_evam_vastu", "gochar_vichar", "jyotish_piyush", "jyotish_rognidan", "jyotish_rahasya", "jyotish_martand", "shrimali_phalit_sutra"}
+          "jataka_navaneetam", "saxena_married_life", "adhana_kundli", "velayudhan_science", "natarajan_matching", "kp_astro_secrets", "lessons_on_vedic_astrology_2", "marvel_blind_chart", "saptarishi_nadi_b", "saptarishi_nadi_c", "saral_jyotish_1", "saral_jyotish_2", "saral_jyotish_3", "saral_jyotish_4", "saral_jyotish_5", "saral_jyotish_6", "timing_of_marriage", "kp_astro_book_1", "kp_astro_book_2", "medical_astrology", "adhyatma_jyotish_vichar", "kaalsarp_dosh", "aao_jyotish_seekhen", "kp_paddhati_hindi", "kp_kundli_hindi", "ghar_baithe_jyotishi", "jyotish_evam_vastu", "gochar_vichar", "jyotish_piyush", "jyotish_rognidan", "jyotish_rahasya", "jyotish_martand", "shrimali_phalit_sutra", "jyotish_swayam_shikshak", "jyotish_lallu_puran", "manglik_dosh"}
 NAKSHATRA_FAM = {"jyotish_kaumudi_nakshatra", "revati_nakshatra", "nakshatra_visheshtayen"}
 DOMAINS = {"natal", "lal_kitab", "nakshatra"}
 QN = 21                                  # quantiles kept per school and axis (0, 5, ..., 100 %)

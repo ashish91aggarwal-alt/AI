@@ -1,0 +1,604 @@
+{
+ "file": "prachin_nadi_jyotish",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R11, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "prachin_nadi_jyotish_1#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "empty_from": [
+      "Sun",
+      12
+     ]
+    },
+    {
+     "empty_from": [
+      "Sun",
+      11
+     ]
+    },
+    {
+     "empty_from": [
+      "Sun",
+      10
+     ]
+    },
+    {
+     "empty_from": [
+      "Sun",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Sun: four empty signs behind",
+   "advisable": true
+  },
+  "prachin_nadi_jyotish_1#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "empty_from": [
+      "Moon",
+      12
+     ]
+    },
+    {
+     "empty_from": [
+      "Moon",
+      11
+     ]
+    },
+    {
+     "empty_from": [
+      "Moon",
+      10
+     ]
+    },
+    {
+     "empty_from": [
+      "Moon",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Moon: four empty signs behind",
+   "advisable": true
+  },
+  "prachin_nadi_jyotish_1#c": {
+   "domain": "natal",
+   "cond": [
+    {
+     "empty_from": [
+      "Mars",
+      12
+     ]
+    },
+    {
+     "empty_from": [
+      "Mars",
+      11
+     ]
+    },
+    {
+     "empty_from": [
+      "Mars",
+      10
+     ]
+    },
+    {
+     "empty_from": [
+      "Mars",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Mars: four empty signs behind",
+   "advisable": true
+  },
+  "prachin_nadi_jyotish_1#d": {
+   "domain": "natal",
+   "cond": [
+    {
+     "empty_from": [
+      "Mercury",
+      12
+     ]
+    },
+    {
+     "empty_from": [
+      "Mercury",
+      11
+     ]
+    },
+    {
+     "empty_from": [
+      "Mercury",
+      10
+     ]
+    },
+    {
+     "empty_from": [
+      "Mercury",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Mercury: four empty signs behind",
+   "advisable": true
+  },
+  "prachin_nadi_jyotish_1#e": {
+   "domain": "natal",
+   "cond": [
+    {
+     "empty_from": [
+      "Jupiter",
+      12
+     ]
+    },
+    {
+     "empty_from": [
+      "Jupiter",
+      11
+     ]
+    },
+    {
+     "empty_from": [
+      "Jupiter",
+      10
+     ]
+    },
+    {
+     "empty_from": [
+      "Jupiter",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Jupiter: four empty signs behind",
+   "advisable": true
+  },
+  "prachin_nadi_jyotish_1#f": {
+   "domain": "natal",
+   "cond": [
+    {
+     "empty_from": [
+      "Venus",
+      12
+     ]
+    },
+    {
+     "empty_from": [
+      "Venus",
+      11
+     ]
+    },
+    {
+     "empty_from": [
+      "Venus",
+      10
+     ]
+    },
+    {
+     "empty_from": [
+      "Venus",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Venus: four empty signs behind",
+   "advisable": true
+  },
+  "prachin_nadi_jyotish_1#g": {
+   "domain": "natal",
+   "cond": [
+    {
+     "empty_from": [
+      "Saturn",
+      12
+     ]
+    },
+    {
+     "empty_from": [
+      "Saturn",
+      11
+     ]
+    },
+    {
+     "empty_from": [
+      "Saturn",
+      10
+     ]
+    },
+    {
+     "empty_from": [
+      "Saturn",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Saturn: four empty signs behind",
+   "advisable": true
+  },
+  "prachin_nadi_jyotish_2": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "friend/enemy sequence in the signs behind a planet",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "prachin_nadi_jyotish_3": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "kartari grading by friendship of the two flanking planets",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "prachin_nadi_jyotish_4": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "partial (30-35%) Nadi influence weight from 3rd and 11th",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "prachin_nadi_jyotish_5": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "per-reference-point reading of 3rd/6th/8th/11th by five-fold friendship",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "prachin_nadi_jyotish_6": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "direction grouping with double entry of retrograde planets",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "prachin_nadi_jyotish_7": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "all nine planets in signs 2,3,4,6,7 (Nadi sign gender; Aquarius mixed)",
+   "traits": [
+    {
+     "key": "more_daughters",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "prachin_nadi_jyotish_8": {
+   "domain": "natal",
+   "cond": [
+    {
+     "weak": "Sun"
+    }
+   ],
+   "traits": [
+    {
+     "key": "food_habits",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "note": "'afflicted' read through the engine's weak test",
+   "advisable": false
+  },
+  "prachin_nadi_jyotish_9": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "dignity": [
+      "Mars",
+      "debilitated"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "prachin_nadi_jyotish_10": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "dignity": [
+      "Mars",
+      "exalted"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "good_spouse",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "prachin_nadi_jyotish_11": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Mercury",
+        "Venus"
+       ]
+      },
+      {
+       "from_planet": [
+        "Venus",
+        "Mercury",
+        5
+       ]
+      },
+      {
+       "from_planet": [
+        "Venus",
+        "Mercury",
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prachin_nadi_jyotish_12": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Mars",
+        "Venus"
+       ]
+      },
+      {
+       "from_planet": [
+        "Venus",
+        "Mars",
+        5
+       ]
+      },
+      {
+       "from_planet": [
+        "Venus",
+        "Mars",
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mars",
+        "Rahu"
+       ]
+      },
+      {
+       "from_planet": [
+        "Rahu",
+        "Mars",
+        5
+       ]
+      },
+      {
+       "from_planet": [
+        "Rahu",
+        "Mars",
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prachin_nadi_jyotish_13": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Mars",
+      "Cancer"
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mars",
+        "Rahu"
+       ]
+      },
+      {
+       "from_planet": [
+        "Rahu",
+        "Mars",
+        5
+       ]
+      },
+      {
+       "from_planet": [
+        "Rahu",
+        "Mars",
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "home_needs_care",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "prachin_nadi_jyotish_14": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Mars",
+      "Capricorn"
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mars",
+        "Rahu"
+       ]
+      },
+      {
+       "from_planet": [
+        "Rahu",
+        "Mars",
+        5
+       ]
+      },
+      {
+       "from_planet": [
+        "Rahu",
+        "Mars",
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "prachin_nadi_jyotish_15": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "karaka table for property type",
+   "traits": [],
+   "weight": 1.0,
+   "data": {
+    "Mars+Moon": "farmland",
+    "Mercury": "shop/business land",
+    "Venus": "built house",
+    "Saturn": "large industry",
+    "Rahu": "barren/burial ground",
+    "Ketu": "temple land"
+   },
+   "advisable": false
+  }
+ }
+}
