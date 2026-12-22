@@ -21,6 +21,8 @@ module.exports=(X)=>(M)=>{const P={...M.P,Lagna:X.rising},R=M.R,row=M.row,T={},f
   T["ishta_"+k]=()=>[row([X.planet,...X.ish]),...P7.map(p=>{const c=C[p].components_virupa,i=o.ishta[p];return row([P[p],f1(c.uchcha),f1(c.chesta),f1(i.ishta),f1(i.kashta),i.net>0?X.ishta:X.kashta]);})];
   T["bhava_"+k]=()=>[row([X.house,...X.bb]),...Object.entries(o.bhava_bala.houses).map(([h,x])=>row([h,P[x.lord],f1(x.parts.lord),x.parts.dig,f1(x.parts.drishti),String(x.parts.occupation).replace("-","−"),`**${f1(x.virupa)}**`,f2(x.rupas)]))];
   T["rays_"+k]=()=>[row([X.planet,...X.ray]),...P7.map(p=>row([P[p],{Sun:10,Moon:9,Mars:5,Mercury:5,Jupiter:7,Venus:8,Saturn:5}[p],f1(o.rays.planets[p]),...(()=>{const [m,w]=raym(o,p);return [`${w} (× ${m[0]})`,f1(o.rays.planets[p]*m[1])];})()]))];
+  T["prac_"+k]=()=>[row(X.prac),...P7.map(p=>row([P[p],(Math.floor(L[p]/30)-la+12)%12+1,[...Array(12).keys()].filter(i=>LORD[(la+i)%12]===p).map(i=>i+1).join(", "),f2(C[p].ratio),f1(o.vimshopaka[p].score_of_20),sn(o.vargas[p].D9),sn(o.vargas[p].D10)]))];
+  T["hprac_"+k]=()=>[row(X.hprac),...[...Array(12)].map((_,i)=>row([i+1,R[(la+i)%12],o.av.sav[(la+i)%12],f2(o.bhava_bala.houses[i+1].rupas)]))];
   T["chalit_"+k]=()=>[row([X.planet,...X.ch]),...P9.map(p=>{const h=(Math.floor(L[p]/30)-la+12)%12+1,c=o.chalit[p];return row([P[p],deg(L[p])+" "+sg(L[p]),h,c,h===c?X.same:`**${X.moved}**`]);})];
   const vt=(name,vs)=>T[name]=()=>[row([X.planet,...vs]),...["Lagna",...P9].map(p=>row([P[p],...vs.map(v=>sn(o.vargas[p][v]))]))];
   vt("va_"+k,["D1","D2","D3","D4","D7"]);vt("vb_"+k,["D9","D10","D12","D16","D20"]);vt("vc_"+k,["D24","D27","D30","D40","D45","D60"]);
