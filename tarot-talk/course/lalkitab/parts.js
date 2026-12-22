@@ -20,7 +20,7 @@ module.exports=(K,M,W)=>{W.level="Part";W.after=W.code==="hi"?"Is part ke baad a
   pair(a,f){const [o]=args(a);const one=(y,m,c)=>`<div>${draw({who:o.who,year:y,month:m},292)}<div class="kcap"><b>${c.replace(/_/g," ")}</b></div></div>`;return `<div class="kc" style="gap:34px">${one(o.y1,o.m1,o.c1)}${one(o.y2,o.m2,o.c2)}</div>`;},
   // where a planet is best, fixed and weak
   homes(a,f){const [p]=a.trim().split(/\s+/),t=a.includes("||")?a.slice(a.indexOf("||")+2).trim():"";const tx={},fl={};
-   for(let h=1;h<=12;h++){const m=L.marks(p,h),w=m.map(k=>X.mark[k]);tx[h]=[{t:String(h),f:15,c:"#8a6a14",w:700},...(m.length?[{t:w.slice(-1)[0],f:12.5,w:700,c:m.includes("low")?"#a5331b":m.includes("best")?"#2f6b4f":"#22379a"}]:[])];if(m.length)fl[h]=m.includes("low")?BRN:PUR;}
+   for(let h=1;h<=12;h++){const m=L.marks(p,h),w=m.map(k=>X.mark[k]);tx[h]=[{t:String(h),f:15,c:"#8a6a14",w:700},...(m.length?[{t:w.slice(-1)[0],f:m.includes("low")?10:12.5,w:700,c:m.includes("low")?"#a5331b":m.includes("best")?"#2f6b4f":"#22379a"}]:[])];if(m.length)fl[h]=m.includes("low")?BRN:PUR;}
    return side(K.kundli(280,{fill:fl,text:tx,font:15}),X.homesCap,t,f);},
   // one planet in one house: %in Sun 1 || good || care || do
   in(a,f){const [k,g,c,d]=a.split("||").map(x=>x.trim()),[p,hh]=k.split(/\s+/),h=+hh,m=L.marks(p,h);if(!g||!c||!d)throw Error("in "+k);
