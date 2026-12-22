@@ -42,7 +42,7 @@ JAIMINI = {"Jaimini Sutras"}
 MODERN = {"sahasra_jyotish_yoga", "katwe_graha_vichar", "phalit_rajendra", "jyotish_navneet", "vyavaharik_jyotish_sarvasvam",
           "jyotish_sarva_sangrah", "jyotishsar", "yogini_dasha_book",
           "astrology_of_professions", "raman_htjh_1", "raman_htjh_2", "kn_rao_mundane",
-          "jataka_navaneetam", "saxena_married_life", "adhana_kundli", "velayudhan_science", "natarajan_matching", "kp_astro_secrets", "lessons_on_vedic_astrology_2", "marvel_blind_chart", "saptarishi_nadi_b", "saptarishi_nadi_c", "saral_jyotish_1", "saral_jyotish_2", "saral_jyotish_3", "saral_jyotish_4", "saral_jyotish_5", "saral_jyotish_6", "timing_of_marriage", "kp_astro_book_1", "kp_astro_book_2"}
+          "jataka_navaneetam", "saxena_married_life", "adhana_kundli", "velayudhan_science", "natarajan_matching", "kp_astro_secrets", "lessons_on_vedic_astrology_2", "marvel_blind_chart", "saptarishi_nadi_b", "saptarishi_nadi_c", "saral_jyotish_1", "saral_jyotish_2", "saral_jyotish_3", "saral_jyotish_4", "saral_jyotish_5", "saral_jyotish_6", "timing_of_marriage", "kp_astro_book_1", "kp_astro_book_2", "medical_astrology", "adhyatma_jyotish_vichar", "kaalsarp_dosh"}
 NAKSHATRA_FAM = {"jyotish_kaumudi_nakshatra", "revati_nakshatra"}
 DOMAINS = {"natal", "lal_kitab", "nakshatra"}
 QN = 21                                  # quantiles kept per school and axis (0, 5, ..., 100 %)
