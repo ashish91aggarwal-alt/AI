@@ -30,6 +30,8 @@ function drawChart(o){const size=+o.s||250;
 const C={
  kundli(a,f){const [k,...rest]=a.split("||");const o=parseK(k);if((o.chart||o.t)&&+o.s<250)o.s="250";const cap=(o.cap||"").replace(/_/g," ")||(o.houses?W.capHouse:(o.chart||o.lagna)?W.capSign:"");const svg=drawChart(o)+(cap?`<div class="kcap">${W.num} <b>${cap}</b></div>`:""),side=rest.join("||").trim();
    return side?`<div class="ks${o.flip?" flip":""}"><div>${svg}</div><div>${side.split("//").map(x=>`<p>${f(x.trim())}</p>`).join("")}</div></div>`:`<div class="kc">${svg}</div>`;},
+ two(a,f){// two charts side by side: "%two chart=x :: text | chart=y :: text"
+  return `<div class="two">${a.split(" | ").map(x=>{const [k,t=""]=x.split("::");const o=parseK(k+" s=255");return `<div>${drawChart(o)}<p>${f(t.trim())}</p></div>`}).join("")}</div>`;},
  cards(a,f){const p=a.split("||").map(x=>x.trim());const n=+p.shift();const rows=[];for(let i=0;i<p.length;i+=n)rows.push(`<div class="cards" style="grid-template-columns:repeat(${n},1fr)">${p.slice(i,i+n).map(x=>{let [t,b="",s=""]=x.split("::").map(y=>y.trim());let cl="";const m=t.match(/^\{(\w)\}/);if(m){cl=` style="--b:${INK[m[1]]};background:${TINT[m[1]]}55"`;t=t.slice(3).trim();}return `<div${cl}><h4>${f(t)}</h4><p>${f(b).replace(/\s*\/\/\s*/g,"</p><p>")}</p>${s?`<cite>${f(s)}</cite>`:""}</div>`}).join("")}</div>`);return rows;},
  flow(a,f){return `<div class="hf">${a.split(" > ").map(x=>{const [t,b]=x.split("::");return `<div><b>${f(t.trim())}</b>${b?`<span>${f(b.trim())}</span>`:""}</div>`}).join('<i></i>')}</div>`;},
  steps(a,f){return a.split("||").map((x,i)=>{const [t,b=""]=x.split("::");return `<div class="stp"><i>${i+1}</i><div><h4>${f(t.trim())}</h4><p>${f(b.trim()).replace(/\s+\/\/\s+/g,"</p><p>")}</p></div></div>`});},
