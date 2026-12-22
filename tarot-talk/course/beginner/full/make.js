@@ -1,11 +1,12 @@
-// Builds the full course from ch/*.txt. Usage: node make.js [from-to] [outname]
+// Builds a book from <dir>/*.txt. Usage: node make.js [from-to] [outname] [dir: ch full course | chq quick guide | chs source list]
 const fs=require("fs"),path=require("path"),{chromium}=require("playwright");
 const K=require("./comps");
 const LV=[["#7A1F2B","Shuruaat"],["#22379a","Pehchaan"],["#2f6b4f","Jodna"],["#8a6a14","Tolna"],["#7A1F2B","Padhna"],["#b0431e","Consultation"],["#6b3f86","Client ke saath"],["#3d6f8a","Practice"]];
 const LEX=require("./lexicon");
-const args=process.argv.slice(2);const range=(args[0]||"0-99").split("-").map(Number),out=args[1]||"course";
+const args=process.argv.slice(2);const range=(args[0]||"0-99").split("-").map(Number),out=args[1]||"course",dir=args[2]||"ch";
+const COVER={ch:["Jyotish Course","Zero se consultation tak","Aapko jyotish ka ek bhi shabd nahi aata? Yeh book aapke liye hai."],chq:["Quick Guide","Jyotish Course: ek nazar mein","Client ke saamne kholiye. Har page ek kaam ka."],chs:["Kitaabon ki list","Jyotish Course ke srot","Kaun sa niyam kis kitaab se aaya."]}[dir];
 if(fs.existsSync("charts.json"))Object.assign(K.charts,JSON.parse(fs.readFileSync("charts.json")));
-const files=fs.readdirSync("ch").filter(f=>f.endsWith(".txt")).sort();
+const files=fs.readdirSync(dir).filter(f=>f.endsWith(".txt")).sort();
 const blocks=[],terms=[],toc=[],stream=[];let level=0,ch=null,where="";
 const esc=s=>s;
 function fmt(s,note=true){return esc(s).replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g,(_,t,d)=>{if(note)terms.push({t,d,ch:ch?ch.n:0});stream.push({def:t,where});return `<b class="term" data-term="${t}">${t}</b> (${d})`;}).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\{p(\d+)\}/g,(_,n)=>`<a class="pr" data-ref="ch${n}" href="#ch${n}">page 000</a>`);}
@@ -48,10 +49,10 @@ function parse(txt,file){const L=txt.split("\n");let i=0;
   }flush();}
 function glossary(){const seen={};terms.forEach(t=>{const k=t.t.toLowerCase();if(!seen[k])seen[k]=t;});const g=Object.values(seen).sort((a,b)=>a.t.localeCompare(b.t));
   for(let i=0;i<g.length;i+=2)push(`<div class="gl">${g.slice(i,i+2).map(t=>`<div><b>${t.t[0].toUpperCase()+t.t.slice(1)}</b> <span>${t.d}</span> <a data-refterm="${t.t}">p.000</a></div>`).join("")}</div>`);}
-for(const f of files){const n=+f.slice(0,2);if(n&&(n<range[0]||n>range[1]))continue;parse(fs.readFileSync("ch/"+f,"utf8"),f);}
+for(const f of files){const n=+f.slice(0,2);if(n&&(n<range[0]||n>range[1]))continue;parse(fs.readFileSync(dir+"/"+f,"utf8"),f);}
 // gate: no astrology word before its explanation. stream keeps reading order (definitions are logged just before their line's text)
 const defd=new Set(),errs=[];const G={};
-stream.forEach((s,ix)=>{if(s.def){for(const [k,re] of LEX)if(new RegExp(`^(${re})$`,"i").test(s.def))defd.add(k);defd.add(s.def.toLowerCase());return;}
+if(dir!=="chs")stream.forEach((s,ix)=>{if(s.def){for(const [k,re] of LEX)if(new RegExp(`^(${re})$`,"i").test(s.def))defd.add(k);defd.add(s.def.toLowerCase());return;}
   const soft=/^(@can|#)/.test(s.txt);const soon=(re)=>soft&&stream.slice(ix,ix+26).some(z=>z.def&&new RegExp(`^(${re})$`,"i").test(z.def));
   const t=s.txt.replace(/^%\w+/,"").replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g," $2 ");for(const [k,re] of LEX){if(defd.has(k)||G[k])continue;if(new RegExp(`\\b(${re})\\b`,"i").test(t)&&!soon(re)){G[k]=1;errs.push(`${s.where} uses "${k}" before it is explained: ${t.slice(0,90)}`);}}});
 const fdir=path.join(__dirname,"../node_modules/@fontsource");
@@ -61,14 +62,14 @@ const css=fs.readFileSync("book.css","utf8");
 const cover=K.wheel(235,{gold:"#d9b45a",pale:"#f6e7bf"});
 (async()=>{
  const b=await chromium.launch(),p=await b.newPage({viewport:{width:794,height:1123}});
- await p.setContent(`<!doctype html><html lang="hi-Latn"><head><meta charset="utf-8"><title>Jyotish Course: zero se consultation tak, Tarot Talk By Sakshi</title><style>${fonts}\n${css}</style></head><body></body></html>`);
+ await p.setContent(`<!doctype html><html lang="hi-Latn"><head><meta charset="utf-8"><title>${COVER[0]}: ${COVER[1]}, Tarot Talk By Sakshi</title><style>${fonts}\n${css}</style></head><body></body></html>`);
  await p.emulateMedia({media:"print"});await p.evaluate(()=>Promise.all([...document.fonts].map(f=>f.load())));
- const rep=await p.evaluate(({blocks,toc,LV,cover,mini,full})=>{
+ const rep=await p.evaluate(({blocks,toc,LV,cover,mini,full,COVER})=>{
   let pages=[],cur=null,inn=null;const H=()=>inn.clientHeight;
   const mk=(o)=>{const s=document.createElement("section");s.className="page"+(o.cls?" "+o.cls:"");s.style.setProperty("--pc",LV[o.level][0]);s.innerHTML=(o.level&&!o.cls?`<div class="tabs">${LV.slice(1).map((l,i)=>`<i style="background:${l[0]}" class="${i+1===o.level?"on":""}">${i+1}</i>`).join("")}</div>`:"")+`<div class="in"></div><footer><span>Tarot Talk By Sakshi</span><span>${o.run||""}</span><b></b></footer>`;document.body.appendChild(s);pages.push(s);cur=s;inn=s.querySelector(".in");s._o=o;return s;};
   const over=()=>{const l=inn.lastElementChild;return l&&l.offsetTop+l.offsetHeight>H()+1;};
   const add=(html)=>{const t=document.createElement("template");t.innerHTML=html;const e=t.content.firstElementChild;inn.appendChild(e);return e;};
-  if(full){mk({level:0,cls:"cover"});inn.innerHTML=`<div class="brand">Tarot Talk By Sakshi</div><div class="wheel">${cover}<div class="hub">${mini}</div></div><h1>Jyotish Course</h1><h2>Zero se consultation tak</h2><p>Aapko jyotish ka ek bhi shabd nahi aata? Yeh book aapke liye hai.</p>`;}
+  if(full){mk({level:0,cls:"cover"});inn.innerHTML=`<div class="brand">Tarot Talk By Sakshi</div><div class="wheel">${cover}<div class="hub">${mini}</div></div><h1>${COVER[0]}</h1><h2>${COVER[1]}</h2><p>${COVER[2]}</p>`;}
   const tall=[];let force=true;
   const used=()=>{const l=inn&&inn.lastElementChild;return l?(l.offsetTop+l.offsetHeight)/H():0;};
   // a short tail page is pulled back by tightening the page before it
@@ -108,7 +109,7 @@ const cover=K.wheel(235,{gold:"#d9b45a",pale:"#f6e7bf"});
   pages.forEach((s,i)=>{if(s._o.cls)return;const n=s.querySelector(".in"),b=n.getBoundingClientRect(),l=n.lastElementChild;fill.push([i+1,Math.round(100*(l.offsetTop+l.offsetHeight)/n.clientHeight)]);
    n.querySelectorAll("*").forEach(e=>{if(e.closest("svg"))return;const r=e.getBoundingClientRect();if(r.width&&(r.right>b.right+2||r.left<b.left-2))wide.push(i+1+":"+e.tagName+"."+e.className+":"+e.textContent.slice(0,30));if(["P","LI","TD","DD"].includes(e.tagName)&&!e.classList.contains("src")&&parseFloat(getComputedStyle(e).fontSize)<16)small.add(e.tagName+"."+e.className+":"+e.textContent.slice(0,30));});});
   return {n:pages.length,tall,wide:wide.slice(0,20),small:[...small].slice(0,10),fill,starts:toc.filter(x=>x.ch).map(x=>{const t=document.getElementById("ch"+x.ch);return x.ch+":"+(t?at(t):"-")}).join(" ")};
- },{blocks,toc,LV,cover,mini:K.kundli(150,{line:"#d9b45a",bg:"#4a1019",sw:1.6}),full:range[0]===0});
+ },{blocks,toc,LV,cover,mini:K.kundli(150,{line:"#d9b45a",bg:"#4a1019",sw:1.6}),full:range[0]===0,COVER});
  fs.mkdirSync("../out",{recursive:true});fs.writeFileSync(`../out/${out}.html`,await p.content());
  await p.pdf({path:`../out/${out}.pdf`,format:"A4",printBackground:true,preferCSSPageSize:true,outline:true,tagged:true,timeout:300000});await b.close();
  console.log("pages",rep.n,"| chapters start",rep.starts);console.log("low fill:",rep.fill.filter(x=>x[1]<55).map(x=>x.join("=")).join(" "));
