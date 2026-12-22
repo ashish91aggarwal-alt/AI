@@ -1,0 +1,10287 @@
+{
+ "file": "varsh_phal_hindi",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R15, checked and switched on 22 Dec 2026",
+ "new_vocab": {
+  "hard_year": {
+   "theme": "other",
+   "tone": "-",
+   "client": false,
+   "en": "Difficult year",
+   "hi": "कठिन वर्ष"
+  },
+  "good_year": {
+   "theme": "other",
+   "tone": "+",
+   "client": false,
+   "en": "Favourable year",
+   "hi": "शुभ वर्ष"
+  },
+  "change_of_place": {
+   "theme": "travel",
+   "tone": "~",
+   "client": false,
+   "en": "Change of place",
+   "hi": "स्थान परिवर्तन"
+  },
+  "reputation_loss": {
+   "theme": "status",
+   "tone": "-",
+   "client": false,
+   "en": "Loss of good name",
+   "hi": "अपयश"
+  },
+  "gains": {
+   "theme": "money",
+   "tone": "+",
+   "client": false,
+   "en": "Gains",
+   "hi": "लाभ"
+  }
+ },
+ "entries": {
+  "varsh_phal_hindi_1": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house 1 and movable year lagna",
+   "traits": [
+    {
+     "key": "change_of_place",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_2": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_3": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house; muntha-Sun link",
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_4": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha linked to strong Mars",
+   "traits": [
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_5": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha-Mercury link",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_6": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha-Jupiter link",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_7": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha-Venus link",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "~"
+    },
+    {
+     "key": "enjoys_comforts",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_8": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha with Rahu/Ketu",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_9": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha with Rahu/Ketu; half of year",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_10": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha; year lord",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_11": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha; Tajika aspect",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_12": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha lord state",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_13": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha lord house/dignity",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_14": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha; mudda dasha",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_15": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Sun; full strength",
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_16": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Sun; middle strength",
+   "traits": [
+    {
+     "key": "friction_with_authority",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_17": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Sun; weak",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "friction_with_authority",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_18": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Sun; joined lagna or lagna lord",
+   "traits": [
+    {
+     "key": "friction_with_authority",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_19": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Sun; Moon influence",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "~"
+    },
+    {
+     "key": "fond_of_travel",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_20": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Sun; Mars influence",
+   "traits": [
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "~"
+    },
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_21": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Sun; Mercury influence",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_22": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Sun; Jupiter influence",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_23": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Sun; Venus influence",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_24": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Sun; Saturn influence",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_25": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Sun; Rahu or Ketu influence",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_26": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Moon; full strength",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_27": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Moon; middle strength",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_28": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Moon; weak",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_29": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Moon; Sun influence",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_30": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Moon; Mars influence",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_31": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Moon; Mercury influence",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_32": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Moon; Jupiter influence",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_33": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Moon; Venus influence",
+   "traits": [
+    {
+     "key": "enjoys_pleasures",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_34": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Moon; Saturn influence",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_35": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Moon; Rahu or Ketu influence",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_36": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mars; full strength",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "courageous",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_37": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mars; middle strength",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_38": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mars; weak",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "quarrelsome",
+     "tone": "-"
+    },
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_39": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mars; weak and touching lagna",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "quarrelsome",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_40": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mars; Sun influence",
+   "traits": [
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "money_losses",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_41": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mars; Moon influence",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_42": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mars; Mercury influence",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_43": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mars; Jupiter influence",
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "courageous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_44": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mars; Venus influence",
+   "traits": [
+    {
+     "key": "short_tempered",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_45": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mars; Saturn influence",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_46": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mars; Rahu or Ketu influence",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_47": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mercury; full strength",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "happy_family",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_48": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mercury; middle strength",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "friction_with_authority",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_49": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mercury; weak",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_50": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mercury; Tajika link with lagna",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_51": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mercury; Sun influence",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "~"
+    },
+    {
+     "key": "pilgrimage",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_52": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mercury; Moon influence",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_53": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mercury; Mars influence",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    },
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_54": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mercury; Jupiter influence",
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_55": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mercury; Venus influence",
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_56": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mercury; Saturn influence",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_57": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mercury; Rahu or Ketu influence",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_58": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Jupiter; full strength",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_59": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Jupiter; middle strength",
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "money_losses",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_60": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Jupiter; weak",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_61": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Jupiter; link with lagna",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_62": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Jupiter; Sun influence",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "health_watch",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_63": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Jupiter; Moon influence",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy_family",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_64": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Jupiter; Mars influence",
+   "traits": [
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_65": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Jupiter; Mercury influence",
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_66": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Jupiter; Venus influence",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_67": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Jupiter; Saturn influence",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "change_of_place",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_68": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Jupiter; Rahu or Ketu influence",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "change_of_place",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_69": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Venus; full strength",
+   "traits": [
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_70": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Venus; middle strength",
+   "traits": [
+    {
+     "key": "fluctuating_wealth",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_71": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Venus; weak",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_72": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Venus; link with lagna",
+   "traits": [
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_73": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Venus; Sun influence",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    },
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_74": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Venus; Moon influence",
+   "traits": [
+    {
+     "key": "restless",
+     "tone": "~"
+    },
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_75": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Venus; Mars influence",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "~"
+    },
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_76": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Venus; Mercury influence",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_77": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Venus; Jupiter influence",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "pilgrimage",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_78": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Venus; Saturn influence",
+   "traits": [
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_79": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Venus; Rahu or Ketu influence",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_80": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Saturn; full strength",
+   "traits": [
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_81": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Saturn; middle strength",
+   "traits": [
+    {
+     "key": "steady_income",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_82": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Saturn; weak",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_83": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Saturn; link with lagna",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_84": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Saturn; Sun influence",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_85": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Saturn; Moon influence",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_86": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Saturn; Mars influence",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_87": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Saturn; Mercury influence",
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "interest_in_astrology",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_88": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Saturn; Jupiter influence",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_89": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Saturn; Venus influence",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_90": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Saturn; Rahu or Ketu influence",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_91": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Sun; good strong Sun",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_92": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Sun; weak in both charts",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "debts",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_93": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Sun; in Aries or Leo",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_94": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Sun; in Taurus or Libra",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "worrier",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_95": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Sun; in Gemini or Virgo",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "children_blessed",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_96": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Sun; in Cancer",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_97": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Sun; in Scorpio",
+   "traits": [
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_98": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Sun; in Sagittarius or Pisces",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_99": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Sun; in Capricorn or Aquarius",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_100": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Moon; strong benefic Moon",
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_101": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Moon; weak malefic Moon",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_102": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Moon; in Aries",
+   "traits": [
+    {
+     "key": "fond_of_travel",
+     "tone": "~"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_103": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Moon; in Taurus or Cancer",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_104": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Moon; in Gemini or Virgo",
+   "traits": [
+    {
+     "key": "lives_abroad",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_105": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Moon; in Leo or Scorpio",
+   "traits": [
+    {
+     "key": "friction_with_authority",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_106": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Moon; in Libra",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "artistic",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_107": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Moon; in Sagittarius or Pisces",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_108": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Moon; in Capricorn or Aquarius",
+   "traits": [
+    {
+     "key": "debts",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "pilgrimage",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_109": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Mars; good strong Mars",
+   "traits": [
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_110": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Mars; weak malefic Mars",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "debts",
+     "tone": "-"
+    },
+    {
+     "key": "sibling_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_111": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Mars; in Aries, Capricorn or Leo",
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_112": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Mars; in Taurus",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "~"
+    },
+    {
+     "key": "gains",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_113": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Mars; in Gemini, Aquarius or Pisces",
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    },
+    {
+     "key": "debts",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_114": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Mars; in Cancer or Libra",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_115": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Mars; in Virgo or Sagittarius",
+   "traits": [
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_116": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Mercury; good strong Mercury",
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "skilful",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_117": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Mercury; weak malefic Mercury",
+   "traits": [
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_118": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Mercury; in Aries or Scorpio",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_119": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Mercury; in Taurus or Libra",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "business_minded",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_120": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Mercury; in Gemini or Virgo",
+   "traits": [
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_121": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Mercury; in Cancer or Sagittarius",
+   "traits": [
+    {
+     "key": "artistic",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "fond_of_travel",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_122": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Mercury; in Leo or Pisces",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_123": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Mercury; in Capricorn or Aquarius",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_124": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Jupiter; strong benefic Jupiter",
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "pilgrimage",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_125": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Jupiter; weak malefic Jupiter",
+   "traits": [
+    {
+     "key": "friction_with_authority",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_126": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Jupiter; in Aries or Scorpio",
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_127": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Jupiter; in Taurus or Libra",
+   "traits": [
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_128": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Jupiter; in Gemini or Capricorn",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_129": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Jupiter; in Cancer, Leo, Sagittarius or Pisces",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "happy_family",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_130": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Jupiter; in Virgo or Aquarius",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_131": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Venus; strong benefic Venus",
+   "traits": [
+    {
+     "key": "enjoys_pleasures",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_132": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Venus; weak malefic Venus",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_133": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Venus; in Taurus, Libra or Pisces",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_134": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Venus; in Aries, Leo or Scorpio",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_135": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Venus; in Cancer, Virgo or Gemini",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_136": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Venus; in Sagittarius, Capricorn or Aquarius",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_137": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Saturn; strong benefic Saturn",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "political_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_138": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Saturn; weak malefic Saturn",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_139": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Saturn; in Libra, Capricorn or Aquarius",
+   "traits": [
+    {
+     "key": "leadership",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_140": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Saturn; in Aries, Scorpio or Leo",
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_141": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Saturn; in Cancer, Virgo, Sagittarius or Pisces",
+   "traits": [
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_142": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Saturn; in Taurus or Gemini",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "worrier",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_143": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Rahu; in Aries, Scorpio, Capricorn or Pisces",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_144": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Rahu; in Taurus, Gemini, Virgo or Aquarius",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_145": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Rahu; in Leo or Capricorn",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_146": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Rahu; in Cancer or Sagittarius",
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_147": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Ketu; in Aries, Cancer, Virgo or Pisces",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy_family",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_148": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Ketu; in Taurus, Libra, Aquarius or Leo",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_149": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Ketu; in Gemini or Scorpio",
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "~"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_150": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "mudda dasha = Ketu; in Sagittarius or Capricorn",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_151": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "saham strength",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_152": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "saham and saham lord longitudes",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_153": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "saham lord; mudda dasha",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_154": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "tripataki chakra: Mercury vedha on Moon",
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "~"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_155": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "tripataki chakra: Jupiter vedha on Moon",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "pilgrimage",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_156": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "tripataki chakra: Venus vedha on Moon",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "low_energy",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_157": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "tripataki chakra: Saturn vedha on Moon",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_158": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "tripataki chakra: Ketu vedha on Moon",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_159": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "samudra chakra cell of birth star",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_160": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "samudra chakra cell of birth star",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_161": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "samudra chakra cell of birth star",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_162": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "samudra chakra",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_163": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      1
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "restless",
+     "tone": "-"
+    },
+    {
+     "key": "worrier",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_164": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      1
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "high_expenses",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_165": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      1
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_166": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      1
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy_family",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_167": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      1
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_168": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      1
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_169": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      1
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_170": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      1
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    },
+    {
+     "key": "quarrelsome",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_171": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      2
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_172": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      2
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    },
+    {
+     "key": "health_watch",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_173": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      2
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_174": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      2
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "eloquent",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_175": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      2
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_176": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      2
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_177": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      2
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "harsh_speech",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_178": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      2
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_179": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      2
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_180": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      3
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "sibling_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_181": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      3
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    },
+    {
+     "key": "sibling_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_182": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      3
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "fluctuating_wealth",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_183": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      3
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "modest_comforts",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_184": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      3
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "close_to_siblings",
+     "tone": "+"
+    },
+    {
+     "key": "worrier",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_185": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      3
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "sibling_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_186": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      3
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "sibling_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_187": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      3
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    },
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_188": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      4
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "mother_worries",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_189": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      4
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy_family",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_190": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      4
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "mother_worries",
+     "tone": "-"
+    },
+    {
+     "key": "change_of_place",
+     "tone": "~"
+    },
+    {
+     "key": "gains_from_property",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_191": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      4
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy_family",
+     "tone": "+"
+    },
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.7
+  },
+  "varsh_phal_hindi_192": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      4
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy_family",
+     "tone": "+"
+    },
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.7
+  },
+  "varsh_phal_hindi_193": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      4
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy_family",
+     "tone": "+"
+    },
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.7
+  },
+  "varsh_phal_hindi_194": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      4
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "mother_worries",
+     "tone": "-"
+    },
+    {
+     "key": "home_needs_care",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.7
+  },
+  "varsh_phal_hindi_195": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      4
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "mother_worries",
+     "tone": "-"
+    },
+    {
+     "key": "home_needs_care",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.7
+  },
+  "varsh_phal_hindi_196": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      4
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "mother_worries",
+     "tone": "-"
+    },
+    {
+     "key": "home_needs_care",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.7
+  },
+  "varsh_phal_hindi_197": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      5
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_198": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      5
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_199": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      5
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    },
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_200": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      5
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    },
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_201": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      5
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    },
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_202": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      5
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    },
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_203": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      5
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_204": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      5
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_205": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      6
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_206": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      6
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "debts",
+     "tone": "-"
+    },
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_207": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      6
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "debts",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_208": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      6
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "debts",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_209": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      6
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "debts",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_210": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      7
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "tiring_travel",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_211": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      7
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "tiring_travel",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_212": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      7
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "tiring_travel",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_213": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      7
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "tiring_travel",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_214": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      7
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "tiring_travel",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_215": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      7
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    },
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_216": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      7
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    },
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_217": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      7
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    },
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_218": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      7
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    },
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_219": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      8
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_220": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      8
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_221": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      8
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_222": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      8
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_223": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      8
+     ]
+    },
+    {
+     "malefic_in": 8
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_224": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      8
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "away_from_family",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_225": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      8
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_226": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      8
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_227": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      8
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_228": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      8
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_229": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      9
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_230": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      9
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "contented",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_231": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      9
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "quarrelsome",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_232": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      9
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_233": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      9
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "pilgrimage",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_234": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      9
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "happy_family",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_235": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      9
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "parent_friction",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_236": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      10
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "fluctuating_wealth",
+     "tone": "~"
+    },
+    {
+     "key": "friction_with_authority",
+     "tone": "-"
+    },
+    {
+     "key": "tiring_travel",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_237": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      10
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    },
+    {
+     "key": "friction_with_authority",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_238": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      10
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    },
+    {
+     "key": "friction_with_authority",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_239": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      11
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "~"
+    },
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    },
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_240": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      11
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_241": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      11
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_242": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      11
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "wishes_fulfilled",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_243": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      11
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_244": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      11
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_245": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      11
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "courageous",
+     "tone": "+"
+    },
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_246": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      11
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_247": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      11
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_248": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      12
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_249": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      12
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "high_expenses",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_250": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      12
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_251": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      12
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_252": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      12
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "~"
+    },
+    {
+     "key": "pilgrimage",
+     "tone": "+"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_253": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      12
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_254": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      12
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "reputation_loss",
+     "tone": "-"
+    },
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_255": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      12
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_256": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      12
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_257": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "planet in 12th of year chart, per planet",
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_258": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "benefic_in": 1
+      },
+      {
+       "lord_in": [
+        1,
+        1
+       ]
+      },
+      {
+       "house_aspected_by_benefic": 1
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_259": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lagna sign = birth lagna sign; maraka dasha",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_260": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "affliction of the 8th-house malefic",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_261": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "paap kartari on 1 or 7",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_262": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika ithasala",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_263": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lord_in": [
+      8,
+      2
+     ]
+    },
+    {
+     "lord_in": [
+      12,
+      8
+     ]
+    },
+    {
+     "lord_weak": 1
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_264": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "poison yoga plus afflicted Mars and Sun",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_265": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        1,
+        8
+       ]
+      },
+      {
+       "lord_in": [
+        8,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        1,
+        "Mars"
+       ]
+      },
+      {
+       "lord_with": [
+        8,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        8,
+        "Mars"
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    },
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    },
+    {
+     "key": "legal_trouble",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_266": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha lord; Saturn link",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_267": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Sun",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Sun",
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Moon",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_268": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth 8th sign = year lagna",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_269": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord; muntha lord",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_270": {
+   "domain": "annual",
+   "cond": [
+    {
+     "malefic_in": 7
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Moon",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        8
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_271": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "combined weakness plus birth dasha",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_272": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lord_strong": 1
+    },
+    {
+     "any": [
+      {
+       "lord_kendra": 1
+      },
+      {
+       "lord_trikona": 1
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_273": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "all benefics in kendra/trikona and all malefics in 3/6/11",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_274": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "benefic influence on angular Jupiter",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.7
+  },
+  "varsh_phal_hindi_275": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lord_in": [
+      9,
+      1
+     ]
+    },
+    {
+     "lord_in": [
+      2,
+      1
+     ]
+    },
+    {
+     "lord_strong": 9
+    },
+    {
+     "lord_strong": 2
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_276": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord; muntha lord",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_277": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "tri-rashi lord",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_278": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "viparita yoga, or 6th/8th lord with malefic or Saturn link in 12th",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_279": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "strength and freedom from malefic influence",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.7
+  },
+  "varsh_phal_hindi_280": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Ketu",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Ketu",
+        "Aquarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Ketu",
+        "Pisces"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Ketu",
+        3
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        11
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_281": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      3
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      6
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_282": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth chart debilitation on year 8th",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_283": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        2
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        11
+       ]
+      }
+     ]
+    },
+    {
+     "aspected_by": [
+      "Jupiter",
+      "Venus"
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_284": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha lord; birth lagna lord",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_285": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        1,
+        3
+       ]
+      },
+      {
+       "lords_together": [
+        4,
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "change_of_place",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_286": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "any of several move indicators (movable lagna/lord, malefics 2 and 4, retrograde links)",
+   "traits": [
+    {
+     "key": "change_of_place",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_287": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "movable 9th sign with lagna lord and Moon there",
+   "traits": [
+    {
+     "key": "change_of_place",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_288": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "move yoga plus lagna/4th modality",
+   "traits": [
+    {
+     "key": "change_of_place",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_289": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "longitude order vs 2nd lord",
+   "traits": [
+    {
+     "key": "fluctuating_wealth",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_290": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lord_in": [
+      1,
+      2
+     ]
+    },
+    {
+     "lord_in": [
+      2,
+      7
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_291": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord / birth Jupiter position",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_292": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha; Tajika aspect",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_293": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Venus",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_294": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth Mercury house 6 and year house 2",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_295": {
+   "domain": "annual",
+   "cond": [
+    {
+     "malefic_in": 2
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_296": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "combust state of 10th lord",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_297": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "transit Saturn over year chart",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_298": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth Saturn sign/house with year house",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_299": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lord_strong": 3
+    },
+    {
+     "lord_in": [
+      3,
+      3
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "close_to_siblings",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_300": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord; muntha; birth 3rd lord",
+   "traits": [
+    {
+     "key": "close_to_siblings",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_301": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Venus or Sun in 3rd",
+   "traits": [
+    {
+     "key": "close_to_siblings",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_302": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika ishrafa",
+   "traits": [
+    {
+     "key": "sibling_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_303": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      3
+     ]
+    },
+    {
+     "weak": "Jupiter"
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "sibling_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_304": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "count from 3rd lord",
+   "traits": [
+    {
+     "key": "sibling_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_305": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lords_exchange": [
+      3,
+      6
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "sibling_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_306": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      3
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Saturn",
+        "Aries"
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Scorpio"
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "sibling_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_307": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "malefic influence on both lords",
+   "traits": [
+    {
+     "key": "sibling_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_308": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "4th lord dignity, placement, benefics and Tajika yoga together",
+   "traits": [
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    },
+    {
+     "key": "happy_family",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.7
+  },
+  "varsh_phal_hindi_309": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika ithasala",
+   "traits": [
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_310": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_exchange": [
+        1,
+        4
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          1,
+          4
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_in": [
+            1,
+            1
+           ]
+          },
+          {
+           "lord_in": [
+            1,
+            2
+           ]
+          },
+          {
+           "lord_in": [
+            1,
+            4
+           ]
+          },
+          {
+           "lord_in": [
+            1,
+            5
+           ]
+          },
+          {
+           "lord_in": [
+            1,
+            7
+           ]
+          },
+          {
+           "lord_in": [
+            1,
+            9
+           ]
+          },
+          {
+           "lord_in": [
+            1,
+            10
+           ]
+          },
+          {
+           "lord_in": [
+            1,
+            11
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_311": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lord_in": [
+      4,
+      1
+     ]
+    },
+    {
+     "in_house": [
+      "Moon",
+      1
+     ]
+    },
+    {
+     "lagna": "Aries"
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy_family",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_312": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lagna": "Aries"
+    },
+    {
+     "benefic_in": 4
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy_family",
+     "tone": "+"
+    },
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_313": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth 4th lord in year chart",
+   "traits": [
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_314": {
+   "domain": "annual",
+   "cond": [
+    {
+     "with": [
+      "Sun",
+      "Moon"
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Sun",
+        "Jupiter"
+       ]
+      },
+      {
+       "with": [
+        "Sun",
+        "Venus"
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "close_to_parents",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_315": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "weakness of house, lord and karaka together",
+   "traits": [
+    {
+     "key": "home_needs_care",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_316": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lord_in": [
+      1,
+      5
+     ]
+    },
+    {
+     "lord_strong": 1
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_317": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth Jupiter sign",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_318": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_319": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika ithasala",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_320": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Moon",
+          5
+         ]
+        },
+        {
+         "dignity": [
+          "Moon",
+          "exalted"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Jupiter",
+          5
+         ]
+        },
+        {
+         "dignity": [
+          "Jupiter",
+          "exalted"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Venus",
+          5
+         ]
+        },
+        {
+         "dignity": [
+          "Venus",
+          "exalted"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_321": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth planet signs",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_322": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_323": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth planet signs",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_324": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "gender of lords and even sign/navamsa",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_325": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      1
+     ]
+    },
+    {
+     "any": [
+      {
+       "lagna": "Taurus"
+      },
+      {
+       "lagna": "Cancer"
+      },
+      {
+       "lagna": "Virgo"
+      },
+      {
+       "lagna": "Scorpio"
+      },
+      {
+       "lagna": "Capricorn"
+      },
+      {
+       "lagna": "Pisces"
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_326": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_sign": [
+      "Rahu",
+      "Virgo"
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Rahu",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        7
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_327": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Moon",
+        "Sagittarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Pisces"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mars",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mars",
+        "Libra"
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_328": {
+   "domain": "annual",
+   "cond": [
+    {
+     "benefic_in": 1
+    },
+    {
+     "any": [
+      {
+       "lagna": "Gemini"
+      },
+      {
+       "lagna": "Virgo"
+      },
+      {
+       "lagna": "Sagittarius"
+      },
+      {
+       "lagna": "Pisces"
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_329": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mars",
+          5
+         ]
+        },
+        {
+         "weak": "Mars"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mercury",
+          5
+         ]
+        },
+        {
+         "weak": "Mercury"
+        }
+       ]
+      },
+      {
+       "malefic_in": 5
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_330": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mars",
+          5
+         ]
+        },
+        {
+         "aspected_by": [
+          "Mars",
+          "Saturn"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Ketu",
+          5
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Saturn"
+         ]
+        }
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        7
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_331": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lords_exchange": [
+      5,
+      12
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    },
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_332": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth 5th lord in year chart",
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_333": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth planet signs",
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_334": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "5th lord aspecting a benefic in the 5th",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.7
+  },
+  "varsh_phal_hindi_335": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      3
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_336": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house 2",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_337": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "transit over year chart",
+   "traits": [
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_338": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lord_dusthana": 5
+    },
+    {
+     "lord_weak": 5
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_339": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika ithasala of Moon",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_340": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        6,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        6
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "enemy_trouble",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_341": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "6th lord dignity and influence",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_342": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lords_together": [
+      1,
+      6
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_343": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Saturn",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_344": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lord_in": [
+      6,
+      5
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_345": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth weakness; year conjunction",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_346": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth Venus sign",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_347": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lord_in": [
+      9,
+      6
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "tiring_travel",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_348": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth Venus/Jupiter sign",
+   "traits": [
+    {
+     "key": "married",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_349": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth Venus sign",
+   "traits": [
+    {
+     "key": "married",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_350": {
+   "domain": "annual",
+   "cond": [
+    {
+     "with": [
+      "Mars",
+      "Venus"
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "many_relationships",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_351": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lord_in": [
+      1,
+      7
+     ]
+    },
+    {
+     "in_house": [
+      "Moon",
+      7
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "married",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_352": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lords_together": [
+      1,
+      7
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "married",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_353": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "benefic influence on the lord in own house",
+   "traits": [
+    {
+     "key": "married",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_354": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lord_in": [
+      7,
+      1
+     ]
+    },
+    {
+     "lord_aspected_by": [
+      7,
+      "Moon"
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "married",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_355": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha; five office bearers",
+   "traits": [
+    {
+     "key": "married",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_356": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth chart transit with dasha",
+   "traits": [
+    {
+     "key": "married",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_357": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        4,
+        7
+       ]
+      },
+      {
+       "lord_in": [
+        4,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "house_aspected_by_benefic": 7
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_358": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_359": {
+   "domain": "annual",
+   "cond": [
+    {
+     "malefic_in": 7
+    },
+    {
+     "lord_weak": 7
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_360": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "five office bearers",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_361": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      7
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_362": {
+   "domain": "annual",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "lagna": "Virgo"
+    },
+    {
+     "in_house": [
+      "Venus",
+      1
+     ]
+    },
+    {
+     "in_house": [
+      "Mars",
+      7
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_363": {
+   "domain": "annual",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "with": [
+      "Venus",
+      "Moon"
+     ]
+    },
+    {
+     "paksha": "krishna"
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_364": {
+   "domain": "annual",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "in_house": [
+      "Moon",
+      7
+     ]
+    },
+    {
+     "in_house": [
+      "Mars",
+      7
+     ]
+    },
+    {
+     "in_house": [
+      "Rahu",
+      7
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_365": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Saturn",
+        "Aries"
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Scorpio"
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_366": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "natural relation of lords",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_367": {
+   "domain": "annual",
+   "cond": [
+    {
+     "strong": "Mars"
+    },
+    {
+     "strong": "Saturn"
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "quarrelsome",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_368": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "malefic in 1/6 with no malefic aspect",
+   "traits": [
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    },
+    {
+     "key": "legal_trouble",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_369": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "house strength of 11",
+   "traits": [
+    {
+     "key": "legal_trouble",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_370": {
+   "domain": "annual",
+   "cond": [
+    {
+     "benefic_in": 7
+    },
+    {
+     "benefic_in": 4
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "legal_trouble",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_371": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "benefic_in": 10
+      },
+      {
+       "all": [
+        {
+         "benefic_in": 1
+        },
+        {
+         "any": [
+          {
+           "lagna": "Aries"
+          },
+          {
+           "lagna": "Cancer"
+          },
+          {
+           "lagna": "Libra"
+          },
+          {
+           "lagna": "Capricorn"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "legal_trouble",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_372": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        1,
+        7
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "legal_trouble",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_373": {
+   "domain": "annual",
+   "cond": [
+    {
+     "malefic_in": 7
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "legal_trouble",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_374": {
+   "domain": "annual",
+   "cond": [
+    {
+     "house_aspected_by_malefic": 1
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "legal_trouble",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_375": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        1,
+        7
+       ]
+      },
+      {
+       "lord_in": [
+        7,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_376": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        1,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        7,
+        7
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          1,
+          7
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_in": [
+            1,
+            1
+           ]
+          },
+          {
+           "lord_in": [
+            1,
+            7
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_377": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspect between 1st and 7th lords",
+   "traits": [
+    {
+     "key": "happy_marriage",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_378": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "house strength of 2 and 8",
+   "traits": [
+    {
+     "key": "gains_through_spouse",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_379": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_dignity": [
+        7,
+        "debilitated"
+       ]
+      },
+      {
+       "lord_weak": 7
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_380": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Mars",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mars",
+        "Libra"
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_381": {
+   "domain": "annual",
+   "cond": [
+    {
+     "benefic_in": 4
+    },
+    {
+     "benefic_in": 5
+    },
+    {
+     "benefic_in": 6
+    },
+    {
+     "benefic_in": 7
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "gains_from_travel",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_382": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        7,
+        7
+       ]
+      },
+      {
+       "benefic_in": 7
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "gains_from_travel",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_383": {
+   "domain": "annual",
+   "cond": [
+    {
+     "no_malefic_in": 7
+    },
+    {
+     "any": [
+      {
+       "lagna": "Aries"
+      },
+      {
+       "lagna": "Cancer"
+      },
+      {
+       "lagna": "Libra"
+      },
+      {
+       "lagna": "Capricorn"
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "gains_from_travel",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_384": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "longitude order of 2nd lord and Sun",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_385": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspect of Moon dispositor",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_386": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "malefic influence on lords 1 and 7",
+   "traits": [
+    {
+     "key": "good_year",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_387": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth lagna lord; year lord; muntha lord",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_388": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_389": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth 8th lord",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_390": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      8
+     ]
+    },
+    {
+     "lord_with": [
+      1,
+      "Mars"
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Mars",
+        "Aries"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mars",
+        "Leo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mars",
+        "Sagittarius"
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_391": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Sun 1, Venus 8, Virgo on 7th and afflicted Moon",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_392": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha lord; birth lagna lord",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_393": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      8
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mercury",
+        "Mars"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mercury",
+        "Mars"
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_394": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mars",
+          8
+         ]
+        },
+        {
+         "in_house": [
+          "Saturn",
+          8
+         ]
+        },
+        {
+         "in_house": [
+          "Sun",
+          8
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mars",
+          10
+         ]
+        },
+        {
+         "in_house": [
+          "Saturn",
+          10
+         ]
+        },
+        {
+         "in_house": [
+          "Sun",
+          10
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          8
+         ]
+        },
+        {
+         "in_house": [
+          "Mars",
+          8
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "accident_risk",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_395": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lords_together": [
+      1,
+      8
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_in": [
+        1,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        8
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_396": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Jupiter",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_397": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects of lords 1 and 9",
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_398": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika aspects of lords 1 and 9",
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_399": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lord_in": [
+      1,
+      1
+     ]
+    },
+    {
+     "lord_in": [
+      9,
+      9
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_400": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lords_exchange": [
+      1,
+      9
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_401": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lords_together": [
+      1,
+      9
+     ]
+    },
+    {
+     "lord_in": [
+      1,
+      7
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_402": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lord_in": [
+      9,
+      9
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_403": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth lagna lord ithasala",
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_404": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Jupiter",
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_405": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      9
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_406": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lords_together": [
+      4,
+      9
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_407": {
+   "domain": "annual",
+   "cond": [
+    {
+     "malefic_in": 9
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "less_religious",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_408": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Mars",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mars",
+        "Aquarius"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        9
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "less_religious",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_409": {
+   "domain": "annual",
+   "cond": [
+    {
+     "strong": "Mercury"
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        3
+       ]
+      },
+      {
+       "in_house": [
+        "Mercury",
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "fond_of_travel",
+     "tone": "+"
+    },
+    {
+     "key": "pilgrimage",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_410": {
+   "domain": "annual",
+   "cond": [
+    {
+     "strong": "Jupiter"
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        3
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "pilgrimage",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_411": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Venus",
+   "traits": [
+    {
+     "key": "gains_from_travel",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_412": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mars",
+   "traits": [
+    {
+     "key": "gains_from_travel",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_413": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika ithasala",
+   "traits": [
+    {
+     "key": "fond_of_travel",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_414": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth Jupiter sign",
+   "traits": [
+    {
+     "key": "fond_of_travel",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_415": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha",
+   "traits": [
+    {
+     "key": "lives_abroad",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_416": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      9
+     ]
+    },
+    {
+     "weak": "Mars"
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "away_from_family",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_417": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_418": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "modality of 10th with lord or benefic there",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_419": {
+   "domain": "annual",
+   "cond": [
+    {
+     "benefic_in": 1
+    },
+    {
+     "any": [
+      {
+       "lagna": "Gemini"
+      },
+      {
+       "lagna": "Leo"
+      },
+      {
+       "lagna": "Virgo"
+      },
+      {
+       "lagna": "Libra"
+      },
+      {
+       "lagna": "Scorpio"
+      },
+      {
+       "lagna": "Aquarius"
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_420": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_421": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "adjacency of planets",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_422": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      10
+     ]
+    },
+    {
+     "in_sign": [
+      "Sun",
+      "Leo"
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_423": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_dignity": [
+        1,
+        "own"
+       ]
+      },
+      {
+       "lord_dignity": [
+        1,
+        "exalted"
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.7
+  },
+  "varsh_phal_hindi_424": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.7
+  },
+  "varsh_phal_hindi_425": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_426": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      5
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_427": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_exchange": [
+        1,
+        11
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          1,
+          11
+         ]
+        },
+        {
+         "any": [
+          {
+           "all": [
+            {
+             "lord_in": [
+              1,
+              1
+             ]
+            },
+            {
+             "any": [
+              {
+               "benefic_in": 1
+              },
+              {
+               "house_aspected_by_benefic": 1
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "all": [
+            {
+             "lord_in": [
+              1,
+              11
+             ]
+            },
+            {
+             "any": [
+              {
+               "benefic_in": 11
+              },
+              {
+               "house_aspected_by_benefic": 11
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_428": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "Tajika yogas",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_429": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth Mars sign",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_430": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "birth 8th lord",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_431": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        10,
+        8
+       ]
+      },
+      {
+       "lord_in": [
+        8,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "friction_with_authority",
+     "tone": "-"
+    },
+    {
+     "key": "legal_trouble",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_432": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Saturn"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Saturn"
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_433": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_weak": 10
+      },
+      {
+       "in_house": [
+        "Saturn",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "father_hardship",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_434": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mercury; muntha",
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "gains",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_435": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mercury",
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_436": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mercury",
+   "traits": [
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_437": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha",
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "gains",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_438": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Mercury",
+   "traits": [
+    {
+     "key": "gains",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_439": {
+   "domain": "annual",
+   "cond": [
+    {
+     "house_occupants_count": [
+      11,
+      3
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wishes_fulfilled",
+     "tone": "+"
+    },
+    {
+     "key": "multiple_income",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5,
+   "note": "'several' is not numbered in the book; 3 occupants assumed, aspects not counted"
+  },
+  "varsh_phal_hindi_440": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lord_in": [
+      1,
+      11
+     ]
+    },
+    {
+     "lord_strong": 1
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wishes_fulfilled",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_441": {
+   "domain": "annual",
+   "cond": [
+    {
+     "kendra": "Jupiter"
+    },
+    {
+     "any": [
+      {
+       "dignity": [
+        "Jupiter",
+        "own"
+       ]
+      },
+      {
+       "dignity": [
+        "Jupiter",
+        "exalted"
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wishes_fulfilled",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_442": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "lord_in": [
+          2,
+          11
+         ]
+        },
+        {
+         "lord_strong": 2
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lord_in": [
+          11,
+          2
+         ]
+        },
+        {
+         "lord_strong": 11
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_443": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lord_in": [
+      2,
+      11
+     ]
+    },
+    {
+     "any": [
+      {
+       "lagna": "Aries"
+      },
+      {
+       "lagna": "Virgo"
+      },
+      {
+       "lagna": "Gemini"
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_444": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Jupiter",
+   "traits": [
+    {
+     "key": "friction_with_authority",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_445": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "strength of planet in 11 and houses 5/7/8",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_446": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "benefics with strong lagna lord or Moon in 6",
+   "traits": [
+    {
+     "key": "debts",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "varsh_phal_hindi_447": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        1,
+        12
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_448": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "weak year/lagna lord in trik under malefic influence",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "unreliable_helpers",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_449": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord = Saturn",
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_450": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        12,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    },
+    {
+     "key": "legal_trouble",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_451": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      12
+     ]
+    },
+    {
+     "in_house": [
+      "Moon",
+      12
+     ]
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      6
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "theft_risk",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_452#a": {
+   "domain": "annual",
+   "cond": [
+    {
+     "benefic_in": 12
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_452#b": {
+   "domain": "annual",
+   "cond": [
+    {
+     "malefic_in": 12
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_453": {
+   "domain": "annual",
+   "cond": [
+    {
+     "lord_in": [
+      12,
+      3
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_454": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "transit over year chart",
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "~"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_455": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "daily chart Tajika yoga",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_456": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "daily muntha house",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "varsh_phal_hindi_457": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year, month and day charts",
+   "traits": [
+    {
+     "key": "hard_year",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  }
+ }
+}
