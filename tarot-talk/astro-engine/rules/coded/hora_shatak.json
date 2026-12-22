@@ -1,0 +1,5464 @@
+{
+ "file": "hora_shatak",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R14, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "hora_shatak_1": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "joint-house judgement in the reading layer",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_2": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "separating-planet check across every house, lord and karaka",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_3": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            2
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            2
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            2
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            2
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            2
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            2
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            2,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            2,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            2,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            2,
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            2,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            2,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            2,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            2,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            2,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            2,
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            2,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            2,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_4": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            3
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            3
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            3
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            3
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            3
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            3
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            3
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            3
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            3
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            3
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            3
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            3
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            3,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            3,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            3,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            3,
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            3,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            3,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            3,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            3,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            3,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            3,
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            3,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            3,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Mars",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mars",
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Mars",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mars",
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Mars",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mars",
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Mars",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mars",
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Mars",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mars",
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Mars",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mars",
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "sibling_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_5": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            4
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            4
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            4
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            4
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            4
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            4
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            4
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            4
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            4
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            4
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            4
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            4
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            4,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            4,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            4,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            4,
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            4,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            4,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            4,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            4,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            4,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            4,
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            4,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            4,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "away_from_family",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_6": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            5
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            5
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            5
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            5
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            5
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            5
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            5
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            5
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            5
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            5
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            5
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            5
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            5,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            5,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            5,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            5,
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            5,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            5,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            5,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            5,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            5,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            5,
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            5,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            5,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_7": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            7
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            7
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            7
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            7
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            7
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            7
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            7
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            7
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            7
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            7
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            7
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            7
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            7,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            7,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            7,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            7,
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            7,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            7,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            7,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            7,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            7,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            7,
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            7,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            7,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Venus",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Venus",
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Venus",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Venus",
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Venus",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Venus",
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Venus",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Venus",
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Venus",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Venus",
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Venus",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Venus",
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_8": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            9
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            9
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            9
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            9
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            9
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            9
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            9
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            9
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            9
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            9
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            9
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            9
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            9,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            9,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            9,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            9,
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            9,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            9,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            9,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            9,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            9,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            9,
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            9,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            9,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "less_religious",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_9": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            10
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            10
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            10
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            10
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            10
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            10
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            10
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            10
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            10
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            10
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            10
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            10
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            10,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            10,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            10,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            10,
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            10,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            10,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            10,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            10,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            10,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            10,
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            10,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            10,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "career_changes",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_10": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            11
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            11
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            11
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            11
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            11
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            11
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            11
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            11
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            11
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            11
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            11
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            11
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            11,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            11,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            11,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            11,
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            11,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            11,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            11,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            11,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            11,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            11,
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            11,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            11,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_11": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            12
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            12
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            12
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            12
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            12
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            12
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            12
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            12
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            12
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            12
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            12
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            12
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            12,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            12,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            12,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            12,
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            12,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            12,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            12,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            12,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            12,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            12,
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            12,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            12,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "spiritual_seeker",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_12": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          9
+         ]
+        },
+        {
+         "dignity": [
+          "Sun",
+          "own"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Moon",
+          4
+         ]
+        },
+        {
+         "dignity": [
+          "Moon",
+          "own"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mars",
+          3
+         ]
+        },
+        {
+         "dignity": [
+          "Mars",
+          "own"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Jupiter",
+          2
+         ]
+        },
+        {
+         "dignity": [
+          "Jupiter",
+          "own"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Jupiter",
+          5
+         ]
+        },
+        {
+         "dignity": [
+          "Jupiter",
+          "own"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Venus",
+          7
+         ]
+        },
+        {
+         "dignity": [
+          "Venus",
+          "own"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          8
+         ]
+        },
+        {
+         "dignity": [
+          "Saturn",
+          "own"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "ups_and_downs",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_13": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      5
+     ]
+    },
+    {
+     "dignity": [
+      "Jupiter",
+      "own"
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Jupiter",
+        "Sun"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Jupiter",
+        "Sun"
+       ]
+      },
+      {
+       "with": [
+        "Jupiter",
+        "Mars"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Jupiter",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Jupiter",
+        "Saturn"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Jupiter",
+        "Saturn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "few_children",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_14": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      5
+     ]
+    },
+    {
+     "dignity": [
+      "Jupiter",
+      "own"
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Jupiter",
+        "Venus"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Jupiter",
+        "Venus"
+       ]
+      },
+      {
+       "with": [
+        "Jupiter",
+        "Mercury"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Jupiter",
+        "Mercury"
+       ]
+      },
+      {
+       "with": [
+        "Jupiter",
+        "Moon"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Jupiter",
+        "Moon"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "many_children",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_15": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Sun",
+        "Aquarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mars",
+        "Libra"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mars",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Leo"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_16": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Jupiter",
+            "Sagittarius"
+           ]
+          },
+          {
+           "in_sign": [
+            "Jupiter",
+            "Pisces"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Rahu"
+           ]
+          },
+          {
+           "with": [
+            "Jupiter",
+            "Ketu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Venus",
+            "Taurus"
+           ]
+          },
+          {
+           "in_sign": [
+            "Venus",
+            "Libra"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Venus",
+            "Rahu"
+           ]
+          },
+          {
+           "with": [
+            "Venus",
+            "Ketu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Mercury",
+            "Gemini"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mercury",
+            "Virgo"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Mercury",
+            "Rahu"
+           ]
+          },
+          {
+           "with": [
+            "Mercury",
+            "Ketu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Moon",
+            "Cancer"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Moon",
+            "Rahu"
+           ]
+          },
+          {
+           "with": [
+            "Moon",
+            "Ketu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_17": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Scorpio"
+    },
+    {
+     "retrograde": "Jupiter"
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      3
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "many_children",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_18": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Scorpio"
+    },
+    {
+     "retrograde": "Jupiter"
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      9
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "with": [
+         "Jupiter",
+         "Sun"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Jupiter",
+         "Sun"
+        ]
+       },
+       {
+        "with": [
+         "Jupiter",
+         "Mars"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Jupiter",
+         "Mars"
+        ]
+       },
+       {
+        "with": [
+         "Jupiter",
+         "Saturn"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Jupiter",
+         "Saturn"
+        ]
+       },
+       {
+        "with": [
+         "Jupiter",
+         "Rahu"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Jupiter",
+         "Rahu"
+        ]
+       },
+       {
+        "with": [
+         "Jupiter",
+         "Ketu"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Jupiter",
+         "Ketu"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "few_children",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_19": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Scorpio"
+    },
+    {
+     "retrograde": "Jupiter"
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      10
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "few_children",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_20": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Scorpio"
+    },
+    {
+     "retrograde": "Jupiter"
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "many_children",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_21": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "aspect on own sign plus benefic aspect, carried to the other sign's house",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_22": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "planet 8th from its own sign, with affliction and dignity",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_23": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        8
+       ]
+      },
+      {
+       "all": [
+        {
+         "benefic_in": 6
+        },
+        {
+         "benefic_in": 8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "no_malefic_in": 12
+    },
+    {
+     "no_malefic_in": 2
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_24": {
+   "domain": "natal",
+   "cond": [
+    {
+     "malefic_in": 6
+    },
+    {
+     "malefic_in": 8
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_25": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "aspect-based hemming of houses and planets",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_26": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Gemini"
+    },
+    {
+     "in_house": [
+      "Sun",
+      3
+     ]
+    },
+    {
+     "in_house": [
+      "Venus",
+      3
+     ]
+    },
+    {
+     "in_house": [
+      "Saturn",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_27": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "tithi-window Moon weakness overriding dignity",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_28": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "position within the mahadasha",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_29": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Aries"
+    },
+    {
+     "in_house": [
+      "Mercury",
+      7
+     ]
+    },
+    {
+     "in_house": [
+      "Venus",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Venus",
+        "Sun"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Venus",
+        "Sun"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Venus",
+        "Saturn"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Venus",
+        "Saturn"
+       ]
+      }
+     ]
+    },
+    {
+     "not": {
+      "female": true
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_30": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lagna": "Libra"
+      },
+      {
+       "lagna": "Capricorn"
+      }
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_31": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      12
+     ]
+    },
+    {
+     "lord_in": [
+      2,
+      12
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_32": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      12
+     ]
+    },
+    {
+     "lord_in": [
+      12,
+      12
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_33": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lagna": "Aquarius"
+      },
+      {
+       "lagna": "Scorpio"
+      }
+     ]
+    },
+    {
+     "in_house": [
+      "Venus",
+      1
+     ]
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_34": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lagna": "Leo"
+      },
+      {
+       "lagna": "Scorpio"
+      }
+     ]
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      5
+     ]
+    },
+    {
+     "in_house": [
+      "Venus",
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "many_children",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_35": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "Venus 12th from a house, its lord and karaka together",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_36": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lagna": "Leo"
+      },
+      {
+       "lagna": "Virgo"
+      }
+     ]
+    },
+    {
+     "aspects_house": [
+      "Saturn",
+      1
+     ]
+    },
+    {
+     "lord_aspected_by": [
+      1,
+      "Saturn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_37": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sixth lord carrying node influence to the house it occupies",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_38": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "life-stage house mapping",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_39": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            2
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            2
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            2
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            2
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            2
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            2
+           ]
+          },
+          {
+           "aspects_house": [
+            "Rahu",
+            2
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            2,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            2,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            2,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            2,
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            2,
+            "Sun"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            2,
+            "Sun"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            2,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            2,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            2,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            2,
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            2,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            2,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "away_from_family",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_40": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "influence on lagna, Moon and Sun lagnas and their lords",
+   "traits": [],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "hora_shatak_41": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_weak": 1
+    },
+    {
+     "any": [
+      {
+       "lord_aspected_by": [
+        1,
+        "Sun"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Rahu"
+       ]
+      }
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "lord_aspected_by": [
+         1,
+         "Jupiter"
+        ]
+       },
+       {
+        "lord_with": [
+         1,
+         "Jupiter"
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         1,
+         "Venus"
+        ]
+       },
+       {
+        "lord_with": [
+         1,
+         "Venus"
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         1,
+         "Mercury"
+        ]
+       },
+       {
+        "lord_with": [
+         1,
+         "Mercury"
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         1,
+         "Moon"
+        ]
+       },
+       {
+        "lord_with": [
+         1,
+         "Moon"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_42": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "aspect of one house lord on a house and another lord",
+   "traits": [
+    {
+     "key": "away_from_family",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_43": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Aquarius"
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      12
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Jupiter",
+        "Rahu"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Jupiter",
+        "Rahu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_44": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        4
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        4
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_45": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lagna": "Taurus"
+      },
+      {
+       "lagna": "Libra"
+      }
+     ]
+    },
+    {
+     "aspected_by": [
+      "Sun",
+      "Saturn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_46": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "joint affliction of house, lord, sign and sign lord",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_47": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      6
+     ]
+    },
+    {
+     "with": [
+      "Jupiter",
+      "Saturn"
+     ]
+    },
+    {
+     "with": [
+      "Jupiter",
+      "Rahu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_48": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Libra"
+    },
+    {
+     "in_house": [
+      "Venus",
+      1
+     ]
+    },
+    {
+     "in_house": [
+      "Mars",
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_49": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      1,
+      2
+     ]
+    },
+    {
+     "lord_in": [
+      3,
+      2
+     ]
+    },
+    {
+     "lord_in": [
+      11,
+      2
+     ]
+    },
+    {
+     "lord_in": [
+      8,
+      8
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_50": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Gemini"
+    },
+    {
+     "strong": "Jupiter"
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_51": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Sagittarius"
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        10
+       ]
+      },
+      {
+       "in_house": [
+        "Mercury",
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "not": {
+      "combust": "Mercury"
+     }
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "with": [
+         "Mercury",
+         "Mars"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Mercury",
+         "Mars"
+        ]
+       },
+       {
+        "with": [
+         "Mercury",
+         "Saturn"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Mercury",
+         "Saturn"
+        ]
+       },
+       {
+        "with": [
+         "Mercury",
+         "Rahu"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Mercury",
+         "Rahu"
+        ]
+       },
+       {
+        "with": [
+         "Mercury",
+         "Ketu"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Mercury",
+         "Ketu"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_52": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "joint influence of Sun, Saturn, Rahu on houses 1, 2, 10, 11 and lords",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_53": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sole planetary influence on houses 2, 10, 11 and lords",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_54": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Gemini"
+    },
+    {
+     "in_house": [
+      "Moon",
+      6
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      6
+     ]
+    },
+    {
+     "in_house": [
+      "Venus",
+      6
+     ]
+    },
+    {
+     "aspects_house": [
+      "Saturn",
+      6
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_55": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lagna": "Gemini"
+          },
+          {
+           "lagna": "Virgo"
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Mercury",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mercury",
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Mercury",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mercury",
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Cancer"
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Moon",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Moon",
+            "Saturn"
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Moon",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Moon",
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_56": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Aries"
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Moon",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Rahu"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Rahu"
+       ]
+      }
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "with": [
+         "Moon",
+         "Jupiter"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Moon",
+         "Jupiter"
+        ]
+       },
+       {
+        "with": [
+         "Moon",
+         "Venus"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Moon",
+         "Venus"
+        ]
+       },
+       {
+        "with": [
+         "Moon",
+         "Mercury"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Moon",
+         "Mercury"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_57": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "positions counted from each relative's house",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_58": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Taurus"
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      2
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      2
+     ]
+    },
+    {
+     "aspects_house": [
+      "Mars",
+      2
+     ]
+    },
+    {
+     "aspects_house": [
+      "Saturn",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_59": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Virgo"
+    },
+    {
+     "in_house": [
+      "Saturn",
+      7
+     ]
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      6
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_60": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_strong": 1
+    },
+    {
+     "strong": "Sun"
+    },
+    {
+     "lord_strong": 10
+    },
+    {
+     "lord_strong": 7
+    },
+    {
+     "lord_strong": 2
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_61": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Gemini"
+    },
+    {
+     "in_house": [
+      "Mars",
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "short_tempered",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_62": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Gemini"
+    },
+    {
+     "in_house": [
+      "Mars",
+      1
+     ]
+    },
+    {
+     "in_house": [
+      "Moon",
+      4
+     ]
+    },
+    {
+     "lord_in": [
+      7,
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "short_tempered",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_63": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Rahu",
+        12
+       ]
+      },
+      {
+       "aspects_house": [
+        "Rahu",
+        12
+       ]
+      },
+      {
+       "lord_with": [
+        12,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        12,
+        "Rahu"
+       ]
+      }
+     ]
+    },
+    {
+     "lord_weak": 12
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_64": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Rahu",
+        12
+       ]
+      },
+      {
+       "aspects_house": [
+        "Rahu",
+        12
+       ]
+      },
+      {
+       "lord_with": [
+        12,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        12,
+        "Rahu"
+       ]
+      }
+     ]
+    },
+    {
+     "lord_weak": 12
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        9
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        12,
+        "Jupiter"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_65": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "dasha": "Jupiter"
+        },
+        {
+         "bhukti": "Venus"
+        },
+        {
+         "strong": "Jupiter"
+        },
+        {
+         "from_planet": [
+          "Venus",
+          "Jupiter",
+          12
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "dasha": "Mercury"
+        },
+        {
+         "bhukti": "Venus"
+        },
+        {
+         "strong": "Mercury"
+        },
+        {
+         "from_planet": [
+          "Venus",
+          "Mercury",
+          12
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "dasha": "Moon"
+        },
+        {
+         "bhukti": "Venus"
+        },
+        {
+         "strong": "Moon"
+        },
+        {
+         "from_planet": [
+          "Venus",
+          "Moon",
+          12
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_66": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "age-based ripening of planets",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_67": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Sagittarius"
+    },
+    {
+     "no_malefic_in": 7
+    },
+    {
+     "not": {
+      "house_aspected_by_malefic": 7
+     }
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "with": [
+         "Mercury",
+         "Sun"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Mercury",
+         "Sun"
+        ]
+       },
+       {
+        "with": [
+         "Mercury",
+         "Mars"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Mercury",
+         "Mars"
+        ]
+       },
+       {
+        "with": [
+         "Mercury",
+         "Saturn"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Mercury",
+         "Saturn"
+        ]
+       },
+       {
+        "with": [
+         "Mercury",
+         "Rahu"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Mercury",
+         "Rahu"
+        ]
+       },
+       {
+        "with": [
+         "Mercury",
+         "Ketu"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Mercury",
+         "Ketu"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "female": true
+        },
+        {
+         "not": {
+          "any": [
+           {
+            "with": [
+             "Jupiter",
+             "Sun"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Jupiter",
+             "Sun"
+            ]
+           },
+           {
+            "with": [
+             "Jupiter",
+             "Mars"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Jupiter",
+             "Mars"
+            ]
+           },
+           {
+            "with": [
+             "Jupiter",
+             "Saturn"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Jupiter",
+             "Saturn"
+            ]
+           },
+           {
+            "with": [
+             "Jupiter",
+             "Rahu"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Jupiter",
+             "Rahu"
+            ]
+           },
+           {
+            "with": [
+             "Jupiter",
+             "Ketu"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Jupiter",
+             "Ketu"
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "not": {
+          "female": true
+         }
+        },
+        {
+         "not": {
+          "any": [
+           {
+            "with": [
+             "Venus",
+             "Sun"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Venus",
+             "Sun"
+            ]
+           },
+           {
+            "with": [
+             "Venus",
+             "Mars"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Venus",
+             "Mars"
+            ]
+           },
+           {
+            "with": [
+             "Venus",
+             "Saturn"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Venus",
+             "Saturn"
+            ]
+           },
+           {
+            "with": [
+             "Venus",
+             "Rahu"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Venus",
+             "Rahu"
+            ]
+           },
+           {
+            "with": [
+             "Venus",
+             "Ketu"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Venus",
+             "Ketu"
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_68": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "age-of-marriage arithmetic from seventh lord and karaka",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_69": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "dawn-of-fortune age arithmetic",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "hora_shatak_70": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "dasha": "Sun"
+        },
+        {
+         "bhukti": "Sun"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "dasha": "Mars"
+        },
+        {
+         "bhukti": "Mars"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "dasha": "Saturn"
+        },
+        {
+         "bhukti": "Saturn"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "dasha": "Rahu"
+        },
+        {
+         "bhukti": "Rahu"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "dasha": "Ketu"
+        },
+        {
+         "bhukti": "Ketu"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_71": {
+   "domain": "period",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      1
+     ]
+    },
+    {
+     "with": [
+      "Mercury",
+      "Sun"
+     ]
+    },
+    {
+     "with": [
+      "Mercury",
+      "Saturn"
+     ]
+    },
+    {
+     "dasha": "Mercury"
+    },
+    {
+     "bhukti": "Mercury"
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "hora_shatak_72": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "planet joined to two benefics, period and sub-period of those two",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  }
+ }
+}

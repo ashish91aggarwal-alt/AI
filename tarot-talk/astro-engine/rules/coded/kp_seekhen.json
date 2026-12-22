@@ -1,0 +1,83 @@
+{
+ "file": "kp_seekhen",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R14, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "kp_seekhen_1": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "KP cuspal sub-lord house significations (engine has no cusp sub-lord atoms)",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "kp_seekhen_2": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "KP cuspal sub-lord house significations (engine has no cusp sub-lord atoms)",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "kp_seekhen_3": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "KP horary number sub lord and ruling planets",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "kp_seekhen_4": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "KP lagna sub lord identity",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "kp_seekhen_5": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "KP ruling planets and transit degrees",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "kp_seekhen_6": {
+   "domain": "method",
+   "maps_to": "engine/kp.py:judge",
+   "status": "not_built",
+   "needs": "KP transit by star and sub lord from lagna",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  }
+ }
+}
