@@ -102,7 +102,7 @@ const cover=K.wheel(235,{gold:TH.shine,pale:"#fbf3da"});
     pr.className="page";};
   const tocHTML=()=>{const r=[];let g=[];toc.forEach(x=>{if(x.t===W.contents)return;if(x.s){r.push(`<h3 class="tl" style="--pc:${LV[x.lv][0]}"><i>${x.lv}</i>${x.t}<small>${x.s}</small></h3>`);}else r.push(`<a class="tr" style="--pc:${LV[x.lv][0]}" href="#${x.ch?"ch"+x.ch:x.sec}"><em>${x.ch||""}</em><span>${x.t}</span><b data-toc="${x.ch?"ch"+x.ch:x.sec}">000</b></a>`);});return r;};
   for(let i=0;i<blocks.length;i++){const k=blocks[i];
-   if(k.pb){settle();if(used()>(k.hard?0:.5)||!inn)force=true;continue;}
+   if(k.pb){settle();if(used()>(k.hard?0:.62)||!inn)force=true;continue;}
    if((k.brk||k.full)&&cur)settle();
    if(k.full){mk({level:k.level,cls:"level"});add(k.html);force=true;continue;}
    if(k.toc){tocHTML().forEach((h,j,a)=>{const e=add(h);const head=h.startsWith("<h3");if(over()||head&&(e.offsetTop+140>H())){e.remove();mk(k);add(h);}});continue;}

@@ -32,7 +32,7 @@ module.exports=M=>{const X=M.P.Sun==="Sun"?EN:HI,h=X.h,R=M.R,P=M.P,D={},end=x=>{
   D["eight_"+n]=()=>[hd([h.rank,h.planet,h.deg,h.kar8]),...j.eight.map((p,i)=>row([i+1,P[p],p==="Rahu"?j.rahu8:j.dms[p],X.k8[i]]))];
   D["arudha_"+n]=()=>[hd([h.house,h.sign,h.lord,h.count,h.first,h.final,h.from]),...j.arudha.map(a=>row([X.arname(a.h),R[a.sign],`${P[a.lord]}, ${R[a.at]}`,a.n,R[a.first],`**${R[a.res]}**`,a.house]))];
   const c=j.chara.filter(r=>r.cycle===1);
-  D["chara_"+n]=()=>[hd([h.period,h.house,h.lord,h.dir,h.years,h.start,h.end]),...c.map(r=>row([R[r.sign],r.house,`${P[r.lord]}, ${R[r.at]}`,r.fwd?X.fw:X.bw,r.years,date(r.start),date(r.end)]))];
+  D["chara_"+n]=()=>[hd([h.period,h.house,h.lord,h.dir,h.years,h.start]),...c.map(r=>row([R[r.sign],r.house,`${P[r.lord]}, ${R[r.at]}`,r.fwd?X.fw:X.bw,r.years,date(r.start)]))];
   c.forEach((r,i)=>{D[`sub_${n}_${i+1}`]=()=>[hd([h.sub,h.house,h.start,h.end]),...r.sub.map(z=>row([R[z[0]],hs(z[0],j.rising),date(z[1]),date(z[2])]))];});
   D["stronger_"+n]=()=>[hd([h.period,h.house,h.years,h.start,h.end]),...j.narayana.rows.map(z=>row([R[z[0]],hs(z[0],j.rising),z[1],date(z[2]),date(z[3])]))];
  }
