@@ -1,0 +1,1981 @@
+{
+ "file": "jyotish_ratnakar_a",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R17, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "jyotish_ratnakar_a_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      9
+     ]
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      9
+     ]
+    },
+    {
+     "in_house": [
+      "Saturn",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "eloquent",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      9
+     ]
+    },
+    {
+     "aspected_by": [
+      "Jupiter",
+      "Moon"
+     ]
+    },
+    {
+     "aspected_by": [
+      "Jupiter",
+      "Saturn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "law_and_justice",
+     "tone": "+"
+    },
+    {
+     "key": "lives_abroad",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_3": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      9
+     ]
+    },
+    {
+     "in_house": [
+      "Mars",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "law_and_justice",
+     "tone": "+"
+    },
+    {
+     "key": "lives_abroad",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_4": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      9
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "artistic",
+     "tone": "+"
+    },
+    {
+     "key": "eloquent",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_5": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Mercury",
+      "Saturn",
+      6
+     ]
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "interest_in_astrology",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_6": {
+   "domain": "natal",
+   "cond": [
+    {
+     "kendra": "Mercury"
+    },
+    {
+     "lord_strong": 2
+    },
+    {
+     "in_house": [
+      "Venus",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "interest_in_astrology",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_7": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          2
+         ]
+        },
+        {
+         "not": {
+          "house_aspected_by_benefic": 2
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          10
+         ]
+        },
+        {
+         "not": {
+          "house_aspected_by_benefic": 10
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_8": {
+   "domain": "natal",
+   "cond": [
+    {
+     "strong": "Jupiter"
+    },
+    {
+     "lord_strong": 2
+    },
+    {
+     "aspected_by": [
+      "Jupiter",
+      "Sun"
+     ]
+    },
+    {
+     "aspected_by": [
+      "Jupiter",
+      "Venus"
+     ]
+    },
+    {
+     "lord_aspected_by": [
+      2,
+      "Sun"
+     ]
+    },
+    {
+     "lord_aspected_by": [
+      2,
+      "Venus"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_9": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      2
+     ]
+    },
+    {
+     "not_in_sign": [
+      "Moon",
+      "Sagittarius"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "speaks_little",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_10": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      2
+     ]
+    },
+    {
+     "in_sign": [
+      "Moon",
+      "Sagittarius"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "eloquent",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_11": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "identify education-giving planets and match their dashas to student age",
+   "traits": [
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_12": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Moon",
+      "Jupiter"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "jyotish_ratnakar_a_13": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "modest_comforts",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "jyotish_ratnakar_a_14": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Moon",
+      "Venus"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "ornament_style",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_fine_things",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "jyotish_ratnakar_a_15": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      2,
+      4
+     ]
+    },
+    {
+     "lord_in": [
+      5,
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "lasting_wealth",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_16": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      9,
+      4
+     ]
+    },
+    {
+     "in_house": [
+      "Venus",
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    },
+    {
+     "key": "lasting_wealth",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_17": {
+   "domain": "natal",
+   "cond": [
+    {
+     "not": {
+      "any": [
+       {
+        "from_moon": [
+         "Mercury",
+         6
+        ]
+       },
+       {
+        "from_moon": [
+         "Mercury",
+         7
+        ]
+       },
+       {
+        "from_moon": [
+         "Mercury",
+         8
+        ]
+       },
+       {
+        "from_moon": [
+         "Jupiter",
+         6
+        ]
+       },
+       {
+        "from_moon": [
+         "Jupiter",
+         7
+        ]
+       },
+       {
+        "from_moon": [
+         "Jupiter",
+         8
+        ]
+       },
+       {
+        "from_moon": [
+         "Venus",
+         6
+        ]
+       },
+       {
+        "from_moon": [
+         "Venus",
+         7
+        ]
+       },
+       {
+        "from_moon": [
+         "Venus",
+         8
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "any": [
+      {
+       "from_moon": [
+        "Sun",
+        6
+       ]
+      },
+      {
+       "from_moon": [
+        "Sun",
+        7
+       ]
+      },
+      {
+       "from_moon": [
+        "Sun",
+        8
+       ]
+      },
+      {
+       "from_moon": [
+        "Mars",
+        6
+       ]
+      },
+      {
+       "from_moon": [
+        "Mars",
+        7
+       ]
+      },
+      {
+       "from_moon": [
+        "Mars",
+        8
+       ]
+      },
+      {
+       "from_moon": [
+        "Saturn",
+        6
+       ]
+      },
+      {
+       "from_moon": [
+        "Saturn",
+        7
+       ]
+      },
+      {
+       "from_moon": [
+        "Saturn",
+        8
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "protective_work",
+     "tone": "+"
+    },
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "jyotish_ratnakar_a_18": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_moon": [
+      "Mars",
+      7
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_19": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "4th house sign and its lord's sign both movable",
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_20": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "seven-lord conjunction with the 5th lord",
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "jyotish_ratnakar_a_21": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        2,
+        3
+       ]
+      },
+      {
+       "lord_with": [
+        2,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        2,
+        "Mars"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "close_to_siblings",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "jyotish_ratnakar_a_22": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lords_exchange": [
+      6,
+      9
+     ]
+    },
+    {
+     "lord_with": [
+      6,
+      "Mercury"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "gains_through_friends",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_23": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "lagna lord in the 6th aspected by the 6th lord",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "jyotish_ratnakar_a_24": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lords_together": [
+      2,
+      6
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_kendra": 2
+      },
+      {
+       "lord_trikona": 2
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_aspected_by": [
+        2,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        2,
+        "Venus"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        2,
+        "Mercury"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_25": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      2,
+      9
+     ]
+    },
+    {
+     "lord_in": [
+      4,
+      9
+     ]
+    },
+    {
+     "benefic_in": 9
+    },
+    {
+     "any": [
+      {
+       "lagna": "Virgo"
+      },
+      {
+       "lagna": "Libra"
+      },
+      {
+       "lagna": "Scorpio"
+      },
+      {
+       "lagna": "Capricorn"
+      },
+      {
+       "lagna": "Aquarius"
+      },
+      {
+       "lagna": "Aries"
+      },
+      {
+       "lagna": "Cancer"
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "inheritance",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "jyotish_ratnakar_a_26": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "lagna and lagna-lord sign modality with aspect from a fast planet",
+   "traits": [
+    {
+     "key": "lives_abroad",
+     "tone": "+"
+    },
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_27": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "lagna and lagna-lord sign modality with aspect from a slow planet",
+   "traits": [
+    {
+     "key": "stays_home",
+     "tone": "+"
+    },
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_28": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "navamsa dispositor of lagna lord",
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_29": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        1,
+        2
+       ]
+      },
+      {
+       "lord_in": [
+        11,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "early_earner",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_30": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "kala units of navamsa lords from lagna and Moon",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_31": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "benefic count per third of houses",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_32": {
+   "domain": "natal",
+   "cond": [
+    {
+     "house_aspected_by_benefic": 1
+    },
+    {
+     "not": {
+      "malefic_in": 1
+     }
+    },
+    {
+     "any": [
+      {
+       "lagna": "Taurus"
+      },
+      {
+       "lagna": "Gemini"
+      },
+      {
+       "lagna": "Cancer"
+      },
+      {
+       "lagna": "Virgo"
+      },
+      {
+       "lagna": "Libra"
+      },
+      {
+       "lagna": "Sagittarius"
+      },
+      {
+       "lagna": "Pisces"
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "jyotish_ratnakar_a_33": {
+   "domain": "natal",
+   "cond": [
+    {
+     "malefic_in": 3
+    },
+    {
+     "malefic_in": 5
+    }
+   ],
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "jyotish_ratnakar_a_34": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_dignity": [
+      4,
+      "exalted"
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        4,
+        "Sun"
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Mars"
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_35": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Sun",
+      "Aries"
+     ]
+    },
+    {
+     "in_navamsa": [
+      "Sun",
+      "Libra"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_36": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Moon",
+      "Aries"
+     ]
+    },
+    {
+     "in_sign": [
+      "Mars",
+      "Aries"
+     ]
+    },
+    {
+     "aspected_by": [
+      "Moon",
+      "Sun"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_37": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      7
+     ]
+    },
+    {
+     "in_house": [
+      "Moon",
+      7
+     ]
+    },
+    {
+     "aspected_by": [
+      "Sun",
+      "Saturn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_38": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "count of seven planets by sign modality",
+   "traits": [
+    {
+     "key": "independent",
+     "tone": "+"
+    },
+    {
+     "key": "ambitious",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_39": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "count of seven planets by sign modality",
+   "traits": [
+    {
+     "key": "steady",
+     "tone": "+"
+    },
+    {
+     "key": "service_work",
+     "tone": "+"
+    },
+    {
+     "key": "healing_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_40": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "count of seven planets by sign modality",
+   "traits": [
+    {
+     "key": "teacher",
+     "tone": "+"
+    },
+    {
+     "key": "service_work",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_41": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "dominant element of strongest planet, its sign, lagna and 10th sign",
+   "traits": [
+    {
+     "key": "career_changes",
+     "tone": "~"
+    },
+    {
+     "key": "hardworking",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_42": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "from_planet": [
+        "Venus",
+        "Jupiter",
+        2
+       ]
+      },
+      {
+       "from_planet": [
+        "Venus",
+        "Jupiter",
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "from_moon": [
+        "Jupiter",
+        2
+       ]
+      },
+      {
+       "from_moon": [
+        "Jupiter",
+        12
+       ]
+      },
+      {
+       "from_moon": [
+        "Venus",
+        2
+       ]
+      },
+      {
+       "from_moon": [
+        "Venus",
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "independent",
+     "tone": "+"
+    },
+    {
+     "key": "business_minded",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_43": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "from_moon": [
+          "Jupiter",
+          3
+         ]
+        },
+        {
+         "from_moon": [
+          "Venus",
+          11
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "from_moon": [
+          "Jupiter",
+          11
+         ]
+        },
+        {
+         "from_moon": [
+          "Venus",
+          3
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "independent",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_44": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Jupiter",
+          5
+         ]
+        },
+        {
+         "any": [
+          {
+           "lagna": "Sagittarius"
+          },
+          {
+           "lagna": "Pisces"
+          },
+          {
+           "lagna": "Gemini"
+          },
+          {
+           "lagna": "Virgo"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Venus",
+          5
+         ]
+        },
+        {
+         "any": [
+          {
+           "lagna": "Taurus"
+          },
+          {
+           "lagna": "Libra"
+          },
+          {
+           "lagna": "Aries"
+          },
+          {
+           "lagna": "Scorpio"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Moon",
+          5
+         ]
+        },
+        {
+         "any": [
+          {
+           "lagna": "Cancer"
+          },
+          {
+           "lagna": "Capricorn"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "works_with_authority",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_45": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Sun",
+        "Mars"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Sun",
+        "Mars"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "works_with_authority",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_46": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "leadership",
+     "tone": "+"
+    },
+    {
+     "key": "law_and_justice",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "jyotish_ratnakar_a_47": {
+   "domain": "natal",
+   "cond": [
+    {
+     "kendra": "Moon"
+    },
+    {
+     "any": [
+      {
+       "aspected_by": [
+        "Moon",
+        "Jupiter"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Venus"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "law_and_justice",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_48": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "aspect of the 9th lord on Saturn or Rahu in the 10th, lagna lord with a malefic",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "works_with_authority",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "jyotish_ratnakar_a_49": {
+   "domain": "natal",
+   "cond": [
+    {
+     "malefic_in": 10
+    },
+    {
+     "house_aspected_by_benefic": 10
+    }
+   ],
+   "traits": [
+    {
+     "key": "healing_skill",
+     "tone": "+"
+    },
+    {
+     "key": "spiritual_guide",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_50": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mercury",
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "malefic_in": 10
+    }
+   ],
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "jyotish_ratnakar_a_51": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      9
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      9
+     ]
+    },
+    {
+     "in_house": [
+      "Venus",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "land_and_water_work",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_52": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "planet ruling the 11th house",
+   "traits": [
+    {
+     "key": "finance_work",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_53": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "pindayu units of the strongest 10th planet",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_54": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Jupiter",
+        "Mercury"
+       ]
+      },
+      {
+       "with": [
+        "Jupiter",
+        "Mars"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "generous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "jyotish_ratnakar_a_55": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Moon",
+        5
+       ]
+      },
+      {
+       "aspects_house": [
+        "Moon",
+        5
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "deity_affinity",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_56": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        5
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mars",
+        5
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "deity_affinity",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_57": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        5
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mercury",
+        5
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "deity_affinity",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_58": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        5
+       ]
+      },
+      {
+       "aspects_house": [
+        "Jupiter",
+        5
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "deity_affinity",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_59": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        9
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "not": {
+      "house_aspected_by_benefic": 9
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "less_religious",
+     "tone": "~"
+    },
+    {
+     "key": "independent",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "jyotish_ratnakar_a_60": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "lagna lord unaspected yet aspecting Saturn",
+   "traits": [
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_61": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sum of 1st and 7th lord longitudes",
+   "traits": [
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_62": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "element of 7th sign, occupants and aspects",
+   "traits": [
+    {
+     "key": "name_detail",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_63": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "Saturn affliction of the 7th in both charts",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_64": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "7th sign number plus eight",
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_65": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "position of event within the marriage-giving dasha",
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_ratnakar_a_66": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "modality of 7th sign",
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "jyotish_ratnakar_a_67": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "panchadha maitri of 1st and 3rd lords",
+   "traits": [
+    {
+     "key": "close_to_siblings",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  }
+ }
+}
