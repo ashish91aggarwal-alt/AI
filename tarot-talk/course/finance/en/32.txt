@@ -1,8 +1,8 @@
 @ch 32 | Five practice charts | Five new people ask five money questions, and you give the first answer.
 @can read a new chart without help; compare your steps with a worked answer; turn a result into words for a client
->> Every chart here takes two pages or more. The first part has the chart, the question and your tasks. The second part has the answers. Write your own answer before you turn the page.
+>> Every chart here has three parts. The first part has the chart, the question and your tasks. The second part has the tables, and the third part has the answers. Write your own answer before you read the third part.
 !tip Give yourself 25 minutes for each chart. Work on one chart a day, because your eye needs rest.
-===
+====
 ## Practice 1: "I earn well. Why does nothing stay?"
 %kundli s=300 chart=q1 deg hl=2y || A teacher from Kochi also runs evening classes. // Birth details: 25 August 1987, 05:10, Kochi. // She earns 74,000 rupees a month and has 3,000 rupees left at the end.
 ### Your tasks
@@ -11,8 +11,12 @@
 3. Compare the points of houses 11 and 12.
 4. Label the present sub-period and the next one.
 5. Write your answer in three sentences.
-%data sav_q1
-%blank 5
+====
+### The tables for this chart
+House 2 has 24 points, house 11 has 33 points and house 12 has 40 points.
+%data money_q1
+%data periods_q1
+%blank 4
 ===
 ### Answers for practice 1
 %data vote_q1_2
@@ -20,10 +24,9 @@
 ?? Why is house 2 not simple? :: It holds the lord of savings and the lord of gains, so money does arrive. It also holds the lord of spending, so spending lives inside the savings. Saturn looks at the house and brings duty.
 ?? What do the points say? :: House 11 has 33 points and house 12 has 40. The house of spending carries more than the house of gains.
 ?? Which labels do the two periods get? :: Saturn is Weak, owns house 8 and runs until 2 May 2027, so its label is Care. Mercury is Middle and sits in house 2, so its label is Build until 28 April 2028.
-?? What is the result? :: Savings are **Low**. The birth chart says yes, and the D9 chart and the time say no.
 !example "Yes, money comes to you, and your chart has a strong savings house. But the planet of spending sits in the same house, so money leaves from the place where it arrives. So open a second account that has no card, send 5,000 rupees there on the salary day, and begin a bigger amount in May 2027."
 !tip Her surplus is only 3,000 rupees. So the first 2,000 rupees must come from a cost that she lowers. Say this openly.
-===
+====
 ## Practice 2: "Should I borrow to open a second shop?"
 %kundli s=300 chart=q2 deg hl=6r,11y || A man from Bhopal owns a stationery shop. // Birth details: 17 April 1976, 00:05, Bhopal. // He has no loan. The new loan would cost 28,000 rupees a month for seven years, and his surplus is 35,000 rupees.
 ### Your tasks
@@ -32,8 +35,12 @@
 3. Compare the points of houses 11 and 12.
 4. Label the present sub-period and the next one.
 5. Write your answer in three sentences.
-%data sav_q2
-%blank 5
+====
+### The tables for this chart
+House 2 has 35 points, and houses 11 and 12 have 25 points each.
+%data money_q2
+%data periods_q2
+%blank 4
 ===
 ### Answers for practice 2
 %data vote_q2_6Saturn
@@ -49,10 +56,14 @@
 ### Your tasks
 1. Read house 4, its lord and Mars.
 2. Check whether the D4 rising sign is safe to use. The rising degree is 20.4.
-3. Find the D4 sign of Mercury, and say whether it is a good sign for Mercury.
+3. Mercury is at 27.8 degrees of Scorpio. Find its D4 sign, and say whether it is a good sign for Mercury.
 4. Find the next helpful transit of Jupiter from her Moon in Leo.
 5. Write your answer in three sentences.
-%blank 6
+====
+### The tables for this chart
+%data money_q3
+%data periods_q3
+%blank 5
 ===
 ### Answers for practice 3
 %data vote_q3_4Mars
@@ -72,7 +83,11 @@
 3. Label the Rahu sub-period and the Jupiter sub-period.
 4. Say what the chart cannot tell her.
 5. Write your answer in three sentences.
-%blank 6
+====
+### The tables for this chart
+%data money_q4
+%data periods_q4
+%blank 5
 ===
 ### Answers for practice 4
 %data vote_q4_7Mercury
@@ -91,7 +106,11 @@
 3. Work out the Indu lagna.
 4. Label the present sub-period and the next one.
 5. Write your answer in three sentences.
-%blank 6
+====
+### The tables for this chart
+%data money_q5
+%data periods_q5
+%blank 5
 ===
 ### Answers for practice 5
 %data vote_q5_8
