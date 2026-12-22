@@ -1,0 +1,57 @@
+@ch 11 | Bedrooms, study, sitting and storage | A person spends about one third of life in the bedroom, so give this chapter patience.
+@can choose a bedroom for each family member; set the bed head; place a study table; place cash, papers and heavy storage
+>> Two things matter in a bedroom: which part of the home it is in, and which way the head points.
+## Who sleeps where
+%plan s=420 grid=3 r=0,0,3,3,Guests,b;3,0,3,3,Young/adults,n;6,0,3,3,Avoid_as/bedroom,r;0,3,3,3,Children,y;3,3,3,3,Centre,p;6,3,3,3,Children/or_guests,y;0,6,3,3,Head_of/family,g;3,6,3,3,Bedroom,g;6,6,3,3,Avoid_for/couple,r
+| Person | First choice | Second choice |
+| Head of the family | South-west | South |
+| Couple | South-west, south | North of north-west |
+| Children | West | East |
+| Parents who need quiet | South-west, south | West |
+| Guests | North-west | East |
+| Tenants | North-west | North |
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 131, 196 and 199 :: The head of the family sleeps in the south-west or the south. A newly married couple avoids the south-east and the north-east.
+!rule Vishwakarma Prakash 2.94-97 :: The bedroom is in the south.
+!rule Manasara 36.37 :: The bedroom is on the south-east part of the east side. ~~ Modern authors do not choose the south-east.
+The books again give more than one answer. The south and south-west have the widest support, so they come first.
+!rule Bhavan Bhaskar by Rajendra Kumar Dhawan, page 71 :: Do not give guests or tenants the south-west, because they may stay for good. The north-west is given to them.
+===
+## Which way should the head point?
+%plans 4 || r=3,1,4,6,Bed/head_south,g s=170 o=5,6.4,,g :: South :: This is the best direction. || r=1.6,2.6,6,3.8,Head_east,g s=170 o=6.8,4.5,,g :: East :: This is good for students. || r=1.6,2.6,6,3.8,Head_west,y s=170 o=2.4,4.5,,y :: West :: This is not the first choice. || r=3,1,4,6,Head_north,r s=170 o=5,1.8,,r :: North :: The books avoid it.
+The small circle shows the pillow in each picture.
+!rule Mayamata 32.9 :: The head of the bed is in the east or in the south.
+!rule Brihat Samhita 53.124 :: Do not sleep with the head towards the north or west, and do not sleep under a beam.
+%steps Find the wall :: Stand in the bedroom and find the south wall. || Move the bed :: Place the head of the bed against the south wall. || Check above :: See that no heavy beam or heavy shelf hangs over the bed. || Check the door :: You should see the door from the bed, but your feet should not point straight at it. || Leave space :: Keep enough space on both sides of the bed of a couple.
+!example Meera's bedroom has a window on the south wall, so the bed cannot go there. You suggest the east wall. Mayamata 32.9 accepts the head in the east.
+===
+## Inside the bedroom
+%plan s=350 r=0,6.6,3,2.4,Heavy/cupboard,n;3.4,5,3.4,4,Bed,g;7.4,0,1.6,3.4,Mirror,b;0,.6,1.7,3,Desk,y door=N7 || **Bed:** The head is on the south wall. // **Heavy cupboard:** It stands in the south-west. // **Mirror:** It is on the east wall and does not show the bed. // **Desk:** It is on the west side, and the person faces east or north. // **Door:** It is on the north side.
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 131-134 :: The heavy cupboard stands in the south-west of the bedroom. The door and the windows are mostly in the north and east.
+!tip Keep the space under the bed clean. Move the phone charger away from the pillow. Use a warm, soft light at night. These steps have nothing to do with a chart, and they help most people sleep better.
+!caution If a client sleeps badly for many weeks, suggest a doctor. Moving a bed is not a treatment.
+===
+## The study
+%plan s=310 r=.4,3,2.4,3.4,Desk,g;0,7.4,9,1.6,Bookshelf,n o=4,4.7,,g;8.3,4.6,Window,b || The student sits on the west side of the room and faces east. // A solid wall is behind the student. // The open space and the window are in front. // Books are kept on the south or west wall.
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 201 and 208 :: A student faces east. The desk stands in the west or south-west part, with a solid wall behind and open space in front.
+%cards 2 || {g}Good places for the study :: West, east, north and the west part of the south-west are all accepted in the books. || {y}Places to avoid :: Do not study under a beam or with a mirror beside the desk. The part between south and south-west is not chosen in the modern system.
+!rule Vishwakarma Prakash 2.94-97 :: The study is between the south-west and the west.
+!example Riya studies in the drawing room at a table that faces south. You turn the table so that Riya faces east. The lamp goes on the side opposite to the writing hand, so the hand does not throw a shadow on the page.
+===
+## The sitting room and the dining room
+%cards 2 || {b}Sitting room :: The north, the east and the north part of the north-east are good. The host sits in the south or west and faces north or east. || {y}Dining room :: The west is the first choice of two old books. Mayamata gives the south, and Manasara gives the south or south-west. || {b}Television :: Place it in the south-east, south or west of the room. || {y}Heavy sofa :: Place it on the south or west side.
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 132 and 137 :: The head of the family faces east while eating. Heavy furniture stands in the south-west of the sitting room.
+!rule Bhavan Bhaskar by Rajendra Kumar Dhawan, page 76 :: Eat facing east or north.
+## Cash, papers and storage
+%plan s=300 r=0,4.4,2,4.6,Heavy/cupboard,g;6.6,7.2,2.4,1.8,Avoid,r;3.4,0,2.6,1.8,Accounts/desk,g flow=2.2/6.4>5.6/6.4 || The cupboard with cash stands in the south-west or south. // Its door opens to the north or east. // Accounts are written in the north. // The arrow shows the cupboard door opening to the east.
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 131, 135 and 205 :: Cash is kept in the south-west or south with its door to the north. A room in the middle of the north is also good.
+!rule Muhurta Chintamani 12.21 :: The treasury is in the north and the grain store is in the north-west.
+!example Geeta keeps cash in a drawer below the stairs. You suggest a locked cupboard in the south-west of the bedroom, with its door opening to the north. You also remind Geeta that a bank account is safer than a cupboard.
+===
+## Quick guide to all rooms
+%data rooms
+## Practice
+?? A couple sleeps in the south-east. What is the best free suggestion? :: They can use the south-west or south room, if one is free. If not, they can place the bed head in the south or east.
+?? A child faces a wall in the west while studying. How will you turn the desk? :: You turn the desk so that the child faces east or north.
+?? Which two directions are good for the bed head? :: The south and the east are good.
+?? Where should a visiting cousin sleep? :: The guest room is in the north-west.
+?? Three books place the dining room in three different directions. Which direction will you use first? :: You use the west, because Muhurta Chintamani and Vishwakarma Prakash agree on it.

@@ -1,0 +1,68 @@
+@level 2 | The land | You check a plot before a single brick is laid: its shape, its level, its soil and everything around it. | judge the shape of a plot; square a corner with a rope; read the slope; test the soil; list what stands in front of the gate
+@ch 4 | The shape of a plot | Start every land reading with a drawing of the outline.
+@can recognise good and weak plot shapes; test a corner with a rope; work out the length and width rule; handle a missing or an extra corner
+>> A regular shape is easy to build on, easy to light and easy to divide into rooms. Most shape rules in the old books point to this same idea.
+%plans 4 || rot=0 :: Square :: A square plot is the first choice. || shape=0,1.8:9,1.8:9,7.2:0,7.2 :: Rectangle :: A rectangle is also good. || shape=2,0:7,0:9,9:0,9 :: Narrow in front :: This shape is called cow-mouth, and it suits a home. || shape=0,0:9,0:7,9:2,9 :: Wide in front :: This shape is called tiger-mouth, and it suits a shop.
+In the last two pictures the road is on the top side.
+!rule Vishwakarma Prakash 1.27 :: Square and round plots are among the best shapes for a home.
+!rule Mayamata 3.1 :: A rectangle with a clean and regular shape is also good. The land should be higher in the south and west.
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 79 and 86 :: A plot that is wider in front is weak for living and very good for business. A plot that is narrow in front and wide behind is very good to live on.
+## Length and width
+Measure the long side and the short side. Divide the long side by the short side.
+| Answer | Reading |
+| 1 to 1.5 | This is comfortable for a home. |
+| 1.5 to 2 | This is acceptable, and a small front garden or courtyard helps. |
+| More than 2 | The plot is like a tube, so light and air reach the middle with difficulty. |
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 83 and 86 :: A length of twice the width can be used with a courtyard. A plot that is longer than this should be given up.
+!example Rohan sees a plot of 60 feet by 24 feet. He divides 60 by 24 and gets 2.5. The plot is too long for its width. He sees a second plot of 45 feet by 30 feet, and the answer is 1.5. The second plot is the better choice.
+===
+## Shapes that need care
+%plans 4 || shape=4.5,0:9,9:0,9 :: Triangle :: The corners cannot be used well. || shape=0,0:9,0:9,3:6,3:6,9:3,9:3,3:0,3 :: T shape :: The plot breaks into two parts. || shape=0,0:9,0:9,9:4,9:4,5:0,5 :: L shape :: One large corner is missing. || shape=0,0:9,0:7,4.5:9,9:0,9:2,4.5 :: Pinched :: The sides bend inward.
+!rule Vishwakarma Prakash 1.28-30 :: Triangular plots, bent-in plots and plots that are hard to reach should not be taken for a home.
+The old books also compare weak shapes to a cart, a fan, a drum, a crow or an axe. You do not need to memorise the full list. Ask one question: does the shape have straight sides, four clear corners and an easy way in?
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 55 :: When a plot is irregular, build on the square or rectangular part. The rest can be walled off or sold.
+%plan s=250 shape=0,0:9,0:7.5,9:0,9 r=0,0,7.2,9,Build_here,g o=8,2.5,Garden,y || This plot has one slanting side. // The home stands on the rectangle. The thin strip becomes a garden. // Nothing is broken, and the shape of the home stays regular.
+!caution Some books attach frightening results to weak shapes. Do not repeat them to a client. Tell the client what is awkward about the shape and how a rectangle can be used inside it.
+## Six and eight sides
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 86 :: Plots with six or eight equal sides are good.
+!rule Mayamata 3.12 :: Round, triangular and many-angled sites should be left. ~~ Gupta accepts six and eight equal sides.
+Two books disagree here. For a normal family home, a square or a rectangle is the safest answer, because every book accepts it.
+===
+## Test a corner with a rope
+A plot may look square and still be crooked. This test needs only a measuring tape and a chalk.
+%corner || Stand at one corner of the plot. // Measure 3 feet along one side and make a mark. // Measure 4 feet along the other side and make a mark. // Now measure the slanting line between the two marks. // If it is exactly 5 feet, the corner is a true right angle.
+!rule Sampurna Vastushastra by Bhojraj Dwivedi, page 101 :: The slanting line between 3 feet and 4 feet must be 5 feet. If it is not, the corner is pushed out or cut in.
+| Slanting line | Meaning |
+| Exactly 5 feet | The corner is correct. |
+| Less than 5 feet | The corner is too narrow. |
+| More than 5 feet | The corner is too wide. |
+!tip On a large plot, use 6, 8 and 10 feet, or 9, 12 and 15 feet. A longer measure shows a small error more clearly.
+!example Kavita checks the south-west corner of a plot. The slanting line measures 5 feet 4 inches. The corner is too wide. Kavita asks the builder to keep the south-west corner of the home at a true right angle, even though the plot itself is not perfect.
+!rule Vishwakarma Prakash 2.14 :: First make the plot square with care. Then find the true directions.
+===
+## Missing corners and extra corners
+A [[cut corner|a corner that is missing from the full rectangle of a plot or home]] leaves a gap in the shape. An [[extension|a part that sticks out beyond the full rectangle of a plot or home]] adds a piece outside it.
+%steps Draw the main rectangle :: Use the two longest outer walls. || Shade the difference :: Colour the parts that are missing and the parts that stick out. || Measure the piece :: Compare its width with the width of that side. || Name the direction :: Use the nine boxes from Chapter 3.
+%plans 3 || shape=0,0:6.3,0:6.3,2.7:9,2.7:9,9:0,9 ghost :: Cut north-east :: Books dislike this most. || shape=0,1.2:7,1.2:7,0:9,0:9,9:0,9 o=8,.9,NE,g :: Extended north-east :: Books accept this one. || shape=0,0:9,0:9,7.6:2.4,7.6:2.4,9:0,9 o=1.2,8.3,SW,r :: Extended south-west :: Books do not want this.
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 55 :: Only an extension in the north-east is good. If another corner is extended, keep the extra part out of the building.
+!rule Sampurna Vastushastra by Bhojraj Dwivedi, page 154 :: Do not round off the north-east corner of the boundary wall.
+A practical way to separate a piece is to use half of the difference. If the piece is wider than half of its side, the empty part is a cut corner. If the piece is narrower than half of its side, the piece is an extension.
+!example One side of Kabir's building is 40 feet long. A room of 10 feet sticks out in the south-east. Ten is less than half of 40, so this is an extension in the south-east.
+!tip The half rule is a working habit of many present-day advisers. It is not from an old verse.
+===
+## Buying the land next door
+!rule Sampurna Vastushastra by Bhojraj Dwivedi, page 99 :: Land next to your own plot in the east or north is worth buying. A piece in the north-east is worth a higher price.
+!rule Sampurna Vastushastra by Bhojraj Dwivedi, page 154 :: Do not sell a piece of open land that lies to the north-east of your home.
+## Practice
+%plans 3 || shape=0,2:9,2:9,7:0,7 :: Plot A || shape=0,0:9,0:9,9 :: Plot B || shape=0,0:9,0:9,9:3.2,9:3.2,5.8:0,5.8 ghost :: Plot C
+?? Which plot would you choose for a home? :: Plot A is a rectangle, so it is the best of the three.
+?? What is the difficulty in Plot B? :: It is a triangle, so its corners cannot be used well.
+?? Which corner is missing in Plot C? :: The south-west corner is missing.
+?? A plot is 80 feet long and 32 feet wide. Is it good? :: No. The answer of 80 divided by 32 is 2.5, and this is more than 2.
+?? A corner test gives 4 feet 9 inches. What does it mean? :: The corner is too narrow, because the line is less than 5 feet.
+## Quick guide
+| Look at | Good sign | Needs care |
+| Outline | It is a square or a rectangle. | It is a triangle or bends inward. |
+| Length and width | The length is up to twice the width. | The length is more than twice the width. |
+| Corners | The slanting line is 5 feet. | The line is shorter or longer. |
+| Extra piece | It is in the north-east. | It is in another corner. |
