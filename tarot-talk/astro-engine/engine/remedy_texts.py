@@ -281,13 +281,16 @@ def book_remedies(b: BirthData, planet=None, dosha=None, period=None, **kw) -> l
 # ------------------------------------------------------------------ private sacred reading
 def sacred_reading(b: BirthData, today=None, max_lines=40) -> dict:
     """PRIVATE: held-back corpus rules (advise false or a gate hit) that hold for this chart. Never for clients."""
-    import classical_match as CM
+    # 22 Dec 2026: selection moved to engine/sacred.py (every coded birth rule, not only the first 2,700 placements)
+    import birth_facts as BF
+    import sacred as SA
     on = _on(today)
     c = CF.ctx(b, on)
     sac = {r["id"]: r for r in _sacred()}
-    ch = CM.Chart.from_analysis(c["r"])
-    matched = [m for m in CM.match(ch) + CM.match(ch, period=True) if m.get("rule", m.get("id")) in sac]
-    ids = list(dict.fromkeys(m.get("rule", m.get("id")) for m in matched))
+    share = SA.base().get("share") or {}
+    fired = [i for i in SA.fire(SA._chart(b), BF.facts(b)) if SA.is_held(i)]
+    fired.sort(key=lambda i: (share.get(i, 0.0), i))          # rarest first: what is most particular to this chart
+    ids = list(dict.fromkeys(SA.CW.base_id(i) for i in fired))
     by_atom = len(ids)
     house_of = {p: c["P"][p]["house"] for p in NINE}
     sign_of = {p: c["P"][p]["sign"] for p in NINE}
@@ -304,7 +307,7 @@ def sacred_reading(b: BirthData, today=None, max_lines=40) -> dict:
         r = sac[rid]
         lines.append({"en": r["content"], "hi": "निजी पठन (ग्राहक के लिए नहीं): " + r["content"], "src": f"corpus {rid} ({r.get('ref')})",
                       "id": rid, "kind": r.get("kind"), "planet": r.get("planet"), "held_back": r.get("held_back"),
-                      "matched_by": "classical_match atoms" if rid in ids else "planet/house keyword", "private": True})
+                      "matched_by": "coded rule (engine/sacred.py)" if rid in ids else "planet/house keyword", "private": True})
         if len(lines) >= max_lines:
             break
     return {"private": True, "for_clients": False, "lines": lines, "counts": {"by_atoms": by_atom, "by_keyword": len(kw), "shown": len(lines)},

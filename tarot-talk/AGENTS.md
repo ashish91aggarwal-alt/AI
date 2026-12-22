@@ -55,6 +55,7 @@ It is added to `team/roles.json` and every other session sees it at its next sta
 | `horoscope/` | The horoscope video pipeline |
 | `ideas/`, `references/`, `reviews/` | Idea lists, saved references, independent review reports |
 | `padmini/` | Padmini skill: every planet's good and bad side as full inference chains (engine data dump, chain gate, renderer) |
+| `sacred/` | Sacred report: what the client reports hold back, weighed and explained, for Ashish and Sakshi only. Output never goes in this repo |
 | `SKILL.md`, `FRAMEWORK.md` | How a motion-graphic series is planned and made, with its gates |
 
 ## Rules that always hold
