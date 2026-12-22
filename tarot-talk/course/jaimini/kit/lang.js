@@ -8,7 +8,7 @@ const EN={code:"en",signs:SIGN,planets:{Sun:"Sun",Moon:"Moon",Mars:"Mars",Mercur
  scale:[["High","All three votes say yes."],["Medium","Two votes say yes."],["Low","One vote or no vote says yes."]],
  halves:["Sun's half","Moon's half"],sky:"Earth (we are here)",east:"East",west:"West",horizon:"The sign rising here at the time of birth is the rising sign",newMoon:"New Moon",fullMoon:"Full Moon",waxing:"Growing Moon →",waning:"Shrinking Moon →",naks:["27 nakshatras","12 signs"],
  body:["Head","Face and throat","Arms and shoulders","Chest","Upper belly","Waist and intestines","Lower belly","Private parts","Thighs","Knees","Calves and ankles","Feet"],house:"House"};
-EN.kl="Karakamsha";EN.al="Arudha Lagna";EN.ul="Upapada";
+EN.kl="Karakamsha";EN.al="Arudha Lagna";EN.ul="Upapada";EN.ps="Period sign";
 const HI={...EN,code:"hi",planets:{Sun:"Surya",Moon:"Chandra",Mars:"Mangal",Mercury:"Budh",Jupiter:"Guru",Venus:"Shukra",Saturn:"Shani",Rahu:"Rahu",Ketu:"Ketu"},
  box:{rule:"Rule",tip:"Tip",example:"Example",caution:"Dhyan rakhiye",remedy:"Remedy",remember:"Yaad rakhiye",picture:"Aise samjhiye"},
  weak:{"~~":"Yeh kab kam lagta hai","~+":"Yeh kab behtar hota hai","~!":"Dhyan rakhiye","~n":"Note"},

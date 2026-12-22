@@ -1,0 +1,48 @@
+@level 5 | Time | You learn a dasha in which signs rule the years. You work out the order, the years and the smaller parts by hand, and then you read them. | write the order of the twelve period signs; work out the years of each sign; divide a period into twelve sub-periods; read a period sign like a rising sign; join the result with Vimshottari dasha and transits
+@ch 19 | Chara dasha: the order of the signs | In Vimshottari dasha planets rule the years. In Chara dasha the twelve signs take turns.
+@can explain how Chara dasha differs from Vimshottari dasha; find the direction of the order; write the twelve period signs of any chart
+>> The basic course taught you the Vimshottari dasha, which begins from the Moon's nakshatra. Now you learn a second clock. When two clocks show the same time, you can trust the answer more.
+## Two clocks
+%vs {n}Vimshottari dasha :: Nine planets rule the periods.; It begins from the Moon's nakshatra.; The years of a planet are the same for everyone.; You read the planet and its houses. || {n}Chara dasha :: Twelve signs rule the periods.; It begins from the rising sign.; The years of a sign differ from chart to chart.; You read the sign as if it were the rising sign.
+The word chara means moving. The years change from chart to chart, so the name fits.
+## The first period
+The first period always belongs to the rising sign. It begins on the day of birth.
+!remember The Chara dasha needs the rising sign. If the birth time is uncertain and the rising sign can change, do not use this dasha.
+===
+## Forward or backward?
+After the rising sign, the periods go to the next sign or to the sign before it. The ninth sign from the rising sign decides the direction.
+%steps Count nine signs from the rising sign. || Is the ninth sign Aries, Taurus, Gemini, Libra, Scorpio or Sagittarius? :: The order goes forward. || Is the ninth sign Cancer, Leo, Virgo, Capricorn, Aquarius or Pisces? :: The order goes backward.
+!rule Brihat Parashara Hora Shastra 46.167 :: The ninth sign from the rising sign decides the direction of the periods. ~n The six forward signs are two groups of three signs each. The books call them the odd groups.
+| Rising sign | Ninth sign | Order |
+| 1 Aries | Sagittarius | Forward |
+| 2 Taurus | Capricorn | Backward |
+| 3 Gemini | Aquarius | Backward |
+| 4 Cancer | Pisces | Backward |
+| 5 Leo | Aries | Forward |
+| 6 Virgo | Taurus | Forward |
+| 7 Libra | Gemini | Forward |
+| 8 Scorpio | Cancer | Backward |
+| 9 Sagittarius | Leo | Backward |
+| 10 Capricorn | Virgo | Backward |
+| 11 Aquarius | Libra | Forward |
+| 12 Pisces | Scorpio | Forward |
+===
+## Worked example: Rohan
+%kundli s=290 chart=rohan hl=1g,9g || Rohan's rising sign is Gemini. // The ninth sign from it is Aquarius. // Aquarius is in the second list, so the order goes backward.
+%flow Gemini::The first period > Taurus::The second period > Aries::The third period > Pisces::The fourth period
+The full order is Gemini, Taurus, Aries, Pisces, Aquarius, Capricorn, Sagittarius, Scorpio, Libra, Virgo, Leo and Cancer.
+## Worked example: Meera
+%kundli s=290 chart=meera hl=1g,9g || Meera's rising sign is Leo. // The ninth sign from it is Aries. // Aries is in the first list, so the order goes forward.
+The full order is Leo, Virgo, Libra, Scorpio, Sagittarius, Capricorn, Aquarius, Pisces, Aries, Taurus, Gemini and Cancer.
+!caution Some apps look at the rising sign itself and not at the ninth sign. For eight of the twelve rising signs they print the opposite order. Before you trust an app, check the second period sign with the table above.
+===
+## Quick guide to Chapter 19
+| Step | What you do |
+| 1 | Write the rising sign as the first period. |
+| 2 | Count to the ninth sign. |
+| 3 | Look up its group and choose forward or backward. |
+| 4 | Write the other eleven signs in that direction. |
+?? The rising sign is Libra. Which sign rules the second period? :: The ninth sign from Libra is Gemini, so the order goes forward. The second period belongs to Scorpio.
+?? The rising sign is Cancer. Which sign rules the second period? :: The ninth sign from Cancer is Pisces, so the order goes backward. The second period belongs to Gemini.
+?? Does the Moon's nakshatra matter for Chara dasha? :: No. The Chara dasha begins from the rising sign.
+?? Why is the birth time so important here? :: A different rising sign changes the first period, the direction and all the dates.
