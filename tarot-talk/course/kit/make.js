@@ -3,7 +3,7 @@
 const fs=require("fs"),path=require("path"),{chromium}=require("playwright");
 const args=process.argv.slice(2);if(!args[0]){console.log("node make.js <book folder> [0-99] [name]");process.exit(2);}
 const BD=path.resolve(args[0]),range=(args[1]||"0-99").split("-").map(Number),B=JSON.parse(fs.readFileSync(BD+"/book.json"));
-const out=args[2]||B.file||path.basename(BD),OUT=path.resolve(BD,B.out||"../out"),W=require("./lang")[B.lang||"en"];
+const out=args[2]||B.file||path.basename(BD),OUT=path.resolve(BD,B.out||"../out"),W={...require("./lang")[B.lang||"en"],...(B.words||{})}; // a book may rename the fixed words, for example "Level" to "Part"
 const TH=typeof B.theme==="object"?B.theme:JSON.parse(fs.readFileSync(__dirname+"/themes.json"))[B.theme||"basic"];
 const K=require("./comps")(TH,W);
 const shade=(hex,k)=>"#"+[1,3,5].map(i=>Math.round(parseInt(hex.substr(i,2),16)*(1-k)+(k<0?0:255*k*.55)).toString(16).padStart(2,"0")).join("");
@@ -30,7 +30,7 @@ function flush(){if(!quiz.length)return;const q=quiz,n0=qfrom;quiz=[];qfrom=1;
   push(`<h2 class="qz">${W.quiz}</h2>`,{keep:true});push(`<ol class="q" start="${n0}">${q.map(x=>`<li>${fmt(x[0])}</li>`).join("")}</ol>`);
   push(`<div class="ans"><b>${W.answers}:</b> ${q.map((x,i)=>`<b>${i+n0}.</b> ${fmt(x[1])}`).join(" ")}</div>`);}
 // master facts and style gate: same names, spellings and facts on every page
-const expand=t=>t.replace(/^%data (\w+)$/gm,(_,k)=>{if(!M.DATA[k])throw Error("no data "+k);return M.DATA[k]().join("\n")+"\n";});
+const expand=t=>t.replace(/^%data (\w+)$/gm,(_,k)=>{if(!M.DATA[k])throw Error("no data "+k);return "\n"+M.DATA[k]().join("\n")+"\n";});
 const SPELL=new Map(Object.entries(STYLE.spelling).filter(([a,b])=>a!==b.toLowerCase())),BAN=STYLE.banned.map(([re,why])=>[new RegExp(re),why]);
 function lint(txt,file){txt.split("\n").forEach((l,i)=>{const w=file+":"+(i+1);if(l.startsWith("%%"))return;const body=l.replace(/^%\w+/,"");
   for(const x of body.match(/(?<![\w\/#])[A-Za-z]+(?![\w=])/g)||[]){const v=SPELL.get(x.toLowerCase());if(v)style.push(`${w} spelling ${x} -> ${v}`);}
