@@ -196,5 +196,62 @@ import numbers_more as NM
 from links import mulank,bhagyank
 for n in P:
     y,m,d=P[n][:3];g=NM.lo_shu(y,m,d,add_core=False);F[n]["num"]={"date":f"{d}/{m}/{y}","m":mulank(d),"b":bhagyank(y,m,d),"grid":g.get("grid"),"missing":g.get("missing")}
+T["num_all"]=[["Person","Birth date","Mulank","Bhagyank","Missing numbers"]]
+for n in ("rohan","meera","kabir","tara","riya","arjun"):
+    y,m,d=P[n][:3];g=NM.lo_shu(y,m,d);T["lo_"+n]=[["Left","Middle","Right"]]+[[c if c!="-" else "empty" for c in r] for r in g["grid"]];F[n]["num2"]={"grid":g["grid"],"missing":g["missing"],"digits":g["digits_used"],"planes":[p["plane"] for p in g["planes_complete"]],"py27":NM.personal_numbers(m,d,__import__("datetime").date(2027,6,1))["personal_year"]}
+    T["num_all"].append([n.capitalize(),nice(datetime(y,m,d)),str(mulank(d)),str(bhagyank(y,m,d)),J_(g["missing"])])
+# ---------------------------------------------------------------- birth time correction for Arjun
+from chart import NAKSHATRAS
+rows=[["Evening","Rising degree","Navamsha","Kunda nakshatra","Star lord","Sub lord"]];y,m,d,_,_,la,lo,pl=P["arjun"]
+for q in range(18*60-1,18*60+32,2):
+    b=BirthData(y,m,d,q//60,q%60,5.5,la,lo,place=pl);x=vedic_chart(b)["lagna"]["longitude"];swe.set_sid_mode(swe.SIDM_KRISHNAMURTI);kx=[c for c in kp.kp_chart(b)["cusps"]][0];rows.append([f"{q//60-12}:{q%60:02d}",pos(x),SIGNS[navamsa_sign(x)],NAKSHATRAS[int((x*81)%360//(40/3))],kx["star_lord"],kx["sub_lord"]])
+T["rect"]=[[c.replace(" ","\u00a0") if i==1 else c for i,c in enumerate(r)] for r in rows]
+# ---------------------------------------------------------------- mundane
+def tchart(when,la=28.6139,lo=77.2090):
+    b=BirthData(when.year,when.month,when.day,when.hour,when.minute,5.5,la,lo);v=vedic_chart(b);L={p["name"]:p["longitude"] for p in v["planets"]};a=SIGNS.index(v["lagna"]["sign"]);so={k:int(x//30) for k,x in L.items()}
+    t={h:[p for p in NINE if hs(so[p],a)==h] for h in range(1,13)};return v,L,so,a,"lagna=%d t=%s"%(a+1,";".join(f"{h}:{','.join(x)}" for h,x in t.items() if x))
+def cross(f,t0,step=1/24):
+    j=t0
+    while not (f(j)<0<=f(j+step) and abs(f(j))<30): j+=step
+    lo_,hi=j,j+step
+    for _ in range(40):
+        m_=(lo_+hi)/2
+        if f(m_)<0: lo_=m_
+        else: hi=m_
+    return hi
+def sl(p,j): swe.set_sid_mode(swe.SIDM_LAHIRI);return swe.calc_ut(j,p,swe.FLG_MOSEPH|swe.FLG_SIDEREAL)[0][0]
+def ist(j): y,m,d,h=swe.revjul(j+5.5/24);return datetime(y,m,d)+timedelta(hours=h)
+W_=lambda x:(x+180)%360-180
+nm=ist(cross(lambda j:W_(sl(1,j)-sl(0,j)),swe.julday(2027,3,25,0)));mi=ist(cross(lambda j:W_(sl(0,j)),swe.julday(2027,4,10,0)));ar=ist(cross(lambda j:W_(sl(0,j)-200/3),swe.julday(2027,6,15,0)))
+for k,w in (("newyear",nm),("mesha",mi),("ardra",ar),("india",datetime(1947,8,15,0,0))):
+    v,L,so,a,c=tchart(w if k in("india","newyear") else w+timedelta(minutes=1));F["mun_"+k]={"when":str(w),"day":w.strftime("%A"),"chart":c,"asc":pos(v["lagna"]["longitude"]),"star":{p:NAKSHATRAS[int(L[p]//(40/3))] for p in NINE}}
+    T["mun_"+k]=[["Planet","Sign and degree","House"]]+[["Rising sign",pos(v["lagna"]["longitude"]),"1"]]+[[p,pos(L[p]),str(hs(so[p],a))] for p in NINE]
+YD=[(p,y*3) for p,y in VY.items()];T["yeardasha"]=[["Planet","Years in the life dasha","Days in a year chart"]]+[[p,str(y),str(y*3)] for p,y in VY.items()]
+# ---------------------------------------------------------------- Sarvatobhadra: what each planet pierces
+RIM=["Krittika Rohini Mrigashira Ardra Punarvasu Pushya Ashlesha".split(),["Magha","Purva Phalguni","Uttara Phalguni","Hasta","Chitra","Swati","Vishakha"],["Anuradha","Jyeshtha","Mula","Purva Ashadha","Uttara Ashadha","Abhijit","Shravana"],["Dhanishta","Shatabhisha","Purva Bhadrapada","Uttara Bhadrapada","Revati","Ashwini","Bharani"]]
+RING=[RIM,[x.split() for x in ("a v k h d","m t p r t.","n y bh j kh","g s d. ch l")],[["Taurus","Gemini","Cancer"],["Leo","Virgo","Libra"],["Scorpio","Sagittarius","Capricorn"],["Aquarius","Pisces","Aries"]],[["Nanda"],["Bhadra"],["Jaya"],["Rikta"]]]
+VOW=[x.split() for x in ("a aa i ii","u uu ri rii","lri lrii e ai","o au am ah")];G={}
+for q,R_ in enumerate(RING):
+    e=8-q
+    for i,x in enumerate(R_[0]): G[(q,q+1+i)]=x
+    for i,x in enumerate(R_[1]): G[(q+1+i,e)]=x
+    for i,x in enumerate(R_[2]): G[(e,e-1-i)]=x
+    for i,x in enumerate(R_[3]): G[(e-1-i,q)]=x
+    for i,rc in enumerate([(q,q),(q,e),(e,e),(e,q)]): G[rc]="vowel "+VOW[q][i]
+G[(4,4)]="Purna"
+def rays(star):
+    (r,c)=next(k for k,x in G.items() if x==star and (k[0] in (0,8) or k[1] in (0,8)));inw=(1,0) if r==0 else (-1,0) if r==8 else (0,1) if c==0 else (0,-1);out={}
+    for nm_,dv in (("front",inw),("one side",(inw[0]+inw[1],inw[1]+inw[0])),("other side",(inw[0]-inw[1],inw[1]-inw[0]))):
+        rr,cc=r+dv[0],c+dv[1];z=[]
+        while 0<=rr<9 and 0<=cc<9: z.append(G[(rr,cc)]);rr+=dv[0];cc+=dv[1]
+        out[nm_]=z
+    return out
+v,L,so,a,c=tchart(datetime(2026,12,22,11,0));NK=[x for x in NAKSHATRAS]
+def star28(l):
+    if 276+40/60<=l<280+54/60: return "Abhijit"
+    return NK[int(l//(40/3))]
+T["sbc_rays"]=[["Nakshatra of the planet","Straight line","One slanting line","Other slanting line"]]+[[s_,J_(rays(s_)["front"]),J_(rays(s_)["one side"]),J_(rays(s_)["other side"])] for side in RIM for s_ in side]
+T["sbc_now"]=[["Planet","Nakshatra","Nakshatra straight across"]]+[[p,star28(L[p]),rays(star28(L[p]))["front"][-1]] for p in NINE]
+F["sbc_hit_Chitra"]={k:[p for p in NINE if k in sum(rays(star28(L[p])).values(),[])] for k in ("Chitra","r","Virgo")};F["sbc_now_rays"]={p:[star28(L[p]),rays(star28(L[p]))] for p in NINE}
 json.dump({"T":{k:v for k,v in T.items() if v},"F":F},open(H+"/facts.json","w"),indent=0,default=str,ensure_ascii=False)
 print(len(T),"tables")
