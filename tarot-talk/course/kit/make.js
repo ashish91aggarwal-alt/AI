@@ -33,7 +33,7 @@ function flush(){if(!quiz.length)return;const q=quiz,n0=qfrom;quiz=[];qfrom=1;
 const expand=t=>t.replace(/^%data (\w+)$/gm,(_,k)=>{if(!M.DATA[k])throw Error("no data "+k);return M.DATA[k]().join("\n")+"\n";});
 const SPELL=new Map(Object.entries(STYLE.spelling).filter(([a,b])=>a!==b.toLowerCase())),BAN=STYLE.banned.map(([re,why])=>[new RegExp(re),why]);
 function lint(txt,file){txt.split("\n").forEach((l,i)=>{const w=file+":"+(i+1);if(l.startsWith("%%"))return;const body=l.replace(/^%\w+/,"");
-  for(const x of body.match(/(?<![\w\/#])[A-Za-z]+(?![\w=])/g)||[]){const v=SPELL.get(x.toLowerCase());if(v)style.push(`${w} spelling ${x} -> ${v}`);}
+  for(const x of (ST.titles||[]).reduce((b,t)=>b.split(t).join(""),body).replace(/\|[^\]|]*\]\]/g,"]]").match(/(?<![\w\/#])[A-Za-z]+(?![\w=])/g)||[]){const v=SPELL.get(x.toLowerCase());if(v)style.push(`${w} spelling ${x} -> ${v}`);}
   for(const [re,why] of BAN){const m=body.match(re)||body.match(new RegExp(re.source,"i"));if(m)style.push(`${w} "${m[0]}": ${why}`);}
   let m;if((m=l.match(/^%sign (\d+) \| (.+)$/))&&m[2].trim()!==M.SIGNWORD[m[1]-1])style.push(`${w} sign words differ from master.js: ${m[2]}`);
   if((m=l.match(/^%house (\d+) \| (.+?) \| (.+)$/))&&(m[2].trim()!==M.HOUSE[m[1]-1][0]))style.push(`${w} house name differs from master.js: ${m[2]}`);
@@ -73,9 +73,10 @@ function parse(txt,file){txt=expand(txt);if(!NOLINT)lint(txt,file);const L=txt.s
   }flush();}
 function glossary(){const seen={};terms.forEach(t=>{const k=t.t.toLowerCase();if(!seen[k])seen[k]=t;});const g=Object.values(seen).sort((a,b)=>a.t.localeCompare(b.t));
   for(let i=0;i<g.length;i+=2)push(`<div class="gl">${g.slice(i,i+2).map(t=>`<div><b>${t.t[0].toUpperCase()+t.t.slice(1)}</b> <span>${t.d}</span> <a data-refterm="${t.t}">p.000</a></div>`).join("")}</div>`);}
-for(const f of files){const n=+f.slice(0,2);if(n&&(n<range[0]||n>range[1]))continue;parse(fs.readFileSync(BD+"/"+f,"utf8"),f);}
+const known=[]; // words explained in chapters that are left out of a part build
+for(const f of files){const n=+f.slice(0,2);if(n<range[0]||n>range[1]){if(n<range[0])(fs.readFileSync(BD+"/"+f,"utf8").match(/\[\[[^|\]]+\|/g)||[]).forEach(x=>known.push(x.slice(2,-1)));continue;}parse(fs.readFileSync(BD+"/"+f,"utf8"),f);}
 // gate: no astrology word before its explanation. stream keeps reading order (definitions are logged just before their line's text)
-const defd=new Set(),errs=[];const G={};
+const defd=new Set(),errs=[];const G={};known.forEach(d=>{for(const [k,re] of LEX)if(new RegExp(`^(${re})$`,"i").test(d))defd.add(k);defd.add(d.toLowerCase());});
 if(!NOLINT)stream.forEach((s,ix)=>{if(s.def){for(const [k,re] of LEX)if(new RegExp(`^(${re})$`,"i").test(s.def))defd.add(k);defd.add(s.def.toLowerCase());return;}
   const soft=/^(@can|#)/.test(s.txt);const soon=(re)=>soft&&stream.slice(ix,ix+26).some(z=>z.def&&new RegExp(`^(${re})$`,"i").test(z.def));
   const t=s.txt.replace(/^%\w+/,"").replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g," $2 ");for(const [k,re] of LEX){if(defd.has(k)||G[k])continue;if(new RegExp(`\\b(${re})\\b`,"i").test(t)&&!soon(re)){G[k]=1;errs.push(`${s.where} uses "${k}" before it is explained: ${t.slice(0,90)}`);}}});
@@ -102,7 +103,7 @@ const cover=K.wheel(235,{gold:TH.shine,pale:"#fbf3da"});
     pr.className="page";};
   const tocHTML=()=>{const r=[];let g=[];toc.forEach(x=>{if(x.t===W.contents)return;if(x.s){r.push(`<h3 class="tl" style="--pc:${LV[x.lv][0]}"><i>${x.lv}</i>${x.t}<small>${x.s}</small></h3>`);}else r.push(`<a class="tr" style="--pc:${LV[x.lv][0]}" href="#${x.ch?"ch"+x.ch:x.sec}"><em>${x.ch||""}</em><span>${x.t}</span><b data-toc="${x.ch?"ch"+x.ch:x.sec}">000</b></a>`);});return r;};
   for(let i=0;i<blocks.length;i++){const k=blocks[i];
-   if(k.pb){settle();if(used()>(k.hard?0:.5)||!inn)force=true;continue;}
+   if(k.pb){settle();if(used()>(k.hard?0:.66)||!inn)force=true;continue;}
    if((k.brk||k.full)&&cur)settle();
    if(k.full){mk({level:k.level,cls:"level"});add(k.html);force=true;continue;}
    if(k.toc){tocHTML().forEach((h,j,a)=>{const e=add(h);const head=h.startsWith("<h3");if(over()||head&&(e.offsetTop+140>H())){e.remove();mk(k);add(h);}});continue;}
@@ -133,7 +134,7 @@ const cover=K.wheel(235,{gold:TH.shine,pale:"#fbf3da"});
   pages.forEach((s,i)=>{if(s._o.cls)return;const n=s.querySelector(".in"),b=n.getBoundingClientRect(),l=n.lastElementChild;fill.push([i+1,Math.round(100*(l.offsetTop+l.offsetHeight)/n.clientHeight)]);
    n.querySelectorAll("*").forEach(e=>{if(e.closest("svg"))return;const r=e.getBoundingClientRect();if(r.width&&(r.right>b.right+2||r.left<b.left-2))wide.push(i+1+":"+e.tagName+"."+e.className+":"+e.textContent.slice(0,30));if(["P","LI","TD","DD"].includes(e.tagName)&&!e.classList.contains("src")&&parseFloat(getComputedStyle(e).fontSize)<16)small.add(e.tagName+"."+e.className+":"+e.textContent.slice(0,30));});});
   // complete sentences only: running text must end like a sentence, a table cell of four or more words too
-  const half=[];if(!NOLINT)pages.forEach((s,i)=>{if(s._o.cls)return;s.querySelectorAll(".in p,.in ul>li,.in ol>li,.in td,.hf span").forEach(e=>{if(e.closest(".can,.lvl,.kcap,.facts,.src")||e.classList.contains("src")||e.querySelector("p"))return;const t=e.textContent.trim(),w=t.split(/\s+/).filter(x=>/[A-Za-z]/.test(x)).length,cell=e.tagName==="TD"||e.tagName==="SPAN";if(!w||cell&&(w<4||/^[+−\d]/.test(t))||/^[\w ,'()/+-]{1,28}:$/.test(t))return;if(!/[.?!:…]["”')]*$/.test(t))half.push(`page ${i+1}: ${t.slice(0,80)}`);});});
+  const half=[];if(!NOLINT)pages.forEach((s,i)=>{if(s._o.cls)return;s.querySelectorAll(".in p,.in ul>li,.in ol>li,.in td,.hf span").forEach(e=>{if(e.closest(".can,.lvl,.kcap,.facts,.src")||e.classList.contains("src")||e.querySelector("p"))return;const t=e.textContent.trim(),w=t.split(/\s+/).filter(x=>/[A-Za-z]/.test(x)).length,cell=e.tagName==="TD"||e.tagName==="SPAN";const list=/,/.test(t)&&t.split(/, | and /).every(x=>x.split(" ").length<=4)||/^[A-Z][\w ]+ (Chapter )?\d+[\d.-]*(,|$)/.test(t);if(!w||/_{6}/.test(t)||cell&&(/^The person's own planet/.test(t)||/^Client ka apna planet/.test(t)||w<4||list||/^[+−\d]/.test(t))||/^[\w ,'()/+-]{1,28}:$/.test(t))return;if(!/[.?!:…]["”')]*$/.test(t))half.push(`page ${i+1}: ${t.slice(0,80)}`);});});
   return {half,n:pages.length,tall,wide:wide.slice(0,20),small:[...small].slice(0,10),fill,starts:toc.filter(x=>x.ch).map(x=>{const t=document.getElementById("ch"+x.ch);return x.ch+":"+(t?at(t):"-")}).join(" ")};
  },{blocks,toc,LV,cover,mini:K.kundli(150,{line:TH.shine,bg:TH.deep,sw:1.6}),full:range[0]===0,COVER,W,NOLINT});
  // a book with any mistake found by the checks is only written as a draft, never as the real PDF

@@ -38,7 +38,7 @@ Read `RULES.md` before writing a word.
 | `%dasha Ketu:7;Venus:20`, `%scale`, `%zodiac`, `%orbs`, `%sky`, `%horizon`, `%phases`, `%halves`, `%body`, `%naks a,b,...` | drawings |
 | `%blank 4`, `%emptychart` | lines to write on, an empty chart |
 | `?? question :: answer`, `%quizfrom 11` | quiz with its answers under it |
-| `===`, `====` | new page if the page is half full, new page always |
+| `===`, `====` | new page if the page is two thirds full, new page always |
 | `%toc`, `%glossary` | contents and glossary |
 
 House colours are fixed: 1, 5, 9 green; 4, 7, 10 blue; 6, 8, 12 red; 2, 3, 11 yellow. `p` (purple) and `n` (light brown) are free for anything else.
