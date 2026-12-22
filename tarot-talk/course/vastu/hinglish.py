@@ -9,6 +9,7 @@ import re, sys
 from pathlib import Path
 
 HERE = Path(__file__).parent
+PLANETS = {"Sun": "Surya", "Moon": "Chandra", "Mars": "Mangal", "Mercury": "Budh", "Jupiter": "Guru", "Venus": "Shukra", "Saturn": "Shani"}
 
 
 def kind(line):
@@ -31,7 +32,12 @@ def merge(en, hi):
         return " || ".join([head] + [i.split(" :: ")[0] + " :: " + t for i, t in zip(items, titles)])
     if hi.startswith("@@"):
         sep = " :: " if en.startswith("!rule") else " || "
-        return en.split(sep)[0] + sep + hi[2:].strip()
+        head = en.split(sep)[0]
+        if en.startswith("%kundli "):  # planets typed into an empty chart
+            head = re.sub(r"\b(" + "|".join(PLANETS) + r")\b", lambda m: PLANETS[m[1]], head)
+            # the Hindi names are wider, so every chart is a little larger with a smaller font
+            head = re.sub(r"s=(\d+)", lambda m: f"s={330 if ' t=' in head else int(m[1]) + 15} f={13 if ' t=' in head else 12.5}", head)
+        return head + sep + hi[2:].strip()
     return hi
 
 
