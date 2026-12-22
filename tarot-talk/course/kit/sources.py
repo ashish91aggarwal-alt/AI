@@ -20,17 +20,17 @@ for f in sorted(glob.glob(src+"/[0-9]*.txt")):
         pos=list(names.finditer(s))
         for i,m in enumerate(pos):
             seg=s[m.end():pos[i+1].start() if i+1<len(pos) else len(s)];seg=re.split(r"\. (?=[A-Z])|;",seg)[0]
-            seg=re.sub(r"[Hh]ouses? \d+(?:(?:, | and | aur )\d+)*"," ",seg);k=m[0];use[k].setdefault("",set()).add(ch)
+            seg=re.sub(r"[Hh]ouses? \d+(?![.\d]*\d)(?:(?:, | and | aur )\d+(?!\.?\d))*"," ",seg);k=m[0];use[k].setdefault("",set()).add(ch)
             if k=="KP Reader":continue
             page=False;sec=""
-            for t in re.finditer(r"(section [A-Z])|(p\.|Chapter )?((?:[IVX]+(?:\.|, ))?\d+(?:\.\w+)?)((?:-| to )\d+(?:\.\d+)?)?",seg):
+            for t in re.finditer(r"(section [A-Z])|(p\.|Chapter )?((?:[IVX]+(?:\.|, ))?\d+(?:\.\w+)?)((?:-| to | se )\d+(?:\.\d+)?)?",seg):
                 if t[1]:sec=t[1]+" ";continue
                 if t[2]=="p.":page=True
                 if t[3].isdigit() and not t[2] and not sec and not page:
                     if dot:continue
                     sec0="Chapter "
                 else:sec0=sec
-                r=("p." if page else t[2] or sec0)+t[3]+(t[4] or "").replace(" to ","-")
+                r=("p." if page else t[2] or sec0)+t[3]+(t[4] or "").replace(" to ","-").replace(" se ","-")
                 use[k].setdefault(r,set()).add(ch)
 key=lambda r:[int(x) for x in re.findall(r"\d+",r)]
 T=dict(sec="Where each rule comes from",a="The book has **{n} boxes with the name \"Rule\"**. {b} of them come directly from an outside book. {t} of them have the words \"Common tradition\", because the custom is widely used and we did not find one verse for it. A box with the name \"Tip\" is practical advice, and it is not a rule from a book.",r="**How to read the numbers:** 24.13 is verse 13 of Chapter 24, and p.246 is page 246. The last column gives the chapters of our course.",c="Old books were printed in many editions. In your translation, the number of a verse can be one or two higher or lower.",old="The old books",new="The modern books",newt="The rules of these books are written in our own words, together with the page number.",h=["Book and author","Verses or pages","Our chapters"],whole="Whole book",out="Facts from outside these books",oh=["What","Where it comes from"],

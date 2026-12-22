@@ -10,7 +10,7 @@ BOOK=r"Brihat Parashara Hora Shastra|Brihat Jataka|Brihat Samhita|Saravali|Phala
 def src(s): # a reference with only book names, numbers and "and"
     s2=re.sub(BOOK,"",s);s2=re.sub(r"\b(and|to|Chapter|section [A-Z]|Common tradition|softened summary|p\.)","",s2)
     if re.search(r"[a-z]{2,}",s2):return None
-    return re.sub(r"(\d) to (\d)",r"\1 se \2",s).replace(" and "," aur ").replace("softened summary","soft words mein summary").replace("Common tradition","Aam tradition")
+    return re.sub(r"(\d) to (\d)",r"\1 se \2",s).replace(" and "," aur ").replace("softened summary","soft words mein summary").replace("Common tradition","Common tradition")
 PL=dict(Sun="Surya",Moon="Chandra",Mars="Mangal",Mercury="Budh",Jupiter="Guru",Venus="Shukra",Saturn="Shani",Rahu="Rahu",Ketu="Ketu") # must match lang.js
 SG="Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius Capricorn Aquarius Pisces".split()
 CELL={"Good":"Achha","Very good":"Bahut achha","Half":"Half","Yes":"Haan","No":"Nahi","Half, not counted":"Half, count nahi hoga","Weak point":"Weak point","Time":"Time","Birth chart":"Birth chart","Dasha":"Dasha","Transit":"Transit","Planet":"Planet","Sign":"Sign","House":"House","Lord":"Lord","Number":"Number","Step":"Step","Result":"Result","Vote 1":"Vote 1","Vote 2":"Vote 2","Vote 3":"Vote 3","Strong":"Strong","Middle":"Middle","Weak":"Weak","Confidence":"Confidence","Answer":"Answer"}

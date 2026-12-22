@@ -42,3 +42,12 @@ Read `RULES.md` before writing a word.
 | `%toc`, `%glossary` | contents and glossary |
 
 House colours are fixed: 1, 5, 9 green; 4, 7, 10 blue; 6, 8, 12 red; 2, 3, 11 yellow. `p` (purple) and `n` (light brown) are free for anything else.
+
+A table whose first column holds only numbers gets a narrow first column, and a table with long first cells and short values gets a wide one. This happens by itself. Use `====` before answers that must start on their own page.
+
+## Other tools
+- `reference.js`: the ready reference tables (dasha pages, nakshatras, transit dates, quick lists), printed with `%data`.
+- `python3 sources.py <book folder> <source list folder>`: writes the list of outside books and the verses that the pages use. A Hinglish source list needs its fixed sentences in `text.json` (see `basic/hi-sources/text.json`).
+- Second language: `cd ../basic; python3 ../kit/translate.py todo en hi 0-41` prints every line that still needs words, as `chapter.line text`. Put the new lines in a file in the same form and run `python3 ../kit/translate.py apply en hi lines.txt`. Marks, charts, numbers and tables are copied by the program, the words are kept in `hi/words.json`, and a missing line or a changed number is reported.
+- `style-en.json`, `style-hi.json`: `spelling` (word that is not allowed, and the word to use), `titles` (names of books and set phrases that are left alone), `banned` (patterns), `terms` (words that must be explained first).
+- `"nolint": true` in `book.json` switches the checks off. Use it only for a list of old mistakes, such as `basic/ledger`.
