@@ -1,15 +1,26 @@
 # Mistake ledger, Level 3 course (English edition)
-| # | What was wrong | Fix |
-|---|---|---|
-| 1 | Engine counts the chara dasha direction from the rising sign (`engine/jaimini.py`) | Course follows Brihat Parashara Hora Shastra 46.167 (ninth sign); engine not changed |
-| 2 | Krishnamurti strong and weaker houses were swapped in practice charts 2, 3 and 4 | Taken again from the engine table |
-| 3 | Sun printed at 29°59' Pisces in the chart of the solar new year | Chart is made one minute after the entry |
-| 4 | "Houses 2, 4 and 11 give argala" in the test, but Chapter 5 also lists house 5 | Answer corrected |
-| 5 | Two spellings of Jaimini Upadesha Sutras; "north-east" and "North-East" | One spelling everywhere |
-| 6 | Answers of Chapters 10, 12, 39 and 40 fell on another page | Practice starts on its own page |
-| 7 | Loan answer in Chapter 14 missed Rahu; votes for Meera counted wrongly | Recounted from the tables |
-| 8 | Final test said sixty questions, there were 54 | Number corrected |
-| 9 | Table columns called "Grade A" and "Grade 1" in different places | "First grade" to "Fourth grade" everywhere |
-| 10 | Tables with 13 columns, birth time table over two lines | Redrawn |
+Mistakes found while the book was written and read, and what was done.
 
-How it was checked: checker of the kit (terms used before they are explained, short sentences, banned words) without messages; every page looked at as a picture; text read once as a new student and once as Sakshi.
+| Where | What was wrong | Fix |
+|---|---|---|
+| Chapter 39, charts 2 to 4 | Strong and weaker Krishnamurti houses did not follow the definition in Chapter 11 | Taken again from the tables |
+| Chapter 35 | Rounding put the Sun in Pisces at the moment it enters Aries | The chart is made one minute later |
+| Chapter 36 | Two nakshatras of Rohan's count were left as unfinished text | Written as Dhanishta, Rohini and Ashlesha |
+| Chapter 37 | The work example said that all schools describe the same kind of work, which the charts do not show | The Krishnamurti result (sub lord Ketu) is written out and the claim removed |
+| Chapter 40 | Argala answer left out house 5, which Chapter 5 teaches | House 5 added |
+| Chapter 40 | Remedy length was 43 days, while Chapter 21 teaches 40 to 43 days | Same length in both |
+| Chapters 33 and 42 | Jaimini Upadesha Sutras was also spelled Upadesa | One spelling |
+| Chapters 25, 28, 39, 40 | Directions written with small and capital letters | Capitals everywhere |
+| Chapters 34, 35, 37, 42 | Table cells that were not full sentences | Rewritten |
+| Chapters 31, 33 | Notes and second paragraphs printed outside their boxes | Moved inside |
+| Chapters 10, 12, 39, 40 | Questions and answers fell on different pages | Page breaks moved |
+| Safety page of the ready reference | Helpline numbers mixed into another table | Own heading |
+
+## How it was checked
+- The checker of the course kit gives no messages.
+- Every page was looked at as a small picture. Pages were not all looked at in full size.
+- The text of Chapters 1 to 40 was read through once against the worked examples. Chapter 41 is copied from the chapters by a program.
+- Verse and page numbers come from the engine's rule files. They were not compared again with the printed books.
+
+## Known difference from the engine
+`engine/jaimini.py` finds the direction of the chara dasha from the rising sign. This course uses the ninth sign, as in Brihat Parashara Hora Shastra 46.167. The engine was not changed.
