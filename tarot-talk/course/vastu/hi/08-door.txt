@@ -1,0 +1,72 @@
+@ch 8 | Main door | Ghar ki har side par door ke liye achhi jagah hoti hai. Side se zyada exact square ka matlab hai.
+@can kisi bhi main door ka square dhoondhna; east, south, west ya north ke door ko judge karna; south door ko bina darr samjhana; door ka size aur care check karna
+>> "Mera ghar south facing hai. Kya yeh kharab hai?" Yeh sawaal aap sabse zyada sunenge. Is chapter ke baad aapke paas saaf jawab hoga.
+## Chaar sabse achhe doors
+%grid s=430 mode=door
+%key g::Yeh door ke liye achha square hai. || y::Yeh second choice hai. || n::Main door ke liye yeh square nahi chunte.
+!rule Samarangana Sutradhara, chapter 39 :: Sabse achhe doors east mein Mahendra, south mein Grihakshata, west mein Pushpadanta aur north mein Bhallata par hain.
+!rule Manasara 38.15-33 :: Bada door east mein Mahendra, south mein Grihakshata, west mein Pushpadanta aur north mein Bhallata par lagta hai.
+!remember Chaaron sides par ek achha square hai. Jo books east door ko E4 par accept karti hain, wahi south door ko S4 par accept karti hain.
+===
+## 32 squares aur unki quality
+%data doors
+"Not chosen" ka matlab hai ki lists doosra square pasand karti hain. Iska yeh matlab nahi ki kuch bura hoga.
+!rule Brihat Samhita 53.71-75 and Vishwakarma Prakash 7.64-72 :: Yeh verses 32 squares mein se har ek par bane door ka result deti hain.
+Inme se kai results daraane wale hain, aur lists har line mein ek jaisi nahi hain. Isliye table mein quality hi di hai, aur achhe squares wahi hain jin par kai books ek raay rakhti hain.
+===
+## Square step by step dhoondhiye
+%steps Poori deewar naapiye :: Jis deewar mein main door hai, use ek bahar ke corner se doosre tak naapiye. || Nau se divide kijiye :: Isse ek square ki chaudai milti hai. || Shuru wala corner dhoondhiye :: East north-east se, south south-east se, west south-west se aur north north-west se shuru hota hai. || Door ke beech tak naapiye :: Shuru wale corner se door ke beech tak naapiye. || Dono numbers divide kijiye :: Distance ko ek square ki chaudai se divide kijiye. || Agla poora number lijiye :: Jawab 3.4 ho, to door square 4 mein hai.
+!example Tara ki east deewar 36 feet lambi hai. Ek square 36 ko 9 se divide karke 4 feet hai. North-east corner se door ke beech tak 14 feet hain. 14 ko 4 se divide karne par 3.5 aata hai, isliye door square 4 mein hai. Yeh E4, yaani Mahendra hai, aur yeh achha door hai.
+%plan s=300 grid=9 door=E4 || Door north-east se chauthe square mein hai. // Chhota arrow andar aane ka raasta dikhata hai.
+===
+## South door
+%plan s=280 grid=9 door=S4 || Meera ki south deewar 27 feet lambi hai. Ek square 3 feet hai. // Ginti south-east corner se shuru hoti hai. // Door ka beech us corner se 10.5 feet par hai. // 10.5 ko 3 se divide karne par 3.5 aata hai, isliye door S4, yaani Grihakshata mein hai.
+Meera ke padosi ne kaha tha ki south door hamesha galat hota hai. Ab aap source ke saath jawab de sakte hain. Samarangana Sutradhara, chapter 24, Grihakshata par door wale south facing ghar ko khushi aur tarakki wala ghar kehti hai.
+!rule Bhavan Bhaskar by Rajendra Kumar Dhawan, page 57 :: South door se struggle aata hai. ~~ Teen purani books S4 ko accept karti hain, isliye exact square dekhiye.
+%vs Yeh kijiye :: Pehle exact square naapiye.; Usi side ka achha square dikhaiye.; Door ki jagah ko roshan aur saaf rakhiye. || Yeh mat kijiye :: South facing ghar ko bura mat kahiye.; Kisi se south door band karke back door use karne ko mat kahiye.; Daraane wala result mat sunaiye.
+!rule Vishwakarma Prakash 7.99 :: Main door band karke uski jagah back door use karna shuru mat kijiye.
+===
+## Do squares ke beech ka door
+Chauda door do squares ko chhu sakta hai. Door ka beech lijiye. Beech theek line par ho, to dono squares dekhiye aur woh chuniye jisme door ka zyada hissa hai.
+%plans 4 || grid=9 door=W4 :: W4 :: Door Pushpadanta mein hai. || grid=9 door=N4 :: N4 :: Door Bhallata mein hai. || grid=9 door=S2:y :: S2 :: Yeh jagah side door ke liye theek hai. || grid=9 door=W9:r :: W9 :: Corner mein door nahi rakhte.
+W9 west side ki aakhri jagah hai aur north-west corner ko chhuti hai. North side par ginte hain, to yahi corner N1 hai. Har corner hamesha do sides ka hota hai.
+!rule Vishwakarma Prakash 7.86 :: Corner mein door nahi banana chahiye. North side par paanchve hisse mein main door nahi hona chahiye.
+!rule Vishwakarma Prakash 7.85 :: Deewar ke bilkul beech mein door nahi banate.
+Books is baat par ek raay rakhti hain ki temple ka door bilkul beech mein ho sakta hai. Ghar mein door thoda ek taraf hota hai.
+## Side doors
+!rule Mayamata 9.57-59 :: Side doors Bhrisha, Pusha, Bhringaraja, Dauvarika, Shosha, Naga, Diti aur Parjanya par ho sakte hain. Zyada tar sides par yeh squares 2 aur 7 hain, ya unke paas wale.
+Side door kitchen, yard ya staff ke liye use kijiye. Main door phir bhi sabse bada aur sabse achha rakha hua hona chahiye.
+===
+## Door kis taraf dekhta hai
+Door east deewar par ho kar bhi tedha khul sakta hai, kyunki uska frame ghuma diya gaya hai. Modern authors ko ghuma hua frame pasand nahi hai. Door ko deewar ke saath seedha rakhiye.
+## Size aur shape
+%cards 2 || {g}Height aur chaudai :: Door ki height uski chaudai se lagbhag do guna honi chahiye. 7 feet by 3.5 feet ka door is rule par chalta hai. || {g}Shape :: Seedha rectangle sabse achha hai. Arrow, gol aur tirchhe shapes nahi chunte. || {y}Baaki doors :: Andar ka koi door main door se bada nahi hona chahiye. || {y}Threshold :: Neeche ki chhoti, saaf dikhne wali patti dhool aur keede bahar rakhti hai. Wheelchair use karne wale ko flat entry chahiye, aur unki zaroorat pehle aati hai.
+!rule Vishwakarma Prakash 7.90-93 and Manasara 39.13 :: Door ki chaudai uski height ki aadhi hoti hai.
+!rule Mayamata 30.33-37 :: Door se tez awaaz nahi aani chahiye, aur woh khud se khulna ya band hona nahi chahiye.
+!rule Sampurna Vastushastra by Bhojraj Dwivedi, page 197 :: Doors andar ki taraf khulne chahiye. ~~ Mayamata 27.37-39 ghar ke door ko bahar khulne deti hai.
+Door ke khulne par dono books alag baat kehti hain. Yahan safety faisla karti hai. Emergency mein door aasani se khulna chahiye.
+===
+## Main door ki care
+%cards 3 || {g}Roshni :: Shaam ko tez lamp jalaiye. || {g}Awaaz :: Hinges mein oil daaliye. || {g}Raasta :: Joote aur dustbin ek side rakhiye. || {g}Name plate :: Ise saaf aur padhne mein aasaan rakhiye. || {g}Welcome :: Taaze patte ya simple rangoli kaafi hai. || {g}Repair :: Crack, dheela lock aur utra hua paint theek karaiye.
+!rule Manasara 39.77-83 :: Main door ko patton se, aur Ganesha aur Sarasvati ke figures se sajaya jaata hai.
+Chhoti si Ganesha picture ya paper garland kaafi hai. Kuch mehnga lena zaroori nahi hai.
+## Door weak square par ho to
+%steps Ginti phir check kijiye :: Zyada galtiyan galat corner se shuru karne se hoti hain. || Doosra achha door dhoondhiye :: Behtar square par side gate ho, aur woh safe aur legal ho, to use roz aane-jaane ke liye le sakte hain. Main door phir bhi use hota rahe. || Abhi wale door ki care kijiye :: Roshni, safai aur bina awaaz wale hinges pehle aate hain. || Andar se entry modiye :: Screen ya ooncha paudha logon ko behtar direction ki taraf le ja sakta hai.
+!rule Sampurna Prachin Vastushastra by Pramod Chandra Gupta, page 192 :: South-east door ke lagbhag teen feet andar rakhi screen entry ko mod deti hai.
+!rule Vishwakarma Prakash 7.42 :: Naya door banane ke liye purani deewar mat todiye.
+===
+## Practice
+%plans 3 || grid=9 door=E4 :: Ghar 1 || grid=9 door=N5:n :: Ghar 2 || grid=9 door=S6:y :: Ghar 3
+?? Ghar 1 ke door ka square aur quality bataiye. :: Yeh E4, yaani Mahendra hai, aur yeh achha square hai.
+?? Ghar 2 mein kya dikkat hai? :: Door N5 mein hai, yaani north side ke beech mein, aur Vishwakarma Prakash 7.86 isse mana karti hai.
+?? Ghar 3 ka door kis square mein hai? :: Yeh S6, yaani Gandharva mein hai, jo second choice hai.
+?? North deewar 45 feet hai. Door ka beech north-west corner se 17 feet par hai. Square kaun sa hai? :: Ek square 5 feet hai. 17 ko 5 se divide karne par 3.4 aata hai, isliye door N4, yaani Bhallata mein hai, aur yeh achha hai.
+?? West deewar 36 feet hai. Door ka beech south-west corner se 30 feet par hai. Square kaun sa hai? :: Ek square 4 feet hai. 30 ko 4 se divide karne par 7.5 aata hai, isliye door W8, yaani Roga mein hai. Yeh square main door ke liye nahi chunte.
+## Main door ki quick guide
+| Check | Achha jawab |
+| Square | Yeh E3, E4, S4, W4, W5, N3, N4 ya N7 hai. |
+| Front | Door ki line mein kuch nahi khada. |
+| Size | Height, chaudai se lagbhag do guna hai. |
+| Awaaz | Hinges se awaaz nahi aati. |
+| Movement | Door khud se nahi hilta. |
+| Care | Entry saaf aur roshan hai. |
