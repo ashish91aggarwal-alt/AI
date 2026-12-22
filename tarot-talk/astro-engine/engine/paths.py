@@ -42,8 +42,8 @@ JAIMINI = {"Jaimini Sutras"}
 MODERN = {"sahasra_jyotish_yoga", "katwe_graha_vichar", "phalit_rajendra", "jyotish_navneet", "vyavaharik_jyotish_sarvasvam",
           "jyotish_sarva_sangrah", "jyotishsar", "yogini_dasha_book",
           "astrology_of_professions", "raman_htjh_1", "raman_htjh_2", "kn_rao_mundane",
-          "jataka_navaneetam", "saxena_married_life", "adhana_kundli", "velayudhan_science", "natarajan_matching"}
-NAKSHATRA_FAM = {"jyotish_kaumudi_nakshatra"}
+          "jataka_navaneetam", "saxena_married_life", "adhana_kundli", "velayudhan_science", "natarajan_matching", "kp_astro_secrets", "lessons_on_vedic_astrology_2", "marvel_blind_chart"}
+NAKSHATRA_FAM = {"jyotish_kaumudi_nakshatra", "revati_nakshatra"}
 DOMAINS = {"natal", "lal_kitab", "nakshatra"}
 QN = 21                                  # quantiles kept per school and axis (0, 5, ..., 100 %)
 
