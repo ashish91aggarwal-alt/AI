@@ -1,0 +1,122 @@
+{
+ "file": "vastu_puja_paddhati",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R13, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "vastu_puja_paddhati_1": {
+   "domain": "remedy",
+   "target": {
+    "condition": "after the protective homa at house entry"
+   },
+   "steps": [
+    {
+     "text": "Keep the homa fire for a while in the north-east of the house, then dismiss it.",
+     "kind": "ritual",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vastu_puja_paddhati_2": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "day of the vastu shanti rite relative to entry",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vastu_puja_paddhati_3": {
+   "domain": "remedy",
+   "target": {
+    "condition": "house entry"
+   },
+   "steps": [
+    {
+     "text": "Worship Lakshmi and a cow at the closed or curtained door before entering; keep auspicious music on till the rite ends.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vastu_puja_paddhati_4": {
+   "domain": "remedy",
+   "target": {
+    "condition": "house entry procession"
+   },
+   "steps": [
+    {
+     "text": "Wife carries the water pot on her head, husband the family deity, relatives the eight auspicious things.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vastu_puja_paddhati_5": {
+   "domain": "remedy",
+   "target": {
+    "condition": "crossing the threshold at house entry"
+   },
+   "steps": [
+    {
+     "text": "Let a cow go in first, then husband and wife follow, right foot first.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vastu_puja_paddhati_6": {
+   "domain": "remedy",
+   "target": {
+    "condition": "just after house entry"
+   },
+   "steps": [
+    {
+     "text": "Scatter jaggery and cumin inside, then place the full water pot at the centre of the house.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vastu_puja_paddhati_7": {
+   "domain": "remedy",
+   "target": {
+    "condition": "daily vastu worship"
+   },
+   "steps": [
+    {
+     "text": "Before bathing, wash the ground before the main door and draw an auspicious rangoli.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "vastu_puja_paddhati_8": {
+   "domain": "remedy",
+   "target": {
+    "condition": "daily vastu worship"
+   },
+   "steps": [
+    {
+     "text": "After bathing, worship at the main door with turmeric-kumkum dots on the threshold, lamp and incense, then enter right foot first.",
+     "kind": "prayer",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  }
+ }
+}
