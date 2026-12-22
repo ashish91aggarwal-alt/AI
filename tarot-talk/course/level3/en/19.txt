@@ -1,0 +1,63 @@
+@ch 19 | Awake, asleep and artificial | A planet gives its result only when it is awake.
+@can use the fixed aspects; find sleeping planets and houses; name the special charts; use artificial planets
+>> Two people can have the same planet in the same house and live very differently. Lal Kitab answers this with the idea of sleep. A sleeping planet is there, but it does not act by itself.
+## The aspects of the houses
+| From house | To house | Strength |
+| 1 | 7 | full |
+| 4 | 10 | full |
+| 3 | 9 and 11 | half |
+| 5 | 9 | half |
+| 2 | 6 | one quarter |
+| 6 | 12 | one quarter |
+| 8 | 2 | It looks backward. |
+^ Lal Kitab 1940, Armaan 1
+The earlier house looks at the later house. A planet in house 7 does not look back at house 1. House 8 is the only one that looks backward.
+%kundli s=270 lagna=1 t=3:Mars;4:Moon,Rahu;5:Venus;6:Sun;7:Mercury,Jupiter;10:Saturn,Ketu arrows=4>10,3>9,3>11,5>9,6>12 || The Moon and Rahu in house 4 look at Saturn and Ketu in house 10 with full strength. // Mars looks at houses 9 and 11, and both are empty. // Venus looks at house 9, and the Sun looks at house 12. Both houses are empty.
+===
+## When is a planet asleep?
+!rule Lal Kitab 1952, page 95 :: A planet is asleep when no planet sits in the house that it looks at. A planet in its fixed house is always awake. A house is asleep when no planet sits in it and no planet looks at it.
+%steps Is it in its fixed house? :: Then it is awake. Stop here. || Which house does it look at? :: Take it from the table of aspects. || Is a planet there? :: If yes, it is awake. If no, it is asleep.
+%data lk_rohan
+Rohan's Sun looks at house 12, which is empty. So the Sun is asleep. Venus, Jupiter and Ketu are also asleep.
+!remember Asleep does not mean bad. It means that the planet needs a push, such as a habit, a person or a year that wakes it.
+## Who wakes a sleeping house
+| House | Planet that wakes it | House | Planet that wakes it |
+| 1 | Mars | 7 | Venus |
+| 2 | Moon | 8 | Moon |
+| 3 | Mercury | 9 | Jupiter |
+| 4 | Moon | 10 | Saturn |
+| 5 | Sun | 11 | Jupiter |
+| 6 | Rahu | 12 | Ketu |
+^ Lal Kitab 1952, page 95
+Rohan's houses 1, 2 and 8 are asleep. Mars wakes house 1 and the Moon wakes houses 2 and 8. So courage, exercise, respect for his mother and care for water are good habits for him.
+!rule Lal Kitab 1952, page 97 :: A planet also wakes at an event in life. Jupiter wakes when work starts, after 16. The Sun wakes with a government link, after 22. The Moon wakes with studies, after 24. Venus wakes with marriage, after 25. Mars wakes after 28, Mercury after 34 and Saturn after 36. Rahu wakes after 42 and Ketu after 48.
+===
+## Artificial planets
+Two planets in one house can behave like a third planet. This is called an [[artificial planet|a pair of planets in one house that together act like another planet]].
+| Pair | It acts like |
+| Sun and Venus | Jupiter |
+| Venus and Mercury | Sun |
+| Rahu and Ketu | Venus |
+| Sun and Mercury | good Mars |
+| Sun and Saturn | difficult Mars |
+| Mars and Mercury | Saturn (Rahu nature) |
+| Venus and Jupiter | Saturn (Ketu nature) |
+| Sun and Jupiter | Moon |
+| Jupiter and Rahu | Mercury |
+| Moon and Saturn | weak Ketu |
+| Venus and Saturn | strong Ketu |
+| Mars and Saturn | strong Rahu |
+^ Lal Kitab 1941, from page 217, and Lal Kitab 1952, pages 44 and 151. The lines for the Moon and Mercury are taught by modern Lal Kitab teachers.
+!example Meera has Jupiter and Venus in house 1. Together they act like Saturn. So she can look serious and work hard, although both planets are gentle.
+!tip When an artificial planet troubles a person, calm one of the two planets. This breaks the pair, and it is easier than working against both.
+## Special charts
+%cards 3 || {g}The righteous chart :: Jupiter and Saturn sit in one house. The books call it dharmi. Hard results become softer. || {y}The blind chart :: The Sun is in house 4 and Saturn is in house 7. The books ask the person to be careful with sudden decisions. || {b}The young chart :: Houses 1, 4, 7 and 10 are empty, or hold only Saturn, Rahu, Ketu or a lone Mercury. The first twelve years follow a list of their own.
+^ Lal Kitab 1940, Armaan 13, and Lal Kitab 1952
+===
+%kundli s=250 lagna=1 t=1:Sun,Mercury;2:Mars,Ketu;8:Rahu;10:Moon,Jupiter,Saturn;12:Venus hl=10b || Suresh was born on 30 December 1980 at 8:00 in the morning in Ahmedabad. // Jupiter and Saturn sit together in house 10. This is a righteous chart. // The Sun with Mercury in house 1 acts like a good Mars.
+## Practice on Meera
+%data lk_meera
+?? Which of Meera's planets are awake? :: Jupiter and Venus are awake. They sit in house 1 and look at house 7, where the Moon sits. Saturn is in house 6 and looks at house 12, where the Sun and Mercury sit, so it is awake too.
+?? Why is her Mars asleep in its best house? :: House 10 does not look at any house, and it is not the fixed house of Mars. So Mars does not act by itself.
+?? Which planet wakes her house 4? :: The Moon wakes it.
+?? Name the artificial planet of the Sun and Mercury in her house 12. :: It is a good Mars.
