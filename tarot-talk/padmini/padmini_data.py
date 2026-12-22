@@ -69,6 +69,15 @@ def classical(r):
     return {"traits_shown": shown, "rules_matched_by_planet": rules_by_planet}
 
 
+def _area_keys(areas):
+    """problem_reading areas (list of keys or of dicts with 'key' / 'domain') -> set of rulebook area keys"""
+    out = set()
+    for a in areas or []:
+        if isinstance(a, str): out.add(a)
+        elif isinstance(a, dict): out.update(str(a[k]) for k in ("key", "domain", "area") if a.get(k))
+    return out
+
+
 def _vastu(p, bp):
     """home direction for the planet (rules/vastu16.py, tier C steps; direction classical). Same rule as the kundli's home
     chapter (B1): an object is added only for a planet the balance says to build up; otherwise the corner is only kept clean."""
@@ -162,10 +171,14 @@ def main(argv=None):
         "pack": {k: pk.get(k) for k in ["_meta", "strength", "yogas", "house_lords", "conjunctions", "mechanism", "lal_kitab",
                                         "remedy_start", "dasha_gists", "care", "lal_kitab_rin"]},
         "wealth": wl,
+        "paths": dict(((pk.get("coded") or {}).get("paths")) or {}, client_axes=RP.CLIENT_AXES),     # each school read alone, then weighed (engine/paths.py)
         "classical": cl,
         "connected": {"version": cn["version"], "lore": cn["lore"], "remedy_paths": paths_all,
                       "deep": {k: deep.get(k) for k in ("book_remedies", "shanti", "numbers", "tajika_astro", "masa", "av_reduced",
-                                                         "jaimini_votes", "variants", "sade_sati", "dhaiya", "caveat", "muhurta")}},
+                                                         "jaimini_votes", "variants", "sade_sati", "dhaiya", "caveat", "muhurta")},
+                      "transits": cn.get("transits"), "life_story": cn.get("life_story"),
+                      "rulebook": dict(cn.get("rulebook") or {}, areas={k: v for k, v in ((cn.get("rulebook") or {}).get("areas") or {}).items()
+                                                                       if k in _area_keys(pr.get("areas"))})},
     }
     blob = json.dumps(out, ensure_ascii=False, sort_keys=True, indent=1, default=str)
     out_hash = hashlib.sha256(blob.encode()).hexdigest()[:16]

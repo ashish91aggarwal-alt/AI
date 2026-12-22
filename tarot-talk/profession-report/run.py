@@ -92,11 +92,17 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
     # connected layer (owner, 21 Dec 2026: connect everything): scout lore, remedy paths, and the weighed book rules
     import connected as CN, report_pack as RPK
     conn = {"lore": CN.lore(b, today, v), "remedy_paths": CN.remedy_paths(b, today)}
+    for k_, f_ in (("transits", lambda: CN.slow_transits(b, today)), ("life_story", lambda: CN.life_story_parts(b, today, bool(intake.get("debt")))),
+                   ("rulebook", lambda: CN.rulebook_extras(("career_job", "money_debt", "business_loss", "property_home")))):
+        try:   # owner, 22 Dec 2026: add all
+            conn[k_] = f_()
+        except Exception as e:  # noqa: BLE001
+            conn[k_ + "_error"] = f"{type(e).__name__}: {e}"
     try:   # start dates for work and money steps (Muhurta Chintamani lists + the person's tarabala/chandrabala), next 90 days
         conn["muhurta"] = {e: x for e, x in CN.muhurta_dates(b, today).items() if e in ("job_start", "business_start", "property_purchase")}
     except Exception as e:  # noqa: BLE001
         conn["muhurta_error"] = f"{type(e).__name__}: {e}"
-    books = RPK._safe_coded(v, intake.get("gender"), True, None, b)
+    books = RPK._safe_coded(v, intake.get("gender"), True, __import__("datetime").date.fromisoformat(str(today)[:10]), b)
     books = {"client": [x for x in books.get("client", []) if x["axis"] in ("money", "status", "property", "spending", "fortune", "courage")],
              "error": books.get("error")}
     return {"name": intake.get("name", ""), "today": today, "areas": areas, "connected": conn, "books_weighed": books, "start": start, "lagna": v["lagna"]["sign"],

@@ -73,6 +73,15 @@ def coverage_targets(data, ch=None):
             v = data["cards"][p].get("vastu")
             if v:
                 t[f"vastu:{p}"] = f"{v['zone']} ({v['degrees']}): {v['step']}"
+        for ax, x in (((data.get("paths") or {}).get("axes")) or {}).items():   # parts of life the schools agree on
+            cm = x.get("combined") or {}
+            if cm.get("firm") and ax in ((data.get("paths") or {}).get("client_axes") or []):
+                t[f"school:{ax}"] = f"{ax}: {cm['lean']} ({', '.join(cm['agree'])} agree)"
+        for x in cn.get("transits") or []:          # slow planets now, from the birth Moon (rulebook use / care words)
+            t[f"transit:{x['planet']}"] = x.get("use") or x.get("care")
+        wh = (cn.get("life_story") or {}).get("who_helps")
+        if wh:
+            t["help:who"] = f"{wh.get('who')} ({wh.get('why_who')}); channel: {wh.get('channel')} ({wh.get('why_channel')})"
         for e, x in (((cn.get("deep") or {}).get("muhurta") or {}).get("starts") or {}).items():
             if x.get("dates") or x.get("second"):
                 t[f"muhurta:{e}"] = f"dates to {x['en']}: " + ", ".join(d["date"] for d in (x.get("dates") or x.get("second")))
@@ -124,6 +133,10 @@ def check(data, ch):
                     err.append(f"{tag}: bad act {a}"); continue
                 ap = a.get("planet", p); ab = (cards.get(ap) or {}).get("balance") or {}
                 live = a["when"] != "never"
+                for nv in (((data.get("connected") or {}).get("rulebook") or {}).get("never_advise") or []) if live else []:
+                    w1 = set(re.findall(r"[a-z]{4,}", (nv.get("remedy") or "").lower())); w2 = set(re.findall(r"[a-z]{4,}", str(a.get("name", "")).lower()))
+                    if w1 and len(w1 & w2) >= max(2, int(0.6 * len(w1))):
+                        err.append(f"{tag}: act '{a.get('name')}' matches the remedy scout's never-advise list ({nv.get('remedy')})")
                 if a["type"] == "gem" and live:
                     err.append(f"{tag}: gem offered ({a.get('name')}); the why-not list refuses every gem")
                 if a["type"] == "daan" and live and not ab.get("daan_ok"):
@@ -248,6 +261,10 @@ def scaffold(data):
             home.setdefault(mem[0] if mem[0] else "_place_me", []).append(k)
         elif kind == "path":                      # remedy path: its own planet
             home.setdefault(k.split(":")[2], []).append(k)
+        elif kind == "transit":                   # slow planet now: its own section
+            home.setdefault(k.split(":")[1], []).append(k)
+        elif kind == "help":                      # who helps: the planet life_story names
+            home.setdefault(((data["connected"].get("life_story") or {}).get("who_helps") or {}).get("who_planet") or "_place_me", []).append(k)
         elif kind == "vastu":                     # home direction: the planet's own section
             home.setdefault(k.split(":")[1], []).append(k)
         elif kind == "lordverse":                 # BPHS 24 verse: the lord's section

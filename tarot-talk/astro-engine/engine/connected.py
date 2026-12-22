@@ -25,7 +25,7 @@ HARSH = __import__("re").compile(r"\b(angry|unhappy|wicked|sinful|thie(f|ves|vin
                                  r"wretched|foolish|fool|dull|lazy|base|vile|evil|crooked|quarrelsome|cheat\w*|poor|poverty|"
                                  r"diseased|sick|short[- ]lived|enemy of|hated|despised|addicted)\b", __import__("re").I)
 PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
-VERSION = "connected 1"
+VERSION = "connected 2"  # 22 Dec 2026: + slow transits, rulebook extras, life story
 
 
 def _md_now(v, on):
@@ -125,11 +125,59 @@ def muhurta_dates(b: BirthData, on: str, days: int = 90, limit: int = 3, lat=Non
     return out
 
 
+# owner, 22 Dec 2026 ("I told to add all"): the remedy rulebook parts the Python reports did not read, and life story.
+def slow_transits(b: BirthData, on: str) -> list:
+    """Saturn, Jupiter, Rahu, Ketu now, by house from the birth Moon (gochara, Phaladeepika 26, with vedha), with the
+    rulebook's use / care / leave words (rules/transit_advice.py), as the kundli prints them."""
+    from datetime import datetime
+    import daily as D, transit_advice as TA
+    from life_story import HOUSE_AREA
+    g = D.personal_day(b, datetime.fromisoformat(on).replace(hour=12), b.lat, b.lon, b.tz_hours)["gochara"]
+    out = []
+    for x in g:
+        p = x["planet"]
+        if p not in TA.CARE:
+            continue
+        h = x["house_from_moon"]; area = HOUSE_AREA.get(h, f"house {h}")
+        out.append({"planet": p, "sign": x["sign"], "house_from_moon": h, "area": area, "good": x["good"], "bindus": x.get("bindus"),
+                    "use": f"{TA.USE[p]} {area}." if x["good"] else None,
+                    "care": None if x["good"] else f"{TA.CARE[p]} {area}.", "leave": f"{TA.LEAVE[p]} {area}.",
+                    "source": "Gochara from the birth Moon (Phaladeepika 26, vedha); words from rules/transit_advice.py"})
+    return out
+
+
+def rulebook_extras(areas=None) -> dict:
+    """Area practice + practical step (rules/ontology_domains.py via the rulebook), the remedy scout's accepted
+    remedies, and its never-advise list (a step matching it must not be printed)."""
+    import json as _j
+    rb = _j.load(open(os.path.join(HERE, "..", "rules", "remedy_rulebook.json")))
+    A = rb.get("areas") or {}
+    keep = {k: {"title": v.get("title"), "practice": [x for x in v.get("practice") or [] if x.get("tier") in ("A", "B", "C", "D")],
+                "practical": v.get("practical")} for k, v in A.items() if not areas or k in areas}
+    sc = [{"planet": x.get("planet"), "problem": x.get("problem"), "remedy": x.get("remedy"),
+           "why": (x.get("review") or {}).get("why"), "tradition": (x.get("review") or {}).get("tradition")} for x in rb.get("scouted") or []]
+    nv = [{"remedy": x.get("remedy"), "why": x.get("why_negative")} for x in rb.get("never_advise") or []]
+    return {"areas": keep, "scouted": sc, "never_advise": nv}
+
+
+def life_story_parts(b: BirthData, on: str, debt: bool = False) -> dict:
+    """life_story.py without a private story: who helps and through whom, the coming sub-period dates, work list."""
+    import life_story as LS
+    out = {}
+    for k, f in (("who_helps", lambda: LS.who_helps(b, on)), ("dates", lambda: LS.dates(b, on, 3)), ("jobs", lambda: LS.jobs(b, on, debt))):
+        try:
+            out[k] = f()
+        except Exception as e:  # noqa: BLE001
+            out[k + "_error"] = f"{type(e).__name__}: {e}"
+    return out
+
+
 def extras(b: BirthData, on: str, deep: bool = True, debt: bool = False) -> dict:
     """lore + remedy paths (+ the v5 deep layer when deep: book remedies, birth shanti, numerology, Tajika year...)."""
     from datetime import datetime
     v = vedic_chart(b)
-    out = {"version": VERSION, "lore": lore(b, on, v), "remedy_paths": remedy_paths(b, on)}
+    out = {"version": VERSION, "lore": lore(b, on, v), "remedy_paths": remedy_paths(b, on),
+           "transits": slow_transits(b, on), "rulebook": rulebook_extras(), "life_story": life_story_parts(b, on, debt)}
     if deep:
         import report_pack as RP
         out["deep"] = RP.v5_deep(b, datetime.fromisoformat(on).replace(hour=12), debt=debt, parallel=False)

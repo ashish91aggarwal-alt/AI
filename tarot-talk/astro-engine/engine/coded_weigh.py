@@ -96,12 +96,14 @@ def agreement():
     return ag
 
 
-def score(i, e=None, key=None, tone=None):
+def score(i, e=None, key=None, tone=None, fams=None):
+    """fams: count agreement only among these book families (paths.py: one school's own books, so schools stay independent)"""
     e = e or ce.coded()[i]
     tier, fam, _ = corpus_meta().get(base_id(i), ("B", e.get("file"), ""))
     w = float(e.get("weight", 1.0)) * TIER_W.get(tier, 0.8)
     if key and "cond" in e and e["cond"]:
-        n = len(agreement().get((e["domain"], canon(e["cond"]), key, tone), {fam}))
+        ag = agreement().get((e["domain"], canon(e["cond"]), key, tone), {fam})
+        n = len(ag if fams is None else (ag & fams) | {fam})
         w *= min(2.0, 1 + 0.25 * (n - 1))
     if "cond" in e and e["cond"]:
         w *= min(1.5, 1 + 0.1 * (n_atoms(e["cond"]) - 1))
@@ -180,7 +182,7 @@ def resolve_axes(traits: dict):
     return out
 
 
-def resolve(ids):
+def resolve(ids, fams=None):
     """Fired rule ids -> {trait key: {tone, score, primary: [ids], fallback: {tone, score, ids} | None}}.
     '~' (mixed) rules count half to each side."""
     by = defaultdict(lambda: {"+": [], "-": [], "~": []})
@@ -188,7 +190,7 @@ def resolve(ids):
     for i in ids:
         e = E[i]
         for t in traits_of(e):
-            by[t["key"]][t["tone"]].append((score(i, e, t["key"], t["tone"]), i))
+            by[t["key"]][t["tone"]].append((score(i, e, t["key"], t["tone"], fams), i))
     out = {}
     for k, s in by.items():
         mix = sum(w for w, _ in s["~"]) / 2
@@ -229,7 +231,8 @@ def build_conflicts():
     return rows
 
 
-def read_chart(chart, transits=None, facts=None, domains=("natal", "period", "lal_kitab")):
+def read_chart(chart, transits=None, facts=None, domains=("natal", "period", "lal_kitab", "nakshatra")):
+    # nakshatra (owner, 22 Dec 2026: add all): birth-star results; they need the birth facts (birth_facts.facts), else unknown
     """Fired rules for a chart, resolved per trait, with the base rate of each trait attached when known."""
     r = ce.run(chart, facts, transits, set(domains))
     res = resolve(r["true"])
@@ -252,11 +255,23 @@ def base_rates():
     return json.load(open(BASE))["base"] if os.path.exists(BASE) else {}
 
 
+def axis_values(res: dict) -> dict:
+    """resolved traits -> {axis: plus score - minus score} (the raw value build_base compares across charts)"""
+    out = {}
+    for ax, (pk, mk) in AXES.items():
+        sp = sum(res[k]["score"] for k in pk if res.get(k, {}).get("tone") in ("+", "~")) + \
+             sum(res[k]["score"] for k in mk if res.get(k, {}).get("tone") == "+")
+        sm = sum(res[k]["score"] for k in mk if res.get(k, {}).get("tone") == "-") + \
+             sum(res[k]["score"] for k in pk if res.get(k, {}).get("tone") == "-")
+        out[ax] = sp - sm
+    return out
+
+
 def build_base(n=300, seed=1617):
     """Share of random charts where each trait fires, and the 80th percentile of its winning score."""
     import random
     from chart import BirthData, vedic_chart
-    import bk_avastha as BK
+    import bk_avastha as BK, birth_facts as BF
     rng = random.Random(seed)
     dist = defaultdict(list)
     axd = defaultdict(list)
@@ -264,15 +279,11 @@ def build_base(n=300, seed=1617):
         b = BirthData(rng.randint(1950, 2010), rng.randint(1, 12), rng.randint(1, 28), rng.randint(0, 23),
                       rng.randint(0, 59), 5.5, 28.61, 77.21)
         v_ = vedic_chart(b); c = BK.attach(ce.FullChart.from_vedic(v_, female=rng.random() < 0.5), b, v_)   # same rules as a live chart
-        res = resolve(ce.run(c, domains={"natal", "lal_kitab"})["true"])
+        res = resolve(ce.run(c, BF.facts(b), domains={"natal", "lal_kitab", "nakshatra"})["true"])
         for k, v in res.items():
             dist[k].append(v["score"])
-        for ax, (pk, mk) in AXES.items():
-            sp = sum(res[k]["score"] for k in pk if res.get(k, {}).get("tone") in ("+", "~")) + \
-                 sum(res[k]["score"] for k in mk if res.get(k, {}).get("tone") == "+")
-            sm = sum(res[k]["score"] for k in mk if res.get(k, {}).get("tone") == "-") + \
-                 sum(res[k]["score"] for k in pk if res.get(k, {}).get("tone") == "-")
-            axd[ax].append(sp - sm)
+        for ax, val in axis_values(res).items():
+            axd[ax].append(val)
     base = {}
     for k, v in dist.items():
         v = sorted(v + [0.0] * (n - len(v)))
