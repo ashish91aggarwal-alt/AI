@@ -1,0 +1,51 @@
+@ch 8 | House ki strength | House ka bhi ek number hota hai. Isse pata chalta hai ki life ke kis hisse mein zyada support hai.
+@can number ke four parts jodna; twelve houses ko rank karna; ranking ko consultation mein use karna
+>> Client pooch sakta hai, "Main kaam ko zyada time doon ya family ko?" Twelve houses ke numbers dikhate hain ki chart mein support kahan zyada hai.
+[[Strength of a house|house ka number virupas mein, jo lord, sign ke type, nazar aur andar baithe planets ko jodta hai, Sanskrit mein Bhava Bala]] ke four parts hain.
+%flow Lord::Lord ka Shadbala lijiye. > Sign::Sign ka type aur uska house dekhiye. > Nazar::House ke beech par nazar dekhiye. > Andar ke planets::Kuch planets ka fixed mark hota hai.
+## Part 1: lord
+House ke lord ka poora Shadbala lijiye. Yeh sabse bada part hai.
+## Part 2: sign ka type
+Har type ke sign ko four angle houses mein se ek pasand hai. Wahan use 60 virupas milte hain, aur har house ki doori par 10 kam hote hain.
+| Sign ka type | Signs | Best house |
+| Human | Gemini, Virgo, Libra, Aquarius aur Sagittarius ka pehla half. | 1 |
+| Watery | Cancer, Pisces aur Capricorn ka doosra half. | 4 |
+| Insect | Scorpio | 7 |
+| Four-footed | Aries, Taurus, Leo, Sagittarius ka doosra half aur Capricorn ka pehla half. | 10 |
+## Part 3: nazar
+House ke beech par nazar naapiye. Rohan ke liye har house ka beech uske sign ke 18° 56′ par hai, jo Lagna ki degree hai. Guru aur Budh ki poori value jodiye. Baaki planets ka one quarter lijiye. Benefic ke liye plus aur malefic ke liye minus kijiye.
+## Part 4: andar baithe planets
+Guru aur Budh 60 jodte hain. Surya, Mangal aur Shani 60 ghatate hain. Chandra, Shukra, Rahu aur Ketu yahan kuch nahi badalte.
+^ Brihat Parashara Hora Shastra, Chapter 27, B. V. Raman ki Graha and Bhava Balas ke method se
+===
+## Example: Rohan ka house 7
+%kundli s=280 chart=rohan hl=7b || House 7 Sagittarius hai aur uska lord Guru hai. // Budh aur Guru andar baithe hain.
+%steps Lord :: Guru ke 356.8 virupas hain. || Sign :: House ka beech Sagittarius ke 18° 56′ par hai, yaani doosre half mein, jo four-footed hai. Iska best house 10 hai. House 7 usse three houses door hai. 60 − 30 = 30. || Nazar :: App −31.1 deti hai. Shani aur Mangal is house ko strong nazar se dekhte hain. || Andar ke planets :: Budh 60 jodta hai aur Guru 60 jodta hai. Total 120 hai. || Jod :: 356.8 + 30 − 31.1 + 120 = 475.7 virupas, yaani 7.93 rupas.
+Columns four parts ke order mein hain: lord, sign, nazar aur andar ke planets.
+%data bhava_rohan
+## Ranking kaise padhein
+House ke liye koi needed strength nahi hoti. Twelve houses ko aapas mein compare kijiye.
+- **Sabse strong:** house 2 (11.06), house 1 (8.94) aur house 11 (8.26). Rohan ki apni mehnat, savings aur dost unki life sambhalte hain.
+- **Sabse weak:** house 3 (4.69), house 10 (5.77) aur house 8 (5.80). Kaam par khud ko aage rakhna unke liye aasaan nahi hai.
+**Simple words mein reading:** "Aapki savings aur dost aapki strong side hain. Kaam par position dheere badhti hai, kyunki aap apna kaam dikhate nahi. Kisi dost ya senior ko apni taraf se bolne dijiye, aur apne kiye hue kaam ki list rakhiye."
+!caution Weak house ka matlab yeh nahi ki uska topic fail hoga. Is list mein house 3 weak hai, phir bhi house 3 ke Mangal ka score achha hai. House, uska lord aur andar ke planets hamesha saath padhiye.
+===
+## House ko kya support karta hai: seven quick checks
+Aap bina kisi hisaab ke bhi house ko judge kar sakte hain.
+!rule Brihat Parashara Hora Shastra 11.14-16 :: House tab achha chalta hai jab benefic usme baitha ho ya use dekhe, aur jab uska lord young ho, awake ho ya house 10 mein ho. House ko mushkil tab hoti hai jab lord use na dekhe, malefic ya difficult house ke lord ke saath ho, old ya asleep ho, ya planetary war haar gaya ho.
+%steps First :: Kya benefic house mein baitha hai ya use dekhta hai? || Second :: Kya lord house ko dekhta hai ya usme baitha hai? || Third :: Kya lord age se youth ya adult hai? || Fourth :: Kya lord awake hai? || Fifth :: Kya lord house 10 mein hai? || Sixth :: Kya lord malefic ke saath ya house 6, 8 ya 12 ke lord ke saath hai? || Seventh :: Kya lord planetary war haara hai?
+**Rohan ka house 7.** Guru aur Budh usme baithe hain, aur lord apne house mein aur awake hai. Four checks achhe hain. Lord age se spent hai, aur Budh kisi difficult house ka lord nahi hai. Shaadi ke house ko achha support hai, thodi deri ke saath.
+## Practice: Meera
+Table padhiye aur Meera ke three sabse strong aur three sabse weak houses bataiye.
+%data bhava_meera
+**Jawab.** House 8 (10.07), house 11 (9.45) aur house 2 (9.41) sabse strong hain. House 6 (6.39), house 7 (6.81) aur house 1 (8.33) sabse weak hain. Paisa, dost aur gehre badlaav unki life sambhalte hain. Shaadi aur roz ki service ko zyada care chahiye.
+## Quick guide
+| Part | Mark |
+| Lord | Uska poora Shadbala count hota hai. |
+| Sign | Best house mein 60 milte hain, aur har house ki doori par 10 kam hote hain. |
+| Nazar | Guru aur Budh poore count hote hain, aur baaki sab one quarter count hote hain. |
+| Andar ke planets | Guru aur Budh 60 jodte hain. Surya, Mangal aur Shani 60 ghatate hain. |
+?? House 4 Cancer hai. Sign kitne virupas deta hai? :: Cancer watery sign hai, aur uska best house 4 hai. Yeh 60 deta hai.
+?? House 9 mein Shani aur Guru hain. Part 4 kya deta hai? :: Guru 60 jodta hai aur Shani 60 ghatata hai, isliye result 0 hai.
+?? Rohan ka house 2 sabse strong hai. Achhi savings ki baat kehne se pehle aap kya check karenge? :: Lord, Chandra aur house 2 ko dekhne wale planets check kijiye. Phir dasha check kijiye. House ki strength support dikhati hai, promise nahi.
+?? Meera ka sabse weak house kaun sa hai, aur uska lord kaun hai? :: House 6 sabse weak hai. Woh Capricorn hai, aur Shani uska lord hai.

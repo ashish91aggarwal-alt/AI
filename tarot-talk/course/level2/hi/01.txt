@@ -1,0 +1,33 @@
+@level 1 | Strength ki gehrai | Ab aap andaaza lagane ki jagah naapenge ki planet sach mein kitna kar sakta hai. | planets ki friendship ko five levels mein padhna; nazar ko degrees mein naapna; planet ki state ka naam batana; planet ki strength numbers mein nikaalna; house ki strength bhi isi tarah nikaalna
+@ch 1 | Degrees ko dhyan se padhna | Level 2 exact jagah ke saath kaam karta hai. Is chapter mein aapke numbers taiyaar hote hain.
+@can sign aur degree ko ek number mein badalna; do planets ke beech ki doori nikaalna; app ki settings check karna
+>> Basic course mein sign aur house kaafi the. Level 2 ke zyada methods ek aur bareek sawaal poochte hain: planet kis degree par khada hai?
+## Poora circle ek number mein
+Zodiac mein 360 degrees hoti hain. Aries 0 se shuru hota hai, aur har sign 30 jodta hai. [[Longitude|0 degree Aries se gini hui planet ki jagah, 0 se 360 tak]] mein sign aur degree judkar ek number ban jaate hain.
+%steps Poore ho chuke signs giniye :: Rohan ka Shukra Libra mein hai. Libra se pehle six signs poore ho chuke hain: Aries, Taurus, Gemini, Cancer, Leo aur Virgo. || 30 se multiply kijiye :: 6 × 30 = 180 degrees. || Sign ke andar ki degree jodiye :: Shukra Libra ke 22° 54′ par hai. Longitude 180° + 22° 54′ = 202° 54′ hai. || Calculator ke liye minutes ko decimal mein badliye :: Ek degree mein 60 minutes hote hain. 54 ÷ 60 = 0.9, isliye longitude 202.9 degrees hai.
+%data deg_rohan
+"Total" column mein longitude decimal mein likhi hai. Planet ke baad R likha ho to planet retrograde hai.
+## Do planets ke beech ki doori
+Yeh hisaab is part mein baar baar kaam aayega. Hamesha pehle planet se doosre planet tak aage ki taraf giniye.
+%steps Dono longitudes likhiye :: Rohan ka Mangal 145.2 par hai. Unka Guru 265.7 par hai. || Doosre mein se pehla ghataiye :: 265.7 − 145.2 = 120.5 degrees. Yeh Mangal se Guru tak ki doori hai. || Jawab zero se kam ho to 360 jodiye :: Guru se Mangal tak: 145.2 − 265.7 = −120.5. Isme 360 jodiye to 239.5 degrees milti hain.
+!remember Dono jawab judkar hamesha 360 bante hain. A se B tak aur B se A tak ka raasta milkar ek poora circle banata hai.
+## Chhoti doori
+Kuch methods sirf yeh poochte hain ki do planets kitni door hain, aur direction se fark nahi padta. Tab do numbers mein se chhota number lijiye. Is tarah Mangal aur Guru 120.5 degrees door hain.
+===
+## Birth time kitna exact hona chahiye?
+Lagna lagbhag chaar minute mein ek degree chalta hai. Planets bahut dheere chalte hain. Yeh table dikhati hai ki time galat hone par kaun se methods bigadte hain.
+| Method | Birth time kitna exact ho |
+| Friendship, planets ki states, house wale yogas | Lagbhag ten minutes tak ka fark chalega, agar Lagna sign ke kinare par nahi hai. |
+| Navamsha aur Dashamsha ka Lagna | Lagbhag ten minutes tak ka fark chalega. |
+| Numbers mein strength, degrees wale houses | Lagbhag five minutes tak ka fark chalega. |
+| D30 tak ke divisional charts | Lagbhag three minutes tak ka fark chalega. |
+| D40, D45 aur D60 | Lagbhag one minute ka fark chalega, aur tab bhi dhyan se padhiye. |
+| Tez chalne wale special Lagnas | Lagbhag one minute ka fark chalega. |
+| Chandra se chalne wali dashas | Ten minutes ki galti se dates kuch din ya kuch hafte khisak jaati hain. |
+!tip Notes mein likhiye ki birth time kahan se aaya: hospital ka paper, family diary ya yaaddasht. Agar time yaaddasht se aaya hai, to sirf pehli do rows ke methods use kijiye.
+## Apni app check kijiye
+%steps Rohan ki birth details daaliye :: 6 December 1996, 19:10, Lucknow, time zone Greenwich se 5 ghante 30 minute aage. || Lagna compare kijiye :: Lagna Gemini mein lagbhag 18° 56′ par aana chahiye. Kuch minutes of arc ka fark theek hai. || Chandra compare kijiye :: Chandra Virgo mein lagbhag 28° 40′ par aana chahiye. Agar fark lagbhag ek degree ya zyada hai, to ayanamsha Lahiri nahi hai. || Rahu compare kijiye :: Rahu Virgo mein lagbhag 10° 35′ par aana chahiye. Agar ek degree ke aas-paas fark hai, to app true node use kar rahi hai. Use mean node par kar dijiye.
+?? Meera ka Surya Cancer ke 27° 58′ par hai. Decimal mein uski longitude kya hai? :: Three signs poore ho chuke hain, isliye 3 × 30 = 90. 58 ÷ 60 = 0.97. Longitude 117.97 degrees hai.
+?? Rohan ka Shani 336.8 par aur Chandra 178.7 par hai. Shani se aage Chandra tak kitni doori hai? :: 178.7 − 336.8 = −158.1. Isme 360 jodiye. Doori 201.9 degrees hai.
+?? Ek app Rohan ka Chandra Virgo ke 27° 47′ par dikhati hai. Kya galat hai? :: Chandra sahi jagah se lagbhag ek degree door hai. App koi aur ayanamsha use kar rahi hai. Use Lahiri par set kijiye.
+?? Client ko birth time "sunset ke aas-paas" yaad hai. Kaun se methods chhod dene chahiye? :: Jin methods ko five minutes ke andar ka time chahiye, un sabko chhodiye: degrees wale houses, numbers mein strength, bareek divisional charts aur tez chalne wale special Lagnas.

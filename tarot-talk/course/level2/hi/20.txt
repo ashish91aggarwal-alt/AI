@@ -1,0 +1,83 @@
+@ch 20 | Reductions, pinda aur kakshya | Core nikaalne ke liye dots reduce hote hain, aur din nikaalne ke liye sign eight parts mein kat-ta hai.
+@can dono reductions karna; planet ka pinda nikaalna; lambe transit ke andar achhe weeks dhoondna; timing ke liye prastara table use karna
+>> Yeh chapter un students ke liye hai jinhe exact kaam pasand hai. App hisaab kar deti hai, lekin haath se kiya ek example dikhata hai ki numbers ka matlab kya hai.
+## Pehli reduction: trikona groups
+Same element ke signs ek group banate hain: Aries, Leo aur Sagittarius; Taurus, Virgo aur Capricorn; Gemini, Libra aur Aquarius; Cancer, Scorpio aur Pisces. Is step ko [[Trikona Shodhana|three signs ke har group ke andar dots ki pehli reduction]] kehte hain.
+%steps Group ka sabse chhota number dhoondiye :: Rohan ke Surya ke Aries mein 6, Leo mein 5 aur Sagittarius mein 2 hain. Sabse chhota 2 hai. || Use teeno mein se ghataiye :: 4, 3 aur 0 bachte hain. || Agar kisi sign mein 0 ho :: Us group mein kuch mat kijiye. || Chaaron groups ke liye yahi kijiye :: Table result dikhati hai.
+| Group | Pehle | Baad mein |
+| Aries, Leo, Sagittarius | 6, 5, 2 | 4, 3, 0 |
+| Taurus, Virgo, Capricorn | 5, 6, 1 | 4, 5, 0 |
+| Gemini, Libra, Aquarius | 4, 3, 4 | 1, 0, 1 |
+| Cancer, Scorpio, Pisces | 2, 6, 4 | 0, 4, 2 |
+^ Phaladeepika 24.16 aur Jataka Parijata 10.37
+===
+## Doosri reduction: ek lord ke do signs
+Mangal, Budh, Guru, Shukra aur Shani do-do signs ke lord hain. Yeh step un do signs ko compare karta hai. Ise [[Ekadhipatya Shodhana|ek lord ke do signs ke beech ki doosri reduction]] kehte hain.
+| Case | Kya karein |
+| Do mein se ek sign mein 0 hai | Kuch nahi badalta. |
+| Dono signs mein planets hain | Kuch nahi badalta. |
+| Dono signs khaali aur barabar hain | Dono 0 ho jaate hain. |
+| Dono signs khaali hain aur barabar nahi hain | Bada number chhote number jitna ho jaata hai. |
+| Ek sign mein planet hai, aur uska number barabar ya bada hai | Khaali sign 0 ho jaata hai. |
+| Ek sign mein planet hai, aur uska number chhota hai | Khaali sign chhota number le leta hai. |
+^ Phaladeepika 24.18-22
+Yahan "planets" ka matlab Surya se Shani tak ke seven planets hai. Rahu aur Ketu count nahi hote.
+**Rohan ka Surya.**
+| Lord | Signs | Step 1 ke baad | Wahan kaun baitha hai | Result |
+| Mangal | Aries aur Scorpio | 4 aur 4 | Surya Scorpio mein hai. | Aries 0 ho jaata hai. |
+| Shukra | Taurus aur Libra | 4 aur 0 | Shukra Libra mein hai. | Kuch nahi badalta. |
+| Budh | Gemini aur Virgo | 1 aur 5 | Chandra Virgo mein hai. | Gemini 0 ho jaata hai. |
+| Guru | Sagittarius aur Pisces | 0 aur 2 | Dono signs mein planets hain. | Kuch nahi badalta. |
+| Shani | Capricorn aur Aquarius | 0 aur 1 | Dono signs khaali hain. | Kuch nahi badalta. |
+Final row yeh hai: Taurus 4, Leo 3, Virgo 5, Scorpio 4, Aquarius 1 aur Pisces 2. Baaki sab signs mein 0 hai.
+===
+## Pinda
+[[Pinda|Ashtakavarga mein planet ka final number, jo signs aur planets se banta hai]] ka matlab hai ek gola jisme sab kuch dabakar ek kar diya gaya ho.
+Yeh signs ke numbers hain.
+| Aries 7 | Taurus 10 | Gemini 8 | Cancer 4 | Leo 10 | Virgo 5 |
+| Libra 7 | Scorpio 8 | Sagittarius 9 | Capricorn 5 | Aquarius 11 | Pisces 12 |
+Yeh planets ke numbers hain.
+| Surya | Chandra | Mangal | Budh | Guru | Shukra | Shani |
+| 5 | 5 | 8 | 5 | 10 | 7 | 5 |
+^ Phaladeepika 24.23-26
+%steps Sign wala part :: Har reduced number ko uske sign ke number se multiply kijiye: 4 × 10 + 3 × 10 + 5 × 5 + 4 × 8 + 1 × 11 + 2 × 12 = 162. || Planet wala part :: Reduced number ko us sign mein baithe har planet ke number se multiply kijiye: Surya 4 × 5, Chandra 5 × 5, Mangal 3 × 8, Shani 2 × 5. Total 79 hai. || Jodiye :: 162 + 79 = 241. Yeh Surya ka pinda hai.
+%data red_rohan
+Table mein columns 1 se 12 Aries se Pisces tak ke signs hain.
+### Pinda kis kaam aata hai?
+Bada pinda dikhata hai ki saari reductions ke baad bhi planet ka support bacha rehta hai. Rohan ke Surya ka 241 aur Mangal ka 224 hai. Yeh unke do sabse tikne wale planets hain. Chandra ka sirf 73 hai. Unki feelings aas-paas ke logon par depend karti hain.
+!caution Purani books pinda se life ke years ginti hain aur parents ke mushkil din bhi nikaalti hain. Yeh use yahan nahi sikhaya gaya. Aisi date kabhi kisi ko mat dijiye.
+===
+## Kakshya: sign ke eight parts
+Slow planet ek sign mein ek saal ya zyada rehta hai. [[kakshya|sign ka eighth part, 3 degrees 45 minutes ka, jiska lord ek observer hai]] batata hai ki kaun se weeks achhe hain.
+| Part | Degrees | Lord |
+| 1 | 0° se 3° 45′ | Shani |
+| 2 | 3° 45′ se 7° 30′ | Guru |
+| 3 | 7° 30′ se 11° 15′ | Mangal |
+| 4 | 11° 15′ se 15° | Surya |
+| 5 | 15° se 18° 45′ | Shukra |
+| 6 | 18° 45′ se 22° 30′ | Budh |
+| 7 | 22° 30′ se 26° 15′ | Chandra |
+| 8 | 26° 15′ se 30° | Lagna |
+!rule Phaladeepika 23.16 aur 23.19 :: Dot apna fal tab deta hai jab planet sign ke us part se guzre jo dot dene wale observer ka hai.
+### Example: Rohan ke liye Leo mein Guru
+Chapter 18 se Guru ki prastara table lijiye aur Leo ka column padhiye, jo column 5 hai.
+%data kakjup
+Guru Rohan ko eight mein se five parts mein help karta hai. 22 December 2026 ko woh Leo ke 2° 38′ par Shani ke part mein hai, aur Shani ne dot diya hai. Woh abhi course shuru kar sakte hain.
+===
+### Aaj ke saare planets
+%data kak_rohan
+**Reading.** Shani Surya ke part mein hai aur wahan dot nahi hai. Agle kuch hafton mein unhe senior se tareef expect nahi karni chahiye. Yeh tab badalta hai jab Shani Pisces ke 15° paar karke Shukra ke part mein aata hai, kyunki Shukra ne dot diya hai.
+%steps Transit planet ka sign aur degree nikaaliye :: Us date ke liye apni app use kijiye. || Part nikaaliye :: Eight parts ki table use kijiye. || Us planet ki prastara dekhiye :: Dekhiye ki part ke lord ne is sign mein dot diya hai ya nahi. || Haan ya nahi likhiye :: "Haan" wale weeks action ke liye achhe hain. "Nahi" wale weeks taiyaari ke liye achhe hain.
+## Practice
+Guru kisi sign ke 24° par hai. Client ki Guru ki prastara mein is sign mein Surya, Chandra aur Shukra ke dots hain. Kya yeh achha week hai?
+**Jawab.** 24° part 7 mein aata hai, aur uska lord Chandra hai. Chandra ne dot diya hai. Week achha hai.
+## Quick guide
+| Tool | Kis kaam ka hai |
+| Pehli reduction | Yeh woh hata deti hai jo group ke teeno signs mein common hai. |
+| Doosri reduction | Yeh woh hata deti hai jo ek lord ke dono signs mein common hai. |
+| Pinda | Yeh planets ke tikne wale support ko compare karta hai. |
+| Kakshya | Yeh lambe transit ke andar achhe weeks dikhata hai. |
+?? Ek group ke numbers 3, 0 aur 5 hain. Pehli reduction ke baad kya bachta hai? :: 3, 0 aur 5 bachte hain. Ek sign mein 0 hai, isliye kuch nahi badalta.
+?? Capricorn mein 3 aur Aquarius mein 2 hain, aur dono signs khaali hain. Kya bachta hai? :: Bada number chhote jitna ho jaata hai, isliye dono mein 2 hain.
+?? Sign ka kaun sa part Shukra ka hai? :: Fifth part Shukra ka hai, 15° se 18° 45′ tak.
+?? Shani ek kakshya mein kitna time rehta hai? :: Shani ek month mein lagbhag 1 degree chalta hai. 3° 45′ ke liye use lagbhag four months lagte hain, aur retrograde ho to zyada time lagta hai.
