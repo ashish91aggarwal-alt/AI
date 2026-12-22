@@ -72,7 +72,7 @@ There are three steps. Only step 2 is written by you.
 Owner: "connect everything with kundli, padmini and the 50-year report". `padmini_data.py` now also writes `connected`
 (from `astro-engine/engine/connected.py`):
 - `connected.remedy_paths[]`: goal -> planet -> channel -> steps -> when -> check -> fallback (remedy_path.py). Each card lists its paths in `cards.<P>.remedy_paths` (indexes).
-- `connected.lore`: what the daily knowledge scout adopted: BPHS 24 house-lord verses (`house_lord_verses`, indexed per planet in `cards.<P>.lord_verses`), BPHS 25 upagraha verses, Brihat Samhita star class, nakshatra mukha, eight chara karakas, navatara, special stars; tier C items (paya, dasha-lord tara, D9 7th partner nature, SAV trikona) are labelled tier C and are never a verdict.
+- `connected.lore`: what the daily knowledge scout adopted (plus `bk_second_reading`: Bhava Kutuhalam planet states beside the engine's own, astrologer data only, dropped when the lagna is unstable): BPHS 24 house-lord verses (`house_lord_verses`, indexed per planet in `cards.<P>.lord_verses`), BPHS 25 upagraha verses, Brihat Samhita star class, nakshatra mukha, eight chara karakas, navatara, special stars; tier C items (paya, dasha-lord tara, D9 7th partner nature, SAV trikona) are labelled tier C and are never a verdict.
 - `connected.deep`: book remedies (`cards.<P>.book_remedies` too), birth shanti, numerology, Tajika year, masa, Sade Sati detail,
   and `muhurta` (property dates, and `starts`: good dates in the next 90 days to join a job, start a business, buy property,
   move home, buy a vehicle, start a course, from the person's own tarabala/chandrabala; when no day passes every check, the

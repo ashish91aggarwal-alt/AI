@@ -81,6 +81,15 @@ def lore(b: BirthData, on: str, v: dict | None = None) -> dict:
     if md and md["lord"] in P:
         out["dasha_lord_tara"] = {"md_lord": md["lord"], "md_end": md["end"][:10],
                                   **NL.dasha_lord_tara(moon["nakshatra_no"], P[md["lord"]]["nakshatra_no"])}
+    try:   # Bhava Kutuhalam states (PR 14, owner: "as a second reading"); astrologer data, never a verdict
+        import bk_avastha as BK
+        r2 = BK.second_reading(b)
+        out["bk_second_reading"] = {"shayanadi_bk": {p: x["state"] for p, x in r2["shayanadi_bk"]["states"].items()},
+                                    "shayanadi_engine": r2["shayanadi_engine"], "garvitadi_bk": r2["garvitadi_bk"]["moods"],
+                                    "rules_holding": sorted({x["ref"] for x in r2["rules_holding"] if x.get("ref")}),
+                                    "sources": [r2["shayanadi_bk"]["source"], r2["garvitadi_bk"]["source"]], "note": r2["note"]}
+    except Exception as e:  # noqa: BLE001
+        out["bk_second_reading_error"] = f"{type(e).__name__}: {e}"
     return out
 
 

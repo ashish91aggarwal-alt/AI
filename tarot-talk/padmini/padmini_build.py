@@ -24,7 +24,7 @@ PERSONAL = ["tarot", "jyotish", "astrolog\\w*", "reels?", "clients?", "instagram
             "reading for people", "a reading", "wife", "husband"]
 ACTION_ORDER = {"protect": 0, "strengthen": 1, "channel": 2, "calm": 3}
 # a rule must name where it comes from: a book with a chapter, or an engine rule/system
-SOURCE = re.compile(r"(BPHS|Brihat Parashara|Saravali|Jataka Parijata|Phaladeepika|Uttara Kalamrita|Bhrigu Sutras|Bhavartha Ratnakara|"
+SOURCE = re.compile(r"(BPHS|Bhava Kutuhalam|Brihat Parashara|Saravali|Jataka Parijata|Phaladeepika|Uttara Kalamrita|Bhrigu Sutras|Bhavartha Ratnakara|"
                     r"Hora Sara|Mansagari|Jataka Tattva|Hora Ratnam|Brihat Jataka|Lal Kitab|Vastu|balance [A-Z]\d|rule [BP]\d|\([BP]\d\)|fault rule|"
                     r"catalog|pressure check|domain model|balance check|yoga layer|wealth (layer|check)|functional roles|"
                     r"remedy path|Brihat Samhita|Deva Keralam|Garuda Purana|Agni Purana|Mantra Mahodadhi|Yajnavalkya|Muhurta Chintamani|"
