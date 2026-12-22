@@ -178,7 +178,7 @@ def main(argv=None):
                                                          "jaimini_votes", "variants", "sade_sati", "dhaiya", "caveat", "muhurta")},
                       "transits": cn.get("transits"), "life_story": cn.get("life_story"),
                       "rulebook": dict(cn.get("rulebook") or {}, areas={k: v for k, v in ((cn.get("rulebook") or {}).get("areas") or {}).items()
-                                                                       if k in _area_keys(pr.get("areas"))})}},
+                                                                       if k in _area_keys(pr.get("areas"))})},
     }
     blob = json.dumps(out, ensure_ascii=False, sort_keys=True, indent=1, default=str)
     out_hash = hashlib.sha256(blob.encode()).hexdigest()[:16]

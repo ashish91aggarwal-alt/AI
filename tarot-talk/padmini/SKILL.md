@@ -80,6 +80,11 @@ Owner: "connect everything with kundli, padmini and the 50-year report". `padmin
 - `cards.<P>.vastu`: the planet's home direction (rules/vastu16.py, tier C steps). `mode: add` only when the balance says to build
   the planet up; otherwise `keep_clean` (keep that corner clean, add nothing), the same B1 rule as the kundli's home chapter.
 
+Added 22 Dec 2026: `paths` (engine/paths.py: each school read alone, then weighed; every firm part of life is a
+`school:<axis>` target), `connected.transits` (slow planets now from the birth Moon: `transit:<planet>` targets),
+`connected.life_story` (who helps: `help:who` target; sub-period dates; job list), `connected.rulebook` (area practice,
+remedy-scout remedies, and the never-advise list: a live act matching one fails the gate).
+
 Not in padmini on purpose: house-layout Vastu (needs plot size, facing, door and rooms: ask.py / vastu_layout.py run it when
 those are given), prashna (needs a question asked at a moment), milan (needs a second chart; marriage verdicts are barred for clients).
 
