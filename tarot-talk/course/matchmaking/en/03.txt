@@ -1,0 +1,40 @@
+@ch 3 | From the Moon's degree to the birth star | Every point in star matching starts from two positions of the Moon.
+@can find the nakshatra and pada from a degree; write the facts sheet of a couple; check the sheet of an app
+>> An app gives you the birth star in a second. You should still be able to find it by hand, because then you can catch a wrong entry.
+## A short reminder
+The zodiac has 12 signs of 30 degrees each. The same circle is divided into 27 nakshatras of 13 degrees 20 minutes each. Each nakshatra has 4 padas of 3 degrees 20 minutes each. A degree has 60 minutes, written with the small mark ′.
+## The starting degree of each nakshatra
+%data nakstart
+## The four padas
+Subtract the starting degree of the nakshatra from the degree of the Moon. The answer tells you the pada.
+%data padas
+## Aarav, one step at a time
+%kundli s=280 chart=aarav hl=7b || Aarav has Libra rising. His Moon is in house 7, in Aries, at 1 degree 0 minutes. // House 7 is coloured because his Moon is there.
+%steps Find the Moon sign :: The Moon is in Aries. || Find the row in the table :: Ashwini starts at Aries 0°00′ and Bharani starts at Aries 13°20′. The Moon at 1°00′ lies between them, so the nakshatra is Ashwini. || Subtract the start :: 1°00′ minus 0°00′ is 1°00′. || Read the pada :: 1°00′ is less than 3°20′, so this is pada 1.
+## Ishita, one step at a time
+%kundli s=280 chart=ishita hl=9g || Ishita has Cancer rising. Her Moon is in house 9, in Pisces, at 14 degrees 18 minutes. // House 9 is coloured because her Moon is there.
+%steps Find the Moon sign :: The Moon is in Pisces. || Find the row in the table :: Uttara Bhadrapada starts at Pisces 3°20′ and Revati starts at Pisces 16°40′. The Moon at 14°18′ lies between them, so the nakshatra is Uttara Bhadrapada. || Subtract the start :: 14°18′ minus 3°20′ is 10°58′. || Read the pada :: 10°58′ is more than 10°00′, so this is pada 4.
+## The two numbers you will need often
+Count the nakshatras from Ashwini as number 1. Aarav's star is number 1 and Ishita's star is number 26. Count the signs from Aries as number 1. His Moon sign is 1 and hers is 12.
+## The facts sheet of the couple
+Write one sheet before you count any points. Each line of it belongs to one of the chapters of Part 2, where the word is explained. Here you only need to see that every line comes from the Moon sign or the nakshatra.
+| Fact | Aarav | Ishita |
+| Moon sign | Aries | Pisces |
+| Lord of the Moon sign | Mars | Jupiter |
+| Nakshatra | Ashwini (1) | Uttara Bhadrapada (26) |
+| Pada | 1 | 4 |
+!tip Check the app with one glance. The Moon degree, the nakshatra and the pada must agree with the table. If they do not agree, the app may be using another ayanamsha.
+## Practice
+Find the nakshatra and the pada for each Moon position.
+| Person | Moon position |
+| Vikram | Virgo 1°54′ |
+| Pooja | Scorpio 29°00′ |
+| Karan | Scorpio 11°18′ |
+| Divya | Taurus 25°12′ |
+?? What are the nakshatra and pada of Vikram? :: Uttara Phalguni runs from Leo 26°40′ to Virgo 10°00′. His Moon is 5°14′ from the start, so he has Uttara Phalguni, pada 2.
+?? What are the nakshatra and pada of Pooja? :: Jyeshtha starts at Scorpio 16°40′. Her Moon is 12°20′ from the start, so she has Jyeshtha, pada 4.
+?? What are the nakshatra and pada of Karan? :: Anuradha starts at Scorpio 3°20′. His Moon is 7°58′ from the start, so he has Anuradha, pada 3.
+?? What are the nakshatra and pada of Divya? :: Mrigashira starts at Taurus 23°20′. Her Moon is 1°52′ from the start, so she has Mrigashira, pada 1.
+## Quick guide to Chapter 3
+%flow Moon degree::Read it from the chart. > Nakshatra::Find the last start before it. > Subtract::Take away the starting degree. > Pada::Divide by 3°20′ steps.
+!remember A nakshatra can cross from one sign into the next. Uttara Phalguni begins in Leo and ends in Virgo. Always write the sign and the nakshatra as two separate facts.
