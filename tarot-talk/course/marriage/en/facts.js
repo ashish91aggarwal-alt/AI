@@ -12,7 +12,7 @@ const T={en:{pl:"Planet",deg:"Place in its sign",part:"Part",nav:"Navamsha sign"
   line:"Line",found:"Chart mein kya mila",mark:"Mark",s:["Dhyan chahiye","Mixed","Support"],l:["1. House 7","2. House 7 ka lord","3. Shukra","4. Guru","5. Chandra se house 7","6. Navamsha","7. Upapada se house 2"],
   sit:"Andar",see:"Nazar",none:"koi nahi",house:"house",r:{"-1":"weak",0:"middle",1:"strong"},birthlord:"Kundli ke house 7 ka lord",navlord:"Navamsha ke house 7 ka lord",
   period:"Mahadasha aur antardasha",from:"Kab se",to:"Kab tak",jup:"Guru ka transit",why:"Guru kyun gina gaya",sgn:"Yeh lord ke kundli wale sign se trine hai.",ngn:"Yeh lord ke Navamsha sign se trine hai.",both:"Dono reason maujood hain.",
-  count:"Kahan se gina",h:"Mangal ka house",dosha:"Mangal dosh",yes:"Haan",no:"Nahi",cf:{rising:"Lagna",Moon:"Chandra",Venus:"Shukra"},
+  count:"Kahan se gina",h:"Mangal ka house",dosha:"Mangal dosha",yes:"Haan",no:"Nahi",cf:{rising:"Lagna",Moon:"Chandra",Venus:"Shukra"},
   role:"Shaadi se link",
   order:"Number",degree:"Sign mein degree",name:"Role",vote:"Vote",votes:["Kundli","Navamsha","Time"],ans:"Jawab",sign:"Sign",year:"Dates",jtr:"Guru kahan",person:"Naam",lord:"Lord",step:"Step"}};
 module.exports=M=>{const hi=M.P.Sun==="Surya",L=hi?"hi":"en",t=T[L],P=M.P,R=M.R,row=M.row,D={};
