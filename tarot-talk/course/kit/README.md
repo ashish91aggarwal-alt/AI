@@ -25,7 +25,7 @@ Read `RULES.md` before writing a word.
 | `!tip`, `!example`, `!caution`, `!remember`, `!picture`, `!remedy` | other boxes. `//` starts a new paragraph |
 | `^ Brihat Jataka 1.6` | small source line |
 | `\| a \| b \|` | table, the first row is the heading |
-| `%data planets` | table from the master list: planets, planets_full, exalt, signs, houses, strength, questions, questions_full, karaka, rising1 to rising12, rising_all, star, score_NAME, report_NAME, houses_NAME |
+| `%data planets` | table from the master list: planets, planets_full, exalt, signs, houses, strength, questions, questions_full, karaka, rising1 to rising12, rising_all, star, lord_1 to lord_12 (the lord of that house for every rising sign), score_NAME, report_NAME, houses_NAME |
 | `%kundli s=280 chart=rohan hl=4b,7b \|\| text // text` | chart from birth details with text beside it |
 | `%kundli s=280 lagna=3 t=6:Sun;4:Moon,Rahu` | chart typed by hand. `houses` numbers the boxes 1 to 12 |
 | `%aspect Saturn 3,7,10 \|\| text` | arrows from a planet |
