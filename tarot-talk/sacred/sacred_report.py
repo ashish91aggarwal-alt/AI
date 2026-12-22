@@ -4,7 +4,8 @@
     python tarot-talk/sacred/sacred_report.py --name "<Name>" --date YYYY-MM-DD --time HH:MM --lat <lat> --lon <lon> --tz 5.5 \
         --gender <male|female> --today YYYY-MM-DD --out /mnt/project-files/sacred/<name>/
 
-Writes two files: "Sacred report <Name>.md" (the reading) and "Sacred report <Name> - all rules.md" (every rule that holds).
+Writes two working files: "Sacred report <Name> - engine notes.md" (what stands out, in the books' own short notes) and
+"Sacred report <Name> - all rules.md" (every rule that holds). The report people read is made by readable.py, see SKILL.md.
 It refuses to write inside a git repository, because this repository is public.
 Data and method: astro-engine/engine/sacred.py. Same inputs and engine give the same files.
 """
@@ -208,7 +209,7 @@ def main(argv=None):
     y, m, d = map(int, a.date.split("-")); hh, mm = map(int, a.time.split(":"))
     R = S.read(BirthData(y, m, d, hh, mm, a.tz, a.lat, a.lon), a.today, gender=a.gender)
     os.makedirs(a.out, exist_ok=True)
-    for fn, txt in ((f"Sacred report {a.name}.md", report(R, a.name)), (f"Sacred report {a.name} - all rules.md", appendix(R, a.name))):
+    for fn, txt in ((f"Sacred report {a.name} - engine notes.md", report(R, a.name)), (f"Sacred report {a.name} - all rules.md", appendix(R, a.name))):
         with open(os.path.join(a.out, fn), "w") as f:
             f.write(txt)
         print("wrote", os.path.join(a.out, fn), f"{len(txt) // 1024} KB")

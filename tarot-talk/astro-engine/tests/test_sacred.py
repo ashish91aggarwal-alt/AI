@@ -45,11 +45,27 @@ check("no death in dated periods", not re.search(r"\b(death|dies|dead|fatal)\b",
 check("unsafe remedies not printed", not any(S.UNSAFE.search(r["text"]) for r in R["remedies"]["rows"]))
 check("every held rule is in the full list", all(R["lines"][i]["text"].strip() in ap for i in R["held_ids"]))
 check("no raw atoms", not re.search(r"\b(from planet|lord in|in varga|house from karakamsa): ", md + ap))
+check("no harm to a relative in dated periods", not any(S.KIN_HARM.search(l["text"]) for p in R["periods"] for l in p["lines"] + p["main_period_lines"]))
+check("rarity only where measured", all(l["share"] is None for p in R["periods"] for l in p["lines"]) and all(l["share"] is None for l in R["lines"].values() if not l["held"]))
+# 6b the readable report: the gate stops notes, invented steps, wrong rules and skipped findings
+import readable as RD   # noqa: E402
+D = json.loads(json.dumps(R, default=str)); mk = RD.marked(D); f0 = mk[0]; pl = next(iter(D["steps"]))
+good = "This is a complete sentence that explains the point in plain words for a reader."
+item = {"part": "A", "title": "T", "trust": "mind", "covers": [f0["key"]], "rules": [f0["rules"][0]], "other": [], **{k: good for k in RD.FIELDS},
+        "step": {"planet": pl, "text": D["steps"][pl]["steps"][0]["text"]}}
+C = {"name": "Test", "on": D["on"], "lagna": D["gates"]["lagna"], "short": [good], "parts": ["A"], "items": [item], "aside": {f["key"]: good for f in mk[1:]}}
+check("gate passes a clean reading", RD.check(D, C) == [], RD.check(D, C)[:3])
+txt = RD.render(D, C)
+check("readable banner", txt.count("PRIVATE. For Ashish and Sakshi only") == 1 and "Do not" in " ".join(RD.TRUST.values()))
+for n, ch in {"fragment": {"says": "Cruel lord: without kin; no sons"}, "verse number": {"says": good + " See the verse numbered 3.12 for more."}, "invented step": {"step": {"planet": pl, "text": "Wear a ruby on Sunday."}},
+              "wrong rule": {"rules": ["no_such_rule"]}, "age beside death": {"says": good + " The books say death comes at age 60 here."}}.items():
+    check("gate stops " + n, RD.check(D, dict(C, items=[dict(item, **ch)])))
+check("gate stops a skipped finding", RD.check(D, dict(C, aside={})))
 # 7 never inside the public repo, never in client code
 check("refuses the repo", subprocess.run([sys.executable, os.path.join(TT, "sacred", "sacred_report.py"), "--name", "x", "--date", "1991-07-04", "--time", "14:35", "--lat", "23", "--lon", "72",
       "--today", ON, "--out", os.path.join(TT, "sacred", "out")], capture_output=True).returncode != 0)
 check("nothing written", not os.path.exists(os.path.join(TT, "sacred", "out")))
-ALLOWED = {"sacred.py", "sacred_report.py", "test_sacred.py", "remedy_texts.py"}
+ALLOWED = {"sacred.py", "sacred_report.py", "readable.py", "test_sacred.py", "remedy_texts.py"}
 users = []
 for root, dirs, files in os.walk(TT):
     dirs[:] = [d for d in dirs if d not in ("node_modules", "__pycache__", "dist", "videos")]

@@ -75,6 +75,10 @@ AXES = {k: a for k, _, _, a, _ in THEMES} | {OTHER[0]: []}
 CARE = {k: c for k, _, _, _, c in THEMES} | {OTHER[0]: False}
 ORDER = [k for k, *_ in THEMES] + [OTHER[0]]
 # themes whose period lines are never dated
+_KIN = r"wife|husband|spouse|mother|father|brothers?|sisters?|siblings?|sons?|daughters?|child(?:ren)?|kin|relatives"
+_HARM = r"danger|loss|loses?|lost|harm|grief|distress|distressed|endangered|separation|suffers?"
+# a harm line that names a relative, or a threat to life: never printed under a dated period, whatever trait it is coded to
+KIN_HARM = re.compile(rf"\b(?:{_HARM})\b[^.;]{{0,60}}\b(?:{_KIN})\b|\b(?:{_KIN})\b[^.;]{{0,40}}\b(?:{_HARM})\b|\blife (?:in danger|threat)|\b(?:illness|disease|sickness|ailment)\b", re.I)
 UNDATED = {"life_span", "health", "children", "parents", "past_life"}
 
 # how to use a finding; each line is an owner rule already in the repo, not advice from this module
@@ -368,7 +372,8 @@ def line(i, c, stable=None, today_note=True) -> dict:
             note.append("the book ties it to an age or a time of life; no timing method here has beaten chance")
             break
     return {"id": i, "text": (r or _corpus().get(CW.base_id(i), {})).get("content", ""), "ref": m[2], "book": m[1], "tier": m[0], "cause": cause(c, e),
-            "share": (base().get("share") or {}).get(i, 0.0 if base() else None), "held": bool(r), "why_held": (r or {}).get("held_back"),
+            "share": (base().get("share") or {}).get(i, 0.0 if base() else None) if r and e["domain"] in BIRTH else None,     # only held-back birth rules were measured
+             "held": bool(r), "why_held": (r or {}).get("held_back"),
             "planets": sorted(planets_behind(c, e), key=CW.PLANETS7.index), "note": "; ".join(note) or None,
             "time_ok": None if stable is None else i in stable, "theme": line_theme(i), "private": True}
 
@@ -522,7 +527,8 @@ def periods(c, v, on, years=3) -> list:
                 e = _entries()[i]
                 bh = any(k in ("bhukti", "bhukti_from_dasha") for k, _ in _true_atoms(c, e["cond"], [])) or "@bhukti" in json.dumps(e["cond"])
                 th = {theme_of(t["key"]) for t in CW.traits_of(e)} or {"other"}
-                hard = th & UNDATED or CL.gate_hits(dict(held()[CW.base_id(i)], kind="rule"))and re.search(r"death|die|dies|dead|fatal|lifespan|widow", held()[CW.base_id(i)]["content"], re.I)
+                hard = th & UNDATED or CL.gate_hits(dict(held()[CW.base_id(i)], kind="rule"))and re.search(r"death|die|dies|dead|fatal|lifespan|widow", held()[CW.base_id(i)]["content"], re.I) \
+                    or KIN_HARM.search(held()[CW.base_id(i)]["content"])
                 l = dict(line(i, c), sub_period_rule=bh, themes=sorted(th))
                 (undated if hard else dated).append(l)
             out.append({"md": m["lord"], "ad": s["lord"], "start": s["start"][:10], "end": s["end"][:10], "now": s["start"][:10] <= on < s["end"][:10],

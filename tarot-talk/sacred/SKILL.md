@@ -13,14 +13,43 @@ not showing to the client directly" (22 Dec 2026).
 
 ## Make one
 
+The report people read is written in full sentences by you, from engine data, and passed through a gate. Ashish rejected
+the raw engine output on 22 Dec 2026: "uneasy to read, short sentences, cut midway, not inferred properly with review".
+Never send him the engine notes or a list of quoted verses as the report.
+
 ```bash
 python3 -m venv /tmp/venv && /tmp/venv/bin/pip install setuptools pyswisseph numpy
-/tmp/venv/bin/python tarot-talk/sacred/sacred_report.py --name "<Name>" --date YYYY-MM-DD --time HH:MM \
-  --lat <lat> --lon <lon> --tz 5.5 --gender <male|female> --today YYYY-MM-DD --out "/mnt/project-files/sacred/<name>/"
+D=/mnt/project-files/sacred/<name>; R=tarot-talk/sacred/readable.py
+/tmp/venv/bin/python $R data --name "<Name>" --date YYYY-MM-DD --time HH:MM --lat <lat> --lon <lon> --tz 5.5 \
+  --gender <male|female> --today YYYY-MM-DD --out $D/data.json
+/tmp/venv/bin/python $R todo $D/data.json          # every marked finding, its rules and the other side
+# write $D/reading.json (below)
+/tmp/venv/bin/python $R render $D/data.json $D/reading.json "$D/Sacred report <Name>.md"     # runs the gate first
 ```
 
-It writes the report and a second file with every held-back rule that holds. No text is written by hand: do not add
-lines, soften or sharpen them. Without a birth time, stop and say so.
+Then have a separate helper compare the report with data.json line by line, fix what it finds, render again, and give it as
+a Claude Doc. `sacred_report.py` (same inputs, `--out $D/`) writes the engine notes and the list of all matching rules, for
+checking a source. Without a birth time, stop and say so.
+
+### reading.json
+
+`name`, `on` and `lagna` (as in the data), `short` (about six sentences), `parts` (headings, in order), `items`, and `aside`
+({finding key: reason in full sentences}). About ten items; every marked finding is in one item's `covers` or in `aside`.
+
+Each item: `part`, `title`, `trust` (serious, mind, undecided, aside), `covers`, `rules` and `other` (rule ids for and
+against), `school` (an axis, optional), `step` ({planet, text} copied from `steps`, or {theme, text} from `handle`),
+`period: true` for the period item, and five fields in full sentences:
+- `says`: what the books claim, retold completely in plain words. Many verses list several cases: tell only the part that applies.
+- `cause`: which planet is where, and what that house or planet stands for.
+- `against`: what in the same chart says otherwise, and how strong it is.
+- `reading`: the conclusion you draw from both sides. Say "we read this as" when no rule says it.
+- `helps`: why this step fits this planet and this problem.
+
+What the reviewers caught on the first two charts, so check it yourself first:
+- Several books repeating one placement are one voice. Count different placements, not verses.
+- Compare the scores before writing "stronger", "equal" or "many". A finding's `against` can be about something wider (health, not long life).
+- A finding's label can be wrong for its verse. Read the verse.
+- Do not add life details, motives or habits that no rule gives.
 
 ## Rules
 
