@@ -221,6 +221,8 @@ def atom(c: FullChart, a: dict):
 def holds(c, cond):
     """Grammar A: list = AND, {"any": [...]}, {"all": [...]}, {"not": ...}, or one atom."""
     if isinstance(cond, list):
+        if not cond:                     # {"all": []} / []: the coder could not express the condition (needs an input
+            raise Unknown("empty condition")   # the engine lacks); all([]) would make it true for every chart
         return all(atom(c, a) if not isinstance(a, list) else holds(c, a) for a in cond)
     if not isinstance(cond, dict) or not cond:
         raise Unknown("empty condition")
@@ -306,8 +308,16 @@ def evaluate(e: dict, chart: FullChart = None, facts: dict = None, transits: dic
             if chart is None: return None
             if e.get("cond") is None and e.get("yoga"):
                 return bool(atom(chart, {"yoga": e["yoga"]}))
+            if dom == "lal_kitab" and e.get("planet") and e.get("house"):
+                # the planet's house is the rule's own condition; an extra cond only narrows it (22 Dec 2026 fix:
+                # the house used to be skipped whenever a cond was present)
+                if e["planet"] not in chart.sign:
+                    return None
+                if chart.house(e["planet"]) != e["house"]:
+                    return False
+                return True if "cond" not in e else bool(holds(chart, e["cond"]))
             if dom == "lal_kitab" and "cond" not in e:
-                return chart.house(e["planet"]) == e["house"] if e.get("planet") in chart.sign and e.get("house") else None
+                return None
             return bool(holds(chart, e["cond"]))
         if dom == "transit":
             if chart is None or not transits: return None
@@ -318,7 +328,7 @@ def evaluate(e: dict, chart: FullChart = None, facts: dict = None, transits: dic
             b = facts_match(e["bad"], facts) if e.get("bad") else False
             return g and not b
         if dom in FACT_DOMAINS:
-            if facts is None or "cond" not in e: return None
+            if facts is None or not e.get("cond"): return None   # an empty fact condition is no condition
             return facts_match(e["cond"], facts)
     except (Unknown, KeyError, TypeError, IndexError, ValueError):
         return None
