@@ -1,0 +1,4135 @@
+{
+ "file": "phalit_jyotish_phaladesh",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R16, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "phalit_jyotish_phaladesh_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_with": [
+      4,
+      "Mars"
+     ]
+    },
+    {
+     "any": [
+      {
+       "kendra": "Mars"
+      },
+      {
+       "trikona": "Mars"
+      },
+      {
+       "in_house": [
+        "Mars",
+        11
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        10,
+        "Venus"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Venus"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        10,
+        "Moon"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Moon"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "land_and_water_work",
+     "tone": "+"
+    },
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      9
+     ]
+    },
+    {
+     "in_house": [
+      "Venus",
+      9
+     ]
+    },
+    {
+     "in_house": [
+      "Saturn",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "steady_income",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_3": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      8
+     ]
+    },
+    {
+     "any": [
+      {
+       "malefic_in": 1
+      },
+      {
+       "malefic_in": 4
+      },
+      {
+       "malefic_in": 7
+      },
+      {
+       "malefic_in": 10
+      }
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "with": [
+         "Jupiter",
+         "Moon"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Jupiter",
+         "Moon"
+        ]
+       },
+       {
+        "with": [
+         "Jupiter",
+         "Mercury"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Jupiter",
+         "Mercury"
+        ]
+       },
+       {
+        "with": [
+         "Jupiter",
+         "Venus"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Jupiter",
+         "Venus"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_4": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "navamsa dispositor of the 10th lord",
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_5": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      10
+     ]
+    },
+    {
+     "in_house": [
+      "Rahu",
+      10
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "political_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_6": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Jupiter",
+      "Ketu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "healing_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_jyotish_phaladesh_7": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "protective_work",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_jyotish_phaladesh_8": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "house strength (5th) and three-way link of Venus, Mercury, lagna lord",
+   "traits": [
+    {
+     "key": "artistic",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_9": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_with": [
+        1,
+        "Moon"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Venus"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "house_from_karakamsa": [
+        "Moon",
+        1
+       ]
+      },
+      {
+       "house_from_karakamsa": [
+        "Venus",
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_10": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        10
+       ]
+      },
+      {
+       "with": [
+        "Sun",
+        "Mars"
+       ]
+      }
+     ]
+    },
+    {
+     "lord_kendra": 10
+    }
+   ],
+   "traits": [
+    {
+     "key": "law_and_justice",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0,
+   "note": "source sentence could also read Sun in 10th alone"
+  },
+  "phalit_jyotish_phaladesh_11": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      10
+     ]
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      10
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_12": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Sun",
+        10
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Sun"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Sun"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Moon",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Moon",
+        10
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Moon"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Moon"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mars",
+        10
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Mars"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "leadership",
+     "tone": "+"
+    },
+    {
+     "key": "finance_work",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_13": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mercury",
+        10
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Mercury"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Mercury"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "logical_mind",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_jyotish_phaladesh_14": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mercury",
+        "Jupiter"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mercury",
+        "Jupiter"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mercury",
+        "Venus"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mercury",
+        "Venus"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_15": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        10
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Saturn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "works_for_others",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "phalit_jyotish_phaladesh_16": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      10
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "works_for_others",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "phalit_jyotish_phaladesh_17": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          10
+         ]
+        },
+        {
+         "in_house": [
+          "Mars",
+          10
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          10
+         ]
+        },
+        {
+         "in_house": [
+          "Saturn",
+          10
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mars",
+          10
+         ]
+        },
+        {
+         "in_house": [
+          "Saturn",
+          10
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "no_benefic_in": 10
+    },
+    {
+     "not": {
+      "house_aspected_by_benefic": 10
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "service_work",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_18": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Sun",
+        "Mars"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Sun",
+        "Mars"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "works_with_authority",
+     "tone": "+"
+    },
+    {
+     "key": "service_work",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_19": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_strong": 3
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Venus",
+        2
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        11
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0,
+   "note": "'strong 3rd' read as strong 3rd lord"
+  },
+  "phalit_jyotish_phaladesh_20": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_strong": 2
+    },
+    {
+     "lord_strong": 11
+    },
+    {
+     "lord_strong": 10
+    },
+    {
+     "lord_strong": 9
+    }
+   ],
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_21": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Sun",
+        "Mercury"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Sun",
+        "Mercury"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mercury",
+        "Sun"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "in_house": [
+          "Sun",
+          10
+         ]
+        },
+        {
+         "aspects_house": [
+          "Sun",
+          10
+         ]
+        },
+        {
+         "lord_with": [
+          10,
+          "Sun"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          10,
+          "Sun"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "in_house": [
+          "Mercury",
+          10
+         ]
+        },
+        {
+         "aspects_house": [
+          "Mercury",
+          10
+         ]
+        },
+        {
+         "lord_with": [
+          10,
+          "Mercury"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          10,
+          "Mercury"
+         ]
+        }
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Sun"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Mercury"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "interest_in_astrology",
+     "tone": "+"
+    },
+    {
+     "key": "skilful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_22": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        3
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        11
+       ]
+      },
+      {
+       "aspects_house": [
+        "Jupiter",
+        1
+       ]
+      },
+      {
+       "aspects_house": [
+        "Jupiter",
+        3
+       ]
+      },
+      {
+       "aspects_house": [
+        "Jupiter",
+        11
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "political_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5,
+   "note": "source does not say whether all three links are needed"
+  },
+  "phalit_jyotish_phaladesh_23": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Rahu",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Rahu",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "political_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_jyotish_phaladesh_24": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "benefic_in": 1
+      },
+      {
+       "benefic_in": 5
+      },
+      {
+       "house_aspected_by_benefic": 1
+      },
+      {
+       "house_aspected_by_benefic": 5
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_jyotish_phaladesh_25": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lagna": "Aries"
+      },
+      {
+       "lagna": "Taurus"
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Saturn",
+        "Mercury"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Saturn",
+        "Mercury"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lords_together": [
+        3,
+        10
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Aries"
+        },
+        {
+         "aspected_by": [
+          "Saturn",
+          "Mercury"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Taurus"
+        },
+        {
+         "aspected_by": [
+          "Saturn",
+          "Moon"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0,
+   "note": "Saturn as 10th lord only for Aries/Taurus lagna; both the 3rd lord and Mercury must act on it. Stated next to the book's example chart."
+  },
+  "phalit_jyotish_phaladesh_26": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "count of listed planets acting on lagna and 10th",
+   "traits": [
+    {
+     "key": "law_and_justice",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_27": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "in_house": [
+          "Saturn",
+          10
+         ]
+        },
+        {
+         "aspects_house": [
+          "Saturn",
+          10
+         ]
+        },
+        {
+         "lord_with": [
+          10,
+          "Saturn"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          10,
+          "Saturn"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "in_house": [
+          "Saturn",
+          1
+         ]
+        },
+        {
+         "aspects_house": [
+          "Saturn",
+          1
+         ]
+        },
+        {
+         "lord_with": [
+          1,
+          "Saturn"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          1,
+          "Saturn"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "in_house": [
+          "Mars",
+          10
+         ]
+        },
+        {
+         "aspects_house": [
+          "Mars",
+          10
+         ]
+        },
+        {
+         "lord_with": [
+          10,
+          "Mars"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          10,
+          "Mars"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "in_house": [
+          "Mars",
+          1
+         ]
+        },
+        {
+         "aspects_house": [
+          "Mars",
+          1
+         ]
+        },
+        {
+         "lord_with": [
+          1,
+          "Mars"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          1,
+          "Mars"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "technical_work",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5,
+   "note": "broad in the source (fires on about half of charts): hedged weight"
+  },
+  "phalit_jyotish_phaladesh_28": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        8,
+        10
+       ]
+      },
+      {
+       "lords_together": [
+        8,
+        10
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Aries"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Mars",
+            10
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            10,
+            "Mars"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Taurus"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Jupiter",
+            10
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            10,
+            "Jupiter"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Gemini"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Saturn",
+            10
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            10,
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Cancer"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Saturn",
+            10
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            10,
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Leo"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Jupiter",
+            10
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            10,
+            "Jupiter"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Virgo"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Mars",
+            10
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            10,
+            "Mars"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Libra"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Venus",
+            10
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            10,
+            "Venus"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Scorpio"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Mercury",
+            10
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            10,
+            "Mercury"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Sagittarius"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Moon",
+            10
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            10,
+            "Moon"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Capricorn"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Sun",
+            10
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            10,
+            "Sun"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Aquarius"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Mercury",
+            10
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            10,
+            "Mercury"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Pisces"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Venus",
+            10
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            10,
+            "Venus"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "in_house": [
+          "Sun",
+          10
+         ]
+        },
+        {
+         "aspects_house": [
+          "Sun",
+          10
+         ]
+        },
+        {
+         "lord_with": [
+          10,
+          "Sun"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          10,
+          "Sun"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "in_house": [
+          "Saturn",
+          10
+         ]
+        },
+        {
+         "aspects_house": [
+          "Saturn",
+          10
+         ]
+        },
+        {
+         "lord_with": [
+          10,
+          "Saturn"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          10,
+          "Saturn"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "healing_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_29": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        8,
+        11
+       ]
+      },
+      {
+       "lords_together": [
+        8,
+        11
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Aries"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Mars",
+            11
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            11,
+            "Mars"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Taurus"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Jupiter",
+            11
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Gemini"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Saturn",
+            11
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            11,
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Cancer"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Saturn",
+            11
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            11,
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Leo"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Jupiter",
+            11
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            11,
+            "Jupiter"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Virgo"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Mars",
+            11
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            11,
+            "Mars"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Libra"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Venus",
+            11
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            11,
+            "Venus"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Scorpio"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Mercury",
+            11
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Sagittarius"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Moon",
+            11
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            11,
+            "Moon"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Capricorn"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Sun",
+            11
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            11,
+            "Sun"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Aquarius"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Mercury",
+            11
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            11,
+            "Mercury"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Pisces"
+        },
+        {
+         "any": [
+          {
+           "aspects_house": [
+            "Venus",
+            11
+           ]
+          },
+          {
+           "lord_aspected_by": [
+            11,
+            "Venus"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        11
+       ]
+      },
+      {
+       "aspects_house": [
+        "Sun",
+        11
+       ]
+      },
+      {
+       "lord_with": [
+        11,
+        "Sun"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        11,
+        "Sun"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        11
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        11
+       ]
+      },
+      {
+       "lord_with": [
+        11,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        11,
+        "Saturn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "healing_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_jyotish_phaladesh_30": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        8,
+        1
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          1
+         ]
+        },
+        {
+         "in_house": [
+          "Saturn",
+          1
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "healing_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_jyotish_phaladesh_31": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "lord_in": [
+          6,
+          10
+         ]
+        },
+        {
+         "lords_together": [
+          6,
+          10
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Aries"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Mercury",
+              10
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              10,
+              "Mercury"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Taurus"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Venus",
+              10
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              10,
+              "Venus"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Gemini"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Mars",
+              10
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              10,
+              "Mars"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Cancer"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Jupiter",
+              10
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              10,
+              "Jupiter"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Leo"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Saturn",
+              10
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              10,
+              "Saturn"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Virgo"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Saturn",
+              10
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              10,
+              "Saturn"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Libra"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Jupiter",
+              10
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              10,
+              "Jupiter"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Scorpio"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Mars",
+              10
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              10,
+              "Mars"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Sagittarius"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Venus",
+              10
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              10,
+              "Venus"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Capricorn"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Mercury",
+              10
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              10,
+              "Mercury"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Aquarius"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Moon",
+              10
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              10,
+              "Moon"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Pisces"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Sun",
+              10
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              10,
+              "Sun"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "lord_in": [
+          6,
+          11
+         ]
+        },
+        {
+         "lords_together": [
+          6,
+          11
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Aries"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Mercury",
+              11
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              11,
+              "Mercury"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Taurus"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Venus",
+              11
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              11,
+              "Venus"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Gemini"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Mars",
+              11
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Cancer"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Jupiter",
+              11
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              11,
+              "Jupiter"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Leo"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Saturn",
+              11
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              11,
+              "Saturn"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Virgo"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Saturn",
+              11
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              11,
+              "Saturn"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Libra"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Jupiter",
+              11
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              11,
+              "Jupiter"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Scorpio"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Mars",
+              11
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              11,
+              "Mars"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Sagittarius"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Venus",
+              11
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Capricorn"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Mercury",
+              11
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              11,
+              "Mercury"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Aquarius"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Moon",
+              11
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              11,
+              "Moon"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "all": [
+          {
+           "lagna": "Pisces"
+          },
+          {
+           "any": [
+            {
+             "aspects_house": [
+              "Sun",
+              11
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              11,
+              "Sun"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "healing_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_jyotish_phaladesh_32": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "any": [
+            {
+             "in_house": [
+              "Jupiter",
+              10
+             ]
+            },
+            {
+             "aspects_house": [
+              "Jupiter",
+              10
+             ]
+            },
+            {
+             "lord_with": [
+              10,
+              "Jupiter"
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              10,
+              "Jupiter"
+             ]
+            }
+           ]
+          },
+          {
+           "any": [
+            {
+             "in_house": [
+              "Jupiter",
+              1
+             ]
+            },
+            {
+             "aspects_house": [
+              "Jupiter",
+              1
+             ]
+            },
+            {
+             "lord_with": [
+              1,
+              "Jupiter"
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              1,
+              "Jupiter"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "any": [
+            {
+             "in_house": [
+              "Mercury",
+              10
+             ]
+            },
+            {
+             "aspects_house": [
+              "Mercury",
+              10
+             ]
+            },
+            {
+             "lord_with": [
+              10,
+              "Mercury"
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              10,
+              "Mercury"
+             ]
+            }
+           ]
+          },
+          {
+           "any": [
+            {
+             "in_house": [
+              "Mercury",
+              1
+             ]
+            },
+            {
+             "aspects_house": [
+              "Mercury",
+              1
+             ]
+            },
+            {
+             "lord_with": [
+              1,
+              "Mercury"
+             ]
+            },
+            {
+             "lord_aspected_by": [
+              1,
+              "Mercury"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "with": [
+        "Mercury",
+        "Jupiter"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "teacher",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5,
+   "note": "broad in the source (fires on about half of charts): hedged weight"
+  },
+  "phalit_jyotish_phaladesh_33#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Jupiter"
+       ]
+      },
+      {
+       "from_planet": [
+        "Jupiter",
+        "Moon",
+        1
+       ]
+      },
+      {
+       "from_planet": [
+        "Jupiter",
+        "Moon",
+        4
+       ]
+      },
+      {
+       "from_planet": [
+        "Jupiter",
+        "Moon",
+        7
+       ]
+      },
+      {
+       "from_planet": [
+        "Jupiter",
+        "Moon",
+        10
+       ]
+      },
+      {
+       "from_planet": [
+        "Jupiter",
+        "Moon",
+        5
+       ]
+      },
+      {
+       "from_planet": [
+        "Jupiter",
+        "Moon",
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "teacher",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5,
+   "note": "yoga 3 of the book's professor list (alternatives, not joint conditions)"
+  },
+  "phalit_jyotish_phaladesh_33#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "in_house": [
+          "Moon",
+          10
+         ]
+        },
+        {
+         "aspects_house": [
+          "Moon",
+          10
+         ]
+        },
+        {
+         "lord_with": [
+          10,
+          "Moon"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          10,
+          "Moon"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "in_house": [
+          "Moon",
+          1
+         ]
+        },
+        {
+         "aspects_house": [
+          "Moon",
+          1
+         ]
+        },
+        {
+         "lord_with": [
+          1,
+          "Moon"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          1,
+          "Moon"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "in_house": [
+          "Jupiter",
+          10
+         ]
+        },
+        {
+         "aspects_house": [
+          "Jupiter",
+          10
+         ]
+        },
+        {
+         "lord_with": [
+          10,
+          "Jupiter"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          10,
+          "Jupiter"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "in_house": [
+          "Jupiter",
+          1
+         ]
+        },
+        {
+         "aspects_house": [
+          "Jupiter",
+          1
+         ]
+        },
+        {
+         "lord_with": [
+          1,
+          "Jupiter"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          1,
+          "Jupiter"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "teacher",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5,
+   "note": "yoga 4 of the book's professor list"
+  },
+  "phalit_jyotish_phaladesh_34": {
+   "domain": "natal",
+   "cond": [
+    {
+     "not": {
+      "any": [
+       {
+        "house_aspected_by_malefic": 2
+       },
+       {
+        "lord_aspected_by": [
+         2,
+         "Sun"
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         2,
+         "Mars"
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         2,
+         "Saturn"
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         2,
+         "Rahu"
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         2,
+         "Ketu"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "strong": "Venus"
+    },
+    {
+     "kendra": "Venus"
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "in_house": [
+          "Venus",
+          10
+         ]
+        },
+        {
+         "aspects_house": [
+          "Venus",
+          10
+         ]
+        },
+        {
+         "lord_with": [
+          10,
+          "Venus"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          10,
+          "Venus"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "in_house": [
+          "Venus",
+          1
+         ]
+        },
+        {
+         "aspects_house": [
+          "Venus",
+          1
+         ]
+        },
+        {
+         "lord_with": [
+          1,
+          "Venus"
+         ]
+        },
+        {
+         "lord_aspected_by": [
+          1,
+          "Venus"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "musical",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_35": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        2,
+        5
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        5
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mercury",
+        5
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Mercury"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        5,
+        "Mercury"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Venus",
+        5
+       ]
+      },
+      {
+       "aspects_house": [
+        "Venus",
+        5
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Venus"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        5,
+        "Venus"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "musical",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_36": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Jupiter",
+          1
+         ]
+        },
+        {
+         "strong": "Jupiter"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Venus",
+          1
+         ]
+        },
+        {
+         "strong": "Venus"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mercury",
+          1
+         ]
+        },
+        {
+         "strong": "Mercury"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Moon",
+          1
+         ]
+        },
+        {
+         "strong": "Moon"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Jupiter",
+          7
+         ]
+        },
+        {
+         "strong": "Jupiter"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Venus",
+          7
+         ]
+        },
+        {
+         "strong": "Venus"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mercury",
+          7
+         ]
+        },
+        {
+         "strong": "Mercury"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Moon",
+          7
+         ]
+        },
+        {
+         "strong": "Moon"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Jupiter",
+          10
+         ]
+        },
+        {
+         "strong": "Jupiter"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Venus",
+          10
+         ]
+        },
+        {
+         "strong": "Venus"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mercury",
+          10
+         ]
+        },
+        {
+         "strong": "Mercury"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Moon",
+          10
+         ]
+        },
+        {
+         "strong": "Moon"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mars",
+          9
+         ]
+        },
+        {
+         "in_house": [
+          "Saturn",
+          11
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mars",
+          11
+         ]
+        },
+        {
+         "in_house": [
+          "Saturn",
+          9
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0,
+   "note": "strong benefic in each of 1, 7 and 10"
+  },
+  "phalit_jyotish_phaladesh_37": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Venus",
+        "Jupiter"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Venus",
+        "Jupiter"
+       ]
+      },
+      {
+       "with": [
+        "Venus",
+        "Moon"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Venus",
+        "Moon"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_jyotish_phaladesh_38": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      2
+     ]
+    },
+    {
+     "dignity": [
+      "Sun",
+      "exalted"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "works_with_authority",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_39": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      3
+     ]
+    },
+    {
+     "any": [
+      {
+       "dignity": [
+        "Sun",
+        "exalted"
+       ]
+      },
+      {
+       "dignity": [
+        "Sun",
+        "own"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "independent",
+     "tone": "+"
+    },
+    {
+     "key": "business_minded",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_40": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "lagna": "Taurus"
+      },
+      {
+       "lagna": "Cancer"
+      },
+      {
+       "lagna": "Virgo"
+      },
+      {
+       "lagna": "Scorpio"
+      },
+      {
+       "lagna": "Capricorn"
+      },
+      {
+       "lagna": "Pisces"
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "self_made",
+     "tone": "+"
+    },
+    {
+     "key": "hard_life",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_41": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "lagna": "Aries"
+      },
+      {
+       "lagna": "Gemini"
+      },
+      {
+       "lagna": "Leo"
+      },
+      {
+       "lagna": "Libra"
+      },
+      {
+       "lagna": "Sagittarius"
+      },
+      {
+       "lagna": "Aquarius"
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_42": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      11
+     ]
+    },
+    {
+     "in_sign": [
+      "Mars",
+      "Leo"
+     ]
+    },
+    {
+     "lord_with": [
+      11,
+      "Mars"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_43": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      4
+     ]
+    },
+    {
+     "dignity": [
+      "Mercury",
+      "own"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "happy_later_life",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_44": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      8
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Mercury",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Virgo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Scorpio"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Pisces"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_45": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      2
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Jupiter",
+        "Aries"
+       ]
+      },
+      {
+       "in_sign": [
+        "Jupiter",
+        "Leo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Jupiter",
+        "Sagittarius"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "parent_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "phalit_jyotish_phaladesh_46": {
+   "domain": "period",
+   "cond": [
+    {
+     "dusthana": "@dasha"
+    },
+    {
+     "any": [
+      {
+       "dignity": [
+        "@dasha",
+        "exalted"
+       ]
+      },
+      {
+       "dignity": [
+        "@dasha",
+        "own"
+       ]
+      }
+     ]
+    },
+    {
+     "aspected_by": [
+      "@dasha",
+      "Jupiter"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_47": {
+   "domain": "period",
+   "cond": [
+    {
+     "bhukti": "Saturn"
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "~"
+    },
+    {
+     "key": "restless",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0,
+   "levels": {
+    "pratyantar": "Rahu"
+   }
+  },
+  "phalit_jyotish_phaladesh_48": {
+   "domain": "omen",
+   "observe": "lizard on left leaving, right entering",
+   "effect": "success",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_49": {
+   "domain": "omen",
+   "observe": "lizard falls to the right during a meal",
+   "effect": "money_gain",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_50": {
+   "domain": "omen",
+   "observe": "lizard falls on a hand",
+   "effect": "right_honour_left_loss",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_51": {
+   "domain": "omen",
+   "observe": "lizard climbing a wall",
+   "effect": "price_rise",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_52": {
+   "domain": "omen",
+   "observe": "lizard seen by newlyweds or at Diwali",
+   "effect": "prosperity",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_53": {
+   "domain": "omen",
+   "observe": "dead lizard at griha pravesh",
+   "effect": "illness",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_54": {
+   "domain": "omen",
+   "observe": "cat carrying meat",
+   "effect": "success",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_55": {
+   "domain": "omen",
+   "observe": "black-tailed fox on the right",
+   "effect": "success",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_56": {
+   "domain": "omen",
+   "observe": "deer scratching at traveller",
+   "effect": "postpone_journey",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_57": {
+   "domain": "omen",
+   "observe": "shyama bird preening",
+   "effect": "gain_victory_news",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_58": {
+   "domain": "omen",
+   "observe": "shyama bird at eye or seeking food",
+   "effect": "clothes_food_success",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_59": {
+   "domain": "omen",
+   "observe": "shyama bird bathing or dropping food",
+   "effect": "land_gain_or_savings_loss",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_60": {
+   "domain": "omen",
+   "observe": "shyama pair passes between couple",
+   "effect": "success",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_61": {
+   "domain": "omen",
+   "observe": "colour of pigeon seen",
+   "effect": "result_timing",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_62": {
+   "domain": "omen",
+   "observe": "koel call by watch of day",
+   "effect": "loss_move_news",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_63": {
+   "domain": "omen",
+   "observe": "owl position",
+   "effect": "left_good_behind_success_right_bad",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_64": {
+   "domain": "omen",
+   "observe": "owl on house",
+   "effect": "desertion_theft",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_65": {
+   "domain": "omen",
+   "observe": "blue jay calls before traveller",
+   "effect": "obstacles",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_66": {
+   "domain": "omen",
+   "observe": "myna seen on setting out",
+   "effect": "bad_journey",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_67": {
+   "domain": "omen",
+   "observe": "number of peacock calls",
+   "effect": "count_result",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_68": {
+   "domain": "omen",
+   "observe": "heron on one leg",
+   "effect": "money_gain",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_69": {
+   "domain": "omen",
+   "observe": "hawk call by watch of day",
+   "effect": "food_illness",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_70": {
+   "domain": "omen",
+   "observe": "sarus pair call",
+   "effect": "wealth_spouse_wishes",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_71": {
+   "domain": "omen",
+   "observe": "crow sits on a person",
+   "effect": "loss",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_72": {
+   "domain": "omen",
+   "observe": "what the crow sits on",
+   "effect": "by_perch",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_73": {
+   "domain": "omen",
+   "observe": "neck twitches",
+   "effect": "foreign_travel_money",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_74": {
+   "domain": "omen",
+   "observe": "left ear, eye or arm twitches",
+   "effect": "meeting_news_recovery",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_75": {
+   "domain": "omen",
+   "observe": "mouth twitches",
+   "effect": "news_of_son",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_76": {
+   "domain": "omen",
+   "observe": "fingers or thumb twitch",
+   "effect": "trouble",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_77": {
+   "domain": "omen",
+   "observe": "south-east sneeze by watch",
+   "effect": "obstacle_fire_meeting_news",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_78": {
+   "domain": "omen",
+   "observe": "sneeze before business start",
+   "effect": "trade_growth",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_79": {
+   "domain": "omen",
+   "observe": "single or repeated sneeze at departure",
+   "effect": "hindrance_or_ease",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_80": {
+   "domain": "omen",
+   "observe": "dream of an apsara",
+   "effect": "early_marriage",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_81": {
+   "domain": "omen",
+   "observe": "dream of a child speaking",
+   "effect": "family_joy",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_82": {
+   "domain": "omen",
+   "observe": "unmarried woman dreams of cat on chair",
+   "effect": "rich_match",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_83": {
+   "domain": "omen",
+   "observe": "dream of desert travel",
+   "effect": "good_fortune",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_84": {
+   "domain": "omen",
+   "observe": "dream of reading a panchang",
+   "effect": "business_progress",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_85": {
+   "domain": "omen",
+   "observe": "dream of water play",
+   "effect": "good_fortune",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_86": {
+   "domain": "omen",
+   "observe": "dream of stars, clouds, lightning",
+   "effect": "state_post",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_jyotish_phaladesh_87": {
+   "domain": "omen",
+   "observe": "dream of solar eclipse",
+   "effect": "business_loss",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  }
+ }
+}
