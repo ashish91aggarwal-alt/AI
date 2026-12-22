@@ -34,12 +34,14 @@ Mistakes found and corrected:
 - One line said "Book ka matlab", which makes the book speak. It now says "Touch ka matlab".
 - The practice answers of Chapter 38 were cut off from their questions. They now share one page.
 
+- The full reading changed about twenty more lines. Eight practice answers and sentences in Chapters 3, 28, 30, 33, 34, 39 and 40 were incomplete or unclear and are now full sentences. Also, "mazbooti", "salah", "vyavhaar", "dushmani" and "hissa" became everyday words, "pooche" got one spelling, "Book ke hisaab se" was replaced by the name of the table, "dharmi chart" is now explained, and the opening of the Krishnamurti part names the same three answers as Chapter 12.
+
 How it was checked:
+- The writer read the text of all chapters once more after writing. The calculated tables were compared through the scripts.
 - A script compared every number, chapter by chapter, with the English edition. The few differences are numbers written as words, or the reverse.
 - A second script compared planets, signs, nakshatras, karakas and directions line by line with the English edition, for Chapters 1 to 40 and 42. No fact was different.
 - All pages were looked at as small pictures, and twelve of them at reading size.
 - The shared checker reports no messages for spelling, unfinished sentences or unexplained words.
 
 What was not checked:
-- Chapters 2, 7 and 12 were read again in full after writing. The other chapters were compared by script and not read a second time.
 - No Hinglish reader other than the writer has read it yet.
