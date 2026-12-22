@@ -1,0 +1,187 @@
+@ch 40 | Ready reference | Is chapter ko shuru se end tak nahi padhte. Zaroorat ho, tab kholte hain, aur har session mein saath rakhte hain.
+@can koi bhi fact do minute mein dhoondhna; client ke saamne bina darr ke table dekhna
+## Yahan aapko kya milega
+| Table | Kab kaam aati hai |
+| Nau planets, baarah signs, baarah houses | Har reading |
+| Lagna aur uske lords | Pehla step |
+| Strength aur nazar | Vote 1 |
+| Nau mahadashas aur unki antardashas | Vote 3 |
+| Guru aur Shani ke transits | Vote 3 |
+| 27 nakshatras | Matching |
+| Yogas, doshas, remedies | Sahi words |
+| Red lines aur helplines | Har session |
+!remember Client ke saamne table kholna sharam ki baat nahi hai. Jo kehta hai, "Ek minute dijiye, main check karta hoon," us par trust hota hai.
+====
+## Nau planets
+%data planets_full
+^ Phaladeepika 2.1-2.7 aur 15.15-16; Brihat Jataka 1.6 aur 1.13
+**Friendship:** Surya, Chandra, Mangal aur Guru zyada tar ek doosre ke friends hain. Budh, Shukra aur Shani ek doosre ke friends hain. Kuch exceptions hain, isliye friendship ki poori table use kijiye, jo page {p5} se shuru hone wale chapter mein hai.
+====
+## Baarah signs
+%data signs
+^ Lords ke liye Brihat Jataka 1.6; movement ke liye Brihat Jataka 1.11 aur Phaladeepika 1.9; elements ke liye common tradition
+====
+## Baarah houses
+%data houses
+^ Brihat Parashara Hora Shastra 11.2-11.13
+====
+## Kaun sa planet kis house ka lord hai
+Yahan hum woh short names use karte hain jo app mein dikhte hain. Yeh Surya ke liye **Su**, Chandra ke liye **Mo**, Mangal ke liye **Ma**, Budh ke liye **Me**, Guru ke liye **Ju**, Shukra ke liye **Ve** aur Shani ke liye **Sa** hain.
+%data lord_matrix
+!example Lagna Cancer hai, aur aapko house 10 chahiye. Cancer ki line aur 10 ka column lijiye. Wahan **Ma** hai, yaani Mangal.
+====
+## Har Lagna ko kaun support karta hai
+%data rising_all
+====
+## Har Lagna ka star planet
+%data star
+^ Brihat Parashara Hora Shastra 34.19-44
+!caution Testing planet bura planet nahi hai. Woh mehnat ke baad result deta hai. House 1 ka lord insaan ka apna planet hai, isliye uska alag column hai.
+====
+## Strength aur nazar ek page par
+%data strength
+| Planet | Apne se count karke kaun sa house dekhta hai |
+| Saare planets | 7 |
+| Mangal | 4, 7, 8 |
+| Guru | 5, 7, 9 |
+| Shani | 3, 7, 10 |
+
+| Surya se is distance ke andar planet combust hota hai | Degrees |
+| Chandra | 12 |
+| Mangal | 17 |
+| Budh | 14 |
+| Guru | 11 |
+| Shukra | 10 |
+| Shani | 15 |
+^ Phaladeepika 2.23, 2.27 aur 2.36; Uttara Kalamrita 4.11-4.16; Brihat Jataka 2.19. Rahu aur Ketu ki nazar count nahi hoti.
+!remember Debilitated planet dikhe, to hamesha **cancelled debilitation** check kijiye. Kya us sign ka lord, ya wahan exalted hone wala planet, Lagna se house 1, 4, 7 ya 10 mein hai?
+====
+## Dasha: 120 saal ka circle
+%dasha Ketu:7:7:#7b6248;Venus:20:20:#b0588a;Sun:6:6:#c0701a;Moon:10:10:#5a6a8f;Mars:7:7:#a5331b;Rahu:18:18:#55486a;Jupiter:16:16:#a07a14;Saturn:19:19:#22379a;Mercury:17:17:#2f6b4f
+Is page ke baad nau pages hain, har mahadasha ke liye ek. Har antardasha ki length simple mathematics hai. Mahadasha ke saalon ko antardasha ke saalon se multiply kijiye, aur phir 120 se divide kijiye.
+!example Guru ki mahadasha (16 saal) aur Shukra ki antardasha (20 saal) lijiye. 16 × 20 = 320, aur 320 ÷ 120 = 2.67 saal. Yeh 2 saal aur 8 mahine hain.
+!rule Brihat Parashara Hora Shastra 47.2 aur 48.1 :: Antardasha ka planet strong ho aur achhe house mein ho, to page ke achhe subjects zyada dikhte hain. Woh weak ho ya house 6, 8 ya 12 mein ho, to client ko zyada care chahiye. ~n In pages ke words sirf ek andaza hain. Asli answer us planet ke house aur lordship se aata hai.
+!caution Yeh pages client ko seedhe mat padhkar sunaiye. Pehle dekhiye ki woh planet unke chart mein kahan baitha hai.
+====
+%data dasha_Sun
+====
+%data dasha_Moon
+====
+%data dasha_Mars
+====
+%data dasha_Rahu
+====
+%data dasha_Jupiter
+====
+%data dasha_Saturn
+====
+%data dasha_Mercury
+====
+%data dasha_Ketu
+====
+%data dasha_Venus
+^ Saalon ke liye Brihat Parashara Hora Shastra 46.12-15; antardashas unhi se calculate ki gayi hain
+====
+## Guru ka transit, Lagna se count karke
+%data jupiter_houses
+^ House ka subject Guru ki nazar ke saath joda gaya hai. Purani book Chandra se count karti hai, aur wahan Guru 2, 5, 7, 9 aur 11 mein support karta hai (Kalaprakasika 36).
+!remember Dono dekhiye. **Lagna** se count karne par subject dikhta hai. **Chandra** se count karne par dikhta hai ki mind ko kaisa lagega.
+====
+## Shani ka transit, Lagna se count karke
+%data saturn_houses
+^ House ka subject Shani ke nature ke saath joda gaya hai. Chandra se 3, 6 aur 11 achhe hain, 12, 1 aur 2 Sade Sati hain, aur 4 aur 8 Dhaiya hain (Kalaprakasika 36 aur common tradition).
+====
+## Kaun sa planet kis sign mein hai, aur kab tak
+%data saturn_dates
+| Birth Chandra | 3 June 2027 tak Shani |
+| Aquarius, Pisces, Aries | Sade Sati |
+| Sagittarius, Leo | Dhaiya |
+====
+## Guru aur Rahu: dates
+%data jupiter_dates
+%data rahu_dates
+^ Yeh dates Lahiri ayanamsha se calculate hui hain. Aage ke saalon ke liye apne app se nayi table banaiye.
+====
+## 27 nakshatras: 1 se 14
+%data nakshatras_1
+====
+## 27 nakshatras: 15 se 27
+%data nakshatras_2
+^ Lords ke liye Brihat Parashara Hora Shastra 46.12-14; gana aur nadi ke liye Muhurta Chintamani, Chapter 6 ki tradition
+!remember Dono logon ki nadi same ho, to score 8 mein se 0 hota hai. Nakshatra same ho aur padas alag, to yeh cancel ho jaata hai (Chapter 24).
+====
+## Yogas aur doshas ek page par
+| Naam | Kaise pehchaanein | Kya kehna hai |
+| Gajakesari | Guru Chandra se 1, 4, 7 ya 10 mein hai. | Samajh, respect |
+| Ruchaka | Mangal own ya exalted sign mein, angle mein hai. | Himmat |
+| Bhadra | Budh own sign mein, angle mein hai. | Dimaag |
+| Hamsa | Guru own ya exalted sign mein, angle mein hai. | Knowledge |
+| Malavya | Shukra own ya exalted sign mein, angle mein hai. | Comfort, art |
+| Sasa | Shani own ya exalted sign mein, angle mein hai. | Leadership |
+| Raja yoga | Angle aur trine ke lords jude hain. | Life mein growth |
+| Dhana yoga | 2, 5, 9 aur 11 ke lords jude hain. | Paisa |
+| Vipreet raja yoga | 6, 8 aur 12 ke lords inhi houses mein baithe hain. | Recovery |
+| Amala | House 10 mein benefic hai. | Achha naam |
+| Shubhakartari | Houses 2 aur 12 mein benefics hain. | Protection |
+| Sunapha, Anapha, Durudhara | Chandra ke bagal mein planets hain. | Support |
+| Kemadruma | Chandra ke bagal mein koi planet nahi hai. | Akelapan |
+^ Phaladeepika 6; Brihat Parashara Hora Shastra 34
+====
+## Woh naam jinse log darte hain
+| Naam | Kaise pehchaanein | Kya kehna hai |
+| Cancelled debilitation | Debilitated sign ka lord, ya wahan exalted hone wala planet, angle mein hai. | Success der se aati hai. |
+| Mangal dosh | Mangal 1, 4, 7, 8 ya 12 mein hai. | Yeh energy hai, isliye cancel karne wale rules check kijiye. |
+| Kaal Sarp | Saaton planets Rahu aur Ketu ke ek taraf hain. | Yeh purani books mein nahi hai, isliye dariye mat. |
+| Sade Sati | Shani Chandra se 12, 1 ya 2 mein hai. | Yeh responsibility ka time hai. |
+| Dhaiya | Shani Chandra se 4 ya 8 mein hai. | Yeh patience ka time hai. |
+^ Hora Ratnam 5.414; Jyotishsar p.90
+====
+## Remedies ek page par
+| Planet | Habit | Seva ya daan |
+| Surya | Subah 10 minute dhoop lijiye. | Kisi boodhe insaan ka ek kaam kijiye. |
+| Chandra | Raat ko phone room ke bahar rakhiye. | Maa ko call kijiye, ya chawal ya milk dijiye. |
+| Mangal | 20 minute exercise kijiye. | Bhai ki help kijiye, ya red lentils dijiye. |
+| Budh | Roz ek page likhiye. | Kisi bachche ko padhaiye, ya green gram dijiye. |
+| Guru | Hafte mein achhi book ke 20 pages padhiye. | Kisi teacher ko thank you kahiye, ya chana dal dijiye. |
+| Shukra | Roz ek sachchi tareef kijiye. | Saaf clothes dijiye. |
+| Shani | 40 din ek routine rakhiye. | Worker ko time par paisa dijiye, ya til ya blanket dijiye. |
+| Rahu | Do ghante phone switch off rakhiye. | Blanket dijiye. |
+| Ketu | 5 minute apni saans par dhyan dijiye. | Street dog ko thoda door se roti dijiye. |
+!remember Ek planet lijiye, teen kaam se zyada nahi, aur 40 din. Fasts ya gemstones mat dijiye. Poora method Chapter 37 mein hai.
+====
+## Bees ready sentences
+| Kab | Kya kehna hai |
+| Strong planet | "Yeh aapki sabse badi strength hai." |
+| Weak planet | "Yahan aapko thoda support chahiye, aur support yeh hai." |
+| High | "Signal saaf hai. Taiyari kijiye." |
+| Medium | "Signal achha hai, aur aapki mehnat chahiye." |
+| Low | "Abhi yeh pakka nahi dikhta. Tab tak yeh ek kaam kijiye." |
+| Shaadi | "Aapki wish pehle aati hai, aur time baad mein." |
+| Bachche | "Achhi ummeed hai, doctor ke saath." |
+| Job | "Badlaav ke liye yeh mahine behtar dikhte hain." |
+| Paisa | "Kharch karne se pehle ek din rukna seekhiye." |
+| Court | "Aapke lawyer ki baat pehle aati hai." |
+| Darr | "Mujhe yahan darne wali koi cheez nahi dikhti." |
+| Foreign | "Pehle papers, phir ticket." |
+| Aapse galti hui | "Yahan meri samajh galat thi." |
+| Aapko nahi pata | "Mujhe yeh saaf nahi dikhta." |
+| Death ka question | "Main yeh nahi batata." |
+| Kisi par blame | "Yeh koi chart se nahi bata sakta." |
+| Client rota hai | "Main yahin hoon. Aaram se." |
+| Guarantee | "Main guarantee nahi de sakta. Main aapko honesty de sakta hoon." |
+| End mein | "Aaj aap yahan se kya lekar ja rahe hain?" |
+| Goodbye | "Decision aapka hai, aur aap kar sakte hain." |
+====
+## Red lines: yeh kabhi mat kijiye
+%cards 2 || {r}Yeh kabhi mat kahiye :: Death ya life ki length ki baat kabhi mat kijiye. Baby ka sex kabhi mat bataiye. "Zaroor hoga" kabhi mat kahiye. Kisi ko blame mat kijiye aur kisi ka naam mat lijiye. || {r}Yeh kabhi mat kijiye :: Medicine kabhi band mat karwaiye. Mehengi puja ya gemstone kabhi mat bechiye. Kisi ko control karne ki koshish kabhi mat kijiye. Permission ke bina chart kabhi mat padhiye.
+## Helplines
+| Kab | Number |
+| Turant khatra, violence, fire, ambulance | **112** |
+| Gehri udaasi, self-harm ke khayal | **14416** (Tele-MANAS, 24 ghante) |
+| Women ki help, ghar mein violence | **181** |
+| Free legal help | **15100** (NALSA) |
+| Online paise ka fraud | **1930** |
+| Khatre mein bachcha | **1098** |
+| Akela boodha insaan | **14567** |
+^ Government of India ki helplines, December 2026 mein check ki gayi. Har chhah mahine mein inhe khud check kijiye, kyunki numbers badal sakte hain.
+!remember Is page ki photo lekar phone mein rakhiye. Jis din zaroorat hogi, us din dhoondhne ka time nahi hoga.

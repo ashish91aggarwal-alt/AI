@@ -63,10 +63,13 @@ def auto(l):
     if l.startswith("| ") and not re.search(r"[A-Za-z]{2,}",re.sub(r"\b(Su|Mo|Ma|Me|Ju|Ve|Sa|Ra|Ke|R-0\d)\b","",l)):return l
     if l.startswith("%kundli") and "||" not in l and "cap=" not in l:return pre(l+" ||")[0][:-3]
     return None
+RS=[(", in which the Moon is the natural ruler of the mind",", jisme Chandra mind ka natural ruler hai"),(", in which Mercury is the natural ruler of judgement",", jisme Budh judgement ka natural ruler hai"),(", from the topics of the houses",", houses ke subjects se"),(", in which house 6 shows loans",", jisme house 6 loans dikhata hai"),(" and "," aur ")]
 def pre(l):
     m=PRE.match(l);p=m[0] if m else ""
     if p.startswith("!rule"):
-        r=src(p[6:-4]);p="!rule "+(r or p[6:-4])+" :: "
+        r=src(p[6:-4]) or p[6:-4]
+        for a,b in RS:r=r.replace(a,b)
+        p="!rule "+r+" :: "
     if p.startswith("%kundli"):p=re.sub(r"(\b[t]=\S+|arrows=\S+)",lambda k:re.sub(r"\b("+"|".join(PL)+r")\b",lambda m:PL[m[0]],k[0]),p) # planets are printed as typed
     return p,l[m.end():] if m else l
 def chapters(a):
