@@ -13,3 +13,15 @@
 | Kit | Class names of the strips clashed with the house colours | Own class names |
 
 Checks: `node lk.js NAME`, `node year.js NAME YEAR`, `node check.js en` (planet and house in the text against the drawn chart), and the kit's own checker. Every page was looked at as a picture.
+
+## Hinglish edition
+
+| Place | Mistake | Fix |
+| --- | --- | --- |
+| Ch 2 | "Lal Kitab chart" was used before it was explained | Sentence reworded |
+| Ch 3 | The chart of step 2 still had English planet names | Names changed to Mangal, Chandra and so on |
+| Ch 7 | The strength table was too wide for the page | Table of three pairs of columns |
+| House drawings | A long caption squeezed the text beside the drawing | Caption shortened |
+| Ch 27, 33, 36, 38 (English: Ch 14, 33) | Answers fell on the page after their questions | The practice starts on a new page |
+
+Checks: `node pairs.js` (both editions have the same drawings, tables, sources and numbers line by line), a comparison of planet names line by line, `node check.js hi`, the kit's checker, and every page looked at as a picture.
