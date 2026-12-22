@@ -1,0 +1,3731 @@
+{
+ "file": "saral_jyotish_3",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R5, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "saral_jyotish_3_1": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "needs": "count of criminal-tendency markers",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "lagna": "Aries"
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Mars",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mars",
+            "Sun"
+           ]
+          },
+          {
+           "with": [
+            "Mars",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mars",
+            "Saturn"
+           ]
+          },
+          {
+           "with": [
+            "Mars",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mars",
+            "Rahu"
+           ]
+          },
+          {
+           "with": [
+            "Mars",
+            "Ketu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mars",
+            "Ketu"
+           ]
+          }
+         ]
+        },
+        {
+         "not": {
+          "any": [
+           {
+            "with": [
+             "Mars",
+             "Jupiter"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Mars",
+             "Jupiter"
+            ]
+           },
+           {
+            "with": [
+             "Mars",
+             "Venus"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Mars",
+             "Venus"
+            ]
+           },
+           {
+            "with": [
+             "Mars",
+             "Mercury"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Mars",
+             "Mercury"
+            ]
+           },
+           {
+            "with": [
+             "Mars",
+             "Moon"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Mars",
+             "Moon"
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Taurus"
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Venus",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Venus",
+            "Sun"
+           ]
+          },
+          {
+           "with": [
+            "Venus",
+            "Mars"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Venus",
+            "Mars"
+           ]
+          },
+          {
+           "with": [
+            "Venus",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Venus",
+            "Saturn"
+           ]
+          },
+          {
+           "with": [
+            "Venus",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Venus",
+            "Rahu"
+           ]
+          },
+          {
+           "with": [
+            "Venus",
+            "Ketu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Venus",
+            "Ketu"
+           ]
+          }
+         ]
+        },
+        {
+         "not": {
+          "any": [
+           {
+            "with": [
+             "Venus",
+             "Jupiter"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Venus",
+             "Jupiter"
+            ]
+           },
+           {
+            "with": [
+             "Venus",
+             "Mercury"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Venus",
+             "Mercury"
+            ]
+           },
+           {
+            "with": [
+             "Venus",
+             "Moon"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Venus",
+             "Moon"
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Gemini"
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Mercury",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mercury",
+            "Sun"
+           ]
+          },
+          {
+           "with": [
+            "Mercury",
+            "Mars"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mercury",
+            "Mars"
+           ]
+          },
+          {
+           "with": [
+            "Mercury",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mercury",
+            "Saturn"
+           ]
+          },
+          {
+           "with": [
+            "Mercury",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mercury",
+            "Rahu"
+           ]
+          },
+          {
+           "with": [
+            "Mercury",
+            "Ketu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mercury",
+            "Ketu"
+           ]
+          }
+         ]
+        },
+        {
+         "not": {
+          "any": [
+           {
+            "with": [
+             "Mercury",
+             "Jupiter"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Mercury",
+             "Jupiter"
+            ]
+           },
+           {
+            "with": [
+             "Mercury",
+             "Venus"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Mercury",
+             "Venus"
+            ]
+           },
+           {
+            "with": [
+             "Mercury",
+             "Moon"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Mercury",
+             "Moon"
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Cancer"
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Moon",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Moon",
+            "Sun"
+           ]
+          },
+          {
+           "with": [
+            "Moon",
+            "Mars"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Moon",
+            "Mars"
+           ]
+          },
+          {
+           "with": [
+            "Moon",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Moon",
+            "Saturn"
+           ]
+          },
+          {
+           "with": [
+            "Moon",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Moon",
+            "Rahu"
+           ]
+          },
+          {
+           "with": [
+            "Moon",
+            "Ketu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Moon",
+            "Ketu"
+           ]
+          }
+         ]
+        },
+        {
+         "not": {
+          "any": [
+           {
+            "with": [
+             "Moon",
+             "Jupiter"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Moon",
+             "Jupiter"
+            ]
+           },
+           {
+            "with": [
+             "Moon",
+             "Venus"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Moon",
+             "Venus"
+            ]
+           },
+           {
+            "with": [
+             "Moon",
+             "Mercury"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Moon",
+             "Mercury"
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Leo"
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Sun",
+            "Mars"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Sun",
+            "Mars"
+           ]
+          },
+          {
+           "with": [
+            "Sun",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Sun",
+            "Saturn"
+           ]
+          },
+          {
+           "with": [
+            "Sun",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Sun",
+            "Rahu"
+           ]
+          },
+          {
+           "with": [
+            "Sun",
+            "Ketu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Sun",
+            "Ketu"
+           ]
+          }
+         ]
+        },
+        {
+         "not": {
+          "any": [
+           {
+            "with": [
+             "Sun",
+             "Jupiter"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Sun",
+             "Jupiter"
+            ]
+           },
+           {
+            "with": [
+             "Sun",
+             "Venus"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Sun",
+             "Venus"
+            ]
+           },
+           {
+            "with": [
+             "Sun",
+             "Mercury"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Sun",
+             "Mercury"
+            ]
+           },
+           {
+            "with": [
+             "Sun",
+             "Moon"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Sun",
+             "Moon"
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Virgo"
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Mercury",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mercury",
+            "Sun"
+           ]
+          },
+          {
+           "with": [
+            "Mercury",
+            "Mars"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mercury",
+            "Mars"
+           ]
+          },
+          {
+           "with": [
+            "Mercury",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mercury",
+            "Saturn"
+           ]
+          },
+          {
+           "with": [
+            "Mercury",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mercury",
+            "Rahu"
+           ]
+          },
+          {
+           "with": [
+            "Mercury",
+            "Ketu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mercury",
+            "Ketu"
+           ]
+          }
+         ]
+        },
+        {
+         "not": {
+          "any": [
+           {
+            "with": [
+             "Mercury",
+             "Jupiter"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Mercury",
+             "Jupiter"
+            ]
+           },
+           {
+            "with": [
+             "Mercury",
+             "Venus"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Mercury",
+             "Venus"
+            ]
+           },
+           {
+            "with": [
+             "Mercury",
+             "Moon"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Mercury",
+             "Moon"
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Libra"
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Venus",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Venus",
+            "Sun"
+           ]
+          },
+          {
+           "with": [
+            "Venus",
+            "Mars"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Venus",
+            "Mars"
+           ]
+          },
+          {
+           "with": [
+            "Venus",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Venus",
+            "Saturn"
+           ]
+          },
+          {
+           "with": [
+            "Venus",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Venus",
+            "Rahu"
+           ]
+          },
+          {
+           "with": [
+            "Venus",
+            "Ketu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Venus",
+            "Ketu"
+           ]
+          }
+         ]
+        },
+        {
+         "not": {
+          "any": [
+           {
+            "with": [
+             "Venus",
+             "Jupiter"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Venus",
+             "Jupiter"
+            ]
+           },
+           {
+            "with": [
+             "Venus",
+             "Mercury"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Venus",
+             "Mercury"
+            ]
+           },
+           {
+            "with": [
+             "Venus",
+             "Moon"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Venus",
+             "Moon"
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Scorpio"
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Mars",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mars",
+            "Sun"
+           ]
+          },
+          {
+           "with": [
+            "Mars",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mars",
+            "Saturn"
+           ]
+          },
+          {
+           "with": [
+            "Mars",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mars",
+            "Rahu"
+           ]
+          },
+          {
+           "with": [
+            "Mars",
+            "Ketu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Mars",
+            "Ketu"
+           ]
+          }
+         ]
+        },
+        {
+         "not": {
+          "any": [
+           {
+            "with": [
+             "Mars",
+             "Jupiter"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Mars",
+             "Jupiter"
+            ]
+           },
+           {
+            "with": [
+             "Mars",
+             "Venus"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Mars",
+             "Venus"
+            ]
+           },
+           {
+            "with": [
+             "Mars",
+             "Mercury"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Mars",
+             "Mercury"
+            ]
+           },
+           {
+            "with": [
+             "Mars",
+             "Moon"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Mars",
+             "Moon"
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Sagittarius"
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Sun"
+           ]
+          },
+          {
+           "with": [
+            "Jupiter",
+            "Mars"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Mars"
+           ]
+          },
+          {
+           "with": [
+            "Jupiter",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Saturn"
+           ]
+          },
+          {
+           "with": [
+            "Jupiter",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Rahu"
+           ]
+          },
+          {
+           "with": [
+            "Jupiter",
+            "Ketu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Ketu"
+           ]
+          }
+         ]
+        },
+        {
+         "not": {
+          "any": [
+           {
+            "with": [
+             "Jupiter",
+             "Venus"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Jupiter",
+             "Venus"
+            ]
+           },
+           {
+            "with": [
+             "Jupiter",
+             "Mercury"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Jupiter",
+             "Mercury"
+            ]
+           },
+           {
+            "with": [
+             "Jupiter",
+             "Moon"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Jupiter",
+             "Moon"
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Capricorn"
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Saturn",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Saturn",
+            "Sun"
+           ]
+          },
+          {
+           "with": [
+            "Saturn",
+            "Mars"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Saturn",
+            "Mars"
+           ]
+          },
+          {
+           "with": [
+            "Saturn",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Saturn",
+            "Rahu"
+           ]
+          },
+          {
+           "with": [
+            "Saturn",
+            "Ketu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Saturn",
+            "Ketu"
+           ]
+          }
+         ]
+        },
+        {
+         "not": {
+          "any": [
+           {
+            "with": [
+             "Saturn",
+             "Jupiter"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Saturn",
+             "Jupiter"
+            ]
+           },
+           {
+            "with": [
+             "Saturn",
+             "Venus"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Saturn",
+             "Venus"
+            ]
+           },
+           {
+            "with": [
+             "Saturn",
+             "Mercury"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Saturn",
+             "Mercury"
+            ]
+           },
+           {
+            "with": [
+             "Saturn",
+             "Moon"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Saturn",
+             "Moon"
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Aquarius"
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Saturn",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Saturn",
+            "Sun"
+           ]
+          },
+          {
+           "with": [
+            "Saturn",
+            "Mars"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Saturn",
+            "Mars"
+           ]
+          },
+          {
+           "with": [
+            "Saturn",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Saturn",
+            "Rahu"
+           ]
+          },
+          {
+           "with": [
+            "Saturn",
+            "Ketu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Saturn",
+            "Ketu"
+           ]
+          }
+         ]
+        },
+        {
+         "not": {
+          "any": [
+           {
+            "with": [
+             "Saturn",
+             "Jupiter"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Saturn",
+             "Jupiter"
+            ]
+           },
+           {
+            "with": [
+             "Saturn",
+             "Venus"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Saturn",
+             "Venus"
+            ]
+           },
+           {
+            "with": [
+             "Saturn",
+             "Mercury"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Saturn",
+             "Mercury"
+            ]
+           },
+           {
+            "with": [
+             "Saturn",
+             "Moon"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Saturn",
+             "Moon"
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Pisces"
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Jupiter",
+            "Sun"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Sun"
+           ]
+          },
+          {
+           "with": [
+            "Jupiter",
+            "Mars"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Mars"
+           ]
+          },
+          {
+           "with": [
+            "Jupiter",
+            "Saturn"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Saturn"
+           ]
+          },
+          {
+           "with": [
+            "Jupiter",
+            "Rahu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Rahu"
+           ]
+          },
+          {
+           "with": [
+            "Jupiter",
+            "Ketu"
+           ]
+          },
+          {
+           "aspected_by": [
+            "Jupiter",
+            "Ketu"
+           ]
+          }
+         ]
+        },
+        {
+         "not": {
+          "any": [
+           {
+            "with": [
+             "Jupiter",
+             "Venus"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Jupiter",
+             "Venus"
+            ]
+           },
+           {
+            "with": [
+             "Jupiter",
+             "Mercury"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Jupiter",
+             "Mercury"
+            ]
+           },
+           {
+            "with": [
+             "Jupiter",
+             "Moon"
+            ]
+           },
+           {
+            "aspected_by": [
+             "Jupiter",
+             "Moon"
+            ]
+           }
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_3": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "needs": "papa kartari around Sun or Moon",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_4": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "from_sun": [
+        "Mars",
+        7
+       ]
+      },
+      {
+       "from_moon": [
+        "Mars",
+        7
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_5": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Mercury",
+        "Aries"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Sagittarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Capricorn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_6": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "needs": "4th house and lord with malefic links only",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_7": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        4,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        4
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_8": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        4
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_9": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "needs": "3rd-lord exchange or Khala yoga",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_10": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "needs": "3rd house strength plus navamsa affliction of Mercury",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_11": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "needs": "navamsa affliction of Moon and Mercury without benefic tie",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_12": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "needs": "D3 lagna sign, Mercury in D3 lagna and D3 Moon aspect",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_13": {
+   "domain": "natal",
+   "cond": [
+    {
+     "paksha": "krishna"
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Moon",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_14": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      9
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mercury",
+        "Sun"
+       ]
+      },
+      {
+       "with": [
+        "Mercury",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Mercury",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Mercury",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Mercury",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_15": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lords_together": [
+      1,
+      6
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "lord_with": [
+          1,
+          "Rahu"
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_kendra": 1
+          },
+          {
+           "lord_trikona": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lord_with": [
+          1,
+          "Ketu"
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_kendra": 1
+          },
+          {
+           "lord_trikona": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lord_with": [
+          1,
+          "Saturn"
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_kendra": 1
+          },
+          {
+           "lord_trikona": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_16": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "needs": "lordships counted from Moon",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_17": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_with": [
+      10,
+      "Ketu"
+     ]
+    },
+    {
+     "lord_dusthana": 10
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_18": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "needs": "any two malefics conjoined in 6, 8 or 12",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_19": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "needs": "lord linkage to 12th house or lord",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_20": {
+   "domain": "natal",
+   "cond": [
+    {
+     "dignity": [
+      "Sun",
+      "debilitated"
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "lagna": "Aries"
+        },
+        {
+         "combust": "Mars"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Taurus"
+        },
+        {
+         "combust": "Venus"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Gemini"
+        },
+        {
+         "combust": "Mercury"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Cancer"
+        },
+        {
+         "combust": "Moon"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Virgo"
+        },
+        {
+         "combust": "Mercury"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Libra"
+        },
+        {
+         "combust": "Venus"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Scorpio"
+        },
+        {
+         "combust": "Mars"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Sagittarius"
+        },
+        {
+         "combust": "Jupiter"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Capricorn"
+        },
+        {
+         "combust": "Saturn"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Aquarius"
+        },
+        {
+         "combust": "Saturn"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Pisces"
+        },
+        {
+         "combust": "Jupiter"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_21": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lords_together": [
+      6,
+      8
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_kendra": 6
+      },
+      {
+       "lord_trikona": 6
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        6,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_with": [
+        6,
+        "Rahu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_22": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "needs": "joint influence on lagna and weaker-planet sub-period",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saral_jyotish_3_23": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "needs": "Shakata plus malefic tie to Jupiter",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_24": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "needs": "confinement already indicated; karaka of confinement",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saral_jyotish_3_25": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "needs": "confinement already indicated; karaka of confinement",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saral_jyotish_3_26": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "needs": "confinement already indicated; karaka of confinement",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saral_jyotish_3_27": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "needs": "confinement already indicated; karaka of confinement",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saral_jyotish_3_28": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "impulsive",
+     "tone": "-"
+    }
+   ],
+   "needs": "navamsa affliction of three planets",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_29": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "needs": "navamsa affliction of 5th lord",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_30": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "needs": "drekkana type count, 22nd drekkana and 64th navamsa lords",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_31": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "needs": "22nd drekkana and 64th navamsa lord influences",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_32": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "needs": "drekkana chart houses and dasha",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_33": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "needs": "navamsa and drekkana affliction of Moon and Mercury",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_34": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "needs": "D60 deity of selected planets",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_35": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "needs": "karakamsa aspects from drekkana-marked planets",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_36": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "enjoys_solitude",
+     "tone": "~"
+    }
+   ],
+   "needs": "confinement already indicated",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saral_jyotish_3_37": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [],
+   "needs": "Jaimini sign dasha",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saral_jyotish_3_38": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "needs": "malefic ties on three lords and houses",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_39": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "needs": "friend and exaltation-sign lord positions from a house",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saral_jyotish_3_40": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "needs": "dispositor exaltation and debilitation lords in kendra from planet",
+   "weight": 0.5,
+   "advisable": true
+  },
+  "saral_jyotish_3_41": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "~"
+    }
+   ],
+   "needs": "panchadha friendship and mutual 6/8 with dispositor",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saral_jyotish_3_42": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "needs": "house of dispositor counted from planet",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_43": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "has_support",
+     "tone": "+"
+    }
+   ],
+   "needs": "dispositor strength and association",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_44": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "~"
+    }
+   ],
+   "needs": "functional nature and dispositor position",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_45": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "has_support",
+     "tone": "+"
+    }
+   ],
+   "needs": "dispositor aspect on its house or planet",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_46": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "needs": "functional nature and node dispositor position",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_47": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [],
+   "needs": "dispositor position from each owned house",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_48": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "needs": "Venus dispositor counted from Venus; male chart",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saral_jyotish_3_49": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    }
+   ],
+   "needs": "Venus dispositor counted from Venus; male chart",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_50": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "needs": "karaka and house lord both in 3, 6, 10, 11",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saral_jyotish_3_51": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "needs": "navamsa placement and benefic ties of Venus",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saral_jyotish_3_52": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "needs": "linkage of dispositor, karaka, trine lords",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_53": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "needs": "nakshatra lord position from Moon",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_54": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "needs": "nakshatra lord position from planet and lagna",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_55": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [],
+   "needs": "dispositor tree",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_56": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "determined",
+     "tone": "+"
+    }
+   ],
+   "needs": "final dispositor count",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_57": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    }
+   ],
+   "needs": "final dispositor count",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_58": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "needs": "second-level and navamsa dispositor states",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_59": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "needs": "second-level dispositor relations",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_60": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [],
+   "needs": "second-level dispositor identity",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_61": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "from_moon": [
+        "Jupiter",
+        6
+       ]
+      },
+      {
+       "from_moon": [
+        "Jupiter",
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "aspected_by": [
+      "Moon",
+      "Mars"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "has_support",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "saral_jyotish_3_62": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "from_moon": [
+        "Jupiter",
+        6
+       ]
+      },
+      {
+       "from_moon": [
+        "Jupiter",
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "with": [
+      "Moon",
+      "Venus"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "has_support",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "saral_jyotish_3_63": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "from_moon": [
+        "Jupiter",
+        6
+       ]
+      },
+      {
+       "from_moon": [
+        "Jupiter",
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "from_moon": [
+        "Mercury",
+        3
+       ]
+      },
+      {
+       "from_moon": [
+        "Mercury",
+        6
+       ]
+      },
+      {
+       "from_moon": [
+        "Mercury",
+        7
+       ]
+      },
+      {
+       "from_moon": [
+        "Mercury",
+        8
+       ]
+      },
+      {
+       "from_moon": [
+        "Mercury",
+        10
+       ]
+      },
+      {
+       "from_moon": [
+        "Mercury",
+        11
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "from_moon": [
+        "Venus",
+        3
+       ]
+      },
+      {
+       "from_moon": [
+        "Venus",
+        6
+       ]
+      },
+      {
+       "from_moon": [
+        "Venus",
+        7
+       ]
+      },
+      {
+       "from_moon": [
+        "Venus",
+        8
+       ]
+      },
+      {
+       "from_moon": [
+        "Venus",
+        10
+       ]
+      },
+      {
+       "from_moon": [
+        "Venus",
+        11
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "has_support",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "saral_jyotish_3_64": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "from_moon": [
+        "Jupiter",
+        6
+       ]
+      },
+      {
+       "from_moon": [
+        "Jupiter",
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Moon",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Virgo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Libra"
+       ]
+      }
+     ]
+    },
+    {
+     "in_sign": [
+      "Mercury",
+      "Cancer"
+     ]
+    },
+    {
+     "in_sign": [
+      "Venus",
+      "Cancer"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "has_support",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "saral_jyotish_3_65": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "from_moon": [
+        "Jupiter",
+        6
+       ]
+      },
+      {
+       "from_moon": [
+        "Jupiter",
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Jupiter",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Jupiter",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "has_support",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "saral_jyotish_3_66": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "from_moon": [
+        "Jupiter",
+        6
+       ]
+      },
+      {
+       "from_moon": [
+        "Jupiter",
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Jupiter",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Jupiter",
+        "Ketu"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_67": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "from_moon": [
+        "Jupiter",
+        6
+       ]
+      },
+      {
+       "from_moon": [
+        "Jupiter",
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Jupiter",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Jupiter",
+        "Sagittarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Jupiter",
+        "Pisces"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Cancer"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_68": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "from_moon": [
+        "Jupiter",
+        6
+       ]
+      },
+      {
+       "from_moon": [
+        "Jupiter",
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Jupiter",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Jupiter",
+        "Sagittarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Jupiter",
+        "Pisces"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Cancer"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Jupiter",
+        "Saturn"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Jupiter",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Saturn"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Saturn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "saral_jyotish_3_69": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "ups_and_downs",
+     "tone": "~"
+    }
+   ],
+   "needs": "dispositor strength and friendship",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_70": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "needs": "Shakata cancellation state",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_71": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "needs": "divisional-chart Shakata",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_72": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "hardworking",
+     "tone": "~"
+    }
+   ],
+   "needs": "divisional-chart Shakata",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_73": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "needs": "10th-house occupancy gate on upachaya",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_74": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "needs": "each of 3, 6, 10, 11 occupied",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_75": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "needs": "count of planets in 3, 6, 10, 11",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_76": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "hardworking",
+     "tone": "~"
+    }
+   ],
+   "needs": "upachaya occupants' nature",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_77": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "needs": "upachaya lord links",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_78": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "~"
+    }
+   ],
+   "needs": "upachaya occupants and aspects",
+   "weight": 0.5,
+   "advisable": true
+  },
+  "saral_jyotish_3_79": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "needs": "lagna lord from Moon and Moon sign lord from lagna",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_80": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "needs": "occupancy of four signs with Capricorn compulsory",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_81": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "needs": "count of planets in the four signs",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_82": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "needs": "KPU sign occupancy",
+   "weight": 0.5,
+   "advisable": true
+  },
+  "saral_jyotish_3_83": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Mercury",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Virgo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Aquarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Virgo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Aquarius"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Sun",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mars",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Jupiter",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Venus",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Ketu",
+        "Capricorn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "saral_jyotish_3_84": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Saturn",
+      "Mercury"
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Saturn",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Virgo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Aquarius"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_85": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "needs": "dasha lord linked to KPU signs",
+   "weight": 0.5,
+   "advisable": true
+  },
+  "saral_jyotish_3_86": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "needs": "definition including 3rd house",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_87": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        3,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        3,
+        8
+       ]
+      },
+      {
+       "lord_in": [
+        3,
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_88": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        6,
+        3
+       ]
+      },
+      {
+       "lord_in": [
+        8,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_89": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      12,
+      3
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_90": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "needs": "placement, dignity and malefic-only ties of vipreet lord",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_91": {
+   "domain": "method",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true,
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "needs": "inimical or debilitation sign and malefic-only ties of the lord, with the placement"
+  },
+  "saral_jyotish_3_92": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "needs": "mix of benefic and malefic ties",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_93": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "needs": "dignity of vipreet lord",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saral_jyotish_3_94": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "needs": "vipreet yoga present",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saral_jyotish_3_95": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "needs": "node or Gulika dispositor state",
+   "weight": 0.5,
+   "advisable": true
+  },
+  "saral_jyotish_3_96": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "needs": "benefic disposed by vipreet lord",
+   "weight": 0.5,
+   "advisable": true
+  },
+  "saral_jyotish_3_97": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "needs": "divisional-chart vipreet yoga",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saral_jyotish_3_98": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "needs": "navamsa vipreet yoga",
+   "weight": 1.0,
+   "advisable": false
+  }
+ }
+}
