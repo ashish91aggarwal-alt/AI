@@ -374,6 +374,7 @@ Cost 0
 
 ## 'Graho ko meri hi kundli mein ghoomna hai' overlay → tarot-talk
 Source: https://www.instagram.com/reel/DfGvIzBpB1o/
+Preview: ready 2026-12-22 (tarot-talk/previews/DfGvIzBpB1o/), score 5 3 3 4 4 3 3; gap: needs Sakshi dusk walk clip.
 
 Your note: so funny overlay for TT. Use nearly as is with our shot.
 

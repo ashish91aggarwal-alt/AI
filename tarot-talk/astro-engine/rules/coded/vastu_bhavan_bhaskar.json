@@ -1,0 +1,972 @@
+{
+ "file": "vastu_bhavan_bhaskar",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R13, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "vastu_bhavan_bhaskar_1": {
+   "domain": "remedy",
+   "target": {
+    "condition": "not getting land or house"
+   },
+   "steps": [
+    {
+     "text": "Varaha worship and mantra japa (Om namah Shri Varahaya dharanyuddharanaya svaha)",
+     "kind": "mantra",
+     "cost": "free"
+    },
+    {
+     "text": "400,000 japa with ghee-honey kheer homa",
+     "kind": "homa",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_2": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "extension": "E"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_3": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "extension": "S"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_4": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "extension": "W"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_5": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "extension": "N"
+   },
+   "effect": "bad",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_6": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "extension": "SE"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_7": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "extension": "SW"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_8": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "extension": "NW"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_9": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "extension": "NE"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_10": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "house_corners": [
+     5,
+     7
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_11": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "house_corners": [
+     6,
+     8
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_12": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "tree": "banyan",
+    "zone": "E"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_13#a": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "zone": "SE",
+    "tree": "pomegranate"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_13#b": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "zone": "SE",
+    "tree": [
+     "banyan",
+     "peepal",
+     "semal",
+     "pakar",
+     "cluster fig"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_14": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "tree": "cluster fig",
+    "zone": "S"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_15#a": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "tree": "peepal",
+    "zone": "W"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_15#b": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "tree": [
+     "banyan",
+     "mango",
+     "wood-apple"
+    ],
+    "zone": "W"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_16#a": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "tree": "tamarind",
+    "zone": "SW"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_16#b": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "tree": [
+     "jamun",
+     "kadamba"
+    ],
+    "zone": "S-SW"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_17": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "tree": "bel",
+    "zone": "NW"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_18#a": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "tree": "amla",
+    "zone": "NE"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_18#b": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "tree": [
+     "jackfruit",
+     "mango"
+    ],
+    "zone": "ENE"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_19": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "tree": "tulsi",
+    "zone": "S"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_20#a": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "garden_zone": [
+     "E",
+     "N",
+     "W",
+     "NE"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_20#b": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "garden_zone": [
+     "SE",
+     "S",
+     "SW",
+     "NW"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_21": {
+   "domain": "vastu",
+   "element": "entry",
+   "cond": {
+    "stair_zone": [
+     "W",
+     "N"
+    ],
+    "stair_turn": "clockwise",
+    "stair_top_door": [
+     "E",
+     "S"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_22": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "count_of": [
+     "stairs",
+     "pillars",
+     "beams",
+     "doors",
+     "windows"
+    ],
+    "count_mod_3": 2
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_23": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "pillar_count": "even"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_24": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "other_door_larger_than_main": true
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_25": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "main_door_side": "E"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_26": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "main_door_side": "S"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_27": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "main_door_side": "W"
+   },
+   "effect": "bad",
+   "weight": 0.5,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_28": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "main_door_side": "N"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_29": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "main_door_zone": "NE"
+   },
+   "effect": "bad",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_30": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "house_facing": [
+     "S",
+     "NW"
+    ]
+   },
+   "effect": "bad",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_31": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "door_shape": [
+     "triangle",
+     "cart",
+     "winnow",
+     "bow",
+     "drum",
+     "round"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_32": {
+   "domain": "muhurta",
+   "event": "door_fixing",
+   "good": {
+    "door_side": "E",
+    "paksha_tithi": "krishna 9 to shukla 14"
+   },
+   "bad": {
+    "door_side": "E",
+    "paksha_tithi": "purnima to krishna 8"
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_33": {
+   "domain": "muhurta",
+   "event": "door_fixing",
+   "good": {
+    "door_side": "N",
+    "paksha_tithi": "purnima to shukla 8"
+   },
+   "bad": {
+    "door_side": "N",
+    "paksha_tithi": "krishna 9 to 14"
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "note": "as printed; the good range overlaps the bad one"
+  },
+  "vastu_bhavan_bhaskar_34": {
+   "domain": "muhurta",
+   "event": "door_fixing",
+   "good": {
+    "door_side": "W",
+    "paksha_tithi": "shukla 9 to krishna 14"
+   },
+   "bad": {
+    "door_side": "W",
+    "paksha_tithi": "amavasya to shukla 8"
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_35": {
+   "domain": "muhurta",
+   "event": "door_fixing",
+   "good": {
+    "door_side": "S",
+    "paksha_tithi": "amavasya to krishna 8"
+   },
+   "bad": {
+    "door_side": "S",
+    "paksha_tithi": "shukla 9 to 14"
+   },
+   "note": "as printed",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_36": {
+   "domain": "muhurta",
+   "event": "door_fixing",
+   "good": {
+    "month": [
+     "Bhadrapada",
+     "Ashvina",
+     "Kartika"
+    ],
+    "door_side": "E"
+   },
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_37": {
+   "domain": "muhurta",
+   "event": "door_fixing",
+   "good": {
+    "month": [
+     "Margashirsha",
+     "Pausha",
+     "Magha"
+    ],
+    "door_side": "S"
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_38": {
+   "domain": "muhurta",
+   "event": "door_fixing",
+   "good": {
+    "month": [
+     "Phalguna",
+     "Chaitra",
+     "Vaishakha"
+    ],
+    "door_side": "W"
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_39": {
+   "domain": "muhurta",
+   "event": "door_fixing",
+   "good": {
+    "month": [
+     "Jyeshtha",
+     "Ashadha",
+     "Shravana"
+    ],
+    "door_side": "N"
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_40": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "obstruction_position": [
+     "rear",
+     "side"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_41": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "old_and_new_brick": true
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_42": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "lamp_facing": [
+     "E",
+     "N"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_43": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "lamp_facing": [
+     "W",
+     "S"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_44": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "courtyard": "low centre"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_45": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "any_of": [
+     "two doors on west",
+     "two rooms on west"
+    ]
+   },
+   "effect": "bad",
+   "weight": 0.5,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_46": {
+   "domain": "vastu",
+   "element": "entry",
+   "cond": {
+    "building": "shop",
+    "facing": "NW"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_47": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "dance hall",
+    "zone": [
+     "E",
+     "W",
+     "NW",
+     "SE"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_48": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "guest or tenant",
+    "zone": "NW",
+    "avoid": "SW"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_49": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "room": "cattle shed",
+    "(length+breadth)_mod_8_good": [
+     3,
+     6,
+     0
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_50": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "buffalo, goat, sheep shed",
+    "zone": "S-SE"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_51": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "donkey, camel shed",
+    "zone": "NE-E"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_52": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "horse_facing": [
+     "N",
+     "S"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_53": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "horse_facing": [
+     "E",
+     "W"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_54": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "bedroom_above": [
+     "grain store",
+     "cattle shed",
+     "guru room",
+     "kitchen",
+     "shrine"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_55": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "house_over": [
+     "water",
+     "temple"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_56": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "toilet_facing_day": "N",
+    "toilet_facing_night": "S"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_57": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "tooth_brushing_facing": [
+     "E",
+     "N"
+    ],
+    "avoid": [
+     "W",
+     "S"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_58#a": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "tooth_brushing_facing": [
+     "E",
+     "NE"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_58#b": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "tooth_brushing_facing": [
+     "S",
+     "W",
+     "N"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_59": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "haircut_facing": [
+     "E",
+     "N"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_60": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "eating_facing": [
+     "E",
+     "N"
+    ],
+    "avoid": [
+     "S",
+     "W"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_61#a": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "eating_facing": [
+     "E",
+     "N"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_61#b": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "eating_facing": [
+     "W",
+     "S"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_62": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "shrine_stone_image_taller_than": "one span"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_63": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "shrine_counts": {
+     "shivalinga": 2,
+     "ganesha": 3,
+     "conch": 2,
+     "surya": 2,
+     "devi": 3,
+     "dvaraka_chakra": 2,
+     "shaligram": 2
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_64": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "pet_inside": [
+     "cock",
+     "dog"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "vastu_bhavan_bhaskar_65": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "demolish_sound_house": true
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_66": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "vastu dosha"
+   },
+   "steps": [
+    {
+     "text": "nine unbroken (akhand) Ramcharitmanas recitations at home",
+     "kind": "prayer",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_67": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "vastu dosha"
+   },
+   "steps": [
+    {
+     "text": "nine days of unbroken nam-kirtan at home",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "vastu_bhavan_bhaskar_68": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "vastu dosha"
+   },
+   "steps": [
+    {
+     "text": "vermilion swastika 9x9 angula above the main door and at faulty spots",
+     "kind": "ritual",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  }
+ }
+}

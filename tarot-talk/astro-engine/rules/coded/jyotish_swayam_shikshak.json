@@ -1,0 +1,3750 @@
+{
+ "file": "jyotish_swayam_shikshak",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R11, checked and switched on 22 Dec 2026",
+ "new_vocab": {
+  "public_disgrace": {
+   "theme": "status",
+   "tone": "-",
+   "client": false,
+   "en": "a public setback or disgrace",
+   "hi": "सार्वजनिक अपयश"
+  },
+  "legal_trouble": {
+   "theme": "other",
+   "tone": "-",
+   "client": false,
+   "en": "accusations, court or custody trouble",
+   "hi": "आरोप या कानूनी कष्ट"
+  },
+  "mental_strain": {
+   "theme": "health",
+   "tone": "-",
+   "client": false,
+   "en": "mental torment",
+   "hi": "मानसिक कष्ट"
+  },
+  "lung_wasting": {
+   "theme": "health",
+   "tone": "-",
+   "client": false,
+   "en": "wasting or chest illness",
+   "hi": "क्षय जैसा रोग"
+  },
+  "routine_regular": {
+   "theme": "nature",
+   "tone": "+",
+   "client": false,
+   "en": "regular, calm habits",
+   "hi": "नियमित जीवन"
+  },
+  "routine_irregular": {
+   "theme": "nature",
+   "tone": "-",
+   "client": false,
+   "en": "irregular hours",
+   "hi": "अनियमित दिनचर्या"
+  },
+  "addiction_risk": {
+   "theme": "health",
+   "tone": "-",
+   "client": false,
+   "en": "intoxicant habit",
+   "hi": "नशे की प्रवृत्ति"
+  },
+  "ascetic_leaning": {
+   "theme": "faith",
+   "tone": "~",
+   "client": false,
+   "en": "renunciant leaning",
+   "hi": "वैराग्य प्रवृत्ति"
+  }
+ },
+ "entries": {
+  "jyotish_swayam_shikshak_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Moon",
+      "Capricorn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "public_disgrace",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "with": [
+          "Moon",
+          "Saturn"
+         ]
+        },
+        {
+         "with": [
+          "Moon",
+          "Rahu"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "with": [
+          "Moon",
+          "Saturn"
+         ]
+        },
+        {
+         "with": [
+          "Moon",
+          "Mars"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "with": [
+          "Moon",
+          "Saturn"
+         ]
+        },
+        {
+         "with": [
+          "Moon",
+          "Ketu"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "with": [
+          "Moon",
+          "Mars"
+         ]
+        },
+        {
+         "with": [
+          "Moon",
+          "Rahu"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "with": [
+          "Moon",
+          "Mars"
+         ]
+        },
+        {
+         "with": [
+          "Moon",
+          "Ketu"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "mental_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_3": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "from_planet": [
+          "Saturn",
+          "Moon",
+          2
+         ]
+        },
+        {
+         "from_planet": [
+          "Mars",
+          "Moon",
+          12
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "from_planet": [
+          "Saturn",
+          "Moon",
+          2
+         ]
+        },
+        {
+         "from_planet": [
+          "Rahu",
+          "Moon",
+          12
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "from_planet": [
+          "Saturn",
+          "Moon",
+          2
+         ]
+        },
+        {
+         "from_planet": [
+          "Ketu",
+          "Moon",
+          12
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "from_planet": [
+          "Mars",
+          "Moon",
+          2
+         ]
+        },
+        {
+         "from_planet": [
+          "Saturn",
+          "Moon",
+          12
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "from_planet": [
+          "Mars",
+          "Moon",
+          2
+         ]
+        },
+        {
+         "from_planet": [
+          "Rahu",
+          "Moon",
+          12
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "from_planet": [
+          "Mars",
+          "Moon",
+          2
+         ]
+        },
+        {
+         "from_planet": [
+          "Ketu",
+          "Moon",
+          12
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "from_planet": [
+          "Rahu",
+          "Moon",
+          2
+         ]
+        },
+        {
+         "from_planet": [
+          "Saturn",
+          "Moon",
+          12
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "from_planet": [
+          "Rahu",
+          "Moon",
+          2
+         ]
+        },
+        {
+         "from_planet": [
+          "Mars",
+          "Moon",
+          12
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "from_planet": [
+          "Ketu",
+          "Moon",
+          2
+         ]
+        },
+        {
+         "from_planet": [
+          "Saturn",
+          "Moon",
+          12
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "from_planet": [
+          "Ketu",
+          "Moon",
+          2
+         ]
+        },
+        {
+         "from_planet": [
+          "Mars",
+          "Moon",
+          12
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "mental_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_4": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      2
+     ]
+    },
+    {
+     "in_sign": [
+      "Mars",
+      "Capricorn"
+     ]
+    },
+    {
+     "female": true
+    }
+   ],
+   "traits": [
+    {
+     "key": "harsh_speech",
+     "tone": "-"
+    }
+   ],
+   "note": "trait belongs to the father",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_5": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      2
+     ]
+    },
+    {
+     "in_sign": [
+      "Mars",
+      "Capricorn"
+     ]
+    },
+    {
+     "not": {
+      "female": true
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "harsh_speech",
+     "tone": "-"
+    }
+   ],
+   "note": "trait belongs to the uncle",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_6": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      2
+     ]
+    },
+    {
+     "in_sign": [
+      "Mars",
+      "Capricorn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_7": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Jupiter",
+      "Cancer"
+     ]
+    },
+    {
+     "in_sign": [
+      "Moon",
+      "Cancer"
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Moon",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "leadership",
+     "tone": "+"
+    },
+    {
+     "key": "truthful",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_8": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Ketu",
+      "Capricorn"
+     ]
+    },
+    {
+     "in_house": [
+      "Ketu",
+      1
+     ]
+    },
+    {
+     "alone": "Ketu"
+    }
+   ],
+   "traits": [
+    {
+     "key": "lung_wasting",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_9": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Ketu",
+      "Capricorn"
+     ]
+    },
+    {
+     "in_house": [
+      "Ketu",
+      7
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "lung_wasting",
+     "tone": "-"
+    }
+   ],
+   "note": "trait belongs to the spouse",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_10": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Ketu",
+      "Capricorn"
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Ketu",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "lung_wasting",
+     "tone": "-"
+    }
+   ],
+   "note": "trait belongs to a parent",
+   "weight": 0.5,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_11": {
+   "domain": "method",
+   "status": "not_built",
+   "needs": "count of planets in a sign",
+   "maps_to": "unmapped",
+   "traits": [
+    {
+     "key": "public_disgrace",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_12": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Moon",
+      "Rahu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "legal_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "public_disgrace",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_13": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Moon",
+      "Rahu"
+     ]
+    },
+    {
+     "in_sign": [
+      "Moon",
+      "Capricorn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_14": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Moon",
+      "Cancer"
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Jupiter"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Venus"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "attractive",
+     "tone": "+"
+    },
+    {
+     "key": "strong_constitution",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_15": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "with": [
+          "Jupiter",
+          "Moon"
+         ]
+        },
+        {
+         "in_house": [
+          "Jupiter",
+          4
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "with": [
+          "Jupiter",
+          "Venus"
+         ]
+        },
+        {
+         "in_house": [
+          "Jupiter",
+          4
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "attractive",
+     "tone": "+"
+    }
+   ],
+   "note": "trait belongs to the mother",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_16": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "with": [
+          "Jupiter",
+          "Moon"
+         ]
+        },
+        {
+         "in_house": [
+          "Jupiter",
+          7
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "with": [
+          "Jupiter",
+          "Venus"
+         ]
+        },
+        {
+         "in_house": [
+          "Jupiter",
+          7
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "attractive",
+     "tone": "+"
+    }
+   ],
+   "note": "trait belongs to the husband or wife",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_17": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "with": [
+          "Jupiter",
+          "Moon"
+         ]
+        },
+        {
+         "in_house": [
+          "Jupiter",
+          10
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "with": [
+          "Jupiter",
+          "Venus"
+         ]
+        },
+        {
+         "in_house": [
+          "Jupiter",
+          10
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "attractive",
+     "tone": "+"
+    }
+   ],
+   "note": "trait belongs to the father",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_18": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Jupiter",
+      "Cancer"
+     ]
+    },
+    {
+     "in_sign": [
+      "Venus",
+      "Cancer"
+     ]
+    },
+    {
+     "in_sign": [
+      "Moon",
+      "Cancer"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "attractive",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_19": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      4
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Moon",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "hard_childhood",
+     "tone": "-"
+    },
+    {
+     "key": "career_changes",
+     "tone": "-"
+    },
+    {
+     "key": "fluctuating_wealth",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_20": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      3
+     ]
+    },
+    {
+     "in_sign": [
+      "Moon",
+      "Gemini"
+     ]
+    },
+    {
+     "in_house": [
+      "Saturn",
+      4
+     ]
+    },
+    {
+     "in_sign": [
+      "Saturn",
+      "Cancer"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_21": {
+   "domain": "method",
+   "status": "not_built",
+   "needs": "count of mutual house relations",
+   "maps_to": "unmapped",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_22": {
+   "domain": "method",
+   "status": "not_built",
+   "needs": "generic any-pair 6/8 relation with house matters",
+   "maps_to": "unmapped",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_23": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "from_planet": [
+        "Moon",
+        "Sun",
+        5
+       ]
+      },
+      {
+       "from_planet": [
+        "Moon",
+        "Sun",
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "routine_regular",
+     "tone": "+"
+    },
+    {
+     "key": "calm",
+     "tone": "+"
+    },
+    {
+     "key": "contented",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_24": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "from_planet": [
+        "Moon",
+        "Sun",
+        4
+       ]
+      },
+      {
+       "from_planet": [
+        "Moon",
+        "Sun",
+        6
+       ]
+      },
+      {
+       "from_planet": [
+        "Moon",
+        "Sun",
+        8
+       ]
+      },
+      {
+       "from_planet": [
+        "Moon",
+        "Sun",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "routine_irregular",
+     "tone": "-"
+    },
+    {
+     "key": "restless",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_25": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Sun"
+    },
+    {
+     "bhukti": "Saturn"
+    },
+    {
+     "any": [
+      {
+       "from_planet": [
+        "Saturn",
+        "Sun",
+        3
+       ]
+      },
+      {
+       "from_planet": [
+        "Saturn",
+        "Sun",
+        5
+       ]
+      },
+      {
+       "from_planet": [
+        "Saturn",
+        "Sun",
+        9
+       ]
+      },
+      {
+       "from_planet": [
+        "Saturn",
+        "Sun",
+        11
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_26": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Mars"
+    },
+    {
+     "bhukti": "Saturn"
+    },
+    {
+     "any": [
+      {
+       "from_planet": [
+        "Saturn",
+        "Mars",
+        3
+       ]
+      },
+      {
+       "from_planet": [
+        "Saturn",
+        "Mars",
+        5
+       ]
+      },
+      {
+       "from_planet": [
+        "Saturn",
+        "Mars",
+        9
+       ]
+      },
+      {
+       "from_planet": [
+        "Saturn",
+        "Mars",
+        11
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_27": {
+   "domain": "method",
+   "status": "not_built",
+   "needs": "dasha planet's house distance from the lagna or Moon lord",
+   "maps_to": "unmapped",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_28": {
+   "domain": "method",
+   "status": "not_built",
+   "needs": "house-lordship of the transiting planet in gochar",
+   "maps_to": "unmapped",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_29": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Saturn",
+    "natal_planet": "Sun"
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_30": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        8,
+        5
+       ]
+      },
+      {
+       "lord_in": [
+        8,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        8,
+        11
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "hard_childhood",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_31": {
+   "domain": "natal",
+   "cond": [
+    {
+     "house_occupants_count": [
+      11,
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "ascetic_leaning",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_32": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "in_house": [
+          "Mars",
+          1
+         ]
+        },
+        {
+         "in_house": [
+          "Mars",
+          5
+         ]
+        },
+        {
+         "in_house": [
+          "Mars",
+          9
+         ]
+        },
+        {
+         "in_house": [
+          "Mars",
+          10
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "in_house": [
+          "Moon",
+          1
+         ]
+        },
+        {
+         "in_house": [
+          "Moon",
+          5
+         ]
+        },
+        {
+         "in_house": [
+          "Moon",
+          9
+         ]
+        },
+        {
+         "in_house": [
+          "Moon",
+          10
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "in_house": [
+          "Jupiter",
+          1
+         ]
+        },
+        {
+         "in_house": [
+          "Jupiter",
+          5
+         ]
+        },
+        {
+         "in_house": [
+          "Jupiter",
+          9
+         ]
+        },
+        {
+         "in_house": [
+          "Jupiter",
+          10
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "influential",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_33": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Moon",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Libra"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Aquarius"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "deep_thinker",
+     "tone": "+"
+    },
+    {
+     "key": "hardworking",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_solitude",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_34": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Venus",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        2
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        3
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        4
+       ]
+      },
+      {
+       "with": [
+        "Mercury",
+        "Moon"
+       ]
+      }
+     ]
+    }
+   ],
+   "verdict": "yes",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_35": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Jupiter",
+          5
+         ]
+        },
+        {
+         "in_house": [
+          "Venus",
+          5
+         ]
+        },
+        {
+         "in_house": [
+          "Moon",
+          5
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Jupiter",
+          7
+         ]
+        },
+        {
+         "in_house": [
+          "Venus",
+          7
+         ]
+        },
+        {
+         "in_house": [
+          "Moon",
+          7
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "verdict": "yes",
+   "note": "first alternative (benefic in lagna aspected by the 2nd and 3rd lords) is not coded: no lord-aspects-house atom",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_36": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": [
+    {
+     "lagna_kind": "movable"
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Mercury",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "verdict": "yes",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_37": {
+   "domain": "method",
+   "status": "not_built",
+   "needs": "querent's chosen number",
+   "maps_to": "unmapped",
+   "data": {
+    "good": [
+     3,
+     7
+    ],
+    "quick": [
+     9,
+     1,
+     5
+    ],
+    "bad": [
+     8,
+     2
+    ],
+    "delay": [
+     4,
+     6
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_38": {
+   "domain": "natal",
+   "cond": [
+    {
+     "not": {
+      "any": [
+       {
+        "lagna": "Cancer"
+       },
+       {
+        "lagna": "Leo"
+       }
+      ]
+     }
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        7
+       ]
+      },
+      {
+       "lord_with": [
+        7,
+        "Saturn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "~"
+    }
+   ],
+   "note": "Saturn rules the 7th only for Cancer and Leo lagna",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_39": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      1
+     ]
+    },
+    {
+     "in_house": [
+      "Saturn",
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "addiction_risk",
+     "tone": "-"
+    },
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_40": {
+   "domain": "method",
+   "status": "not_built",
+   "needs": "book's list of benefic signs for Rahu",
+   "maps_to": "unmapped",
+   "traits": [
+    {
+     "key": "skilful",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_41": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      2
+     ]
+    },
+    {
+     "in_house": [
+      "Venus",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_42": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      2
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Ketu",
+        "Sun"
+       ]
+      },
+      {
+       "with": [
+        "Ketu",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Ketu",
+        "Saturn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_43": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Rahu",
+          2
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Rahu",
+            "Aries"
+           ]
+          },
+          {
+           "in_sign": [
+            "Rahu",
+            "Scorpio"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Ketu",
+          2
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Ketu",
+            "Aries"
+           ]
+          },
+          {
+           "in_sign": [
+            "Ketu",
+            "Scorpio"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "unclear_speech",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_44": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      2
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Rahu",
+        "Aries"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Leo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Scorpio"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Aquarius"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_45": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      2
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Ketu",
+        "Sagittarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Ketu",
+        "Pisces"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_46": {
+   "domain": "method",
+   "status": "not_built",
+   "needs": "Ketu's enemy signs",
+   "maps_to": "unmapped",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "fluctuating_wealth",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_47": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      3
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Rahu",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Leo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Virgo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Scorpio"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Pisces"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "close_to_siblings",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_48": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      3
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Rahu",
+        "Aries"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Libra"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Sagittarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Aquarius"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "sibling_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_49": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      4
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Rahu",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Aquarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Pisces"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Sagittarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Aries"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Scorpio"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Libra"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "rented_home",
+     "tone": "-"
+    },
+    {
+     "key": "home_needs_care",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_50": {
+   "domain": "method",
+   "status": "not_built",
+   "needs": "book's list of favourable signs",
+   "maps_to": "unmapped",
+   "traits": [
+    {
+     "key": "inheritance",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_51": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "note": "only the Ketu branch is coded; the book gives no list of bad signs for Rahu"
+  },
+  "jyotish_swayam_shikshak_52": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      5
+     ]
+    },
+    {
+     "female": true
+    }
+   ],
+   "traits": [
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_53": {
+   "domain": "method",
+   "status": "not_built",
+   "needs": "book's list of benefic signs for Rahu",
+   "maps_to": "unmapped",
+   "traits": [
+    {
+     "key": "few_children",
+     "tone": "~"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_54": {
+   "domain": "method",
+   "status": "not_built",
+   "needs": "Rahu's hostile signs",
+   "maps_to": "unmapped",
+   "traits": [
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "unsteady_friendships",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_55": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "artistic",
+     "tone": "+"
+    },
+    {
+     "key": "craft_skills",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_56": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      6
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_57": {
+   "domain": "method",
+   "status": "not_built",
+   "needs": "book's list of bad signs",
+   "maps_to": "unmapped",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_58": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Rahu",
+        "Aries"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Scorpio"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Sagittarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Capricorn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "multiple_marriages",
+     "tone": "~"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_59": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Rahu",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Leo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Virgo"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "~"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_60": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Sun"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Sun"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Mars"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Mars"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Saturn"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Saturn"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "secretive",
+     "tone": "~"
+    },
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_61": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      7
+     ]
+    },
+    {
+     "in_sign": [
+      "Rahu",
+      "Scorpio"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_62": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      7
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "tiring_travel",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "wary_of_water",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_63": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      8
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Rahu",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Scorpio"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Pisces"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_64": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Rahu",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        8
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_65": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      8
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Ketu",
+        "Aries"
+       ]
+      },
+      {
+       "in_sign": [
+        "Ketu",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Ketu",
+        "Leo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Ketu",
+        "Scorpio"
+       ]
+      },
+      {
+       "in_sign": [
+        "Ketu",
+        "Sagittarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Ketu",
+        "Pisces"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_66": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Rahu",
+          8
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Rahu",
+            "Mars"
+           ]
+          },
+          {
+           "with": [
+            "Rahu",
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Ketu",
+          8
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Ketu",
+            "Mars"
+           ]
+          },
+          {
+           "with": [
+            "Ketu",
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "note": "stated within the 8th-house discussion",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_67": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      9
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Rahu",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Leo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Virgo"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_68": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "lives_abroad",
+     "tone": "~"
+    },
+    {
+     "key": "long_journeys",
+     "tone": "~"
+    },
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_69": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "public_service",
+     "tone": "+"
+    },
+    {
+     "key": "generous",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_70": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Rahu",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Leo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Scorpio"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Capricorn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "political_skill",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_71": {
+   "domain": "method",
+   "status": "not_built",
+   "needs": "nodes' hostile signs",
+   "maps_to": "unmapped",
+   "traits": [
+    {
+     "key": "losses_through_authority",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_72": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      10
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "note": "a third age is printed but unreadable in the scan",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_73": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Rahu",
+        11
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        11
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_74": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Rahu",
+          11
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Rahu",
+            "Sun"
+           ]
+          },
+          {
+           "with": [
+            "Rahu",
+            "Mars"
+           ]
+          },
+          {
+           "with": [
+            "Rahu",
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Ketu",
+          11
+         ]
+        },
+        {
+         "any": [
+          {
+           "with": [
+            "Ketu",
+            "Sun"
+           ]
+          },
+          {
+           "with": [
+            "Ketu",
+            "Mars"
+           ]
+          },
+          {
+           "with": [
+            "Ketu",
+            "Saturn"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_75": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      11
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Rahu",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Virgo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Scorpio"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Pisces"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_76": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      12
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Rahu",
+        "Aries"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Leo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Libra"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Sagittarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Aquarius"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "modest_comforts",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_77": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "in_house": [
+      "Rahu",
+      1
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Rahu",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Leo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Virgo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Libra"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Capricorn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "skilful",
+     "tone": "+"
+    },
+    {
+     "key": "hardworking",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_78": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "in_house": [
+      "Rahu",
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "enjoys_comforts",
+     "tone": "~"
+    },
+    {
+     "key": "self_disciplined",
+     "tone": "+"
+    },
+    {
+     "key": "spouse_influence",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_79": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "in_house": [
+      "Rahu",
+      1
+     ]
+    },
+    {
+     "in_sign": [
+      "Rahu",
+      "Scorpio"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "jealous",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_80": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "in_house": [
+      "Ketu",
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "hardworking",
+     "tone": "+"
+    },
+    {
+     "key": "hard_life",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_timing",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_81": {
+   "domain": "method",
+   "status": "not_built",
+   "needs": "no trait key for this",
+   "maps_to": "unmapped",
+   "note": "signs 1, 5, 9",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_82": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "in_house": [
+      "Rahu",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "enjoys_fine_things",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_83": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "in_house": [
+      "Rahu",
+      5
+     ]
+    },
+    {
+     "in_house": [
+      "Venus",
+      5
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Rahu",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Scorpio"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Pisces"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "romantic",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_84": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "in_house": [
+      "Rahu",
+      5
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Rahu",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Virgo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Libra"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "artistic",
+     "tone": "+"
+    },
+    {
+     "key": "self_disciplined",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_85": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "in_house": [
+      "Ketu",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "emotional",
+     "tone": "~"
+    },
+    {
+     "key": "simple_tastes",
+     "tone": "+"
+    },
+    {
+     "key": "modest",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_swayam_shikshak_86": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lagna": "Aries"
+          },
+          {
+           "lagna": "Scorpio"
+          }
+         ]
+        },
+        {
+         "not": {
+          "lord_in": [
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "not": {
+          "lord_in": [
+           1,
+           6
+          ]
+         }
+        },
+        {
+         "not": {
+          "lord_in": [
+           1,
+           7
+          ]
+         }
+        },
+        {
+         "not": {
+          "lord_in": [
+           1,
+           10
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lagna": "Sagittarius"
+          },
+          {
+           "lagna": "Pisces"
+          }
+         ]
+        },
+        {
+         "not": {
+          "lord_in": [
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "not": {
+          "lord_in": [
+           1,
+           5
+          ]
+         }
+        },
+        {
+         "not": {
+          "lord_in": [
+           1,
+           7
+          ]
+         }
+        },
+        {
+         "not": {
+          "lord_in": [
+           1,
+           9
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lagna": "Capricorn"
+          },
+          {
+           "lagna": "Aquarius"
+          }
+         ]
+        },
+        {
+         "not": {
+          "lord_in": [
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "not": {
+          "lord_in": [
+           1,
+           4
+          ]
+         }
+        },
+        {
+         "not": {
+          "lord_in": [
+           1,
+           7
+          ]
+         }
+        },
+        {
+         "not": {
+          "lord_in": [
+           1,
+           11
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lagna": "Taurus"
+          },
+          {
+           "lagna": "Gemini"
+          },
+          {
+           "lagna": "Cancer"
+          },
+          {
+           "lagna": "Leo"
+          },
+          {
+           "lagna": "Virgo"
+          },
+          {
+           "lagna": "Libra"
+          }
+         ]
+        },
+        {
+         "not": {
+          "lord_in": [
+           1,
+           1
+          ]
+         }
+        },
+        {
+         "not": {
+          "lord_in": [
+           1,
+           7
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_87": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lagna": "Capricorn"
+      },
+      {
+       "lagna": "Aquarius"
+      }
+     ]
+    },
+    {
+     "in_sign": [
+      "Saturn",
+      "Leo"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "lung_wasting",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_swayam_shikshak_88": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Saturn",
+      "Moon"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  }
+ }
+}

@@ -1,0 +1,5829 @@
+{
+ "file": "prachin_vastu_shastra",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R12, checked and switched on 22 Dec 2026",
+ "entries": {
+  "prachin_vastu_shastra_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      [
+       {
+        "lord_strong": 4
+       },
+       {
+        "lord_strong": 1
+       }
+      ],
+      [
+       {
+        "lord_strong": 4
+       },
+       {
+        "strong": "Mars"
+       }
+      ],
+      [
+       {
+        "lord_strong": 4
+       },
+       {
+        "strong": "Venus"
+       }
+      ],
+      [
+       {
+        "lord_strong": 1
+       },
+       {
+        "strong": "Mars"
+       }
+      ],
+      [
+       {
+        "lord_strong": 1
+       },
+       {
+        "strong": "Venus"
+       }
+      ],
+      [
+       {
+        "strong": "Mars"
+       },
+       {
+        "strong": "Venus"
+       }
+      ]
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "strong": "Mars"
+    },
+    {
+     "strong": "Moon"
+    },
+    {
+     "strong": "Venus"
+    },
+    {
+     "not": {
+      "dusthana": "Mars"
+     }
+    },
+    {
+     "not": {
+      "dusthana": "Moon"
+     }
+    },
+    {
+     "not": {
+      "dusthana": "Venus"
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_3": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "weak": "Mars"
+      },
+      {
+       "retrograde": "Mars"
+      },
+      {
+       "dignity": [
+        "Mars",
+        "debilitated"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "weak": "Moon"
+      },
+      {
+       "dignity": [
+        "Moon",
+        "debilitated"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "weak": "Venus"
+      },
+      {
+       "retrograde": "Venus"
+      },
+      {
+       "dignity": [
+        "Venus",
+        "debilitated"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_4": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_kendra": 4
+      },
+      {
+       "lord_trikona": 4
+      }
+     ]
+    },
+    {
+     "lord_strong": 4
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        4,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Venus"
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Mercury"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_5": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Moon",
+          4
+         ]
+        },
+        {
+         "in_house": [
+          "Venus",
+          4
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          4
+         ]
+        },
+        {
+         "dignity": [
+          "Sun",
+          "exalted"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Moon",
+          4
+         ]
+        },
+        {
+         "dignity": [
+          "Moon",
+          "exalted"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mars",
+          4
+         ]
+        },
+        {
+         "dignity": [
+          "Mars",
+          "exalted"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mercury",
+          4
+         ]
+        },
+        {
+         "dignity": [
+          "Mercury",
+          "exalted"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Jupiter",
+          4
+         ]
+        },
+        {
+         "dignity": [
+          "Jupiter",
+          "exalted"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Venus",
+          4
+         ]
+        },
+        {
+         "dignity": [
+          "Venus",
+          "exalted"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          4
+         ]
+        },
+        {
+         "dignity": [
+          "Saturn",
+          "exalted"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_kendra": 4
+      },
+      {
+       "lord_trikona": 4
+      }
+     ]
+    },
+    {
+     "strong": "Mars"
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_6": {
+   "domain": "method",
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0,
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "4th lord placed in a benefic-ruled sign (also: benefic in 4th, 4th lord, Venus and Mars strong)"
+  },
+  "prachin_vastu_shastra_7": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_exchange": [
+        9,
+        2
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          9,
+          2
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_dignity": [
+            9,
+            "own"
+           ]
+          },
+          {
+           "lord_dignity": [
+            2,
+            "own"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_8": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lords_exchange": [
+      1,
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "self_made",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_9": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lords_together": [
+      1,
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_10": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lords_together": [
+      1,
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_in": [
+        1,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_aspected_by": [
+        1,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Venus"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Mercury"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "inheritance",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_11": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lords_together": [
+      4,
+      10
+     ]
+    },
+    {
+     "lord_with": [
+      4,
+      "Saturn"
+     ]
+    },
+    {
+     "lord_with": [
+      4,
+      "Mars"
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_kendra": 4
+      },
+      {
+       "lord_trikona": 4
+      },
+      {
+       "lord_in": [
+        4,
+        3
+       ]
+      },
+      {
+       "lord_in": [
+        4,
+        11
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_12": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      1,
+      4
+     ]
+    },
+    {
+     "lord_in": [
+      4,
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_13": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        2,
+        4
+       ]
+      },
+      {
+       "lords_together": [
+        6,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        4,
+        2
+       ]
+      },
+      {
+       "lord_in": [
+        4,
+        6
+       ]
+      },
+      {
+       "lords_exchange": [
+        2,
+        4
+       ]
+      },
+      {
+       "lords_exchange": [
+        4,
+        6
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "debts",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_14": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_weak": 4
+      },
+      {
+       "lord_dusthana": 4
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "weak": "Venus"
+      },
+      {
+       "combust": "Venus"
+      },
+      {
+       "dusthana": "Venus"
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_15": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "dasha lord sign as lagna in D1 and D4",
+   "data": "Take the running dasha lord's sign as lagna in the birth chart and D4; if it links to the 4th house or Mars the house gets built in that dasha, otherwise not.",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_16": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "maraka dasha lord used as house dasha",
+   "data": "If the dasha running for house matters belongs to a maraka planet, the house may be sold or pulled down in that period.",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_17": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "dispositor of 4th lord placed in navamsa 12th",
+   "data": "If the lord of the house holding the 4th lord stands in the 12th of the navamsa, one loses house property.",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_18": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        1,
+        5
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "rented_home",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_19": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_with": [
+        1,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_20": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      [
+       {
+        "lord_in": [
+         8,
+         8
+        ]
+       },
+       {
+        "house_aspected_by_malefic": 8
+       }
+      ],
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_with": [
+            8,
+            "Sun"
+           ]
+          },
+          {
+           "lord_with": [
+            8,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_with": [
+            8,
+            "Moon"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_21": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "lords of 2,6,7,9 each in own sign",
+   "data": "Lords of 2, 6, 7 and 9 in own signs: the house is sold, other wealth is stolen and the neighbour to the south is ruined too.",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_22": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "count of named planets in 4th",
+   "data": "Three or more of Sun, Saturn, Mercury and Mars together in the 4th: even inherited wealth is squandered.",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_23": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sign-direction table for plot",
+   "data": "Two schools place the signs on a plot; the author follows: fire signs east, earth south, air west, water north, with two signs sharing each corner.",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_24": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "room count by planet house",
+   "data": "Planet houses in the chart mark rooms counted from the right on entering: a planet in the 2nd rules the second room, one in the 4th the fourth room.",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_25": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "room of Saturn's house",
+   "data": "The room matching Saturn's house is where the owner is at death; its roof should use old beams and its door and window old wood.",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_26": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "observed house features to match against the Sun house type (no birth-chart condition stated)",
+   "data": "A Sun-type house faces east, has an open middle courtyard with the hearth there, a water source in the courtyard and usually a tap right of the exit.",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_27": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "observed house features to match against the Moon house type (no birth-chart condition stated)",
+   "data": "A Moon-type house has a well, hand pump, pond or flowing water at its front; wealth and land belong to the Moon.",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_28": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "observed house features to match against the Mars house type (no birth-chart condition stated)",
+   "data": "A benefic-Mars house has its entrance in the north, guards its residents from near the door, and benefits them whether mud or masonry.",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_29": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "observed house features to match against the Mars house type (no birth-chart condition stated)",
+   "data": "A malefic-Mars house faces south under a tree's shade near furnace or sweet shop, with a burial or childless neighbour; its dweller may stay childless or lose children.",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_30": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "observed house features to match against the Mercury house type (no birth-chart condition stated)",
+   "data": "A Mercury-type house stands alone or with roads all round, near a broad-leaved tree; a peepal or banyan harms it, other such trees help.",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_31": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "observed house features to match against the Jupiter house type (no birth-chart condition stated)",
+   "data": "A Jupiter-type house keeps strength in its corners, never the middle, has no north-east entrance, and stands near a place of worship or a peepal.",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_32": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "observed house features to match against the Venus house type (no birth-chart condition stated)",
+   "data": "A Venus-type house is partly unplastered or patchily whitewashed, opens north or south, and has a beam in the middle.",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_33": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "observed house features to match against the Saturn house type (no birth-chart condition stated)",
+   "data": "A Saturn-type house opens west, has old-wood main door, pillars and a stone in the ground; its last room on the right is kept fully dark.",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_34": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "observed house features to match against the Rahu house type (no birth-chart condition stated)",
+   "data": "A Rahu-type house has a filled pit by the door, drains through the middle and under the step, and elders who are ill and quarrelsome.",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_35": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "observed house features to match against the Ketu house type (no birth-chart condition stated)",
+   "data": "A Ketu-type house is open on one side and shut on three, near a ruin, with roads cutting on two sides; sons or grandsons are limited.",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_36": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "observed house features to match against the Mars house type (no birth-chart condition stated)",
+   "data": "A filled pit under the first roofed space, or a feast-furnace pit there, ruins the house once a child with Mars in the 8th is born in it.",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_37": {
+   "domain": "remedy",
+   "target": {
+    "condition": "removing a dark-room roof"
+   },
+   "steps": [
+    {
+     "text": "If the roof of the dark last room must change, lay the new roof a little above the old one first, then remove the old.",
+     "kind": "conduct",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_38": {
+   "domain": "remedy",
+   "target": {
+    "condition": "south-door remedy on a big plot"
+   },
+   "steps": [
+    {
+     "text": "On a large south-facing plot leave a passage and put the main door in the north-east; the bad effect then ends.",
+     "kind": "conduct",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_39": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "observed house features to match against the Jupiter house type (no birth-chart condition stated)",
+   "data": "A home should use pictures, not an installed idol in a temple room; otherwise the house declines once a child with Jupiter in the 7th is born there.",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_40": {
+   "domain": "remedy",
+   "target": {
+    "condition": "empty hidden pots"
+   },
+   "steps": [
+    {
+     "text": "Do not leave empty pots in a hidden floor store; fill the pit, or keep dry fruit in the pots.",
+     "kind": "conduct",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_41": {
+   "domain": "remedy",
+   "target": {
+    "condition": "fully paved floor"
+   },
+   "steps": [
+    {
+     "text": "Do not pave the whole floor; keep at least the central part of the house as bare earth.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_42": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      1
+     ]
+    },
+    {
+     "in_sign": [
+      "Saturn",
+      "Aries"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_43": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      1
+     ]
+    },
+    {
+     "in_sign": [
+      "Saturn",
+      "Libra"
+     ]
+    },
+    {
+     "house_occupants_count": [
+      10,
+      0
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_44": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        9
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Sagittarius"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "father_hardship",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_45": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        5
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Leo"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_46": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        2
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Taurus"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_47": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        3
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Gemini"
+       ]
+      }
+     ]
+    },
+    {
+     "not": {
+      "retrograde": "Saturn"
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_48": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        3
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Gemini"
+       ]
+      }
+     ]
+    },
+    {
+     "retrograde": "Saturn"
+    }
+   ],
+   "traits": [
+    {
+     "key": "rented_home",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_49": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        7
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Libra"
+       ]
+      }
+     ]
+    },
+    {
+     "retrograde": "Saturn"
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_50": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        10
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Capricorn"
+       ]
+      }
+     ]
+    },
+    {
+     "retrograde": "Saturn"
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_51": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        10
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Capricorn"
+       ]
+      }
+     ]
+    },
+    {
+     "not": {
+      "retrograde": "Saturn"
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_52": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        6
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Virgo"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_53": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        6
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Virgo"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_54": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        4
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Cancer"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_55": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        8
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Scorpio"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_56": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        12
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Pisces"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_57": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        11
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Aquarius"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_58": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        11
+       ]
+      },
+      {
+       "in_sign": [
+        "Saturn",
+        "Aquarius"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_59": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "Saturn transit relation to Rahu-Ketu axis",
+   "data": "When transit Saturn is well placed to the Rahu-Ketu axis, aspects it or joins a node, house building moves fast.",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_60": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "Saturn transit relation to Rahu-Ketu axis",
+   "data": "An adverse Saturn and Rahu-Ketu relation in transit halts building, makes owned houses get sold and can wreck homes.",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_61": {
+   "domain": "method",
+   "advisable": true,
+   "weight": 1.0,
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "owner's janma nakshatra matched against the Moon at house start"
+  },
+  "prachin_vastu_shastra_62": {
+   "domain": "remedy",
+   "target": {
+    "condition": "gifts after house muhurta"
+   },
+   "steps": [
+    {
+     "text": "After the house muhurta give gifts and sweets to the poor.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_63": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Moon offering at plot centre"
+   },
+   "steps": [
+    {
+     "text": "Before digging, fill a vessel with dry fruit and foods and bury it at the plot centre for 40 to 43 days as an offering to the Moon.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_64": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "plot under adverse Saturn",
+   "data": "On a plot where Saturn acts badly the owner falls ill or is drawn into litigation; the buried vessel is then floated in a river and the house sold.",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_65": {
+   "domain": "muhurta",
+   "event": "house_construction",
+   "good": {
+    "month": [
+     "Vaishakha",
+     "Shravana",
+     "Margashirsha",
+     "Phalguna",
+     "Pausha"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_66": {
+   "domain": "muhurta",
+   "event": "house_construction",
+   "good": {
+    "tithi": [
+     2,
+     3,
+     5,
+     6,
+     7,
+     10,
+     12,
+     13,
+     15
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_67": {
+   "domain": "muhurta",
+   "event": "house_construction",
+   "bad": {
+    "yoga": [
+     "Vaidhriti",
+     "Shula",
+     "Ganda",
+     "Parigha",
+     "Vyaghata",
+     "Vajra",
+     "Vishkumbha",
+     "Vyatipata"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_68": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sankranti, dagdha tithi, panchak and ravi yoga flags",
+   "data": "Do not build on a sankranti day, at month end, in a burnt tithi or star, in Vana panchak or in Ravi yoga.",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_69": {
+   "domain": "muhurta",
+   "event": "house_construction",
+   "good": {
+    "lagna": [
+     "Taurus",
+     "Gemini",
+     "Virgo",
+     "Libra",
+     "Sagittarius",
+     "Aquarius"
+    ],
+    "vara": [
+     "Monday",
+     "Wednesday",
+     "Thursday",
+     "Friday"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_70": {
+   "domain": "muhurta",
+   "event": "house_construction",
+   "good": {
+    "lagna": [
+     "Taurus",
+     "Leo",
+     "Scorpio",
+     "Aquarius"
+    ],
+    "house_empty": [
+     8
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0,
+   "note": "also needs malefics in 3, 6, 11, benefics in kendra/trine and no malefic aspect on 8th; not in cond"
+  },
+  "prachin_vastu_shastra_71": {
+   "domain": "muhurta",
+   "event": "well_digging",
+   "good": {
+    "lagna": [
+     "Cancer",
+     "Capricorn",
+     "Pisces"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_72": {
+   "domain": "muhurta",
+   "event": "door_installation",
+   "good": {
+    "vara": [
+     "Monday",
+     "Wednesday",
+     "Thursday",
+     "Friday"
+    ],
+    "tithi": [
+     5,
+     7,
+     8,
+     9
+    ],
+    "lagna": [
+     "Taurus"
+    ],
+    "nakshatra": [
+     "Ashwini",
+     "Rohini",
+     "Mrigashira",
+     "Pushya",
+     "Hasta",
+     "Swati",
+     "Shravana",
+     "Revati",
+     "Uttara Phalguni",
+     "Uttara Ashadha",
+     "Uttara Bhadrapada"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_73": {
+   "domain": "muhurta",
+   "event": "house_construction",
+   "bad": {
+    "tithi": [
+     30
+    ],
+    "vara": [
+     "Tuesday"
+    ]
+   },
+   "advisable": false,
+   "weight": 1.0,
+   "note": "also last day of a month or year and Holashtak; not in cond"
+  },
+  "prachin_vastu_shastra_74": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "day count from sankranti",
+   "data": "Days 1, 5, 10, 11, 16, 18 and 19 counted from the Sun's sankranti are barred for house entry and other house muhurtas.",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_75": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "bhu hasya flags",
+   "data": "Panchami, Dashami, Purnima, Thursday, Moon in Pushya or Shravana, or Sun in Hasta mark earth-laughing time; muhurtas may still be held.",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_76": {
+   "domain": "muhurta",
+   "event": "property_purchase",
+   "good": {
+    "tithi": [
+     5,
+     6,
+     10,
+     11,
+     15,
+     16
+    ],
+    "vara": [
+     "Thursday",
+     "Friday"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0,
+   "note": "also needs good Moon strength"
+  },
+  "prachin_vastu_shastra_77": {
+   "domain": "muhurta",
+   "event": "property_purchase",
+   "good": {
+    "nakshatra": [
+     "Mrigashira",
+     "Punarvasu",
+     "Ashlesha",
+     "Magha",
+     "Vishakha",
+     "Anuradha",
+     "Purva Ashadha",
+     "Purva Bhadrapada",
+     "Purva Phalguni",
+     "Mula",
+     "Revati"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_78": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "purchase outside land muhurta",
+   "data": "Land bought outside this muhurta often brings the owner's death or heavy business loss before the house is finished.",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_79": {
+   "domain": "natal",
+   "cond": [
+    {
+     "house_from_karakamsa": [
+      "Mercury",
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_80": {
+   "domain": "natal",
+   "cond": [
+    {
+     "house_from_karakamsa": [
+      "Saturn",
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_81": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      2,
+      4
+     ]
+    },
+    {
+     "lord_in": [
+      11,
+      4
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_in": [
+        4,
+        11
+       ]
+      },
+      {
+       "lord_in": [
+        4,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_82": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Jupiter"
+    },
+    {
+     "bhukti": "Saturn"
+    },
+    {
+     "dignity": [
+      "Jupiter",
+      "exalted"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_83": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "count of lords of 1,2,4 in kendra or trine",
+   "data": "As many of the lagna, 2nd and 4th lords as stand in houses 1, 4, 5, 7, 9 or 10, so many houses one owns.",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_84": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Jupiter"
+    },
+    {
+     "bhukti": "Mars"
+    },
+    {
+     "any": [
+      {
+       "dignity": [
+        "Mars",
+        "exalted"
+       ]
+      },
+      {
+       "kendra": "Mars"
+      },
+      {
+       "trikona": "Mars"
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_85": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "plot sizes and name letters",
+   "data": "Add plot length, breadth and the town name's letters, times 4, add the owner's name letters, divide by 3: remainder 0 or 1 living, 2 middling, 3 dead land.",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_86": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "roads": "all",
+    "low": "N+E"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_87": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "roads": "E+W+N",
+    "high": "W"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_88": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "thrust": "W-NW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_89": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "grade": "2",
+    "roads": "opposite"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_90": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "grade": "2",
+    "road": "E or N low",
+    "tall": "W+S"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_91": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "grade": "2",
+    "roads": "three"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_92": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "grade": "3"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_93": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "grade": "4"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_94": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "fix": "cut to rectangle"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_95": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "extension": "NE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_96": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "use": "iron trade",
+    "roads": "N+E+S",
+    "gate": "S"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_97": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "use": "foundry",
+    "facing": "SE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_98": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "use": "clinic",
+    "roads": "2",
+    "gate": "S"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_99": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "use": "nursing home",
+    "facing": "E"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_100": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "use": "nursing home",
+    "facing": "SW",
+    "roads": "3"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_101": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "use": "resort",
+    "roads": "4",
+    "gate": "NW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_102": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "use": "hotel",
+    "roads": "3",
+    "gate": "E or N"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_103": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "use": "electronics showroom",
+    "roads": "4",
+    "gate": "S"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_104": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "shape": "wheel"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_105": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "shape": "lion face",
+    "use": "commercial"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_106": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "thrust": "N or E road"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_107": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "thrust": "SW"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_108": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "thrust": "multiple"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_109": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "site": "road end"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_110": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "facing": "NE",
+    "roads": "1"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_111": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "centre": "adjustable"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_112": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "ratio": "2:1",
+    "use": "courtyard, front garden, cattle shed"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_113": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "ratio": "3:1"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_114": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "shape": "hand"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_115": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "shape": "half moon"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_116": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "shape": "hexagon"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_117": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "shape": "octagon"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_118": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "shape": "cow mouth",
+    "use": "commercial"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_119": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "ratio": "over 2:1"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_120": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "shape": "crow mouth"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_121": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "shape": "pot"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_122": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "shape": "tongs"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_123": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "shape": "T"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_124": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "shape": "double cart"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_125": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "extension": "NW"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_126": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "extension": "SE"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_127": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "extension": "SW"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_128": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "extension": "SE both"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_129": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "roads": "single"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_130": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "roads": "N+S"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_131": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "roads": "E+W",
+    "mixed": "yes"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_132": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "roads": "E+S"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_133": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "roads": "N+W or W+S"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_134": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "roads": "N+E"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_135": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "roads": "N+E+S"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_136": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "roads": "N+W+E"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_137": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "roads": "N+W+S"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_138": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "roads": "E+W+S"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_139": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "roads": "4"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_140": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "tilt": "E-NE"
+   },
+   "effect": "good",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_141": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "tilt": "E-SE"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_142": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "tilt": "S-SE"
+   },
+   "effect": "good",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_143": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "tilt": "S-SW"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_144": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "tilt": "W-SW"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_145": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "tilt": "W-NW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_146": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "tilt": "N-NW"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_147": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "tilt": "N-NE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_148": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "form": "tortoise back"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_149": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "form": "elephant back"
+   },
+   "effect": "good",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_150": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "form": "serpent back"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_151": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "form": "demon back"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_152": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "tree": "tall palm",
+    " deodar": true,
+    " shisham": true
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_153": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "tree": "peepal",
+    "within": "200m"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_154": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "near": "nests",
+    " stagnant water": true
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_155": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "near": "airport",
+    " rail": true,
+    " factory": true
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_156": {
+   "domain": "vastu",
+   "element": "soil",
+   "cond": {
+    "soil": "saline"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_157": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "water": "N or W"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_158": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "tall": "SW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_159": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "tall": "E or NE"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_160": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "raised": "E"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_161": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "raised": "W"
+   },
+   "effect": "good",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_162": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "raised": "N"
+   },
+   "effect": "good",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_163": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "raised": "S"
+   },
+   "effect": "good",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_164": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "raised": "SE or SW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_165": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "raised": "NE or NW"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_166": {
+   "domain": "vastu",
+   "element": "soil",
+   "cond": {
+    "soil": "cracked"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_167": {
+   "domain": "vastu",
+   "element": "soil",
+   "cond": {
+    "sign": "skin trouble"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_168": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "brick": "black or cracked"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_169": {
+   "domain": "muhurta",
+   "event": "griha_pravesh",
+   "good": {
+    "month": [
+     "Shravana",
+     "Kartika",
+     "Margashirsha"
+    ],
+    "nakshatra": [
+     "Swati",
+     "Dhanishta",
+     "Shatabhisha"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_170": {
+   "domain": "muhurta",
+   "event": "griha_pravesh",
+   "bad": {
+    "paksha": "krishna",
+    "tithi": [
+     26,
+     27,
+     28,
+     29,
+     30
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_171": {
+   "domain": "muhurta",
+   "event": "griha_pravesh",
+   "good": {
+    "note": "grass house: any day"
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_172": {
+   "domain": "muhurta",
+   "event": "griha_pravesh",
+   "bad": {
+    "lagna": [
+     "Aquarius",
+     "Capricorn",
+     "Cancer"
+    ]
+   },
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_173": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Venus behind at entry"
+   },
+   "steps": [
+    {
+     "text": "Enter with Venus behind and the Sun on the left, keeping filled pots and the honoured in front.",
+     "kind": "ritual",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_174": {
+   "domain": "remedy",
+   "target": {
+    "condition": "feet at the threshold"
+   },
+   "steps": [
+    {
+     "text": "At entry the husband puts the right foot forward and the wife the left, he carrying the water pot on the right shoulder.",
+     "kind": "ritual",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_175": {
+   "domain": "remedy",
+   "target": {
+    "condition": "worship of household things"
+   },
+   "steps": [
+    {
+     "text": "At entry worship, with sandal and rice, the lamp, hearth, vessels, water place, grinder, mortar, bed and pillars.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_176": {
+   "domain": "remedy",
+   "target": {
+    "condition": "pit in the south-east"
+   },
+   "steps": [
+    {
+     "text": "After entry, dig a knee-deep pit in the sky cell towards south-east, plaster it, set a filled clay pot and leave the bull image there.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_177": {
+   "domain": "muhurta",
+   "event": "griha_pravesh",
+   "bad": {
+    "note": "no doors or roof, offering and meal not done"
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_178": {
+   "domain": "muhurta",
+   "event": "griha_pravesh",
+   "bad": {
+    "nakshatra": [
+     "Swati",
+     "Punarvasu",
+     "Shravana",
+     "Dhanishta",
+     "Shatabhisha",
+     "Hasta",
+     "Ashwini",
+     "Pushya",
+     "Ardra"
+    ]
+   },
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_179": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "puja",
+    "shelf": "E or N wall"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_180": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "puja",
+    "floor": "higher"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_181": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "puja+study"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_182": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "puja",
+    "position": "off corner"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_183": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "puja",
+    "above_below": "toilet"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_184": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "puja",
+    "zone": "S"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_185": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "puja",
+    "idol_faces": "E or W"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_186": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "puja",
+    "storage": "W+S"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_187": {
+   "domain": "remedy",
+   "target": {
+    "condition": "broken images"
+   },
+   "steps": [
+    {
+     "text": "Do not keep broken images or pictures in the shrine; the book sends them into a river or pond.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_188": {
+   "domain": "remedy",
+   "target": {
+    "condition": "night lamp at shrine"
+   },
+   "steps": [
+    {
+     "text": "A lamp kept before the shrine from sunset to sunrise is said to give the family health and plenty.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_189": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "zone": "centre",
+    "roof": "slope N or E"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_190": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "porch",
+    "zone": "E or N"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_191": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "room": "porch"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_192": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "parking",
+    "zone": "NW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_193": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "parking",
+    "zone": "SE or SW"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_194": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "parking",
+    "faces": "E or N"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_195": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "on": "NE diagonal or gate line"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_196": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "touching": "walls"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_197": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "shape": "round",
+    "platform": "low"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_198": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "zone": "mid E or mid N"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_199": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "zone": "E-SE"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_200": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "zone": "S-SE or S"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_201": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "zone": "SW or W-NW"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_202": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "zone": "N-NW"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_203": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "timing": "before construction"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_204": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "shared": "boundary"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_205": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "overhead tank",
+    "zone": "SW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_206": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "room": "overhead tank",
+    "SW": "higher"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_207": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "overhead tank",
+    "zone": "NE"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_208": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "room": "overhead tank",
+    "support": "pillars"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_209": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "room": "underground tank",
+    "zone": "NE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_210": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "septic tank",
+    "zone": "mid E or mid N"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_211": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "toilet",
+    "zone": "S SW SE NW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_212": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "toilet",
+    "faces": "E"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_213": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "toilet",
+    "taps": "N E NE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_214": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "stairs",
+    "climb": "E to W or N to S"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_215": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "stairs",
+    "zone": "NE"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_216": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "stairs",
+    "basement": "separate"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_217": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "stairs",
+    "under": "safe"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_218": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "stairs",
+    "gap": "3 inches"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_219": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "spiral stairs"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_220": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "stairs",
+    "turn": "clockwise",
+    "count": "odd"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_221": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "stairs",
+    "turn": "anticlockwise"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_222": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "part": "chajja",
+    "E N": "lower"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_223": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "part": "chajja",
+    "length": "full"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_224": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "part": "chajja",
+    "sides": "E+S or N+W"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_225": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "part": "projection",
+    "west_south": "level or raised",
+    "east_north": "sloping or slightly lowered"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_226": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "part": "chajja",
+    "pairs": "matched"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_227": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "basement",
+    "above_ground": "quarter"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_228": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "basement",
+    "zone": "S W centre"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_229": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "basement",
+    "wall": "S W"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_230": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "basement",
+    "use": "industry"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_231": {
+   "domain": "vastu",
+   "element": "entry",
+   "cond": {
+    "room": "basement"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_232": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "bathroom",
+    "zone": "E or N"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_233": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "outside bathroom"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_234": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "outside bathroom",
+    "facing": "W"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_235": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "bathroom",
+    "bathtub_head": "N"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_236": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "bathroom",
+    "fittings": "N E"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_237": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "bathroom",
+    "switches": "SE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_238": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "kitchen",
+    "platform": "E wall",
+    "cook_faces": "E"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_239": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "kitchen",
+    "zone": "NW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_240": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "kitchen",
+    "sink": "N",
+    "water": "NE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_241": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "kitchen",
+    "zone": "NE"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_242": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "detached kitchen"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_243": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "master bedroom",
+    "holder": "eldest"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_244": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "bedroom",
+    "zone": "NW",
+    "user": "juniors guests"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_245": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "bedroom",
+    "zone": "SE"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_246": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "bedroom",
+    "zone": "NE"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_247": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "bedroom",
+    "zone": "NW"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_248": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "bedroom",
+    "plot": "diagonal"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_249": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "bedroom",
+    "heavy": "SW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_250": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "bedroom",
+    "cash": "SW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_251": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "room": "bedroom"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_252": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "room": "bedroom",
+    "leaves": "1"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_253": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "attached bath",
+    "zone": "N or W"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_254": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "living",
+    "zone": "NE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_255": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "room": "living"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_256": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "room": "living",
+    "zone": "E or N"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_257": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "living",
+    "heavy": "SW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_258": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "living",
+    "tv": "S W SE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_259": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "living",
+    "phone": "E or N"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_260": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "living",
+    "lamp": "west of centre"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_261": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "living",
+    "pictures": "war animals crying"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_262": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "room": "living",
+    "deity": "inner side"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_263": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "living",
+    "furniture": "rectangular"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_264": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "item": "safe",
+    "wall": "S",
+    "opens": "N"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_265": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "item": "safe",
+    "opens": "S"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_266": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "study",
+    "zone": "W"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_267": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "room": "study"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_268": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "room": "study",
+    "colour": "light"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_269": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "study",
+    "rack": "SW or NW"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_270": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "room": "study",
+    "leaves": "2"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_271": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "room": "study",
+    "shape": "pyramid"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_272": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "item": "books",
+    "zone": "SW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_273": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "study",
+    "mirror": "facing"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_274": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "dining",
+    "zone": "W"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_275": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "dining",
+    "floor": "above kitchen"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_276": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "dining",
+    "head_faces": "E"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_277": {
+   "domain": "remedy",
+   "target": {
+    "condition": "food for creatures"
+   },
+   "steps": [
+    {
+     "text": "Before eating, bow to God and set aside a little food for birds and animals.",
+     "kind": "daan",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_278": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "dining",
+    "table": "rectangular free"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_279": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "dining",
+    "basin": "N or E"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_280": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "room": "treasury",
+    "zone": "SE SW NW S"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_281": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "treasury",
+    "build": "rectangular"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_282": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "item": "safe",
+    "front": "god picture"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_283": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "item": "safe",
+    "gap": "1 ft"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_284": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "item": "safe",
+    "zone": "corners"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_285": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "item": "safe",
+    "legs": "yes"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_286": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "item": "safe",
+    "contents": "money"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_287": {
+   "domain": "muhurta",
+   "event": "safe_installation",
+   "good": {
+    "nakshatra": [
+     "Rohini",
+     "Punarvasu",
+     "Swati",
+     "Shravana",
+     "Dhanishta",
+     "Uttara Phalguni",
+     "Uttara Ashadha",
+     "Uttara Bhadrapada"
+    ],
+    "vara": [
+     "Monday",
+     "Wednesday",
+     "Thursday",
+     "Friday"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_288": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "item": "safe",
+    "wall_gap": "1 inch"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_289": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "room": "treasury",
+    "colour": "yellow"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_290": {
+   "domain": "remedy",
+   "target": {
+    "condition": "safe worship days"
+   },
+   "steps": [
+    {
+     "text": "Worship the safe on a dark-fortnight Wednesday, or on Thursdays and Fridays of Margashirsha.",
+     "kind": "ritual",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_291": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "item": "telephone",
+    "near": "water"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_292": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "room": "store",
+    "zone": "SW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_293": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "store",
+    "window": "W small"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_294": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "store",
+    "use": "tenant"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_295": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "store",
+    "time": "noon night"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_296": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "store",
+    "items": "valuables"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_297": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "store",
+    "use": "sick"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_298": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "store",
+    "walls": "W+S"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_299": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "item": "court files",
+    "zone": "SE"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_300": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "item": "court files",
+    "zone": "S"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_301": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "item": "court files",
+    "with": "cash"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_302": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "item": "court files",
+    "zone": "E NE"
+   },
+   "effect": "good",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_303": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "verandah",
+    "zone": "N or E"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_304": {
+   "domain": "remedy",
+   "target": {
+    "condition": "shoes outside"
+   },
+   "steps": [
+    {
+     "text": "Take off footwear outside when entering the house.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_305": {
+   "domain": "remedy",
+   "target": {
+    "condition": "south or west verandah at dusk"
+   },
+   "steps": [
+    {
+     "text": "On a south or west verandah do not gossip or laugh loudly after evening.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_306": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "room": "verandah"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_307": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "verandah",
+    "seat": "S W"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_308": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "zone": "centre",
+    "colour": "white"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_309": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "shed": "SE corner"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_310": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "shed": "NE corner"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_311": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "shed": "NW corner"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_312": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "granary",
+    "zone": "NW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_313": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "part": "compound wall",
+    "open": "partly"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_314": {
+   "domain": "remedy",
+   "target": {
+    "condition": "sitting under a beam"
+   },
+   "steps": [
+    {
+     "text": "Do not sit under a beam; hide it with a ceiling, or set Ganesha images at both ends.",
+     "kind": "conduct",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_315": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "floor": "first",
+    "zone": "SW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_316": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "floor": "upper"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_317": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "floor": "upper",
+    "zone": "NE"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_318": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "floor": "upper",
+    "slope": "N E"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_319": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "balcony",
+    "zone": "SW W S"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_320": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "cellar",
+    "zone": "NE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_321": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "cellar",
+    "extent": "whole"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_322": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "cellar",
+    "use": "meditation"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_323": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "tree": "tulsi",
+    "zone": "E NE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_324": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "garden": "E N"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_325": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "feature": "waterfall",
+    "zone": "NE SE"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_326": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "garden": "swing pets benches"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_327": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "outhouse",
+    "zone": "SW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_328": {
+   "domain": "remedy",
+   "target": {
+    "condition": "correcting imbalance"
+   },
+   "steps": [
+    {
+     "text": "Where rebuilding is impossible, set heavy items along south and west walls and leave the north and east light.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_329": {
+   "domain": "remedy",
+   "target": {
+    "condition": "north-east care"
+   },
+   "steps": [
+    {
+     "text": "Keep the north-east clean with a water pot and a picture of flowing water or clouds; drive no nails and store only light things.",
+     "kind": "conduct",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_330": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "toilet",
+    "zone": "NE"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_331": {
+   "domain": "remedy",
+   "target": {
+    "condition": "south-east remedy"
+   },
+   "steps": [
+    {
+     "text": "In a south-east bedroom keep the bed out of the fire zone, north-south; keep a lamp on at night and a sunrise picture there.",
+     "kind": "conduct",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_332": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "bedroom",
+    "bed": "SE zone"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_333": {
+   "domain": "remedy",
+   "target": {
+    "condition": "south-west remedy"
+   },
+   "steps": [
+    {
+     "text": "Keep the south-west square and heaviest; if cut, light small roof bulbs to square it, and hang a gentle portrait of a happy married woman.",
+     "kind": "conduct",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_334": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "zone": "NW",
+    "use": "study"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_335": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "zone": "NW",
+    "user": "daughter"
+   },
+   "effect": "good",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_336": {
+   "domain": "vastu",
+   "element": "entry",
+   "cond": {
+    "front": "platform clean"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_337": {
+   "domain": "remedy",
+   "target": {
+    "condition": "tall building nearby"
+   },
+   "steps": [
+    {
+     "text": "Against a tall neighbouring block, light your front well and fix a wind vane with its arrow towards it.",
+     "kind": "conduct",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_338": {
+   "domain": "vastu",
+   "element": "entry",
+   "cond": {
+    "vedha": "corner",
+    "within": "2x height"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_339": {
+   "domain": "remedy",
+   "target": {
+    "condition": "beam remedy"
+   },
+   "steps": [
+    {
+     "text": "Cover a beam with a false ceiling or fix two equal flutes at its sides.",
+     "kind": "conduct",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_340": {
+   "domain": "remedy",
+   "target": {
+    "condition": "flowers and aquarium"
+   },
+   "steps": [
+    {
+     "text": "Change wilted flowers daily, keep living plants in lobby and rooms, and an aquarium with moving fish in the north-west.",
+     "kind": "conduct",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_341": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "shop",
+    "faces": "N or E"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_342": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "part": "windows",
+    "height": "equal"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_343": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "drain": "E NW NE N"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_344": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "toilet",
+    "zone": "NW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_345": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "bathroom",
+    "tap": "E"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_346": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "shadow": "9 to 3"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_347": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "near": "temple",
+    "within": "20ft"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_348": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "temple",
+    "zone": "lawn"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_349": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "tree": "banana"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_350": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "shrine",
+    "zone": "NE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_351": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Shiva at home"
+   },
+   "steps": [
+    {
+     "text": "A picture of Shiva may be kept at home, but not an installed linga.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_352": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "watchman": "left",
+    "guest_room": [
+     "N",
+     "W"
+    ],
+    "banquet_hall_weighing": "NW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_353": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "count": "1",
+    "mark": "auspicious"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_354": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "facing": "E",
+    "door": "SE"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_355": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "office",
+    "zone": "NE"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_356": {
+   "domain": "vastu",
+   "element": "entry",
+   "cond": {
+    "use": "factory",
+    "gate": "NE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_357": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "use": "factory",
+    "zone": "NE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_358": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "factory",
+    "plant": "SW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_359": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "factory",
+    "boiler": "SE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_360": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "manager",
+    "zone": "SW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_361": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "accounts staff"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_362": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "factory",
+    "raw": "S SW W"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_363": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "factory",
+    "finished": "NW"
+   },
+   "effect": "good",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_364": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "factory",
+    "weigh": "mid N E"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_365": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "factory",
+    "housing": "W-NW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_366": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "factory",
+    "parking": "NW SE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_367": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "factory",
+    "temple": "NE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_368": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "use": "factory",
+    "tree": "thorny acacia pomegranate custard apple"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_369": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "use": "factory",
+    "roof": "N E"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_370": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "use": "factory",
+    "doors": "opposite"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_371": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "use": "factory",
+    "roads": "S or W"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_372": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "hotel",
+    "reception": "NE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_373": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "hotel",
+    "services": "SE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_374": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "hotel",
+    "toilet": "SW NW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_375": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "hotel",
+    "fire_escape": "SW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_376": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "use": "apartments",
+    "angles": "controlled"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_377": {
+   "domain": "vastu",
+   "element": "entry",
+   "cond": {
+    "use": "apartments"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_378": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "use": "apartments",
+    "centre": "slightly high"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_379": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "apartments",
+    "basement": "NE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_380": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "apartments",
+    "generator": "SE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_381": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "apartments",
+    "lift": "mid N E"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_382": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "use": "flat"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_383": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "drain": "NE toilet"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_384": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "part": "beams",
+    "count": "even"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_385": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "part": "storey heights"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_386": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "flat"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_387": {
+   "domain": "remedy",
+   "target": {
+    "condition": "screen for south-east door"
+   },
+   "steps": [
+    {
+     "text": "For a south-east door set a plywood screen about four by six feet three feet inside to turn the entrance.",
+     "kind": "conduct",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_388": {
+   "domain": "remedy",
+   "target": {
+    "condition": "flat wall pictures"
+   },
+   "steps": [
+    {
+     "text": "Hang scenes of nature or playing children, never pictures showing violence, terror, cruelty, poverty or death.",
+     "kind": "conduct",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_389": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "shrine",
+    "zone": "kitchen NE"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_390": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "guard",
+    "by": "gate side"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_391": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "office"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_392": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "user": "head",
+    "zone": "SW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_393": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "user": "head",
+    "bed": "off wall"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_394": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "user": "daughter",
+    "zone": "NW"
+   },
+   "effect": "good",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_395": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "user": "son",
+    "zone": "SE"
+   },
+   "effect": "good",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_396": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "user": "newlyweds",
+    "zone": "near NW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_397": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "user": "child",
+    "zone": "SE NW"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_398": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "user": "teen",
+    "zone": "NW"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_399": {
+   "domain": "remedy",
+   "target": {
+    "condition": "south-west dip and door"
+   },
+   "steps": [
+    {
+     "text": "Fill any water source, pit or low floor at the south-west and close any door in its south or west wall; no building on a cut or extended south-west.",
+     "kind": "conduct",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_400": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "study",
+    "user": "child"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_401": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "user": "student",
+    "head": "E"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_402": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "user": "ill",
+    "zone": "mid E"
+   },
+   "effect": "good",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_403": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "use": "office",
+    "faces": "E"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_404": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "item": "cash",
+    "zone": "mid N"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_405": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "toilet",
+    "zone": "NE"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_406": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "open": "SW"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_407": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "stairs",
+    "zone": "centre"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_408": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "threshold": "yes"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_409": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "study",
+    "zone": "N E NE WSW"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_410": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "room": "study",
+    "window": "S"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_411": {
+   "domain": "remedy",
+   "target": {
+    "condition": "study aids"
+   },
+   "steps": [
+    {
+     "text": "Hang crystal balls north-east of the study and a pyramid over the table to lift memory and confidence.",
+     "kind": "conduct",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_412": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "aligned": "3"
+   },
+   "effect": "bad",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_413": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "study",
+    "back": "wall",
+    "front": "open"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_414": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "bedroom",
+    "mirror": "facing bed"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_415": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "bedroom",
+    "zone": "SW",
+    "user": "couple"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_416": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "facing": "W",
+    "room": "bedroom",
+    "zone": "W"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_417": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "open": "more SW"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_418": {
+   "domain": "vastu",
+   "element": "entry",
+   "cond": {
+    "vedha": "mid road"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_419": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "zone": "NE",
+    "built": "covered"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_420": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "extension": "SW NW sides"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_421": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "zone": "W or N-NE"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_422": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "kitchen",
+    "zone": "other"
+   },
+   "effect": "bad",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_423": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "room": "kitchen"
+   },
+   "effect": "good",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "prachin_vastu_shastra_424": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "direction": "compass"
+   },
+   "effect": "good",
+   "advisable": true,
+   "weight": 1.0
+  }
+ }
+}

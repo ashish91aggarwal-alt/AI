@@ -1,0 +1,2930 @@
+{
+ "file": "lessons_on_vedic_astrology_2",
+ "coder": "drive modern batch",
+ "live": true,
+ "live_note": "Drive modern run R3, checked and switched on 22 Dec 2026",
+ "entries": {
+  "lessons_on_vedic_astrology_2_1": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "election weighting by panchanga limb",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_2": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "election-chart strength of panchanga limb lords",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_3": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "special tithi (elongation x n)",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_4": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "special tithi (elongation x n)",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_5": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "tithi junction time",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_6": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "native-specific weekday choice",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_7": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "transits to election-chart trines",
+   "traits": [
+    {
+     "key": "children_timing",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_8": {
+   "domain": "remedy",
+   "target": {
+    "condition": "starting a new activity"
+   },
+   "steps": [
+    {
+     "text": "Pray to the lord of the natal house that rules the activity",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_9": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "hora lord matched to natal house",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_10": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "kala lord of the hour",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_11": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "birth-time confidence gate for D60",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_12": {
+   "domain": "remedy",
+   "target": {
+    "condition": "choosing a remedy"
+   },
+   "steps": [
+    {
+     "text": "Prefer prayer and mantra over stones",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_13": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "D60 arudha lagna",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_14": {
+   "domain": "remedy",
+   "target": {
+    "condition": "dasha of a gandanta planet"
+   },
+   "steps": [
+    {
+     "text": "Chant the Mrityunjaya mantra",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_15": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "D30 nodes by sign element",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_16": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "level-wise dasha reference points",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_17": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "dasha quarter split",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_18": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "result exchange among co-tenants",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_19": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "karaka": [
+          "atma",
+          "Sun"
+         ]
+        },
+        {
+         "dasha": "Sun"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "karaka": [
+          "atma",
+          "Moon"
+         ]
+        },
+        {
+         "dasha": "Moon"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "karaka": [
+          "atma",
+          "Mars"
+         ]
+        },
+        {
+         "dasha": "Mars"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "karaka": [
+          "atma",
+          "Mercury"
+         ]
+        },
+        {
+         "dasha": "Mercury"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "karaka": [
+          "atma",
+          "Jupiter"
+         ]
+        },
+        {
+         "dasha": "Jupiter"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "karaka": [
+          "atma",
+          "Venus"
+         ]
+        },
+        {
+         "dasha": "Venus"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "karaka": [
+          "atma",
+          "Saturn"
+         ]
+        },
+        {
+         "dasha": "Saturn"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "karaka": [
+          "atma",
+          "Rahu"
+         ]
+        },
+        {
+         "dasha": "Rahu"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_20": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "dasha": "Saturn"
+        },
+        {
+         "bhukti": "Venus"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "dasha": "Venus"
+        },
+        {
+         "bhukti": "Saturn"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "spiritual_seeker",
+     "tone": "~"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_21": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "dasha_lord_of": 3
+          },
+          {
+           "dasha_lord_of": 8
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "career_changes",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_22": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Sun",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Sun",
+        "Ketu"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_23": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "natal-to-annual varga yoga repeat",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_24": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "role match natal vs annual",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_25": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "ashtakavarga of period lord",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_26": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "compressed annual vimshottari",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_27": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "conditional dasha node substitution",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_28": {
+   "domain": "method",
+   "maps_to": "engine/chart.py:vimshottari",
+   "status": "not_built",
+   "traits": [],
+   "weight": 1.0,
+   "data": {
+    "factor": "1/3",
+    "cycles": 3
+   },
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_29": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "bhukti weighting for event timing",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_31": {
+   "domain": "method",
+   "traits": [
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    },
+    {
+     "key": "determined",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "Sudarshana chakra dasa sign as reference house"
+  },
+  "lessons_on_vedic_astrology_2_32": {
+   "domain": "method",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "hardworking",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "Sudarshana chakra dasa sign as reference house"
+  },
+  "lessons_on_vedic_astrology_2_33": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        3
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Mercury",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        9
+       ]
+      },
+      {
+       "in_house": [
+        "Sun",
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_34": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "low_energy",
+     "tone": "-"
+    },
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_35": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      3
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_36": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      7
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_37": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      7
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_38": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      6
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_39": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      8
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "worrier",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_40": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "father_wellbeing",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_41": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      12
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_42": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "vipareeta yoga + marana karaka check",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_43": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      1,
+      8
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "ups_and_downs",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_44": {
+   "domain": "prashna",
+   "qtype": "any",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        1
+       ]
+      },
+      {
+       "aspects_house": [
+        "Jupiter",
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "verdict": "key",
+   "value": "question fit to answer",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_45": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "prashna navamsa link to natal",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_46": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "arudha padas (A3, AL)",
+   "traits": [
+    {
+     "key": "communication_work",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_47": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "arudha A9",
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_48": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "upapada and A6",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_49": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "badhaka lord = atmakaraka",
+   "traits": [
+    {
+     "key": "worrier",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_50": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "houses from arudha lagna",
+   "traits": [
+    {
+     "key": "determined",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_51": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "arudha pada position from AL",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_52": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "A8 conjunction with other arudhas",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_53": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "houses from arudha lagna",
+   "traits": [
+    {
+     "key": "ups_and_downs",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_54": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "houses from arudha lagna",
+   "traits": [
+    {
+     "key": "attractive",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_55": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "AL and A7 relation",
+   "traits": [
+    {
+     "key": "friendly",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_56": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Aries"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Mars",
+          "Capricorn"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Aries"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Ketu",
+          "Capricorn"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Taurus"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Mars",
+          "Aquarius"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Taurus"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Ketu",
+          "Aquarius"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Gemini"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Mars",
+          "Pisces"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Gemini"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Ketu",
+          "Pisces"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Cancer"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Mars",
+          "Aries"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Cancer"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Ketu",
+          "Aries"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Leo"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Mars",
+          "Taurus"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Leo"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Ketu",
+          "Taurus"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Virgo"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Mars",
+          "Gemini"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Virgo"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Ketu",
+          "Gemini"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Libra"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Mars",
+          "Cancer"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Libra"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Ketu",
+          "Cancer"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Scorpio"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Mars",
+          "Leo"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Scorpio"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Ketu",
+          "Leo"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Sagittarius"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Mars",
+          "Virgo"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Sagittarius"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Ketu",
+          "Virgo"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Capricorn"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Mars",
+          "Libra"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Capricorn"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Ketu",
+          "Libra"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Aquarius"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Mars",
+          "Scorpio"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Aquarius"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Ketu",
+          "Scorpio"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Pisces"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Mars",
+          "Sagittarius"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_varga": [
+          "D10",
+          "Lagna",
+          "Pisces"
+         ]
+        },
+        {
+         "in_varga": [
+          "D10",
+          "Ketu",
+          "Sagittarius"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "protective_work",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_57": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "D10 arudha lagna",
+   "traits": [
+    {
+     "key": "steady",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_58": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "D10 house strength by artha vs kama trines",
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "~"
+    },
+    {
+     "key": "works_for_others",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_59": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "D10 8th house",
+   "traits": [
+    {
+     "key": "career_changes",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_60": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py:all_vargas",
+   "status": "partial",
+   "traits": [],
+   "weight": 1.0,
+   "data": {
+    "4": "school",
+    "9": "bachelor",
+    "2": "masters"
+   },
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_61": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "D4 houses and arudhas",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_62": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "dasha": "Jupiter"
+      },
+      {
+       "dasha": "Venus"
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_63": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Mars-Rahu conjunction in a divisional chart"
+   },
+   "steps": [
+    {
+     "text": "Pray to Lord Subrahmanya (Kartikeya)",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_64": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      5
+     ]
+    },
+    {
+     "in_house": [
+      "Rahu",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_65": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lagna": "Aries"
+          },
+          {
+           "lagna": "Cancer"
+          },
+          {
+           "lagna": "Libra"
+          },
+          {
+           "lagna": "Capricorn"
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            11
+           ]
+          },
+          {
+           "lord_in": [
+            7,
+            11
+           ]
+          },
+          {
+           "lord_with": [
+            11,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lagna": "Taurus"
+          },
+          {
+           "lagna": "Leo"
+          },
+          {
+           "lagna": "Scorpio"
+          },
+          {
+           "lagna": "Aquarius"
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            9
+           ]
+          },
+          {
+           "lord_in": [
+            7,
+            9
+           ]
+          },
+          {
+           "lord_with": [
+            9,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lagna": "Gemini"
+          },
+          {
+           "lagna": "Virgo"
+          },
+          {
+           "lagna": "Sagittarius"
+          },
+          {
+           "lagna": "Pisces"
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            7
+           ]
+          },
+          {
+           "lord_in": [
+            7,
+            7
+           ]
+          },
+          {
+           "lord_with": [
+            7,
+            "Rahu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "lives_abroad",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_66": {
+   "domain": "natal",
+   "cond": [
+    {
+     "alone": "Rahu"
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Rahu",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Leo"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_67": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      5,
+      12
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "spiritual_study",
+     "tone": "+"
+    },
+    {
+     "key": "interest_in_astrology",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_68": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      5,
+      11
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "enjoys_pleasures",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_69": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      2
+     ]
+    },
+    {
+     "in_house": [
+      "Venus",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "sweet_speech",
+     "tone": "+"
+    },
+    {
+     "key": "eloquent",
+     "tone": "+"
+    },
+    {
+     "key": "kind",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_70": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Moon",
+      "Venus"
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Moon",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        2
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        3
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        10
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        11
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_71": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "eloquent",
+     "tone": "+"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_72": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "eloquent",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_73": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      8
+     ]
+    },
+    {
+     "in_sign": [
+      "Rahu",
+      "Scorpio"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "interest_in_astrology",
+     "tone": "+"
+    },
+    {
+     "key": "ups_and_downs",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_74": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "lagna lord placement inside D20",
+   "traits": [
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_75": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "D20 7th-8th lord placement",
+   "traits": [
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_76": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "lagna lord placement inside a varga",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_77": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "lagna lord affliction inside D30",
+   "traits": [
+    {
+     "key": "worrier",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_78": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "vaiseshikamsa dignity of 9th lord",
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_79": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "house from navamsa atmakaraka + aspects",
+   "traits": [
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_80": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "count of malefic aspects on a planet",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_81": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "maraka planet animal table",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_82": {
+   "domain": "omen",
+   "observe": "start of a solar or lunar eclipse",
+   "cond": {},
+   "effect": "event within 2-3 months",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_83": {
+   "domain": "omen",
+   "observe": "eclipse chart preceding an election",
+   "cond": {},
+   "effect": "ruling party loses if 10th is afflicted",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_84": {
+   "domain": "omen",
+   "observe": "eclipse chart: Moon in Pisces-Aries junction",
+   "cond": {},
+   "effect": "flash floods",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_85": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "new-moon ingress chart by sign",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_86": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "national chart houses and arudhas",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_87": {
+   "domain": "omen",
+   "observe": "latta of Saturn, Venus or Mars in the sarvatobhadra chakra",
+   "cond": {},
+   "effect": "oil up / trade down / war slump",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_88": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "mundane market significators",
+   "traits": [
+    {
+     "key": "gains_through_friends",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_89": {
+   "domain": "method",
+   "maps_to": "engine/rare_more.py:sarvatobhadra",
+   "status": "partial",
+   "traits": [],
+   "weight": 1.0,
+   "data": {
+    "Sun": [
+     14,
+     15
+    ],
+    "Moon": [
+     14,
+     15
+    ],
+    "Mars": [
+     1,
+     3,
+     7,
+     8,
+     15
+    ],
+    "Mercury": [
+     1,
+     15
+    ],
+    "Venus": [
+     1,
+     15
+    ],
+    "Jupiter": [
+     10,
+     15,
+     19
+    ],
+    "Saturn": [
+     3,
+     5,
+     15,
+     19
+    ]
+   },
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_90": {
+   "domain": "remedy",
+   "target": {
+    "condition": "special stars from the birth star"
+   },
+   "steps": [
+    {
+     "text": "Birth star deity for overall good",
+     "kind": "prayer",
+     "cost": "free"
+    },
+    {
+     "text": "10th (karma) star deity for career",
+     "kind": "prayer",
+     "cost": "free"
+    },
+    {
+     "text": "Manasa star deity for peace of mind",
+     "kind": "prayer",
+     "cost": "free"
+    },
+    {
+     "text": "Abhisheka star deity for authority",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_91": {
+   "domain": "remedy",
+   "target": {
+    "condition": "feeling broken down"
+   },
+   "steps": [
+    {
+     "text": "Pray to the deity of the vainashika (23rd) star",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_92": {
+   "domain": "remedy",
+   "target": {
+    "condition": "dormant yoga"
+   },
+   "steps": [
+    {
+     "text": "Recite the nakshatra sukta stanza for the yoga planet's star",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_93": {
+   "domain": "remedy",
+   "target": {
+    "planet": "any"
+   },
+   "steps": [
+    {
+     "text": "Worship the Mahavidya form matched to the planet",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_94": {
+   "domain": "remedy",
+   "target": {
+    "condition": "debilitated or exalted planet"
+   },
+   "steps": [
+    {
+     "text": "Debilitated: pray to a female form of the planet's deity",
+     "kind": "prayer",
+     "cost": "free"
+    },
+    {
+     "text": "Exalted: pray to a male form",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_95": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Moon afflicted by Saturn"
+   },
+   "steps": [
+    {
+     "text": "Pray to Kali as a mother",
+     "kind": "prayer",
+     "cost": "free"
+    },
+    {
+     "text": "In a Mars sign pray to Chandi",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_96": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Moon"
+   },
+   "steps": [
+    {
+     "text": "Read the middle charitra of Durga Saptashati",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_97": {
+   "domain": "remedy",
+   "target": {
+    "condition": "seeking work"
+   },
+   "steps": [
+    {
+     "text": "Keep a light fast on the weekday ruling the 10th house arudha sign",
+     "kind": "vrata",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_98": {
+   "domain": "remedy",
+   "target": {
+    "condition": "marriage and its continuance"
+   },
+   "steps": [
+    {
+     "text": "Pray to the deity of the lord of the 2nd from upapada",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_99": {
+   "domain": "natal",
+   "cond": [
+    {
+     "malefic_in": 10
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_100": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Ketu",
+      8
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "long_life",
+     "tone": "+"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "interest_in_astrology",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_101": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Ketu",
+    "from_lagna": 8
+   },
+   "traits": [
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_102": {
+   "domain": "natal",
+   "cond": [
+    {
+     "malefic_in": 4
+    }
+   ],
+   "traits": [
+    {
+     "key": "worrier",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_103": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_varga": [
+        "D30",
+        "Moon",
+        "Aries"
+       ]
+      },
+      {
+       "in_varga": [
+        "D30",
+        "Moon",
+        "Scorpio"
+       ]
+      },
+      {
+       "in_varga": [
+        "D30",
+        "Moon",
+        "Gemini"
+       ]
+      },
+      {
+       "in_varga": [
+        "D30",
+        "Moon",
+        "Virgo"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "emotional",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_104": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "D11/D30 placements",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_105": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Sun",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Sun",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_106": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "D7 child order and sex",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_107": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "D7 spouse-wise child counting",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_108": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "navamsa 6th and 12th house",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_109": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "second upapada",
+   "traits": [
+    {
+     "key": "multiple_marriages",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "lessons_on_vedic_astrology_2_110": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "graha arudhas in D12",
+   "traits": [
+    {
+     "key": "parent_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_111": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "houses from arudha lagna",
+   "traits": [
+    {
+     "key": "determined",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_30#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "lords_together": [
+          9,
+          10
+         ]
+        },
+        {
+         "lord_in": [
+          9,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          9,
+          10
+         ]
+        },
+        {
+         "lord_in": [
+          9,
+          5
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          9,
+          10
+         ]
+        },
+        {
+         "lord_in": [
+          9,
+          9
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          4,
+          5
+         ]
+        },
+        {
+         "lord_in": [
+          4,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          4,
+          5
+         ]
+        },
+        {
+         "lord_in": [
+          4,
+          5
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          4,
+          5
+         ]
+        },
+        {
+         "lord_in": [
+          4,
+          9
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          5,
+          10
+         ]
+        },
+        {
+         "lord_in": [
+          5,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          5,
+          10
+         ]
+        },
+        {
+         "lord_in": [
+          5,
+          5
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          5,
+          10
+         ]
+        },
+        {
+         "lord_in": [
+          5,
+          9
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_30#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "lords_together": [
+          9,
+          10
+         ]
+        },
+        {
+         "lord_in": [
+          9,
+          4
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          9,
+          10
+         ]
+        },
+        {
+         "lord_in": [
+          9,
+          7
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          9,
+          10
+         ]
+        },
+        {
+         "lord_in": [
+          9,
+          10
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          4,
+          5
+         ]
+        },
+        {
+         "lord_in": [
+          4,
+          4
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          4,
+          5
+         ]
+        },
+        {
+         "lord_in": [
+          4,
+          7
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          4,
+          5
+         ]
+        },
+        {
+         "lord_in": [
+          4,
+          10
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          5,
+          10
+         ]
+        },
+        {
+         "lord_in": [
+          5,
+          4
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          5,
+          10
+         ]
+        },
+        {
+         "lord_in": [
+          5,
+          7
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          5,
+          10
+         ]
+        },
+        {
+         "lord_in": [
+          5,
+          10
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "lessons_on_vedic_astrology_2_30#c": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "lords_together": [
+          9,
+          10
+         ]
+        },
+        {
+         "lord_in": [
+          9,
+          8
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          4,
+          5
+         ]
+        },
+        {
+         "lord_in": [
+          4,
+          8
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          5,
+          10
+         ]
+        },
+        {
+         "lord_in": [
+          5,
+          8
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "ups_and_downs",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  }
+ }
+}

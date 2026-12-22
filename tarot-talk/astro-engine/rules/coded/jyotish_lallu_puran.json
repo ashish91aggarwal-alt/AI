@@ -1,0 +1,3809 @@
+{
+ "file": "jyotish_lallu_puran",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R11, checked and switched on 22 Dec 2026",
+ "new_vocab": {
+  "public_disgrace": {
+   "theme": "status",
+   "tone": "-",
+   "client": false,
+   "en": "a public setback or disgrace",
+   "hi": "सार्वजनिक अपयश"
+  },
+  "legal_trouble": {
+   "theme": "other",
+   "tone": "-",
+   "client": false,
+   "en": "accusations, court or custody trouble",
+   "hi": "आरोप या कानूनी कष्ट"
+  },
+  "mental_strain": {
+   "theme": "health",
+   "tone": "-",
+   "client": false,
+   "en": "mental torment",
+   "hi": "मानसिक कष्ट"
+  },
+  "addiction_risk": {
+   "theme": "health",
+   "tone": "-",
+   "client": false,
+   "en": "intoxicant habit",
+   "hi": "नशे की प्रवृत्ति"
+  },
+  "accident_prone": {
+   "theme": "health",
+   "tone": "-",
+   "client": false,
+   "en": "prone to accidents",
+   "hi": "दुर्घटना की आशंका"
+  },
+  "anxious": {
+   "theme": "mind",
+   "tone": "-",
+   "client": false,
+   "en": "anxious, fearful",
+   "hi": "चिंता"
+  },
+  "low_recognition": {
+   "theme": "status",
+   "tone": "-",
+   "client": false,
+   "en": "little credit for work",
+   "hi": "काम का श्रेय कम"
+  },
+  "poor_judgement": {
+   "theme": "mind",
+   "tone": "-",
+   "client": false,
+   "en": "acts without seeing consequences",
+   "hi": "बिना सोचे काम"
+  },
+  "resourceful": {
+   "theme": "money",
+   "tone": "+",
+   "client": false,
+   "en": "makes much from little",
+   "hi": "साधारण से भी लाभ"
+  },
+  "selfless": {
+   "theme": "nature",
+   "tone": "+",
+   "client": false,
+   "en": "helps without reward",
+   "hi": "निस्वार्थ"
+  },
+  "showy": {
+   "theme": "nature",
+   "tone": "~",
+   "client": false,
+   "en": "show of wealth",
+   "hi": "दिखावा"
+  },
+  "harsh_nature": {
+   "theme": "nature",
+   "tone": "-",
+   "client": false,
+   "en": "harsh nature",
+   "hi": "कठोर स्वभाव"
+  },
+  "relatives_concerns": {
+   "theme": "family",
+   "tone": "-",
+   "client": false,
+   "en": "grief or worry over relatives",
+   "hi": "परिजनों की चिंता"
+  }
+ },
+ "entries": {
+  "jyotish_lallu_puran_1": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Saturn",
+     10
+    ]
+   },
+   "traits": [
+    {
+     "key": "poor_judgement",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_2": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Saturn",
+       6
+      ]
+     },
+     {
+      "in_house": [
+       "Ketu",
+       10
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "skilful",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_3": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Ketu",
+     9
+    ]
+   },
+   "traits": [
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    },
+    {
+     "key": "perceptive",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_4": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "with": [
+       "Moon",
+       "Saturn"
+      ]
+     },
+     {
+      "with": [
+       "Moon",
+       "Rahu"
+      ]
+     },
+     {
+      "with": [
+       "Moon",
+       "Mercury"
+      ]
+     },
+     {
+      "with": [
+       "Moon",
+       "Mars"
+      ]
+     },
+     {
+      "all": [
+       {
+        "with": [
+         "Moon",
+         "Venus"
+        ]
+       },
+       {
+        "with": [
+         "Moon",
+         "Rahu"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_5": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Jupiter",
+     "Saturn"
+    ]
+   },
+   "traits": [
+    {
+     "key": "secretive",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_6": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Sun",
+       "Mercury"
+      ]
+     },
+     {
+      "with": [
+       "Sun",
+       "Saturn"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "money_making_skill",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_7": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Moon",
+       "Mercury"
+      ]
+     },
+     {
+      "with": [
+       "Moon",
+       "Saturn"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_8": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Moon",
+       "Mercury"
+      ]
+     },
+     {
+      "with": [
+       "Moon",
+       "Rahu"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_9": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Mercury",
+     8
+    ]
+   },
+   "traits": [
+    {
+     "key": "multiple_marriages",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_10": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_sign": [
+       "Mercury",
+       "Gemini"
+      ]
+     },
+     {
+      "in_sign": [
+       "Mercury",
+       "Virgo"
+      ]
+     },
+     {
+      "in_sign": [
+       "Mercury",
+       "Sagittarius"
+      ]
+     },
+     {
+      "in_sign": [
+       "Mercury",
+       "Pisces"
+      ]
+     },
+     {
+      "in_sign": [
+       "Mercury",
+       "Aries"
+      ]
+     },
+     {
+      "in_sign": [
+       "Mercury",
+       "Cancer"
+      ]
+     },
+     {
+      "in_sign": [
+       "Mercury",
+       "Libra"
+      ]
+     },
+     {
+      "in_sign": [
+       "Mercury",
+       "Capricorn"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "multiple_marriages",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_11": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Mercury",
+       3
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       8
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       9
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       11
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       12
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_12": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Mercury",
+     4
+    ]
+   },
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "mental_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_13": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Mercury",
+     5
+    ]
+   },
+   "traits": [
+    {
+     "key": "short_tempered",
+     "tone": "-"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_14": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Jupiter",
+     4
+    ]
+   },
+   "traits": [
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    },
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_15": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Jupiter",
+       7
+      ]
+     },
+     {
+      "in_house": [
+       "Jupiter",
+       10
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_16": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Jupiter",
+     12
+    ]
+   },
+   "traits": [
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    },
+    {
+     "key": "anxious",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_17": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Sun",
+     7
+    ]
+   },
+   "traits": [
+    {
+     "key": "leadership",
+     "tone": "~"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_18": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Sun",
+     12
+    ]
+   },
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_19": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Venus",
+     10
+    ]
+   },
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_20": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Venus",
+     10
+    ]
+   },
+   "traits": [
+    {
+     "key": "romantic",
+     "tone": "~"
+    },
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_21": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Venus",
+     4
+    ]
+   },
+   "traits": [
+    {
+     "key": "multiple_marriages",
+     "tone": "~"
+    },
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_22": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_sign": [
+       "Venus",
+       "Aries"
+      ]
+     },
+     {
+      "in_sign": [
+       "Venus",
+       "Cancer"
+      ]
+     },
+     {
+      "in_sign": [
+       "Venus",
+       "Libra"
+      ]
+     },
+     {
+      "in_sign": [
+       "Venus",
+       "Capricorn"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_23": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "in_house": [
+         "Saturn",
+         4
+        ]
+       },
+       {
+        "in_house": [
+         "Moon",
+         4
+        ]
+       }
+      ]
+     },
+     {
+      "in_house": [
+       "Jupiter",
+       10
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "legal_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_24": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Sun",
+       8
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       8
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "losses_through_authority",
+     "tone": "-"
+    },
+    {
+     "key": "accident_prone",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_25": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Sun",
+     "Rahu"
+    ]
+   },
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_26": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Sun",
+       "Mercury"
+      ]
+     },
+     {
+      "with": [
+       "Sun",
+       "Rahu"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    },
+    {
+     "key": "legal_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_27": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Sun",
+       "Venus"
+      ]
+     },
+     {
+      "with": [
+       "Sun",
+       "Rahu"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_28": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Mars",
+       "Mercury"
+      ]
+     },
+     {
+      "with": [
+       "Mars",
+       "Rahu"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "accident_prone",
+     "tone": "-"
+    },
+    {
+     "key": "mental_strain",
+     "tone": "-"
+    },
+    {
+     "key": "short_tempered",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_29": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "with": [
+       "Mars",
+       "Ketu"
+      ]
+     },
+     {
+      "with": [
+       "Mars",
+       "Rahu"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_30": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Moon",
+     "Venus"
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_31": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Mars",
+       "Mercury"
+      ]
+     },
+     {
+      "with": [
+       "Mars",
+       "Venus"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_32": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Sun",
+     "Mars"
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_33": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Mars",
+     "Saturn"
+    ]
+   },
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_34": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Mars",
+       "Mercury"
+      ]
+     },
+     {
+      "with": [
+       "Mars",
+       "Ketu"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "legal_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_36": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Jupiter",
+     "Venus"
+    ]
+   },
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "showy",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_37": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Mercury",
+     "Jupiter"
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_38": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Jupiter",
+     "Saturn"
+    ]
+   },
+   "traits": [
+    {
+     "key": "secretive",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_39": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Jupiter",
+     "Rahu"
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_40": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Jupiter",
+     "Ketu"
+    ]
+   },
+   "traits": [
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_41": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Jupiter",
+     "Mars"
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_43": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Sun",
+     "Saturn"
+    ]
+   },
+   "traits": [
+    {
+     "key": "father_hardship",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_44": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Mars",
+     "Rahu"
+    ]
+   },
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    },
+    {
+     "key": "sibling_friction",
+     "tone": "-"
+    },
+    {
+     "key": "legal_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_45": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Jupiter",
+       "Mars"
+      ]
+     },
+     {
+      "with": [
+       "Jupiter",
+       "Rahu"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    },
+    {
+     "key": "influential",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_46": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Mercury",
+       "Jupiter"
+      ]
+     },
+     {
+      "with": [
+       "Mercury",
+       "Venus"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "romantic",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_47": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Mars",
+     "Mercury"
+    ]
+   },
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_48": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Mars",
+     "Venus"
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_49": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Venus",
+     "Rahu"
+    ]
+   },
+   "traits": [
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_50": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Mars",
+     "Ketu"
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_51": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Sun",
+       "Mercury"
+      ]
+     },
+     {
+      "with": [
+       "Sun",
+       "Mars"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "courageous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_52": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Venus",
+     1
+    ]
+   },
+   "traits": [
+    {
+     "key": "romantic",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_53": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Venus",
+     3
+    ]
+   },
+   "traits": [
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_54": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Venus",
+     6
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_55": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Venus",
+     8
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_56": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Moon",
+     "Rahu"
+    ]
+   },
+   "traits": [
+    {
+     "key": "mental_strain",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_57": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Mars",
+     "Venus"
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_58": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "with": [
+         "Sun",
+         "Saturn"
+        ]
+       },
+       {
+        "with": [
+         "Sun",
+         "Venus"
+        ]
+       },
+       {
+        "with": [
+         "Sun",
+         "Ketu"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "with": [
+         "Sun",
+         "Mars"
+        ]
+       },
+       {
+        "with": [
+         "Sun",
+         "Jupiter"
+        ]
+       },
+       {
+        "with": [
+         "Sun",
+         "Venus"
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "with": [
+         "Sun",
+         "Mercury"
+        ]
+       },
+       {
+        "with": [
+         "Sun",
+         "Venus"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_59": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Venus",
+       4
+      ]
+     },
+     {
+      "with": [
+       "Sun",
+       "Mercury"
+      ]
+     },
+     {
+      "with": [
+       "Sun",
+       "Rahu"
+      ]
+     },
+     {
+      "in_house": [
+       "Ketu",
+       10
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "note": "house of the Sun-Mercury-Rahu group not stated",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_60": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Mars",
+       "Venus"
+      ]
+     },
+     {
+      "with": [
+       "Mars",
+       "Saturn"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "has_support",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_61": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Sun",
+       "Mercury"
+      ]
+     },
+     {
+      "with": [
+       "Sun",
+       "Venus"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "romantic",
+     "tone": "~"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_62": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Sun",
+       "Mercury"
+      ]
+     },
+     {
+      "with": [
+       "Sun",
+       "Venus"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "artistic",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_63": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Sun",
+       "Mercury"
+      ]
+     },
+     {
+      "with": [
+       "Sun",
+       "Ketu"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "low_recognition",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_64": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Mercury",
+     "Rahu"
+    ]
+   },
+   "traits": [
+    {
+     "key": "legal_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "mental_strain",
+     "tone": "-"
+    },
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_65": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Rahu",
+       1
+      ]
+     },
+     {
+      "in_house": [
+       "Rahu",
+       5
+      ]
+     },
+     {
+      "in_house": [
+       "Rahu",
+       7
+      ]
+     },
+     {
+      "in_house": [
+       "Rahu",
+       8
+      ]
+     },
+     {
+      "in_house": [
+       "Rahu",
+       11
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "career_changes",
+     "tone": "-"
+    },
+    {
+     "key": "questionable_conduct",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_66": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Ketu",
+       8
+      ]
+     },
+     {
+      "in_house": [
+       "Ketu",
+       10
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_67": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Rahu",
+     4
+    ]
+   },
+   "traits": [
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    },
+    {
+     "key": "home_needs_care",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_68": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Saturn",
+       10
+      ]
+     },
+     {
+      "in_house": [
+       "Rahu",
+       10
+      ]
+     },
+     {
+      "in_house": [
+       "Sun",
+       10
+      ]
+     },
+     {
+      "in_house": [
+       "Jupiter",
+       10
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mental_strain",
+     "tone": "-"
+    },
+    {
+     "key": "poor_judgement",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_69": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Jupiter",
+       10
+      ]
+     },
+     {
+      "any": [
+       {
+        "in_house": [
+         "Sun",
+         2
+        ]
+       },
+       {
+        "in_house": [
+         "Moon",
+         2
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_70": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Saturn",
+     "Rahu"
+    ]
+   },
+   "traits": [
+    {
+     "key": "home_needs_care",
+     "tone": "-"
+    },
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_71": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Saturn",
+     "Ketu"
+    ]
+   },
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "career_changes",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_72": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Saturn",
+       "Mars"
+      ]
+     },
+     {
+      "any": [
+       {
+        "with": [
+         "Saturn",
+         "Rahu"
+        ]
+       },
+       {
+        "with": [
+         "Saturn",
+         "Ketu"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_73": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Saturn",
+    "natal_planet": "Sun"
+   },
+   "traits": [
+    {
+     "key": "father_hardship",
+     "tone": "-"
+    },
+    {
+     "key": "losses_through_authority",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_74": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Saturn",
+       1
+      ]
+     },
+     {
+      "in_house": [
+       "Jupiter",
+       7
+      ]
+     },
+     {
+      "in_house": [
+       "Sun",
+       12
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       12
+      ]
+     },
+     {
+      "in_house": [
+       "Venus",
+       12
+      ]
+     },
+     {
+      "in_house": [
+       "Ketu",
+       12
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_75": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Mars",
+       10
+      ]
+     },
+     {
+      "in_house": [
+       "Saturn",
+       4
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "legal_trouble",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_76": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Mars",
+       12
+      ]
+     },
+     {
+      "any": [
+       {
+        "in_house": [
+         "Ketu",
+         3
+        ]
+       },
+       {
+        "in_house": [
+         "Ketu",
+         8
+        ]
+       },
+       {
+        "in_house": [
+         "Jupiter",
+         2
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "has_support",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_77": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Jupiter",
+       1
+      ]
+     },
+     {
+      "in_house": [
+       "Mars",
+       7
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_78": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Jupiter",
+       4
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       10
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_79": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Jupiter",
+       5
+      ]
+     },
+     {
+      "in_house": [
+       "Ketu",
+       11
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_80": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Jupiter",
+       10
+      ]
+     },
+     {
+      "in_house": [
+       "Venus",
+       4
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "resourceful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_81": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Mars",
+       4
+      ]
+     },
+     {
+      "in_house": [
+       "Moon",
+       4
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "business_minded",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_82": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "in_house": [
+         "Jupiter",
+         10
+        ]
+       },
+       {
+        "in_house": [
+         "Saturn",
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Mercury",
+         3
+        ]
+       },
+       {
+        "in_house": [
+         "Jupiter",
+         4
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "debts",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_83": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Jupiter",
+       4
+      ]
+     },
+     {
+      "in_house": [
+       "Mars",
+       3
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "relatives_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_84": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Mercury",
+       7
+      ]
+     },
+     {
+      "any": [
+       {
+        "in_house": [
+         "Mars",
+         1
+        ]
+       },
+       {
+        "in_house": [
+         "Mars",
+         7
+        ]
+       },
+       {
+        "in_house": [
+         "Mars",
+         8
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    }
+   ],
+   "note": "table row read as both conditions together",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_85": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Mercury",
+     "Rahu"
+    ]
+   },
+   "traits": [
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "debts",
+     "tone": "-"
+    },
+    {
+     "key": "addiction_risk",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_86": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Mars",
+       "Mercury"
+      ]
+     },
+     {
+      "with": [
+       "Mars",
+       "Rahu"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "accident_prone",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_87": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Mars",
+       "Mercury"
+      ]
+     },
+     {
+      "with": [
+       "Mars",
+       "Ketu"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "eloquent",
+     "tone": "+"
+    },
+    {
+     "key": "low_recognition",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_88": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Sun",
+       "Saturn"
+      ]
+     },
+     {
+      "with": [
+       "Sun",
+       "Mars"
+      ]
+     },
+     {
+      "with": [
+       "Sun",
+       "Ketu"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_89": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Sun",
+       "Mars"
+      ]
+     },
+     {
+      "with": [
+       "Sun",
+       "Rahu"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "~"
+    },
+    {
+     "key": "losses_through_authority",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_90": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Sun",
+       "Saturn"
+      ]
+     },
+     {
+      "with": [
+       "Sun",
+       "Mars"
+      ]
+     },
+     {
+      "with": [
+       "Sun",
+       "Rahu"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "harsh_nature",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_91": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "in_house": [
+         "Mercury",
+         3
+        ]
+       },
+       {
+        "in_house": [
+         "Mercury",
+         8
+        ]
+       },
+       {
+        "in_house": [
+         "Mercury",
+         9
+        ]
+       },
+       {
+        "in_house": [
+         "Mercury",
+         12
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "in_house": [
+         "Rahu",
+         1
+        ]
+       },
+       {
+        "in_house": [
+         "Rahu",
+         5
+        ]
+       },
+       {
+        "in_house": [
+         "Rahu",
+         7
+        ]
+       },
+       {
+        "in_house": [
+         "Rahu",
+         8
+        ]
+       },
+       {
+        "in_house": [
+         "Rahu",
+         11
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mental_strain",
+     "tone": "-"
+    },
+    {
+     "key": "legal_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_92": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Mercury",
+    "natal_planet": "Rahu"
+   },
+   "traits": [
+    {
+     "key": "mental_strain",
+     "tone": "-"
+    },
+    {
+     "key": "legal_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_93": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Rahu",
+    "natal_planet": "Mercury"
+   },
+   "traits": [
+    {
+     "key": "mental_strain",
+     "tone": "-"
+    },
+    {
+     "key": "legal_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_94": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Sun",
+       "Mercury"
+      ]
+     },
+     {
+      "any": [
+       {
+        "with": [
+         "Sun",
+         "Rahu"
+        ]
+       },
+       {
+        "with": [
+         "Sun",
+         "Ketu"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "selfless",
+     "tone": "+"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_95": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "with": [
+       "Sun",
+       "Mercury"
+      ]
+     },
+     {
+      "any": [
+       {
+        "with": [
+         "Sun",
+         "Rahu"
+        ]
+       },
+       {
+        "with": [
+         "Sun",
+         "Ketu"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mental_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_96": {
+   "domain": "natal",
+   "cond": {
+    "with": [
+     "Mercury",
+     "Rahu"
+    ]
+   },
+   "traits": [
+    {
+     "key": "technical_work",
+     "tone": "+"
+    },
+    {
+     "key": "logical_mind",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_97": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "any": [
+       {
+        "in_house": [
+         "Jupiter",
+         2
+        ]
+       },
+       {
+        "in_house": [
+         "Jupiter",
+         9
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "in_house": [
+         "Ketu",
+         2
+        ]
+       },
+       {
+        "in_house": [
+         "Ketu",
+         9
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "perceptive",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_98": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Jupiter",
+       4
+      ]
+     },
+     {
+      "any": [
+       {
+        "in_house": [
+         "Ketu",
+         5
+        ]
+       },
+       {
+        "in_house": [
+         "Ketu",
+         9
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "perceptive",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_99": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Mercury",
+       2
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       5
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       6
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "perceptive",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_100": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "in_house": [
+         "Saturn",
+         8
+        ]
+       },
+       {
+        "in_house": [
+         "Rahu",
+         8
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "aspected_by": [
+         "Saturn",
+         "Rahu"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Rahu",
+         "Saturn"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "accident_prone",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_101": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Sun",
+       10
+      ]
+     },
+     {
+      "in_house": [
+       "Saturn",
+       10
+      ]
+     },
+     {
+      "in_house": [
+       "Rahu",
+       10
+      ]
+     },
+     {
+      "in_house": [
+       "Jupiter",
+       10
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "mental_strain",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_102": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Mercury",
+       2
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       3
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       5
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       7
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       8
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       9
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       11
+      ]
+     },
+     {
+      "in_house": [
+       "Mercury",
+       12
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "harsh_speech",
+     "tone": "-"
+    },
+    {
+     "key": "short_tempered",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_103": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Saturn",
+    "from_lagna": 6
+   },
+   "traits": [
+    {
+     "key": "legal_trouble",
+     "tone": "-"
+    },
+    {
+     "key": "public_disgrace",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_104": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Mars",
+    "natal_planet": "Ketu"
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_105": {
+   "domain": "natal",
+   "cond": {
+    "aspected_by": [
+     "Rahu",
+     "Mars"
+    ]
+   },
+   "traits": [
+    {
+     "key": "has_support",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_106": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "door": "main",
+    "zone": [
+     "NE",
+     "W"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_107": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "door": "main",
+    "facing": "S"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_108": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "under": "stairs",
+    "room": [
+     "kitchen",
+     "bathroom",
+     "toilet"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_109": {
+   "domain": "vastu",
+   "element": "shape",
+   "cond": {
+    "built_sides": 3
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_110": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "high_heavy": [
+     "S",
+     "W"
+    ],
+    "low_open": [
+     "N",
+     "E"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_111": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "decor": [
+     "jungle scene",
+     "relics",
+     "violent images"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_112": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "object": "overhead tank",
+    "zone": "NW",
+    "shape": "square"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_113": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "object": "underground water and pump",
+    "zone": "NE"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_114": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "object": "tank",
+    "shape": "round"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_115": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "object": [
+     "pump",
+     "round tank"
+    ],
+    "under": "stairs"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_116": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "toilet",
+    "seat_facing": "E"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_117": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "elders": [
+     "S",
+     "SW"
+    ],
+    "young": "W",
+    "guest_room": "NE",
+    "guest_room_not": "S"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_118": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "object": "valuables cupboard",
+    "zone": "W",
+    "facing": "N"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_119": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "at": "crossroads"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_120": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "neighbour": "politician or official"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_121": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "neighbour": "bad-natured"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_122": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "near": [
+     "peepal",
+     "thorny plants"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_123": {
+   "domain": "vastu",
+   "element": "site",
+   "cond": {
+    "near": "muddy pond"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_124": {
+   "domain": "vastu",
+   "element": "tree",
+   "cond": {
+    "plant": [
+     "cactus",
+     "thorny"
+    ],
+    "near": [
+     "tulsi",
+     "electrical appliances"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_125": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "object": [
+     "broken bed or chair",
+     "stopped clock",
+     "cracked glass, china or clay"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_126": {
+   "domain": "vastu",
+   "element": "plot",
+   "cond": {
+    "open_earth": false
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_127": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "object": "hand pump or well",
+    "dry": true
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_128": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "defect": "cracks"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_129": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "object": "roof grille"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_130": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "object": "shaft",
+    "zone": [
+     "S",
+     "W"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_131": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "object": [
+     "iron or wooden pillar",
+     "construction over a well"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_132": {
+   "domain": "vastu",
+   "element": "well",
+   "cond": {
+    "object": "septic tank",
+    "inside_building": true
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_133": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "object": [
+     "underground or roof furnace",
+     "kiln-burnt fill"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_134": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Saturn",
+    "from_lagna": 1
+   },
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "note": "construction only; houses 1,3,5,6,8,10,11",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_134#3": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Saturn",
+    "from_lagna": 3
+   },
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "note": "construction only; houses 1,3,5,6,8,10,11",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_134#5": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Saturn",
+    "from_lagna": 5
+   },
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "note": "construction only; houses 1,3,5,6,8,10,11",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_134#6": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Saturn",
+    "from_lagna": 6
+   },
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "note": "construction only; houses 1,3,5,6,8,10,11",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_134#8": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Saturn",
+    "from_lagna": 8
+   },
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "note": "construction only; houses 1,3,5,6,8,10,11",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_134#10": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Saturn",
+    "from_lagna": 10
+   },
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "note": "construction only; houses 1,3,5,6,8,10,11",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_134#11": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Saturn",
+    "from_lagna": 11
+   },
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "note": "construction only; houses 1,3,5,6,8,10,11",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_135": {
+   "domain": "muhurta",
+   "event": "griha_arambha",
+   "bad": {
+    "tithi": [
+     4,
+     9,
+     14,
+     19,
+     24,
+     29
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_136": {
+   "domain": "method",
+   "status": "not_built",
+   "needs": "two charts with Saturn-over-Sun and Rahu-over-Mercury/Mars transit test",
+   "maps_to": "unmapped",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_lallu_puran_137": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bedroom harmony"
+   },
+   "steps": [
+    {
+     "text": "Keep only happy or mother-and-child pictures in the bedroom; move parents' photos to the drawing room.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_138": {
+   "domain": "remedy",
+   "target": {
+    "condition": "householder losing interest in worldly life"
+   },
+   "steps": [
+    {
+     "text": "Householders avoid wearing tulsi or rudraksha bead strings.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_139": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Mercury"
+   },
+   "steps": [
+    {
+     "text": "Do not wear an iron, steel or horseshoe ring on the middle finger.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_140": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Ketu"
+   },
+   "steps": [
+    {
+     "text": "Repair broken beds, chairs and footwear.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_141": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Jupiter, Sun or Saturn in the 10th"
+   },
+   "steps": [
+    {
+     "text": "Keep cap, turban or hair tidy.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_142": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Rahu in the 2nd or 11th"
+   },
+   "steps": [
+    {
+     "text": "Restock household salt before it runs out.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_143": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Venus in the 8th"
+   },
+   "steps": [
+    {
+     "text": "Wear clean, attractive clothes.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_144": {
+   "domain": "remedy",
+   "target": {
+    "condition": "general planetary relief"
+   },
+   "steps": [
+    {
+     "text": "Respect mother and elderly women.",
+     "kind": "conduct",
+     "cost": "free"
+    },
+    {
+     "text": "Feed cows, crows and dogs suitable food.",
+     "kind": "daan",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_145": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun, Mercury and Venus together"
+   },
+   "steps": [
+    {
+     "text": "Offer a ghee lamp at the community temple; at home only on festivals.",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_lallu_puran_146": {
+   "domain": "remedy",
+   "target": {
+    "condition": "Sun-Mercury with Rahu or Ketu"
+   },
+   "steps": [
+    {
+     "text": "Touch a little milk to the body before bathing.",
+     "kind": "snana",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  }
+ }
+}
