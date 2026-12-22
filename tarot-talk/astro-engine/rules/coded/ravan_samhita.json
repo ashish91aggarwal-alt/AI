@@ -1,0 +1,238 @@
+{
+ "file": "ravan_samhita",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R12, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "ravan_samhita_1": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "planet affliction"
+   },
+   "steps": [
+    {
+     "text": "On Saturday morning, touch the peepal tree with reverence.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "ravan_samhita_2": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "planet affliction"
+   },
+   "steps": [
+    {
+     "text": "Offer water and light a lamp at a peepal tree.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "ravan_samhita_3": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "planet affliction"
+   },
+   "steps": [
+    {
+     "text": "See and honour cows; speak or hear their praise.",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "ravan_samhita_4": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "planet affliction"
+   },
+   "steps": [
+    {
+     "text": "Gift a cow.",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "ravan_samhita_5": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "planet affliction"
+   },
+   "steps": [
+    {
+     "text": "Gift soft cloth to a Veda-learned Brahmin and see him off with respect.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "ravan_samhita_6": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Sun"
+   },
+   "steps": [
+    {
+     "text": "Give Sun's charity at sunrise, choosing affordable items.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "ravan_samhita_7": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Moon"
+   },
+   "steps": [
+    {
+     "text": "Give Moon's charity at dusk (cow-dust time), choosing affordable items.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "ravan_samhita_8": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Mars"
+   },
+   "steps": [
+    {
+     "text": "Give Mars's charity in the first two ghatis (about 48 minutes) of the morning, choosing affordable items.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "ravan_samhita_9": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Mercury"
+   },
+   "steps": [
+    {
+     "text": "Give Mercury's charity in the first five ghatis (about two hours) of the morning, choosing affordable items.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "ravan_samhita_10": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Jupiter"
+   },
+   "steps": [
+    {
+     "text": "Give Jupiter's charity at the evening twilight, choosing affordable items.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "ravan_samhita_11": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Venus"
+   },
+   "steps": [
+    {
+     "text": "Give Venus's charity at sunrise, choosing affordable items.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "ravan_samhita_12": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Saturn"
+   },
+   "steps": [
+    {
+     "text": "Give Saturn's charity at midday, choosing affordable items.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "ravan_samhita_13": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Rahu"
+   },
+   "steps": [
+    {
+     "text": "Give Rahu's charity at night, choosing affordable items.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "ravan_samhita_14": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Ketu"
+   },
+   "steps": [
+    {
+     "text": "Give Ketu's charity at night, choosing affordable items.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "ravan_samhita_15": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "planetary fault-cancellation order (book does not state the placement that activates it)",
+   "data": {
+    "cancels_count": {
+     "Mercury": 1,
+     "Saturn": 2,
+     "Mars": 4,
+     "Jupiter": 5,
+     "Moon": 6,
+     "Sun": 7
+    },
+    "Mercury_cancels": "Rahu"
+   },
+   "advisable": false,
+   "weight": 1.0
+  }
+ }
+}
