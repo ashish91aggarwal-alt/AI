@@ -51,6 +51,13 @@ ADOPTED = [
   "BPHS 32.3-8, 32.13-17 (Santhanam), rules/corpus/bphs_32_34_39_40.json, coded", "BPHS read-list audit (topic_queue)", "engine/nakshatra_lore.py chara_karakas_8"),
  ("ashwini_healing_theme", "C", "Ashwini's deities are the Ashvini Kumaras, physicians of the gods; it is a swift (laghu) star, so its themes are healing, help and quick starts",
   "Deity: Taittiriya Brahmana (rules/remedy_universe.py); laghu class: engine/muhurta.py; healing link in several modern authorities", "officiallovegautam DY1n_IsT3mb", "theme only, no health claim; deity (A) and laghu class (A) are facts, the healing theme joins them (C); 'their presence heals others' not adopted"),
+ # 22 Dec 2026 daily run
+ ("lord_amsa_verse", "A", "What a kendra lord, the 5th lord or the 9th lord gives by its count of good vargas out of ten, e.g. kendra lord in Parijatamsa (2): liberal; 5th lord in Uttamamsa (3): excellent learning",
+  "BPHS 41.18-27, count from BPHS 6.42-53 (Santhanam), rules/corpus/bphs_11_41_42_45.json, coded", "BPHS read-list audit (topic_queue)", "engine/nakshatra_lore.py lord_amsa_verse, good_vargas"),
+ ("house_wellbeing", "A", "Supports and strains of a house: benefic in or on it, lord youthful, awake or in the 10th; against it, lord not aspecting it, lord with a malefic or evil lord, lord old, last or asleep",
+  "BPHS 11.14-16 (Santhanam), rules/corpus/bphs_11_41_42_45.json, coded", "BPHS read-list audit (topic_queue)", "engine/nakshatra_lore.py house_wellbeing"),
+ ("lajjitadi_verse_fix", "A", "Six moods of a planet now follow the verse: Garvita only in exaltation or moolatrikona, Kshudhita also with Saturn, Mudita also with a benefic, Kshobhita also with a malefic or an enemy's aspect",
+  "BPHS 45.11-18 (Santhanam)", "BPHS read-list audit (topic_queue)", "engine/classical.py avasthas (was marked verse_to_verify)"),
 ]
 
 # Already in the engine before scouting (counted, nothing to add)
@@ -71,6 +78,8 @@ KNOWN = [
  ("nakshatra_tree_table", "Tree of each nakshatra (Kuchila, Amla, Gular ... Mahua); the reel's list matches ours except Hasta (Reetha), Vishakha (Katran), Jyeshtha (Neem), P.Ashadha (Ashok): regional lists differ", "rules/trees.py NAK_TREE (Nakshatravana list; toxic ones swapped)"),
  ("sade_sati_12_1_2", "Sade Sati = Saturn transiting the 12th, 1st and 2nd sign from the natal Moon, in three phases; the reel's ingress table matches Lahiri (Saturn to Pisces 29 Mar 2025, to Aries 3 Jun 2027, to Taurus 8 Aug 2029, checked with swisseph; first ingresses only: Saturn is back in Pisces 20 Oct 2027 to 23 Feb 2028 and re-enters Aries 5 Oct 2029)", "engine/summary_engine.py sade_sati (officiallovegautam DY8-IfGT66K)"),
  ("ashwini_basics", "Ashwini is the 1st star, in Aries (Mars), lord Ketu", "engine/chart.py NAKSHATRAS, rules/remedy_universe.py (officiallovegautam DY1n_IsT3mb)"),
+ ("shayanadi_calc", "Twelve states of a planet (shayanadi) by star, planet and navamsa number (BPHS 45.30-37); the sub-state is built only on the Bhava Kutuhalam reading", "engine/points_more.py special, engine/bk_avastha.py (sub-state)"),
+ ("baladi_jagradadi", "Five age states by 6-degree parts and the awake / dreaming / asleep states (BPHS 45.3-6); 22 Dec: debilitated now counts as asleep; old state still 0.25 where the verse says negligible", "engine/classical.py avasthas"),
 ]
 
 # Not adopted, with the reason (so the daily run does not pick them up again)

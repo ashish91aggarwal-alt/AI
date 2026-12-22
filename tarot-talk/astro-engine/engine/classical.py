@@ -14,7 +14,7 @@ import swisseph as swe
 
 from chart import (SIGNS, SIGN_LORD, OWN, NAKSHATRAS, NAK_SPAN, BirthData,
                    _planet_longitudes, norm)
-from strength import SEVEN, compound_relations, _sun_events, WEEKDAY_LORD
+from strength import SEVEN, MT_RANGE, compound_relations, _sun_events, WEEKDAY_LORD
 
 NINE = SEVEN + ["Rahu", "Ketu"]
 FIRE, EARTH, AIR, WATER = {0, 4, 8}, {1, 5, 9}, {2, 6, 10}, {3, 7, 11}
@@ -60,27 +60,30 @@ def avasthas(chart: dict, planets_rel: dict) -> dict:
         lord = SIGN_LORD[s]
         if s == EXALT_SIGN[p] or s in OWN[p]:
             jag = ("Jagrat (awake)", 1.0)
-        elif lord != p and rel[p][lord] >= 0:
+        elif s != (EXALT_SIGN[p] + 6) % 12 and rel[p][lord] >= 0:      # BPHS 45.5: debilitated is asleep
             jag = ("Swapna (dreaming)", 0.5)
         else:
             jag = ("Sushupti (asleep)", 0.0)
-        # Lajjitadi (verse_to_verify): checked in priority order
+        # Lajjitadi, BPHS 45.11-18 (checked against Santhanam's verse text 22 Dec 2026); a planet can have several
         mates = [q for q in NINE if q != p and sign[q] == s]
         asp_by = [a for (a, b) in aspects if b == p]
         h5 = (s - chart_lagna_sign(chart)) % 12 + 1 == 5
         laj = []
         if h5 and set(mates) & {"Rahu", "Ketu", "Sun", "Saturn", "Mars"}:
             laj.append("Lajjita (ashamed)")
-        if s == EXALT_SIGN[p] or (s in OWN[p]):
+        mt_sign, mt_from, mt_to = MT_RANGE[p]
+        if s == EXALT_SIGN[p] or (s == mt_sign and mt_from <= deg < mt_to):
             laj.append("Garvita (proud)")
         enemy_link = [q for q in mates + asp_by if q in SEVEN and rel[p].get(q, 0) < 0]
-        if (lord != p and rel[p][lord] < 0) or enemy_link:
+        if (lord != p and rel[p][lord] < 0) or enemy_link or "Saturn" in mates:
             laj.append("Kshudhita (hungry)")
         if s in WATER and [q for q in asp_by if q in NAT_MAL] and not [q for q in asp_by if q in NAT_BEN - {"Moon"}]:
             laj.append("Trushita (thirsty)")
-        if (lord != p and rel[p][lord] > 0) or "Jupiter" in mates:
+        if (lord != p and rel[p][lord] > 0) or [q for q in mates + asp_by if q in NAT_BEN - {"Moon"}]:
             laj.append("Mudita (delighted)")
-        if "Sun" in mates and p != "Sun" and [q for q in asp_by if q in NAT_MAL]:
+        if "Sun" in mates and p != "Sun" and (
+                [q for q in mates + asp_by if q in NAT_MAL - {"Sun"}]
+                or [q for q in asp_by if q in SEVEN and rel[p].get(q, 0) < 0]):
             laj.append("Kshobhita (agitated)")
         # Deeptadi (Phaladeepika 3): by dignity, combustion and company
         sun_gap = abs((lons[p] - lons["Sun"] + 180) % 360 - 180)
@@ -105,7 +108,7 @@ def avasthas(chart: dict, planets_rel: dict) -> dict:
             deep = "Deena (meek)"
         out[p] = {"baladi": baladi, "jagradadi": {"state": jag[0], "result_share": jag[1]}, "deeptadi": deep,
                   "lajjitadi": laj or ["none"],
-                  "source": "BPHS 45", "status": "baladi/jagradadi verified; lajjitadi verse_to_verify"}
+                  "source": "BPHS 45", "status": "baladi/jagradadi/lajjitadi conditions verified; old state counted 0.25, the verse says negligible"}
     return out
 
 

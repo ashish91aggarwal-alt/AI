@@ -1,6 +1,6 @@
 {
  "note": "Teachers are rotated one per day (next_teacher). Add handles freely. 'until' = cursor for older reels; empty = start from newest.",
- "next_teacher": 1,
+ "next_teacher": 0,
  "teachers": [
   {
    "handle": "officiallovegautam",
@@ -53,7 +53,7 @@
   },
   {
    "handle": null,
-   "name": "find: a nakshatra or KP teacher with worked charts (one web search, verify handle) (18 Dec: one search found no verifiable handle; skipped, try again)",
+   "name": "find: a nakshatra or KP teacher with worked charts (one web search, verify handle) (18 Dec: one search found no verifiable handle; skipped, try again; 22 Dec: same again)",
    "until": "",
    "watched": [],
    "to_watch": []
@@ -88,7 +88,7 @@
  ],
  "topic_queue": [
   {
-   "topic": "BPHS audit: chapters 5-8, 11, 26-28, 41-45, 66-72 marked read but have no verse rules in rules/corpus; read the textual ones (41 dhana, 42 daridra, 43-45 longevity/maraka) into bphs_*.json (25, 29-31 done 20 Dec; 32, 34, 39, 40 done 21 Dec; 33 was already in bphs_karakamsa.json)",
+   "topic": "BPHS audit: chapters 5-8, 26-28, 43-44 (longevity, maraka: hold back), 45.40 onwards (results of the 12 shayanadi states per planet) and 66-72 marked read but have no verse rules in rules/corpus; read the textual ones into bphs_*.json (25, 29-31 done 20 Dec; 32, 34, 39, 40 done 21 Dec; 11, 41, 42, 45.1-39 done 22 Dec; 33 was already in bphs_karakamsa.json)",
    "kind": "read"
   },
   {
@@ -99,6 +99,11 @@
   {
    "topic": "Karaka-relative and lord-aspect atoms for coded_eval: AK/AmK dispositor, AK with a benefic, benefics counted from AK, house lord aspecting a house or another lord, count of exalted planets, so ~60 BPHS 39-40 raja yoga rules can be evaluated",
    "source": "BPHS 39-40; rules/coded/bphs_32_34_39_40.json not_built needs",
+   "kind": "build"
+  },
+  {
+   "topic": "BPHS mood atom for coded_eval (lajjitadi from engine/classical.py avasthas) so the BPHS 45.18-29 mood results can be evaluated; also the BPHS sub-state (Drishti/Cheshta/Vicheshta) from the navamsa-based state",
+   "source": "BPHS 45.11-39; rules/coded/bphs_11_41_42_45.json needs fields",
    "kind": "build"
   },
   {
