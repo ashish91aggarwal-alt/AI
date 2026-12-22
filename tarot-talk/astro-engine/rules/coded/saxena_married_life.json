@@ -1,0 +1,1887 @@
+{
+ "file": "saxena_married_life",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R2, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "saxena_married_life_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Pisces"
+    },
+    {
+     "aspected_by": [
+      "Venus",
+      "Saturn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_2": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "navamsa-lagna lord's own vargas and benefic strength",
+   "traits": [
+    {
+     "key": "married",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saxena_married_life_3": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "house of the navamsa-lagna lord",
+   "traits": [
+    {
+     "key": "married",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saxena_married_life_4": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "planets in the lagna navamsa and 7th navamsa",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_5": {
+   "domain": "prashna",
+   "qtype": "marriage",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Moon",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Rahu"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Saturn"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Sun"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "verdict": "delay",
+   "value": "obstacles to marriage",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_6": {
+   "domain": "prashna",
+   "qtype": "marriage",
+   "cond": [
+    {
+     "lords_exchange": [
+      1,
+      12
+     ]
+    }
+   ],
+   "verdict": "yes",
+   "value": "marriage",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saxena_married_life_7": {
+   "domain": "prashna",
+   "qtype": "marriage",
+   "cond": [
+    {
+     "lords_exchange": [
+      1,
+      7
+     ]
+    }
+   ],
+   "verdict": "yes",
+   "value": "marriage",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saxena_married_life_8": {
+   "domain": "prashna",
+   "qtype": "marriage",
+   "cond": [
+    {
+     "any": [
+      {
+       "lagna": "Taurus"
+      },
+      {
+       "lagna": "Libra"
+      },
+      {
+       "lagna": "Cancer"
+      }
+     ]
+    },
+    {
+     "house_aspected_by_benefic": 1
+    }
+   ],
+   "verdict": "yes",
+   "value": "marriage",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saxena_married_life_9": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lagna": "Libra"
+      },
+      {
+       "lagna": "Taurus"
+      },
+      {
+       "lagna": "Cancer"
+      },
+      {
+       "lagna": "Leo"
+      },
+      {
+       "lagna": "Aquarius"
+      }
+     ]
+    },
+    {
+     "house_aspected_by_malefic": 7
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_10": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lagna": "Libra"
+      },
+      {
+       "lagna": "Taurus"
+      },
+      {
+       "lagna": "Cancer"
+      },
+      {
+       "lagna": "Leo"
+      },
+      {
+       "lagna": "Aquarius"
+      }
+     ]
+    },
+    {
+     "in_house": [
+      "Moon",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Sun"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_11": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lagna": "Taurus"
+      },
+      {
+       "lagna": "Sagittarius"
+      },
+      {
+       "lagna": "Aquarius"
+      },
+      {
+       "lagna": "Pisces"
+      },
+      {
+       "lagna": "Virgo"
+      }
+     ]
+    },
+    {
+     "in_house": [
+      "Moon",
+      12
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Sun"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_12": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      7
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      7
+     ]
+    },
+    {
+     "house_aspected_by_malefic": 7
+    },
+    {
+     "not": {
+      "house_aspected_by_benefic": 7
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_13": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "house_aspected_by_malefic": 7
+      },
+      {
+       "with": [
+        "Rahu",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Rahu",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Rahu",
+        "Sun"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_14": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      9
+     ]
+    },
+    {
+     "house_aspected_by_malefic": 9
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_15": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      7
+     ]
+    },
+    {
+     "in_house": [
+      "Saturn",
+      7
+     ]
+    },
+    {
+     "not": {
+      "house_aspected_by_benefic": 7
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_16": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      7
+     ]
+    },
+    {
+     "in_house": [
+      "Moon",
+      7
+     ]
+    },
+    {
+     "aspects_house": [
+      "Mars",
+      7
+     ]
+    },
+    {
+     "aspects_house": [
+      "Saturn",
+      7
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "aspects_house": [
+         "Jupiter",
+         7
+        ]
+       },
+       {
+        "in_house": [
+         "Jupiter",
+         7
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_17": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        2
+       ]
+      },
+      {
+       "in_house": [
+        "Mercury",
+        4
+       ]
+      },
+      {
+       "from_planet": [
+        "Mercury",
+        "Venus",
+        2
+       ]
+      },
+      {
+       "from_planet": [
+        "Mercury",
+        "Venus",
+        4
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_18": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Gemini"
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_19": {
+   "domain": "natal",
+   "cond": [
+    {
+     "aspected_by": [
+      "Venus",
+      "Saturn"
+     ]
+    },
+    {
+     "aspected_by": [
+      "Moon",
+      "Saturn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_20": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "house of Venus's sign dispositor",
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_21": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      3
+     ]
+    },
+    {
+     "lord_in": [
+      7,
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_22": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      8,
+      8
+     ]
+    },
+    {
+     "lord_with": [
+      1,
+      "Venus"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_23": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      3
+     ]
+    },
+    {
+     "in_house": [
+      "Rahu",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_24": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "debilitated or enemy-sign malefic occupants of 1, 2 and 7",
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_25": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      2
+     ]
+    },
+    {
+     "lord_with": [
+      2,
+      "Mars"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_26": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      5
+     ]
+    },
+    {
+     "in_house": [
+      "Rahu",
+      4
+     ]
+    },
+    {
+     "in_house": [
+      "Saturn",
+      7
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_27": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "which planet signifies houses 2, 7, 11",
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_28": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "how the match arose (love match or arranged)",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_29": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "per-frame weighting inside manglik check",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_30": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lagna": "Cancer"
+      },
+      {
+       "lagna": "Leo"
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "married",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saxena_married_life_31": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Venus",
+          7
+         ]
+        },
+        {
+         "dignity": [
+          "Venus",
+          "debilitated"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Moon",
+          7
+         ]
+        },
+        {
+         "dignity": [
+          "Moon",
+          "debilitated"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_32": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "shashtiamsa nature of the 7th lord",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_33": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "lord_in": [
+          6,
+          8
+         ]
+        },
+        {
+         "lord_in": [
+          8,
+          12
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lord_in": [
+          6,
+          12
+         ]
+        },
+        {
+         "lord_in": [
+          8,
+          8
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lord_in": [
+          6,
+          6
+         ]
+        },
+        {
+         "lord_in": [
+          8,
+          12
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lord_in": [
+          6,
+          12
+         ]
+        },
+        {
+         "lord_in": [
+          8,
+          6
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_34": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "KP 7th cusp sub lord and badhaka signification",
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_35": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "KP house significators",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_36": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "KP house significators",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_37": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "KP 5th cusp sub lord, star lord motion",
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_38": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "both partners' sign elements",
+   "traits": [
+    {
+     "key": "passionate",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_39": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "synastry: partner's planets in native's 12th",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_40": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "romantic",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_41": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "fickle_minded",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_42": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_43": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "romantic",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "saxena_married_life_44": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "retrograde": "Mars"
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_45": {
+   "domain": "natal",
+   "cond": [
+    {
+     "not": {
+      "female": true
+     }
+    },
+    {
+     "retrograde": "Venus"
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_46#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "house_aspected_by_malefic": 8
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_46#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "house_aspected_by_malefic": 12
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_47": {
+   "domain": "natal",
+   "cond": [
+    {
+     "not": {
+      "female": true
+     }
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Venus",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Venus",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Venus",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Venus",
+        "Ketu"
+       ]
+      },
+      {
+       "with": [
+        "Venus",
+        "Sun"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Venus",
+        "Saturn"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Venus",
+        "Mars"
+       ]
+      },
+      {
+       "all": [
+        {
+         "with": [
+          "Venus",
+          "Moon"
+         ]
+        },
+        {
+         "paksha": "krishna"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_48": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mars",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Mars",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Mars",
+        "Ketu"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mars",
+        "Saturn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_49": {
+   "domain": "natal",
+   "cond": [
+    {
+     "strong": "Sun"
+    },
+    {
+     "strong": "Moon"
+    }
+   ],
+   "traits": [
+    {
+     "key": "self_disciplined",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_50": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "retrogression of Venus's dispositor",
+   "traits": [
+    {
+     "key": "passionate",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_51": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "in_house": [
+      "Rahu",
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_52": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "in_house": [
+      "Saturn",
+      7
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "dignity": [
+         "Saturn",
+         "own"
+        ]
+       },
+       {
+        "dignity": [
+         "Saturn",
+         "exalted"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_53": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "house_aspected_by_malefic": 1
+    },
+    {
+     "any": [
+      {
+       "aspected_by": [
+        "Moon",
+        "Saturn"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Rahu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_54": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "any": [
+      {
+       "weak": "Mars"
+      },
+      {
+       "dignity": [
+        "Mars",
+        "debilitated"
+       ]
+      },
+      {
+       "combust": "Mars"
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_55": {
+   "domain": "natal",
+   "cond": [
+    {
+     "not": {
+      "female": true
+     }
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Rahu",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        8
+       ]
+      },
+      {
+       "lord_with": [
+        7,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_with": [
+        8,
+        "Rahu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "passionate",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_56": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      2,
+      1
+     ]
+    },
+    {
+     "lord_in": [
+      7,
+      1
+     ]
+    },
+    {
+     "in_house": [
+      "Venus",
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "many_relationships",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_57": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      1,
+      7
+     ]
+    },
+    {
+     "lord_in": [
+      2,
+      7
+     ]
+    },
+    {
+     "lords_together": [
+      1,
+      6
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "many_relationships",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "saxena_married_life_58": {
+   "domain": "remedy",
+   "target": {
+    "condition": "obstacles"
+   },
+   "steps": [
+    {
+     "text": "Recite the chaupai 'Sakal bighna byapahin nahin tehi'",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saxena_married_life_59": {
+   "domain": "remedy",
+   "target": {
+    "condition": "money"
+   },
+   "steps": [
+    {
+     "text": "Recite the chaupai 'Je sakam nar sunahin je gavahin'",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saxena_married_life_60": {
+   "domain": "remedy",
+   "target": {
+    "condition": "employment"
+   },
+   "steps": [
+    {
+     "text": "Recite the chaupai 'Bisva bharan poshan kar joi'",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saxena_married_life_61": {
+   "domain": "remedy",
+   "target": {
+    "condition": "marriage"
+   },
+   "steps": [
+    {
+     "text": "Recite the chaupai 'Sunu Siya satya asees hamari'",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saxena_married_life_62": {
+   "domain": "remedy",
+   "target": {
+    "condition": "ill luck"
+   },
+   "steps": [
+    {
+     "text": "Recite the chaupai 'Mantra mahamani bishay byal ke'",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saxena_married_life_63": {
+   "domain": "remedy",
+   "target": {
+    "condition": "afflicted planet"
+   },
+   "steps": [
+    {
+     "text": "Wear clothing in the afflicted planet's colour instead of a ring",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saxena_married_life_64": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Moon, Venus, Mars"
+   },
+   "steps": [
+    {
+     "text": "Offer kheer (milk, rice, sugar, cooked)",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saxena_married_life_65": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Moon, Jupiter"
+   },
+   "steps": [
+    {
+     "text": "Offer flour and jaggery balls to cows",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "saxena_married_life_66": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Mars, Rahu, Ketu"
+   },
+   "steps": [
+    {
+     "text": "Feed omelette to crows or meat to dogs",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "saxena_married_life_67": {
+   "domain": "remedy",
+   "target": {
+    "condition": "animal offering refused"
+   },
+   "steps": [
+    {
+     "text": "Try again, else leave the offering there",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  }
+ }
+}

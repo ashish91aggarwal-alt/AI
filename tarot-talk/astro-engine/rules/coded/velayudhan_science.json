@@ -1,0 +1,168 @@
+{
+ "file": "velayudhan_science",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R2, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "velayudhan_science_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Sun",
+        2
+       ]
+      },
+      {
+       "in_house": [
+        "Sun",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Sun",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Sun",
+        8
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "velayudhan_science_2": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "Sun dosha check on both charts",
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "velayudhan_science_3": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "all planets between Rahu and Ketu, and age",
+   "traits": [
+    {
+     "key": "happy_later_life",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "velayudhan_science_4": {
+   "domain": "remedy",
+   "target": {
+    "dosha": "Sun dosha"
+   },
+   "steps": [
+    {
+     "text": "Re-do the marriage thread ceremony simply in a temple",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "velayudhan_science_5": {
+   "domain": "remedy",
+   "target": {
+    "condition": "marriage delay"
+   },
+   "steps": [
+    {
+     "text": "Hold a simple wedding",
+     "kind": "conduct",
+     "cost": "free"
+    },
+    {
+     "text": "Give the savings to charity and feeding the poor",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "velayudhan_science_6": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Saturn"
+   },
+   "steps": [
+    {
+     "text": "Feed crows and ants",
+     "kind": "daan",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "velayudhan_science_7": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Mars"
+   },
+   "steps": [
+    {
+     "text": "Periodic blood donation",
+     "kind": "daan",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "velayudhan_science_8": {
+   "domain": "remedy",
+   "target": {
+    "condition": "general"
+   },
+   "steps": [
+    {
+     "text": "Give at least 1 percent of income to the needy",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  }
+ }
+}
