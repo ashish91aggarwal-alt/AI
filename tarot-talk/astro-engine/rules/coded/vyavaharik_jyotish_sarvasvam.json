@@ -1,0 +1,1567 @@
+{
+ "file": "vyavaharik_jyotish_sarvasvam",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Switched on by Ashish 22 Dec 2026 06:43 IST",
+ "new_vocab": {},
+ "entries": {
+  "vyavaharik_jyotish_sarvasvam_1": {
+   "domain": "muhurta",
+   "event": "general auspicious work",
+   "good": {
+    "any": [
+     {
+      "vara": [
+       "Friday"
+      ],
+      "tithi": [
+       1,
+       6,
+       11,
+       16,
+       21,
+       26
+      ]
+     },
+     {
+      "vara": [
+       "Wednesday"
+      ],
+      "tithi": [
+       2,
+       7,
+       12,
+       17,
+       22,
+       27
+      ]
+     },
+     {
+      "vara": [
+       "Saturday"
+      ],
+      "tithi": [
+       4,
+       9,
+       14,
+       19,
+       24,
+       29
+      ]
+     },
+     {
+      "vara": [
+       "Tuesday"
+      ],
+      "tithi": [
+       3,
+       8,
+       13,
+       18,
+       23,
+       28
+      ]
+     },
+     {
+      "vara": [
+       "Thursday"
+      ],
+      "tithi": [
+       5,
+       10,
+       15,
+       20,
+       25,
+       30
+      ]
+     },
+     {
+      "vara": [
+       "Sunday"
+      ],
+      "tithi": [
+       3,
+       8,
+       13,
+       18,
+       23,
+       28
+      ]
+     },
+     {
+      "vara": [
+       "Monday"
+      ],
+      "tithi": [
+       1,
+       6,
+       11,
+       16,
+       21,
+       26
+      ]
+     }
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_2": {
+   "domain": "muhurta",
+   "event": "general auspicious work",
+   "good": {
+    "any": [
+     {
+      "vara": [
+       "Wednesday"
+      ],
+      "tithi": [
+       1,
+       6,
+       11,
+       16,
+       21,
+       26
+      ]
+     },
+     {
+      "vara": [
+       "Saturday"
+      ],
+      "tithi": [
+       1,
+       6,
+       11,
+       16,
+       21,
+       26
+      ]
+     },
+     {
+      "vara": [
+       "Tuesday"
+      ],
+      "tithi": [
+       2,
+       7,
+       12,
+       17,
+       22,
+       27
+      ]
+     },
+     {
+      "vara": [
+       "Thursday"
+      ],
+      "tithi": [
+       3,
+       8,
+       13,
+       18,
+       23,
+       28
+      ]
+     },
+     {
+      "vara": [
+       "Sunday"
+      ],
+      "tithi": [
+       5,
+       10,
+       15,
+       20,
+       25,
+       30
+      ]
+     },
+     {
+      "vara": [
+       "Monday"
+      ],
+      "tithi": [
+       5,
+       10,
+       15,
+       20,
+       25,
+       30
+      ]
+     },
+     {
+      "vara": [
+       "Friday"
+      ],
+      "tithi": [
+       4,
+       9,
+       14,
+       19,
+       24,
+       29
+      ]
+     }
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_3": {
+   "domain": "muhurta",
+   "event": "general auspicious work",
+   "bad": {
+    "any": [
+     {
+      "vara": [
+       "Sunday"
+      ],
+      "tithi": [
+       12,
+       27
+      ]
+     },
+     {
+      "vara": [
+       "Monday"
+      ],
+      "tithi": [
+       11,
+       26
+      ]
+     },
+     {
+      "vara": [
+       "Tuesday"
+      ],
+      "tithi": [
+       10,
+       25
+      ]
+     },
+     {
+      "vara": [
+       "Wednesday"
+      ],
+      "tithi": [
+       3,
+       18
+      ]
+     },
+     {
+      "vara": [
+       "Thursday"
+      ],
+      "tithi": [
+       6,
+       21
+      ]
+     },
+     {
+      "vara": [
+       "Friday"
+      ],
+      "tithi": [
+       2,
+       17
+      ]
+     },
+     {
+      "vara": [
+       "Saturday"
+      ],
+      "tithi": [
+       7,
+       22
+      ]
+     }
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_4": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:facts_match",
+   "status": "not_built",
+   "needs": [
+    "success yoga flag",
+    "amrita yoga flag"
+   ],
+   "data": "run the success and amrita tables for the day; if both hold, mark the day unfit",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_5": {
+   "domain": "muhurta",
+   "event": "general auspicious work",
+   "good": {
+    "vara": [
+     "Sunday"
+    ],
+    "nakshatra": [
+     "Pushya",
+     "Ashwini",
+     "Mula",
+     "Hasta",
+     "Uttara Phalguni",
+     "Uttara Ashadha",
+     "Uttara Bhadrapada"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_6": {
+   "domain": "muhurta",
+   "event": "general auspicious work",
+   "good": {
+    "vara": [
+     "Monday"
+    ],
+    "nakshatra": [
+     "Anuradha",
+     "Shravana",
+     "Rohini",
+     "Pushya",
+     "Mrigashira"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_7": {
+   "domain": "muhurta",
+   "event": "general auspicious work",
+   "good": {
+    "vara": [
+     "Tuesday"
+    ],
+    "nakshatra": [
+     "Ashwini",
+     "Krittika",
+     "Uttara Bhadrapada",
+     "Ashlesha"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_8": {
+   "domain": "muhurta",
+   "event": "general auspicious work",
+   "good": {
+    "vara": [
+     "Wednesday"
+    ],
+    "nakshatra": [
+     "Anuradha",
+     "Hasta",
+     "Krittika",
+     "Mrigashira",
+     "Rohini"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_9": {
+   "domain": "muhurta",
+   "event": "general auspicious work",
+   "good": {
+    "vara": [
+     "Thursday"
+    ],
+    "nakshatra": [
+     "Anuradha",
+     "Pushya",
+     "Ashwini",
+     "Revati",
+     "Punarvasu"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_10": {
+   "domain": "muhurta",
+   "event": "general auspicious work",
+   "good": {
+    "vara": [
+     "Friday"
+    ],
+    "nakshatra": [
+     "Punarvasu",
+     "Anuradha",
+     "Ashwini",
+     "Revati",
+     "Shravana"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_11": {
+   "domain": "muhurta",
+   "event": "general auspicious work",
+   "good": {
+    "vara": [
+     "Saturday"
+    ],
+    "nakshatra": [
+     "Rohini",
+     "Shravana",
+     "Swati"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_12": {
+   "domain": "muhurta",
+   "event": "general auspicious work",
+   "good": {
+    "vara": [
+     "Sunday"
+    ],
+    "nakshatra": [
+     "Pushya",
+     "Hasta",
+     "Mula",
+     "Uttara Phalguni",
+     "Uttara Ashadha",
+     "Uttara Bhadrapada"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_13": {
+   "domain": "muhurta",
+   "event": "general auspicious work",
+   "good": {
+    "vara": [
+     "Monday"
+    ],
+    "nakshatra": [
+     "Rohini",
+     "Shravana",
+     "Mrigashira"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_14": {
+   "domain": "muhurta",
+   "event": "general auspicious work",
+   "good": {
+    "vara": [
+     "Tuesday"
+    ],
+    "nakshatra": [
+     "Pushya",
+     "Uttara Phalguni",
+     "Uttara Ashadha",
+     "Uttara Bhadrapada",
+     "Krittika"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_15": {
+   "domain": "muhurta",
+   "event": "general auspicious work",
+   "good": {
+    "vara": [
+     "Wednesday"
+    ],
+    "nakshatra": [
+     "Krittika",
+     "Anuradha",
+     "Shatabhisha"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_16": {
+   "domain": "muhurta",
+   "event": "general auspicious work",
+   "good": {
+    "vara": [
+     "Thursday"
+    ],
+    "nakshatra": [
+     "Punarvasu",
+     "Pushya"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_17": {
+   "domain": "muhurta",
+   "event": "general auspicious work",
+   "good": {
+    "vara": [
+     "Friday"
+    ],
+    "nakshatra": [
+     "Purva Phalguni",
+     "Ashwini",
+     "Shravana"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_18": {
+   "domain": "muhurta",
+   "event": "general auspicious work",
+   "good": {
+    "vara": [
+     "Saturday"
+    ],
+    "nakshatra": [
+     "Swati",
+     "Rohini"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_19": {
+   "domain": "muhurta",
+   "event": "general auspicious work",
+   "good": {
+    "any": [
+     {
+      "vara": [
+       "Sunday"
+      ],
+      "nakshatra": [
+       "Hasta"
+      ]
+     },
+     {
+      "vara": [
+       "Monday"
+      ],
+      "nakshatra": [
+       "Mrigashira"
+      ]
+     },
+     {
+      "vara": [
+       "Tuesday"
+      ],
+      "nakshatra": [
+       "Ashwini"
+      ]
+     },
+     {
+      "vara": [
+       "Wednesday"
+      ],
+      "nakshatra": [
+       "Anuradha"
+      ]
+     },
+     {
+      "vara": [
+       "Thursday"
+      ],
+      "nakshatra": [
+       "Pushya"
+      ]
+     },
+     {
+      "vara": [
+       "Friday"
+      ],
+      "nakshatra": [
+       "Revati"
+      ]
+     },
+     {
+      "vara": [
+       "Saturday"
+      ],
+      "nakshatra": [
+       "Rohini"
+      ]
+     }
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_20": {
+   "domain": "muhurta",
+   "event": "general auspicious work",
+   "bad": {
+    "any": [
+     {
+      "vara": [
+       "Sunday"
+      ],
+      "nakshatra": [
+       "Anuradha"
+      ]
+     },
+     {
+      "vara": [
+       "Monday"
+      ],
+      "nakshatra": [
+       "Uttara Ashadha"
+      ]
+     },
+     {
+      "vara": [
+       "Tuesday"
+      ],
+      "nakshatra": [
+       "Shatabhisha"
+      ]
+     },
+     {
+      "vara": [
+       "Wednesday"
+      ],
+      "nakshatra": [
+       "Ashwini"
+      ]
+     },
+     {
+      "vara": [
+       "Thursday"
+      ],
+      "nakshatra": [
+       "Mrigashira"
+      ]
+     },
+     {
+      "vara": [
+       "Friday"
+      ],
+      "nakshatra": [
+       "Ashlesha"
+      ]
+     },
+     {
+      "vara": [
+       "Saturday"
+      ],
+      "nakshatra": [
+       "Hasta"
+      ]
+     }
+    ]
+   },
+   "advisable": false,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_21": {
+   "domain": "muhurta",
+   "event": "travel",
+   "bad": {
+    "any": [
+     {
+      "vara": [
+       "Saturday"
+      ],
+      "direction_of_travel": [
+       "east"
+      ]
+     },
+     {
+      "vara": [
+       "Monday"
+      ],
+      "direction_of_travel": [
+       "SE"
+      ]
+     },
+     {
+      "vara": [
+       "Thursday"
+      ],
+      "direction_of_travel": [
+       "south"
+      ]
+     },
+     {
+      "vara": [
+       "Wednesday"
+      ],
+      "direction_of_travel": [
+       "SW"
+      ]
+     },
+     {
+      "vara": [
+       "Sunday"
+      ],
+      "direction_of_travel": [
+       "west"
+      ]
+     },
+     {
+      "vara": [
+       "Friday"
+      ],
+      "direction_of_travel": [
+       "NW"
+      ]
+     },
+     {
+      "vara": [
+       "Tuesday"
+      ],
+      "direction_of_travel": [
+       "north"
+      ]
+     },
+     {
+      "vara": [
+       "Wednesday"
+      ],
+      "direction_of_travel": [
+       "north"
+      ]
+     }
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_22": {
+   "domain": "muhurta",
+   "event": "travel",
+   "bad": {
+    "sun_sign": [
+     "Sagittarius",
+     "Pisces",
+     "Leo"
+    ]
+   },
+   "advisable": false,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_23": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:facts_match",
+   "status": "not_built",
+   "needs": [
+    "bride birth star",
+    "groom birth star"
+   ],
+   "data": "groom star index minus bride star index equals 1 (count 2)",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_24": {
+   "domain": "muhurta",
+   "event": "marriage",
+   "good": {
+    "nakshatra": [
+     "Dhanishta",
+     "Shravana",
+     "Ashwini",
+     "Chitra"
+    ],
+    "lagna": [
+     "Sagittarius",
+     "Taurus"
+    ]
+   },
+   "note": "regional allowance (Mithila, attributed to Paraskara); only first half of Sagittarius; Varanasi allows Saturday and Tuesday",
+   "weight": 0.5,
+   "advisable": true
+  },
+  "vyavaharik_jyotish_sarvasvam_25": {
+   "domain": "transit",
+   "cond": {
+    "any": [
+     {
+      "transit": "Jupiter",
+      "from_moon": 2
+     },
+     {
+      "transit": "Jupiter",
+      "from_moon": 5
+     },
+     {
+      "transit": "Jupiter",
+      "from_moon": 7
+     },
+     {
+      "transit": "Jupiter",
+      "from_moon": 9
+     },
+     {
+      "transit": "Jupiter",
+      "from_moon": 11
+     }
+    ]
+   },
+   "traits": [],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "vyavaharik_jyotish_sarvasvam_26": {
+   "domain": "muhurta",
+   "event": "diksha",
+   "good": {
+    "sun_sign": [
+     "Capricorn",
+     "Aquarius",
+     "Pisces",
+     "Aries",
+     "Cancer",
+     "Virgo",
+     "Libra",
+     "Scorpio"
+    ],
+    "lagna": [
+     "Pisces",
+     "Taurus",
+     "Leo",
+     "Sagittarius"
+    ],
+    "nakshatra": [
+     "Chitra",
+     "Mrigashira",
+     "Pushya",
+     "Hasta",
+     "Ashwini",
+     "Purva Phalguni",
+     "Purva Ashadha",
+     "Purva Bhadrapada",
+     "Uttara Phalguni",
+     "Uttara Ashadha",
+     "Uttara Bhadrapada",
+     "Punarvasu",
+     "Vishakha",
+     "Revati",
+     "Rohini",
+     "Shatabhisha"
+    ]
+   },
+   "bad": {
+    "any": [
+     {
+      "vara": [
+       "Tuesday",
+       "Saturday"
+      ]
+     },
+     {
+      "tithi": [
+       1,
+       4,
+       6,
+       8,
+       9,
+       14,
+       16,
+       19,
+       21,
+       23,
+       24,
+       29,
+       30
+      ]
+     }
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_27": {
+   "domain": "muhurta",
+   "event": "weapon training",
+   "good": {
+    "nakshatra": [
+     "Uttara Phalguni",
+     "Uttara Ashadha",
+     "Uttara Bhadrapada",
+     "Krittika"
+    ]
+   },
+   "note": "also the upanayana stars",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_28": {
+   "domain": "muhurta",
+   "event": "trade",
+   "good": {
+    "nakshatra": [
+     "Uttara Phalguni",
+     "Uttara Ashadha",
+     "Uttara Bhadrapada",
+     "Mula",
+     "Ashwini",
+     "Anuradha",
+     "Hasta",
+     "Swati",
+     "Revati",
+     "Pushya",
+     "Purva Bhadrapada",
+     "Shravana"
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_29": {
+   "domain": "muhurta",
+   "event": "medicine",
+   "good": {
+    "nakshatra": [
+     "Punarvasu",
+     "Dhanishta",
+     "Anuradha",
+     "Ashwini",
+     "Mula",
+     "Pushya",
+     "Revati",
+     "Swati",
+     "Shravana",
+     "Jyeshtha"
+    ],
+    "vara": [
+     "Monday",
+     "Thursday",
+     "Friday"
+    ]
+   },
+   "advisable": false,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_30": {
+   "domain": "muhurta",
+   "event": "first milk",
+   "good": {
+    "nakshatra": [
+     "Mula",
+     "Uttara Phalguni",
+     "Uttara Ashadha",
+     "Uttara Bhadrapada",
+     "Punarvasu",
+     "Pushya",
+     "Magha",
+     "Vishakha"
+    ],
+    "vara": [
+     "Sunday",
+     "Monday",
+     "Wednesday",
+     "Thursday",
+     "Friday"
+    ]
+   },
+   "advisable": false,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_31": {
+   "domain": "muhurta",
+   "event": "first viewing of a baby",
+   "good": {
+    "lagna": [
+     "Taurus",
+     "Leo",
+     "Scorpio",
+     "Aquarius"
+    ],
+    "vara": [
+     "Monday",
+     "Sunday"
+    ],
+    "nakshatra": [
+     "Punarvasu",
+     "Hasta",
+     "Jyeshtha",
+     "Mula",
+     "Mrigashira",
+     "Shravana",
+     "Revati",
+     "Ashwini",
+     "Pushya",
+     "Anuradha"
+    ]
+   },
+   "note": "travel tithis and stars, good yoga; third month or family custom",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_32": {
+   "domain": "muhurta",
+   "event": "threshing post",
+   "good": {
+    "nakshatra": [
+     "Mrigashira",
+     "Chitra",
+     "Anuradha",
+     "Revati",
+     "Rohini",
+     "Uttara Phalguni",
+     "Uttara Ashadha",
+     "Uttara Bhadrapada",
+     "Punarvasu",
+     "Swati",
+     "Shravana",
+     "Dhanishta",
+     "Shatabhisha"
+    ]
+   },
+   "bad": {
+    "any": [
+     {
+      "tithi": [
+       4,
+       9,
+       14,
+       19,
+       24,
+       29
+      ]
+     },
+     {
+      "month": [
+       "Pausha"
+      ]
+     },
+     {
+      "vara": [
+       "Tuesday",
+       "Saturday"
+      ]
+     }
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_33": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:facts_match",
+   "status": "not_built",
+   "needs": [
+    "Sun nakshatra",
+    "Moon nakshatra"
+   ],
+   "data": "28-star count from Sun star in groups 6,6,4,4,4,4",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_34": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Mercury",
+       3
+      ]
+     },
+     {
+      "lord_strong": 5
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "many_children",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "vyavaharik_jyotish_sarvasvam_35": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Jupiter",
+       3
+      ]
+     },
+     {
+      "lord_strong": 5
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "many_children",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "vyavaharik_jyotish_sarvasvam_36": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "in_house": [
+         "Moon",
+         3
+        ]
+       },
+       {
+        "in_house": [
+         "Saturn",
+         3
+        ]
+       }
+      ]
+     },
+     {
+      "lord_strong": 5
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "few_children",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "vyavaharik_jyotish_sarvasvam_37": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Venus",
+       3
+      ]
+     },
+     {
+      "lord_strong": 5
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "many_children",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "vyavaharik_jyotish_sarvasvam_38": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "in_house": [
+         "Mars",
+         3
+        ]
+       },
+       {
+        "in_house": [
+         "Rahu",
+         3
+        ]
+       },
+       {
+        "in_house": [
+         "Ketu",
+         3
+        ]
+       }
+      ]
+     },
+     {
+      "lord_strong": 5
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "vyavaharik_jyotish_sarvasvam_39": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Venus",
+       7
+      ]
+     },
+     {
+      "lord_strong": 5
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "more_daughters",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "vyavaharik_jyotish_sarvasvam_40": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Saturn",
+       1
+      ]
+     },
+     {
+      "in_house": [
+       "Venus",
+       1
+      ]
+     },
+     {
+      "lord_strong": 5
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "many_children",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "vyavaharik_jyotish_sarvasvam_41": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Sun",
+       5
+      ]
+     },
+     {
+      "strong": "Sun"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "few_children",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "vyavaharik_jyotish_sarvasvam_42": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Moon",
+       5
+      ]
+     },
+     {
+      "strong": "Moon"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "more_daughters",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "vyavaharik_jyotish_sarvasvam_43": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Mars",
+       5
+      ]
+     },
+     {
+      "strong": "Mars"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "more_daughters",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "vyavaharik_jyotish_sarvasvam_44": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Mercury",
+       5
+      ]
+     },
+     {
+      "strong": "Mercury"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "more_daughters",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "vyavaharik_jyotish_sarvasvam_45": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Jupiter",
+       5
+      ]
+     },
+     {
+      "strong": "Jupiter"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "many_children",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "vyavaharik_jyotish_sarvasvam_46": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Venus",
+       5
+      ]
+     },
+     {
+      "strong": "Venus"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "more_daughters",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "vyavaharik_jyotish_sarvasvam_47": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "in_house": [
+       "Saturn",
+       5
+      ]
+     },
+     {
+      "strong": "Saturn"
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "few_children",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "vyavaharik_jyotish_sarvasvam_48": {
+   "domain": "note",
+   "reason": "gem substitute list; never advised",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_49": {
+   "domain": "muhurta",
+   "event": "Shiva worship",
+   "good": {
+    "tithi": [
+     2,
+     5,
+     6,
+     9,
+     12,
+     13,
+     16,
+     19,
+     20,
+     23,
+     26,
+     27,
+     30
+    ]
+   },
+   "advisable": false,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_50": {
+   "domain": "muhurta",
+   "event": "Shiva worship",
+   "bad": {
+    "tithi": [
+     1,
+     3,
+     4,
+     7,
+     8,
+     10,
+     11,
+     14,
+     15,
+     17,
+     18,
+     21,
+     22,
+     24,
+     25,
+     28,
+     29
+    ]
+   },
+   "advisable": false,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_51": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "needs": [
+    "sign modality of Sun and Moon"
+   ],
+   "data": "movable lagna; (Sun,Moon) in {(mov,mov),(fix,mov),(fix,dual)} yes else no",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_52": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "needs": [
+    "sign modality of Sun and Moon"
+   ],
+   "data": "fixed lagna; (Sun,Moon) in {(mov,mov),(fix,fix),(fix,dual),(dual,fix),(dual,dual)} yes",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_53": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "needs": [
+    "number chosen by asker"
+   ],
+   "data": "2,8 no; 4,6 yes; 3,7 letter; 1,5,9 soon",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_54": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "needs": [
+    "weekday number",
+    "tithi"
+   ],
+   "data": "(3*vara+tithi)%2",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_55": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py:evaluate",
+   "status": "not_built",
+   "needs": [
+    "question lagna"
+   ],
+   "data": "map lagna sign to topic",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "vyavaharik_jyotish_sarvasvam_56": {
+   "domain": "omen",
+   "observe": "cloud cover in Pausha with Moon from Mula onwards",
+   "cond": {
+    "month": [
+     "Pausha"
+    ],
+    "nakshatra": [
+     "Mula",
+     "Purva Ashadha",
+     "Uttara Ashadha",
+     "Shravana",
+     "Dhanishta",
+     "Shatabhisha",
+     "Purva Bhadrapada",
+     "Uttara Bhadrapada",
+     "Revati",
+     "Ashwini"
+    ]
+   },
+   "effect": "rain expected when Sun is in Ardra to Swati",
+   "advisable": true,
+   "weight": 1.0
+  }
+ }
+}

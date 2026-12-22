@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T05:45:32Z",
+ "built": "2026-12-19T05:21:23Z",
  "roles": {
   "lead": {
    "about": "Plans and decides for Tarot Talk: priorities, which ideas get made, strategy funnel, owner questions, and the dashboard and desktop app code.",
@@ -22,7 +22,7 @@
    "created": "2026-11-22T14:50:00Z"
   },
   "production": {
-   "about": "Makes the reels: scripts, the 2027 driver series, the script-to-video and cartoon pipelines, the horoscope videos.",
+   "about": "Selfie reels: circle-inlay format",
    "owns": [
     "tarot-talk/series/",
     "tarot-talk/horoscope/",
@@ -70,14 +70,14 @@
   },
   {
    "role": "astro",
-   "doing": "Profession + 50-year path reports (Operations, Property) delivered; engine catalogue 0 not built",
-   "next": "BVR book check (71 rules); outside attack on path reports; owner privacy decision on test fixtures",
+   "doing": "Rule-only 50-year path reports done (v11)",
+   "next": "blind review of v11; same rule-only gate for the kundli report",
    "blocked": "Raman book purchase",
-   "updated_at": "2026-12-11T15:42:27Z",
+   "updated_at": "2026-12-19T03:48:12Z",
    "compactions": 1,
    "session": {
     "link": null,
-    "started": "2026-12-11T15:42:27Z"
+    "started": "2026-12-19T03:48:12Z"
    }
   },
   {
@@ -106,26 +106,26 @@
   },
   {
    "role": "production",
-   "doing": "Taurus v14 'Haan sir' script (owner's 2026-then-2027 idea), in review",
-   "next": "owner picks scene 1 option + approves script; voice only on owner's go (ElevenLabs, no spend yet)",
+   "doing": "Vivah Panchami animated-short prompt pack delivered (PR #3)",
+   "next": "Wait for Ashish's ChatGPT plates, inspect, finalize master prompts",
    "blocked": "",
-   "updated_at": "2026-12-07T07:13:59Z",
+   "updated_at": "2026-12-18T08:19:30Z",
    "compactions": 0,
    "session": {
     "link": null,
-    "started": "2026-12-07T07:13:59Z"
+    "started": "2026-12-18T08:19:30Z"
    }
   },
   {
    "role": "research",
-   "doing": "Trends run 11 Dec saved: tarot-talk/trends/2026-12-11.md + latest.md",
-   "next": "Next weekly trends run (Monday)",
+   "doing": "wiring classical book rules (rules/corpus) into the kundli report via engine/classical_match.py",
+   "next": "60-chart check, report section, PR",
    "blocked": "",
-   "updated_at": "2026-12-14T05:45:32Z",
+   "updated_at": "2026-12-15T11:24:11Z",
    "compactions": 0,
    "session": {
     "link": null,
-    "started": "2026-12-14T05:45:32Z"
+    "started": "2026-12-15T11:23:59Z"
    }
   }
  ],

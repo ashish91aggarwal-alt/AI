@@ -1,0 +1,3958 @@
+{
+ "file": "bphs_32_34_39_40",
+ "coder": "daily 2026-12-21",
+ "new_vocab": {
+  "moderate_results": {
+   "theme": "other",
+   "tone": "~",
+   "client": false,
+   "en": "The results of this area come in moderate measure.",
+   "hi": "इस क्षेत्र के फल मध्यम मात्रा में मिलते हैं।"
+  }
+ },
+ "entries": {
+  "bphs_32_34_39_40_32_1": {
+   "domain": "method",
+   "maps_to": "engine/nakshatra_lore.py:chara_karakas_8",
+   "status": "partial",
+   "needs": "chara_karakas_8 gives the always-eight scheme; the 'Rahu only on a tie' view is not offered",
+   "data": {
+    "seven": [
+     "Sun",
+     "Moon",
+     "Mars",
+     "Mercury",
+     "Jupiter",
+     "Venus",
+     "Saturn"
+    ],
+    "eighth": "Rahu (optional)"
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_2": {
+   "domain": "method",
+   "maps_to": "engine/nakshatra_lore.py:chara_karakas_8",
+   "status": "partial",
+   "needs": "chara_karakas_8 gives the always-eight scheme; the 'Rahu only on a tie' view is not offered",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_3": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:chara_karakas",
+   "status": "built",
+   "data": "rank by degrees within sign, highest = Atmakaraka",
+   "weight": 1.0,
+   "advisable": true,
+   "note": "engine sorts by degree in sign; tie-break on minutes/seconds is implicit in float longitude"
+  },
+  "bphs_32_34_39_40_32_4": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:chara_karakas",
+   "status": "not_built",
+   "needs": "Rahu ranked by (30 minus degree in sign); Rahu not in the karaka ranking",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_5": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:chara_karakas",
+   "status": "not_built",
+   "needs": "names Anthya/Madhya/Upakheta for the three lowest karakas; text unclear, engine names are the 7-scheme Gnati/Dara",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_6": {
+   "domain": "note",
+   "reason": "Praise of Atmakaraka as the king of the karakas; no chart condition.",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_7": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "precedence rule: other karakas cannot override Atmakaraka; no karaka-ranking gate in scoring",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_8": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "Atmakaraka adverse/favourable gates results of other karakas; needs karaka-strength gating",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_9": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:chara_karakas",
+   "status": "partial",
+   "needs": "8-karaka order (with Pitru); engine has 7 (Matru and Putra merged)",
+   "data": [
+    "Atma",
+    "Amatya",
+    "Bhratru",
+    "Matru",
+    "Pitru",
+    "Putra",
+    "Gnati",
+    "Stree"
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_10": {
+   "domain": "method",
+   "maps_to": "engine/nakshatra_lore.py:chara_karakas_8",
+   "status": "partial",
+   "needs": "ties (same longitude to the arc-second) are flagged, not merged; sthira substitute not named",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_11": {
+   "domain": "method",
+   "maps_to": "rules/ontology_planets.py",
+   "status": "built",
+   "data": {
+    "father": [
+     "Sun",
+     "Venus"
+    ],
+    "rule": "stronger of the two"
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_12": {
+   "domain": "method",
+   "maps_to": "rules/ontology_planets.py",
+   "status": "built",
+   "data": {
+    "mother": [
+     "Moon",
+     "Mars"
+    ],
+    "rule": "stronger of the two"
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_13": {
+   "domain": "method",
+   "maps_to": "rules/ontology_planets.py",
+   "status": "not_built",
+   "needs": "Mars relative-significations table not in ontology",
+   "data": {
+    "Mars": [
+     "sister",
+     "brother-in-law",
+     "younger brother",
+     "mother"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_14": {
+   "domain": "method",
+   "maps_to": "rules/ontology_planets.py",
+   "status": "not_built",
+   "needs": "Mercury relative-significations",
+   "data": {
+    "Mercury": [
+     "maternal relatives"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_15": {
+   "domain": "method",
+   "maps_to": "rules/ontology_planets.py",
+   "status": "not_built",
+   "needs": "Jupiter relative-significations",
+   "data": {
+    "Jupiter": [
+     "paternal grandfather"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_16": {
+   "domain": "method",
+   "maps_to": "rules/ontology_planets.py",
+   "status": "not_built",
+   "needs": "constant significators Venus=husband, Saturn=sons",
+   "data": {
+    "Venus": "husband",
+    "Saturn": "sons"
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_17": {
+   "domain": "method",
+   "maps_to": "rules/ontology_planets.py",
+   "status": "not_built",
+   "needs": "Ketu relative-significations",
+   "data": {
+    "Ketu": [
+     "wife",
+     "father",
+     "mother",
+     "parents-in-law",
+     "maternal grandfather"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_18": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "relative houses counted from the constant karaka (house_from_planet reading of family)",
+   "data": {
+    "father": [
+     "Sun",
+     9
+    ],
+    "mother": [
+     "Moon",
+     4
+    ],
+    "brothers": [
+     "Mars",
+     3
+    ],
+    "maternal_uncle": [
+     "Mercury",
+     6
+    ],
+    "sons": [
+     "Jupiter",
+     5
+    ],
+    "wife": [
+     "Venus",
+     7
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_19": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "8th from Saturn read for longevity, judged together with other karaka houses",
+   "data": {
+    "longevity": [
+     "Saturn",
+     8
+    ]
+   },
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_32_20": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "pairwise yogakaraka: two planets in mutual kendras each in own/exalted/friendly sign (10th needs own/exalted; lone 1/4/7 excluded); any-planet pair match not in grammar",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_21": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "same dignities as 32.20 but not in mutual kendras; any-planet match not in grammar",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_22": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "count of yogakaraka planets and the native's birth class (varna) as modifiers; birth class not collected",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_32_23": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "yogakaraka planets (32.20-21) raising one of mean birth to king; birth class not collected",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_32_24": {
+   "domain": "method",
+   "maps_to": "rules/ontology_planets.py",
+   "status": "not_built",
+   "needs": "house significations table",
+   "data": {
+    "1": "self",
+    "2": "family, wife",
+    "3": "younger siblings",
+    "5": "children (and wife karaka)",
+    "7": "wife",
+    "11": "elder born"
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_25": {
+   "domain": "method",
+   "maps_to": "rules/ontology_planets.py",
+   "status": "not_built",
+   "needs": "bhava karaka table 1-12 (verify against ontology_planets before wiring)",
+   "data": {
+    "1": "Sun",
+    "2": "Jupiter",
+    "3": "Mars",
+    "4": "Moon",
+    "5": "Jupiter",
+    "6": "Mars",
+    "7": "Venus",
+    "8": "Saturn",
+    "9": "Jupiter",
+    "10": "Mercury",
+    "11": "Jupiter",
+    "12": "Saturn"
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_32_26": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py:derived_F",
+   "status": "built",
+   "data": {
+    "bad": [
+     11,
+     3,
+     8,
+     6,
+     2,
+     12
+    ],
+    "good": [
+     1,
+     4,
+     7,
+     10,
+     5,
+     9
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "note": "house-group goodness is used in derived_F"
+  },
+  "bphs_32_34_39_40_34_1": {
+   "domain": "note",
+   "reason": "Transition sentence: from karakamsa effects to house-lordship effects.",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_2": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py:derived_F",
+   "status": "built",
+   "data": "natural benefic kendra lords lose benefic result, malefic kendra lords lose malefic result; blemish order Moon<Mercury<Jupiter<Venus",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_3": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py:derived_F",
+   "status": "built",
+   "data": "trikona lord good; lagna lord especially good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_4": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py:derived_F",
+   "status": "partial",
+   "needs": "5/9 wealth and 7/10 happiness weighting is not separate from the general trikona/kendra factor",
+   "data": {
+    "wealth": [
+     5,
+     9
+    ],
+    "happiness": [
+     7,
+     10
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_5": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py:derived_F",
+   "status": "built",
+   "data": "owner of 3, 6 or 11 gives bad results",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_6": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py:derived_F",
+   "status": "built",
+   "data": "12th and 8th lord results depend on association; strength rises in ascending house order within each group",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_7": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py:derived_F",
+   "status": "built",
+   "data": "8th lord not good; worse if also 3rd/7th/11th owner; good if also trine owner",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_8": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py:derived_F",
+   "status": "not_built",
+   "needs": "stronger-house-lord overrides lesser-house results of another planet; only per-planet summed F is built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_9": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py:derived_F",
+   "status": "built",
+   "data": "Sun and Moon 8th lordship is not evil",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_10": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py:functional_nature",
+   "status": "built",
+   "data": {
+    "benefic": [
+     "Jupiter",
+     "Venus"
+    ],
+    "middling": [
+     "Moon"
+    ],
+    "neutral_follows_company": [
+     "Mercury"
+    ],
+    "malefic": [
+     "Sun",
+     "Saturn",
+     "Mars"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_11": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py:derived_F",
+   "status": "partial",
+   "needs": "rank-wise graded strengths; engine uses coarse natural-benefic/malefic classes",
+   "data": {
+    "benefic_rank": [
+     "full Moon",
+     "Mercury",
+     "Jupiter",
+     "Venus"
+    ],
+    "malefic_rank": [
+     "weak Moon",
+     "Sun",
+     "Saturn",
+     "Mars"
+    ],
+    "kendra_blemish": [
+     "Moon",
+     "Mercury",
+     "Jupiter",
+     "Venus"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_12#a": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "lords_exchange": [
+         4,
+         5
+        ]
+       },
+       {
+        "lords_exchange": [
+         4,
+         9
+        ]
+       },
+       {
+        "lords_exchange": [
+         7,
+         5
+        ]
+       },
+       {
+        "lords_exchange": [
+         7,
+         9
+        ]
+       },
+       {
+        "lords_exchange": [
+         10,
+         5
+        ]
+       },
+       {
+        "lords_exchange": [
+         10,
+         9
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "formation by exchange; result in 34_13"
+  },
+  "bphs_32_34_39_40_34_12#b": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "lords_together": [
+         4,
+         5
+        ]
+       },
+       {
+        "lords_together": [
+         4,
+         9
+        ]
+       },
+       {
+        "lords_together": [
+         7,
+         5
+        ]
+       },
+       {
+        "lords_together": [
+         7,
+         9
+        ]
+       },
+       {
+        "lords_together": [
+         10,
+         5
+        ]
+       },
+       {
+        "lords_together": [
+         10,
+         9
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "formation by conjunction; result in 34_13"
+  },
+  "bphs_32_34_39_40_34_12#c": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "kendra lord in trikona or trikona lord in kendra of the other (cross-placement), and full mutual aspect of kendra and trikona lords: no lord-in-other's-house or lord-lord aspect atom",
+   "weight": 1.0,
+   "advisable": true,
+   "note": "remaining forms of the kendra-kona relation"
+  },
+  "bphs_32_34_39_40_34_13#a": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "lords_exchange": [
+         4,
+         5
+        ]
+       },
+       {
+        "lords_exchange": [
+         4,
+         9
+        ]
+       },
+       {
+        "lords_exchange": [
+         7,
+         5
+        ]
+       },
+       {
+        "lords_exchange": [
+         7,
+         9
+        ]
+       },
+       {
+        "lords_exchange": [
+         10,
+         5
+        ]
+       },
+       {
+        "lords_exchange": [
+         10,
+         9
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_34_13#b": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "lords_together": [
+         4,
+         5
+        ]
+       },
+       {
+        "lords_together": [
+         4,
+         9
+        ]
+       },
+       {
+        "lords_together": [
+         7,
+         5
+        ]
+       },
+       {
+        "lords_together": [
+         7,
+         9
+        ]
+       },
+       {
+        "lords_together": [
+         10,
+         5
+        ]
+       },
+       {
+        "lords_together": [
+         10,
+         9
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_34_13#c": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "same cross-placement and mutual-aspect forms as 34_12#c",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_34_14": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py:functional_nature",
+   "status": "built",
+   "data": "owner of kendra and trikona = yogakaraka (F high); planet placed in kendra/trikona also treated as yogakaraka",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_15": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py:derived_F",
+   "status": "built",
+   "data": "malefic kendra owner turns auspicious only if also a trikona owner",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_16": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py:derived_F",
+   "status": "built",
+   "data": "kendra/trikona lord also owning an evil house does not form raja yoga from mere relation",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_17": {
+   "domain": "method",
+   "maps_to": "engine/analysis.py:derived_F",
+   "status": "partial",
+   "needs": "nodes give results of the lord they join / house they occupy: dispositor-based reading exists, join-lord reading not separate",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_18#a": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "kendra": "Rahu"
+     },
+     {
+      "any": [
+       {
+        "lord_with": [
+         5,
+         "Rahu"
+        ]
+       },
+       {
+        "lord_with": [
+         9,
+         "Rahu"
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         5,
+         "Rahu"
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         9,
+         "Rahu"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_18#b": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "kendra": "Ketu"
+     },
+     {
+      "any": [
+       {
+        "lord_with": [
+         5,
+         "Ketu"
+        ]
+       },
+       {
+        "lord_with": [
+         9,
+         "Ketu"
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         5,
+         "Ketu"
+        ]
+       },
+       {
+        "lord_aspected_by": [
+         9,
+         "Ketu"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_18#c": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "trikona": "Rahu"
+     },
+     {
+      "any": [
+       {
+        "lord_with": [
+         1,
+         "Rahu"
+        ]
+       },
+       {
+        "lord_with": [
+         4,
+         "Rahu"
+        ]
+       },
+       {
+        "lord_with": [
+         7,
+         "Rahu"
+        ]
+       },
+       {
+        "lord_with": [
+         10,
+         "Rahu"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_18#d": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "trikona": "Ketu"
+     },
+     {
+      "any": [
+       {
+        "lord_with": [
+         1,
+         "Ketu"
+        ]
+       },
+       {
+        "lord_with": [
+         4,
+         "Ketu"
+        ]
+       },
+       {
+        "lord_with": [
+         7,
+         "Ketu"
+        ]
+       },
+       {
+        "lord_with": [
+         10,
+         "Ketu"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_19": {
+   "domain": "note",
+   "reason": "Maitreya's question introducing the lagna-wise lists; no condition.",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_20": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Aries",
+    "A": [
+     "Jupiter",
+     "Sun"
+    ],
+    "M": [
+     "Saturn",
+     "Mercury",
+     "Venus"
+    ],
+    "YK": [],
+    "K": [
+     "Venus"
+    ],
+    "N": [],
+    "X": []
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "note": "functional_nature() reads this table"
+  },
+  "bphs_32_34_39_40_34_25": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Taurus",
+    "A": [
+     "Saturn",
+     "Sun"
+    ],
+    "M": [
+     "Jupiter",
+     "Venus",
+     "Moon"
+    ],
+    "YK": [
+     "Saturn"
+    ],
+    "K": [
+     "Jupiter",
+     "Moon",
+     "Venus",
+     "Mars"
+    ],
+    "N": [],
+    "X": [
+     "Mercury"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "note": "functional_nature() reads this table"
+  },
+  "bphs_32_34_39_40_34_27": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Taurus",
+    "maraka": [
+     "Jupiter",
+     "Moon",
+     "Venus",
+     "Mars"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false,
+   "note": "maraka flag in functional_nature(); association conditions in the text are not evaluated"
+  },
+  "bphs_32_34_39_40_34_28": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Gemini",
+    "A": [
+     "Venus"
+    ],
+    "M": [
+     "Mars",
+     "Jupiter",
+     "Sun"
+    ],
+    "YK": [],
+    "K": [
+     "Moon"
+    ],
+    "N": [],
+    "X": []
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "note": "functional_nature() reads this table"
+  },
+  "bphs_32_34_39_40_34_30": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Gemini",
+    "maraka": [
+     "Moon"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false,
+   "note": "maraka flag in functional_nature(); association conditions in the text are not evaluated"
+  },
+  "bphs_32_34_39_40_34_31": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Cancer",
+    "A": [
+     "Mars",
+     "Jupiter",
+     "Moon"
+    ],
+    "M": [
+     "Venus",
+     "Mercury"
+    ],
+    "YK": [
+     "Mars"
+    ],
+    "K": [
+     "Saturn",
+     "Sun"
+    ],
+    "N": [],
+    "X": []
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "note": "functional_nature() reads this table"
+  },
+  "bphs_32_34_39_40_34_33": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Cancer",
+    "maraka": [
+     "Saturn",
+     "Sun"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false,
+   "note": "maraka flag in functional_nature(); association conditions in the text are not evaluated"
+  },
+  "bphs_32_34_39_40_34_34": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Leo",
+    "A": [
+     "Mars",
+     "Jupiter",
+     "Sun"
+    ],
+    "M": [
+     "Mercury",
+     "Venus",
+     "Saturn"
+    ],
+    "YK": [],
+    "K": [
+     "Saturn",
+     "Moon"
+    ],
+    "N": [],
+    "X": []
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "note": "functional_nature() reads this table"
+  },
+  "bphs_32_34_39_40_34_36": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Leo",
+    "maraka": [
+     "Saturn",
+     "Moon"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false,
+   "note": "maraka flag in functional_nature(); association conditions in the text are not evaluated"
+  },
+  "bphs_32_34_39_40_34_37": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Virgo",
+    "A": [
+     "Mercury",
+     "Venus"
+    ],
+    "M": [
+     "Mars",
+     "Jupiter",
+     "Moon"
+    ],
+    "YK": [
+     "Venus"
+    ],
+    "K": [
+     "Venus"
+    ],
+    "N": [],
+    "X": [
+     "Sun"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "note": "functional_nature() reads this table"
+  },
+  "bphs_32_34_39_40_34_39": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Virgo",
+    "maraka": [
+     "Venus"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false,
+   "note": "maraka flag in functional_nature(); association conditions in the text are not evaluated"
+  },
+  "bphs_32_34_39_40_34_40": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Libra",
+    "A": [
+     "Saturn",
+     "Mercury"
+    ],
+    "M": [
+     "Jupiter",
+     "Sun",
+     "Mars"
+    ],
+    "YK": [
+     "Moon",
+     "Mercury"
+    ],
+    "K": [
+     "Mars",
+     "Jupiter"
+    ],
+    "N": [
+     "Venus"
+    ],
+    "X": []
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "note": "functional_nature() reads this table"
+  },
+  "bphs_32_34_39_40_34_42": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Libra",
+    "maraka": [
+     "Mars",
+     "Jupiter"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false,
+   "note": "maraka flag in functional_nature(); association conditions in the text are not evaluated"
+  },
+  "bphs_32_34_39_40_34_43": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Scorpio",
+    "A": [
+     "Jupiter",
+     "Moon"
+    ],
+    "M": [
+     "Venus",
+     "Mercury",
+     "Saturn"
+    ],
+    "YK": [
+     "Sun",
+     "Moon"
+    ],
+    "K": [
+     "Venus"
+    ],
+    "N": [
+     "Mars"
+    ],
+    "X": []
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "note": "functional_nature() reads this table"
+  },
+  "bphs_32_34_39_40_34_45": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Scorpio",
+    "maraka": [
+     "Venus"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false,
+   "note": "maraka flag in functional_nature(); association conditions in the text are not evaluated"
+  },
+  "bphs_32_34_39_40_34_46": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Sagittarius",
+    "A": [
+     "Mars",
+     "Sun"
+    ],
+    "M": [
+     "Venus"
+    ],
+    "YK": [
+     "Sun",
+     "Mercury"
+    ],
+    "K": [
+     "Saturn",
+     "Venus"
+    ],
+    "N": [
+     "Jupiter"
+    ],
+    "X": []
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "note": "functional_nature() reads this table"
+  },
+  "bphs_32_34_39_40_34_48": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Sagittarius",
+    "maraka": [
+     "Saturn",
+     "Venus"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false,
+   "note": "maraka flag in functional_nature(); association conditions in the text are not evaluated"
+  },
+  "bphs_32_34_39_40_34_49": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Capricorn",
+    "A": [
+     "Venus",
+     "Mercury"
+    ],
+    "M": [
+     "Mars",
+     "Jupiter",
+     "Moon"
+    ],
+    "YK": [
+     "Venus"
+    ],
+    "K": [
+     "Mars"
+    ],
+    "N": [
+     "Sun"
+    ],
+    "X": []
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "note": "functional_nature() reads this table"
+  },
+  "bphs_32_34_39_40_34_51": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Capricorn",
+    "maraka": [
+     "Mars"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false,
+   "note": "maraka flag in functional_nature(); association conditions in the text are not evaluated"
+  },
+  "bphs_32_34_39_40_34_52": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Aquarius",
+    "A": [
+     "Venus",
+     "Saturn"
+    ],
+    "M": [
+     "Jupiter",
+     "Moon",
+     "Mars"
+    ],
+    "YK": [
+     "Venus"
+    ],
+    "K": [
+     "Jupiter",
+     "Sun",
+     "Mars"
+    ],
+    "N": [],
+    "X": [
+     "Mercury"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "note": "functional_nature() reads this table"
+  },
+  "bphs_32_34_39_40_34_54": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Aquarius",
+    "maraka": [
+     "Jupiter",
+     "Sun",
+     "Mars"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false,
+   "note": "maraka flag in functional_nature(); association conditions in the text are not evaluated"
+  },
+  "bphs_32_34_39_40_34_55": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Pisces",
+    "A": [
+     "Mars",
+     "Moon"
+    ],
+    "M": [
+     "Saturn",
+     "Venus",
+     "Sun",
+     "Mercury"
+    ],
+    "YK": [
+     "Mars",
+     "Jupiter"
+    ],
+    "K": [
+     "Saturn",
+     "Mercury"
+    ],
+    "N": [],
+    "X": []
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "note": "functional_nature() reads this table"
+  },
+  "bphs_32_34_39_40_34_57": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Pisces",
+    "maraka": [
+     "Saturn",
+     "Mercury"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false,
+   "note": "maraka flag in functional_nature(); association conditions in the text are not evaluated"
+  },
+  "bphs_32_34_39_40_34_21": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "not_built",
+   "needs": "Aries lagna: Mars (8th lord) helps other auspicious planets; helper effect not modelled",
+   "data": {
+    "lagna": "Aries",
+    "planet": "Mars"
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_34_22": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "lagna": "Aries"
+     },
+     {
+      "with": [
+       "Saturn",
+       "Jupiter"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "moderate_results",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "text: they do not give good results"
+  },
+  "bphs_32_34_39_40_34_23": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "lagna": "Aries"
+     },
+     {
+      "any": [
+       {
+        "with": [
+         "Jupiter",
+         "Saturn"
+        ]
+       },
+       {
+        "with": [
+         "Jupiter",
+         "Mars"
+        ]
+       },
+       {
+        "with": [
+         "Jupiter",
+         "Sun"
+        ]
+       },
+       {
+        "with": [
+         "Jupiter",
+         "Rahu"
+        ]
+       },
+       {
+        "with": [
+         "Jupiter",
+         "Ketu"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false,
+   "note": "'controlled by a malefic' read as conjunction with a natural malefic; aspect not included"
+  },
+  "bphs_32_34_39_40_34_24#a": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Aries",
+    "maraka": [
+     "Venus"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false,
+   "note": "Venus direct killer"
+  },
+  "bphs_32_34_39_40_34_24#b": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "lagna": "Aries"
+     },
+     {
+      "with": [
+       "Saturn",
+       "Venus"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_34_26": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Taurus",
+    "YK": [
+     "Saturn"
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "yogakaraka by lagna; functional_nature gives it high F"
+  },
+  "bphs_32_34_39_40_34_32": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Cancer",
+    "YK": [
+     "Mars"
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "yogakaraka by lagna; functional_nature gives it high F"
+  },
+  "bphs_32_34_39_40_34_50": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Capricorn",
+    "YK": [
+     "Venus"
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "yogakaraka by lagna; functional_nature gives it high F"
+  },
+  "bphs_32_34_39_40_34_53": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Aquarius",
+    "YK": [
+     "Venus"
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "yogakaraka by lagna; functional_nature gives it high F"
+  },
+  "bphs_32_34_39_40_34_38": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "lagna": "Virgo"
+     },
+     {
+      "with": [
+       "Venus",
+       "Mercury"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "pair named by the text; read as conjunction"
+  },
+  "bphs_32_34_39_40_34_41": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Libra",
+    "yogakarakas": [
+     "Moon",
+     "Mercury"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "note": "text names the planets as yogakarakas; no conjunction is required (checker 21 Dec)"
+  },
+  "bphs_32_34_39_40_34_44": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Scorpio",
+    "yogakarakas": [
+     "Sun",
+     "Moon"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "note": "text names the planets as yogakarakas; no conjunction is required (checker 21 Dec)"
+  },
+  "bphs_32_34_39_40_34_47": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Sagittarius",
+    "yogakarakas": [
+     "Sun",
+     "Mercury"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "note": "text names the planets as yogakarakas; no conjunction is required (checker 21 Dec)"
+  },
+  "bphs_32_34_39_40_34_56": {
+   "domain": "method",
+   "maps_to": "rules/bphs34.py:TABLE",
+   "status": "built",
+   "data": {
+    "lagna": "Pisces",
+    "yogakarakas": [
+     "Mars",
+     "Jupiter"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true,
+   "note": "text names the planets as yogakarakas; no conjunction is required (checker 21 Dec)"
+  },
+  "bphs_32_34_39_40_34_29": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "lagna": "Gemini"
+     },
+     {
+      "with": [
+       "Jupiter",
+       "Saturn"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "moderate_results",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "no yoga from the conjunction"
+  },
+  "bphs_32_34_39_40_34_35": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "lagna": "Leo"
+     },
+     {
+      "with": [
+       "Jupiter",
+       "Venus"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "moderate_results",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "no good result from the conjunction"
+  },
+  "bphs_32_34_39_40_34_58": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "final role of a planet also depends on the Nabhasa yoga it joins; no nabhasa-aware role override",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_39_1": {
+   "domain": "note",
+   "reason": "Origin story (Shiva to Parvati) introducing raja yogas; no condition.",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_39_2": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "partial",
+   "needs": "raja yogas judged from karakamsa and lagna (AK, PK, lagna lord, 5th lord); full/half/quarter result grading by strength not built",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_39_3#a": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "lords_exchange": [
+       1,
+       5
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_39_3#b": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "Atmakaraka and Putrakaraka in lagna or 5th, exalted/own/own navamsa, aspected by a benefic: planet-generic karaka match with lagna/5th placement not in grammar",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_39_4#a": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "lords_exchange": [
+       1,
+       5
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_4#b": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "same AK/PK form as 39_3#b",
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_5": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "lagna lord who is also Atmakaraka, in lagna/5th/7th, with or aspected by a benefic",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_39_6": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "benefics 2nd/4th/5th from lagna lord or AK sign with malefics in 3rd and 6th from it (planet-relative houses)",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_7": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "house_from_karakamsa": [
+         "Venus",
+         1
+        ]
+       },
+       {
+        "house_from_karakamsa": [
+         "Venus",
+         5
+        ]
+       },
+       {
+        "in_house": [
+         "Venus",
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "with": [
+         "Venus",
+         "Jupiter"
+        ]
+       },
+       {
+        "with": [
+         "Venus",
+         "Moon"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Venus",
+         "Jupiter"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Venus",
+         "Moon"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "works_with_authority",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "note": "arudha lagna alternative not coded (no arudha atom)"
+  },
+  "bphs_32_34_39_40_39_8": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "Hora lagna and Ghatika lagna are not computed; planet aspecting natal/Hora/Ghatika lagna",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_9": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "six divisional lagnas (shadvarga): same planet in/aspecting lagna in all six; full/half/quarter aspect grading: not in grammar",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_10": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "Hora and Ghatika lagna, drekkana and navamsa lagna: exalted/own planets on them: not in grammar",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_39_11": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "arudha lagna with Moon and a benefic, Jupiter in 2nd, both aspected by exalted/own planets: not in grammar",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_39_14": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "debilitated planets in 3/6/8 and exalted/own lagna lord aspecting lagna (lord-aspects-house atom): not in grammar",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_39_15": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "6/8/12 lords fallen, in unfriendly signs or combust, with lagna lord in own/exalted aspecting lagna (lord-aspects-house atom): not in grammar",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_39_17": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "Atmakaraka in a benefic's sign/navamsa; benefics in angles from karakamsa lagna: not in grammar",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_18": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "arudha lagna and dara pada mutual angles / 3-11 / trines: not in grammar",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_20": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "Bhava, Hora and Ghatika lagnas aspected by exalted planets: not in grammar",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_39_21": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "lagnas with drekkana and navamsa aspected by a planet: not in grammar",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_39_22": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "arudha pada with exalted planet, Jupiter or Venus and no malefic argala; Moon and Jupiter in 2nd: not in grammar",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_23": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "debilitated 6/8/12 lord aspecting lagna (lord-aspects-house atom): not in grammar",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_39_24": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "4/10/2/11 lords aspecting lagna, Venus aspecting 11th from arudha lagna, benefic in arudha; or debilitated planet in 6/8 or 3/11 aspecting lagna: not in grammar",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_12": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "benefic_in": 1
+     },
+     {
+      "benefic_in": 2
+     },
+     {
+      "benefic_in": 4
+     },
+     {
+      "malefic_in": 3
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_13": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "all": [
+         {
+          "in_house": [
+           "Moon",
+           2
+          ]
+         },
+         {
+          "dignity": [
+           "Moon",
+           "exalted"
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "in_house": [
+           "Jupiter",
+           2
+          ]
+         },
+         {
+          "dignity": [
+           "Jupiter",
+           "exalted"
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "in_house": [
+           "Venus",
+           2
+          ]
+         },
+         {
+          "dignity": [
+           "Venus",
+           "exalted"
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "in_house": [
+           "Mercury",
+           2
+          ]
+         },
+         {
+          "dignity": [
+           "Mercury",
+           "exalted"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_16#a": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "10th lord in own/exalted sign aspecting lagna (lord-aspects-house atom)",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_39_16#b": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "benefic_in": 1
+     },
+     {
+      "benefic_in": 4
+     },
+     {
+      "benefic_in": 7
+     },
+     {
+      "benefic_in": 10
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true,
+   "note": "'benefics in angles' read strictly: a benefic in every kendra (checker 21 Dec)"
+  },
+  "bphs_32_34_39_40_39_19": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "arudha lagna and dara pada in mutual 6/8 or 2/12 (arudha not in grammar): poverty and raja yogas fail",
+   "traits": [
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_25": {
+   "domain": "note",
+   "reason": "Introduces the next group of raja yogas; no condition.",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_39_26#a": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "lords_together": [
+       5,
+       9
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "note": "royal-birth qualifier not tested"
+  },
+  "bphs_32_34_39_40_39_26#b": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "5th and 9th lords aspecting each other or in mutual 7th: lord-to-lord aspect atom missing",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_27": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "lords_exchange": [
+       4,
+       10
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false,
+   "note": "aspect by 5th and 9th lords is not tested; weight halved"
+  },
+  "bphs_32_34_39_40_39_28": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "lord_in": [
+       5,
+       9
+      ]
+     },
+     {
+      "lord_in": [
+       10,
+       9
+      ]
+     },
+     {
+      "lord_in": [
+       4,
+       9
+      ]
+     },
+     {
+      "lord_in": [
+       1,
+       9
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_29": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "lords_together": [
+         4,
+         5
+        ]
+       },
+       {
+        "lords_together": [
+         4,
+         9
+        ]
+       },
+       {
+        "lords_together": [
+         10,
+         5
+        ]
+       },
+       {
+        "lords_together": [
+         10,
+         9
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_30": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "lord_in": [
+         5,
+         1
+        ]
+       },
+       {
+        "lord_in": [
+         5,
+         4
+        ]
+       },
+       {
+        "lord_in": [
+         5,
+         10
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "lords_together": [
+         5,
+         9
+        ]
+       },
+       {
+        "lords_together": [
+         5,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_31": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "all": [
+         {
+          "lagna": "Aries"
+         },
+         {
+          "in_sign": [
+           "Jupiter",
+           "Sagittarius"
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "lagna": "Scorpio"
+         },
+         {
+          "in_sign": [
+           "Jupiter",
+           "Pisces"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "with": [
+         "Jupiter",
+         "Venus"
+        ]
+       },
+       {
+        "lord_with": [
+         5,
+         "Jupiter"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_32": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "birth within about 60 minutes of local noon or midnight (needs local solar noon/midnight from sunrise-sunset)",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_33": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "from_planet": [
+         "Moon",
+         "Venus",
+         3
+        ]
+       },
+       {
+        "from_planet": [
+         "Moon",
+         "Venus",
+         11
+        ]
+       },
+       {
+        "aspected_by": [
+         "Moon",
+         "Venus"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Venus",
+         "Moon"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_39_34": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "strong vargottama Moon aspected by four or more planets (aspect-count atom missing)",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_35": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "vargottama lagna aspected by four or more planets excluding Moon (aspect-count atom missing)",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_36": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "count of exalted planets (1 to 3); no exalted-count atom",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_37": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "count of planets in exaltation or moolatrikona (4 or 5); no count atom",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_38": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "six planets exalted; no count atom",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_39": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "dignity": [
+         "Jupiter",
+         "exalted"
+        ]
+       },
+       {
+        "dignity": [
+         "Venus",
+         "exalted"
+        ]
+       },
+       {
+        "dignity": [
+         "Mercury",
+         "exalted"
+        ]
+       }
+      ]
+     },
+     {
+      "any": [
+       {
+        "benefic_in": 1
+       },
+       {
+        "benefic_in": 4
+       },
+       {
+        "benefic_in": 7
+       },
+       {
+        "benefic_in": 10
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_39_40": {
+   "domain": "method",
+   "maps_to": "engine/yoga_registry.py:register",
+   "status": "not_built",
+   "needs": "all benefics in angles and malefics in 3rd, 6th, 11th (all-benefics-in-angles atom missing)",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_40_1": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "10th lord joined/aspected by Amatyakaraka or its dispositor (karaka identity and dispositor match with house lord)",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "works_with_authority",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_40_2": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "no_malefic_in": 10
+     },
+     {
+      "no_malefic_in": 11
+     },
+     {
+      "not": {
+       "house_aspected_by_malefic": 10
+      }
+     },
+     {
+      "not": {
+       "house_aspected_by_malefic": 11
+      }
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "works_with_authority",
+     "tone": "0"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false,
+   "note": "11th aspected by its own lord is not tested; weight halved"
+  },
+  "bphs_32_34_39_40_40_3": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "Amatyakaraka with the dispositor of Atmakaraka (karaka dispositor match)",
+   "traits": [
+    {
+     "key": "intelligent",
+     "tone": "+"
+    },
+    {
+     "key": "advisor",
+     "tone": "+"
+    },
+    {
+     "key": "works_with_authority",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_40_4": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "Amatyakaraka strong with a benefic or in own/exalted sign",
+   "traits": [
+    {
+     "key": "advisor",
+     "tone": "+"
+    },
+    {
+     "key": "works_with_authority",
+     "tone": "0"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_40_5": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "all": [
+         {
+          "karaka": [
+           "amatya",
+           "Sun"
+          ]
+         },
+         {
+          "any": [
+           {
+            "in_house": [
+             "Sun",
+             1
+            ]
+           },
+           {
+            "in_house": [
+             "Sun",
+             5
+            ]
+           },
+           {
+            "in_house": [
+             "Sun",
+             9
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "karaka": [
+           "amatya",
+           "Moon"
+          ]
+         },
+         {
+          "any": [
+           {
+            "in_house": [
+             "Moon",
+             1
+            ]
+           },
+           {
+            "in_house": [
+             "Moon",
+             5
+            ]
+           },
+           {
+            "in_house": [
+             "Moon",
+             9
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "karaka": [
+           "amatya",
+           "Mars"
+          ]
+         },
+         {
+          "any": [
+           {
+            "in_house": [
+             "Mars",
+             1
+            ]
+           },
+           {
+            "in_house": [
+             "Mars",
+             5
+            ]
+           },
+           {
+            "in_house": [
+             "Mars",
+             9
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "karaka": [
+           "amatya",
+           "Mercury"
+          ]
+         },
+         {
+          "any": [
+           {
+            "in_house": [
+             "Mercury",
+             1
+            ]
+           },
+           {
+            "in_house": [
+             "Mercury",
+             5
+            ]
+           },
+           {
+            "in_house": [
+             "Mercury",
+             9
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "karaka": [
+           "amatya",
+           "Jupiter"
+          ]
+         },
+         {
+          "any": [
+           {
+            "in_house": [
+             "Jupiter",
+             1
+            ]
+           },
+           {
+            "in_house": [
+             "Jupiter",
+             5
+            ]
+           },
+           {
+            "in_house": [
+             "Jupiter",
+             9
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "karaka": [
+           "amatya",
+           "Venus"
+          ]
+         },
+         {
+          "any": [
+           {
+            "in_house": [
+             "Venus",
+             1
+            ]
+           },
+           {
+            "in_house": [
+             "Venus",
+             5
+            ]
+           },
+           {
+            "in_house": [
+             "Venus",
+             9
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "karaka": [
+           "amatya",
+           "Saturn"
+          ]
+         },
+         {
+          "any": [
+           {
+            "in_house": [
+             "Saturn",
+             1
+            ]
+           },
+           {
+            "in_house": [
+             "Saturn",
+             5
+            ]
+           },
+           {
+            "in_house": [
+             "Saturn",
+             9
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "advisor",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "works_with_authority",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_40_6": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "all": [
+         {
+          "karaka": [
+           "amatya",
+           "Sun"
+          ]
+         },
+         {
+          "any": [
+           {
+            "kendra": "Sun"
+           },
+           {
+            "trikona": "Sun"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "karaka": [
+           "amatya",
+           "Moon"
+          ]
+         },
+         {
+          "any": [
+           {
+            "kendra": "Moon"
+           },
+           {
+            "trikona": "Moon"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "karaka": [
+           "amatya",
+           "Mars"
+          ]
+         },
+         {
+          "any": [
+           {
+            "kendra": "Mars"
+           },
+           {
+            "trikona": "Mars"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "karaka": [
+           "amatya",
+           "Mercury"
+          ]
+         },
+         {
+          "any": [
+           {
+            "kendra": "Mercury"
+           },
+           {
+            "trikona": "Mercury"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "karaka": [
+           "amatya",
+           "Jupiter"
+          ]
+         },
+         {
+          "any": [
+           {
+            "kendra": "Jupiter"
+           },
+           {
+            "trikona": "Jupiter"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "karaka": [
+           "amatya",
+           "Venus"
+          ]
+         },
+         {
+          "any": [
+           {
+            "kendra": "Venus"
+           },
+           {
+            "trikona": "Venus"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "karaka": [
+           "amatya",
+           "Saturn"
+          ]
+         },
+         {
+          "any": [
+           {
+            "kendra": "Saturn"
+           },
+           {
+            "trikona": "Saturn"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_40_7#a": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "malefic_in": 3
+     },
+     {
+      "malefic_in": 6
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "leadership",
+     "tone": "+"
+    },
+    {
+     "key": "protective_work",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "note": "lagna reference only"
+  },
+  "bphs_32_34_39_40_40_7#b": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "malefics in 3rd and 6th from Atmakaraka or arudha lagna",
+   "traits": [
+    {
+     "key": "leadership",
+     "tone": "+"
+    },
+    {
+     "key": "protective_work",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_40_8": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "Atmakaraka in kendra/trikona/exalted/own aspected by the 9th lord (karaka-aspected-by-house-lord)",
+   "traits": [
+    {
+     "key": "advisor",
+     "tone": "+"
+    },
+    {
+     "key": "works_with_authority",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_40_9": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "lord of the Moon's sign is Atmakaraka and in lagna with a benefic",
+   "traits": [
+    {
+     "key": "advisor",
+     "tone": "+"
+    },
+    {
+     "key": "works_with_authority",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_40_10": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "Atmakaraka in 5th/7th/10th/9th with a benefic (karaka with unnamed benefic)",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "bphs_32_34_39_40_40_11#a": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "arudha of the 9th house is the natal lagna",
+   "traits": [
+    {
+     "key": "works_with_authority",
+     "tone": "0"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_40_11#b": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "any": [
+       {
+        "all": [
+         {
+          "karaka": [
+           "atma",
+           "Sun"
+          ]
+         },
+         {
+          "in_house": [
+           "Sun",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "karaka": [
+           "atma",
+           "Moon"
+          ]
+         },
+         {
+          "in_house": [
+           "Moon",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "karaka": [
+           "atma",
+           "Mars"
+          ]
+         },
+         {
+          "in_house": [
+           "Mars",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "karaka": [
+           "atma",
+           "Mercury"
+          ]
+         },
+         {
+          "in_house": [
+           "Mercury",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "karaka": [
+           "atma",
+           "Jupiter"
+          ]
+         },
+         {
+          "in_house": [
+           "Jupiter",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "karaka": [
+           "atma",
+           "Venus"
+          ]
+         },
+         {
+          "in_house": [
+           "Venus",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "karaka": [
+           "atma",
+           "Saturn"
+          ]
+         },
+         {
+          "in_house": [
+           "Saturn",
+           9
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "works_with_authority",
+     "tone": "0"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_40_12": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "lord_in": [
+       11,
+       11
+      ]
+     },
+     {
+      "not": {
+       "house_aspected_by_malefic": 11
+      }
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "gains_through_friends",
+     "tone": "+"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false,
+   "note": "Atmakaraka joined to a benefic is not tested; weight halved"
+  },
+  "bphs_32_34_39_40_40_13": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "lords_exchange": [
+       10,
+       1
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "works_with_authority",
+     "tone": "0"
+    },
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_40_14": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "house_from_karakamsa": [
+       "Venus",
+       4
+      ]
+     },
+     {
+      "house_from_karakamsa": [
+       "Moon",
+       4
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "impressive_presence",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "bphs_32_34_39_40_40_15#a": {
+   "domain": "natal",
+   "cond": {
+    "all": [
+     {
+      "lords_together": [
+       1,
+       5
+      ]
+     },
+     {
+      "any": [
+       {
+        "lord_kendra": 1
+       },
+       {
+        "lord_trikona": 1
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "advisor",
+     "tone": "+"
+    },
+    {
+     "key": "works_with_authority",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false,
+   "note": "lagna-lord form"
+  },
+  "bphs_32_34_39_40_40_15#b": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py:jaimini",
+   "status": "not_built",
+   "needs": "Atmakaraka joined with the 5th lord in kendra/trikona",
+   "traits": [
+    {
+     "key": "advisor",
+     "tone": "+"
+    },
+    {
+     "key": "works_with_authority",
+     "tone": "0"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  }
+ }
+}

@@ -47,7 +47,7 @@ Role: `astro`. Owner: Ashish. Reply in short, plain Hindi/Hinglish bullets, time
 - No planet-by-planet page.
 - Health: name the body area and the test. Never forecast an illness.
 - Every date comes from the engine.
-- For each client, the session writes `readings.json` (outside the repo) with `why` plus one line per way of work, for each main period and sub-period. Template text is only a fallback and must not be sent.
+- 14 Dec 2026 (replaces the readings.json rule): no suggestion that is not evident from the engine. Every sentence comes from a named rule in `astro-engine/rules/path_rules.py`; gate 9 (`rule-only`) fails any hand-written word. No session-written readings, no plan text.
 - One score out of 5 per period, never two clashing comparisons.
 
 ## Delivered to the owner (his own chart; files are in that session only)
@@ -80,3 +80,10 @@ Role: `astro`. Owner: Ashish. Reply in short, plain Hindi/Hinglish bullets, time
 - Batch F: one decision rules every remedy line. engine/remedy_audit.py: audit() (A1 daan, A2 prayer, A3 keep/wear, A4, A5 one Lal Kitab, A6 fasting, A7 excess) and reconcile()/gate_cards() applied inside problem_reading. Kundli report Vastu/worship follow balance. Sakshi guide 7b shows Jaimini/KP deities, eclipse days (giving per eclipse type), extra free practices. New jyotish lenses: children, legal (health/mind stay care-only).
 - Gates: tests/test_remedy_conflicts.py and tests/test_remedy_conflicts_f.py (shared audit, excess texts, never-empty areas); test_remedy_bank.py (registry). Checklist rules/remedy_checklist.py: everything done except Lal Kitab 1952 animal check and Lal Kitab Varshphal (both need books).
 - Reviews: astro-engine/reviews/2026-12-13-batchF-review.md, -rereview.md (round 2 running/added).
+
+## 14 Dec 2026: rule-only path reports (owner: "anything not inferred from any rule shall not be in the report")
+- `astro-engine/rules/path_rules.py`: rule registry (id, source, what it allows) + `Trace`. `path_report.py` and `money_map.py` rewritten so every sentence goes through `Trace.say`.
+- `checks.py` gate 9 `rule-only`: strips traced lines and facts from every lead, cell, card, list and note; any word left = FAIL. Tested: an injected "Sell the clothes stock and learn AI tools." fails.
+- Plan files with `headline`/`flow`/`stages`/`readings_file` are refused. Old owner inputs doc (`claude/profession-report-inputs-owner.md`) is now obsolete for building; only intake.json is still used.
+- Owner's v11 PDFs (Operations, Property) built and passed; delivered in the project thread.
+- Still open: a blind review of v11; the kundli report has not had the same rule-only gate yet.

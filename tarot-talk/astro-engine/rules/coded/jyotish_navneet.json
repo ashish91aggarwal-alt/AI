@@ -1,0 +1,2204 @@
+{
+ "file": "jyotish_navneet",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Switched on by Ashish 22 Dec 2026 06:43 IST",
+ "new_vocab": {},
+ "entries": {
+  "jyotish_navneet_1": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "wider gandanta widths",
+   "data": {
+    "Ashwini_start": 3,
+    "Magha_start": 4,
+    "Mula_start": 9,
+    "Revati_end": 12,
+    "Ashlesha_end": 11,
+    "Jyeshtha_end": 6
+   },
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_2": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "gandanta type and twilight/night/day",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_3": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "gandanta flag with sex and day/night",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_4": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "gandanta flag",
+   "cond_when_flag": {
+    "any": [
+     {
+      "in_house": [
+       "Moon",
+       11
+      ]
+     },
+     {
+      "benefic_in": 11
+     }
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_5": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "text note for reports",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_6": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "minute width option",
+   "data": {
+    "vasishtha_lalla": [
+     1,
+     1
+    ],
+    "brihaspati": [
+     0.5,
+     0.5
+    ],
+    "narada": [
+     2,
+     2
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_7": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "mula flag with time of day",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_8": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "mula ghati table",
+   "data": {
+    "root": 4,
+    "stem": 11,
+    "bark": 21,
+    "branch": 26,
+    "leaf": 38,
+    "flower": 43,
+    "fruit": 49,
+    "crest": 60
+   },
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_9": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "mula flag plus parent-house strength",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_10": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "mula/ashlesha flag plus exalted strong benefic aspect",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_11": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "birth-star dosha flag",
+   "cond_relief": [
+    {
+     "strong": "Moon"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_12": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "mula ghati list",
+   "data": {
+    "adverse_ghatis": [
+     1,
+     2,
+     3,
+     4,
+     11,
+     12,
+     15,
+     16,
+     17,
+     18,
+     35,
+     36,
+     41,
+     42,
+     55,
+     56
+    ]
+   },
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_13": {
+   "domain": "nakshatra",
+   "cond": {
+    "nakshatra": [
+     "Mula"
+    ],
+    "vara": [
+     "Saturday",
+     "Monday"
+    ],
+    "tithi": [
+     3,
+     6,
+     10,
+     14,
+     18,
+     21,
+     25
+    ]
+   },
+   "traits": [
+    {
+     "key": "family_fortune",
+     "tone": "-"
+    }
+   ],
+   "note": "tithi 3,6,10 of either half and bright 14",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_14": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "ashlesha ghati list",
+   "data": {
+    "adverse_ghatis": [
+     5,
+     6,
+     16,
+     20,
+     25,
+     26,
+     42,
+     44,
+     45,
+     46,
+     49,
+     50,
+     57,
+     58,
+     59,
+     60
+    ]
+   },
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_17": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "jyeshtha pada with sex",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_18": {
+   "domain": "nakshatra",
+   "cond": {
+    "nakshatra": [
+     "Mula"
+    ]
+   },
+   "traits": [],
+   "note": "girls: no adverse reading for parents",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_19": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "jyeshtha flag with day/night",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_20": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "vishakha pada 4 with sex",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_21": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "twin flag and sexes",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_22": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "in_house": [
+      "Saturn",
+      5
+     ]
+    },
+    {
+     "in_house": [
+      "Sun",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_23": {
+   "domain": "natal",
+   "cond": [
+    {
+     "female": true
+    },
+    {
+     "in_house": [
+      "Sun",
+      1
+     ]
+    },
+    {
+     "in_house": [
+      "Mars",
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_24": {
+   "domain": "method",
+   "maps_to": "engine/matching.py",
+   "status": "not_built",
+   "needs": "matching note",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_25": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "family birth dates",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_26": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "Sun's degree in Libra below 13",
+   "data": {
+    "sun_sign": "Libra",
+    "degrees": [
+     0,
+     13
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_27": {
+   "domain": "method",
+   "maps_to": "engine/birth_shanti.py:birth_shanti",
+   "status": "not_built",
+   "needs": "Sun degree in first 12 days of Libra",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_28": {
+   "domain": "method",
+   "maps_to": "engine/points_more.py",
+   "status": "not_built",
+   "needs": "gulika and pranapada positions",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_29": {
+   "domain": "method",
+   "maps_to": "engine/validate.py",
+   "status": "not_built",
+   "needs": "text note for birth-time intake",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_30": {
+   "domain": "method",
+   "maps_to": "engine/validate.py",
+   "status": "not_built",
+   "needs": "lagna and navamsa parity with sex",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_31": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py",
+   "status": "not_built",
+   "needs": "hora chart planet strength",
+   "traits": [
+    {
+     "key": "courageous",
+     "tone": "~"
+    },
+    {
+     "key": "gentle",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_32": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py",
+   "status": "not_built",
+   "needs": "hora placement of Sun and Moon",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_33": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py",
+   "status": "not_built",
+   "needs": "hora placement by benefic/malefic",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_34": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py",
+   "status": "not_built",
+   "needs": "D3 house and dignity with dasha",
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_35": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py",
+   "status": "not_built",
+   "needs": "D3 house with dasha",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_36": {
+   "domain": "method",
+   "maps_to": "engine/vargas.py",
+   "status": "not_built",
+   "needs": "D3 third house reading",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_37": {
+   "domain": "method",
+   "maps_to": "engine/timeline.py",
+   "status": "not_built",
+   "needs": "dasha thirds by planet nature",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_38": {
+   "domain": "method",
+   "maps_to": "engine/timeline.py",
+   "status": "not_built",
+   "needs": "dasha thirds by planet nature",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_39": {
+   "domain": "method",
+   "maps_to": "engine/strength.py",
+   "status": "not_built",
+   "needs": "chhidra planet list (8th link, great friend, khara)",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_40": {
+   "domain": "period",
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "in_house": [
+         "Jupiter",
+         3
+        ]
+       },
+       {
+        "dasha": "Jupiter"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Mars",
+         7
+        ]
+       },
+       {
+        "dasha": "Mars"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Sun",
+         12
+        ]
+       },
+       {
+        "dasha": "Sun"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Moon",
+         8
+        ]
+       },
+       {
+        "dasha": "Moon"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Saturn",
+         1
+        ]
+       },
+       {
+        "dasha": "Saturn"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Mercury",
+         7
+        ]
+       },
+       {
+        "dasha": "Mercury"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Venus",
+         6
+        ]
+       },
+       {
+        "dasha": "Venus"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "in_house": [
+         "Rahu",
+         9
+        ]
+       },
+       {
+        "dasha": "Rahu"
+       }
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_41": {
+   "domain": "period",
+   "cond": {
+    "any": [
+     {
+      "dasha_lord_of": 1
+     },
+     {
+      "dasha_lord_of": 4
+     },
+     {
+      "dasha_lord_of": 5
+     },
+     {
+      "dasha_lord_of": 9
+     },
+     {
+      "dasha_lord_of": 10
+     },
+     {
+      "dasha_lord_of": 11
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_42": {
+   "domain": "period",
+   "cond": [
+    {
+     "lord_in": [
+      1,
+      8
+     ]
+    },
+    {
+     "dasha_lord_of": 1
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_43": {
+   "domain": "method",
+   "maps_to": "engine/timeline.py",
+   "status": "not_built",
+   "needs": "benefic/malefic pairing of dasha and bhukti with halves",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_44": {
+   "domain": "method",
+   "maps_to": "engine/timeline.py",
+   "status": "not_built",
+   "needs": "6/8 sign-pair exception",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_45": {
+   "domain": "method",
+   "maps_to": "engine/strength.py",
+   "status": "not_built",
+   "needs": "panchadha maitri of dasha and bhukti lords",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_46": {
+   "domain": "method",
+   "maps_to": "engine/timeline.py",
+   "status": "partial",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_47": {
+   "domain": "method",
+   "maps_to": "engine/corroboration.py",
+   "status": "partial",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_48": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "year lord house and strength",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_49": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "field map of five officers",
+   "data": {
+    "janma_lagna_lord": "home",
+    "varsha_lagna_lord": "social and official",
+    "muntha_lord": "intellect",
+    "tri_rashi_pati": "money",
+    "din_ratri_pati": "protection"
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_50": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha aspects",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_51": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house",
+   "data": {
+    "good": [
+     9,
+     10,
+     11
+    ],
+    "middling": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "poor": [
+     4,
+     6,
+     7,
+     8,
+     12
+    ]
+   },
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_52": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house from birth lagna",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_53": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha from both lagnas",
+   "traits": [
+    {
+     "key": "ups_and_downs",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_54": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha halves of the year",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_55": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house = 1",
+   "traits": [
+    {
+     "key": "enthusiastic",
+     "tone": "+"
+    },
+    {
+     "key": "contented",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_56": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house = 2",
+   "traits": [
+    {
+     "key": "steady_income",
+     "tone": "+"
+    },
+    {
+     "key": "happy_family",
+     "tone": "+"
+    },
+    {
+     "key": "enthusiastic",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_57": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house = 3",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_58": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house = 4",
+   "traits": [
+    {
+     "key": "worrier",
+     "tone": "-"
+    },
+    {
+     "key": "home_needs_care",
+     "tone": "-"
+    },
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_59": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house = 5",
+   "traits": [
+    {
+     "key": "learned",
+     "tone": "+"
+    },
+    {
+     "key": "happy_family",
+     "tone": "+"
+    },
+    {
+     "key": "influential",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_60": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house = 6",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "worrier",
+     "tone": "-"
+    },
+    {
+     "key": "authority_friction",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_61": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house = 7",
+   "traits": [
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    },
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_62": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house = 8",
+   "traits": [
+    {
+     "key": "worrier",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_63": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house = 9",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    },
+    {
+     "key": "happy_family",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_64": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house = 10",
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_65": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house = 11",
+   "traits": [
+    {
+     "key": "contented",
+     "tone": "+"
+    },
+    {
+     "key": "many_friends",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_66": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha house = 12",
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_67": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha with/aspected by Sun",
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_68": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha with/aspected by Moon",
+   "traits": [
+    {
+     "key": "contented",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_69": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha with/aspected by Mars",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_70": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha with/aspected by Mercury",
+   "traits": [
+    {
+     "key": "happy_family",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_71": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha with/aspected by Saturn",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_72": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha-Rahu degrees",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_73": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha-Rahu degrees",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_74": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha with Ketu",
+   "traits": [
+    {
+     "key": "high_expenses",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_75": {
+   "domain": "method",
+   "maps_to": "engine/annual.py:varshaphal",
+   "status": "not_built",
+   "needs": "muntha lord condition",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_76": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py",
+   "status": "not_built",
+   "needs": "natural friendship applied to Tajika aspects",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_77": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py",
+   "status": "not_built",
+   "needs": "house lords of aspecting pair",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_78": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      1
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_79": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      2
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "authority_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_80": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      3
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_81": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      5
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_82": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      6
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "overcomes_rivals",
+     "tone": "+"
+    }
+   ],
+   "note": "also: benefics in 6th poor, other malefics good",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_83": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Mercury",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        8
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_84": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        9
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        9
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        9
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "sibling_friction",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "note": "Sun in 9th is read as cheering",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_85": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      10
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "note": "other planets in 10th read well",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_86": {
+   "domain": "annual",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          11
+         ]
+        },
+        {
+         "weak": "Sun"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Mars",
+          11
+         ]
+        },
+        {
+         "weak": "Mars"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          11
+         ]
+        },
+        {
+         "weak": "Saturn"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_87": {
+   "domain": "annual",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      12
+     ]
+    }
+   ],
+   "chart": "varsha",
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_88": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py",
+   "status": "not_built",
+   "needs": "natal saham check before annual saham",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_89": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py",
+   "status": "partial",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_90": {
+   "domain": "method",
+   "maps_to": "engine/tajika_more.py",
+   "status": "not_built",
+   "needs": "month chart navamsa lords",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_91": {
+   "domain": "remedy",
+   "target": {
+    "condition": "planet gifts"
+   },
+   "steps": [
+    {
+     "text": "Give the planet's fee alone if the full list of articles is out of reach.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_92": {
+   "domain": "remedy",
+   "target": {
+    "condition": "planet japa"
+   },
+   "steps": [
+    {
+     "text": "Before japa, be clean, calm and focused, and learn the procedure.",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_93": {
+   "domain": "remedy",
+   "target": {
+    "condition": "planet yantra"
+   },
+   "steps": [
+    {
+     "text": "Draw the planet's 3x3 number square, every line adding to the same total.",
+     "kind": "ritual",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_94": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Sun"
+   },
+   "steps": [
+    {
+     "text": "Bathe with the listed bath herbs for Sun.",
+     "kind": "snana",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_95": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Moon"
+   },
+   "steps": [
+    {
+     "text": "Bathe with the listed bath herbs for Moon.",
+     "kind": "snana",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_96": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Mars"
+   },
+   "steps": [
+    {
+     "text": "Bathe with the listed bath herbs for Mars.",
+     "kind": "snana",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_97": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Mercury"
+   },
+   "steps": [
+    {
+     "text": "Bathe with the listed bath herbs for Mercury.",
+     "kind": "snana",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_98": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Jupiter"
+   },
+   "steps": [
+    {
+     "text": "Bathe with the listed bath herbs for Jupiter.",
+     "kind": "snana",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_99": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Venus"
+   },
+   "steps": [
+    {
+     "text": "Bathe with the listed bath herbs for Venus.",
+     "kind": "snana",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_100": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Saturn"
+   },
+   "steps": [
+    {
+     "text": "Bathe with the listed bath herbs for Saturn.",
+     "kind": "snana",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_101": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Rahu"
+   },
+   "steps": [
+    {
+     "text": "Bathe with the listed bath herbs for Rahu.",
+     "kind": "snana",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_102": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Ketu"
+   },
+   "steps": [
+    {
+     "text": "Bathe with the listed bath herbs for Ketu.",
+     "kind": "snana",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_103": {
+   "domain": "remedy",
+   "target": {
+    "condition": "planet perfume"
+   },
+   "steps": [
+    {
+     "text": "Wear a perfume of the planet's herb.",
+     "kind": "conduct",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_104": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Sun",
+    "period": "Sun"
+   },
+   "steps": [
+    {
+     "text": "Give seven betel leaves daily.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_105": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Moon",
+    "period": "Moon"
+   },
+   "steps": [
+    {
+     "text": "Give milk to eleven children daily.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_106": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Mars",
+    "period": "Mars"
+   },
+   "steps": [
+    {
+     "text": "Offer food to ten people daily, even a small serving.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_107": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Mercury",
+    "period": "Mercury"
+   },
+   "steps": [
+    {
+     "text": "Give nine oranges daily.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_108": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Jupiter",
+    "period": "Jupiter"
+   },
+   "steps": [
+    {
+     "text": "Give sixteen yellow fruits.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_109": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Venus",
+    "period": "Venus"
+   },
+   "steps": [
+    {
+     "text": "Give sixteen white cloths.",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_110": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Saturn",
+    "period": "Saturn"
+   },
+   "steps": [
+    {
+     "text": "Bathe daily after oil massage and give oil.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_111": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Rahu",
+    "period": "Rahu"
+   },
+   "steps": [
+    {
+     "text": "Give eighteen coconuts, or give footwear.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_112": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Ketu",
+    "period": "Ketu"
+   },
+   "steps": [
+    {
+     "text": "Give perfume.",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_113": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Jupiter"
+   },
+   "steps": [
+    {
+     "text": "Greet sixteen people respectfully each day, starting on waking, and take their good wishes.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_114": {
+   "domain": "remedy",
+   "target": {
+    "condition": "planet trouble"
+   },
+   "steps": [
+    {
+     "text": "Tri-metal ring after consecration.",
+     "kind": "ritual",
+     "cost": "costly"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_115": {
+   "domain": "remedy",
+   "target": {
+    "condition": "planet roots"
+   },
+   "steps": [
+    {
+     "text": "Wear the planet's root as a gem substitute.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_116": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Sun"
+   },
+   "steps": [
+    {
+     "text": "Sunday fast with one plain meal and Surya worship.",
+     "kind": "vrata",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_117": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Moon"
+   },
+   "steps": [
+    {
+     "text": "Monday fast with Shiva and Moon worship, or worship the full Moon.",
+     "kind": "vrata",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_118": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Mars"
+   },
+   "steps": [
+    {
+     "text": "Tuesday fast, Mars hymn and 25 sesame-jaggery sweets given away.",
+     "kind": "vrata",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_119": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Saturn"
+   },
+   "steps": [
+    {
+     "text": "Saturday fast, worship at a peepal or shami before sunrise, seven rounds.",
+     "kind": "vrata",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_120": {
+   "domain": "remedy",
+   "target": {
+    "planet": "Venus"
+   },
+   "steps": [
+    {
+     "text": "Friday fast, Lakshmi worship and sweets given away.",
+     "kind": "vrata",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_121": {
+   "domain": "remedy",
+   "target": {
+    "condition": "folk remedies"
+   },
+   "steps": [
+    {
+     "text": "Do not present these folk practices as scriptural remedies.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_navneet_15#a": {
+   "domain": "nakshatra",
+   "cond": {
+    "nakshatra": [
+     "Ashlesha"
+    ],
+    "pada": [
+     1
+    ]
+   },
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_15#b": {
+   "domain": "nakshatra",
+   "cond": {
+    "nakshatra": [
+     "Ashlesha"
+    ],
+    "pada": [
+     2
+    ]
+   },
+   "traits": [
+    {
+     "key": "happy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_15#c": {
+   "domain": "nakshatra",
+   "cond": {
+    "nakshatra": [
+     "Ashlesha"
+    ],
+    "pada": [
+     3
+    ]
+   },
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_15#d": {
+   "domain": "nakshatra",
+   "cond": {
+    "nakshatra": [
+     "Ashlesha"
+    ],
+    "pada": [
+     4
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_16#a": {
+   "domain": "nakshatra",
+   "cond": {
+    "nakshatra": [
+     "Jyeshtha"
+    ],
+    "pada": [
+     1
+    ]
+   },
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_16#b": {
+   "domain": "nakshatra",
+   "cond": {
+    "nakshatra": [
+     "Jyeshtha"
+    ],
+    "pada": [
+     2
+    ]
+   },
+   "traits": [
+    {
+     "key": "sibling_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_16#c": {
+   "domain": "nakshatra",
+   "cond": {
+    "nakshatra": [
+     "Jyeshtha"
+    ],
+    "pada": [
+     3
+    ]
+   },
+   "traits": [
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    },
+    {
+     "key": "mother_worries",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_navneet_16#d": {
+   "domain": "nakshatra",
+   "cond": {
+    "nakshatra": [
+     "Jyeshtha"
+    ],
+    "pada": [
+     4
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  }
+ }
+}

@@ -1,0 +1,163 @@
+"""Tests for engine/nakshatra_lore.py (knowledge scout batch 1, 15 Dec 2026)."""
+import os, sys
+ROOT = os.path.join(os.path.dirname(__file__), "..")
+sys.path.insert(0, os.path.join(ROOT, "engine")); sys.path.insert(0, os.path.join(ROOT, "rules"))
+from chart import BirthData, vedic_chart, NAKSHATRAS
+import nakshatra_lore as L
+from scouted_knowledge import ADOPTED, REJECTED, WEIGHT
+
+fails = []
+def check(n, ok, info=""):
+    if not ok: fails.append(f"{n}: {info}")
+
+nk = lambda name: NAKSHATRAS.index(name) + 1
+
+# Navatara: Ashwini's Naidhana (vadha) = Punarvasu, Vishakha, Purva Bhadrapada; Param Mitra = Ashlesha, Jyeshtha, Revati
+rows = {r["tara"]: r["nakshatras"] for r in L.navatara(1)["rows"]}
+check("ashwini vadha", rows["Naidhana"] == ["Punarvasu", "Vishakha", "Purva Bhadrapada"], rows["Naidhana"])
+check("ashwini param mitra", rows["Parama Mitra"] == ["Ashlesha", "Jyeshtha", "Revati"], rows["Parama Mitra"])
+# Chitra: Mitra = Uttara Ashadha, Krittika, Uttara Phalguni; Param Mitra includes Hasta (27th)
+rows = {r["tara"]: set(r["nakshatras"]) for r in L.navatara(nk("Chitra"))["rows"]}
+check("chitra mitra", rows["Mitra"] == {"Uttara Ashadha", "Krittika", "Uttara Phalguni"}, rows["Mitra"])
+check("chitra param mitra", rows["Parama Mitra"] == {"Shravana", "Rohini", "Hasta"}, rows["Parama Mitra"])
+check("count inclusive", L.count_from(nk("Chitra"), nk("Uttara Ashadha")) == 8)
+check("dasha tara", L.dasha_lord_tara(nk("Chitra"), nk("Purva Ashadha"))["tara"] == "Naidhana")
+
+# Special nakshatras for Magha (published worked example): Karma Mula, Sanghatika P.Bhadrapada,
+# Samudayika Revati, Adhana Ashwini, Vainashika Mrigashira, Jati Pushya, Desha Ashlesha
+sp = {r["name"]: r["nakshatra"] for r in L.special_nakshatras(nk("Magha"))["rows"]}
+exp = {"Janma": "Magha", "Karma": "Mula", "Sanghatika": "Purva Bhadrapada", "Samudayika": "Revati",
+       "Adhana": "Ashwini", "Vainashika": "Mrigashira", "Jati": "Pushya", "Desha": "Ashlesha"}
+for k, v in exp.items():
+    check(f"magha {k}", sp[k] == v, sp[k])
+hit = L.transit_on_special(nk("Magha"), {"Saturn": nk("Mula"), "Jupiter": nk("Hasta")})["hits"]
+check("transit on karma star", len(hit) == 1 and hit[0]["special"] == "Karma" and hit[0]["malefic"], hit)
+
+# Mukha: 9 each
+cnt = {}
+for n in NAKSHATRAS:
+    m = L.nakshatra_mukha(n)["mukha"]; cnt[m] = cnt.get(m, 0) + 1
+check("mukha 9/9/9", cnt == {"Urdhva": 9, "Adho": 9, "Tiryak": 9}, cnt)
+check("pushya urdhva", L.nakshatra_mukha("Pushya")["mukha"] == "Urdhva")
+check("ashwini tiryak", L.nakshatra_mukha("Ashwini")["mukha"] == "Tiryak")
+
+# Lochana: standard groups
+for n, l in [("Rohini", "Andha"), ("Revati", "Andha"), ("Purva Ashadha", "Andha"), ("Uttara Ashadha", "Manda"),
+             ("Ashwini", "Manda"), ("Bharani", "Madhya"), ("Purva Bhadrapada", "Madhya"), ("Krittika", "Sulochana"),
+             ("Uttara Bhadrapada", "Sulochana"), ("Mula", "Sulochana")]:
+    check(f"lochana {n}", L.nakshatra_lochana(n)["lochana"] == l, L.nakshatra_lochana(n)["lochana"])
+
+# Paya
+check("paya", [L.janma_paya(h)["paya"] for h in (1, 2, 3, 4)] == ["Swarna", "Rajat", "Tamra", "Loha"])
+
+# SAV readings on a real chart: trikonas sum to the chart's SAV total (337)
+c = vedic_chart(BirthData(1990, 1, 1, 10, 0, 5.5, 28.6, 77.2))
+t = L.sav_trikona(c)["totals"]
+check("sav total 337", sum(t.values()) == 337, t)
+inc = L.sav_income_house(c)
+check("income house is 11-back", (inc["income_house"] + 10 - 1) % 12 + 1 == inc["highest_sav_house"], inc)
+
+# D9 7th-house partner nature (C): reel example, Venus in D9 7th -> romantic and stylish
+d9 = L.d9_seventh_partner_nature(["Venus", "Sun"])
+check("d9 venus", d9["tier"] == "C" and list(d9["traits"]) == ["Venus"] and "romantic" in d9["traits"]["Venus"], d9)
+check("d9 no harsh words", not any(w in v for v in L.D9_SEVENTH_NATURE.values() for w in ("obsess", "cheat", "aggressive")))
+
+# Ledger: every adopted item has a tier and a source; nothing adopted carries a guarantee word
+for r in ADOPTED:
+    check(f"tier {r[0]}", r[1] in WEIGHT, r)
+    check(f"source {r[0]}", len(r[3]) > 5, r)
+    check(f"no guarantee {r[0]}", not any(w in r[2].lower() for w in ("100%", "guarantee", "definitely")), r)
+check("rejected listed", len(REJECTED) >= 5)
+
+# Star class work (BS 98.6-11): Rohini fixed -> lasting starts; Mula sharp -> held back; Hasta laghu + BS chara fallback
+r = L.star_class_work("Rohini")
+check("rohini sthira", r["classes"][0]["class"] == "sthira" and "lasting" in r["classes"][0]["work"] and r["tier"] == "A", r)
+r = L.star_class_work("Mula")
+check("mula held back", r["classes"][0]["held_back"] and r["classes"][0]["work"] is None, r)
+r = L.star_class_work("Hasta")
+check("hasta laghu + chara fallback", r["classes"][0]["class"] == "laghu" and r["fallback"]["class"] == "chara", r)
+check("every star has a class", all(L.star_class_work(n)["classes"] for n in NAKSHATRAS), None)
+
+# BPHS 24 house lords (read 19 Dec): 9th lord in 12th = loss of fortune, spends on good acts (sloka 108);
+# 9th lord in 7th = happiness after marriage (103); lagna lord in lagna is sloka 1
+r = L.bhava_lord_verse(9, 12)
+check("9L in 12 sloka 108", r["source"] == "BPHS 24.108 (Santhanam)" and r["lines"] and "spends" in r["lines"][0]["text"], r)
+r = L.bhava_lord_verse(9, 4)
+check("9L in 4 home and mother", "mother" in r["lines"][0]["text"] and r["tier"] == "A", r)
+check("9L in 7 marriage held back", not L.bhava_lord_verse(9, 7)["lines"] and L.bhava_lord_verse(9, 7, True)["lines"][0]["held_back"])
+check("9L in 6 enemies gated", not L.bhava_lord_verse(9, 6)["lines"])
+check("1L in 1 sloka 1", L.bhava_lord_verse(1, 1)["source"] == "BPHS 24.1 (Santhanam)")
+check("all 144 present", all(L.bhava_lord_verse(a, b, True)["lines"] for a in range(1, 13) for b in range(1, 13)))
+check("held back hidden", all(not l["held_back"] for a in range(1, 13) for b in range(1, 13) for l in L.bhava_lord_verse(a, b)["lines"]))
+
+# BPHS 25 upagrahas by house (read 20 Dec): Dhuma in 9th = sons, fortune, rich, religious (Santhanam 25.10);
+# Dhuma in 6th: "free from disease" half is health, held back; classical.py names map to BPHS names
+r = L.upagraha_house_verse("Dhuma", 9)
+check("dhuma 9 sloka 25.10", r["refs"] == ["BPHS 25.10"] and "fortune" in r["lines"][0]["text"], r)
+check("dhuma 6 body/health halves held back", len(L.upagraha_house_verse("Dhuma", 6)["lines"]) == 1 and
+      len(L.upagraha_house_verse("Dhuma", 6, True)["lines"]) == 3)
+check("no body words shown", not any(w in l["text"].lower() for n in ["Dhuma", "Vyatipata", "Paridhi", "Chapa", "Dhwaja",
+      "Gulika", "Pranapada"] for h in range(1, 13) for l in L.upagraha_house_verse(n, h)["lines"]
+      for w in ("strong body", "physically", "disease", "illness")))
+check("alias Parivesha->Paridhi", L.upagraha_house_verse("Parivesha", 1)["upagraha"] == "Paridhi")
+check("all 84 placements present", all(L.upagraha_house_verse(n, h, True)["refs"] for n in
+      ["Dhuma", "Vyatipata", "Paridhi", "Chapa", "Dhwaja", "Gulika", "Pranapada"] for h in range(1, 13)))
+check("upagraha held back hidden", all(not l["held_back"] for n in ["Gulika", "Dhuma", "Pranapada"]
+      for h in range(1, 13) for l in L.upagraha_house_verse(n, h)["lines"]))
+
+import graha_shanti_texts as G
+check("naivedya 9 planets", set(G.NAIVEDYA) == set(G.MANDALA_SEAT) == set(G.VEDIC_MANTRA_OPENING))
+check("no meat offering", G.NAIVEDYA["Rahu"] is None and "Rahu" in G.NAIVEDYA_REJECTED)
+import json
+C = json.load(open(os.path.join(ROOT, "knowledge-map", "corpus.json")))
+for t in C["texts"]:
+    check("corpus read in range " + t["text"], all(t.get("first", 1) <= c < t.get("first", 1) + t["chapters"] for c in t["read"] + t.get("order", [])), t["read"])
+
+# 21 Dec: eight chara karakas (BPHS 32), worked example
+lons = {"Sun": 25.5, "Moon": 40.2, "Mars": 72.9, "Mercury": 113.0, "Jupiter": 158.1,
+        "Venus": 200.7, "Saturn": 281.3, "Rahu": 333.0}   # Rahu 3 deg in sign -> 27
+k = L.chara_karakas_8(lons)
+names = [x["planet"] for x in k["karakas"]]
+check("ck8 order", names == ["Rahu", "Sun", "Mercury", "Venus", "Mars", "Saturn", "Moon", "Jupiter"], names)
+check("ck8 rahu reversed", k["karakas"][0]["degrees"] == 27.0, k["karakas"][0])
+check("ck8 pitri fifth", k["karakas"][4] == {"karaka": "Pitrikaraka", "planet": "Mars", "degrees": 12.9})
+check("ck8 no ties", k["ties"] == [], k["ties"])
+k2 = L.chara_karakas_8(dict(lons, Moon=55.5))   # Moon 25.5 = Sun 25.5: same longitude in sign
+check("ck8 tie flagged", ("Sun", "Moon") in k2["ties"] or ("Moon", "Sun") in k2["ties"], k2["ties"])
+check("ck8 same whole degree is not a tie", L.chara_karakas_8(dict(lons, Moon=55.9))["ties"] == [])
+
+# 22 Dec: BPHS 41.18-27 (lords by good vargas) and BPHS 11.14-16 (house wellbeing)
+check("good vargas Sun 0.6 Leo", L.good_vargas("Sun", 120.6) == 9)   # Leo in D1 D2 D3 D7 D10 D12 D16, Aries in D9 D30; D60 Virgo does not count
+check("kendra lord Parijata", "liberal" in L.lord_amsa_verse(10, 2)["text"])
+check("9th lord Airavata", L.lord_amsa_verse(9, 9)["text"].endswith("Rama and Yudhishthira."))
+h = L.lord_amsa_verse(5, 5)
+check("held-back line hidden", h["held_back"] and h["text"] is None and L.lord_amsa_verse(5, 5, True)["text"])
+check("no designation below 2", L.lord_amsa_verse(1, 1)["amsa"] is None and L.lord_amsa_verse(1, 1)["text"] is None)
+try:
+    L.lord_amsa_verse(2, 3); check("2nd lord refused", False)
+except ValueError:
+    pass
+# worked chart, Aries lagna: Mars (1st and 8th lord) at 15 Capricorn = 10th house, exalted, adolescent in an even sign
+wc = {"lagna": {"longitude": 5.0}, "planets": [{"name": n, "longitude": x} for n, x in
+      dict(Sun=40, Moon=100, Mars=285, Mercury=50, Jupiter=95, Venus=70, Saturn=200, Rahu=310, Ketu=130).items()]}
+w1 = L.house_wellbeing(wc, 1)
+check("wellbeing lagna supports", len(w1["supports"]) == 3 and "awake" in " ".join(w1["supports"]), w1)
+check("wellbeing lagna strains", w1["strains"] == [], w1)   # Mars aspects Aries by his 4th aspect
+w9 = L.house_wellbeing(wc, 5)      # Leo, lord Sun in Taurus with Mercury (3rd and 6th lord)
+check("wellbeing evil lord", any("Mercury" in x for x in w9["strains"]), w9)
+import classical as CL
+from strength import SEVEN as _S
+def moods(lons, aspects=()):
+    ch = {"lagna": {"longitude": 5.0, "sign": "Aries"}, "planets": [{"name": n, "longitude": x} for n, x in lons.items()]}
+    return CL.avasthas(ch, set(aspects))
+base = {p["name"]: p["longitude"] for p in wc["planets"]}
+def mood(p, lons, aspects=()): return " ".join(moods(lons, aspects)[p]["lajjitadi"])
+check("own sign outside moolatrikona is not Garvita", "Garvita" not in mood("Mars", dict(base, Mars=215)))
+check("moolatrikona is Garvita", "Garvita" in mood("Mars", dict(base, Mars=5)))
+check("debilitated is asleep", moods(dict(base, Venus=155))["Venus"]["jagradadi"]["result_share"] == 0.0)
+check("with Saturn is Kshudhita", "Kshudhita" in mood("Venus", dict(base, Venus=203)))
+check("benefic aspect is Mudita", "Mudita" in mood("Saturn", base, {("Jupiter", "Saturn")}))
+check("Sun and a malefic together is Kshobhita", "Kshobhita" in mood("Mercury", dict(base, Mars=45)))
+
+print("FAIL\n" + "\n".join(fails) if fails else f"nakshatra lore: all checks passed")
+sys.exit(1 if fails else 0)

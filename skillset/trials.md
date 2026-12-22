@@ -5,6 +5,7 @@ Don't publish these until accepted. Accepted ones move into their skillset file 
 
 ## Portrait + place montage on a classical aalap → tarot-talk
 Skill: `skillset/editing/aalap-portrait-montage.md` · Source: https://www.instagram.com/reel/DecLo69py9D/
+Preview: queued, waits for a Sakshi clip (none in the repo).
 
 Ashish asked for TT ideas + learning the edit. Sakshi at a temple/ghat at dusk, alternating with diya, bells, river; ends on her eyes and one line of text.
 
@@ -88,6 +89,7 @@ Cost: 7 generated stills + 6 b-roll stills, no paid video
 
 ## Live action + AI 3D creature inserts → tarot-talk
 Skill: `skillset/formats.md` · Source: https://www.instagram.com/reel/DghbeGSC-lh/
+Preview: needs-spend 2026-12-17: 4 mosquito clips, 4 s each, MiniMax H3 768p on vidIQ = 96 vidIQ credits (24 each). Also needs Sakshi's shoot.
 
 Your note: someone of one mulank who is 'made' to remove toxicity from life. Toxic people = 3D mosquitoes buzzing around Sakshi; she transforms into 'Mulank 9 mode' (assumed here; Mulank 9 is usually linked to Mars and courage, so confirm the number with Sakshi) and the mosquitoes flee instead of falling in love. Our version flips the reel's ending.
 
@@ -106,6 +108,7 @@ Cost: 3–4 AI 3D mosquito clips (paid video generation, needs your ok) + one sh
 
 ## One actor, two friends on a call → tarot-talk
 Skill: `skillset/formats.md` · Source: https://www.instagram.com/reel/DgrhALRi8vD/
+Preview: queued, waits for a Sakshi clip (none in the repo).
 
 Your note: opposites calling about the same issue. Two opposite rashis (Mesh fire vs Tula balance) both stuck in the same love problem from opposite sides. Sakshi plays both; ends on the cry, then a one-line tarot tip.
 
@@ -125,6 +128,7 @@ Shoot: 20 min, two outfits. Cost: none
 
 ## 'My man has only 2 moods' film-clip meme → tarot-talk
 Source: https://www.instagram.com/reel/DXtVEqfiQKR/
+Preview: queued, waits for own Sakshi + Ashish couple footage (none in the repo).
 
 Your note: share-type CTA post. Film clips carry copyright risk, so use our own shots + our meme sound library.
 
@@ -138,6 +142,7 @@ Cost 0
 
 ## Wedding-ritual dialogue text meme → tarot-talk
 Source: https://www.instagram.com/reel/Dc8aycwJzJU/
+Preview: ready (2026-12-21, Pexels couple clip; gap: face-covering moment ~5 s, needs seated thread-tying clip for 5/5). tarot-talk/previews/Dc8aycwJzJU/
 
 Your note: CTA post. Twist the reply into a kundli-milan CTA.
 
@@ -150,6 +155,7 @@ Needs: couple footage (own or free-licence). Cost 0
 
 ## 'What is your life without my drama' text reel → tarot-talk
 Source: https://www.instagram.com/reel/DdEijkPp3eN/
+Preview: queued (waits for a 10 s Sakshi walk-sit-hair-flip clip).
 
 Your note: CTA post. Tie it to fire rashis.
 
@@ -176,6 +182,7 @@ Cost 0 (code-drawn)
 
 ## Cash-stuffing cut-out over a dream background → tarot-talk
 Source: https://www.instagram.com/reel/Ddcwr1pzxro/
+Preview: queued, waits for a Sakshi clip (none in the repo).
 
 Your note: same girl-style video with right cut-out and background change for 2027 money rashis; also reusable for manifesting posts. Money rashis must come from our 2027 transit data, not guessed.
 
@@ -189,6 +196,7 @@ Needs: one 10 s clip of Sakshi + video matting. Cost 0
 
 ## Cheeky prayer text over a bow at the mandir → tarot-talk
 Source: https://www.instagram.com/reel/DeW6BR6JZqI/
+Preview: queued, waits for a Sakshi mandir-bow clip (none in the repo).
 
 Your note: shareable CTA post. Clean the wording for our page.
 
@@ -201,6 +209,7 @@ Cost 0
 
 ## Going silent on the 'no wealth' bhajan line → tarot-talk
 Source: https://www.instagram.com/reel/Dej2MM5yKv1/
+Preview: queued, waits for a Sakshi clip (none in the repo).
 
 Your note: we'll definitely make this. Near-copy is fine since it's a trend format; our twist: Sakshi + caption CTA.
 
@@ -213,6 +222,7 @@ Shoot: 1 take. Cost 0
 ```
 
 ## 'Mata Rani, sher chhod dena' aarti text → tarot-talk
+Preview: ready (2026-12-20, 10 s, diya still + text; gap: needs real aarti footage). tarot-talk/previews/Dej_GhPKrkm/
 Source: https://www.instagram.com/reel/Dej_GhPKrkm/
 
 Your note: use for any mulank/rashi for 2027. Tie to rashis facing hard 2027 transits.
@@ -227,6 +237,7 @@ Cost 0
 
 ## 'Bhagwan ji, data refresh karke dekho' prayer joke → tarot-talk
 Source: https://www.instagram.com/reel/Df7TNJHpG_u/
+Preview: queued, waits for a Sakshi clip (none in the repo).
 
 Your note: which mulank/rashi fits. Best fit: rashis under Shani saade saati in 2027 (from our transit data), with the famous bhajan.
 
@@ -240,6 +251,7 @@ Cost 0
 
 ## Crying monkey 'strongest soldiers 2027' meme → tarot-talk
 Source: https://www.instagram.com/reel/DfUuxJfxLOn/
+Preview: ready 2026-12-17 23:06 IST (tarot-talk/previews/DfUuxJfxLOn/, score 5/4/4/4/4/4/3). Gap: drawn phone and paw look like clip-art on the photo monkey.
 
 Your note: same monkey cut-out, new 2027 background, same hook caption. Use a free-licence monkey photo (the original image may be someone else's).
 
@@ -292,6 +304,7 @@ Cost 0
 
 ## 'Vitamin C for 2027' wish montage → tarot-talk
 Source: https://www.instagram.com/reel/DgqLu3CoT38/
+Preview: ready 2026-12-17 23:06 IST (tarot-talk/previews/DgqLu3CoT38/, score 5/4/4/4/4/4/4). Gap: opening shot should be Sakshi offering a diya thali to camera.
 
 Your note: much needed. Also asked: a weekly job to find trending songs (set up).
 
@@ -305,6 +318,7 @@ Cost 0
 
 ## 'How's your December going?' card-tap meme → tarot-talk
 Source: https://www.instagram.com/reel/DgugglBBB1s/
+Preview: queued, waits for a Sakshi clip (none in the repo).
 
 Note: check how TT can use it. Year-end money pain + rashi tag; ends with a CTA to the 2027 money forecast.
 
@@ -360,6 +374,7 @@ Cost 0
 
 ## 'Graho ko meri hi kundli mein ghoomna hai' overlay → tarot-talk
 Source: https://www.instagram.com/reel/DfGvIzBpB1o/
+Preview: ready 2026-12-22 (tarot-talk/previews/DfGvIzBpB1o/), score 5 3 3 4 4 3 3; gap: needs Sakshi dusk walk clip.
 
 Your note: so funny overlay for TT. Use nearly as is with our shot.
 
@@ -675,3 +690,11 @@ Audio: in-app comedic track · Cost: 0
 ## Animal-feeding → bhav infographic → tarot-talk
 Skill: `skillset/formats.md` · Source: https://www.instagram.com/reel/DeZJsD8MK0Z/
 Preview: queued, needs ~10 free-licence animal photos (cloud run can't download images).
+- DRq-OMpkh9r 'Screenshot lo — Mahadev' cards: preview ready 2026-12-14 (tarot-talk/previews/DRq-OMpkh9r), score 4/4/4/3/3/3/3.
+- DffQC5QTHjh 'Static devotional art + romantic song': preview ready 2026-12-15 (tarot-talk/previews/DffQC5QTHjh), score 5/3/5/4/3/3/2; a closer painting (1 AI image, 12 vidIQ credits) would lift it.
+- DdJXISIBBPa 'Deity cartoon with names appearing' (Vishnu version): preview ready 2026-12-15 (tarot-talk/previews/DdJXISIBBPa), score 5/3/4/4/5/4/4.
+- Df05_I6g36_ 'Watercolour doodle + one-line quote': preview ready 2026-12-18 (tarot-talk/previews/Df05_I6g36_), score 4/4/4/4/4/4/4; dress paler, paper grain faint.
+- DgkVOX_xy7d 'Body slot machine picks a pain' (rashi mood version): preview ready 2026-12-18 (tarot-talk/previews/DgkVOX_xy7d), overlay only, score 4/4/4/4/4/4/4; needs Sakshi's take under it.
+
+## Poem line per shot: Kashi at night → tarot-talk
+Preview: ready (2026-12-20, first 15 s from stills; gap: needs night temple clips). tarot-talk/previews/Df3B81PyAE-/

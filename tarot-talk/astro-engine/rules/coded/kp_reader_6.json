@@ -1,0 +1,674 @@
+{
+"file": "kp_reader_6",
+"coder": "wave rule-coder (kp_reader_6 hand)",
+"entries": {
+"kp_reader_6_er_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:horary",
+"status": "built",
+"data": {
+"range": [
+1,
+249
+],
+"example": {
+"43": "Gemini 8d40: Mercury sign, Rahu star, Jupiter sub"
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_er_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:horary",
+"status": "partial",
+"weight": 1.0,
+"note": "cusps via ayanamsa-shifted table of houses; engine uses its own house computation",
+"advisable": true
+},
+"kp_reader_6_er_3": {
+"domain": "method",
+"maps_to": "engine/kp.py:horary",
+"status": "built",
+"weight": 1.0,
+"note": "planets cast for the moment of judgment; number kept as given",
+"advisable": true
+},
+"kp_reader_6_rp_1": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:ruling_planets",
+"status": "built",
+"data": [
+"rising star lord",
+"rising sign lord",
+"Moon star lord",
+"Moon sign lord",
+"day lord (sunrise to sunrise)"
+],
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_rp_2": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:ruling_planets",
+"status": "partial",
+"needs": "node added as agent when in a sign of a ruling planet",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_rp_3": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:rp_check",
+"status": "partial",
+"needs": "reject ruling planets in a retrograde planet's star; retrograde ones delay till direct",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_rp_4": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:ruling_planets",
+"status": "not_built",
+"needs": "search of next lagna degree whose sign/star/sub lords are ruling planets",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_rp_5": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "partial",
+"data": {
+"matter": [
+3,
+9,
+11
+],
+"reject_if": [
+6,
+8,
+12
+]
+},
+"weight": 1.0,
+"note": "significator must link two of the matter's houses",
+"advisable": true
+},
+"kp_reader_6_rp_6": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "not_built",
+"data": {
+"cusp_3_or_11": "matter fails",
+"cusp_9": "other party unreachable"
+},
+"needs": "retrograde check on star lord of cusp sub lord",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_bt_1": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:ruling_planets",
+"status": "not_built",
+"needs": "birth-time rectification by ruling planets (sign, star, sub, sub-sub of lagna)",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_bt_2": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:ruling_planets",
+"status": "not_built",
+"needs": "ruling planets mapped to Moon position, birth star or a named cusp",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_st_1": {
+"domain": "note",
+"reason": "KP doctrine: dignity shows extent, not good or bad nature; no condition",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_st_2": {
+"domain": "note",
+"reason": "KP doctrine: natal retrogression makes no difference; no condition",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_st_3": {
+"domain": "method",
+"maps_to": "engine/kp.py:significations",
+"status": "partial",
+"needs": "weighting of results by star lord's dignity (content) over planet's own (container)",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_st_4": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "partial",
+"data": {
+"night_strong": [
+"Moon",
+"Mars",
+"Venus"
+],
+"always": [
+"Mercury"
+],
+"dig_bala": {
+"Sun": 10,
+"Mars": 10,
+"Moon": 4,
+"Venus": 4,
+"Mercury": 1,
+"Jupiter": 1,
+"Saturn": 7
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_st_5": {
+"domain": "method",
+"maps_to": "engine/strength.py:shadbala",
+"status": "not_built",
+"data": {
+"Sun": "Aries 19",
+"Moon": "Taurus 3",
+"Mars": "Capricorn 28",
+"Mercury": "Virgo 15",
+"Jupiter": "Cancer 15",
+"Venus": "Pisces 27",
+"Saturn": "Libra 21",
+"Rahu": "Gemini 3",
+"Ketu": "Sagittarius 3"
+},
+"weight": 1.0,
+"note": "Western exaltation degrees, fall opposite; differs from Vedic table",
+"advisable": true
+},
+"kp_reader_6_ret_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "not_built",
+"data": {
+"retro_in_direct_star": "delay till direct past station",
+"retro_in_retro_star": "failure"
+},
+"needs": "retrograde state of significator and its star lord at horary",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_ret_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "not_built",
+"data": {
+"retro_capable": [
+"Mars",
+"Mercury",
+"Jupiter",
+"Venus",
+"Saturn"
+],
+"nodes": "never retrograde"
+},
+"needs": "retrograde check on star lords",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_ret_3": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "not_built",
+"data": {
+"sub_direct_star_retro": "not the girl in view",
+"both_retro": "marriage not promised"
+},
+"needs": "retrograde state of 7th cusp sub lord and its star lord",
+"weight": 1.0,
+"advisable": false
+},
+"kp_reader_6_ret_4": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:kp_windows",
+"status": "not_built",
+"data": {
+"marriage": [
+2,
+7,
+11
+],
+"contest": [
+6,
+11
+]
+},
+"needs": "exclude significators placed in a retrograde planet's star from timing",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_ret_5": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:kp_windows",
+"status": "not_built",
+"data": {
+"arrest": [
+3,
+12
+]
+},
+"needs": "exclude significators in retrograde star",
+"weight": 1.0,
+"advisable": false
+},
+"kp_reader_6_ecl_1": {
+"domain": "method",
+"maps_to": "engine/transits.py:combust_check",
+"status": "partial",
+"weight": 1.0,
+"note": "combust planet loses power to do good (traditional view quoted)",
+"advisable": true
+},
+"kp_reader_6_h2_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "not_built",
+"data": {
+"first": [
+2,
+7,
+11
+],
+"second": [
+2,
+11
+],
+"test": "7th CSL in/owns dual sign or is Mercury and signifies 2 or 11"
+},
+"needs": "second-marriage variant",
+"weight": 1.0,
+"advisable": false
+},
+"kp_reader_6_h3_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "not_built",
+"data": {
+"cusp": 3,
+"fails_if_star_lord_signifies": [
+5,
+12
+]
+},
+"needs": "negotiation/appeal event",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_h3_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "not_built",
+"data": {
+"gain": [
+2,
+6,
+11
+],
+"loss": [
+5,
+8,
+12
+]
+},
+"needs": "exchange-of-goods event",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_h3_3": {
+"domain": "method",
+"maps_to": "engine/career_fit.py:career_fit",
+"status": "not_built",
+"data": {
+"cusp": 11,
+"star_lord_signifies": [
+3,
+9
+],
+"link": [
+"Jupiter",
+"Mercury"
+],
+"field": "journalism"
+},
+"needs": "KP career test",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_h4_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"data": {
+"buy_house": [
+4,
+11,
+12,
+6,
+9
+],
+"sell": [
+3,
+5,
+10
+],
+"possession_to_other": [
+3,
+12
+],
+"favour_buyer": [
+8,
+12
+]
+},
+"weight": 1.0,
+"note": "engine property_home uses 4, 11, 12",
+"advisable": true
+},
+"kp_reader_6_h4_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "not_built",
+"data": {
+"buy": [
+4,
+9,
+10,
+11
+],
+"sell": [
+10,
+3,
+4,
+5
+]
+},
+"needs": "vehicle event",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_h4_3": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:kp_windows",
+"status": "partial",
+"data": {
+"exam_pass": [
+4,
+9,
+11
+],
+"levels": [
+"dasha",
+"bhukti",
+"antara"
+]
+},
+"weight": 1.0,
+"note": "engine education uses 4, 9, 11",
+"advisable": true
+},
+"kp_reader_6_h4_4": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "not_built",
+"data": {
+"cusp": 4,
+"star_lord_signifies": [
+2,
+6,
+11
+]
+},
+"needs": "treasure event",
+"weight": 1.0,
+"advisable": false
+},
+"kp_reader_6_h5_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "not_built",
+"data": {
+"cusp": 5,
+"yes": [
+7,
+11
+],
+"no": [
+6,
+12
+]
+},
+"needs": "love-affair event",
+"weight": 1.0,
+"advisable": false
+},
+"kp_reader_6_h5_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "not_built",
+"data": {
+"cusp": 5,
+"yes": [
+3,
+5
+]
+},
+"needs": "child recovery event (derived houses)",
+"weight": 1.0,
+"advisable": false
+},
+"kp_reader_6_h5_3": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"data": {
+"children": [
+2,
+5,
+11
+],
+"worked_case_from_wife": [
+5,
+8,
+11
+],
+"delay_or_deny": "malefics in 6, 8, 12",
+"ketu_in": [
+5,
+6
+]
+},
+"weight": 1.0,
+"note": "engine children event uses 2, 5, 11",
+"advisable": false
+},
+"kp_reader_6_h6_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"data": {
+"win": [
+2,
+6,
+11
+],
+"opponent": [
+5,
+8,
+12
+],
+"cusp": 11
+},
+"weight": 1.0,
+"note": "engine win_dispute uses 6, 11 vs 5, 12",
+"advisable": true
+},
+"kp_reader_6_h6_2": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"data": {
+"loan": [
+2,
+6
+],
+"gift_kept": [
+2,
+11
+],
+"donation": [
+2,
+6,
+11
+],
+"dowry": "8th CSL in star of 6 and 11 significator"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_h6_3": {
+"domain": "method",
+"maps_to": "engine/kp_timing.py:kp_windows",
+"status": "not_built",
+"data": {
+"return": [
+2,
+6,
+11
+],
+"loss": [
+5,
+8,
+12
+]
+},
+"needs": "lost-property timing from house of the loser",
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_h7_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"data": {
+"partnership": [
+7,
+11,
+6
+],
+"break": "7th CSL signifies 6 or 12",
+"reunion_spouse": [
+2,
+7,
+11
+]
+},
+"weight": 1.0,
+"note": "engine business_gain covers partnership gain",
+"advisable": true
+},
+"kp_reader_6_h7_2": {
+"domain": "natal",
+"cond": {
+"any": [
+{
+"lord_with": [
+2,
+"Rahu"
+]
+},
+{
+"lord_with": [
+7,
+"Rahu"
+]
+},
+{
+"lord_with": [
+2,
+"Ketu"
+]
+},
+{
+"lord_with": [
+7,
+"Ketu"
+]
+}
+]
+},
+"traits": [
+{
+"key": "longevity_concerns",
+"tone": "-"
+}
+],
+"weight": 1.0,
+"note": "maraka by nodes; aspect of 2nd/7th lord on a node not in grammar; even when node is in a trine",
+"advisable": false
+},
+"kp_reader_6_h9_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "built",
+"data": {
+"cusp": 12,
+"yes": [
+3,
+9,
+12
+],
+"father": "houses counted from 9th"
+},
+"weight": 1.0,
+"advisable": true
+},
+"kp_reader_6_h10_1": {
+"domain": "method",
+"maps_to": "engine/kp.py:judge",
+"status": "partial",
+"data": {
+"job": [
+2,
+6,
+10
+],
+"promotion": [
+2,
+6,
+10,
+11
+],
+"transfer": [
+3,
+10,
+12
+],
+"leave_tour": [
+[
+3,
+9,
+12
+],
+[
+3,
+5,
+9
+]
+]
+},
+"needs": "transfer/leave variants; ruling-planet filter; directness of sub lord and star lord",
+"weight": 1.0,
+"advisable": true
+}
+},
+"new_vocab": {}
+}

@@ -85,3 +85,18 @@ Read this first in a new session. Then CLIENT_COPY.md (decisions and reviews) an
 
 - Each rebuild dropped content: Rin Mochan and daan, then Vastu, then remedy tables missing from the bank. Every one of these is now a gate. When you change a report section, first list what it held and check that each item still appears somewhere.
 - Do not rush. Build, run every gate, have it reviewed by someone who did not build it, then tell the owner.
+
+## 14 Dec 2026: day-to-day lines (owner: "very little on how a client will experience them in day to day life")
+- `src/daylife.js` (added to build.js): GOCHAR_LIFE = Brihat Samhita ch. 104 results of each planet in each house from the Moon, in plain daily-life words (Rahu = Saturn's row, Ketu = Mars's row, "Shanivat Rahu, Kujavat Ketu"); HOUSE_LIFE = BPHS house meanings as they show up in a day.
+- report.js: the mahadasha and sub-period cards get "Day to day: ..." from the houses the lord sits in and rules; each year transit card and the month planet table get the Brihat Samhita line (counted from the Moon sign). Vedha / vipareeta vedha qualify the line; where Brihat Samhita and the Phaladeepika good-house list disagree, the line says the texts differ, so it never contradicts the verdict beside it.
+- Owner's same-day rule applies: no line without a classical rule behind it. test_model, content_gate, client_gate PASS.
+
+## 14 Dec 2026: "Born in: what the granth says" (owner: meanings of each label that defines a person, from the granth, in the engine)
+- Data: `astro-engine/rules/birth_panchang.json` (+ `birth_panchang.py` loader and `janma_phala()`), from Mansagari with Vanshidhar's Hindi tika (archive.org OCR, tier B: not yet checked line by line against the print). 16 tithis + 5 tithi groups, 7 varas, 27 nakshatras, 27 nitya yogas, 11 karanas; each with verse opening, literal translation, gifts, watch, sensitive.
+- build.js embeds it as BIRTH_PANCHANG; report.js adds Karana to the panchang and section `janmaphal` (PLAN 50.5, Part "Who you are"): gifts and watch-points per label. `sensitive` items (harm to mother, short life, illness, poison) are never printed.
+- Gates: content_gate, client_gate, test_model, test_remedy_bank PASS.
+
+## v4 layout (14 Dec 2026, owner: "no repeats, even in another visual")
+- `src/report.js` builds the old sections, then (when the deep pack is given, scope complete, no questions; `input.layout: "v3"` turns it off) re-composes them into chapters: W Who you are (nature, Mansagari birth traits, one card per planet with drishti/lordship/strength/faults/Lal Kitab, yogas, numbers + Lo Shu), N Where you are now, P How the year gone by went, T Next year in short, Y Next year in detail, A Area by area (deep-model verdicts + next year + dasha windows from `K.phases`), L Life beyond, R Remedies by kind (focus table with why/when/path; pooja, daan, behaviour, mindset, home/Vastu, family/Lal Kitab), X Calculations, H About.
+- A last pass drops any 7+ word sentence already said in an earlier chapter. `v4_gate.js` (3 fictional charts) fails on a cross-chapter repeat, a missing chapter, a planet card outside Who you are, or a remedy printed twice; it runs in skill/kundli.sh.
+- The web page (no pack) still uses the old layout.

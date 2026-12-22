@@ -1,0 +1,2796 @@
+{
+ "file": "marvel_blind_chart",
+ "coder": "drive modern batch",
+ "live": true,
+ "live_note": "Drive modern run R3, checked and switched on 22 Dec 2026",
+ "entries": {
+  "marvel_blind_chart_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Sun",
+      "Jupiter"
+     ]
+    },
+    {
+     "with": [
+      "Sun",
+      "Mercury"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "teacher",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Saturn",
+      "Leo"
+     ]
+    },
+    {
+     "in_sign": [
+      "Rahu",
+      "Leo"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_3": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Saturn",
+      "Jupiter",
+      2
+     ]
+    },
+    {
+     "from_planet": [
+      "Rahu",
+      "Jupiter",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_4": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Jupiter",
+      "Mercury"
+     ]
+    },
+    {
+     "from_planet": [
+      "Venus",
+      "Jupiter",
+      12
+     ]
+    },
+    {
+     "from_planet": [
+      "Rahu",
+      "Jupiter",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "hard_childhood",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_5": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Moon",
+      "Mars",
+      12
+     ]
+    },
+    {
+     "from_planet": [
+      "Venus",
+      "Mars",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "multiple_marriages",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_6": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Moon",
+      "Jupiter",
+      12
+     ]
+    },
+    {
+     "from_planet": [
+      "Rahu",
+      "Jupiter",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "hard_childhood",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "marvel_blind_chart_7": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Sun",
+      "Mercury"
+     ]
+    },
+    {
+     "with": [
+      "Sun",
+      "Mars"
+     ]
+    },
+    {
+     "aspected_by": [
+      "Sun",
+      "Jupiter"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "siblings_count",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_8": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Sun",
+      "Mercury"
+     ]
+    },
+    {
+     "with": [
+      "Mercury",
+      "Mars"
+     ]
+    },
+    {
+     "from_planet": [
+      "Ketu",
+      "Sun",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_9": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Saturn",
+      "Jupiter",
+      2
+     ]
+    },
+    {
+     "with": [
+      "Mars",
+      "Sun"
+     ]
+    },
+    {
+     "with": [
+      "Mars",
+      "Mercury"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "siblings_count",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_10": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Moon",
+      "Jupiter",
+      12
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "siblings_count",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_11": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Moon",
+      "Venus",
+      7
+     ]
+    },
+    {
+     "from_planet": [
+      "Sun",
+      "Venus",
+      2
+     ]
+    },
+    {
+     "from_planet": [
+      "Jupiter",
+      "Moon",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_12": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Venus",
+      "Mercury",
+      12
+     ]
+    },
+    {
+     "aspected_by": [
+      "Mercury",
+      "Moon"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "musical",
+     "tone": "+"
+    },
+    {
+     "key": "artistic",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "marvel_blind_chart_13": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Saturn",
+      "Leo"
+     ]
+    },
+    {
+     "in_sign": [
+      "Rahu",
+      "Leo"
+     ]
+    },
+    {
+     "aspected_by": [
+      "Saturn",
+      "Mars"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "marvel_blind_chart_14": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Sun",
+      "Capricorn"
+     ]
+    },
+    {
+     "in_sign": [
+      "Mars",
+      "Capricorn"
+     ]
+    },
+    {
+     "in_sign": [
+      "Saturn",
+      "Capricorn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_15": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Saturn",
+      "Jupiter",
+      2
+     ]
+    },
+    {
+     "from_planet": [
+      "Rahu",
+      "Jupiter",
+      2
+     ]
+    },
+    {
+     "aspected_by": [
+      "Jupiter",
+      "Mercury"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "curious",
+     "tone": "+"
+    },
+    {
+     "key": "interest_in_astrology",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_16": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Sun",
+      "Mercury"
+     ]
+    },
+    {
+     "from_planet": [
+      "Venus",
+      "Sun",
+      2
+     ]
+    },
+    {
+     "from_planet": [
+      "Moon",
+      "Sun",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "multiple_marriages",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_17": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Venus",
+      "Moon"
+     ]
+    },
+    {
+     "from_planet": [
+      "Mars",
+      "Venus",
+      2
+     ]
+    },
+    {
+     "from_planet": [
+      "Ketu",
+      "Venus",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_18": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Rahu",
+      "Jupiter",
+      12
+     ]
+    },
+    {
+     "empty_from": [
+      "Jupiter",
+      2
+     ]
+    },
+    {
+     "empty_from": [
+      "Jupiter",
+      3
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "birth_circumstances",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_19": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Mars",
+      "Ketu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "siblings_struggle",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_20": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Venus",
+      "Moon"
+     ]
+    },
+    {
+     "any": [
+      {
+       "from_planet": [
+        "Rahu",
+        "Venus",
+        2
+       ]
+      },
+      {
+       "from_planet": [
+        "Ketu",
+        "Venus",
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_21": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Mars",
+      "Ketu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "protective_work",
+     "tone": "+"
+    },
+    {
+     "key": "land_and_water_work",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_22": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      2
+     ]
+    },
+    {
+     "in_house": [
+      "Ketu",
+      2
+     ]
+    },
+    {
+     "aspects_house": [
+      "Saturn",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "marvel_blind_chart_23": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Mars",
+      "Scorpio"
+     ]
+    },
+    {
+     "in_sign": [
+      "Ketu",
+      "Scorpio"
+     ]
+    },
+    {
+     "aspected_by": [
+      "Mars",
+      "Saturn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_24": {
+   "domain": "natal",
+   "cond": [
+    {
+     "dignity": [
+      "Mercury",
+      "own"
+     ]
+    },
+    {
+     "any": [
+      {
+       "from_planet": [
+        "Mercury",
+        "Jupiter",
+        1
+       ]
+      },
+      {
+       "from_planet": [
+        "Mercury",
+        "Jupiter",
+        4
+       ]
+      },
+      {
+       "from_planet": [
+        "Mercury",
+        "Jupiter",
+        7
+       ]
+      },
+      {
+       "from_planet": [
+        "Mercury",
+        "Jupiter",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "intelligent",
+     "tone": "+"
+    },
+    {
+     "key": "learned",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "marvel_blind_chart_25": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Venus",
+      "Mercury",
+      2
+     ]
+    },
+    {
+     "from_planet": [
+      "Moon",
+      "Mercury",
+      2
+     ]
+    },
+    {
+     "from_planet": [
+      "Mars",
+      "Mercury",
+      3
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_26": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Jupiter",
+    "natal_planet": "Saturn"
+   },
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "career_changes",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_27": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Saturn",
+    "natal_planet": "Jupiter"
+   },
+   "traits": [
+    {
+     "key": "career_changes",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_28": {
+   "domain": "transit",
+   "cond": [
+    {
+     "transit": "Saturn",
+     "natal_planet": "Mars"
+    },
+    {
+     "transit": "Saturn",
+     "natal_planet": "Ketu"
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_29": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Moon",
+      "Mars",
+      12
+     ]
+    },
+    {
+     "from_planet": [
+      "Venus",
+      "Mars",
+      12
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "many_relationships",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_30": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Mars",
+      "Venus",
+      2
+     ]
+    },
+    {
+     "from_planet": [
+      "Ketu",
+      "Venus",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_31": {
+   "domain": "natal",
+   "cond": [
+    {
+     "retrograde": "Jupiter"
+    },
+    {
+     "from_planet": [
+      "Saturn",
+      "Jupiter",
+      12
+     ]
+    },
+    {
+     "from_planet": [
+      "Mars",
+      "Jupiter",
+      12
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_32": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Moon",
+      "Scorpio"
+     ]
+    },
+    {
+     "from_planet": [
+      "Moon",
+      "Jupiter",
+      2
+     ]
+    },
+    {
+     "any": [
+      {
+       "from_planet": [
+        "Rahu",
+        "Jupiter",
+        3
+       ]
+      },
+      {
+       "from_planet": [
+        "Ketu",
+        "Jupiter",
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "from_planet": [
+      "Venus",
+      "Jupiter",
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "hard_childhood",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_33": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      8
+     ]
+    },
+    {
+     "in_house": [
+      "Mars",
+      8
+     ]
+    },
+    {
+     "in_sign": [
+      "Saturn",
+      "Virgo"
+     ]
+    },
+    {
+     "aspected_by": [
+      "Saturn",
+      "Sun"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "marvel_blind_chart_34": {
+   "domain": "natal",
+   "cond": [
+    {
+     "aspected_by": [
+      "Sun",
+      "Mars"
+     ]
+    },
+    {
+     "aspected_by": [
+      "Sun",
+      "Saturn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "father_hardship",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_35": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      2
+     ]
+    },
+    {
+     "aspected_by": [
+      "Sun",
+      "Saturn"
+     ]
+    },
+    {
+     "aspected_by": [
+      "Sun",
+      "Mars"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "marvel_blind_chart_36": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Saturn",
+      "Mars"
+     ]
+    },
+    {
+     "from_planet": [
+      "Jupiter",
+      "Saturn",
+      2
+     ]
+    },
+    {
+     "from_planet": [
+      "Ketu",
+      "Saturn",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "may_stay_single",
+     "tone": "~"
+    },
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_37": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "double transit in 7th from natal Jupiter",
+   "traits": [
+    {
+     "key": "interest_in_astrology",
+     "tone": "+"
+    },
+    {
+     "key": "spiritual_study",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_38": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Jupiter",
+      "Moon"
+     ]
+    },
+    {
+     "from_planet": [
+      "Ketu",
+      "Jupiter",
+      12
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    },
+    {
+     "key": "guided_by_teacher",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_39": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Ketu",
+      "Saturn",
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Ketu",
+        "Aries"
+       ]
+      },
+      {
+       "in_sign": [
+        "Ketu",
+        "Scorpio"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          1
+         ]
+        },
+        {
+         "aspects_house": [
+          "Mars",
+          2
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          2
+         ]
+        },
+        {
+         "aspects_house": [
+          "Mars",
+          3
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          3
+         ]
+        },
+        {
+         "aspects_house": [
+          "Mars",
+          4
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          4
+         ]
+        },
+        {
+         "aspects_house": [
+          "Mars",
+          5
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          5
+         ]
+        },
+        {
+         "aspects_house": [
+          "Mars",
+          6
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          6
+         ]
+        },
+        {
+         "aspects_house": [
+          "Mars",
+          7
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          7
+         ]
+        },
+        {
+         "aspects_house": [
+          "Mars",
+          8
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          8
+         ]
+        },
+        {
+         "aspects_house": [
+          "Mars",
+          9
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          9
+         ]
+        },
+        {
+         "aspects_house": [
+          "Mars",
+          10
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          10
+         ]
+        },
+        {
+         "aspects_house": [
+          "Mars",
+          11
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          11
+         ]
+        },
+        {
+         "aspects_house": [
+          "Mars",
+          12
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Saturn",
+          12
+         ]
+        },
+        {
+         "aspects_house": [
+          "Mars",
+          1
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "protective_work",
+     "tone": "+"
+    },
+    {
+     "key": "ambitious",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_40": {
+   "domain": "method",
+   "traits": [
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true,
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "transit aspect on a natal planet (Jupiter on natal Saturn) with the Saturn transit"
+  },
+  "marvel_blind_chart_41": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "5th from Moon aspects + its lord debilitated",
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "marvel_blind_chart_42": {
+   "domain": "natal",
+   "cond": [
+    {
+     "retrograde": "Jupiter"
+    },
+    {
+     "with": [
+      "Jupiter",
+      "Saturn"
+     ]
+    },
+    {
+     "with": [
+      "Jupiter",
+      "Moon"
+     ]
+    },
+    {
+     "retrograde": "Saturn"
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_43": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Jupiter",
+      "Moon"
+     ]
+    },
+    {
+     "dignity": [
+      "Mercury",
+      "debilitated"
+     ]
+    },
+    {
+     "from_planet": [
+      "Mercury",
+      "Jupiter",
+      7
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "worrier",
+     "tone": "-"
+    },
+    {
+     "key": "easily_confused",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "marvel_blind_chart_44": {
+   "domain": "natal",
+   "cond": [
+    {
+     "dignity": [
+      "Mercury",
+      "debilitated"
+     ]
+    },
+    {
+     "meets_first": [
+      "Mercury",
+      "Mars"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "marvel_blind_chart_45": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Sun",
+      "Mercury"
+     ]
+    },
+    {
+     "from_planet": [
+      "Venus",
+      "Sun",
+      12
+     ]
+    },
+    {
+     "from_planet": [
+      "Mars",
+      "Sun",
+      12
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_46": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Sun",
+      "Mercury"
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Sun",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Sun",
+        "Virgo"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          1
+         ]
+        },
+        {
+         "aspects_house": [
+          "Jupiter",
+          10
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          2
+         ]
+        },
+        {
+         "aspects_house": [
+          "Jupiter",
+          11
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          3
+         ]
+        },
+        {
+         "aspects_house": [
+          "Jupiter",
+          12
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          4
+         ]
+        },
+        {
+         "aspects_house": [
+          "Jupiter",
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          5
+         ]
+        },
+        {
+         "aspects_house": [
+          "Jupiter",
+          2
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          6
+         ]
+        },
+        {
+         "aspects_house": [
+          "Jupiter",
+          3
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          7
+         ]
+        },
+        {
+         "aspects_house": [
+          "Jupiter",
+          4
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          8
+         ]
+        },
+        {
+         "aspects_house": [
+          "Jupiter",
+          5
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          9
+         ]
+        },
+        {
+         "aspects_house": [
+          "Jupiter",
+          6
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          10
+         ]
+        },
+        {
+         "aspects_house": [
+          "Jupiter",
+          7
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          11
+         ]
+        },
+        {
+         "aspects_house": [
+          "Jupiter",
+          8
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_house": [
+          "Sun",
+          12
+         ]
+        },
+        {
+         "aspects_house": [
+          "Jupiter",
+          9
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "teacher",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_47": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Sun",
+      "Mercury"
+     ]
+    },
+    {
+     "from_planet": [
+      "Ketu",
+      "Sun",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_48": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "Saturn at sign junction",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_49": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Venus",
+      "Sun",
+      12
+     ]
+    },
+    {
+     "any": [
+      {
+       "from_planet": [
+        "Rahu",
+        "Sun",
+        2
+       ]
+      },
+      {
+       "from_planet": [
+        "Ketu",
+        "Sun",
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "father_wellbeing",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_50": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Moon",
+      "Jupiter",
+      2
+     ]
+    },
+    {
+     "from_planet": [
+      "Rahu",
+      "Jupiter",
+      3
+     ]
+    },
+    {
+     "in_sign": [
+      "Moon",
+      "Aquarius"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_51": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "planets in contiguous signs",
+   "traits": [
+    {
+     "key": "close_to_family",
+     "tone": "+"
+    },
+    {
+     "key": "happy_family",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "marvel_blind_chart_52": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Jupiter",
+      "Pisces"
+     ]
+    },
+    {
+     "in_sign": [
+      "Rahu",
+      "Pisces"
+     ]
+    },
+    {
+     "from_planet": [
+      "Moon",
+      "Jupiter",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "birth_circumstances",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "marvel_blind_chart_53": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Venus",
+      "Sun",
+      2
+     ]
+    },
+    {
+     "from_planet": [
+      "Saturn",
+      "Sun",
+      12
+     ]
+    },
+    {
+     "from_planet": [
+      "Mars",
+      "Sun",
+      11
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "father_hardship",
+     "tone": "~"
+    },
+    {
+     "key": "self_made",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_54": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Mercury",
+      "Sun",
+      2
+     ]
+    },
+    {
+     "from_planet": [
+      "Rahu",
+      "Sun",
+      2
+     ]
+    },
+    {
+     "in_sign": [
+      "Sun",
+      "Virgo"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_55": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Mars",
+      "Sun",
+      11
+     ]
+    },
+    {
+     "from_planet": [
+      "Mars",
+      "Mercury",
+      10
+     ]
+    },
+    {
+     "strong": "Mars"
+    }
+   ],
+   "traits": [
+    {
+     "key": "protective_work",
+     "tone": "+"
+    },
+    {
+     "key": "technical_work",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_56": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Mercury",
+      "Venus"
+     ]
+    },
+    {
+     "from_planet": [
+      "Ketu",
+      "Saturn",
+      10
+     ]
+    },
+    {
+     "aspected_by": [
+      "Saturn",
+      "Jupiter"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    },
+    {
+     "key": "musical",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "marvel_blind_chart_57": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Sun",
+      "Saturn",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "works_with_authority",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_58": {
+   "domain": "natal",
+   "cond": [
+    {
+     "retrograde": "Mercury"
+    },
+    {
+     "in_sign": [
+      "Mercury",
+      "Taurus"
+     ]
+    },
+    {
+     "from_planet": [
+      "Mars",
+      "Sun",
+      2
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Mars",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mars",
+        "Virgo"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "adopted_child",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.3,
+   "advisable": true
+  },
+  "marvel_blind_chart_59": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Saturn",
+      "Moon",
+      12
+     ]
+    },
+    {
+     "from_planet": [
+      "Rahu",
+      "Moon",
+      2
+     ]
+    },
+    {
+     "aspected_by": [
+      "Moon",
+      "Mars"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_60": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Saturn",
+      "Moon",
+      12
+     ]
+    },
+    {
+     "from_planet": [
+      "Rahu",
+      "Moon",
+      2
+     ]
+    },
+    {
+     "aspected_by": [
+      "Moon",
+      "Mars"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "mother_wellbeing",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "marvel_blind_chart_61": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Mars",
+      "Jupiter",
+      2
+     ]
+    },
+    {
+     "aspected_by": [
+      "Jupiter",
+      "Saturn"
+     ]
+    },
+    {
+     "retrograde": "Saturn"
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_62": {
+   "domain": "natal",
+   "cond": [
+    {
+     "retrograde": "Mercury"
+    },
+    {
+     "in_sign": [
+      "Mercury",
+      "Taurus"
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Mars",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mars",
+        "Virgo"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.3,
+   "advisable": true
+  },
+  "marvel_blind_chart_63": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Mars",
+      "Saturn",
+      7
+     ]
+    },
+    {
+     "from_planet": [
+      "Moon",
+      "Saturn",
+      2
+     ]
+    },
+    {
+     "from_planet": [
+      "Rahu",
+      "Saturn",
+      3
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "career_changes",
+     "tone": "~"
+    },
+    {
+     "key": "late_bloomer",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "marvel_blind_chart_64": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Mars",
+      "Saturn",
+      7
+     ]
+    },
+    {
+     "from_planet": [
+      "Moon",
+      "Saturn",
+      2
+     ]
+    },
+    {
+     "from_planet": [
+      "Rahu",
+      "Saturn",
+      3
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "service_work",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_65": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Moon",
+      "Saturn",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "long_journeys",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_66": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Saturn",
+      "Moon",
+      12
+     ]
+    },
+    {
+     "from_planet": [
+      "Rahu",
+      "Moon",
+      2
+     ]
+    },
+    {
+     "aspected_by": [
+      "Moon",
+      "Mars"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_67": {
+   "domain": "natal",
+   "cond": [
+    {
+     "retrograde": "Jupiter"
+    },
+    {
+     "in_sign": [
+      "Jupiter",
+      "Aquarius"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "hard_childhood",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.3,
+   "advisable": false
+  },
+  "marvel_blind_chart_68": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Mercury",
+      "Mars"
+     ]
+    },
+    {
+     "from_planet": [
+      "Moon",
+      "Mercury",
+      2
+     ]
+    },
+    {
+     "from_planet": [
+      "Rahu",
+      "Mercury",
+      3
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "marvel_blind_chart_69": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Sun",
+      "Mars"
+     ]
+    },
+    {
+     "with": [
+      "Sun",
+      "Mercury"
+     ]
+    },
+    {
+     "from_planet": [
+      "Moon",
+      "Sun",
+      2
+     ]
+    },
+    {
+     "from_planet": [
+      "Rahu",
+      "Sun",
+      3
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "technical_work",
+     "tone": "+"
+    },
+    {
+     "key": "business_minded",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_70": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Venus",
+      "Leo"
+     ]
+    },
+    {
+     "from_planet": [
+      "Jupiter",
+      "Venus",
+      7
+     ]
+    },
+    {
+     "from_planet": [
+      "Sun",
+      "Venus",
+      2
+     ]
+    },
+    {
+     "from_planet": [
+      "Mercury",
+      "Venus",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "good_spouse",
+     "tone": "+"
+    },
+    {
+     "key": "gains_through_spouse",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_71": {
+   "domain": "transit",
+   "cond": [
+    {
+     "transit": "Saturn",
+     "natal_planet": "Sun"
+    },
+    {
+     "transit": "Saturn",
+     "natal_planet": "Mars"
+    },
+    {
+     "transit": "Saturn",
+     "natal_planet": "Mercury"
+    }
+   ],
+   "traits": [
+    {
+     "key": "inheritance",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.3,
+   "advisable": false
+  },
+  "marvel_blind_chart_72": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Venus",
+      "Leo"
+     ]
+    },
+    {
+     "from_planet": [
+      "Sun",
+      "Venus",
+      2
+     ]
+    },
+    {
+     "from_planet": [
+      "Moon",
+      "Venus",
+      3
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_73": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Moon",
+      "Mercury",
+      11
+     ]
+    },
+    {
+     "from_planet": [
+      "Venus",
+      "Mercury",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "artistic",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "marvel_blind_chart_74": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Saturn",
+      "Moon"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "long_journeys",
+     "tone": "~"
+    },
+    {
+     "key": "lives_abroad",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_75": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Venus",
+      "Ketu"
+     ]
+    },
+    {
+     "from_planet": [
+      "Mars",
+      "Venus",
+      2
+     ]
+    },
+    {
+     "from_planet": [
+      "Mercury",
+      "Venus",
+      2
+     ]
+    },
+    {
+     "retrograde": "Mercury"
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "many_relationships",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_76": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Sun",
+      "Mars"
+     ]
+    },
+    {
+     "with": [
+      "Sun",
+      "Mercury"
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Sun",
+        "Saturn"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Sun",
+        "Saturn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "marvel_blind_chart_77": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Mercury",
+      "Mars"
+     ]
+    },
+    {
+     "in_sign": [
+      "Mercury",
+      "Aquarius"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "marvel_blind_chart_78": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      2
+     ]
+    },
+    {
+     "in_house": [
+      "Ketu",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "harsh_speech",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  }
+ }
+}

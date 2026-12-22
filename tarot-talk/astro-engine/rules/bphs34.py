@@ -14,7 +14,7 @@ TABLE = {
  "Taurus":  {"verses": "34.23-24", "A": ["Saturn", "Sun"],
              "M": ["Jupiter", "Venus", "Moon"], "YK": ["Saturn"],
              "K": ["Jupiter", "Moon", "Venus", "Mars"], "N": [],
-             "X": ["Mercury"], "notes": "Mercury somewhat inauspicious."},
+             "X": ["Mercury"], "notes": "Mercury somewhat auspicious (34.23-24; fixed 21 Dec)."},
  "Gemini":  {"verses": "34.25-26", "A": ["Venus"],
              "M": ["Mars", "Jupiter", "Sun"], "YK": [], "K": ["Moon"],
              "N": [], "X": [], "notes": "Moon killer depending on association."},

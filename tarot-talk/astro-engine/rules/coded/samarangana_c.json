@@ -1,0 +1,1856 @@
+{
+ "file": "samarangana_c",
+ "coder": "wave 3",
+ "entries": {
+  "samarangana_c_25_1": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "definition: chapter counts four- to ten-wing house types by musa; sense of musa uncertain",
+   "advisable": true
+  },
+  "samarangana_c_25_2": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "house_type": "five-wing",
+    "formed_by": [
+     "two-wing + three-wing",
+     "four-wing + single-wing"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "suits people of every class",
+   "advisable": true
+  },
+  "samarangana_c_25_3": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "Hemakuta": "Hiranyanabha+Siddhartha",
+    "Svarnashekhara": "Hiranyanabha+Vata",
+    "Mahanidhi": "Hiranyanabha+Yamasurya",
+    "Sadadipta": "Chulli+Yamasurya",
+    "Chitrabhanu": "Chulli+Danda",
+    "Nirvighna": "Pakshaghna+Vata"
+   },
+   "note": "Danda+Pakshaghna name cut in OCR",
+   "advisable": true
+  },
+  "samarangana_c_25_4": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "join": "Kacha with Chulli",
+    "house_size": "three-wing and larger"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "note": "not approved; four-wing may be extended by single-wing types",
+   "advisable": true
+  },
+  "samarangana_c_25_5": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "royal_four_wing": [
+     "Sarvatobhadra",
+     "Vardhamana",
+     "Nandyavarta",
+     "Rucaka",
+     "Svastika"
+    ],
+    "single_wings": [
+     "Ajagala",
+     "Karini",
+     "Mahishi",
+     "Gavi"
+    ],
+    "names": [
+     "Sudarshana",
+     "Surupa",
+     "Sundara",
+     "Shobhana",
+     "Sunabha",
+     "Suprabha",
+     "Yogya",
+     "Vinoda"
+    ]
+   },
+   "note": "20 royal five-wing types",
+   "advisable": true
+  },
+  "samarangana_c_25_6": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "Nandyavarta": [
+     "Sukhada",
+     "Nandana",
+     "Nanda",
+     "Pundarika"
+    ],
+    "Rucaka": [
+     "Bhadra",
+     "Rucira",
+     "Rocishnu",
+     "Praharsha"
+    ],
+    "Svastika": [
+     "Ghosha",
+     "Sughosha",
+     "Nandighosha",
+     "Shripadma"
+    ]
+   },
+   "advisable": true
+  },
+  "samarangana_c_25_7": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "house_type": "five-wing"
+   },
+   "effect": "good",
+   "weight": 0.5,
+   "note": "reckoned fit for kings; five-wing kinds total 28 with the eight earlier types",
+   "advisable": true
+  },
+  "samarangana_c_25_8": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "by_musas_0_to_10": [
+     1,
+     10,
+     45,
+     120,
+     210,
+     252,
+     210,
+     120,
+     45,
+     10,
+     1
+    ],
+    "total": 1024
+   },
+   "advisable": true
+  },
+  "samarangana_c_25_9": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "six-wing house formed by joining one- to four-wing houses; one group of sixteen types",
+   "advisable": true
+  },
+  "samarangana_c_25_10": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "house_type": [
+     "Pankajankura",
+     "Shrigriha"
+    ],
+    "formed_by": {
+     "Pankajankura": "Pakshaghna+Vata+single wing",
+     "Shrigriha": "Hiranyanabha+Siddhartha+single wing"
+    }
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "Pankajankura excellent; Shrigriha auspicious; Dhaneshvara = Sukshetra+Yamasurya+single, Kanchanaprabha = Danda+Chulli+single",
+   "advisable": true
+  },
+  "samarangana_c_25_11": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "house_type": [
+     "Dhaneshvara",
+     "Kanchanaprabha"
+    ],
+    "wing": "six-wing"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "note": "wealth and plenty of gold",
+   "advisable": true
+  },
+  "samarangana_c_25_12": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "four_wing_plus_two_wing": {
+     "Siddhartha": "Trailokyanandaka",
+     "Yamasurya": "Vilasachaya",
+     "Danda": "Sukhada",
+     "Vata": "Shripada"
+    }
+   },
+   "note": "Trailokyanandaka auspicious; 24 more types",
+   "advisable": true
+  },
+  "samarangana_c_25_13": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "Shripura": "Siddhartha+Sarvatobhadra",
+    "Shrivasa": "Sarvatobhadra+Yamasurya",
+    "Shribhushana": "Danda+Bhadra",
+    "Shribhajana": "Siddhartha+Vardhamana",
+    "Bhutiman": "Danda+Vardhamana",
+    "Bhutibhushana": "Vata+Vardhamana"
+   },
+   "advisable": true
+  },
+  "samarangana_c_25_14": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "Nandyavarta": [
+     "Shrimukha",
+     "Shridhara",
+     "Shribhrit",
+     "Shrikara"
+    ],
+    "Rucaka": [
+     "Shriyakara",
+     "Shriyavasa",
+     "Shriyana",
+     "Shrimukha"
+    ],
+    "Svastika": [
+     "Dhanapala",
+     "Dhanananta",
+     "Dhanaprada",
+     "Dhanahvaya"
+    ],
+    "total_six_wing_kinds": 44
+   },
+   "advisable": true
+  },
+  "samarangana_c_25_15": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "by_musas_0_to_12": [
+     1,
+     12,
+     66,
+     220,
+     495,
+     792,
+     924,
+     792,
+     495,
+     220,
+     66,
+     12,
+     1
+    ],
+    "total": 4096
+   },
+   "advisable": true
+  },
+  "samarangana_c_25_16": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "house_type": "seven-wing with Vata, Danda or Siddhartha wing"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    }
+   ],
+   "note": "givers of glory (Shrimala and others)",
+   "advisable": true
+  },
+  "samarangana_c_25_17": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "Shripada": "Sarvatobhadra+Siddhartha",
+    "Shriphala": "Sarvatobhadra+Danda",
+    "Shristhala": "Sarvatobhadra+Vata",
+    "Shritanu": "Siddhartha+Vardhamana",
+    "Shriparvata": "Yamasurya+Vardhamana",
+    "Shrivardhana": "Danda+Vardhamana",
+    "Shrisangama": "Vata+Vardhamana"
+   },
+   "advisable": true
+  },
+  "samarangana_c_25_18": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "house_type": "Shribhara",
+    "formed_by": "Nandyavarta+Yamasurya"
+   },
+   "effect": "good",
+   "weight": 0.5,
+   "note": "comfort to kings; other names: Shriprasanga, Shrishaila, Shrikhanda, Shrisanda, Shrikunda, Shrinabha",
+   "advisable": true
+  },
+  "samarangana_c_25_19": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "house_type": [
+     "Svastika+Siddhartha",
+     "Svastika+Vata (Shrimata)"
+    ]
+   },
+   "effect": "good",
+   "weight": 0.5,
+   "note": "Siddhartha join gives prosperity, Shrimata victory; also Shripriya, Shrikanta, Shripradatta; counts forty and forty-eight",
+   "advisable": true
+  },
+  "samarangana_c_25_20": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "names": [
+     "Shrivatsa",
+     "Shrivriksha",
+     "Shripala",
+     "Shrikantha",
+     "Shrivasa",
+     "Shrinivasa",
+     "Shribhushana",
+     "Shrimandana",
+     "Shrikula",
+     "Gokula",
+     "Shristhavara",
+     "Kumbha",
+     "Shrisamudgaka",
+     "Shrinanda",
+     "Shrihrada",
+     "Shridhara",
+     "Shrikarandaka",
+     "Shribhandagara",
+     "Shrinilaya",
+     "Shriniketana"
+    ],
+    "best": "Shrimandana"
+   },
+   "advisable": true
+  },
+  "samarangana_c_25_21": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "house_type": "seven-wing",
+    "owner": [
+     "minister",
+     "paramount king"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "note": "wealth, fame, victory",
+   "advisable": true
+  },
+  "samarangana_c_25_22": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "by_musas_0_to_14": [
+     1,
+     14,
+     91,
+     364,
+     1001,
+     2002,
+     3003,
+     3432,
+     3003,
+     2002,
+     1001,
+     364,
+     91,
+     14,
+     1
+    ],
+    "total": 16384
+   },
+   "advisable": true
+  },
+  "samarangana_c_25_23": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "eight-wing houses from two four-wing houses, pairs of Sarvatobhadra group, or two three-wing plus a two-wing",
+   "advisable": true
+  },
+  "samarangana_c_25_24": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "eight-wing plan grid: musa two squares, hall four, central oblong court five, four musas each side; OCR says 29 squares, unclear",
+   "advisable": true
+  },
+  "samarangana_c_25_25": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "by_musas_0_to_16": [
+     1,
+     16,
+     120,
+     560,
+     1820,
+     4368,
+     8008,
+     11440,
+     12870,
+     11440,
+     8008,
+     4368,
+     1820,
+     560,
+     120,
+     16,
+     1
+    ],
+    "total": 65536
+   },
+   "advisable": true
+  },
+  "samarangana_c_25_26": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "nine-wing houses: 4 + 40 + 4 types from four-wing pairs with single wing, Sarvatobhadra group pairs, three three-wing houses",
+   "advisable": true
+  },
+  "samarangana_c_25_27": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "by_musas_0_to_9_half": [
+     1,
+     18,
+     153,
+     816,
+     3060,
+     8568,
+     18564,
+     31824,
+     43758,
+     48620
+    ],
+    "symmetric": true,
+    "total": 262144
+   },
+   "advisable": true
+  },
+  "samarangana_c_25_28": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "ten-wing houses: two four-wing with two-wing (4), Sarvatobhadra group pairs with two-wing (40), three three-wing with single wing, twenty more",
+   "advisable": true
+  },
+  "samarangana_c_25_29": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "by_musas_0_to_10_half": [
+     1,
+     20,
+     190,
+     1140,
+     4845,
+     15504,
+     38760,
+     77520,
+     125970,
+     167960,
+     184756
+    ],
+    "symmetric": true,
+    "total": 1048576
+   },
+   "advisable": true
+  },
+  "samarangana_c_25_30": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "data": {
+    "total_four_to_ten_wing": 1398016
+   },
+   "note": "further split by verandahs reaches crores; left out",
+   "advisable": true
+  },
+  "samarangana_c_34_1": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "definition: chapter lists images permitted or barred in houses, halls, temples, furniture and vehicles",
+   "advisable": true
+  },
+  "samarangana_c_34_2": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "images_in_house": [
+     "gods",
+     "demons",
+     "comets and planets",
+     "yakshas",
+     "gandharvas",
+     "rakshasas"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_34_3": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "images_in_house": [
+     "pishachas",
+     "ancestors",
+     "ghosts",
+     "siddhas",
+     "vidyadharas",
+     "nagas",
+     "charanas",
+     "vampires",
+     "gods' door-keepers with weapons",
+     "celestial nymphs"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_34_4": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "images_in_house": [
+     "ascetics under vows",
+     "sacrificers",
+     "heretics",
+     "hypocrites",
+     "atheists",
+     "the starving",
+     "the sick",
+     "captives",
+     "people hurt by weapons or fire",
+     "bloodied or muddy people",
+     "drunk",
+     "mad",
+     "naked",
+     "blind",
+     "deaf"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "samarangana_c_34_5": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "images_in_house": [
+     "swing games",
+     "binding of elephants",
+     "wars of gods and demons",
+     "kings' wars",
+     "stampede",
+     "hunting",
+     "moods of fury, disgust, wonder, fear, loathing, pathos"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_34_6": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "images_in_house": [
+     "elephant, horse or chariot vehicles",
+     "aerial cars",
+     "seven-storey buildings",
+     "shrines"
+    ]
+   },
+   "effect": "bad",
+   "weight": 0.5,
+   "note": "verse garbled in the OCR",
+   "advisable": true
+  },
+  "samarangana_c_34_7": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "images_in_house": [
+     "burnt buildings",
+     "trees without flowers or fruit",
+     "trees with bird nests",
+     "one- or two-branched trees",
+     "dry, scorched, sapless or hollow trees",
+     "kadamba",
+     "shalmali",
+     "shelu"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_34_8": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "images_in_house": [
+     "thorny or bitter trees thought to house spirits",
+     "trees with vultures, owls, pigeons, hawks, crows, herons or night birds"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_34_9": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "images_in_house": [
+     "elephants",
+     "horses",
+     "bison",
+     "camels",
+     "cats",
+     "donkeys",
+     "monkeys",
+     "lions",
+     "tigers",
+     "hyenas",
+     "boars",
+     "deer",
+     "jackals",
+     "forest prowlers",
+     "carrion-eating beasts and birds",
+     "mountain and forest creatures"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_34_10": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "images_in_house": "barred images listed above"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "note": "loss of wealth, obstacles, defeat for owner and architect",
+   "advisable": false
+  },
+  "samarangana_c_34_11": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "images_in_house": "barred images listed above"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "longevity_concerns",
+     "tone": "-"
+    }
+   ],
+   "note": "disease, enmity, exile, imprisonment, destruction or death",
+   "advisable": false
+  },
+  "samarangana_c_34_12": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "images_in_house": "deity one has faith in or family deity",
+    "scale": "cubits"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_34_13": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "images_at_gate": [
+     "young handsome door-keepers with canes, swords, shields",
+     "female door-keepers with nurse, hunchbacked maid, chaperones, jesters, chamberlains"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_34_14": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "images_at_gate": [
+     "door-maidens",
+     "treasure figures with conch and lotus pouring coins and gems"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_34_15": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "images_at_gate": [
+     "lion",
+     "bull",
+     "serpent",
+     "water pot",
+     "fan",
+     "flag",
+     "kettle-drum",
+     "lamp"
+    ],
+    "or": [
+     "brahmin",
+     "cow",
+     "fire",
+     "gold",
+     "ghee",
+     "sun",
+     "water",
+     "king"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "eight auspicious things",
+   "advisable": true
+  },
+  "samarangana_c_34_16": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "images_at_gate": [
+     "strings of conches and fishes",
+     "fly-whisks",
+     "mirrors",
+     "shrivatsa",
+     "bilva or peepal",
+     "umbrella",
+     "goad",
+     "full pot with sprouts, fruit and flowers"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_34_17": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "images_at_gate": [
+     "Lakshmi on lotus bathed by elephants",
+     "cow with calf under umbrella"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_34_18": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "wall_painting": [
+     "sala trees with fruit and flowers",
+     "creepers",
+     "swans, ducks, ruddy geese with lotus stalks"
+    ],
+    "walls": [
+     "inner",
+     "outer"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_34_19": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "pleasure room",
+    "wall_painting": [
+     "playing youths",
+     "adorned ladies in love-play",
+     "relaxed hero"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_34_20": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "wall_painting": [
+     "garden avenues with cuckoos and bees",
+     "flowering and fruiting trees",
+     "seasons by flowers and fruits"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_34_21": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "wall_painting": [
+     "long tanks with hidden fish",
+     "ketaki and reeds",
+     "cranes, swans, herons, ospreys",
+     "seasonal fruits, sugarcane, food, vases"
+    ],
+    "walls": "lower"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_34_22": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "wall_painting": [
+     "lotus ponds",
+     "dance and music halls with dancers and instruments",
+     "caged partridges, parrots, starlings",
+     "cuckoos, peacocks, cocks"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_34_23": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "furnishings": "all",
+    "images": "wholesome images and blameless groups of gods and men"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_34_24": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": "couch or seat back",
+    "image": "weeping figures"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_34_25": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "room": [
+     "court hall",
+     "assembly chamber",
+     "temple"
+    ],
+    "images": "those barred for houses"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "allowed in halls, temples, and in stories and legends",
+   "advisable": true
+  },
+  "samarangana_c_34_26": {
+   "domain": "vastu",
+   "element": "room",
+   "cond": {
+    "images": "unfit images kept out of houses, lounges, bedrooms, temples"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "note": "praised by kings and architects",
+   "advisable": true
+  },
+  "samarangana_c_35_1": {
+   "domain": "muhurta",
+   "event": "foundation_stone",
+   "weight": 1.0,
+   "good": {
+    "paksha": "shukla",
+    "nakshatra": [
+     "Pushya",
+     "Ashvini",
+     "Rohini",
+     "Uttara Phalguni",
+     "Uttara Ashadha",
+     "Uttara Bhadrapada",
+     "Revati",
+     "Shravana",
+     "Hasta"
+    ],
+    "lagna": [
+     "Taurus",
+     "Leo",
+     "Scorpio",
+     "Aquarius"
+    ]
+   },
+   "note": "Uttarayana; steady planets; good karana; Sun and Moon strong",
+   "advisable": true
+  },
+  "samarangana_c_35_2": {
+   "domain": "omen",
+   "observe": "auspicious day, good omens and joyful mind at the start",
+   "effect": "begin the foundation",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_35_3": {
+   "domain": "remedy",
+   "target": {
+    "condition": "architect starting the foundation"
+   },
+   "steps": [
+    {
+     "text": "Architect should be calm, learned, pure, bathed and focused, and begin after a propitiation rite to the deity.",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_35_4": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "foundation_stone": [
+     "square",
+     "even",
+     "well made",
+     "whole"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_35_5": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "wall_marks": [
+     "moon",
+     "lotus",
+     "tortoise",
+     "fly-whisk",
+     "nandyavarta",
+     "svastika",
+     "areca nuts",
+     "grass designs",
+     "arches with fish",
+     "parasols",
+     "flags",
+     "goads",
+     "pitchers"
+    ],
+    "walls": "fine plastered"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "called beneficial",
+   "advisable": true
+  },
+  "samarangana_c_35_6": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "foundation_stone": [
+     "too long or too small",
+     "uneven",
+     "crooked",
+     "unequal colour",
+     "cracked",
+     "unexamined",
+     "edgeless",
+     "with charcoal, cinders or bones",
+     "gravelly",
+     "broken",
+     "badly baked",
+     "patchy",
+     "dark",
+     "frightening",
+     "carrion-beast footmarks"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_35_7": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "data": {
+    "stones": [
+     "Nanda",
+     "Bhadra",
+     "Jaya",
+     "Purna"
+    ],
+    "also_called": [
+     "Vasishthi",
+     "Kashyapi",
+     "Bhargavi",
+     "Angirasi"
+    ]
+   },
+   "advisable": true
+  },
+  "samarangana_c_35_8": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "platform of cow-hide size, square and raised, in NE (or SW) with scents and pitchers; verse partly cut",
+   "advisable": true
+  },
+  "samarangana_c_35_9": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "data": {
+    "order": {
+     "SE": "Nanda",
+     "next": [
+      "Bhadra",
+      "Jaya",
+      "Purna"
+     ]
+    }
+   },
+   "note": "stones laid in the four corners in order, each with its chant",
+   "advisable": true
+  },
+  "samarangana_c_35_10": {
+   "domain": "remedy",
+   "target": {
+    "condition": "consecrating the foundation platform"
+   },
+   "steps": [
+    {
+     "text": "Consecrate the platform with chants using undamaged clay, silver, gold or copper pitchers with lotus petals, holding gold and herbs.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_c_35_11": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bathing the foundation stones"
+   },
+   "steps": [
+    {
+     "text": "On an auspicious day bathe the stones with spring and holy-place water, lotuses, unhusked rice, gems and perfumes.",
+     "kind": "snana",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_c_35_12": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "bath_water_source": [
+     "holy ford",
+     "great river",
+     "Ganga",
+     "Yamuna",
+     "Narmada",
+     "Sarasvati",
+     "shrine",
+     "tank",
+     "forest pond",
+     "mountain"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "best waters first; otherwise as available",
+   "advisable": true
+  },
+  "samarangana_c_35_13": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bathing the foundation stones"
+   },
+   "steps": [
+    {
+     "text": "Bathe the stones reciting the hymn to the waters (hiranyavarna verse), then with chanted water.",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_35_14": {
+   "domain": "remedy",
+   "target": {
+    "condition": "worship of the foundation stones"
+   },
+   "steps": [
+    {
+     "text": "Architect anoints the stone with cool sandal paste and perfume, then covers it with garlands, incense and fried grains.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_35_15": {
+   "domain": "remedy",
+   "target": {
+    "condition": "worship of the foundation stones"
+   },
+   "steps": [
+    {
+     "text": "Offer curd, meat and unhusked rice to the stone along with the garlands.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_c_35_16": {
+   "domain": "remedy",
+   "target": {
+    "condition": "worship at the foundation"
+   },
+   "steps": [
+    {
+     "text": "Worship the chosen goddess or goddess of bricks with pairs of cloth, then honour learned brahmins in the south-west with gifts, music, songs and svasti and Om.",
+     "kind": "ritual",
+     "cost": "costly"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_c_35_17": {
+   "domain": "remedy",
+   "target": {
+    "condition": "worship at the foundation"
+   },
+   "steps": [
+    {
+     "text": "Bowing, the architect reports to Vastoshpati and gives offerings (bali) to the beings of the place.",
+     "kind": "prayer",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_35_18": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "keep separate smaller stones marked Shrivatsa and svastika with wall marks; mark Purna with Nandyavarta",
+   "advisable": true
+  },
+  "samarangana_c_35_19": {
+   "domain": "note",
+   "reason": "origin statement: sages declared the four stones, sanctified by Varaha mantras; no condition",
+   "advisable": true
+  },
+  "samarangana_c_35_20": {
+   "domain": "remedy",
+   "target": {
+    "condition": "setting the first stone Nanda"
+   },
+   "steps": [
+    {
+     "text": "Set Nanda saying 'Nanda, stand firm' and ask her for long life and wealth for the builder.",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_c_35_21": {
+   "domain": "remedy",
+   "target": {
+    "condition": "setting the other foundation stones"
+   },
+   "steps": [
+    {
+     "text": "Ask Bhadra to be good, Jaya to give the master victory, Purna that his fame last and wishes be fulfilled; lay them with svasti chants.",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_35_22": {
+   "domain": "vastu",
+   "element": "slope",
+   "cond": {
+    "foundation_stone_slope": "NE"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "stones or bricks sloping SW are not blessed",
+   "advisable": true
+  },
+  "samarangana_c_35_23": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "uses of foundation bricks: shrines, houses, walls, town works, canopies, altars, four-door houses",
+   "advisable": true
+  },
+  "samarangana_c_35_24": {
+   "domain": "remedy",
+   "target": {
+    "condition": "pacification rite at the foundation"
+   },
+   "steps": [
+    {
+     "text": "Priest sets the stones in order with Samaveda and Mahavrata chants in Gayatri, Anushtubh, Ushnik and Brihati metres.",
+     "kind": "mantra",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_35_25": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:plot_check",
+   "status": "not_built",
+   "note": "fix four piles fully, square or oblong, smallest first, on levelled ground",
+   "advisable": true
+  },
+  "samarangana_c_35_26": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "foundation_stone": "loose or shaking",
+    "drift": "SE"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "note": "danger to owner and house; set firm again",
+   "advisable": false
+  },
+  "samarangana_c_35_27": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "foundation_stone_drift": {
+     "SW": "spouse destroyed",
+     "NW": "desolation and danger",
+     "NE": "danger to eldest"
+    }
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "traits": [
+    {
+     "key": "spouse_health",
+     "tone": "-"
+    }
+   ],
+   "note": "wrong setting does the same",
+   "advisable": false
+  },
+  "samarangana_c_35_28": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "first_foundation": "pillars moved, uprooted or rushed"
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "samarangana_c_35_29": {
+   "domain": "vastu",
+   "element": "material",
+   "cond": {
+    "order": "stones or bricks first, then poles and pillars, then doors, walls and rooms"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "note": "building finishes without hurdle",
+   "advisable": true
+  },
+  "samarangana_c_36_1": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:room_check",
+   "status": "not_built",
+   "note": "definition: chapter gives the bali by which house gods with Maheshvara are pleased",
+   "advisable": true
+  },
+  "samarangana_c_36_2": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to house gods"
+   },
+   "steps": [
+    {
+     "text": "Draw a circle with cow dung at the centre of the building and set a water pot there with flowers and gold.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "when": "at bali",
+   "advisable": false
+  },
+  "samarangana_c_36_3": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to house gods"
+   },
+   "steps": [
+    {
+     "text": "Draw the house gods as the place needs and bring offerings with garlands and incense (black aloe wood, amber).",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "when": "at bali",
+   "advisable": true
+  },
+  "samarangana_c_36_4": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Vishvakarma"
+   },
+   "steps": [
+    {
+     "text": "Worship Vishvakarma with incense, garlands, unguents and many foods and fruits with a focused mind.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_5": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Shikhi"
+   },
+   "steps": [
+    {
+     "text": "Please Shikhi (Agni; Kartikeya in Shukla's reading) with ghee, curd and milk.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_6": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Parjanya"
+   },
+   "steps": [
+    {
+     "text": "Worship Parjanya with mung and other cereals.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_7": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Jayanta and Mahendra"
+   },
+   "steps": [
+    {
+     "text": "Worship Jayanta with mango, grapes and dates, and Mahendra with malati and mallika flowers.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_8": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Surya"
+   },
+   "steps": [
+    {
+     "text": "Worship the Sun with red flowers, incense and red sandal paste.",
+     "kind": "prayer",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_9": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Satya"
+   },
+   "steps": [
+    {
+     "text": "Worship Satya with lemons, citrons, oranges and juicy fruits.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_10": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to the demon group"
+   },
+   "steps": [
+    {
+     "text": "Please the group headed by the demons with fish flesh.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_c_36_11": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Bhrisha"
+   },
+   "steps": [
+    {
+     "text": "Please Bhrisha with white fruits and coconuts.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_12": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Antariksha and Maruta"
+   },
+   "steps": [
+    {
+     "text": "Worship Nabhas with perfumes and incense; please Maruta with fragrant flowers.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_13": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Pushan and Vitatha"
+   },
+   "steps": [
+    {
+     "text": "Offer Pushan krisara (sesame, rice, pulse) with honey; please Vitatha with auspicious vegetarian food.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_14": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Vivasvan and Grihakshata"
+   },
+   "steps": [
+    {
+     "text": "Please Vivasvan with flowers and Grihakshata with sprouts or blossoms.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_15": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Yama"
+   },
+   "steps": [
+    {
+     "text": "Please Yama with food mixed with fish.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_c_36_16": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Gandharva"
+   },
+   "steps": [
+    {
+     "text": "Worship the Gandharvas with nutmeg, black aloe wood and incense.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_17": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Bhringaraja and Mriga"
+   },
+   "steps": [
+    {
+     "text": "Please Bhringaraja with eatables (an ingredient unreadable) and Mriga with rose-apple and bilva fruits.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_18": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to the Pitris"
+   },
+   "steps": [
+    {
+     "text": "Worship the Pitris with honeyed rice porridge and cooked rice with meat, scented with camphor.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_c_36_19": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Dauvarika"
+   },
+   "steps": [
+    {
+     "text": "Worship Dauvarika with fried grains, flower-decked sweet balls and sesame sweets.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_20": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Sugriva"
+   },
+   "steps": [
+    {
+     "text": "Worship Sugriva with fine perfumes, incense and garlands of flowers of thorny plants.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_21": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Pushpadanta"
+   },
+   "steps": [
+    {
+     "text": "Worship Pushpadanta with fried grains and flowers, rice porridge and foods mixed with curd.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_22": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Vainateya"
+   },
+   "steps": [
+    {
+     "text": "Worship Vainateya (Garuda) with pork and the like.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_c_36_23": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Varuna"
+   },
+   "steps": [
+    {
+     "text": "Worship Varuna with incense and sandal.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_24": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Rahu"
+   },
+   "steps": [
+    {
+     "text": "Please Rahu (Asura square) with food containing meat.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_c_36_25": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Shani"
+   },
+   "steps": [
+    {
+     "text": "Sate Shanaishchara (Shosha square) with poured blood.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_c_36_26": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Kshaya and Roga"
+   },
+   "steps": [
+    {
+     "text": "Please Kshaya with meat and worship Roga with marrow.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_c_36_27": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Vasuki"
+   },
+   "steps": [
+    {
+     "text": "Please Vasuki (Naga) with milk; worship Vishvakarma as before.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_28": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Bhallata and Soma"
+   },
+   "steps": [
+    {
+     "text": "Worship Bhallata with white flowers and Soma regularly with food mixed with curd.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_29": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Kubera"
+   },
+   "steps": [
+    {
+     "text": "Worship Kubera always with incense.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_30": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Aditi"
+   },
+   "steps": [
+    {
+     "text": "Worship Aditi with gold and lotuses.",
+     "kind": "ritual",
+     "cost": "costly"
+    }
+   ],
+   "advisable": false
+  },
+  "samarangana_c_36_31": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to Vrishabha and others"
+   },
+   "steps": [
+    {
+     "text": "Worship Vrishabha with sunflower and mandara garlands; the other gods with incense and the like.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_32": {
+   "domain": "remedy",
+   "target": {
+    "condition": "bali to all house gods"
+   },
+   "steps": [
+    {
+     "text": "All these gods may be worshipped with flowers and fruits of every kind.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "advisable": true
+  },
+  "samarangana_c_36_33": {
+   "domain": "remedy",
+   "target": {
+    "condition": "timing of bali"
+   },
+   "steps": [
+    {
+     "text": "Give the bali when sweeping and tilling the land, polishing and moulding, at entry into the house, on the chosen date and at each building stage.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "when": "land clearing, tilling, plastering, house entry, each building stage",
+   "advisable": true
+  },
+  "samarangana_c_36_34": {
+   "domain": "remedy",
+   "target": {
+    "condition": "founding camps, towns, villages, cities, temples and palaces"
+   },
+   "steps": [
+    {
+     "text": "Give the same bali at any foundation; the disciplined one who does so gains the end he seeks.",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "when": "foundation",
+   "advisable": true
+  }
+ }
+}

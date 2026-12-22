@@ -78,3 +78,37 @@
 - **Static deity + lyric captions synced to a sung song** (Source: https://www.instagram.com/reel/Dgo2FXsOI0O/ 16.9M and https://www.instagram.com/reel/DggkMdvTnF1/ 3.5M): one or a few slow close-ups of a deity statue/art; each sung line appears as on-screen text on its beat; music only, loops. Differs from "static devotional art + trending romantic song" by the synced lyric text. Status: candidate. For: tarot-talk.
 - **One-line plea to God over a static deity** (Source: https://www.instagram.com/reel/DgnErBwI5-E/ 995K and https://www.instagram.com/reel/DgsPzFDMKJN/ 788K): same text reused by many pages ("Bhagwaan ji thodi si bhi 'Daya' nahi aati kya mujh par"); static Hanuman/Shivling, soft music. Sincere, not cheeky. Status: candidate. For: tarot-talk.
 - **Date + day greeting opener** (Source: https://www.instagram.com/reel/DgncLJDv0dh/ 3.9M and https://www.instagram.com/reel/DgpU9FiIrHW/ 2.4M): black card "8 December 2026 · shubh Mangalvar" → deity/temple shots on the beat. Makes a daily post feel timely. Status: candidate. For: tarot-talk.
+
+## Quality notes (2026-12-15 previews DffQC5QTHjh, DdJXISIBBPa)
+- Free art that downloads from the cloud run when Commons/Openverse return 429: Wellcome Collection (api.wellcomecollection.org + iiif) and Cleveland Museum open access. Check each item's licence.
+- Old miniatures keep flat light and small faces whatever the grade; for a cinematic love close-up choose a painting with touching faces, or a generated image after Approve spend.
+- Green/teal grade: mask it to dark ground pixels (luma < 0.27), else blue-shaded skin turns sickly.
+- Name-reveal cartoons: first name on frame 1, then every 0.5 s; names in an arc above the crown (they do not fit beside the head); closed smiling eyes from the start.
+- Dings over music: bells at 0.7 with music at 0.4 read clearly; bells at 0.16 over full music were masked. `tarot-talk/previews/mix_calm.sh` does the riser start, dings and fade.
+
+## Quality notes (2026-12-17 previews DfUuxJfxLOn, DgqLu3CoT38)
+- Free stock that downloads from the cloud run: vidIQ `vidiq_find_broll` (1 credit per search) gives direct videos.pexels.com links; GBIF API (`mediaType=StillImage&license=CC0_1_0`) gives CC0 animal photos on inaturalist-open-data.s3.amazonaws.com. Openverse and Commons still return 429. Check the media item's own licence, and look at each clip: searches for "indian woman" often return non-Indian people.
+- Word montage: cut on round(beat*30) frames at 109 BPM (2 beats = 1.1 s); soft dark blur behind each word; headline above the heads, zoom the shot ~1.18 and crop from the top to make room.
+- 24/25 fps stock: `setpts=N/30/TB` plays it frame-for-frame at 30 fps with no duplicate-frame judder.
+- Sad animal face from a neutral photo: cv2.remap with small gaussian pushes (inner brows up, mouth corners down), then thin translucent tear lines and a drop that slides as a separate overlay.
+- A code-drawn phone or hand on a real photo reads as clip-art (overall score stuck at 3): use a photo cut-out for anything the subject holds.
+- colorbalance on a grey sky turns it purple; grade the upper sky and the lower clouds separately with a soft vertical mask.
+
+## Quality notes: watercolour doodle + arc quote (2026-12-18, preview Df05_I6g36_)
+- Paper: near-white #f7f6f2 with multi-scale noise (2/6/24/120 px) plus PIL EMBOSS at low strength; no beige vignette. Colour lives only in the figure (plus at most a faint uneven wash, never a solid disc).
+- Figure: ~75-80% of frame width, slightly above centre; dress built from many translucent radial strokes + crayon hatch + broken variable-width outline; face-up character (closed-eye smile), slow CCW spin 8-12 deg/s, no sway.
+- Text: light handwritten font (Caveat OFL via npm @fontsource/caveat .woff -> fontTools to .ttf), #444 lowercase, small, arc ~60% width just above the figure; CTA as a small plain line in the last 1.5 s, no boxed card.
+
+## Quality notes: slot-machine overlay (2026-12-18 preview DgkVOX_xy7d)
+- Machine as a top overlay (~58% frame width) under the hook box; leave the lower half for the person's take, as in the source.
+- Clip reel symbols to each window; payline as a tinted band behind symbols plus side arrows (a line over them cuts glyphs). Text reel ≥ 2x a glyph reel's width.
+- Result line in a solid pill so the celebration rays never cross text; keep rays flat (y×0.5) so they don't hit the hook box.
+
+## Added 2026-12-21 (weekly trends, candidates)
+- **Rashi/name best-match chart** (Source: https://www.instagram.com/reel/Dg4wIyUxpNV/, 2.2M; https://www.instagram.com/reel/Dg-XklihapD/, 1.6M): "Ladke ki best jodi kis naam ki ladki se banegi?" one static chart + romantic song; viewers find themselves and comment. Status: candidate. For: tarot-talk.
+- **"15 second shaant hokar padhiye" text card** (Source: https://www.instagram.com/reel/Dg87NEFNeM_/, 657K; https://www.instagram.com/reel/DhB3kNFy2jK/, 1.3M): hook line asking for 15 s of calm reading, then one block of prayer/plea text over a warm still, flute music. Status: candidate. For: tarot-talk.
+- **Handwritten bhajan on a notebook page** (Source: https://www.instagram.com/reel/Dg82iguJrJP/, 1.2M; https://www.instagram.com/reel/DhFulcfoNrS/, 948K): static photo of a handwritten bhajan/poem, the bhajan plays; reads as personal and devotional. Status: candidate. For: tarot-talk.
+- **Animated AI still + parallax + synced lyric** (Source: https://www.instagram.com/reel/DhCFTkPhcBs/, 11.6M): extends "static deity + lyrics" with a subtle parallax loop on one AI deity. Status: candidate. For: tarot-talk.
+
+## Quality notes: wedding-ritual dialogue text (2026-12-21 preview Dc8aycwJzJU)
+- Wide stock couple footage: crop ~1.25x biased to the top (scale 1350x2400, crop y≈120) so faces and hands fill the frame and the table/foreground is ≤20% of the height; put each speaker's line on their own clothes at chest height, never over the table.

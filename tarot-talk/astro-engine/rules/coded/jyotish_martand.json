@@ -1,0 +1,3852 @@
+{
+ "file": "jyotish_martand",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R10, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "jyotish_martand_1": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "dasha": "Sun"
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Sun",
+            1
+           ]
+          },
+          {
+           "aspects_house": [
+            "Sun",
+            1
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "dasha": "Moon"
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Moon",
+            1
+           ]
+          },
+          {
+           "aspects_house": [
+            "Moon",
+            1
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "dasha": "Mars"
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Mars",
+            1
+           ]
+          },
+          {
+           "aspects_house": [
+            "Mars",
+            1
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "dasha": "Mercury"
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Mercury",
+            1
+           ]
+          },
+          {
+           "aspects_house": [
+            "Mercury",
+            1
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "dasha": "Jupiter"
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Jupiter",
+            1
+           ]
+          },
+          {
+           "aspects_house": [
+            "Jupiter",
+            1
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "dasha": "Venus"
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Venus",
+            1
+           ]
+          },
+          {
+           "aspects_house": [
+            "Venus",
+            1
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "dasha": "Saturn"
+        },
+        {
+         "any": [
+          {
+           "in_house": [
+            "Saturn",
+            1
+           ]
+          },
+          {
+           "aspects_house": [
+            "Saturn",
+            1
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "has_support",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_martand_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Moon",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        9
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        11
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_martand_3": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "navamsa strength weighting of functional results",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_martand_4": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "name-vowel (svara) age states over tithi, month, paksha and season",
+   "traits": [],
+   "weight": 1.0,
+   "data": {
+    "states": [
+     "bala",
+     "kumara",
+     "yuva",
+     "vriddha",
+     "mrita"
+    ],
+    "example_i_vowel_tithi": {
+     "bala": [
+      2,
+      7,
+      12
+     ],
+     "kumara": [
+      3,
+      8,
+      13
+     ],
+     "yuva": [
+      4,
+      9,
+      14
+     ],
+     "vriddha": [
+      5,
+      10,
+      15
+     ],
+     "mrita": [
+      1,
+      6,
+      11
+     ]
+    }
+   },
+   "advisable": false
+  },
+  "jyotish_martand_5": {
+   "domain": "omen",
+   "observe": "trapezium at the joint of Mars mount and ring finger",
+   "effect": "spouse_dies_first",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_martand_6": {
+   "domain": "omen",
+   "observe": "lines at about 45 degrees from a deep life line",
+   "effect": "heart_disease_death",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_martand_7": {
+   "domain": "omen",
+   "observe": "two or more lines at about 35 degrees to the heart line",
+   "effect": "children_worry",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_martand_8": {
+   "domain": "omen",
+   "observe": "deep clear wrist lines with triangles and parallelograms",
+   "effect": "political_success",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_martand_9": {
+   "domain": "omen",
+   "observe": "fate line leaving the life line at about 60 degrees, not from the fish mark",
+   "effect": "struggle",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_martand_10": {
+   "domain": "omen",
+   "observe": "parallelogram alongside the fate line",
+   "effect": "unbeaten_by_rivals",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "jyotish_martand_11": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_moon": [
+      "Sun",
+      11
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "late_bloomer",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_martand_12": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_sun": [
+      "Mars",
+      10
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "patient",
+     "tone": "+"
+    },
+    {
+     "key": "happy_later_life",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_martand_13": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_sun": [
+      "Jupiter",
+      7
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "study_obstacles",
+     "tone": "-"
+    },
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    },
+    {
+     "key": "mother_worries",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_martand_14": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_sun": [
+      "Saturn",
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "low_energy",
+     "tone": "-"
+    },
+    {
+     "key": "successful",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_martand_15": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_moon": [
+      "Jupiter",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    },
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_martand_16": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_moon": [
+      "Saturn",
+      7
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "influential",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_martand_17": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      6
+     ]
+    },
+    {
+     "in_house": [
+      "Rahu",
+      6
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "passionate",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_martand_18#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Aries"
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Sun"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Sun"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Jupiter"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Jupiter"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Saturn"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Saturn"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Sun"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Sun"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Jupiter"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Jupiter"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Saturn"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Saturn"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jyotish_martand_18#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Aries"
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Mercury"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Mercury"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Mercury"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Mercury"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jyotish_martand_19#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Taurus"
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Mercury"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Mercury"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Saturn"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Saturn"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Mercury"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Mercury"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Saturn"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Saturn"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jyotish_martand_19#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Taurus"
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Mercury"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Mercury"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Saturn"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Saturn"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Mercury"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Mercury"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Saturn"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Saturn"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.3,
+   "advisable": true
+  },
+  "jyotish_martand_20#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Gemini"
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Saturn"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Saturn"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Jupiter"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Jupiter"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Mercury"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Mercury"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Saturn"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Saturn"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Jupiter"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Jupiter"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Mercury"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Mercury"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jyotish_martand_20#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Gemini"
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Saturn"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Saturn"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Jupiter"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Jupiter"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Mercury"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Mercury"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Saturn"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Saturn"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Jupiter"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Jupiter"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Mercury"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Mercury"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.3,
+   "advisable": true
+  },
+  "jyotish_martand_21#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Cancer"
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Mars"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Mars"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Jupiter"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Jupiter"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Mars"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Mars"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Jupiter"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Jupiter"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jyotish_martand_21#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Cancer"
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Mars"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Mars"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Jupiter"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Jupiter"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Mars"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Mars"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Jupiter"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Jupiter"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.3,
+   "advisable": true
+  },
+  "jyotish_martand_22#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Leo"
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Mars"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Mars"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Jupiter"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Jupiter"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Venus"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Venus"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Mars"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Mars"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Jupiter"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Jupiter"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Venus"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Venus"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jyotish_martand_22#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Leo"
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Mars"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Mars"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Jupiter"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Jupiter"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Venus"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Venus"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Mars"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Mars"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Jupiter"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Jupiter"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Venus"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Venus"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.3,
+   "advisable": true
+  },
+  "jyotish_martand_23#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Virgo"
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Venus"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Venus"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Saturn"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Saturn"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Venus"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Venus"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Saturn"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Saturn"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jyotish_martand_23#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Virgo"
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Venus"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Venus"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Saturn"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Saturn"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Venus"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Venus"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Saturn"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Saturn"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.3,
+   "advisable": true
+  },
+  "jyotish_martand_24#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Libra"
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            1
+           ]
+          },
+          {
+           "in_house": [
+            "Rahu",
+            4
+           ]
+          },
+          {
+           "in_house": [
+            "Rahu",
+            7
+           ]
+          },
+          {
+           "in_house": [
+            "Rahu",
+            10
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "any": [
+            {
+             "with": [
+              "Rahu",
+              "Saturn"
+             ]
+            },
+            {
+             "aspected_by": [
+              "Rahu",
+              "Saturn"
+             ]
+            }
+           ]
+          },
+          {
+           "any": [
+            {
+             "with": [
+              "Rahu",
+              "Mercury"
+             ]
+            },
+            {
+             "aspected_by": [
+              "Rahu",
+              "Mercury"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Ketu",
+            1
+           ]
+          },
+          {
+           "in_house": [
+            "Ketu",
+            4
+           ]
+          },
+          {
+           "in_house": [
+            "Ketu",
+            7
+           ]
+          },
+          {
+           "in_house": [
+            "Ketu",
+            10
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "any": [
+            {
+             "with": [
+              "Ketu",
+              "Saturn"
+             ]
+            },
+            {
+             "aspected_by": [
+              "Ketu",
+              "Saturn"
+             ]
+            }
+           ]
+          },
+          {
+           "any": [
+            {
+             "with": [
+              "Ketu",
+              "Mercury"
+             ]
+            },
+            {
+             "aspected_by": [
+              "Ketu",
+              "Mercury"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jyotish_martand_24#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Libra"
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "all": [
+         {
+          "any": [
+           {
+            "in_house": [
+             "Rahu",
+             1
+            ]
+           },
+           {
+            "in_house": [
+             "Rahu",
+             4
+            ]
+           },
+           {
+            "in_house": [
+             "Rahu",
+             7
+            ]
+           },
+           {
+            "in_house": [
+             "Rahu",
+             10
+            ]
+           }
+          ]
+         },
+         {
+          "any": [
+           {
+            "any": [
+             {
+              "with": [
+               "Rahu",
+               "Saturn"
+              ]
+             },
+             {
+              "aspected_by": [
+               "Rahu",
+               "Saturn"
+              ]
+             }
+            ]
+           },
+           {
+            "any": [
+             {
+              "with": [
+               "Rahu",
+               "Mercury"
+              ]
+             },
+             {
+              "aspected_by": [
+               "Rahu",
+               "Mercury"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "any": [
+           {
+            "in_house": [
+             "Ketu",
+             1
+            ]
+           },
+           {
+            "in_house": [
+             "Ketu",
+             4
+            ]
+           },
+           {
+            "in_house": [
+             "Ketu",
+             7
+            ]
+           },
+           {
+            "in_house": [
+             "Ketu",
+             10
+            ]
+           }
+          ]
+         },
+         {
+          "any": [
+           {
+            "any": [
+             {
+              "with": [
+               "Ketu",
+               "Saturn"
+              ]
+             },
+             {
+              "aspected_by": [
+               "Ketu",
+               "Saturn"
+              ]
+             }
+            ]
+           },
+           {
+            "any": [
+             {
+              "with": [
+               "Ketu",
+               "Mercury"
+              ]
+             },
+             {
+              "aspected_by": [
+               "Ketu",
+               "Mercury"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.3,
+   "advisable": true
+  },
+  "jyotish_martand_25#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Scorpio"
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Rahu",
+            1
+           ]
+          },
+          {
+           "in_house": [
+            "Rahu",
+            4
+           ]
+          },
+          {
+           "in_house": [
+            "Rahu",
+            5
+           ]
+          },
+          {
+           "in_house": [
+            "Rahu",
+            7
+           ]
+          },
+          {
+           "in_house": [
+            "Rahu",
+            9
+           ]
+          },
+          {
+           "in_house": [
+            "Rahu",
+            10
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "any": [
+            {
+             "with": [
+              "Rahu",
+              "Saturn"
+             ]
+            },
+            {
+             "aspected_by": [
+              "Rahu",
+              "Saturn"
+             ]
+            }
+           ]
+          },
+          {
+           "any": [
+            {
+             "with": [
+              "Rahu",
+              "Jupiter"
+             ]
+            },
+            {
+             "aspected_by": [
+              "Rahu",
+              "Jupiter"
+             ]
+            }
+           ]
+          },
+          {
+           "any": [
+            {
+             "with": [
+              "Rahu",
+              "Sun"
+             ]
+            },
+            {
+             "aspected_by": [
+              "Rahu",
+              "Sun"
+             ]
+            }
+           ]
+          },
+          {
+           "any": [
+            {
+             "with": [
+              "Rahu",
+              "Moon"
+             ]
+            },
+            {
+             "aspected_by": [
+              "Rahu",
+              "Moon"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Ketu",
+            1
+           ]
+          },
+          {
+           "in_house": [
+            "Ketu",
+            4
+           ]
+          },
+          {
+           "in_house": [
+            "Ketu",
+            5
+           ]
+          },
+          {
+           "in_house": [
+            "Ketu",
+            7
+           ]
+          },
+          {
+           "in_house": [
+            "Ketu",
+            9
+           ]
+          },
+          {
+           "in_house": [
+            "Ketu",
+            10
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "any": [
+            {
+             "with": [
+              "Ketu",
+              "Saturn"
+             ]
+            },
+            {
+             "aspected_by": [
+              "Ketu",
+              "Saturn"
+             ]
+            }
+           ]
+          },
+          {
+           "any": [
+            {
+             "with": [
+              "Ketu",
+              "Jupiter"
+             ]
+            },
+            {
+             "aspected_by": [
+              "Ketu",
+              "Jupiter"
+             ]
+            }
+           ]
+          },
+          {
+           "any": [
+            {
+             "with": [
+              "Ketu",
+              "Sun"
+             ]
+            },
+            {
+             "aspected_by": [
+              "Ketu",
+              "Sun"
+             ]
+            }
+           ]
+          },
+          {
+           "any": [
+            {
+             "with": [
+              "Ketu",
+              "Moon"
+             ]
+            },
+            {
+             "aspected_by": [
+              "Ketu",
+              "Moon"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jyotish_martand_25#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Scorpio"
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "all": [
+         {
+          "any": [
+           {
+            "in_house": [
+             "Rahu",
+             1
+            ]
+           },
+           {
+            "in_house": [
+             "Rahu",
+             4
+            ]
+           },
+           {
+            "in_house": [
+             "Rahu",
+             5
+            ]
+           },
+           {
+            "in_house": [
+             "Rahu",
+             7
+            ]
+           },
+           {
+            "in_house": [
+             "Rahu",
+             9
+            ]
+           },
+           {
+            "in_house": [
+             "Rahu",
+             10
+            ]
+           }
+          ]
+         },
+         {
+          "any": [
+           {
+            "any": [
+             {
+              "with": [
+               "Rahu",
+               "Saturn"
+              ]
+             },
+             {
+              "aspected_by": [
+               "Rahu",
+               "Saturn"
+              ]
+             }
+            ]
+           },
+           {
+            "any": [
+             {
+              "with": [
+               "Rahu",
+               "Jupiter"
+              ]
+             },
+             {
+              "aspected_by": [
+               "Rahu",
+               "Jupiter"
+              ]
+             }
+            ]
+           },
+           {
+            "any": [
+             {
+              "with": [
+               "Rahu",
+               "Sun"
+              ]
+             },
+             {
+              "aspected_by": [
+               "Rahu",
+               "Sun"
+              ]
+             }
+            ]
+           },
+           {
+            "any": [
+             {
+              "with": [
+               "Rahu",
+               "Moon"
+              ]
+             },
+             {
+              "aspected_by": [
+               "Rahu",
+               "Moon"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "any": [
+           {
+            "in_house": [
+             "Ketu",
+             1
+            ]
+           },
+           {
+            "in_house": [
+             "Ketu",
+             4
+            ]
+           },
+           {
+            "in_house": [
+             "Ketu",
+             5
+            ]
+           },
+           {
+            "in_house": [
+             "Ketu",
+             7
+            ]
+           },
+           {
+            "in_house": [
+             "Ketu",
+             9
+            ]
+           },
+           {
+            "in_house": [
+             "Ketu",
+             10
+            ]
+           }
+          ]
+         },
+         {
+          "any": [
+           {
+            "any": [
+             {
+              "with": [
+               "Ketu",
+               "Saturn"
+              ]
+             },
+             {
+              "aspected_by": [
+               "Ketu",
+               "Saturn"
+              ]
+             }
+            ]
+           },
+           {
+            "any": [
+             {
+              "with": [
+               "Ketu",
+               "Jupiter"
+              ]
+             },
+             {
+              "aspected_by": [
+               "Ketu",
+               "Jupiter"
+              ]
+             }
+            ]
+           },
+           {
+            "any": [
+             {
+              "with": [
+               "Ketu",
+               "Sun"
+              ]
+             },
+             {
+              "aspected_by": [
+               "Ketu",
+               "Sun"
+              ]
+             }
+            ]
+           },
+           {
+            "any": [
+             {
+              "with": [
+               "Ketu",
+               "Moon"
+              ]
+             },
+             {
+              "aspected_by": [
+               "Ketu",
+               "Moon"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.3,
+   "advisable": true
+  },
+  "jyotish_martand_26#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Sagittarius"
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Mars"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Mars"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Sun"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Sun"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Mercury"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Mercury"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Mars"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Mars"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Sun"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Sun"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Mercury"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Mercury"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jyotish_martand_26#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Sagittarius"
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Mars"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Mars"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Sun"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Sun"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Mercury"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Mercury"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Mars"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Mars"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Sun"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Sun"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Mercury"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Mercury"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.3,
+   "advisable": true
+  },
+  "jyotish_martand_27#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Capricorn"
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Mercury"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Mercury"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Venus"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Venus"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Mercury"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Mercury"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Venus"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Venus"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jyotish_martand_27#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Capricorn"
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Mercury"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Mercury"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Venus"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Venus"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Mercury"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Mercury"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Venus"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Venus"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.3,
+   "advisable": true
+  },
+  "jyotish_martand_28#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Aquarius"
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Mars"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Mars"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Venus"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Venus"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Rahu",
+          "Mercury"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Rahu",
+          "Mercury"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Mars"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Mars"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Venus"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Venus"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Ketu",
+          "Mercury"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Ketu",
+          "Mercury"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jyotish_martand_28#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Aquarius"
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Mars"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Mars"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Venus"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Venus"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Rahu",
+           "Mercury"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Rahu",
+           "Mercury"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Mars"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Mars"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Venus"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Venus"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Ketu",
+           "Mercury"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Ketu",
+           "Mercury"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.3,
+   "advisable": true
+  },
+  "jyotish_martand_29": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Aries"
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Saturn",
+        "Jupiter"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Saturn",
+        "Jupiter"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_martand_30": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Gemini"
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Saturn",
+        "Jupiter"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Saturn",
+        "Jupiter"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jyotish_martand_31": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Virgo"
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "with": [
+          "Jupiter",
+          "Venus"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Jupiter",
+          "Venus"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Jupiter",
+          "Saturn"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Jupiter",
+          "Saturn"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jyotish_martand_32#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Libra"
+    },
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "with": [
+          "Mars",
+          "Mercury"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Mars",
+          "Mercury"
+         ]
+        }
+       ]
+      },
+      {
+       "any": [
+        {
+         "with": [
+          "Mars",
+          "Saturn"
+         ]
+        },
+        {
+         "aspected_by": [
+          "Mars",
+          "Saturn"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jyotish_martand_32#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Libra"
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mars",
+        "Jupiter"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mars",
+        "Jupiter"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_martand_33": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Aries"
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mars",
+        "Venus"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mars",
+        "Venus"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mars",
+        "Sun"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mars",
+        "Sun"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mars",
+        "Jupiter"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mars",
+        "Jupiter"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jyotish_martand_34#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Aquarius"
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mercury",
+        "Mars"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mercury",
+        "Mars"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mercury",
+        "Venus"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mercury",
+        "Venus"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "jyotish_martand_34#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Aquarius"
+    },
+    {
+     "not": {
+      "all": [
+       {
+        "any": [
+         {
+          "with": [
+           "Mercury",
+           "Mars"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Mercury",
+           "Mars"
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Mercury",
+           "Venus"
+          ]
+         },
+         {
+          "aspected_by": [
+           "Mercury",
+           "Venus"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.3,
+   "advisable": true
+  },
+  "jyotish_martand_35": {
+   "domain": "omen",
+   "observe": "ring-finger base mark, straight fate line to Saturn mount, sun line meeting head line, trident on Saturn mount",
+   "effect": "political_leader",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_martand_36": {
+   "domain": "omen",
+   "observe": "equal Saturn and Sun fingers, round thin hand, straight head line, upright lines on little finger, Mercury line meeting head line",
+   "effect": "great_trader",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_martand_37": {
+   "domain": "omen",
+   "observe": "soft fingers, high Moon/Mercury/Venus mounts, head-line branch to Mercury mount, long slim ring finger, back-bent thumb",
+   "effect": "film_actor",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "jyotish_martand_38": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "Moon-sign lord placement atom",
+   "traits": [
+    {
+     "key": "may_stay_single",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_martand_39": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      6,
+      7
+     ]
+    },
+    {
+     "lord_in": [
+      8,
+      7
+     ]
+    },
+    {
+     "lord_in": [
+      12,
+      7
+     ]
+    },
+    {
+     "no_benefic_in": 7
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_martand_40#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      7
+     ]
+    },
+    {
+     "in_house": [
+      "Moon",
+      7
+     ]
+    },
+    {
+     "not": {
+      "strong": "Venus"
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "may_stay_single",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_martand_40#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      7
+     ]
+    },
+    {
+     "in_house": [
+      "Moon",
+      7
+     ]
+    },
+    {
+     "strong": "Venus"
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_martand_41": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lagna": "Taurus"
+      },
+      {
+       "lagna": "Leo"
+      },
+      {
+       "lagna": "Virgo"
+      },
+      {
+       "lagna": "Sagittarius"
+      },
+      {
+       "lagna": "Capricorn"
+      }
+     ]
+    },
+    {
+     "lord_strong": 4
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "close_to_parents",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_martand_42": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "aspects_house": [
+        "Moon",
+        4
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mercury",
+        4
+       ]
+      },
+      {
+       "aspects_house": [
+        "Venus",
+        4
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "loves_nature",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_martand_43": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        4
+       ]
+      },
+      {
+       "aspects_house": [
+        "Jupiter",
+        4
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "religious",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_martand_44": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "age-of-fortune table by 9th lord",
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "data": {
+    "Sun": 22,
+    "Moon": 24,
+    "Mars": 28,
+    "Mercury": 32,
+    "Rahu_or_Ketu": 42
+   },
+   "advisable": true
+  },
+  "jyotish_martand_45": {
+   "domain": "natal",
+   "traits": [
+    {
+     "key": "gains_through_spouse",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true,
+   "cond": {
+    "any": [
+     {
+      "all": [
+       {
+        "lagna": "Pisces"
+       },
+       {
+        "any": [
+         {
+          "in_house": [
+           "Mercury",
+           4
+          ]
+         },
+         {
+          "in_house": [
+           "Mercury",
+           7
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "lagna": "Virgo"
+       },
+       {
+        "any": [
+         {
+          "in_house": [
+           "Jupiter",
+           4
+          ]
+         },
+         {
+          "in_house": [
+           "Jupiter",
+           7
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "jyotish_martand_46": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "benefic-sign test for the 9th-house group",
+   "traits": [
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_martand_47": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      1,
+      2
+     ]
+    },
+    {
+     "lord_in": [
+      2,
+      11
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "jyotish_martand_48": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      10
+     ]
+    },
+    {
+     "in_house": [
+      "Saturn",
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  }
+ }
+}

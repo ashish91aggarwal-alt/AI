@@ -1,0 +1,936 @@
+{
+ "file": "santan_nadi",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R11, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "santan_nadi_1": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "partial",
+   "needs": "Nadi child significator: Sun primary, Jupiter secondary",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "santan_nadi_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "dignity": [
+        "Sun",
+        "debilitated"
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Sun",
+            "Moon"
+           ]
+          },
+          {
+           "from_planet": [
+            "Moon",
+            "Sun",
+            5
+           ]
+          },
+          {
+           "from_planet": [
+            "Moon",
+            "Sun",
+            9
+           ]
+          }
+         ]
+        },
+        {
+         "dignity": [
+          "Moon",
+          "debilitated"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Sun",
+            "Mars"
+           ]
+          },
+          {
+           "from_planet": [
+            "Mars",
+            "Sun",
+            5
+           ]
+          },
+          {
+           "from_planet": [
+            "Mars",
+            "Sun",
+            9
+           ]
+          }
+         ]
+        },
+        {
+         "dignity": [
+          "Mars",
+          "debilitated"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Sun",
+            "Mercury"
+           ]
+          },
+          {
+           "from_planet": [
+            "Mercury",
+            "Sun",
+            5
+           ]
+          },
+          {
+           "from_planet": [
+            "Mercury",
+            "Sun",
+            9
+           ]
+          }
+         ]
+        },
+        {
+         "dignity": [
+          "Mercury",
+          "debilitated"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Sun",
+            "Jupiter"
+           ]
+          },
+          {
+           "from_planet": [
+            "Jupiter",
+            "Sun",
+            5
+           ]
+          },
+          {
+           "from_planet": [
+            "Jupiter",
+            "Sun",
+            9
+           ]
+          }
+         ]
+        },
+        {
+         "dignity": [
+          "Jupiter",
+          "debilitated"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Sun",
+            "Venus"
+           ]
+          },
+          {
+           "from_planet": [
+            "Venus",
+            "Sun",
+            5
+           ]
+          },
+          {
+           "from_planet": [
+            "Venus",
+            "Sun",
+            9
+           ]
+          }
+         ]
+        },
+        {
+         "dignity": [
+          "Venus",
+          "debilitated"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "with": [
+            "Sun",
+            "Saturn"
+           ]
+          },
+          {
+           "from_planet": [
+            "Saturn",
+            "Sun",
+            5
+           ]
+          },
+          {
+           "from_planet": [
+            "Saturn",
+            "Sun",
+            9
+           ]
+          }
+         ]
+        },
+        {
+         "dignity": [
+          "Saturn",
+          "debilitated"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "all": [
+         {
+          "in_sign": [
+           "Sun",
+           "Libra"
+          ]
+         },
+         {
+          "in_sign": [
+           "Mars",
+           "Aries"
+          ]
+         }
+        ]
+       },
+       {
+        "from_planet": [
+         "Mars",
+         "Sun",
+         5
+        ]
+       },
+       {
+        "from_planet": [
+         "Mars",
+         "Sun",
+         9
+        ]
+       },
+       {
+        "from_planet": [
+         "Jupiter",
+         "Sun",
+         5
+        ]
+       },
+       {
+        "from_planet": [
+         "Jupiter",
+         "Sun",
+         9
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "more_daughters",
+     "tone": "-"
+    },
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "exceptions of the next rule excluded",
+   "advisable": false
+  },
+  "santan_nadi_3": {
+   "domain": "natal",
+   "cond": [
+    {
+     "dignity": [
+      "Sun",
+      "debilitated"
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Mars",
+        "Aries"
+       ]
+      },
+      {
+       "from_planet": [
+        "Mars",
+        "Sun",
+        5
+       ]
+      },
+      {
+       "from_planet": [
+        "Mars",
+        "Sun",
+        9
+       ]
+      },
+      {
+       "from_planet": [
+        "Jupiter",
+        "Sun",
+        5
+       ]
+      },
+      {
+       "from_planet": [
+        "Jupiter",
+        "Sun",
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "santan_nadi_4": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Sun",
+        "Saturn"
+       ]
+      },
+      {
+       "from_planet": [
+        "Saturn",
+        "Sun",
+        5
+       ]
+      },
+      {
+       "from_planet": [
+        "Saturn",
+        "Sun",
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_timing",
+     "tone": "-"
+    },
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "Saturn affliction read as conjunction",
+   "advisable": false
+  },
+  "santan_nadi_5#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Sun",
+        "Rahu"
+       ]
+      },
+      {
+       "from_planet": [
+        "Rahu",
+        "Sun",
+        5
+       ]
+      },
+      {
+       "from_planet": [
+        "Rahu",
+        "Sun",
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "any": [
+         {
+          "with": [
+           "Sun",
+           "Mars"
+          ]
+         },
+         {
+          "from_planet": [
+           "Mars",
+           "Sun",
+           5
+          ]
+         },
+         {
+          "from_planet": [
+           "Mars",
+           "Sun",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Sun",
+           "Jupiter"
+          ]
+         },
+         {
+          "from_planet": [
+           "Jupiter",
+           "Sun",
+           5
+          ]
+         },
+         {
+          "from_planet": [
+           "Jupiter",
+           "Sun",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "aspected_by": [
+         "Sun",
+         "Mars"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Sun",
+         "Jupiter"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "santan_nadi_5#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Rahu",
+      "Sun",
+      6
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "any": [
+         {
+          "with": [
+           "Sun",
+           "Mars"
+          ]
+         },
+         {
+          "from_planet": [
+           "Mars",
+           "Sun",
+           5
+          ]
+         },
+         {
+          "from_planet": [
+           "Mars",
+           "Sun",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Sun",
+           "Jupiter"
+          ]
+         },
+         {
+          "from_planet": [
+           "Jupiter",
+           "Sun",
+           5
+          ]
+         },
+         {
+          "from_planet": [
+           "Jupiter",
+           "Sun",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "aspected_by": [
+         "Sun",
+         "Mars"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Sun",
+         "Jupiter"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "santan_nadi_5#c": {
+   "domain": "natal",
+   "cond": [
+    {
+     "from_planet": [
+      "Rahu",
+      "Sun",
+      8
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "any": [
+         {
+          "with": [
+           "Sun",
+           "Mars"
+          ]
+         },
+         {
+          "from_planet": [
+           "Mars",
+           "Sun",
+           5
+          ]
+         },
+         {
+          "from_planet": [
+           "Mars",
+           "Sun",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Sun",
+           "Jupiter"
+          ]
+         },
+         {
+          "from_planet": [
+           "Jupiter",
+           "Sun",
+           5
+          ]
+         },
+         {
+          "from_planet": [
+           "Jupiter",
+           "Sun",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "aspected_by": [
+         "Sun",
+         "Mars"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Sun",
+         "Jupiter"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "santan_nadi_6": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Sun",
+        "Rahu"
+       ]
+      },
+      {
+       "from_planet": [
+        "Rahu",
+        "Sun",
+        5
+       ]
+      },
+      {
+       "from_planet": [
+        "Rahu",
+        "Sun",
+        9
+       ]
+      },
+      {
+       "from_planet": [
+        "Rahu",
+        "Sun",
+        6
+       ]
+      },
+      {
+       "from_planet": [
+        "Rahu",
+        "Sun",
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        5,
+        "Sun"
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Rahu"
+       ]
+      }
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "any": [
+         {
+          "with": [
+           "Sun",
+           "Mars"
+          ]
+         },
+         {
+          "from_planet": [
+           "Mars",
+           "Sun",
+           5
+          ]
+         },
+         {
+          "from_planet": [
+           "Mars",
+           "Sun",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "any": [
+         {
+          "with": [
+           "Sun",
+           "Jupiter"
+          ]
+         },
+         {
+          "from_planet": [
+           "Jupiter",
+           "Sun",
+           5
+          ]
+         },
+         {
+          "from_planet": [
+           "Jupiter",
+           "Sun",
+           9
+          ]
+         }
+        ]
+       },
+       {
+        "aspected_by": [
+         "Sun",
+         "Mars"
+        ]
+       },
+       {
+        "aspected_by": [
+         "Sun",
+         "Jupiter"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.5,
+   "advisable": false
+  },
+  "santan_nadi_7": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lords_together": [
+      5,
+      8
+     ]
+    },
+    {
+     "lord_with": [
+      8,
+      "Sun"
+     ]
+    },
+    {
+     "house_aspected_by_malefic": 5
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "affliction of both read as conjunction with 8th lord",
+   "advisable": false
+  },
+  "santan_nadi_8": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "planet sequence from Sun to Ketu with sex and malefic reduction",
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "santan_nadi_9": {
+   "domain": "transit",
+   "cond": {
+    "transit": "Jupiter",
+    "natal_planet": "Sun"
+   },
+   "traits": [
+    {
+     "key": "children_timing",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "note": "only transit Jupiter on the natal Sun is coded; 5th lord, 5th house, trine/7th and absence of Rahu-Ketu influence are not expressible",
+   "advisable": false
+  },
+  "santan_nadi_10": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "retrograde influence on Sun, Moon and 5th lord together",
+   "traits": [],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "santan_nadi_11": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lords_exchange": [
+      3,
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "santan_nadi_12": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_weak": 2
+    },
+    {
+     "lord_weak": 5
+    },
+    {
+     "lord_dusthana": 2
+    },
+    {
+     "lord_dusthana": 5
+    },
+    {
+     "any": [
+      {
+       "lord_aspected_by": [
+        5,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        5,
+        "Mars"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "note": "bad house read as 6/8/12; malefic aspect as Saturn or Mars on the 5th lord",
+   "advisable": false
+  }
+ }
+}

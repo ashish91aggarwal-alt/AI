@@ -1,0 +1,440 @@
+{
+ "n_charts": 150,
+ "seed": 77,
+ "on": "2026-12-19",
+ "before": {
+  "traits": 18,
+  "occupations": 40,
+  "traits_with_modern_only": [
+   "care",
+   "foreign",
+   "land_property",
+   "leadership",
+   "organising",
+   "science",
+   "technology"
+  ],
+  "audit": {
+   "state_service": [
+    "industry",
+    "context"
+   ],
+   "trade": [
+    "activity",
+    "industry"
+   ],
+   "agriculture": [
+    "industry",
+    "subject"
+   ],
+   "learning": [
+    "ability",
+    "activity",
+    "subject"
+   ],
+   "arts": [
+    "activity"
+   ],
+   "metals_weapons": [
+    "subject",
+    "context"
+   ],
+   "medicine": [
+    "industry",
+    "subject"
+   ],
+   "luxury": [
+    "subject"
+   ],
+   "manual_work": [
+    "context",
+    "arrangement"
+   ],
+   "writing_speech": [
+    "ability",
+    "activity"
+   ],
+   "mines": [
+    "industry",
+    "subject"
+   ],
+   "foreign": [
+    "context"
+   ],
+   "science": [
+    "activity",
+    "ability"
+   ],
+   "technology": [
+    "industry",
+    "activity"
+   ],
+   "leadership": [
+    "activity"
+   ],
+   "organising": [
+    "activity"
+   ],
+   "care": [
+    "activity"
+   ],
+   "land_property": [
+    "subject",
+    "industry"
+   ]
+  },
+  "axes_covered": "none: one flat list (no axes)"
+ },
+ "after": {
+  "axes": 18,
+  "characteristics": 233,
+  "subjects": 41,
+  "industries": 22,
+  "occupations": 188,
+  "best_class_by_axis": {
+   "cognitive": {
+    "1": 3,
+    "2": 1,
+    "4": 13
+   },
+   "analytical": {
+    "1": 2,
+    "2": 1,
+    "3": 2,
+    "4": 5
+   },
+   "technical": {
+    "1": 3,
+    "2": 1,
+    "3": 2,
+    "4": 13
+   },
+   "financial": {
+    "1": 1,
+    "4": 10
+   },
+   "operational": {
+    "1": 1,
+    "3": 2,
+    "4": 7
+   },
+   "communication": {
+    "1": 5,
+    "2": 1,
+    "4": 5
+   },
+   "interpersonal": {
+    "1": 2,
+    "3": 2,
+    "4": 7
+   },
+   "decision": {
+    "1": 2,
+    "2": 1,
+    "4": 7
+   },
+   "leadership": {
+    "1": 4,
+    "3": 1,
+    "4": 3
+   },
+   "creativity": {
+    "1": 4,
+    "4": 1
+   },
+   "commercial": {
+    "1": 2,
+    "2": 1,
+    "4": 6
+   },
+   "risk": {
+    "1": 1,
+    "2": 1,
+    "4": 10
+   },
+   "environment": {
+    "2": 7,
+    "4": 19
+   },
+   "demands": {
+    "1": 1,
+    "2": 1,
+    "4": 11
+   },
+   "independence": {
+    "1": 1,
+    "4": 6
+   },
+   "knowledge": {
+    "2": 6,
+    "4": 28
+   },
+   "arrangement": {
+    "4": 14
+   },
+   "exposure": {
+    "4": 6
+   },
+   "subject": {
+    "1": 22,
+    "2": 5,
+    "3": 2,
+    "4": 12
+   }
+  },
+  "best_class_total": {
+   "1": 54,
+   "2": 26,
+   "3": 11,
+   "4": 183
+  },
+  "readable_through_planets_default": 80,
+  "readable_classical_only": 67,
+  "of_traits": 254,
+  "class1_listed": 1760,
+  "class1_applicable": 525,
+  "class1_not_applied_reasons": {
+   "condition text not in a shape we read exactly": 1121,
+   "the clause adds its own conditions (planets, houses, aspects, periods, or results that change by house)": 114
+  },
+  "class2_entries": 272,
+  "class2_mundane_entries": 91,
+  "occupation_core_readable_share_mean": 0.5,
+  "occupations_no_core_readable": [
+   "architect",
+   "aviation_shipping",
+   "cashier",
+   "debt_collector",
+   "fund_manager",
+   "librarian",
+   "power_plant_operator",
+   "stock_broker",
+   "surveyor",
+   "trade_broker"
+  ],
+  "occupations_all_core_readable": 12,
+  "same_industry_pairs": 1282,
+  "same_industry_pairs_same_planets": [
+   "accounts/auditor",
+   "accounts/biologist",
+   "accounts/chemical_engineer",
+   "accounts/chemist",
+   "accounts/electrical_engineer",
+   "accounts/engineering",
+   "accounts/fraud_investigator",
+   "accounts/medical_researcher",
+   "accounts/mining_engineer",
+   "accounts/statistician",
+   "agri_labourer/subsistence_farmer",
+   "agriculture/agri_labourer",
+   "agriculture/forestry_worker",
+   "agriculture/horticulturist",
+   "agriculture/sailor_fisher",
+   "agriculture/subsistence_farmer",
+   "agronomist/management_consultant",
+   "ai_services/data_research",
+   "apparel/import_export",
+   "apparel/medical_rep",
+   "apparel/sales",
+   "apparel/shopkeeper",
+   "apparel/street_vendor",
+   "apparel/tech_sales",
+   "assembler/plastics_worker",
+   "assembler/printer",
+   "assembler/quality_manager",
+   "auditor/biologist",
+   "auditor/chemical_engineer",
+   "auditor/chemist",
+   "auditor/electrical_engineer",
+   "auditor/fraud_investigator",
+   "auditor/mining_engineer",
+   "auditor/statistician",
+   "baker_confectioner/leather_worker",
+   "baker_confectioner/tailor",
+   "biologist/fraud_investigator",
+   "butcher/machine_operator",
+   "carpenter/mason",
+   "chemical_engineer/biologist",
+   "chemical_engineer/chemist",
+   "chemical_engineer/fraud_investigator",
+   "chemical_engineer/mining_engineer",
+   "chemical_engineer/statistician",
+   "chemicals_pharma/assembler",
+   "chemicals_pharma/plastics_worker",
+   "chemicals_pharma/printer",
+   "chemicals_pharma/quality_manager",
+   "chemicals_pharma/weaver",
+   "chemist/biologist",
+   "chemist/fraud_investigator",
+   "chemist/statistician",
+   "childcare_worker/special_needs_teacher",
+   "clerk/secretary",
+   "data_engineer/devops_engineer",
+   "data_entry/call_centre_agent",
+   "defence_police/firefighter",
+   "defence_police/police_constable",
+   "defence_police/soldier",
+   "dentist/optometrist",
+   "digital_marketing/economist",
+   "electrical_engineer/biologist",
+   "electrical_engineer/chemical_engineer",
+   "electrical_engineer/chemist",
+   "electrical_engineer/fraud_investigator",
+   "electrical_engineer/mining_engineer",
+   "electrical_engineer/statistician",
+   "engineering/auditor",
+   "engineering/biologist",
+   "engineering/chemical_engineer",
+   "engineering/chemist",
+   "engineering/electrical_engineer",
+   "engineering/fraud_investigator",
+   "engineering/medical_researcher",
+   "engineering/mining_engineer",
+   "engineering/statistician",
+   "fashion_designer/potter_artisan",
+   "food/assembler",
+   "food/chemicals_pharma",
+   "food/plastics_worker",
+   "food/printer",
+   "food/quality_manager",
+   "food/weaver",
+   "forestry_worker/agri_labourer",
+   "forestry_worker/subsistence_farmer",
+   "horticulturist/agri_labourer",
+   "horticulturist/forestry_worker",
+   "horticulturist/subsistence_farmer",
+   "import_export/medical_rep",
+   "import_export/sales",
+   "import_export/shopkeeper",
+   "import_export/street_vendor",
+   "import_export/tech_sales",
+   "judge/tax_officer",
+   "lab_technologist/pharmacy_technician",
+   "labourer/courier",
+   "labourer/warehouse_worker",
+   "lending/bank_teller",
+   "luxury_goods/gem_dealer",
+   "medical_rep/shopkeeper",
+   "medical_rep/street_vendor",
+   "medical_rep/tech_sales",
+   "medical_researcher/auditor",
+   "medical_researcher/biologist",
+   "medical_researcher/chemical_engineer",
+   "medical_researcher/chemist",
+   "medical_researcher/electrical_engineer",
+   "medical_researcher/fraud_investigator",
+   "medical_researcher/mining_engineer",
+   "medical_researcher/statistician",
+   "metalworker/butcher",
+   "metalworker/machine_operator",
+   "mining_engineer/biologist",
+   "mining_engineer/chemist",
+   "mining_engineer/fraud_investigator",
+   "mining_engineer/statistician",
+   "nursing_associate/dental_assistant",
+   "performing_arts/musician",
+   "physiotherapist/elder_care_worker",
+   "police_constable/firefighter",
+   "police_constable/soldier",
+   "politics/diplomat",
+   "printer/plastics_worker",
+   "purchasing_agent/wholesale_trader",
+   "quality_manager/plastics_worker",
+   "quality_manager/printer",
+   "sailor_fisher/agri_labourer",
+   "sailor_fisher/forestry_worker",
+   "sailor_fisher/horticulturist",
+   "sailor_fisher/subsistence_farmer",
+   "sales/medical_rep",
+   "sales/shopkeeper",
+   "sales/street_vendor",
+   "sales/tech_sales",
+   "shopkeeper/street_vendor",
+   "soldier/firefighter",
+   "statistician/biologist",
+   "statistician/fraud_investigator",
+   "systems_admin/it_support",
+   "tailor/leather_worker",
+   "tech_sales/shopkeeper",
+   "tech_sales/street_vendor",
+   "tutor/vocational_trainer",
+   "visual_arts/photographer",
+   "warehouse_worker/courier",
+   "weaver/assembler",
+   "weaver/plastics_worker",
+   "weaver/printer",
+   "weaver/quality_manager"
+  ]
+ },
+ "charts": {
+  "same_industry_pairs_differing_on_some_chart": 0.883,
+  "same_industry_pair_difference_rate_mean": 0.427,
+  "healthcare_pairs": {
+   "medicine/nursing_care": 0.207,
+   "medicine/surgeon": 0.153,
+   "medicine/pharmacist": 0.56,
+   "medicine/lab_technologist": 0.593,
+   "medicine/hospital_admin": 0.613,
+   "medicine/paramedic": 0.54,
+   "nursing_care/surgeon": 0.2,
+   "nursing_care/pharmacist": 0.493,
+   "nursing_care/lab_technologist": 0.52,
+   "nursing_care/hospital_admin": 0.62,
+   "nursing_care/paramedic": 0.56,
+   "surgeon/pharmacist": 0.64,
+   "surgeon/lab_technologist": 0.613,
+   "surgeon/hospital_admin": 0.64,
+   "surgeon/paramedic": 0.52,
+   "pharmacist/lab_technologist": 0.393,
+   "pharmacist/hospital_admin": 0.58,
+   "pharmacist/paramedic": 0.707,
+   "lab_technologist/hospital_admin": 0.547,
+   "lab_technologist/paramedic": 0.793,
+   "hospital_admin/paramedic": 0.673
+  },
+  "verses_fired_per_chart_mean": 24.01,
+  "verse_fire_rate": {
+   "distinct_verses_seen": 421,
+   "median": 0.047,
+   "max": 0.507
+  },
+  "verse_disagreements_per_chart_mean": 7.81,
+  "verse_agreements_per_chart_mean": 6.34,
+  "occupation_verdicts_default": {
+   "avoid": 8428,
+   "okay": 11010,
+   "good": 6962,
+   "never": 300,
+   "not assessable": 1500
+  },
+  "occupation_verdicts_modern_off": {
+   "avoid": 6888,
+   "okay": 8765,
+   "not assessable": 6450,
+   "good": 5797,
+   "never": 300
+  },
+  "charts_with_supported_occupation_pm15": 0.707,
+  "supported_occupations_median_pm15": 6.0,
+  "charts_with_supported_occupation_free_of_layer_pm15": 0.64,
+  "supported_traits_median_pm15": 8.0
+ },
+ "base_rates": {
+  "good_min": 0.211,
+  "good_max": 0.309,
+  "n": 176,
+  "corr_with_planets_behind": -0.89,
+  "not_readable": [
+   "architect",
+   "aviation_shipping",
+   "cashier",
+   "debt_collector",
+   "fund_manager",
+   "librarian",
+   "power_plant_operator",
+   "stock_broker",
+   "surveyor",
+   "trade_broker"
+  ]
+ }
+}

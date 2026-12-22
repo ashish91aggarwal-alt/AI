@@ -144,12 +144,12 @@ def year_strip(pack, w=640):
 
 
 def bands_chart(pack, w=640):
-    B = pack["bands"][:8]; o = [f'<svg viewBox="0 0 {w} {len(B)*26+10}" width="100%" xmlns="http://www.w3.org/2000/svg">']
+    B = [x for x in pack["bands"] if x["verdict"] == "good" and x.get("held_pct") == 100]; o = [f'<svg viewBox="0 0 {w} {len(B)*26+10}" width="100%" xmlns="http://www.w3.org/2000/svg">']
     for i, b in enumerate(B):
-        y = 8 + i * 26; ww = (w - 330) * b["top3_pct"] / 100
+        y = 8 + i * 26; ww = (w - 330) * b.get("held_pct", 0) / 100
         o.append(f'<text x="0" y="{y+13}" font-size="10.5" fill="{C["ink"]}">{html.escape(b["name"][:34])}</text>'
                  f'<rect x="230" y="{y}" width="{w-330}" height="16" fill="{C["line"]}" rx="3"/><rect x="230" y="{y}" width="{ww:.1f}" height="16" fill="{SERIES[i%6]}" rx="3"/>'
-                 f'<text x="{w-92}" y="{y+13}" font-size="10" fill="{C["soft"]}">{html.escape(b["vs_top"])} · {b["top3_pct"]}%</text>')
+                 f'<text x="{w-92}" y="{y+13}" font-size="10" fill="{C["soft"]}">{html.escape(b["stability"])} · {b.get("held_pct", 0)}%{html.escape(" · read on " + b["read_on"]) if b.get("scope") in ("partial", "thin") else ""}</text>')
     return "".join(o) + "</svg>"
 
 
@@ -201,7 +201,7 @@ def to_pdf(html_doc: str, pdf: str) -> list:
     tmp = pdf + ".html"; open(tmp, "w").write(html_doc)
     async def go():
         async with async_playwright() as p:
-            b = await p.chromium.launch(); pg = await b.new_page()
+            b = await p.chromium.launch(executable_path=os.environ.get("CHROME_PATH") or None); pg = await b.new_page()
             await pg.goto("file://" + os.path.abspath(tmp)); await pg.wait_for_timeout(600)
             ov = await pg.evaluate("[...document.querySelectorAll('.page')].map((e,i)=>[i+1,e.scrollHeight-e.clientHeight]).filter(x=>x[1]>2).map(x=>x[0])")
             await pg.pdf(path=pdf, format="A4", print_background=True); await b.close(); return ov

@@ -1,0 +1,80 @@
+{
+ "text": "Saptarishis Astrology (e-magazine) Vol 5, Feb 2009, annual issue, part 1; Bhrighu Saral Paddhati column in the publitorial (rest is Western astrology); in copyright: rules only",
+ "translation_used": "English original, tesseract OCR; own-words summaries",
+ "chapters_done": [
+  "publitorial Bhrighu Saral Paddhati rules"
+ ],
+ "chapters_not_found": [],
+ "rules": [
+  {
+   "id": "saptarishi_nadi_b_1",
+   "ref": "Saptarishis Astrology Vol 5 (Saptarishis editorial) p.7",
+   "tier": "C",
+   "kind": "rule",
+   "planet": "Jupiter",
+   "for": "BSP Jupiter rule",
+   "content": "Wherever Jupiter sits or transits, he activates or damages at least one matter of the 6th and the 10th houses counted from that place.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:bhrigu_paddhati files (BSP rule set)",
+   "inputs": "birth chart and transit"
+  },
+  {
+   "id": "saptarishi_nadi_b_2",
+   "ref": "Saptarishis Astrology Vol 5 (Saptarishis editorial) p.8",
+   "tier": "C",
+   "kind": "rule",
+   "planet": "Saturn",
+   "for": "BSP Saturn rule",
+   "content": "Saturn judges the house he occupies: unfinished duties there must be completed, mistakes made there are called to account, and unfair conduct damages that house.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:bhrigu_paddhati files (BSP rule set)",
+   "inputs": "birth chart and transit"
+  },
+  {
+   "id": "saptarishi_nadi_b_3",
+   "ref": "Saptarishis Astrology Vol 5 (Saptarishis editorial) p.9",
+   "tier": "C",
+   "kind": "rule",
+   "planet": "Saturn",
+   "for": "BSP Saturn rule",
+   "content": "Saturn also spoils or stirs one matter of the 2nd house counted from where he sits.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:bhrigu_paddhati files (BSP rule set)",
+   "inputs": "birth chart and transit"
+  },
+  {
+   "id": "saptarishi_nadi_b_4",
+   "ref": "Saptarishis Astrology Vol 5 (Saptarishis editorial) p.9",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "mundane transit",
+   "content": "For world events, apply the same Jupiter and Saturn transit rules to the natural zodiac with Aries as the first house.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new",
+   "inputs": "transit"
+  },
+  {
+   "id": "saptarishi_nadi_b_5",
+   "ref": "Saptarishis Astrology Vol 5 (Saptarishis editorial) p.11",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "life theme",
+   "content": "The house whose number equals the lagna sign's number (Gemini lagna, 3rd house) becomes a major life theme, coloured by that sign's traits.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new",
+   "inputs": "birth chart"
+  }
+ ]
+}

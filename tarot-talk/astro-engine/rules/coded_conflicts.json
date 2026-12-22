@@ -1,0 +1,556 @@
+{
+"note": "Same condition, same trait, opposite tone. Primary = larger score (weight x tier x agreement x specificity); fallback kept, never dropped (owner 16 Dec 2026). Ties go to '+' first and are flagged.",
+"count": 19,
+"conflicts": [
+{
+"domain": "period",
+"cond": {
+"bhukti": "Rahu"
+},
+"key": "owns_vehicles",
+"primary": {
+"tone": "+",
+"ids": [
+"bphs_w5b_61_31"
+],
+"score": 1.0
+},
+"fallback": {
+"tone": "-",
+"ids": [
+"bphs_w5b_61_35"
+],
+"score": 1.0
+},
+"tie": true
+},
+{
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Krittika"
+},
+"key": "enjoys_good_food",
+"primary": {
+"tone": "+",
+"ids": [
+"hora_ratnam_2_236"
+],
+"score": 1.0
+},
+"fallback": {
+"tone": "-",
+"ids": [
+"brihat_samhita_w5c_101_5"
+],
+"score": 1.0
+},
+"tie": true
+},
+{
+"domain": "natal",
+"cond": [
+{
+"lagna": "Aquarius"
+}
+],
+"key": "extended_family",
+"primary": {
+"tone": "-",
+"ids": [
+"deva_keralam_c_1293_1",
+"deva_keralam_c_1295_1",
+"deva_keralam_c_1303_1"
+],
+"score": 2.4
+},
+"fallback": {
+"tone": "+",
+"ids": [
+"deva_keralam_c_1231_1"
+],
+"score": 0.8
+},
+"tie": false
+},
+{
+"domain": "natal",
+"cond": [
+{
+"lagna": "Capricorn"
+},
+{
+"degree_range": [
+"Lagna",
+14.8,
+14.9
+]
+}
+],
+"key": "extended_family",
+"primary": {
+"tone": "+",
+"ids": [
+"deva_keralam_c_1639_1",
+"deva_keralam_c_1657_1"
+],
+"score": 1.76
+},
+"fallback": {
+"tone": "-",
+"ids": [
+"deva_keralam_c_1660_1"
+],
+"score": 0.44
+},
+"tie": false
+},
+{
+"domain": "natal",
+"cond": {
+"all": [
+{
+"all": [
+{
+"lagna": "Cancer"
+},
+{
+"in_varga": [
+"D150",
+"Lagna",
+"Kanthaa"
+]
+}
+]
+},
+{
+"in_sign": [
+"Venus",
+"Libra"
+]
+},
+{
+"in_navamsa": [
+"Venus",
+"Aries"
+]
+}
+]
+},
+"key": "mother_wellbeing",
+"primary": {
+"tone": "+",
+"ids": [
+"deva_keralam_e_2908_1"
+],
+"score": 0.52
+},
+"fallback": {
+"tone": "-",
+"ids": [
+"deva_keralam_e_2908_1"
+],
+"score": 0.52
+},
+"tie": true
+},
+{
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Capricorn"
+}
+]
+},
+"key": "virtuous",
+"primary": {
+"tone": "+",
+"ids": [
+"hora_ratnam_c_7a_10"
+],
+"score": 1.0
+},
+"fallback": {
+"tone": "-",
+"ids": [
+"deva_keralam_h_841_1"
+],
+"score": 0.8
+},
+"tie": false
+},
+{
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Gemini"
+}
+]
+},
+"key": "close_to_siblings",
+"primary": {
+"tone": "+",
+"ids": [
+"deva_keralam_h_941_1"
+],
+"score": 0.8
+},
+"fallback": {
+"tone": "-",
+"ids": [
+"deva_keralam_m_5632_1"
+],
+"score": 0.8
+},
+"tie": true
+},
+{
+"domain": "natal",
+"cond": {
+"all": [
+{
+"lagna": "Gemini"
+}
+]
+},
+"key": "father_wellbeing",
+"primary": {
+"tone": "-",
+"ids": [
+"deva_keralam_h_1119_1",
+"deva_keralam_h_1183_1"
+],
+"score": 1.6
+},
+"fallback": {
+"tone": "+",
+"ids": [
+"deva_keralam_h_1142_1"
+],
+"score": 0.8
+},
+"tie": false
+},
+{
+"domain": "natal",
+"cond": {
+"all": [
+{
+"in_house": [
+"Sun",
+5
+]
+}
+]
+},
+"key": "father_wellbeing",
+"primary": {
+"tone": "-",
+"ids": [
+"hora_ratnam_5_227#a",
+"kalaprakashika_2_9#d"
+],
+"score": 2.5
+},
+"fallback": {
+"tone": "+",
+"ids": [
+"saravali_a_9_28"
+],
+"score": 1.0
+},
+"tie": false
+},
+{
+"domain": "nakshatra",
+"cond": {
+"nakshatra": "Revati"
+},
+"key": "proud",
+"primary": {
+"tone": "+",
+"ids": [
+"hora_sara_b_28_27"
+],
+"score": 1.0
+},
+"fallback": {
+"tone": "-",
+"ids": [
+"hora_ratnam_2_260"
+],
+"score": 1.0
+},
+"tie": true
+},
+{
+"domain": "natal",
+"cond": {
+"all": []
+},
+"key": "overcomes_rivals",
+"primary": {
+"tone": "+",
+"ids": [
+"hora_ratnam_b_4_185",
+"hora_ratnam_b_4_252",
+"hora_ratnam_b_4_381",
+"hora_ratnam_b_4_484",
+"hora_ratnam_b_4_486",
+"hora_ratnam_b_4_547"
+],
+"score": 5.4
+},
+"fallback": {
+"tone": "-",
+"ids": [
+"hora_ratnam_b_4_132",
+"hora_ratnam_b_4_265"
+],
+"score": 1.8
+},
+"tie": false
+},
+{
+"domain": "period",
+"cond": [
+{
+"dasha": "Sun"
+},
+{
+"bhukti": "Sun"
+}
+],
+"key": "overcomes_rivals",
+"primary": {
+"tone": "-",
+"ids": [
+"hora_ratnam_e_9p_4",
+"hora_ratnam_e_9q_8"
+],
+"score": 2.2
+},
+"fallback": {
+"tone": "+",
+"ids": [
+"hora_ratnam_e_9o_5"
+],
+"score": 1.1
+},
+"tie": false
+},
+{
+"domain": "natal",
+"cond": {
+"all": [
+{
+"female": true
+},
+{
+"in_house": [
+"Mercury",
+7
+]
+}
+]
+},
+"key": "husband_nature",
+"primary": {
+"tone": "+",
+"ids": [
+"jataka_parijata_e_16_52#d"
+],
+"score": 1.1
+},
+"fallback": {
+"tone": "-",
+"ids": [
+"jataka_parijata_e_16_48#b"
+],
+"score": 1.1
+},
+"tie": true
+},
+{
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Sun",
+"Moon"
+]
+},
+{
+"with": [
+"Sun",
+"Venus"
+]
+},
+{
+"with": [
+"Sun",
+"Saturn"
+]
+}
+]
+},
+"key": "timid",
+"primary": {
+"tone": "-",
+"ids": [
+"mansagari_2_232"
+],
+"score": 1.2
+},
+"fallback": {
+"tone": "+",
+"ids": [
+"saravali_a_17_10"
+],
+"score": 0.96
+},
+"tie": false
+},
+{
+"domain": "natal",
+"cond": {
+"all": [
+{
+"with": [
+"Sun",
+"Mercury"
+]
+},
+{
+"with": [
+"Sun",
+"Jupiter"
+]
+},
+{
+"with": [
+"Sun",
+"Saturn"
+]
+}
+]
+},
+"key": "quarrelsome",
+"primary": {
+"tone": "-",
+"ids": [
+"mansagari_2_238"
+],
+"score": 1.2
+},
+"fallback": {
+"tone": "+",
+"ids": [
+"saravali_a_17_18"
+],
+"score": 0.96
+},
+"tie": false
+},
+{
+"domain": "prashna",
+"cond": {
+"all": []
+},
+"key": "q:children:outcome",
+"primary": {
+"tone": "-",
+"ids": [
+"prashna_marga_b_18_7",
+"prashna_marga_b_18_37",
+"prashna_marga_b_18_54",
+"prashna_marga_b_18_164"
+],
+"score": 3.6
+},
+"fallback": {
+"tone": "+",
+"ids": [
+"prashna_marga_b_18_32",
+"prashna_marga_b_18_43",
+"prashna_marga_b_18_70"
+],
+"score": 2.7
+},
+"tie": false
+},
+{
+"domain": "natal",
+"cond": {
+"all": []
+},
+"key": "speech_quality",
+"primary": {
+"tone": "+",
+"ids": [
+"prashna_marga_b_32_32"
+],
+"score": 0.9
+},
+"fallback": {
+"tone": "-",
+"ids": [
+"prashna_marga_b_32_31"
+],
+"score": 0.9
+},
+"tie": true
+},
+{
+"domain": "prashna",
+"cond": [
+{
+"lord_kendra": 1
+}
+],
+"key": "q:job:outcome",
+"primary": {
+"tone": "+",
+"ids": [
+"prashna_tantra_2_107",
+"prashna_tantra_3_71"
+],
+"score": 1.0
+},
+"fallback": {
+"tone": "-",
+"ids": [
+"prashna_tantra_2_53"
+],
+"score": 0.5
+},
+"tie": false
+},
+{
+"domain": "prashna",
+"cond": [
+{
+"malefic_in": 1
+}
+],
+"key": "q:court_case:outcome",
+"primary": {
+"tone": "+",
+"ids": [
+"prashna_tantra_3_149"
+],
+"score": 1.0
+},
+"fallback": {
+"tone": "-",
+"ids": [
+"prashna_tantra_3_54"
+],
+"score": 0.5
+},
+"tie": false
+}
+]
+}

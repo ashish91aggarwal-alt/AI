@@ -1,0 +1,2412 @@
+{
+ "file": "atharvana_jyotisha",
+ "live": true,
+ "live_note": "Switched on by Ashish 22 Dec 2026 03:05 IST",
+ "coder": "drive batch 2",
+ "new_vocab": {},
+ "entries": {
+  "atharvana_jyotisha_1": {
+   "domain": "method",
+   "maps_to": "engine/daily.py:panchang",
+   "status": "partial",
+   "topic": "units of time from nimesha to ghati and muhurta",
+   "traits": [],
+   "weight": 1.0,
+   "data": "nimesha, lava, kala build up to the ghati and the muhurta (48 min)",
+   "needs": "muhurta-by-time-of-day calculation",
+   "advisable": true
+  },
+  "atharvana_jyotisha_2": {
+   "domain": "method",
+   "maps_to": "engine/muhurta.py:find_muhurta",
+   "status": "not_built",
+   "topic": "fifteen day muhurtas by gnomon shadow",
+   "traits": [],
+   "weight": 1.0,
+   "data": "Raudra, Shveta, Maitra, Sarabhata, Savitra, Vairaja, Vishvavasu, Abhijit (noon), Rohina, Bala, Vijaya, Nairrita, Varuna, Saumya, Bhaga; night has the same fifteen",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_3#a": {
+   "domain": "muhurta",
+   "event": "fierce_acts",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Raudra"
+    ]
+   },
+   "note": "fierce rudra-natured tasks in Raudra muhurta",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_3#b": {
+   "domain": "muhurta",
+   "event": "new_clothes",
+   "weight": 0.5,
+   "good": {
+    "day_muhurta": [
+     "Raudra"
+    ]
+   },
+   "note": "dress said to go well",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_3#c": {
+   "domain": "muhurta",
+   "event": "garden",
+   "weight": 0.5,
+   "good": {
+    "day_muhurta": [
+     "Raudra"
+    ]
+   },
+   "note": "village and garden work",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_3#d": {
+   "domain": "muhurta",
+   "event": "ploughing",
+   "weight": 0.5,
+   "good": {
+    "day_muhurta": [
+     "Raudra"
+    ]
+   },
+   "note": "farming",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_3#e": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 0.5,
+   "good": {
+    "day_muhurta": [
+     "Raudra"
+    ]
+   },
+   "note": "sleeping arrangements, bathing and fresh starts said to go well",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_4": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Maitra"
+    ]
+   },
+   "note": "friendly tasks and anything done for a friend",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_5": {
+   "domain": "muhurta",
+   "event": "fierce_acts",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Sarabhata"
+    ]
+   },
+   "note": "hostile rites against opponents",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": false
+  },
+  "atharvana_jyotisha_6#a": {
+   "domain": "muhurta",
+   "event": "worship",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Savitra"
+    ]
+   },
+   "note": "Savitra muhurta suits worship, yajna, marriage, tonsure, thread ceremony",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_6#b": {
+   "domain": "muhurta",
+   "event": "homa",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Savitra"
+    ]
+   },
+   "note": "Savitra muhurta suits worship, yajna, marriage, tonsure, thread ceremony",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_6#c": {
+   "domain": "muhurta",
+   "event": "marriage",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Savitra"
+    ]
+   },
+   "note": "Savitra muhurta suits worship, yajna, marriage, tonsure, thread ceremony",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_6#d": {
+   "domain": "muhurta",
+   "event": "chudakarma",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Savitra"
+    ]
+   },
+   "note": "Savitra muhurta suits worship, yajna, marriage, tonsure, thread ceremony",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_6#e": {
+   "domain": "muhurta",
+   "event": "upanayana",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Savitra"
+    ]
+   },
+   "note": "Savitra muhurta suits worship, yajna, marriage, tonsure, thread ceremony",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_7#a": {
+   "domain": "muhurta",
+   "event": "royal_service",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Vairaja"
+    ]
+   },
+   "note": "start royal or official work",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_7#b": {
+   "domain": "muhurta",
+   "event": "gift_giving",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Vairaja"
+    ]
+   },
+   "note": "giving gifts",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_8": {
+   "domain": "muhurta",
+   "event": "fierce_acts",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Vairaja"
+    ]
+   },
+   "note": "hostile action against opponents",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": false
+  },
+  "atharvana_jyotisha_9#a": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Vishvavasu"
+    ]
+   },
+   "note": "every kind of undertaking",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_9#b": {
+   "domain": "muhurta",
+   "event": "study_start",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Vishvavasu"
+    ]
+   },
+   "note": "Vedic study",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_10#a": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.5,
+   "good": {
+    "day_muhurta": [
+     "Abhijit"
+    ]
+   },
+   "note": "Abhijit (noon) serves every aim and task",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_10#b": {
+   "domain": "muhurta",
+   "event": "money_collection",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Abhijit"
+    ]
+   },
+   "note": "gathering wealth",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_10#c": {
+   "domain": "muhurta",
+   "event": "travel",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Abhijit"
+    ]
+   },
+   "note": "setting out on a journey",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_11": {
+   "domain": "muhurta",
+   "event": "planting",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Rohina"
+    ]
+   },
+   "note": "bilva shrubs and creepers planted in Rohina grow free of disease and always flower and fruit",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": false
+  },
+  "atharvana_jyotisha_12": {
+   "domain": "muhurta",
+   "event": "war",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Bala"
+    ]
+   },
+   "note": "ruler mobilises and joins forces; victory over a rough field",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": false
+  },
+  "atharvana_jyotisha_13": {
+   "domain": "muhurta",
+   "event": "travel",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Vijaya"
+    ]
+   },
+   "note": "setting out in Vijaya gives victory; do blessing rites, shanti and svastyayana first",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_14": {
+   "domain": "muhurta",
+   "event": "war",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Nairrita"
+    ]
+   },
+   "note": "sending out an army to frighten an opposing ruler",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": false
+  },
+  "atharvana_jyotisha_15": {
+   "domain": "muhurta",
+   "event": "sowing",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Varuna"
+    ]
+   },
+   "note": "wheat, barley, rice and water plants",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_16": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 0.5,
+   "good": {
+    "day_muhurta": [
+     "Saumya"
+    ]
+   },
+   "note": "gentle, Soma-natured tasks",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_17": {
+   "domain": "muhurta",
+   "event": "marriage",
+   "weight": 1.0,
+   "good": {
+    "day_muhurta": [
+     "Bhaga"
+    ]
+   },
+   "note": "praised for all women and especially girls' marriage matters",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": true
+  },
+  "atharvana_jyotisha_18": {
+   "domain": "muhurta",
+   "event": "marriage",
+   "weight": 0.5,
+   "good": {
+    "day_muhurta": [
+     "Bhaga"
+    ]
+   },
+   "note": "a girl chosen in Bhaga muhurta will not stray (fidelity claim)",
+   "needs": "sunrise-sunset time and gnomon shadow to find the day muhurta",
+   "advisable": false
+  },
+  "atharvana_jyotisha_19": {
+   "domain": "method",
+   "maps_to": "engine/daily.py:panchang",
+   "status": "built",
+   "topic": "where the karana cycle starts",
+   "traits": [],
+   "weight": 1.0,
+   "data": "first karana of the bright fortnight begins on the first tithi (night half); full-moon night-half is Bava",
+   "advisable": true
+  },
+  "atharvana_jyotisha_20": {
+   "domain": "method",
+   "maps_to": "engine/daily.py:panchang",
+   "status": "built",
+   "topic": "eleven karanas",
+   "traits": [],
+   "weight": 1.0,
+   "data": "moving: Bava, Balava, Kaulava, Taitila, Gara, Vanija, Vishti; fixed: Shakuni, Chatushpada, Naga, Kaustubha (Kimstughna)",
+   "advisable": true
+  },
+  "atharvana_jyotisha_21": {
+   "domain": "method",
+   "maps_to": "engine/daily.py:panchang",
+   "status": "built",
+   "topic": "fixed karanas and where they fall",
+   "traits": [],
+   "weight": 1.0,
+   "data": {
+    "Kaustubha": "bright 1 day-half",
+    "Shakuni": "dark 14 night",
+    "Chatushpada": "dark 15 day",
+    "Naga": "dark 15 night",
+    "moving seven": "repeat from bright 1 night"
+   },
+   "advisable": true
+  },
+  "atharvana_jyotisha_22": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Kaustubha",
+     "Kimstughna"
+    ]
+   },
+   "note": "Kaustubha (Vaishvadeva) praised for every work",
+   "advisable": true
+  },
+  "atharvana_jyotisha_23#a": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Bava"
+    ]
+   },
+   "note": "auspicious works, own aims",
+   "advisable": true
+  },
+  "atharvana_jyotisha_23#b": {
+   "domain": "muhurta",
+   "event": "travel",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Bava"
+    ]
+   },
+   "note": "starting a journey",
+   "advisable": true
+  },
+  "atharvana_jyotisha_23#c": {
+   "domain": "muhurta",
+   "event": "griha_pravesh",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Bava"
+    ]
+   },
+   "note": "entering a place",
+   "advisable": true
+  },
+  "atharvana_jyotisha_24#a": {
+   "domain": "muhurta",
+   "event": "study_start",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Balava"
+    ]
+   },
+   "note": "Balava good for scholars' undertakings, tonsure, thread ceremony, yajna, marriage, prosperity works",
+   "advisable": true
+  },
+  "atharvana_jyotisha_24#b": {
+   "domain": "muhurta",
+   "event": "chudakarma",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Balava"
+    ]
+   },
+   "note": "Balava good for scholars' undertakings, tonsure, thread ceremony, yajna, marriage, prosperity works",
+   "advisable": true
+  },
+  "atharvana_jyotisha_24#c": {
+   "domain": "muhurta",
+   "event": "upanayana",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Balava"
+    ]
+   },
+   "note": "Balava good for scholars' undertakings, tonsure, thread ceremony, yajna, marriage, prosperity works",
+   "advisable": true
+  },
+  "atharvana_jyotisha_24#d": {
+   "domain": "muhurta",
+   "event": "homa",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Balava"
+    ]
+   },
+   "note": "Balava good for scholars' undertakings, tonsure, thread ceremony, yajna, marriage, prosperity works",
+   "advisable": true
+  },
+  "atharvana_jyotisha_24#e": {
+   "domain": "muhurta",
+   "event": "marriage",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Balava"
+    ]
+   },
+   "note": "Balava good for scholars' undertakings, tonsure, thread ceremony, yajna, marriage, prosperity works",
+   "advisable": true
+  },
+  "atharvana_jyotisha_24#f": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 0.5,
+   "good": {
+    "karana": [
+     "Balava"
+    ]
+   },
+   "note": "works for prosperity",
+   "advisable": true
+  },
+  "atharvana_jyotisha_25": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 0.5,
+   "good": {
+    "karana": [
+     "Kaulava"
+    ]
+   },
+   "note": "friendly matters and stable (fixed) works",
+   "advisable": true
+  },
+  "atharvana_jyotisha_26#a": {
+   "domain": "muhurta",
+   "event": "royal_service",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Taitila"
+    ]
+   },
+   "note": "work connected with the ruler's gate or court",
+   "advisable": true
+  },
+  "atharvana_jyotisha_26#b": {
+   "domain": "muhurta",
+   "event": "wear_ornaments",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Taitila"
+    ]
+   },
+   "note": "ornaments",
+   "advisable": true
+  },
+  "atharvana_jyotisha_26#c": {
+   "domain": "muhurta",
+   "event": "new_clothes",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Taitila"
+    ]
+   },
+   "note": "fine clothes",
+   "advisable": true
+  },
+  "atharvana_jyotisha_26#d": {
+   "domain": "muhurta",
+   "event": "gift_giving",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Taitila"
+    ]
+   },
+   "note": "gifts",
+   "advisable": true
+  },
+  "atharvana_jyotisha_27#a": {
+   "domain": "muhurta",
+   "event": "griha_pravesh",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Gara"
+    ]
+   },
+   "note": "Gara: household affairs, rearing animals, buying and selling, entering a house, planting, above all ploughing",
+   "advisable": true
+  },
+  "atharvana_jyotisha_27#b": {
+   "domain": "muhurta",
+   "event": "animal_trade",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Gara"
+    ]
+   },
+   "note": "Gara: household affairs, rearing animals, buying and selling, entering a house, planting, above all ploughing",
+   "advisable": true
+  },
+  "atharvana_jyotisha_27#c": {
+   "domain": "muhurta",
+   "event": "buy",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Gara"
+    ]
+   },
+   "note": "Gara: household affairs, rearing animals, buying and selling, entering a house, planting, above all ploughing",
+   "advisable": true
+  },
+  "atharvana_jyotisha_27#d": {
+   "domain": "muhurta",
+   "event": "sell",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Gara"
+    ]
+   },
+   "note": "Gara: household affairs, rearing animals, buying and selling, entering a house, planting, above all ploughing",
+   "advisable": true
+  },
+  "atharvana_jyotisha_27#e": {
+   "domain": "muhurta",
+   "event": "planting",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Gara"
+    ]
+   },
+   "note": "Gara: household affairs, rearing animals, buying and selling, entering a house, planting, above all ploughing",
+   "advisable": true
+  },
+  "atharvana_jyotisha_27#f": {
+   "domain": "muhurta",
+   "event": "ploughing",
+   "weight": 1.5,
+   "good": {
+    "karana": [
+     "Gara"
+    ]
+   },
+   "note": "Gara: household affairs, rearing animals, buying and selling, entering a house, planting, above all ploughing",
+   "advisable": true
+  },
+  "atharvana_jyotisha_28#a": {
+   "domain": "muhurta",
+   "event": "buy",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Vanija"
+    ]
+   },
+   "note": "every kind of purchase; the buyer is not harmed",
+   "advisable": true
+  },
+  "atharvana_jyotisha_28#b": {
+   "domain": "muhurta",
+   "event": "sell",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Vanija"
+    ]
+   },
+   "note": "every kind of sale",
+   "advisable": true
+  },
+  "atharvana_jyotisha_29#a": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.5,
+   "bad": {
+    "karana": [
+     "Vishti"
+    ]
+   },
+   "note": "do not start or get work done in Vishti: spoils work, little fruit, success in it is rare",
+   "advisable": false
+  },
+  "atharvana_jyotisha_29#b": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "bad": {
+    "karana": [
+     "Vishti"
+    ],
+    "vishti_part": [
+     "first part",
+     "middle part"
+    ]
+   },
+   "note": "first part loses wealth, middle part is life-taking, to be shunned",
+   "needs": "part of Vishti (ghati position)",
+   "advisable": false
+  },
+  "atharvana_jyotisha_29#c": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 0.5,
+   "good": {
+    "karana": [
+     "Vishti"
+    ],
+    "vishti_part": [
+     "tail"
+    ]
+   },
+   "note": "only the tail part gives success",
+   "needs": "part of Vishti (ghati position)",
+   "advisable": false
+  },
+  "atharvana_jyotisha_30": {
+   "domain": "method",
+   "maps_to": "engine/daily.py:panchang",
+   "status": "reference",
+   "topic": "lords of the karanas",
+   "traits": [],
+   "weight": 1.0,
+   "data": {
+    "Shakuni": "Garutman",
+    "Chatushpada": "the bull",
+    "Naga": "serpents",
+    "Kaustubha": "Kubera",
+    "Bava": "Vishnu",
+    "Balava": "Prajapati",
+    "Kaulava": "Soma",
+    "Taitila": "Indra",
+    "Vishti": "Mrityu",
+    "Gara and Vanija": "unclear in the OCR"
+   },
+   "advisable": true
+  },
+  "atharvana_jyotisha_31#a": {
+   "domain": "muhurta",
+   "event": "medicine",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Shakuni"
+    ]
+   },
+   "note": "treatment of illness",
+   "advisable": false
+  },
+  "atharvana_jyotisha_31#b": {
+   "domain": "muhurta",
+   "event": "fierce_acts",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Shakuni"
+    ]
+   },
+   "note": "fighting",
+   "advisable": false
+  },
+  "atharvana_jyotisha_31#c": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 0.5,
+   "good": {
+    "karana": [
+     "Shakuni"
+    ]
+   },
+   "note": "supporting servants, soldiers' provisions and the household",
+   "advisable": false
+  },
+  "atharvana_jyotisha_32": {
+   "domain": "muhurta",
+   "event": "fierce_acts",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Chatushpada"
+    ]
+   },
+   "note": "offerings to spirits and striking down opponents; benefits four-footed animals",
+   "advisable": false
+  },
+  "atharvana_jyotisha_33": {
+   "domain": "muhurta",
+   "event": "fierce_acts",
+   "weight": 1.0,
+   "good": {
+    "karana": [
+     "Naga"
+    ]
+   },
+   "note": "forceful works and works with water succeed and bear fruit in Naga",
+   "advisable": false
+  },
+  "atharvana_jyotisha_34#a": {
+   "domain": "muhurta",
+   "event": "travel",
+   "weight": 1.0,
+   "bad": {
+    "tithi": [
+     1,
+     16
+    ]
+   },
+   "note": "do not set out on the first tithi",
+   "advisable": true
+  },
+  "atharvana_jyotisha_34#b": {
+   "domain": "muhurta",
+   "event": "travel",
+   "weight": 0.5,
+   "bad": {
+    "tithi": [
+     2,
+     17
+    ]
+   },
+   "note": "success from setting out on the second is not to be promised",
+   "advisable": true
+  },
+  "atharvana_jyotisha_35#a": {
+   "domain": "muhurta",
+   "event": "travel",
+   "weight": 0.5,
+   "good": {
+    "tithi": [
+     3,
+     18,
+     5,
+     20,
+     6,
+     21,
+     7,
+     22,
+     10,
+     25,
+     11,
+     26
+    ]
+   },
+   "note": "3rd health, 5th best for every aim, 6th a son, 7th food, 10th land, 11th praised (both fortnights assumed)",
+   "advisable": false
+  },
+  "atharvana_jyotisha_35#b": {
+   "domain": "muhurta",
+   "event": "travel",
+   "weight": 0.5,
+   "good": {
+    "tithi": [
+     14,
+     29
+    ]
+   },
+   "note": "14th for festivities",
+   "advisable": false
+  },
+  "atharvana_jyotisha_35#c": {
+   "domain": "muhurta",
+   "event": "travel",
+   "weight": 1.0,
+   "bad": {
+    "tithi": [
+     12,
+     27,
+     13,
+     28
+    ]
+   },
+   "note": "12th and 13th lose wealth",
+   "advisable": false
+  },
+  "atharvana_jyotisha_35#d": {
+   "domain": "muhurta",
+   "event": "travel",
+   "weight": 1.0,
+   "bad": {
+    "tithi": [
+     4,
+     19
+    ]
+   },
+   "note": "4th carries fear of death",
+   "advisable": false
+  },
+  "atharvana_jyotisha_35#e": {
+   "domain": "muhurta",
+   "event": "travel",
+   "weight": 1.0,
+   "bad": {
+    "tithi": [
+     8,
+     23
+    ]
+   },
+   "note": "8th brings illness",
+   "advisable": false
+  },
+  "atharvana_jyotisha_36#a": {
+   "domain": "muhurta",
+   "event": "travel",
+   "weight": 1.0,
+   "bad": {
+    "tithi": [
+     30
+    ]
+   },
+   "note": "not on the new moon",
+   "advisable": true
+  },
+  "atharvana_jyotisha_36#b": {
+   "domain": "muhurta",
+   "event": "travel",
+   "weight": 1.0,
+   "bad": {
+    "tithi": [
+     15
+    ],
+    "time_of_day": [
+     "day"
+    ]
+   },
+   "note": "not by day on the full moon day",
+   "advisable": true
+  },
+  "atharvana_jyotisha_37#a": {
+   "domain": "note",
+   "reason": "chhidra tithis are named but the list in the OCR is unclear, so no tithi can be coded",
+   "weight": 0.5,
+   "advisable": true
+  },
+  "atharvana_jyotisha_37#b": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "bad": {
+    "tithi": [
+     14,
+     29
+    ]
+   },
+   "note": "avoid the 14th even when the star is good",
+   "advisable": true
+  },
+  "atharvana_jyotisha_38": {
+   "domain": "method",
+   "maps_to": "engine/daily.py:panchang",
+   "status": "built",
+   "topic": "five tithi groups",
+   "traits": [],
+   "weight": 1.0,
+   "data": {
+    "Nanda": [
+     1,
+     6,
+     11,
+     16,
+     21,
+     26
+    ],
+    "Bhadra": [
+     2,
+     7,
+     12,
+     17,
+     22,
+     27
+    ],
+    "Jaya": [
+     3,
+     8,
+     13,
+     18,
+     23,
+     28
+    ],
+    "Rikta": [
+     4,
+     9,
+     14,
+     19,
+     24,
+     29
+    ],
+    "Purna": [
+     5,
+     10,
+     15,
+     20,
+     25,
+     30
+    ]
+   },
+   "advisable": true
+  },
+  "atharvana_jyotisha_39": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "good": {
+    "any": [
+     {
+      "tithi": [
+       1,
+       6,
+       11,
+       16,
+       21,
+       26
+      ],
+      "vara": [
+       "Friday"
+      ]
+     },
+     {
+      "tithi": [
+       2,
+       7,
+       12,
+       17,
+       22,
+       27
+      ],
+      "vara": [
+       "Wednesday"
+      ]
+     },
+     {
+      "tithi": [
+       3,
+       8,
+       13,
+       18,
+       23,
+       28
+      ],
+      "vara": [
+       "Tuesday"
+      ]
+     },
+     {
+      "tithi": [
+       4,
+       9,
+       14,
+       19,
+       24,
+       29
+      ],
+      "vara": [
+       "Saturday"
+      ]
+     },
+     {
+      "tithi": [
+       5,
+       10,
+       15,
+       20,
+       25,
+       30
+      ],
+      "vara": [
+       "Thursday"
+      ]
+     }
+    ]
+   },
+   "note": "siddha (victory-giving) pairs of tithi group and weekday",
+   "advisable": true
+  },
+  "atharvana_jyotisha_40#a": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "bad": {
+    "tithi": [
+     30,
+     9,
+     24
+    ]
+   },
+   "note": "avoid all starts on the new moon and on Navami; 'even tithis are flaws'",
+   "advisable": true
+  },
+  "atharvana_jyotisha_40#b": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 0.5,
+   "bad": {
+    "tithi": [
+     2,
+     17,
+     10,
+     25
+    ]
+   },
+   "note": "text also lists the 2nd and 10th (OCR unclear)",
+   "advisable": true
+  },
+  "atharvana_jyotisha_41#a": {
+   "domain": "muhurta",
+   "event": "eating",
+   "weight": 1.0,
+   "good": {
+    "tithi": [
+     1,
+     6,
+     11,
+     16,
+     21,
+     26
+    ]
+   },
+   "note": "Nanda: food",
+   "advisable": true
+  },
+  "atharvana_jyotisha_41#b": {
+   "domain": "muhurta",
+   "event": "wear_ornaments",
+   "weight": 1.0,
+   "good": {
+    "tithi": [
+     1,
+     6,
+     11,
+     16,
+     21,
+     26
+    ]
+   },
+   "note": "Nanda: ornaments",
+   "advisable": true
+  },
+  "atharvana_jyotisha_41#c": {
+   "domain": "muhurta",
+   "event": "new_clothes",
+   "weight": 1.0,
+   "good": {
+    "tithi": [
+     1,
+     6,
+     11,
+     16,
+     21,
+     26
+    ]
+   },
+   "note": "Nanda: fine clothes",
+   "advisable": true
+  },
+  "atharvana_jyotisha_42#a": {
+   "domain": "muhurta",
+   "event": "griha_pravesh",
+   "weight": 1.0,
+   "good": {
+    "tithi": [
+     2,
+     7,
+     12,
+     17,
+     22,
+     27
+    ]
+   },
+   "note": "Bhadra: auspicious dwelling and seating",
+   "advisable": true
+  },
+  "atharvana_jyotisha_42#b": {
+   "domain": "muhurta",
+   "event": "vehicle_start",
+   "weight": 1.0,
+   "good": {
+    "tithi": [
+     2,
+     7,
+     12,
+     17,
+     22,
+     27
+    ]
+   },
+   "note": "Bhadra: vehicles",
+   "advisable": true
+  },
+  "atharvana_jyotisha_42#c": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 0.5,
+   "good": {
+    "tithi": [
+     2,
+     7,
+     12,
+     17,
+     22,
+     27
+    ]
+   },
+   "note": "Bhadra: blessing ceremonies",
+   "advisable": true
+  },
+  "atharvana_jyotisha_43#a": {
+   "domain": "muhurta",
+   "event": "war",
+   "weight": 1.0,
+   "good": {
+    "tithi": [
+     3,
+     8,
+     13,
+     18,
+     23,
+     28
+    ]
+   },
+   "note": "Jaya: sending out forces; tasks needing victory",
+   "advisable": false
+  },
+  "atharvana_jyotisha_43#b": {
+   "domain": "muhurta",
+   "event": "business_start",
+   "weight": 1.0,
+   "good": {
+    "tithi": [
+     3,
+     8,
+     13,
+     18,
+     23,
+     28
+    ]
+   },
+   "note": "Jaya: trade",
+   "advisable": false
+  },
+  "atharvana_jyotisha_44#a": {
+   "domain": "muhurta",
+   "event": "building_works",
+   "weight": 1.0,
+   "good": {
+    "tithi": [
+     5,
+     10,
+     15,
+     20,
+     25,
+     30
+    ]
+   },
+   "note": "Purna: dams, bridges, granaries and treasuries",
+   "advisable": true
+  },
+  "atharvana_jyotisha_44#b": {
+   "domain": "muhurta",
+   "event": "vehicle_start",
+   "weight": 1.0,
+   "good": {
+    "tithi": [
+     5,
+     10,
+     15,
+     20,
+     25,
+     30
+    ]
+   },
+   "note": "Purna: starting vehicles and chariots",
+   "advisable": true
+  },
+  "atharvana_jyotisha_45": {
+   "domain": "muhurta",
+   "event": "travel",
+   "weight": 1.0,
+   "bad": {
+    "any": [
+     {
+      "season_end": true
+     },
+     {
+      "month_end": true
+     },
+     {
+      "paksha_end": true
+     },
+     {
+      "moon_weak": true
+     },
+     {
+      "nakshatra_afflicted_by_malefic": true
+     }
+    ]
+   },
+   "note": "experts advise against setting out at the end of a season, month or fortnight, with a weak Moon, or with afflicted stars",
+   "needs": "season/month/fortnight junction and Moon strength facts",
+   "advisable": true
+  },
+  "atharvana_jyotisha_46": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.5,
+   "good": {
+    "tithi_ok": true,
+    "nakshatra_ok": true,
+    "karana_ok": true,
+    "muhurta_ok": true
+   },
+   "note": "tithi gives wealth, nakshatra protection, karana completion, muhurta profit; with all four favourable work succeeds",
+   "needs": "a verdict for each of the four limbs",
+   "advisable": true
+  },
+  "atharvana_jyotisha_47": {
+   "domain": "remedy",
+   "target": {
+    "condition": "tithi or nakshatra unfavourable, or muhurta unavailable and matter urgent"
+   },
+   "steps": [
+    {
+     "text": "Rely on the other favourable limbs; if the matter is urgent, begin with the blessing of Brahmins",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "atharvana_jyotisha_48": {
+   "domain": "omen",
+   "observe": "omens at the time of starting a work",
+   "effect": "success_if_good_omens",
+   "weight": 1.0,
+   "text": "of the four limbs the omen is the commander: good omens, wind, a calm mind and favourable companions point to success",
+   "advisable": true
+  },
+  "atharvana_jyotisha_49": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "good": {
+    "moon_strong": true
+   },
+   "note": "where the Moon is strong a weak tara does not harm; star strength is judged mainly in the dark half",
+   "needs": "Moon strength fact",
+   "advisable": true
+  },
+  "atharvana_jyotisha_50": {
+   "domain": "method",
+   "maps_to": "engine/muhurta.py:find_muhurta",
+   "status": "reference",
+   "topic": "relative weights of panchang limbs",
+   "traits": [],
+   "weight": 1.0,
+   "data": {
+    "tithi": 1,
+    "nakshatra": 4,
+    "vara": 8,
+    "karana": 16,
+    "yoga": 32,
+    "Moon": 100
+   },
+   "advisable": true
+  },
+  "atharvana_jyotisha_51": {
+   "domain": "method",
+   "maps_to": "engine/daily.py:panchang",
+   "status": "built",
+   "topic": "weekday lords",
+   "traits": [],
+   "weight": 1.0,
+   "data": "Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn",
+   "advisable": true
+  },
+  "atharvana_jyotisha_52#a": {
+   "domain": "muhurta",
+   "event": "daan_snana",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Sunday"
+    ]
+   },
+   "note": "ceremonial bathing",
+   "advisable": true
+  },
+  "atharvana_jyotisha_52#b": {
+   "domain": "muhurta",
+   "event": "travel",
+   "weight": 0.5,
+   "good": {
+    "vara": [
+     "Sunday"
+    ]
+   },
+   "note": "a ruler's departure",
+   "advisable": true
+  },
+  "atharvana_jyotisha_52#c": {
+   "domain": "muhurta",
+   "event": "meeting_ruler",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Sunday"
+    ]
+   },
+   "note": "meeting a ruler",
+   "advisable": true
+  },
+  "atharvana_jyotisha_52#d": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 0.5,
+   "good": {
+    "vara": [
+     "Sunday"
+    ]
+   },
+   "note": "any task not otherwise specified",
+   "advisable": true
+  },
+  "atharvana_jyotisha_53#a": {
+   "domain": "muhurta",
+   "event": "eating",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Monday"
+    ]
+   },
+   "note": "nectar-like drinks, flavours, honey",
+   "advisable": true
+  },
+  "atharvana_jyotisha_53#b": {
+   "domain": "muhurta",
+   "event": "oil_bath",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Monday"
+    ]
+   },
+   "note": "beauty rites and ointments",
+   "advisable": true
+  },
+  "atharvana_jyotisha_53#c": {
+   "domain": "muhurta",
+   "event": "sowing",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Monday"
+    ]
+   },
+   "note": "sowing seed",
+   "advisable": true
+  },
+  "atharvana_jyotisha_54#a": {
+   "domain": "muhurta",
+   "event": "war",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Tuesday"
+    ]
+   },
+   "note": "attacks on forts, command of an army, weapons practice",
+   "advisable": false
+  },
+  "atharvana_jyotisha_54#b": {
+   "domain": "muhurta",
+   "event": "fierce_acts",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Tuesday"
+    ]
+   },
+   "note": "exercise and theft",
+   "advisable": false
+  },
+  "atharvana_jyotisha_55": {
+   "domain": "muhurta",
+   "event": "diplomacy",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Wednesday"
+    ]
+   },
+   "note": "sending envoys, peace and treaties, quick settlement of broken matters",
+   "advisable": false
+  },
+  "atharvana_jyotisha_56#a": {
+   "domain": "muhurta",
+   "event": "study_start",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Thursday"
+    ]
+   },
+   "note": "Thursday: study",
+   "advisable": true
+  },
+  "atharvana_jyotisha_56#b": {
+   "domain": "muhurta",
+   "event": "worship",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Thursday"
+    ]
+   },
+   "note": "Thursday: worship",
+   "advisable": true
+  },
+  "atharvana_jyotisha_56#c": {
+   "domain": "muhurta",
+   "event": "house_building",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Thursday"
+    ]
+   },
+   "note": "Thursday: house work",
+   "advisable": true
+  },
+  "atharvana_jyotisha_56#d": {
+   "domain": "muhurta",
+   "event": "sacraments",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Thursday"
+    ]
+   },
+   "note": "Thursday: sacraments",
+   "advisable": true
+  },
+  "atharvana_jyotisha_56#e": {
+   "domain": "muhurta",
+   "event": "mantra_diksha",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Thursday"
+    ]
+   },
+   "note": "Thursday: initiation of ascetics",
+   "advisable": true
+  },
+  "atharvana_jyotisha_56#f": {
+   "domain": "muhurta",
+   "event": "new_clothes",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Thursday"
+    ]
+   },
+   "note": "Thursday: clothes",
+   "advisable": true
+  },
+  "atharvana_jyotisha_56#g": {
+   "domain": "muhurta",
+   "event": "marriage",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Thursday"
+    ]
+   },
+   "note": "Thursday: spouse",
+   "advisable": true
+  },
+  "atharvana_jyotisha_56#h": {
+   "domain": "muhurta",
+   "event": "wear_ornaments",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Thursday"
+    ]
+   },
+   "note": "Thursday: dear ornaments",
+   "advisable": true
+  },
+  "atharvana_jyotisha_57#a": {
+   "domain": "muhurta",
+   "event": "first_riding",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Friday"
+    ]
+   },
+   "note": "first riding on horse or elephant",
+   "advisable": true
+  },
+  "atharvana_jyotisha_57#b": {
+   "domain": "muhurta",
+   "event": "yoga_practice",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Friday"
+    ]
+   },
+   "note": "yoga practice",
+   "advisable": true
+  },
+  "atharvana_jyotisha_57#c": {
+   "domain": "muhurta",
+   "event": "marriage",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Friday"
+    ]
+   },
+   "note": "giving a girl in marriage",
+   "advisable": true
+  },
+  "atharvana_jyotisha_57#d": {
+   "domain": "muhurta",
+   "event": "buy",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Friday"
+    ]
+   },
+   "note": "buying",
+   "advisable": true
+  },
+  "atharvana_jyotisha_57#e": {
+   "domain": "muhurta",
+   "event": "sell",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Friday"
+    ]
+   },
+   "note": "selling",
+   "advisable": true
+  },
+  "atharvana_jyotisha_58#a": {
+   "domain": "muhurta",
+   "event": "pillar_raising",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Saturday"
+    ]
+   },
+   "note": "setting up posts and sacrificial beams",
+   "advisable": true
+  },
+  "atharvana_jyotisha_58#b": {
+   "domain": "muhurta",
+   "event": "griha_pravesh",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Saturday"
+    ]
+   },
+   "note": "house entry",
+   "advisable": true
+  },
+  "atharvana_jyotisha_58#c": {
+   "domain": "muhurta",
+   "event": "cattle_entry",
+   "weight": 1.0,
+   "good": {
+    "vara": [
+     "Saturday"
+    ]
+   },
+   "note": "tying an elephant",
+   "advisable": true
+  },
+  "atharvana_jyotisha_58#d": {
+   "domain": "muhurta",
+   "event": "settling",
+   "weight": 0.5,
+   "good": {
+    "vara": [
+     "Saturday"
+    ]
+   },
+   "note": "living in a village or city",
+   "advisable": true
+  },
+  "atharvana_jyotisha_59": {
+   "domain": "method",
+   "maps_to": "engine/nakshatra_lore.py:navatara",
+   "status": "built",
+   "topic": "nine star-groups from birth star (navatara)",
+   "traits": [],
+   "weight": 1.0,
+   "data": "janma, sampat, vipat, kshema, pratyari, sadhaka, naidhana, mitra, parama-mitra; repeats three times over 27 stars",
+   "advisable": true
+  },
+  "atharvana_jyotisha_60": {
+   "domain": "method",
+   "maps_to": "engine/nakshatra_lore.py:tara_of",
+   "status": "partial",
+   "topic": "karma (10th) and adhana (19th) stars",
+   "traits": [],
+   "weight": 1.0,
+   "data": {
+    "karma": 10,
+    "adhana": 19
+   },
+   "needs": "named karma/adhana star helper",
+   "advisable": true
+  },
+  "atharvana_jyotisha_61": {
+   "domain": "method",
+   "maps_to": "engine/nakshatra_lore.py:navatara",
+   "status": "built",
+   "topic": "position of each tara in the three rounds",
+   "traits": [],
+   "weight": 1.0,
+   "data": {
+    "janma": [
+     1,
+     10,
+     19
+    ],
+    "sampat": [
+     2,
+     11,
+     20
+    ],
+    "vipat": [
+     3,
+     12,
+     21
+    ],
+    "kshema": [
+     4,
+     13,
+     22
+    ],
+    "pratyari": [
+     5,
+     14,
+     23
+    ],
+    "sadhaka": [
+     6,
+     15,
+     24
+    ],
+    "naidhana": [
+     7,
+     16,
+     25
+    ],
+    "mitra": [
+     8,
+     17,
+     26
+    ],
+    "parama-mitra": [
+     9,
+     18,
+     27
+    ]
+   },
+   "advisable": true
+  },
+  "atharvana_jyotisha_62": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "bad": {
+    "tara_from_birth": [
+     1,
+     3,
+     5,
+     7
+    ]
+   },
+   "note": "avoid janma, vipat, pratyari, naidhana taras; do tasks in the others",
+   "needs": "birth star of the person",
+   "advisable": true
+  },
+  "atharvana_jyotisha_63": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "bad": {
+    "any": [
+     {
+      "tara_from_birth": [
+       1,
+       7
+      ]
+     },
+     {
+      "star_count_from_birth": [
+       19
+      ]
+     }
+    ]
+   },
+   "note": "avoid fierce tasks, journeys, quarrels and housebuilding on janma, adhana, naidhana stars; keep to shanti and svastyayana",
+   "needs": "birth star of the person",
+   "advisable": true
+  },
+  "atharvana_jyotisha_64#a": {
+   "domain": "muhurta",
+   "event": "study_start",
+   "weight": 1.0,
+   "good": {
+    "tara_from_birth": [
+     2
+    ]
+   },
+   "note": "sampat star: study, penance",
+   "needs": "birth star of the person",
+   "advisable": true
+  },
+  "atharvana_jyotisha_64#b": {
+   "domain": "muhurta",
+   "event": "daan_snana",
+   "weight": 1.0,
+   "good": {
+    "tara_from_birth": [
+     2
+    ]
+   },
+   "note": "sampat star: giving and cleansing",
+   "needs": "birth star of the person",
+   "advisable": true
+  },
+  "atharvana_jyotisha_64#c": {
+   "domain": "muhurta",
+   "event": "medicine",
+   "weight": 1.0,
+   "good": {
+    "tara_from_birth": [
+     2
+    ]
+   },
+   "note": "sampat star: medicine and tasks for servants",
+   "needs": "birth star of the person",
+   "advisable": true
+  },
+  "atharvana_jyotisha_65": {
+   "domain": "muhurta",
+   "event": "fierce_acts",
+   "weight": 1.0,
+   "good": {
+    "tara_from_birth": [
+     3
+    ]
+   },
+   "note": "vipat star is used for falsehood, unrighteous action and hostile rites",
+   "needs": "birth star of the person",
+   "advisable": false
+  },
+  "atharvana_jyotisha_66#a": {
+   "domain": "muhurta",
+   "event": "travel",
+   "weight": 1.0,
+   "good": {
+    "tara_from_birth": [
+     4
+    ]
+   },
+   "note": "kshema star: travel",
+   "needs": "birth star of the person",
+   "advisable": true
+  },
+  "atharvana_jyotisha_66#b": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 0.5,
+   "good": {
+    "tara_from_birth": [
+     4
+    ]
+   },
+   "note": "keep hidden matters secret, tend vehicles, pursue many ends",
+   "needs": "birth star of the person",
+   "advisable": true
+  },
+  "atharvana_jyotisha_67": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.5,
+   "bad": {
+    "tara_from_birth": [
+     5
+    ]
+   },
+   "note": "never begin any undertaking on the pratyari star; do not enter a fortress",
+   "needs": "birth star of the person",
+   "advisable": true
+  },
+  "atharvana_jyotisha_68": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "good": {
+    "tara_from_birth": [
+     6
+    ]
+   },
+   "note": "even hard tasks are completed on the sadhaka star",
+   "needs": "birth star of the person",
+   "advisable": true
+  },
+  "atharvana_jyotisha_69": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "bad": {
+    "tara_from_birth": [
+     7
+    ]
+   },
+   "note": "naidhana star: do not go where one has opponents; guard oneself",
+   "needs": "birth star of the person",
+   "advisable": false
+  },
+  "atharvana_jyotisha_70#a": {
+   "domain": "muhurta",
+   "event": "marriage",
+   "weight": 1.0,
+   "good": {
+    "tara_from_birth": [
+     8
+    ]
+   },
+   "note": "mitra star: marriage, tonsure, thread ceremony",
+   "needs": "birth star of the person",
+   "advisable": true
+  },
+  "atharvana_jyotisha_70#b": {
+   "domain": "muhurta",
+   "event": "chudakarma",
+   "weight": 1.0,
+   "good": {
+    "tara_from_birth": [
+     8
+    ]
+   },
+   "note": "mitra star: marriage, tonsure, thread ceremony",
+   "needs": "birth star of the person",
+   "advisable": true
+  },
+  "atharvana_jyotisha_70#c": {
+   "domain": "muhurta",
+   "event": "upanayana",
+   "weight": 1.0,
+   "good": {
+    "tara_from_birth": [
+     8
+    ]
+   },
+   "note": "mitra star: marriage, tonsure, thread ceremony",
+   "needs": "birth star of the person",
+   "advisable": true
+  },
+  "atharvana_jyotisha_70#d": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "good": {
+    "tara_from_birth": [
+     9
+    ]
+   },
+   "note": "parama-mitra star: one gains what one seeks and wealth",
+   "needs": "birth star of the person",
+   "advisable": true
+  },
+  "atharvana_jyotisha_71#a": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "bad": {
+    "afflicted_star": "adhana"
+   },
+   "note": "adhana star struck by a malefic: wealth leaves",
+   "needs": "transit/eclipse hit on the star",
+   "advisable": false
+  },
+  "atharvana_jyotisha_71#b": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "bad": {
+    "afflicted_star": "janma"
+   },
+   "note": "janma star struck: illnesses arise",
+   "needs": "transit/eclipse hit on the star",
+   "advisable": false
+  },
+  "atharvana_jyotisha_72#a": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "bad": {
+    "afflicted_star": "kshema"
+   },
+   "note": "work never succeeds if the kshema star is struck",
+   "needs": "transit/eclipse hit on the star",
+   "advisable": true
+  },
+  "atharvana_jyotisha_72#b": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "bad": {
+    "afflicted_star": "sampat"
+   },
+   "note": "harm if sampat is struck",
+   "needs": "transit/eclipse hit on the star",
+   "advisable": true
+  },
+  "atharvana_jyotisha_72#c": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "good": {
+    "afflicted_star": "vipat"
+   },
+   "note": "gain when vipat is struck",
+   "needs": "transit/eclipse hit on the star",
+   "advisable": true
+  },
+  "atharvana_jyotisha_73#a": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "bad": {
+    "afflicted_star": "sadhaka"
+   },
+   "note": "if sadhaka is struck one cannot achieve",
+   "needs": "transit/eclipse hit on the star",
+   "advisable": false
+  },
+  "atharvana_jyotisha_73#b": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 0.5,
+   "bad": {
+    "afflicted_star": "pratyari"
+   },
+   "note": "if pratyari is struck stay put",
+   "needs": "transit/eclipse hit on the star",
+   "advisable": false
+  },
+  "atharvana_jyotisha_73#c": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "bad": {
+    "afflicted_star": "naidhana"
+   },
+   "note": "struck naidhana star brings great harm and killing",
+   "needs": "transit/eclipse hit on the star",
+   "advisable": false
+  },
+  "atharvana_jyotisha_74#a": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "bad": {
+    "afflicted_star": "mitra"
+   },
+   "note": "friends no longer as before",
+   "needs": "transit/eclipse hit on the star",
+   "advisable": true
+  },
+  "atharvana_jyotisha_74#b": {
+   "domain": "muhurta",
+   "event": "any",
+   "weight": 1.0,
+   "bad": {
+    "afflicted_star": "parama-mitra"
+   },
+   "note": "the mind is never at ease; avoid that star's kind of work then",
+   "needs": "transit/eclipse hit on the star",
+   "advisable": true
+  },
+  "atharvana_jyotisha_75": {
+   "domain": "method",
+   "maps_to": "engine/muhurta.py:find_muhurta",
+   "status": "not_built",
+   "topic": "days of observance after menses by caste",
+   "traits": [],
+   "weight": 1.0,
+   "data": {
+    "Brahmin": 13,
+    "Kshatriya": 12,
+    "Vaishya": 11,
+    "Shudra": 10
+   },
+   "needs": "caste of the woman; caste-based rule held back",
+   "advisable": false
+  },
+  "atharvana_jyotisha_76": {
+   "domain": "remedy",
+   "target": {
+    "condition": "woman in menses"
+   },
+   "steps": [
+    {
+     "text": "For three days sleep on the floor on kusha grass, keep celibacy, wear no ornaments, eat from a leaf or the hands, and do not meet other men or relatives",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "atharvana_jyotisha_77": {
+   "domain": "muhurta",
+   "event": "garbhadhana",
+   "weight": 1.0,
+   "bad": {
+    "during_menses": true
+   },
+   "note": "union in menses said to reduce the man's intellect, glow, strength, eyesight and life",
+   "needs": "menstruation dates",
+   "advisable": false
+  },
+  "atharvana_jyotisha_78": {
+   "domain": "omen",
+   "observe": "signs of conception",
+   "effect": "conception_signs",
+   "weight": 1.0,
+   "text": "heaviness, drowsiness, a pleasant feeling at conception; the child's eyes form in the sixth month",
+   "advisable": false
+  },
+  "atharvana_jyotisha_79#a": {
+   "domain": "muhurta",
+   "event": "garbhadhana",
+   "weight": 1.0,
+   "bad": {
+    "night_after_period": [
+     1,
+     2,
+     3,
+     4,
+     11,
+     13
+    ]
+   },
+   "note": "first four nights, the 11th and 13th are discouraged",
+   "needs": "menstruation dates",
+   "advisable": false
+  },
+  "atharvana_jyotisha_79#b": {
+   "domain": "muhurta",
+   "event": "garbhadhana",
+   "weight": 1.0,
+   "good": {
+    "night_after_period": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     14,
+     15,
+     16
+    ]
+   },
+   "note": "the other ten nights are praised",
+   "needs": "menstruation dates",
+   "advisable": false
+  },
+  "atharvana_jyotisha_80#a": {
+   "domain": "muhurta",
+   "event": "conception_son",
+   "weight": 1.0,
+   "good": {
+    "night_after_period": [
+     2,
+     4,
+     6,
+     8,
+     10,
+     12,
+     14,
+     16
+    ]
+   },
+   "note": "even nights give sons",
+   "needs": "menstruation dates",
+   "advisable": false
+  },
+  "atharvana_jyotisha_80#b": {
+   "domain": "muhurta",
+   "event": "conception_daughter",
+   "weight": 1.0,
+   "good": {
+    "night_after_period": [
+     1,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15
+    ]
+   },
+   "note": "odd nights give daughters",
+   "needs": "menstruation dates",
+   "advisable": false
+  },
+  "atharvana_jyotisha_81": {
+   "domain": "note",
+   "reason": "sex of child by relative strength of seed: not observable or computable from a chart or date",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "atharvana_jyotisha_82": {
+   "domain": "muhurta",
+   "event": "garbhadhana",
+   "weight": 1.0,
+   "bad": {
+    "night_after_period": [
+     4
+    ]
+   },
+   "note": "conceived on the 4th night: short-lived, lacking qualities, poor",
+   "needs": "menstruation dates",
+   "advisable": false
+  },
+  "atharvana_jyotisha_83": {
+   "domain": "muhurta",
+   "event": "garbhadhana",
+   "weight": 1.0,
+   "good": {
+    "night_after_period": [
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "note": "5th mother of sons, 6th a son, 7th eldest daughter, 8th lord-like son",
+   "needs": "menstruation dates",
+   "advisable": false
+  },
+  "atharvana_jyotisha_84#a": {
+   "domain": "muhurta",
+   "event": "garbhadhana",
+   "weight": 1.0,
+   "good": {
+    "night_after_period": [
+     9,
+     10,
+     12
+    ]
+   },
+   "note": "9th fortunate woman, 10th excellent son, 12th best of men",
+   "needs": "menstruation dates",
+   "advisable": false
+  },
+  "atharvana_jyotisha_84#b": {
+   "domain": "muhurta",
+   "event": "garbhadhana",
+   "weight": 0.5,
+   "bad": {
+    "night_after_period": [
+     11
+    ]
+   },
+   "note": "11th an inferior woman",
+   "needs": "menstruation dates",
+   "advisable": false
+  },
+  "atharvana_jyotisha_85": {
+   "domain": "muhurta",
+   "event": "garbhadhana",
+   "weight": 1.0,
+   "bad": {
+    "night_after_period": [
+     13
+    ]
+   },
+   "note": "13th night: sinful, family-ruiner; sorrow and fear",
+   "needs": "menstruation dates",
+   "advisable": false
+  },
+  "atharvana_jyotisha_86": {
+   "domain": "muhurta",
+   "event": "garbhadhana",
+   "weight": 1.0,
+   "good": {
+    "night_after_period": [
+     14,
+     15,
+     16
+    ]
+   },
+   "note": "14th knowing son, 15th queen-like faithful daughter, 16th learned truthful son",
+   "needs": "menstruation dates",
+   "advisable": false
+  },
+  "atharvana_jyotisha_87": {
+   "domain": "note",
+   "reason": "continuity of the line (child from father's limbs, father reborn in him); philosophical statement with no condition",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "atharvana_jyotisha_88": {
+   "domain": "note",
+   "reason": "in the star-yogas works of dharma, artha and kama get done; no yoga or condition is named",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "atharvana_jyotisha_89": {
+   "domain": "remedy",
+   "target": {
+    "condition": "faults born of planets and stars"
+   },
+   "steps": [
+    {
+     "text": "Worship the Supreme with proper pacifying rites",
+     "kind": "ritual",
+     "cost": "cheap"
+    },
+    {
+     "text": "Keep fasts",
+     "kind": "vrata",
+     "cost": "free"
+    },
+    {
+     "text": "Give cows and offerings to learned people",
+     "kind": "daan",
+     "cost": "costly"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "atharvana_jyotisha_90": {
+   "domain": "remedy",
+   "target": {
+    "condition": "keeping the stars, planets, gods, ancestors and teachers favourable"
+   },
+   "steps": [
+    {
+     "text": "Honour the stars, planets, deities, ancestors, teachers and learned people; they honour in return",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "atharvana_jyotisha_91": {
+   "domain": "note",
+   "reason": "stars, planets and gods are said to burn those who insult them: fear wording, recorded for completeness",
+   "weight": 0.5,
+   "advisable": false
+  }
+ }
+}

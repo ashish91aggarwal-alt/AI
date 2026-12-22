@@ -1,0 +1,982 @@
+{
+ "text": "Gangadhari Sugam Vivah Paddhati (Madhyandini shakha, Parashara-Grihya-sutra) with Hindi vidhi and footnotes by Pt. Gangadhar Sharma Gaud, Khemraj Shrikrishnadas (Venkateshwar Press, Mumbai) new revised edition, Jan 2020; only rules recorded, ritual mantra text skipped",
+ "translation_used": "Hindi OCR (tesseract) read; own English summaries; at most one short quoted line per rule",
+ "chapters_done": "pp.1-102 (all ritual sections summarised, every footnoted rule and the 'essential points' pp.98-101 recorded); pp.84-97 gotra lists reference only",
+ "chapters_not_found": "none; OCR page numbering is scan page minus 14; pp.103-107 are publisher's catalogue",
+ "rules": [
+  {
+   "id": "sugam_vivah_1",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.1 fn.1",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "turmeric and oil ceremony day",
+   "inputs": [
+    "date of the wedding"
+   ],
+   "verse": "न पूर्वमिदमाचरेत्रिनवषण्मिते वासरे",
+   "content": "Hold the oil-and-turmeric (haldi) ceremony at the couple's homes on a day that is not the 3rd, 6th or 9th before the wedding, under a suitable nakshatra or on an auspicious day.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_2",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.1 fn.2",
+   "tier": "C",
+   "kind": "table",
+   "planet": null,
+   "for": "stars good for marriage",
+   "inputs": [
+    "date of the wedding",
+    "nakshatra on the wedding day"
+   ],
+   "verse": "रोहिण्युत्तररेवत्यो मूलं स्वाति मृगो मघा । अनुराधा च हस्तश्च",
+   "content": "Muhurta Prakasha quoted: Rohini, the three Uttaras, Revati, Mula, Swati, Mrigashira, Magha, Anuradha and Hasta are the stars that give marriage good results.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "known:jyotish_sarva_sangrah.json (Jyotish Sarva Sangrah p.68 wedding stars; same eleven stars)"
+  },
+  {
+   "id": "sugam_vivah_3",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.1 fn.3",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "when to do nandi-shraddha before a wedding",
+   "inputs": [
+    "date of the wedding"
+   ],
+   "verse": "एकविंशत्यहयज्ञे विवाहे दशवासराः",
+   "content": "The ancestor-blessing rite (nandi shraddha) precedes a wedding by ten days (twenty-one days for a big sacrifice, three or six days for tonsure and thread ceremony).",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_4",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.1 body",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "wedding pavilion and altar measures",
+   "inputs": [
+    "wedding venue"
+   ],
+   "verse": "कनीयान् दशहस्तः स्यान्मध्यमो द्वादशोन्मितः",
+   "content": "Wedding canopy with four doors is built ten hands (small), twelve (middling) or sixteen (best); the altar inside is a one-hand square, slightly lower in the east, decorated with turmeric and flour.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_5",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.1-2 body",
+   "tier": "C",
+   "kind": "table",
+   "planet": null,
+   "for": "first peg direction by Sun's sign",
+   "inputs": [
+    "Sun's sign on the wedding day",
+    "wedding venue"
+   ],
+   "content": "Fix the first peg of the fire-altar by Sun's sign: Virgo, Leo, Libra - north-east; Scorpio, Sagittarius, Capricorn - north-west; Pisces, Aries, Aquarius - south-west; Taurus, Gemini, Cancer - south-east.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_6",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.2 fn.5",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "direction in which bride-giver and groom face",
+   "inputs": [
+    "wedding venue"
+   ],
+   "verse": "उदङ्मुखोऽर्चयेद्दाता वेदिस्थं प्राङ्मुखं वरम्",
+   "content": "The bride-giver sits facing north, receiving groom faces east and the priest north; the giver sits with the groom's seat in front of him.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_7",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.101 v.16",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Moon in the 4th or 12th for marriage",
+   "inputs": [
+    "birth Moon sign",
+    "Moon's transit on the wedding day"
+   ],
+   "verse": "उत्सवे चाभिषेके च जनने व्रतबन्धने । पाणिग्रहे प्रयाणे च शशी द्वादशगः शुभः",
+   "content": "The Moon in the 4th or 12th from the relevant sign is acceptable for a wedding; 4th is also listed for learning, vow-taking, bride's entry; 12th for festivals, consecration, travel and marriage.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_8",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.101 v.17 fn",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "tithis barred for marriage",
+   "inputs": [
+    "tithi on the wedding day"
+   ],
+   "verse": "षष्ठी दशाष्टमी रिक्ता कृष्णपक्षान्त्यपञ्चके । शुक्ला च प्रतिपन्नेष्टा",
+   "content": "Avoid the 6th, 8th, 10th, the Rikta tithis, the last five of the dark half and bright pratipada; other tithis are good. Ratna-kosha adds that a marriage on Saturday with a Rikta tithi is said to be fine.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:jyotish_sarva_sangrah.json (Jyotish Sarva Sangrah p.69)",
+   "note": "JSS p.69 bars Amavasya and Rikta tithis (4, 9, 14); this book bars 6, 8, 10, Rikta tithis, last five of the dark half and bright pratipada."
+  },
+  {
+   "id": "sugam_vivah_9",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.102 fn",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Rikta tithi marriage warning",
+   "inputs": [
+    "tithi on the wedding day"
+   ],
+   "verse": "रिक्तासु विधवा कन्या",
+   "content": "The text warns that a girl married on a Rikta tithi, even a new moon, becomes a widow; it also names a Saturday exception that favours husband and children.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "widowhood and spouse-loss wording",
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_10",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.100 pt.11",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "two weddings among siblings",
+   "inputs": [
+    "family wedding dates"
+   ],
+   "content": "Weddings of full brothers or sisters within one year are not auspicious; they may be held in different years or in an emergency.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_11",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.100 pt.9-10",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "two auspicious acts at once",
+   "inputs": [
+    "family wedding dates"
+   ],
+   "content": "Two girls may be married at one time but not at the same moment; do not hold two auspicious rites together; after a daughter's wedding a son's wedding may follow, but after a son's wedding a daughter's must wait six months.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_12",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.100 pt.12",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "same gotra and pravara barred",
+   "inputs": [
+    "gotra and pravara of both families"
+   ],
+   "verse": "समानार्षगोत्रनाविवाहे प्रायश्चित्तमाह",
+   "content": "Marriage with a bride of the same gotra and the same pravara is forbidden; Shatatapa notes the expiation of leaving the bride and penance if it has happened.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_13",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.100 pt.13",
+   "tier": "C",
+   "kind": "conduct",
+   "planet": null,
+   "for": "after the wedding for one year",
+   "inputs": [
+    "wedding date"
+   ],
+   "verse": "विवाहे व्रतचूडासु वर्षमर्द्ध तदर्द्धकम्",
+   "content": "For a year after the wedding the couple avoid ancestor offerings, clay-baths, sesame water offerings, pilgrimage, head shaving and following a funeral.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_14",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.100 pt.14-15",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "sneeze and touch at a wedding",
+   "inputs": [
+    "wedding day events"
+   ],
+   "verse": "तीर्थे विवाहे यात्रायां स्पृष्टास्पृष्टिर्न दुष्यति",
+   "content": "A sneeze at a wedding is no fault; accidental touch in a crowd, at a pilgrimage, battle or festival is no fault.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_15",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.98 pt.1-3",
+   "tier": "C",
+   "kind": "remedy",
+   "planet": null,
+   "for": "impurity (birth or death) near the wedding",
+   "inputs": [
+    "family events before the wedding"
+   ],
+   "content": "If impurity is likely, do the nandi shraddha ten days early; after it the couple and parents are free of impurity. If it strikes earlier, expiate with a kushmanda homa; the text adds gift of a cow and panchagavya.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "mixes in a cow gift and panchagavya (ingesting non-food); costly",
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_16",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.98 pt.3",
+   "tier": "C",
+   "kind": "remedy",
+   "planet": null,
+   "for": "bride gets her period during the wedding",
+   "inputs": [
+    "bride's period during the rite"
+   ],
+   "verse": "युञ्जानः प्रथमं मनस्तत्वाय सविता धियः",
+   "content": "If the bride starts her period before or during the homa, bathe her, make the 'yunjana' oblation and complete the remaining rite.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_17",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.99 pt.4-6",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "mother of the couple in her period",
+   "inputs": [
+    "family events before the wedding"
+   ],
+   "verse": "वधूवरान्यतरयोर्जननी चेद्रजस्वला",
+   "content": "If the mother of the bride or groom may have her period, hold the nandi shraddha ten days early; after it no such fault applies; if it comes first, a Shri-shanti worship of Lakshmi lets the wedding go on.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_18",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.99 pt.7-8",
+   "tier": "C",
+   "kind": "conduct",
+   "planet": null,
+   "for": "meals during impurity and the knot",
+   "inputs": [
+    "family events"
+   ],
+   "content": "If impurity might fall during the wedding, pledge the food beforehand and both sides may eat it, served by non-kin; tie the couple's knot before the kanyadan, not after.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_19",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.28 fn.1",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "who may give the bride away",
+   "inputs": [
+    "family"
+   ],
+   "verse": "पिता पितामहो भ्राता सकुल्यो जननी तथा",
+   "content": "Order of those who may give the bride: father, grandfather, brother, kinsman, mother; the next takes over only if the earlier cannot.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_20",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.28 fn.2",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "wife sits at the husband's right",
+   "inputs": [
+    "rite being performed"
+   ],
+   "verse": "व्रते दाने मखे श्राद्धे पत्नी तिष्ठति दक्षिणे",
+   "content": "In weddings, vows, gifts, feasts and sacrifices the wife sits at the husband's right; in sindoor-daan, consecration and similar rites she sits at his left.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_21",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.85 fn",
+   "tier": "C",
+   "kind": "conduct",
+   "planet": null,
+   "for": "no flowers, sandal or Ganga water in copper",
+   "inputs": [
+    "rite being performed"
+   ],
+   "verse": "हस्ते धृतानि पुष्पाणि ताम्रपात्रे च चन्दनम्",
+   "content": "Do not hold flowers in the hand, put sandalwood in a copper vessel or Ganga water in a leather vessel for any rite.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_22",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.48 fn",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "bride steps on the stone with the right foot",
+   "inputs": [
+    "wedding rite"
+   ],
+   "content": "At the stone-stepping the groom lifts the bride's right foot; the text adds a widowhood threat if the thumb or left foot is wrongly used.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "widowhood threat wording",
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_23",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.59 fn",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "no purnahuti in a wedding",
+   "inputs": [
+    "wedding rite"
+   ],
+   "verse": "विवाहादि क्रियायां च पूर्णाहुतिं न कारयेत्",
+   "content": "Following the Grihya-sutras the final full-offering (purnahuti) is not made in a wedding homa.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_24",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.102 fn.1",
+   "tier": "C",
+   "kind": "remedy",
+   "planet": null,
+   "for": "Sun placed badly for the wedding (gift list)",
+   "inputs": [
+    "Sun's transit from the couple's sign on the wedding day"
+   ],
+   "verse": "कौसुम्भवस्त्रं गुडहेमताम्रं माणिक्यगोधूमसुवर्णपद्मम्",
+   "content": "For a bad Sun the text lists a saffron-coloured cloth, jaggery, gold, copper, ruby, wheat, a lotus and a cow with a calf, given to a Brahmin with a vow.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "gems, gold and a cow: costly; the vow allows money in lieu ('as much as one can')",
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_25",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.102 fn.2",
+   "tier": "C",
+   "kind": "remedy",
+   "planet": null,
+   "for": "Jupiter placed badly for the wedding (gift list)",
+   "inputs": [
+    "Jupiter's transit from the couple's sign on the wedding day"
+   ],
+   "verse": "अश्वं सुवर्णं मधुपीतवस्त्रं सपीतधान्यं लवणं सपुष्पम्",
+   "content": "For a bad Jupiter: a horse's price, gold, honey, yellow cloth and grain, salt, flowers and sugar, given to a Brahmin.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "horse and gold: costly; vow allows money in lieu",
+   "engine": "variant:lal_kitab_1952_grammar.json (Lal Kitab 1952 p.157, Jupiter at kanyadan)",
+   "note": "Lal Kitab p.157 prescribes different gold pieces at the kanyadan for a bad Jupiter."
+  },
+  {
+   "id": "sugam_vivah_26",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.102 fn.3",
+   "tier": "C",
+   "kind": "remedy",
+   "planet": null,
+   "for": "Moon placed badly for the wedding (gift list)",
+   "inputs": [
+    "Moon's transit from the couple's sign on the wedding day"
+   ],
+   "verse": "घृतकलशं सितवस्त्रं दधिशङ्खं मौक्तिकं सुवर्णं च",
+   "content": "For a bad Moon: a pot of ghee, white cloth, curd, conch, pearl, gold and silver, given soon after.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "pearl, gold and silver: costly and gem",
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_27",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.102 sankalpa",
+   "tier": "C",
+   "kind": "definition",
+   "planet": null,
+   "for": "pledge for the planet-gift",
+   "inputs": [
+    "Sun, Jupiter or Moon fault in transit from the couple's sign"
+   ],
+   "content": "The groom pledges gifts for a fault of the Sun, Jupiter or Moon in the wedding chart (from birth sign or name sign) to bring good fruit, health and long life; he gives them with rice in hand to a Brahmin.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "the vow's items are costly and mention lifespan"
+  },
+  {
+   "id": "sugam_vivah_28",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.51-52 steps 1-3",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "groom's seven steps (first three)",
+   "inputs": [
+    "wedding rite"
+   ],
+   "verse": "इषे एकपदी भव । ऊर्जे द्विपदी भव",
+   "content": "Seven steps are taken: first for food, second for strength, third for wealth (the prayers are to Vishnu).",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_29",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.52-53 steps 4-7",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "groom's seven steps (last four)",
+   "inputs": [
+    "wedding rite"
+   ],
+   "verse": "सखे सप्तपदा भव",
+   "content": "Fourth for comfort, fifth for cattle, sixth for the seasons, seventh for lasting friendship; the bride is invited to be a seven-step friend.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_30",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.53-56 bride vows 1-6",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "bride's seven requests (first six)",
+   "inputs": [
+    "wedding rite"
+   ],
+   "verse": "तीर्थव्रतोद्यापनदानयज्ञान्मया सह त्वं यदि कान्त कुर्याः",
+   "content": "The bride asks that her husband join her in pilgrimage and vows, honour gods and ancestors, protect family and cattle, manage income and spending, build temples and wells, and trade honestly.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_31",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.55 bride vow 7",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "bride's seventh request (husband's fidelity)",
+   "inputs": [
+    "wedding rite"
+   ],
+   "verse": "न सेवनीया परपूर्विका स्यात्",
+   "content": "The seventh request is that the husband never take another's wife and keep a one-wife vow.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "sexual conduct and spouse fidelity",
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_32",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.56-57 groom's conditions",
+   "tier": "C",
+   "kind": "conduct",
+   "planet": null,
+   "for": "groom's seven conditions on the bride",
+   "inputs": [
+    "wedding rite"
+   ],
+   "verse": "उद्याने मद्यपस्थाने परगेहे गमनं तथा",
+   "content": "The groom's reply lists conditions: not to roam alone in gardens or drinking places, not to joke with other men, to serve his parents and run the household, and to follow his wishes.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "restrictions on women; chastity wording",
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_33",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.1-3",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: opening invocation, peace-chant",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "Invocation of Ganesha and a peace-chant open the wedding.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_34",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.5-6",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: atonement and main pledge",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "The host first pledges an atonement for any lapse, then the main wedding pledge.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_35",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.7-8",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: kalasha and lamp worship",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "The kalasha (water pot) and a lamp are worshipped and a Ganesha yaga is done.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_36",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.9-10",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: Ganesha worship and punyaha-vachana",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "Ganesha is worshipped and blessing verses (swasti punyaha-vachana) are recited.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_37",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.12 fn",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: mother-goddess worship (matrika)",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "The sixteen mother-goddesses are invoked first; the footnote warns that skipping them brings their displeasure.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_38",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.13-17",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: planet worship and kalasha setting",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "Sun and the planets are worshipped; a kalasha with five gems (pancharatna; gold may be substituted), cloth and a green coconut is installed with Varuna's invocation.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "gate: gems (pancharatna)"
+  },
+  {
+   "id": "sugam_vivah_39",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.17-19",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: protection thread (raksha vidhana)",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "A protection thread is tied before the wedding rite proper.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_40",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.19-22",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: madhuparka and fire installation",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "The groom is received with the honey-and-curd welcome; the cow is released; the fire is installed with a Brahma priest on its south.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_41",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.25-27",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: giving of garments",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "The couple are given new garments.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_42",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.28-31",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: kanyadan",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "The bride is given by her father (kanyadan) with a long pledge naming time, place and family.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_43",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.32 ff",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: mutual looking, choosing priests",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "The couple look at each other; the priests are chosen with a pledge.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_44",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.34-38",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: kushakandika and sarva-prayashchitta homa",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "The fire is prepared in the fixed order; an all-purpose atonement homa follows.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_45",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.40-45",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: rashtrabhrit, jaya, abhyatana and five offerings",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "Offerings for the country, victory and the quarters, with five oblations; for the wedding-day fire to strengthen the couple's household.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_46",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.46-49",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: lajahoma and stone-stepping",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "Parched rice is offered thrice; the groom lifts the bride's hand and she steps on a stone, then they circle the fire.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_47",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.51-57",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: saptapadi",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "The seven steps: see the separate rules on the groom's steps, the bride's requests and the groom's conditions.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_48",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.57-58",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: anointing, sun and pole-star viewing",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "The couple are sprinkled with water; by day they see the Sun, by evening the pole star (Dhruva); the groom touches her heart with a verse.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_49",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.58 ff",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: sindoor-daan",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "The groom applies vermilion to the bride's parting while seated, with a verse.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_50",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.67-68",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: svishtakrit and purnapatra",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "The final ghee oblation is made and a full vessel with fee given to the Brahma priest.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_51",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.68-70",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: bahirhoma, tryayushakarana, dakshina",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "Outer oblations; three-fold marks from the sacred-fire residue on forehead, neck, arm and heart; the fees (bhuyasi dakshina) are given.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_52",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.70-71",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: dismissal of deities and fire",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "The deities and the fire are dismissed and the couple go to the household deities.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_53",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.74-76",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: fourth-night rite (chaturthi karma)",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "Fourth-night rite: a homa on the fourth night, said to remove the faults of the bride's body, with a pledge for the rite.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "its footnote claims barrenness if skipped; fear wording",
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_54",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.74-78",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: mangal-ashtak and shakha verses",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "Eight auspicious verses and local traditional lines are recited; lines for the family tree and gotra naming close the rite.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_55",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.84-97",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding rite: gotra, pravara and shasan lists",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "Lists of gotra and pravara of Gaud Brahmin families are given as reference.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "caste-community genealogy; reference only",
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_56",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.61 v",
+   "tier": "C",
+   "kind": "conduct",
+   "planet": null,
+   "for": "couple's three-night rule",
+   "inputs": [
+    "wedding date"
+   ],
+   "verse": "विवाहे दम्पती स्यातां त्रिरात्रं ब्रह्मचारिणौ",
+   "content": "For three nights after the wedding the couple eat without salt or alkali food (milk, ghee, grain, moong, sesame, barley are allowed), keep celibacy and sleep on the floor on a blanket; the text allows up to a year, or twelve or six nights.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "sexual conduct rule",
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_57",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.61-62 fn",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "purpose of the fourth-night rite",
+   "inputs": [
+    "wedding date"
+   ],
+   "content": "Markandeya and Harita are quoted: the fourth-night rite repairs the faults of the bride's body and brings wealth and grain; the footnote claims barrenness if skipped.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "barrenness and fear wording",
+   "engine": "new"
+  },
+  {
+   "id": "sugam_vivah_58",
+   "ref": "Sugam Vivah Paddhati (Gangadhari, Khemraj 2020 ed.) p.101",
+   "tier": "C",
+   "kind": "ritual",
+   "planet": null,
+   "for": "wedding material list",
+   "inputs": [
+    "rite being performed"
+   ],
+   "content": "The book lists items for a wedding: roli, thread, betel, jaggery, rice, saffron, sandal, incense, flowers, ghee, curd, honey, cloth, sesame, five gems (pancharatna), a kalasha, a conch and cow and gold gift; a cow, gold or silver gift is optional.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "why": "list includes gold, silver and cow gifts (costly)",
+   "engine": "new"
+  }
+ ]
+}

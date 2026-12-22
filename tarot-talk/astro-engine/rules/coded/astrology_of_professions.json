@@ -1,0 +1,6056 @@
+{
+ "file": "astrology_of_professions",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R1, checked and switched on 22 Dec 2026",
+ "new_vocab": {
+  "work_law": {
+   "theme": "career",
+   "tone": "~",
+   "client": false,
+   "en": "law as a profession",
+   "hi": "वकालत का पेशा"
+  },
+  "work_engineering": {
+   "theme": "career",
+   "tone": "~",
+   "client": false,
+   "en": "engineering work",
+   "hi": "इंजीनियरिंग का काम"
+  },
+  "work_administration": {
+   "theme": "career",
+   "tone": "~",
+   "client": false,
+   "en": "civil service or administration",
+   "hi": "प्रशासनिक सेवा"
+  },
+  "work_accounts": {
+   "theme": "career",
+   "tone": "~",
+   "client": false,
+   "en": "accountancy and audit",
+   "hi": "लेखा और ऑडिट"
+  },
+  "work_journalism": {
+   "theme": "career",
+   "tone": "~",
+   "client": false,
+   "en": "journalism",
+   "hi": "पत्रकारिता"
+  },
+  "work_media_screen": {
+   "theme": "career",
+   "tone": "~",
+   "client": false,
+   "en": "on-screen or television work",
+   "hi": "टीवी या पर्दे का काम"
+  },
+  "work_fashion_design": {
+   "theme": "career",
+   "tone": "~",
+   "client": false,
+   "en": "fashion and design work",
+   "hi": "फ़ैशन और डिज़ाइन"
+  },
+  "work_hospitality": {
+   "theme": "career",
+   "tone": "~",
+   "client": false,
+   "en": "hotel and hospitality work",
+   "hi": "होटल और आतिथ्य का काम"
+  },
+  "work_computers": {
+   "theme": "career",
+   "tone": "~",
+   "client": false,
+   "en": "computer work",
+   "hi": "कंप्यूटर का काम"
+  },
+  "work_self_employed": {
+   "theme": "career",
+   "tone": "~",
+   "client": false,
+   "en": "own business or independent work",
+   "hi": "अपना व्यवसाय"
+  },
+  "work_salaried": {
+   "theme": "career",
+   "tone": "~",
+   "client": false,
+   "en": "salaried service",
+   "hi": "नौकरी"
+  },
+  "work_sales_management": {
+   "theme": "career",
+   "tone": "~",
+   "client": false,
+   "en": "sales, marketing or management",
+   "hi": "बिक्री और प्रबंधन"
+  },
+  "work_research": {
+   "theme": "career",
+   "tone": "~",
+   "client": false,
+   "en": "research work",
+   "hi": "शोध कार्य"
+  },
+  "career_rise": {
+   "theme": "career",
+   "tone": "+",
+   "client": false,
+   "en": "rise in career",
+   "hi": "करियर में उन्नति"
+  },
+  "education_progress": {
+   "theme": "learning",
+   "tone": "+",
+   "client": false,
+   "en": "progress in studies",
+   "hi": "पढ़ाई में प्रगति"
+  }
+ },
+ "entries": {
+  "astrology_of_professions_1": {
+   "domain": "method",
+   "maps_to": "engine/work_ontology.py:significators",
+   "status": "partial",
+   "needs": "education-stream mapping per planet (liberal/semi-technical/technical)",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_2": {
+   "domain": "method",
+   "maps_to": "engine/work_ontology.py:significators",
+   "status": "partial",
+   "needs": "education-stream mapping per planet (liberal/semi-technical/technical)",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_3": {
+   "domain": "method",
+   "maps_to": "engine/work_ontology.py:significators",
+   "status": "partial",
+   "needs": "education-stream mapping per planet (liberal/semi-technical/technical)",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_4": {
+   "domain": "method",
+   "maps_to": "engine/work_ontology.py:significators",
+   "status": "partial",
+   "needs": "education-stream mapping per planet (liberal/semi-technical/technical)",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_5": {
+   "domain": "method",
+   "maps_to": "engine/work_ontology.py:significators",
+   "status": "partial",
+   "needs": "education-stream mapping per planet (liberal/semi-technical/technical)",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_6": {
+   "domain": "method",
+   "maps_to": "engine/work_ontology.py:significators",
+   "status": "partial",
+   "needs": "education-stream mapping per planet (liberal/semi-technical/technical)",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_7": {
+   "domain": "method",
+   "maps_to": "engine/work_ontology.py:significators",
+   "status": "partial",
+   "needs": "education-stream mapping per planet (liberal/semi-technical/technical)",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_8": {
+   "domain": "method",
+   "maps_to": "engine/work_ontology.py:significators",
+   "status": "partial",
+   "needs": "education-stream mapping per planet (liberal/semi-technical/technical)",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_9": {
+   "domain": "method",
+   "maps_to": "engine/work_ontology.py:significators",
+   "status": "partial",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_10": {
+   "domain": "method",
+   "maps_to": "engine/work_ontology.py:significators",
+   "status": "partial",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_11": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "technical/non-technical scoring of planets and signs on houses 2, 4, 5",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_12": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test (sign with its lord's support, benefics in/aspecting it or on both sides) on lagna or 10th",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_13": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test (sign with its lord's support, benefics in/aspecting it or on both sides) on lagna or 10th",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_14": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test (sign with its lord's support, benefics in/aspecting it or on both sides) on lagna or 10th",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_15": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test (sign with its lord's support, benefics in/aspecting it or on both sides) on lagna or 10th",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_16": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test (sign with its lord's support, benefics in/aspecting it or on both sides) on lagna or 10th",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_17": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test (sign with its lord's support, benefics in/aspecting it or on both sides) on lagna or 10th",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_18": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test (sign with its lord's support, benefics in/aspecting it or on both sides) on lagna or 10th",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_19": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test (sign with its lord's support, benefics in/aspecting it or on both sides) on lagna or 10th",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "astrology_of_professions_20": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test (sign with its lord's support, benefics in/aspecting it or on both sides) on lagna or 10th",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_21": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test (sign with its lord's support, benefics in/aspecting it or on both sides) on lagna or 10th",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_22": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test (sign with its lord's support, benefics in/aspecting it or on both sides) on lagna or 10th",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_23": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test (sign with its lord's support, benefics in/aspecting it or on both sides) on lagna or 10th",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_24": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "count of planets by modality (5 or more)",
+   "traits": [
+    {
+     "key": "work_sales_management",
+     "tone": "~"
+    },
+    {
+     "key": "fond_of_travel",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "astrology_of_professions_25": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "count of planets by modality (5 or more)",
+   "traits": [
+    {
+     "key": "work_research",
+     "tone": "+"
+    },
+    {
+     "key": "stability",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_26": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "count of planets by element (5 or more)",
+   "traits": [
+    {
+     "key": "work_engineering",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_27": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "count of planets by element (5 or more)",
+   "traits": [
+    {
+     "key": "work_administration",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_28": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "count of planets by element (5 or more)",
+   "traits": [
+    {
+     "key": "work_research",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_29": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "count of planets by element (5 or more)",
+   "traits": [
+    {
+     "key": "work_water_products",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_30": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_self_employed",
+     "tone": "+"
+    },
+    {
+     "key": "self_made",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "astrology_of_professions_31": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_family_trade",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "astrology_of_professions_32": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      3
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_literary",
+     "tone": "+"
+    },
+    {
+     "key": "long_journeys",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "astrology_of_professions_33": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_agriculture",
+     "tone": "+"
+    },
+    {
+     "key": "gains_from_property",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "astrology_of_professions_34": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_sales_management",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "astrology_of_professions_35": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      6
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_law",
+     "tone": "~"
+    },
+    {
+     "key": "work_medicine",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "astrology_of_professions_36": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      6
+     ]
+    },
+    {
+     "lord_aspected_by": [
+      10,
+      "Saturn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "low_status",
+     "tone": "-"
+    },
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "astrology_of_professions_37": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      7
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "lives_abroad",
+     "tone": "+"
+    },
+    {
+     "key": "gains_from_travel",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "astrology_of_professions_38": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      8
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "career_setback",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "astrology_of_professions_39": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      8
+     ]
+    },
+    {
+     "lord_with": [
+      10,
+      "Jupiter"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_religious_teaching",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_40": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_religious_teaching",
+     "tone": "+"
+    },
+    {
+     "key": "work_family_trade",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_41": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      11
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "leadership",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "astrology_of_professions_42": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      12
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "earns_away_from_home",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "astrology_of_professions_43": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Sun",
+      "Rahu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_law",
+     "tone": "~"
+    },
+    {
+     "key": "work_medicine",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_44": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Sun",
+      "Ketu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_spying",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "astrology_of_professions_45": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Moon",
+      "Rahu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_medicine",
+     "tone": "~"
+    },
+    {
+     "key": "perceptive",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_46": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Moon",
+      "Ketu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_medicine",
+     "tone": "~"
+    },
+    {
+     "key": "perceptive",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_47": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Mars",
+      "Rahu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "fond_of_travel",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_48": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Mars",
+      "Ketu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_fighting",
+     "tone": "~"
+    },
+    {
+     "key": "work_performing_arts",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_49": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Mercury",
+      "Rahu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_sales_management",
+     "tone": "~"
+    },
+    {
+     "key": "inventive",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_50": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Mercury",
+      "Ketu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_computers",
+     "tone": "+"
+    },
+    {
+     "key": "work_research",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_51": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Jupiter",
+      "Rahu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_sales_management",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_52": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Jupiter",
+      "Ketu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "teaching",
+     "tone": "~"
+    },
+    {
+     "key": "technical_skill",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_53": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Venus",
+      "Rahu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_media_screen",
+     "tone": "~"
+    },
+    {
+     "key": "work_performing_arts",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "astrology_of_professions_54": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Venus",
+      "Ketu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_computers",
+     "tone": "~"
+    },
+    {
+     "key": "work_luxury_goods",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_55": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Moon",
+      "Mars"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_engineering",
+     "tone": "~"
+    },
+    {
+     "key": "work_literary",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_56": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Moon",
+      "Jupiter"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_priest",
+     "tone": "~"
+    },
+    {
+     "key": "work_sales_management",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_57": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Moon",
+      "Mercury"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_water_products",
+     "tone": "~"
+    },
+    {
+     "key": "work_literary",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_58": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Mars",
+      "Mercury"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_journalism",
+     "tone": "~"
+    },
+    {
+     "key": "work_metals",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_59": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Mercury",
+      "Venus"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_fashion_design",
+     "tone": "~"
+    },
+    {
+     "key": "work_journalism",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_60": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Jupiter",
+      "Saturn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_law",
+     "tone": "~"
+    },
+    {
+     "key": "judge",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_61": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "artistic",
+     "tone": "+"
+    },
+    {
+     "key": "work_performing_arts",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_62": {
+   "domain": "method",
+   "maps_to": "engine/paths.py",
+   "status": "not_built",
+   "needs": "weighted 2/4/5 education scoring",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_63": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "lagna-lord friendship with D24 lagna lord",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_64": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "dasha_lord_of": 1
+      },
+      {
+       "dasha_lord_of": 4
+      },
+      {
+       "dasha_lord_of": 5
+      },
+      {
+       "dasha_lord_of": 9
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "education_progress",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "astrology_of_professions_65": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "bhukti/pratyantar lordship atoms",
+   "traits": [
+    {
+     "key": "education_progress",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "astrology_of_professions_66": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "count of planets in a range of houses",
+   "traits": [
+    {
+     "key": "work_self_employed",
+     "tone": "~"
+    },
+    {
+     "key": "leadership",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_67#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        1
+       ]
+      },
+      {
+       "aspects_house": [
+        "Sun",
+        1
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Sun"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Sun"
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        1
+       ]
+      },
+      {
+       "aspects_house": [
+        "Moon",
+        1
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Moon"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Moon"
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        1
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mars",
+        1
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Mars"
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        1
+       ]
+      },
+      {
+       "aspects_house": [
+        "Rahu",
+        1
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Rahu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_self_employed",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.25,
+   "advisable": true,
+   "note": "condition is met by most charts; low weight"
+  },
+  "astrology_of_professions_67#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Sun",
+        10
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Sun"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Sun"
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Moon",
+        10
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Moon"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Moon"
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mars",
+        10
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Mars"
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Rahu",
+        10
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Rahu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_self_employed",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.25,
+   "advisable": true,
+   "note": "condition is met by most charts; low weight"
+  },
+  "astrology_of_professions_68": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "dignity": [
+        "Saturn",
+        "own"
+       ]
+      },
+      {
+       "dignity": [
+        "Saturn",
+        "exalted"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        10
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Saturn",
+        "Sun"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Saturn",
+        "Sun"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Sun",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Saturn",
+        "Moon"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Saturn",
+        "Moon"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Saturn"
+       ]
+      }
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "in_house": [
+         "Saturn",
+         6
+        ]
+       },
+       {
+        "in_house": [
+         "Saturn",
+         8
+        ]
+       },
+       {
+        "in_house": [
+         "Saturn",
+         12
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_self_employed",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "astrology_of_professions_69": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "dignity": [
+        "Saturn",
+        "debilitated"
+       ]
+      },
+      {
+       "combust": "Saturn"
+      },
+      {
+       "in_house": [
+        "Saturn",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        10
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Saturn",
+        "Sun"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Saturn",
+        "Sun"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Sun",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Saturn",
+        "Moon"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Saturn",
+        "Moon"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Saturn"
+       ]
+      }
+     ]
+    },
+    {
+     "not": {
+      "any": [
+       {
+        "lagna": "Taurus"
+       },
+       {
+        "lagna": "Libra"
+       }
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_salaried",
+     "tone": "~"
+    }
+   ],
+   "weight": 1.0,
+   "note": "planetary-war case not coded",
+   "advisable": true
+  },
+  "astrology_of_professions_70": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "Saturn soundness across D1, D9, D10 with dasha",
+   "traits": [
+    {
+     "key": "work_self_employed",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_71": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "comparative strength of 6th house/lord against lagna/lord",
+   "traits": [
+    {
+     "key": "work_salaried",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_72": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "dhana-yoga strength score",
+   "traits": [
+    {
+     "key": "work_self_employed",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_73": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        3,
+        9
+       ]
+      },
+      {
+       "lords_exchange": [
+        3,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        3,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        3
+       ]
+      },
+      {
+       "lords_together": [
+        3,
+        10
+       ]
+      },
+      {
+       "lords_exchange": [
+        3,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        3,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_self_employed",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_74": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "Indu lagna computation and strength",
+   "traits": [
+    {
+     "key": "work_self_employed",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_75": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "count of planets improving dignity from D1 to D9",
+   "traits": [
+    {
+     "key": "career_rise",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_76": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py",
+   "status": "not_built",
+   "needs": "Chara dasha with Jaimini aspects; karaka/Indu-lagna/transit tests for event timing",
+   "traits": [
+    {
+     "key": "career_rise",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_77": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py",
+   "status": "not_built",
+   "needs": "Chara dasha with Jaimini aspects; karaka/Indu-lagna/transit tests for event timing",
+   "traits": [
+    {
+     "key": "career_rise",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_78": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py",
+   "status": "not_built",
+   "needs": "Chara dasha with Jaimini aspects; karaka/Indu-lagna/transit tests for event timing",
+   "traits": [
+    {
+     "key": "career_rise",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_79": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py",
+   "status": "not_built",
+   "needs": "Chara dasha with Jaimini aspects; karaka/Indu-lagna/transit tests for event timing",
+   "traits": [
+    {
+     "key": "career_rise",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_80": {
+   "domain": "method",
+   "maps_to": "engine/jaimini.py",
+   "status": "not_built",
+   "needs": "Chara dasha with Jaimini aspects; karaka/Indu-lagna/transit tests for event timing",
+   "traits": [
+    {
+     "key": "career_rise",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_81": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "dasha lord's link with the Amatyakaraka planet",
+   "traits": [
+    {
+     "key": "career_rise",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_82": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "pada (arudha) lagna",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_83": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "transit of running dasha lords over 1/6/10 and their lords",
+   "traits": [
+    {
+     "key": "career_rise",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_84": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "retrograde": "@dasha"
+        },
+        {
+         "not": {
+          "any": [
+           {
+            "dasha": "Rahu"
+           },
+           {
+            "dasha": "Ketu"
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "dignity": [
+        "@dasha",
+        "debilitated"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "career_setback",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_85": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 5
+    }
+   ],
+   "traits": [
+    {
+     "key": "career_setback",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_86#a": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Saturn"
+    },
+    {
+     "bhukti": "Venus"
+    }
+   ],
+   "traits": [
+    {
+     "key": "career_setback",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_86#b": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Rahu"
+    },
+    {
+     "bhukti": "Venus"
+    }
+   ],
+   "traits": [
+    {
+     "key": "career_setback",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_87": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "transit of running dasha lords over named houses/planets",
+   "traits": [
+    {
+     "key": "career_setback",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_88#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        1,
+        6
+       ]
+      },
+      {
+       "lords_exchange": [
+        1,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        1
+       ]
+      },
+      {
+       "lords_together": [
+        1,
+        8
+       ]
+      },
+      {
+       "lords_exchange": [
+        1,
+        8
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        8
+       ]
+      },
+      {
+       "lord_in": [
+        8,
+        1
+       ]
+      },
+      {
+       "lords_together": [
+        1,
+        12
+       ]
+      },
+      {
+       "lords_exchange": [
+        1,
+        12
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        12
+       ]
+      },
+      {
+       "lord_in": [
+        12,
+        1
+       ]
+      },
+      {
+       "lords_together": [
+        10,
+        6
+       ]
+      },
+      {
+       "lords_exchange": [
+        10,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        10
+       ]
+      },
+      {
+       "lords_together": [
+        10,
+        8
+       ]
+      },
+      {
+       "lords_exchange": [
+        10,
+        8
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        8
+       ]
+      },
+      {
+       "lord_in": [
+        8,
+        10
+       ]
+      },
+      {
+       "lords_together": [
+        10,
+        12
+       ]
+      },
+      {
+       "lords_exchange": [
+        10,
+        12
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        12
+       ]
+      },
+      {
+       "lord_in": [
+        12,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "career_setback",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.25,
+   "advisable": true,
+   "note": "condition is met by most charts; low weight"
+  },
+  "astrology_of_professions_88#b": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "Amatyakaraka link with 6/8/12 and dasha-junction flag",
+   "traits": [
+    {
+     "key": "career_setback",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_89": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "combined lagna, pada-lagna and Karakamsa profession reading",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_90": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "D10 left-out signs, their lords and occupants",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_91": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        5,
+        6
+       ]
+      },
+      {
+       "lords_exchange": [
+        5,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        5,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        5
+       ]
+      },
+      {
+       "lords_together": [
+        5,
+        12
+       ]
+      },
+      {
+       "lords_exchange": [
+        5,
+        12
+       ]
+      },
+      {
+       "lord_in": [
+        5,
+        12
+       ]
+      },
+      {
+       "lord_in": [
+        12,
+        5
+       ]
+      },
+      {
+       "lords_together": [
+        10,
+        6
+       ]
+      },
+      {
+       "lords_exchange": [
+        10,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        10
+       ]
+      },
+      {
+       "lords_together": [
+        10,
+        12
+       ]
+      },
+      {
+       "lords_exchange": [
+        10,
+        12
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        12
+       ]
+      },
+      {
+       "lord_in": [
+        12,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_medicine",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_92": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        1
+       ]
+      },
+      {
+       "aspects_house": [
+        "Jupiter",
+        1
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Jupiter"
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        5
+       ]
+      },
+      {
+       "aspects_house": [
+        "Jupiter",
+        5
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        5,
+        "Jupiter"
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Jupiter",
+        10
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Jupiter"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_medicine",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.25,
+   "note": "10th-from-Moon clause not coded",
+   "advisable": true
+  },
+  "astrology_of_professions_93": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Saturn"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Mars"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Rahu"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Ketu"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Ketu"
+       ]
+      },
+      {
+       "from_planet": [
+        "Saturn",
+        "Moon",
+        8
+       ]
+      },
+      {
+       "from_planet": [
+        "Mars",
+        "Moon",
+        8
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_medicine",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.25,
+   "advisable": true,
+   "note": "condition is met by most charts; low weight"
+  },
+  "astrology_of_professions_94": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Sun",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Sun",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Sun",
+        "Ketu"
+       ]
+      },
+      {
+       "dusthana": "Sun"
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Moon",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Mars"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Ketu"
+       ]
+      },
+      {
+       "dusthana": "Moon"
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_medicine",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_95": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "house-lord links inside D9 and D10",
+   "traits": [
+    {
+     "key": "work_medicine",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_96": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "dasha lord link with 5th, with age window",
+   "traits": [
+    {
+     "key": "work_medicine",
+     "tone": "+"
+    },
+    {
+     "key": "education_progress",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_97": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        2,
+        6
+       ]
+      },
+      {
+       "lords_exchange": [
+        2,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        2
+       ]
+      },
+      {
+       "lords_together": [
+        2,
+        9
+       ]
+      },
+      {
+       "lords_exchange": [
+        2,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        2
+       ]
+      },
+      {
+       "lords_together": [
+        6,
+        9
+       ]
+      },
+      {
+       "lords_exchange": [
+        6,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        6
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_law",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_98": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Jupiter",
+        "Saturn"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Jupiter",
+        "Saturn"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Saturn",
+        "Jupiter"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_law",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_99": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "Amatyakaraka planet's link with named houses",
+   "traits": [
+    {
+     "key": "work_law",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_100": {
+   "domain": "natal",
+   "cond": [
+    {
+     "karaka": [
+      "amatya",
+      "Mars"
+     ]
+    },
+    {
+     "any": [
+      {
+       "lords_together": [
+        2,
+        6
+       ]
+      },
+      {
+       "lords_exchange": [
+        2,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        2
+       ]
+      },
+      {
+       "lords_together": [
+        2,
+        9
+       ]
+      },
+      {
+       "lords_exchange": [
+        2,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        2
+       ]
+      },
+      {
+       "lords_together": [
+        6,
+        9
+       ]
+      },
+      {
+       "lords_exchange": [
+        6,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        6
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_law",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "note": "constellation-lord clause not coded; Rahu/Ketu are never Amatyakaraka in the 7-karaka engine",
+   "advisable": true
+  },
+  "astrology_of_professions_101": {
+   "domain": "natal",
+   "cond": [
+    {
+     "karaka": [
+      "amatya",
+      "Mercury"
+     ]
+    },
+    {
+     "any": [
+      {
+       "lords_together": [
+        2,
+        6
+       ]
+      },
+      {
+       "lords_exchange": [
+        2,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        2
+       ]
+      },
+      {
+       "lords_together": [
+        2,
+        9
+       ]
+      },
+      {
+       "lords_exchange": [
+        2,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        2
+       ]
+      },
+      {
+       "lords_together": [
+        6,
+        9
+       ]
+      },
+      {
+       "lords_exchange": [
+        6,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        6
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_law",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "note": "constellation-lord clause not coded; Rahu/Ketu are never Amatyakaraka in the 7-karaka engine",
+   "advisable": true
+  },
+  "astrology_of_professions_102": {
+   "domain": "natal",
+   "cond": [
+    {
+     "karaka": [
+      "amatya",
+      "Saturn"
+     ]
+    },
+    {
+     "any": [
+      {
+       "lords_together": [
+        2,
+        6
+       ]
+      },
+      {
+       "lords_exchange": [
+        2,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        2
+       ]
+      },
+      {
+       "lords_together": [
+        2,
+        9
+       ]
+      },
+      {
+       "lords_exchange": [
+        2,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        2
+       ]
+      },
+      {
+       "lords_together": [
+        6,
+        9
+       ]
+      },
+      {
+       "lords_exchange": [
+        6,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        6
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_law",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "note": "constellation-lord clause not coded; Rahu/Ketu are never Amatyakaraka in the 7-karaka engine",
+   "advisable": true
+  },
+  "astrology_of_professions_103": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        4
+       ]
+      },
+      {
+       "aspects_house": [
+        "Sun",
+        4
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Sun"
+       ]
+      },
+      {
+       "in_house": [
+        "Sun",
+        5
+       ]
+      },
+      {
+       "aspects_house": [
+        "Sun",
+        5
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Sun"
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        4
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        4
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Saturn"
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        5
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        5
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Saturn"
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        4
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mars",
+        4
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Mars"
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        5
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mars",
+        5
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Mars"
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        4
+       ]
+      },
+      {
+       "aspects_house": [
+        "Rahu",
+        4
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Rahu"
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        5
+       ]
+      },
+      {
+       "aspects_house": [
+        "Rahu",
+        5
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Rahu"
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        4
+       ]
+      },
+      {
+       "aspects_house": [
+        "Ketu",
+        4
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Ketu"
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        5
+       ]
+      },
+      {
+       "aspects_house": [
+        "Ketu",
+        5
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "technical_skill",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.25,
+   "advisable": true,
+   "note": "condition is met by most charts; low weight"
+  },
+  "astrology_of_professions_104": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Saturn",
+        "Ketu"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Saturn",
+        "Ketu"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Ketu",
+        "Saturn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_engineering",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_105": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        5,
+        10
+       ]
+      },
+      {
+       "lords_exchange": [
+        5,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        5,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        4
+       ]
+      },
+      {
+       "aspects_house": [
+        "Sun",
+        4
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Sun"
+       ]
+      },
+      {
+       "in_house": [
+        "Sun",
+        5
+       ]
+      },
+      {
+       "aspects_house": [
+        "Sun",
+        5
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Sun"
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        4
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        4
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Saturn"
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        5
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        5
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Saturn"
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        4
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mars",
+        4
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Mars"
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        5
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mars",
+        5
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Mars"
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        4
+       ]
+      },
+      {
+       "aspects_house": [
+        "Rahu",
+        4
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Rahu"
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        5
+       ]
+      },
+      {
+       "aspects_house": [
+        "Rahu",
+        5
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Rahu"
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        4
+       ]
+      },
+      {
+       "aspects_house": [
+        "Ketu",
+        4
+       ]
+      },
+      {
+       "lord_with": [
+        4,
+        "Ketu"
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        5
+       ]
+      },
+      {
+       "aspects_house": [
+        "Ketu",
+        5
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_engineering",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_106": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 10
+    }
+   ],
+   "traits": [
+    {
+     "key": "career_rise",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_107#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Saturn",
+      "Moon"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "technical_skill",
+     "tone": "~"
+    },
+    {
+     "key": "work_engineering",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_107#b": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha": "Saturn"
+    },
+    {
+     "bhukti": "Moon"
+    }
+   ],
+   "traits": [
+    {
+     "key": "technical_skill",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_108": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        1,
+        6
+       ]
+      },
+      {
+       "lords_exchange": [
+        1,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        1
+       ]
+      },
+      {
+       "lords_together": [
+        1,
+        10
+       ]
+      },
+      {
+       "lords_exchange": [
+        1,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        1
+       ]
+      },
+      {
+       "lords_together": [
+        6,
+        10
+       ]
+      },
+      {
+       "lords_exchange": [
+        6,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        6
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_administration",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_109": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        3,
+        10
+       ]
+      },
+      {
+       "lords_exchange": [
+        3,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        3,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_administration",
+     "tone": "+"
+    },
+    {
+     "key": "career_rise",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_110": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Sun",
+        10
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Sun"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Sun"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Jupiter",
+        10
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Jupiter"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_administration",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": true
+  },
+  "astrology_of_professions_111": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        10
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Saturn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_administration",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_112": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Mars",
+        "Mercury"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mercury",
+        "Mars"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    },
+    {
+     "key": "work_literary",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_113": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "Amatyakaraka strength and house",
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_114": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "Amatyakaraka position from Atmakaraka in D9",
+   "traits": [
+    {
+     "key": "career_rise",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_115": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        2,
+        5
+       ]
+      },
+      {
+       "lords_exchange": [
+        2,
+        5
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        5
+       ]
+      },
+      {
+       "lord_in": [
+        5,
+        2
+       ]
+      },
+      {
+       "lords_together": [
+        2,
+        10
+       ]
+      },
+      {
+       "lords_exchange": [
+        2,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        2
+       ]
+      },
+      {
+       "lords_together": [
+        5,
+        10
+       ]
+      },
+      {
+       "lords_exchange": [
+        5,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        5,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        5
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_accounts",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_116": {
+   "domain": "method",
+   "maps_to": "engine/work_ontology.py:significators",
+   "status": "partial",
+   "needs": "planet weights for accountancy",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_117": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "aspects_house": [
+        "Mars",
+        2
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        2,
+        "Mars"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_accounts",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_118": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "speciality lookup by Amatyakaraka planet",
+   "traits": [
+    {
+     "key": "work_accounts",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_119": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "dasha lord link with 6, 10 and Amatyakaraka",
+   "traits": [
+    {
+     "key": "work_accounts",
+     "tone": "+"
+    },
+    {
+     "key": "career_rise",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_120": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        3,
+        10
+       ]
+      },
+      {
+       "lords_exchange": [
+        3,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        3,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lords_together": [
+        3,
+        5
+       ]
+      },
+      {
+       "lords_exchange": [
+        3,
+        5
+       ]
+      },
+      {
+       "lord_in": [
+        3,
+        5
+       ]
+      },
+      {
+       "lord_in": [
+        5,
+        3
+       ]
+      },
+      {
+       "lords_together": [
+        5,
+        10
+       ]
+      },
+      {
+       "lords_exchange": [
+        5,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        5,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        5
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_journalism",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_121": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Mercury",
+        "Mars"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mercury",
+        "Mars"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mars",
+        "Mercury"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_journalism",
+     "tone": "~"
+    },
+    {
+     "key": "writing_skill",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_122#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        6,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_salaried",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_122#b": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        10,
+        11
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        11
+       ]
+      },
+      {
+       "lord_in": [
+        11,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_self_employed",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_123#a": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Venus",
+        "Moon"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Venus",
+        "Moon"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Moon",
+        "Venus"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_media_screen",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_123#b": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "Amatyakaraka link with Mercury/Mars/Saturn/Jupiter",
+   "traits": [
+    {
+     "key": "work_journalism",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_124": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Venus",
+        1
+       ]
+      },
+      {
+       "aspects_house": [
+        "Venus",
+        1
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Venus"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        1,
+        "Venus"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_media_screen",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_125": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "combust": "Venus"
+      },
+      {
+       "dignity": [
+        "Venus",
+        "debilitated"
+       ]
+      },
+      {
+       "with": [
+        "Venus",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Venus",
+        "Ketu"
+       ]
+      },
+      {
+       "with": [
+        "Venus",
+        "Saturn"
+       ]
+      },
+      {
+       "with": [
+        "Venus",
+        "Mars"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_media_screen",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "astrology_of_professions_126": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        2,
+        3
+       ]
+      },
+      {
+       "lords_exchange": [
+        2,
+        3
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        3
+       ]
+      },
+      {
+       "lord_in": [
+        3,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_media_screen",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_127": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        3,
+        5
+       ]
+      },
+      {
+       "lords_exchange": [
+        3,
+        5
+       ]
+      },
+      {
+       "lord_in": [
+        3,
+        5
+       ]
+      },
+      {
+       "lord_in": [
+        5,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_journalism",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_128": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        3,
+        8
+       ]
+      },
+      {
+       "lords_exchange": [
+        3,
+        8
+       ]
+      },
+      {
+       "lord_in": [
+        3,
+        8
+       ]
+      },
+      {
+       "lord_in": [
+        8,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_journalism",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_129": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        3,
+        11
+       ]
+      },
+      {
+       "lords_exchange": [
+        3,
+        11
+       ]
+      },
+      {
+       "lord_in": [
+        3,
+        11
+       ]
+      },
+      {
+       "lord_in": [
+        11,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_media_screen",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_130": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        7,
+        5
+       ]
+      },
+      {
+       "lords_exchange": [
+        7,
+        5
+       ]
+      },
+      {
+       "lord_in": [
+        7,
+        5
+       ]
+      },
+      {
+       "lord_in": [
+        5,
+        7
+       ]
+      },
+      {
+       "lords_together": [
+        7,
+        2
+       ]
+      },
+      {
+       "lords_exchange": [
+        7,
+        2
+       ]
+      },
+      {
+       "lord_in": [
+        7,
+        2
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        7
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_media_screen",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_131": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mercury",
+        2
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mercury",
+        2
+       ]
+      },
+      {
+       "lord_with": [
+        2,
+        "Mercury"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        2,
+        "Mercury"
+       ]
+      },
+      {
+       "in_house": [
+        "Mercury",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mercury",
+        10
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Mercury"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Mercury"
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        2
+       ]
+      },
+      {
+       "aspects_house": [
+        "Moon",
+        2
+       ]
+      },
+      {
+       "lord_with": [
+        2,
+        "Moon"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        2,
+        "Moon"
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Moon",
+        10
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Moon"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Moon"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_media_screen",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.25,
+   "advisable": true,
+   "note": "condition is met by most charts; low weight"
+  },
+  "astrology_of_professions_132": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "Amatyakaraka link with Jupiter/Mercury",
+   "traits": [
+    {
+     "key": "work_media_screen",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_133": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        3,
+        9
+       ]
+      },
+      {
+       "lords_exchange": [
+        3,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        3,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        3
+       ]
+      },
+      {
+       "lords_together": [
+        3,
+        12
+       ]
+      },
+      {
+       "lords_exchange": [
+        3,
+        12
+       ]
+      },
+      {
+       "lord_in": [
+        3,
+        12
+       ]
+      },
+      {
+       "lord_in": [
+        12,
+        3
+       ]
+      },
+      {
+       "lords_together": [
+        9,
+        12
+       ]
+      },
+      {
+       "lords_exchange": [
+        9,
+        12
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        12
+       ]
+      },
+      {
+       "lord_in": [
+        12,
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_fashion_design",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_134": {
+   "domain": "method",
+   "maps_to": "engine/work_ontology.py:significators",
+   "status": "partial",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_135": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        2
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mars",
+        2
+       ]
+      },
+      {
+       "lord_with": [
+        2,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        2,
+        "Mars"
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Mars",
+        10
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Mars"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        2
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        2
+       ]
+      },
+      {
+       "lord_with": [
+        2,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        2,
+        "Saturn"
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        10
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Saturn"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_fashion_design",
+     "tone": "~"
+    },
+    {
+     "key": "self_made",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_136": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "Amatyakaraka link with Venus/Moon/Rahu and houses 2,3,11",
+   "traits": [
+    {
+     "key": "work_fashion_design",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_137": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "dasha_lord_of": 3
+      },
+      {
+       "dasha_lord_of": 9
+      },
+      {
+       "dasha_lord_of": 12
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_fashion_design",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_138": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        2,
+        4
+       ]
+      },
+      {
+       "lords_exchange": [
+        2,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        4,
+        2
+       ]
+      },
+      {
+       "lords_together": [
+        2,
+        7
+       ]
+      },
+      {
+       "lords_exchange": [
+        2,
+        7
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        7
+       ]
+      },
+      {
+       "lord_in": [
+        7,
+        2
+       ]
+      },
+      {
+       "lords_together": [
+        2,
+        10
+       ]
+      },
+      {
+       "lords_exchange": [
+        2,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        2
+       ]
+      },
+      {
+       "lords_together": [
+        4,
+        10
+       ]
+      },
+      {
+       "lords_exchange": [
+        4,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        4,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        4
+       ]
+      },
+      {
+       "lords_together": [
+        7,
+        10
+       ]
+      },
+      {
+       "lords_exchange": [
+        7,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        7,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        7
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_hospitality",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.25,
+   "advisable": true,
+   "note": "condition is met by most charts; low weight"
+  },
+  "astrology_of_professions_139": {
+   "domain": "method",
+   "maps_to": "engine/work_model.py",
+   "status": "not_built",
+   "needs": "rank level from 6th against 10th",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_140": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Venus",
+        "Rahu"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Venus",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Moon",
+        "Rahu"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Rahu",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        2
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_hospitality",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_141": {
+   "domain": "method",
+   "maps_to": "engine/work_ontology.py:significators",
+   "status": "partial",
+   "needs": "department lookup by planet linked with Venus/Rahu",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_142": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "dasha": "Rahu"
+      },
+      {
+       "dasha": "Venus"
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_hospitality",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_143": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        3,
+        6
+       ]
+      },
+      {
+       "lords_exchange": [
+        3,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        3,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        3
+       ]
+      },
+      {
+       "lords_together": [
+        3,
+        9
+       ]
+      },
+      {
+       "lords_exchange": [
+        3,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        3,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        3
+       ]
+      },
+      {
+       "lords_together": [
+        6,
+        9
+       ]
+      },
+      {
+       "lords_exchange": [
+        6,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        6,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        6
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_computers",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_144": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        5,
+        10
+       ]
+      },
+      {
+       "lords_exchange": [
+        5,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        5,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "with": [
+        "Mercury",
+        "Ketu"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mercury",
+        "Ketu"
+       ]
+      },
+      {
+       "with": [
+        "Venus",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_computers",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_145": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Ketu",
+        "Mercury"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Mercury",
+        "Ketu"
+       ]
+      },
+      {
+       "aspected_by": [
+        "Ketu",
+        "Mercury"
+       ]
+      },
+      {
+       "with": [
+        "Ketu",
+        "Venus"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_computers",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_146": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "Amatyakaraka link with Ketu/Mercury and houses 2,6,10",
+   "traits": [
+    {
+     "key": "work_computers",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_147": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "dasha_lord_of": 4
+      },
+      {
+       "dasha_lord_of": 5
+      },
+      {
+       "dasha_lord_of": 10
+      },
+      {
+       "dasha": "Ketu"
+      },
+      {
+       "dasha": "Mercury"
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_computers",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_148": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "Amatyakaraka strength in D9 and placement in D10",
+   "traits": [
+    {
+     "key": "modest_wealth",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "astrology_of_professions_149": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test plus named planet strength",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_150": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test plus named planet strength",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_151": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test plus named planet strength",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_152": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test plus named planet strength",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "astrology_of_professions_153": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test plus named planet strength",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_154": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test plus named planet strength",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_155": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test plus named planet strength",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_156": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test plus named planet strength",
+   "advisable": false,
+   "weight": 1.0
+  },
+  "astrology_of_professions_157": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "strong-sign test plus named planet strength",
+   "advisable": true,
+   "weight": 1.0
+  },
+  "astrology_of_professions_158": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Sun",
+      "Moon"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "technical_skill",
+     "tone": "~"
+    },
+    {
+     "key": "work_research",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_159": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Sun",
+      "Mars"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_administration",
+     "tone": "~"
+    },
+    {
+     "key": "work_fighting",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "astrology_of_professions_160": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Sun",
+      "Mercury"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "teaching",
+     "tone": "+"
+    },
+    {
+     "key": "writing_skill",
+     "tone": "+"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_161": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Moon",
+      "Saturn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "teaching",
+     "tone": "~"
+    },
+    {
+     "key": "animal_work",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_162": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Mars",
+      "Jupiter"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_law",
+     "tone": "~"
+    },
+    {
+     "key": "work_literary",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_163": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Mars",
+      "Venus"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_fashion_design",
+     "tone": "~"
+    },
+    {
+     "key": "work_luxury_goods",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_164": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Mars",
+      "Saturn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_manual_labour",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "astrology_of_professions_165": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Mercury",
+      "Jupiter"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_literary",
+     "tone": "~"
+    },
+    {
+     "key": "work_accounts",
+     "tone": "~"
+    },
+    {
+     "key": "judge",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_166": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Jupiter",
+      "Venus"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_law",
+     "tone": "~"
+    },
+    {
+     "key": "work_performing_arts",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_167": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Venus",
+      "Saturn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_agriculture",
+     "tone": "~"
+    },
+    {
+     "key": "work_fashion_design",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_168": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "loss_of_position",
+     "tone": "-"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "astrology_of_professions_169": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      2
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        10,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Mars"
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Ketu"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Rahu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "career_setback",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "astrology_of_professions_170": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "work_royal_service",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": true
+  },
+  "astrology_of_professions_171": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      6
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        10,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Mars"
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Ketu"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Rahu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "career_setback",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "astrology_of_professions_172": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        10,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Mars"
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Ketu"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Mars"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Rahu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "loss_of_position",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "astrology_of_professions_173": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      8
+     ]
+    },
+    {
+     "in_house": [
+      "Saturn",
+      8
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "harsh_duties",
+     "tone": "~"
+    }
+   ],
+   "weight": 0.5,
+   "advisable": false
+  },
+  "astrology_of_professions_174": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      12
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        10,
+        "Rahu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "questionable_means",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "astrology_of_professions_175": {
+   "domain": "method",
+   "maps_to": "engine/work_profile.py",
+   "status": "not_built",
+   "needs": "6-9 link counted from Karakamsa as well as lagna",
+   "traits": [
+    {
+     "key": "judge",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  }
+ }
+}

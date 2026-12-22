@@ -1,0 +1,103 @@
+"""Knowledge adopted (and rejected) by the knowledge scout. Owner's ask, 15 Dec 2026: scout teachers, learn
+their topics, validate each against better sources, include what passes, and keep doing it daily.
+
+Same tiers as teacher_notes.py: A 1.0 classical text, B 0.7 several independent modern authorities,
+C 0.4 single teacher or lists that disagree. Teacher claims are restated in our words. Guarantees
+("100%", "definitely") are never adopted; where a teacher and a text differ, the text wins.
+The daily run appends here (see tarot-talk/scouting/knowledge-scout/). Code lives in the module named.
+"""
+
+WEIGHT = {"A": 1.0, "B": 0.7, "C": 0.4}
+
+# (id, tier, what the engine now knows, source, scouted from, engine module)
+ADOPTED = [
+ ("navatara_full", "A", "Nine taras from the birth star in three rounds (1/10/19 Janma ... 7/16/25 Naidhana, 8/17/26 Mitra, 9/18/27 Parama Mitra); full table per person",
+  "Muhurta Chintamani tarabala", "@officiallovegautam DgKnZqwzBX0, DgcM4boTiXo, DanU87CzlFx, DZxdESIzm1p", "engine/nakshatra_lore.py navatara"),
+ ("tara_days_conduct", "B", "On Naidhana-tara days avoid starting big purchases, loans or lending; Mitra/Parama Mitra days suit starts",
+  "tarabala in muhurta practice (Muhurta Chintamani); conduct wording ours", "@officiallovegautam DgKnZqwzBX0", "engine/daily.py tarabala (already); nakshatra_lore.navatara"),
+ ("dasha_lord_tara", "C", "Tara of the dasha lord's nakshatra from the birth star colours the dasha (Mitra good, Naidhana hard)",
+  "modern schools (SJC); no classical verse found", "@officiallovegautam DZxdESIzm1p", "engine/nakshatra_lore.py dasha_lord_tara"),
+ ("special_nakshatras", "A", "Special stars from janma: Karma 10, Adhana 19, Vainashika 23 (A); Sanghatika 16, Samudayika 18 (B); Jati 26, Desha 27 (C, counts differ); malefic vedha harms the matter, benefic helps",
+  "Phaladeepika 26.28 (Janma, Karma, Adhana, Vainashika); Sarvatobhadra passage of ch.26 and modern lists for the rest", "@officiallovegautam DewqWRYTkxs (called it 'Labh nakshatra'), DePWLUET0q0", "engine/nakshatra_lore.py special_nakshatras"),
+ ("manasa_nakshatra", "C", "Manasa (mind) star, 25th from janma; malefic transit there disturbs the mind",
+  "modern SJC teaching (25th; some 11th); teacher counts 25th with Abhijit", "@officiallovegautam DeMyFGjzH9c, DePWLUET0q0", "engine/nakshatra_lore.py special_nakshatras"),
+ ("transit_on_special", "B", "Malefic transiting a special star is flagged for that matter (occupation only; full Sarvatobhadra vedha queued)",
+  "Phaladeepika 26 Sarvatobhadra passage, simplified", "@officiallovegautam DePWLUET0q0", "engine/nakshatra_lore.py transit_on_special"),
+ ("nakshatra_mukha", "A", "Urdhva / Adho / Tiryak mukha stars (9 each) and the kind of work each suits",
+  "Muhurta Chintamani / Narada Samhita", "@officiallovegautam De_VVVET4jH", "engine/nakshatra_lore.py nakshatra_mukha"),
+ ("nakshatra_lochana", "B", "Andha / Manda / Madhya / Sulochana stars (4-cycle with Abhijit from Rohini) for lost-object questions",
+  "prashna and muhurta tradition, several texts agree", "@officiallovegautam DeG23wIzp0y (his list had two slips; corrected)", "engine/nakshatra_lore.py nakshatra_lochana"),
+ ("janma_paya", "C", "Paya from Moon's house: 1/6/11 gold, 2/5/9 silver, 3/7/10 copper, 4/8/12 iron",
+  "panchang practice; no verse traced; readings of each paya differ between sources", "@officiallovegautam Dbk0VN-TbB1", "engine/nakshatra_lore.py janma_paya"),
+ ("sav_trikona", "C", "SAV totals of Dharma(1,5,9) Artha(2,6,10) Kama(3,7,11) Moksha(4,8,12) trikonas show where life effort leans",
+  "modern Ashtakavarga teaching; trikona groups are classical", "@officiallovegautam DYZC427TklJ", "engine/nakshatra_lore.py sav_trikona"),
+ ("sav_wealth_balance", "C", "SAV(2nd)+SAV(11th)-SAV(12th) as a wealth balance number; no bands adopted",
+  "modern teaching; extends sav_flow (B)", "@officiallovegautam DcYGDoVzQnO", "engine/nakshatra_lore.py sav_wealth_balance"),
+ ("sav_income_house", "C", "The house that has the highest-SAV house as its 11th points to the field of best income",
+  "single modern teacher; logic from bhavat bhavam (B)", "@officiallovegautam DgkcjVPvkMv", "engine/nakshatra_lore.py sav_income_house"),
+ # 16 Dec 2026 daily run
+ ("d9_seventh_partner_nature", "C", "Planet in the D9 7th hints the partner's temperament: Venus romantic/stylish, Mars energetic/protective, Rahu intense/clever, Ketu detached/spiritual",
+  "single modern teacher; no classical verse (texts read the 7th lord's navamsha)", "@officiallovegautam DT9ZhIWk2Rn", "engine/nakshatra_lore.py d9_seventh_partner_nature"),
+ ("star_class_work", "A", "Each star class suits its own work: sthira lasting starts, laghu trade and learning, mridu friendship and clothes, chara travel; tikshna and ugra work held back",
+  "Brihat Samhita 98.6-11 (classes Kalaprakasika 21); BS 98.11 chara list has Hasta, not Punarvasu (kept as fallback)", "topic_queue build, 18 Dec 2026", "engine/nakshatra_lore.py star_class_work"),
+ # 19 Dec 2026 daily run
+ ("bhava_lord_verse", "A", "What each house lord gives in each of the 12 houses (all 144 placements), e.g. 9th lord in 4th: home, vehicles, devoted to mother; 9th lord in 12th: loss of fortune, spends on good acts",
+  "BPHS 24.1-144 (Santhanam), rules/corpus/bphs_24.json, coded", "@officiallovegautam DcvLpK4TsFM (9th lord by house); text wins where they differ", "engine/nakshatra_lore.py bhava_lord_verse"),
+ # 20 Dec 2026 daily run
+ ("upagraha_house_verse", "A", "What each upagraha (Dhuma, Vyatipata, Paridhi, Chapa, Dhwaja, Gulika, Pranapada) gives in each house, e.g. Dhuma in 9th: sons, fortune, religious; judge through its depositor",
+  "BPHS 25.2-87 (Santhanam), rules/corpus/bphs_25_31.json, coded", "BPHS read-list audit (topic_queue)", "engine/nakshatra_lore.py upagraha_house_verse"),
+ # 21 Dec 2026 daily run
+ ("chara_karakas_8", "A", "Eight-karaka variant: Sun to Saturn plus Rahu (Rahu counted as 30 minus his degrees), highest degree is Atmakaraka, then Amatya, Bhratru, Matru, Pitru, Putra, Gnati, Dara; same degree shares a karaka",
+  "BPHS 32.3-8, 32.13-17 (Santhanam), rules/corpus/bphs_32_34_39_40.json, coded", "BPHS read-list audit (topic_queue)", "engine/nakshatra_lore.py chara_karakas_8"),
+ ("ashwini_healing_theme", "C", "Ashwini's deities are the Ashvini Kumaras, physicians of the gods; it is a swift (laghu) star, so its themes are healing, help and quick starts",
+  "Deity: Taittiriya Brahmana (rules/remedy_universe.py); laghu class: engine/muhurta.py; healing link in several modern authorities", "officiallovegautam DY1n_IsT3mb", "theme only, no health claim; deity (A) and laghu class (A) are facts, the healing theme joins them (C); 'their presence heals others' not adopted"),
+ # 22 Dec 2026 daily run
+ ("lord_amsa_verse", "A", "What a kendra lord, the 5th lord or the 9th lord gives by its count of good vargas out of ten, e.g. kendra lord in Parijatamsa (2): liberal; 5th lord in Uttamamsa (3): excellent learning",
+  "BPHS 41.18-27, count from BPHS 6.42-53 (Santhanam), rules/corpus/bphs_11_41_42_45.json, coded", "BPHS read-list audit (topic_queue)", "engine/nakshatra_lore.py lord_amsa_verse, good_vargas"),
+ ("house_wellbeing", "A", "Supports and strains of a house: benefic in or on it, lord youthful, awake or in the 10th; against it, lord not aspecting it, lord with a malefic or evil lord, lord old, last or asleep",
+  "BPHS 11.14-16 (Santhanam), rules/corpus/bphs_11_41_42_45.json, coded", "BPHS read-list audit (topic_queue)", "engine/nakshatra_lore.py house_wellbeing"),
+ ("lajjitadi_verse_fix", "A", "Six moods of a planet now follow the verse: Garvita only in exaltation or moolatrikona, Kshudhita also with Saturn, Mudita also with a benefic, Kshobhita also with a malefic or an enemy's aspect",
+  "BPHS 45.11-18 (Santhanam)", "BPHS read-list audit (topic_queue)", "engine/classical.py avasthas (was marked verse_to_verify)"),
+]
+
+# Already in the engine before scouting (counted, nothing to add)
+KNOWN = [
+ ("arudha_lagna_calc", "Arudha pada = as far from the lord as the lord is from the house; if that is the house itself it goes to the 10th from it, if the 7th it goes to the 4th (BPHS 29.1-5)", "engine/jaimini.py arudha (verses now cited in rules/corpus/bphs_25_31.json)"),
+ ("argala_places", "Argala from 2nd, 4th, 11th (and 5th), obstructed by 12th, 10th, 3rd (9th) (BPHS 31.3-8)", "engine/corroboration.py _argala, engine/jaimini_score.py"),
+ ("nakshatra_devata", "Deity of each nakshatra", "rules/remedy_universe.py NAKSHATRA (Taittiriya Brahmana)"),
+ ("nakshatra_tree", "Tree of each nakshatra", "rules/remedy_universe.py (C, lists disagree)"),
+ ("navagraha_beej", "Navagraha beej mantras", "rules/remedy_universe.py"),
+ ("viparita_named", "Harsha / Sarala / Vimala", "rules/teacher_notes.py (A)"),
+ ("starlord_theory", "A planet gives results through its nakshatra lord", "engine/kp.py, relations.py"),
+ ("speculation_5_8_11", "5th speculation, 8th sudden gain, 11th gains", "engine/career_fit.py, classical.py"),
+ ("panch_mahapurusha", "Ruchaka, Bhadra, Hamsa, Malavya, Shasha", "engine/yoga_registry.py"),
+ ("vargottama", "Vargottama strength", "engine/vargas.py"),
+ ("nakshatra_seven_classes", "Seven star classes (sthira, mridu, tikshna, chara, ugra, laghu, mishra = our sadharana); membership matches", "engine/muhurta.py STAR_GROUP (classes); work per class in rules/corpus/brihat_samhita_w5c.json BS 98.4-9 (BS chara list has Hasta, not Punarvasu)"),
+ ("ninth_lord_star_loop", "9th lord in 6th placed in a star whose lord sits in the 9th links 6th and 9th matters", "same as starlord_theory: engine/kp.py, relations.py"),
+ ("mahapurusha_effects", "Ruchaka/Bhadra/Hamsa/Malavya/Shasha natures (brave, clever speaker, respected, comforts, hardworking)", "rules/corpus/bphs_w5c.json (BPHS 75 traits); conditions engine/yoga_registry.py"),
+ ("nakshatra_tree_table", "Tree of each nakshatra (Kuchila, Amla, Gular ... Mahua); the reel's list matches ours except Hasta (Reetha), Vishakha (Katran), Jyeshtha (Neem), P.Ashadha (Ashok): regional lists differ", "rules/trees.py NAK_TREE (Nakshatravana list; toxic ones swapped)"),
+ ("sade_sati_12_1_2", "Sade Sati = Saturn transiting the 12th, 1st and 2nd sign from the natal Moon, in three phases; the reel's ingress table matches Lahiri (Saturn to Pisces 29 Mar 2025, to Aries 3 Jun 2027, to Taurus 8 Aug 2029, checked with swisseph; first ingresses only: Saturn is back in Pisces 20 Oct 2027 to 23 Feb 2028 and re-enters Aries 5 Oct 2029)", "engine/summary_engine.py sade_sati (officiallovegautam DY8-IfGT66K)"),
+ ("ashwini_basics", "Ashwini is the 1st star, in Aries (Mars), lord Ketu", "engine/chart.py NAKSHATRAS, rules/remedy_universe.py (officiallovegautam DY1n_IsT3mb)"),
+ ("shayanadi_calc", "Twelve states of a planet (shayanadi) by star, planet and navamsa number (BPHS 45.30-37); the sub-state is built only on the Bhava Kutuhalam reading", "engine/points_more.py special, engine/bk_avastha.py (sub-state)"),
+ ("baladi_jagradadi", "Five age states by 6-degree parts and the awake / dreaming / asleep states (BPHS 45.3-6); 22 Dec: debilitated now counts as asleep; old state still 0.25 where the verse says negligible", "engine/classical.py avasthas"),
+]
+
+# Not adopted, with the reason (so the daily run does not pick them up again)
+REJECTED = [
+ ("labh_nakshatra_19th", "The 19th star is Adhana in Phaladeepika 26.28, not a 'labh' star; the '100% income' claim is a guarantee"),
+ ("ati_mitra_only_27th", "Parama Mitra is the 9th, 18th and 27th star, not the 27th alone"),
+ ("lochana_for_business", "Lochana groups are used for lost objects, not for business launches or fame"),
+ ("sarala_sudden_wealth", "Classical Sarala yoga gives long life, courage, learning and prosperity, not 'sudden massive wealth'"),
+ ("vedha_100_percent", "'Three malefics on the janma star = 100% physical issue': guarantee and a health forecast"),
+ ("loyal_partner_100", "'Mars or Rahu aspect on the 7th will surely trouble the marriage': fear framing; 7th-house factors already scored"),
+ ("ati_mitra_gems", "Gem by nakshatra lord: gems are on the never-advise list"),
+ ("sthira_lifetime_guarantee", "'Work begun in a sthira star will last a lifetime': guarantee; the texts only call these stars fit for lasting starts"),
+ ("shani_tree_instant_relief", "'Worship the tree of Saturn's star and pain ends at once (Narada Purana)': verse not traced in 2 searches, and 'instant relief' is a guarantee; the tree care itself went to the remedy scout"),
+ ("ugra_tikshna_modern_uses", "Litigation, police raids and debt recovery under ugra/tikshna stars: modern extensions; KP 21.18 even says money lent under them does not return, so not adopted"),
+ ("hamsa_advice_never_harms", "'Advice from someone with Hamsa yoga will never harm you': a guarantee, and about another person's chart"),
+ ("ninth_lord_12_foreign_luck", "9th lord in the 12th is not 'fortune through foreign travel' in BPHS 24.108: it gives loss of fortune and spending on good acts; text wins"),
+ ("luck_instant_trigger", "'Feed dogs and cows and luck starts at once (haatho-haath)': guarantee of instant result; the remedies went to the remedy scout"),
+ ("medical_case_reading", "Disease reading from D1/D30 nakshatra loops: health diagnosis is outside what we give"),
+ ("trik_mahadasha_upheaval", "'Any 6th/8th/12th mahadasha brings major upheaval': blanket fear claim; BPHS judges a dasha by its lord's placement, strength and yogas (dusthana lords can even give Viparita results). The seva remedies went to the remedy scout"),
+ ("ashwini_presence_heals", "'Just being near an Ashwini native heals people' and 'medicine daan on Tuesday will surely speed life like a rocket (yakeen maniye)': unproven claim and a guarantee; the daan went to the remedy scout"),
+]

@@ -1,0 +1,95 @@
+{
+ "formula": "2026-12-19.4",
+ "window_min": 5,
+ "people": 19961,
+ "lines": [
+  "defence_police",
+  "management",
+  "medicine",
+  "performing_arts",
+  "politics",
+  "religious",
+  "science",
+  "sports",
+  "visual_arts",
+  "writing_media"
+ ],
+ "mean_rank_true_line": 5.3467,
+ "null_mean": 5.3084,
+ "null_sd": 0.0197,
+ "z": 1.95,
+ "twins": {
+  "defence_police": [
+   "sports"
+  ],
+  "performing_arts": [
+   "apparel_stock",
+   "luxury_goods",
+   "events"
+  ],
+  "sports": [
+   "defence_police"
+  ]
+ },
+ "note": "ties share the better rank; lower rank = better; z < -2 would mean better than chance. 10 per-line tests: expect about 0.5 |z|>2 by chance.",
+ "per_line": {
+  "defence_police": {
+   "n": 3696,
+   "top3_rate": 0.388,
+   "null_top3": 0.3895,
+   "z": -0.21
+  },
+  "management": {
+   "n": 556,
+   "top3_rate": 0.2104,
+   "null_top3": 0.2237,
+   "z": -0.81
+  },
+  "medicine": {
+   "n": 3313,
+   "top3_rate": 0.3308,
+   "null_top3": 0.3296,
+   "z": 0.16
+  },
+  "performing_arts": {
+   "n": 2667,
+   "top3_rate": 0.3003,
+   "null_top3": 0.3181,
+   "z": -2.21
+  },
+  "politics": {
+   "n": 1538,
+   "top3_rate": 0.21,
+   "null_top3": 0.2161,
+   "z": -0.6
+  },
+  "religious": {
+   "n": 0,
+   "note": "no usable births"
+  },
+  "science": {
+   "n": 1149,
+   "top3_rate": 0.3708,
+   "null_top3": 0.3497,
+   "z": 1.69
+  },
+  "sports": {
+   "n": 2826,
+   "top3_rate": 0.3818,
+   "null_top3": 0.3824,
+   "z": -0.09
+  },
+  "visual_arts": {
+   "n": 1631,
+   "top3_rate": 0.3158,
+   "null_top3": 0.3367,
+   "z": -1.88
+  },
+  "writing_media": {
+   "n": 2585,
+   "top3_rate": 0.3164,
+   "null_top3": 0.3309,
+   "z": -1.78
+  }
+ }
+}

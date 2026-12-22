@@ -1,0 +1,1604 @@
+{
+"file": "muhurta_chintamani_c",
+"coder": "wave 5 rule-coder (hand)",
+"entries": {
+"muhurta_chintamani_c_12_1": {
+"domain": "note",
+"reason": "tika exhortation to build one's own house; no condition",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_2": {
+"domain": "muhurta",
+"event": "choose_settlement",
+"good": {
+"name_sign_from_person": [
+2,
+9,
+5,
+11,
+10
+]
+},
+"bad": {
+"name_sign_from_person": [
+1,
+3,
+4,
+6,
+7,
+8,
+12
+]
+},
+"note": "village name-sign counted from settler's name-sign",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_3": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "not_built",
+"needs": "kakini letter-varga debtor test",
+"data": {
+"varga": {
+"a": 1,
+"ka": 2,
+"cha": 3,
+"Ta": 4,
+"ta": 5,
+"pa": 6,
+"ya": 7,
+"sha": 8
+},
+"formula": "(2*own + other) mod 8; larger remainder is debtor; village owing settler is good"
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_4": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"name_sign_group": {
+"Cancer|Scorpio|Pisces": "E",
+"Taurus|Virgo|Capricorn": "S",
+"Gemini|Libra|Aquarius": "W",
+"Aries|Leo|Sagittarius": "N"
+}
+},
+"effect": "good",
+"note": "main door direction by owner's name-sign (varna grouping)",
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_12_5": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"owner_name_sign": [
+"Taurus",
+"Leo",
+"Capricorn",
+"Gemini"
+],
+"zone": "village centre ninth"
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_6": {
+"domain": "vastu",
+"element": "site",
+"cond": {
+"forbidden_village_zone_by_sign": {
+"Scorpio": "E",
+"Pisces": "SE",
+"Virgo": "S",
+"Cancer": "SW",
+"Sagittarius": "W",
+"Libra": "NW",
+"Aries": "N",
+"Aquarius": "NE"
+}
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_7": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"varga_direction": {
+"a": "E",
+"ka": "SE",
+"cha": "S",
+"Ta": "SW",
+"ta": "W",
+"pa": "NW",
+"ya": "N",
+"sha": "NE"
+},
+"rule": "direction of 5th varga from own name-letter varga"
+},
+"effect": "bad",
+"note": "do not live or put a door toward the hostile (5th) varga",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_8": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "partial",
+"needs": "Muhurta Chintamani pinda-from-nakshatra/aya formula (engine uses mayamata ayadi)",
+"data": {
+"pinda": "((nak-1)*152 + (aya-1)*81 + 17) mod 216"
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_9": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "partial",
+"data": {
+"aya": [
+"Dhvaja",
+"Dhuma",
+"Simha",
+"Shvana",
+"Vrisha",
+"Khara",
+"Gaja",
+"Dhvanksha"
+],
+"rule": "pinda mod 8; breadth = pinda/length"
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_10": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"aya_door": {
+"Dhvaja": "any",
+"Simha": [
+"E",
+"S",
+"W"
+],
+"Vrisha": [
+"E"
+],
+"Gaja": [
+"E",
+"S"
+]
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_11": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"varna_aya_door": {
+"brahmin": [
+"Dhvaja",
+"W"
+],
+"kshatriya": [
+"Simha",
+"N"
+],
+"vaishya": [
+"Vrisha",
+"E"
+],
+"shudra": [
+"Gaja",
+"S"
+]
+}
+},
+"effect": "good",
+"note": "varna-based; not for client use",
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_12_12#a": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"bad": {
+"planet_state": [
+[
+"Sun",
+"weak|combust|debilitated"
+]
+]
+},
+"note": "said to kill the owner",
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_12_12#b": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"bad": {
+"planet_state": [
+[
+"Moon",
+"weak|combust|debilitated"
+]
+]
+},
+"note": "said to harm the wife",
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_12_12#c": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"bad": {
+"planet_state": [
+[
+"Jupiter",
+"weak|combust|debilitated"
+]
+]
+},
+"note": "comfort ends",
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_12_12#d": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"bad": {
+"planet_state": [
+[
+"Venus",
+"weak|combust|debilitated"
+]
+]
+},
+"note": "wealth ends",
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_12_13": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"bad": {
+"moon_or_house_star_vs_door": "in front (owner leaves) or behind (burglary); 7 stars from Krittika per direction E,S,W,N"
+},
+"note": "house star = pinda*8 mod 27",
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_12_14": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"bad": {
+"moon_from_lagna_vs_door": "Moon in lagna is front for E door, left S, behind W, right N"
+},
+"note": "alternate view of 12_13; directional reading of Moon from lagna",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_15": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "partial",
+"data": {
+"vyaya": "nakshatra no. mod 8",
+"rule": "aya > vyaya good"
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_16": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "partial",
+"data": {
+"amsha": "(pinda + vyaya + name letters) mod 3: 1 Indra good, 2 Yama bad, 3 Raja good"
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_17": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "not_built",
+"needs": "shala dhruvanka house-name from doors",
+"data": {
+"E": 1,
+"S": 2,
+"W": 4,
+"N": 8,
+"rule": "sum+1 = house index of 16"
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_18": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "not_built",
+"needs": "house-name letter counts",
+"data": {
+"3": [
+15,
+12,
+8,
+16,
+9,
+11,
+14
+],
+"2": [
+1,
+2,
+4,
+5,
+6,
+10,
+3,
+13
+],
+"4": [
+7
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_19": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"door_set_to_name": {
+"none": "Dhruva",
+"E": "Dhanya",
+"S": "Jaya",
+"ES": "Nanda",
+"W": "Khara",
+"EW": "Kanta",
+"SW": "Manorama",
+"ESW": "Sumukha",
+"N": "Durmukha",
+"EN": "Ugra",
+"SN": "Ripuda",
+"ENS": "Vittada",
+"WN": "Nasha",
+"EWN": "Akranda",
+"SWN": "Vipula",
+"ESWN": "Vijaya"
+}
+},
+"effect": "good",
+"traits": [],
+"note": "result follows the house name: auspicious names good, Khara/Durmukha/Ugra/Ripuda/Nasha/Akranda bad",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_20": {
+"domain": "method",
+"maps_to": "engine/vastu_layout.py:ayadi",
+"status": "partial",
+"data": {
+"mult": [
+9,
+9,
+6,
+8,
+3,
+8,
+8,
+4,
+8
+],
+"div": [
+8,
+7,
+9,
+12,
+8,
+27,
+15,
+27,
+120
+],
+"gives": [
+"aya",
+"vara",
+"amsha",
+"wealth",
+"debt",
+"nakshatra",
+"tithi",
+"yoga",
+"age"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_21": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"aya_odd": true,
+"wealth_gt_debt": true,
+"house_tithi_not": [
+4,
+9,
+14,
+30
+],
+"yoga": "auspicious",
+"age": "longer"
+},
+"effect": "good",
+"note": "even aya, debt>wealth, tithi 4/9/14/amavasya, bad yoga are bad",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_22": {
+"domain": "vastu",
+"element": "measure",
+"cond": {
+"house_vara_sign_or_amsha_lord": [
+"Sun",
+"Mars"
+]
+},
+"effect": "bad",
+"note": "fire risk",
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_12_23": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"good": {
+"count_house_star_to_day_and_owner_star_mod9": [
+2,
+4,
+6,
+8,
+9
+]
+},
+"bad": {
+"count_house_star_to_day_and_owner_star_mod9": [
+1,
+3,
+5,
+7
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_24": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"bad": {
+"owner_and_house_same_nakshatra": "unless signs differ"
+},
+"note": "said to bring death; nadi-vedha not counted",
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_12_25": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "vrisha (bull) vastu chakra from Sun's nakshatra",
+"data": {
+"from_sun_star": [
+[
+3,
+"head",
+"fire"
+],
+[
+4,
+"front feet",
+"emptiness"
+],
+[
+4,
+"back feet",
+"stability"
+],
+[
+3,
+"back",
+"prosperity"
+],
+[
+4,
+"right flank",
+"gain"
+],
+[
+3,
+"tail",
+"owner loss"
+],
+[
+4,
+"left flank",
+"poverty"
+],
+[
+3,
+"mouth",
+"constant trouble"
+]
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_12_26": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"good": {
+"nakshatra_from_sun_star": "8-18"
+},
+"bad": {
+"nakshatra_from_sun_star": "1-7 and 19-28"
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_27": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"good": {
+"sun_sign_door": {
+"Aquarius|Cancer|Leo|Capricorn": [
+"E",
+"W"
+],
+"Aries|Taurus|Libra|Scorpio": [
+"N",
+"S"
+]
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_28": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"good": {
+"nakshatra": [
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada",
+"Rohini",
+"Mrigashira",
+"Chitra",
+"Anuradha",
+"Revati",
+"Shatabhisha",
+"Swati",
+"Dhanishta",
+"Hasta",
+"Pushya"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_29#a": {
+"domain": "muhurta",
+"event": "sutika_griha_start",
+"good": {
+"nakshatra": [
+"Punarvasu"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_12_29#b": {
+"domain": "muhurta",
+"event": "sutika_griha_entry",
+"good": {
+"nakshatra": [
+"Abhijit",
+"Shravana"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_12_30": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"good": {
+"month": [
+"Chaitra",
+"Jyeshtha",
+"Ashadha",
+"Bhadrapada",
+"Ashvina",
+"Kartika",
+"Pausha",
+"Magha"
+],
+"sun_sign": {
+"Chaitra": "Aries",
+"Jyeshtha": "Taurus",
+"Ashadha": "Cancer",
+"Bhadrapada": "Leo",
+"Ashvina": "Libra",
+"Kartika": "Scorpio",
+"Pausha": "Capricorn",
+"Magha": "Capricorn|Aquarius"
+}
+},
+"bad": {
+"month_sun": [
+[
+"Kartika",
+"Virgo"
+],
+[
+"Magha",
+"Sagittarius"
+]
+]
+},
+"note": "purnimanta months",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_31#a": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"good": {
+"month": [
+"Vaishakha",
+"Shravana",
+"Margashirsha",
+"Pausha",
+"Phalguna"
+]
+},
+"note": "grain, wealth, wealth, prosperity, fortune",
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_12_31#b": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"bad": {
+"month": [
+"Chaitra",
+"Jyeshtha",
+"Ashadha",
+"Bhadrapada",
+"Ashvina",
+"Kartika",
+"Magha"
+]
+},
+"note": "grief, death, cattle loss, ruin, strife, servant loss, fire",
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_12_32": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"good": {
+"month": [
+"Pausha",
+"Phalguna",
+"Vaishakha",
+"Magha",
+"Shravana",
+"Ashvina",
+"Kartika"
+]
+},
+"bad": {
+"sun_sign": [
+"Gemini",
+"Virgo",
+"Sagittarius",
+"Pisces"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_33": {
+"domain": "muhurta",
+"event": "door_fixing",
+"bad": {
+"tithi_door": {
+"E": "Purnima-Krishna 8",
+"N": "Krishna 9-14",
+"W": "Amavasya-Shukla 8",
+"S": "Shukla 9-14"
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_34": {
+"domain": "muhurta",
+"event": "door_fixing",
+"good": {
+"tithi": [
+2,
+3,
+5,
+6,
+7,
+10,
+11,
+12
+],
+"paksha": "shukla"
+},
+"bad": {
+"paksha": "krishna"
+},
+"note": "Krishna paksha door brings theft",
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_12_35": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"faces": [
+"road",
+"tree",
+"corner of another building",
+"well",
+"drain"
+],
+"unless_distance_gt": "2x wall height"
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_36": {
+"domain": "vastu",
+"element": "door",
+"cond": {
+"position": "exact centre of house wall",
+"except": [
+"shrine",
+"hall",
+"water-shed",
+"pavilion",
+"yajna shed"
+]
+},
+"effect": "bad",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_37": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"bad": {
+"vara": [
+"Sunday",
+"Tuesday"
+],
+"tithi": [
+1,
+4,
+9,
+14,
+30
+],
+"nakshatra": [
+"Dhanishta",
+"Shatabhisha",
+"Purva Bhadrapada",
+"Uttara Bhadrapada",
+"Revati"
+],
+"lagna": [
+"Aries",
+"Cancer",
+"Libra",
+"Capricorn"
+],
+"benefic_in": [
+8,
+12
+]
+},
+"good": {
+"malefic_in": [
+3,
+6,
+11
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_38": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "Rahu-mukha direction for foundation digging",
+"data": {
+"start_sign": {
+"temple": "Pisces",
+"house": "Leo",
+"tank": "Capricorn"
+},
+"faces_per_3_signs": [
+"NE",
+"NW",
+"SW",
+"SE"
+],
+"dig": "corner behind the face"
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_39": {
+"domain": "vastu",
+"element": "well",
+"cond": {
+"zone_effect": {
+"centre": "money loss",
+"NE": "nourishment",
+"E": "prosperity",
+"SE": "loss of son",
+"S": "loss of wife",
+"SW": "owner's death",
+"W": "wealth",
+"NW": "trouble from rivals",
+"N": "comfort"
+}
+},
+"effect": "good",
+"note": "good in NE/E/W/N; bad in centre/SE/S/SW/NW",
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_12_40": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"rooms": {
+"bath": "E",
+"kitchen": "SE",
+"bedroom": "S",
+"weapons": "SW",
+"dining": "W",
+"grain_store": "NW",
+"treasury": "N",
+"shrine": "NE"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_41": {
+"domain": "vastu",
+"element": "room",
+"cond": {
+"rooms": {
+"curd_churning": "E-SE",
+"ghee_store": "SE-S",
+"toilet": "S-SW",
+"study": "SW-W",
+"grieving_room": "W-NW",
+"couple_room": "NW-N",
+"medicines": "N-NE",
+"general_store": "NE-E"
+}
+},
+"effect": "good",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_42": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+1
+],
+[
+"Sun",
+6
+],
+[
+"Mercury",
+7
+],
+[
+"Venus",
+4
+],
+[
+"Saturn",
+3
+]
+]
+},
+"note": "house stands 100 years",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_43": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"good": {
+"planet_in": [
+[
+"Venus",
+1
+],
+[
+"Sun",
+3
+],
+[
+"Mars",
+6
+],
+[
+"Jupiter",
+5
+]
+]
+},
+"note": "house stands 200 years",
+"weight": 1.5,
+"advisable": true
+},
+"muhurta_chintamani_c_12_44": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"good": {
+"planet_in": [
+[
+"Venus",
+1
+],
+[
+"Mercury",
+10
+],
+[
+"Sun",
+11
+],
+[
+"Jupiter",
+"kendra"
+]
+]
+},
+"note": "100-year house",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_45": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+4
+],
+[
+"Moon",
+10
+],
+[
+"Mars",
+11
+],
+[
+"Saturn",
+11
+]
+]
+},
+"note": "house lasts 80 years",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_46#a": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"good": {
+"planet_in": [
+[
+"Venus",
+1
+]
+],
+"dignity": [
+[
+"Venus",
+"exalted"
+]
+]
+},
+"note": "lasting prosperity",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_46#b": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"good": {
+"planet_in": [
+[
+"Jupiter",
+4
+]
+],
+"dignity": [
+[
+"Jupiter",
+"exalted"
+]
+]
+},
+"note": "lasting prosperity",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_46#c": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"good": {
+"planet_in": [
+[
+"Saturn",
+11
+]
+],
+"dignity": [
+[
+"Saturn",
+"exalted"
+]
+]
+},
+"note": "lasting prosperity",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_47": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"bad": {
+"planet_in_enemy_navamsa_in_house": [
+7,
+10
+],
+"varna_lord": "weak"
+},
+"note": "house passes to others within a year",
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_12_48": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"good": {
+"vara": [
+"Thursday"
+],
+"planet_in_nakshatra": [
+[
+"Jupiter",
+[
+"Pushya",
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada",
+"Rohini",
+"Mrigashira",
+"Shravana",
+"Ashlesha",
+"Purva Ashadha"
+]
+]
+]
+},
+"note": "sons and royal favour",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_49": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"good": {
+"vara": [
+"Friday"
+],
+"planet_in_nakshatra": [
+[
+"Venus",
+[
+"Vishakha",
+"Ashwini",
+"Chitra",
+"Dhanishta",
+"Shatabhisha",
+"Ardra"
+]
+]
+]
+},
+"note": "wealth and grain",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_50": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"bad": {
+"vara": [
+"Tuesday"
+],
+"planet_in_nakshatra": [
+[
+"Mars",
+[
+"Hasta",
+"Pushya",
+"Revati",
+"Magha",
+"Purva Ashadha",
+"Mula"
+]
+]
+]
+},
+"note": "fire and trouble to sons",
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_12_51": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"good": {
+"vara": [
+"Wednesday"
+],
+"planet_in_nakshatra": [
+[
+"Mercury",
+[
+"Rohini",
+"Ashwini",
+"Purva Phalguni",
+"Chitra",
+"Hasta"
+]
+]
+]
+},
+"note": "comfort and sons",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_12_52": {
+"domain": "muhurta",
+"event": "griha_arambha",
+"bad": {
+"vara": [
+"Saturday"
+],
+"planet_in_nakshatra": [
+[
+"Saturn",
+[
+"Purva Bhadrapada",
+"Uttara Bhadrapada",
+"Jyeshtha",
+"Anuradha",
+"Swati",
+"Bharani"
+]
+]
+]
+},
+"note": "house said to be haunted",
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_12_53": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "dvara (door) chakra from Sun's nakshatra",
+"data": {
+"from_sun_star": [
+[
+4,
+"top",
+"prosperity"
+],
+[
+8,
+"corners",
+"deserted"
+],
+[
+8,
+"sides",
+"comfort"
+],
+[
+3,
+"threshold",
+"owner death"
+],
+[
+4,
+"middle",
+"comfort"
+]
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_13_1": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "partial",
+"data": {
+"entry_kinds": [
+"vadhu (bride)",
+"dvandva-abhaya (safety)",
+"supurva (homecoming)",
+"apurva (new house)"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_13_2": {
+"domain": "muhurta",
+"event": "griha_pravesh",
+"good": {
+"nakshatra": [
+"Chitra",
+"Anuradha",
+"Mrigashira",
+"Revati",
+"Uttara Phalguni",
+"Uttara Ashadha",
+"Uttara Bhadrapada",
+"Rohini"
+],
+"door_facing_stars": "7 from Krittika per direction"
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_13_3": {
+"domain": "muhurta",
+"event": "griha_pravesh",
+"good": {
+"ayana": "uttarayana",
+"month": [
+"Jyeshtha",
+"Magha",
+"Phalguna",
+"Vaishakha"
+],
+"paksha": "shukla or krishna up to dashami"
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_13_4": {
+"domain": "muhurta",
+"event": "griha_pravesh",
+"good": {
+"lagna_from_owner_moon_or_lagna": [
+3,
+6,
+10,
+11
+],
+"lagna": [
+"Taurus",
+"Leo",
+"Scorpio",
+"Aquarius"
+]
+},
+"note": "either condition",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_13_5": {
+"domain": "muhurta",
+"event": "griha_pravesh_old",
+"good": {
+"month": [
+"Kartika",
+"Margashirsha",
+"Shravana"
+],
+"nakshatra": [
+"Shatabhisha",
+"Pushya",
+"Swati",
+"Dhanishta"
+]
+},
+"note": "in addition to 13_2/13_3; Jupiter/Venus combustion not checked",
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_13_6": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "partial",
+"data": {
+"full_check": "apurva only",
+"relaxed": [
+"dvandva",
+"supurva"
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_13_7": {
+"domain": "remedy",
+"target": {
+"condition": "before griha pravesh"
+},
+"steps": [
+{
+"text": "vastu puja and bhuta bali by the priest in a mridu, dhruva, kshipra, chara nakshatra or Mula",
+"kind": "ritual",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_13_8": {
+"domain": "muhurta",
+"event": "griha_pravesh",
+"good": {
+"benefic_in": [
+1,
+2,
+3,
+4,
+5,
+7,
+9,
+10,
+11
+],
+"malefic_in": [
+3,
+6,
+11
+],
+"house_empty": [
+4,
+8
+]
+},
+"bad": {
+"lagna_from_owner_lagna_or_moon": [
+8
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_13_9": {
+"domain": "muhurta",
+"event": "griha_pravesh",
+"bad": {
+"vara": [
+"Sunday",
+"Tuesday"
+],
+"tithi": [
+4,
+9,
+14,
+30
+]
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_13_10": {
+"domain": "muhurta",
+"event": "griha_pravesh",
+"bad": {
+"month": [
+"Chaitra"
+],
+"lagna": [
+"Aries",
+"Cancer",
+"Libra",
+"Capricorn"
+]
+},
+"good": {
+"kuta_owner_day": [
+"bhakoot",
+"varna",
+"vashya",
+"tara"
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_13_11": {
+"domain": "remedy",
+"target": {
+"condition": "stepping into the house"
+},
+"steps": [
+{
+"text": "enter with a water-filled kalasha with leaves, learned priests walking ahead",
+"kind": "ritual",
+"cost": "cheap"
+}
+],
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_13_12": {
+"domain": "muhurta",
+"event": "griha_pravesh",
+"good": {
+"sun_from_entry_lagna_by_door": {
+"E": "8-12",
+"S": "5-9",
+"W": "2-6",
+"N": "11-3"
+}
+},
+"weight": 1.5,
+"advisable": true
+},
+"muhurta_chintamani_c_13_13": {
+"domain": "muhurta",
+"event": "griha_pravesh",
+"good": {
+"tithi_door": {
+"E": [
+5,
+10,
+15
+],
+"S": [
+1,
+6,
+11
+],
+"W": [
+2,
+7,
+12
+],
+"N": [
+3,
+8,
+13
+]
+}
+},
+"weight": 1.0,
+"advisable": true
+},
+"muhurta_chintamani_c_13_14": {
+"domain": "method",
+"maps_to": "engine/muhurta.py:find_muhurta",
+"status": "not_built",
+"needs": "kalasha chakra from Sun's nakshatra",
+"data": {
+"from_sun_star": [
+[
+1,
+"mouth",
+"fire"
+],
+[
+4,
+"east",
+"desertion"
+],
+[
+4,
+"south",
+"gain"
+],
+[
+4,
+"west",
+"prosperity"
+],
+[
+4,
+"north",
+"quarrels"
+],
+[
+4,
+"centre",
+"ruin"
+],
+[
+3,
+"base",
+"stability"
+],
+[
+3,
+"neck",
+"stability"
+]
+]
+},
+"weight": 1.0,
+"advisable": false
+},
+"muhurta_chintamani_c_13_15": {
+"domain": "remedy",
+"target": {
+"condition": "after griha pravesh"
+},
+"steps": [
+{
+"text": "enter at a good lagna with canopy, flowers and Vedic chant",
+"kind": "ritual",
+"cost": "cheap"
+},
+{
+"text": "honour builders, astrologer, priest and townsfolk with land, gold and cloth",
+"kind": "daan",
+"cost": "costly"
+}
+],
+"weight": 1.0,
+"advisable": false
+}
+}
+}

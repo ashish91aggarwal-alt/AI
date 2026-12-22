@@ -1,0 +1,6692 @@
+{
+ "file": "phalit_rajendra",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Switched on by Ashish 22 Dec 2026 06:43 IST",
+ "new_vocab": {},
+ "entries": {
+  "phalit_rajendra_1": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "retrograde": "Mars"
+        },
+        {
+         "dasha": "Mars"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "retrograde": "Mercury"
+        },
+        {
+         "dasha": "Mercury"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "retrograde": "Jupiter"
+        },
+        {
+         "dasha": "Jupiter"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "retrograde": "Venus"
+        },
+        {
+         "dasha": "Venus"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "retrograde": "Saturn"
+        },
+        {
+         "dasha": "Saturn"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "long_journeys",
+     "tone": "~"
+    },
+    {
+     "key": "restless",
+     "tone": "-"
+    },
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_2": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "planet daily speed (atichari)",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_3": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "gati (speed class)",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_4": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "chesta bala by gati",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_5": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "gati manda",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_6": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "gati shighra",
+   "traits": [
+    {
+     "key": "ups_and_downs",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_7": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "retrograde/direct support between neighbouring signs",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_8": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "retrograde": "Mars"
+      },
+      {
+       "retrograde": "Venus"
+      },
+      {
+       "retrograde": "Saturn"
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_9": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      10
+     ]
+    },
+    {
+     "in_sign": [
+      "Mars",
+      "Cancer"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_10": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Mars",
+        "Pisces"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mars",
+        "Aquarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mars",
+        "Capricorn"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mars",
+        "Scorpio"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "courageous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_11": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Jupiter",
+      "Capricorn"
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_12": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Venus",
+        3
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "strong": "Venus"
+      },
+      {
+       "with": [
+        "Venus",
+        "Moon"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_13": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Rahu",
+        "Aries"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Scorpio"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Aquarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Virgo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Cancer"
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "influential",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_14": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Ketu",
+        "Pisces"
+       ]
+      },
+      {
+       "in_sign": [
+        "Ketu",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Ketu",
+        "Virgo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Ketu",
+        "Sagittarius"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_15": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "ayana of birth",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_16": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mercury",
+      4
+     ]
+    },
+    {
+     "alone": "Mercury"
+    }
+   ],
+   "traits": [
+    {
+     "key": "home_needs_care",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_17": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Venus",
+      7
+     ]
+    },
+    {
+     "alone": "Venus"
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_18": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "conjunction strength transfer",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_19": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Saturn",
+      12
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_20": {
+   "domain": "omen",
+   "observe": "mole or mark on the limb of Mercury's house when Mercury has 2+ companions",
+   "effect": "body_mark",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_21": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "retrograde": "Mars"
+        },
+        {
+         "dasha": "Mars"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "retrograde": "Mercury"
+        },
+        {
+         "dasha": "Mercury"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "retrograde": "Jupiter"
+        },
+        {
+         "dasha": "Jupiter"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "retrograde": "Venus"
+        },
+        {
+         "dasha": "Venus"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "retrograde": "Saturn"
+        },
+        {
+         "dasha": "Saturn"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "ups_and_downs",
+     "tone": "~"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "phalit_rajendra_22": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "yogakaraka flag for the dasha lord",
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_23": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "dignity": [
+            "Sun",
+            "debilitated"
+           ]
+          },
+          {
+           "dignity": [
+            "Sun",
+            "enemy"
+           ]
+          }
+         ]
+        },
+        {
+         "dasha": "Sun"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "dignity": [
+            "Moon",
+            "debilitated"
+           ]
+          },
+          {
+           "dignity": [
+            "Moon",
+            "enemy"
+           ]
+          }
+         ]
+        },
+        {
+         "dasha": "Moon"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "dignity": [
+            "Mars",
+            "debilitated"
+           ]
+          },
+          {
+           "dignity": [
+            "Mars",
+            "enemy"
+           ]
+          }
+         ]
+        },
+        {
+         "dasha": "Mars"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "dignity": [
+            "Mercury",
+            "debilitated"
+           ]
+          },
+          {
+           "dignity": [
+            "Mercury",
+            "enemy"
+           ]
+          }
+         ]
+        },
+        {
+         "dasha": "Mercury"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "dignity": [
+            "Jupiter",
+            "debilitated"
+           ]
+          },
+          {
+           "dignity": [
+            "Jupiter",
+            "enemy"
+           ]
+          }
+         ]
+        },
+        {
+         "dasha": "Jupiter"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "dignity": [
+            "Venus",
+            "debilitated"
+           ]
+          },
+          {
+           "dignity": [
+            "Venus",
+            "enemy"
+           ]
+          }
+         ]
+        },
+        {
+         "dasha": "Venus"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "dignity": [
+            "Saturn",
+            "debilitated"
+           ]
+          },
+          {
+           "dignity": [
+            "Saturn",
+            "enemy"
+           ]
+          }
+         ]
+        },
+        {
+         "dasha": "Saturn"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "away_from_family",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    },
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_24": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Rahu",
+        3
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Rahu",
+        11
+       ]
+      }
+     ]
+    },
+    {
+     "dasha": "Rahu"
+    }
+   ],
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_25": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Ketu",
+        3
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Ketu",
+        11
+       ]
+      }
+     ]
+    },
+    {
+     "dasha": "Ketu"
+    }
+   ],
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    },
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_26": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Rahu",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Aquarius"
+       ]
+      }
+     ]
+    },
+    {
+     "dasha": "Rahu"
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "happy_family",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_27": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "navamsa based body and complexion text",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_28": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "combined rasi and navamsa strength",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_29": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "navamsa houses from navamsa Sun",
+   "traits": [],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_30": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "navamsa houses",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_31": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "vargottama": "Sun"
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Sun",
+            "Aries"
+           ]
+          },
+          {
+           "in_sign": [
+            "Sun",
+            "Leo"
+           ]
+          },
+          {
+           "in_sign": [
+            "Sun",
+            "Scorpio"
+           ]
+          },
+          {
+           "in_sign": [
+            "Sun",
+            "Capricorn"
+           ]
+          },
+          {
+           "in_sign": [
+            "Sun",
+            "Aquarius"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "vargottama": "Moon"
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Moon",
+            "Aries"
+           ]
+          },
+          {
+           "in_sign": [
+            "Moon",
+            "Leo"
+           ]
+          },
+          {
+           "in_sign": [
+            "Moon",
+            "Scorpio"
+           ]
+          },
+          {
+           "in_sign": [
+            "Moon",
+            "Capricorn"
+           ]
+          },
+          {
+           "in_sign": [
+            "Moon",
+            "Aquarius"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "vargottama": "Mars"
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Mars",
+            "Aries"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mars",
+            "Leo"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mars",
+            "Scorpio"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mars",
+            "Capricorn"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mars",
+            "Aquarius"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "vargottama": "Mercury"
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Mercury",
+            "Aries"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mercury",
+            "Leo"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mercury",
+            "Scorpio"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mercury",
+            "Capricorn"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mercury",
+            "Aquarius"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "vargottama": "Jupiter"
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Jupiter",
+            "Aries"
+           ]
+          },
+          {
+           "in_sign": [
+            "Jupiter",
+            "Leo"
+           ]
+          },
+          {
+           "in_sign": [
+            "Jupiter",
+            "Scorpio"
+           ]
+          },
+          {
+           "in_sign": [
+            "Jupiter",
+            "Capricorn"
+           ]
+          },
+          {
+           "in_sign": [
+            "Jupiter",
+            "Aquarius"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "vargottama": "Venus"
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Venus",
+            "Aries"
+           ]
+          },
+          {
+           "in_sign": [
+            "Venus",
+            "Leo"
+           ]
+          },
+          {
+           "in_sign": [
+            "Venus",
+            "Scorpio"
+           ]
+          },
+          {
+           "in_sign": [
+            "Venus",
+            "Capricorn"
+           ]
+          },
+          {
+           "in_sign": [
+            "Venus",
+            "Aquarius"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "vargottama": "Saturn"
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Saturn",
+            "Aries"
+           ]
+          },
+          {
+           "in_sign": [
+            "Saturn",
+            "Leo"
+           ]
+          },
+          {
+           "in_sign": [
+            "Saturn",
+            "Scorpio"
+           ]
+          },
+          {
+           "in_sign": [
+            "Saturn",
+            "Capricorn"
+           ]
+          },
+          {
+           "in_sign": [
+            "Saturn",
+            "Aquarius"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "self_made",
+     "tone": "+"
+    },
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5,
+   "note": "Source says a harsh (krura) sign; read here as malefic-ruled signs, though it can also mean the odd signs."
+  },
+  "phalit_rajendra_32": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "navamsa dispositor of a house lord",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_33": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "navamsa lagna lord dignity",
+   "traits": [
+    {
+     "key": "good_spouse",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_34": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "navamsa house of the lagna navamsa lord",
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_35": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "navamsa house of the lagna navamsa lord",
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_36": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "navamsa lagna lord conjunction",
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_37": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "navamsa lagna lord house",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_38": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "lagna versus Moon strength",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_39": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        2
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "alone": "Jupiter"
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_40": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        6
+       ]
+      },
+      {
+       "in_house": [
+        "Saturn",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_41": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      1,
+      12
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_42": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lagna": "Capricorn"
+      },
+      {
+       "lagna": "Aquarius"
+      }
+     ]
+    },
+    {
+     "lord_in": [
+      1,
+      12
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_43": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      1,
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_44": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Venus",
+        12
+       ]
+      },
+      {
+       "in_house": [
+        "Mercury",
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_45": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        1,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        8
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        1,
+        "Sun"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Mars"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_46": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sign of the lagna lord with benefic aspect",
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_47": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lagna": "Scorpio"
+      },
+      {
+       "lagna": "Aquarius"
+      }
+     ]
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_48": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "11th lord counted in trine from the 2nd lord",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_49": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      2,
+      6
+     ]
+    },
+    {
+     "lord_in": [
+      11,
+      6
+     ]
+    },
+    {
+     "malefic_in": 2
+    },
+    {
+     "malefic_in": 11
+    }
+   ],
+   "traits": [
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_50": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "combustion within 3 degrees of two house lords",
+   "traits": [
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_51": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        2,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        8
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_in": [
+        11,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        11,
+        8
+       ]
+      },
+      {
+       "lord_in": [
+        11,
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "in_house": [
+      "Mars",
+      11
+     ]
+    },
+    {
+     "in_house": [
+      "Rahu",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_52": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      4,
+      4
+     ]
+    },
+    {
+     "lord_in": [
+      1,
+      4
+     ]
+    },
+    {
+     "house_aspected_by_benefic": 4
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_53": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lords_together": [
+      4,
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_in": [
+        4,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        4,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        4,
+        5
+       ]
+      },
+      {
+       "lord_in": [
+        4,
+        7
+       ]
+      },
+      {
+       "lord_in": [
+        4,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        4,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "enjoys_comforts",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_54": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        4,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        4,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        4,
+        7
+       ]
+      },
+      {
+       "lord_in": [
+        4,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Venus",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "in_sign": [
+      "Mercury",
+      "Virgo"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "mother_happy",
+     "tone": "+"
+    },
+    {
+     "key": "close_to_parents",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_55": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "karaka-counted houses",
+   "traits": [
+    {
+     "key": "owns_property",
+     "tone": "+"
+    },
+    {
+     "key": "owns_vehicles",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_56": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "lord_in": [
+          1,
+          5
+         ]
+        },
+        {
+         "lord_in": [
+          5,
+          5
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_in": [
+            1,
+            1
+           ]
+          },
+          {
+           "lord_in": [
+            1,
+            4
+           ]
+          },
+          {
+           "lord_in": [
+            1,
+            7
+           ]
+          },
+          {
+           "lord_in": [
+            1,
+            10
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_in": [
+            5,
+            1
+           ]
+          },
+          {
+           "lord_in": [
+            5,
+            4
+           ]
+          },
+          {
+           "lord_in": [
+            5,
+            7
+           ]
+          },
+          {
+           "lord_in": [
+            5,
+            10
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_57": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_dignity": [
+      5,
+      "debilitated"
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_in": [
+        5,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        5,
+        8
+       ]
+      },
+      {
+       "lord_in": [
+        5,
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "in_house": [
+      "Mercury",
+      5
+     ]
+    },
+    {
+     "in_house": [
+      "Ketu",
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "few_children",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_58": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_strong": 5
+    },
+    {
+     "lord_aspected_by": [
+      5,
+      "Jupiter"
+     ]
+    },
+    {
+     "lord_aspected_by": [
+      5,
+      "Venus"
+     ]
+    },
+    {
+     "lord_aspected_by": [
+      5,
+      "Mercury"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "many_children",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_59": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        5,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        5,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        5,
+        7
+       ]
+      },
+      {
+       "lord_in": [
+        5,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "lord_with": [
+      5,
+      "Jupiter"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "child_timing",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "phalit_rajendra_60": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Jupiter",
+      9
+     ]
+    },
+    {
+     "any": [
+      {
+       "from_planet": [
+        "Venus",
+        "Jupiter",
+        9
+       ]
+      },
+      {
+       "lord_with": [
+        1,
+        "Venus"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "child_timing",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "phalit_rajendra_61": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      5
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        5,
+        "Sun"
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Mars"
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_with": [
+        5,
+        "Ketu"
+       ]
+      }
+     ]
+    },
+    {
+     "in_sign": [
+      "Jupiter",
+      "Capricorn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "child_timing",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_62": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Sun",
+      5
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Sun",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Sun",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Sun",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Sun",
+        "Virgo"
+       ]
+      },
+      {
+       "in_sign": [
+        "Sun",
+        "Libra"
+       ]
+      },
+      {
+       "in_sign": [
+        "Sun",
+        "Sagittarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Sun",
+        "Pisces"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_63": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sign of the lagna lord",
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_64": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_dignity": [
+      7,
+      "exalted"
+     ]
+    },
+    {
+     "lord_in": [
+      1,
+      7
+     ]
+    },
+    {
+     "lord_strong": 1
+    },
+    {
+     "benefic_in": 7
+    }
+   ],
+   "traits": [
+    {
+     "key": "good_spouse",
+     "tone": "+"
+    },
+    {
+     "key": "children_blessed",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_65": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Venus",
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "in_house": [
+      "Saturn",
+      8
+     ]
+    },
+    {
+     "lord_in": [
+      1,
+      8
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_66": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        7,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        7,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        7,
+        7
+       ]
+      },
+      {
+       "lord_in": [
+        7,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "name_detail",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_67": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        7,
+        5
+       ]
+      },
+      {
+       "lord_in": [
+        7,
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "name_detail",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_68": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      7,
+      5
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_69": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_timing",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "phalit_rajendra_70": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_together": [
+        2,
+        7
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        7
+       ]
+      },
+      {
+       "lord_in": [
+        7,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "multiple_marriages",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_71": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lords_exchange": [
+        5,
+        7
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          5,
+          7
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_in": [
+            1,
+            5
+           ]
+          },
+          {
+           "lord_in": [
+            1,
+            7
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          1,
+          5
+         ]
+        },
+        {
+         "lord_in": [
+          5,
+          7
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lords_together": [
+          1,
+          7
+         ]
+        },
+        {
+         "lord_in": [
+          7,
+          5
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "romantic",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_72": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "longevity yoga lists",
+   "traits": [
+    {
+     "key": "long_life",
+     "tone": "~"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_73": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        9,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        7
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "lord_strong": 9
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      9
+     ]
+    },
+    {
+     "lord_strong": 1
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_74": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_strong": 9
+    },
+    {
+     "in_house": [
+      "Venus",
+      9
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Jupiter",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "father_wellbeing",
+     "tone": "+"
+    },
+    {
+     "key": "fortunate_father",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_75": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        9,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        7
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "lord_aspected_by": [
+      9,
+      "Jupiter"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "prominent_father",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_76": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lords_exchange": [
+      9,
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "house_aspected_by_benefic": 9
+      },
+      {
+       "house_aspected_by_benefic": 10
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "prominent_father",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_77": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Sun",
+      "Aries"
+     ]
+    },
+    {
+     "degree_range": [
+      "Sun",
+      9,
+      11
+     ]
+    },
+    {
+     "lord_in": [
+      9,
+      11
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "respects_elders",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_78": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Sun",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Sun",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Sun",
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "lord_in": [
+      9,
+      7
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        9,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        9,
+        "Jupiter"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "respects_elders",
+     "tone": "+"
+    },
+    {
+     "key": "close_to_parents",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_79": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lords_exchange": [
+      2,
+      9
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_80": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Saturn",
+        9
+       ]
+      },
+      {
+       "aspects_house": [
+        "Saturn",
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "self_made",
+     "tone": "+"
+    },
+    {
+     "key": "hardworking",
+     "tone": "+"
+    },
+    {
+     "key": "trustworthy",
+     "tone": "+"
+    },
+    {
+     "key": "self_respecting",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_81": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lords_together": [
+      3,
+      10
+     ]
+    },
+    {
+     "lord_weak": 3
+    },
+    {
+     "lord_dignity": [
+      9,
+      "debilitated"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_82": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "father and fortune affliction list",
+   "traits": [
+    {
+     "key": "father_hardship",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_83": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        9,
+        10
+       ]
+      },
+      {
+       "lord_in": [
+        9,
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "lord_with": [
+      9,
+      "Mars"
+     ]
+    },
+    {
+     "in_house": [
+      "Venus",
+      4
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "father_wellbeing",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_84": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_with": [
+        10,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_with": [
+        10,
+        "Venus"
+       ]
+      },
+      {
+       "any": [
+        {
+         "lord_in": [
+          10,
+          1
+         ]
+        },
+        {
+         "lord_in": [
+          10,
+          4
+         ]
+        },
+        {
+         "lord_in": [
+          10,
+          5
+         ]
+        },
+        {
+         "lord_in": [
+          10,
+          7
+         ]
+        },
+        {
+         "lord_in": [
+          10,
+          9
+         ]
+        },
+        {
+         "lord_in": [
+          10,
+          10
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "favoured_by_authority",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_85": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_strong": 1
+    },
+    {
+     "in_sign": [
+      "Venus",
+      "Pisces"
+     ]
+    },
+    {
+     "in_sign": [
+      "Jupiter",
+      "Pisces"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "respected",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_86": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "any": [
+        {
+         "lord_in": [
+          10,
+          1
+         ]
+        },
+        {
+         "lord_in": [
+          10,
+          4
+         ]
+        },
+        {
+         "lord_in": [
+          10,
+          5
+         ]
+        },
+        {
+         "lord_in": [
+          10,
+          7
+         ]
+        },
+        {
+         "lord_in": [
+          10,
+          9
+         ]
+        },
+        {
+         "lord_in": [
+          10,
+          10
+         ]
+        }
+       ]
+      },
+      {
+       "lord_dignity": [
+        10,
+        "exalted"
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_with": [
+        10,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        10,
+        "Jupiter"
+       ]
+      },
+      {
+       "in_house": [
+        "Jupiter",
+        10
+       ]
+      },
+      {
+       "aspects_house": [
+        "Jupiter",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "hardworking",
+     "tone": "+"
+    },
+    {
+     "key": "determined",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_87": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      10,
+      1
+     ]
+    },
+    {
+     "lord_in": [
+      1,
+      1
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_house": [
+        "Moon",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        5
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        9
+       ]
+      },
+      {
+       "in_house": [
+        "Moon",
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "virtuous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_88": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lords_exchange": [
+      8,
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "malefic_in": 10
+      },
+      {
+       "malefic_in": 8
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "low_energy",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_89": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      10
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_in": [
+        10,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        5
+       ]
+      },
+      {
+       "lord_in": [
+        10,
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_in": [
+        1,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        7
+       ]
+      },
+      {
+       "lord_in": [
+        1,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "virtuous",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_90": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      11,
+      2
+     ]
+    },
+    {
+     "any": [
+      {
+       "lord_in": [
+        2,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        7
+       ]
+      },
+      {
+       "lord_in": [
+        2,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "in_house": [
+      "Jupiter",
+      11
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "multiple_income",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_91": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "lord_in": [
+          11,
+          3
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            11,
+            "Jupiter"
+           ]
+          },
+          {
+           "lord_with": [
+            11,
+            "Venus"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lord_in": [
+          11,
+          1
+         ]
+        },
+        {
+         "lord_in": [
+          1,
+          11
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_in": [
+            11,
+            1
+           ]
+          },
+          {
+           "lord_in": [
+            11,
+            4
+           ]
+          },
+          {
+           "lord_in": [
+            11,
+            5
+           ]
+          },
+          {
+           "lord_in": [
+            11,
+            7
+           ]
+          },
+          {
+           "lord_in": [
+            11,
+            9
+           ]
+          },
+          {
+           "lord_in": [
+            11,
+            10
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            11,
+            "Jupiter"
+           ]
+          },
+          {
+           "lord_with": [
+            11,
+            "Venus"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_92": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lords_exchange": [
+      2,
+      11
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "gains_through_spouse",
+     "tone": "+"
+    },
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_93": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lords_exchange": [
+      3,
+      11
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "close_to_siblings",
+     "tone": "+"
+    },
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_94": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_dignity": [
+        11,
+        "debilitated"
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "lord_in": [
+            11,
+            6
+           ]
+          },
+          {
+           "lord_in": [
+            11,
+            8
+           ]
+          },
+          {
+           "lord_in": [
+            11,
+            12
+           ]
+          }
+         ]
+        },
+        {
+         "any": [
+          {
+           "lord_with": [
+            11,
+            "Sun"
+           ]
+          },
+          {
+           "lord_with": [
+            11,
+            "Mars"
+           ]
+          },
+          {
+           "lord_with": [
+            11,
+            "Saturn"
+           ]
+          },
+          {
+           "lord_with": [
+            11,
+            "Rahu"
+           ]
+          },
+          {
+           "lord_with": [
+            11,
+            "Ketu"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "limited_wealth",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0,
+   "note": "combust 11th-lord branch not coded: no atom for a combust house lord"
+  },
+  "phalit_rajendra_95": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "lord_in": [
+          12,
+          12
+         ]
+        },
+        {
+         "benefic_in": 12
+        }
+       ]
+      },
+      {
+       "lord_dignity": [
+        12,
+        "exalted"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "generous",
+     "tone": "+"
+    },
+    {
+     "key": "high_expenses",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_96": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        12,
+        6
+       ]
+      },
+      {
+       "lord_in": [
+        12,
+        8
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "marriage_strain",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_97": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_in": [
+        12,
+        1
+       ]
+      },
+      {
+       "lord_in": [
+        12,
+        4
+       ]
+      },
+      {
+       "lord_in": [
+        12,
+        5
+       ]
+      },
+      {
+       "lord_in": [
+        12,
+        7
+       ]
+      },
+      {
+       "lord_in": [
+        12,
+        9
+       ]
+      },
+      {
+       "lord_in": [
+        12,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "happy_marriage",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_98": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "lord_with": [
+        12,
+        "Sun"
+       ]
+      },
+      {
+       "lord_with": [
+        12,
+        "Mars"
+       ]
+      },
+      {
+       "lord_with": [
+        12,
+        "Saturn"
+       ]
+      },
+      {
+       "lord_with": [
+        12,
+        "Rahu"
+       ]
+      },
+      {
+       "lord_with": [
+        12,
+        "Ketu"
+       ]
+      }
+     ]
+    },
+    {
+     "malefic_in": 12
+    },
+    {
+     "house_aspected_by_malefic": 12
+    }
+   ],
+   "traits": [
+    {
+     "key": "lives_abroad",
+     "tone": "+"
+    },
+    {
+     "key": "long_journeys",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_99": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "lagna": "Aries"
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Jupiter",
+            "Taurus"
+           ]
+          },
+          {
+           "in_sign": [
+            "Jupiter",
+            "Gemini"
+           ]
+          },
+          {
+           "in_sign": [
+            "Jupiter",
+            "Cancer"
+           ]
+          },
+          {
+           "in_sign": [
+            "Jupiter",
+            "Virgo"
+           ]
+          },
+          {
+           "in_sign": [
+            "Jupiter",
+            "Libra"
+           ]
+          },
+          {
+           "in_sign": [
+            "Jupiter",
+            "Sagittarius"
+           ]
+          },
+          {
+           "in_sign": [
+            "Jupiter",
+            "Pisces"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Taurus"
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Mars",
+            "Taurus"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mars",
+            "Gemini"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mars",
+            "Cancer"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mars",
+            "Virgo"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mars",
+            "Libra"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mars",
+            "Sagittarius"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mars",
+            "Pisces"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Gemini"
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Venus",
+            "Taurus"
+           ]
+          },
+          {
+           "in_sign": [
+            "Venus",
+            "Gemini"
+           ]
+          },
+          {
+           "in_sign": [
+            "Venus",
+            "Cancer"
+           ]
+          },
+          {
+           "in_sign": [
+            "Venus",
+            "Virgo"
+           ]
+          },
+          {
+           "in_sign": [
+            "Venus",
+            "Libra"
+           ]
+          },
+          {
+           "in_sign": [
+            "Venus",
+            "Sagittarius"
+           ]
+          },
+          {
+           "in_sign": [
+            "Venus",
+            "Pisces"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Cancer"
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Mercury",
+            "Taurus"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mercury",
+            "Gemini"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mercury",
+            "Cancer"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mercury",
+            "Virgo"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mercury",
+            "Libra"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mercury",
+            "Sagittarius"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mercury",
+            "Pisces"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Leo"
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Moon",
+            "Taurus"
+           ]
+          },
+          {
+           "in_sign": [
+            "Moon",
+            "Gemini"
+           ]
+          },
+          {
+           "in_sign": [
+            "Moon",
+            "Cancer"
+           ]
+          },
+          {
+           "in_sign": [
+            "Moon",
+            "Virgo"
+           ]
+          },
+          {
+           "in_sign": [
+            "Moon",
+            "Libra"
+           ]
+          },
+          {
+           "in_sign": [
+            "Moon",
+            "Sagittarius"
+           ]
+          },
+          {
+           "in_sign": [
+            "Moon",
+            "Pisces"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Virgo"
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Sun",
+            "Taurus"
+           ]
+          },
+          {
+           "in_sign": [
+            "Sun",
+            "Gemini"
+           ]
+          },
+          {
+           "in_sign": [
+            "Sun",
+            "Cancer"
+           ]
+          },
+          {
+           "in_sign": [
+            "Sun",
+            "Virgo"
+           ]
+          },
+          {
+           "in_sign": [
+            "Sun",
+            "Libra"
+           ]
+          },
+          {
+           "in_sign": [
+            "Sun",
+            "Sagittarius"
+           ]
+          },
+          {
+           "in_sign": [
+            "Sun",
+            "Pisces"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Libra"
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Mercury",
+            "Taurus"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mercury",
+            "Gemini"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mercury",
+            "Cancer"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mercury",
+            "Virgo"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mercury",
+            "Libra"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mercury",
+            "Sagittarius"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mercury",
+            "Pisces"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Scorpio"
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Venus",
+            "Taurus"
+           ]
+          },
+          {
+           "in_sign": [
+            "Venus",
+            "Gemini"
+           ]
+          },
+          {
+           "in_sign": [
+            "Venus",
+            "Cancer"
+           ]
+          },
+          {
+           "in_sign": [
+            "Venus",
+            "Virgo"
+           ]
+          },
+          {
+           "in_sign": [
+            "Venus",
+            "Libra"
+           ]
+          },
+          {
+           "in_sign": [
+            "Venus",
+            "Sagittarius"
+           ]
+          },
+          {
+           "in_sign": [
+            "Venus",
+            "Pisces"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Sagittarius"
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Mars",
+            "Taurus"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mars",
+            "Gemini"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mars",
+            "Cancer"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mars",
+            "Virgo"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mars",
+            "Libra"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mars",
+            "Sagittarius"
+           ]
+          },
+          {
+           "in_sign": [
+            "Mars",
+            "Pisces"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Capricorn"
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Jupiter",
+            "Taurus"
+           ]
+          },
+          {
+           "in_sign": [
+            "Jupiter",
+            "Gemini"
+           ]
+          },
+          {
+           "in_sign": [
+            "Jupiter",
+            "Cancer"
+           ]
+          },
+          {
+           "in_sign": [
+            "Jupiter",
+            "Virgo"
+           ]
+          },
+          {
+           "in_sign": [
+            "Jupiter",
+            "Libra"
+           ]
+          },
+          {
+           "in_sign": [
+            "Jupiter",
+            "Sagittarius"
+           ]
+          },
+          {
+           "in_sign": [
+            "Jupiter",
+            "Pisces"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Aquarius"
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Saturn",
+            "Taurus"
+           ]
+          },
+          {
+           "in_sign": [
+            "Saturn",
+            "Gemini"
+           ]
+          },
+          {
+           "in_sign": [
+            "Saturn",
+            "Cancer"
+           ]
+          },
+          {
+           "in_sign": [
+            "Saturn",
+            "Virgo"
+           ]
+          },
+          {
+           "in_sign": [
+            "Saturn",
+            "Libra"
+           ]
+          },
+          {
+           "in_sign": [
+            "Saturn",
+            "Sagittarius"
+           ]
+          },
+          {
+           "in_sign": [
+            "Saturn",
+            "Pisces"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Pisces"
+        },
+        {
+         "any": [
+          {
+           "in_sign": [
+            "Saturn",
+            "Taurus"
+           ]
+          },
+          {
+           "in_sign": [
+            "Saturn",
+            "Gemini"
+           ]
+          },
+          {
+           "in_sign": [
+            "Saturn",
+            "Cancer"
+           ]
+          },
+          {
+           "in_sign": [
+            "Saturn",
+            "Virgo"
+           ]
+          },
+          {
+           "in_sign": [
+            "Saturn",
+            "Libra"
+           ]
+          },
+          {
+           "in_sign": [
+            "Saturn",
+            "Sagittarius"
+           ]
+          },
+          {
+           "in_sign": [
+            "Saturn",
+            "Pisces"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "benefic_in": 12
+    },
+    {
+     "any": [
+      {
+       "lord_aspected_by": [
+        12,
+        "Jupiter"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        12,
+        "Venus"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        12,
+        "Mercury"
+       ]
+      },
+      {
+       "lord_aspected_by": [
+        12,
+        "Moon"
+       ]
+      },
+      {
+       "house_aspected_by_benefic": 12
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "fond_of_travel",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_100": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lords_exchange": [
+      1,
+      12
+     ]
+    },
+    {
+     "lord_with": [
+      12,
+      "Venus"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "religious",
+     "tone": "+"
+    },
+    {
+     "key": "high_expenses",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_101": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "age-cycle timing of houses",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_102": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "lagna": "Aries"
+        },
+        {
+         "dignity": [
+          "Venus",
+          "own"
+         ]
+        },
+        {
+         "with": [
+          "Venus",
+          "Sun"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "lagna": "Cancer"
+        },
+        {
+         "dignity": [
+          "Venus",
+          "own"
+         ]
+        },
+        {
+         "with": [
+          "Venus",
+          "Mars"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "high_position",
+     "tone": "+"
+    },
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_103": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "in_sign": [
+          "Sun",
+          "Libra"
+         ]
+        },
+        {
+         "in_sign": [
+          "Venus",
+          "Pisces"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_sign": [
+          "Moon",
+          "Scorpio"
+         ]
+        },
+        {
+         "in_sign": [
+          "Mars",
+          "Capricorn"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_sign": [
+          "Mars",
+          "Cancer"
+         ]
+        },
+        {
+         "in_sign": [
+          "Moon",
+          "Taurus"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_sign": [
+          "Mercury",
+          "Pisces"
+         ]
+        },
+        {
+         "in_sign": [
+          "Jupiter",
+          "Cancer"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_sign": [
+          "Jupiter",
+          "Capricorn"
+         ]
+        },
+        {
+         "in_sign": [
+          "Saturn",
+          "Libra"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_sign": [
+          "Venus",
+          "Virgo"
+         ]
+        },
+        {
+         "in_sign": [
+          "Mercury",
+          "Virgo"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "in_sign": [
+          "Saturn",
+          "Aries"
+         ]
+        },
+        {
+         "in_sign": [
+          "Mars",
+          "Capricorn"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_104": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "neecha bhanga flag for the dasha lord",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "~"
+    },
+    {
+     "key": "ups_and_downs",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_105": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Mars",
+      "Cancer"
+     ]
+    },
+    {
+     "in_sign": [
+      "Saturn",
+      "Aries"
+     ]
+    },
+    {
+     "in_sign": [
+      "Moon",
+      "Scorpio"
+     ]
+    },
+    {
+     "in_sign": [
+      "Mercury",
+      "Pisces"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_106": {
+   "domain": "note",
+   "reason": "cannot occur: Sun in Libra and Mercury in Pisces are impossible together",
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_107": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "with": [
+        "Jupiter",
+        "Rahu"
+       ]
+      },
+      {
+       "with": [
+        "Jupiter",
+        "Ketu"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "money_making_skill",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_108": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Jupiter",
+      "Ketu"
+     ]
+    },
+    {
+     "not": {
+      "weak": "Jupiter"
+     }
+    }
+   ],
+   "traits": [
+    {
+     "key": "spiritual_seeker",
+     "tone": "+"
+    },
+    {
+     "key": "public_service",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_109": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Saturn",
+      "Rahu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    },
+    {
+     "key": "worrier",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_110": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "papakartari around any house or planet with motion",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_111": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "partner's chart",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_112": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Jupiter",
+            1
+           ]
+          },
+          {
+           "in_house": [
+            "Jupiter",
+            7
+           ]
+          }
+         ]
+        },
+        {
+         "strong": "Jupiter"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "any": [
+          {
+           "in_house": [
+            "Venus",
+            1
+           ]
+          },
+          {
+           "in_house": [
+            "Venus",
+            7
+           ]
+          }
+         ]
+        },
+        {
+         "strong": "Venus"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "married",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_113": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "dignity": [
+        "Mars",
+        "debilitated"
+       ]
+      },
+      {
+       "dignity": [
+        "Mars",
+        "enemy"
+       ]
+      },
+      {
+       "combust": "Mars"
+      },
+      {
+       "retrograde": "Mars"
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "married",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_114": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "every benefic in kendra or trine and every malefic in 3, 6 or 11",
+   "traits": [
+    {
+     "key": "married",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_115": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_house": [
+        "Mars",
+        1
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        4
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        7
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        8
+       ]
+      },
+      {
+       "in_house": [
+        "Mars",
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "lord_in": [
+      7,
+      7
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "married",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_116": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "all planets between Rahu and Ketu",
+   "traits": [
+    {
+     "key": "restless",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_117": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "all planets between Rahu and Ketu",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_118": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "all planets between Rahu and Ketu",
+   "traits": [
+    {
+     "key": "sibling_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_119": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "all planets between Rahu and Ketu",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_120": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "all planets between Rahu and Ketu",
+   "traits": [
+    {
+     "key": "children_concerns",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_121": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "all planets between Rahu and Ketu",
+   "traits": [
+    {
+     "key": "money_losses",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_122": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "all planets between Rahu and Ketu",
+   "traits": [
+    {
+     "key": "property_loss",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_123": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "all planets between Rahu and Ketu",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_124": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "all planets between Rahu and Ketu",
+   "traits": [
+    {
+     "key": "fluctuating_wealth",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_125": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "all planets between Rahu and Ketu",
+   "traits": [
+    {
+     "key": "parent_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_126": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "all planets between Rahu and Ketu",
+   "traits": [
+    {
+     "key": "away_from_family",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_127": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "all planets between Rahu and Ketu",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_128": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "sub-period thirds",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_129": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "yogakaraka flag",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "high_position",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_130": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "per-planet modifier",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_131": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "Gulika position",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_132": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "Moon transit at dasha start",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_133": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "yogakaraka flag, Rahu conjunction with dasha lord",
+   "traits": [
+    {
+     "key": "low_mood",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_134": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "transit at dasha start",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_135": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "thirds of a dasha",
+   "traits": [
+    {
+     "key": "ups_and_downs",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_136": {
+   "domain": "period",
+   "cond": [
+    {
+     "any": [
+      {
+       "all": [
+        {
+         "dasha": "Rahu"
+        },
+        {
+         "bhukti": "Ketu"
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "dasha": "Ketu"
+        },
+        {
+         "bhukti": "Rahu"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_137": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "node in trine to house lords",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_138": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "node with trine lords in 2nd or 7th",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_139": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "karaka planet link",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_140": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "karaka and maraka flags",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_141": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Rahu",
+        "Aries"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Taurus"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Gemini"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Scorpio"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Sagittarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Rahu",
+        "Pisces"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": false,
+   "weight": 0.5
+  },
+  "phalit_rajendra_142": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "joint house quality of Saturn and Venus",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_143": {
+   "domain": "natal",
+   "cond": [
+    {
+     "strong": "Jupiter"
+    },
+    {
+     "strong": "Venus"
+    }
+   ],
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    },
+    {
+     "key": "respected",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_144": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "affliction test",
+   "traits": [
+    {
+     "key": "relatives_friction",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_145": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 11
+    }
+   ],
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    },
+    {
+     "key": "famous",
+     "tone": "+"
+    },
+    {
+     "key": "ups_and_downs",
+     "tone": "~"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_146": {
+   "domain": "period",
+   "cond": [
+    {
+     "dasha_lord_of": 10
+    }
+   ],
+   "traits": [
+    {
+     "key": "mother_worries",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_147": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "natal strength weighting of transits",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_148": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "natal strength weighting of transits",
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_149": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "natal strength weighting of transits",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_150": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "station dates",
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_151": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "transit retrograde flag",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_152": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "Sade Sati running (transit gate)",
+   "traits": [
+    {
+     "key": "wealthy",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_153": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "Sade Sati with dasha quality",
+   "traits": [
+    {
+     "key": "successful",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_154": {
+   "domain": "method",
+   "maps_to": "engine/coded_eval.py",
+   "status": "not_built",
+   "needs": "Sade Sati with natal Saturn lordship",
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_155": {
+   "domain": "remedy",
+   "target": {
+    "topic": "charity"
+   },
+   "steps": [
+    {
+     "text": "Give quietly and do not mention it",
+     "kind": "conduct",
+     "cost": "free"
+    }
+   ],
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_156": {
+   "domain": "remedy",
+   "target": {
+    "topic": "current period"
+   },
+   "steps": [
+    {
+     "text": "Keep a simple fast on that weekday if health allows",
+     "kind": "vrata",
+     "cost": "free"
+    }
+   ],
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_157": {
+   "domain": "remedy",
+   "target": {
+    "topic": "general"
+   },
+   "steps": [
+    {
+     "text": "Keep one of these fasts if health allows",
+     "kind": "vrata",
+     "cost": "free"
+    }
+   ],
+   "traits": [],
+   "advisable": true,
+   "weight": 1.0
+  },
+  "phalit_rajendra_158": {
+   "domain": "remedy",
+   "target": {
+    "topic": "adverse planet"
+   },
+   "steps": [
+    {
+     "text": "Chant the planet's mantra",
+     "kind": "mantra",
+     "cost": "free"
+    },
+    {
+     "text": "Give its charity items within your means",
+     "kind": "daan",
+     "cost": "cheap"
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_159": {
+   "domain": "remedy",
+   "target": {
+    "topic": "children"
+   },
+   "steps": [
+    {
+     "text": "Offer milk abhisheka to Shiva",
+     "kind": "ritual",
+     "cost": "cheap"
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_160": {
+   "domain": "remedy",
+   "target": {
+    "topic": "children"
+   },
+   "steps": [
+    {
+     "text": "Chant the Santan Gopal mantra",
+     "kind": "mantra",
+     "cost": "free"
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_161": {
+   "domain": "remedy",
+   "target": {
+    "topic": "children"
+   },
+   "steps": [
+    {
+     "text": "Worship the family deity in the family's way",
+     "kind": "prayer",
+     "cost": "free"
+    }
+   ],
+   "traits": [],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_162": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Ashwini"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_163": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Bharani"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_164": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Krittika"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_165": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Rohini"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_166": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Mrigashira"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_167": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Ardra"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_168": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Punarvasu"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_169": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Pushya"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_170": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Ashlesha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_171": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Magha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_172": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Purva Phalguni"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_173": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Uttara Phalguni"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_174": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Hasta"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_175": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Chitra"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_176": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Swati"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_177": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Vishakha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_178": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Anuradha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_179": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Mula"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_180": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Purva Ashadha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_181": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Uttara Ashadha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_182": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Purva Bhadrapada"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_183": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Uttara Bhadrapada"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "late_bloomer",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_184": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Shravana"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "hard_life",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_185": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Shatabhisha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "fortunate",
+     "tone": "+"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_186": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Dhanishta"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_187": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Revati"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": true,
+   "weight": 0.5
+  },
+  "phalit_rajendra_188": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Jyeshtha"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_189": {
+   "domain": "period",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Dhanishta"
+     ]
+    },
+    {
+     "any": [
+      {
+       "dasha": "Sun"
+      },
+      {
+       "dasha": "Mars"
+      },
+      {
+       "dasha": "Saturn"
+      },
+      {
+       "dasha": "Rahu"
+      },
+      {
+       "dasha": "Ketu"
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "bhukti": "Jupiter"
+      },
+      {
+       "bhukti": "Mercury"
+      },
+      {
+       "bhukti": "Venus"
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_190": {
+   "domain": "period",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Purva Bhadrapada"
+     ]
+    },
+    {
+     "any": [
+      {
+       "dasha": "Sun"
+      },
+      {
+       "dasha": "Mars"
+      },
+      {
+       "dasha": "Saturn"
+      },
+      {
+       "dasha": "Rahu"
+      },
+      {
+       "dasha": "Ketu"
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "bhukti": "Mercury"
+      },
+      {
+       "bhukti": "Venus"
+      },
+      {
+       "bhukti": "Moon"
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  },
+  "phalit_rajendra_191": {
+   "domain": "period",
+   "cond": [
+    {
+     "in_nakshatra": [
+      "Moon",
+      "Uttara Bhadrapada"
+     ]
+    },
+    {
+     "any": [
+      {
+       "dasha": "Sun"
+      },
+      {
+       "dasha": "Mars"
+      },
+      {
+       "dasha": "Saturn"
+      },
+      {
+       "dasha": "Rahu"
+      },
+      {
+       "dasha": "Ketu"
+      }
+     ]
+    },
+    {
+     "any": [
+      {
+       "bhukti": "Ketu"
+      },
+      {
+       "bhukti": "Sun"
+      },
+      {
+       "bhukti": "Mars"
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "obstacles",
+     "tone": "-"
+    }
+   ],
+   "advisable": false,
+   "weight": 1.0
+  }
+ }
+}

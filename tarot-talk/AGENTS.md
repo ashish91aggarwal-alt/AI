@@ -54,6 +54,7 @@ It is added to `team/roles.json` and every other session sees it at its next sta
 | `series/` | Reel series, starting with the 2027 driver series |
 | `horoscope/` | The horoscope video pipeline |
 | `ideas/`, `references/`, `reviews/` | Idea lists, saved references, independent review reports |
+| `padmini/` | Padmini skill: every planet's good and bad side as full inference chains (engine data dump, chain gate, renderer) |
 | `SKILL.md`, `FRAMEWORK.md` | How a motion-graphic series is planned and made, with its gates |
 
 ## Rules that always hold

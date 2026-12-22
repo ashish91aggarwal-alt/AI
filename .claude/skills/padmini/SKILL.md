@@ -1,0 +1,1 @@
+../../../tarot-talk/padmini/SKILL.md
