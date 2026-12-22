@@ -256,13 +256,14 @@ def build_base(n=300, seed=1617):
     """Share of random charts where each trait fires, and the 80th percentile of its winning score."""
     import random
     from chart import BirthData, vedic_chart
+    import bk_avastha as BK
     rng = random.Random(seed)
     dist = defaultdict(list)
     axd = defaultdict(list)
     for _ in range(n):
         b = BirthData(rng.randint(1950, 2010), rng.randint(1, 12), rng.randint(1, 28), rng.randint(0, 23),
                       rng.randint(0, 59), 5.5, 28.61, 77.21)
-        c = ce.FullChart.from_vedic(vedic_chart(b), female=rng.random() < 0.5)
+        v_ = vedic_chart(b); c = BK.attach(ce.FullChart.from_vedic(v_, female=rng.random() < 0.5), b, v_)   # same rules as a live chart
         res = resolve(ce.run(c, domains={"natal", "lal_kitab"})["true"])
         for k, v in res.items():
             dist[k].append(v["score"])
@@ -347,12 +348,13 @@ def base_planets():
 def build_planet_base(n=200, seed=1718):
     import random, statistics
     from chart import BirthData, vedic_chart
+    import bk_avastha as BK
     rng = random.Random(seed)
     d = defaultdict(list)
     for _ in range(n):
         b = BirthData(rng.randint(1950, 2010), rng.randint(1, 12), rng.randint(1, 28), rng.randint(0, 23),
                       rng.randint(0, 59), 5.5, 28.61, 77.21)
-        c = ce.FullChart.from_vedic(vedic_chart(b), female=rng.random() < 0.5)
+        v_ = vedic_chart(b); c = BK.attach(ce.FullChart.from_vedic(v_, female=rng.random() < 0.5), b, v_)   # same rules as a live chart
         for p, x in planet_tilt(ce.run(c, domains={"natal", "lal_kitab"})["true"], c).items(): d[p].append(x)
     pb = {p: {"mean": round(statistics.mean(v), 3), "sd": round(statistics.pstdev(v) or 1.0, 3)} for p, v in d.items()}
     j = json.load(open(BASE)); j["planet_tilt"] = pb

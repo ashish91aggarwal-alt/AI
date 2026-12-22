@@ -126,5 +126,38 @@ k2 = L.chara_karakas_8(dict(lons, Moon=55.5))   # Moon 25.5 = Sun 25.5: same lon
 check("ck8 tie flagged", ("Sun", "Moon") in k2["ties"] or ("Moon", "Sun") in k2["ties"], k2["ties"])
 check("ck8 same whole degree is not a tie", L.chara_karakas_8(dict(lons, Moon=55.9))["ties"] == [])
 
+# 22 Dec: BPHS 41.18-27 (lords by good vargas) and BPHS 11.14-16 (house wellbeing)
+check("good vargas Sun 0.6 Leo", L.good_vargas("Sun", 120.6) == 9)   # Leo in D1 D2 D3 D7 D10 D12 D16, Aries in D9 D30; D60 Virgo does not count
+check("kendra lord Parijata", "liberal" in L.lord_amsa_verse(10, 2)["text"])
+check("9th lord Airavata", L.lord_amsa_verse(9, 9)["text"].endswith("Rama and Yudhishthira."))
+h = L.lord_amsa_verse(5, 5)
+check("held-back line hidden", h["held_back"] and h["text"] is None and L.lord_amsa_verse(5, 5, True)["text"])
+check("no designation below 2", L.lord_amsa_verse(1, 1)["amsa"] is None and L.lord_amsa_verse(1, 1)["text"] is None)
+try:
+    L.lord_amsa_verse(2, 3); check("2nd lord refused", False)
+except ValueError:
+    pass
+# worked chart, Aries lagna: Mars (1st and 8th lord) at 15 Capricorn = 10th house, exalted, adolescent in an even sign
+wc = {"lagna": {"longitude": 5.0}, "planets": [{"name": n, "longitude": x} for n, x in
+      dict(Sun=40, Moon=100, Mars=285, Mercury=50, Jupiter=95, Venus=70, Saturn=200, Rahu=310, Ketu=130).items()]}
+w1 = L.house_wellbeing(wc, 1)
+check("wellbeing lagna supports", len(w1["supports"]) == 3 and "awake" in " ".join(w1["supports"]), w1)
+check("wellbeing lagna strains", w1["strains"] == [], w1)   # Mars aspects Aries by his 4th aspect
+w9 = L.house_wellbeing(wc, 5)      # Leo, lord Sun in Taurus with Mercury (3rd and 6th lord)
+check("wellbeing evil lord", any("Mercury" in x for x in w9["strains"]), w9)
+import classical as CL
+from strength import SEVEN as _S
+def moods(lons, aspects=()):
+    ch = {"lagna": {"longitude": 5.0, "sign": "Aries"}, "planets": [{"name": n, "longitude": x} for n, x in lons.items()]}
+    return CL.avasthas(ch, set(aspects))
+base = {p["name"]: p["longitude"] for p in wc["planets"]}
+def mood(p, lons, aspects=()): return " ".join(moods(lons, aspects)[p]["lajjitadi"])
+check("own sign outside moolatrikona is not Garvita", "Garvita" not in mood("Mars", dict(base, Mars=215)))
+check("moolatrikona is Garvita", "Garvita" in mood("Mars", dict(base, Mars=5)))
+check("debilitated is asleep", moods(dict(base, Venus=155))["Venus"]["jagradadi"]["result_share"] == 0.0)
+check("with Saturn is Kshudhita", "Kshudhita" in mood("Venus", dict(base, Venus=203)))
+check("benefic aspect is Mudita", "Mudita" in mood("Saturn", base, {("Jupiter", "Saturn")}))
+check("Sun and a malefic together is Kshobhita", "Kshobhita" in mood("Mercury", dict(base, Mars=45)))
+
 print("FAIL\n" + "\n".join(fails) if fails else f"nakshatra lore: all checks passed")
 sys.exit(1 if fails else 0)

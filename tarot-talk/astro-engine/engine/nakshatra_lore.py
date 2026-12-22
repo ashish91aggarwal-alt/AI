@@ -334,6 +334,86 @@ def chara_karakas_8(lons):
             "source": "BPHS 32.3-8, 32.13-17 (Santhanam); rules/corpus/bphs_32_34_39_40.json"}
 
 
+AMSA_NAMES = {2: "Parijatamsa", 3: "Uttamamsa", 4: "Gopuramsa", 5: "Simhasanamsa", 6: "Paravatamsa",
+              7: "Devalokamsa", 8: "Brahmalokamsa", 9: "Airavatamsa"}
+_BPHS41 = None
+
+
+def good_vargas(planet, longitude):
+    """How many of the ten vargas (BPHS 6.42-53, dasavarga) hold the planet in its own or exaltation sign.
+    The verse also counts signs of the lords of the kendras from the arudha lagna; Santhanam advises against
+    that wide reading, so it is left out here (as in yoga_rules_more._vaiseshika). The verse also ignores the
+    vargas of a combust, defeated, weak or badly placed (avastha) planet: the caller must check that."""
+    from vargas import VARGA_FN, EXALT_SIGN
+    from chart import OWN
+    if planet not in EXALT_SIGN:
+        raise ValueError(f"good vargas are counted for Sun to Saturn, not {planet}")
+    signs = [VARGA_FN[v](longitude) for v in ("D1", "D2", "D3", "D7", "D9", "D10", "D12", "D16", "D30", "D60")]
+    return sum(s in OWN[planet] or s == EXALT_SIGN[planet] for s in signs)
+
+
+def lord_amsa_verse(house, count, include_held_back=False):
+    """BPHS 41.18-27: what the lord of a kendra (1, 4, 7, 10), the 5th or the 9th gives in Parijatamsa (2 good
+    vargas) up to Airavatamsa (9). Below 2 there is no designation, and the verse is silent on 10."""
+    global _BPHS41
+    import json
+    who = {1: "lord of a kendra", 4: "lord of a kendra", 7: "lord of a kendra", 10: "lord of a kendra",
+           5: "5th lord", 9: "9th lord"}.get(house)
+    if who is None:
+        raise ValueError("BPHS 41.18-27 speaks only of the lords of 1, 4, 5, 7, 9 and 10")
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    if _BPHS41 is None:
+        with open(os.path.join(root, "rules", "corpus", "bphs_11_41_42_45.json"), encoding="utf-8") as f:
+            _BPHS41 = {r["for"]: r for r in json.load(f)["rules"] if r["ref"].startswith("BPHS 41.")}
+    sys.path.insert(0, os.path.join(root, "rules"))
+    from corpus_loader import gate_hits
+    r = _BPHS41.get(f"{who} in {AMSA_NAMES.get(count)}")
+    held = bool(r) and not (r["advise"] and not gate_hits(r))
+    return {"rule": "house lord by good vargas (BPHS 41)", "house": house, "good_vargas": count,
+            "amsa": AMSA_NAMES.get(count), "text": r["content"] if r and (include_held_back or not held) else None,
+            "held_back": held,
+            "not_tested": "BPHS 6.52-53: ignore if the lord is combust, defeated in war, weak or in a bad avastha",
+            "tier": "A", "source": (r["ref"] if r else "BPHS 41.18-27") + " (Santhanam)"}
+
+
+def house_wellbeing(chart, house):
+    """BPHS 11.14-16: the supports and strains the verse names for a house, each with what met it.
+    No score and no verdict: the verse gives a list, not weights. Defeat in planetary war is not tested."""
+    from chart import OWN, SIGN_LORD
+    from classical_match import Chart, aspects
+    from vargas import EXALT_SIGN
+    from strength import compound_relations
+    if not 1 <= house <= 12:
+        raise ValueError("houses are 1-12")
+    lon = {p["name"]: p["longitude"] for p in chart["planets"]}
+    c = Chart({p: int(l // 30) for p, l in lon.items()}, int(chart["lagna"]["longitude"] // 30),
+              waxing=(lon["Moon"] - lon["Sun"]) % 360 < 180)
+    sign = (c.lagna + house - 1) % 12
+    lord, s = c.lord(house), c.sign[c.lord(house)]
+    sees = lambda p: c.sign[p] == sign or sign in aspects(p, c.sign[p])
+    part = int(lon[lord] % 30 // 6)
+    state = ["bala", "kumara", "yuva", "vriddha", "mrita"][part if s % 2 == 0 else 4 - part]
+    awake = s in OWN[lord] or s == EXALT_SIGN[lord]
+    rel = compound_relations({p: lon[p] for p in EXALT_SIGN})
+    asleep = not awake and (s == (EXALT_SIGN[lord] + 6) % 12 or rel[lord][SIGN_LORD[s]] < 0)
+    mates = [p for p in c.sign if p != lord and c.sign[p] == s]
+    good, bad = [], []
+    ben = sorted(p for p in c.benefics() if sees(p))
+    if ben: good.append("joined or aspected by a benefic: " + ", ".join(ben))
+    if state in ("yuva", "kumara"): good.append(f"lord {lord} in {state} state")
+    if awake: good.append(f"lord {lord} awake (own or exaltation sign)")
+    if c.house(lord) == 10: good.append(f"lord {lord} in the 10th")
+    if not sees(lord): bad.append(f"not aspected by its lord {lord}")
+    mal = [p for p in mates if p in c.malefics()]
+    if mal: bad.append(f"lord {lord} with a malefic: " + ", ".join(mal))
+    evil = [p for p in mates if p in {c.lord(h) for h in (3, 6, 8, 11, 12)}]
+    if evil: bad.append(f"lord {lord} with the lord of the 3rd, 6th, 8th, 11th or 12th: " + ", ".join(evil))
+    if state in ("vriddha", "mrita"): bad.append(f"lord {lord} in {state} state")
+    if asleep: bad.append(f"lord {lord} asleep (enemy's or debilitation sign)")
+    return {"rule": "house wellbeing (BPHS 11)", "house": house, "lord": lord, "supports": good, "strains": bad,
+            "not_tested": "defeat in planetary war", "tier": "A", "source": "BPHS 11.14-16 (Santhanam)"}
+
+
 def lore_for_chart(chart):
     moon = next(p for p in chart["planets"] if p["name"] == "Moon")
     j = moon["nakshatra_no"]
