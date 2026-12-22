@@ -3,7 +3,7 @@
 const fs=require("fs"),path=require("path"),{chromium}=require("playwright");
 const args=process.argv.slice(2);if(!args[0]){console.log("node make.js <book folder> [0-99] [name]");process.exit(2);}
 const BD=path.resolve(args[0]),range=(args[1]||"0-99").split("-").map(Number),B=JSON.parse(fs.readFileSync(BD+"/book.json"));
-const out=args[2]||B.file||path.basename(BD),OUT=path.resolve(BD,B.out||"../out"),W=require("./lang")[B.lang||"en"];
+const out=args[2]||B.file||path.basename(BD),OUT=path.resolve(BD,B.out||"../out"),W={...require("./lang")[B.lang||"en"],...(B.words||{})};
 const TH=typeof B.theme==="object"?B.theme:JSON.parse(fs.readFileSync(__dirname+"/themes.json"))[B.theme||"basic"];
 const K=require("./comps")(TH,W);
 const shade=(hex,k)=>"#"+[1,3,5].map(i=>Math.round(parseInt(hex.substr(i,2),16)*(1-k)+(k<0?0:255*k*.55)).toString(16).padStart(2,"0")).join("");
@@ -27,7 +27,7 @@ function push(html,o={}){[].concat(html).forEach((h,i)=>blocks.push({html:paint(
 const NAMES=W.box;
 let quiz=[],qfrom=1;const style=[];
 function flush(){if(!quiz.length)return;const q=quiz,n0=qfrom;quiz=[];qfrom=1;
-  push(`<h2 class="qz">${W.quiz}</h2>`,{keep:true});push(`<ol class="q" start="${n0}">${q.map(x=>`<li>${fmt(x[0])}</li>`).join("")}</ol>`);
+  push(`<h2 class="qz">${W.quiz}</h2>`,{keep:true});push(`<ol class="q" start="${n0}">${q.map(x=>`<li>${fmt(x[0])}</li>`).join("")}</ol>`,{keep:true});   // questions move with their answers, so both stay on one page
   push(`<div class="ans"><b>${W.answers}:</b> ${q.map((x,i)=>`<b>${i+n0}.</b> ${fmt(x[1])}`).join(" ")}</div>`);}
 // master facts and style gate: same names, spellings and facts on every page
 const expand=t=>t.replace(/^%data (\w+)$/gm,(_,k)=>{if(!M.DATA[k])throw Error("no data "+k);return M.DATA[k]().join("\n")+"\n";});
@@ -66,6 +66,7 @@ function parse(txt,file){txt=expand(txt);if(!NOLINT)lint(txt,file);const L=txt.s
     else if(l.startsWith("- ")||/^\d+\. /.test(l)){const ol=!l.startsWith("- "),it=[l];while(i<L.length&&(ol?/^\d+\. /:/^- /).test(L[i])){it.push(L[i]);i++;}push(`<${ol?'ol class="q"':"ul"}>${it.map(x=>`<li>${fmt(x.replace(/^(- |\d+\. )/,""))}</li>`).join("")}</${ol?"ol":"ul"}>`);}
     else if(l.startsWith("|")){const rows=[l];while(i<L.length&&L[i].startsWith("|")){rows.push(L[i].trimEnd());i++;}
       const cell=r=>r.replace(/\[\[([^|\]]+)\|/g,"[[$1\u0001").replace(/^\||\|$/g,"").split("|").map(x=>fmt(x.replace(/\u0001/g,"|").trim()));const h=cell(rows[0]);
+      const pb=blocks[blocks.length-1];if(pb&&/^<p>/.test(pb.html)&&pb.html.length<260)pb.keep=true;   // a short line that introduces a table stays with it
       push(`<table class="gt n${h.length}"><thead><tr>${h.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${rows.slice(1).map(r=>{const c=cell(r);if(c.length!==h.length)throw Error(where+" table columns "+r);return `<tr${c.slice(1).every(x=>!x)?' class="fill"':''}><th>${c[0]}</th>${c.slice(1).map(x=>`<td>${x}</td>`).join("")}</tr>`}).join("")}</tbody></table>`,{table:true});}
     else if(l.startsWith("@")||l.startsWith("!")||l.startsWith("?"))throw Error(where+" bad line "+l.slice(0,60));
     else push(`<p>${fmt(l)}</p>`);
