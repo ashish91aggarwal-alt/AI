@@ -1,0 +1,63 @@
+@level 4 | Ashtakavarga | Eight observers give a dot to every sign. The number of dots shows how much support a sign has. | build the dot chart of a planet by hand; add all charts and read the twelve houses; reduce the dots and find the pinda; use the eighth parts of a sign in a transit
+@ch 18 | The dot chart of one planet | Eight observers look at a planet, and each one marks its good places.
+@can explain how a dot is given; build the dot chart of any planet; judge a planet by its dots
+>> In the basic course you used the total number of dots as a quick check. Now you will see where each dot comes from.
+[[Ashtakavarga|a method that counts good places from eight observers]] uses the seven planets and the rising sign as observers. Rahu and Ketu take no part. Each observer says, "Counted from me, these houses are good for this planet." Every good place gets one [[bindu|one dot of support in Ashtakavarga]].
+[[Bhinnashtakavarga|the dot chart of one planet]] is the chart of a single planet, and a sign can have 0 to 8 dots in it. The sum of all seven charts is the [[Sarvashtakavarga|the sum of the seven dot charts, written SAV]].
+!example Many old books write lines for good places and dots for bad ones. Your app counts good places as bindus. Check the total. If the seven charts together give 337, the app counts good places.
+## The good places
+Read the column of the planet whose chart you want to make. Each row is one observer. The numbers are houses counted from that observer.
+%data avt1
+===
+%data avt2
+%data avsum
+^ Phaladeepika 23.3-9 and Brihat Jataka 9.1-7
+These totals are the same for every person. The charts of two people differ only in where the dots fall.
+===
+## Worked example: the Sun's chart for Rohan
+%kundli s=280 chart=rohan || Write the sign of each observer first. // Sun: Scorpio. Moon: Virgo. Mars: Leo. Mercury and Jupiter: Sagittarius. Venus: Libra. Saturn: Pisces. Rising sign: Gemini.
+%steps Take the first observer :: From the Sun the good houses are 1, 2, 4, 7, 8, 9, 10 and 11. || Count from its sign :: The Sun is in Scorpio. House 1 is Scorpio, house 2 is Sagittarius, house 4 is Aquarius, house 7 is Taurus, house 8 is Gemini, house 9 is Cancer, house 10 is Leo and house 11 is Virgo. || Give each of these signs a dot :: Eight signs have one dot now. || Take the next observer :: From the Moon the good houses are 3, 6, 10 and 11. The Moon is in Virgo, so the signs are Scorpio, Aquarius, Gemini and Cancer. || Go on with all eight observers :: Then add the dots of each sign. || Check :: The Sun's chart must have 48 dots.
+**Read the table.** The columns are the signs: 1 is Aries and 12 is Pisces.
+%data pra_rohan_Sun
+This full table is called [[prastara|the full table of a dot chart that shows which observer gave each dot]].
+^ Phaladeepika 23.17
+===
+## Reading the dots of a planet
+### Question 1: how many dots does the planet have in its own place?
+| Dots | How to read it |
+| 0 to 2 | The planet has few supporters. The person must build the topic alone. |
+| 3 | The topic needs more effort than others. |
+| 4 | Good and hard days balance each other. |
+| 5 or 6 | The planet has good support. |
+| 7 or 8 | The planet has excellent support. |
+^ Jataka Parijata 10.3-8
+Rohan's Sun sits in Scorpio with 6 dots. In Shadbala the Sun was weak, so the energy is small, but the place is well supported. People help him when he asks for respect in a quiet way.
+!rule Jataka Parijata 10.10 :: Even a planet that is exalted, in a friendly sign or strong in an angle does not give its best if its dots are too few.
+### Question 2: which signs have the most dots?
+In a transit the planet works best in the signs where it has most dots.
+- Rohan's Sun has 6 dots in Aries, Virgo and Scorpio. The Sun is there about 14 April to 14 May, 17 September to 17 October and 16 November to 16 December. In these weeks he should ask for a promotion or meet a senior.
+- It has 1 dot in Capricorn. From 14 January to 12 February he should not ask for a favour.
+!tip Make a small calendar with the best months of the Sun for every client. They like it, and it is easy to use.
+===
+### Question 3: count houses from the planet itself
+Each planet rules a topic. Take the planet as house 1 in its own dot chart and look at the house of the topic.
+| Chart of | Place | Topic |
+| Sun | Look at the ninth sign from the Sun. | The father, and support from seniors. |
+| Moon | Look at the fourth sign from the Moon. | The mother, home and peace. |
+| Mars | Look at the third sign from Mars. | Brothers, sisters and courage. |
+| Mercury | Look at the fourth and the fifth sign from Mercury. | Friends, relatives, study and skill with words. |
+| Jupiter | Look at the fifth sign from Jupiter. | Children, students and wisdom. |
+| Venus | Look at the seventh sign from Venus. | The partner and joy in love. |
+| Saturn | Look at the eighth and the tenth sign from Saturn. | Endurance, and duties at work. |
+^ Phaladeepika 23.12 and 24.9, and Hora Ratnam 8zo to 8zr
+!caution The old books use these numbers to count brothers and children, or to speak about long life. Do not do this. Use them only to say where support is large or small.
+%data sav_rohan
+**Try it for Venus.** Rohan's Venus is in Libra. The seventh sign is Aries, house 11. In the column of Venus this house has 5 dots. Joy in partnership has good support.
+## Practice: build one row
+Take Jupiter's chart for Rohan. Which signs get a dot from the Moon?
+**Answer.** From the Moon the good houses for Jupiter are 2, 5, 7, 9 and 11. Counted from Virgo they are Libra, Capricorn, Pisces, Taurus and Cancer. Compare it with the second row of this table.
+%data pra_rohan_Jupiter
+?? How many dots does Venus have in Libra for Rohan, and what does it mean? :: It has 8 dots. This is the highest number possible. Love, beauty and good relations have full support.
+?? The sum of your dots for Saturn is 41. What does this tell you? :: There is a mistake, because Saturn's chart always has 39 dots.
+?? Which observers can give a dot? :: The Sun, the Moon, Mars, Mercury, Jupiter, Venus, Saturn and the rising sign.
+?? A planet is exalted and has 2 dots. What do you say? :: The gift is large, but few people help it. The person has to build the support step by step.
