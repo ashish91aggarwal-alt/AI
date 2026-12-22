@@ -19,7 +19,7 @@ def person(n,t):
     for dm in(-5,5):
         x=datetime(y,m,d,H,M)+timedelta(minutes=dm);vv=vedic_chart(BirthData(x.year,x.month,x.day,x.hour,x.minute,5.5,la,lo));o["D10ok"].append(SIGNS[vargas.d10(vv["lagna"]["longitude"])]==o["D10asc"])
     ck=J.chara_karakas(L);o["karaka"]={k["karaka"]:k["planet"] for k in ck};am=o["karaka"]["Amatyakaraka"];at=o["karaka"]["Atmakaraka"];kk=navamsa_sign(L[at]);o["karakamsha"]=SIGNS[kk];o["kk1"]=[k for k in L if navamsa_sign(L[k])==kk and k!=at];o["kk10"]=[k for k in L if navamsa_sign(L[k])==(kk+9)%12];o["kk10sign"]=SIGNS[(kk+9)%12];o["amkHouse"]=(s[am]-a)%12+1
-    av=ashtakavarga({**{k:SIGNS.index(p["sign"]) if isinstance(p,dict) else p for k,p in s.items()},"Lagna":a});sv=av["sav"];o["sav"]=[sv[(a+i)%12] for i in range(12)]
+    av=ashtakavarga({**{k:SIGNS.index(p["sign"]) if isinstance(p,dict) else p for k,p in s.items()},"Lagna":a});sv=av["sav"];o["sav"]=[sv[(a+i)%12] for i in range(12)];o["bav"]={p:list(next(v for v in av.values() if isinstance(v,dict) and p in v)[p]) for p in ("Jupiter","Saturn")}
     k=kp_chart(b);sig=KP.significations(k);o["kp"]={str(c):dict(sign=k["cusps"][c-1]["sign"],deg=k["cusps"][c-1]["degree"],sub=k["cusps"][c-1]["sub_lord"]) for c in(6,7,10)};o["kpsig"]={p:x for p,x in sig.items()};o["kpstar"]={r["planet"]:r["star_lord"] for r in k["planets"]};o["kphouse"]={r["planet"]:r["house"] for r in k["planets"]}
     o["dasha"]=[[md["lord"],str(md["start"])[:10],str(md["end"])[:10],[[x["lord"],str(x["start"])[:10],str(x["end"])[:10]] for x in md["sub"]]] for md in v["vimshottari"]["mahadashas"]]
     return o
