@@ -1,0 +1,50 @@
+@ch 2 | Sign aspects | In this method a whole sign looks at three other signs. The planets inside a sign look wherever their sign looks.
+@can name the three signs that any sign looks at; find every planet that looks at a house; explain why this aspect works in both directions
+>> In the basic course a planet looks at other houses, and Mars, Jupiter and Saturn have extra aspects. Here we do not ask which planet it is. We only ask which kind of sign it sits in. This is the sign aspect.
+## Step 1: the three kinds of signs
+You learned these kinds in the basic course. Learn them once more, because this whole course depends on them.
+%cards 3 || {r}Movable signs :: Aries, Cancer, Libra and Capricorn are movable. || {b}Fixed signs :: Taurus, Leo, Scorpio and Aquarius are fixed. || {g}Dual signs :: Gemini, Virgo, Sagittarius and Pisces are dual.
+## Step 2: the three rules
+%steps A movable sign looks at the fixed signs. :: It leaves out the fixed sign that comes right after it. Aries leaves out Taurus, so it looks at Leo, Scorpio and Aquarius. || A fixed sign looks at the movable signs. :: It leaves out the movable sign that comes right before it. Taurus leaves out Aries, so it looks at Cancer, Libra and Capricorn. || A dual sign looks at the other three dual signs. :: It leaves nobody out. Gemini looks at Virgo, Sagittarius and Pisces.
+!rule Brihat Parashara Hora Shastra 8.1-3; Jaimini Upadesa Sutras 1.1.2-4 :: Movable signs look at fixed signs except the nearest one. Fixed signs look at movable signs except the nearest one. Dual signs look at each other. A planet gives the same look as the sign it sits in.
+===
+## Three pictures
+%signring 1 || **Aries is movable.** // The arrows go to Leo (5), Scorpio (8) and Aquarius (11). // Taurus (2) is also a fixed sign, but it stands right beside Aries. A sign does not look at its neighbour.
+%signring 5 || **Leo is fixed.** // The arrows go to Libra (7), Capricorn (10) and Aries (1). // Cancer (4) is movable, but it comes right before Leo, so it is left out.
+%signring 9 || **Sagittarius is dual.** // The arrows go to Pisces (12), Gemini (3) and Virgo (6). // The four dual signs always look at each other.
+!remember Sign aspects always work in both directions. If Aries looks at Leo, then Leo also looks at Aries. You never have to check the way back.
+===
+## The full table
+%data looks
+^ Brihat Parashara Hora Shastra 8.1-3
+## A quick way to remember it
+Neighbours never look at each other. A sign also never looks at a sign of its own kind, except when the sign is dual. If you remember these two lines, you can rebuild the table at any time.
+===
+## Worked example: who looks at Rohan's rising sign?
+%kundli s=300 chart=rohan hl=1g,4b,7b,10b || **Rohan** was born on 6 December 1996 at 19:10 in Lucknow. His rising sign is Gemini. // Gemini is dual, so it is seen from the other dual signs. These are Virgo (house 4), Sagittarius (house 7) and Pisces (house 10).
+%steps Write down the kind of the rising sign. :: Gemini is a dual sign. || Write down the signs that look at it. :: They are Virgo, Sagittarius and Pisces. || Look for planets in those signs. :: The Moon and Rahu are in Virgo. Mercury and Jupiter are in Sagittarius. Saturn and Ketu are in Pisces. || Write the answer. :: Six planets look at Rohan's rising sign. The Sun, Mars and Venus do not.
+!example In the basic method only Mercury and Jupiter look at Rohan's rising sign. In the Jaimini method the Moon, Saturn, Rahu and Ketu look at it as well. Rohan is a person whom many people influence, some gently and some firmly.
+===
+## The same work for all twelve houses
+You do this work once for each chart and keep the page. Every later chapter uses it.
+%data seen_rohan
+!tip Fill the column "Planets inside" first. Then take one sign at a time, write its three partner signs in the margin, and copy the planets from those signs.
+## Does distance matter?
+In the basic course an aspect is strongest when the degrees are close. Here degrees do not matter. The look goes from sign to sign, so a planet at 2 degrees and a planet at 28 degrees look equally strongly.
+===
+## Your turn: Meera
+%kundli s=300 chart=meera || **Meera** was born on 14 August 1992 at 06:45 in Jaipur. Her rising sign is Leo. // **1.** Which signs look at Leo? // **2.** Which planets look at her rising sign? // **3.** Which planets look at house 10?
+Write your answers before you read the next table.
+%data seen_meera
+!example **Answers.** Leo is fixed, so Libra, Capricorn and Aries look at it. Only Saturn sits in one of those signs, so only Saturn looks at Meera's rising sign. House 10 is Taurus. Cancer, Libra and Capricorn look at it. The Sun and Mercury are in Cancer and Saturn is in Capricorn, so these three planets look at house 10.
+===
+## Quick guide to Chapter 2
+| If the sign is | It looks at | It leaves out |
+| Movable | It looks at three fixed signs. | It leaves out the fixed sign right after it. |
+| Fixed | It looks at three movable signs. | It leaves out the movable sign right before it. |
+| Dual | It looks at the other three dual signs. | It leaves out nobody. |
+!caution Do not mix the two kinds of aspects in one sentence. Say "by sign aspect" when you use this chapter, so that you and your student always know which rule you used.
+?? Which three signs does Capricorn look at? :: Capricorn is movable. It leaves out Aquarius and looks at Taurus, Leo and Scorpio.
+?? Which three signs does Aquarius look at? :: Aquarius is fixed. It leaves out Capricorn and looks at Aries, Cancer and Libra.
+?? Mars is in Virgo. Which signs does Mars look at in this method? :: Mars looks at Sagittarius, Pisces and Gemini. Its special aspects from the basic course are not used here.
+?? If a planet in Cancer looks at Scorpio, does Scorpio look back? :: Yes. Sign aspects work in both directions.
