@@ -49,6 +49,14 @@ def one(name, t):
     yr = NOW.year if (NOW.month, NOW.day) >= (m, d) else NOW.year - 1
     o["year"] = A.year_view(b, yr); o["tajika"] = TM.tajika_more(b, yr)
     vc = A.varshaphal(b, yr)["_chart"]; o["year_lon"] = {**{p["name"]: p["longitude"] for p in vc["planets"]}, "Lagna": vc["lagna"]["longitude"]}
+    # Tajika exaltation strength is counted from the exact exaltation degree (rare_more.tajika_balas counts from the start of the sign)
+    pv = o["tajika"]["balas"]["pancha_vargiya"]
+    for p, v in pv.items():
+        u = 20 * (180 - abs((o["year_lon"][p] - S.DEEP_EXALT[p] + 180) % 360 - 180)) / 180
+        v["total"] = round(v["total"] - v["uchcha"] + u, 2); v["uchcha"] = round(u, 2); v["vimshopaka_of_20"] = round(v["total"] / 4, 2)
+    _vl = int(o["year_lon"]["Lagna"] // 30)
+    _ok = [p for p in o["year"]["year_lord_candidates"].values() if (_vl - int(o["year_lon"][p] // 30)) % 12 + 1 not in (2, 6, 8, 12)]
+    o["year_lord_book"] = max(_ok or o["year"]["year_lord_candidates"].values(), key=lambda p: pv[p]["vimshopaka_of_20"])
     o["year_retro"] = [p["name"] for p in vc["planets"] if p["retrograde"] and p["name"] not in ("Rahu", "Ketu")]
     o["kakshya"] = PM.kakshya(b, NOW); o["latta"] = PM.latta(b, NOW); o["double"] = T.double_transit(c, NOW)
     o["eclipses"] = T.eclipses_on_natal(c, NOW, months=24); o["murti"] = {n: PM.murti(b, datetime.fromisoformat(w[:10])) for n, w in SKY["murti_dates"].items()}
