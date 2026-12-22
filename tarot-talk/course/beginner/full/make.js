@@ -18,7 +18,7 @@ function flush(){if(!quiz.length)return;const q=quiz;quiz=[];
   push(`<div class="ans"><b>Jawab:</b> ${q.map((x,i)=>`<b>${i+1}.</b> ${fmt(x[1])}`).join(" ")}</div>`);}
 function parse(txt,file){const L=txt.split("\n");let i=0;
   const inr=()=>ch?(ch.n||0)>=range[0]&&(ch.n||0)<=range[1]:true;
-  while(i<L.length){let l=L[i].trimEnd();where=file+":"+(i+1);i++;
+  while(i<L.length){let l=L[i].trimEnd();where=file+":"+(i+1);const i0=i;i++;
     if(!l||l.startsWith("%%"))continue;
     let m;
     if(quiz.length&&!l.startsWith("??"))flush();
@@ -44,10 +44,10 @@ function parse(txt,file){const L=txt.split("\n");let i=0;
       push(`<table class="gt n${h.length}"><thead><tr>${h.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${rows.slice(1).map(r=>{const c=cell(r);if(c.length!==h.length)throw Error(where+" table columns "+r);return `<tr><th>${c[0]}</th>${c.slice(1).map(x=>`<td>${x}</td>`).join("")}</tr>`}).join("")}</tbody></table>`,{table:true});}
     else if(l.startsWith("@")||l.startsWith("!")||l.startsWith("?"))throw Error(where+" bad line "+l.slice(0,60));
     else push(`<p>${fmt(l)}</p>`);
-    if(!l.startsWith("@level")&&!l.startsWith("@ch")&&!l.startsWith("@sec")&&!l.startsWith("%toc"))stream.push({txt:l,where});
+    if(!l.startsWith("@level")&&!l.startsWith("@ch")&&!l.startsWith("@sec")&&!l.startsWith("%toc"))stream.push({txt:L.slice(i0,Math.max(i,i0+1)).join(" ").trim(),where});
   }flush();}
 function glossary(){const seen={};terms.forEach(t=>{const k=t.t.toLowerCase();if(!seen[k])seen[k]=t;});const g=Object.values(seen).sort((a,b)=>a.t.localeCompare(b.t));
-  for(let i=0;i<g.length;i+=2)push(`<div class="gl">${g.slice(i,i+2).map(t=>`<div><b>${t.t}</b> <span>${t.d}</span> <a data-refterm="${t.t}">p.000</a></div>`).join("")}</div>`);}
+  for(let i=0;i<g.length;i+=2)push(`<div class="gl">${g.slice(i,i+2).map(t=>`<div><b>${t.t[0].toUpperCase()+t.t.slice(1)}</b> <span>${t.d}</span> <a data-refterm="${t.t}">p.000</a></div>`).join("")}</div>`);}
 for(const f of files){const n=+f.slice(0,2);if(n&&(n<range[0]||n>range[1]))continue;parse(fs.readFileSync("ch/"+f,"utf8"),f);}
 // gate: no astrology word before its explanation. stream keeps reading order (definitions are logged just before their line's text)
 const defd=new Set(),errs=[];const G={};
