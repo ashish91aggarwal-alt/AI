@@ -1,12 +1,18 @@
 @ch 30 | Five practice cases | Cover the answers. Work with a pencil, and then compare.
 @can solve a new case alone; give a level from the votes; write three free tasks
 >> Use the same order every time: question, plan, house 4, D4, time, three tasks. Give each case at least twenty minutes.
-%blank 3
+## Give yourself marks
+| Work | Marks |
+| You found the plan faults correctly. | 2 for each case |
+| You gave the correct vote for house 4, the D4 and the time. | 3 for each case |
+| You wrote three free and safe tasks. | 3 for each case |
+| You wrote an answer without fear or promises. | 2 for each case |
+%cards 3 || {g}40 to 50 :: You are ready to practise with friends and family. || {y}25 to 39 :: Read Level 5 once more, and solve the weak cases again. || {r}Below 25 :: Go back to the worked example in each chapter.
 ====
 @sec Case 1: a flat in Kolkata
 **Question:** "We have seen a flat that we like. Is this a good time to buy a home?"
 %plan s=260 grid=3 door=N4 r=6,0,3,3,Toilet,r;6,6,3,3,Kitchen,g;0,6,3,3,Main/bedroom,g;0,0,3,3,Guest/room,g;3,0,3,2.4,Hall,n || The door is in N4. // The toilet is in the north-east. // The kitchen is in the south-east. // The main bedroom is in the south-west.
-%kundli s=260 chart=p1 hl=4b,10b || Pisces is rising. // Mercury has a total of 0 and Venus has 2. // Saturn has 2 and the Moon has -1. // The main period is Saturn until February 2038. The sub period is Venus until 6 February 2029. // In the D4, Gemini is rising. Its house 4 is Virgo, and Mercury is in house 10.
+%kundli s=290 chart=p1 hl=4b,10b || Pisces is rising. // Mercury has a total of 0 and Venus has 2. // Saturn has 2 and the Moon has -1. // The main period is Saturn until February 2038. The sub period is Venus until 6 February 2029. // In the D4, Gemini is rising. Its house 4 is Virgo, and Mercury is in house 10.
 %blank 3
 ====
 ## Answers to case 1
@@ -22,7 +28,7 @@
 @sec Case 2: a cheap plot in Amritsar
 **Question:** "The seller wants the advance money this week. The plot is cheap. Should I pay?"
 %plan s=260 shape=0,0:6,0:6,3:9,3:9,9:0,9 road=S hit=S8 low=SW high=NE || The north-east corner is missing. // A road comes straight towards the west part of the south side. // The south-west is low, and the north-east is high.
-%kundli s=260 chart=p2 hl=4b,6r || Aquarius is rising. // Rahu is in house 4. // Venus has a total of -3, and Mars has 0. // The main period and the sub period are both Rahu. The sub period runs until 27 April 2029. // In the D4, Leo is rising. Its house 4 is Scorpio with the Moon and Mercury, and Mars is in house 12.
+%kundli s=290 chart=p2 hl=4b,6r || Aquarius is rising. // Rahu is in house 4. // Venus has a total of -3, and Mars has 0. // The main period and the sub period are both Rahu. The sub period runs until 27 April 2029. // In the D4, Leo is rising. Its house 4 is Scorpio with the Moon and Mercury, and Mars is in house 12.
 %blank 3
 ====
 ## Answers to case 2
@@ -38,7 +44,7 @@
 @sec Case 3: a rented room in Chennai
 **Question:** "I am 25 and have a new job. I live in one rented room. How should I arrange it?"
 %plan s=280 grid=3 door=E4 r=6,0,3,3,Bed,r;0,6,3,2.6,Empty,r;3,6.4,2.6,2.6,Desk,y;0,0,3,3,Cupboard,y;6.4,6.4,2.6,2.6,Small/stove,g || The bed is in the north-east, and the head is in the north. // The student chair at the desk faces south. // The heavy cupboard is in the north-west. // The south-west is empty. // The stove is in the south-east.
-%kundli s=260 chart=p3 hl=4b,6r || Aries is rising. // The Moon has a total of 1, and Jupiter has -1. // Mars and Saturn look at house 4. // The main period is Rahu. The sub period is Venus until 1 June 2027. // In the D4, Cancer is rising. Its house 4 is Libra with the Sun, and Venus is in house 12.
+%kundli s=290 chart=p3 hl=4b,6r || Aries is rising. // The Moon has a total of 1, and Jupiter has -1. // Mars and Saturn look at house 4. // The main period is Rahu. The sub period is Venus until 1 June 2027. // In the D4, Cancer is rising. Its house 4 is Libra with the Sun, and Venus is in house 12.
 %blank 3
 ====
 ## Answers to case 3
@@ -54,7 +60,7 @@
 @sec Case 4: a workshop in Surat
 **Question:** "I am 53 and own a plot. I want to build a small workshop. When should I start?"
 %plan s=280 grid=3 door=N3 road=N r=6,0,3,3,Heavy/machine,r;0,6,3,3,Water/tank_below,r;6,6,3,3,Electric/panel,g;0,0,3,3,Finished/goods,g;3,6.4,3,2.6,Raw/material,g || This is the client's first drawing. // The gate is in N3. // The heavy machine is in the north-east. // The underground water tank is in the south-west.
-%kundli s=260 chart=p4 hl=4b,10b || Capricorn is rising. // Mars has a total of 3, and Saturn has 1. // The main period and the sub period are both Rahu, from house 12. The sub period runs until 12 June 2028. // In the D4, Aries is rising. Its house 4 is Cancer with Mars, and the Moon is in house 9.
+%kundli s=290 chart=p4 hl=4b,10b || Capricorn is rising. // Mars has a total of 3, and Saturn has 1. // The main period and the sub period are both Rahu, from house 12. The sub period runs until 12 June 2028. // In the D4, Aries is rising. Its house 4 is Cancer with Mars, and the Moon is in house 9.
 %blank 3
 ====
 ## Answers to case 4
@@ -70,7 +76,7 @@
 @sec Case 5: a big family in Guwahati
 **Question:** "Seven of us live in my parents' home, and it is noisy. Can we build a room upstairs?"
 %plans 2 || s=230 grid=3 door=E4 r=0,6,3,3,Parents,g;6,6,3,3,Kitchen,g;6,0,3,3,Prayer,g;0,0,3,3,Two/brothers,y :: The ground floor :: The rooms are in good places. || s=230 grid=3 r=6,0,3,3,New/room,r;0,6,3,3,Open/terrace,r :: The first drawing upstairs :: The new room is planned in the north-east.
-%kundli s=260 chart=p5 hl=1g,4b || Sagittarius is rising. // Five planets are in house 4. // Jupiter has a total of 3 in house 1. // The main period and the sub period are both Saturn. The sub period runs until 16 February 2029. // In the D4, Gemini is rising. Its house 4 is Virgo with the Moon, and Mercury is in house 1.
+%kundli s=290 chart=p5 hl=1g,4b || Sagittarius is rising. // Five planets are in house 4. // Jupiter has a total of 3 in house 1. // The main period and the sub period are both Saturn. The sub period runs until 16 February 2029. // In the D4, Gemini is rising. Its house 4 is Virgo with the Moon, and Mercury is in house 1.
 %blank 3
 ====
 ## Answers to case 5
@@ -82,11 +88,3 @@
 ?? What is the level? :: Three yes votes give a high level.
 ?? What comes before a starting day? :: An engineer must check whether the old building can carry another floor.
 !example **Answer to the client:** "Yes, building at home is supported. But the drawing needs one change, and the whole family has to agree. So first ask the engineer, then move the new room to the south-west, and then we will choose a day."
-===
-## Your score
-| Work | Marks |
-| You found the plan faults correctly. | 2 for each case |
-| You gave the correct vote for house 4, the D4 and the time. | 3 for each case |
-| You wrote three free and safe tasks. | 3 for each case |
-| You wrote an answer without fear or promises. | 2 for each case |
-%cards 3 || {g}40 to 50 :: You are ready to practise with friends and family. || {y}25 to 39 :: Read Level 5 once more, and solve the weak cases again. || {r}Below 25 :: Go back to the worked example in each chapter.
