@@ -96,7 +96,7 @@ def pack(b: BirthData, intake: dict, today: str, years: int = 50) -> dict:
         conn["muhurta"] = {e: x for e, x in CN.muhurta_dates(b, today).items() if e in ("job_start", "business_start", "property_purchase")}
     except Exception as e:  # noqa: BLE001
         conn["muhurta_error"] = f"{type(e).__name__}: {e}"
-    books = RPK._safe_coded(v, intake.get("gender"), True, None)
+    books = RPK._safe_coded(v, intake.get("gender"), True, None, b)
     books = {"client": [x for x in books.get("client", []) if x["axis"] in ("money", "status", "property", "spending", "fortune", "courage")],
              "error": books.get("error")}
     return {"name": intake.get("name", ""), "today": today, "areas": areas, "connected": conn, "books_weighed": books, "start": start, "lagna": v["lagna"]["sign"],

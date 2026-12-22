@@ -242,7 +242,7 @@ AXIS_NAME = {"money": ("Money", "धन"), "status": ("Standing", "पद-प्
 BANNED_THEMES = ("health", "looks", "marriage", "children", "family", "longevity", "mind")
 
 
-def _coded(v: dict, gender, lagna_ok=True, today=None):
+def _coded(v: dict, gender, lagna_ok=True, today=None, b=None):
     """All 38,280 coded book rules run on this chart (engine/coded_eval.py), weighed and resolved
     (engine/coded_weigh.py): conflicting readings keep the weaker side as a fallback (owner, 16 Dec 2026).
     Client lines only for allowed parts of life, only where this chart leans clearly away from most charts.
@@ -251,6 +251,9 @@ def _coded(v: dict, gender, lagna_ok=True, today=None):
     c = CE.FullChart.from_vedic(v, female=(gender == "female") if gender else None)
     if not lagna_ok:
         c.lagna_lon = None
+    else:   # owner, 22 Dec 2026 ("merge everything with respective weights"): Bhava Kutuhalam avastha rules count too
+        import bk_avastha as BK   # (needs the lagna and the time from sunrise, so only with a stable lagna)
+        BK.attach(c, b, v)
     res = CW.read_chart(c)
     D = json.load(open(os.path.join(HERE, "..", "rules", "classical_placements.json")))
     V, PV = D["vocab"], D["period_vocab"]
@@ -324,9 +327,9 @@ def _coded(v: dict, gender, lagna_ok=True, today=None):
             "axes": res["axes"], "planets": planets, "periods": periods}
 
 
-def _safe_coded(v, gender, lagna_ok, today=None):
+def _safe_coded(v, gender, lagna_ok, today=None, b=None):
     try:
-        return _coded(v, gender, lagna_ok, today)
+        return _coded(v, gender, lagna_ok, today, b)
     except Exception as e:  # noqa: BLE001
         return {"error": str(e), "client": []}
 
@@ -655,7 +658,7 @@ def pack(b: BirthData, today: datetime, relation: str | None = None, gender: str
                  "ishta_kashta": ik[p]["net"] if p in ik else None}
     # the weighed book rules nudge each planet's net effect (capped at 0.3 either way), so the planet cards,
     # helper / pressure and the remedy choice all read the books too (17 Dec 2026)
-    coded = _safe_coded(v, gender, bts["lagna_stable"], today.date() if hasattr(today, "date") else None)
+    coded = _safe_coded(v, gender, bts["lagna_stable"], today.date() if hasattr(today, "date") else None, b)
     for p in PL:
         zb = (coded.get("planets") or {}).get(p, {}).get("z", 0.0) or 0.0
         nudge = max(-0.3, min(0.3, 0.1 * zb))
