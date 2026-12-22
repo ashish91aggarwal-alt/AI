@@ -41,7 +41,7 @@ function parse(txt,file){const L=txt.split("\n");let i=0;
     else if(l.startsWith("- ")||/^\d+\. /.test(l)){const ol=!l.startsWith("- "),it=[l];while(i<L.length&&(ol?/^\d+\. /:/^- /).test(L[i])){it.push(L[i]);i++;}push(`<${ol?'ol class="q"':"ul"}>${it.map(x=>`<li>${fmt(x.replace(/^(- |\d+\. )/,""))}</li>`).join("")}</${ol?"ol":"ul"}>`);}
     else if(l.startsWith("|")){const rows=[l];while(i<L.length&&L[i].startsWith("|")){rows.push(L[i].trimEnd());i++;}
       const cell=r=>r.replace(/\[\[([^|\]]+)\|/g,"[[$1\u0001").replace(/^\||\|$/g,"").split("|").map(x=>fmt(x.replace(/\u0001/g,"|").trim()));const h=cell(rows[0]);
-      push(`<table class="gt n${h.length}"><thead><tr>${h.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${rows.slice(1).map(r=>{const c=cell(r);if(c.length!==h.length)throw Error(where+" table columns "+r);return `<tr><th>${c[0]}</th>${c.slice(1).map(x=>`<td>${x}</td>`).join("")}</tr>`}).join("")}</tbody></table>`,{table:true});}
+      push(`<table class="gt n${h.length}"><thead><tr>${h.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${rows.slice(1).map(r=>{const c=cell(r);if(c.length!==h.length)throw Error(where+" table columns "+r);return `<tr${c.slice(1).every(x=>!x)?' class="fill"':''}><th>${c[0]}</th>${c.slice(1).map(x=>`<td>${x}</td>`).join("")}</tr>`}).join("")}</tbody></table>`,{table:true});}
     else if(l.startsWith("@")||l.startsWith("!")||l.startsWith("?"))throw Error(where+" bad line "+l.slice(0,60));
     else push(`<p>${fmt(l)}</p>`);
     if(!l.startsWith("@level")&&!l.startsWith("@ch")&&!l.startsWith("@sec")&&!l.startsWith("%toc"))stream.push({txt:L.slice(i0,Math.max(i,i0+1)).join(" ").trim(),where});
@@ -83,9 +83,12 @@ const cover=K.wheel(235,{gold:"#d9b45a",pale:"#f6e7bf"});
    if(k.toc){tocHTML().forEach((h,j,a)=>{const e=add(h);const head=h.startsWith("<h3");if(over()||head&&(e.offsetTop+140>H())){e.remove();mk(k);add(h);}});continue;}
    if(force||k.brk||!inn){mk(k);cur._seg=true;force=false;}
    let e=add(k.html);
-   if(k.table&&over()){ // split table by rows
+   if(k.table&&over()){ // a table that fits on one page moves there whole; a longer one is split by rows, with its heading repeated
+     const pv0=[];let q=e.previousElementSibling;while(q&&q.dataset.keep){pv0.unshift(q);q=q.previousElementSibling;}
+     const top=(pv0[0]||e).offsetTop/H(),need=e.offsetHeight+pv0.reduce((s,x)=>s+x.offsetHeight+16,0);
+     if(q&&top>.5&&need<H()-20){mk(k);pv0.forEach(c=>inn.appendChild(c));inn.appendChild(e);if(!over())continue;}
      const rows=[...e.querySelectorAll("tbody>tr")];const headHTML=e.querySelector("thead").outerHTML,cls=e.className;let tb=e.querySelector("tbody");rows.forEach(r=>r.remove());let moved=false;
-     for(const r of rows){tb.appendChild(r);if(over()){r.remove();const first=!tb.children.length;const old=tb.closest("table");let hd=null;if(first){const pv=old.previousElementSibling;if(pv&&pv.dataset.keep)hd=pv;}mk(k);if(hd)inn.appendChild(hd);if(first)old.remove();const n=add(`<table class="${cls}">${headHTML}<tbody></tbody></table>`);tb=n.querySelector("tbody");tb.appendChild(r);}}
+     for(const r of rows){tb.appendChild(r);if(over()){r.remove();const first=!tb.children.length;const old=tb.closest("table");let hd=null;const hs=[...inn.querySelectorAll('h1.sec,h2,h3')].filter(x=>!x.closest('.box,.ks,.gb,.lvl'));const ht=!first&&hs.length?hs.pop().textContent.replace(/ \(jaari\)$/,''):'';if(first){const pv=old.previousElementSibling;if(pv&&pv.dataset.keep)hd=pv;}mk(k);if(hd)inn.appendChild(hd);if(ht)add(`<h3 class="cont">${ht} (jaari)</h3>`);if(first)old.remove();const n=add(`<table class="${cls}">${headHTML}<tbody></tbody></table>`);tb=n.querySelector("tbody");tb.appendChild(r);}}
      continue;}
    if(k.keep)e.dataset.keep=1;
    if(over()){const carry=[];let pv=e.previousElementSibling;while(pv&&pv.dataset.keep){carry.unshift(pv);pv=pv.previousElementSibling;}

@@ -23,7 +23,7 @@ def dasha():
         o.append(f"===\n### {m} mahadasha: {Y[m]} saal\n**Mausam:** {TH[m]}. **Is dauraan ek aadat:** {KAAM[m]}.\n%dasha {bar}\n| Antardasha | Kitni lambi | Kya ubharta hai |\n{rows}")
     return "\n".join(o)
 LORD="Mangal Shukra Budh Chandra Surya Budh Shukra Mangal Guru Shani Shani Guru".split();R="Mesh Vrishabh Mithun Kark Simha Kanya Tula Vrishchik Dhanu Makar Kumbh Meen".split()
-AB=dict(Surya="Su",Chandra="Ch",Mangal="Ma",Budh="Bu",Guru="Gu",Shukra="Sk",Shani="Sh")
+AB=dict(Surya="Su",Chandra="Mo",Mangal="Ma",Budh="Me",Guru="Ju",Shukra="Ve",Shani="Sa")
 def matrix(): return "| Lagna | "+" | ".join(map(str,range(1,13)))+" |\n"+"\n".join(f"| {R[l]} | "+" | ".join(AB[LORD[(l+h)%12]] for h in range(12))+" |" for l in range(12))
 NAK="Ashwini,Bharani,Krittika,Rohini,Mrigashira,Ardra,Punarvasu,Pushya,Ashlesha,Magha,Purva Phalguni,Uttara Phalguni,Hasta,Chitra,Swati,Vishakha,Anuradha,Jyeshtha,Mula,Purva Ashadha,Uttara Ashadha,Shravana,Dhanishta,Shatabhisha,Purva Bhadrapada,Uttara Bhadrapada,Revati".split(",")
 DEV="Ashwini,Mrigashira,Punarvasu,Pushya,Hasta,Swati,Anuradha,Shravana,Revati".split(",");MAN="Bharani,Rohini,Ardra,Purva Phalguni,Purva Ashadha,Purva Bhadrapada,Uttara Phalguni,Uttara Ashadha,Uttara Bhadrapada".split(",")

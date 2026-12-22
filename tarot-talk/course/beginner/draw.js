@@ -4,8 +4,8 @@ const HI = {Sun:"Surya",Moon:"Chandra",Mars:"Mangal",Mercury:"Budh",Jupiter:"Gur
 const POLY = {1:[[.5,0],[.75,.25],[.5,.5],[.25,.25]],2:[[0,0],[.5,0],[.25,.25]],3:[[0,0],[.25,.25],[0,.5]],4:[[.25,.25],[.5,.5],[.25,.75],[0,.5]],
  5:[[0,.5],[.25,.75],[0,1]],6:[[0,1],[.25,.75],[.5,1]],7:[[.5,.5],[.75,.75],[.5,1],[.25,.75]],8:[[.5,1],[.75,.75],[1,1]],9:[[1,1],[.75,.75],[1,.5]],
  10:[[1,.5],[.75,.75],[.5,.5],[.75,.25]],11:[[1,.5],[.75,.25],[1,0]],12:[[1,0],[.75,.25],[.5,0]]};
-const MID = {1:[.5,.23],2:[.25,.085],3:[.092,.25],4:[.25,.5],5:[.092,.75],6:[.25,.915],7:[.5,.77],8:[.75,.915],9:[.9,.75],10:[.75,.5],11:[.9,.25],12:[.75,.085]};
-const NUM = {1:[.5,.44],2:[.25,.205],3:[.222,.25],4:[.44,.5],5:[.222,.75],6:[.25,.795],7:[.5,.56],8:[.75,.795],9:[.795,.75],10:[.56,.5],11:[.795,.25],12:[.75,.205]};
+const MID = {1:[.5,.23],2:[.25,.085],3:[.088,.25],4:[.25,.5],5:[.088,.75],6:[.25,.915],7:[.5,.77],8:[.75,.915],9:[.9,.75],10:[.75,.5],11:[.9,.25],12:[.75,.085]};
+const NUM = {1:[.5,.44],2:[.25,.19],3:[.2,.25],4:[.44,.5],5:[.2,.75],6:[.25,.81],7:[.5,.56],8:[.75,.81],9:[.8,.75],10:[.56,.5],11:[.8,.25],12:[.75,.19]};
 
 function kundli(size, o) {
   const {fill={}, text={}, nums={}, line="#A8801A", bg="#fffdf7", ink="#2B2118", numInk="#8a6a14", font=14, numFont=13, extra="", sw=1.8} = o;
@@ -15,9 +15,9 @@ function kundli(size, o) {
   for (const h in fill) s += `<polygon points="${P(POLY[h])}" fill="${fill[h]}"/>`;
   for (let h=1;h<=12;h++) s += `<polygon points="${P(POLY[h])}" fill="none" stroke="${line}" stroke-width="${sw}" stroke-linejoin="round"/>`;
   s += `<rect x="0" y="0" width="${size}" height="${size}" fill="none" stroke="${line}" stroke-width="${sw*1.8}"/>`;
-  for (const h in nums) { const [x,y]=NUM[h]; s += `<text x="${x*size}" y="${y*size+numFont*.36}" text-anchor="middle" font-size="${numFont}" fill="${numInk}" font-weight="600">${nums[h]}</text>`; }
+  for (const h in nums) { const [x,y]=NUM[h], numFont=[1,4,7,10].includes(+h)?o.numFont||13:Math.min(o.numFont||13,size/20); s += `<text x="${x*size}" y="${y*size+numFont*.36}" text-anchor="middle" font-size="${numFont}" fill="${numInk}" font-weight="600">${nums[h]}</text>`; }
   for (const h in text) { const L=[].concat(text[h]), [x,y]=MID[h], lh=font*1.2;
-    L.forEach((t,i)=>{ const it = typeof t==="string"?{t}:t; s += `<text x="${x*size}" y="${y*size+font*.36+(i-(L.length-1)/2)*lh}" text-anchor="middle" font-size="${it.f||(L.length&&[3,5,9,11].includes(+h)&&font<16?font-1.5:font)}" fill="${it.c||ink}" font-weight="${it.w||600}">${it.t}</text>`; }); }
+    L.forEach((t,i)=>{ const it = typeof t==="string"?{t}:t; s += `<text x="${x*size}" y="${y*size+font*.36+(i-(L.length-1)/2)*lh}" text-anchor="middle" font-size="${it.f||(L.length&&[3,5,9,11].includes(+h)&&font<16?Math.min(font-1.5,size/22.5):font)}" fill="${it.c||ink}" font-weight="${it.w||600}">${it.t}</text>`; }); }
   return s + extra + "</svg>";
 }
 const allNums = lagnaIdx => Object.fromEntries([...Array(12)].map((_,i)=>[i+1,(lagnaIdx+i)%12+1]));

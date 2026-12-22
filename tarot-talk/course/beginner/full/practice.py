@@ -13,14 +13,14 @@ def info(n):
     soft=["Jupiter","Venus"]+(["Moon"] if wax else [])
     return c,L,P,hs,sun,wax,sees,soft
 def planets(n):
-    c,L,P,hs,sun,wax,sees,soft=info(n);rows=["| Grah | Ghar, rashi | Rashi ka haal | Ghar | Ast? | Saath, nazar | Nateeja |"]
+    c,L,P,hs,sun,wax,sees,soft=info(n);rows=["| Grah | Ghar, rashi | Rashi | Ghar (+/−) | Ast (−) | Saath, nazar | Nateeja |"]
     for k,p in P.items():
         i=S.index(p['sign']);h=hs[k]
         if k in("Rahu","Ketu"):
             rows.append(f"| {N[k]} | {h}, {H[p['sign']]} | rashi swami {N[LORD[i]]} | {'+' if h in(3,6,10,11) else '0'} | | | {N[LORD[i]]} jaisa phal |");continue
         g=dig(k,i);lo=LORD[i]
         r,rt={"UCHCH":(2,"+ uchch"),"swa":(2,"+ swarashi"),"NEECH":(-2,"− neech")}.get(g,(1,"+ dost") if lo in FR[k]["f"] else (-1,"− dushman") if lo in FR[k]["e"] else (0,"0"))
-        hv=1 if h in(3,6,10,11) and k in HARSH else 0 if h in(2,3) else -1 if h in(6,8,12) else 1
+        hv=1 if h in(3,6,10,11) and k in HARSH else 0 if h==3 else -1 if h in(6,8,12) else 1
         x=abs((i*30+p['deg']-sun+180)%360-180);orb=ORB.get(k,0)
         if p['retrograde']: orb={"Mercury":12,"Venus":8}.get(k,orb)
         a=-1 if k!="Sun" and k in ORB and x<orb else 0
@@ -61,7 +61,7 @@ for j,t in enumerate(T):
 ====
 ## Jawab {j+1}: grahon ki report
 {planets(k)}
-^ Chapter 11 ka taraazu. + sahara, − bojh, 0 beech ka. Uchch, swarashi aur neech sabse bhaari
+^ Chapter 11 ka taraazu. + sahara, − bojh, 0 beech ka. Uchch, swarashi aur neech sabse bhaari. Chaal aur disha halki hain, isliye yahan alag column nahi
 !example **Pehli achhi baat:** {t['good']}
 ===
 ### {t['name']}: barah ghar ek nazar mein
