@@ -1,0 +1,565 @@
+{
+ "file": "ghar_baithe_jyotishi",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R9, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "ghar_baithe_jyotishi_1": {
+   "domain": "natal",
+   "cond": [
+    {
+     "with": [
+      "Saturn",
+      "Moon"
+     ]
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Moon",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Scorpio"
+       ]
+      },
+      {
+       "in_sign": [
+        "Moon",
+        "Pisces"
+       ]
+      }
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_2": {
+   "domain": "natal",
+   "cond": [
+    {
+     "combust": "Mercury"
+    },
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Mercury",
+        "Cancer"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Scorpio"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Pisces"
+       ]
+      }
+     ]
+    },
+    {
+     "aspected_by": [
+      "Mercury",
+      "Moon"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "unclear_speech",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_3": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Rahu",
+     2
+    ]
+   },
+   "traits": [
+    {
+     "key": "unclear_speech",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_4": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_sign": [
+       "Mercury",
+       "Capricorn"
+      ]
+     },
+     {
+      "in_sign": [
+       "Mercury",
+       "Aquarius"
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "unclear_speech",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_5": {
+   "domain": "natal",
+   "cond": [
+    {
+     "any": [
+      {
+       "in_sign": [
+        "Mercury",
+        "Sagittarius"
+       ]
+      },
+      {
+       "in_sign": [
+        "Mercury",
+        "Pisces"
+       ]
+      }
+     ]
+    },
+    {
+     "aspected_by": [
+      "Mercury",
+      "Saturn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "unclear_speech",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_6": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      2
+     ]
+    },
+    {
+     "in_house": [
+      "Saturn",
+      2
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "unclear_speech",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_7": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lord_in": [
+      6,
+      1
+     ]
+    },
+    {
+     "lord_with": [
+      6,
+      "Mercury"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "unclear_speech",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_8": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Venus",
+     6
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_9": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_sign": [
+      "Sun",
+      "Cancer"
+     ]
+    },
+    {
+     "aspected_by": [
+      "Sun",
+      "Saturn"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_10": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      6
+     ]
+    },
+    {
+     "alone": "Mars"
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_11": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Mars",
+      1
+     ]
+    },
+    {
+     "in_house": [
+      "Saturn",
+      7
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_12": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Mercury",
+     7
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_13": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Moon",
+      1
+     ]
+    },
+    {
+     "in_house": [
+      "Saturn",
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_14": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Mars",
+     6
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_15": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Mars",
+     5
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_16": {
+   "domain": "natal",
+   "cond": [
+    {
+     "in_house": [
+      "Rahu",
+      11
+     ]
+    },
+    {
+     "in_house": [
+      "Saturn",
+      11
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_17": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Cancer"
+    },
+    {
+     "in_house": [
+      "Mars",
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_18": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Sun",
+     12
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_19": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Sun",
+     6
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_20": {
+   "domain": "natal",
+   "cond": [
+    {
+     "lagna": "Leo"
+    },
+    {
+     "in_house": [
+      "Sun",
+      1
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_21": {
+   "domain": "natal",
+   "cond": {
+    "in_house": [
+     "Venus",
+     12
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_22": {
+   "domain": "natal",
+   "cond": {
+    "any": [
+     {
+      "in_house": [
+       "Venus",
+       2
+      ]
+     },
+     {
+      "in_house": [
+       "Venus",
+       12
+      ]
+     },
+     {
+      "in_house": [
+       "Mars",
+       2
+      ]
+     },
+     {
+      "in_house": [
+       "Mars",
+       12
+      ]
+     }
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  },
+  "ghar_baithe_jyotishi_23": {
+   "domain": "natal",
+   "cond": {
+    "from_planet": [
+     "Mercury",
+     "Saturn",
+     4
+    ]
+   },
+   "traits": [
+    {
+     "key": "health_watch",
+     "tone": "-"
+    }
+   ],
+   "weight": 1.0,
+   "advisable": false
+  }
+ }
+}
