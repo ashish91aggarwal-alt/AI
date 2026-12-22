@@ -1,0 +1,688 @@
+{
+ "file": "jyotish_evam_vastu",
+ "coder": "modern batch",
+ "live": true,
+ "live_note": "Drive modern run R9, checked and switched on 22 Dec 2026",
+ "new_vocab": {},
+ "entries": {
+  "jyotish_evam_vastu_1": {
+   "domain": "muhurta",
+   "event": "griha_arambha",
+   "good": {
+    "tithi": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     18,
+     20,
+     22,
+     24,
+     26,
+     28
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_2": {
+   "domain": "muhurta",
+   "event": "griha_arambha",
+   "good": {
+    "tithi": [
+     2,
+     3,
+     7,
+     8,
+     13,
+     17,
+     18,
+     22,
+     23,
+     28
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_3": {
+   "domain": "muhurta",
+   "event": "griha_arambha",
+   "bad": {
+    "tithi": [
+     5,
+     20
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_4": {
+   "domain": "muhurta",
+   "event": "griha_arambha",
+   "bad": {
+    "tithi": [
+     6,
+     21
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_5": {
+   "domain": "muhurta",
+   "event": "griha_arambha",
+   "bad": {
+    "tithi": [
+     10,
+     25
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_6": {
+   "domain": "muhurta",
+   "event": "griha_arambha",
+   "bad": {
+    "tithi": [
+     11,
+     26
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_7": {
+   "domain": "muhurta",
+   "event": "griha_arambha",
+   "bad": {
+    "tithi": [
+     15
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_8": {
+   "domain": "muhurta",
+   "event": "griha_arambha",
+   "bad": {
+    "vara": [
+     "Monday"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_9": {
+   "domain": "muhurta",
+   "event": "griha_arambha",
+   "bad": {
+    "vara": [
+     "Saturday"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_10": {
+   "domain": "muhurta",
+   "event": "griha_arambha",
+   "good": {
+    "vara": [
+     "Sunday"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_11": {
+   "domain": "muhurta",
+   "event": "griha_arambha",
+   "good": {
+    "nakshatra": [
+     "Uttara Phalguni",
+     "Uttara Ashadha",
+     "Uttara Bhadrapada",
+     "Ardra",
+     "Punarvasu",
+     "Pushya",
+     "Anuradha",
+     "Shravana",
+     "Mrigashira",
+     "Swati",
+     "Hasta",
+     "Mula"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_12": {
+   "domain": "muhurta",
+   "event": "griha_arambha",
+   "good": {
+    "nakshatra": [
+     "Rohini",
+     "Mrigashira",
+     "Jyeshtha",
+     "Dhanishtha",
+     "Magha",
+     "Anuradha"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_13": {
+   "domain": "method",
+   "maps_to": "engine/muhurta.py:find_muhurta",
+   "status": "not_built",
+   "data": {
+    "moon_signs": [
+     "Sagittarius",
+     "Capricorn",
+     "Aquarius",
+     "Pisces"
+    ],
+    "avoid": [
+     "timber cutting",
+     "northward start"
+    ]
+   },
+   "needs": "muhurta event for Moon sign by activity",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_14": {
+   "domain": "muhurta",
+   "event": "door_fixing",
+   "bad": {
+    "door_faces": "W",
+    "sun_sign": [
+     "Virgo",
+     "Libra",
+     "Scorpio"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_15": {
+   "domain": "muhurta",
+   "event": "door_fixing",
+   "bad": {
+    "door_faces": "N",
+    "sun_sign": [
+     "Sagittarius",
+     "Capricorn",
+     "Aquarius"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_16": {
+   "domain": "muhurta",
+   "event": "door_fixing",
+   "bad": {
+    "door_faces": "E",
+    "sun_sign": [
+     "Pisces",
+     "Aries",
+     "Taurus"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_17": {
+   "domain": "muhurta",
+   "event": "door_fixing",
+   "bad": {
+    "door_faces": "S",
+    "sun_sign": [
+     "Gemini",
+     "Cancer",
+     "Leo"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_18": {
+   "domain": "muhurta",
+   "event": "door_fixing",
+   "good": {
+    "sun_sign": [
+     "Leo",
+     "Taurus",
+     "Scorpio",
+     "Aquarius"
+    ],
+    "door_faces": [
+     "E",
+     "S",
+     "W",
+     "N"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_19": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "door_faces": "E",
+    "owner_sign": [
+     "Scorpio",
+     "Pisces",
+     "Leo"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_20": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "door_faces": "S",
+    "owner_sign": [
+     "Virgo",
+     "Cancer",
+     "Capricorn"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_21": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "door_faces": "W",
+    "owner_sign": [
+     "Sagittarius",
+     "Libra",
+     "Gemini"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_22": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "door_faces": "N",
+    "owner_sign": [
+     "Aquarius",
+     "Taurus",
+     "Aries"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_23": {
+   "domain": "method",
+   "maps_to": "engine/muhurta.py:find_muhurta",
+   "status": "not_built",
+   "data": {
+    "good": "own or friend sign",
+    "bad": "enemy sign"
+   },
+   "needs": "planet dignity filter in house muhurta",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_24": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py",
+   "status": "not_built",
+   "data": {
+    "friends": [
+     "Sun",
+     "Moon",
+     "Mars",
+     "Jupiter"
+    ],
+    "foes": [
+     [
+      "Sun",
+      "Saturn"
+     ],
+     [
+      "Mars",
+      "Saturn"
+     ],
+     [
+      "Jupiter",
+      "Venus"
+     ],
+     [
+      "Moon",
+      "Mercury"
+     ]
+    ]
+   },
+   "needs": "vastu planet friendship table",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_25": {
+   "domain": "muhurta",
+   "event": "griha_arambha",
+   "bad": {
+    "moon_from_door": "front"
+   },
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_26": {
+   "domain": "muhurta",
+   "event": "griha_arambha",
+   "bad": {
+    "moon_from_door": "back"
+   },
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_27": {
+   "domain": "muhurta",
+   "event": "griha_arambha",
+   "good": {
+    "moon_from_door": "right"
+   },
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_28": {
+   "domain": "muhurta",
+   "event": "griha_arambha",
+   "good": {
+    "moon_from_door": "left"
+   },
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_29": {
+   "domain": "muhurta",
+   "event": "griha_arambha",
+   "good": {
+    "building": [
+     "palace",
+     "temple"
+    ],
+    "moon_from_door": [
+     "front",
+     "back",
+     "right",
+     "left"
+    ]
+   },
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_30": {
+   "domain": "vastu",
+   "element": "door",
+   "cond": {
+    "door_vs_aya_direction": [
+     "same",
+     "right",
+     "left"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_31": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "aya_stacking": [
+     "Simha over Gaja",
+     "Dhvaja over Gaja",
+     "Dhvaja over Simha",
+     "Vrisha over any"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_32": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "aya_stacking": [
+     "Gaja over Simha",
+     "Vrisha over Simha"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_33": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "amsha": "Indra",
+    "building": "temple"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_34": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "amsha": "Yama",
+    "building": [
+     "altar",
+     "market",
+     "serpent house",
+     "Bhairava temple"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_35": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "amsha": "Raja",
+    "building": [
+     "stable",
+     "vehicle shed",
+     "town",
+     "house",
+     "palace"
+    ]
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_36": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "owner_house_nakshatra_pair": [
+     [
+      "Uttara Phalguni",
+      "Ashwini"
+     ],
+     [
+      "Swati",
+      "Bharani"
+     ],
+     [
+      "Rohini",
+      "Uttara Ashadha"
+     ],
+     [
+      "Shravana",
+      "Punarvasu"
+     ],
+     [
+      "Chitra",
+      "Hasta"
+     ],
+     [
+      "Pushya",
+      "Ashlesha"
+     ],
+     [
+      "Jyeshtha",
+      "Ashlesha"
+     ]
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_37": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "house_nakshatra_before_owner": true
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_38": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "formula": "(lagna*8) mod 15"
+   },
+   "needs": "house tithi in ayadi",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_39": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "lagna": "(aya+nakshatra+tara+vyaya+amsha) mod 12",
+    "tithi": "same sum mod 15",
+    "vara": "same sum mod 7"
+   },
+   "needs": "house lagna/tithi/weekday",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_40": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "three_star_signs": {
+     "Aries": "Ashwini",
+     "Leo": "Magha",
+     "Sagittarius": "Mula"
+    },
+    "other_signs": "2 stars each"
+   },
+   "needs": "house rashi from house star",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_41": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "gana_pair": [
+     "Rakshasa",
+     "Manushya"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_42": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "gana_pair": [
+     "Rakshasa",
+     "Deva"
+    ]
+   },
+   "effect": "bad",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_43": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "gana_pair": [
+     "Manushya",
+     "Deva"
+    ],
+    "grade": "middling"
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_44": {
+   "domain": "vastu",
+   "element": "measure",
+   "cond": {
+    "same_nadi_owner_house": true
+   },
+   "effect": "good",
+   "weight": 1.0,
+   "advisable": true
+  },
+  "jyotish_evam_vastu_45": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "formula": "((area*8)//60)*10"
+   },
+   "needs": "house lifespan",
+   "weight": 1.0,
+   "advisable": false
+  },
+  "jyotish_evam_vastu_46": {
+   "domain": "method",
+   "maps_to": "engine/vastu_layout.py:ayadi",
+   "status": "not_built",
+   "data": {
+    "1": "earth: wears out and falls",
+    "2": "water",
+    "3": "fire",
+    "4": "wind",
+    "5": "full life"
+   },
+   "needs": "house end element",
+   "weight": 1.0,
+   "advisable": false
+  }
+ }
+}
