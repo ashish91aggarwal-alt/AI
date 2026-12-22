@@ -1,5 +1,5 @@
 # Beginner Jyotish course: full book
-Built for a student who knows no astrology. Hinglish, 7 levels, 41 chapters, about 500 pages, plus a 15-page quick guide and a list of sources.
+Built for a student who knows no astrology. Hinglish, 7 levels, 41 chapters, about 510 pages, plus a 15-page quick guide and a list of sources.
 
 - Text: `ch/*.txt` (course), `chq/00.txt` (quick guide), `chs/00.txt` (sources, generated).
 - Generated, so edit the source and rerun: `ch/38.txt` from `practice.py` + `practice.json` + `practice_intro.txt`/`practice_end.txt`; `ch/40.txt` from `ref.py` + `ref_tmpl.txt`; the `%% LT` blocks from `lagna_tables.py`; `chs/00.txt` from `sources.py`.
