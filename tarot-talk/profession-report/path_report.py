@@ -375,7 +375,9 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
     lrows = [[S("BPHS.lord_verse", f"Lord of the {ORDW(x['lord_of'])} house ({x['planet']}) in the {ORDW(x['in_house'])} house."),
               S("BPHS.lord_verse", " ".join(l_["text"] for l_ in x["lines"]))]
              for x in lore_.get("house_lord_verses") or [] if x["lord_of"] in (2, 6, 7, 10, 11)]
-    bk = [[S("BOOKS.weighed", f"{x['name']}:"), S("BOOKS.weighed", " ".join(x["en"]) + ((" If this does not match your life, the other reading is: " + " ".join(x["fallback_en"])) if x.get("fallback_en") else ""))]
+    SCN = {"parashari": "Parashari", "nadi": "Nadi", "jaimini": "Jaimini", "lal_kitab": "Lal Kitab", "nakshatra": "birth-star", "modern": "modern", "engine": "the engine's own wealth"}
+    bk = [[S("BOOKS.weighed", f"{x['name']}:"), S("BOOKS.weighed", " ".join(x["en"]) + ((" If this does not match your life, the other reading is: " + " ".join(x["fallback_en"])) if x.get("fallback_en") else ""))
+           + ((" " + S("BOOKS.schools", f"{len(x['schools_agree'])} schools read this on their own and agree ({', '.join(SCN.get(q, q) for q in x['schools_agree'])}).")) if len(x.get("schools_agree") or []) >= 2 else "")]
           for x in (pack.get("books_weighed") or {}).get("client") or []]
     scl = ((lore_.get("star_class_work") or {}).get("classes") or [])
     blocks_ = []
@@ -391,6 +393,17 @@ def build(b: BirthData, pack: dict, plan: dict, today: str) -> dict:
         elif x.get("second"):
             mrows.append([S("MUHURTA.start", x["en"].capitalize()), S("MUHURTA.start", f"No day in the next {x['days']} days passes every check. Nearest days that miss one smaller check: " +
                                                                "; ".join(f"{mdate(y)} ({ISSUE.get(y['only_issue'], y['only_issue'])} is weak)" for y in x["second"]) + ".")])
+    # owner, 22 Dec 2026 ("add all"): slow planets now, who helps, and the rulebook's practical step for work and money
+    nrows = [[S("TRANSIT.gochara", f"{x['planet']} now ({x['area']})"), S("TRANSIT.gochara", x.get("use") or x.get("care") or "")]
+             for x in cn.get("transits") or [] if x.get("use") or x.get("care")]
+    wh = (cn.get("life_story") or {}).get("who_helps") or {}
+    if wh.get("who"):
+        nrows.append([S("LIFE.who_helps", "Who helps"), S("LIFE.who_helps", f"{wh['who'][0].upper() + wh['who'][1:]}, because {wh['why_who'][0].lower() + wh['why_who'][1:]}. "
+                                                         f"The channel now is {wh['channel']}, because {wh['why_channel'][0].lower() + wh['why_channel'][1:]}.")])
+    for k_, a_ in ((cn.get("rulebook") or {}).get("areas") or {}).items():
+        if a_.get("practical"):
+            nrows.append([S("AREA.practice", a_["title"]), S("AREA.practice", "Practical step: " + a_["practical"].rstrip(".") + ".")])
+    if nrows: blocks_.append({"type": "table", "head": ["Now", "What it means for you"], "widths": [150, None], "font": 8.6, "rows": nrows})
     if mrows: blocks_.append({"type": "table", "head": ["To", "Good start dates, next 90 days"], "widths": [150, None], "font": 8.6, "rows": mrows})
     if blocks_:
         pages.append({"kick": "From the books", "title": "What the classical books say about your work and money",

@@ -254,7 +254,23 @@ def _coded(v: dict, gender, lagna_ok=True, today=None, b=None):
     else:   # owner, 22 Dec 2026 ("merge everything with respective weights"): Bhava Kutuhalam avastha rules count too
         import bk_avastha as BK   # (needs the lagna and the time from sunrise, so only with a stable lagna)
         BK.attach(c, b, v)
-    res = CW.read_chart(c)
+    F = None
+    if b is not None:   # birth facts (star, tithi, vara...) so the birth-star results count too (owner, 22 Dec 2026)
+        import birth_facts as BF
+        F = BF.facts(b)
+    res = CW.read_chart(c, facts=F)
+    # parallel paths (owner, 22 Dec 2026): each school reads the chart alone, then the schools are weighed together;
+    # a client line whose part of life the schools together read the other way is held back
+    PA = None
+    try:
+        import paths as PTH
+        wl = None
+        if b is not None and today is not None:
+            import wealth as WL
+            wl = WL.wealth(b, today.isoformat() if hasattr(today, "isoformat") else str(today))
+        PA = PTH.read(c, F, wl)
+    except Exception as e:  # noqa: BLE001
+        PA = {"error": f"{type(e).__name__}: {e}"}
     D = json.load(open(os.path.join(HERE, "..", "rules", "classical_placements.json")))
     V, PV = D["vocab"], D["period_vocab"]
     ok = lambda k, VV=V: k in VV and VV[k].get("client") and VV[k]["theme"] not in BANNED_THEMES
@@ -266,8 +282,11 @@ def _coded(v: dict, gender, lagna_ok=True, today=None, b=None):
         lead = [k for k in a["keys"] if "(fallback)" not in k and ok(k)][:2]
         if not lead:
             continue
+        cm = (((PA or {}).get("axes") or {}).get(ax) or {}).get("combined") or {}
+        if cm.get("lean") in ("+", "-") and cm["lean"] != a["lead"]:
+            continue                       # the schools together read this part of life the other way
         fb = [k for k in (a["fallback"] or {}).get("keys", []) if "(fallback)" not in k and ok(k)][:1]
-        lines.append({"axis": ax, "name": AXIS_NAME[ax][0], "name_hi": AXIS_NAME[ax][1], "tone": a["lead"],
+        lines.append({"schools_agree": cm.get("agree") or [], "schools_firm": bool(cm.get("firm")), "axis": ax, "name": AXIS_NAME[ax][0], "name_hi": AXIS_NAME[ax][1], "tone": a["lead"],
                       "strength": a["strength"], "en": [V[k]["en"] for k in lead], "hi": [V[k]["hi"] for k in lead],
                       "fallback_en": [V[k]["en"] for k in fb], "fallback_hi": [V[k]["hi"] for k in fb],
                       "rules": sum(len(res["traits"][k]["primary"]) for k in lead if k in res["traits"])})
@@ -323,7 +342,7 @@ def _coded(v: dict, gender, lagna_ok=True, today=None, b=None):
             periods.append({"md": r["md"], "ad": r["ad"], "start": r["start"], "end": r["end"], "lines": [x for _, x in ls[:3]]})
     except Exception:  # noqa: BLE001
         periods = []
-    return {"client": lines, "fired": res["fired"], "unknown": res["unknown"], "not_holding": res["not_holding"],
+    return {"client": lines, "paths": PA, "fired": res["fired"], "unknown": res["unknown"], "not_holding": res["not_holding"],
             "axes": res["axes"], "planets": planets, "periods": periods}
 
 
