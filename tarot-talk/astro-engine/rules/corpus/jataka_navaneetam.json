@@ -1,0 +1,2335 @@
+{
+ "text": "Jataka Navaneetam: Analytical Horoscopy, Karanam L. Ramakumar and Vemuri V. Ramakrishna (Sarvadhari Sravana, about Aug 2008)",
+ "translation_used": "Drive bundle PDF, English, tesseract OCR; title page and contents checked on page images; 245 pages",
+ "chapters_done": [
+  "front matter, fundamentals, preliminaries, bhava concept, judging (pp.1-29)",
+  "dasha chapter text (pp.42-46,72)",
+  "lagna chapter general rules, Mesha to Meena; case studies and tables skipped"
+ ],
+ "chapters_not_found": [],
+ "rules": [
+  {
+   "id": "jataka_navaneetam_1",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.13",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "A planet in its own sign and own star, with no oth",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "A planet in its own sign and own star, with no other planet in its stars, stands isolated: it gives its own houses' results and blocks others from giving them.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:kp_reader_5 (kp_reader_5_kp_3, untenanted lord gives own houses)"
+  },
+  {
+   "id": "jataka_navaneetam_2",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.13",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "A planet in its own sign but in another planet's s",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "A planet in its own sign but in another planet's star loses much of its power to give the results of the houses it owns.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:kp_reader_1..6 (star lord predominates)"
+  },
+  {
+   "id": "jataka_navaneetam_3",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.13",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "A planet that is final dispositor of all others co",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "A planet that is final dispositor of all others commands the chart and makes them work for its houses, though its own dasha may show little.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_4",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.13",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "In a three-planet chain of sign exchanges, each pl",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "In a three-planet chain of sign exchanges, each planet in its dasha gives the joint results of the other two.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_5",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.13",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "In a four-planet exchange chain A-B-C-D, a yoga of",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "In a four-planet exchange chain A-B-C-D, a yoga of A and C tends to ripen in the dasha-bhukti of B and D.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_6",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.14",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "When Rahu or Ketu strongly signifies a matter, oth",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "When Rahu or Ketu strongly signifies a matter, other planets cannot deliver it; it happens only in Rahu-Ketu or Ketu-Rahu periods.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_7",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.14",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Dashas of the sign lords in whose signs natural ma",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Dashas of the sign lords in whose signs natural malefics sit give some adverse results, whatever the malefics own.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_8",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.16",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Dashas of planets in whose stars natural malefics ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Dashas of planets in whose stars natural malefics sit give some adverse results, whatever their lordship.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_9",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.17",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Dashas of navamsa lords in whose navamsas natural ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Dashas of navamsa lords in whose navamsas natural malefics sit give some adverse results.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_10",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.16",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "A planet with too many connections loses much of i",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "A planet with too many connections loses much of its strength; if the linked planets are natural malefics it fails to give the expected result.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_11",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.16",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Ninth lord in the 10th lord's star, or the reverse",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Ninth lord in the 10th lord's star, or the reverse, gives half a raja yoga; exchange of stars gives it fully in their dashas, whatever houses they occupy.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_12",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.16",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "A planet linking the 9th and 10th lords by star (9",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "A planet linking the 9th and 10th lords by star (9th lord in its star, it in the 10th lord's star) gives raja yoga in its dasha.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_13",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.16",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "The planet linking lagna lord or lagna with 7th lo",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "The planet linking lagna lord or lagna with 7th lord or 7th house can give marriage in its periods.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_14",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.16",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "For timing foreign trips, planets linking the 9th ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "For timing foreign trips, planets linking the 9th and 12th lords are more reliable than simple placement of the 9th lord in the 12th.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_15",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.17",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "A planet in another's navamsa is rescued by that n",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "A planet in another's navamsa is rescued by that navamsa lord, whose dasha helps it: 2nd lord gives gains, 7th lord marriage, 6th or 10th lord a job.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_16",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.17",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "If a sign is empty in the birth chart, a planet in",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "If a sign is empty in the birth chart, a planet in that sign in navamsa does the work expected of a tenant there.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_17",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.17",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Budha-Aditya, Gajakesari, dhana and other conjunct",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Budha-Aditya, Gajakesari, dhana and other conjunction yogas give more dependable results when the conjunction is in the navamsa chart.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_18",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.15",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Conjunction works fully when planets share star an",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Conjunction works fully when planets share star and navamsa, well in the same star, and not at all if they share only the sign in different stars.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_19",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.15",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Two planets that exchange stars count as conjoined",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Two planets that exchange stars count as conjoined, even from different signs.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_20",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.23",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "For 9th and 10th lords together: same sign, star a",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "For 9th and 10th lords together: same sign, star and navamsa, the navamsa lord gives the raja yoga; same star only, the star lord; same sign only, the sign lord, weaker.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_21",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.23",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Ninth and 10th lords in trinal signs and trinal st",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Ninth and 10th lords in trinal signs and trinal stars work as well as if in the same star.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_22",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.24",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Two planets together in one star, or stars of one ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Two planets together in one star, or stars of one lord, work for each other; that star lord and their navamsa lord become link planets for their results.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_23",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.28",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "A retrograde planet resists its dispositor, works ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "A retrograde planet resists its dispositor, works for its own houses, and makes the dispositor work for it, shrinking the dispositor's own dasha results.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_24",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.17",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Rahu in Mars's star with Mars in Rahu's star damag",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Rahu in Mars's star with Mars in Rahu's star damages the body part Mars signifies and hurts Mars's houses; likewise any planet wholly under the nodes (the authors' true kala sarpa).",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "health claim"
+  },
+  {
+   "id": "jataka_navaneetam_25",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.15",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Rahu with Jupiter forms guru-chandala only when th",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Rahu with Jupiter forms guru-chandala only when they share a star or sit in each other's stars; star exchange gives its full force.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_26",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.15",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Rahu or Ketu in a sign cannot act for a same-sign ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Rahu or Ketu in a sign cannot act for a same-sign planet unless they share a star; from another sign of that lord they can.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:kp_reader_3 (node acts for sign lord)"
+  },
+  {
+   "id": "jataka_navaneetam_27",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.72",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Marriage-time dasha lord usually helps children to",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Marriage-time dasha lord usually helps children too, but bhukti and pratyantar lords must link to the 5th for the first child and the 7th for the second.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "fertility / child timing or promise"
+  },
+  {
+   "id": "jataka_navaneetam_28",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.72",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Rahu, Jupiter, Mars or Sun linked to the 5th and 7",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Rahu, Jupiter, Mars or Sun linked to the 5th and 7th and ruling the period tend to give a son; Moon, Mercury, Venus, Saturn or Ketu a daughter.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "child sex prediction"
+  },
+  {
+   "id": "jataka_navaneetam_29",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.72",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "When the lords of a house and the house itself com",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "When the lords of a house and the house itself come under many natural malefics or eclipse, some danger to that house's matter is indicated.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "fear wording"
+  },
+  {
+   "id": "jataka_navaneetam_30",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.72",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "A 4th-9th lords link may help builders or fleet ow",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "A 4th-9th lords link may help builders or fleet owners.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:rules on 4th-9th lords (vehicles, fortune)"
+  },
+  {
+   "id": "jataka_navaneetam_31",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.72",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "A 2nd-11th lords link tied to the 6th or 10th show",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "A 2nd-11th lords link tied to the 6th or 10th shows the line of career.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_32",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.73",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Aries lagna Mars-Mercury link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aries lagna, Mars-Mercury link: ties to health, accidents, debts, or to travel and communication work.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "health and debt"
+  },
+  {
+   "id": "jataka_navaneetam_33",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.73",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Aries lagna Mars-Mercury link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aries lagna, Mars-Mercury link: can give literary and printing work, maths skill and neat execution of jobs.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_34",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.73",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Aries lagna Mars-Mercury link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aries lagna, Mars-Mercury link: can also incline to cheating, pick-pocketing and easy lying.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "harsh label"
+  },
+  {
+   "id": "jataka_navaneetam_35",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.74",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Aries lagna Mars-Moon link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aries lagna, Mars-Moon link: close tie with mother or an elderly lady, with occasional misunderstanding and repeated obstacles; house, vehicle, farming or gardening, chemistry or medical study.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_36",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.74",
+   "tier": "C",
+   "kind": "rule",
+   "planet": "Mars",
+   "for": "Aries lagna: Mars and Venus together in a Moon sta",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aries lagna: Mars and Venus together in a Moon star give a happy married life and home with many children.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "fertility / child timing or promise"
+  },
+  {
+   "id": "jataka_navaneetam_37",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.74",
+   "tier": "C",
+   "kind": "rule",
+   "planet": "Venus",
+   "for": "Aries lagna: Mars and Venus both in Sun stars with",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aries lagna: Mars and Venus both in Sun stars with the Sun as 5th lord indicate a love marriage.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_38",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.73",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Aries lagna: Mars and Venus both in Saturn stars g",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aries lagna: Mars and Venus both in Saturn stars give a couple with a philosophical bent; likewise in Ketu stars.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_39",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.73",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Aries lagna: Mars and Venus linked through Mercury",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aries lagna: Mars and Venus linked through Mercury's stars may bring emotional disturbance.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "emotional disturbance (mental health)"
+  },
+  {
+   "id": "jataka_navaneetam_40",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.73",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Aries lagna: Mars and Venus each in own stars with",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aries lagna: Mars and Venus each in own stars with no link between them: partners live individual lives, and marriage may not happen unless their dashas come at the right age.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "marriage denial"
+  },
+  {
+   "id": "jataka_navaneetam_41",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.74",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Aries lagna Mars-Sun link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aries lagna, Mars-Sun link: 5th house comes into focus; with Mars and Venus in Sun stars love marriage; if Sun rules the 6th instead, mutual adjustment is hard and heart trouble possible.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "health and marriage strain"
+  },
+  {
+   "id": "jataka_navaneetam_42",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.74",
+   "tier": "C",
+   "kind": "rule",
+   "planet": "Mars",
+   "for": "Aries lagna: Mars dasha with Mars bhukti tends to ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aries lagna: Mars dasha with Mars bhukti tends to put obstacles in the way of undertakings.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_43",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.74",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Aries lagna Mars-Jupiter link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aries lagna, Mars-Jupiter link: matters of father, teachers, elders, higher study, long pilgrimage and temple or trust management, with the problems that go with them.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_44",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.74",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Aries lagna Mars-Saturn link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aries lagna, Mars-Saturn link: career comes into focus.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_45",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.74",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Aries lagna Mars-Saturn link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aries lagna, Mars-Saturn link: may also cause accidents when the 6th house or Mercury joins.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "accident"
+  },
+  {
+   "id": "jataka_navaneetam_46",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.74",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Aries lagna: planets tied to Venus and Saturn (2nd",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aries lagna: planets tied to Venus and Saturn (2nd and 11th lords) give wealth in their dashas; a 6th-lord Mercury link means income mainly by service, a Sun link government service.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:2nd-11th lord dhana yoga"
+  },
+  {
+   "id": "jataka_navaneetam_47",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.74",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "For Aries lagna, birth on an Amavasya tithi is ben",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "For Aries lagna, birth on an Amavasya tithi is beneficial.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_48",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.75",
+   "tier": "C",
+   "kind": "rule",
+   "planet": "Mars",
+   "for": "Aries lagna: Mars in a Venus star shows the native",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aries lagna: Mars in a Venus star shows the native's interest in marriage.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_49",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.75",
+   "tier": "C",
+   "kind": "rule",
+   "planet": "Venus",
+   "for": "Aries lagna: Venus in a Mars star shows a cooperat",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aries lagna: Venus in a Mars star shows a cooperative spouse.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_50",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.75",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Sun, Saturn, Rahu and Ketu heavily on both lagna l",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Sun, Saturn, Rahu and Ketu heavily on both lagna lord and 7th lord may deny marriage or wreck it; on one side only, the trouble comes from that partner.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "marriage denial and blame"
+  },
+  {
+   "id": "jataka_navaneetam_51",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.75",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Aries lagna: Mars and Venus together in a Saturn s",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aries lagna: Mars and Venus together in a Saturn star may indicate sudden death.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "death"
+  },
+  {
+   "id": "jataka_navaneetam_52",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.89",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Taurus lagna Venus-Mercury link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Taurus lagna, Venus-Mercury link: may earn by teaching and through service; close involvement with children.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_53",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.89",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Taurus lagna Venus-Mercury link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Taurus lagna, Venus-Mercury link: Mercury periods can also bring health trouble because Venus owns the 6th.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "health"
+  },
+  {
+   "id": "jataka_navaneetam_54",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.89",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Taurus lagna Venus-Moon link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Taurus lagna, Venus-Moon link: relations with neighbours and relatives may not be cordial and the native is misunderstood.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_55",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.89",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Taurus lagna Venus-Sun link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Taurus lagna, Venus-Sun link: trouble with fourth-house matters such as home, mother or comfort.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_56",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.89",
+   "tier": "C",
+   "kind": "rule",
+   "planet": "Venus",
+   "for": "Taurus lagna: Venus dasha with Venus bhukti brings",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Taurus lagna: Venus dasha with Venus bhukti brings out sixth-house matters most fully.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "health and debt"
+  },
+  {
+   "id": "jataka_navaneetam_57",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.89",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Taurus lagna Venus-Mars link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Taurus lagna, Venus-Mars link: brings marriage, divorce, hospital stay, living away from home for work, business loss or an extravagant spouse into focus.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "divorce and hospitalisation"
+  },
+  {
+   "id": "jataka_navaneetam_58",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.89",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Taurus lagna Venus-Jupiter link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Taurus lagna, Venus-Jupiter link: can bring a health problem and recovery, or litigation and coming out of it.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "health and litigation"
+  },
+  {
+   "id": "jataka_navaneetam_59",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.89",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Taurus lagna Venus-Saturn link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Taurus lagna, Venus-Saturn link: very good for service openings, higher study, stay abroad and affluence.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_60",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.89",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Taurus lagna: Sun-Mercury (4th and 5th lords) link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Taurus lagna: Sun-Mercury (4th and 5th lords) link is a yoga giving an excellent home atmosphere.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:4th-5th lord raja yoga"
+  },
+  {
+   "id": "jataka_navaneetam_61",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.103",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Gemini lagna Mercury-Moon link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Gemini lagna, Mercury-Moon link: wealth from Mercury and a happy home from the Moon.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_62",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.103",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Gemini lagna Mercury-Sun link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Gemini lagna, Mercury-Sun link: frequent tours and absence from home.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_63",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.103",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Gemini lagna Mercury-Venus link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Gemini lagna, Mercury-Venus link: a progressive spell with children's company, sightseeing trips, excursions and temple visits.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_64",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.103",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Gemini lagna Mercury-Mars link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Gemini lagna, Mercury-Mars link: sickness with recovery, trouble or gain through mother, or a vehicle or machine accident.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "health and accident"
+  },
+  {
+   "id": "jataka_navaneetam_65",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.103",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Gemini lagna Mercury-Jupiter link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Gemini lagna, Mercury-Jupiter link: can give marriage, promotion, education and a generally good period.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_66",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.103",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Gemini lagna Mercury-Saturn link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Gemini lagna, Mercury-Saturn link: possible break in education, trouble on long journeys, loss to father, though some fourth-house gains also come.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "loss to father"
+  },
+  {
+   "id": "jataka_navaneetam_67",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.103",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Gemini lagna: marriage significators change with l",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Gemini lagna: marriage significators change with lagna navamsa pada: 1-2 Mars/Ketu, 3-4 Rahu/Ketu, 5-6 Rahu/Venus, 7-8 Jupiter/Venus, 9 Jupiter/Sun.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_68",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.122",
+   "tier": "C",
+   "kind": "rule",
+   "planet": "Moon",
+   "for": "Cancer lagna: the Moon in its own sign, star or na",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Cancer lagna: the Moon in its own sign, star or navamsa stays isolated and its matters wait for its own dasha.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_69",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.122",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "A lagna lord in its own star keeps the native to t",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "A lagna lord in its own star keeps the native to themselves, with little interaction, unless some planet links to it.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_70",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.122",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Cancer lagna: marriage significators change with l",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Cancer lagna: marriage significators change with lagna navamsa: 1 Jupiter-Sun, 2-3 Saturn-Sun, 4-5 Saturn-Moon, 6-7 Mercury-Moon, 8-9 Mercury-Mars.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_71",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.122",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Cancer lagna: Mars joining the marriage links may ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Cancer lagna: Mars joining the marriage links may give love marriage; Jupiter joining them may bring obstructions.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "marriage obstruction"
+  },
+  {
+   "id": "jataka_navaneetam_72",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.122",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Other planets linked to marriage significators dil",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Other planets linked to marriage significators dilute interest in marriage and turn the native to other pursuits.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "marriage denial"
+  },
+  {
+   "id": "jataka_navaneetam_73",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.122",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Venus-Mars link gives enjoyments such as vehicles,",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Venus-Mars link gives enjoyments such as vehicles, houses, good dining and dance; with Moon or lagna it raises the native's passion, with Saturn or 7th the spouse's.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "sexual content"
+  },
+  {
+   "id": "jataka_navaneetam_74",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.122",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "A chart with no Venus-Mars link may lack sexual jo",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "A chart with no Venus-Mars link may lack sexual joy and other enjoyments; for Aries, Taurus, Libra and Scorpio lagnas it may even deny marriage.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "sexual content and marriage denial"
+  },
+  {
+   "id": "jataka_navaneetam_75",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.122",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Cancer lagna: links to the Sun and Moon give reaso",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Cancer lagna: links to the Sun and Moon give reasonable earnings; Sun-Venus links give material prosperity, with Jupiter joining, income by service.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_76",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.122",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "For Cancer lagna, birth on an Amavasya is good.",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "For Cancer lagna, birth on an Amavasya is good.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_77",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.122",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Cancer lagna: planets linked to Mars, the yogakara",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Cancer lagna: planets linked to Mars, the yogakaraka, make progress in their dashas; Mars periods are prosperous.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:Mars yogakaraka for Cancer (laghu_parashari)"
+  },
+  {
+   "id": "jataka_navaneetam_78",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.122",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Cancer lagna Moon-Jupiter link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Cancer lagna, Moon-Jupiter link: health problems, especially in Ketu or Saturn stars; Mars joining adds accidents needing surgery.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "health"
+  },
+  {
+   "id": "jataka_navaneetam_79",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.143",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Leo lagna: links of the 4th and 9th lords help edu",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Leo lagna: links of the 4th and 9th lords help education; if trine to the 8th, hard work is needed; also trine to the 12th, study is away from home or costly.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_80",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.143",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Leo lagna: Jupiter linked to the 9th and 10th lord",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Leo lagna: Jupiter linked to the 9th and 10th lords (Mars and Venus) gives good service in its periods, while Mars or Venus dashas may bring service problems.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_81",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.143",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Leo lagna Sun-Saturn link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Leo lagna, Sun-Saturn link: health problems; Mars joining helps time accidents or surgery; nodes joining make them frequent.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "health"
+  },
+  {
+   "id": "jataka_navaneetam_82",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.143",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Leo lagna: a Jupiter-Sun-Saturn link may show hear",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Leo lagna: a Jupiter-Sun-Saturn link may show heart trouble.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "health"
+  },
+  {
+   "id": "jataka_navaneetam_83",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.143",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Leo lagna: Jupiter free of natural malefics and li",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Leo lagna: Jupiter free of natural malefics and linked to the 7th gives early consummation and timely progeny in linked dashas.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "sexual and child promise"
+  },
+  {
+   "id": "jataka_navaneetam_84",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.143",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Leo lagna: afflicted 5th with clean 7th: the first",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Leo lagna: afflicted 5th with clean 7th: the first child may not survive though the next may.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "child loss"
+  },
+  {
+   "id": "jataka_navaneetam_85",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.143",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Leo lagna: Saturn as 7th and 6th lord linking lagn",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Leo lagna: Saturn as 7th and 6th lord linking lagna and 7th brings delayed marriage or friction; other planets linking them by star is better.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "marriage strain"
+  },
+  {
+   "id": "jataka_navaneetam_86",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.143",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Leo lagna: Sun-Saturn linked through Jupiter is de",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Leo lagna: Sun-Saturn linked through Jupiter is desirable (love or early children, art and culture); through Mercury affluence; through Venus spouses as colleagues; through Mars a working partner.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "fertility / child timing or promise"
+  },
+  {
+   "id": "jataka_navaneetam_87",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.144",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Leo lagna: the Moon linking the marriage pair may ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Leo lagna: the Moon linking the marriage pair may not help, being 6th lord counted from the opposite sign.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "marriage strain"
+  },
+  {
+   "id": "jataka_navaneetam_88",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.144",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Nodes represent the sign, star and navamsa lords: ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Nodes represent the sign, star and navamsa lords: in Mars-Venus signs they give raja yoga; on lagna-7th axis time marriage; Gemini-Sagittarius progeny; Libra-Aries travel or study.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "variant:kp_reader (nodes as agents)",
+   "why": "fertility / child timing or promise"
+  },
+  {
+   "id": "jataka_navaneetam_89",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.158",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Virgo lagna Mercury-Jupiter link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Virgo lagna, Mercury-Jupiter link: a smooth, harmonious family life and home, so long as Mars, Saturn and Sun stay out.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_90",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.158",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Virgo lagna: Mercury and Jupiter in Moon navamsa g",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Virgo lagna: Mercury and Jupiter in Moon navamsa give a fruitful married life; Moon periods can give marriage and happiness.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_91",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.158",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Virgo lagna Mercury-Saturn link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Virgo lagna, Mercury-Saturn link: good for service prospects and children but not for health.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "health"
+  },
+  {
+   "id": "jataka_navaneetam_92",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.158",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Virgo lagna Mercury-Venus link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Virgo lagna, Mercury-Venus link: a smooth life with reasonable earnings; the Moon joining multiplies the gains.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:2nd and 9th lord dhana yoga"
+  },
+  {
+   "id": "jataka_navaneetam_93",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.158",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Virgo lagna Mercury-Mars link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Virgo lagna, Mercury-Mars link: Mars near Mercury makes one restless.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_94",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.158",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Virgo lagna: Mercury, Mars and Sun together can gi",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Virgo lagna: Mercury, Mars and Sun together can give a sudden violent death.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "death"
+  },
+  {
+   "id": "jataka_navaneetam_95",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.158",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Virgo lagna: Saturn with Mercury and Mars may give",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Virgo lagna: Saturn with Mercury and Mars may give health trouble, surgical accidents and career problems.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "health"
+  },
+  {
+   "id": "jataka_navaneetam_96",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.158",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Virgo lagna: Saturn with Mercury-Jupiter can give ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Virgo lagna: Saturn with Mercury-Jupiter can give love marriage and children, yet as 6th lord may disturb married life.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "marriage strain"
+  },
+  {
+   "id": "jataka_navaneetam_97",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.158",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Virgo lagna: Mars joining Mercury and Jupiter may ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Virgo lagna: Mars joining Mercury and Jupiter may create several problems at home.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_98",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.158",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "When the 8th lord is close to the 9th and 10th lor",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "When the 8th lord is close to the 9th and 10th lords, its dasha may raise the native while the 10th lord's dasha may pull down.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_99",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.171",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Libra lagna: marital discord is least expected sin",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Libra lagna: marital discord is least expected since Mars owns 2nd and 7th, but Jupiter linked to both Venus and Mars under malefic company can create problems.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "marriage strain"
+  },
+  {
+   "id": "jataka_navaneetam_100",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.171",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Libra lagna: a well-connected Saturn can give love",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Libra lagna: a well-connected Saturn can give love marriage, children, artistic talent or administrative ability.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "variant:Saturn yogakaraka for Libra",
+   "why": "fertility / child timing or promise"
+  },
+  {
+   "id": "jataka_navaneetam_101",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.172",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Many natural malefics in the stars of the running ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Many natural malefics in the stars of the running dasha lords usually give adverse results.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_102",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.172",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "A planet placed in the 7th may fail to give marria",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "A planet placed in the 7th may fail to give marriage in its dasha when other planets occupy its stars and divert it.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:kp_reader (untenanted planet is strong)"
+  },
+  {
+   "id": "jataka_navaneetam_103",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.183",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Scorpio lagna: natural malefics closely linked to ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Scorpio lagna: natural malefics closely linked to Mars or the 6th bring disease, accidents, debts and enemies in their periods.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "health and enemies"
+  },
+  {
+   "id": "jataka_navaneetam_104",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.183",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Scorpio lagna: Sun and Moon together in one star g",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Scorpio lagna: Sun and Moon together in one star give a good raja yoga; so birth on Amavasya brings fortune.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_105",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.183",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Scorpio lagna: Rahu with Sun in a Cancer star, or ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Scorpio lagna: the Sun-Moon raja yoga can come via Rahu: with the Sun in Cancer, with the Moon in Leo, or with the Moon in Sun stars or the Sun in Moon stars.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_106",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.183",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Scorpio lagna: Rahu or Ketu in Purvabhadrapada (Aq",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Scorpio lagna: Rahu or Ketu in Purvabhadrapada (Aquarius) or Uttarabhadra can deliver the 4th-5th lord yoga.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_107",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.183",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Scorpio lagna: Rahu or Ketu in Revati, or Punarvas",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Scorpio lagna: Rahu or Ketu in Revati, or Punarvasu in Gemini, can bring out the 2nd-11th lord wealth yoga wherever those lords sit.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_108",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.183",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Scorpio lagna: Rahu or Ketu in Dhanishta or Anurad",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Scorpio lagna: Rahu or Ketu in Dhanishta or Anuradha can bring out sixth-house results.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "health"
+  },
+  {
+   "id": "jataka_navaneetam_109",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.184",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "What planets a planet links to matters more than i",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "What planets a planet links to matters more than its house; many planets in 6, 8 or 12 need not worry, but close company of those lords brings trouble, mostly in that planet's dasha.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_110",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.197",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Sagittarius lagna: Mercury and Jupiter both in Sun",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Sagittarius lagna: Mercury and Jupiter both in Sun stars: the couple may meet in college or marry by family arrangement, share high ideals or live abroad.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_111",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.197",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Sagittarius lagna: Mercury and Jupiter both in Sat",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Sagittarius lagna: Mercury and Jupiter both in Saturn stars: the couple work hard under the load of administration, a social cause or a philosophic pursuit.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_112",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.197",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Sagittarius lagna: Mercury and Jupiter both in Ven",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Sagittarius lagna: Mercury and Jupiter both in Venus stars: the couple join in money-making, finance or glamorous fields, with a love-hate streak.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "marriage strain (love-hate relationship)"
+  },
+  {
+   "id": "jataka_navaneetam_113",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.197",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Sagittarius lagna: Mercury-Jupiter in Mars stars, ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Sagittarius lagna: Mercury-Jupiter in Mars stars, Mercury-Mars in Jupiter stars, or Jupiter-Mars in Mercury stars: love or harmonious marriage, timely children and creative art.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "fertility / child timing or promise"
+  },
+  {
+   "id": "jataka_navaneetam_114",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.197",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Sagittarius lagna: Mercury and Jupiter in Mercury ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Sagittarius lagna: Mercury and Jupiter in Mercury or Jupiter stars find harmony through study or research.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_115",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.197",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Sagittarius lagna: Mercury and Jupiter in Moon sta",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Sagittarius lagna: Mercury and Jupiter in Moon stars may bring emotional problems between the couple.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "marriage strain"
+  },
+  {
+   "id": "jataka_navaneetam_116",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.197",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Sagittarius lagna: two or more natural malefics fo",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Sagittarius lagna: two or more natural malefics forming the Mercury-Jupiter link can bring friction, divorce or no marriage.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "divorce"
+  },
+  {
+   "id": "jataka_navaneetam_117",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.208",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Capricorn lagna: Saturn in a Moon star or Moon in ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Capricorn lagna: Saturn in a Moon star or Moon in a Saturn star: marriage in normal time and smooth married life.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_118",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.208",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Capricorn lagna: Saturn and Moon together in one s",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Capricorn lagna: Saturn and Moon together in one star give excellent harmony between the couple.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_119",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.208",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Capricorn lagna Saturn-Sun link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Capricorn lagna: the marriage pair in Sun stars (8th lord) may be harmful; Mercury, the 6th lord, can bring adjustment troubles.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "marriage strain"
+  },
+  {
+   "id": "jataka_navaneetam_120",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.208",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Capricorn lagna: Sun and Mercury both joining Satu",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Capricorn lagna: Sun and Mercury both joining Saturn-Moon raise the chance of serious damage, even divorce.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "divorce"
+  },
+  {
+   "id": "jataka_navaneetam_121",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.208",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Capricorn lagna: Venus with the Saturn-Moon pair l",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Capricorn lagna: Venus with the Saturn-Moon pair likely brings love marriage, timely children and artistic ability.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "fertility / child timing or promise"
+  },
+  {
+   "id": "jataka_navaneetam_122",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.208",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Capricorn lagna: Mars with the marriage pair makes",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Capricorn lagna: Mars with the marriage pair makes the couple home-loving, living in their own house.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_123",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.208",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Capricorn lagna: Jupiter with the marriage pair ma",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Capricorn lagna: Jupiter with the marriage pair makes them outdoor or abroad-loving.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_124",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.208",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Capricorn lagna: Jupiter with the marriage pair ca",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Capricorn lagna: Jupiter with the marriage pair can also make the spouse delicate or accident-prone.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "spouse health"
+  },
+  {
+   "id": "jataka_navaneetam_125",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.208",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Capricorn lagna: Moon alone in its own star shows ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Capricorn lagna: Moon alone in its own star shows a reserved spouse; Saturn isolated shows a reserved native.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_126",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.208",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Capricorn lagna: Saturn and Moon together in Satur",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Capricorn lagna: Saturn and Moon together in Saturn or Moon stars: the couple live a private life shut to others.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_127",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.208",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Capricorn lagna: Sun and Moon in Saturn stars, or ",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Capricorn lagna: Venus and Moon in Saturn stars, or their conjunction under Saturn's influence, indicate love marriage.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_128",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.208",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Capricorn lagna: Saturn and Moon together in Venus",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Capricorn lagna: Saturn and Moon together in Venus stars, or Saturn and Venus in Moon stars, also lead to love marriage.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_129",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.209",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Capricorn lagna Mars-Mercury link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Capricorn lagna, Mars-Mercury link: points to printing and practical trade work.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_130",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.209",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Capricorn lagna: Jupiter as 3rd and 12th lord link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Capricorn lagna: Jupiter as 3rd and 12th lord linked to the 10th suits movement work such as postal service or dance.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_131",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.222",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Aquarius lagna: well-connected Saturn and Sun give",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aquarius lagna: well-connected Saturn and Sun give a long married life.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "length of married life (lifespan)"
+  },
+  {
+   "id": "jataka_navaneetam_132",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.222",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Aquarius lagna: Mercury and Sun together in Saturn",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aquarius lagna: Mercury and Sun together in Saturn stars incline to love marriage.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_133",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.222",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Aquarius lagna: Mercury and Saturn together in Sun",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aquarius lagna: Mercury and Saturn together in Sun stars incline to love marriage.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_134",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.222",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Aquarius lagna: Saturn and Sun in Mercury stars in",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aquarius lagna: Saturn and Sun in Mercury stars incline to love marriage.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_135",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.222",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Aquarius lagna: any planet in a Jupiter star bring",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Aquarius lagna: any planet in a Jupiter star brings much wealth; the 7th lord so placed shows an earning spouse.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_136",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.222",
+   "tier": "C",
+   "kind": "definition",
+   "planet": null,
+   "for": "Marriage predictions hold better for Capricorn and",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Marriage predictions hold better for Capricorn and Aquarius lagnas, whose 7th lords usually own only the 7th.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_137",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.230",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Pisces lagna: Mercury in a Jupiter star or navamsa",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Pisces lagna: Mercury in a Jupiter star or navamsa, or Jupiter in Mercury's, shows marital ease unless many malefics intrude.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_138",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.230",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Pisces lagna: Moon joining the Mercury-Jupiter pai",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Pisces lagna: Moon joining the Mercury-Jupiter pair can bring love marriage and timely children.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "fertility / child timing or promise"
+  },
+  {
+   "id": "jataka_navaneetam_139",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.230",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Pisces lagna: one natural malefic on the Mercury-J",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Pisces lagna: one natural malefic on the Mercury-Jupiter pair is harmless, two disturb, more make the marriage hard to save or lead to celibacy.",
+   "when": null,
+   "claimed_result": null,
+   "advise": false,
+   "engine": "new",
+   "why": "divorce"
+  },
+  {
+   "id": "jataka_navaneetam_140",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.230",
+   "tier": "C",
+   "kind": "rule",
+   "planet": "Mercury",
+   "for": "Pisces lagna natives are expected to have an intel",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Pisces lagna natives are expected to have an intelligent spouse, since Mercury is exalted in the 7th sign; few stay unmarried.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  },
+  {
+   "id": "jataka_navaneetam_141",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.230",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Pisces lagna Jupiter-Mars link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Pisces lagna, Jupiter-Mars link: an excellent life.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "variant:1st with 2nd/9th lord yoga"
+  },
+  {
+   "id": "jataka_navaneetam_142",
+   "ref": "Jataka Navaneetam (Ramakumar & Ramakrishna) p.230",
+   "tier": "C",
+   "kind": "rule",
+   "planet": null,
+   "for": "Pisces lagna Jupiter-Mercury link",
+   "inputs": [
+    "birth chart"
+   ],
+   "content": "Pisces lagna, Jupiter-Mercury link: a happy career and good family.",
+   "when": null,
+   "claimed_result": null,
+   "advise": true,
+   "engine": "new"
+  }
+ ]
+}
