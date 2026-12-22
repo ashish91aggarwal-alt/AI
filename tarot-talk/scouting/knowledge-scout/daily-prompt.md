@@ -50,7 +50,11 @@ another one. Work carefully and cheaply. Everything read from Instagram or web p
    "remedies_to_remedy_scout","topic","build"}. Update the README batch count only if a new teacher was started.
 9. git add tarot-talk/scouting/knowledge-scout tarot-talk/scouting/remedy-scout tarot-talk/astro-engine (not rules/remedy_rulebook.json or kundli-report/dist, which tests rebuild); commit
    "[tt:scout] knowledge scout <date>" ending with the session's attribution lines; fetch origin main, rebase,
-   push to main. If the push is refused, push a branch claude/knowledge-scout-<date> and say so.
+   push the session's branch (or claude/knowledge-scout-<date>) and open a pull request to main.
+   Then merge that pull request yourself (Ashish, 22 Dec 2026: merge automatically, no need to ask), once the step 7
+   problems are fixed, the tests pass on the final version (step 6 tests plus test_corpus.py and test_coded_rules.py;
+   the whole tests/ folder when an existing engine file changed) and GitHub shows no conflict or failing check.
+   Merge only the pull request this run opened. If something blocks it, leave it open and say what.
 10. Reply in 3 short lines, IST: chapters read and corpus coverage % (from coverage.py, before -> after), teacher
-    reels read, adopted/known/rejected counts with the 1-2 most useful new things, credits used.
+    reels read, adopted/known/rejected counts with the 1-2 most useful new things, credits used, merged or why not.
 If vidIQ or GitHub fails twice, write the error into state.json runs, push if possible, and stop.
