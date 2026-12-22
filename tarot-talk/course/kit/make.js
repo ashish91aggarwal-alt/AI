@@ -32,7 +32,7 @@ function flush(){if(!quiz.length)return;const q=quiz,n0=qfrom;quiz=[];qfrom=1;
 // master facts and style gate: same names, spellings and facts on every page
 const expand=t=>t.replace(/^%data (\w+)$/gm,(_,k)=>{if(!M.DATA[k])throw Error("no data "+k);return M.DATA[k]().join("\n")+"\n";});
 const SPELL=new Map(Object.entries(STYLE.spelling).filter(([a,b])=>a!==b.toLowerCase())),BAN=STYLE.banned.map(([re,why])=>[new RegExp(re),why]);
-function lint(txt,file){txt.split("\n").forEach((l,i)=>{const w=file+":"+(i+1);if(l.startsWith("%%"))return;const body=l.replace(/^%\w+/,"").replace(/How to Judge a Horoscope/g,"");
+function lint(txt,file){txt.split("\n").forEach((l,i)=>{const w=file+":"+(i+1);if(l.startsWith("%%"))return;const body=l.replace(/^%\w+/,"").replace(/How to Judge a Horoscope|Hora Shastra|\bPrashna\b/g,"");
   for(const x of body.match(/(?<![\w\/#])[A-Za-z]+(?![\w=])/g)||[]){const v=SPELL.get(x.toLowerCase());if(v)style.push(`${w} spelling ${x} -> ${v}`);}
   for(const [re,why] of BAN){const m=body.match(re)||body.match(new RegExp(re.source,"i"));if(m)style.push(`${w} "${m[0]}": ${why}`);}
   let m;if((m=l.match(/^%sign (\d+) \| (.+)$/))&&m[2].trim()!==M.SIGNWORD[m[1]-1])style.push(`${w} sign words differ from master.js: ${m[2]}`);
