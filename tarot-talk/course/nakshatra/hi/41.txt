@@ -1,0 +1,49 @@
+@level 6 | Dasha, joints aur matching | Aap pehli dasha haath se nikaalte hain, period ko uske star se padhte hain, Gandanta ka darr kam karte hain aur 2 birth stars match karte hain. | pehli dasha ka balance nikaalna; dasha ko stars se padhna; Gandanta ko kind words mein samjhana; 2 birth stars ko points se compare karna
+@ch 41 | Haath se pehli dasha ka balance | App dasha ki dates dikhata hai. Is chapter mein aap dekhte hain ki pehli date kahan se aati hai.
+@can pehli dasha mein kitne saal bache hain yeh nikaalna; dasha ki list aage badhana; birth time ki chhoti galti se kitna farq padta hai yeh dekhna
+>> Birth par Chandra nakshatra ke andar kahin hota hai. Jo part khatam ho chuka hai, woh birth se pehle ka hai. Jo part bacha hai, usse [[balance of the dasha|birth par pehli dasha ke bache hue saal]] milta hai.
+## Ek picture mein idea
+%balance 0.4 Ketu
+Chandra star ka ek part paar kar chuka hai. Uske lord ke sirf bache hue saal life mein chalte hain.
+!rule Horasara 31.7 :: Birth star ka jo part bacha hai, use uske lord ke saalon se multiply kiya jaata hai. Result pehli dasha ka balance hai.
+## Advait ke chart ke saath steps
+%kundli s=230 chart=advait || Advait ka Chandra Aries ke 11.7 degrees par hai, Ashwini mein. // Lord Ketu hai, aur Ketu ki dasha 7 saal ki hai.
+%data balance_advait
+!remember Pehle woh part nikaaliye jo khatam ho chuka hai, phir woh part jo bacha hai. Kai beginners doosra step bhool jaate hain aur galat saal nikaalte hain.
+===
+## Saal se date tak
+%steps Balance lijiye :: 0.12 × 7 = 0.84 saal. || Point ke baad wale part ko mahinon mein badliye :: 0.84 × 12 = 10.1 mahine. || Birth date mein jodiye :: Advait ka birth 26 October 1996 ko hua. Lagbhag 10 mahine baad, yaani August 1997 ke end ke aas-paas, Ketu ki dasha khatam hoti hai. || Agli poori dasha jodiye :: Shukra 20 saal chalta hai, 2017 tak. Surya 6 saal chalta hai, 2023 tak. Chandra 10 saal chalta hai, 2033 tak.
+App ki exact dates kuch weeks alag hoti hain, kyunki app zyada digits use karta hai.
+## Saalon ki table
+%data lords
+## 3 aur examples
+| Chandra | Star aur khatam hua part | Balance |
+| Gemini 10.0 | 70 ÷ 13.333 = 5.25, isliye Ardra, 0.25 khatam | 0.75 × 18 = Rahu ke 13.5 saal |
+| Leo 20.0 | 140 ÷ 13.333 = 10.50, isliye Purva Phalguni, 0.50 khatam | 0.50 × 20 = Shukra ke 10 saal |
+| Pisces 28.0 | 358 ÷ 13.333 = 26.85, isliye Revati, 0.85 khatam | 0.15 × 17 = Budh ke 2.6 saal |
+===
+## Conditions: balance kya batata hai
+%list balance
+!if Balance dasha ke three quarters se zyada hai :: Pehla lord poora bachpan banata hai. ^ Modern practice =+2
+!if Balance one quarter aur three quarters ke beech hai :: Bachpan do lords se banta hai, isliye family do alag phases dekh sakti hai. ^ Modern practice =~2
+!if Balance one quarter se kam hai :: Bachpan ko birth star se zyada doosra lord batata hai. ^ Modern practice =~2
+!if Pehla lord doosre lord ka friend hai :: Dono dasha ke beech ka badlaav smooth hota hai. ^ Modern practice =+1
+!if Pehla lord doosre lord ka enemy hai :: Dono dasha ke beech ka badlaav ghar ya school mein naye rules laata hai. ^ Modern practice =-1
+!if Birth time mein 1 hour ka doubt hai :: Balance Shukra ki dasha mein 9 mahine tak aur Surya ki dasha mein lagbhag 3 mahine tak badal sakta hai. ^ Modern practice =-2
+### Special combinations
+%list balance-combos
+!combo {rising=movable,fixed,dual & Moon@Ashwini,Magha,Mula & Moon=strong & Ketu=strong or rising=movable,fixed,dual & Moon@Bharani,Purva Phalguni,Purva Ashadha & Moon=strong & Venus=strong or rising=movable,fixed,dual & Moon@Krittika,Uttara Phalguni,Uttara Ashadha & Moon=strong & Sun=strong or rising=movable,fixed,dual & Moon@Rohini,Hasta,Shravana & Moon=strong & Moon=strong or rising=movable,fixed,dual & Moon@Mrigashira,Chitra,Dhanishta & Moon=strong & Mars=strong or rising=movable,fixed,dual & Moon@Ardra,Swati,Shatabhisha & Moon=strong & Rahu=strong or rising=movable,fixed,dual & Moon@Punarvasu,Vishakha,Purva Bhadrapada & Moon=strong & Jupiter=strong or rising=movable,fixed,dual & Moon@Pushya,Anuradha,Uttara Bhadrapada & Moon=strong & Saturn=strong or rising=movable,fixed,dual & Moon@Ashlesha,Jyeshtha,Revati & Moon=strong & Mercury=strong} Chandra aur pehli dasha ka lord dono strong hain :: Shuru ke saalon mein warmth aur life par trust milta hai. ^ Modern practice =+4
+!combo {rising=movable,fixed,dual & Moon@Ashwini,Magha,Mula & Moon=weak & Ketu=weak or rising=movable,fixed,dual & Moon@Bharani,Purva Phalguni,Purva Ashadha & Moon=weak & Venus=weak or rising=movable,fixed,dual & Moon@Krittika,Uttara Phalguni,Uttara Ashadha & Moon=weak & Sun=weak or rising=movable,fixed,dual & Moon@Rohini,Hasta,Shravana & Moon=weak & Moon=weak or rising=movable,fixed,dual & Moon@Mrigashira,Chitra,Dhanishta & Moon=weak & Mars=weak or rising=movable,fixed,dual & Moon@Ardra,Swati,Shatabhisha & Moon=weak & Rahu=weak or rising=movable,fixed,dual & Moon@Punarvasu,Vishakha,Purva Bhadrapada & Moon=weak & Jupiter=weak or rising=movable,fixed,dual & Moon@Pushya,Anuradha,Uttara Bhadrapada & Moon=weak & Saturn=weak or rising=movable,fixed,dual & Moon@Ashlesha,Jyeshtha,Revati & Moon=weak & Mercury=weak} Chandra aur pehli dasha ka lord dono weak hain :: Bachche ko extra care chahiye thi, aur bada hokar insaan doosron ki zarooratein jaldi samajhta hai. ^ Modern practice =-4
+!combo Balance 1 saal se kam hai, aur doosra lord strong hai :: Insaan zyada tar doosre lord ke support mein bada hota hai. ^ Modern practice =+4
+## Ek poori weighing
+%reading list=balance rows=3,5
+Advait ke chart mein balance lagbhag 1/8 hai, isliye uske bachpan ko Ketu se zyada Shukra batata hai. Ketu aur Shukra friends nahi hain, isliye pehle birthday ke aas-paas family mein naya rhythm aaya.
+## Quick guide: Chapter 41
+| Step | Yeh yaad rakhiye |
+| 1 | Chandra ke full degrees ko 13.333 se divide kijiye. |
+| 2 | Point ke baad wala part khatam ho chuka hai. |
+| 3 | 1 minus yeh part bacha hua part hai. |
+| 4 | Use star lord ke saalon se multiply kijiye. |
+?? Chandra Pushya ka 0.60 paar kar chuka hai. Balance kitna hai? :: Lord Shani hai, 19 saal ke saath. 0.40 × 19 = 7.6 saal.
+?? Shani ki dasha ke baad kaun si dasha aati hai? :: Budh ki dasha aati hai, 17 saal ki.
+?? Chandra Libra ke 5 degrees par hai. Balance kitna hai? :: 185 ÷ 13.333 = 13.88, isliye Chitra hai, 0.88 khatam. 0.12 × 7 = Mangal ke 0.84 saal.

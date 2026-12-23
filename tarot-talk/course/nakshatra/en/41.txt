@@ -1,0 +1,49 @@
+@level 6 | Dasha, joints and matching | You work out the first dasha by hand, read a period through its star, calm the fear of Gandanta and match two birth stars. | calculate the balance of the first dasha; read a dasha through the stars; explain Gandanta kindly; compare two birth stars with points
+@ch 41 | The balance of the first dasha by hand | An app prints dasha dates. This chapter shows where the first date comes from.
+@can work out the years that are left in the first dasha; continue the list of dashas; see how much a small error in the birth time changes
+>> At birth the Moon is somewhere inside a nakshatra. The part that is already over belongs to the time before birth. The part that is left gives the [[balance of the dasha|the years of the first dasha that are still left at birth]].
+## The idea in one picture
+%balance 0.4 Ketu
+The Moon has crossed a part of the star. Only the rest of the years of its lord is lived.
+!rule Horasara 31.7 :: The part of the birth star that is still to run is multiplied by the years of its lord. The result is the balance of the first dasha.
+## The steps with Advait's chart
+%kundli s=230 chart=advait || Advait's Moon is at 11.7 degrees of Aries, in Ashwini. // The lord is Ketu, and the dasha of Ketu has 7 years.
+%data balance_advait
+!remember First the part that is over, then the part that is left. Many beginners forget the second step and get the wrong years.
+===
+## From years to a date
+%steps Take the balance :: 0.12 × 7 = 0.84 years. || Turn the part after the point into months :: 0.84 × 12 = 10.1 months. || Add it to the date of birth :: Advait was born on 26 October 1996. About 10 months later, around the end of August 1997, the dasha of Ketu ends. || Add the next full dashas :: Venus runs for 20 years until 2017. The Sun runs for 6 years until 2023. The Moon runs for 10 years until 2033.
+The exact dates of an app differ by a few weeks, because the app uses more digits.
+## The table of years
+%data lords
+## Three more examples
+| Moon | Star and part over | Balance |
+| Gemini 10.0 | 70 ÷ 13.333 = 5.25, so Ardra with 0.25 over | 0.75 × 18 = 13.5 years of Rahu |
+| Leo 20.0 | 140 ÷ 13.333 = 10.50, so Purva Phalguni with 0.50 over | 0.50 × 20 = 10 years of Venus |
+| Pisces 28.0 | 358 ÷ 13.333 = 26.85, so Revati with 0.85 over | 0.15 × 17 = 2.6 years of Mercury |
+===
+## Conditions: what the balance tells
+%list balance
+!if The balance is more than three quarters of the dasha :: The first lord forms the whole childhood. ^ Modern practice =+2
+!if The balance is between one quarter and three quarters :: Childhood is formed by two lords, so the family may see two different phases. ^ Modern practice =~2
+!if The balance is less than one quarter :: The second lord describes the childhood better than the birth star does. ^ Modern practice =~2
+!if The first lord is a friend of the second lord :: The change between the two dashas is smooth. ^ Modern practice =+1
+!if The first lord is an enemy of the second lord :: The change between the two dashas brings new rules at home or at school. ^ Modern practice =-1
+!if The birth time is uncertain by one hour :: The balance can change by up to 9 months in the dasha of Venus and by about 3 months in the dasha of the Sun. ^ Modern practice =-2
+### Special combinations
+%list balance-combos
+!combo {rising=movable,fixed,dual & Moon@Ashwini,Magha,Mula & Moon=strong & Ketu=strong or rising=movable,fixed,dual & Moon@Bharani,Purva Phalguni,Purva Ashadha & Moon=strong & Venus=strong or rising=movable,fixed,dual & Moon@Krittika,Uttara Phalguni,Uttara Ashadha & Moon=strong & Sun=strong or rising=movable,fixed,dual & Moon@Rohini,Hasta,Shravana & Moon=strong & Moon=strong or rising=movable,fixed,dual & Moon@Mrigashira,Chitra,Dhanishta & Moon=strong & Mars=strong or rising=movable,fixed,dual & Moon@Ardra,Swati,Shatabhisha & Moon=strong & Rahu=strong or rising=movable,fixed,dual & Moon@Punarvasu,Vishakha,Purva Bhadrapada & Moon=strong & Jupiter=strong or rising=movable,fixed,dual & Moon@Pushya,Anuradha,Uttara Bhadrapada & Moon=strong & Saturn=strong or rising=movable,fixed,dual & Moon@Ashlesha,Jyeshtha,Revati & Moon=strong & Mercury=strong} The Moon and the lord of the first dasha are both strong :: The first years give warmth and trust in life. ^ Modern practice =+4
+!combo {rising=movable,fixed,dual & Moon@Ashwini,Magha,Mula & Moon=weak & Ketu=weak or rising=movable,fixed,dual & Moon@Bharani,Purva Phalguni,Purva Ashadha & Moon=weak & Venus=weak or rising=movable,fixed,dual & Moon@Krittika,Uttara Phalguni,Uttara Ashadha & Moon=weak & Sun=weak or rising=movable,fixed,dual & Moon@Rohini,Hasta,Shravana & Moon=weak & Moon=weak or rising=movable,fixed,dual & Moon@Mrigashira,Chitra,Dhanishta & Moon=weak & Mars=weak or rising=movable,fixed,dual & Moon@Ardra,Swati,Shatabhisha & Moon=weak & Rahu=weak or rising=movable,fixed,dual & Moon@Punarvasu,Vishakha,Purva Bhadrapada & Moon=weak & Jupiter=weak or rising=movable,fixed,dual & Moon@Pushya,Anuradha,Uttara Bhadrapada & Moon=weak & Saturn=weak or rising=movable,fixed,dual & Moon@Ashlesha,Jyeshtha,Revati & Moon=weak & Mercury=weak} The Moon and the lord of the first dasha are both weak :: The child needed extra care, and the adult becomes sensitive to the needs of others. ^ Modern practice =-4
+!combo The balance is less than one year, and the second lord is strong :: The person grows up mainly under the support of the second lord. ^ Modern practice =+4
+## One worked weighing
+%reading list=balance rows=3,5
+In Advait's chart the balance is about one eighth, so Venus describes his childhood better than Ketu. Ketu and Venus are not friends, so the first birthday brought a new rhythm in the family.
+## Quick guide: Chapter 41
+| Step | Remember this |
+| 1 | Divide the full degrees of the Moon by 13.333. |
+| 2 | The part after the point is over. |
+| 3 | 1 minus this part is left. |
+| 4 | Multiply it by the years of the star lord. |
+?? The Moon has crossed 0.60 of Pushya. What is the balance? :: The lord is Saturn with 19 years. 0.40 × 19 = 7.6 years.
+?? After the dasha of Saturn, which dasha comes? :: The dasha of Mercury comes, with 17 years.
+?? The Moon is at 5 degrees of Libra. What is the balance? :: 185 ÷ 13.333 = 13.88, so it is Chitra with 0.88 over. 0.12 × 7 = 0.84 years of Mars.

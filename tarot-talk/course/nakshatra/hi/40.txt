@@ -1,0 +1,79 @@
+@ch 40 | Stars se guzarte planets | Slow planets bhi inhi 27 stars se guzarte hain. Jab woh aapke star par aate hain, to unka lesson personal ho jaata hai.
+@can slow planets ki tables padhna; guzarte planet ki tara nikaalna; kaun sa lesson active hai yeh padhna; use date ke saath aur bina darr ke bolna
+>> Basic course mein aapne signs se transit dekha tha. Sign bada hota hai. Star uske half se bhi chhota hai, isliye usse zyada exact pata chalta hai ki topic kab mehsoos hoga.
+## Slow planets ki tables
+Dates India ke liye Lahiri setting par nikaali gayi hain. Planet wapas mudta hai to same star do baar aata hai.
+### Guru
+%data transit_Jupiter
+### Shani
+%data transit_Saturn
+### Rahu
+%data transit_Rahu
+Ketu hamesha Rahu ke theek opposite hota hai.
+===
+## Method
+%steps Planet aur date chuniye :: 1 July 2027 ko Shani lijiye. || Table mein uska star dekhiye :: 3 June 2027 se Shani Ashwini mein hai. || Birth star se giniye :: Birth star Vishakha (16) ke liye: 1 + 27 − 16 + 1 = 13. || 9 minus karte jaaiye, jab tak number 9 ya kam na ho :: 13 − 9 = 4, isliye yeh Comfort hai. || Special stars check kijiye :: 13th star un 7 mein nahi hai. || Lesson boliye :: In mahinon mein Shani ghar mein order banata hai.
+!rule Deva Keralam 3.2614 :: Slow planets ke results birth star se 9 tara ke groups mein padhe jaate hain.
+!rule Phaladeepika 26.28 :: Birth star, 10th, 19th aur 23rd star sabse sensitive points hain.
+!rule K. S. Krishnamurti, KP Reader 3 :: Guzarta planet us star ke lord ke results deta hai jisme woh chal raha hai. ~n Yeh teesri layer hai, isliye ise pehli do ke baad hi use kijiye.
+## Conditions: 9 tara mein Shani
+%list transit-saturn
+!if Shani tara 1 se guzarta hai :: Insaan ko health, order aur honest kaam par dhyan dena hota hai. ^ Deva Keralam 3.2614 =-1
+!if Shani tara 2 se guzarta hai :: Income steady kaam se dheere badhti hai. ^ Deva Keralam 3.2614 =+1
+!if Shani tara 3 se guzarta hai :: Chhote delays planning sikhate hain. ^ Deva Keralam 3.2614 =-1
+!if Shani tara 4 se guzarta hai :: Ghar ki duties order laati hain, aur ghar ki repair hoti hai. ^ Deva Keralam 3.2614 =+1
+!if Shani tara 5 se guzarta hai :: Seniors zyada baar na kehte hain, isliye patience sabse achha answer hai. ^ Deva Keralam 3.2614 =-1
+!if Shani tara 6 se guzarta hai :: Mehnat apne goal tak pahunchti hai. ^ Deva Keralam 3.2614 =+1
+!if Shani tara 7 se guzarta hai :: Energy kam hai, isliye duties share kijiye. ^ Deva Keralam 3.2614 =-1
+!if Shani tara 8 se guzarta hai :: Purane aur reliable friends help karte hain. ^ Deva Keralam 3.2614 =+1
+!if Shani tara 9 se guzarta hai :: Loyal log saath rehte hain, aur ek promise pakka hota hai. ^ Deva Keralam 3.2614 =+1
+===
+## Conditions: 9 tara mein Guru
+%list transit-jupiter
+!if Guru tara 1 se guzarta hai :: Learning aur self-respect badhte hain. ^ Deva Keralam 3.2614 =+1
+!if Guru tara 2 se guzarta hai :: Paisa aur family ko support milta hai. ^ Deva Keralam 3.2614 =+1
+!if Guru tara 3 se guzarta hai :: Hope facts se badi hai, isliye har plan check kijiye. ^ Deva Keralam 3.2614 =~1
+!if Guru tara 4 se guzarta hai :: Ghar mein peace aati hai, aur property ke kaam behtar hote hain. ^ Deva Keralam 3.2614 =+1
+!if Guru tara 5 se guzarta hai :: Doosron ki salah fit nahi hoti, isliye haan kehne se pehle time lijiye. ^ Deva Keralam 3.2614 =~1
+!if Guru tara 6 se guzarta hai :: Padhai, exams aur projects ko support milta hai. ^ Deva Keralam 3.2614 =+1
+!if Guru tara 7 se guzarta hai :: Growth slow hai, isliye promises chhote rakhiye. ^ Deva Keralam 3.2614 =-1
+!if Guru tara 8 se guzarta hai :: Naye aur helpful log aate hain. ^ Deva Keralam 3.2614 =+1
+!if Guru tara 9 se guzarta hai :: Close rishte warm hote hain, aur ek wish poori ho sakti hai. ^ Deva Keralam 3.2614 =+1
+## Conditions: 9 tara mein Rahu
+%list transit-rahu
+!if Rahu tara 1 se guzarta hai :: Insaan sab kuch ek saath badalna chahta hai, isliye ek time par ek hi badlaav behtar hai. ^ Modern practice =~1
+!if Rahu tara 2 se guzarta hai :: Paisa alag raston se aata hai, aur records clean hone chahiye. ^ Modern practice =~1
+!if Rahu tara 3 se guzarta hai :: Rumours aur galat facts trouble laate hain. ^ Modern practice =-1
+!if Rahu tara 4 se guzarta hai :: Ghar badalta hai, jaise shifting ya naye log. ^ Modern practice =~1
+!if Rahu tara 5 se guzarta hai :: Confusion se plans rukte hain, isliye facts likhkar maangiye. ^ Modern practice =-1
+!if Rahu tara 6 se guzarta hai :: Technology aur naye tareeke success laate hain. ^ Modern practice =+1
+!if Rahu tara 7 se guzarta hai :: Bahut saare kaam se stress badhta hai, isliye raat ko screens kam use kijiye. ^ Modern practice =-1
+!if Rahu tara 8 se guzarta hai :: Doosri jagah ke contacts help karte hain. ^ Modern practice =+1
+!if Rahu tara 9 se guzarta hai :: Strong attraction aata hai, isliye promise se pehle use time dijiye. ^ Modern practice =~1
+===
+### Special combinations
+%list transit-combos
+!combo Guru aur Shani dono tara 2, 4, 6, 8 ya 9 se guzarte hain :: Steady growth aur achhe chances saath aate hain. ^ Modern practice =+4
+!combo Shani tara 7 se guzarta hai, aur chal rahi dasha ka lord weak hai :: Plan chhota hona chahiye, aur rest zyada. ^ Modern practice =-4
+!combo Shani house 10 ke lord ke star se guzarta hai, aur Guru tara 6 se guzarta hai :: Bhaari project success par khatam hota hai. ^ Modern practice =+4
+!combo Guru house 7 ke lord ke star se guzarta hai, aur house 7 ki dasha chal rahi hai :: Shaadi ki baaton ko support milta hai. ^ Modern practice =+5
+!combo Rahu birth star se guzarta hai, aur Shani tara 3, 5 ya 7 se guzarta hai :: Bade aur risky decisions kuch mahine wait kar sakte hain. ^ Modern practice =-4
+!combo Shani birth star se guzarta hai, aur Guru birth Chandra ko dekhta hai :: Mehnat wala time achhe support ke saath aata hai. ^ Modern practice =~4
+## Ek poori weighing
+%kundli s=220 chart=sagar || Sagar July 2027 ke baare mein poochte hain. // Birth star Vishakha hai, number 16. Shani Ashwini mein hai, Guru Magha mein hai aur Rahu Shravana mein hai.
+| Planet | Ginti | Tara |
+| Shani Ashwini (1) mein | 1 + 27 − 16 + 1 = 13 | 4 Comfort |
+| Guru Magha (10) mein | 10 + 27 − 16 + 1 = 22 | 4 Comfort |
+| Rahu Shravana (22) mein | 22 − 16 + 1 = 7 | 7 Harm |
+%reading list=transit-saturn,transit-jupiter,transit-rahu rows=4,13,25
+!example **Client ke liye words:** "July ghar aur property ke kaam ko support karta hai. Shaam ko quiet rakhiye aur raat ko screens kam use kijiye, kyunki Rahu ek thakane wale star se guzar raha hai."
+!tip Transit sabse chhota hint hai. Pehle birth chart padhiye, phir dasha, aur uske baad hi aaj ka sky.
+## Quick guide: Chapter 40
+| Step | Yeh yaad rakhiye |
+| 1 | Table mein slow planet ka star dekhiye. |
+| 2 | Birth star se giniye. |
+| 3 | Tara aur 7 special stars dekhiye. |
+| 4 | Ek lesson, ek date aur ek helpful habit dijiye. |
+?? Guru Magha mein hai, aur birth star Rohini (4) hai. Kaun si tara hai? :: 10 − 4 + 1 = 7, isliye Harm hai. Growth slow hai, aur promises chhote rakhne chahiye.
+?? Table mein ek hi star do baar kyun aata hai? :: Planet wapas mudta hai aur phir aage chalta hai.
+?? Sabse chhota hint kaun sa hai: birth chart, dasha ya transit? :: Transit sabse chhota hint hai.

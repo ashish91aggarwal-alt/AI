@@ -1,0 +1,57 @@
+@ch 3 | 9 star lords | 9 planets 27 stars share karte hain. Birth star ka lord aapki life ke pehle teacher jaisa hai.
+@can 9 lords order mein bolna; bina table ke kisi bhi star ka lord nikaalna; har lord ki family jaanna; birth star ki family ka matlab padhna
+>> Har nakshatra ka ek lord planet hota hai, aur har planet ke 3 nakshatra hote hain. Is planet ko **star lord** kehte hain. Birth ke time Chandra jis nakshatra mein hota hai, use **birth star** kehte hain.
+## Fixed order
+%data lords
+!rule Brihat Parashara Hora Shastra 46.12-14 :: Lords Krittika se gine jaate hain: Surya, Chandra, Mangal, Rahu, Guru, Shani, Budh, Ketu aur Shukra. 9 stars ke baad yahi order phir se shuru hota hai.
+Ashwini se shuru karein to order Ketu se shuru hota hai. Circle wahi hai, sirf starting point alag hai.
+%steps Star ka number lijiye :: Dhanishta lijiye, jo number 23 hai. || 9 minus karte jaaiye, jab tak number 9 ya kam na ho :: 23 − 9 = 14, aur 14 − 9 = 5. || Order mein giniye :: Ketu 1, Shukra 2, Surya 3, Chandra 4, Mangal 5. || Lord dekhiye :: Dhanishta ka lord Mangal hai.
+!tip Pehle letters ko ek chhote sentence se yaad kijiye: "Kal Shaam Sab Chai Mein Rusk Garam Shakkar Bhigoyenge." Yeh Ketu, Shukra, Surya, Chandra, Mangal, Rahu, Guru, Shani aur Budh ke liye hai.
+===
+## 3 stars, ek family
+Ek lord ke teeno stars ka theme same hota hai. Har star us theme ko alag tarah se dikhata hai.
+| Lord | Family ka theme | Pehla star | Doosra star | Teesra star |
+| **Ketu** | Shuruaat aur roots | Ashwini shuru karta hai. | Magha yaad rakhta hai. | Mula root tak jaata hai. |
+| **Shukra** | Khushi aur value | Bharani load uthata hai. | Purva Phalguni enjoy karta hai. | Purva Ashadha believe karta hai. |
+| **Surya** | Duty aur light | Krittika saaf karta hai. | Uttara Phalguni support karta hai. | Uttara Ashadha end tak tikta hai. |
+| **Chandra** | Care aur skill | Rohini badhata hai. | Hasta banata hai. | Shravana sunta hai. |
+| **Mangal** | Mehnat aur search | Mrigashira dhoondhta hai. | Chitra design karta hai. | Dhanishta perform karta hai. |
+| **Rahu** | Badlaav aur freedom | Ardra saaf karta hai. | Swati chalta rehta hai. | Shatabhisha heal karta hai. |
+| **Guru** | Hope aur purpose | Punarvasu wapas laata hai. | Vishakha aim karta hai. | Purva Bhadrapada promise karta hai. |
+| **Shani** | Duty aur depth | Pushya khilata hai. | Anuradha dosti karta hai. | Uttara Bhadrapada sambhalta hai. |
+| **Budh** | Mind aur transition | Ashlesha mehsoos karta hai. | Jyeshtha manage karta hai. | Revati rasta dikhata hai. |
+===
+## Conditions: birth star ka lord
+%list birth-lords
+!if {Moon@Ashwini,Magha,Mula} Birth star ka lord Ketu hai :: Mind cheezon ki root tak jaata hai aur use quiet time chahiye. ^ Modern practice =~2
+!if {Moon@Bharani,Purva Phalguni,Purva Ashadha} Birth star ka lord Shukra hai :: Mind pyaar, beauty aur value dhoondhta hai, aur achhi company mein sabse achha kaam karta hai. ^ Modern practice =+2
+!if {Moon@Krittika,Uttara Phalguni,Uttara Ashadha} Birth star ka lord Surya hai :: Mind ko respect chahiye, aur woh duty ko seriously leta hai. ^ Modern practice =+2
+!if {Moon@Rohini,Hasta,Shravana} Birth star ka lord Chandra hai :: Mind apni nature ke paas hai, isliye care, memory aur skill aasani se aate hain. ^ Modern practice =+2
+!if {Moon@Mrigashira,Chitra,Dhanishta} Birth star ka lord Mangal hai :: Mind apni energy se kuch karna chahta hai, aur khaali din gussa laate hain. ^ Modern practice =~2
+!if {Moon@Ardra,Swati,Shatabhisha} Birth star ka lord Rahu hai :: Mind ko naye ideas aur alag raste pasand hain, aur calm rehne ke liye use facts chahiye. ^ Modern practice =~2
+!if {Moon@Punarvasu,Vishakha,Purva Bhadrapada} Birth star ka lord Guru hai :: Mind meaning dhoondhta hai, aur achhe teachers life badal dete hain. ^ Modern practice =+2
+!if {Moon@Pushya,Anuradha,Uttara Bhadrapada} Birth star ka lord Shani hai :: Mind jaldi mature hota hai aur patience se gain karta hai. ^ Modern practice =~2
+!if {Moon@Ashlesha,Jyeshtha,Revati} Birth star ka lord Budh hai :: Mind logon ko jaldi samajh leta hai, aur honest words is gift ko safe rakhte hain. ^ Modern practice =+2
+===
+### Special combinations: star lord hi Lagna ka lord bhi hai
+%list birth-lord-combos
+!combo {Moon@Bharani,Purva Phalguni,Purva Ashadha & rising=Taurus,Libra} :: Shukra mind aur body dono ko guide karta hai, isliye Shukra ki condition life ka bada part batati hai. ^ Modern practice =+4
+!combo {Moon@Krittika,Uttara Phalguni,Uttara Ashadha & rising=Leo} :: Surya mind aur body dono ko guide karta hai, isliye insaan apni saaf aur proud nature se pehchaana jaata hai. ^ Modern practice =+4
+!combo {Moon@Rohini,Hasta,Shravana & rising=Cancer} :: Chandra mind aur body dono ko guide karta hai, isliye neend aur mood har din ki quality decide karte hain. ^ Modern practice =~4
+!combo {Moon@Mrigashira,Chitra,Dhanishta & rising=Aries,Scorpio} :: Mangal mind aur body dono ko guide karta hai, isliye sport aur useful kaam life ko order mein rakhte hain. ^ Modern practice =~4
+!combo {Moon@Punarvasu,Vishakha,Purva Bhadrapada & rising=Sagittarius,Pisces} :: Guru mind aur body dono ko guide karta hai, isliye padhna aur padhana direction dete hain. ^ Modern practice =+4
+!combo {Moon@Pushya,Anuradha,Uttara Bhadrapada & rising=Capricorn,Aquarius} :: Shani mind aur body dono ko guide karta hai, isliye success der se aati hai aur tikti hai. ^ Modern practice =~4
+!combo {Moon@Ashlesha,Jyeshtha,Revati & rising=Gemini,Virgo} :: Budh mind aur body dono ko guide karta hai, isliye padhai, bolna aur trade life ko shape dete hain. ^ Modern practice =+4
+## Ek poori weighing
+%kundli s=240 chart=utkarsh || Utkarsh made-up insaan hain. Unka Chandra Jyeshtha mein hai, isliye star lord Budh hai. // Lagna Virgo hai, aur uska lord bhi Budh hai. Special combination yahan hai.
+%reading chart=utkarsh list=birth-lords,birth-lord-combos
+Combination mein ek planet ke 2 kaam hote hain. Life kitni easy hai yeh kehne se pehle Budh ki strength dekhiye. Yeh aap Chapter 36 mein karenge.
+## Quick guide: Chapter 3
+| Topic | Yeh yaad rakhiye |
+| Order | Ketu, Shukra, Surya, Chandra, Mangal, Rahu, Guru, Shani, Budh |
+| Rule | Star ke number se 9 minus karte jaaiye, jab tak woh 9 ya kam na ho. |
+| Matlab | Star lord mind ko rang deta hai aur pehli dasha shuru karta hai. |
+| Special case | Star lord Lagna ka lord bhi ho to uski strength double count hoti hai. |
+?? Star number 16 ka lord kaun hai? :: 16 − 9 = 7. 7th lord Guru hai, aur star Vishakha hai.
+?? Rahu ke 3 stars batayiye. :: Ardra, Swati aur Shatabhisha.
+?? Birth par pehli dasha kaun sa lord shuru karta hai? :: Birth star ka lord use shuru karta hai.

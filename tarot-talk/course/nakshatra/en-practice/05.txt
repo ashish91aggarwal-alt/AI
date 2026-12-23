@@ -1,0 +1,24 @@
+@ch 5 | Slow planets, dasha and Gandanta | Now the stars get dates.
+!tip Use the date tables of Chapter 40 for Jupiter, Saturn and Rahu.
+%sheets
+%sheet medium | 38, 39, 40 | 25 | Slow planets on a date: first round
+%drill slow n=10 seed=51
+%sheet medium | 38, 39, 40 | 25 | Slow planets on a date: second round
+%drill slow n=10 seed=52
+%sheet medium | 40 | 25 | What does the slow planet bring?
+%drill condmean list=transit-saturn,transit-jupiter,transit-rahu n=11 seed=53
+%sheet medium | 41 | 25 | Balance of the first dasha: eight Moons
+%drill balancesmall n=8 seed=54
+%sheet hard | 41 | 35 | First dashas of Atharv and Garima
+%drill balanceof chart=atharv
+%drill balanceof chart=garima
+%sheet hard | 41 | 35 | First dashas of Nimisha and Tulsi
+%drill balanceof chart=nimisha
+%drill balanceof chart=tulsi
+%sheet medium | 42 | 25 | What does the star of the dasha lord mean?
+%drill condmean list=dasha-number,dasha-star,dasha-lords n=11 seed=55
+%sheet medium | 43 | 15 | Is the Moon at a joint?
+The last pada of a water sign and the first pada of the next fire sign stand beside the joint.
+%drill joint n=12 seed=56
+%sheet medium | 43 | 20 | Kind words for Gandanta
+%drill condmean list=gandanta-moon,gandanta-planets n=6 seed=57

@@ -1,0 +1,64 @@
+@ch 6 | Kaun sa star padhein | Chart mein har planet ka ek star hota hai. Aapko pata hona chahiye ki question ka answer kaun sa star deta hai.
+@can Chandra, Lagna degree aur Surya mein se chunna; kaam ya shaadi jaise topic ka star nikaalna; dekhna ki kab do stars ek hi baat batate hain
+>> Kai astrologers sirf birth star dekhte hain. Yeh achhi shuruaat hai, par kaam ya shaadi ke question ke liye ek aur star chahiye.
+## Insaan ke liye 3 stars
+%cards 3 || {b}Chandra ka star :: Isse mind, habits aur pehli dasha pata chalti hai. Yeh insaan ka main star hai. || {g}Lagna degree ka star :: Isse body, tareeka aur kaam shuru karne ka style pata chalta hai. || {y}Surya ka star :: Isse purpose, pride aur public side pata chalti hai.
+!rule Jataka Parijata 9 aur Brihat Jataka 16.1-14 :: Birth star ke results Chandra ke star se padhe jaate hain. ~n Modern teachers Lagna degree aur Surya ke star ko bhi aise hi padhte hain, par kam weight ke saath.
+## Topic ke liye ek star
+| Question | Kaun sa planet dekhein | Phir yeh chapter padhiye |
+| Kaam | House 10 ka lord | Woh jis star mein hai, uska chapter padhiye. |
+| Shaadi | House 7 ka lord | Woh jis star mein hai, uska chapter padhiye. |
+| Paisa | House 2 ka lord | Woh jis star mein hai, uska chapter padhiye. |
+| Padhai | House 5 ka lord, aur Budh | In planets ki pada lines padhiye. |
+| Yeh saal | Chal rahi antardasha ka lord dekhiye. | Woh jis star mein hai, use {p42} ke saath padhiye. |
+%steps Question likhiye :: Example: "Mere liye kaun sa kaam sahi hai?" || House dhoondhiye :: Kaam house 10 se dekhte hain. || House ka lord dhoondhiye :: House 10 ka sign aur uska lord lijiye. || Us planet ka star nikaaliye :: Chapter 2 ke steps use kijiye. || Do cheezein padhiye :: "House 10 ka lord is star mein hai" wali line padhiye, aur planet ki pada line padhiye.
+===
+## Conditions: Lagna degree ka star
+%list rising-lords
+!if {Lagna@Ashwini,Magha,Mula} Lagna degree Ketu ke star mein hai :: Insaan akele shuru karta hai, simple dikhta hai aur zyada explain nahi karta. ^ Modern practice =~1
+!if {Lagna@Bharani,Purva Phalguni,Purva Ashadha} Lagna degree Shukra ke star mein hai :: Insaan mein charm hai, aur woh kaam style se shuru karta hai. ^ Modern practice =+1
+!if {Lagna@Krittika,Uttara Phalguni,Uttara Ashadha} Lagna degree Surya ke star mein hai :: Insaan confident dikhta hai aur shuruaat mein lead leta hai. ^ Modern practice =+1
+!if {Lagna@Rohini,Hasta,Shravana} Lagna degree Chandra ke star mein hai :: Insaan soft aur friendly dikhta hai, aur doosron ke saath adjust ho jaata hai. ^ Modern practice =+1
+!if {Lagna@Mrigashira,Chitra,Dhanishta} Lagna degree Mangal ke star mein hai :: Insaan active dikhta hai aur energy ke saath shuru karta hai. ^ Modern practice =+1
+!if {Lagna@Ardra,Swati,Shatabhisha} Lagna degree Rahu ke star mein hai :: Insaan alag dikhta hai aur naya tareeka chunta hai. ^ Modern practice =~1
+!if {Lagna@Punarvasu,Vishakha,Purva Bhadrapada} Lagna degree Guru ke star mein hai :: Insaan trust karne layak dikhta hai aur plan ke saath shuru karta hai. ^ Modern practice =+1
+!if {Lagna@Pushya,Anuradha,Uttara Bhadrapada} Lagna degree Shani ke star mein hai :: Insaan serious dikhta hai aur dheere shuru karta hai. ^ Modern practice =~1
+!if {Lagna@Ashlesha,Jyeshtha,Revati} Lagna degree Budh ke star mein hai :: Insaan alert dikhta hai aur questions se shuru karta hai. ^ Modern practice =+1
+## Conditions: Surya ka star
+%list sun-lords
+!if {Sun@Ashwini,Magha,Mula} Surya Ketu ke star mein hai :: Life ka purpose roots, healing ya research se juda hai. ^ Modern practice =~1
+!if {Sun@Bharani,Purva Phalguni,Purva Ashadha} Surya Shukra ke star mein hai :: Life ka purpose art, logon ya enjoyment se juda hai. ^ Modern practice =+1
+!if {Sun@Krittika,Uttara Phalguni,Uttara Ashadha} Surya apne hi star mein hai :: Purpose saaf hai, aur insaan respect ke saath lead kar sakta hai. ^ Modern practice =+1
+!if {Sun@Rohini,Hasta,Shravana} Surya Chandra ke star mein hai :: Purpose care, craft ya public se juda hai. ^ Modern practice =+1
+!if {Sun@Mrigashira,Chitra,Dhanishta} Surya Mangal ke star mein hai :: Purpose action, building ya defence se juda hai. ^ Modern practice =+1
+!if {Sun@Ardra,Swati,Shatabhisha} Surya Rahu ke star mein hai :: Purpose badlaav, technology ya foreign ideas se juda hai. ^ Modern practice =~1
+!if {Sun@Punarvasu,Vishakha,Purva Bhadrapada} Surya Guru ke star mein hai :: Purpose teaching, law ya belief se juda hai. ^ Modern practice =+1
+!if {Sun@Pushya,Anuradha,Uttara Bhadrapada} Surya Shani ke star mein hai :: Purpose service se juda hai, aur recognition der se aati hai. ^ Modern practice =~1
+!if {Sun@Ashlesha,Jyeshtha,Revati} Surya Budh ke star mein hai :: Purpose bolne, trade ya management se juda hai. ^ Modern practice =+1
+===
+### Special combinations: teen mein se do ka lord same hai
+%list same-lord-combos
+!combo {Moon@Ashwini,Magha,Mula & Lagna@Ashwini,Magha,Mula} Birth star aur Lagna degree dono ka lord Ketu hai :: Insaan private aur deep hai, aur use ek trusted friend chahiye. ^ Modern practice =~4
+!combo {Moon@Bharani,Purva Phalguni,Purva Ashadha & Lagna@Bharani,Purva Phalguni,Purva Ashadha} Birth star aur Lagna degree dono ka lord Shukra hai :: Charm aur taste turant dikhte hain aur kaam mein help karte hain. ^ Modern practice =+4
+!combo {Moon@Krittika,Uttara Phalguni,Uttara Ashadha & Lagna@Krittika,Uttara Phalguni,Uttara Ashadha} Birth star aur Lagna degree dono ka lord Surya hai :: Leadership natural hai, aur pride ko aisa friend chahiye jo khulkar bole. ^ Modern practice =+4
+!combo {Moon@Rohini,Hasta,Shravana & Lagna@Rohini,Hasta,Shravana} Birth star aur Lagna degree dono ka lord Chandra hai :: Log is insaan par jaldi trust karte hain, aur mood chehre par dikhta hai. ^ Modern practice =+4
+!combo {Moon@Mrigashira,Chitra,Dhanishta & Lagna@Mrigashira,Chitra,Dhanishta} Birth star aur Lagna degree dono ka lord Mangal hai :: Poore din energy high rehti hai, aur gusse ke liye ek rule chahiye. ^ Modern practice =~4
+!combo {Moon@Ardra,Swati,Shatabhisha & Lagna@Ardra,Swati,Shatabhisha} Birth star aur Lagna degree dono ka lord Rahu hai :: Insaan family se alag tarah se jeeta hai aur nayi cheezon mein success paata hai. ^ Modern practice =~4
+!combo {Moon@Punarvasu,Vishakha,Purva Bhadrapada & Lagna@Punarvasu,Vishakha,Purva Bhadrapada} Birth star aur Lagna degree dono ka lord Guru hai :: Log kam age se hi is insaan se salah lete hain. ^ Modern practice =+4
+!combo {Moon@Pushya,Anuradha,Uttara Bhadrapada & Lagna@Pushya,Anuradha,Uttara Bhadrapada} Birth star aur Lagna degree dono ka lord Shani hai :: Duty jaldi aati hai, aur life ka doosra half zyada easy hota hai. ^ Modern practice =~4
+!combo {Moon@Ashlesha,Jyeshtha,Revati & Lagna@Ashlesha,Jyeshtha,Revati} Birth star aur Lagna degree dono ka lord Budh hai :: Bolna, padhai aur trade bachpan se strong hain. ^ Modern practice =+4
+===
+## Ek poori weighing
+%kundli s=240 chart=advait || Advait ka question hai, "Log mujhse milte hain to pehle kaisa insaan dekhte hain?" // Chandra Ashwini mein hai, Lagna degree Punarvasu mein hai, aur Surya Swati mein hai.
+%reading chart=advait list=birth-lords,rising-lords,sun-lords,same-lord-combos
+!example **Client ke liye words:** "Logon ko ek calm insaan dikhta hai jiske paas plan hai. Andar aapka mind tez hai aur cheez ki root tak jaana pasand karta hai. Naye aur alag fields aapke purpose ke liye achhe ho sakte hain."
+===
+## Quick guide: Chapter 6
+| Question | Kya karein |
+| Main andar se kaisa hoon? | Chandra ka star padhiye. |
+| Log mujhe kaise dekhte hain? | Lagna degree ka star padhiye. |
+| Mera purpose kya hai? | Surya ka star padhiye. |
+| Yeh topic kaisa rahega? | Us house ke lord ka star padhiye. |
+?? Client shaadi ke baare mein poochta hai. Birth star ke saath kaun sa star jodenge? :: Woh star jisme house 7 ka lord hai.
+?? Chandra aur Lagna degree dono Shukra ke stars mein hain. Iska kya matlab hai? :: Charm aur taste turant dikhte hain, aur kaam mein help karte hain.
+?? 3 stars mein se kaun sa star pehli dasha shuru karta hai? :: Chandra ka star use shuru karta hai.

@@ -1,0 +1,26 @@
+@level 1 | Small drills | Aap ek chhota step baar baar karte hain. Speed baad mein aati hai. | kisi bhi degree se star aur pada nikaalna; star ka lord, type aur animal batana; tara aur special stars ginna; pehli dasha ka balance nikaalna
+@ch 1 | Star aur pada | Yahan 54 jagah hain. Inke baad aapka haath khud chalne lagega.
+!tip Pehle round mein starting degrees ki table mat dekhiye. Usse sirf apna result check kijiye.
+%sheets
+## Ek line ka poora hisaab
+%steps Degrees banaiye :: Chandra Cancer 9°30′ par hai. 3 poore signs 90 degrees hain, isliye total 99.5 hai. || Divide kijiye :: 99.5 ÷ 13.333 = 7.46. 7 stars poore hain, isliye yeh star 8 hai, yaani Pushya. || Pada nikaliye :: 0.46 × 4 = 1.84. 1 pada poora hai, isliye yeh pada 2 hai.
+%sheet easy | 2 | 30 | Finds 1 se 18
+Poore signs giniye, 30 se multiply kijiye aur degrees jodiye. Phir 13.333 se divide kijiye, aur star aur pada likhiye.
+%drill finds part=0 seed=11
+%sheet easy | 2 | 25 | Finds 19 se 36
+Poore signs giniye, 30 se multiply kijiye aur degrees jodiye. Phir 13.333 se divide kijiye, aur star aur pada likhiye.
+%drill finds part=1 seed=12
+%sheet medium | 2 | 20 | Finds 37 se 54
+Ab pehle bina calculator ke dekhiye. Star guess kijiye, phir hisaab se check kijiye.
+%drill finds part=2 seed=13
+%sheet medium | 2, 3 | 20 | Do signs wale stars
+9 stars ek sign mein shuru hote hain aur agle sign mein khatam hote hain. Star lord same rehta hai, par sign lord badal jaata hai.
+%drill border seed=14
+%sheet medium | 4 | 20 | Pada se Navamsha: pehla round
+Ashwini se pada giniye. Pehla pada Aries ka hai, doosra Taurus ka, aur 13th pada phir se Aries ka.
+%drill navpada n=14 seed=15
+%sheet medium | 4 | 15 | Pada se Navamsha: doosra round
+Jab birth sign aur Navamsha sign same hote hain, tab planet vargottama hota hai.
+%drill navpada n=14 seed=16
+%sheet medium | 4 | 20 | Pada lord kya jodta hai?
+%drill condmean list=pada-combos n=5 seed=17

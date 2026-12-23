@@ -1,0 +1,64 @@
+@ch 6 | Which star to read | A chart has a star for every planet. You must know which one answers the question.
+@can choose between the Moon, the rising degree and the Sun; find the star for a topic such as work or marriage; notice when two of them agree
+>> Many readers look only at the birth star. This is a good beginning, but a question about work or marriage needs one more star.
+## Three stars for the person
+%cards 3 || {b}The Moon's star :: It shows the mind, the habits and the first dasha. It is the main star of the person. || {g}The star of the rising degree :: It shows the body, the manner and the way the person begins things. || {y}The Sun's star :: It shows the purpose, the pride and the public side.
+!rule Jataka Parijata 9 and Brihat Jataka 16.1-14 :: The results of a birth star are read from the star of the Moon. ~n Modern teachers also use the star of the rising degree and the star of the Sun in the same way, with less weight.
+## One star for the topic
+| Question | Planet to look at | Then read this chapter |
+| Work | The lord of house 10 | Read the chapter of the star in which it sits. |
+| Marriage | The lord of house 7 | Read the chapter of the star in which it sits. |
+| Money | The lord of house 2 | Read the chapter of the star in which it sits. |
+| Study | The lord of house 5, and Mercury | Read the pada lines of these planets. |
+| This year | Look at the lord of the running antardasha. | Read the star in which it sits, together with {p42}. |
+%steps Write the question :: For example, "Which work suits me?" || Find the house :: Work belongs to house 10. || Find the lord of the house :: Take the sign in house 10 and its lord. || Find the star of that planet :: Use the steps of Chapter 2. || Read two things :: Read the line "The lord of house 10 is in this star", and read the pada line of the planet.
+===
+## Conditions: the star of the rising degree
+%list rising-lords
+!if {Lagna@Ashwini,Magha,Mula} The rising degree is in a star of Ketu :: The person begins alone, looks simple and does not explain much. ^ Modern practice =~1
+!if {Lagna@Bharani,Purva Phalguni,Purva Ashadha} The rising degree is in a star of Venus :: The person has charm and begins things with style. ^ Modern practice =+1
+!if {Lagna@Krittika,Uttara Phalguni,Uttara Ashadha} The rising degree is in a star of the Sun :: The person looks confident and takes the lead at the start. ^ Modern practice =+1
+!if {Lagna@Rohini,Hasta,Shravana} The rising degree is in a star of the Moon :: The person looks soft and friendly and adapts to others. ^ Modern practice =+1
+!if {Lagna@Mrigashira,Chitra,Dhanishta} The rising degree is in a star of Mars :: The person looks active and begins with energy. ^ Modern practice =+1
+!if {Lagna@Ardra,Swati,Shatabhisha} The rising degree is in a star of Rahu :: The person looks unusual and chooses a new way. ^ Modern practice =~1
+!if {Lagna@Punarvasu,Vishakha,Purva Bhadrapada} The rising degree is in a star of Jupiter :: The person looks trustworthy and begins with a plan. ^ Modern practice =+1
+!if {Lagna@Pushya,Anuradha,Uttara Bhadrapada} The rising degree is in a star of Saturn :: The person looks serious and begins slowly. ^ Modern practice =~1
+!if {Lagna@Ashlesha,Jyeshtha,Revati} The rising degree is in a star of Mercury :: The person looks alert and begins with questions. ^ Modern practice =+1
+## Conditions: the star of the Sun
+%list sun-lords
+!if {Sun@Ashwini,Magha,Mula} The Sun is in a star of Ketu :: The purpose of life is linked with roots, healing or research. ^ Modern practice =~1
+!if {Sun@Bharani,Purva Phalguni,Purva Ashadha} The Sun is in a star of Venus :: The purpose of life is linked with art, people or enjoyment. ^ Modern practice =+1
+!if {Sun@Krittika,Uttara Phalguni,Uttara Ashadha} The Sun is in one of its own stars :: The purpose is clear, and the person can lead with honour. ^ Modern practice =+1
+!if {Sun@Rohini,Hasta,Shravana} The Sun is in a star of the Moon :: The purpose is linked with care, craft or the public. ^ Modern practice =+1
+!if {Sun@Mrigashira,Chitra,Dhanishta} The Sun is in a star of Mars :: The purpose is linked with action, building or defence. ^ Modern practice =+1
+!if {Sun@Ardra,Swati,Shatabhisha} The Sun is in a star of Rahu :: The purpose is linked with change, technology or foreign ideas. ^ Modern practice =~1
+!if {Sun@Punarvasu,Vishakha,Purva Bhadrapada} The Sun is in a star of Jupiter :: The purpose is linked with teaching, law or belief. ^ Modern practice =+1
+!if {Sun@Pushya,Anuradha,Uttara Bhadrapada} The Sun is in a star of Saturn :: The purpose is linked with service, and recognition comes late. ^ Modern practice =~1
+!if {Sun@Ashlesha,Jyeshtha,Revati} The Sun is in a star of Mercury :: The purpose is linked with speech, trade or management. ^ Modern practice =+1
+===
+### Special combinations: two of the three share one lord
+%list same-lord-combos
+!combo {Moon@Ashwini,Magha,Mula & Lagna@Ashwini,Magha,Mula} The birth star and the rising degree both belong to Ketu :: The person is private and deep, and needs one trusted friend. ^ Modern practice =~4
+!combo {Moon@Bharani,Purva Phalguni,Purva Ashadha & Lagna@Bharani,Purva Phalguni,Purva Ashadha} The birth star and the rising degree both belong to Venus :: Charm and taste are visible at once and help in work. ^ Modern practice =+4
+!combo {Moon@Krittika,Uttara Phalguni,Uttara Ashadha & Lagna@Krittika,Uttara Phalguni,Uttara Ashadha} The birth star and the rising degree both belong to the Sun :: Leadership is natural, and pride needs a friend who speaks openly. ^ Modern practice =+4
+!combo {Moon@Rohini,Hasta,Shravana & Lagna@Rohini,Hasta,Shravana} The birth star and the rising degree both belong to the Moon :: People trust the person quickly, and moods are visible on the face. ^ Modern practice =+4
+!combo {Moon@Mrigashira,Chitra,Dhanishta & Lagna@Mrigashira,Chitra,Dhanishta} The birth star and the rising degree both belong to Mars :: Energy is high all day, and anger needs a rule. ^ Modern practice =~4
+!combo {Moon@Ardra,Swati,Shatabhisha & Lagna@Ardra,Swati,Shatabhisha} The birth star and the rising degree both belong to Rahu :: The person lives differently from the family and succeeds with new things. ^ Modern practice =~4
+!combo {Moon@Punarvasu,Vishakha,Purva Bhadrapada & Lagna@Punarvasu,Vishakha,Purva Bhadrapada} The birth star and the rising degree both belong to Jupiter :: Others ask this person for advice from an early age. ^ Modern practice =+4
+!combo {Moon@Pushya,Anuradha,Uttara Bhadrapada & Lagna@Pushya,Anuradha,Uttara Bhadrapada} The birth star and the rising degree both belong to Saturn :: Duty comes early, and the second half of life is easier. ^ Modern practice =~4
+!combo {Moon@Ashlesha,Jyeshtha,Revati & Lagna@Ashlesha,Jyeshtha,Revati} The birth star and the rising degree both belong to Mercury :: Speech, study and trade are strong from childhood. ^ Modern practice =+4
+===
+## One worked weighing
+%kundli s=240 chart=advait || Advait asks, "What kind of person do people meet first?" // The Moon is in Ashwini, the rising degree is in Punarvasu, and the Sun is in Swati.
+%reading chart=advait list=birth-lords,rising-lords,sun-lords,same-lord-combos
+!example **Words for the client:** "People meet a calm person with a plan. Inside, your mind is quick and likes to find the root of a thing. New and unusual fields can suit your purpose."
+===
+## Quick guide: Chapter 6
+| Question | What to do |
+| Who am I inside? | Read the star of the Moon. |
+| How do others meet me? | Read the star of the rising degree. |
+| What is my purpose? | Read the star of the Sun. |
+| How will this topic go? | Read the star of the lord of its house. |
+?? A client asks about marriage. Which star do you add to the birth star? :: You add the star in which the lord of house 7 sits.
+?? The Moon and the rising degree are both in stars of Venus. What does it show? :: Charm and taste are visible at once, and they help in work.
+?? Which of the three stars starts the first dasha? :: The star of the Moon starts it.
