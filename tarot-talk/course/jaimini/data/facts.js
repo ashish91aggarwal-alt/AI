@@ -43,5 +43,6 @@ const make=(M,J)=>{const X=M.P.Sun==="Sun"?EN:HI,h=X.h,R=M.R,P=M.P,D={},end=x=>{
   D["stronger_"+n]=()=>[hd([h.period,h.house,h.years,h.start,h.end]),...j.narayana.rows.map(z=>row([R[z[0]],hs(z[0],j.rising),z[1],date(z[2]),date(z[3])]))];
  }
  return D;};
-module.exports=M=>make(M,read(__dirname));
+const CONDS=(M,dir)=>{const D={},J=read(dir),rd=f=>JSON.parse(require("fs").readFileSync(dir+"/"+f)),C=require("./conditions")(M.P.Sun==="Sun"?"en":"hi",{J,charts:rd("charts.json"),score:rd("score.json")});for(const k in J)for(const s in C.SETS)D[`weigh_${k}_${s}`]=()=>C.table(C.set(k,s));return D;};   // the worked weighings
+module.exports=M=>({...make(M,read(__dirname)),...CONDS(M,__dirname)});
 module.exports.from=dir=>M=>make(M,read(dir));   // the practice book has its own people in another folder

@@ -37,6 +37,53 @@ In the basic course an aspect is strongest when the degrees are close. Here degr
 Write your answers before you read the next table.
 %data seen_meera
 !example **Answers.** Leo is fixed, so Libra, Capricorn and Aries look at it. Only Saturn sits in one of those signs, so only Saturn looks at Meera's rising sign. House 10 is Taurus. Cancer, Libra and Capricorn look at it. The Sun and Mercury are in Cancer and Saturn is in Capricorn, so these three planets look at house 10.
+%% conditions
+===
+## From a condition to its meaning
+Look at one sign at a time. Find every line that is true for it, and then weigh the lines.
+%list aspects-planet | Each planet that looks at a sign
+!if The Sun looks at the sign :: Authority, seniors and the father influence that topic. ^ Modern practice =~1
+!if The Moon looks at the sign :: Feelings, the mother and the public influence that topic. ^ Modern practice =+1
+!if Mars looks at the sign :: The topic gets energy, haste and argument. ~~ Jupiter looks at the sign too. ^ Modern practice =~1
+!if Mercury looks at the sign :: The topic gets talk, papers, trade and clear thinking. ^ Modern practice =+1
+!if Jupiter looks at the sign :: Good advice protects the topic and helps it to grow. ^ Modern practice =+1
+!if Venus looks at the sign :: The topic gets comfort, affection and good taste. ^ Modern practice =+1
+!if Saturn looks at the sign :: The topic becomes slow, serious and lasting. ~~ Saturn is the lord of the sign. ^ Modern practice =-1
+!if Rahu looks at the sign :: The topic gets something unusual, foreign or sudden. ~~ Jupiter looks at the sign too. ^ Modern practice =-1
+!if Ketu looks at the sign :: The person cares less for the result, or works on the topic in private. ^ Modern practice =-1
+%list aspects-group | Who looks at the sign as a group
+!if The lord of the sign looks at it :: The sign becomes strong, and its topic can stand on its own. ^ Hora Ratnam 1.82-84 =+3
+!if Jupiter or Mercury looks at the sign :: The sign becomes strong. ^ Hora Ratnam 1.82-84 =+1
+!if Only benefics look at the sign :: The topic receives easy help. ^ Modern practice =+1
+!if Only malefics look at the sign :: The topic asks for effort and patience. ^ Modern practice =-1
+!if Both kinds look at the sign :: The results are mixed, and the stronger planets decide. ^ Modern practice =~1
+!if No planet looks at the sign, and none sits in it :: The sign is weak by itself, so read its lord. ^ Hora Ratnam 1.82-84 =-2
+%list aspects-rising | House lords that look at the rising sign
+!if The lord of house 2 looks at the rising sign :: The person makes a good impression. ^ Jaimini Upadesa Sutras 4.2.36-43 =+1
+!if The lord of house 4 looks at the rising sign :: The person is happy. ^ Jaimini Upadesa Sutras 4.2.36-43 =+1
+!if The lord of house 5 looks at the rising sign :: The person has influence and receives respect. ^ Jaimini Upadesa Sutras 4.2.36-43 =+1
+!if The lord of house 12 looks at the rising sign :: The person finds a good way to earn a living. ^ Jaimini Upadesa Sutras 4.2.36-43 =+1
+!if All the planets look at the rising sign :: The person gains great influence. ^ Jaimini Upadesa Sutras 4.2.36-43 =+2
+!if The same lords look at house 2 or house 4 :: The same results come through money or through the home. ^ Jaimini Upadesa Sutras 4.2.36-43 =+1
+%list aspects-combo | Special combinations
+!combo The lord and Jupiter both look at the same sign :: The topic is strong and well guided. ^ Hora Ratnam 1.82-84 =+4
+!combo The lord looks at the sign, and malefics look at it too :: The topic stands, but it is tested. ^ Modern practice =~3
+!combo Benefics look at a sign that holds only malefics :: The trouble becomes smaller, because good people help in time. ^ Modern practice =+3
+!combo Malefics look at a sign that holds only benefics :: The good result comes after a delay or a dispute. ^ Modern practice =-3
+## How to weigh sign aspects
+- A planet inside the sign weighs more than a planet that only looks at it.
+- The lord of the sign weighs more than any other planet that looks at it.
+- Next count the benefics and the malefics. The larger group sets the direction.
+- When the numbers are equal, the stronger planets on the score card decide.
+### Rohan's rising sign
+The sign is Gemini. Three malefics look at it, but its lord and Jupiter look at it too.
+%data weigh_rohan_rising
+!example Many people influence Rohan. Good advice is stronger than the pressure, so he should choose his advisers with care.
+### Meera's rising sign
+The sign is Leo with Jupiter and Venus inside. Only Saturn looks at it.
+%data weigh_meera_rising
+!example Meera has good qualities inside the sign, and duty slows them down. The benefics in the sign are read in Chapter 6 and later, so this table is only the first half of the answer.
+%% end of conditions
 ===
 ## Quick guide to Chapter 2
 | If the sign is | It looks at | It leaves out |
