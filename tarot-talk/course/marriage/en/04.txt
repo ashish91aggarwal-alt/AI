@@ -91,6 +91,70 @@ A real chart has signs on both sides. Use the same five steps every time.
 %reading chart=rohan list=card,card-combos
 **Asha's chart.** These are the lines that are present, with their points.
 %reading chart=asha list=card,card-combos
+===
+## A remedy for the whole card
+!rem card-strong | The client sees only the weak lines of the card :: Write the strongest line of the card on a piece of paper, and read it every morning. ~w A frightened person forgets the support that is present. ~d Do it for 21 days. ^ Modern practice
+@client nikhil | Nikhil, 37, an engineer in Indore | House 7 is empty in my chart. Does it mean that nobody will come?
+%step ask
+Nikhil moved often for work, and he has been single for ten years. A friend saw his chart and said, "Your house of marriage is empty." He has not slept well since that evening. He asks two more things. He wants to know where he may meet someone, and if the coming time is good.
+!tip Answer the fear first. An empty house is normal. Nine planets cannot fill twelve houses.
+%step make
+%make chart=nikhil
+%step read
+%data card_nikhil
+| Where we look | What we see | What it means |
+| House 7 | It is Pisces, and no planet sits there or looks at it. | The house works through its lord. |
+| Lord of house 7 | Jupiter sits in house 9 in Taurus. It is middle. | The door is a teacher, a course, a journey or a place of faith. |
+| Venus | Venus is strong in house 5. | He can love and show it. |
+| The Moon | It is strong in house 11, in its own sign. | Friends help him, and he should ask them. |
+%step dasha
+%dashas chart=nikhil
+Venus is the natural ruler of marriage, and Jupiter owns house 7 in this chart. Both run together until 4 January 2029. This is a helpful time for his question.
+%step gochar
+%gochar chart=nikhil
+Saturn stands in house 7 from the rising sign until 3 June 2027. Meetings go slowly, and serious people come. From 27 November 2027 to 29 February 2028, Jupiter is in Virgo, his rising sign, and looks at house 7. This is the best window.
+%step weigh
+%reading chart=nikhil list=card,card-combos
+Two lines of the card support, four are mixed and one needs care. The chart is quiet, and it does not refuse.
+%step answer
+!ask High | House 7 is empty. Does it mean that nobody will come? :: No. An empty house only tells you to read its lord. Your lord is Jupiter in house 9, which is a good place.
+!ask Medium | Where may I meet someone? :: Look at places of learning, travel and faith, and ask your friends. Your Moon in the house of friends is strong.
+!ask Medium | Is the coming time good? :: Yes, the dasha supports you until January 2029. Meet people calmly in the first half of 2027. The best months are from the end of November 2027 to the end of February 2028.
+%step remedy
+%pick search-place :: Jupiter in house 9 shows the door, so he joins one course or one travel group. || pray-jupiter :: Jupiter owns house 7 and is a helper. He prays, so he can thank his teacher on Thursday.
+%step close
+!example "Nikhil, your house is not closed. It works through learning and friends. Join one class this month, and tell two friends about your wish. Let us talk again in June, when Saturn changes its sign."
+
+@client sahil | Sahil, 31, a shop owner in Nashik | An astrologer said that my Venus has fallen and I will never be happy with a wife. Is that true?
+%step ask
+Sahil was told to buy an expensive ring. His parents have found a family, and he is afraid to say yes. He asks if his Venus will harm the marriage, and what he should do about the ring.
+%step make
+%make chart=sahil
+%step read
+%data card_sahil
+| Where we look | What we see | What it means |
+| Venus | It is debilitated in Virgo and sits in house 10. | He notices mistakes quickly and forgets to praise. |
+| Lord of house 7 | Mercury is exalted, and it sits beside Venus. | The partner is clever and helps the weak Venus. |
+| House 7 | The Moon looks at it from house 1. | He cares about the partner's feelings. |
+| Navamsha | Mars, its lord of house 7, is in its own sign. | The marriage is firm inside. |
+!caution The first astrologer read one planet and stopped. The card has seven lines. Four of them support marriage in this chart.
+%step dasha
+%dashas chart=sahil
+Jupiter owns house 1 and house 4, himself and his home. It sits in house 12, so there are costs and doubts. The internal dasha of Jupiter runs until 1 April 2028, and Saturn follows.
+%step gochar
+%gochar chart=sahil
+Saturn is in house 4, so work at home and duties to the parents fill the time until 3 June 2027. From 25 July to 27 December 2028 Jupiter is in Virgo with his lord of house 7. This is a good time for a wedding, if both people wish it.
+%step weigh
+%reading chart=sahil list=card,venus-state,venus-company,love-combos
+The same Venus brings support and pressure. The lord of house 7 decides, and it is strong.
+%step answer
+!ask High | Will my Venus harm the marriage? :: No. Your chart supports marriage clearly. Your Venus asks you to praise more and to correct less.
+!ask High | Do I need the ring? :: No. Please keep your money. A planet does not need jewellery. It needs a habit.
+!ask Medium | May I say yes to this family? :: Your chart gives no reason for fear. Meet her three times, and ask her what she wants. Then the two of you decide.
+%step remedy
+%pick venus-praise :: His Venus criticises, so he trains the opposite every day. || food-venus :: Venus is the cause of the trouble. He likes to cook on Friday, so this service suits him.
+%step close
+!example "Sahil, one weak planet is not your marriage. The lord of your marriage is strong. Say one kind sentence at home every day. When you meet her, tell her one thing that you like."
 ====
 ## From the card to a first summary
 Speak in three sentences. Do not read the table aloud.

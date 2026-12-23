@@ -64,8 +64,6 @@ Koi exception nahi lagta. Phir bhi aap use darate nahi hain. Mangal house 7 ka l
 
 Ginein ki yeh kitna common hai. Mangal barah mein se ek house mein hota hai, aur unme se chhe is list mein hain. Teen jagah se ginein, to zyadatar logon mein kam se kam ek jagah se yeh mil jaata hai. Itni common cheez kisi ko shaadi ke layak na hone ka reason nahi ban sakti.
 
-!remedy Mangal movement aur seva se kaam ka banta hai. Roz exercise karein, Tuesday ko apne haathon se kisi ki help karein, aur raat ko gusse mein message na bhejein. Jo chahein, Hanuman Chalisa padh sakte hain. Yeh sab free hai.
-
 ====
 ## Condition se uske matlab tak
 %list mars-houses | Dosha ke har house mein Mangal
@@ -107,6 +105,39 @@ Ginein ki yeh kitna common hai. Mangal barah mein se ek house mein hota hai, aur
 %reading chart=farah list=mars-houses,dosha-mild,dosha-combos
 **Rohan ki kundli.** Jo lines present hain, woh yahan apne points ke saath hain.
 %reading chart=rohan list=mars-houses,dosha-mild,dosha-combos
+===
+## Mangal ki garmi ki remedies
+!rem mars-walk | {Mars@1,2,4,7,8,12} :: Roz 30 minute tez walk ya exercise karein, jitna aapki health allow kare. ~w Mangal ko movement chahiye, aur movement se gussa kam hota hai. ~d Yeh 40 din tak karein. ~! Heart problem ya injury ho, to pehle doctor se poochhein. ^ Modern practice
+!rem mars-chalisa | Prayer karne wala client Mangal dosha se darta hai :: Tuesday ko Hanuman Chalisa padhein. ~w Hanuman woh strength dikhate hain jo doosron ki service karti hai, aur yeh Mangal ka sabse achha side hai. ~d Yeh aath Tuesdays tak karein. ^ Common tradition
+@client divya | Divya, 25, Nashik ki designer | Main Manglik hoon, isliye unhone engagement rok di. Kya mera Mangal unhe nuksan karega?
+%step ask
+Divya aur Kunal engagement karna chahte the. Kunal ki aunt ne kundli kisi ko dikhayi, aur usne shaadi se pehle matke se mehngi shaadi karwane ko kaha. Divya khud ko galat maanti hain. Woh poochhti hain ki kya unka Mangal dangerous hai, kya yeh puja zaroori hai, aur Kunal ki family ko kya kahein.
+%step make
+%make chart=divya
+%step read
+%data mars_divya
+| Kahan dekhein | Kya dikhta hai | Kya matlab hai |
+| Mangal | Yeh house 4 mein hai, apne sign Scorpio mein. | Dosha sirf rising sign se dikhta hai. |
+| Rising sign | Yeh Leo hai. Iske liye Mangal houses 4 aur 9 ka lord hai. | Mangal is kundli ka sabse achha helper hai. |
+| Guru | Yeh house 10 se Mangal ko dekhta hai. | Garmi ko sahi direction milti hai. |
+| House 7 ka lord | Shani strong hai aur apne hi house ko dekhta hai. | Partner steady hai, aur shaadi protected hai. |
+| Shukra | Yeh house 8 mein exalted hai. | Pyaar gehra hai, aur woh ise der se bolti hain. |
+%step dasha
+%dashas chart=divya
+Shukra exalted hai, aur uski antardasha 26 April 2029 tak hai. Yeh pyaar, family aur sundar cheezon ka time hai.
+%step gochar
+%gochar chart=divya
+Guru Leo mein 25 January 2027 tak hai, aur phir 26 June se 27 November 2027 tak. Wahan se woh house 7 ko dekhta hai. In months mein families ke beech baat karna achha rahega.
+%step weigh
+%reading chart=divya list=mars-houses,dosha-mild,harmony,strain
+%step answer
+!ask High | Kya mera Mangal unhe nuksan karega? :: Nahi. Aapki kundli ka planet doosre insaan ko nuksan nahi karta. Aapka Mangal strong hai, disciplined hai, aur Guru use guide karta hai. Woh aapko himmat aur ghar banane ki energy deta hai.
+!ask High | Kya mujhe matke se shaadi karni hogi? :: Nahi. Aapki kundli chaar reasons dikhati hai ki dosha halka kyun hai. Aisi puja ke liye paisa mat dijiye.
+!ask Medium | Main unki family ko kya kahoon? :: Yeh kahiye: "Mangal apne sign mein hai, Leo rising hai, aur Guru Mangal ko dekhta hai. Purani books ise halka kehti hain." Yeh baat Kunal apni family se khud kahein, kyunki faisla unka bhi hai.
+%step remedy
+%pick mars-walk :: Unka Mangal strong hai aur use movement chahiye. Unhe walk karna pasand hai. || mars-chalisa :: Woh prayer karti hain, aur Manglik word ne unhe dara diya tha. Yeh prayer us darr ko himmat mein badalti hai.
+%step close
+!example "Divya, aapmein kuch galat nahi hai. Aap Kunal ko chaar reasons wala page de sakti hain. Unki family darr se faisla kare, to isse unke darr ka pata chalta hai, aapki worth ka nahi."
 ====
 ## Practice
 %kundli s=225 chart=vikram || **Vikram** ka rising sign Leo hai. Mangal house 10 mein Taurus mein hai. Chandra Scorpio mein aur Shukra Aquarius mein hai.

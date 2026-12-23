@@ -15,4 +15,7 @@ text=subprocess.run(["pdftotext","-layout",notes,"-"],capture_output=True,text=T
 for title,n in re.findall(r"@sec (.*)\n%guide ch=(\d+)",s):
     page=next((i for i,p in enumerate(text,1) if re.search(r"^\s*[^\n]*Chapter %s, page"%n,"\n".join(p.split("\n")[:8]),re.M) and i>17),None)
     if page:s=s.replace(re.search(r"\| %s \| (?:\d+|<\d+>) \|"%re.escape(title),s)[0],f"| {title} | {page} |")
+for title in re.findall(r"@sec (.*)\n%(?:remedyset|clientguide)",s):   # these two topics have no chapter line, so look for their heading
+    page=next((i for i,p in enumerate(text,1) if title.lower() in "\n".join(p.split("\n")[:4]).lower() and i>17),None)
+    if page:s=re.sub(r"\| %s \| \d+ \|"%re.escape(title),f"| {title} | {page} |",s)
 open(f,"w").write(s);print(start)

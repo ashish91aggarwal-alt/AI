@@ -43,3 +43,11 @@ Every fact that was changed or added after the first edition, and why. "Modern p
 ## Fourth edition
 - Added combined results, common mistakes and points to remember to every chapter from 1 to 29. The quick notes now print every topic in full.
 - Corrected which lord of house 7 is meant in six Navamsha lines of Chapters 4 and 12. The old code tested only the lord of house 7 of the Navamsha, while Chapter 4 counts either lord. The points of chart 1 in Chapter 30 changed because of this.
+
+## Fifth edition
+- Added 67 numbered remedies. Foods of the planets: Garuda Purana, Chapter 101, and Yajnavalkya Smriti 1.295 to 1.308. Prayer to Katyayani: Bhagavata Purana 10.22.4. Helping a marriage: Brihat Parashara Hora Shastra 83.31. Habits are modern practice, and most prayers are common tradition.
+- The food that the old books name for Rahu is not vegetarian. The course gives khichdi instead and says so.
+- Added 16 complete consultations. All clients are made up.
+- Removed the habit list of Chapter 29 and the loose practices of the guide, because every remedy now has a number.
+- Left out: gemstones, costly rituals, long fasts, charms, and any remedy against a person.
+- Corrected before the edition: the confidence for "Can our love become marriage?" (Naina) is medium, because support and pressure are nearly equal.
