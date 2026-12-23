@@ -1,0 +1,27 @@
+@level 2 | The meaning of a day | You move from numbers to words. | name the meaning of each part; read a birth panchang; judge pairs
+@ch 4 | From a condition to a meaning | Each sheet takes lines from one list of the course. Write the meaning in your own words, and compare it with the answer.
+%sheets
+%sheet easy | 5 | 15 | Born on a weekday
+%drill condmean list=weekbirth n=7 seed=1
+%sheet easy | 5 | 15 | Work on a weekday
+%drill condmean list=weekwork n=10 seed=2
+%sheet easy | 6 | 15 | The five groups
+%drill condmean list=groupwork,groupbirth n=10 seed=3
+%sheet medium | 7 | 20 | Born on a tithi
+%drill condmean list=tithibirth n=10 seed=4
+%sheet medium | 8 | 20 | A start on a tithi
+%drill condmean list=tithiwork n=10 seed=5
+%sheet medium | 8 | 15 | A journey on a tithi
+%drill condmean list=tithitravel n=8 seed=6
+%sheet medium | 9 | 20 | The work and the class of the star
+%drill condmean list=starwork n=10 seed=7
+%sheet medium | 10 | 20 | Born in a yoga
+%drill condmean list=yogabirth n=10 seed=8
+%sheet medium | 10 | 15 | A start in a yoga
+%drill condmean list=yogawork n=8 seed=9
+%sheet medium | 11 | 20 | Karana for work and at birth
+%drill condmean list=karanawork,karanabirth n=10 seed=10
+%sheet hard | 11 | 15 | How strong is Vishti?
+%drill condmean list=vishti n=8 seed=11
+====
+%answers
