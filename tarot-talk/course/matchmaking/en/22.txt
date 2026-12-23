@@ -67,6 +67,54 @@ The verse gives a longer list than the five links. You use the short list on the
 | Are the rising signs opposite? | No. Libra and Cancer are 4 and 10 apart. |
 There is no Moon link, so this small check says no.
 %kundli s=280 chart=gagan hl=8r || Gagan has the Moon in Capricorn. // Simran has Taurus rising, so the lord of her house 7 is Mars.
+## Condition and meaning: planet to planet
+%list pairs
+!if The two Suns are 2 and 12 apart :: The two chase different aims. Praise each other's work in words. ^ How to Judge a Horoscope, Volume 2, page 69 =-2
+!if The two Suns are in the same sign or at any other distance :: Aims can live side by side. In the same sign, both want respect for the same things. ^ How to Judge a Horoscope, Volume 2, page 69 =+1
+!if The two Moons are 2 and 12 apart :: Moods move at different speeds. ^ How to Judge a Horoscope, Volume 2, page 69 =-2
+!if The two Moons are at any other distance :: Attachment grows easily. ^ How to Judge a Horoscope, Volume 2, page 69 =+2
+!if The two Venus signs are the same, 5 and 9, or 3 and 11 apart :: The two enjoy the same kind of affection and pleasure. ^ How to Judge a Horoscope, Volume 2, page 69 =+2
+!if The two Venus signs are at another distance :: The two show love in different ways. ^ How to Judge a Horoscope, Volume 2, page 69 =-2
+!if The two Mars signs are the same, 5 and 9, or 3 and 11 apart :: Energy and speed suit each other. ^ How to Judge a Horoscope, Volume 2, page 69 =+2
+!if The two Mars signs are at another distance :: One is angry when the other is already calm. ^ How to Judge a Horoscope, Volume 2, page 69 =-2
+!if The two Jupiter signs are the same, 5 and 9, or 3 and 11 apart :: The two trust the same kind of advice. ^ How to Judge a Horoscope, Volume 2, page 69 =+2
+!if The two Jupiter signs are at another distance :: Beliefs and teachers differ. Respect is enough, and agreement is not needed. ^ How to Judge a Horoscope, Volume 2, page 69 =-1
+### Across the two charts
+%list across
+!if One person's Mars is in sign 12 from the other person's Venus :: Attachment is present, and private life lacks ease. ^ How to Judge a Horoscope, Volume 2, page 69 =-2
+!if One person's Venus is in the sign of the other person's Saturn :: The partner is serious and hard-working, so affection is shown through duty. ^ How to Judge a Horoscope, Volume 2, page 69 =~2
+!if One person's Venus is in the sign of the other person's Mars :: Attraction is strong. ^ Modern practice =+2
+!if One person's Venus is in the sign of the other person's Rahu :: Wishes are strong and quarrels come suddenly. ^ Modern practice =~2
+!if The two rising signs are opposite :: Each is the partner that the other chart describes. ^ Modern practice =+2
+!if One person's Moon sign is the other person's rising sign :: The marriage is stable. ^ How to Judge a Horoscope, Volume 2, page 70 =+3
+!if One person's Moon sign holds the other person's lord of house 7 :: The couple lives in harmony. ^ Prasna Marga 20.47 =+3
+!if One person's Moon sign is the sign in which the other person's lord of house 7 is exalted :: The couple lives in harmony, and love deepens. ^ Prasna Marga 20.47, and Bharatiya Jyotish, page 407 =+3
+!if One person's Moon sign holds the other person's Venus :: The partner matches the person's idea of love. ^ Prasna Marga 20.47 =+3
+!if One person's Moon sign holds the other person's lord of the rising sign :: Married life is happy. ^ Prasna Marga 20.48 =+3
+!if One person's Moon sign is the sign in which the other person's lord of house 7 is debilitated :: One book praises this too, although the sign is weak for that planet. Use it as a remark. ^ Bharatiya Jyotish, page 407 =+1
+### Special combinations
+%list pairs-special
+!combo Venus, Mars and Jupiter all stand at a good distance :: The union is called favourable. This is rare and worth telling. ^ How to Judge a Horoscope, Volume 2, page 69 =+4
+!combo A Moon link goes both ways :: Each feels chosen by the other. ^ Prasna Marga 20.47 and 20.48 =+5
+!combo A Moon link is present, and the 36 points are below 18 :: The link belongs to the full charts and carries more meaning than the points. ^ How to Judge a Horoscope, Volume 2, page 66 =+4
+!combo Venus and Mars meet across the charts, and Jupiter of either person is in that sign :: Attraction has a steady hand beside it. ^ How to Judge a Horoscope, Volume 2, page 64 =+4
+!combo Venus, Mars and the Moons are all at weak distances :: Mood, love and anger all run at different speeds. This couple needs a weekly talk more than others do. ^ How to Judge a Horoscope, Volume 2, page 69 =-4
+### Weighed for two couples
+%reading couple=main list=pairs,across,pairs-special rows=2,9,21,26
+%reading couple=high list=pairs,across,pairs-special rows=2,4,6,8,9,14,17,20
+The second table is for Nikhil and Sneha.
+!together Venus, Mars and Jupiter are all at good distances. :: Romance, energy and values fit together. This is strong support. ^ Modern practice
+!together Venus, Mars and Jupiter are all at weak distances, and there is no Moon link. :: The planets give little help. The couple needs clear rules from the start. ^ Modern practice
+!together Venus is at a good distance, and Mars is at a weak one. :: Affection is easy, and quarrels are hard. Speak about both. ^ Modern practice
+!together The two Moons are good, and the two Mars signs are weak. :: The couple is close, and quarrels need rules. Give the Moon more importance. ^ Modern practice
+!together Attraction is strong, and the lords of house 7 are weak. :: Attraction starts a marriage, and the lords of house 7 keep it. Prasna Marga 20.3 looks at house 7 and its lord first. ^ Modern practice
+!together The Moon link is present, and all five pairs are weak. :: The link says that they feel right for each other. The pairs say where they need rules. ^ Modern practice
+!mistake You use the Bhakoot rule for the two Suns or the two Moons here. :: In this chapter only 2 and 12 is weak for them.
+!mistake You call every strong attraction a good marriage. :: Check the lords of house 7 before you say it.
+!mistake You search a very long list until you find a Moon link. :: Use the five links of the sheet.
+!point Venus, Mars and Jupiter are easy in the same sign, 5 and 9, or 3 and 11.
+!point The Moon link belongs to the full charts and says more than the points.
+!point The pairs without rising sign or houses can be used when the birth time is uncertain.
 ?? In which sign is Mars exalted? :: Mars is exalted in Capricorn.
 ?? Do Gagan and Simran have a Moon link? :: Yes. His Moon is in Capricorn, where her lord of house 7 is exalted.
 ?? Two people have the Sun in Gemini and in Cancer. Is this distance favoured? :: No. The Suns are 2 and 12 apart.

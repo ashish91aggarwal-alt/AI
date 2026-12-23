@@ -24,6 +24,29 @@ Write one sheet before you count any points. Each line of it belongs to one of t
 | Nakshatra | Ashwini (1) | Uttara Bhadrapada (26) |
 | Pada | 1 | 4 |
 !tip Check the app with one glance. The Moon degree, the nakshatra and the pada must agree with the table. If they do not agree, the app may be using another ayanamsha.
+## What the place of the Moon tells you before you count
+%list moon-place
+!if The Moon is less than 1 degree from the edge of a nakshatra :: An error of two hours in the birth time can change the star. Ask again who wrote down the time. ^ Modern practice =-2
+!if The nakshatra lies in two signs :: Two people with this star can have different Moon signs. Write the sign and the star as two facts. ^ Kalaprakasika, Chapter 13 =~1
+!if Both Moons are in one sign and in different stars :: Bhakoot will be full, and a shared nadi will be cancelled. ^ Prasna Marga 21.4 and 21.16 =+3
+!if Both Moons are in one star and in different padas :: The points will be high, and the zero in Nadi will be cancelled. ^ Jyotish Sarva Sangrah, page 51 =+2
+!if Both Moons are in one star and in the same pada :: Nadi will be zero, and the pada rule cannot cancel it. ^ Jyotish Sarva Sangrah, page 51 =-2
+!if The two Moons are in opposite signs :: Bhakoot will be full. Each person has what the other one lacks. ^ Prasna Marga 21.9 =+3
+### Special combinations
+%list moon-place-special
+!combo Both Moons are in one sign and in different stars, and both stars have the same nadi :: Bhakoot gives 7 points, and the zero in Nadi is cancelled. ^ Prasna Marga 21.4 and 21.16 =+4
+!combo The Moon is less than 1 degree from the edge of a nakshatra, and the birth time is not exact :: Two birth stars are possible, so find a better birth time before you count the points. ^ Modern practice =-4
+!together Both Moons are well inside their stars, and both times are written. :: The points can be counted with trust. ^ Modern practice
+!together Both Moons are near the edge of a star, and both times are guessed. :: Do not count the points yet. ^ Modern practice
+!together One Moon is certain, and the other lies near an edge. :: Count the points for both possible stars and compare the two totals. ^ Modern practice
+!together The app shows another star than your own count. :: Compare the ayanamsha first, and then the birth time. Use the Lahiri setting for both charts. ^ Modern practice
+!together Both people have the same star, and their Moon signs are different. :: Write two facts. The star decides Nadi, and the sign decides Bhakoot. ^ Modern practice
+!mistake You read the Sun sign in place of the Moon sign. :: Take only the sign and the degree of the Moon.
+!mistake You round the degree of the Moon. :: Keep the minutes, because they can decide the pada.
+!mistake You write only the star. :: Write the sign, the star and the pada as three facts.
+!point Each nakshatra has 13°20′, and each pada has 3°20′.
+!point Ashwini is number 1, and Revati is number 27.
+!point A nakshatra can lie in two signs, so read both facts from the degree.
 ## Practice
 Find the nakshatra and the pada for each Moon position.
 | Person | Moon position |

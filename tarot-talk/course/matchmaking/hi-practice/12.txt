@@ -31,3 +31,12 @@
 %drill bigpair id=c18
 %drill fill t=c18_pairs
 %drill fill t=c18_layers
+%sheet medium | 21 | 20 | Kaun si conditions present hain? Charu ke houses mein Chirag ke planets
+%drill bigpair id=c3
+%drill pairfind id=c3 side=b list=overlay,overlay-special n=8 seed=216
+%sheet hard | 22, 23 | 35 | Do charts ka weighing saath mein: Faizan aur Farida
+%drill bigpair id=c6
+%drill pairweigh id=c6 list=pairs,across,pairs-special,rising-pair,rising-special
+%sheet hard | 22, 23 | 35 | Do charts ka weighing saath mein: Kunal aur Kriti
+%drill bigpair id=c11
+%drill pairweigh id=c11 list=pairs,across,pairs-special,rising-pair,rising-special

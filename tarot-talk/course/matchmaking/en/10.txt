@@ -28,8 +28,40 @@ Half of all pairs have a zero in Bhakoot. In 47 of every 100 such pairs, the lor
 ## Where the books disagree
 Some books list single pairs of signs that are allowed at the sixth and eighth distance. Kalaprakasika, Chapter 13, allows Aries with Virgo, Taurus with Sagittarius, Libra with Pisces, Aquarius with Cancer, Leo with Capricorn, and Gemini with Scorpio. Jyotishsar, page 97, names exactly these six pairs as the ones to avoid. It accepts the other six.
 When two good books say opposite things, a list cannot decide the matter. The rule about the two lords appears in many books, so use that one.
+## Condition and meaning: Bhakoot
+%list bhakoot
+!if Both Moons are in one sign and in different stars :: Both feel tired and happy at the same time, and the match is good. ^ Prasna Marga 21.4 and 21.16 =+3
+!if Both Moons are in one sign and in one star :: The distance is good, and the two are very similar. Read the rule of the same star in Chapter 13. ^ Jyotishsar, page 97 =+2
+!if The Moon signs are opposite :: The match is very good, even when the lords are enemies. Each has what the other lacks. ^ Prasna Marga 21.9 =+3
+!if The Moon signs are 3 and 11 apart :: The two encourage each other's plans. ^ Jyotishsar, page 97 =+2
+!if The Moon signs are 4 and 10 apart :: One cares for the home and the other for the work, and they can change places. ^ Jyotishsar, page 97 =+2
+!if The Moon signs are 2 and 12 apart :: One wants to save when the other wants to spend. ~x One planet rules both signs, or the lords are friends from both sides. ^ Agni Purana 121.2 and 121.3 =-3
+!if The Moon signs are 5 and 9 apart :: The two differ about belief, study or raising a family. ~x One planet rules both signs, or the lords are friends from both sides. ^ Agni Purana 121.2 and 121.3 =-3
+!if The Moon signs are 6 and 8 apart :: The two tire each other in daily work. ~~ Each sign is Vasya to the other, and the stars are not opposed. ~x One planet rules both signs, or the lords are friends from both sides. ^ Agni Purana 121.2, and Prasna Marga 21.7 and 21.8 =-3
+!if The groom's Moon is in one of the six signs from number 7 to number 12, counted from hers :: The direction is favourable in the southern method. ^ Prasna Marga 21.14 =+1
+!if The groom's Moon is in sign 2, 3, 4, 5 or 6 from hers :: The southern method does not favour this direction. ~x The lords of the signs are friends or the same. ^ Prasna Marga 21.4 and 21.7 =-1
+!if Her Moon is in an even sign, and his Moon is in sign 8 from it :: Prasna Marga accepts this sixth and eighth distance. Use it as a softening remark. ^ Prasna Marga 21.5 =+1
+### Special combinations
+%list bhakoot-special
+!combo The distance is weak, the lords are not friends, and the stars are an opposed pair :: The weakness grows, because two rules point the same way. Daily work needs a clear division. ^ Prasna Marga 21.10 =-5
+!combo The Moon signs are 2 and 12 apart without a cancellation, and the lord of house 2 is Weak in one chart :: Money is named twice, so the couple should write a monthly plan before the wedding. ^ Modern practice =-4
+!combo The distance is good, and the lords are friends :: Home, money and conversation all work in the same direction. ^ Jyotishsar, page 97, and Jyotish Sarva Sangrah, page 59 =+4
+### Weighed for Aarav and Ishita
+%reading couple=main list=bhakoot,bhakoot-special rows=6,10 off=6,10
 ## What it means in daily life
 %cards 3 || {y}2 and 12 :: The two may save and spend differently. They should agree on a monthly plan for money. || {y}5 and 9 :: The two may differ about children, belief or study. They should talk about these before the wedding. || {y}6 and 8 :: The two may tire each other in daily work. They should divide duties clearly.
+!together Bhakoot is 7, and the lords of the Moon signs are friends. :: Distance and lords agree. Plans for money and home can be made together. ^ Modern practice
+!together Bhakoot is 0, and the lords are not friends. :: The zero stays. Name the subject of the distance and give one agreement for it. ^ Modern practice
+!together Bhakoot is 7, and the lords are not friends. :: The signs fit, and the minds need words. Say both facts. ^ Modern practice
+!together One book allows a single pair of signs, and another book forbids it. :: Leave the list aside and judge by the two lords. ^ Modern practice
+!together Bhakoot is 0 and cancelled. :: Keep the 0 in the total. On the final sheet, write that this zero does not stay. ^ Modern practice
+!together The distance is 6 and 8, and the direction from her to him is favourable. :: The distance is the larger fact. The direction only makes your words softer. ^ Modern practice
+!mistake You begin the count with the next sign. :: The sign from which you start is number 1.
+!mistake You add 7 points after a cancellation. :: Keep the 0 in the total and write "0, cancelled" beside it.
+!mistake You use a list of single pairs from one book. :: Use the rule about the two lords, because many books agree on it.
+!point The weak pairs are 2 and 12, 5 and 9, and 6 and 8.
+!point A couple gets 7 or 0, and there is no middle score.
+!point The same lord, or lords who are friends from both sides, cancel the dosha.
 ?? The Moon signs are Gemini and Capricorn. What is the distance? :: From Gemini to Capricorn is 8, and from Capricorn to Gemini is 6. This is Bhakoot dosha.
 ?? Is it cancelled? :: The lords are Mercury and Saturn. Saturn sees Mercury as a friend, but Mercury sees Saturn as neutral. They are not friends from both sides, so it is not cancelled by this rule.
 ?? The Moon signs are Taurus and Libra. Is there a cancelled Bhakoot dosha? :: The distance is 6 and 8, so the dosha is present. Venus rules both signs, so it is cancelled.

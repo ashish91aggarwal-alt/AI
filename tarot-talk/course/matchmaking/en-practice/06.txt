@@ -27,3 +27,11 @@ Six couples have finished sheets. Add the points and name the support.
 %drill votes n=6 seed=68
 %sheet hard | 31 | 25 | First tests for a wedding date
 %drill dates n=9 seed=70
+%sheet medium | 20 | 20 | From condition to meaning: the lord of house 7
+%drill condmean list=seven-lord,seven-lord-state,seven-lord-special n=10 seed=208
+%sheet medium | 20 | 20 | From condition to meaning: house 7 and Venus
+%drill condmean list=seven-planets,seven-planets-special,seven-venus,seven-venus-special n=10 seed=209
+%sheet medium | 15, 21 | 20 | From condition to meaning: one chart on the other
+%drill condmean list=moon-points,moon-points-special,overlay,overlay-special n=10 seed=210
+%sheet medium | 22 to 25 | 20 | From condition to meaning: two charts and two dashas
+%drill condmean list=pairs,across,pairs-special,rising-pair,d9-pair,d9-special,two-dashas,dasha-special n=10 seed=211

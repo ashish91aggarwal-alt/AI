@@ -27,10 +27,37 @@ Yeh sheet aap {p26} par bhar chuke hain. Stars vote mein 3 mein se 3 hain, Chart
 | **Dhyan wala topic** | Ek doosre ko dheere samajhte hain. | Nikhil ka marriage side weak hai. | Karan ko jaldi gussa aata hai. |
 Sabse zyada total se sabse zyada support nahi mila. Nikhil aur Ishita ka birth star same hai, isliye zyada tar kuta poore hain. Poore charts dikhate hain ki Nikhil ka marriage side weak hai aur aane wala ek saal dono ke liye weak hai.
 !example Nikhil aur Ishita dono ka star Uttara Bhadrapada, pada 4 hai. Unka Nadi zero hai. Jyotish Sarva Sangrah, page 51, ke rule mein alag padas chahiye. Unka pada same hai, isliye zero cancel nahi hota.
+## Condition aur matlab: proposals compare karna
+%list proposals
+!if Ek proposal ke points zyada hain, aur doosre ka Charts vote strong hai :: Strong Charts vote wala proposal behtar hai. ^ How to Judge a Horoscope, Volume 2, page 66 =+3
+!if Do proposals ka support same hai, aur ek mein Moon link hai :: Moon link wale pair ko poore charts mein zyada aasani hai. ^ Prasna Marga 20.47 and 20.48 =+2
+!if Do proposals ka support same hai, aur ek mein shared weak saal hai :: Doosra pair shaant shuruaat kar sakta hai. Pehla pair behtar saal ka wait kar sakta hai. ^ KP Reader 4, chapter on the meeting of two dashas =-1
+!if Sabse zyada total same birth star se aata hai :: Kai poore kutas ek hi fact dohrate hain. Ise best pair kehne se pehle poore charts dekhiye. ^ Kalaprakasika, Chapter 13 =~2
+!if Saare proposals Low hain :: Family wait kar sakti hai ya aur logon se mil sakti hai. List khatam hone ki wajah se kisi ko nahi chunna chahiye. ^ Modern practice =-3
+!if Insaan ko unme se koi pehle se pasand hai :: Insaan ki wish list ke order se pehle aati hai. ^ Prasna Marga 21.54 =+5
+!combo Ek pair gusse mein weak hai, aur doosra pair paise mein weak hai :: Poochhiye ki dono mein se kis topic ke saath yeh insaan reh sakta hai. Chart yeh kisi ke liye nahi chun sakta. ^ Modern practice =~3
+### Ishita ke teen proposals ka weighing
+Yeh table Nikhil aur Ishita ka hai.
+%reading couple=alt1 list=total,total-special,moon-points-special,two-sides,mars-pair,pairs-special,d9-pair,dasha-special,disagree rows=9,18,30,36,42,46,48,50,53,55
+Yeh table Karan aur Ishita ka hai.
+%reading couple=alt2 list=total,total-special,moon-points-special,two-sides,mars-pair,mars-pair-special,pairs-special,d9-pair,dasha-special,disagree rows=9,14,21,27,33,36,44,49,54,58
+Yeh table Aarav aur Ishita ka hai.
+%reading couple=main list=total,total-special,moon-points-special,two-sides,mars-pair,pairs-special,d9-pair,dasha-special,disagree rows=3,18,27,32,39,44,47 down=44
 ## Answer kaise dena hai
 %steps Pairs ki hi baat kijiye :: Boliye "Is pair ko zyada support hai". Kabhi mat boliye "Yeh insaan behtar hai". || Har ek ki ek strength aur ek kaam bataiye :: Isse family milte time behtar question pooch payegi. || Choice wapas dijiye :: Ishita se poochiye ki woh kisse phir se milna chahti hai. || Baaki logon ko protect kijiye :: Ek insaan ke weak points doosri family ko mat bataiye.
 !caution Ishita jise nahi chunti, uske chart ki details bhi private hain. Baat ke baad unhe delete kar dijiye.
 !tip Do rishton ka support same ho, to pehle check 5 se 9 compare kijiye. Phir bhi barabar hon, to ruk jaaiye. Aage ka decision milkar hona chahiye, rules ki lambi list se nahi.
+!together Ek pair High hai, aur baaki saare pairs Low hain. :: Pehle High pair bataiye. Decision phir bhi us insaan ka hai. ^ Modern practice
+!together Saare pairs Low hain, aur insaan ko jaldi mein rakha ja raha hai. :: Boliye ki wait karna bilkul theek hai. ^ Modern practice
+!together Do pairs alag reasons se Medium hain. :: Reasons compare kijiye. Poochhiye ki kis topic ke saath rehna is insaan ke liye aasan hai. ^ Modern practice
+!together Ek pair ke points zyada hain, aur doosre pair ke marriage sides strong hain. :: Poore charts ko zyada weight dijiye, aur family ko reason dikhaiye. ^ Modern practice
+!together Sheet ek insaan ko behtar batati hai, aur client ko doosra pasand hai. :: Client ki wish pehle aati hai. Us pair ke weak topics par baat kijiye. ^ Modern practice
+!mistake Aap proposals ko 36 points se rank karte hain. :: Har pair ke liye das checks bhariye aur support compare kijiye.
+!mistake Aap kehte hain ki ek insaan doosre se behtar hai. :: Boliye ki kis pair ko zyada support hai.
+!mistake Aap ek family ko doosre insaan ke weak points bata dete hain. :: Har insaan ki details private rakhiye.
+!point Sabse zyada total same birth star se aa sakta hai.
+!point Support barabar ho, to phir checks 5 se 9 compare kijiye.
+!point List mein se chunna kisi ke liye zaroori nahi hai.
 ?? Ishita ke saath Nikhil ke itne zyada points kyun hain? :: Dono ka birth star same hai, isliye aath mein se saat kuta poore hain.
 ?? Do rishte dono Medium hain. Aage kaun se checks compare karenge? :: Aap check 5 se 9 compare karenge, kyunki woh poore charts use karte hain.
 ?? Ishita ko Karan pasand hai. Aap kya karenge? :: Aap uski choice ki respect karenge. Aap gusse aur shaant time ke baare mein baat karenge, kyunki yeh weak checks hain.

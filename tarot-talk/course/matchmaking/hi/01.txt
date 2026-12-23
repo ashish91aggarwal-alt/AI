@@ -39,6 +39,30 @@ Agla table ek poori ginti se bana hai. Groom ke Chandra ki har position ko bride
 | Nadi mein zero wale pairs | 3 mein se 1 |
 | Bhakoot mein zero wale pairs | 2 mein se 1 |
 Family ko lag sakta hai ki Nadi mein zero bahut rare aur badi musibat hai. Ginti dikhati hai ki har teen mein se ek pair mein yeh hota hai. Yeh dono naam aap Part 2 mein seekhenge.
+## Question se answer ka type
+Sabse pehli condition jo aap padhte hain, woh question khud hai. Usi se tay hota hai ki aapka poora answer kaisa dikhega.
+%list client-question
+!if Dono ne ek doosre ko pyaar se chuna hai :: Aapka kaam unhe saath mein achhe se rehne mein help karna hai. Kam number match ko khatam nahi karta. ^ Prasna Marga 21.54 and 21.55 =+3
+!if Families ne meeting tay ki hai :: Aapka kaam yeh dikhana hai ki kya couple ko support karta hai aur kahan dhyan chahiye. Decision dono log khud lete hain. ^ Prasna Marga 17.2 and 17.3 =~2
+!if Shaadi pehle se tay hai :: Woh do topics dekhiye jinme agreement chahiye. Ab High ya Low bolne se darr hi badhega. ^ Modern practice =~2
+!if Ek insaan ka birth time pata nahi hai :: Star matching aur signs mein baithe planets hi use ho sakte hain. ^ KP Reader 4, chapter on defects in star matching =~2
+!if Kisi aur ne 36 points hi gine hain :: Aapke paas das mein se ek hi check hai, isliye match abhi judge nahi hua hai. ^ How to Judge a Horoscope, Volume 2, page 66 =~2
+!if Dono mein se ek ne match ke liye haan nahi kaha hai :: Yahin ruk jaaiye, kyunki koi chart kisi insaan ki marzi ki jagah nahi le sakta. ^ Modern practice =-5
+### Special combinations
+%list client-special
+!combo Dono ne ek doosre ko pyaar se chuna hai, aur 36 points kam hain :: Pyaar pehle aata hai, isliye weak topics bataiye aur har ek ke liye ek agreement banaiye. ^ Prasna Marga 21.54 and 21.55 =+4
+!combo Shaadi pehle se tay hai, aur dono mein se ek ne haan nahi kaha :: Date se kuchh nahi badalta, isliye reading rok dijiye aur us insaan se akele mein baat kijiye. ^ Modern practice =-5
+!together Dono log match chahte hain, aur dono ki birth details poori hain. :: Aap das ke das checks ke saath poora match kar sakte hain. ^ Modern practice
+!together Ek insaan nahi kehta hai, ya poochhne par chup rehta hai. :: Rukiye, aur kuchh bhi ginne se pehle us se akele mein baat kijiye. ^ Modern practice
+!together Dono log match chahte hain, aur ek birth time missing hai. :: Jitna ho sakta hai utna kijiye, aur bataiye ki kaun se checks chhoot gaye. ^ Modern practice
+!together Points zyada hain, aur dono log ek doosre ko pasand nahi karte. :: Unki apni marzi pehle aati hai. Points shaadi ki wish nahi bana sakte. ^ Modern practice
+!together Couple ek doosre se pyaar karta hai, aur points kam hain. :: Prasna Marga 21.54 pyaar ko doosre agreements se upar rakhti hai. Match se unhe saath mein achhe se rehne mein help kijiye. ^ Modern practice
+!mistake Aap 36 points ko hi poora match maan lete hain. :: Points ko ek step maaniye, aur dono poore charts bhi padhiye.
+!mistake Aap khush shaadi ka promise karte hain, ya divorce predict karte hain. :: Bataiye ki kya support karta hai, kahan dhyan chahiye aur couple kya kar sakta hai.
+!mistake Aap yeh jaane bina shuru karte hain ki match arranged hai ya love match. :: Yeh pehle poochhiye aur page par sabse upar likhiye.
+!point Match do charts compare karta hai, aur decision dono log lete hain.
+!point Har answer "haan, lekin, isliye" ki shape mein hota hai.
+!point Ek hisse mein zero hona common hai, aur usse match khatam nahi hota.
 ?? Poore match ke chaar steps ke naam bataiye. :: Yeh star matching, Mangal dosha, poore chart ki comparison aur answer hain.
 ?? Star matching chart ka kaun sa hissa use karta hai? :: Yeh Chandra ko hi use karta hai, uske sign aur nakshatra ke through.
 ?? Ek love couple poochta hai ki kya kam score ka matlab hai ki unhe alag hona padega. Aap kya kahenge? :: Aap kahenge ki Prasna Marga 21.54 sachche pyaar ko baaki agreements se upar rakhta hai. Phir aap charts se dikhayenge ki unhe kya help karega.
