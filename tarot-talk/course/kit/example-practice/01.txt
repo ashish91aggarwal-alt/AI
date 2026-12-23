@@ -1,0 +1,41 @@
+@ch 1 | Example set | This set shows every drill of the practice sheet book.
+%sheets
+%sheet easy | 3 | 10 | Count the houses
+%drill count n=12 seed=1
+%sheet easy | 7 | 10 | Sign and lord of a house
+%drill signs n=8 seed=2
+%drill lords n=8 seed=3
+%sheet medium | 12 | 30 | Gemini rising
+%drill risingchart r=3 chart=divya
+%sheet easy | 3 | 10 | Place the planets
+%drill place chart=asha
+%sheet easy | 11 | 20 | Condition of a planet
+%drill dignity n=8 seed=4
+%drill combust n=6 seed=5
+%sheet easy | 10 | 20 | Aspects and planets together
+%drill aspects n=8 seed=4
+%drill together n=6 seed=5
+%sheet medium | 13 | 30 | From the western place to the nakshatra
+%drill western n=8 seed=4
+%drill nakshatra n=8 seed=5
+%sheet hard | 14 | 30 | Navamsha and dashas
+%drill navamsha n=8 seed=4
+%drill firstdasha n=5 seed=5
+%drill antardasha n=5 seed=5
+%sheet medium | 15 | 20 | Transits
+%drill transit n=8 seed=4
+%sheet medium | 8 | 15 | Relatives in the chart
+%drill relatives n=8 seed=5
+%sheet medium | 11 | 40 | Strength of the planets: Bilal
+%drill about chart=bilal
+%drill score chart=bilal
+%sheet medium | 17 | 40 | Lords, aspects and patterns: Bilal
+%drill lordwork chart=bilal houses=2,7,10
+%drill whosees chart=bilal houses=1,2,7,10
+%drill patterns chart=bilal
+%sheet hard | 19 | 45 | Work question of Manoj
+%drill about chart=manoj
+%drill seven chart=manoj house=10 ruler=Saturn,Sun zoom=D10
+%blank 3
+@@ **A safe sentence for the client:** Your chart shows effort in work, and we will look at the time again in two years. This is a tendency and not a promise.
+%answers
