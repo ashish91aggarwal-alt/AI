@@ -3,3 +3,6 @@
 table.gt:not(:has(td:empty)) td,table.gt:not(:has(td:empty)) th{padding:1px 7px!important;font-size:16px;line-height:1.3}
 table.gt.n3:has(td:empty) tbody td{height:44px}
 .gt.lead:has(td:empty) tbody th{width:auto}
+/* links to a page, and the time column of the sheet list, stay on one line */
+a[href^="#"]{white-space:nowrap}
+table.gt.n5:has(td a[href^="#"]) td:nth-child(n+3){white-space:nowrap}
