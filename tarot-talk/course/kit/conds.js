@@ -27,6 +27,8 @@ module.exports=({W,B,charts,score,main=[]})=>{
  const bad=(s,why)=>{throw Error(`condition {${s}}: ${why}`);};
  const lordNo=x=>(x.match(/^L(\d{1,2})$/)||[])[1],isWho=x=>PL.includes(x)||lordNo(x)>=1&&lordNo(x)<=12||x==="benefic"||x==="malefic";
  const who=x=>lordNo(x)?t(`the lord of house ${lordNo(x)}`,`house ${lordNo(x)} ka lord`):x==="benefic"?t("a benefic","ek benefic planet"):x==="malefic"?t("a malefic","ek malefic planet"):t(the(x),P[x]);
+ // Hinglish: "ka lord" becomes "ke lord" before ko and ki
+ const whom=x=>who(x).replace(/ ka lord$/," ke lord");
  const HB={angle:t("in an angle (house 1, 4, 7 or 10)","angle mein (house 1, 4, 7 ya 10)"),trine:t("in a trine (house 1, 5 or 9)","trine mein (house 1, 5 ya 9)"),difficult:t("in house 6, 8 or 12","house 6, 8 ya 12 mein"),growth:t("in house 3, 6, 10 or 11","house 3, 6, 10 ya 11 mein")};
  // one part of a condition -> {say(no), test(chart), who}
  function atom(raw){let s=raw.trim(),no=false,m;if(s[0]==="!"){no=true;s=s.slice(1).trim();}
@@ -40,10 +42,10 @@ module.exports=({W,B,charts,score,main=[]})=>{
   if(m=s.match(/^rising=([\w,]+)$/)){const v=m[1].split(","),K={movable:0,fixed:1,dual:2};if(!v.every(x=>SG.includes(x)||x in K))bad(raw,"unknown sign");
    const w=or(v.map(x=>x in K?t(`a ${x} sign`,`${x} sign`):x));return r(t(`the rising sign ${is(w)}`,`Lagna ${is(w)}`),c=>v.some(x=>x in K?c.rising%3===K[x]:SG[c.rising]===x));}
   if(m=s.match(/^moon=(growing|shrinking)$/))return r(t(`the Moon ${is(m[1])}`,`Chandra ${is(m[1]==="growing"?"badhta hua":"ghatta hua")}`),c=>c.waxing===(m[1]==="growing"),"Moon");
-  if(m=s.match(/^dasha=(L?\w+)$/)){if(!isWho(m[1]))bad(raw,"who is "+m[1]);return r(t(`the dasha of ${who(m[1])} ${no?"is not":"is"} running`,`${who(m[1])} ki dasha ${no?"nahi ":""}chal rahi hai`),c=>{const p=real(c,m[1]),T=B.today||"2026-12-22";return c.md&&(c.md[0]===p||(c.ad||[]).some(a=>a[0]===p&&a[1]<=T&&T<a[2]));},m[1]);}
+  if(m=s.match(/^dasha=(L?\w+)$/)){if(!isWho(m[1]))bad(raw,"who is "+m[1]);return r(t(`the dasha of ${who(m[1])} ${no?"is not":"is"} running`,`${whom(m[1])} ki dasha ${no?"nahi ":""}chal rahi hai`),c=>{const p=real(c,m[1]),T=B.today||"2026-12-22";return c.md&&(c.md[0]===p||(c.ad||[]).some(a=>a[0]===p&&a[1]<=T&&T<a[2]));},m[1]);}
   if(m=s.match(/^(\d{1,2})=empty$/))return r(t(`house ${m[1]} ${is("empty")}`,`house ${m[1]} ${is("khaali")}`),c=>!c.houses[m[1]-1].sits.length);
   if(m=s.match(/^(\w+)<>(\w+)$/)){if(!isWho(m[1])||!isWho(m[2]))bad(raw,"who");return r(t(`${who(m[1])} and ${who(m[2])} ${no?"do not ":""}exchange signs`,`${who(m[1])} aur ${who(m[2])} ek doosre ke sign mein ${no?"nahi ":""}hain`),c=>{const a=pl(c,real(c,m[1])),b=pl(c,real(c,m[2]));return a.p!==b.p&&a.lord===b.p&&b.lord===a.p;},m[1]);}
-  if(m=s.match(/^(\w+)>(\w+)$/)){const a=m[1],b=m[2];if(!isWho(a)||!(isWho(b)||+b>=1&&+b<=12))bad(raw,"who looks at what");const w=+b?t("house "+b,"house "+b):who(b);
+  if(m=s.match(/^(\w+)>(\w+)$/)){const a=m[1],b=m[2];if(!isWho(a)||!(isWho(b)||+b>=1&&+b<=12))bad(raw,"who looks at what");const w=+b?"house "+b:whom(b);
    return r(t(`${who(a)} ${no?"does not look":"looks"} at ${w}`,`${who(a)} ${w} ko ${no?"nahi ":""}dekhta hai`),c=>{const h=+b||pl(c,real(c,b)).house;return some(c,a,p=>(p.p!==real(c,b)||!isWho(b))&&c.houses[h-1].sees.includes(p.p));},a);}
   // the rising degree in a nakshatra
   if(m=s.match(/^Lagna@([A-Z][\w ,]*)$/)){const S=m[1].split(",");if(!S.every(x=>NK.includes(x)))bad(raw,"nakshatra");return r(t(`the rising degree ${is(`in ${or(S)} nakshatra`)}`,`Lagna ka degree ${is(`${or(S)} nakshatra mein`)}`),c=>S.includes(NK[Math.floor((SG.indexOf(c.lagna.sign)*30+c.lagna.deg)/(360/27))]));}
@@ -128,7 +130,7 @@ module.exports=({W,B,charts,score,main=[]})=>{
  const guided=new Set(),PLACE=/^(\w+)([@>])([\d,]+|[A-Z][\w ]*(?:,[A-Z][\w ]*)*)$/,FROM=/^([A-Z][a-z]+)([\d,]+)$/;
  const spot=v=>{const m=v.match(FROM);return /^\d/.test(v)?"house "+or(v.split(",")):m?t(`house ${or(m[2].split(","))} from ${the(m[1])}`,`${P[m[1]]} se house ${or(m[2].split(","))}`):or(v.split(","));};
  const lead=x=>{const m=x.c&&!x.own&&x.c.atoms.length===1&&x.c.atoms[0].code.match(PLACE);return m&&!(m[2]===">"&&!/^\d+$/.test(m[3]))?m:null;};
- const guideRow=(x,first)=>`| ${first} | ${x.mean}${x.marks.filter(m=>"+~x!".includes(m[0])).map(m=>` **${MARK[m[0]][0]}:** ${m[1]}`).join("")} | ${badge(x)} |`;
+ const guideRow=(x,first)=>`| ${first} | ${x.mean}${x.marks.map(m=>` **${MARK[m[0]][0]}:** ${m[1]}`).join("")} | ${badge(x)} |`;
  function rowsOf(L){const T=[],key=(x,k)=>{const m=lead(x);return !m?null:k===1?m[1]+m[2]:m[2]==="@"&&PL.includes(m[1])&&!FROM.test(m[3])?m[3]:null;};
   for(let i=0;i<L.length;){let best=[0,0];for(const k of [1,2]){const v=key(L[i],k);let j=i;while(v&&j<L.length&&key(L[j],k)===v)j++;if(j-i>best[1])best=[k,j-i];}
    if(best[1]>3){const [k,n]=best,m=lead(L[i]),h=k===2?t("Planet in ","")+spot(m[3])+t(""," mein planet"):cap(who(m[1]))+(m[2]==="@"?t(" is in"," yahan hai"):t(" looks at"," yahan dekhta hai"));

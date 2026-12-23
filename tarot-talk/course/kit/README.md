@@ -148,7 +148,7 @@ The quick guide has every topic of the main book, always in this order: conditio
 
 - `ch=24,25` puts two chapters under one heading. `skip=name,name` leaves out lists, for example worked lists of one person.
 - The first line names the lesson and its page: "Full lesson: Chapter 24, page 26 of Volume 2". A complete build of the main book without mistakes writes the pages into its `pages.json`, so **build the main book first** and commit that file.
-- Four or more lines that differ only in the house, the sign or the planet become one short table ("The lord of house 7 is in", "Jupiter looks at"). The whole meaning is printed, and "Stronger", "Weaker", "Cancelled" and "Please note" too.
+- Four or more lines that differ only in the house, the sign or the planet become one short table ("The lord of house 7 is in", "Jupiter looks at"). The whole meaning is printed with every mark of the line: "Stronger", "Weaker", "Cancelled", "Please note" and "Note".
 - A line that stands in two lists of the chapter is printed once.
 - A page reference such as `{p13}` cannot be used in these lines, because the page belongs to the main book. The build stops and shows the line.
 - You can put short tables of your own ("Look at", "Ask", "Send to", "Never") between `@sec` and `%guide`.
