@@ -11,5 +11,7 @@
 | 31 | Four houses of the question chart. | Five more houses as family tasks. | Modern practice, marked as such. |
 | 33 | Seasons. | Fasting days, and who must not fast. | Safety. |
 | 40 | Helplines. | 14446 and 1800 11 2356 were added. | They are for alcohol, drugs and tobacco. |
+| All | Meanings stood in the text and in some tables. | Every topic has a list of conditions, their meanings, special combinations and points. Chapter 2 shows how to weigh them. | Asked for on 23 December 2026. The sources stand beside each line. |
+| 41 | The first list of books. | The books behind the new lists were added. | Every source in a list has to be in the book list. |
 
 Left out on purpose: names of illnesses per planet, length of life or of an illness, time of death, sex of a child, gemstones.
