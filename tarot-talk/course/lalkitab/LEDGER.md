@@ -81,3 +81,6 @@ The answers of the drills are worked out by `drills.js` from `lk.js`, so they fo
 | Old Ch 44 to 47 | Practice charts, test, reference, books | They are now Ch 45 to 48 |
 | Weighing (`cond/lists.js`) | A line that already says that the planet sleeps lost one more point for sleep | It is counted once |
 | Weighing (`cond/lists.js`) | "The support is at least double" was printed when one side was 0 | "There is only support" or "There is only pressure" |
+| Ch 44, table of transits | Sign changes were read at noon, so some stood one day late | They are read at the end of the day, as in the shared table of transits |
+| Ch 44, Neel | Born on 14 March 2004, with the Sun at 0 degrees of Pisces | Born on 15 March 2004. The houses stay the same, and the basic dasha is now the Moon with Saturn |
+| Ch 44, Rajesh | Born at 21:30, with the Moon in the last minutes of Capricorn | Born at 20:30. The houses stay the same, and the inner dasha is now Mars until 25 March 2027 |
