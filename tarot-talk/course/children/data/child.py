@@ -79,7 +79,7 @@ def main(folder):
           beeja=dict(lon=round(S1,2),sign=int(S1//30),nav=navamsa_sign(S1),ok=bk["bija_sphuta"]["favourable"]),kshetra=dict(lon=round(S2,2),sign=int(S2//30),nav=navamsa_sign(S2),ok=bk["kshetra_sphuta"]["favourable"]),
           kp5=dict(lon=cp.get("longitude"),sign=cp.get("sign"),star=cp.get("star_lord"),sub=cp["sub_lord"],sig=sig[cp["sub_lord"]]),
           d7edge=[SIGNS[d7((lambda q:q["lagna"]["longitude"])(vedic_chart(BirthData(*t[:3],(t[3]*60+t[4]+x)//60%24,(t[3]*60+t[4]+x)%60,5.5,t[5],t[6]))))] for x in(-10,-5,5,10)])
-    out["_go"]=GO
+    out["_go"]=GO;out["_sky"]={n:round(pos(date(2026,12,22),p),2) for n,p in dict(Sun=swe.SUN,Moon=swe.MOON,Mars=swe.MARS,Mercury=swe.MERCURY,Jupiter=swe.JUPITER,Venus=swe.VENUS,Saturn=swe.SATURN,Rahu=swe.MEAN_NODE).items()};out["_sky"]["Ketu"]=round((out["_sky"]["Rahu"]+180)%360,2)   # the sky at noon in India on the reading date
     CH={k:v for k,v in json.load(open(folder+"/charts.json")).items() if "_" not in k}
     def pack(k,base,z):return dict(birth=CH[k]["birth"],lagna=dict(sign=SIGNS[base]),planets=[dict(name=n,sign=SIGNS[x],house=(x-base)%12+1) for n,x in z.items()])
     for k,v in out.items():

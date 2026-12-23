@@ -1,45 +1,95 @@
 @ch 36 | Parents aur bachchon ke liye remedies | Is book ki remedy free ya sasti hai, safe hai, aur doctor ki jagah kabhi nahi leti.
-@can planet se remedy chun sakenge; use family ke hisaab se badal sakenge; nuksan wali remedy ko mana kar sakenge
+@can 30 remedies ke fixed set se ek remedy chun sakenge; use planet aur situation se match kar sakenge; set ke bahar ki har cheez ko mana kar sakenge
 
 >> Remedy haathon ko ek kaam deti hai aur mind ko ek shaant jagah. Isse result nahi khareeda jaata.
 
 ## Chaar rules
 %cards 2 || {g}Safe :: Doctor ki permission ke bina koi fast nahi karta. Koi medicine band nahi karta. Bachche kabhi fast nahi karte. || {g}Free ya sasti :: Remedy mein time aur pyaar lagta hai. Aap gemstones ya mehnge rituals nahi batate. || {b}Planet se judi :: Har remedy us planet ki theme use karti hai jise help chahiye. || {b}Doosron ke liye bhi achhi :: Sabse achhi remedy kisi bachche, parent ya animal ki help karti hai.
 
-## Planet ke hisaab se remedies
-%list remedies
-!if {Sun=weak} :: Parent din ki shuruaat light mein chhoti prayer ya paanch shaant minute se karta hai, aur father se kiya ek promise nibhata hai. ^ Modern practice =-1
-!if {Moon=weak} :: Family saath mein paani peeti hai, time par khaati hai aur mother ko call karti hai. ^ Modern practice =-1
-!if {Mars=weak} :: Parent aur bachcha har doosre din walk karte hain ya khelte hain, aur gusse mein koi bahas nahi karta. ^ Modern practice =-1
-!if {Mercury=weak} :: Parent har shaam zor se padh kar sunata hai, aur purani books school ko deta hai. ^ Modern practice =-1
-!if {Jupiter=weak} :: Client ek teacher ko thank you kehta hai aur har hafte ek bachche ki padhai mein help karta hai. ^ Modern practice =-1
-!if {Venus=weak} :: Couple ek shaam ko music, flowers ya achhe khaane se sundar banata hai. ^ Modern practice =-1
-!if {Saturn=weak} :: Client chup chaap kisi bujurg insaan ki regular help karta hai. ^ Modern practice =-1
-!if {Rahu@5} :: Family roz ek ghanta bina screens ke rehti hai, aur paise dene se pehle har promise check karti hai. ^ Modern practice =-2
-!if {Ketu@5} :: Client kisi dog ya doosre animal ko time deta hai aur das minute shaant baithta hai. ^ Modern practice =-2
-!if {L5=weak} :: Client un bachchon ko books, khaana ya time deta hai jinhe zaroorat hai. ^ Modern practice =-3
+## Is course ki remedies ka poora set
+Kul 30 remedies hain, aur har ek ka apna number hai. Is course ka student sirf isi set se chunta hai, kahin aur se nahi. Fixed set client ko darr aur kharche se bachata hai, aur aapko promises se bachata hai.
+
+===
+### Planet ke liye ya house 5 ke lord ke liye
+!rem sun-light | {Sun=weak} :: Sunrise ke baad paanch minute window ke paas ya bahar baithiye. Hafte mein ek baar father se ya family ke kisi bade aadmi se kiya ek promise nibhaiye. ~w Surya confidence aur father ko dikhata hai. ~d Yeh 40 din tak kijiye. ^ Modern practice
+!rem moon-dinner | {Moon=weak} :: Poori family fixed time par khaana khaati hai aur saath mein ek glass paani peeti hai. Hafte mein ek baar mother ko ya mother jaisi kisi insaan ko call kijiye. ~w Chandra feelings, neend aur mother ko dikhata hai. ~d Yeh 40 din tak kijiye. ^ Modern practice
+!rem mars-walk | {Mars=weak} :: Har doosre din tees minute saath mein walk kijiye ya kheliye. Gusse mein koi kisi baat par bahas nahi karta. ~w Mangal energy deta hai, aur jo energy use nahi hoti woh gussa ban jaati hai. ~d Yeh 40 din tak kijiye. ^ Modern practice
+!rem mercury-read | {Mercury=weak} :: Har shaam das minute zor se padhiye, chahe bachche ke liye, partner ke liye ya akele. Mahine mein ek baar purani books school ko dijiye. ~w Budh bolna aur seekhna dikhata hai. ~d Yeh 40 din tak kijiye. ^ Modern practice
+!rem jupiter-teacher | {Jupiter=weak} :: Ek teacher ko message ya visit se thank you kahiye. Phir hafte mein ek baar ek bachche ki padhai mein help kijiye. ~w Guru bachchon aur teachers ka natural ruler hai. ~d Yeh 40 din tak kijiye. ^ Modern practice
+!rem venus-evening | {Venus=weak} :: Hafte mein ek shaam sundar banaiye, music, garden ke flowers ya simple achhe khaane ke saath. Us shaam koi problems ki baat nahi karta. ~w Shukra partners ke beech pyaar aur comfort dikhata hai. ~d Yeh 40 din tak kijiye. ^ Modern practice
+!rem saturn-elder | {Saturn=weak} :: Har Saturday ek bujurg insaan ki help kijiye. Unka saamaan uthaiye, unke saath baithiye ya kuch repair kijiye, aur iske baare mein kisi ko mat bataiye. ~w Shani bujurg log, patience aur duty dikhata hai. ~d Yeh 40 din tak kijiye. ^ Modern practice
+!rem rahu-screen | {Rahu@5} :: Shaam ka ek ghanta bina kisi screen ke rakhiye. Bachchon, padhai ya luck ke kisi bhi promise ke paise dene se pehle ek raat rukiye. ~w Rahu anjaan cheez ko bada dikhata hai, aur screens use badhati hain. ~d Yeh 40 din tak kijiye. ^ Modern practice
+!rem ketu-silence | {Ketu@5} :: Din mein ek baar das minute shaant baithiye. Kisi dog, cow ya birds ko paani ya khaana dijiye. ~w Ketu insaan ko sabse door karta hai, aur animal simple pyaar deta hai. ~d Yeh 40 din tak kijiye. ^ Modern practice
+!rem l5-gift | {L5=weak} :: Mahine mein ek baar un bachchon ko books, khaana ya time dijiye jinhe zaroorat hai. Utna hi dijiye jitna ghar ke liye aasaan ho. ~w House 5 bachchon ko dikhata hai, isliye uska weak lord bachchon ko kuch dene se badhta hai. ~d Yeh 40 din tak kijiye. ^ Modern practice
+!rem teach-child | House 5 ka lord aur Guru dono weak hain :: Hafte mein ek ghanta ek bachche ko bina fees ke padhaiye. Phir remedy 36.5 aur 36.10 ki zaroorat nahi hai. ~w Padhane mein house 5 ka bachcha aur Guru ka teacher saath aate hain. ~d Yeh 40 din tak kijiye. ^ Prasna Marga 19.32
+!rem plant-trust | Chandra aur house 5 ka lord dono weak hain :: Ek paudha lagaiye aur use roz paani dijiye. Hafte mein ek baar kisi trusted insaan se baat kijiye. Phir remedy 36.2 aur 36.10 ki zaroorat nahi hai. ~w Paudhe ko roz ki care chahiye jo Chandra ki theme hai, aur woh bachche ki tarah badhta hai. ~d Yeh 40 din tak kijiye. ^ Modern practice
+
+### Couples aur parents ke liye
+!rem couple-evening | Couple intezaar kar raha hai, aur har mahina dukh deta hai :: Hafte mein ek shaam tees minute saath walk kijiye. Tests, relatives aur dates chhod kar kisi bhi cheez par baat kijiye. ~w Couple ko aisa time chahiye jismein woh partners hon, patients nahi. ~d Yeh 40 din tak kijiye. ^ Modern practice
+!rem one-sentence | Relatives baar baar poochhte hain :: Family ke liye ek hi bolne wala chuniye. Sentence hamesha same hai: "Jab koi news hogi, hum aapko batayenge." ~w Alag alag answers se naye questions aur naye jhagde bante hain. ~d Jab tak woh poochhein, tab tak yeh kijiye. ^ Modern practice
+!rem clinic-notebook | Treatment chal raha hai ya hone wala hai :: Clinic ke liye ek notebook rakhiye. Har visit se pehle dates, medicines aur teen questions likhiye. ~w Achhe questions doctor ki help karte hain, aur order se din shaant hote hain. ~d Treatment khatam hone tak yeh kijiye. ^ Modern practice
+!rem letter-lamp | Client ko guilt hai ya koi loss hua hai :: Ek chune hue din par letter likhiye, aur usmein woh likhiye jo kabhi kaha nahi gaya. Ek diya jalaiye, aur letter apne paas rakhiye. ~w Jo words andar reh jaate hain, woh bhaari ho jaate hain. ~d Yeh ek baar kijiye. ~! Agar mann udaas hi rahe, to counsellor se baat kijiye ya 14416 par call kijiye. ^ Modern practice
+!rem library-children | Couple adoption ki taiyaari kar raha hai :: Kisi school ya library se permission lijiye, aur mahine mein do baar bachchon ke saath padhiye. Apni family ki kahani ke liye papers aur pictures ka ek box rakhiye. ~w Couple asli bachchon se milta hai, aur family ki kahani bachche ke aane se pehle shuru hoti hai. ~d Yeh 40 din tak kijiye. ^ Modern practice
+!rem music-mother | Woman pregnant hai :: Har din das minute soft music suniye ya zor se padhiye. ~w Shaant time se mother ko help milti hai, aur iska koi kharcha nahi hai. ~d Bachche ke janam tak yeh kijiye. ~! Woh fast nahi karti, aur utna hi walk karti hai jitna doctor kahe. ^ Modern practice
+!rem free-evening | Single parent thak gaya hai :: Kisi ek asli insaan se fixed din par help maangiye. Hafte mein ek shaam sirf parent ke liye rakhiye. ~w Ek thaka hua insaan akela poora ghar nahi utha sakta. ~d Yeh teen mahine tak kijiye. ^ Modern practice
+!rem step-habit | Step parent aur bachcha ek doosre ke liye naye hain :: Ek chhoti habit rakhiye jo sirf in dono ki ho, jaise Sunday ka breakfast. Pehle saal rules natural parent ke paas rehte hain. ~w Trust un chhoti cheezon se badhta hai jo har hafte hoti hain. ~d Yeh ek saal tak kijiye. ^ Modern practice
+!rem message-week | Bada bachcha kam call karta hai, ya door rehta hai :: Hafte mein ek message bina advice ke bhejiye. Woh ek yaad, ek picture ya unki raay par ek question ho sakta hai. Apne liye ek class ya service join kijiye. ~w Bade bachche ko advice criticism lagti hai, aur yaad pyaar lagti hai. ~d Yeh 40 din tak kijiye. ^ Modern practice
+
+### Bachchon ke liye aur ghar ki life ke liye
+!rem run-first | Bachche ko jaldi gussa aata hai :: Padhai se pehle bachche ko daudne ya khelne dijiye. Jhagde ke baad ek shaant corner hota hai, aur baat tabhi hoti hai jab dono shaant hon. ~w Pehle body shaant hoti hai, phir words aate hain. ~d Yeh 40 din tak kijiye. ^ Modern practice
+!rem night-light | Bachche ko bure sapne aate hain ya raat ko darr lagta hai :: Har shaam ek chhoti light, ek kahani aur wahi ek sentence rakhiye. ~w Roz same shaam se bachche ko safe lagta hai. ~d Yeh 40 din tak kijiye. ~! Agar sapne hafton tak rahein, to bachche ke doctor se poochhiye. ^ Modern practice
+!rem study-25 | Bachcha padhai mein baith nahi paata :: Pachchees minute padhiye aur paanch minute body hilaiye. Desk aur time har din same rehte hain. ~w Jis chhote time ka end saaf ho, use shuru karna aasaan hota hai. ~d Yeh 40 din tak kijiye. ^ Modern practice
+!rem exam-breath | Bachche ko exam ka darr hai :: Blessing dijiye, saath mein teen slow breaths lijiye aur halka breakfast dijiye. Us din koi marks ke baare mein nahi poochhta. ~w Shaant breath aur halka khaana mind ko clear rakhte hain. ~d Har paper ki morning ko yeh kijiye. ^ Modern practice
+!rem phone-basket | Screens baaki sab cheezon se jeet jaati hain :: Sone se ek ghanta pehle saare phones ek basket mein rakhiye. Parents apne phone sabse pehle rakhte hain, aur basket bedroom ke bahar rehti hai. ~w Bachche wahi habit copy karte hain jo dekhte hain. ~d Yeh 40 din tak kijiye. ^ Modern practice
+!rem good-sentence | Bhai behen ladte hain :: Dinner par ek doosre ke baare mein ek achhi baat kahiye. Har bachche ko hafte mein do baar parent ke saath pandrah minute akele milte hain. ~w Praise aur akela time jealousy ko kam karte hain. ~d Yeh 40 din tak kijiye. ^ Modern practice
+!rem shared-task | Teenager chup rehta hai :: Har hafte ek kaam bina questions ke saath mein kijiye. Drive, cooking ya repair kijiye, aur tab tak rukiye jab tak teenager khud bole. ~w Jab koi dekh nahi raha hota, tab kai teenagers aasaani se bolte hain. ~d Yeh 40 din tak kijiye. ^ Modern practice
+!rem ten-minutes | Parent aur bachche mein aksar jhagda hota hai :: Das minute ka break lijiye. Phir har insaan do minute bolta hai, aur doosra answer dene se pehle wahi baat dohrata hai. ~w Gusse ko chhota hone mein kuch minute lagte hain. ~d Yeh 40 din tak kijiye. ^ Modern practice
+!rem kind-act | Parent aur bachche ke beech purane karz ka idea client par bhaari hai :: Mahine mein ek baar family ke bahar kisi insaan ke liye ek achha kaam kijiye. Maafi ka ek sentence boliye, kyunki past ke liye kisi ko kuch chukana nahi hai. ~w Achha kaam guilt ko kisi useful cheez mein badal deta hai. ~d Yeh teen mahine tak kijiye. ^ Modern practice
+
+===
+## Kis planet ko pehle help chahiye?
+Aksar kai planets ek saath weak hote hain. Yeh points dikhate hain ki help kahan se shuru hoti hai. Yeh remedy ki strength nahi dikhate.
+%list remedies || Kis planet ko help chahiye
+!if {Sun=weak} :: Confidence aur father ke rishte ko help chahiye. Remedy 36.1 fit hoti hai. ^ Modern practice =-1
+!if {Moon=weak} :: Feelings, neend aur shaam ko shaanti chahiye. Remedy 36.2 fit hoti hai. ^ Modern practice =-1
+!if {Mars=weak} :: Energy aur gusse ko movement chahiye. Remedy 36.3 fit hoti hai. ^ Modern practice =-1
+!if {Mercury=weak} :: Bolne aur seekhne ko practice chahiye. Remedy 36.4 fit hoti hai. ^ Modern practice =-1
+!if {Jupiter=weak} :: Ummeed aur achhi advice ko help chahiye. Remedy 36.5 fit hoti hai. ^ Modern practice =-1
+!if {Venus=weak} :: Pyaar aur comfort ko time chahiye. Remedy 36.6 fit hoti hai. ^ Modern practice =-1
+!if {Saturn=weak} :: Patience aur order ko practice chahiye. Remedy 36.7 fit hoti hai. ^ Modern practice =-1
+!if {Rahu@5} :: Darr aur jaldi wale promises bachchon ke topic ko disturb karte hain. Remedy 36.8 fit hoti hai. ^ Modern practice =-2
+!if {Ketu@5} :: Insaan bachchon ke topic se door ho jaata hai. Remedy 36.9 fit hoti hai. ^ Modern practice =-2
+!if {L5=weak} :: Bachchon ke topic ko khud help chahiye. Remedy 36.10 fit hoti hai. ^ Modern practice =-3
 ### Special combinations
 %list remedies-combinations
-!combo {L5=weak & Jupiter=weak} :: Bina fees ke ek bachche ko padhana dono planets ko jodta hai, isliye ek remedy kaafi hai. ^ Prasna Marga 19.32 =-4
-!combo {Moon=weak & L5=weak} :: Client ek paudha lagata hai, roz use paani deta hai, aur hafte mein ek baar kisi trusted insaan se baat karta hai. ^ Modern practice =-4
+!combo {L5=weak & Jupiter=weak} :: Bachchon ke house ko aur uske natural ruler ko, dono ko help chahiye. Remedy 36.11 dono ke liye hai. ^ Prasna Marga 19.32 =-4
+!combo {Moon=weak & L5=weak} :: Bachchon ka topic feelings tak pahunch gaya hai. Remedy 36.12 dono ke liye hai. ^ Modern practice =-4
 
-^ Points dikhate hain ki planet ko kitni help chahiye. Yeh remedy ki strength nahi dikhate
+===
+## Set mein se kaise chunein
+%steps Planets dekhiye :: Upar ki dono lists ko weigh kijiye. Pehle special combination aata hai, phir woh line jismein sabse zyada points hain. || Situation dekhiye :: 36.13 se 36.30 tak mein se woh remedy chuniye jo client ki baat se fit ho. || Do par rukiye :: Ek remedy planet ke liye aur ek situation ke liye dijiye. Teesri remedy bojh hai. || Time dijiye :: Client kisi bhi shaant din se shuru karta hai aur 40 din tak karta hai. Phir aap poochhte hain ki kya aasaan hua. || Limit bataiye :: "Isse aapko shaanti aur ek achhi habit milti hai. Isse result nahi khareeda jaata, aur doctor ka plan chalta rehta hai."
+
+!tip Jab do planets ke points same hon, to woh chuniye jo client ki problem ke zyada paas hai. Jab koi planet weak na ho, to sirf situation wali remedy dijiye.
+
+| Client yeh maangta hai | Is course mein aapka answer |
+| "Kaun sa gemstone bachcha dega?" | "Koi nahi. Is course mein stones use nahi hote. Main aapko ek free habit deti hoon." |
+| "Kya koi special ritual hai jo mehnga ho aur jaldi kaam kare?" | "Nahi. Zyada price se remedy zyada strong nahi hoti." |
+| "Kya main ek saal tak fast rakh sakti hoon?" | "Nahi. Abhi khaana zaroori hai. Aap kisi zarooratmand bachche ko khaana de sakti hain." |
+| "Kya aap mere bete ke liye powder ya dhaaga de sakti hain?" | "Nahi. Main khaane, peene ya pehenne ki koi cheez kabhi nahi deti." |
+| "Kya aap meri jagah remedy kar sakti hain?" | "Nahi. Iska fayda usi mein hai jo aap ghar par karte hain." |
+| "Mujhe doosri book ki ek remedy pata hai. Kya main use jod doon?" | "Pehle yeh do poori kijiye. Doosri wali mujhe 40 din baad dikhaiye." |
+
+Agar set mein kuch fit na ho, to aap remedy nahi dete. Aap sunte hain, aur client ko sahi insaan ke paas bhejte hain: doctor, counsellor, school ya lawyer.
 
 ===
 ## Woh prayer jo books mein hai
 !rule Brihat Parashara Hora Shastra 83.109 se 83.111 :: Text un couples ke liye Santan Gopal, yani baal Krishna, ki prayer batata hai jo bachcha chahte hain. ~! Yeh prayer hai, treatment nahi.
 
-!remedy Jin couples ko prayer pasand hai, woh shaam ko kuch minute saath mein kar sakte hain. Ek picture aur ek diya kaafi hai. Doosre faith ke log apni tradition ki prayer kar sakte hain.
+!tip Jin couples ko prayer pasand hai, woh shaam ko kuch minute saath mein kar sakte hain. Ek picture aur ek diya kaafi hai. Doosre faith ke log apni tradition ki prayer kar sakte hain.
+
+Yeh prayer un logon ke liye free hai jo pehle se prayer karte hain. Yeh kisi remedy ki condition nahi hai.
 
 %steps Chhoti rakhiye :: Gyarah baar bolna kaafi hai. || Saath kijiye :: Dono partners baithte hain, aur koi doosre ke liye ginti nahi karta. || Thank you ke saath khatam kijiye :: Din ki ek achhi baat ka naam lijiye. || Bojh lage to rok dijiye :: Jis prayer se guilt aaye, woh help nahi karti.
-
-## Bachche ke liye remedies
-| Kab | Family kya kar sakti hai |
-| Bachche ko bure sapne aate hain. | Woh chhoti light, ek kahani aur har shaam same sentence rakhte hain. |
-| Bachche ko exam ka dar hai. | Bachcha bade insaan ke pair chhoota hai, teen slow breaths leta hai aur halka breakfast karta hai. |
-| Bhai behen ladte hain. | Har ek dinner par doosre ke baare mein ek achhi baat kehta hai. |
-| Bachcha sunta nahi hai. | Parent bachche ke paas jaata hai, uski taraf dekhta hai aur ek baar bolta hai. |
-| Teenager chup hai. | Woh bina questions ke saath mein drive, cooking ya repair karte hain. |
 
 ===
 ## Jin remedies ko aap mana karte hain
@@ -50,14 +100,16 @@
 ### Points kaise jodein: Pooja
 %reading chart=pooja list=remedies,remedies-combinations
 
-Combination ek simple remedy batata hai jo dono main planets ko cover karti hai. Rahu ek chhoti habit jodta hai.
+Combination remedy 36.11 hai, aur yeh dono main planets ko cover karti hai. Situation lamba intezaar hai, isliye remedy 36.13 saath aati hai. Yeh do ho gayin, aur aap yahin rukte hain.
 
-!example "Pooja, apni gali ka ek bachcha chuniye aur har Saturday ek ghanta uske homework mein help kijiye. Isse Guru aur Shukra ko ek asli kaam milta hai. Shaam ko ek ghante ke liye pregnancy wale videos band rakhiye. Itna kaafi hai. Fast mat rakhiye."
+!example "Pooja, apni gali ka ek bachcha chuniye aur har Saturday ek ghanta uske homework mein help kijiye. Isse Guru aur Shukra ko ek asli kaam milta hai. Aur Wednesday shaam ko Rahul ke saath walk kijiye, aur tests ki baat mat kijiye. 40 din ke liye yeh do kaafi hain. Please fast mat rakhiye."
 
 ## Practice
 ?? Remedy ke chaar rules bataiye. :: Woh safe hai, free ya sasti hai, planet se judi hai, aur doosron ke liye bhi achhi hai.
 ?? Client treatment ke time 16 Monday ke fast rakhna chahti hai. Aap kya kahenge? :: Aap kehte hain ki doctor ki permission ke bina fast na rakhein. Aap chhoti prayer ya khaane ka daan offer karte hain.
 ?? House 5 ka lord weak hai aur Guru bhi weak. Kaun si remedy fit hoti hai? :: Bina fees ke bachche ko padhana, kyunki yeh dono planets ko jodta hai.
+?? Client teesri remedy chahta hai. Aap kya kahenge? :: Aap kehte hain ki do kaafi hain, kyunki remedy tabhi help karti hai jab use nibhaya jaaye.
+?? Chart mein koi planet weak nahi hai. Aap kya denge? :: Aap sirf situation wali remedy dete hain.
 ?? Bachche ko bure sapne aate hain. Family kya kar sakti hai? :: Chhoti light, ek kahani aur har shaam same sentence. Agar sapne hafton tak rahein, to woh doctor se poochhte hain.
 
 ===
@@ -68,9 +120,12 @@ Combination ek simple remedy batata hai jo dono main planets ko cover karti hai.
 !together House 5 ka lord aur Guru dono weak hain. :: Ek remedy kaafi hai, aur woh hai kisi bachche ko bina fees padhana. ^ Modern practice
 !together Chandra aur house 5 ka lord dono weak hain. :: Client ek paudhe ki dekhbhaal karta hai, aur hafte mein ek baar trusted insaan se baat karta hai. ^ Modern practice
 !together Kai planets ko help chahiye. :: Woh ek remedy chuniye jo main planets ko jodti hai. ^ Modern practice
+!together Client set ke bahar ki cheez chahta hai. :: Pyaar se mana kijiye, aur 30 mein se ek remedy offer kijiye. ^ Modern practice
 !mistake Aap fast, gemstone ya mehnga ritual batate hain. :: Kuch free, safe aur achha kaam bataiye.
 !mistake Aap ek saath paanch remedies dete hain. :: Ek remedy dijiye jo client nibha sake.
 !mistake Aap result ka promise dete hain. :: Kahiye ki remedy shaanti deti hai, aur result nahi khareedti.
+!mistake Aap kisi doosri book ki remedy jodte hain. :: 30 remedies ke set ke andar rahiye.
 !point Remedy doctor ki jagah kabhi nahi leti.
 !point Har remedy apne planet ki theme use karti hai.
 !point Jo prayer guilt de, woh helpful nahi hai.
+!point Ek remedy planet ke liye aur ek situation ke liye dijiye.

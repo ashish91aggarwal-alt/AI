@@ -1,59 +1,92 @@
-@ch 43 | Ready reference | Is book ki sabse important tables, kuch pages par.
-@can practice ke time ek minute mein rule dhoondh sakenge
+@ch 43 | Aapki practice ke liye chaar charts | Pehle pencil se kaam kijiye, aur answer page end mein hi kholiye.
+@can ek couple ko, aur ek mother aur unke bete ko, khud padh sakenge; apne answer ko poore solution se compare kar sakenge
 
-## House 5 aur uske lord ki sabse bhaari lines
-%listtop list=lord-places,lord-state n=19
+>> Har pair ke liye ek ghanta lijiye. Card, lists aur time ke liye khaali sheet use kijiye.
 
-===
-## Birth chart ke sabse bhaari combinations
-%listtop list=houses-combinations,lord-combinations,jupiter-combinations,support-combinations n=12
+## Pair 1: Tanvi aur Harsh
+Tanvi 33 saal ki hain aur Harsh 38 ke. Unki shaadi do saal pehle hui, aur woh jaanna chahte hain ki kya agla saal family shuru karne ke liye achha time hai. Dono doctor se mil chuke hain, aur doctor ko koi problem nahi mili.
 
-===
-## Delay ke aur D7 ke sabse bhaari combinations
-%listtop list=patience-combinations n=6
-
-%listtop list=d7-combinations n=5
+%grid 2 s=225 chart=tanvi hl=5g :: **Tanvi** ka birth 27 September 1993 ko 1:30 AM par Ahmedabad mein hua. || s=225 chart=harsh hl=5g :: **Harsh** ka birth 8 November 1988 ko 5:45 PM par Jaipur mein hua.
 
 ===
-## Poora method ek page par
-%flow Doctor::Kya dono partners ka test hua? > Lists::Har condition ka kya matlab hai? > Card::Dono charts kya vote dete hain? > Time::Kya do saal mein window hai? > Answer::Haan, lekin, isliye
-| Couple ke votes | Confidence | Aap kya dete hain |
-| 3 | High | Aap support, window aur ek step dete hain. |
-| 2 | Medium | Aap support, window, "lekin" aur ek step dete hain. |
-| 1 | Low | Aap help aur ek step dete hain, aur window nahi dete. |
-| 0 | Koi nahi | Aap help, doctor aur doosre raste batate hain. |
+%steps Card ka pehla hissa bhariye :: Dono ke liye kijiye. || Dono D7 charts banaiye :: Neeche ki table ke degrees use kijiye. || Card ka doosra hissa bhariye :: Har ek ke do votes milte hain. || Jude hue planets dhoondhiye :: Phir chal rahi antardasha dekhiye. || Answer likhiye :: "Haan", "lekin" aur "isliye" use kijiye.
 
-## India mein call karne ke numbers
-| Number | Kis liye |
-| 112 | Yeh har emergency ka number hai. |
-| 1098 | Yeh bachchon ki helpline hai. |
-| 181 | Yeh women ki helpline hai. |
-| 14416 | Yeh mind ke liye Tele-MANAS helpline hai. |
-| 1930 | Yeh online gaye paise ki helpline hai. |
-| 15100 | Yeh free legal aid ki helpline hai. |
+| Point | Tanvi | Harsh |
+| Lagna | Cancer 1.9° | Aries 25.4° |
+| Surya | Virgo 10.0° | Libra 22.6° |
+| Chandra | Capricorn 26.5° | Libra 10.1° |
+| Mangal | Libra 6.1° | Pisces 7.0° |
+| Budh | Libra 0.3° | Libra 9.3° |
+| Guru | Virgo 26.6° | Taurus 9.3° |
+| Shukra | Leo 12.6° | Virgo 17.8° |
+| Shani | Aquarius 0.7° | Sagittarius 5.9° |
+| Rahu | Scorpio 12.4° | Aquarius 16.9° |
 
-^ December 2026 mein check kiya gaya
 ===
-@sec Is book ke words
-%glossary
+## Pair 2: Rekha aur Neel
+Rekha 50 saal ki hain aur Patna mein rehti hain. Neel 16 saal ka hai aur Kolkata mein paida hua. Rekha kehti hain, "Woh achha ladka hai, par baat nahi karta, aur is saal uske marks kam aaye hain."
+
+%grid 2 s=225 chart=rekha hl=5g :: **Rekha** ka birth 19 April 1976 ko 2:00 PM par Patna mein hua. || s=225 chart=neel hl=1g,5g :: **Neel** ka birth 16 January 2010 ko 8:05 PM par Kolkata mein hua.
+
+%steps Rekha ke mind mein bachche ki picture padhiye :: Chapter 26 ki list use kijiye. || Neel ka nature padhiye :: Lagna aur Chandra use kijiye. || Uski padhai padhiye :: Chapter 28 ki list use kijiye. || Dono charts compare kijiye :: Lagna, Chandra signs aur stars giniye. || Do steps dijiye :: Ek mother ke liye, aur ek school ke liye.
+
+!remember Neel 18 saal se chhota hai. Aap sirf nature, padhai aur friendship padhte hain, aur baat mother se karte hain.
+
+====
+## Pair 1 ke answers
+### Tanvi ka birth chart
+%data card_tanvi
+
+### Tanvi ka D7
+%data d7card_tanvi
+
+### Harsh ka birth chart
+%data card_harsh
+
+### Harsh ka D7
+%data d7card_harsh
+
 ===
-@sec Is course mein use hui books
->> Yeh books lists ka base hain. Jahan line ka source "Modern practice" hai, wahan woh astrologers ke daily kaam se aati hai, purane verse se nahi.
+### Time
+### Tanvi
+%data win_tanvi
 
-| Book | Kis liye use hui |
-| Brihat Parashara Hora Shastra | Houses mein lords, Putrakaraka, bachchon ke combinations aur prayer yahan se aaye hain. |
-| Phaladeepika | Houses ko judge karna, dasha aur transits yahan se aaye hain. |
-| Jataka Parijata | Support, delay, adoption, aur father aur bachche ka rishta yahan se aaye hain. |
-| Jataka Tattva | Bachchon, padhai aur parents ke combinations yahan se aaye hain. |
-| Brihat Jataka | Signs, signs mein Chandra aur weighing ka rule yahan se aaye hain. |
-| Sarvartha Chintamani | Bachchon, mother aur father ke combinations yahan se aaye hain. |
-| Prasna Marga | Couple ka rule, points aur Guru ka transit yahan se aaye hain. |
-| Saravali, Hora Sara, Hora Ratnam | Signs, Chandra aur star ki ginti yahan se aaye hain. |
-| Bhavartha Ratnakara, Bhrigu Sutras, Chamatkar Chintamani, Mansagari | Houses mein planets aur padhai yahan se aaye hain. |
-| Uttara Kalamrita | Saath chal rahe periods ke planets yahan se aaye hain. |
-| Kalaprakasika aur achhe dinon ki doosri books | Ceremonies ke din yahan se aaye hain. |
-| B. V. Raman, How to Judge a Horoscope | House 5 ka lord aur uske periods yahan se aaye hain. |
-| V. P. Goel, Saral Jyotish | D7 aur mirror house yahan se aaye hain. |
-| K. S. Krishnamurti, Readers | Fifth cusp ka method yahan se aaya hai. |
+### Harsh
+%data win_harsh
 
-Health, law aur adoption ke facts Centers for Disease Control and Prevention se, Indian Acts ke text se aur Central Adoption Resource Authority se aaye hain. Yeh December 2026 mein padhe gaye, aur rules badal sakte hain.
+| Vote | Tanvi | Harsh | Couple |
+| Birth chart | Nahi | Nahi | Nahi |
+| D7 | Haan | Haan | Haan |
+| Time | Haan | Haan | Haan |
+
+Harsh ki pehli window 29 February 2028 ko shuru hoti hai, aur yeh do saal ke andar hai. Tanvi ki pehli window usse pehle, 25 January 2027 ko shuru hoti hai. Isliye couple ke do votes hain aur confidence medium hai.
+
+### Tanvi ke liye lists
+%reading chart=tanvi list=houses,houses-combinations,guests,lookers,guests-combinations,lord-places,lord-state,jupiter,second-look
+
+!example "Tanvi aur Harsh, dono charts mein andar ka support achha hai. Bahar patience chahiye, kyunki kaam aur duties aapki bahut strength le leti hain." // "January 2027 ke end se June 2027 ke end tak extra support hai. Pehle shuru karne ke khilaaf charts mein kuch nahi hai." // "Ek step yeh hai. Apne calendars saath mein dekhiye, aur January khatam hone se pehle hafte ki ek regular shaam kaam se le lijiye."
+
+===
+## Pair 2 ke answers
+### Rekha ki picture
+%reading chart=rekha list=picture,picture-combinations
+
+### Neel ka nature
+%reading chart=neel list=child-rising,child-moon,child-moon-company,child-nature-combinations
+
+### Neel ki padhai
+%reading chart=neel list=study,study-combinations
+
+===
+### Dono charts saath mein
+%data bond_rekha_neel
+
+Dono ka Lagna Leo hai, isliye dono ka style ek jaisa hai. Dono proud hain, aur dono wait karte hain ki doosra pehle bole. Chandra signs 2 aur 12 door hain, isliye abhi ek zyada de raha hai.
+
+### Time
+Neel ki Rahu mahadasha chal rahi hai, aur Guru ki antardasha 14 April 2027 tak hai. Uske baad Shani ki antardasha shuru hoti hai. Guru uske house 5 ke lord hain, isliye April tak ke mahine padhai mein help dhoondhne ke liye achhe hain. Phir Shani chhote steps mein success laata hai.
+
+!example "Rekha, Neel lazy nahi hai, aur woh koi buri baat nahi chhupa raha. Woh proud hai, aur use marks par sharm aati hai. Baat woh shuru nahi karega." // "Use drive par le jaaiye, aur ek sentence kahiye: 'Main dekh rahi hoon ki yeh saal mushkil hai, aur main tumhare saath hoon.' Phir rukiye." // "April se pehle ek aisa teacher dhoondhiye jiski woh respect karta ho, sirf ek subject ke liye. Agar woh theek se so nahi pa raha ya hafton tak akela rehta hai, to school counsellor se baat kijiye ya 14416 par call kijiye."
+
+## Apna kaam compare kijiye
+%tick I found the four votes of Tanvi and Harsh.; I gave no promise and no date of a day.; I read only nature, study and friendships for Neel.; I described tendencies and gave no labels.; I ended with one step.

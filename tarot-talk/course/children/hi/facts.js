@@ -36,6 +36,22 @@ module.exports=(M,dir=__dirname+"/../data")=>{const J=JSON.parse(F.readFileSync(
   D["ads_"+k]=()=>[row([t.period,t.a,t.b,t.role]),...v.ads.filter(a=>a[3]>"2026-12-22"&&a[2]<"2033-01-01").map(a=>row([`${P[a[0]]}, ${P[a[1]]}`,dt(a[2]),dt(a[3]),v.rel[a[1]]?sen(v.rel[a[1]]):hi?"Koi link nahi hai.":"It has no link."]))];
   D["win_"+k]=()=>[row([t.period,t.a,t.b,t.jup,t.why,t.sat]),...v.win.filter(w=>w[2]<"2030-12-31").map(w=>row([`${P[w[0]]}, ${P[w[1]]}`,dt(w[2]),dt(w[3]),R[w[5]],w[6].length>1?t.both:t[w[6][0]],w[7]?(hi?"Haan":t.yes):hi?"Nahi":t.no]))];
   D["life_"+k]=()=>{const b=CH[k].birth.match(/(\d+)\/(\d+)\/(\d+)/),by=+b[3]+(+b[2]-1)/12;return [row([t.period,t.a,t.b]),...v.ads.filter((a,i,A)=>!i||A[i-1][0]!==a[0]).map((a,i,A)=>row([P[a[0]],dt(a[2]),A[i+1]?dt(A[i+1][2]):""])).filter((r,i)=>i<5)];};
+  // Tables for the client chapters: the planets of a birth chart, the birth star and the first dasha, the antardashas by hand, and the sky on the reading date.
+  const Y={Ketu:7,Venus:20,Sun:6,Moon:10,Mars:7,Rahu:18,Jupiter:16,Saturn:19,Mercury:17},DO=Object.keys(Y),ALL=[...SEVEN,"Rahu","Ketu"],
+   ymd=y=>{let d=Math.round(y*360);const a=Math.floor(d/360),b=Math.floor(d%360/30);d%=30;return hi?`${a} saal, ${b} mahine, ${d} din`:`${a} ${a===1?"year":"years"}, ${b} ${b===1?"month":"months"}, ${d} ${d===1?"day":"days"}`;},
+   Ls=v.lagna,hs=s=>(s-Ls+12)%12+1,sL=p=>Math.floor(v.lon[p]/30),fromMoon=s=>(s-sL("Moon")+12)%12+1;
+  D["plan_"+k]=()=>[row([t.pl,t.deg,"House",hi?"Kis house ka lord":"Lord of",hi?"Strength":"Strength"]),row([t.rise,`${R[Ls]} ${DM(L0%30)}`,1,"",""]),...ALL.map(p=>{const own=[...Array(12).keys()].filter(i=>LORD[(Ls+i)%12]===p).map(i=>i+1);return row([P[p],`${R[sL(p)]} ${DM(v.lon[p]%30)}`,hs(sL(p)),own.length?(own.length>1?(hi?"houses ":"houses "):"house ")+and(own):"",S[p]&&S[p].res?S[p].res:""]);})];
+  D["star_"+k]=()=>{const a=v.lon.Moon,w=40/3,n=Math.floor(a/w),done=a-n*w,L=DO[n%9],left=(w-done)/w;return [row(hi?["Step","Result"]:["Step","Result"]),
+   row([hi?"Chandra ki jagah, Aries ke start se":"Place of the Moon, counted from the start of Aries",`${DM(a)}`]),row([hi?"Birth star, aur uska lord":"Birth star and its lord",`${NAK[n]}, ${P[L]}`]),
+   row([hi?"Is star mein Chandra kitna chal chuka hai":"Part of this star that the Moon has crossed",hi?`${DM(done)}, poore 13° 20′ mein se`:`${DM(done)} of 13° 20′`]),row([hi?"Kitna hissa baaki hai":"Part that is left",`${(left*100).toFixed(1)} ${hi?"percent":"per cent"}`]),
+   row([hi?`${P[L]} ki dasha poori kitni hoti hai`:`Full dasha of ${P[L]}`,`${Y[L]} ${hi?"saal":"years"}`]),row([hi?"Birth par kitni dasha baaki thi":"Dasha that was left at birth",ymd(Y[L]*left)])];};
+  D["antar_"+k]=()=>{const now=v.ads.find(a=>a[2]<="2026-12-22"&&a[3]>"2026-12-22")[0],i=DO.indexOf(now),A=v.ads.filter(a=>a[0]===now);return [row(["Antardasha",hi?"Ginti":"Sum",hi?"Kitni lambi":"Length",t.a]),...A.map(a=>row([P[a[1]],`${Y[now]} × ${Y[a[1]]} ÷ 120`,ymd(Y[now]*Y[a[1]]/120),dt(a[2])]))];};
+  const ASP={Mars:[4,7,8],Jupiter:[5,7,9],Saturn:[3,7,10],Rahu:[],Ketu:[]},go=(h,name)=>()=>{const tgt=(Ls+h-1)%12,l=LORD[tgt],ls=sL(l),w=(p,s,to)=>s===to?"in":(ASP[p]||[7]).includes((to-s+12)%12+1)?"see":"";
+   return [row([t.pl,hi?"Aasmaan mein kahan":"Place in the sky",hi?"Lagna se house":"House from the rising sign",hi?"Chandra se house":"House from the Moon",hi?"Is question se link":"Link with this question"]),...ALL.map(p=>{const s=Math.floor(J._sky[p]/30),a=w(p,s,tgt),b=w(p,s,ls),x=[];
+    if(a)x.push(hi?(a==="in"?`Yeh house ${h} mein hai.`:`Yeh house ${h} ko dekhta hai.`):a==="in"?`It is in house ${h}.`:`It looks at house ${h}.`);
+    if(b)x.push(p===l&&b==="in"?(hi?`Yeh house ${h} ka lord hai, aur apni birth wali jagah par hai.`:`It is the lord of house ${h}, back at its birth place.`):hi?(b==="in"?`Yeh birth ke ${P[l]} ke upar hai, jo house ${h} ka lord hai.`:`Yeh birth ke ${P[l]} ko dekhta hai, jo house ${h} ka lord hai.`):b==="in"?`It passes over ${the(l)} of the birth chart, the lord of house ${h}.`:`It looks at ${the(l)} of the birth chart, the lord of house ${h}.`);
+    return row([P[p],`${R[s]} ${DM(J._sky[p]%30)}`,hs(s),fromMoon(s),x.join(" ")||(hi?"Koi link nahi hai.":"It has no link.")]);})];};
+  D["gochar_"+k]=go(5);D["gochar7_"+k]=go(7);
  }
  const rel=(a,b)=>a===b?0:FR[a].split(" ").includes(b)?1:EN[a].split(" ").includes(b)?-1:0,RW=hi?{1:"friend","-1":"enemy",0:"neutral"}:{1:"friend","-1":"enemy",0:"neutral"};
  D.bond=null;delete D.bond;

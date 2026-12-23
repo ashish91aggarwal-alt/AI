@@ -1,92 +1,401 @@
-@ch 41 | Aapki practice ke liye chaar charts | Pehle pencil se kaam kijiye, aur answer page end mein hi kholiye.
-@can ek couple ko, aur ek mother aur unke bete ko, khud padh sakenge; apne answer ko poore solution se compare kar sakenge
+@ch 41 | Consultations: couples aur bachche ki wish | Chaar poore sessions birth details se remedy tak ka poora rasta dikhate hain.
+@can client ke saamne chart bana kar padh sakenge; main dasha, internal dasha aur gochar ko jod sakenge; asli questions ke answer de kar set se do remedies chun sakenge
 
->> Har pair ke liye ek ghanta lijiye. Card, lists aur time ke liye khaali sheet use kijiye.
+Chaar couples ek ke baad ek aapke saamne baithte hain. Har session mein wahi nau parts hain, isliye aapko hamesha pata hota hai ki aage kya aata hai. Saare log made-up hain, aur reading ka din 22 December 2026 hai.
 
-## Pair 1: Tanvi aur Harsh
-Tanvi 33 saal ki hain aur Harsh 38 ke. Unki shaadi do saal pehle hui, aur woh jaanna chahte hain ki kya agla saal family shuru karne ke liye achha time hai. Dono doctor se mil chuke hain, aur doctor ko koi problem nahi mili.
+%steps Suniye :: Client das minute bolta hai, aur aap questions ko usi ke words mein likhte hain. || Chart banaiye :: Aap birth details type karte hain, aur Lagna ko khud bhi check karte hain. || Padhiye :: Aap sirf wahi houses padhte hain jo question se jude hain. || Time :: Aap main dasha, internal dasha aur gochar padhte hain. || Weigh karke answer dijiye :: Aap support aur pressure compare karte hain, phir har question ka answer dete hain. || Remedy dijiye :: Aap Chapter 36 ke set se zyada se zyada do remedies chunte hain.
 
-%grid 2 s=225 chart=tanvi hl=5g :: **Tanvi** ka birth 27 September 1993 ko 1:30 AM par Ahmedabad mein hua. || s=225 chart=harsh hl=5g :: **Harsh** ka birth 8 November 1988 ko 5:45 PM par Jaipur mein hua.
+!remember Main dasha ko mahadasha bhi kehte hain, aur internal dasha ko antardasha. Slow planet ka "house" topic ke liye Lagna se gina jaata hai, aur feeling ke liye Chandra se.
+
+%clientlist
+
+@client nisha | Nisha aur Karan, 31 aur 34, pehle bachche ka intezaar | Hamara bachcha kab hoga, aur hum ghar par kya kar sakte hain?
+%step ask
+
+Nisha 31 ki hai aur Jaipur mein bank mein kaam karti hai. Karan 34 ka hai aur city ke bahar projects par jaata hai. Unki shaadi ko chaar saal hue hain, aur teen saal se woh bachche ke liye try kar rahe hain. Pehle Nisha bolti hai: "Sabke paas hamare liye ek date hai. Ab mujhe ek honest answer chahiye."
+
+%steps Nisha ki birth details :: Woh 14 August 1995 ko 9:40 AM par Jaipur mein paida hui thi. || Karan ki birth details :: Woh 3 March 1992 ko 9:15 PM par Delhi mein paida hua tha. || Medical facts :: October mein dono ke tests hue. Doctor spring mein pehla treatment suggest karte hain. || Aaj ki wish :: "Bataiye ki support hai ya nahi, aur hum ghar par kya kar sakte hain."
+
+%step make
+Aap app mein Lahiri setting aur whole sign houses ke saath details daalte hain. Phir aap result ko khud check karte hain.
+
+%steps Sunrise ka sign dhoondhiye :: Us din Jaipur mein Surya lagbhag 5:57 AM par nikla. Surya Cancer ke 27° par tha, isliye Cancer ka aakhri hissa rise ho raha tha. || Aage giniye :: Ek sign lagbhag do ghante leta hai. Leo 6 AM ke kuch minute baad rise hona shuru hua, aur Virgo lagbhag 8:20 AM par. || Compare kijiye :: Nisha 9:40 AM par paida hui, isliye Virgo Lagna hai. App bhi Virgo dikhata hai, aur dono ek hain. || Edge dekhiye :: 15° sign ka beech hai. Time ki chhoti galti se houses nahi badalte.
+
+%step own1 | Houses mein planets
+Virgo house 1 hai. Virgo se har planet ke sign tak giniye, aur Virgo ko number 1 giniye.
+
+%make chart=nisha
+
+House 5 Capricorn hai, yani Virgo se paanchva sign. Uska lord Shani Aquarius mein, house 6 mein baitha hai. Surya aur Shukra Cancer mein baithe hain, aur house 5 par nazar daalte hain.
+
+%step own2 | Pencil se D7
+Har sign ke saat hisse hote hain, aur ek hissa lagbhag 4° 17′ ka hota hai. Odd sign khud se ginti shuru karta hai, aur even sign apne se saatve sign se.
+
+%steps Lagna ka degree :: 15° 29′ hissa 4 mein hai, kyunki teen hisse 12° 51′ par khatam hote hain. || Shuruaat :: Virgo even sign hai. Uski ginti saamne wale sign Pisces se shuru hoti hai. || Ginti :: Pisces 1 hai, Aries 2, Taurus 3 aur Gemini 4 hai. Isliye D7 mein Gemini Lagna hai.
+
+%data d7_nisha
+
+%kundli s=235 chart=nisha zoom=D7 hl=5g || **Yeh Nisha ka D7 hai.** // Libra house 5 hai. // Uska lord Shukra house 1 mein baitha hai. // House 1 ka lord Budh house 6 mein baitha hai.
+
+%step own4 | Karan ka chart usi tarah
+%grid 2 s=205 chart=karan hl=5g :: **Birth chart:** Virgo Lagna 28° 18′ par hai. || s=205 chart=karan zoom=D7 hl=5g :: **D7:** Yahan bhi Virgo Lagna hai.
+
+%data plan_karan
+
+!caution Karan ka Lagna degree sign ke end ke paas hai. Das minute baad Libra rise hota. Aap hospital ka paper maangte hain. Usmein 9:15 PM likha hai, isliye aap aage badhte hain. Paper na hota, to aap kehte ki houses pakke nahi hain.
+
+%step read
+### Nisha ka birth chart
+%reading chart=nisha list=houses,houses-combinations,guests,lookers,guests-combinations,lord-places,lord-state,lord-combinations,jupiter,jupiter-combinations,second-look,patience-combinations
+
+Shani house 6 mein hai, jo treatment aur roz ki care ka house hai, lekin woh apne sign mein hai aur strong hai. Rasta slow hai aur appointments se hokar jaata hai. Phir bhi yeh rasta protected hai.
+
+### Nisha ka D7
+%reading chart=nisha list=d7-lords,d7-guests,d7-combinations
+
+### Karan ka birth chart
+%reading chart=karan list=houses,houses-combinations,guests,lookers,guests-combinations,lord-places,lord-state,lord-combinations,jupiter,jupiter-combinations,second-look,patience-combinations
+
+Shani house 5 mein apne ghar mein hai, aur Shukra uske saath baitha hai. Mangal aur Shani jaldbaazi aur delay ek saath laate hain. Guru house 12 mein weak hai, isliye Karan ke liye help maangna mushkil hai.
+
+### Karan ka D7
+%reading chart=karan list=d7-lords,d7-guests,d7-combinations
+
+### Intezaar karne wale do log
+%reading chart=nisha list=waiting,waiting-combinations
+
+%reading chart=karan list=waiting,waiting-combinations
+
+Dono jitna batate hain, usse zyada thake hue hain. Shaam ko Nisha ki baat tez ho jaati hai. Karan chup ho jaata hai, aur uski strength Nisha se kam hai.
+
+%step own3 | Birth star aur pehli dasha
+%data star_nisha
+
+%steps Star dhoondhiye :: Ek star 13° 20′ ka hota hai. Chandra 341° 27′ par hai. Pachchees stars 333° 20′ par khatam hote hain, isliye Chandra star 26 mein hai. || Bacha hua hissa dhoondhiye :: 13° 20′ mein se 8° 07′ ghataiye, to 5° 13′ bachta hai. Yeh star ka 39 per cent hai. || Multiply kijiye :: 19 saal ka 39 per cent lagbhag 7 saal aur 5 mahine hai. || Birth date mein jodiye :: Shani ki dasha January 2003 mein khatam hui.
+
+%step dasha
+Main dashas ka order fixed hai, isliye aap sirf saal jodte hain.
+
+%dashas chart=nisha
+
+22 December 2026 ko Nisha Ketu ki main dasha mein hai. Antardasha nikaalne ke liye dono planets ke saal multiply kijiye aur 120 se divide kijiye.
+
+%data antar_nisha
+
+Isliye 10 January 2027 tak Nisha ka Ketu aur Budh ka period hai. Phir Shukra ki main dasha shuru hoti hai, jo 20 saal ki hai. Shukra house 5 par nazar daalta hai aur D7 mein house 5 ka lord hai, isliye isi mahine yeh topic jaagta hai.
+
+### Karan
+%dashas chart=karan n=3 back=1
+
+Karan 26 December 2027 tak Shani aur Budh ke period mein hai. Shani house 5 ka lord hai aur wahin baitha hai, isliye yeh topic uske liye bhi active hai.
+
+%step gochar
+Gochar ka matlab hai ki planets abhi aasmaan mein kahan hain. Aap har jagah birth chart ke Lagna se aur Chandra se ginte hain.
+
+%gochar chart=nisha
+
+### Is din ke saare nau planets
+%data gochar_nisha
+
+Pehle do slow planets padhiye. Leo mein baitha Guru uske Shani, yani house 5 ke lord, par nazar daalta hai, isliye achhi advice topic tak pahunchti hai. Rahu house 5 se guzar raha hai, isliye woh har promise do baar check karti hai. Fast planets sirf hafte ka mood dikhate hain.
+
+### Support wale mahine
+| Kab se | Kab tak | Nisha ke chart mein kya hota hai | Karan ke chart mein kya hota hai |
+| 25 January 2027 | 26 June 2027 | Shukra chal raha hai, aur Cancer mein Guru house 5 ko dekhta hai. | Budh chal raha hai, aur Guru house 5 ko aur uske lord ko dekhta hai. |
+| 3 June 2027 | 20 October 2027 | Aries mein Shani bhi house 5 ko dekhta hai. | Shani house 5 ko aur uske lord ko dekhta hai. |
+| 27 November 2027 | 26 December 2027 | Virgo mein Guru house 5 ko dekhta hai. | Guru house 5 ko aur uske lord ko dekhta hai. |
+
+Pehli line sabse achha answer hai, kyunki yeh dono charts mein hai. June mein Shani bhi jud jaata hai.
+
+%step weigh
+| Vote | Nisha | Karan | Couple |
+| Birth chart | Yes, +6 points | No, 0 points | Yes |
+| D7 | No, +1 point | No, 0 points | No |
+| Time | Yes, link hai | Yes, link hai | Yes |
+
+Couple ke paas do votes hain, isliye confidence medium hai. "Haan" dono charts ka strong Shani aur common window hai. "Lekin" D7 aur dono ki thakan hai. "Isliye" spring ke liye doctor ka plan aur zyada aaraam hai.
+
+%step answer
+!ask Hamara bachcha kab hoga? :: Main date nahi de sakti. January ke end se June 2027 ke end tak ke mahinon mein dono charts mein zyada support hai.
+!ask Doctor March mein shuru karna chahte hain. Kya hum kisi behtar din ka intezaar karein? :: Nahi. Doctor ki baat maniye. March support wale mahinon mein hi hai, aur na hota to bhi main yahi kehti.
+!ask Meri aunty kehti hain ki mera Shani bachche ko rokta hai. Kya yeh sach hai? :: Nahi. Aapka Shani apne sign mein hai aur strong hai. Woh patience aur order maangta hai, aur koi darwaza band nahi karta.
+!ask Karan poochhta hai: Kya mujhmein koi problem hai? :: Chart yeh nahi dekh sakta. Aapke tests dekh sakte hain. Aapke chart mein mujhe ek thaka hua insaan dikhta hai jo help nahi maangta.
+!ask Kya pehla bachcha ladka hoga? :: Main iske baare mein baat nahi karti. Law ise mana karta hai, aur har bachche ka swagat hai.
+!ask Kya mujhe bank ki job chhod deni chahiye? :: Please yeh decision thake hue mahine mein mat lijiye. Aaraam ke baare mein doctor se poochhiye, aur leave ke baare mein office se.
+
+%step remedy
+%reading chart=nisha list=remedies,remedies-combinations
+
+%reading chart=karan list=remedies,remedies-combinations
+
+%steps Planet :: Budh dono charts mein weak hai, isliye ek remedy dono ke liye hai. Yeh remedy 36.4 hai. || Situation :: Har mahina unhe dukh deta hai, isliye remedy 36.13 fit hoti hai. || Rukiye :: Yeh do remedies ho gayin. Karan ke weak Chandra aur weak Guru ke liye koi extra kaam nahi hai.
+
+%pick mercury-read :: Budh dono charts mein weak hai. Dono shaam ko das minute ek doosre ko padh kar sunate hain, isliye ek hi kaam dono ke liye hai. || couple-evening :: Har mahina unhe dukh deta hai. Walk ke liye woh Thursday ki shaam chunte hain.
+
+%step close
+!example "Nisha aur Karan, aapke charts support dikhate hain, aur do thake hue log bhi. Nisha, January mein aapka ek naya lamba period shuru hota hai, aur is topic se uska achha link hai. June ke end tak ke mahine aap dono ko support karte hain." // "Doctor jab kahein, tab treatment shuru kijiye. Shaam ko ek doosre ko padh kar sunaiye, aur Thursday free rakhiye. Yeh traditional reading hai, promise nahi. 40 din baad mujhe likhiye ki kya aasaan hua."
+
+
+@client shalini | Shalini, 35, treatment aur in-laws ka pressure | Main kiski sunoon, clinic ki ya family ki?
+%step ask
+
+Shalini 35 ki hai aur Varanasi mein apne in-laws ke saath rehti hai. Pehle IVF treatment se pregnancy nahi hui. Clinic ne February mein doosra plan kiya hai. Uski mother-in-law pehle 75,000 rupees ka ritual chahti hain. Shalini poochhti hai, "Main kiski sunoon?"
+
+
+!remember Uska husband nahi aaya. Aap ek hi hissa dekh rahe hain, aur yeh shuru mein hi batate hain. Uske chart ke baare mein aap koi guess nahi karte.
+
+%step make
+%make chart=shalini
+
+Lagna check kijiye. Woh dopahar mein paida hui, aur Surya Scorpio mein tha. Sunrise par Scorpio rise ho raha tha, aur lagbhag saadhe aath ghante baad uske baad ka paanchva sign rise ho raha tha. Yeh Aries hai.
+
+%step read
+%reading chart=shalini list=houses,houses-combinations,guests,lookers,guests-combinations,lord-places,lord-state,lord-combinations,jupiter,jupiter-combinations,second-look,patience-combinations
+
+Do badi lines saath mein padhiye. House 5 mein Guru strong helper hai. House 8 mein lord weak hai, aur chinta, tests aur intezaar laata hai. Uska dil haan kehta hai, aur uska rasta mushkil hai.
+
+### Uska D7
+%reading chart=shalini list=d7-lords,d7-guests,d7-combinations
+
+### Medical rasta
+%reading chart=shalini list=medical,medical-combinations
+
+House 5 ka lord house 8 mein ho, to yeh deep tests ka bhi signal hai. Isliye clinic uske raste ka hissa hai.
+
+%step dasha
+%dashas chart=shalini
+
+Shukra ki main dasha 9 October 2024 ko shuru hui. Shukra D7 ke Lagna ka lord hai, isliye topic active hai. Surya ki antardasha 8 February 2028 ko shuru hoti hai. Surya house 5 ka lord hai.
+
+%step gochar
+%gochar chart=shalini
+
+Guru 25 January 2027 tak house 5 se guzarta hai. Phir woh Cancer mein jaata hai aur 26 June 2027 tak Surya par nazar daalta hai. Uske baad woh 27 November 2027 tak phir house 5 mein rehta hai. Isliye aane wale treatment ke har mahine mein Guru topic ko touch karta hai. Shani touch nahi karta, isliye yeh bina star wali window hai.
+
+%step weigh
+| Vote | Shalini | Yeh kis par tika hai |
+| Birth chart | Yes, +2 points | House 5 ka Guru ise uthata hai, aur weak Surya ise neeche kheenchta hai. |
+| D7 | No, −1 point | Shukra help karta hai, aur D7 ke house 5 ka Shani rasta slow karta hai. |
+| Time | Yes | Shukra juda hua hai, aur Guru November 2027 tak topic ko touch karta hai. |
+
+Uske hisse ke do votes Yes hain. Aap medium confidence se bolte hain, aur saath mein kehte hain ki doosra hissa dekha nahi gaya.
+
+%step answer
+!ask Kya treatment se pehle ritual karna chahiye? :: Aapko iski zaroorat nahi hai. Zyada price se prayer zyada strong nahi hoti. Paisa apni health ke liye rakhiye.
+!ask Meri mother-in-law kehti hain ki February ki date buri hai. :: Doctor date aapki body dekh kar chunte hain. Chart mein February ke against koi reason nahi hai.
+!ask Pehla treatment fail ho gaya. Kya maine kuch galat kiya? :: Nahi. Bahut se couples ko ek se zyada attempt lagte hain. Doctor se poochhiye ki pehli baar se kya seekha gaya.
+!ask Kya is baar yeh kaam karega? :: Main iska promise nahi de sakti. In mahinon mein mujhe support dikhta hai, aur yeh bhi ki aapko aaraam aur apni taraf ke log chahiye.
+!ask Mere husband ghar par kuch nahi bolte. Kya woh mere against hain? :: Maine unka chart nahi dekha, aur chup rehna darr bhi ho sakta hai. Unhe clinic ki agli appointment mein saath aane ko kahiye.
+!ask Woh kehte hain ki fail hua to mujhe parents ke paas wapas bhej denge. :: Yeh dhamki hai, aur koi chart ise sahi nahi thehrata. Number 181 free hai aur din raat chalta hai. Kya hum ise abhi save kar lein?
+
+%step remedy
+%reading chart=shalini list=remedies,remedies-combinations
+
+%steps Planet :: House 5 ke weak lord ke sabse zyada points hain, isliye use remedy 36.10 milti hai. || Situation :: Treatment hone wala hai, isliye use remedy 36.15 milti hai. || Kya chhodna hai :: Surya hi house 5 ka lord hai, isliye remedy 36.10 use pehle se cover karti hai. Shukra ke liye abhi koi kaam nahi hai.
+
+%pick l5-gift :: Uske chart mein house 5 ke weak lord ke sabse zyada points hain. Woh utna hi deti hai jitna uske liye aasaan hai. || clinic-notebook :: Treatment hone wala hai. Teen questions mein se ek uska husband likhta hai, taaki woh bhi shaamil ho.
+
+%step close
+!example "Shalini, aapke chart mein ek strong helper hai, aur ek mushkil rasta bhi hai. Dono sach hain. November tak ke mahinon mein support hai, isliye apni clinic ke plan par chaliye." // "Family se ek sentence kahiye: 'Date doctor decide karte hain, aur prayer hum ghar par karte hain.' Yeh husband ke saath milkar kahiye. Aur koi dhamki de, to 181 par call kijiye. Aapne kuch galat nahi kiya."
+
+
+@client leela | Leela aur George, 40 aur 43, adoption ka vichaar | Kya bachcha kabhi hamara apna hoga?
+%step ask
+
+Leela 40 ki hai aur George 43 ka hai. Dono Bengaluru mein rehte hain, aur unki shaadi ko gyarah saal hue hain. Chaar saal ke treatment ke baad unhone use rok diya. Leela kehti hai, "Hum adopt karna chahte hain. George ke father poochhte hain ki bachcha kabhi hamara hoga ya nahi. Aapko kya dikhta hai?"
+
+
+%step make
+%make chart=leela
+
+### George
+%kundli s=250 chart=george hl=5g,6r || **George** 9 October 1983 ko 7:50 PM par Chennai mein paida hua tha. // House 5 Leo hai, aur Shukra wahan baitha hai. // Uska lord Surya house 6 mein baitha hai.
+
+%data plan_george
+
+Dono Lagna check kijiye. Leela sunrise ke thodi der baad paida hui, isliye Lagna wahi sign hai jismein Surya hai, yani Taurus. George sunset ke baad paida hua, aur Surya Virgo mein tha. Sunset par saamne wala sign Pisces rise hua, aur uske baad Aries aaya.
+
+%step read
+### Leela
+%reading chart=leela list=houses,houses-combinations,guests,lookers,guests-combinations,lord-places,lord-state,lord-combinations,jupiter,jupiter-combinations,second-look,patience-combinations
+
+### George
+%reading chart=george list=houses,houses-combinations,guests,lookers,guests-combinations,lord-places,lord-state,lord-combinations,jupiter,jupiter-combinations,second-look,patience-combinations
+
+%step own1 | Adoption ki reading
+### Leela
+%reading chart=leela list=adoption,adoption-combinations
+
+### George
+%reading chart=george list=adoption,adoption-combinations
+
+Shukra Leela ke house 1 ka lord hai aur Gemini mein baitha hai. Budh house 5 ka lord hai aur Taurus mein baitha hai. Dono ek doosre ke sign mein hain. Yeh exchange us insaan ka purana signal hai jo bachche ko poori tarah apna maanta hai. George ke chart mein house 5 ka lord house 6 mein hai, aur books ise kahin aur paida hue bachche se jodti hain. Isliye dono charts ek hi raste ko support karte hain.
+
+%step dasha
+### Leela
+%dashas chart=leela back=1
+
+### George
+%dashas chart=george back=1
+
+Leela Guru ki main dasha mein hai. Isme Shukra ki antardasha 17 July 2027 ko shuru hoti hai. George ki Shukra ki main dasha 18 February 2027 ko shuru hoti hai. George ke chart mein Shukra D7 ke Lagna ka lord hai, aur woh house 5 mein baitha hai. Isliye 2027 mein yeh topic dono ke liye active ho jaata hai.
+
+%step gochar
+%gochar chart=leela
+
+Shani house 5 par aur uske lord par nazar daalta hai. Yeh papers, checks aur intezaar ka time hai, aur home study ke liye theek hai. Guru abhi house 5 ko touch nahi karta. Woh 27 November 2027 ko Virgo, yani Leela ke house 5, mein aata hai aur 29 February 2028 tak rehta hai. Shani bhi 24 February 2028 tak Virgo par nazar daalta hai. Uske liye sabse achha support inhi mahinon mein hai.
+
+George ke liye Guru 25 January 2027 tak Leo mein, yani uske house 5 mein hai. Isliye is mahine uske paas pehle step ki himmat hai.
+
+%step weigh
+| Vote | Leela | George | Couple |
+| Birth chart | Yes, +3 points | No, 0 points | Yes |
+| D7 | No, 0 points | Yes, +2 points | Yes |
+| Time | Yes, link hai | Yes, link hai | Yes |
+
+Teeno votes Yes hain, isliye bachche ke saath life ke support ke baare mein aap high confidence se bolte hain. Adoption ki lists dono charts mein support dikhati hain aur koi pressure nahi dikhati. "Lekin" lamba process hai, aur "isliye" registration hai.
+
+%step answer
+!ask Kya bachcha hamara hoga? :: Law bachche ko poori tarah aapka banata hai. Aapke charts dikhate hain ki aapka dil bhi yahi karega.
+!ask Call kab aayega? :: List mein aapki jagah CARA ki website par dikhti hai. Chart yeh list nahi dekh sakta. 2027 ki winter mein family ke naye member ke liye bahut support hai.
+!ask Kya pehli meeting ka din aur time hum chun sakte hain? :: Date agency deti hai. Us morning aap ghar par ek diya jala sakte hain.
+!ask Bachche ka birth time kisi ko nahi pata. Kya yeh problem hai? :: Nahi. Bachche ko ghar chahiye, chart nahi. Ghar par pehle birthday se aap ek nayi kahani shuru kar sakte hain.
+!ask Kya hamari age zyada hai? :: Rules mein dono parents ki total age ki limit hai. Please isi hafte CARA ki website par abhi ki table check kijiye.
+!ask Ek nurse ne paise lekar bachcha dene ki baat ki. :: Please mana kar dijiye aur usse mat miliye. Yeh bachche ke against crime hai. 1098 par call kijiye.
+
+%step remedy
+### Leela
+%reading chart=leela list=remedies,remedies-combinations
+
+### George
+%reading chart=george list=remedies,remedies-combinations
+
+%steps Planet :: George ka Chandra aur Shukra weak hain. Chandra uske darr ke zyada paas hai, isliye couple remedy 36.2 saath mein karta hai. || Situation :: Woh adoption ki taiyaari kar rahe hain, isliye remedy 36.17 fit hoti hai. || Kya chhodna hai :: Leela ke weak Surya ke points kam hain, aur do remedies kaafi hain.
+
+%pick moon-dinner :: George ke chart mein Chandra weak hai aur uske darr ke paas hai. Leela uske saath judti hai, aur woh Sunday ko apni mother ko call karta hai. || library-children :: Woh adoption ki taiyaari kar rahe hain. Papers aur pictures ka box isi mahine shuru hota hai.
+
+%step close
+!example "Leela aur George, aap dono ke charts is raste ko jaante hain. Leela ke chart mein khud ka house aur bachche ka house apni jagah badalte hain. Main jo signals jaanti hoon, unmein yeh sabse pyaare signals mein se ek hai." // "Isi mahine register kijiye, jab tak himmat hai. Phir papers apna time lete hain. 2027 ki winter mein bahut support hai, aur process isse jaldi ya der se bhi ho sakta hai." // "George, apne father se kahiye ki bachcha un raaton se apna banta hai jab aap uske liye jaagte hain. Pehli kahani padhne ke liye unhe bulaiye."
+
+
+@client deepa | Deepa aur Varun, 36 aur 38, ek beti ke parents | Kya doosre bachche ke liye yeh sahi saal hai?
+%step ask
+
+Deepa 36 ki hai aur Varun 38 ka hai. Dono Pune mein rehte hain, aur unki beti Tara chhah saal ki hai. Varun doosra bachcha chahta hai. Deepa kehti hai, "Mujhe nahi pata. Meri body par sabki ek opinion hai." Varun ki mother ne unhe yahan aane ko kaha hai.
+
+
+### Pehle das minute
+%steps Dono se same question poochhiye :: "Aap apne liye kya chahte hain?" Har ek doosre ke bole bina answer deta hai. || "Nahi" ko suniye :: Thaka hua "mujhe nahi pata" ek "haan" nahi hai. || Doctor ke baare mein poochhiye :: Deepa ki pehli delivery mushkil thi, aur uske baad woh doctor se nahi mili.
+
+%step make
+%make chart=deepa
+
+### Varun
+%kundli s=250 chart=varun hl=5g,7b || **Varun** 8 May 1988 ko 11:05 PM par Pune mein paida hua tha. // Guru house 5 mein baitha hai. // Shukra house 7 mein baitha hai.
+
+%data plan_varun
+
+Dono charts mein Sagittarius Lagna hai. House 5 Aries hai, aur yeh pehle bachche ka hai. House 7 Gemini hai, aur yeh doosre bachche ka hai. House 7 ka lord Budh hai.
+
+%step read
+### Deepa
+%reading chart=deepa list=houses,houses-combinations,guests,lookers,guests-combinations,lord-places,lord-state,lord-combinations,jupiter,jupiter-combinations,second-look,patience-combinations
+
+### Varun
+%reading chart=varun list=houses,houses-combinations,guests,lookers,guests-combinations,lord-places,lord-state,lord-combinations,jupiter,jupiter-combinations,second-look,patience-combinations
+
+Varun ka chart bachchon ki khushi se bhara hai. Deepa ka chart zyada mixed hai. House 5 ka lord house 6 mein hai, aur yeh topic use care, thakan aur duty ke through mila. Isliye pyaar par dono ka jhagda nahi hai. Dono do alag experiences ki baat karte hain.
+
+%step own1 | House 7, doosre bachche ka house
+| Question | Deepa | Varun |
+| House 7 kaun sa sign hai? | Yeh Gemini hai. | Yeh Gemini hai. |
+| Wahan kaun baitha hai? | Wahan koi planet nahi hai. | Shukra wahan baitha hai. |
+| Lord kahan hai? | Budh house 11 mein strong hai. | Budh house 6 mein hai. |
+
+### Deepa
+%reading list=child-lord,child-lord-combinations rows=3 up=3
+
+### Varun
+%reading list=child-lord,child-lord-combinations rows=6,9
+
+Deepa ke liye house 7 friendly dikhta hai. Varun ke liye yeh pyaar aur roz ka kaam dono laata hai. Session ke liye yeh useful sentence hai: doosre bachche ko Varun ki wish ke saath uske haath bhi chahiye.
+
+%step own2 | D7 aur votes
+### Deepa
+%data d7card_deepa
+
+### Varun
+%data d7card_varun
+
+%step dasha
+### Deepa
+%dashas chart=deepa back=1
+
+### Varun
+%dashas chart=varun back=1
+
+Deepa ka 8 August 2028 tak Budh aur Shukra ka period hai. Budh house 7 ka lord hai, aur Shukra house 5 par nazar daalta hai. Varun ka 31 March 2028 tak Guru aur Chandra ka period hai, phir Guru aur Mangal ka. Topic dono ke liye active hai, aur dasha ki wajah se kisi ko jaldi karne ki zaroorat nahi hai.
+
+%step gochar
+%gochar chart=deepa
+
+### Deepa ke chart mein house 7
+Reading ke din Guru house 7 ko touch nahi karta. Woh 27 December 2028 ko Libra mein aata hai, phir Gemini par nazar daalta hai aur Budh ke upar se guzarta hai. General topic ke liye Leo mein Guru 25 January 2027 tak house 5 ko dekhta hai, aur phir 26 June se 27 November 2027 tak.
+
+%step weigh
+| Vote | Deepa | Varun | Couple |
+| Birth chart | No, +1 point | Yes, +5 points | Yes |
+| D7 | No, −3 points | No, 0 points | No |
+| Time | Yes, link hai | Yes, link hai | Yes |
+
+Do votes Yes hain, isliye confidence medium hai. Lekin vote decision nahi hota. "Haan" general support hai. "Lekin" Deepa ki thakan hai. "Isliye" doctor se milna aur ghar par honest baat karna hai, aur mahinon ki baat uske baad aati hai.
+
+%step answer
+!ask Varun poochhta hai: Kya yeh sahi saal hai? :: 2027 mein support hai. Sahi saal tab shuru hota hai jab aap dono chahein aur doctor haan kahein.
+!ask Deepa poochhti hai: Agar main nahi kahoon, to kya main selfish hoon? :: Nahi. Yeh aapki body aur aapki life hai. Ek bachche wali family bhi poori family hai.
+!ask Kya 36 mein der ho chuki hai? :: Yeh question aapke doctor ke liye hai. Please jaldi poochhiye, kyunki jaldi answer mile to sochne ka zyada time milta hai.
+!ask Meri mother ko grandson chahiye. Kya aapko ladka dikhta hai? :: Main iske baare mein kabhi baat nahi karti. Law ise mana karta hai. Aapke paas pehle se ek bahut pyaari bachchi hai.
+!ask Kya Tara bhai ya behen ke bina akeli reh jaayegi? :: Bachchon ko friends aur cousins mein saath mil jaata hai. Bhai ya behen ek gift hai, medicine nahi.
+!ask Agar mujhe operation ki zaroorat ho, to kya aap birth ka time chunengi? :: Time doctor chunte hain. Mother aur bachche ki safety kisi bhi time se pehle aati hai.
+
+%step remedy
+%reading chart=deepa list=remedies,remedies-combinations
+
+Is list mein Varun ka koi planet weak nahi hai, isliye use planet ki koi remedy nahi milti.
+
+%steps Planet :: Deepa ka Chandra weak hai, isliye family ko remedy 36.2 milti hai. Varun ise lead karta hai. || Situation :: Relatives baar baar poochhte hain, isliye couple ko remedy 36.14 milti hai. || Kya chhodna hai :: Aap "doosre bachche ke liye" kuch nahi dete, kyunki decision abhi hua nahi hai.
+
+%pick moon-dinner :: Deepa ke chart mein Chandra weak hai. Varun teen fixed shaam khaana banata hai, aur Deepa Sunday ko apni mother ko call karti hai. || one-sentence :: Relatives baar baar poochhte hain. Apni family se sirf Varun baat karta hai.
+
+%step close
+!example "Varun, aapka chart bachchon ki khushi se bhara hai. Deepa, aapka chart dikhata hai ki pehle saalon mein kitni strength lagi. Aap dono Tara se pyaar karte hain, aur aap dono ko alag raatein yaad hain." // "Please pehle doctor se miliye, phir March mein dobara baat kijiye. Tab tak Varun teen shaam khaana banayenge aur apni mother se khud baat karenge." // "Agar aap dono haan kahein, to 2027 mein support hai. Agar ek bhi nahi kahe, to aap pehle se ek family hain. Dono answers achhe hain."
 
 ===
-%steps Card ka pehla hissa bhariye :: Dono ke liye kijiye. || Dono D7 charts banaiye :: Neeche ki table ke degrees use kijiye. || Card ka doosra hissa bhariye :: Har ek ke do votes milte hain. || Jude hue planets dhoondhiye :: Phir chal rahi antardasha dekhiye. || Answer likhiye :: "Haan", "lekin" aur "isliye" use kijiye.
-
-| Point | Tanvi | Harsh |
-| Lagna | Cancer 1.9° | Aries 25.4° |
-| Surya | Virgo 10.0° | Libra 22.6° |
-| Chandra | Capricorn 26.5° | Libra 10.1° |
-| Mangal | Libra 6.1° | Pisces 7.0° |
-| Budh | Libra 0.3° | Libra 9.3° |
-| Guru | Virgo 26.6° | Taurus 9.3° |
-| Shukra | Leo 12.6° | Virgo 17.8° |
-| Shani | Aquarius 0.7° | Sagittarius 5.9° |
-| Rahu | Scorpio 12.4° | Aquarius 16.9° |
-
-===
-## Pair 2: Rekha aur Neel
-Rekha 50 saal ki hain aur Patna mein rehti hain. Neel 16 saal ka hai aur Kolkata mein paida hua. Rekha kehti hain, "Woh achha ladka hai, par baat nahi karta, aur is saal uske marks kam aaye hain."
-
-%grid 2 s=225 chart=rekha hl=5g :: **Rekha** ka birth 19 April 1976 ko 2:00 PM par Patna mein hua. || s=225 chart=neel hl=1g,5g :: **Neel** ka birth 16 January 2010 ko 8:05 PM par Kolkata mein hua.
-
-%steps Rekha ke mind mein bachche ki picture padhiye :: Chapter 26 ki list use kijiye. || Neel ka nature padhiye :: Lagna aur Chandra use kijiye. || Uski padhai padhiye :: Chapter 28 ki list use kijiye. || Dono charts compare kijiye :: Lagna, Chandra signs aur stars giniye. || Do steps dijiye :: Ek mother ke liye, aur ek school ke liye.
-
-!remember Neel 18 saal se chhota hai. Aap sirf nature, padhai aur friendship padhte hain, aur baat mother se karte hain.
-
-====
-## Pair 1 ke answers
-### Tanvi ka birth chart
-%data card_tanvi
-
-### Tanvi ka D7
-%data d7card_tanvi
-
-### Harsh ka birth chart
-%data card_harsh
-
-### Harsh ka D7
-%data d7card_harsh
-
-===
-### Time
-### Tanvi
-%data win_tanvi
-
-### Harsh
-%data win_harsh
-
-| Vote | Tanvi | Harsh | Couple |
-| Birth chart | No | No | No |
-| D7 | Yes | Yes | Yes |
-| Time | Yes | Yes | Yes |
-
-Harsh ki pehli window 29 February 2028 ko shuru hoti hai, aur yeh do saal ke andar hai. Tanvi ki pehli window usse pehle, 25 January 2027 ko shuru hoti hai. Isliye couple ke do votes hain aur confidence medium hai.
-
-### Tanvi ke liye lists
-%reading chart=tanvi list=houses,houses-combinations,guests,lookers,guests-combinations,lord-places,lord-state,jupiter,second-look
-
-!example "Tanvi aur Harsh, dono charts mein andar ka support achha hai. Bahar patience chahiye, kyunki kaam aur duties aapki bahut strength le leti hain." // "January 2027 ke end se June 2027 ke end tak extra support hai. Pehle shuru karne ke khilaaf charts mein kuch nahi hai." // "Ek step yeh hai. Apne calendars saath mein dekhiye, aur January khatam hone se pehle hafte ki ek regular shaam kaam se le lijiye."
-
-===
-## Pair 2 ke answers
-### Rekha ki picture
-%reading chart=rekha list=picture,picture-combinations
-
-### Neel ka nature
-%reading chart=neel list=child-rising,child-moon,child-moon-company,child-nature-combinations
-
-### Neel ki padhai
-%reading chart=neel list=study,study-combinations
-
-===
-### Dono charts saath mein
-%data bond_rekha_neel
-
-Dono ka Lagna Leo hai, isliye dono ka style ek jaisa hai. Dono proud hain, aur dono wait karte hain ki doosra pehle bole. Chandra signs 2 aur 12 door hain, isliye abhi ek zyada de raha hai.
-
-### Time
-Neel ki Rahu mahadasha chal rahi hai, aur Guru ki antardasha 14 April 2027 tak hai. Uske baad Shani ki antardasha shuru hoti hai. Guru uske house 5 ke lord hain, isliye April tak ke mahine padhai mein help dhoondhne ke liye achhe hain. Phir Shani chhote steps mein success laata hai.
-
-!example "Rekha, Neel lazy nahi hai, aur woh koi buri baat nahi chhupa raha. Woh proud hai, aur use marks par sharm aati hai. Baat woh shuru nahi karega." // "Use drive par le jaaiye, aur ek sentence kahiye: 'Main dekh rahi hoon ki yeh saal mushkil hai, aur main tumhare saath hoon.' Phir rukiye." // "April se pehle ek aisa teacher dhoondhiye jiski woh respect karta ho, sirf ek subject ke liye. Agar woh theek se so nahi pa raha ya hafton tak akela rehta hai, to school counsellor se baat kijiye ya 14416 par call kijiye."
-
-## Apna kaam compare kijiye
-%tick Maine Tanvi aur Harsh ke chaar votes nikaale.; Maine koi promise aur kisi din ki date nahi di.; Maine Neel ke liye sirf nature, padhai aur friendship padhi.; Maine style bataya aur koi label nahi diya.; Maine ek step par khatam kiya.
+## Yeh chapter short mein
+!together Dono partners ka same planet weak hai. :: Ek remedy dono ke liye hai. ^ Modern practice
+!together Dono partners ki window same hai. :: Time ke baare mein yahi window sabse achha answer hai. ^ Modern practice
+!together Sirf ek partner aata hai. :: Aap ek hissa padhte hain, aur yeh shuru mein hi batate hain. ^ Modern practice
+!together Ek partner bachcha chahta hai, aur doosra sure nahi hai. :: Chart decide nahi karta, isliye woh doctor se milkar phir baat karte hain. ^ Modern practice
+!together Votes support karte hain, aur D7 nahi karta. :: Aap support, "lekin" aur ek step dete hain. ^ Modern practice
+!mistake Aap app par trust karte hain aur Lagna check nahi karte. :: Sunrise ke sign se giniye, aur sign ki edge dekhiye.
+!mistake Aap couple ki jagah relatives ko answer dete hain. :: Har partner se poochhiye, "Aap apne liye kya chahte hain?"
+!mistake Aap treatment ka ya agency ke call ka din batate hain. :: Support wale mahine bataiye, aur date doctor ya agency par chhodiye.
+!mistake Aap har weak planet ke liye ek remedy dete hain. :: Do remedies par rukiye.
+!point Questions ko client ke words mein likhiye.
+!point Main dasha life ka chapter dikhati hai, aur internal dasha woh hissa jo abhi chal raha hai.
+!point Pehle slow planets padhiye.
+!point Har answer mein "haan", "lekin" aur "isliye" hota hai.
+@sec In clients ki practice
+?? Nisha ka Lagna app ke bina kaise check karenge? :: Sunrise par Surya Cancer ke end mein tha. Uske baad Leo aur phir Virgo aata hai, aur har sign lagbhag do ghante leta hai. 9:40 AM par Virgo rise ho raha tha.
+?? Ketu ki main dasha mein Shukra ki antardasha kitni lambi hai? :: 7 ko 20 se multiply karke 120 se divide kijiye, to 1.17 saal aata hai. Yeh ek saal aur do mahine hai.
+?? Aap Karan se hospital ka paper kyun maangte hain? :: Uska Lagna degree 28° 18′ hai. Das minute baad doosra sign rise hota hai, aur tab saare houses badal jaate hain.
+?? Karan ke liye planets ki teen remedies ki jagah remedy 36.4 kyun? :: Budh dono charts mein weak hai, isliye ek kaam dono ki help karta hai. Do se zyada remedies bojh ban jaati hain.
+?? Shalini ka husband nahi aaya. Uske baare mein aap kya kahenge? :: Aap kehte hain ki aapne ek hi hissa dekha hai. Uski health, wish ya feelings par aap guess nahi karte.
+?? Shalini ka kaun sa vote No hai, aur kyun? :: D7 ka vote No hai. D7 ke house 5 ka lord house 8 mein hai, aur Shani D7 ke house 5 mein baitha hai.
+?? Client ghar par mili dhamki ki baat kare, to aap kya karte hain? :: Reading thodi der ke liye ruk jaati hai. Aap 181 dete hain, ya khatre mein 112, aur poochhte hain ki kya woh aaj safe hai.
+?? Leela ke chart mein adoption ka kaun sa signal hai? :: House 1 aur house 5 ke lords ne signs exchange kiye hain. Shukra Gemini mein hai, aur Budh Taurus mein.
+?? Agency ke call ka mahina aap kyun nahi batate? :: Yeh list aur rules se decide hota hai. Chart sirf woh mahine dikhata hai jinmein topic ko support hai.
+?? Koi paise lekar bachcha dene ki baat kare, to aap kya kehte hain? :: Aap mana karte hain, samjhate hain ki yeh crime hai, aur number 1098 dete hain.
+?? Doosra bachcha kaun sa house dikhata hai, aur Deepa ke liye uska lord kaun hai? :: House 7 dikhata hai. Yeh Gemini hai, aur Budh uska lord hai.
+?? Ek partner haan kehta hai, aur doosra kehta hai "mujhe nahi pata". Aap kya karte hain? :: Aap chart se pressure nahi daalte. Aap support batate hain, aur unse doctor se milne aur phir baat karne ko kehte hain.
+?? Grandmother ladka chahti hain. Aapka answer kya hai? :: Aap bachche ke sex ke baare mein kabhi baat nahi karte. Law ise mana karta hai, aur har bachche ka swagat hai.

@@ -1,5 +1,5 @@
 """Combined results, common mistakes and points to remember: glance/LANG.txt holds the text (#chapter, then c, m and r lines).
-python3 glance.py en   writes them at the end of chapters 1 to 40 of en/ as !together, !mistake and !point lines (hi works in the same way)"""
+python3 glance.py en   writes them at the end of chapters 1 to 42 of en/ as !together, !mistake and !point lines (hi works in the same way)"""
 import re,sys,glob
 L=sys.argv[1];H={"en":"This chapter in short","hi":"Yeh chapter short mein"}[L];G={}
 for l in open(f"glance/{L}.txt"):

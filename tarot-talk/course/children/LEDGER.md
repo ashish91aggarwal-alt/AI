@@ -29,3 +29,10 @@
 - Chapters 1 to 40 end with combined results, common mistakes and points to remember. The combined results are modern practice, and each line says so.
 - The quick notes hold every topic of the course in five parts, printed from the main book: conditions with points, special combinations, combined results, common mistakes, points to remember.
 - Pages: course 309 (English) and 321 (Hinglish), quick notes 125 and 128, practice book 217 and 220.
+
+## Second update of 23 December 2026
+- Chapter 36 has a closed set of 30 numbered remedies. The old table for children is part of it. Each one is free, has a reason and a length of time. The quick notes print the whole set.
+- Chapters 41 and 42 are new: eight complete consultations with 48 client questions. Every session has chart making, reading, mahadasha and antardasha, gochar, weighing, answers and at most two remedies from the set. The practice charts, the final test and the reference pages are now chapters 43 to 45.
+- 16 new made-up people. Nikhil's and Deepa's birth times were chosen away from the edge of a sign.
+- Remedies are modern practice, except teaching a child (Prasna Marga 19.32). They promise no result.
+- Pages now: course 413 (English) and 427 (Hinglish), quick notes 142 and 146, practice book 216 and 219.
