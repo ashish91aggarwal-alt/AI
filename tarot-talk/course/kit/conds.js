@@ -144,7 +144,7 @@ module.exports=({W,B,charts,score,main=[]})=>{
   let last="",head=false;for(const l of L){const R=l.rows.filter(x=>x.kind==="if");if(!R.length)continue;if(!head){out.push("### "+t("Conditions and their meaning","Conditions aur unka matlab"));head=true;}
    if(l.title&&l.title!==last)out.push("#### "+l.title);last=l.title;rowsOf(R).forEach(x=>out.push(...x,""));}
   const C=L.flatMap(l=>l.rows.filter(x=>x.kind==="combo"));if(C.length)out.push("### "+t("Special combinations","Special combinations"),`| ${t("If all of this is present","Agar yeh sab saath mein ho")}{34} | ${t("It means","To iska matlab")} | ${t("Points","Points")}{11} |`,...C.map(x=>guideRow(x,x.say)),"");
-  const all=[...out,...E("together"),...E("mistake"),...E("point")],ref=all.find(l=>/\{[psa]\d+\}/.test(l));if(ref)throw Error("the quick guide cannot print a page reference of the main book. Write the name of the chapter in this line: "+ref.slice(0,120));
+  const all=[...out,...E("together"),...E("mistake"),...E("point"),"%remedies "+chs.join(",")],ref=all.find(l=>/\{[psac]\d+\}/.test(l));if(ref)throw Error("the quick guide cannot print a page reference of the main book. Write the name of the chapter in this line: "+ref.slice(0,120));
   return all;}
  const left=()=>guided.size?Object.keys(titles).map(Number).filter(c=>c&&!guided.has(c)&&!(B.guideSkip||[]).includes(c)):[];
  const opts=s=>{const o={},re=/(\w+)=(\S+)/g;let x;while(x=re.exec(s))o[x[1]]=x[2];return o;};
@@ -156,4 +156,4 @@ module.exports=({W,B,charts,score,main=[]})=>{
  // the words that are printed: own words after a code take the place of the code
  const words=l=>/^!(together|mistake|point) /.test(l)?text(l.replace(/^!\w+ (?:\{[^{}]+\} (?!:: ))?/,"").replace(/ \^ [^^]*$/,"").replace(" :: ",". ")):/^!(if|combo) /.test(l)?text(l.replace(/^!\w+ (?:\{[^{}]+\} (?!:: ))?/,"").replace(/ (~[+~xn!]) \{[^{}]+\} \| /g," $1 ").replace(/\s=[+\-~][1-5]$/,"").replace(/ \^ [^^]*$/,"")).replace(/ ~[+~xn!] /g," "):l.replace(/^%list [\w-]+(?: \|\|?)?/,"");
  const count=()=>lists.reduce((s,l)=>{s[l.ch]=(s[l.ch]||0)+l.rows.length;return s;},{});
- return {cond,parse,table,lists,pick,weigh,reading,top,expand,words,text,count,short,verdict,badge,chart,notes,left,NOTE};};
+ return {cond,parse,table,lists,pick,weigh,reading,top,expand,words,text,count,short,verdict,badge,chart,raw:k=>charts[k],notes,left,NOTE};};

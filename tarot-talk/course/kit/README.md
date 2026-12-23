@@ -155,6 +155,70 @@ The quick guide has every topic of the main book, always in this order: conditio
 - The build stops when a chapter has no `!together`, `!mistake` or `!point`, and it writes only a draft when a chapter of the main book is missing in the guide. Chapters that do not belong there (final test, glossary) are named in `book.json`: `"guideSkip": [39, 41]`.
 - `example-lists/en-guide` and `example-lists/hi-guide` show it.
 
+## Remedies: one fixed set for every course
+Ashish asked for this on 23 December 2026: "There shall be set of remedies possible in the course guide so student dont go beyond that in that course." Every remedy of the course is one `!rem` line in the **main book**, in the chapter of its topic. The builder numbers it with the chapter (23.1, 23.2) and prints a table. `example-lists/en/02.txt` shows it.
+
+```
+!rem moon-phone | {Moon=weak} :: Put the phone in another room at 10 o'clock at night. ~w The Moon is the natural ruler of sleep and of the mind. ~d Do it for 40 days. ~! If the sadness stays for two weeks, see a doctor. ^ Phaladeepika 2.2
+!rem talk-15 | The family does not talk in peace :: Sit together for 15 minutes without a phone. ~w House 4 shows the peace of the home. ~d Do it on six Sundays. ^ Modern practice
+```
+
+| Part | What to write |
+| --- | --- |
+| `moon-phone` | the name of the remedy for the builder. It is used once, and the reader never sees it |
+| `{code}` or words | when it is needed |
+| after `::` | what to do, as one or two complete sentences |
+| `~w` | why it fits. Every remedy needs it |
+| `~d`, `~!` | how long, and what to be careful about |
+| `^ source` | the outside book, `Common tradition` or `Modern practice` |
+
+A remedy is free or cheap, safe, small and easy to measure (`RULES.md`, part 3). A gemstone or a price stops the build. Old remedy tables of a chapter are rewritten as `!rem` lines, so that no remedy stands outside the set.
+
+In the quick guide, `%guide ch=23` ends with a short table of the remedies of that chapter. One page of the guide holds the complete set, with the sentence that the student never goes beyond it: `@sec The remedies of this course` and `%remedyset`.
+
+## A complete consultation
+Ashish asked for this on 23 December 2026: several clients from real life in every course (a young person who chooses an occupation, a lady with a problem with her in-laws), each with chart making, chart reading, gochar, main and internal dasha, answers to the questions, weighing and remedies. It starts on a new page and always has these nine parts in this order. The builder prints their headings.
+
+```
+@client anita | Anita, 51, runs a home of five people | I get tired very easily. Is everything all right?
+%step ask
+Two or three sentences about her life, and what she wants to know.
+%step make
+%make chart=anita
+%step read
+| Where we look | What we see | What it means |
+%step dasha
+%dashas chart=anita
+What these two periods mean for the question.
+%step gochar
+%gochar chart=anita
+What the transits add.
+%step weigh
+%reading chart=anita list=health,health-combinations
+%step answer
+!ask Low | Do I have an illness? :: A chart cannot answer this, and a doctor can. Please have a full check-up this month.
+!ask Medium | Will my energy come back? :: Yes, but slowly, so begin with your sleep.
+%step remedy
+%pick moon-phone :: Her Moon carries the work of the whole family. || sun-light :: Her Sun needs a quiet start of the day.
+%step close
+!example "The last words to the client."
+```
+
+| Line | What it makes |
+| --- | --- |
+| `@client name \| Name, age, work \| first question` | the head of the consultation, with its number |
+| `%step ask` ... `%step close` | the numbered headings: ask, make, read, dasha, gochar, weigh, answer, remedy, close. `%step read \| Your title` changes a title. A part of your own gets its own name: `%step plot \| The plan of the house` |
+| `%make chart=anita` | birth details and app settings, the chart, and a table that counts the house of every planet by hand |
+| `%dashas chart=anita` | main dashas and internal dashas with dates, house, houses they own and strength, and the houses that are active. `n=5` rows, `back=2` earlier main dashas |
+| `%gochar chart=anita` | Saturn, Jupiter, Rahu and Ketu from the rising sign and from the Moon, with the result, and the next change of Saturn and Jupiter. `date=2027-07-01` for another day, `planets=Saturn,Mars` for others |
+| `!ask High \| Question? :: Answer.` | a question with its answer and the confidence. Leave out `High \|` where a course has no votes |
+| `%pick name :: why it fits this client \|\| name :: why` | the remedies of this client. Only names of `!rem` lines work, so nobody can go beyond the set |
+| `%clientlist`, `{c3}` | table of all consultations with their pages, page of consultation 3 |
+
+Nothing in the tables is typed by hand. New people come from `people.json` (`charts.py`, then `score.py`). `transits.json` holds the sign of the slow planets from 2024 to 2036 (`transits.py`). A course with its own system adds its own tables (`%data`, `%drill`, `%kundli zoom=D9`) in the same nine parts.
+
+The build stops when a consultation has a missing part, a wrong order, fewer than two questions or no remedy. In the quick guide write `@sec Clients of the course` and `%clientguide`: every client with the questions, the answers and the remedies. A guide without `%remedyset` or `%clientguide` is only a draft when the main book has remedies or clients.
+
 ## A course in two volumes
 Write `@volume 1 | Subtitle | One sentence for the cover.` as the first line of the first file, and `@volume 2 | ...` as the first line of the file where the second volume starts. The build then writes `NAME-volume-1.pdf` and `NAME-volume-2.pdf`. Each volume has its own cover and its own page numbers, and `%toc` lists only the chapters of its own volume, so put `@sec Contents` and `%toc` in both. A page number that points to the other volume is printed as "page 45 of Volume 1" without a link. `%glossary` at the end of Volume 1 prints the words up to that place, and at the end of Volume 2 it prints all words. Messages of the checker show the page as `2-45`. See `../basic/en/00.txt`, the end of `22.txt` and the start of `23.txt`.
 

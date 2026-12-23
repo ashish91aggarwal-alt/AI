@@ -10,6 +10,8 @@ Ashish and Sakshi set these on 22 and 23 December 2026. The checker (`make.js`) 
 - Hinglish means the way people really talk: science, symbol, result, strength, house, sign, remedy. Do not write pure Hindi in English letters: no vigyan, chinha, parinaam, granth, adhyay, shlok. Say "Lagna, yani rising sign" and use both. **auto** (word list)
 - Each course has its own colour theme (`themes.json`).
 - "Keep in the course exact inference: if this is the condition, then this is the meaning. Extensive list of condition to meaning at every place, along with special combinations and weighing." Every topic of every course ends its explanation with a condition list, a list of special combinations and one worked weighing. The format is in `README.md`, "Condition lists". The meanings come from the books, never from imagination. **auto** (source, points and wording of every condition; list of chapters without conditions)
+- "There shall be set of remedies possible in the course guide so student dont go beyond that in that course." Every course has one fixed, numbered set of remedies (`README.md`, "Remedies"). **auto** (a consultation can use only this set)
+- "Add multiple life-like examples. A complete example of chart making and reading, gochar reading, internal and main dasha. Then answers to client questions. Weighing and finally remedies add in all the courses." Every course has several complete consultations in the nine parts of `README.md`, "A complete consultation". **auto** (parts, order, questions, remedies)
 - Topics are never skipped. Each course is complete on its own.
 
 ## 2. How to write
